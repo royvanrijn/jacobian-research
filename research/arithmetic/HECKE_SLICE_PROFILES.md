@@ -43,6 +43,14 @@ predicted a third multiplication law with the same \((1,4,3)\) and
 socle dimension 3 as the opening pair. Its largest slice rank is 4.
 Fresh modular symbols confirm all 64 products and the full profile.
 
+The [general theorem](HECKE_GENUS_AND_SLICES.md) now treats any number
+of level primes for negative discriminant. The quadratic class group's
+4-rank counts the twist directions without independent square-zero
+coordinates. When it vanishes, the same cubic unit and odd class number
+conditions give the full presentation. In addition the geometric
+maximum slice rank scales exactly under free extensions with complete
+intersection fibre.
+
 Beyond the pair, slices give the following for the 153 database tables with
 residue field \(\mathbb F_2\).
 
@@ -4476,6 +4484,10 @@ which no unit has odd degree, so the degrees of the units span the dual of
 \(|C|/2\) over the corresponding even part: the \(2^r\) of the conjecture
 or half of it.
 
+For \(D<0\) the [effective diamond argument](HECKE_GENUS_AND_SLICES.md#the-arithmetic-calculation)
+now gives the grading at the good primes and proves the corollary's
+conclusions on freeness, type and deficit without (g) or (h).
+
 Neither the theorem nor the corollary was read by anyone outside this
 project, the facts (g) and (h) were not compared with their sources, and no
 search of the literature was made for this argument; nothing is claimed about
@@ -4621,9 +4633,9 @@ subsection. What is known:
   34207 and 34559. All have two prime factors and \(D<0\). There the condition
   says that 2 splits completely in \(\mathbb Q(\sqrt{\ell^*},\sqrt{\ell'^*})\)
   and that the class group of \(k\) has an element of order 4. The second
-  part is the criterion of Rédei and Reichardt, which is quoted from memory
-  without a source; the checker confirms it for the fields of the list with
-  two primes and \(D<0\).
+  part follows from the [Rédei calculation](HECKE_GENUS_AND_SLICES.md#the-arithmetic-calculation).
+  The checker confirms it for the fields of the list with two primes
+  and \(D<0\).
 - A search with a fixed seed among the derivations of each of the 22 deficient
   database tables finds a grading \(A=A_0\oplus aA_0\), free of rank two over
   \(A_0\) with \(\dim\operatorname{soc}A_0=3\), at the 13 composite levels and
