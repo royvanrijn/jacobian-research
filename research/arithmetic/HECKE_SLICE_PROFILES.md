@@ -2212,13 +2212,13 @@ of the block. At six pairs, \((3431,11)\), \((3431,31)\), \((5543,7)\),
 \(\mathfrak m^2/\mathfrak m^3\), a space of dimension 5 to 8; at the other
 five both vanish there. The proof was not reviewed outside this project.
 
-What this gives and what it does not. Every element of the kernel of
-\(\bar\rho\) is a Frobenius at a prime that splits completely, so item 2
-names, for each such prime, the quadratic expression in the first-order
-classes that \(T_p\) equals. It does not say which quadratic expressions are
-zero in the Hecke algebra. Those relations are the obstructions to lifting a
-first-order deformation to second order under the local conditions at 2 and
-at the primes of \(N\), and no rule for them is derived here.
+In any finite Galois quotient through which \(\rho\bmod\mathfrak m^3\)
+and \(\bar\rho\) factor, Chebotarev realizes each conjugacy class in the
+residual kernel by a prime that splits completely in \(K_3\). Item 2 gives
+the quadratic expression for its trace in the Hecke algebra. A derivation of
+the vanishing relations from the Galois side still requires the second-order
+deformation relations under the local conditions at \(2N\) and a comparison
+with the Hecke quotient at that order.
 
 *The pilot: levels 4481 and 11321 from the two cubic fields.* The goal is to
 predict the multiplication of a factor from \(K_3\) and its local data,
@@ -2250,8 +2250,7 @@ side has to produce these seven relations from the classes of
 completely in this field, so the proposition above has no instance at 4481
 among the named operators. Level 11321 has no named operators.
 
-The closest literature found by a search, of which only summaries of search
-results were read and no theorem statements: Mazur's description of the
+The initial literature search identified Mazur's description of the
 quadratic relations of a deformation ring by the cup product; Böckle and
 Juschka, who describe the quadratic parts of the relations of local
 deformation rings by a cup product and a Bockstein map, for odd \(p\); Wake
@@ -2261,12 +2260,17 @@ by Massey products in Galois cohomology; and Calegari and Geraghty,
 "Modularity lifting beyond the Taylor–Wiles method" (arXiv 1207.4224), with
 Kilford and Wiese, "On the failure of the Gorenstein property for Hecke
 algebras of prime weight" (arXiv math/0612317), for Hecke algebras of this
-kind and forms of weight one. These are not entered as references of this
-note, because they were not read. Wake and
-Wang-Erickson is the nearest precedent for the aim: structure of a Hecke
-algebra from cup products, there for a reducible residual representation.
-Whether any of these contains the proposition above or a rule for the
-relations was not determined.
+kind and forms of weight one. The initial search did not inspect the
+theorem statements.
+In Wake and Wang-Erickson, Theorems 1.2.1 and 14.0.1 connect the rank of the
+prime-level Eisenstein Hecke algebra to cup and higher Massey products.
+The deformation problem here has absolutely irreducible residual image
+\(S_3\) and different local conditions. Calegari and Geraghty's Theorem 1.4
+identifies an unramified minimal weight-one deformation ring with a Hecke
+algebra for \(p\ge3\), whereas the present problem has \(p=2\) and uses the
+flat weight-two condition at 2. These theorems suggest proof methods for
+the comparison, with the characteristic-2 local deformation problem and
+its integral Hecke quotient still to be identified.
 
 For \(D<0\) the classes \(\ell^*\) and the generator \(T_2-1\) can be
 accounted for without any computation, by forms of weight one.
@@ -2724,9 +2728,9 @@ whether it is known.
 ### Levels outside the database
 
 [fresh_level_predictions.json](hecke-slice-profiles/data/fresh_level_predictions.json)
-holds predictions for levels 5095, 5497, 5543 and 7223, written before those
-levels were computed. The file is not under version control, so the order of
-events rests on this note. The predictions apply to the class-field list the
+holds predictions for levels 5095, 5497, 5543 and 7223. The file entered Git
+in commit `6c794826e`; the timing of the runs is recorded in this note.
+The predictions apply to the class-field list the
 conjecture on the embedding dimension, socle dimension 3, the conjecture on
 twist gradings, the relation of \(w\) to the class group in item 7, and one
 more rule: a factor is deficient exactly when \(T_2\) or some \(U_\ell\) has
@@ -2770,8 +2774,9 @@ level with predicted \(e(A_0)=4\) supports it; and \(\delta_0>0\) at 13823,
 because at prime level every factor seen with embedding dimension 5 is
 deficient. The sharpest test of the smallest size is level
 \(14351=113\cdot127\), with predicted \(e=4\) and \(w=16\). The SHA-256 of the
-file begins `1d0f79fe`; the file is not under version control, and the logs of
-the runs record its hash before they start. Runs at levels 13823 and 14351,
+file begins `1d0f79fe`; the same bytes are in commit `10ded1fc3`, before
+the two named blocks entered Git in `7e61d07c1`. The run logs record that
+hash before computation. Runs at levels 13823 and 14351,
 each with about 1200 cusp forms, were started at lowest priority on one
 thread. The checker reports the outcome of every level of the file whose
 block is present in [data/named](hecke-slice-profiles/data/named), and treats
@@ -2831,7 +2836,7 @@ eleven other levels of the file were not computed.
 
 ### The deficit of the even part
 
-By the theorem the deficit of a factor is \((2^r-1)\cdot2+2^r\delta_0\), where
+For the recomputed factors the deficit is \((2^r-1)\cdot2+2^r\delta_0\), where
 \(\delta_0\) is the deficit of \(A_0\). At a prime level \(A_0\) is the factor
 itself. What remains is \(\delta_0\). It is nonzero for 9 of the 140 tables at
 prime levels, at 15641, 18097, 21737, 25409, 32009, 35401, 36191, 37087 and
@@ -3004,9 +3009,11 @@ For \(A=A_0\) this moves the question to a module. Multiplication gives a
 surjection
 \(\mathfrak m/\mathfrak m^2\otimes M/\mathfrak mM\to\mathfrak mM/\mathfrak m^2M\)
 from a space of dimension \(et\), and the question is why its image has
-dimension greater than \(e\) at 7223, 13823 and 14351 and equal to \(e\) at
-the 15 other levels with two primes. The image has dimension 5, 7, 5 at the
-three levels. \(M\) is a space of modular forms: the dual of the factor is
+dimension greater than \(e\) at 7223, 13823 and 14351. The image has
+dimension 5, 7, 5 at those levels. Among the 30 even parts at the other
+15 levels with two primes, the dimension equals \(e\) in 20, is \(e-1\)
+in four, and is \(e-3\) in six. The last six have \(\mathfrak m^2=0\),
+so \(\Sigma_2=\Sigma=\mathfrak m\) there. The dual of the factor is
 the part at \(\bar\rho\) of the cusp forms modulo 2, by the pairing of fact
 (g), and the dual of \(A_0\) is the subspace of forms \(f\) with
 \(a_1(Tf)=0\) for every \(T\) of odd degree. So the target is one layer,
@@ -3014,6 +3021,36 @@ the part at \(\bar\rho\) of the cusp forms modulo 2, by the pairing of fact
 \(\mathfrak m/\mathfrak m^2\), which the residue symbols describe. This
 identification of \(M\) was not checked on the tables, and no arithmetic
 description of the layer is known.
+
+**The second socle after quotienting by a level operator.**
+Let \(A=A_0\) with \(\mathfrak m^2\ne0\), and suppose \(u=U_\ell-1\)
+belongs to \(A\) and \(\operatorname{Ann}_A(u)=uA\). Write
+\(B=A/uA\) and \(\mathfrak n=\mathfrak m_B\). Multiplication by \(u\)
+identifies \(B\) with \(uA\) as \(A\)-modules. Since the socle of \(A\)
+is killed by \(u\), it identifies with \(\operatorname{soc}B\).
+Similarly \(\Sigma_2\cap uA\) identifies with
+\(\operatorname{Ann}_B(\mathfrak n^2)\). For \(x\in\Sigma_2\) we have
+\(ux\in\Sigma\), so the image of \(\Sigma_2\) in \(B\) lies in
+\(\operatorname{soc}B\). Thus \(\dim\Sigma_2/\Sigma\) is the sum of
+\[
+  \dim\operatorname{Ann}_B(\mathfrak n^2)-\dim\operatorname{soc}B
+  \quad\text{and}\quad
+  \dim\operatorname{im}(\Sigma_2\longrightarrow\operatorname{soc}B).
+\]
+The second term measures which socle classes of \(B\) lift to the second
+socle of \(A\). On the dual module \(M=A^*\), the dual of \(B\) is
+\(\ker(u:M\to M)\), so the quotient can also be studied on the modular
+forms killed by \(U_\ell-1\). The checker verifies the annihilator hypothesis and both
+dimensions for all eligible choices of an even part and a level prime
+in the 36 even parts above. The pairs are \((2,3)\) at 7223, \((4,3)\)
+at 13823 and \((3,2)\) at 14351, for every eligible choice at those
+levels. The controls give \((1,3)\) or \((2,2)\). At 7223 both terms take
+their largest control values simultaneously. At 14351 the first term
+exceeds both control values. Comparing the quotient
+\(A_0/(U_\ell-1)\) and the liftability of its socle classes at the holdout
+19847 would test which contribution accounts for any excess there. These
+dimensions were inspected after the outcomes at the three deficient levels
+were available.
 
 *Two predictions for one level.*
 [second_socle_prediction.json](hecke-slice-profiles/data/second_socle_prediction.json)
@@ -3241,8 +3278,8 @@ Open questions:
 - an independent reading of the proofs of the upper bound, of the dihedral
   quotient and of the theorem on even characters, and a comparison of the
   quoted facts with their sources;
-- which even parts \(A_0\) are deficient: nine prime levels and level 7223
-  are known, and 13 composite levels are listed as tests;
+- which even parts \(A_0\) are deficient: nine prime levels and composite
+  levels 7223, 13823 and 14351 are known, and eleven composite tests remain;
 - why \(U_\ell\) is homogeneous for the character ramified only at \(\ell\) at
   eight levels, and what determines \(w\) when \(D>0\), where there are no
   theta series of weight one;

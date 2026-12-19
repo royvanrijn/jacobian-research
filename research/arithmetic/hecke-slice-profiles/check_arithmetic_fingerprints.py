@@ -306,10 +306,14 @@ def even_part_witnesses(M, ops, ell, D, seed):
             ideal = meet(m2, annihilator(T, echelon([mul(T, u, a) for a in m])))
             kernel = echelon(kernel_of(m2, [modulo(mul(T, u, x)) for x in m2]))
             larger = echelon(ideal + sigma2)
+            principal = echelon([mul(T, u, 1 << j) for j in range(k)])
+            in_principal = len(meet(sigma2, principal))
             entry["ideals"][str(l)] = {"dim": len(ideal), "is_kernel": same_span(ideal, kernel),
                                        "square_zero": all(mul(T, a, b) == 0 for a in ideal for b in ideal),
                                        "with_second_socle_dim": len(larger),
-                                       "with_second_socle_square_zero": all(mul(T, a, b) == 0 for a in larger for b in larger)}
+                                       "with_second_socle_square_zero": all(mul(T, a, b) == 0 for a in larger for b in larger),
+                                       "principal_is_annihilator": same_span(principal, annihilator(T, [u])),
+                                       "second_socle_quotient_contributions": [in_principal - len(soc), len(sigma2) - in_principal]}
         out.append(entry)
     return out
 
@@ -1146,6 +1150,17 @@ def check_level_operator_ideal(blocks, dihedral):
            "the deficient ones are the two at each of 7223, 13823 and 14351, all with deficit 2")
     report(all((w["second_socle_dim"] - w["socle"] > w["e"]) == (w["max_rank"] < w["type_bound"]) for _, w in parts),
            "second socle criterion: dim Sigma_2/Sigma exceeds the embedding dimension exactly for the deficient ones")
+    offsets = sorted(w["second_socle_dim"] - w["socle"] - w["e"] for _, w in parts)
+    report(offsets == [-3] * 6 + [-1] * 4 + [0] * 20 + [1] * 4 + [2] * 2,
+           "second socle dimension minus embedding dimension: -3 at 6 even parts, -1 at 4, 0 at 20, 1 at 4 and 2 at 2")
+    quotient_rows = [(N, x) for N, w in parts for x in w["ideals"].values()]
+    quotient_pairs = {}
+    for N, x in quotient_rows:
+        quotient_pairs.setdefault(N if N in {7223, 13823, 14351} else 0, set()).add(
+            tuple(x["second_socle_quotient_contributions"]))
+    report(len(quotient_rows) == 28 and all(x["principal_is_annihilator"] for _, x in quotient_rows)
+           and quotient_pairs == {0: {(1, 3), (2, 2)}, 7223: {(2, 3)}, 13823: {(4, 3)}, 14351: {(3, 2)}},
+           "second socle via the quotient by U_l - 1: (2, 3), (4, 3), (3, 2) at 7223, 13823, 14351; (1, 3) or (2, 2) in eligible controls")
     report(all(w["ideals"] and all(x["is_kernel"] and x["with_second_socle_square_zero"]
                                    and 2 * (w["dim"] - x["with_second_socle_dim"]) == w["max_rank"] for x in w["ideals"].values()) for _, w in low),
            "in each of these six even parts, for every prime l with U_l - 1 in it, I + Sigma_2 has all products zero and the dimension "
