@@ -77,7 +77,7 @@ PROGRAM = r"""
     G=sum(j=0,16,((residues[j+1]^2-1)\8%2)*X^j);
     D=E*E^16;L=E*G^16+G*E^16;
     d=odd[1]+sum(j=1,8,odd[j+1]*(X^j+X^(17-j)));
-    if(!D||D^16!=D||L/D==d/D^8,error("Theorem 13.1"));
+    if(!D||D^16!=D||L/D==d/D^8,error("cyclic reconstruction hypotheses in Theorem 4.1"));
     print([Vec(liftall(minpoly(X+X^16,y))),Vec(liftall(D)),Vec(liftall(L/D)),Vec(liftall(d/D^8))]))
 }
 """

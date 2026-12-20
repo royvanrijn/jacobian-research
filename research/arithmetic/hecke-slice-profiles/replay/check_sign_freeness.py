@@ -214,6 +214,9 @@ def square_67(R, S, h23, det):
     for p, h in [(p5, [row[4] for row in R]), (p23, h23)]:
         image = [sum(x*y for x, y in zip(p, col)) for col in zip(*powers)]
         require(image == [171*x for x in h], "operator polynomial")
+    # On a root of X^2 + X + 1 the residue T_5 = T_7^3 is one.
+    # This and T_7 give the two Frobenius orders used in Corollary 7.3.
+    require([a % 2 for a in p5] == [0, 0, 0, 1, 0], "T_5 reduces to T_7 cubed")
     require([a % 2 for a in p23] == [1, 0, 0, 0, 0], "T_23 reduces to one")
 
     # Remainder of p5/171 at a root r with r^2 = b*r + c.

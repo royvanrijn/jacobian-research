@@ -3,7 +3,9 @@
 
 Python 3.12, standard library only. No modular symbols, modular forms or
 stored matrices. The T7 polynomial and the two lower Hilbert functions
-are inputs from Corollary 3.3 and Theorem 5.1. The proof of the ring
+are inputs from Corollary 7.1 and Theorem 3.1. The three quadratic fields
+are an optional check. The image proof uses check_sign_freeness.py for
+the traces at 5 and 7. The proof of the ring
 comparison and the point quotient at 67 is in the article.
 """
 from itertools import product

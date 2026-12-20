@@ -7,7 +7,7 @@
 \usetikzlibrary{arrows.meta}
 \definecolor{ink}{HTML}{164E61}
 \usepackage[bookmarksnumbered,bookmarksopen,bookmarksopenlevel=1,colorlinks=true,linkcolor=ink,citecolor=ink,urlcolor=ink,
-pdftitle={Arithmetic reconstruction of dihedral mod 2 Hecke blocks},
+pdftitle={Reconstructing Hecke algebras at 2 by local equations and sign actions},
 pdfauthor={Roy van Rijn}]{hyperref}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -41,167 +41,56 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \newcommand{\route}[3]{\hyperref[#1]{#2}&\pageref{#1}&#3\\}
 \newcommand{\stage}[2]{\par\Needspace{5\baselineskip}\medskip
   \phantomsection\label{#2}\noindent\textcolor{ink}{\textbf{#1}}\par\nobreak\smallskip\noindent}
-\title{\textcolor{ink}{Arithmetic reconstruction of\\dihedral mod 2 Hecke blocks}}
+\title{\textcolor{ink}{Reconstructing Hecke algebras at 2\\by local equations and sign actions}}
 \author{Roy van Rijn}
 \date{}
 \begin{document}
 \maketitle
 \begin{abstract}
-We give a finite criterion for a surjection from a marked deformation
-ring to a weight-two Hecke order to be an integral isomorphism.
-After removing free signs, it tests each initial relation at its
-own degree. An equivalent test uses obstructions on the space of
-minimal relations once the marked tangents agree. The resulting basis gives a formula for the Wiles
-defect in terms of integral products. Over \(\Q(\sqrt5)\), five
-products modulo four determine the order at norm \(40289\) and
-give defect four throughout its quadratic twist family.
+We determine multiplication in families of ordinary weight-two
+Hecke algebras at \(2\). Local equations bound the size of a
+marked deformation ring. Atkin--Lehner signs and descent to
+weight two supply the opposite bound on the Hecke algebra.
+When the bounds agree they also give an integral isomorphism.
 
-For a cubic field of negative prime discriminant in which \(2\)
-splits completely and whose class number is odd, the first failed
-marked lift determines the entire mod-\(2\) Hecke block.
-Fix the tame sign and lift one trace parameter to \(t\) over
-\(\F_2[t]/t^n\), keeping finite flatness and an ordinary unit at \(2\).
-If the first failure is at \(n=r+1\), the block before fixing the
-sign has length \(2r\) and an explicit presentation depending
-only on \(r\). The refined integral \(R=\mathbb T\) has type
-three and the residual multiplicity is two. At every depth the normalised Wiles defect is twice
-the normalised depth of dyadic triviality at the eigenpoint.
-It takes both values one and two at \(2351\).
-With even cubic class number we exhibit fourteen independent
-cotangent directions in one prime-level block.
-At prime level and in a repeated-root family, the depth
-is the order of a dyadic trace difference on the finite flat
-deformation ring. Imposing ordinarity removes its socle
-and adjoining the ordinary unit restores one socle line.
+For a cubic field of negative prime discriminant, odd class
+number and complete splitting at \(2\), the first failed lift of
+one trace with the tame sign fixed determines the full block
+modulo \(2\). Failure at length \(r+1\) gives length \(2r\),
+socle dimension three and residual multiplicity two.
 
-For odd-order dihedral systems with trivial dyadic restriction
-we compute the defect of Fricke freeness. Under additional
-class-group, unit and sign hypotheses, local equations and
-descent to weight two give a presentation. At \(354871\), two
-characters of one extension yield blocks of length sixteen with
-five and four independent quadratic products respectively, even
-over \(\overline{\F}_2\). Modular symbols check both dimensions.
-Varying a prime \(q\) gives infinitely many non-Gorenstein
-integral comparisons with one irreducible residual system at
-levels \(431q\). A Frobenius coefficient determines the rank,
-with densities \(1/8,1/16,1/16\) among primes for ranks
-\(16,20,\ge24\) respectively.
-With \(t\) compatible primes above \(431\), the least field
-for one cubic product over the fixed abelian input has degree
-\(2^{t(t+1)/2}\). A dyadic criterion proves multiplicity two at
-fourteen icosahedral levels without a presentation.
+For dihedral inductions of odd-order class characters we give
+a presentation under explicit class group, unit and sign
+hypotheses. At level \(354871\) two characters of the same
+extension give blocks of length sixteen with different
+multiplication even over an algebraic closure. Their spaces of
+quadratic products have dimensions five and four.
+We also give a finite criterion for integral comparison and
+apply it to icosahedral systems and a Hilbert modular example.
 \end{abstract}
 
-\section{The first failed lift and the Hecke block}\label{sec:intro}
+\section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
 
-How far can one lift a single trace before the ordinary equations
-fail? At prime level the answer can determine every product in
-a Hecke block, including products involving a sign held fixed
-during the lifting test.
+At level \(354871=11\cdot32261\), two characters of the same
+dihedral extension give different answers to a question about
+multiplication. Both Hecke algebras have dimension sixteen.
+Both have a three-dimensional socle. In one, five independent
+quadratic products survive modulo the cube of the maximal ideal.
+In the other, only four survive.
 
-Fix a residual system of eigenvalues. Its \emph{block} \(A\)
-is the corresponding local factor of the full weight-two Hecke
-algebra of \(\Gamma_0(N)\), formed integrally and then reduced
-modulo \(2\). We take the ordinary factor, where \(T_2\) is a unit.
-Consider the system from a cubic field of discriminant \(-N\)
-with \(N\) prime, \(2\) split completely and odd cubic class number.
-The local representation at \(2\) is trivial modulo \(2\).
-An ordinary unit \(\alpha\) can therefore move to first order
-even when every matrix stays fixed.
+Fix a residual system of eigenvalues. By its \emph{block} \(A\)
+we mean the corresponding local factor of the full weight-two
+Hecke algebra of \(\Gamma_0(N)\), formed integrally and then
+reduced modulo \(2\). We take the ordinary factor, where \(T_2\)
+is a unit. Write \(k\) for the residue field and \(\m\) for the
+maximal ideal. Dimensions are over \(k\). The socle consists
+of the elements annihilated by \(\m\).
 
-Put \(u=1+U_N\) and choose a good-trace parameter \(x\) independent
-of \(u\) in the cotangent space of the trace algebra. Set \(U_N=1\)
-and send \(x\) to \(t\) in \(\F_2[t]/t^n\). Require a determinant-one
-lift with the prescribed tame behaviour, finite flatness and a
-choice of \(\alpha\) satisfying the dyadic trace and ordered
-matrix identities of Section~\ref{sec:deform}. If the first
-impossible length is \(r+1\), Theorem~\ref{th:primenormal} gives
-\[
-  A\simeq\F_2[u,x,z]/(u^2,ux^{r-1},x^r,uz,xz,z^2),
-  \qquad \dim A=2r .
-\]
-Here \(z\) represents the extra direction from the unit.
-The depth determines the abstract algebra. Identifying individual
-operators in it is a further question. The integral comparison
-keeps the tame sign free and proves completeness even on
-infinitesimal deformations. The full order has type three.
-This gives multiplicity exactly two on \(J_0(N)\). With the
-system at \(431\) fixed, the same type persists at infinitely
-many squarefree levels \(431q\) (Theorem~\ref{th:fulltype}).
-At prime level write \(v_2(2)=1\) and lift the trace parameter
-\(x\) to the integral trace order. Theorem~\ref{th:wiles} gives
-\[
-           \delta_\lambda=2\min\{1,v_2(\lambda(x))\}.
-\]
-It measures how long the representation at \(\lambda\) stays
-trivial at \(2\). At \(2351\) even the eigenpoints of Fricke
-sign \(-1\) have two different defects.
-
-For even cubic class number the number of generators itself
-becomes a question. In Section~\ref{sec:normplane} thirteen
-unramified characters and the ordinary unit give embedding
-dimension at least fourteen at a single prime. The certificate
-needs no modular forms at that level.
-
-\paragraph{One comparison, two precisions.}
-\hyperref[th:master]{Theorem A} (page~\pageref{th:master}) applies
-once the marked deformation ring maps onto the integral order.
-Remove only signs known to act freely. With \(K\) the kernel
-of the remaining map \(S\to B\) modulo two, test the proposed
-relations in \(S/\m_S K\). The remaining kernel records all
-minimal relations still to be proved. Each initial relation of
-degree \(h\) need only be tested through degree \(h\).
-At \(169019\) three tests in degrees \(5,2,2\) suffice.
-At \(3407\) and \(83591\) the sign stays in the calculation.
-
-The surviving products give an integral basis. The Wiles defect
-asks for more information about multiplication in that basis.
-Over \(\Q(\sqrt5)\) we find a rank-six block at norm \(40289\)
-whose radical modulo two has square zero. Five products modulo
-four recover its integral order and give defect four at every
-eigenpoint, even after any of the independent quadratic twists
-of Corollary~\ref{cor:hilberttwists}.
-
-\paragraph{One trace in two families.}
-Keep the tame marks fixed, but at \(2\) require only finite
-flatness. The resulting global ring \(R_{\rm fl}\) carries
-a function, for inertia \(\tau\) corresponding to \(-1\)
-and any Frobenius lift \(\sigma\) at \(2\),
-\[
- \delta=\Tr\rho(\tau\sigma)-\Tr\rho(\sigma).
-\]
-With one parameter detected by inertia,
-Theorem~\ref{th:contact} puts this difference in the socle.
-Theorem~\ref{th:flatdepth} proves its nonvanishing in both
-families. Writing \(h\) for its
-order in the maximal ideal gives
-\[
- \begin{array}{c|c|c|c}
- &R_{\rm fl}&\text{ordinary trace image}&\dim A\\\hline
- \text{prime level}&\F_2[X]/X^{h+1}&\F_2[X]/X^h&2h\\
- \text{repeated root of Theorem~\ref{th:raised431}}
- &\F_2[X]/X^{h+1}&\F_2[X]/X^h&4(h+2)
- \end{array}
-\]
-At \(431\) a unit gives \(h=2\). At \(10487\) a corrected norm
-gives \(h=5\). The common local calculation recovers the ring
-with tame marks fixed. The last column uses the Fricke quotient at prime level
-and sign freeness together with the old quotient at the
-repeated root.
-
-\paragraph{When length no longer suffices.}
-Can two characters of the same dihedral extension give different
-algebras even after we forget the names of the operators?
-Write \(\m\) for the maximal ideal of \(A\). Products of pairs
-of operator differences from their residual values span
-\(\m^2/\m^3\).
-
-For \(N=354871=11\cdot32261\), the class group of
-\(\Q(\sqrt{-N})\) is cyclic of order \(476\). Its order-\(17\)
-characters cut out one extension, dihedral over \(\Q\). Up to
-inversion and coefficient Frobenius there are two orbits. Each
-gives a residual system with trace field \(\F_{16}\). The residue
-\(t\) of \(T_7\) tells us which orbit we are in.
+In this example the class group of \(\Q(\sqrt{-354871})\) is
+cyclic of order \(476\). Its order-\(17\) characters have the
+same kernel. Up to inversion and coefficient Frobenius they
+form two orbits, distinguished by the residue \(t\) of \(T_7\).
+Inducing the characters gives the two systems over \(\F_{16}\).
 \begin{center}
 \begin{tabular}{@{}lccc@{}}
 \toprule
@@ -213,24 +102,60 @@ Minimal polynomial of \(t\) & \(\dim A\) & \(\dim\soc A\) &
 \bottomrule
 \end{tabular}
 \end{center}
-The last column distinguishes the algebras over every extension of
-\(\F_{16}\). Theorem~\ref{th:orbit17} computes it from a single
-unit of the same degree-\(17\) field, weighting its local values
-by each character in turn. We will see exactly which product
-moves from degree two into degree three.
+The last column distinguishes the algebras even over
+\(\overline{\F}_2\). Theorem~\ref{th:orbit17} recovers it from
+one unit of the common degree-\(17\) field. Changing the character
+changes the weights given to its local values. As a result one
+product moves from degree two to degree three.
 
-We seek a presentation of the block from the field and the character.
-The central difficulty is completeness. Local equations give a
-list of relations. Why should every product left by those equations
-survive in the Hecke algebra?
+\paragraph{Why should a predicted product survive?}
+The local equations of a Galois representation give relations
+between Hecke operators. Even if every proposed relation holds,
+there might be others. We use the geometry of modular curves
+to bound the block from below. A group of level involutions acting freely
+allows us to work with a smaller quotient, keeping track of
+exactly how much length we removed. When the Fricke involution
+has fixed points, we count their contribution instead.
+In the examples below these bounds certify that the
+local equations give a presentation.
+
+\paragraph{An entire algebra from one lifting test.}
+For a cubic field of discriminant \(-N\) with \(N\) prime,
+assume that \(2\) splits completely and the class number is odd.
+The residual representation is trivial at \(2\). The ordinary
+unit \(\alpha\) can then vary to first order even when the
+representation is constant. We retain this unit as a mark.
+
+Put \(u=1+U_N\). Choose \(x\) completing \(u\) to a cotangent
+basis in the algebra of good traces. Fix \(U_N=1\) and send
+\(x\) to \(t\) over \(\F_2[t]/t^n\). Require a determinant-one
+lift with the tame condition, finite flatness and both ordinary
+identities at \(2\) of Section~\ref{sec:deform}. If the first
+impossible length is \(r+1\), Theorem~\ref{th:primenormal}
+gives the following algebra with the sign restored.
+\[
+ A\simeq\F_2[u,x,z]/(u^2,ux^{r-1},x^r,uz,xz,z^2),
+ \qquad \dim A=2r .
+\]
+The extra socle vector \(z\) comes from the unit. The socle
+basis \(ux^{r-2},x^{r-1},z\) gives multiplicity two on
+\(J_0(N)\) by Theorem~\ref{th:fulltype}. The depths at
+\(431\) and \(10487\) are two and five respectively.
+
+For the prime family and for both systems at \(354871\)
+the same argument also determines an integral ring.
+The map from the refined deformation ring \(\mathcal R\)
+to the integral Hecke block \(\mathcal T\) is an isomorphism.
+The comparison includes infinitesimal deformations. It follows
+once the upper bound on \(\mathcal R/2\) equals the lower bound
+on \(A\), since \(\mathcal T\) has no \(2\)-torsion.
 
 \subsection{When the Hilbert function agrees}\label{sec:matrices}
 
-First consider two smaller blocks where even the dimensions of
-all the graded pieces agree. In a local algebra over \(\F_2\) of length eight with radical
-\(\m\) and Hilbert function \((1,4,3)\), the spaces
-\(A/\m,\m/\m^2,\m^2/\m^3\) have dimensions \(1,4,3\). All the information
-about multiplication is in the symmetric map
+Can the algebras still differ when every graded dimension
+agrees? Consider a local \(\F_2\)-algebra of length eight
+with Hilbert function \((1,4,3)\). Its multiplication is
+determined by the symmetric map
 \[
   \mu\colon V\times V\longrightarrow V_2,\qquad
   V=\m/\m^2,\quad V_2=\m^2 .
@@ -298,53 +223,12 @@ four generators and the three surviving quadratic products are
 independent in their respective degrees. Theorem~\ref{th:real}
 carries out both calculations.
 
-\paragraph{Which rank tests completeness?}
-There is a useful way to run this argument backwards.
-Suppose the proposed algebra \(B\) has already been realised
-as a quotient of the deformation problem, with the same marked
-tangent space. Choose coordinates for this space and write
-\(B=k[[\mathbf X]]/Q\), with \(\mathfrak t=(\mathbf X)\).
-Try to lift the system over \(B\) to
-\[
-           k[[\mathbf X]]/\mathfrak t Q \longrightarrow B .
-\]
-The kernel has one basis vector per minimal relation.
-For a nonzero functional on \(Q/\mathfrak t Q\), keep just
-that one combination and ask if the equations can be corrected
-there. \hyperref[th:master]{Theorem A} says that the kernel of
-this obstruction map is dual to the space of minimal relations
-imposed in passing to the Hecke quotient. Completeness means
-that the map is injective. The source of this map is dual to the
-\emph{relations}, whereas the Selmer calculation supplies
-the \emph{generators} and the marks can supply more.
+At \(354871\) cubic products survive, so counting quadrics
+no longer bounds the length. We first separate the quotient
+coming from ideal classes. We then have to show that both
+layers of its kernel are as large as the local equations allow.
 
-For example, the prime family and the repeated-root family
-both give, with the tame marks fixed,
-\[
-                 B_h=k[X,z]/(X^h,Xz,z^2),\quad h\ge2.
-\]
-There are two tangent directions and three independent relations
-at every depth. The last power \(X^h\) must vanish even
-in the small extension used for comparison. When \(h>2\)
-the quadrics \(Xz,z^2\) alone give no stopping order.
-At the other extreme the five tangent directions over
-\(\Q(\sqrt5)\) give fifteen quadratic tests and no higher ones.
-
-\paragraph{Why a second precision is necessary.}
-Even knowing every product modulo two need not determine the
-defect. Take the orders \(\Z_2\cdot1+2^b\Z_2^n\) with
-\(b\ge1,\ n\ge3\), augmented at the first component.
-In the basis of shifted coordinate vectors \(2^b e_i\)
-for \(i>1\), the radical modulo two has square zero for every
-\(b\). The cotangent length is \((n-1)b\) and a function
-supported at the first point has value in \(2^b\Z_2\), giving
-defect \((n-2)b\). Even the value of the first shifted
-generator at the point is always zero. These are comparison
-orders. The Hilbert calculation explains how this integral
-structure can be recognised in a Hecke algebra.
-
-\newpage
-\subsection{What can be reconstructed?}\label{sec:mainresults}
+\subsection{The two layers of the dihedral kernel}\label{sec:mainresults}
 
 Return to imaginary quadratic fields. Here Fricke itself can have
 fixed points and higher products can survive. We will keep track of
@@ -445,7 +329,7 @@ by \(Y^2\) from \(J/J^2\) to \(J^2\) has ranks zero and four
 respectively. We will check the quadratic count from the full
 presentation in Theorem~\ref{th:orbit17}.
 
-\subsection{Why the proposed relations are complete}\label{sec:how}
+\subsection{Proving completeness}\label{sec:how}
 
 Local Galois equations at \(2\) first give the table as an
 \emph{upper bound}. They show that \(T_2J\subset J\), that
@@ -483,73 +367,72 @@ we may change any even coefficients consistent with modularity.
 The obstruction is supported on the doubled supersingular divisor.
 Fricke symmetry makes it vanish (Theorem~\ref{th:frickecancel}).
 
-\paragraph{What can be checked by a second method?}
-At \(354871\) modular symbols check both quadratic dimensions
-independently of the field calculation (Section~\ref{sec:orbits}).
-At \(17831\) they recover length \(16\) over \(\F_8\) and
-separate \(Y^5,Y^3B\) (Proposition~\ref{prop:pencil}).
-At \(59471\) we predicted two independent cubics before
-computing the Hecke action (Appendix~\ref{sec:59471}).
+\paragraph{What the second calculation checks.}
+Modular symbols give both Hilbert functions at \(354871\)
+without the field calculation (Section~\ref{sec:orbits}).
+They check the quadratic dimensions, leaving the action on
+the marked ideal \(J\) to the arithmetic proof.
+A separate calculation at \(17831\) recovers length \(16\)
+over \(\F_8\) and separates \(Y^5,Y^3B\)
+(Proposition~\ref{prop:pencil}).
 
-Above \(431\), take the primes of Theorem~\ref{th:raised431}
-with \((3/q)=1\). On half the raises \((T_3+1)^2=0\).
-On the other half it survives modulo the radical cube.
-Reciprocity predicted lengths \(28,32\) at \(7327,175547\)
-and explains length \(36\) at \(17677\).
+\paragraph{A finite test for completeness.}
+More generally, suppose that \(\mathcal R\twoheadrightarrow
+\mathcal T\) has been constructed. Reduce modulo two and take
+coinvariants only for signs proved free on \(A\). Call the map
+\(S\twoheadrightarrow B\), with kernel \(K\). The quotient
+\(S/\m_S K\) retains precisely the possible extra layer
+\(K/\m_S K\). It is enough to rule out this layer.
 
-At \(3407,83591\) an ideal class rules out a graded cubic.
-The corresponding products \(XY^2\) have orders five and seven
-(Theorem~\ref{th:3407}). For \(A_5\) at \(212651\) the old--new
-intersection transports the integral comparison. Adding \(631\)
-creates a nonscalar direction, adding \(107\) does not
-(Theorems~\ref{th:transvection}--\ref{th:tworaise}).
-Appendix~\ref{sec:derivedaction} computes the derived Hecke
-image on modular group cohomology. The comparison with
-derived deformations remains open.
+Choose a filtration by powers of an ideal in \(S\). First
+check equality in degree zero. Then lift generators of
+\emph{all} the graded module relations of \(B\) and test each
+in its own degree in \(S/\m_S K\)
+(\hyperref[th:master]{Theorem A}). For a principal ideal these
+are the ends of multiplication chains. At \(169019\) their
+lengths are \(5,2,2\). The two short chains only need a
+calculation through degree two. At \(3407\) and \(83591\)
+the sign must stay in the calculation. For the Hilbert block
+of norm \(40289\) over \(\Q(\sqrt5)\) the entire test consists
+of fifteen quadratic relations on five tangent coordinates.
+
+\paragraph{How much precision is needed?}
+With tame marks fixed, both the prime family and the repeated
+root of Theorem~\ref{th:raised431} give
+\[
+             B_h=\F_2[X,z]/(X^h,Xz,z^2),\qquad h\ge2.
+\]
+There are always two generators and three minimal relations.
+Only the exponent of \(X\) records where lifting stops.
+On the finite flat ring with the ordinary condition relaxed,
+the trace difference
+\(\Tr\rho(\tau\sigma)-\Tr\rho(\sigma)\), for inertia \(\tau\)
+corresponding to \(-1\) and a dyadic Frobenius lift \(\sigma\),
+generates the socle in degree \(h\). Imposing ordinarity removes
+this line and adjoining the mark restores a socle line.
+Theorem~\ref{th:flatdepth} gives lengths \(2h\) and \(4(h+2)\)
+respectively before fixing marks.
+
+The Wiles defect requires integral information. In the prime
+family, for a lift of \(x\) to the integral trace order and
+\(v_2(2)=1\), Theorem~\ref{th:wiles} gives
+\[
+                  \delta_\lambda=2\min\{1,v_2(\lambda(x))\}.
+\]
+It measures how long the representation at the eigenpoint
+\(\lambda\) stays trivial at \(2\). Even among the eigenpoints
+of Fricke sign \(-1\) at \(2351\) both values one and two occur.
 
 \newpage
-\subsection{Six results and a guide to the proofs}\label{sec:chart}
+\subsection{Length, signs and a guide to the proofs}\label{sec:chart}
 
-\begin{enumerate}
-\item \emph{Which signs act freely?} Theorem~\ref{th:free}
-gives the cubic case and Theorem~\ref{th:criterion} a residual
-criterion. Each allowed sign group divides the length by its
-order on passage to coinvariants and preserves the socle dimension.
-\item \emph{What happens to Fricke?} Theorem~\ref{th:frickequot}
-computes the defect for \(u=1+W_N\) on the fixed set.
-It vanishes at irreducible non-dihedral systems.
-Corollary~\ref{cor:frickesigns} counts congruences between signs.
-\item \emph{How do we get a presentation?} Theorem~\ref{th:oddorder}
-uses the two bounds of Section~\ref{sec:how}. It also identifies
-the refined integral deformation ring with the local Hecke order.
-Corollaries~\ref{th:position} and~\ref{prop:elim} give cubic
-presentations over \(\F_2\).
-\item \emph{What survives at prime level?} For negative prime
-discriminant, complete splitting at \(2\) and odd cubic class number,
-Theorem~\ref{th:primenormal} proves the integral comparison
-and gives the dimension \(2r\) of the generalised eigenspace
-of Kedlaya and Medvedovsky. Here \(r\) is the maximal lifting
-length of one trace parameter. Pattern \(557\) forces length six.
-Norms certify length eight at \(5791,59471\) and ten at \(10487\).
-At the two length-eight levels \(T_{79}-1,T_{163}-1\) have
-equal linear terms. Theorem~\ref{th:markedcubic} distinguishes
-their products in degree three by ideal classes in octic fields.
-\item \emph{How much do the marks record?} At \(3431\) two products vary independently
-(Theorem~\ref{th:flips}). Along a squarefree tower above
-\(431\) a single product \((U_{37}+1)(T_\ell-T_3)\) carries
-arbitrarily many independent bits in degree three, even after
-fixing abelian data over the residual field
-(Theorem~\ref{th:fliptower}). With \(t\) added primes the
-full answer needs exactly \(\binom{t+1}{2}\) bits
-(Theorem~\ref{th:whole}). Each unordered pair contributes,
-including the pairs missed by all the single raises.
-\item \emph{When do different characters give the same algebra?}
-Characters of orders three and five at \(12599\) and \(6527\)
-respectively give blocks that
-become isomorphic over \(\F_{16}\). Those at \(354871\) stay
-distinct. Corollaries~\ref{cor:dihedral}, \ref{cor:geomclasses}
-and~\ref{cor:twofactorlimit} explain the role of cyclicity.
-\end{enumerate}
+Put \(u=1+W_N\), where \(W_N\) is Fricke. Write \(s=\dim uA\)
+and \(M\) for residual multiplicity as in Theorem~\ref{th:free}.
+Each row assumes the hypotheses of its cited result. The first
+row is the fixed-point count of Theorem~\ref{th:frickequot}.
+It also gives \(s=4\) for both systems at \(354871\). Thus the
+two blocks have the same dimension of congruences between
+opposite Fricke signs (Corollary~\ref{cor:frickesigns}).
 
 \begin{center}
 \small
@@ -571,20 +454,16 @@ Cubic, \(3407,83591\) & \ref{th:3407} & \(16,24\) & \(7,11\) & 3\\
 \bottomrule
 \end{tabular}
 \end{center}
-In the Hilbert row \(u\) is the Fricke shift on the order.
-Each row assumes its cited hypotheses. Type is the
-socle dimension, \(s=\dim uA\) and \(M\) is the multiplicity in
-Theorem~\ref{th:free}. At \(354871\) the two blocks have different multiplication
-but the same sign congruence dimension, \(s=(16-2\cdot4)/2=4\).
+Type means socle dimension. The Hilbert row uses the Fricke
+shift on the order.
 
-\Needspace{30\baselineskip}
 \paragraph{Reading guide.}
-For the first failed lift read Sections~\ref{sec:contact},
+For prime level read Sections~\ref{sec:contact},
 \ref{sec:normal} and~\ref{sec:flatdepth}. For \(354871\) use
-Sections~\ref{sec:geometry}--\ref{sec:reconstruct} and Appendix~\ref{app:certificate}.
-For the integral order at \(127\), go directly to Section~\ref{sec:defect}.
+Sections~\ref{sec:geometry}--\ref{sec:reconstruct} and
+Appendix~\ref{app:certificate}.
 
-
+\par
 \begin{center}
 \small
 \renewcommand{\arraystretch}{1.08}
@@ -620,6 +499,7 @@ Argument & Page & Calculation to look for\\
 \end{tabular}
 \end{center}
 
+\Needspace{20\baselineskip}
 \paragraph{Notation by role.}
 \begin{description}
 \item[Orders and fibres.] \(\mathcal R\) represents the refined
@@ -3197,6 +3077,19 @@ This is the finite free case of tensor additivity
 \cite[Proposition 3.30]{BKM}.
 \end{proof}
 
+\paragraph{Why a second precision is necessary.}
+Even knowing every product modulo two need not determine the
+defect. Take the orders \(\Z_2\cdot1+2^b\Z_2^n\) with
+\(b\ge1,\ n\ge3\), augmented at the first component.
+In the basis of shifted coordinate vectors \(2^b e_i\)
+for \(i>1\), the radical modulo two has square zero for every
+\(b\). The cotangent length is \((n-1)b\) and a function
+supported at the first point has value in \(2^b\Z_2\), giving
+defect \((n-2)b\). Even the value of the first shifted
+generator at the point is always zero. These are comparison
+orders. The Hilbert calculation explains how this integral
+structure can be recognised in a Hecke algebra.
+
 \paragraph{How to use the criterion.}
 For a single \(Y\) the homogeneous tests are just the ends of
 Jordan chains. With all radical generators in \(I\), the tests
@@ -4881,11 +4774,26 @@ Thus the common surviving monomials are
                        X^2,\ XZ,\ Xh,\ Xj .
 \]
 Only the first row retains \(hj\) as a fifth quadratic class.
-This proves the distinction of Section~\ref{sec:intro} without
-computing either Hecke space.
+
+In the second row \(hj\) has radical order \emph{exactly} three.
+Work in the polynomial ring truncated after degree three.
+Give a linear functional the values
+\[
+             hj\longmapsto 1,\qquad
+             X^2h,\ X^2j\longmapsto\lambda
+\]
+and zero on every other monomial. It kills both relations
+for \(X^2h,X^2j\), since it kills \(j^2\). It also kills
+the other defining relations and all positive-degree multiples
+of the relations. Indeed none of their quadratic terms divides
+\(X^2h\) or \(X^2j\), and the other cubic terms involve
+\(Z\) or belong to \((h,j)^3\). Thus the functional descends
+to \(A/\m^4\) after scalar extension and detects \(hj\).
+This proves the distinction in Section~\ref{sec:intro} from
+the field alone.
 \end{proof}
 
-\paragraph{An independent calculation of the quadratic dimensions.}
+\paragraph{A modular-symbol calculation of the quadratic dimensions.}
 We can check the last column directly, without the unit
 calculation or a dimension assumption. In
 \texttt{check\_354871\_symbols.py} the relative Manin space
@@ -4911,7 +4819,8 @@ Spanning successive radical powers gives, in table order,
             (1,4,5,3,2,1),\qquad (1,4,4,3,3,1)
 \]
 over \(\F_{16}\). This checks the unmarked distinction.
-It does not compute the action on the marked kernel.
+The ranks on \(J\) and the position of \(hj\) use the
+arithmetic identification above.
 
 \subsection{Four blocks from the same calculation}\label{sec:examples}
 
@@ -5293,11 +5202,44 @@ by two has a representative \(\mathfrak a\) with
 of the sole ramified prime \((\sqrt{-N})\). Thus every such
 class is trivial.
 
+\paragraph{A common quadratic calculation at \(2\).}
+\phantomsection\label{par:dyadicquadrics}
+We use the following observation on both sides of the
+integral comparison. Let \(S\) be a Noetherian local
+\(k\)-algebra of characteristic two with residue field \(k\)
+and radical \(\mathfrak n\). Assume the ordered equations of
+Section~\ref{sec:deform} with trivial dyadic residual action.
+Take inertia \(\tau\) and arithmetic Frobenius \(F\).
+Suppose the first variations of
+\(\rho(\tau)-I,\rho(F)-\alpha I\) in
+\(\mathfrak n/\mathfrak n^2\) are
+\[
+                 H=xI+yD,\qquad G=zI+yL
+\]
+with \(x,y,z\) spanning the cotangent space, \(D,L\)
+traceless and \(\Tr(DL)\ne0\). The coordinates need not
+be independent. If \(y=0\) the matrix hypotheses can be dropped.
+Then \(\mathfrak n^2=0\).
+
+Indeed the ordered identity for the pairs
+\((\tau,\tau),(\tau,F),(F,F)\) gives \(H^2=HG=G^2=0\)
+in degree two. For the last pair use
+\(\alpha^{-1}-\alpha=(\alpha-1)^2/\alpha\in\mathfrak n^2\).
+In particular
+\[
+                 xzI+yzD+xyL+y^2DL=0 .
+\]
+In characteristic two \(\Tr(DL)\) is the determinant of
+the two columns of off-diagonal entries. Thus \(I,D,L\)
+span the traceless matrices and \(DL\) completes a basis.
+All four coefficients vanish. The two squares give
+\(x^2=z^2=0\) as well. If \(y=0\), the three matrix
+identities directly give \(x^2=xz=z^2=0\).
+Hence \(\mathfrak n^2=\mathfrak n^3\) and Nakayama applies.
+
 \paragraph{Multiplicity without a presentation.}
 One linear cut can bound the socle, even if the element used
-for the cut does not act freely. We give the argument in a
-form that applies also to the icosahedral systems of
-Section~\ref{sec:icosa}.
+for the cut does not act freely.
 
 \Needspace{10\baselineskip}\phantomsection
 \begin{lemma*}[A dyadic bound on multiplicity]\label{lem:multcut}
@@ -5323,20 +5265,11 @@ level with trivial diamonds.
 
 \begin{proof}
 Pull the cutting functional back to the Hecke tangent and
-lift it to \(Y\in\m_A\), possibly zero. In \(A/YA\) the
-cotangent space is spanned by the three coordinates. In
-degree two the ordered product gives
-\[
-              xz I+yzD+xyL+y^2DL=0 .
-\]
-The first three matrices span the traceless matrices since
-the two off-diagonal columns are independent. The last has
-nonzero trace. Thus all four coefficients vanish. Squaring
-the inertia and Frobenius differences gives \(x^2=z^2=0\)
-as well. Indeed \(\alpha^{-1}-\alpha\) has order at least
-two, so either ordered Frobenius factor has the same linear
-part. When \(y=0\) just use \(xz=x^2=z^2=0\).
-Nakayama kills the radical square. Consequently
+lift it to \(Y\in\m_A\), possibly zero. The images of \(x,y,z\)
+span the cotangent space of \(A/YA\). The
+\hyperref[par:dyadicquadrics]{quadratic calculation} gives
+\(\dim_k A/YA\le4\). Since \(Y\) kills the socle, rank-nullity
+on the full block gives
 \[
   2M-1=\dim_k\soc A\le\dim_k\ker(Y:A\to A)
                     =\dim_k A/YA\le4 .
@@ -8953,51 +8886,44 @@ In particular \(uv\ne0\) spans the square of the upper radical.
 \end{corollary}
 
 \begin{proof}
-\emph{The residual image.}
-A reducible semisimplification would have characters of odd
-order unramified at 67 by the unipotent inertia there. Such
-characters unramified outside 2 are trivial by class field
-theory. This contradicts the trace at 7. Absolute irreducibility
-and the traces in \(k\) give a model over \(k\) by finite-field
-descent. Its determinant is 1. Thus the image lies in
-\(\mathrm{SL}_2(\F_4)\simeq A_5\). Frobenius at 7 has order
-five, since its characteristic polynomial \(X^2+\alpha X+1\)
-divides the fifth cyclotomic polynomial. A proper subgroup
-containing it lies in the dihedral normaliser of order ten.
-Indeed six Sylow 5-subgroups would force order 30 or 60,
-and \(A_5\) has no index-two subgroup. The cyclic case is
-reducible.
-
-A dihedral image would give a quadratic field split at 7
-and unramified outside \(2,67,\infty\). The possible radicands
-are \(2,67,134\), since \((-1/7)=-1\) and 2 and 67 are
-squares modulo 7. The cyclic extension of degree five over this
-field would be everywhere unramified. At 67 inertia has order
-at most two. If inertia at 2 contained order five, its normal wild
-2-subgroup would be trivial in this dihedral group. Thus
-inertia would be tame cyclic of order five. Frobenius would
-act by squaring, whereas the group permits only identity and
-inversion. Real places cannot ramify in odd degree.
-
-All three fields have class number one. The Minkowski bounds
-are \(\sqrt{8}/2,\sqrt{268}/2,\sqrt{536}/2\)
-\cite[Theorem 4.3]{MilneANT}. For the first field the bound
-is below two. For the other two, the table lists every split
-or ramified prime up to the bound and a pair \((a,b)\) with
-\(a^2-db^2=-p\).
+\emph{Two traces determine the image.}
+Use the same five cusp forms \(f_i\) and matrices \(Q_0,Q_7\)
+as in Corollary~\ref{cor:67}. Put \(A=Q_7Q_0^{-1}\) and write
+\(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
+already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
+are columns of \(Q_0\). Direct multiplication gives
 \[
- \begin{array}{c|c|c}
- d&p&(a,b)\text{ in the same order}\\\hline
- 67&2,3,7&(221,27),(8,1),(90,11)\\
- 134&2,5,7&(382,33),(81,7),(23,2)
- \end{array}
+ \begin{aligned}
+ 171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
+ 171h_5&=(-28A^4-63A^3+220A^2+332A+70I)h_1 .
+ \end{aligned}
 \]
-Conjugation supplies both primes in the split case. The
-Hilbert class field theorem \cite[Theorems 0.4 and 0.8]{MilneCFT}
-excludes the cyclic extension.
+Indeed \(A\) carries the column of forms to their \(T_7\)
+images. Taking the linear combination for each normalised
+eigenform gives the corresponding identities for \(171T_{23}\)
+and \(171T_5\) as polynomials in \(T_7\). We may reduce both identities since \(171\) is odd.
+In particular \(T_5\equiv T_7^3\bmod 2\), so the residual
+traces at \(5,7\) are \(1,\alpha\), respectively.
+The determinant is one. The characteristic polynomials
+\(X^2+X+1\) and \(X^2+\alpha X+1\) show that the two
+Frobenius elements have orders three and five, since the
+second polynomial divides the fifth cyclotomic polynomial.
+
+All traces lie in \(\F_4\) by Corollary~\ref{cor:67} and
+Chebotarev. If the two elements preserved a common line
+over \(\overline{\F}_2\), their product would act on it by
+a scalar \(\xi\) of order fifteen. But \(\xi+\xi^{-1}\in\F_4\)
+would imply \(\xi^4=\xi\) or \(\xi^{-1}\), impossible.
+Thus the representation is absolutely irreducible. Finite-field
+descent puts its image in \(\mathrm{SL}_2(\F_4)\simeq A_5\).
+Its order is divisible by fifteen. A subgroup of order fifteen
+would be cyclic by the Sylow counts, and an index-two subgroup
+would be normal. Neither exists in \(A_5\).
 
 \emph{Which deformation quotient?}
 We first determine the points, then their integral order.
+The first step uses modularity of individual lifts. The second
+uses a trace with eigenvalues differing by twice a unit.
 Each lower lift is irreducible
 by its reduction and odd by its determinant. Its residual image
 is nonsolvable and modular. Hence \cite[Theorem A]{Tung} applies.
@@ -9096,23 +9022,8 @@ For \(a=T_5^\emptyset\) in the diagonal copy of \(B\), we have
 \emph{The two inputs at level 67.}
 Corollary~\ref{cor:change67} establishes the residual image
 and the comparison at 67 independently of the twist at 23.
-Use the same five cusp forms \(f_i\) and matrices \(Q_0,Q_7\)
-as in Corollary~\ref{cor:67}. Put \(A=Q_7Q_0^{-1}\) and write
-\(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
-already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
-are columns of \(Q_0\). Direct multiplication gives
-\[
- \begin{aligned}
- 171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
- 171h_5&=(-28A^4-63A^3+220A^2+332A+70I)h_1 .
- \end{aligned}
-\]
-Indeed \(A\) carries the column of forms to their \(T_7\)
-images. Taking the linear combination for each normalised
-eigenform gives the corresponding identities for \(171T_{23}\)
-and \(171T_5\) as polynomials in \(T_7\). We can now reduce
-since 171 is odd. In particular \(T_{23}\equiv1\bmod 2B\),
-so 23 satisfies the trace hypothesis.
+By the coefficient identities in that proof,
+\(T_{23}\equiv1\bmod 2B\), so 23 satisfies the trace hypothesis.
 
 Order the lines by the factors \(X^2-X-1,X^2+X-11\) of the
 \(T_7\) polynomial. Then
@@ -10771,17 +10682,12 @@ A tangent invisible here is scalar. Its character is zero by
 the inertia test and then its mark is zero. Thus \(x,y,t\)
 span \(\mathfrak n/\mathfrak n^2\).
 
-In degree two the ordered product gives
-\[
-               xt I+ytD+xyG+y^2DG=0 .
-\]
-The first three matrices span the traceless matrices and
-\(\Tr(DG)\ne0\). Thus all four coefficients vanish. The two
-squares give \(x^2=t^2=0\), since \(\rho(\tau)-I\) squares
-to zero and \(\alpha^{-1}-\alpha\in\mathfrak n^2\).
-Consequently \(\mathfrak n^2=0\) by Nakayama. The length
-is at most four, and \(u^2=0\) modulo 2 gives the bound eight
-before fixing the sign.
+Independence gives \(\Tr(DG)\ne0\) when \(y\ne0\).
+The \hyperref[par:dyadicquadrics]{quadratic calculation at \(2\)}
+therefore gives \(\mathfrak n^2=0\). This is an upper bound
+on the universal quotient, before taking any Hecke image.
+Its length is at most four, and \(u^2=0\) gives the bound
+eight before fixing the sign.
 
 \emph{From the infinitesimal test to weight one.}
 Assume (1). Take the coefficient of \(e\) on Hecke operators.
@@ -11635,30 +11541,20 @@ The script \texttt{check\_independent\_flips.py} checks the
 normalisations and all ordered pairs directly.
 
 \emph{Keeping one square.}
-For each \(1\le i\le r\) take the full single raise at \(431q_i\).
-We claim it has a quotient
+For each \(0\le i\le r\) fix \(U_{431}=U_{q_i}=1\)
+in the single raise at \(431q_i\). The pair left by the
+residue test is \(1,1\), so the fixed-mark presentation of
+Theorem~\ref{th:raised431} has exponent at least four.
+Killing its socle generator \(z\) and \(c_i^3\) gives
 \[
-                 H_i=\F_2[c_i]/c_i^3
+                        H_i=\F_2[c_i]/c_i^3 .
 \]
-in which inertia at \(q_i\) has nonzero linear term
-\(c_i J\) in the cyclic basis, and \(T_{q_j}\in(c_i^2)\)
-for \(j\ne i\).
-
-Here are the details from the proof of Theorem~\ref{th:raised431}.
-Write \(c=c_i,\ v=U_{q_i}+1,\ u=U_{431}+1,\ t=T_2+1\),
-\(s=v^2/(1+v)\) and \(I=(u,t,s,c)\) in that proof. The remaining pair is \(1,1\), so \(\lambda=0\).
-In the quotient by \((u,v)\) the dimension squeeze there gives a basis
-\(1,T,c,\ldots,c^{e-1}\) with stopping order \(e\ge3\),
-and \(s=0,\ T=t\). Modulo \(I^3\) we have \(cT=0\).
-Also \(t^2=0\) there. Indeed the linear term of Frobenius
-minus the identity at \(2\) is \(cE_3\) of determinant zero,
-and \(t^2/(1+t)\) is the determinant of that difference.
-Thus \(I^3\) is generated by \(c^3\) here
-(\(I^2=(c^2)\) and \(cT\in I^3\), then use Nakayama).
-Killing \(T\) and \(I^3\) leaves exactly \(H_i\).
-The scalar correction \(cv\) vanishes. The inertia formula
-gives \(cJ\) to first order. At \(q_j\) the moving orbit
-reads \(\nu_{\mathfrak l_j}(x_i)c=0\), proving the claim.
+Here \(c_i\) is the inertia coordinate of that theorem.
+The scalar correction contains \(U_{q_i}+1\), so disappears.
+Thus the inertia difference at \(q_i\) has linear term
+\(c_iJ\) in the cyclic basis. At \(q_j\), \(j\ne i\), the
+moving orbit reads \(\nu_{\mathfrak l_j}(x_i)c_i=0\),
+so \(T_{q_j}\in(c_i^2)\).
 
 \emph{Restoring the other marks.}
 In the full block at \(N_r\) take the old quotient from
@@ -11676,7 +11572,8 @@ before reduction. All added roots reduce to one.
 Write \(T_{q_k}=d_{ik}c_i^2\) in \(H_i\) for \(k\ne i\),
 where \(d_{ik}\in\F_2\). The added equation for
 \(w_k=U_{q_k}+1\) is \(w_k^2=(1+w_k)d_{ik}c_i^2\).
-Send \(w_k\) to \(d_{ik}c_i\) for \(k\ne0,i\) and retain
+For \(i\ne0\) send \(w_k\) to \(d_{ik}c_i\) for
+\(k\ne0,i\) and retain
 \(w=w_0\). This gives a surjection
 \[
  A_r\twoheadrightarrow
@@ -11711,17 +11608,11 @@ less abelian data. Adjoining \(B\) to both the input and a
 governing field can only decrease the relative degree.
 \end{proof}
 
-The six-dimensional quotients test one coordinate each.
-Their bounded size is compatible with an unbounded degree for
-the field deciding the joint answer. To determine the whole product we will need
-simultaneous ramification at different primes
-(Theorem~\ref{th:whole}).
-
-\paragraph{Two primes suffice for two independent readings.}
-The prime \(37\) played a different role from the others only
-because we wanted the same multiplier at every height. Keeping
-all the old translates gives a quotient in which every ordered
-pair of distinct primes contributes a cubic class.
+The six-dimensional quotients forget interactions between
+different ramified directions. First we keep all their old
+translates together. This gives a quotient in which every
+ordered pair of distinct primes contributes a cubic class.
+Section~\ref{sec:whole} then computes what this projection loses.
 
 \begin{corollary}[The simultaneous quotient]\label{cor:joint}
 In Theorem~\ref{th:fliptower} put \(t=r+1\ge2\),
@@ -11817,8 +11708,10 @@ Read the coefficients of \(X_0^2w_1,X_1^2w_0\) in
 commutators and their product, together with the identity,
 give \(10,01,11,00\) relative to the probe \(3\).
 All four occur with relative density \(1/4\).
-This is a deduction from the old quotients. The explicit
-small-level symbol test remains the one at \(3431\).
+These are the two bits visible in the simultaneous quotient.
+In the full block the product with \(U_Q+1\) has a third bit
+from the pair \(\{37,9421\}\) (Theorem~\ref{th:whole}).
+The separate small-level symbol test is at \(3431\).
 
 \subsection{Testing the integral comparison with one more trace}\label{sec:cut}
 
@@ -11839,6 +11732,7 @@ A shifted trace means \(\Tr\rho({\rm Frob}_\ell)-\bar a_\ell\)
 in \(S\) for \(\ell\nmid 2p\). We use the same letter for
 its image \(T_\ell-\bar a_\ell\) in \(B\).
 
+\Needspace{12\baselineskip}
 \begin{theorem}[Four readings for two nonscalar directions]\label{th:cut}
 Suppose the completion at \(p\) is \(\Q_p(\sqrt p)\) and
 \(\dim_k V_{\rm pr}=2\). Suppose some line in \(V_{\rm pr}\)
@@ -11892,10 +11786,10 @@ gives vanishing for all group elements. Uniqueness in
 to strict conjugacy. Choose a linear form
 annihilating the scalar and mark subspace and cutting out the
 specified line in its quotient. Represent it by \(Y\).
-In \(S/YS\) the tangent dimension is three. The ordered
-identity used in Theorem~\ref{th:icosa} now gives
-\(xt=yt=xy=y^2=0\) in degree two and the squares give
-\(x^2=t^2=0\). Thus the radical is square zero.
+In \(S/YS\) we now have exactly the three coordinates
+of the \hyperref[par:dyadicquadrics]{quadratic calculation},
+one scalar, one nonscalar and the mark. Thus its radical is
+square zero and its length is four.
 
 \emph{Testing the ends of the chains.}
 Apply \hyperref[th:master]{Theorem A} with the free Fricke
@@ -11982,11 +11876,10 @@ one since \((-p/7)=-1\), and the residual trace is one.
 Thus setting \(Y=0\) removes this scalar direction. The two
 dyadic support sets have sizes twelve and intersection nine,
 so any remaining nonscalar direction has independent columns.
-If it exists, the first-order matrices in the ordered product
-are \(yD,tI+yG\), absorbing scalar parts into \(D,G,t\).
-Since \(\Tr(DG)\ne0\) and \(\Tr D=0\), we get \(y^2=yt=0\)
-in degree two, and squaring gives \(t^2=0\). With only the
-mark the same square suffices. Hence \(\dim_k S/YS\le3\).
+The \hyperref[par:dyadicquadrics]{quadratic calculation}
+now applies with \(x=0\), absorbing the scalar parts of the
+nonscalar direction into \(D,L\). Only that direction and
+the mark can remain. Hence \(\dim_k S/YS\le3\).
 
 \emph{The Hecke readings.}
 As in Corollary~\ref{cor:icosa}, \cite[Theorem 1.2(2)]{KhW}
@@ -13355,10 +13248,11 @@ integral comparison enters this bound.
 \end{proof}
 
 \begin{corollary}[Seventeen prime levels]\label{cor:seventeen}
-All seventeen systems in \texttt{check\_a5\_readings.py} have
-multiplicity at least two. The multiplicity equals two at
-fourteen of them. The test leaves \(209939,322403,961643\)
-undecided. At the ten primes
+For each of the seventeen quintics of
+Section~\ref{sec:cut}, both coefficient embeddings
+give multiplicity at least two. At fourteen levels the
+multiplicity is exactly two. At \(209939,322403,961643\)
+the test gives only the lower bound. At the ten primes
 \[
  \begin{gathered}
  212651,\ 263083,\ 489659,\ 624731,\ 691931,\\
@@ -15575,8 +15469,9 @@ Take the reduced weight-two cusp block, quotient first by
 forms supported on even indices, then by the odd expansions
 of the class forms of Section~\ref{sec:negative} with the order-seven character.
 Call the result \(W_0\). On these expansions take the common
-kernel \(W_1\) of \(B,B'\). Use the two-term complex
-\([W\to W]\) with differential \(d=Y^2\). It is defined by
+kernel \(W_1\) of \(B,B'\). For \(W=W_0,W_1,W_0/W_1\) use the
+two-term complex \([W\to W]\) in degrees zero and one with
+differential \(d=Y^2\). It is defined by
 the usual Hecke correspondence. Indeed its coefficient at an
 odd \(n\) on a form with coefficients \(a_n\) is
 \[
@@ -15586,7 +15481,8 @@ odd \(n\) on a form with coefficients \(a_n\) is
 Thus all the inputs are automorphic. These operators preserve
 the subspaces by the coefficient formulas and the class action.
 
-The differential kills \(W_1\) and \(W_0/W_1\). The degree-zero
+We claim that the differential vanishes on \(W_1\) and
+on \(W_0/W_1\). The degree-zero
 to degree-one connecting map for their short exact sequence
 of complexes is
 \[
@@ -15647,12 +15543,13 @@ Put \(G={\rm GL}_2(\mathbb A_f)\), \(U=K_0(N)\), and
              \mathcal H^*=\operatorname{Ext}^*_{G,\mathrm{sm}}(P,P)
 \]
 in smooth \(k\)-representations, with all finite places included.
-This is the Ext construction of \cite[\S\S2.2--2.5]{VenDH}.
-In particular we will use restriction to a subgroup fixing
-\(G/U\) pointwise as in the remark after (23) there.
-We give the action directly since the usual free-cover
-argument and projectives obtained by averaging over pro-\(q\)
-subgroups need care at \(q=2\).
+We use the Ext construction of Venkatesh
+\cite[\S\S2.2--2.5]{VenDH}. The remark after (23) there
+already gives multiplicative restriction to a subgroup fixing
+\(G/U\) pointwise. Our question is whether this restriction
+accounts for the \emph{entire image} after localisation.
+We retain stabilisers and use injective resolutions, since
+averaging over pro-\(2\) subgroups is unavailable here.
 
 Fix a system \(\chi\) of good eigenvalues over \(k\) for the
 \(T_\ell,\ \ell\nmid2N\). Use the simultaneous generalised
@@ -15666,11 +15563,13 @@ unramified at \(2\). Its field is disjoint from \(\Q(i)\),
 and some element has nonzero trace since the matrices span
 the matrix algebra after scalar extension. Apply Chebotarev.
 Write \(V=H^1(\Gamma,k)_\chi\) and let \(\mathbb T_\chi\) be the
-image of the ordinary degree-zero algebra on \(V\).
+image of the degree-zero Hecke algebra on \(V\).
+Here an ordinary double coset operator means its degree-zero
+operator, without any condition on \(T_2\).
 
 \Needspace{12\baselineskip}
 \begin{theorem}[Central restriction on modular group cohomology]\label{th:centralderived}
-The group cochain complex has a model with a right action of
+The group cochain complex of \(\Gamma\) has a model with a right action of
 a differential graded algebra computing \(\mathcal H^*\).
 On cohomology the \(\chi\)-part is stable and has the description
 \[
@@ -15683,7 +15582,8 @@ taking value one at \(-I\). A double coset labelled by
 \(\alpha\) of degree \(i\) acts by its ordinary operator times
 \(a z^i\), where \(\alpha|_\Delta=a z^i\).
 For \(\bar\Gamma\) the localised cohomology is concentrated
-in degree one.
+in degree one, so every operation of positive cohomological
+degree on it is zero.
 \end{theorem}
 
 \begin{proof}
@@ -15843,9 +15743,13 @@ Section~\ref{sec:forms17831}.
 
 \begin{proof}
 The trace at \(3\) is nonzero and the system is unramified at
-\(2\). Use one copy of the plus space of
-Proposition~\ref{prop:pencil} over \(k=\F_8\), denoted by \(V_+\).
-It embeds in \(V\). Indeed integral plus symbols are relative
+\(2\). Write \(V_{\rm bin}\) for the \(48\)-dimensional
+binary plus space cut out in Proposition~\ref{prop:pencil}.
+The operator \(t=T_{17}^{64}\) makes it a \(16\)-dimensional
+space over \(k=\F_8\). After scalar extension from \(\F_2\)
+to \(k\) there is one summand \(V_+\) for each embedding of
+this coefficient field. Use the embedding specified by \(\chi\).
+Then \(V_+\) embeds in \(V\). Indeed integral plus symbols are relative
 cohomology classes, with reduction injective by the path
 evaluation test there. Forgetting the cusps has kernel from
 functions on the cusps. The four cusps at this squarefree
@@ -15875,22 +15779,28 @@ suffice, and central translations act trivially.
 Thus \(V_+[z]\) is a graded submodule.
 
 We need a quotient of this particular space. Faithfulness
-alone would not give one. In the binary basis from the
-checker take the first coordinate \(\ell\). The map
+alone would not give one. First work on \(V_{\rm bin}\), with \(A,J\)
+viewed over \(\F_2\). Let \(\ell\) be the first binary
+coordinate in the basis used by the symbol calculation. Then
 \[
-        V_+\longrightarrow\operatorname{Hom}_{\F_2}(J,\F_2),
+       V_{\rm bin}\longrightarrow\operatorname{Hom}_{\F_2}(J,\F_2),
               \qquad v\longmapsto (a\mapsto\ell(av))
 \]
-is \(A\)-linear since \(T_2J\subset J\) by
-Theorem~\ref{th:oddorder}. Identify the target with
-\(J^\vee=W_0\) by the field trace. The first rows of the
-matrices in \(J\) span a binary space of dimension \(24\)
-in \texttt{check\_17831\_symbols.py}. This proves surjectivity.
-The corresponding ranks on \(J^2,Y^2J\) are both \(12\).
-Thus the quotient extends degree by degree with the full
-graded action. Here \(W_0\) has the dual action from the
-ideal \(J\). We do not apply \(T_2\) directly to an odd
-expansion with its even coefficients discarded.
+is \(A\)-linear for the dual multiplication action. Indeed
+\(J\) is an ideal even for \(T_2\) by Theorem~\ref{th:oddorder}.
+Its transpose sends \(a\) to the first row of the matrix
+of \(a\). These rows have binary rank \(24=\dim_{\F_2}J\)
+in \texttt{check\_17831\_symbols.py}, proving surjectivity.
+The ranks on \(J^2,Y^2J\) are both \(12\).
+
+The field trace identifies the binary dual with
+\(\operatorname{Hom}_k(J,k)\) as an \(A\)-module. Extend scalars
+and project to the same embedding on both sides. This gives
+\(V_+\twoheadrightarrow W_0\) of dimensions \(16\) and \(8\)
+over \(k\). The quotient extends degree by degree with the full
+graded action. In particular \(T_2\) acts by duality on \(J\).
+Discarding the even coefficients of a form would not define
+its \(T_2\)-image.
 
 Finally \(T_3^{28}=1\) on \(V_+\) since \(Q(T_3)^3=0\)
 for \(Q(X)=X^3+X^2+1\) dividing \(X^7+1\).
@@ -16060,19 +15970,20 @@ Analysis and Geometry}, Springer (2012), 19--49.
 P. B. Allen, \emph{Modularity of nearly ordinary 2-adic residually
 dihedral Galois representations},
 \href{https://arxiv.org/abs/1301.1113v2}{arXiv:1301.1113v2}.
-\bibitem{Delfs}
-C. Delfs,
-\href{https://d-nb.info/1093683937/34}{\emph{Isogenies and Endomorphism Rings of
-Abelian Varieties of Low Dimension}}, doctoral dissertation,
-University of Oldenburg (2015).
-\bibitem{AVS}
-A. V. Sutherland,
-\href{https://math.mit.edu/classes/18.785/2021fa/LectureNotes19.pdf}{\emph{The analytic class number formula}},
-MIT 18.785, Lecture 19 (2021).
 \bibitem{BG}
 M. Bhargava and E. Ghate, \href{https://mathweb.tifr.res.in/~eghate/exotic.pdf}{\emph{On the average number of
 octahedral newforms of prime level}},
 Math. Ann. 344 (2009), 749--768.
+\bibitem{BVrank}
+M. Bhargava and I. Varma,
+\emph{On the mean number of 2-torsion elements in the class groups,
+narrow class groups, and ideal groups of cubic orders and fields},
+\href{https://arxiv.org/abs/1402.5738v1}{arXiv:1402.5738v1}.
+\bibitem{BKM}
+G. B\"ockle, C. B. Khare and J. Manning,
+\emph{Wiles defect of Hecke algebras via local-global arguments},
+with an appendix by N. Fakhruddin and C. Khare,
+\href{https://arxiv.org/abs/2108.09729v2}{arXiv:2108.09729v2}.
 \bibitem{CEram}
 F. Calegari and M. Emerton, \emph{On the ramification of Hecke
 algebras at Eisenstein primes},
@@ -16081,68 +15992,37 @@ algebras at Eisenstein primes},
 F. Calegari and D. Geraghty, \emph{Modularity lifting beyond
 the Taylor--Wiles method},
 \href{https://arxiv.org/abs/1207.4224}{arXiv:1207.4224}.
-\bibitem{Carayol}
-H. Carayol, \href{https://doi.org/10.24033/asens.1512}{\emph{Sur les
-repr\'esentations \(\ell\)-adiques associ\'ees aux formes modulaires
-de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
 \bibitem{CS}
 F. Calegari and J. Specter, \emph{Pseudo-representations of
 weight one are unramified},
 \href{https://arxiv.org/pdf/1906.10473}{arXiv:1906.10473}.
-\bibitem{BVrank}
-M. Bhargava and I. Varma,
-\emph{On the mean number of 2-torsion elements in the class groups,
-narrow class groups, and ideal groups of cubic orders and fields},
-\href{https://arxiv.org/abs/1402.5738v1}{arXiv:1402.5738v1}.
-\bibitem{GLrank}
-J. Gillibert and A. Levin, \emph{Elliptic surfaces over
-\(\mathbb P^1\) and large class groups of number fields},
-\href{https://arxiv.org/abs/1811.08166v2}{arXiv:1811.08166v2}.
-\bibitem{Lemrank}
-F. Lemmermeyer, \emph{Class groups of dihedral extensions},
-\href{https://arxiv.org/abs/math/0301387v1}{arXiv:math/0301387v1}.
-\bibitem{RubData}
-M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html\#mestre}{\emph{Elliptic curves by rank}},
-\S4, Mestre rank 17 data, 8 December 2026, line 5474 including header.
-\bibitem{VQ}
-J. Voight, \href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion algebras}},
-Graduate Texts in Mathematics 288, Springer (2021), author edition
-v.1.0.7u (2026).
-\bibitem{VenDH}
-A. Venkatesh, \emph{Derived Hecke algebra and cohomology of
-arithmetic groups},
-\href{https://arxiv.org/abs/1608.07234v3}{arXiv:1608.07234v3}.
-\bibitem{HarVen}
-M. Harris and A. Venkatesh, \emph{Derived Hecke algebra for
-weight one forms},
-\href{https://arxiv.org/abs/1706.03417v1}{arXiv:1706.03417v1}.
-\bibitem{KhTh}
-C. Khare and J. A. Thorne, \emph{Potential automorphy and
-the Leopoldt conjecture},
-\href{https://arxiv.org/abs/1409.7007v2}{arXiv:1409.7007v2}.
-\bibitem{BKM}
-G. B\"ockle, C. B. Khare and J. Manning,
-\emph{Wiles defect of Hecke algebras via local-global arguments},
-with an appendix by N. Fakhruddin and C. Khare,
-\href{https://arxiv.org/abs/2108.09729v2}{arXiv:2108.09729v2}.
+\bibitem{Carayol}
+H. Carayol, \href{https://doi.org/10.24033/asens.1512}{\emph{Sur les
+repr\'esentations \(\ell\)-adiques associ\'ees aux formes modulaires
+de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
+\bibitem{Conrad}
+B. Conrad, \href{https://math.stanford.edu/~conrad/papers/kmpaper.pdf}{\emph{Arithmetic moduli of generalized elliptic curves}},
+J. Inst. Math. Jussieu 6 (2007), 209--278.
 \bibitem{CI}
 J. B. Conrey and H. Iwaniec, \emph{Spacing of zeros of Hecke
 \(L\)-functions and the class number problem},
 \href{https://arxiv.org/pdf/math/0111012}{arXiv:math/0111012}.
-\bibitem{Conrad}
-B. Conrad, \href{https://math.stanford.edu/~conrad/papers/kmpaper.pdf}{\emph{Arithmetic moduli of generalized elliptic curves}},
-J. Inst. Math. Jussieu 6 (2007), 209--278.
-\bibitem{DIT}
-W. Duke, \"O. \.Imamo\u{g}lu and \'A. T\'oth,
-\href{https://people.math.ethz.ch/~oezlemi/pdf/papers/2018-DIT-KroneckerLF.pdf}{\emph{Kronecker's first limit formula, revisited}},
-equations (15)--(19).
 \bibitem{DDT}
 H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
 in Elliptic Curves, Modular Forms and Fermat's Last Theorem,
 International Press, 1997, 2--140.
+\bibitem{Delfs}
+C. Delfs,
+\href{https://d-nb.info/1093683937/34}{\emph{Isogenies and Endomorphism Rings of
+Abelian Varieties of Low Dimension}}, doctoral dissertation,
+University of Oldenburg (2015).
 \bibitem{DV5}
 L. Demb\'el\'e and J. Voight, \emph{Explicit methods for Hilbert
 modular forms}, \href{https://arxiv.org/abs/1010.5727v2}{arXiv:1010.5727v2}.
+\bibitem{DDW}
+S. V. Deo, M. Dimitrov and G. Wiese, \emph{Unramifiedness of
+weight one Hilbert Hecke algebras},
+\href{https://arxiv.org/abs/1911.11196}{arXiv:1911.11196}.
 \bibitem{DW}
 S. V. Deo and G. Wiese, \emph{Dihedral universal deformations},
 \href{https://arxiv.org/pdf/1805.05438}{arXiv:1805.05438}.
@@ -16150,14 +16030,14 @@ S. V. Deo and G. Wiese, \emph{Dihedral universal deformations},
 B. de Smit and H. W. Lenstra, Jr.,
 \href{https://pub.math.leidenuniv.nl/~smitbde/papers/bu-fermat-1995-desmit-lenstra.pdf}{\emph{Explicit construction of universal deformation rings}},
 in Modular Forms and Fermat's Last Theorem, Springer, 1997, 313--326.
-\bibitem{DDW}
-S. V. Deo, M. Dimitrov and G. Wiese, \emph{Unramifiedness of
-weight one Hilbert Hecke algebras},
-\href{https://arxiv.org/abs/1911.11196}{arXiv:1911.11196}.
 \bibitem{DWH}
 M. Dimitrov and G. Wiese, \emph{Unramifiedness of Galois representations
 attached to weight one Hilbert modular eigenforms mod \(p\)},
 \href{https://arxiv.org/abs/1508.07722}{arXiv:1508.07722}.
+\bibitem{DIT}
+W. Duke, \"O. \.Imamo\u{g}lu and \'A. T\'oth,
+\href{https://people.math.ethz.ch/~oezlemi/pdf/papers/2018-DIT-KroneckerLF.pdf}{\emph{Kronecker's first limit formula, revisited}},
+equations (15)--(19).
 \bibitem{DV}
 D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks
@@ -16170,35 +16050,18 @@ N. Freitas, B. V. Le Hung and S. Siksek,
 \bibitem{Ghitza}
 A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
 modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
-\bibitem{KatzST}
-N. M. Katz, \emph{Serre--Tate local moduli}, in
-\emph{Surfaces alg\'ebriques}, Lecture Notes in Mathematics
-868, Springer (1981), 138--202.
-\href{https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf}{Author's copy}.
-\bibitem{KhW}
-C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
-conjecture (I)}},
-Invent. Math. 178 (2009), 485--504.
-\bibitem{KhWII}
-C. Khare and J.-P. Wintenberger,
-\href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}},
-Invent. Math. 178 (2009), \href{https://doi.org/10.1007/s00222-009-0206-6}{doi:10.1007/s00222-009-0206-6}.
-\bibitem{Koeck}
-B. K\"ock, \emph{Galois structure of Zariski cohomology for weakly
-ramified covers of curves},
-\href{https://arxiv.org/abs/math/0207124v2}{arXiv:math/0207124v2}.
-\bibitem{KM}
-K. S. Kedlaya and A. Medvedovsky,
-\href{https://doi.org/10.2140/obs.2019.2.325}{\emph{Mod-2 dihedral Galois representations of prime conductor}},
-Open Book Ser. 2 (2019), 325--342.
-\bibitem{Kil}
-L. J. P. Kilford, \emph{Some non-Gorenstein Hecke algebras
-attached to spaces of modular forms},
-\href{https://arxiv.org/abs/math/0105181v2}{arXiv:math/0105181v2}.
-\bibitem{KW}
-L. J. P. Kilford and G. Wiese, \emph{On the failure of the
-Gorenstein property for Hecke algebras of prime weight},
-\href{https://arxiv.org/abs/math/0612317}{arXiv:math/0612317}.
+\bibitem{GLrank}
+J. Gillibert and A. Levin, \emph{Elliptic surfaces over
+\(\mathbb P^1\) and large class groups of number fields},
+\href{https://arxiv.org/abs/1811.08166v2}{arXiv:1811.08166v2}.
+\bibitem{HarVen}
+M. Harris and A. Venkatesh, \emph{Derived Hecke algebra for
+weight one forms},
+\href{https://arxiv.org/abs/1706.03417v1}{arXiv:1706.03417v1}.
+\bibitem{HPW}
+C. Hsu, A. Pozzi and C. Wang-Erickson,
+\emph{Universal modularity conjectures for elliptic modular forms:
+obstructions}, \href{https://arxiv.org/abs/2612.04287v1}{arXiv:2612.04287v1}.
 \bibitem{HWW1}
 C. Hsu, P. Wake and C. Wang-Erickson,
 \emph{Explicit non-Gorenstein \(R=T\) via rank bounds I.
@@ -16209,13 +16072,45 @@ C. Hsu, P. Wake and C. Wang-Erickson,
 \emph{Explicit non-Gorenstein \(R=T\) via rank bounds II.
 Computational aspects},
 \href{https://arxiv.org/abs/2209.00556v2}{arXiv:2209.00556v2}.
-\bibitem{HPW}
-C. Hsu, A. Pozzi and C. Wang-Erickson,
-\emph{Universal modularity conjectures for elliptic modular forms:
-obstructions}, \href{https://arxiv.org/abs/2612.04287v1}{arXiv:2612.04287v1}.
+\bibitem{KatzST}
+N. M. Katz, \emph{Serre--Tate local moduli}, in
+\emph{Surfaces alg\'ebriques}, Lecture Notes in Mathematics
+868, Springer (1981), 138--202.
+\href{https://web.math.princeton.edu/~nmk/old/serretatelocmod.pdf}{Author's copy}.
+\bibitem{KM}
+K. S. Kedlaya and A. Medvedovsky,
+\href{https://doi.org/10.2140/obs.2019.2.325}{\emph{Mod-2 dihedral Galois representations of prime conductor}},
+Open Book Ser. 2 (2019), 325--342.
+\bibitem{KhTh}
+C. Khare and J. A. Thorne, \emph{Potential automorphy and
+the Leopoldt conjecture},
+\href{https://arxiv.org/abs/1409.7007v2}{arXiv:1409.7007v2}.
+\bibitem{KhW}
+C. Khare and J.-P. Wintenberger, \href{https://www.math.ucla.edu/~shekhar/papers/results.pdf}{\emph{Serre's modularity
+conjecture (I)}},
+Invent. Math. 178 (2009), 485--504.
+\bibitem{KhWII}
+C. Khare and J.-P. Wintenberger,
+\href{https://www.math.ucla.edu/~shekhar/papers/proofs.pdf}{\emph{Serre's modularity conjecture (II)}},
+Invent. Math. 178 (2009), \href{https://doi.org/10.1007/s00222-009-0206-6}{doi:10.1007/s00222-009-0206-6}.
+\bibitem{Kil}
+L. J. P. Kilford, \emph{Some non-Gorenstein Hecke algebras
+attached to spaces of modular forms},
+\href{https://arxiv.org/abs/math/0105181v2}{arXiv:math/0105181v2}.
+\bibitem{KW}
+L. J. P. Kilford and G. Wiese, \emph{On the failure of the
+Gorenstein property for Hecke algebras of prime weight},
+\href{https://arxiv.org/abs/math/0612317}{arXiv:math/0612317}.
+\bibitem{Koeck}
+B. K\"ock, \emph{Galois structure of Zariski cohomology for weakly
+ramified covers of curves},
+\href{https://arxiv.org/abs/math/0207124v2}{arXiv:math/0207124v2}.
 \bibitem{LHL}
 B. V. Le Hung and C. Li, \emph{Level raising mod 2 and arbitrary
 2-Selmer ranks}, \href{https://arxiv.org/abs/1501.01344}{arXiv:1501.01344}.
+\bibitem{Lemrank}
+F. Lemmermeyer, \emph{Class groups of dihedral extensions},
+\href{https://arxiv.org/abs/math/0301387v1}{arXiv:math/0301387v1}.
 \bibitem{Liu5}
 T. Liu, \href{https://www.math.purdue.edu/~tongliu/pub/2BT.pdf}{\emph{The
 correspondence between Barsotti--Tate groups and Kisin modules when
@@ -16226,29 +16121,6 @@ and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.
 \bibitem{MartinC}
 K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
 \(S\)-ideal classes}, \href{https://arxiv.org/abs/1701.07864}{arXiv:1701.07864}.
-\bibitem{Ram}
-R. Ramakrishna, \href{https://www.numdam.org/article/CM_1993__87_3_269_0.pdf}{\emph{On a variation of Mazur's deformation functor}},
-Compositio Math. 87 (1993), 269--286.
-\bibitem{RibRaise}
-K. A. Ribet, \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{\emph{Raising
-the levels of modular representations}}, in \emph{S\'eminaire de
-th\'eorie des nombres, Paris 1987--88}, Progr. Math. 81,
-Birkh\"auser (1990), 259--271.
-\bibitem{Rouse}
-J. Rouse, \emph{Integers represented by positive-definite quadratic
-forms and Petersson inner products},
-\href{https://arxiv.org/pdf/1802.03437v1}{arXiv:1802.03437v1}.
-\bibitem{Saito}
-T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
-\href{https://arxiv.org/abs/math/0612077v2}{arXiv:math/0612077v2}.
-\bibitem{Stacks}
-The Stacks Project Authors, \emph{The Stacks Project},
-\href{https://stacks.math.columbia.edu/tag/00M0}{Tag 00M0},
-\href{https://stacks.math.columbia.edu/tag/07S7}{Tag 07S7}
-and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
-\bibitem{Stein}
-W. Stein, \href{https://wstein.org/books/modform/modform/newforms.html}{\emph{Modular Forms, a Computational Approach}},
-Grad. Stud. Math. 79, Amer. Math. Soc., 2007.
 \bibitem{McS}
 W. G. McCallum and R. T. Sharifi,
 \href{https://www.math.ucla.edu/~sharifi/publ/pairing.pdf}{\emph{A cup product in the Galois cohomology of number fields}},
@@ -16262,9 +16134,39 @@ version 3.08 (2020).
 \bibitem{MilneCFT}
 J. S. Milne, \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{\emph{Class Field Theory}},
 version 4.03 (2020).
+\bibitem{Ram}
+R. Ramakrishna, \href{https://www.numdam.org/article/CM_1993__87_3_269_0.pdf}{\emph{On a variation of Mazur's deformation functor}},
+Compositio Math. 87 (1993), 269--286.
+\bibitem{RibRaise}
+K. A. Ribet, \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{\emph{Raising
+the levels of modular representations}}, in \emph{S\'eminaire de
+th\'eorie des nombres, Paris 1987--88}, Progr. Math. 81,
+Birkh\"auser (1990), 259--271.
+\bibitem{Rouse}
+J. Rouse, \emph{Integers represented by positive-definite quadratic
+forms and Petersson inner products},
+\href{https://arxiv.org/pdf/1802.03437v1}{arXiv:1802.03437v1}.
+\bibitem{RubData}
+M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html\#mestre}{\emph{Elliptic curves by rank}},
+\S4, Mestre rank 17 data, 8 December 2026, line 5474 including header.
+\bibitem{Saito}
+T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
+\href{https://arxiv.org/abs/math/0612077v2}{arXiv:math/0612077v2}.
+\bibitem{Stacks}
+The Stacks Project Authors, \emph{The Stacks Project},
+\href{https://stacks.math.columbia.edu/tag/00M0}{Tag 00M0},
+\href{https://stacks.math.columbia.edu/tag/07S7}{Tag 07S7}
+and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
+\bibitem{Stein}
+W. Stein, \href{https://wstein.org/books/modform/modform/newforms.html}{\emph{Modular Forms, a Computational Approach}},
+Grad. Stud. Math. 79, Amer. Math. Soc., 2007.
 \bibitem{Stevenhagen}
 P. Stevenhagen, \emph{R\'edei reciprocity, governing fields and negative Pell},
 \href{https://arxiv.org/pdf/1806.06250}{arXiv:1806.06250}.
+\bibitem{AVS}
+A. V. Sutherland,
+\href{https://math.mit.edu/classes/18.785/2021fa/LectureNotes19.pdf}{\emph{The analytic class number formula}},
+MIT 18.785, Lecture 19 (2021).
 \bibitem{NTthesis}
 N. Taylor, \href{https://knowledge.uchicago.edu/records/hk2aq-fnz66}{\emph{Lifts of modular forms coming from mod 2 Galois representations}},
 Ph.D. thesis, University of Chicago (2021).
@@ -16278,6 +16180,21 @@ N. Taylor, \emph{The index of \(\mathbb T^{\rm an}_2\) inside
 \bibitem{Tung}
 S.-N. Tung, \emph{On the modularity of 2-adic potentially semi-stable deformation rings},
 \href{https://arxiv.org/abs/1908.06174v3}{arXiv:1908.06174v3}.
+\bibitem{VenDH}
+A. Venkatesh, \emph{Derived Hecke algebra and cohomology of
+arithmetic groups},
+\href{https://arxiv.org/abs/1608.07234v3}{arXiv:1608.07234v3}.
+\bibitem{VQ}
+J. Voight, \href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion algebras}},
+Graduate Texts in Mathematics 288, Springer (2021), author edition
+v.1.0.7u (2026).
+\bibitem{WWE}
+P. Wake and C. Wang-Erickson, \emph{The rank of Mazur's
+Eisenstein ideal}, \href{https://arxiv.org/abs/1707.01894}{arXiv:1707.01894}.
+\bibitem{WWEsq}
+P. Wake and C. Wang-Erickson, \emph{The Eisenstein ideal with
+squarefree level},
+\href{https://arxiv.org/abs/1804.06400v3}{arXiv:1804.06400v3}.
 \bibitem{WEinf}
 C. Wang-Erickson, \emph{Presentations of non-commutative deformation
 rings via \(A_\infty\)-algebras and applications to deformations
@@ -16293,13 +16210,6 @@ one}, with an appendix by N. Naumann,
 \bibitem{Wone}
 G. Wiese, \emph{On Galois representations of weight one},
 \href{https://arxiv.org/abs/1102.2302}{arXiv:1102.2302}.
-\bibitem{WWE}
-P. Wake and C. Wang-Erickson, \emph{The rank of Mazur's
-Eisenstein ideal}, \href{https://arxiv.org/abs/1707.01894}{arXiv:1707.01894}.
-\bibitem{WWEsq}
-P. Wake and C. Wang-Erickson, \emph{The Eisenstein ideal with
-squarefree level},
-\href{https://arxiv.org/abs/1804.06400v3}{arXiv:1804.06400v3}.
 \bibitem{Xiao}
 S. Y. Xiao, \href{https://ora.ox.ac.uk/objects/uuid:3b384b81-e797-47e2-93f4-119b22885bd8/files/md7981a2ab74cfc3e84bc81578d2e10a7}{\emph{Square-free values of decomposable forms}},
 Canad. J. Math. 70 (2018), 1390--1415.
