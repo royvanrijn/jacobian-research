@@ -98545,9 +98545,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-431-RAISES-SYMBOLS
 
-[Relative symbols at 78011 and 160763](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+[Six predicted products on relative symbols](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 
-**Exact scope:** Full binary relative Manin symbols give single blocks of lengths 16 and 20 with Hilbert functions (1,4,4,3,3,1) and (1,4,6,5,3,1). The square of T3+1 vanishes at the first and lies outside the radical cube at the second.
+**Exact scope:** At 78011, 160763, 18611, 57683, 17677, 33983 saturated relative-symbol algebras have lengths 16, 20, 16, 20, 36, 16. The square of the shift at 3 (at 59 for 33983) is zero at length 16 and outside the radical cube in the other three tests.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -98555,13 +98555,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal Sage 10.9 primary-space calculation and exact matrix ranks. Computed after the predicted lengths and products, without using them to isolate the factors. No external review.
+**Verification limits:** Sage 10.9 primary-space calculation and exact ranks after recording the predictions at c3e819e7f, 2189e808b and 923ebba58. Only a lower bound was predicted at 17677. Internal computation without external review.
 
 ### ARITH-HECKE-431-RAISES
 
-[An arithmetic square test at a repeated root above 431](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+[Ray class distribution and a marked comparison at a repeated root](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 
-**Exact scope:** Raise the cubic y^3-y-8 at 431 to 431q for q=13 mod 24 inert in the quadratic field with the unit and normalised generator hypotheses of Theorem 7.9. In ordered pattern 175 the length is 16 and (T3+1)^2=0. In 535 the length is 20 and the square survives modulo the cube. In 113 the square survives there and the length is at least 24, with equality at q=37. The refined integral comparison with the q mark holds for 175, 535 and q=37.
+**Exact scope:** For cubic discriminant -p, p prime 7 mod 8, split 2, odd class number and norm -1 fundamental unit pattern 315, the eligible added primes q of Theorem 7.9 have density 1/4. The same nonzero old trace gives relative densities 1/2, 1/4 and 1/4 for lengths 16, 20 and at least 24 even fixing q mod 8. For a fixed inert a=3 mod 4 with (a/q)=1, (Ta+1)^2 is zero in the first case and survives modulo the radical cube otherwise. A corrected relative norm distinguishes 24 from at least 28. The refined integral comparison with mark Uq holds at lengths 16, 20 and 24.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -98569,7 +98569,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof and exact field inputs. The arithmetic route does not use upper Hecke operators. Separate modular symbols matched both predictions at 78011 and 160763 committed in c3e819e7f. The original cases 13 and 37 were already known.
+**Verification limits:** Internal proof and exact field inputs. The arithmetic proof is independent of the upper symbols. At 17677 the field bound is 28 and only symbols give the exact length 36. No general density within the last quarter is inferred.
 
 ### ARITH-HECKE-HILBERT-MARKS
 
@@ -100943,7 +100943,7 @@ Tracked obligations from the catalogue:
 | UCT-QUADRATIC-COEFFICIENT-UNIFORM-T-BOUND | claim | proved / partial | At d2,N comparable toT5, both raw unit-pair and actual degree2 family counts are O_epsilon(T^(1+epsilon)), uniformly in varying coefficients. This is not a bound for arbitrary full kernel pairs without a family cover. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Corollary14;equation49 |
 | ACRC-FULL-RATIO-CAPACITY-EXACT-LONG-POSITIVE-SAVING-IFF-PROPOSITION | claim | proved / partial | For ANY fixed delta in(0,1/4], existence of a uniform SOME positive saving is equivalent for full K, full primitive ratios, actual-cover total full capacity, and actual-cover total exact-long capacity, in permitted classes admitting verticalD2. Pair=>ratio/capacity keeps eta; ratio/capacity=>pair can lose half eta, and long=>full also min2delta. These are proved PROPOSITIONS between estimates, not actual predicates seeded from the principal or source. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section16;Corollary11 |
 | ARITH-HECKE-MS-TENSOR-SLICE | claim | proved / complete | For a type-three tensor product E_j tensor B of the square-zero-variable algebra E_j and a finite local algebra with the same residue field, the slice rank is bounded by the dimension minus 2^(j+1) over every field extension. Sharpness in the elementary family gives maximum 2^(d+1), deficit 2^(d+1)-2. The field at 3471 has d=2 and maximum eight. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:tensorslice |
-| ARITH-HECKE-MS-431-RAISES | claim | proved / complete | Raise the cubic y^3-y-8 at 431 to 431q for q=13 mod 24 inert in the quadratic field with the unit and normalised generator hypotheses of Theorem 7.9. In ordered pattern 175 the length is 16 and (T3+1)^2=0. In 535 the length is 20 and the square survives modulo the cube. In 113 the square survives there and the length is at least 24, with equality at q=37. The refined integral comparison with the q mark holds for 175, 535 and q=37. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:raised431 |
+| ARITH-HECKE-MS-431-RAISES | claim | proved / complete | For cubic discriminant -p, p prime 7 mod 8, split 2, odd class number and norm -1 fundamental unit pattern 315, the eligible added primes q of Theorem 7.9 have density 1/4. The same nonzero old trace gives relative densities 1/2, 1/4 and 1/4 for lengths 16, 20 and at least 24 even fixing q mod 8. For a fixed inert a=3 mod 4 with (a/q)=1, (Ta+1)^2 is zero in the first case and survives modulo the radical cube otherwise. A corrected relative norm distinguishes 24 from at least 28. The refined integral comparison with mark Uq holds at lengths 16, 20 and 24. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:raised431 |
 | ARITH-HECKE-MS-7223 | claim | proved / complete | At 7223 for X^3-X^2-2X-32 the ordinary finite-flat refined map is an integral isomorphism. The trace and full lengths are 20 and 24. With Y=T3+1, q=Y^2, u=U31+1 and v=U233+1 the first loss from the sign and ordinary quadrics is in degree four, quv=q^2(u+v) nonzero. The trace kernel J=(u+v,q+v) is T2-stable with J^3=Y^4 J of dimension four, (q+v)^3=q^2 v nonzero and J^4=0. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:smallindex |
 | ARITH-HECKE-MS-ODD-ORDER-RECONSTRUCTION | claim | proved / complete | For odd squarefree discriminant -N congruent to 1 mod 8, N>4, take an odd order n>1 class character trivial above 2 with reflection field of odd class number. Require a unit with invertible projected dyadic inertia D, and a set of level primes representing c^(m/2) for m=\|c\|. With the coefficients b and lambda of Section 4.1, require m=4 and b different from lambda, or m>=8 and b nonzero. The kernel is T2-stable with cube zero and two free rank-two layers over the trace-zero class quotient. The ordinary length is 2\|P\|+8\|P\|/m over one trace field, type three. The refined integral comparison is an isomorphism. The finite calculation gives a presentation after scalar extension, given explicitly by the two coefficients and m when c generates P. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:oddorder |
 | ARITH-HECKE-MS-RAMIFICATION-4481 | claim | proved / complete | For the refined problem of Theorem 3.3 at 4481 and its relaxation at 7 the integral comparison identifies the two rings with the full blocks at 4481 and 219569, residual U7=0 at the latter. The upper Hilbert function is (1,5,7,3). The four new quadratic products are vt, va, vb, vc and T3 changes by vb modulo 2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:change4481 |

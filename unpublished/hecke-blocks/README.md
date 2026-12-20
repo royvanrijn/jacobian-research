@@ -39,9 +39,9 @@ This is an internal editorial review. A blind PDF reading and external verificat
 
 The revision from commit c78092448 adds three checks on the scope of the method. Proposition 5.3 detects the cubic class characters obtained by minimal complex lifts. At 3431 it forces a nonzero mixed product, while the stored example at 13823 goes beyond those lifts. The end of §6.7 compares refinements of a fixed Hilbert packet with the doubled weight-two image. Theorem 7.8 treats primes added once. The raises of 431 agree on the old mod-2 trace but differ on a named square. Review the projective decomposition group at a ramified cubic prime, the fixed-packet restriction in the Hilbert calculation, and the rank argument with old forms in §7.7. These additions have internal checks only.
 
-From 62d766a3a the next revision isolates the extra cubic square class in §7.8. Theorem 7.9 gives a sign-freeness lower bound and a field criterion for the square of \(T_3+1\). At 37 the last upper bound uses a norm with an odd dyadic valuation. The proof of the integral comparison uses the bounds on both sides. The symbol runs are separate checks. The [predictions for 78011 and 160763](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#predictions-from-the-simple-prime-above-q) were fixed at c3e819e7f before those runs. Both lengths and both product tests matched.
+The revision from 2d5b15382 replaces the three residue patterns above 431 by Theorem 7.9 for cubic fields of discriminant \(-p\) with the stated splitting, unit and odd-class-number hypotheses. A trace-form identity gives fixed ray conditions, so the same proof counts the outcomes for a varying prime. The proportions for lengths 16, 20 and at least 24 are one half, one quarter and one quarter. One ordered product calculation serves both higher steps. The norm test gives opposite answers at 15947 and 17677. At the latter the field bound is 28 and the measured length is 36.
 
-For the next proof review, check the use of the old quotient to cancel the 431 sign in the filtered layers, the normalisation of the second slope at both primes above \(q\), and the passage from the parity-corrected norm bit at 37 to the integral upper bound. These additions have had internal review only.
+The [six recorded predictions and symbol tests](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#separate-symbol-checks) include a nonprincipal prime at 1999. All six matched. The next review should check the local terms of the trace form, cancellation on the filtered sign module, and the use of the Frobenius square to remove the unit ambiguity in the norm test. The internal review covered the written argument, both sets of field and symbol scripts, and the rebuilt PDF. A separate blind reading remains outstanding.
 
 ## Results and evidence
 
@@ -76,7 +76,8 @@ The linked supporting proofs retain some references to the starting edition. The
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
-| 7.8 | [The arithmetic square test above 431](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-square-at-a-repeated-root-above-431) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
+| 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
+| 7.8 | [Four further fields](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_primes.py) | [Upper symbols and the radical cube](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_symbols.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
@@ -113,6 +114,8 @@ python3 replay/check_7223_symbols.py
 python3 replay/check_squarefree_431.py
 python3 replay/check_431_raises_field.py
 sage -python replay/check_431_raises_symbols.py
+python3 replay/check_raised_primes.py
+sage -python replay/check_raised_symbols.py
 python3 replay/check_ramified_classes.py
 python3 replay/check_fricke_127.py
 python3 replay/check_opening_operators.py
