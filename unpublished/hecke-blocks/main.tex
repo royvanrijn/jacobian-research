@@ -527,6 +527,35 @@ Argument & Page & Calculation to look for\\
 \end{tabular}
 \end{center}
 
+\paragraph{Notation by role.}
+\begin{description}
+\item[Orders and fibres.] \(\mathcal R\) represents the refined
+deformation problem, and \(\mathcal T\) is the integral Hecke
+block. The good odd traces generate \(C_0\subseteq\mathcal T\).
+Their image in \(A=\mathcal T/2\) is \(C\) with radical
+\(\mathfrak n\). We write \(\m_A\) for the full radical.
+\item[Local calculations.] In Section~\ref{sec:tests},
+\(V_{\rm loc}\) consists of realised readings and \(\mathcal U_{\rm test}\)
+of test classes. In Section~\ref{sec:contact}, \(B\) carries the
+flat representation, \(\Delta\) is the ideal of trace differences
+and \(\bar B=B/\Delta\) is the ordinary image in one parameter.
+\item[Representations and matrices.] \(R(g)\) denotes a twist of
+\(\rho(g)\). The constant \(R\) in the dihedral calculations
+of Sections~\ref{sec:reconstruct} and~\ref{sec:products} has
+order three. At \(67\) the pair \(Q_0,Q_7\) records Fourier
+coefficients. The rings \(R_Q\) index changes of level.
+\item[At \(2\).] \(H\) is the inertia difference. In the
+one-parameter proofs \(w\) is its upper right entry, \(\ell\)
+the lower left entry of adjusted Frobenius after the shear.
+The norm certificate in Section~\ref{sec:depthreadings} uses a
+unit \(\omega_*\).
+\item[Orders of classes.] \(D\) denotes a discriminant and
+\(m=|c|\) the order of the dyadic class. In
+Section~\ref{sec:reconstruct}, \(n\) is the order of \(\psi\).
+In Sections~\ref{sec:norm}--\ref{sec:marked}, \(\psi\) has order
+three and \(n=|d|\) measures the second class factor.
+\end{description}
+
 \Needspace{12\baselineskip}
 \subsection{The local sign theorem}\label{sec:cubicsigns}
 
@@ -1275,37 +1304,91 @@ possibly the Fricke trace. This gives both formulas.
 Write \(\mathcal T\) for the integral local factor over \(\Z_2\),
 \(C_0=\Z_2[T_r:r\nmid2N]\subset\mathcal T\) for the good odd
 trace ring and \(C\) for its image in \(A\). We use arithmetic
-Frobenius. There is a representation \(\rho\) over \(C_0\) lifting
-\(\bar\rho\), of cyclotomic determinant, with good odd traces
-\(T_r\). Here is a construction that also keeps track of the
-integral order.
+Frobenius. We first give two facts valid also for rings with
+nilpotents. They explain why the traces suffice away from \(2\).
 
+\phantomsection
+\begin{lemma*}[Four-matrix trace descent]\label{lem:fourmat}
+Let \(B\) be a complete Noetherian local ring with residue field
+\(k\), embedded in a finite product of local rings \(B_i\) by local
+maps. Suppose two-dimensional representations of a group in the
+factors reduce to the same absolutely irreducible representation
+over \(k\) after scalar extension, and their tuple of traces lies
+in \(B\) on every group element. They descend to a representation
+over \(B\), unique up to strict conjugacy for a fixed residual basis.
+The identifications over the factors can respect the given reductions.
+\end{lemma*}
+
+\begin{proof}
+Choose four group elements spanning the residual matrix algebra.
+Indeed over \(\bar k\) subtract an eigenvalue from a nonscalar
+element to obtain a rank-one matrix. Its left and right translates
+span all matrices by irreducibility, so the residual span already
+has dimension four over \(k\). Write \(V_j\) for the lifted tuples.
+The Gram matrix \((\Tr(V_jV_l))\) is invertible over \(B\).
+Pairing with the four \(V_l\) therefore expresses every group
+matrix in their \(B\)-span, as can be checked in each factor.
+The span is an algebra free of rank four with multiplication
+determined by the triple traces.
+
+Lift \(e_{11}\) to an idempotent by iterating
+\(v\mapsto3v^2-2v^3\) from any lift. The new error is a multiple of
+\((v^2-v)^2\), so completeness gives a limit.
+The left ideal it cuts
+out is a direct summand, free of rank two. Left multiplication
+identifies the algebra with its endomorphisms by reduction and
+Nakayama. The matrix units so obtained give the required basis
+in each factor by choosing a lift of the first basis vector in
+the first summand and applying the lower matrix unit to it.
+The same construction identifies two lifts with equal traces
+by a change of basis reducing to the identity.
+\end{proof}
+
+\phantomsection
+\begin{lemma*}[The tame mark]\label{lem:tamemark}
+Over a complete Noetherian local ring with finite residue field
+of characteristic two, take a continuous two-dimensional lift at
+an odd place of residue size \(q\), with residual inertia generated
+by a transvection. Assume cyclotomic determinant and inertia trace
+two. The inertia coinvariants form a free line. Its Frobenius
+value \(U\) satisfies \(U^2=1\) and is compatible with base change.
+For the unramified character \(\nu\) with this value the trace and
+ordered identities with characters \(\chi_{\rm cyc}\nu^{-1},\nu\)
+hold. Conversely these identities force the inertia trace and
+determine the mark.
+\end{lemma*}
+
+\begin{proof}
+Wild inertia and the prime-to-two part of tame inertia are
+trivial since the congruence kernel is pro-\(2\). For a generator
+\(\tau_p\) of the remaining inertia put \(P_p=\rho(\tau_p)-I\).
+Cayley--Hamilton gives \(P_p^2=0\). Choose \(y\) so that
+\(P_py,y\) reduce to a basis. Then \(\ker P_p=\operatorname{im}P_p\)
+is the first line and contains every inertia difference image.
+On this line Frobenius acts by \(qU\), since it conjugates
+\(P_p\) to \(qP_p\). Its determinant gives \(U^2=1\).
+The diagonal characters give the trace and the right factor
+of the ordered identity maps into the first line. Conversely
+the trace fixes inertia trace two, and taking the left factor
+at \(\tau_p\) forces the right factor to land in \(\ker P_p\).
+This determines the quotient character. The basis works after
+any base change.
+\end{proof}
+
+\paragraph{Application to the integral trace order.}
 The characteristic-zero factors are new by Section~\ref{sec:local},
-so \(\mathcal T\) embeds in the product of the coefficient rings.
+so \(\mathcal T\) embeds in the product of their coefficient rings.
 Choose stable lattices in the newform representations
-\cite[Theorem 3.1]{DDT}, aligning their absolutely irreducible
-reductions. All traces of the tuple lie in the closed local ring
-\(C_0\) by Chebotarev. Choose four group elements giving a residual
-matrix basis, for instance the identity, the two elementary
-transvections and their product. The Gram matrix for the trace
-pairing is invertible over \(C_0\). Pairing with these four
-matrices expresses every group matrix in their span, as one checks
-in each factor. The span is thus an algebra free of rank four.
-Lift a diagonal matrix unit to an idempotent by Hensel lifting
-inside the commutative algebra generated by a lift. The resulting
-left ideal is free of rank two. Left multiplication identifies the
-algebra with its endomorphisms by reduction and Nakayama. This gives
-\(\rho\), with the original representations in the coefficient fields.
-
-At \(p\mid N\) the characters on the triangular representation are
+\cite[Theorem 3.1]{DDT}, aligning their reductions. Chebotarev
+puts every trace in the closed ring \(C_0\). By
+\hyperref[lem:fourmat]{trace descent} we obtain \(\rho\) over
+\(C_0\) of cyclotomic determinant with good odd traces \(T_r\).
+At \(p\mid N\) the characters on each triangular representation are
 \(\nu\chi_{\rm cyc},\nu\), with \(\nu\) unramified of Frobenius
-value \(a_p\) \cite[Theorem 3.1(e)]{DDT}. For a tame generator
-\(\tau_p\), \(P_p=\rho(\tau_p)-1\) satisfies \(P_p^2=0\) and has a unit
-entry. Use a basis \(P_p y,y\) obtained by lifting a residual basis.
-The image of inertia differences is the first line, as is seen on
-each factor. Frobenius on the free coinvariant line therefore
-recovers \(U_p\) in \(C_0\). We have \(A=C[T_2]\) and
-\((U_p-1)^2=0\) in \(A\).
+value \(a_p\) \cite[Theorem 3.1(e)]{DDT}. Thus inertia has trace
+two in \(C_0\) and the \hyperref[lem:tamemark]{tame mark} is
+\(U_p\in C_0\). In particular \(A=C[T_2]\) and \((U_p-1)^2=0\)
+in \(A\).
 
 \Needspace{10\baselineskip}
 \subsection{The class quotient for odd-order inductions}\label{sec:negative}
@@ -2353,6 +2436,7 @@ cocycle is a unit class. Indeed unit characters form a subspace,
 and the unramified quadratic character is itself a unit class.
 We give both directions for use at higher orders.
 
+\phantomsection
 \begin{lemma*}[Finite flat test]\label{lem:flattest}
 Let \(V\) be a finite binary Galois module over an unramified
 finite extension of \(\Q_2\), with trivial composition factors.
@@ -2366,6 +2450,8 @@ are restrictions of Kummer characters of units.
 \end{enumerate}
 One can take the extension degree divisible by the order of
 the image of a fixed Frobenius lift.
+In particular, for a module admitting such a model, any binary
+character factoring through the image is a unit character.
 \end{lemma*}
 
 \begin{proof}
@@ -2402,10 +2488,12 @@ the subgroup. Weil restriction back along the finite \'etale
 base change is finite flat, as seen after splitting the base.
 The original generic module embeds in its generic fibre by
 adjunction. Take schematic closure.
-\end{proof}
 
-In particular the test for an additive character descends
-through unramified extension by invariance of valuation parity.
+For the last assertion, over that unramified extension the image
+is the additive space of inertia differences. A binary character
+is a linear combination of matrix entries there, so has even
+valuation. Valuation parity is unchanged by unramified extension.
+\end{proof}
 
 \Needspace{10\baselineskip}
 \subsubsection{Reading the quadratic equations}
@@ -2611,7 +2699,7 @@ on the trace quotient agrees up to matrix algebra isomorphism
 with the induction of \(\psi[\cdot]\) reduced modulo 2. Indeed
 traces agree by Chebotarev, and traces of products and triple
 products determine the basis coordinates and structure constants
-in the four-matrix proof of Section~\ref{sec:orders}. In particular
+in the proof of \hyperref[lem:fourmat]{trace descent}. In particular
 \(H\) maps to zero and \(F\) has eigenvalues \(c,c^{-1}\)
 in the induced basis.
 
@@ -2762,28 +2850,11 @@ product against global traces. Our problem uses matrix identities
 and also requires finite flatness.
 
 \paragraph{Recovering every tame marking.}
-At a prime \(p\mid N\) one can equivalently mark a unit \(U_p\)
-and impose the same two displayed identities on \(G_p\), with
-\(\psi\) replaced by the unramified character of arithmetic
-Frobenius value \(U_p\). Forgetting the marks is an isomorphism
-of functors, even on nonreduced Artinian rings.
-
-Indeed wild inertia and the prime-to-2 part of tame inertia
-are trivial residually, hence trivial since the congruence
-kernel is a 2-group. For a generator \(\tau_p\) of the
-remaining inertia put \(P_p=\rho_B(\tau_p)-I\).
-Trace 2 and determinant one give \(P_p^2=0\). Its reduction is
-nonzero, so there is a basis \(P_p y,y\). Consequently
-\(\operatorname{im}P_p=\ker P_p\) is a free direct summand,
-the span of all inertia differences. The quotient is an
-unramified free line. If Frobenius acts there by \(U_p\), the
-relation \(F_pP_pF_p^{-1}=pP_p\) gives \(pU_p\) on the first
-line. The determinant gives \(U_p^2=1\). The two characters
-give the trace and the right factor in the ordered product
-lands in the first line. Conversely the marked trace gives
-inertia trace 2. Taking the left factor at \(\tau_p\) shows
-that the right factor maps into \(\ker P_p\), forcing the mark.
-The basis proves compatibility with arbitrary base change.
+At \(p\mid N\) one can equivalently mark \(U_p\) and impose
+the same two displayed identities on \(G_p\) with unramified
+character of Frobenius value \(U_p\). The
+\hyperref[lem:tamemark]{tame mark lemma} with \(q=p\) makes
+forgetting these marks an isomorphism of functors.
 
 These are the matrix identities of Hsu, Pozzi and Wang-Erickson
 \cite[Definitions 4.3.4 and 5.2.4]{HPW} with fixed determinant.
@@ -2821,6 +2892,22 @@ equivalent to flatness after extension to \(B\). One direction
 uses the inclusion of the image module, the other a surjection
 from finitely many copies onto \(B^2\). This proves the assertion
 without a local irreducibility assumption.
+
+\phantomsection
+\begin{lemma*}[Integral comparison from the special fibre]\label{lem:integral}
+Let \(R\to T\) be a surjection of complete Noetherian local
+rings of residue characteristic two with \(T\) free of
+\(2\)-torsion and \(A=T/2\) of finite length. It is an
+isomorphism if every sufficiently deep radical quotient of
+\(R/2\) has length at most that of \(A\).
+\end{lemma*}
+
+\begin{proof}
+Those quotients surject onto \(A\), so equality and completeness
+give \(R/2\simeq A\). The kernel \(I\) of \(R\to T\) therefore
+satisfies \(I\subseteq2R\). Since multiplication by \(2\) on
+\(T\) is injective, \(I=I\cap2R=2I\). Now apply Nakayama.
+\end{proof}
 
 \begin{theorem}[Integral comparison]\label{th:comparison}
 For every cubic system of Section~\ref{sec:cubicsigns} there is a surjection
@@ -2864,26 +2951,17 @@ also maps onto this trace image after choosing the lifted basis.
 It suffices to bound the lengths of finite quotients \(S\) of
 \(\mathcal R/2\mathcal R\) mapping onto \(A\). These include all sufficiently
 deep radical quotients. In \(S\) write \(C_S\) for the ring of
-traces and \(T=\alpha\). The four-matrix argument of Section~\ref{sec:orders}
-works over \(C_S\). Indeed the four matrices form an \(S\)-basis
-of \(M_2(S)\) by reduction. Their products have coordinates
-over \(C_S\) by the trace pairing. Lifting a matrix idempotent
-as before gives the representation over \(C_S\), equivalent after
-extension to the given one by using the resulting matrix units.
-The basis can be aligned with the residual basis. The submodule
-\(C_S^2\subset S^2\) is flat at 2.
+traces and \(T=\alpha\). By \hyperref[lem:fourmat]{trace descent}
+the representation is defined over \(C_S\) up to strict conjugacy.
+The submodule \(C_S^2\subset S^2\) inherits flatness at \(2\).
+The \hyperref[lem:tamemark]{tame mark lemma} puts \(U_p\)
+in \(C_S\) with \(U_p^2=1\).
 
-We have \(S=C_S[T]\). Otherwise a nonzero functional on the
-cotangent space killing the indicated subalgebra gives a
-nonconstant specialisation to the dual numbers with constant
-traces and constant parameter. The matrix-unit argument over
-the constant trace ring makes this lift strictly equivalent to
-the constant pair, contradicting representability.
-The tame marking argument above works over \(C_S\), giving
-\(U_p\in C_S\) with \(U_p^2=1\) and the correct specialisation.
-In particular at \(4481\) the trace formulation and the marked
-one have the same Artinian functor, and the isomorphism below
-identifies its tame mark with the Hecke operator.
+In fact \(S=C_S[T]\). Otherwise a nonzero cotangent functional
+killing this subalgebra gives a nonconstant specialisation to
+the dual numbers with constant traces and mark. Uniqueness
+in trace descent makes the pair constant up to strict conjugacy,
+contrary to representability.
 
 Thus the row surjection, the exact ordinary identities with
 \(T\) in place of \(T_2\), and all local quadrics hold in \(S\).
@@ -2895,13 +2973,8 @@ length, by the surjection from the quotient onto its principal
 ideal. The upper bound is \(4\cdot2^d\). Neither argument requires
 a twist grading on the deformation ring.
 
-\emph{Returning to the integral rings.}
-In both cases every sufficiently deep radical quotient of
-\(\mathcal R/2\mathcal R\) has the length of \(A\). Completeness gives
-\(\mathcal R/2\mathcal R\simeq A\). Let \(I\) be the kernel of \(\mathcal R\to\mathcal T\).
-Then \(I\subset 2\mathcal R\). Since \(\mathcal T\) is 2-torsion-free,
-\(I\cap2\mathcal R=2I\). Nakayama in the Noetherian ring \(\mathcal R\) gives
-\(I=0\).
+In both cases the bound equals the Hecke length. Apply the
+\hyperref[lem:integral]{special fibre lemma}.
 \end{proof}
 
 \paragraph{Scope of the comparison.}
@@ -2924,8 +2997,6 @@ for the image of the 2-Selmer signature map. Here we retain
 both dyadic unit bits and allow odd dyadic valuations on the
 test side, so that the Frobenius bits can be read.
 
-Only in this subsection, \(C\) will denote a space of local
-readings and \(\mathcal T\) a group of test classes.
 Let \(E/F\) be a cubic extension with \([F:\Q]=t\).
 Assume 2 splits completely in \(E\) and that above each real
 place of \(F\) the algebra is \(\mathbb R\times\mathbb C\).
@@ -2935,7 +3006,7 @@ Consider the following groups in \(E^\times/E^{\times2}\).
  \begin{aligned}
  \mathcal H&=\{x:N_{E/F}x=1\text{ in square classes},
                  \ v(x)\text{ even at every finite place}\},\\
- \mathcal T&=\{\omega:v(\omega)\text{ even at every finite place away from }2\}.
+ \mathcal U_{\rm test}&=\{\omega:v(\omega)\text{ even at every finite place away from }2\}.
  \end{aligned}
 \]
 For \(x\in\mathcal H\) the dyadic unit classes give two sum-zero
@@ -2943,7 +3014,7 @@ triples at each of the \(t\) places, one for each of
 \(\varepsilon,\gamma\). Write \(\mathcal Y_{\rm loc}\) for the space of all such
 formal readings, of dimension \(4t\). Let
 \(\operatorname{loc}_2:\mathcal H\to \mathcal Y_{\rm loc}\) record these triples
-and put \(C=\operatorname{loc}_2(\mathcal H)\). Each test gives a binary row
+and put \(V_{\rm loc}=\operatorname{loc}_2(\mathcal H)\). Each test gives a binary row
 \[
  r_\omega(e,f)=\sum_{v\mid2}
  \bigl(\varepsilon(u_v)e_v+(m_v\bmod2)f_v\bigr),
@@ -2958,11 +3029,11 @@ the same difference after inverting 2. Use ordinary class groups.
 \begin{theorem}[Completeness of the reciprocity tests]\label{th:rowspace}
 Without an injectivity hypothesis,
 \[
- \dim C=t+a-a_S,\qquad
- \{r_\omega:\omega\in\mathcal T\}=C^\perp .
+ \dim V_{\rm loc}=t+a-a_S,\qquad
+ \{r_\omega:\omega\in\mathcal U_{\rm test}\}=V_{\rm loc}^\perp .
 \]
 On a subspace \(U\subset \mathcal Y_{\rm loc}\) the available tests are exactly
-the forms vanishing on \(U\cap C\).
+the forms vanishing on \(U\cap V_{\rm loc}\).
 
 Suppose further that \(b:\mathcal Y_{\rm loc}\to\F_2^t\) reads only inertia
 bits and the composite
@@ -2972,21 +3043,21 @@ bits and the composite
 \]
 is injective on global classes. Then \(a=a_S=0\),
 the 2-units of square norm modulo squares map isomorphically
-onto \(C^\perp\), and every linear form on \(\ker b\)
+onto \(V_{\rm loc}^\perp\), and every linear form on \(\ker b\)
 is the restriction of a test row.
 \end{theorem}
 
 \begin{proof}
 Every class in \(\mathcal H\) is positive at the real places
 by the norm condition. At odd places both valuations are even.
-Hilbert reciprocity gives the inclusion in \(C^\perp\).
+Hilbert reciprocity gives the inclusion in \(V_{\rm loc}^\perp\).
 
 It suffices to use the square-norm subgroup
-\(\mathcal T^0\subset\mathcal T\). Adding the restriction
+\(\mathcal U_{\rm test}^0\subset\mathcal U_{\rm test}\). Adding the restriction
 of the norm projects to it since the degree is odd, and
 constant triples pair trivially. We have
 \[
-  \dim\mathcal H=t+a,\qquad \dim\mathcal T^0=3t+a_S .
+  \dim\mathcal H=t+a,\qquad \dim\mathcal U_{\rm test}^0=3t+a_S .
 \]
 Indeed classes with even valuations outside a given set
 map onto the 2-torsion of the corresponding class group by
@@ -2997,7 +3068,7 @@ The difference in archimedean place counts is \(t\), and
 inverting 2 adds another \(2t\). Roots of unity contribute
 one bit to each field \cite[Theorem 5.11]{MilneANT}.
 
-A zero row from \(\mathcal T^0\) has constant coefficient
+A zero row from \(\mathcal U_{\rm test}^0\) has constant coefficient
 triples. They have sum zero, hence vanish. This means even
 dyadic valuations and zero inertia bits, exactly everywhere
 unramified quadratic characters split at infinity in the
@@ -3009,14 +3080,14 @@ the classes of the primes above 2. In both counts the
 norm on square classes preserves unramifiedness by local
 reciprocity (an unramified character is trivial on units),
 and preserves the splitting requirements. Inclusion splits
-it as before. Thus \(\dim C=t+a-a_S\), and the row rank is
+it as before. Thus \(\dim V_{\rm loc}=t+a-a_S\), and the row rank is
 \(3t+a_S-a\), exactly the codimension. The restriction
-assertion follows by extending a form by zero on \(C\).
+assertion follows by extending a form by zero on \(V_{\rm loc}\).
 
 Finally injectivity forces \(\dim\mathcal H\le t\), so
 \(a=0\). The localisation kernel is zero too. Hence the
 \(3t\)-dimensional norm kernel on 2-units already supplies
-all rows without redundancy, and \(\ker b\cap C=0\).
+all rows without redundancy, and \(\ker b\cap V_{\rm loc}=0\).
 \end{proof}
 
 Under the injectivity hypothesis, on any affine set \(p_0+U\) of readings fixed by
@@ -3024,13 +3095,13 @@ earlier calculations, one can prescribe an arbitrary linear
 combination of the remaining entries of \(u=p-p_0\) if
 \(U\subset\ker b\). Solve for the row on \(U\) first. Evaluating
 that row on \(p_0\) then recovers the combination on \(u\),
-since it vanishes on \(p\in C\). A product can be treated this
+since it vanishes on \(p\in V_{\rm loc}\). A product can be treated this
 way once the dependence on the remaining entries is affine linear.
 
 \paragraph{One row for several coefficients.}
 Retain the injectivity hypothesis. Assume \(\mathcal Y_{\rm loc}=S^4\) in the coordinates \((a,b,l,g)\), where
-\(S=\F_2[q]/q^t\), and assume \(qC\subset C\).
-Suppose the readings \(p\in C\) with \(b=1\) are known modulo
+\(S=\F_2[q]/q^t\), and assume \(qV_{\rm loc}\subset V_{\rm loc}\).
+Suppose the readings \(p\in V_{\rm loc}\) with \(b=1\) are known modulo
 \(q^\nu\), with \(\nu<t\le2\nu\). Write \(p=p_0+u\) with \(b(p_0)=1\)
 and \(u\in U=q^\nu(S\times0\times S\times S)\). Then
 \[
@@ -3215,9 +3286,8 @@ The proof of Theorem~\ref{th:comparison} puts \(u\) in \(C_S\) with
 \(u^2=0\). The twist is its own inverse, giving the generation
 claim. It preserves determinant and tame inertia and makes
 the coinvariant eigenvalue at \(N\) one, since
-\(\xi(\operatorname{Frob}_N)=1\). Descent follows from
-Section~\ref{sec:orders} by lifting matrix units using the
-invertible trace pairing on a residual basis.
+\(\xi(\operatorname{Frob}_N)=1\). Apply \hyperref[lem:fourmat]{trace descent}
+to this twist.
 
 Apply the \hyperref[lem:flattest]{finite flat test} to
 \(\rho\) over an unramified extension killing a Frobenius
@@ -3241,7 +3311,7 @@ Over a commutative ring of characteristic two put
 \[
  H=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
  M=\begin{pmatrix}d&b\\ \ell&d+s\end{pmatrix},\qquad
- P=(H+aI)(M-\beta I).
+ P=(H+\lambda_H I)(M-\beta I).
 \]
 \begin{enumerate}
 \item Suppose \(P=0\), \(\kappa\in(w)\), \(w\kappa=0\),
@@ -3249,8 +3319,8 @@ Over a commutative ring of characteristic two put
 \[
  \ell=w^{h-1}e\quad(e\text{ a unit}),\qquad s\in(w^{h-1}).
 \]
-Then \(aw^{h-1}=w^h=0\).
-\item Suppose \(a=wz\), \(\kappa(d+\beta)=\kappa b=0\) and
+Then \(\lambda_H w^{h-1}=w^h=0\).
+\item Suppose \(\lambda_H=wz\), \(\kappa(d+\beta)=\kappa b=0\) and
 \(wz^2(M-\beta I)=0\). Then
 \[
  P_{11}+zP_{12}=w\ell+wzs,\qquad P_{2*}=zP_{1*},
@@ -3260,19 +3330,19 @@ where stars denote rows.
 \end{lemma}
 
 \begin{proof}
-Write \(D=d+\beta\). The entries are
+Write \(\vartheta=d+\beta\). The entries are
 \[
  P=\begin{pmatrix}
- aD+w\ell&ab+w(D+s)\\
- \kappa D+a\ell&\kappa b+a(D+s)
+ \lambda_H\vartheta+w\ell&\lambda_H b+w(\vartheta+s)\\
+ \kappa \vartheta+\lambda_H\ell&\kappa b+\lambda_H(\vartheta+s)
  \end{pmatrix}.
 \]
 In the first case write \(\kappa=wk\). Multiply the upper
 right entry by \(k\). Since \(w^2k=0\), both \(kb\) and
-\(\kappa s\) vanish. Thus \(\kappa D=0\). The lower left
-entry gives \(a\ell=0\), hence \(aw^{h-1}=as=0\).
-The lower right now gives \(aD=0\) and the upper left gives
-\(w^h=0\). In the second case substitute \(a=wz\) in
+\(\kappa s\) vanish. Thus \(\kappa \vartheta=0\). The lower left
+entry gives \(\lambda_H\ell=0\), hence \(\lambda_H w^{h-1}=\lambda_H s=0\).
+The lower right now gives \(\lambda_H\vartheta=0\) and the upper left gives
+\(w^h=0\). In the second case substitute \(\lambda_H=wz\) in
 the displayed matrix.
 \end{proof}
 
@@ -3295,27 +3365,27 @@ For \(i\) in its inertia group \(I_F\) and a Frobenius lift \(\sigma\), put
  \delta_i=\Tr\rho(i\sigma)-\Tr\rho(\sigma),\qquad
  \Delta=(\delta_i:i\in I_F).
 \]
-Write \(\mathfrak a\) for the ideal of all entries of the
+Write \(\mathfrak i\) for the ideal of all entries of the
 \(H_i\). Over \(B\) adjoin \(\alpha\equiv1\) and impose both
 ordinary identities of Section~\ref{sec:deform} for all local
 pairs. Denote the resulting complete algebra by \(B^{\rm ord}\).
 
 \begin{theorem}[Dyadic contact]\label{th:contact}
 Each \(\delta_i\) is independent of the Frobenius lift,
-\(\mathfrak a\Delta=0\), and \(\Delta\) maps to zero in
+\(\mathfrak i\Delta=0\), and \(\Delta\) maps to zero in
 \(B^{\rm ord}\).
 
 Suppose now that \(B\) has embedding dimension one and
 some \(H_\tau\) has first coefficient a nonzero square-zero
-matrix. Then \(\Delta=(\delta_\tau)\) and, with \(C=B/\Delta\),
+matrix. Then \(\Delta=(\delta_\tau)\) and, with \(\bar B=B/\Delta\),
 \[
- \operatorname{im}(B\to B^{\rm ord})=C,\qquad
- B^{\rm ord}\simeq C[z]/(\m_C z,z^2).
+ \operatorname{im}(B\to B^{\rm ord})=\bar B,\qquad
+ B^{\rm ord}\simeq \bar B[z]/(\m_{\bar B} z,z^2).
 \]
-If \(\Delta\ne0\), its order \(h=\max\{a:\Delta\subseteq\m_B^a\}\)
+If \(\delta_\tau\ne0\), then \(B\) is Artinian and the order \(h=\max\{a:\Delta\subseteq\m_B^a\}\)
 is at least two. For every parameter \(X\) of \(B\),
 \[
- B\simeq k[[X]]/(X^{h+1}),\qquad C\simeq k[[X]]/(X^h).
+ B\simeq k[[X]]/(X^{h+1}),\qquad \bar B\simeq k[[X]]/(X^h).
 \]
 In particular the contact order \(h\) is the length of the
 ordinary image on representations.
@@ -3331,34 +3401,39 @@ the \(2\times2\) adjugate identity
 \[
  \delta_i H_j=H_i M H_j+\operatorname{adj}(M)H_iH_j=0.
 \]
-Indeed \(MH_jM^{-1}\) is another inertia difference. The
-ordinary trace identity gives the necessary vanishing.
+Indeed \(MH_jM^{-1}\) is another inertia difference. In
+\(B^{\rm ord}\) the character \(\psi\) is unramified and
+the determinant is trivial. Thus both \(i\sigma\) and \(\sigma\)
+have trace \(\alpha+\alpha^{-1}\), giving \(\delta_i=0\).
 
 In the one-parameter case \(B\) is a quotient of \(k[[X]]\)
-and \(\mathfrak a=\m_B=(X)\). Choose the residual basis
+and \(\mathfrak i=\m_B=(X)\). Choose the residual basis
 with leading matrix \(e_{12}\). A lower shear with entry
 \((H_\tau)_{11}/(H_\tau)_{12}\) gives
 \[
  H_\tau=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},
  \qquad (w)=(X),\quad X\kappa=0,\qquad
- M=\begin{pmatrix}a&b\\ \ell&d\end{pmatrix}.
+ M=\begin{pmatrix}d_1&b\\ \ell&d_2\end{pmatrix}.
 \]
 From \(H_iH_\tau=H_\tau H_i=0\) every entry of \(H_i\)
 except its upper right is killed by \(X\). Therefore
 \[
  \delta_i=(H_i)_{12}\ell,\qquad \delta_\tau=w\ell .
 \]
-This proves generation. A nonzero \(\Delta\) is the entire
-socle, giving the two lengths.
+This proves generation. If \(B=k[[X]]\), multiplication by
+\(X\) is injective, so \(X\Delta=0\) forces \(\Delta=0\).
+Otherwise \(B=k[[X]]/(X^e)\) for some \(e\ge2\).
+A nonzero \(\Delta\) then equals the one-dimensional
+annihilator \((X^{e-1})\) of \(X\), so \(h=e-1\).
 
 \emph{Restoring the mark.}\label{par:markchoice}
-Over \(C\) we have \(X\ell=0\), hence \(ad=1\).
+Over \(\bar B\) we have \(X\ell=0\), hence \(d_1d_2=1\).
 The upper right of \(H_\tau(M-\alpha I)=0\) forces
-\(Xz=0\) for \(z=\alpha-d\). The trace equation gives
-\(z(z+a+d)=0\), hence \(z^2=0\).
-Conversely set \(\alpha=d+z\) in the claimed algebra.
-Its inverse is \(a+z\). For each \(i\), all but the upper
-right entry of \(H_i\) annihilate \(\m_C\), and all entries
+\(Xz=0\) for \(z=\alpha-d_2\). The trace equation gives
+\(z(z+d_1+d_2)=0\), hence \(z^2=0\).
+Conversely set \(\alpha=d_2+z\) in the claimed algebra.
+Its inverse is \(d_1+z\). For each \(i\), all but the upper
+right entry of \(H_i\) annihilate \(\m_{\bar B}\), and all entries
 kill \(z\). Direct multiplication gives
 \[
  H_i(M-\alpha I)=(M-\alpha^{-1}I)H_i=0 .
@@ -3371,13 +3446,13 @@ in the left factor, and as \(D_\chi(g)\rho(g')+\chi(g)D_\chi(g')\)
 in the right. For the traces, the
 powers of \(M\) satisfy the same recurrence as those of
 \(\alpha,\alpha^{-1}\), and \(\Tr(H_i M^n)=0\).
-Continuity finishes the verification. The map from \(C\)
+Continuity finishes the verification. The map from \(\bar B\)
 is injective by setting \(z=0\).
 \end{proof}
 
 This calculation also applies to a representation over an
-ordinary trace image \(C=k[X]/X^h\) with the indicated inertia
-direction. Here \(\Delta=0\). Any quotient retaining \(C\)
+ordinary trace image \(\bar B=k[X]/X^h\) with the indicated inertia
+direction. Here \(\Delta=0\). Any quotient retaining \(\bar B\)
 and the independent mark tangent retains the whole presentation,
 since the only added vector is \(z\). With \(X\mapsto t\)
 over \(k[t]/t^n\), \(2\le n\le h\), the choices are exactly
@@ -3407,12 +3482,12 @@ alone cannot recover.
 Suppose \(s\ge1\) dyadic restrictions over the same \(B\)
 each satisfy Theorem~\ref{th:contact} with one parameter,
 and the only new conditions are the separate ordinary
-identities with independent marks. Put \(C=B/\sum_v\Delta_v\).
+identities with independent marks. Put \(\bar B=B/\sum_v\Delta_v\).
 The resulting ring is
 \[
-  C[z_1,\ldots,z_s]/(\m_C z_i,z_i^2:1\le i\le s).
+  \bar B[z_1,\ldots,z_s]/(\m_{\bar B} z_i,z_i^2:1\le i\le s).
 \]
-If \(C\) has finite length \(h\), the marked ring has length
+If \(\bar B\) has finite length \(h\), the marked ring has length
 \(h+2^s-1\) and type two.
 \end{corollary*}
 
@@ -3432,7 +3507,7 @@ to the commuting involutions
 \]
 respectively. Both have determinant one. The finite flat
 test applies since \(H^2=0\) and the inertia entries come
-from a unit. Here \(\mathfrak a=\m_B\) and \(\Delta=0\),
+from a unit. Here \(\mathfrak i=\m_B\) and \(\Delta=0\),
 yet the lower left of \(H(M-\alpha I)\) is \(xy\) for
 every mark. Thus even the image on representations can
 require more than the trace ideal in two variables.
@@ -3614,7 +3689,7 @@ diagonal matrix unit is the scalar quadratic character of \(k_0\).
 Thus the scalar part is bounded by rational square classes
 generated by \(-1\) and the level primes, modulo \(-N\).
 Here finite flatness excludes odd valuations at 2 by applying
-the order-four argument of Section~\ref{sec:rows} to binary coordinates.
+the \hyperref[lem:flattest]{finite flat test} to binary coordinates.
 
 Embed the plane component in the permutation module by the
 Fourier section and use Shapiro. Its square classes have even
@@ -3816,9 +3891,8 @@ intersection with a double root on the residue field. The socle of
 by the kernel of \(u\). Its intersection has dimension at most
 two since \(L\) is a complete intersection. The multiplicity
 bound forces type three. The dimension is now the upper bound
-in every sufficiently deep \(S\). The torsion-free target and
-Nakayama argument of Theorem~\ref{th:comparison} give the
-integral isomorphism.
+in every sufficiently deep \(S\). The \hyperref[lem:integral]{special fibre lemma}
+gives the integral isomorphism.
 
 \stage{IV. Recovering the products}{pr:products}
 If \(P=\langle c\rangle\), the displayed presentation in the
@@ -4954,15 +5028,15 @@ Their Conjecture~13(iii)(a) asks for
 \(\dim S_2(N)_{\mathfrak a}\ge2\) in the ordinary case.
 They prove this imaginary quadratic case by doubling weight one
 \cite[\S6, Conjecture 13(iii)(a) and Proposition 14]{KM}.
-Taylor proves the full conjecture \cite[Theorem 1.1]{NT}.
-Theorem~4.2 of his preprint and his thesis
-\cite[Theorem 2.4.2]{NTthesis} state the stronger bound four
-and cite Proposition~14, which supplies two independent forms.
-At \(23\) the shallow dimension is exactly two
-(Proposition~\ref{prop:boundaries}), as allowed by
-\cite[Theorem 1.1(3)(a)]{NT}. Thus four does not hold in
-the generality of those two stronger statements. In our
-split cubic subfamily it follows independently from \(r\ge2\).
+Taylor proves the full conjecture \cite[Theorem 1.1]{NT}.%
+\footnote{The bound two in \cite[Theorem 1.1(3)(a)]{NT} is sharp at
+\(23\) (Proposition~\ref{prop:boundaries}). Theorem~4.2 of
+arXiv:2001.01814v1 and \cite[Theorem 2.4.2]{NTthesis} state
+four for the imaginary case \(N\equiv3\bmod4\). Both use the
+anemic algebra on \(S_2(\Gamma_0(N))\) and its generalised
+eigenspace. At \(23\) this eigenspace is the entire two-dimensional
+space.}
+In our split cubic subfamily the bound four follows from \(r\ge2\).
 
 We determine each step of the generalised eigenspace
 for a cubic subfamily. Each such ideal contributes \(2r\)
@@ -4976,6 +5050,7 @@ The global unit count puts those words in a group with just
 three generators, where equality forces a high order of vanishing.
 Write \(\tau\) for inertia at \(2\) as in Section~\ref{sec:rows}.
 
+\phantomsection
 \begin{lemma*}[Trace parity]\label{lem:wordparity}
 In the negative prime-discriminant cubic case above suppose
 the class number of \(K\) is odd, \(2\) splits completely
@@ -5023,7 +5098,7 @@ at most three independent characters by signature \((0,3)\).
 Choose a matrix \(V\) in the global image of order three
 lifting a residual three-cycle, by powering a lift. Put
 \[
-       D_i=V^i H V^{-i},\qquad S_i=I+D_i\quad (i=0,1,2).
+       H_i=V^i H V^{-i},\qquad S_i=I+H_i\quad (i=0,1,2).
 \]
 The three involutions belong to \(G\). Their linear
 coefficients are the three independent nilpotents \(n_i\)
@@ -5037,7 +5112,7 @@ The finite flat test gives \(H^2=0\) and
 Its linear term is \(x\), since the
 three-cycle moves the line of \(e_{12}\). For \(i\ne k\),
 \[
- \Tr(D_i D_k)=y^2,\qquad \Tr(D_0D_1D_2)=y^3 .
+ \Tr(H_i H_k)=y^2,\qquad \Tr(H_0H_1H_2)=y^3 .
 \]
 Indeed \(V^{-1}=I+V\), since \(V-I\) is invertible,
 and \(HV H=yH\) by Cayley--Hamilton
@@ -5062,7 +5137,7 @@ This follows from the determinant-one trace identity and
 reversing a word gives its inverse and the product of two
 odd trace spaces lies in the even space.
 
-Now By hypothesis \(M\) and \(S_0M\) have the same trace. They have word expressions
+By hypothesis \(M\) and \(S_0M\) have the same trace. They have word expressions
 of opposite parity. In the truncated ring the two displayed
 spaces intersect only in \((y^{r-1})\). Indeed if
 \((1+y)P(y^2)\) has no odd terms, then \(yP(y^2)=0\).
@@ -5070,241 +5145,187 @@ Thus \(\Tr M\in(x^{r-1})\).
 \end{proof}
 
 \begin{theorem}[The prime block from the first failed lift]\label{th:primenormal}
-Suppose \(N\) is prime, \(D=-N\), 2 splits completely in \(K\)
-and the cubic class number is odd. For the finite flat ordinary
-problem of Section~\ref{sec:deform} with the chosen dyadic unit,
-the natural map \(\mathcal R\to\mathcal T\) is an integral
-isomorphism. We have \(T_2\mathfrak n\subset
-\mathfrak n\) for \(\mathfrak n=\m_C\), so scalar descent applies.
-Put \(u=1+U_N\). Choose any \(x\) completing \(u\) to a basis
-of \(\mathfrak n/\mathfrak n^2\). For
-\(r=\dim C/uC\ge2\) there is a presentation
+Suppose \(N\) is prime, \(D=-N\), \(2\) splits completely in
+\(K\) and the cubic class number is odd. For the refined problem
+of Section~\ref{sec:deform} the map \(\mathcal R\to\mathcal T\)
+is an integral isomorphism. Put \(u=1+U_N,\ \mathfrak n=\m_C\)
+and \(r=\dim C/uC\). Then \(r\ge2\) and for any \(x\) completing
+\(u\) to a basis of \(\mathfrak n/\mathfrak n^2\),
 \[
  C=\F_2[u,x]/(u^2,ux^{r-1},x^r),\qquad
  A=C\oplus\F_2 z,\qquad z\m_A=0 ,
 \]
-where \(z\) lifts \(T_2-1\bmod C\). Thus length determines
-the unmarked algebra in this family, with
+where \(z\) lifts \(T_2-1\bmod C\). In particular \(t(A)=3\) and
 \[
-   \dim_{\overline{\F}_2} S_2(N)_{\mathfrak a}
-       =\dim_{\F_2} A=2r,\qquad t(A)=3 .
+ \dim_{\overline{\F}_2}S_2(N)_{\mathfrak a}=\dim_{\F_2}A=2r,\qquad
+ \dim_{\overline{\F}_2}S_2(N)[\mathfrak a^j]=2\min(j,r)
+ \quad(j\ge1).
 \]
-More precisely, for \(j\ge1\),
-\[
-         \dim_{\overline{\F}_2} S_2(N)[\mathfrak a^j]=2\min(j,r).
-\]
-Equivalently, \(r\) is the largest \(n\) for which a refined
-deformation over \(\F_2[t]/t^n\) with \(U_N=1\) sends \(x\)
-to \(t\). Here \(x\) may be lifted by the same expression in good traces.
 \end{theorem}
 
+\paragraph{How to read \(r\).}
+Fix \(U_N=1\) and lift \(x\) by the same expression in good
+traces. The largest \(n\) for which a marked lift sends \(x\)
+to \(t\) in \(\F_2[t]/t^n\) is \(r\), as follows by setting
+\(u=z=0\) in the theorem. For the repeated patterns we detect the first failure
+by the \hyperref[par:nexttrace]{next trace coefficient}.
+The trace difference is zero on the ordinary quotient itself.
+Section~\ref{sec:flatdepth} constructs the flat continuation
+on which its order is \(r\).
+
 \begin{proof}
-Fricke supplies the length. The integral sign image detects
-the last lower entry and trace parity controls the diagonal.
-We use both readings to bound the universal ring before
-fixing the sign.
-
-\paragraph{The Hecke length.}
-By Theorem~\ref{th:oct} both Selmer directions occur.
+\emph{1. Fricke gives the length.}
+Both Selmer directions occur by Theorem~\ref{th:oct}.
 The entries of \(H\) span the trace cotangent space since
-the inertia map on the two classes is injective. The row
-bound on \(C\) and independence in \(A\) show that this space
-has dimension two. The ordered identity
-\((T_2-1)H=H(F-I)\) now gives
-\((T_2-1)\mathfrak n\subset\mathfrak n^2\).
-Here \(P=1\) by genus theory, so \(J_C=\mathfrak n\).
-Theorem~\ref{th:frickecancel} applies without a sign argument.
-The ordinary quadratic and the doubled class quotient give
-\(A=C\oplus\F_2(T_2-1)\) as vector spaces. Finally \(u\) is
-primitive since its row reads \(-1\) at the ramified prime,
-where \(N\equiv7\bmod8\).
+the inertia map on the two classes is injective. The ordered
+identity \((T_2-1)H=H(F-I)\) gives
+\((T_2-1)\mathfrak n\subset\mathfrak n^2\), so
+\(T_2\mathfrak n\subset\mathfrak n\). As \(P=1\) by genus
+theory, \(J_C=\mathfrak n\) and scalar descent
+(Theorem~\ref{th:frickecancel}) applies. The ordinary quadratic
+and doubled class quotient give \(A=C\oplus\F_2(T_2-1)\)
+as vector spaces. The sign \(u\) is primitive since its row
+takes value one on \(-1\) at the ramified prime.
 
-The module \(uC\) is cyclic over \(\F_2[x]\) because \(u^2=0\).
-So is \(C/uC\). Hence \(\dim\soc C\le2\), by restricting to
-the kernels of \(x\) in the two modules. But
-\(\soc A\cap C\subset\soc C\), and \(A/C\) is one-dimensional.
-The type bound of Theorem~\ref{th:free} forces equality
-throughout. In particular there is a socle lift \(z\) of
-\(T_2-1\bmod C\), so \(uA=uC\).
+Both \(C/uC=\F_2[x]/x^r\) and \(uC\) are cyclic over
+\(\F_2[x]\) since \(u^2=0\), so their \(x\)-kernels give
+\(\dim\soc C\le2\). As \(\soc A\cap C\subset\soc C\),
+the lower bound three of Theorem~\ref{th:free} forces equality
+and a socle lift \(z\) of \(T_2-1\bmod C\). Thus \(uA=uC\).
 Writing \(s_0=\dim uC\), Theorem~\ref{th:frickequot} gives
 \[
-               r+s_0+1=2+2s_0,\qquad s_0=r-1 .
+        r+s_0+1=2+2s_0,\qquad s_0=r-1,\qquad \dim A=2r .
 \]
-Thus \(\dim C=2r-1\), \(\dim A=2r\) and
-\(C/uC=\F_2[x]/x^r\) embeds in \(A/uA\). It remains to determine
-the two top products in the universal ring.
+In particular \(C/uC\) embeds in \(A/uA\). For pattern \(135\)
+Theorems~\ref{th:elementary} and~\ref{th:comparison} already
+give the presentation and integral equality with \(r=2\).
+We treat \(117,557\) for a fundamental unit \(\eta\) of norm
+\(-1\) in the next two steps.
 
-Let \(\eta\) be a fundamental unit of norm \(-1\).
-Section~\ref{sec:units} leaves the residue patterns
-\(135,117,557\). For \(135\), Theorems~\ref{th:elementary}
-and~\ref{th:comparison} give \(r=2\), the square-zero radical
-and the integral comparison. Consider the two repeated patterns.
+\emph{2. Detecting contact modulo the sign.}
+Use \(\tau,\sigma\) of Section~\ref{sec:rows} and put
+\(\sigma_*=\sigma\) for \(117\), \(\sigma_*=\sigma\tau\)
+for \(557\). Write \(F_*=\rho(\sigma_*)\). We first exclude
+a particular shape of \(F_*\) over \(C/uC\).
 
-\paragraph{An integral lower bound on the sign quotient.}
-Take \(\tau,\sigma\) as in Section~\ref{sec:rows}. Set
-\(\sigma_*=\sigma\) for \(117\) and \(\sigma_*=\sigma\tau\)
-for \(557\), and put \(F_*=\rho(\sigma_*)\).
-We need a restriction on \(F_*\) over \(C/uC\) that
-will also detect its last lower entry.
+Project the integral order onto its image on \(W_N=-1\)
+and reduce that image modulo two, killing \(u\) since
+\(U_N=-W_N\). Here \(T_2\) still lies outside the trace image.
+Indeed the cubic class form \(g\) has rational integral
+coefficients since \(P=1\). Both \(g\Theta_0\) and \(g^2\)
+of Section~\ref{sec:negative} have sign \(-1\) by squaring
+the common factor \(\sqrt N\,\tau/i\) from the binary norm
+lattices in Theorem~\ref{th:frickecancel}. In the saturated
+lattice of forms of this sign with integral expansions, apply
+the local projector. Their independent reductions already
+belong to the selected system. Odd traces act by scalars on
+their span and \(T_2\) interchanges them.
 
-Project the integral order to its image on the characteristic-zero
-space \(W_N=-1\), then reduce that image modulo \(2\). This
-kills \(u\) since \(U_N=-W_N\). In this reduction \(T_2\)
-still lies outside the image of \(C\). Indeed, for \(P=1\)
-the cubic class form \(g\) has rational integral coefficients.
-Both \(g\Theta_0\) and \(g^2\) of Section~\ref{sec:negative}
-have sign \(-1\), by squaring the common transformation factor
-\(\sqrt N\,\tau/i\) from the binary norm lattices in the proof
-of Theorem~\ref{th:frickecancel}. Use the saturated lattice of
-forms in this sign space with integral expansions and apply
-the local idempotent. Their independent reductions already
-belong to the selected system. The odd traces act by scalars
-on their span and \(T_2\) interchanges them.
-
-In this torsion-free image order put \(P_\tau=\rho(\tau)+I\).
-The ordered identity before reduction gives
+In this integral image \(P_\tau=\rho(\tau)+I\) satisfies
+\(\Tr P_\tau=2\), \(P_\tau F_*=\alpha P_\tau\) and
+\(P_\tau(\rho(\tau)-I)=0\), by ordinarity and Cayley--Hamilton
+since \(\chi_{\rm cyc}(\tau)=-1\). In any lifted trace basis
+the following form modulo \(u\) is therefore impossible.
 \[
- \Tr P_\tau=2,\qquad P_\tau F_*=\alpha P_\tau .
+ F_*=dI+b_1 H+s e_{22},\qquad s\in\mathfrak n,\qquad
+ s=0\ \text{or}\ (P_\tau)_{22}\equiv0\bmod2
+ \ \text{in the sign image}.
 \]
-Indeed the cyclotomic value at \(\tau\) is \(-1\).
-In any lifted trace basis, \(F_*\) cannot have a reduction
-modulo \(u\) of the form
+Indeed lift the coefficients from the trace order, lifting
+zero to zero. Write the error in the integral image as \(2Q\).
+Multiplying by \(P_\tau\), taking traces and cancelling two gives
 \[
- dI+b_1(\rho(\tau)-I)+s e_{22},\qquad s\in\mathfrak n,
- \quad s=0\ \text{or}\ (P_\tau)_{22}=0 .
-\]
-Indeed lift the coefficients from
-the trace order, with zero lift for \(s=0\). The error in the
-integral sign image is \(2Q\). Multiply by \(P_\tau\), use
-\(P_\tau(\rho(\tau)-I)=0\) by Cayley--Hamilton, take traces
-and divide by two. This gives
-\[
- \alpha=\tilde d+\tilde s(P_\tau)_{22}/2+\Tr(P_\tau Q).
+       \alpha=\tilde d+\tilde s(P_\tau)_{22}/2+\Tr(P_\tau Q).
 \]
 The last two terms reduce into the image of \(\mathfrak n\),
-an ideal in the full block. This would put \(T_2\) in the
-trace image. In particular \(F_*\) is nonscalar over \(C/uC\).
+an ideal in \(A\). This contradicts the assertion about \(T_2\).
+In particular \(F_*\) is nonscalar in \(C/uC\). It is scalar
+to first order, since the unit Frobenius bits are zero for
+\(117\) and become constant after adding inertia for \(557\).
+The rational direction is scalar too. Hence \(r\ge3\).
 
-On the other hand \(F_*\) is scalar modulo \(\mathfrak n^2\).
-For \(117\) all unit Frobenius bits are zero. For \(557\)
-adding the inertia bits to them gives a constant triple.
-The rational direction also gives a scalar. Hence \(r\ge3\).
-
-\paragraph{One parameter for the twisted traces.}
-Put \(B=\mathcal R/2\) and take any \(S=B/\m_B^a\)
-mapping onto \(A\). As in Theorem~\ref{th:comparison},
-\(S=C_S[\alpha]\). The row bound gives \(e(C_S)\le2\),
-with equality by projection to \(C\). Hence the entries
-of \(\rho(\tau)-I\) generate \(\m_{C_S}\), as they do in
-\(C\). The ordered identity and ordinary polynomial give
+Now work over \(C/uC\), using the quotient of \(A/uA\)
+setting \(z=0\), so finite flatness is preserved. Put the
+embedding with residue \(7\) first, with \(n_1=E=e_{12}\).
+Normalise the corresponding level inertia to \(I+E\) by the
+\hyperref[lem:tamemark]{tame basis}. The tangent class is
+\(\eta\) up to \(-1\) and \(D\). Its inertia coefficient is
+\(E+\epsilon I\), where \(H^2=0\) and \(x^2\ne0\) force
+\(\epsilon=0\). Thus the class is \(\eta\) modulo \(D\).
+Put \(w=H_{12}=x+O(x^2)\). A lower shear with entry
+\(\gamma=H_{11}/w\in(w)\) gives
 \[
-  (\alpha-1)\m_{C_S}\subset\m_{C_S}^2,\qquad
-  \dim S\le\dim C_S+1.
+ H_0=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
+ M_0=\begin{pmatrix}d&b\\ \ell&d+s\end{pmatrix},\qquad
+ w\kappa=0,\quad b\in(w^2),\quad s=\Tr F_* .
 \]
-Use Lemma~\ref{lem:signtrace} in \(S\) and its quotient \(A\).
-Since \(C'_S\to C/uC\) is onto, \(C'_S\) is a truncated
-polynomial ring of length \(L\ge r\). For the calculation
-choose \(x\) to generate its radical. We will return to an
-arbitrary complement of \(u\) at the end.
+The ordered equation gives \(w\ell=0\). If \(\ell=0\),
+write \(b=b_1w\) with \(b_1\in(w)\). Then \(b_1\kappa=0\)
+and \(M_0=dI+b_1H_0+s e_{22}\). Lifting the shear from the
+trace order makes \((P_\tau)_{22}\) even in the sign image,
+giving the excluded form. Therefore \(\ell=w^{r-1}\).
+The \hyperref[par:nexttrace]{next trace coefficient} is
+\(w^r\bmod w^{r+1}\) since \(\kappa b\) contributes nothing.
+Also \(\Tr(H_0M_0)=0\), so the \hyperref[lem:wordparity]{trace
+parity lemma} gives \(s\in(w^{r-1})\).
 
-Order the dyadic embeddings with the residue \(7\) of \(\eta\)
-first. Take \(E=n_1=e_{12}\). Choose the conjugate of level
-inertia whose transposition fixes this embedding and normalise
-\(R(\tau_N)=I+E\) exactly. Indeed \(R(\tau_N)-I\) squares to
-zero and one may use the basis \((R(\tau_N)-I)y,y\) with
-\(y\) lifting the second basis vector. Put
+\emph{3. Restoring the sign and the ordinary unit.}
+Apply Theorem~\ref{th:contact} to \(C/uC\), where
+\(\Delta=0\). Its mark extension surjects onto \(A/uA\)
+and both have length \(r+1\).
+To control products with \(u\), take a sufficiently deep
+radical quotient \(S\) of \(\mathcal R/2\) mapping onto \(A\).
+As in Theorem~\ref{th:comparison}, \(S=C_S[\alpha]\) and
+\(e(C_S)=2\) by the row bound and projection onto \(C\).
+The inertia entries still generate \(\m_{C_S}\). The ordered
+equation and ordinary polynomial therefore give
+\((\alpha-1)\m_{C_S}\subset\m_{C_S}^2\) and
+\(\dim S\le\dim C_S+1\).
+
+By Lemma~\ref{lem:signtrace} the twist \(R=(1+u\xi)\rho\)
+has one-parameter trace ring \(C'_S\) surjecting onto \(C/uC\).
+Use the same normalised tame basis and shear for
+\(H'=R(\tau)-I,\ M=R(\sigma_*)\) over \(C'_S\).
+Choose the basis of the twist first, reducing it to
+one of the allowed tame bases in Step 2. Since \(w=H'_{12}\)
+lifts a parameter and the diagonal starts in degree two, the
+shear reduces to one of the choices there. The kernel is \((w^r)\). Thus in the lifted
+matrices \(H_0,M_0\) we still have \(w\kappa=0,\ b\in(w^2)\)
+and
 \[
- H'=R(\tau)-I,\qquad M=R(\sigma_*).
+       \ell=w^{r-1}e\quad(e\text{ a unit}),\qquad
+       s=\Tr M\in(w^{r-1}).
 \]
-The tangent class is \(\eta\) up to multiplication by \(-1\)
-and the ambiguity \(D\). Its inertia coefficient is \(E+aI\)
-for \(a\in\F_2\). Since \((H')^2=0\) and \(x^2\ne0\),
-\(a=0\). Thus \(H'=xE+O(x^2)\).
-In particular the full tangent is represented by \(\eta\).
-The class \(-\eta\) will occur in one matrix entry.
-
-\paragraph{The last lower entry.}
-Put \(w=H'_{12}=x+O(x^2)\) in \(C'_S\).
-Conjugate \(H'\) and \(M\) by the lower shear with entry
-\(a=H'_{11}/w\in(x)\), using any polynomial quotient. Denote
-the results by \(H_0,M_0\). In the new coordinates
+Here \((H')^2=0\) follows directly from \(\rho(\tau)^2=I\)
+and \(u^2=0\). Put \(\beta=(1+u\xi(\sigma_*))\alpha\).
+Since \(\xi(\tau)=1\), multiplying the original ordered
+equation by the two twist units gives
 \[
-  H_0=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
-  w\kappa=0,\qquad
-  M_0=\begin{pmatrix}d&b\\ \ell&d+s\end{pmatrix},
-  \qquad s=\Tr M .
+ (H_0+uI)(M_0-\beta I)=0 .
 \]
-In particular \(x\kappa=0\), \(b\in(x^2)\), and
-\(\ell=M_{21}+as+a^2M_{12}\). To read
-the first coefficient of \(\ell\), pass just for now to
-\(C/uC=C'_S/(w^r)\). There the twist disappears. In \(A/uA\)
-the ordered identity gives \(H_0(M_0-\alpha I)=0\), hence
-\(w\ell=0\) in \(C/uC\). Thus \(\ell\) is a multiple of
-\(w^{r-1}\) in this quotient.
+Lemma~\ref{lem:tworows}(1) with \(\lambda_H=u,\ h=r\)
+gives \(uw^{r-1}=w^r=0\). In particular \(us=0\).
+For either choice of \(\sigma_*\) we have
+\(\Tr F_*=\Tr F\), since \(\Tr(FH)=\alpha\Tr H=0\).
+Thus \(us=u(1+u\xi(\sigma_*))\Tr F=u\Tr F\).
 
-That multiple is nonzero. Otherwise write \(b=b_1 w\)
-with \(b_1\in(x)\). Since \(b_1\kappa=0\), modulo \(u\) we
-have \(M_0=dI+b_1 H_0+s e_{22}\). Lift the shear from
-the trace order. Since \(P_\tau\) reduces to \(H_0\) in
-the sign image and \((H_0)_{22}=0\), this is exactly
-the excluded form.
+Since \(C_S=C'_S[u]\), we get \(\dim S\le 2r=\dim A\).
+Apply the \hyperref[lem:integral]{special fibre lemma}.
+The \(2r-1\) trace monomials form a basis, also with any
+complement \(x=wP+uQ\) in place of \(w\), since \(u^2=0\)
+and the two top relations persist. Together with \(z\)
+this gives the presentation.
 
-We have proved \(\ell\equiv w^{r-1}\bmod w^r\).
-In particular, if the first nonscalar coefficient of \(M\)
-has a nonzero lower entry, its degree is \(r-1\), since a
-shear congruent to the identity preserves that coefficient.
-
-To bound \(s\), specialise \(A/uA\) to \(C/uC\) by setting
-the socle lift \(z\) to zero. This preserves finite flatness
-by passage to a quotient. The ordered identity gives
-\(\Tr(H_0M_0)=0\), so the \hyperref[lem:wordparity]{trace
-parity lemma} gives \(s\in(w^{r-1})\) in \(C/uC\).
-
-\paragraph{Both top relations before specialisation.}
-The kernel of \(C'_S\to C/uC\) is \((w^r)\), so in \(C'_S\)
-itself \(\ell=w^{r-1}e\) for a unit \(e\), and
-\(s\in(w^{r-1})\). Put \(\beta=(1+u\xi(\sigma_*))\alpha\).
-Since \(\xi(\tau)=1\), the original ordered identity becomes
-\[
- (uI+(1+u)H_0)(M_0-\beta I)=0.
-\]
-Multiply by \(1+u\) and apply Lemma~\ref{lem:tworows}(1)
-with \(a=u\), \(h=r\). We get
-\[
-               uw^{r-1}=w^r=0\qquad\text{in }S.
-\]
-Also \(us=0\), hence \(u\Tr F=0\) since
-\(\Tr(FH)=0\) and the twist contributes a unit.
-
-For any trace complement write \(x=wP+uQ\) in \(C_S\).
-Since \(u^2=0\), both \(ux^{r-1}\) and \(x^r\) vanish as well. These relations pass to the
-inverse limit. Since \(C_S=C'_S[u]\), we obtain
-\[
- \dim S\le\dim C_S+1\le 2r=\dim A .
-\]
-Thus \(B\to A\) is an isomorphism by completeness.
-The integral kernel is its own double by torsion freeness of
-\(\mathcal T\), and vanishes by Nakayama. The \(2r-1\)
-surviving trace monomials now form a basis of \(C\). Together
-with the socle lift \(z\) they give the claimed presentation.
-
-\paragraph{Recovering the filtration in all three cases.}
+\emph{Filtration in all three cases.}
 By Section~\ref{sec:negative} the good odd traces select a
-single full system, with \(T_2=U_N=1\) residually and residue
-field \(\F_2\). Thus coefficient duality identifies
-\(S_2(N)_{\mathfrak a}\) with the dual of \(A\) after scalar
-extension, as in \cite[Proposition 1.2]{NT}. The shallow image
-is \(C\) after the same extension. The subspace killed by
-\(\mathfrak a^j\) is dual to \(A/\mathfrak n^j A\).
-As \(z\mathfrak n=0\), the surviving monomials for \(j\le r\)
-are \(1,x,\ldots,x^{j-1}\), the \(ux^i\) with \(0\le i<j-1\),
-and \(z\). They give \(2j\) dimensions and exhaust \(A\) at
-\(j=r\). In particular the two forms from doubling span \(S_2(N)[\mathfrak a]\).
-Finally \(A/uA=\F_2[x,z]/(x^r,xz,z^2)\) gives the
-maximum lifting length \(r\) by setting \(x=t,\ z=0\).
-This is the mark extension of Theorem~\ref{th:contact}
-over \(C/uC\). The Fricke and sign arguments recover the
-products with \(u\).
+single full system with \(T_2=U_N=1\) residually. Coefficient
+duality identifies the shallow space with the dual of \(A\)
+after scalar extension \cite[Proposition 1.2]{NT}, and the
+shallow image is \(C\). Thus \(S_2(N)[\mathfrak a^j]\) is dual
+to \(A/\mathfrak n^j A\) after scalar extension. For \(j\le r\)
+the basis consists of \(1,x,\ldots,x^{j-1}\), the \(ux^i\)
+with \(0\le i<j-1\), and \(z\), giving \(2j\) dimensions.
+At \(j=r\) these exhaust \(A\).
 \end{proof}
 
 \subsubsection{Computing the depth from the unit}\label{sec:depthreadings}
@@ -5326,11 +5347,11 @@ give the following depths and lengths.
  \end{array}
 \]
 For \(117\) the following test suffices for \(r=4\).
-There is a unit \(w\) in \(K(\sqrt{D\eta})\) of relative
+There is a unit \(\omega_*\) in \(K(\sqrt{D\eta})\) of relative
 norm \(-\eta\) such that at the embedding \(\eta\equiv7\bmod8\)
 the number
 \[
-          \operatorname{Tr}_{K(\sqrt{D\eta})/K}(w)+2\sqrt{-\eta}
+          \operatorname{Tr}_{K(\sqrt{D\eta})/K}(\omega_*)+2\sqrt{-\eta}
 \]
 has even valuation and odd part \(3\) or \(5\bmod8\).
 \end{corollary*}
@@ -5341,8 +5362,11 @@ For the repeated patterns work in \(C/uC=\F_2[x]/x^r\),
 using the level basis of Theorem~\ref{th:primenormal}
 \emph{before} the dyadic shear. Its proof gives
 \(\ell=x^{r-1}\) after shearing and \(u\Tr F=0\).
-Thus if the first nonscalar coefficient of \(M\) has
-nonzero lower entry in degree \(i\), then \(r=i+1\).
+For a lower shear of entry \(\gamma\),
+\(\ell=M_{21}+\gamma\Tr M+\gamma^2 M_{12}\).
+Since the shear is the identity to order zero, it preserves
+the first nonscalar coefficient. If this has nonzero lower
+entry in degree \(i\), then \(r=i+1\).
 
 \paragraph{Two norm equations.}
 For \(g\in G_K\) the residual matrix
@@ -5419,12 +5443,12 @@ degree uses only the residual matrices. It is scalar.
 Nonscalarity over \(C/uC\) forces \(r\ge4\).
 
 \paragraph{Reading the cubic coefficient in pattern \(117\).}
-Write \(A_*=D\eta,\ B_*=-\eta\) and take a unit \(w\) as
+Write \(A_*=D\eta,\ B_*=-\eta\) and take a unit \(\omega_*\) as
 in the statement. In an algebraic closure define a bit \(b(g)\) by
 \[
- g\sqrt w=(-1)^{b(g)}
+ g\sqrt{\omega_*}=(-1)^{b(g)}
   (\sqrt {B_*})^{\chi_{A_*}(g)}
-  (\sqrt w)^{(-1)^{\chi_{A_*}(g)}} .
+  (\sqrt{\omega_*})^{(-1)^{\chi_{A_*}(g)}} .
 \]
 Composition gives \(\partial b=\chi_{B_*}\smile\chi_{A_*}\).
 Adding the pointwise product \(\chi_{A_*}\chi_{B_*}\) gives
@@ -5433,10 +5457,10 @@ a cochain \(\beta\) with \(\partial\beta=\partial Z_3\).
 At each dyadic place one of \(A_*,B_*\) is square. Thus both
 cochains are locally characters. For \(Z_3\) the unit argument
 applies again. At the two places where \(A_*\) splits, \(\beta\)
-is the character of a component of the unit \(w\).
+is the character of a component of the unit \(\omega_*\).
 At the exceptional place \(B_*\) splits, and the action on
-\(\sqrt w+\sqrt{B_*}/\sqrt w\) identifies \(\beta\) with the
-character of \(q+2\sqrt{B_*}\), \(q=\operatorname{Tr}(w)\).
+\(\sqrt{\omega_*}+\sqrt{B_*}/\sqrt{\omega_*}\) identifies \(\beta\) with the
+character of \(q+2\sqrt{B_*}\), \(q=\operatorname{Tr}(\omega_*)\).
 The product of the two sign choices is \(A_*\) times a square.
 Since \(A_*\equiv7\bmod8\) here, both valuation parity and
 the bit against \(2\) are independent of this choice.
@@ -5444,7 +5468,7 @@ the bit against \(2\) are independent of this choice.
 The character \(Z_3+\beta\) has even valuations at the dyadic
 places by the hypothesis on this last reading. It is unramified
 at odd primes away from \(N\) and also at the ramified prime
-over \(N\), where \(A_*\) has valuation two, \(B_*,w\) are
+over \(N\), where \(A_*\) has valuation two, \(B_*,\omega_*\) are
 units and level inertia squares to one. The possible odd
 valuation at the simple prime is removed by \(D\), locally
 square at 2. Thus the difference is in the span of the characters
@@ -5469,7 +5493,7 @@ Section~\ref{sec:units} take
  \eta_{2351}=355y^2-483y-1657,\qquad
  \eta_{5791}=3y^2-y-39 .
 \]
-At 5791 a certificate is \(w=(q+(t/N)\sqrt{A_*})/2\), with
+At 5791 a certificate is \(\omega_*=(q+(t/N)\sqrt{A_*})/2\), with
 \[
 \begin{aligned}
  q&=3127387867501y^2+760778295641y-34446251444344,\\
@@ -5477,7 +5501,7 @@ At 5791 a certificate is \(w=(q+(t/N)\sqrt{A_*})/2\), with
 \end{aligned}
 \]
 Indeed \(q^2-A_*(t/N)^2=4B_*\), so the integral trace and
-unit norm make \(w\) a unit. At \(y\equiv174\bmod512\)
+unit norm make \(\omega_*\) a unit. At \(y\equiv174\bmod512\)
 the two readings (valuation, odd part modulo eight) are
 \((2,5),(8,3)\). At 2351 the pattern is \(557\), so no
 second solution is needed. The script
@@ -5543,9 +5567,9 @@ The fourth coefficient of its difference from \(Z_h\) is
 This proves the claim using only coefficients through degree two.
 
 For each cup use the norm cochain \(\beta\) defined above.
-For the cubic use \(w_3=\sqrt{\eta_1}\), of norm \(-\eta_1\).
+For the cubic use \(\omega_3=\sqrt{\eta_1}\), of norm \(-\eta_1\).
 For the quartic use an integral unit
-\(w_4=A+B\sqrt{\eta_3}\) of norm \(\eta_2\).
+\(\omega_4=A+B\sqrt{\eta_3}\) of norm \(\eta_2\).
 Here is a compact specification of the certificate.
 Take \(z^6+10z^4+25z^2+41948=0\) in \(\Omega\), put
 \(a_0=169/532-(3z^4+25z^2)/2128\), and use the roots
@@ -5555,7 +5579,7 @@ The field certificate supplies \(A,B\) and checks \(2A\) integral and
 first root cover both possible orderings of the last two roots.
 
 The cochains are locally characters at 2 since one input
-of each cup splits there. Use the component of \(w_i\) when
+of each cup splits there. Use the component of \(\omega_i\) when
 the first input splits and the trace plus or minus twice
 the square root of the norm otherwise. Correct each cochain
 by adding the character of a 2-unit. For the cubic use a
@@ -6368,12 +6392,8 @@ Over \(C[\epsilon]/(\epsilon^2)\) the representation obtained by
 applying \(1+\epsilon\partial\) to coefficients has the same
 traces as the twist by \(1+\epsilon\chi\), first on good
 Frobenius elements and then everywhere by Chebotarev.
-The four-matrix argument of Section~\ref{sec:orders}
-identifies the two matrix algebras with their marked group
-elements. This identification is inner. Indeed one obtains a
-basis from the transported matrix units by choosing a generator
-of the image of the first diagonal unit and applying the lower
-off-diagonal unit to it. The action on a free inertia coinvariant
+By uniqueness in \hyperref[lem:fourmat]{trace descent}
+these lifts are strictly conjugate. The action on a free inertia coinvariant
 line therefore computes the derivative of the level eigenvalue.
 At 5 the local character is trivial, so \(\partial U_5=0\).
 
@@ -7764,8 +7784,8 @@ ring is generated by \(Y'=Y+u+uY\) and \(v\).
 Indeed the dyadic unit argument there works unchanged, the
 level row at 31 removes one of the three possible tangents,
 and the two displayed tangents remain independent in \(C\).
-The twisted representation descends to this ring by the
-trace pairing, with a change of basis congruent to the identity.
+Apply \hyperref[lem:fourmat]{trace descent} to the twist,
+using a change of basis congruent to the identity.
 Its lower Frobenius entry agrees with \(l\) through weight
 four. Scalar twisting does not affect that coefficient, and
 a strict conjugation rescales \(l\) by a unit and adds
@@ -7820,8 +7840,8 @@ The associated graded trace ring therefore has length at
 most 20 by the same word list. Since \(T\) preserves the
 kernel \((h,j)\) and is quadratic over the traces, adjoining
 it adds at most four dimensions. This meets the Hecke lower
-bound in every \(S\). Completeness and torsion freeness as
-in Theorem~\ref{th:comparison} give the integral isomorphism.
+bound in every \(S\). The \hyperref[lem:integral]{special fibre lemma}
+gives the integral isomorphism.
 \end{proof}
 
 \paragraph{Scope over a totally real base.}
@@ -7968,12 +7988,12 @@ have weight two and trivial character by \cite[\S2]{Rouse}.
 
 Apply \(T_2-3\) to each series to obtain cusp forms by the cusp
 calculation above, valid also for the good prime 2 in characteristic
-zero. Let \(R,S\) have rows the coefficients 1 through 5 of
+zero. Let \(Q_0,Q_7\) have rows the coefficients 1 through 5 of
 these forms and of their \(T_7\) images respectively. Counting
 through \(2\cdot7\cdot5=70\) and using
 \(a_n(T_r f)=a_{rn}(f)+r a_{n/r}(f)\), with nonintegral indices
-zero, gives \(\det R=155648\) and the polynomial above as
-\(\det(xR-S)/\det R\). Thus the forms are a basis over \(\Q\).
+zero, gives \(\det Q_0=155648\) and the polynomial above as
+\(\det(xQ_0-Q_7)/\det Q_0\). Thus the forms are a basis over \(\Q\).
 The calculation in \texttt{check\_sign\_freeness.py} takes the
 quotient of determinants before reducing the polynomial.
 \end{proof}
@@ -8415,12 +8435,9 @@ to the chosen residual representation picks out exactly the class
 of Corollary~\ref{cor:67}, by the trace at 7.
 
 It remains to identify the integral order inside these two
-lines. Traces generate the unrefined universal ring in this
-absolutely irreducible case by the trace pairing argument of
-Section~\ref{sec:deform}. Here one chooses four group elements spanning the
-residual matrix algebra by absolute irreducibility. The same
-matrix units lift over the trace ring, leaving no extra cotangent
-direction. Thus \(B_0\) is the order generated by good traces,
+lines. Traces generate the unrefined universal ring
+by \hyperref[lem:fourmat]{trace descent} and the cotangent
+argument of Section~\ref{sec:deform}. Thus \(B_0\) is the order generated by good traces,
 by Chebotarev. One can take all the points over coefficient
 extensions. A stable lattice reduces to the specified representation
 after extending the residue field, and a basis lifting a residual
@@ -8492,11 +8509,11 @@ For \(a=T_5^\emptyset\) in the diagonal copy of \(B\), we have
 \emph{The two inputs at level 67.}
 Corollary~\ref{cor:change67} establishes the residual image
 and the comparison at 67 independently of the twist at 23.
-Use the same five cusp forms \(f_i\) and matrices \(R,S\)
-as in Corollary~\ref{cor:67}. Put \(A=SR^{-1}\) and write
+Use the same five cusp forms \(f_i\) and matrices \(Q_0,Q_7\)
+as in Corollary~\ref{cor:67}. Put \(A=Q_7Q_0^{-1}\) and write
 \(h_n=(a_n(f_i))_{i=1}^5\) as a column. The counts through 70
 already give \(h_{23}=(-8,-28,26,24,-6)^t\), and \(h_1,h_5\)
-are columns of \(R\). Direct multiplication gives
+are columns of \(Q_0\). Direct multiplication gives
 \[
  \begin{aligned}
  171h_{23}&=(4A^4+66A^3+50A^2-878A+47I)h_1,\\
@@ -9253,7 +9270,7 @@ We have
 In particular \(c\) can be read in any basis by a unit pivot.
 
 Here are details of the coefficient ring after this change.
-The trace pairing of Section~\ref{sec:orders} gives matrices
+The \hyperref[lem:fourmat]{trace descent lemma} gives matrices
 for \(R\) over its trace ring up to conjugacy, hence \(u,s,c\)
 belong to it. They generate it. Indeed every tangent has the
 unit condition at \(2\) by the inertia argument of
@@ -9619,8 +9636,7 @@ stopping test, using tracelessness when the entry vanishes.
 For unequal bits \(I^2=uI\) bounds \(S/uS\) by eight
 dimensions, so \(\dim S\le16\). For equal bits the stopping
 argument already proved the matching upper bound in \(S\).
-Completeness and torsion freeness of the integral Hecke
-order finish as in Theorem~\ref{th:comparison}.
+Apply the \hyperref[lem:integral]{special fibre lemma}.
 
 \emph{The fixed marks.}
 In \(A/(u,v)\) the twist disappears and \(s=0\).
@@ -10219,10 +10235,8 @@ It has square-zero radical by the upper bound. Thus its type
 is its length minus one unless it is a field. For \(M=1\)
 this gives length one or two. Under (3) its length is at least
 four, so exactly four, with \(M=2\). The length of \(A\)
-is then eight. As in Section~\ref{sec:deform}, the kernel of
-the integral surjection lies in \(2\mathcal R\), so equals
-twice itself by torsion freeness of the target and vanishes
-by Nakayama. This gives (4), which immediately gives (1).
+is then eight. The \hyperref[lem:integral]{special fibre lemma}
+gives (4), which immediately gives (1).
 \end{proof}
 
 In the rank-eight case \(A/uA\) has two representation
@@ -10374,8 +10388,8 @@ separate this conclusion from Katz weight one in the discussion
 following their theorem. The character is even and reduces
 to one, hence trivial as \((p-1)/2\) is odd. At 67 the trace
 at 7 selects Corollary~\ref{cor:67} since the cycle has order
-five. With \(A=SR^{-1}\) from the same five cusp forms
-and \(h_1,h_2\) the first two columns of \(R\), the theta counts give
+five. With \(A=Q_7Q_0^{-1}\) from the same five cusp forms
+and \(h_1,h_2\) the first two columns of \(Q_0\), the theta counts give
 \[
  (A+2I)\big(57h_2-(8A^3+2A^2-75A-10I)h_1\big)=0 .
 \]
@@ -10579,13 +10593,11 @@ coinvariants and equals \(U_{\mathfrak p}=\pm1\).
 The argument of Section~\ref{sec:deform} for representability
 applies over \(F\), using finiteness of the square classes
 unramified outside a finite set over the splitting field.
-The trace-pairing construction of Section~\ref{sec:orders}
-gives a representation over the order. Good traces determine
-all traces by Chebotarev and closedness. Absolute irreducibility
-allows the matrix units to be lifted from the residue field.
-The tame marking argument works with \(40289\) in the tame
-relation. It recovers \(U_{\mathfrak p}\) even over the order
-generated by operators away from \(\mathfrak p\). It remains to check the condition at \(v\).
+Chebotarev puts all traces in the closed order generated
+away from \(\mathfrak p\). Apply \hyperref[lem:fourmat]{trace
+descent} there. The \hyperref[lem:tamemark]{tame mark lemma}
+with \(q=40289\) recovers \(U_{\mathfrak p}\) in that order.
+It remains to check the condition at \(v\).
 
 On each eigenline the ordinary stabilisation at \(v\) has
 unit eigenvalue \(\alpha\) as in the statement. In parallel
@@ -10765,9 +10777,8 @@ identity. Thus the reduction acts faithfully and is local.
 The selection is a single residual system containing \(E\).
 Its tame operator is recovered integrally as above. No
 identification of the two lattices was required.
-We have equality in the upper bound. The kernel of the integral
-surjection lies in \(2\mathcal R\) and equals twice itself by
-torsion freeness of \(\mathcal T\), hence vanishes.
+Equality in the upper bound gives integral comparison by
+the \hyperref[lem:integral]{special fibre lemma}.
 
 Finally the tangent bound is attained, so \(y\ne0\).
 On the Steinberg new line \(W_{\mathfrak p}=-U_{\mathfrak p}\).
@@ -11024,15 +11035,12 @@ third power has basis \(wc_i^2\).
 Taking this coefficient defines the \(i\)-th reading.
 
 \emph{Separating the commutators.}
-Use the trace representation of Section~\ref{sec:orders}
-at the top level. With old multiplicities the good traces
-still act by scalars on each newform component, so the same
-four-matrix argument applies. In the \(i\)-th quotient its
-traces agree on every group element with those from the single
-raise, by agreement at good primes and Chebotarev. The
-trace pairing on four residual basis matrices identifies the
-two matrix algebras with their group elements, so we may
-compute scalar commutators in the smaller representation.
+At the top level \hyperref[lem:fourmat]{trace descent}
+applies even with old multiplicities, since good traces act
+by scalars on each newform component. In the \(i\)-th quotient
+Chebotarev gives equality of traces with the single raise.
+Uniqueness up to conjugacy therefore lets us compute scalar
+commutators in the smaller representation.
 
 For each \(i\) take a tame inertia generator at \(q_i\) and
 a conjugate whose residual change of basis carries \(J\)
@@ -11226,12 +11234,9 @@ twist is detected at \(\tau\), where coboundaries vanish.
 
 Good traces span the dual of the tangent space modulo the
 pure mark. Indeed if their derivatives all vanish, Chebotarev
-gives vanishing for all group elements. Choose four group
-elements giving a residual matrix basis. The traces of their
-pair and triple products fix the multiplication table by
-the perfect matrix trace pairing. Thus the representation
-is constant up to strict conjugation, by the matrix-unit
-argument of Section~\ref{sec:deform}. Choose a linear form
+gives vanishing for all group elements. Uniqueness in
+\hyperref[lem:fourmat]{trace descent} makes the lift constant up
+to strict conjugacy. Choose a linear form
 annihilating the scalar and mark subspace and cutting out the
 specified line in its quotient. Represent it by \(Y\).
 In \(S/YS\) the tangent dimension is three. The ordered
@@ -11252,8 +11257,8 @@ definition of \(S'\) matters. Now \(Y^e=0\) in \(S'\), so
 Since \(u^2=0\) modulo 2, the source before fixing the sign
 has length at most \(2\dim_k S\). Sign freeness gives equality
 on the target and identifies \(B\) with \(uA\) by multiplication
-by \(u\) on any lifts. Integral injectivity follows by torsion
-freeness and Nakayama as in Theorem~\ref{th:icosa}. Conversely
+by \(u\) on any lifts. Apply the
+\hyperref[lem:integral]{special fibre lemma}. Conversely
 an integral isomorphism gives \(S'=S=B\), proving the test.
 By coefficient duality the functionals can be taken from
 weight-two forms.
@@ -11450,11 +11455,9 @@ three nonzero binary functionals on \(k\). Their square classes
 have even valuations outside \(p\). At 2 restrict first to the
 unramified quadratic extension killing \(\chi\). There the action
 modulo \(Y^4\) is \(I+Y^2 C_2+Y^3 C_3\). Each binary entry
-of either coefficient occurs on a subquotient by taking one
-lifted vector together with \(Y^2(k[Y]/Y^4)^2\) and dividing
-by the kernel of a functional on that trivial submodule.
-Apply the finite flat order-four test. Unramified restriction
-preserves parity of valuations.
+is now a character of this image, hence a unit character by
+the \hyperref[lem:flattest]{finite flat test}. Unramified
+restriction preserves valuation parity.
 
 At \(p\), let \(P_p=\rho(\tau_p)-I\) for a tame generator
 and choose a Frobenius \(f_p\) with trivial residual image.
@@ -11776,10 +11779,8 @@ At every dyadic place one of \(\lambda,\mu\) is square,
 since \(D\) is square and the classes of \(\eta\) are \(1,1,-1\).
 Thus \(z\) is locally additive. It factors through the image
 of the matrix representation modulo \(\m^4\), so is a unit
-character. Indeed over the unramified extension in the
-\hyperref[lem:flattest]{finite flat test} every character of the
-additive inertia image is a linear combination of its entries,
-and valuation parity descends. Outside \(2p\) the cochain
+character. This is the character assertion of the
+\hyperref[lem:flattest]{finite flat test}. Outside \(2p\) the cochain
 vanishes on inertia.
 
 \emph{An impossible principal ideal.}
@@ -11853,9 +11854,8 @@ injective on this power, and the cubic calculation gives
 \(xy^2=y^5\) in \(R_*\). All four chains stop. Their starting
 vectors span modulo \(y\), so \(R_*\) has length at most
 sixteen. It follows that \(J=\m J\), whence \(J=0\).
-The integral kernel reduces injectively modulo two by torsion
-freeness of \(\mathcal T\), so Nakayama gives the integral
-comparison.
+The \hyperref[lem:integral]{special fibre lemma}
+now gives the comparison.
 
 The four last vectors span \(\ker y\) in \(A\). The first three
 \(y^5,y^4t,y^2u\) are killed by the radical, while
@@ -11877,6 +11877,7 @@ or the last nonzero power of its maximal ideal. To decide
 between them here we construct one further flat lift.
 The global step uses the following form of duality.
 
+\phantomsection
 \begin{lemma*}[Scalar local obstructions]\label{lem:scalarobs}
 Let \(K/F\) be an odd-degree extension of number fields,
 \(\Sigma\) a finite set containing the ramified, dyadic and
@@ -11965,33 +11966,33 @@ Massey power for this defining system vanishes.
 \end{theorem}
 
 \begin{proof}
-The trace direction is the only tangent of \(R_{\rm fl}\).
-Indeed every such dual-number lift admits the mark \(1\).
-The residual dyadic matrices are scalar, so the trace equation
-follows from the determinant and the products are zero.
-The two fixed-mark presentations in
-Theorems~\ref{th:primenormal} and~\ref{th:raised431} have
-one additional tangent varying only the unit. Thus
-\(k[[X]]\twoheadrightarrow R_{\rm fl}\). In particular we
-need only produce a flat lift on which the trace difference
-is nonzero.
+Every flat dual-number lift admits the mark \(1\), since the
+residual dyadic action is trivial and the determinant is one.
+In the fixed-mark presentations of Theorems~\ref{th:primenormal}
+and~\ref{th:raised431} the only tangent lost on forgetting
+\(\alpha\) is the pure mark. Hence \(k[[X]]\twoheadrightarrow
+R_{\rm fl}\). The first-order rows give a nonzero
+square-zero inertia tangent. By Theorem~\ref{th:contact}, adjoining
+the mark to \(R_{\rm fl}/\Delta\) adds exactly one dimension.
+As \(R_{\rm fix}\) has length \(h+1\), the ordinary image has
+length \(h\). It remains only to construct one flat lift to
+\(D_{h+1}\). This forces \(\Delta\ne0\), and the same theorem
+then gives both presentations and the order \(h\).
 
-Start with the representation \(\rho_h\) over \(D_h\)
-given by \(X=t,z=0\) in the fixed-mark presentation.
-Use \(H_i=\rho_h(i)-I\) for \(i\in I_2\), \(H=H_\tau\)
-and \(M=\rho_h(\sigma_*)\). In the sheared basis we have
+Start with \(\rho_h\) over \(D_h\) given by \(X=t,z=0\).
+Write \(H_i=\rho_h(i)-I\) for \(i\in I_2\), \(H=H_\tau\)
+and \(M=\rho_h(\sigma_*)\). In the sheared basis
 \[
  H=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},
- \qquad w=t+O(t^2),\quad w\kappa=0,\quad
- M\equiv I\bmod t,\quad M_{21}=t^{h-1}.
+ \qquad w=t+O(t^2),\quad w\kappa=0,\quad M_{21}=t^{h-1}.
 \]
-For \(h>2\) these are the last lower entries in the two proofs.
-For \(h=2\) use the first-order rows. In pattern \(135\)
-the unit is square at the ramified prime by the trace-form
-calculation for \(\eta\) in Theorem~\ref{th:raised431}.
-In the raised case the two remaining bits differ. In both
-cases inertia has direction \(e_{12}\) and the lower Frobenius
-coefficient is one. All \(H_iH_{i'}\) vanish by ordinarity.
+For \(h>2\) use the two lower-entry calculations. For \(h=2\)
+use the first-order rows. In pattern \(135\) the unit is
+square at the ramified prime by the trace-form calculation
+for \(\eta\) in Theorem~\ref{th:raised431}. In the raised
+case the two remaining bits differ. In both cases inertia
+has direction \(e_{12}\) and the lower Frobenius coefficient
+is one. All \(H_iH_{i'}\) vanish by ordinarity.
 
 \paragraph{Lifting the group law.}
 Let \(\Sigma\) consist of \(2,p,\infty\) and \(q\) when present.
@@ -12114,17 +12115,10 @@ adjustments are units at \(2\). The finite flat test applies.
 A substitution inverse to \(t\mapsto t+O(t^h)\) restores
 \(X=t\) if necessary.
 
-\paragraph{The contact order.}
-Compute \(\delta\) on this lift by the
-\hyperref[par:nexttrace]{next-coefficient test}.
-Over \(D_h\) the inertia is strictly upper triangular,
-\(w=t+O(t^2)\) and \(M_{21}=t^{h-1}\), so
-\(\Tr(H(M-I))=t^h\bmod t^{h+1}\) on the lift.
-Theorem~\ref{th:contact} now gives both rings and the
-cutoff. Concretely a further flat lift would have
-\(H(M-I)H=\delta H=t^{h+1}e_{12}\ne0\), contradicting
-the inertia product test. The full lengths follow from
-Theorems~\ref{th:primenormal} and~\ref{th:raised431}.
+This is the required lift. Since \(k=\F_2\), the nonzero
+socle element is exactly \(X^h\). The lengths before fixing
+the marks follow from Theorems~\ref{th:primenormal}
+and~\ref{th:raised431}.
 \end{proof}
 
 \paragraph{Which curve?}
@@ -13187,7 +13181,7 @@ This embeds \(\mathcal H\) into the projected cocycle classes
 \(b\circ\operatorname{loc}_2\) on \(\mathcal H\), so the injection
 proved there applies. Conversely the fixed-pair argument of
 Section~\ref{sec:cert} puts the projected classes and their \(q\)-multiples
-in \(\mathcal H\). Hence \(qC\subset C\).
+in \(\mathcal H\). Hence \(qV_{\rm loc}\subset V_{\rm loc}\).
 
 \medskip
 \begingroup

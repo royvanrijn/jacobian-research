@@ -4,6 +4,30 @@
 
 ## Revision note
 
+### Reading the comparison proof
+
+Revision from `0404cd599`. The [notation guide](hecke-blocks.pdf#page=7)
+distinguishes the orders, trace images, local readings and two uses
+of the class orders. Four shared lemmas handle [trace descent](hecke-blocks.pdf#page=17),
+[the tame mark](hecke-blocks.pdf#page=18), [finite flat characters](hecke-blocks.pdf#page=31)
+and [return to the integral rings](hecke-blocks.pdf#page=36).
+
+In [Theorem 5.2](hecke-blocks.pdf#page=63) the Fricke count gives
+the length. The integral sign image and parity control the two
+entries needed to restore the sign. Check especially the division by
+two in the integral sign image. The ordinary trace difference already
+vanishes on the sign quotient. [Theorem 8.1](hecke-blocks.pdf#page=141)
+uses the extra flat lift to force a nonzero trace ideal.
+
+The [note on level 23](hecke-blocks.pdf#page=62) refers specifically
+to Taylor's preprint v1 and dissertation. Checked the definitions
+in their introductions to the argument and the statements of
+Theorems 1.1 and 4.2, and 2.1.1 and 2.4.2 respectively. The
+dissertation PDF matched the checksum in the university record.
+No assertion about the wording of the journal edition is needed.
+The field and relative-symbol checks were run internally. This
+revision has had no isolated reading or external verification.
+
 ### An integral comparison with two nonscalar directions
 
 [Theorem 7.19](hecke-blocks.pdf#page=138) proves the full refined
@@ -24,11 +48,11 @@ remains open. This edition has not had an isolated PDF review.
 
 Revision from `e2c861dc0`. The existing theorem numbers are unchanged.
 
-* [Theorem 3.8](hecke-blocks.pdf#page=41) separates the equation
+* [Theorem 3.8](hecke-blocks.pdf#page=42) separates the equation
   on the representation from the free choice of an ordinary unit.
-  Its [two-variable example](hecke-blocks.pdf#page=42) shows that
+  Its [two-variable example](hecke-blocks.pdf#page=43) shows that
   vanishing of every trace difference can miss an ordered product.
-* [Theorem 5.2](hecke-blocks.pdf#page=62) uses a separate trace
+* [Theorem 5.2](hecke-blocks.pdf#page=63) uses a separate trace
   parity lemma and one integral sign calculation. The proof still
   needs the socle bound to identify \(uA=uC\). In
   [Theorem 7.9](hecke-blocks.pdf#page=108) the extra trace term
@@ -74,7 +98,7 @@ and a defect formula for higher depths remain open here.
 
 ### Prime level and the shallow eigenspace
 
-[Theorem 5.2](hecke-blocks.pdf#page=62) gives the dimensions
+[Theorem 5.2](hecke-blocks.pdf#page=63) gives the dimensions
 \(2,4,\ldots,2r\) for the spaces killed by successive powers
 of one shallow maximal ideal. The first step is the doubling of
 [Kedlaya and Medvedovsky, Proposition 14](https://doi.org/10.2140/obs.2019.2.325).
