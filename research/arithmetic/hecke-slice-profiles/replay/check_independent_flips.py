@@ -3,7 +3,7 @@
 
 Run with Python 3.12 and PARI/GP. The 3431 calculation builds relative
 Manin symbols from scratch. For the tower over 431 we check only the
-arithmetic of a finite prefix. The infinite construction, old projections
+arithmetic of a finite prefix and the later-probe triple. The infinite construction, old projections
 and commutator identities are proved in the manuscript.
 """
 
@@ -61,7 +61,17 @@ for(j=1,#Q,
   if(nfeltnorm(K,z)!=-q || dy(z)!=[1,1,3] || bit(z,r) || !bit(un,l),error("reading"));
   for(i=1,#Q,if(bit(Mod(X[i],P),l),error("moving residue",i,j)))
 );
-print("431 primes ",Q," all 36 moving residues zero")
+print("431 primes ",Q," all 36 moving residues zero");
+Q=[37,9421,12653]; X=[X[1],X[2],33*y^2-13*y-127];
+for(j=1,3,
+  q=Q[j];
+  if(!isprime(q) || q%8!=5 || kronecker(-431,q)!=-1,error("extra prime"));
+  l=select(a->a.f==2,idealprimedec(K,q))[1];
+  z=Mod(X[j],P);
+  if(nfeltnorm(K,z)!=-q || dy(z)!=[1,1,3] || bit(z,r) || !bit(un,l),error("extra reading"));
+  for(i=1,3,if(bit(Mod(X[i],P),l)!=(i+j==5),error("extra moving residue",i,j)))
+);
+print("later probes ",Q," moving rows 000 001 010")
 }
 """
 
@@ -74,6 +84,7 @@ def field_inputs():
     assert res.stdout.splitlines() == [
         "3431 field and probes",
         "431 primes [37, 9421, 14821, 15053, 123853, 186709] all 36 moving residues zero",
+        "later probes [37, 9421, 12653] moving rows 000 001 010",
     ]
     print(res.stdout, end="")
 

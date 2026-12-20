@@ -185,7 +185,7 @@ the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
 \(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
 of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
 \(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
-The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=158)
+The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=164)
 locates the length-one index on the larger sign and uses the resulting
 basis for both the differentials and the supported eigenlines.
 The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
@@ -798,7 +798,7 @@ Run from the root after the field and quaternion checks.
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py
 ```
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=136)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=137)
 identifies a rank-six summand by a unit minor of size 666. The
 checker restricts the integral matrices modulo four and repeats
 with a different cut modulo sixteen. It verifies all 25 products
@@ -1107,6 +1107,71 @@ sign products. The theta calculation also checks the T2 polynomial
 on the quartic factor at 67. There is no upper-level calculation
 or assertion about the unrefined unrestricted ring.
 
+## Multiplicity from the splitting field
+
+**Lemma (A dyadic bound on multiplicity).**
+Consider a full ordinary weight-two block at prime level \(p>3\)
+with trivial character, absolutely irreducible residual system
+trivial at 2, and the marked local identities. Suppose that
+after at most one linear cut the possible marked tangents have
+coordinates spanned by \(x,y,z\). At dyadic reciprocity of
+\(-1,2\), respectively, require the inertia and marked Frobenius
+differences to have linear terms \(xI+yD,zI+yL\) with \(D,L\)
+traceless and \({\rm Tr}(DL)\ne0\), or just scalar terms when
+\(y=0\). Then \(M\le2\) on \(J_0(p)\), with equality if the
+system occurs in Katz weight one at the same level with trivial
+diamonds.
+
+The [proof in §5.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=65)
+uses the ordered dyadic equations to kill the radical square in
+the cut. If \(Y\) represents the cut then
+\(2M-1=\dim\operatorname{soc}A\le\dim\ker Y=\dim A/YA\le4\).
+The lower bound uses Wiese, Corollary 4.4, with the weight-one
+hypothesis at 2. Neither Fricke freeness nor a presentation is
+required. This also gives the rank-one cubic test below, including
+3407 and 83591.
+
+**Theorem (An icosahedral multiplicity test).**
+Let an \(A_5\)-extension of \(\mathbf Q\) be unramified at
+finite primes outside \(p>5,\ p\equiv3\bmod4\), with nontrivial
+complex conjugation, complete splitting at 2 and decomposition
+equal to inertia of order two at \(p\). For either coefficient
+embedding the natural residual representation occurs with
+multiplicity at least two. Equality holds if the degree-fifteen
+square-class test leaves at most four classes with nonempty
+distinct unions of supports at dyadic reciprocity of \(-1,2\).
+One may impose the vanishing orbit sum under the cubic group
+over the quintic before testing.
+
+[Theorem 7.24](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=157)
+uses Tate's projective lift with prescribed inertia as in Bhargava
+and Ghate, Theorem 3.1 and Proposition 3.3, and Khare and
+Wintenberger, Theorem 10.1(ii) and §10.2. The odd Artin
+representation has conductor \(p\) and quadratic determinant.
+Reduction yields the weight-one system. The field sieve bounds
+the nonscalar tangent even with the tame mark moving. Retain the
+scalar character of \(-1\), the pure ordinary mark and at most
+one nonscalar direction. Removing the remaining scalar character
+costs at most one cut.
+
+**Corollary (Seventeen prime levels).**
+For the seventeen quintics of §7.12 the lower bound holds
+throughout. Fourteen have multiplicity two. At
+\(209939,322403,961643\) the two supports coincide and this
+test gives no upper bound. At \(212651,263083,489659,624731,691931,
+821971,903527,947707,948659,966379\) the completion is
+\(\mathbf Q_p(\sqrt p)\), giving also the full rank-eight
+refined integral comparison by Theorem 7.10.
+
+Run [the field checker](hecke-slice-profiles/replay/check_a5_readings.py)
+under SageMath 10.9 with no arguments. It uses the resolvents,
+class number and unit-index argument of §7.12. Each support has
+size twelve, with intersection nine or twelve. The two double-root
+residues determine the ramified completion. The default field test
+is separate from the optional homology calculation at 169019.
+[Corollary 7.25](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=158)
+uses the seventeen specified inputs without an exhaustiveness claim.
+
 ## Testing more than one direction at prime level
 
 **Theorem (A finite comparison by multiplication chains).**
@@ -1220,8 +1285,9 @@ after choosing the scalar and this class. The four independent
 matrix coefficients in the ordered equation force a square-zero
 radical in this quotient of dimension at most four. The socle is
 in the kernel of multiplication by the killed generator, so has
-dimension at most four. Its dimension is odd and at least three
-by Theorem 1.1. This argument needs no symbol computation.
+dimension at most four. The dyadic bound above and the cubic
+weight-one class series give multiplicity two, hence type three.
+This argument needs no symbol computation.
 
 **Lemma (Parity of a primitive).**
 For any number field with 2 split completely let
@@ -1354,7 +1420,7 @@ and the integral comparison are written arguments.
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=148)
+problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=149)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated
@@ -1392,7 +1458,7 @@ the nonscalar count.
 | 631 | 5 | 2 | at least 40 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
-The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150)
+The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=151)
 uses the split exact sequence over the old sign to retain
 \(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
 give a representation whose first variation is in degree two
@@ -2135,8 +2201,7 @@ relative Manin symbols, checks the four pairs and verifies the
 arithmetic of \(37,9421,14821,15053,123853,186709\) including
 all 36 degree-two residues. No simultaneous high-level symbol
 calculation, independent review or formal verification is claimed.
-The exact degree for the unprojected product beyond the lower
-bound remains open.
+The simultaneous lift below gives the exact degree in the full block.
 
 **Corollary (The simultaneous quotient).**
 For \(t\ge2\) added
@@ -2181,6 +2246,101 @@ four pairs. This uses the proved old projections and Chebotarev.
 The dimension 12 is that of the joint quotient. Neither the length
 of the full block nor numerical probe primes at this level are
 claimed.
+
+## The least field for the whole product
+
+**Theorem (The whole product in the tower).**
+Count all \(t\) added primes over 431, including \(37\).
+Let \(F\) be cut out by the representation modulo \(\mathfrak m^3\)
+and \(B\) its maximal subextension abelian over the residual
+splitting field \(\Omega\). On the Frobenius class of \(3\) in
+\(B\), the least Galois field over this fixed input determining
+\((U_{37}+1)(T_\ell-T_3)\bmod\mathfrak m^4\) is \(F\), with
+\[
+             [F:B]=2^{\binom{t+1}{2}}.
+\]
+Every answer has equal relative natural density. After fixing
+further finite Galois data abelian over \(\Omega\), take the
+compositum, with the same relative degree. The same holds for any
+nonzero linear combination of added shifts. With a product of
+\(s\) distinct shifts, the first change in the product is in
+degree \(s+2\), with the same least field.
+
+[Theorem 7.22](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=153)
+bounds the space \(W\) of linear transposition traces by the \(t\)
+inertia parameters. Lift the Kummer cocycles simultaneously over
+the polynomial ring in the \(c_i\) truncated after degree two.
+Local obstructions vanish, and class number one permits valuation
+corrections for each monomial. Keep the actual Frobenius traces
+\(s_i\) of order at least two. Adjoin \(v_i^2=(1+v_i)s_i\) and
+twist by the product of the scalar characters \(1+c_iv_i\chi_{-q_i}\).
+The marked equations and the iterated integral comparison give a
+quotient of the simultaneous block. Its basis contains every
+\(v_S c_i c_j\) with \(i\le j\) in the expected degree. Thus
+multiplication is injective on the entire symmetric square.
+The commutator theorem gives the least field. It is the compositum
+of \(B\) with the field of any such quadratic lift before restoring
+the marks.
+
+For unrestricted good primes the least field is again \(F\),
+now over \(\mathbf Q\). With \(\sigma\) running through the three
+embeddings of the cubic into \(\Omega\), the construction gives
+\[
+ B=\Omega(\sqrt{\sigma\eta},\sqrt{\sigma x_i}:\sigma,i),\qquad
+ [F:\mathbf Q]=6\cdot 2^{3(t+1)+\binom{t+1}{2}}.
+\]
+To see the unit \(\eta\), lift it over the dual numbers, letting
+the marks solve the old quadratic equations. Its parameter
+survives in degree two. The conjugate prime classes have disjoint
+valuation supports and the three unit characters are independent
+at 2. Conversely the abelian quotient has exponent two by squaring
+the tangent matrices. The sextic field has odd class number by
+descent to the cubic with a single finite ramified prime.
+The finite flat test at 2 therefore bounds the Kummer dimension
+by three units and \(3t\) valuation bits. For minimality use
+Chebotarev to compare all translates of an element fixing a
+proposed governing field. The trace pairing passes this equality
+to matrices. The bases in the two lifts detect the quadratic
+representation and the unit character even after multiplication.
+
+At the first level \(15947\), the probes \(3,11\) are inert
+in the cubic with the same two norm symbols for \(-1,-37\).
+Their cubes therefore agree on the Kummer field. The difference
+of the lifts is a cyclic difference on each triple, so their
+classes agree in \(B\). The [symbol replay](hecke-slice-profiles/replay/check_squarefree_431.py)
+gives \(T_{11}-T_3=T_7^2\bmod\mathfrak m^3\) and
+\((U_{37}+1)(T_{11}-T_3)\) of order exactly three. Together
+with the zero difference at 3 this realises both answers.
+The checker also certifies the sextic class number seven as
+a check on the parity argument.
+
+For \(37,9421\) the whole product gives eight answers for either
+multiplier \(U_{37}+1\) or \(U_Q+1\). The joint old quotient for
+the latter sees four. The absolute degree is 24576. Both old
+projections kill the mixed inertia
+term. The distinction does not require the full block length.
+
+**Corollary (Later changes of the probe).**
+At \(431\cdot37\cdot9421\cdot12653\), for each \(d=4,5\) one
+can match Frobenius at \(3\) on the full representation modulo
+\(\mathfrak m^{d-1}\) and on any fixed finite Galois field abelian
+over \(\Omega\), while
+\((U_{37}+1)(T_\ell-T_3)\) has exact radical order \(d\).
+The multiplier stays linear.
+
+[Corollary 7.23](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=157)
+uses the moving rows \(000,001,010\). They force the inertia
+parameter at 9421 into the radical square. In the old quotient
+assign it weight two using the new mark relation at 12653.
+The commutator with a conjugate of inertia at 37, or at 9421
+itself, gives the two products. Run
+[the field check](hecke-slice-profiles/replay/check_independent_flips.py)
+as above for the nine bits. The existence of probes is by
+Chebotarev. No high-level symbol calculation enters. For general
+degree the squarefree multiplier construction allows the probe
+itself to vary already in degree two. Delaying that change to
+degree \(d-1\) with one fixed linear multiplier remains open for
+\(d\ge6\).
 
 ## Separate regular-action calculation
 

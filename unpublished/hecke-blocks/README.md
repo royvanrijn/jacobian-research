@@ -4,6 +4,40 @@
 
 ## Revision note
 
+### The least field and a multiplicity test
+
+From `b4d90fa15`, [Theorem 7.22](hecke-blocks.pdf#page=153)
+determines the least relative field for the entire cubic product
+in the tower over 431. With \(t\) added primes it has degree
+\(2^{t(t+1)/2}\) over the fixed abelian input. Each unordered
+pair of inertia parameters, including each square, contributes
+one bit. At \(37,9421\) the mixed pair separates eight answers
+where the joint old quotient for \(U_Q+1\) gave four. For unrestricted
+good primes the least field has degree 24576 over \(\mathbf Q\)
+in this example. In general the abelian base comes from all three
+conjugates of the fundamental unit and of each chosen generator.
+A product of several shifts moves the first difference to any
+degree. [Corollary 7.23](hecke-blocks.pdf#page=157) instead keeps
+the linear multiplier fixed and delays the change of the probe
+itself for degrees four and five. The arbitrary-degree version
+of this last assertion is open.
+
+[A single linear cut](hecke-blocks.pdf#page=65) bounds multiplicity
+without a presentation or Fricke freeness. It applies to the
+rank-one cubic test and to [icosahedral fields](hecke-blocks.pdf#page=157).
+Of seventeen field inputs, fourteen certify multiplicity two.
+Three have coincident dyadic supports. Ten of the fourteen
+also give a rank-eight integral comparison by Theorem 7.10.
+
+The [tower](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-least-field-for-the-whole-product)
+and [quintic](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#multiplicity-from-the-splitting-field)
+checks use field arithmetic. At the first step, [relative symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py)
+show that 3 and 11 realise both answers. The proofs use Chebotarev
+for existence of the upper-level probes. For expert review, check
+the simultaneous corrections at the added primes, the weight
+filtration for 12653 and the passage from the odd projective
+lift to weight one in characteristic two.
+
 ### One comparison theorem and two defect calculations
 
 From `64bdbbea0`, [Theorem A](hecke-blocks.pdf#page=38) separates
@@ -14,10 +48,10 @@ degree at a time. This gives the chain test in §7.12 and also covers
 the square-zero calculation at norm 40289. The arithmetic work in
 each application supplies the marked map, equations and lower bound.
 
-* [At norm 40289](hecke-blocks.pdf#page=136), dividing five products
+* [At norm 40289](hecke-blocks.pdf#page=137), dividing five products
   by two identifies the integral order. The defect is four at every
   point and remains four after the allowed square-level twists.
-* [The two-sign lemma](hecke-blocks.pdf#page=158) isolates the integral
+* [The two-sign lemma](hecke-blocks.pdf#page=164) isolates the integral
   index and projection hypotheses giving the prime-depth formula.
   Neither the tangent dimension nor the special fibre determines
   these integral data.
@@ -30,9 +64,9 @@ had an isolated PDF review.
 
 ### Fourteen generators at a single prime
 
-Starting from `35fc115ac`, [§5.1.1](hecke-blocks.pdf#page=65)
+Starting from `35fc115ac`, [§5.1.1](hecke-blocks.pdf#page=66)
 gives a residue matrix whose maximum rank is the cubic 2-class
-rank. The [example on page 66](hecke-blocks.pdf#page=66)
+rank. The [example on page 67](hecke-blocks.pdf#page=67)
 proves that a prime-level block can require at least fourteen
 generators. The proof applies Theorem 5.1 directly to products
 of seventeen elements. The integer checker includes the inputs,
@@ -43,14 +77,14 @@ still requires arbitrarily large independent sets of characters.
 
 ### A second icosahedral direction
 
-Starting from `11d7a1cd5`, [Theorem 7.20](hecke-blocks.pdf#page=148)
+Starting from `11d7a1cd5`, [Theorem 7.20](hecke-blocks.pdf#page=149)
 passes the full refined integral comparison to squarefree raises
 with transvection Frobenius. The proof uses the integral
 annihilator on the old–new intersection. Check in particular
 saturation on the lower Tate lattice and the universal relation
 before applying Nakayama.
 
-[Theorem 7.21](hecke-blocks.pdf#page=150) compares two raises
+[Theorem 7.21](hecke-blocks.pdf#page=151) compares two raises
 of the same system at 212651. At 631 a second nonscalar
 direction multiplies nontrivially with \(T_5+T_5^4\) modulo the
 radical cube. At 107 the inertia parameter is already a multiple
@@ -72,7 +106,7 @@ In [Theorem 5.2](hecke-blocks.pdf#page=69) the Fricke count gives
 the length. The integral sign image and parity control the two
 entries needed to restore the sign. Check especially the division by
 two in the integral sign image. The ordinary trace difference already
-vanishes on the sign quotient. [Theorem 8.1](hecke-blocks.pdf#page=153)
+vanishes on the sign quotient. [Theorem 8.1](hecke-blocks.pdf#page=159)
 uses the extra flat lift to force a nonzero trace ideal.
 
 The [note on level 23](hecke-blocks.pdf#page=68) refers specifically
@@ -86,12 +120,12 @@ revision has had no isolated reading or external verification.
 
 ### Two nonscalar directions without Fricke freeness
 
-[Theorem 7.19](hecke-blocks.pdf#page=147) gives integral ranks 16 and
-24 at 3407 and 83591. The [ideal class test](hecke-blocks.pdf#page=144)
+[Theorem 7.19](hecke-blocks.pdf#page=148) gives integral ranks 16 and
+24 at 3407 and 83591. The [ideal class test](hecke-blocks.pdf#page=145)
 predicts that \(XY^2\) disappears in degree three. Its actual orders
 are five and seven. The [prediction at 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prediction-at-83591)
 was committed before computing the Hecke action. The orders, full
-lengths and product tables use symbols. The [multiplicity test](hecke-blocks.pdf#page=64)
+lengths and product tables use symbols. The [multiplicity test](hecke-blocks.pdf#page=65)
 only needs the cubic class rank and two local columns.
 
 Revision from `7ac3ad229`, prediction `3bc0e35ce`. Internal checks
@@ -114,10 +148,10 @@ Revision from `e2c861dc0`. The existing theorem numbers are unchanged.
   needs the socle bound to identify \(uA=uC\). In
   [Theorem 7.9](hecke-blocks.pdf#page=115) the extra trace term
   before fixing the second mark is essential.
-* [Theorem 8.1](hecke-blocks.pdf#page=153) proves nonvanishing
+* [Theorem 8.1](hecke-blocks.pdf#page=159) proves nonvanishing
   of the trace ideal on the two global flat rings. The preceding
   lemma isolates the exact space of scalar local obstructions.
-  [§8.1.1](hecke-blocks.pdf#page=156) stops on a trace computed
+  [§8.1.1](hecke-blocks.pdf#page=162) stops on a trace computed
   from the previous precision. The distribution beyond the first
   two decisions is an open question.
 
@@ -130,25 +164,25 @@ review only, with no isolated PDF reading or external verification.
 
 ### Infinite non-Gorenstein comparisons and a Wiles defect
 
-[Theorem 8.2](hecke-blocks.pdf#page=157) computes type three for
+[Theorem 8.2](hecke-blocks.pdf#page=163) computes type three for
 the full refined integral orders at prime level and in Theorem 7.9.
 The prime-level residual multiplicity on \(J_0(N)\) is exactly two.
 Infinitely many squarefree levels \(431q\) have the same absolutely
 irreducible residual system and non-Gorenstein \(R=\mathbb T\).
 The old space at these levels requires a separate multiplicity argument.
 
-[Theorem 8.3](hecke-blocks.pdf#page=160) gives the Wiles defect at
+[Theorem 8.3](hecke-blocks.pdf#page=166) gives the Wiles defect at
 every depth under Theorem 5.2. It is twice the normalised depth of
 triviality of the representation at 2. The sign ranks are
 \(r+1,r-1\) and a single divided element completes the trace order.
-At [2351](hecke-blocks.pdf#page=161) four eigenpoints have defect
+At [2351](hecke-blocks.pdf#page=167) four eigenpoints have defect
 one and two have defect two. Both occur within Fricke sign minus.
 The [field and sign checks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#two-defects-at-2351)
 were run internally, including a comparison of both lengths by
 multiplication matrices using the proved basis. No blind or external
 review of this revision has taken place.
 
-[Proposition 8.4](hecke-blocks.pdf#page=161) shows the length
+[Proposition 8.4](hecke-blocks.pdf#page=167) shows the length
 equality fails at 3407 and per ordinary refinement at 23.
 An internal symbol calculation also gives socle dimension three
 at 431, 5603 and 15947. At 23 the full shallow space has dimension
@@ -229,8 +263,8 @@ Corollary 7.15 keeps all the old translates together. For \(t\)
 added primes the joint quotient has Hilbert series
 \((1+tX)(1+X)^t\) and \(t(t-1)\) independent cubic classes.
 At 150236687 the four pairs follow from the two old projections.
-The 3431 symbol calculation is internal. Only field inputs were
-tested for the displayed tower prefix. For review check the
+The 3431 symbol calculation is internal. The simultaneous raises
+use field inputs. For review check the
 conjugation inside the Galois image, the reciprocity in both
 directions and the six-dimensional quotients at the simultaneous
 level. This edition has not had an isolated PDF review.

@@ -30,21 +30,32 @@ CASES = {
 }
 
 
+# Extra local test for the rank-eight application. Do not use any
+# homology data, even at 212651.
+PLUS = {212651, 263083, 489659, 624731, 691931, 821971, 903527, 947707, 948659, 966379}
+
+
+def completion(p, P):
+    double = [ZZ(t) for t, m in P.change_ring(GF(p)).roots() if m == 2]
+    assert len(double) == 2
+    for t in double:
+        assert P(t) % p == 0
+        hess = -2 * GF(p)(P(t) // p) / GF(p)(P.derivative(2)(t))
+        assert hess and hess.is_square() == (p in PLUS)
+
+
 def check(p):
     data, primes = CASES[p]
     P = R(data + [1])
     assert ZZ(p).is_prime() and p % 4 == 3 and P.is_irreducible()
     assert dec(pari(P).nfinit(), p) == [(1, 1), (2, 1), (2, 1)]
     assert dec(pari(P).nfinit(), 2) == [(1, 1)] * 5
+    completion(p, P)
     if p == 169019:
         K = pari(P).nfinit()
         for l, pattern in [(3, [5]), (5, [1, 1, 3]), (7, [1, 1, 3]), (11, [1, 1, 3])]:
             assert dec(K, l) == [(1, f) for f in pattern]
-        double = [ZZ(t) for t, m in P.change_ring(GF(p)).roots() if m == 2]
-        assert len(double) == 2 and pow(-p, 3, 7) == 6
-        for t in double:
-            hess = -2 * GF(p)(P(t) / p) / GF(p)(P.derivative(2)(t))
-            assert hess and not hess.is_square()
+        assert pow(-p, 3, 7) == 6
     # The five roots and an irreducible degree-15 resolvent imply
     # transitivity and order divisible by 15 in A5.
     F = resolvent(P)
@@ -98,7 +109,8 @@ def check(p):
     assert cross == (12 if p in (209939, 322403, 961643) else 9)
     if p == 169019:
         quadratic_rows(B, us, primes, cand, residue)
-    print(p, "four survivors, intersection", cross, flush=True)
+    print(p, "four survivors, intersection", cross, "completion",
+          "+p" if p in PLUS else "-p", flush=True)
 
 
 def quadratic_rows(B, units, primes, plane, residue):

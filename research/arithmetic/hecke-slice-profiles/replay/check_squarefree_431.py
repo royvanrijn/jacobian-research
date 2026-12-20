@@ -11,6 +11,7 @@ from itertools import combinations
 from check_7223_symbols import Composite
 from check_59471_symbols import (
     Manin,
+    add,
     divide,
     flat,
     mul,
@@ -23,6 +24,9 @@ from check_59471_symbols import (
 def field():
     gp = r"""
 K = nfinit(x^3-x-8);
+H = bnfinit(nfsplitting(K.pol));
+if(!bnfcertify(H) || H.no!=7 || #idealprimedec(H,37)!=3 || #idealprimedec(H,9421)!=3,error("sextic"));
+for(i=1,2,l=[3,11][i];if(kronecker(-1,l)!=-1 || kronecker(-37,l)!=-1,error("norm symbols")));
 print([K.disc,#polrootspadic(K.pol,2,70)]);
 forprime(l=3,11,print([l,vecsort(apply(a->a.f,idealprimedec(K,l)))]))
 for(i=1,2,q=[13,37][i];print([q,q%8,kronecker(431,q),vecsort(apply(a->a.f,idealprimedec(K,q)))]))
@@ -52,7 +56,7 @@ def basis(matrices):
     return keep
 
 
-def profile(ops, size, *, expected_type=None):
+def profile(ops, size, *, expected_type=None, powers=None):
     """Build the whole algebra, then take powers of its augmentation ideal."""
     for a, b in combinations(ops, 2):
         assert mul(a, b) == mul(b, a)
@@ -81,11 +85,32 @@ def profile(ops, size, *, expected_type=None):
         assert socle == expected_type
     hilbert = []
     while algebra:
+        if powers is not None:
+            powers.append(algebra)
         smaller = basis(times_generators(algebra))
         assert len(smaller) < len(algebra)
         hilbert.append(len(algebra) - len(smaller))
         algebra = smaller
     return hilbert
+
+
+def probe_15947(matrices, powers):
+    """Test the two possible cubic answers at the first step of the tower."""
+    assert [len(S) for S in powers] == [24, 23, 19, 13, 7, 2]
+
+    def inside(x, i):
+        S = powers[i]
+        return len(basis(S + [x])) == len(S)
+
+    w = matrices[37]
+    d = add(matrices[11], matrices[3])
+    square = mul(matrices[7], matrices[7])
+    assert inside(d, 2) and not inside(d, 3)
+    assert inside(add(d, square), 3)
+    product = mul(w, d)
+    assert inside(product, 3) and not inside(product, 4)
+    assert inside(add(product, mul(w, square)), 4)
+    print("15947: T11-T3 = T7^2 in degree two, (U37+1)(T11-T3) nonzero in degree three")
 
 
 def calculate(q):
@@ -104,7 +129,10 @@ def calculate(q):
     for l in [7, 2, 11, q] if q else [7, 2, 11, 13, 37]:
         a = restrict(M.hecke(l), selected)
         matrices[l] = shift(a) if l in (2, 11, q) else a
-    hilbert = profile(list(matrices.values()), len(selected), expected_type=3)
+    powers = [] if q == 37 else None
+    hilbert = profile(list(matrices.values()), len(selected), expected_type=3, powers=powers)
+    if q == 37:
+        probe_15947(matrices, powers)
     if not q:
         assert matrices[13] == matrices[37] and any(matrices[13])
     a = matrices[3]

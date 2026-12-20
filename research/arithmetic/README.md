@@ -2627,6 +2627,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reconstruction and Wiles defect | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A cyclic trace order with two signs | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The integral order at norm 40289 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The whole product in the tower | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Later changes of the probe | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A dyadic bound on multiplicity | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| An icosahedral multiplicity test | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Seventeen prime levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
