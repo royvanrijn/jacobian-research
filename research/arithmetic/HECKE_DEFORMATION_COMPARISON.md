@@ -307,6 +307,25 @@ is \(3\bmod4\) and satisfies \((59/17)=1\).
 Deleting the third residue predicts length 16 at 33983 and
 \((T_{59}+1)^2=0\). This prediction precedes the symbol calculation.
 
+## Prediction at 97079
+
+Take \(p=503,\ q=193,\ a=3\). In \(K\) given by
+\(y^3-13y-20=0\) the generator \(x=5y^2-11y-43\) has residues
+\(1,7,1\) in the order \(3,1,5\) of the norm minus one unit
+\(-8y^2+14y+83\). The cubic norm test gives zero. At both
+nonexceptional places the two components have residues \(3,5\)
+and the correction at the quadratic prime is trivial.
+
+In the normal closure put the exceptional conjugate \(x_1\) first.
+For a solution of \(C^2-x_3 H^2=x_2\) the valuation corrections
+are even. Both components have residue 3 at each place with
+\(x_1\) exceptional. The norm cochain reads zero on the
+Frobenius square at the prime dividing \(x_1\). This predicts a
+nonzero fourth lower coefficient. The field-only prediction,
+before computing the upper modular symbols, is **exact length 28**
+and \((T_3+1)^2\) outside the radical cube. The predicted first
+vanishing power in the pure coefficient ring is the fifth.
+
 ## Distribution at a repeated root
 
 **Theorem (Distribution at a repeated root).**
