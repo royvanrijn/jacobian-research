@@ -183,17 +183,13 @@ action detects the full block. Its trace subalgebra has dimension 20.
 The [stored table](HECKE_DYADIC_CLASS.md#comparison-of-the-three-tables)
 informed the choice of relations but is not an input of this checker.
 
-The lower bound and survival of the named cube have a separate
-arithmetic proof in the same section. In genus degree zero write
-\(B\) for the trace part. The sign quotients and the action of
-the 233 sign on Fricke homology give \(\dim B/vB\ge5\).
-If \((q+v)^3=0\), this quotient has length five, and the two
-products \(uvq,vq^2\) must be independent. The
-[norm over the cubic field](hecke-slice-profiles/replay/check_raised_depth.py)
-forces the coefficient of \(q(q+v)\) in the adjusted lower
-entry. The ordered equations would put both products on one line.
-This proof uses no measured dimension or product. The example
-was known before the argument.
+The lower bound and survival of the named cube use those symbols.
+The [cubic product check](#a-zero-square-and-a-surviving-cubic-at-7223)
+exhibits the obstruction to an earlier arithmetic argument.
+For the genus character of 233 the two shifts \(u,v\) cannot
+both lie in the invariant algebra. In particular one cannot use
+both sign quotients there as if they were quotients of the full
+block by invariant elements. The field-only lower bound is open.
 
 For the other direction the trace presentation is homogeneous for
 weights \(1,2,2\) on \(Y,u,v\). It has no relations below weight
@@ -1066,6 +1062,360 @@ classes. The checker recovers all 2, 8 and 64 arrays through heights
 prime 2657, and checks the product counts, parity test and binary ranks for
 \(2\le d\le6\). These are field and algebra checks using transport.
 They do not compute the upper-level Hecke action independently.
+
+## The first difference with the tangent data fixed
+
+In the twist tower, multiplication identifies
+\(\bigwedge^2(\mathfrak m/\mathfrak m^2)\) with
+\(\mathfrak m^2/\mathfrak m^3\). The named linear terms therefore
+fix all quadratic products in that quotient. In the fixed twist
+coordinates they even recover the full group elements. To see new
+information we change the arithmetic setting and look one degree
+deeper. All the marks below are **good-prime** operators
+\(D_\ell=T_\ell-1\) at primes with residual trace one.
+
+Here is the same test at two prime levels. Write
+\(X=D_{79}\) and \(Y=D_{163}\) in each block. Then
+\[
+\begin{array}{c|c|c|c}
+ N & \dim A & Y\bmod\mathfrak m^2 & XY\\ \hline
+ 5791  &8& X & X^2+X^3\\
+ 59471 &8& X & X^2
+\end{array}
+\qquad X^3\ne0,\quad\mathfrak m^4=0 .
+\]
+In both rings \(X\) can be used as the parameter in Theorem 5.2.
+Thus the unmarked isomorphism can match \(X\) and the Fricke
+shift exactly. It can match \(Y\) to first order. No isomorphism
+can match both marks exactly. The distinction comes from a
+commutator over the residual splitting field. We first give a
+smaller calculation where a square actually vanishes.
+
+### A zero square and a surviving cubic at 7223
+
+**Proposition (A class-group test for cubic products at 7223).**
+
+Use the [block at 7223](#integral-comparison-at-7223), writing
+\(u=U_{31}+1,\ v=U_{233}+1,\ Z=T_3+1,\ q=Z^2\).
+Use primes \(\ell\nmid 2N\) inert in the cubic,
+\(\ell\equiv3\bmod4\), with \((233/\ell)=1\).
+In the cyclic 2-class group of \(\mathbb Q(\sqrt{-7223})\)
+write the class of either prime above \(\ell\) as the
+\(2b_\ell\)-th power of a generator, \(b_\ell\in\mathbb F_2\).
+Then
+\[
+ D_\ell\equiv u\bmod\mathfrak m^2,\qquad
+ D_sD_t\equiv (b_s+b_t)uZ^2\bmod\mathfrak m^4,\qquad
+ uZ^2\notin\mathfrak m^4 .
+\]
+In particular \(D_{19}^2=0\) but \(D_{19}D_7\) has order three.
+
+**Proof.** An inert cubic prime has residual three-cycle, so
+splits in the quadratic field. Its class is even by the genus
+character of 233. In the row coordinates \((-1,\eta,233)\) of
+Theorem 6.7 its row is \((1,1,0)\), that of \(u\). Indeed the
+unit has norm \(-1\), and taking the residue norm computes its
+square bit. The symbol calculation also gives the exact identity
+\[
+ D_{19}=u+(1+u)Z^4+(1+Z)vZ^4 .
+\]
+This rules out placing **both** \(u,v\) in genus degree zero.
+Indeed \(D_{19}\) has degree zero and \(1+Z\) has degree one,
+so the last summand would be a nonzero component of degree one.
+
+Instead take the difference \(D_\ell-D_{19}\) in the square
+of the trace radical \(\mathfrak n\). It is a combination of
+\(q,uv,Zu,Zv\) modulo \(\mathfrak n^3\). The genus derivation
+of §3.3 kills the difference, sends \(Z\) to \(1+Z\) and has
+zero residue on \(u,v\) by their class images. Applying it
+modulo \(\mathfrak n^2\) eliminates \(Zu,Zv\), since \(u,v\)
+are independent to first order. The identity above now gives
+\[
+ D_\ell\equiv u+a_\ell q+c_\ell uv\bmod\mathfrak m^3.
+\]
+In the dihedral class quotient \(u,v\) both map to \(q\).
+The trace of a split prime in the quadratic field is the sum
+of the two inverse character values with their class factors.
+For these probes the odd character values add to one and the
+two class factors coincide. The class of 3 generates the cyclic
+group of order four, and squaring its trace gives the involution
+\(1+q\). Thus \(D_\ell\) maps to \(b_\ell q\), forcing
+\(a_\ell=1+b_\ell\) since \(q\) survives modulo the cube there.
+Multiplying proves the formula using \(u^2=0\).
+
+For clarity, the degree-three monomials are spanned by
+\(Z^3,uZ^2,vZ^2,uvZ,(T_2+1)Z^2\) by the displayed relations
+at 7223. All five are independent by the radical dimensions
+14 and 9 there. The class exponents at \(7,19,107\) are
+\(0,2,0\bmod4\). The exact identity for \(D_{19}\) gives square zero
+since \(u^2=v^2=0\) and \(Z^6=0\). The separate symbol check
+gives \(D_{19}D_7=u(Z^2+Z^4)\).
+
+### A nonabelian test at prime level
+
+**Theorem (Cubic products from an unramified cyclic extension of an octic field).**
+
+Take the hypotheses of [Theorem 5.2](../../unpublished/hecke-blocks/main.tex)
+with unit pattern \(117\). Thus \(K\) has negative prime
+discriminant \(-N\), odd class number and complete splitting at 2.
+Let \(\Omega\) be its normal closure, \(k_0=\mathbb Q(\sqrt{-N})\),
+and \(\eta_i\) the conjugates of the fundamental unit of norm
+\(-1\). Take as probes the good odd primes inert in \(K\)
+and congruent to 3 modulo 4. Set
+\[
+ A_1=\sum_i(-\eta_i),\quad A_2=\sum_i(-\eta_i)^{-1},\qquad
+ f(z)=z^4-2A_1z^2-8z+A_1^2-4A_2,\qquad M=k_0[z]/(f).
+\]
+There is a largest finite Galois field \(F/\mathbb Q\) containing
+\(\Omega(i)\), unramified over \(\Omega(i)\), for which
+\(P=\operatorname{Gal}(F/\Omega)\) is a 2-group and
+\([P,P]\) is central in \(\operatorname{Gal}(F/\mathbb Q)\).
+It has degree 96 over \(\mathbb Q\), with
+\[
+ \operatorname{Gal}(F/\Omega(i))\simeq Q_8,\qquad
+ \operatorname{Gal}(F/M)\simeq C_{12}.
+\]
+The latter extension is unramified as well.
+
+For a probe \(\ell\) take the Artin class in \(F/M\) of
+either degree-one prime of \(M\) above it, up to inversion.
+There are two possibilities, denoted by \(c_\ell\) without
+choosing an order. For probes \(s,t\),
+\[
+ D_s\equiv D_t\not\equiv0\bmod\mathfrak m^2,\qquad
+ D_sD_t\equiv D_s^2+[c_s\ne c_t]\,D_s^3\bmod\mathfrak m^4,
+ \qquad D_s^3\notin\mathfrak m^4 .
+\]
+Each possibility occurs with relative density one half.
+In the model where a finite Galois field over \(\mathbb Q\)
+supplies a Frobenius conjugacy class for each probe, \(F\) is
+the least such field deciding equality of the two readings.
+Even adjoining arbitrary finite abelian data over \(\Omega\)
+to the first-order representation cannot decide this equality.
+
+### Proof of the prime-level test
+
+**The coefficient that matters.** We specify the inputs from
+the proof of Theorem 5.2. In its notation \(r\ge4\), and
+\[
+ C=\mathbb F_2[u,x]/(u^2,ux^{r-1},x^r),\qquad
+ A=C\oplus\mathbb F_2 z_0,\qquad z_0\mathfrak m=0,
+ \qquad u=1+U_N .
+\]
+Write \(\xi\) for the additive character of \(\mathbb Q(i)\).
+The proof under “Removing the level sign” gives a trace subring
+\(C'\) of embedding dimension one for
+\(R(g)=(1+u\xi(g))\rho(g)\), mapping onto \(C/uC\).
+Its tangent is the class of \(\eta\). At each probe the moving
+orbit has length three, and the residue norm \(-1\) is a nonsquare.
+Consequently \(y=\operatorname{tr}R(\operatorname{Frob}_s)-1\)
+generates the radical of \(C'\) for any fixed probe \(s\).
+Write the analogous shift at \(t\) as \(y+\beta_t y^2\bmod y^3\).
+For \(X=D_s\) one has \(X=u+(1+u)y\), \(X^2=y^2\), and
+\[
+ D_t-X\equiv\beta_t X^2\bmod\mathfrak m^3 .
+\]
+Here \(X\) complements \(u\), so \(X^3\) survives in degree
+three by the normal form. It remains to identify \(\beta_t\).
+The computation can now be made modulo \(u,y^3\). Removing the
+sign first is what controls a possible \(uy\) term upstairs.
+
+**The three involutions.** Initially define \(F\) by the image
+of \(R\) modulo \((u,y^3)\), and let \(G=\operatorname{Gal}(F/\mathbb Q)\).
+We will characterise this field without using Hecke operators.
+The proof of Theorem 5.2 under “Three inertia involutions”
+shows that \(\Omega\) has odd class number and that the image
+of \(G_\Omega\) modulo \(u\) is generated by three conjugate
+dyadic inertia involutions. In the present quotient these have the form
+\[
+ S_j=I+y n_j+O(y^2),\qquad
+ n_1=e_{12},\quad n_2=e_{21},\quad
+ n_3=\begin{pmatrix}1&1\\1&1\end{pmatrix}.
+\]
+Indeed the dyadic inertia term for pattern 117 is a single
+nonzero nilpotent. Conjugation by a lift of order three cycles
+the three such matrices. Their linear independence gives all
+three unit characters of the totally imaginary sextic, the
+maximum by odd class number and the unit theorem. The local
+unit restriction on binary characters is proved in the same
+argument in §5.2.
+
+For distinct indices direct multiplication gives
+\[
+ [S_j,S_k]=I+y^2(n_jn_k+n_kn_j)=I+y^2I=:z .
+\]
+This is central in \(G\). Collection of words gives at most
+16 elements of \(P\), and the eight linear coefficients together
+with \(z\ne1\) give exactly 16. Thus \(|G|=96\).
+An element commutes with every \(S_j\) precisely when its three
+linear coordinates agree. Hence \(Z=Z(P)\) is cyclic of order
+four, generated by \(S_1S_2S_3\) whose square is \(z\).
+The three linear coordinates on \(G_\Omega\) are the Kummer
+characters of the \(\eta_i\) by the row construction of §3.1.
+Their sum is \(\xi\), so \(F\) contains \(\Omega(i)\).
+The even words form the quaternion group, since the two products
+\(S_1S_2,S_2S_3\) both square to \(z\) and have commutator \(z\).
+
+**Ramification and maximality.** Over \(\Omega\) inertia at \(N\)
+is trivial because the lift and the residual transvection both
+have order two. Away from \(2N\) the representation is unramified.
+At 2 the image of inertia meets \(Z\) trivially. Indeed an
+intersection would contain \(z\). Lift a putative inertia element
+mapping to \(z\) back to \(C/uC\). Its difference from the identity
+times that of \(S_j\) at the same place would have leading term
+\(y^3 n_j\ne0\), contradicting the ordered identity for two inertia
+elements. We may choose a conjugate of the original inertia
+generator at any dyadic place. The first coefficient on inertia
+at that place is a single \(n_j\) times \(\xi\), since the units
+have residues \(1,1,7\) and 2 splits completely. The kernel of
+the first coefficient on \(P\) is \(\langle z\rangle\).
+Thus inertia has order two and \(F/\Omega(i)\) is unramified.
+
+To see maximality take the compositum with any field in the
+asserted class. It still has central commutator over \(\Omega\)
+and is unramified over \(\Omega(i)\). Every quadratic subfield
+over \(\Omega\) is a unit class. Away from two this follows from
+unramifiedness. At two the inertia character is zero or that of
+\(-1\), so the local valuation is even. Now use odd class number
+of \(\Omega\). There are at most three independent characters.
+Lifts of the three conjugate inertia elements therefore generate
+the relative 2-group, since they are independent on the known
+quotient and any proper subgroup lies in an index-two subgroup.
+They remain involutions, cycled by a lift of order three obtained
+by powering a lift of a three-cycle. Their three commutators agree
+by centrality in the full group and have order at most two.
+The same bound of 16 leaves no enlargement.
+
+**Passing to degree eight.** Set \(L=F^Z\). In the three Kummer
+coordinates the preimage of \(Z\) is the common kernel of the
+pairwise sums. Since \(\prod\eta_i=-1\), this means
+\[
+ L=\Omega(\sqrt{-\eta_1},\sqrt{-\eta_2},\sqrt{-\eta_3}).
+\]
+Choose the square roots with product one. The four signed sums
+with an even number of minus signs have polynomial \(f\) by
+expansion. The three nontrivial sign changes act freely on these
+sums, since the conjugates of the nonrational unit are distinct.
+The sums recover the roots by pairwise addition and division by
+two. Squaring the recovered roots gives the negatives of the
+conjugates of the unit.
+Thus \(L\) is the splitting field and its group of order 24 acts
+as \(S_4\). The quadratic field \(k_0\) cuts out \(A_4\).
+The stabiliser of a root inside \(A_4\) has order three, so \(M\)
+is a field of degree eight. Its subgroup \(H\) in \(G\) is the
+preimage of this order-three subgroup. It is the product of \(Z\)
+with a group of order three, since an order-three element acts
+trivially on \(C_4\). Hence \(H\simeq C_{12}\). At two inertia
+meets \(H\) trivially by \(H\cap P=Z\). At \(N\) it already
+maps faithfully to the quadratic field. This proves that \(F/M\)
+is unramified, including at infinity.
+
+**Reading the product.** A probe projects to a three-cycle in
+\(S_4\), fixing one quartic root, and splits in \(k_0\).
+It has two degree-one primes in \(M\). Choosing one amounts to
+conjugating its Frobenius into \(H\). There the order-three
+component is nonidentity and the \(Z\)-component is an odd power
+of a generator since \(\xi=1\). These are the four generators of
+\(H\). Inversion preserves trace by determinant one. Multiplying
+by \(z=I+y^2 I\) exchanges the two inverse pairs and adds \(y^2\)
+to the trace because the residual trace is one. Thus the two
+pairs give different traces, which also proves independence of
+the choice of degree-one prime. Equality of inverse pairs is
+exactly equality of the coefficient of \(y^2\). This proves the
+formula. Multiplication by \(z\) exchanges the two sets of
+conjugacy classes, giving equal relative density by Chebotarev.
+
+The same calculation proves the information bound. Lift \(z\)
+to an actual commutator of two elements of \(G_\Omega\).
+Multiplying a probe Frobenius by this commutator preserves any
+finite abelian readings over \(\Omega\) (take the compositum
+of their conjugates) and the full representation modulo
+\(\mathfrak m^2\), yet switches the answer against a fixed probe.
+Chebotarev realises both choices. For leastness let \(E/\mathbb Q\)
+be finite Galois and suppose its conjugacy classes suffice.
+If \(F\not\subseteq E\), the nontrivial normal subgroup
+\(\operatorname{Gal}(F/(F\cap E))\) contains \(z\). Indeed, if
+its intersection with \(P\) is nontrivial, that intersection
+meets the cyclic centre of the 2-group \(P\) nontrivially by
+the class equation. Otherwise it centralises \(P\), impossible
+since \(S_3\) acts faithfully on the three linear coordinates.
+We can therefore lift \(z\) fixing \(E\) and repeat the same
+contradiction. Conversely the trace calculation uses only \(F\).
+
+### Computing the reading and checking the predictions
+
+By [Artin reciprocity](sources/milne-cft403.pdf) (Milne,
+Theorems 0.4 and 0.8), the reading factors through
+\(\mathrm{Cl}(M)/12\mathrm{Cl}(M)\). In particular a twelfth-power
+relation between two prime classes, up to inversion, suffices to
+prove equality. Its failure alone need not prove inequality.
+When the quotient has order twelve it gives the exact test.
+
+At 5791 use \(y^3-y^2-6y+32\) and \(\eta=3y^2-y-39\).
+The quartic is \(z^4-158z^2-8z-2651\). The certified octic
+class group is cyclic of order 132. With one choice of generator
+the two classes modulo 12 are as follows. Changing the generator
+can interchange the rows.
+
+| Class up to inversion | Probes |
+| --- | --- |
+| \(\{1,11\}\) | 43, 163, 307 |
+| \(\{5,7\}\) | 19, 79, 179 |
+
+At 59471 use \(y^3-y^2+26y-88\) and the unit of
+[the field certificate](hecke-slice-profiles/replay/check_59471_field.py).
+A reduced quartic is \(z^4-19z^2-32z+4\). For suitable primes
+\(P_{79},P_{163}\) of degree one the checker constructs a
+fractional ideal \(J\) and a principal generator \(a\) and checks
+\(P_{79}/P_{163}=(a)J^{12}\) by exact ideal arithmetic.
+The tentative class group only guides this search. No assertion
+about its full order is needed. This proves equality here and,
+with the other row calculation, proves the opening table.
+
+The roles of the two computations are distinct. The known
+normal forms supply the algebra, the fields predict the products,
+and separate modular symbols check the actions. At 5791, after
+the controls 19 and 43, the prediction for 179 and 307 was
+fixed in Git revision `96daf38ff265a09f3866f231c9c6e908a95d27b4`
+before their symbol test. With \(x=T_3\), the row basis
+\((-1,\eta)\) gives \(u=(1,0)\), \(x=(0,1)\) and
+\(D_{43}\equiv u+x\bmod\mathfrak m^2\), using the unit
+checks of §5.2. Hence \(D_{43}^2=x^2\) and
+\(D_{43}^3=x^3+ux^2\), giving
+\[
+ D_{43}D_{179}=x^2+x^3+ux^2,\qquad D_{43}D_{307}=x^2 .
+\]
+The 5791 products at 79 and 163 were already known when
+`10d79d8e64e6b1cc6d878a67b979f6027ed67ca1` fixed the
+prediction at 59471. These were fresh operator tests in known
+blocks. The 7223 example was found retrospectively.
+
+From this directory run the two modes of the
+[checker](hecke-slice-profiles/replay/check_cubic_marks.py)
+with Python 3.12 and PARI/GP 2.15.4.
+
+```sh
+python3 hecke-slice-profiles/replay/check_cubic_marks.py
+python3 hecke-slice-profiles/replay/check_cubic_marks.py --symbols
+```
+
+The second mode uses the integral plus-symbol cuts of Appendix B
+at 5791, checking the path lattice, dimensions \(17,9,8\) and
+eight independent operators. It uses the relative Manin symbols
+of Appendix B at 59471 and Theorem 6.7 at 7223, with the same
+faithfulness arguments. At 59471 both shifts equal \(D_3\) and
+its cube has binary rank four. At 7223 it computes radical powers
+as spans of operators. The computations are internal checks.
+
+For comparison, [Nicolas and Serre, p. 5, remark 1](https://arxiv.org/abs/1204.1039)
+give Frobenian formulas for fixed coefficients of level-one
+Hecke operators, including dihedral fields for two quadratic
+coefficients. The calculation here concerns a cubic difference
+in a pair of marked operators and identifies the least field for
+the specified test. [Lemmermeyer, Theorem 1](https://arxiv.org/abs/1310.6606)
+treats normal unramified quaternion extensions of quadratic fields.
+Here the base of the unramified quaternion extension is
+\(\Omega(i)\), of degree twelve.
 
 ## Separate regular-action calculation
 

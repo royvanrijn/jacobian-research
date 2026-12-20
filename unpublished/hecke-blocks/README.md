@@ -33,7 +33,9 @@ The first page distinguishes the two blocks at 354871 by the number of quadratic
 
 The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
-The squarefree comparison revision starts at `f1b8cc807`. Section 3.5 identifies the tame data on Artinian rings. Section 6.7 proves the integral comparison at 7223, including the case of a nonzero kernel cube. The lower bound and cube survival follow from the signs and a relative norm. The full presentation and low-weight transfer still use modular symbols. The prime-level test in §5.2 instead obtains length ten at 10487 from field arithmetic. This level was selected from a known table.
+The squarefree comparison revision starts at `f1b8cc807`. Section 3.5 identifies the tame data on Artinian rings. Section 6.7 proves the integral comparison at 7223, including the case of a nonzero kernel cube. The presentation, lower bound and survival of the kernel cube use modular symbols. The formula for T19 in §6.7 rules out treating both tame shifts as genus invariants. The separate lower bound from sign quotients and a relative norm is withdrawn. The prime-level test in §5.2 instead obtains length ten at 10487 from field arithmetic. This level was selected from a known table.
+
+Section 5.4 gives a field test for the first cubic difference at two good operators. The probes 79 and 163 agree to first order at 5791 and 59471, but the product agrees with the square only at 59471. Review the proof that inertia misses the cyclic centre and that the octic Artin classes up to inversion detect the two traces. The [research note](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-first-difference-with-the-tangent-data-fixed) records the prediction revisions. The second octic ideal relation is verified directly. The full class group there is not required. The symbol runs are internal. No isolated review of this revision has taken place.
 
 At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
 
@@ -163,6 +165,8 @@ cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
 python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
+python3 replay/check_cubic_marks.py
+python3 replay/check_cubic_marks.py --symbols
 python3 replay/check_raised_depth.py
 sage -python replay/check_deep_symbols.py
 sage -python replay/check_354871_symbols.py

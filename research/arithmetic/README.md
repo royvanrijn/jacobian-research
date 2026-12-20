@@ -2599,6 +2599,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral A5 comparisons with a variable ordinary unit | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral Hilbert comparison at norm 40289 and quadratic twists | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | How much information do marked products carry in a twist tower? | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A zero square and a nonzero cubic product at 7223 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A nonabelian field test for cubic Hecke products with fixed linear terms | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

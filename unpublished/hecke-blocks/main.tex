@@ -350,8 +350,8 @@ radical cube. Theorem~\ref{th:raised431} gives the densities
 and an exact stopping test. At \(97079\) two norms predict
 length \(28\) before the symbol calculation.
 
-At \(7223\) arithmetic forces \(J^3\ne0\) and symbols supply
-the presentation for the integral comparison
+At \(7223\) modular symbols give \(J^3\ne0\) and the
+presentation used for the integral comparison
 (Section~\ref{sec:7223}). For \(A_5\), Theorem~\ref{th:icosa}
 reduces the refined integral comparison to detecting one
 infinitesimal change of the ordinary unit. It applies at
@@ -383,6 +383,9 @@ shows that length determines the unmarked algebra by comparing
 even and odd words in inertia. Pattern \(557\) forces length six.
 Norms certify
 length eight at \(5791,59471\) and ten at \(10487\).
+At the two length-eight levels \(T_{79}-1,T_{163}-1\) have
+equal linear terms. Theorem~\ref{th:markedcubic} distinguishes
+their products in degree three by ideal classes in octic fields.
 \item \emph{When do different characters give the same algebra?}
 Characters of orders three and five at \(12599\) and \(6527\)
 respectively give blocks that
@@ -5187,6 +5190,195 @@ table at \(13823\) shows that the corresponding mod-2 direction
 can occur even when the lift needs higher level. Determining
 the remaining directions and their products in general is open.
 
+\Needspace{12\baselineskip}
+\subsection{Two good primes with the same linear term}\label{sec:markedcubic}
+
+Return to prime level, where length determines the unmarked
+algebra. Fix \emph{the same two operators} \(X=T_{79}-1\),
+\(Y=T_{163}-1\) at two of the length-eight levels. We will prove
+\[
+\begin{array}{c|c|c}
+ N & Y\bmod\m^2 & XY\\ \hline
+ 5791 & X & X^2+X^3\\
+ 59471 & X & X^2
+\end{array}
+\qquad X^3\ne0,\quad\m^4=0 .
+\]
+In each algebra \(X\) can be taken as parameter alongside the
+Fricke shift. The isomorphism identifying those parameters
+matches both named operators to first order. The displayed
+products rule out any isomorphism identifying both exactly.
+
+\begin{theorem}[A cubic product from an octic field]\label{th:markedcubic}
+Assume the hypotheses of Theorem~\ref{th:primenormal} with
+unit pattern \(117\). Write \(\Omega\) for the normal closure of
+\(K\), \(k_0=\Q(\sqrt{-N})\), and \(\eta_j\) for the conjugates
+of the fundamental unit of norm \(-1\). Put
+\[
+ A_1=-\sum_j\eta_j,\qquad A_2=-\sum_j\eta_j^{-1},\qquad
+ M=k_0[z]/(z^4-2A_1z^2-8z+A_1^2-4A_2).
+\]
+There is a largest finite Galois field \(F/\Q\) containing
+\(\Omega(i)\), unramified over \(\Omega(i)\), such that
+\(P=\Gal(F/\Omega)\) is a \(2\)-group with \([P,P]\)
+central in \(\Gal(F/\Q)\). It has degree \(96\), with
+\[
+ \Gal(F/\Omega(i))\simeq Q_8,\qquad
+ \Gal(F/M)\simeq C_{12}.
+\]
+The latter extension is also unramified.
+
+For good primes \(\ell\equiv3\bmod4\) inert in \(K\), put
+\(D_\ell=T_\ell-1\). Let \(c_\ell\) be the Artin class in
+\(F/M\) of either degree-one prime of \(M\) over \(\ell\),
+up to inversion. For any two such primes \(s,t\),
+\[
+ D_s\equiv D_t\not\equiv0\bmod\m^2,\qquad
+ D_sD_t\equiv D_s^2+[c_s\ne c_t]D_s^3\bmod\m^4,\qquad
+ D_s^3\notin\m^4 .
+\]
+The two possible readings occur equally often in relative density.
+Among finite Galois fields over \(\Q\) whose Frobenius conjugacy
+classes decide equality of these readings, \(F\) is least by
+inclusion.
+\end{theorem}
+
+\begin{proof}
+\emph{Which coefficient?}
+Keep the sign \(u\), the twist \(R=(1+u\xi)\rho\) and its trace
+ring \(C'\) from the proof of Theorem~\ref{th:primenormal}.
+Thus \(\xi\) is the character of \(\Q(i)\), \(r\ge4\), and
+\(C'\) has embedding dimension one with tangent \(\eta\).
+The residue norm of \(\eta\) at each of our primes is \(-1\),
+a nonsquare. By the row rule \(y=\Tr R(\operatorname{Frob}_s)-1\)
+generates the radical of \(C'\). The analogous shift at \(t\)
+is \(y+\beta_t y^2\bmod y^3\).
+Restoring the sign gives
+\[
+ D_s=u+(1+u)y,\qquad D_s^2=y^2,\qquad
+ D_t-D_s\equiv\beta_t D_s^2\bmod\m^3.
+\]
+Thus \(D_s\) complements \(u\), and its cube survives by the
+normal form. We can compute \(\beta_t\) modulo \((u,y^3)\).
+Removing the sign first took care of a possible mixed term \(uy\).
+
+\emph{The field of the second coefficient.}
+Define \(F\) initially by the image of \(R\) modulo \((u,y^3)\).
+We will identify it intrinsically. In the proof of
+Theorem~\ref{th:primenormal} we showed that \(\Omega\) has odd
+class number and three conjugate dyadic inertia involutions
+generate the image over \(\Omega\). Here these involutions are
+\(S_j=I+y n_j+O(y^2)\), where the \(n_j\) are the three
+nonzero square-zero binary matrices of size two. For \(j\ne k\)
+\[
+ [S_j,S_k]=I+y^2(n_jn_k+n_kn_j)=I+y^2I=:z_* .
+\]
+This is central in the full group. Collecting words gives
+at most sixteen elements of \(P\). The eight distinct linear
+coefficients and \(z_*\ne1\) give equality. An element commutes
+with every generator exactly when its three linear coordinates
+agree. Thus \(Z=Z(P)\) is cyclic of order four, generated by
+\(S_1S_2S_3\) whose square is \(z_*\). The three coordinates
+on \(G_\Omega\) are the Kummer characters of the \(\eta_j\).
+Their sum is \(\xi\), so \(F\) contains \(\Omega(i)\). The even
+words form \(Q_8\), since \(S_1S_2,S_2S_3\) both square to \(z_*\)
+and have commutator \(z_*\).
+
+At \(N\) inertia already has order two in the residual image
+and the lift still has order two. Away from \(2N\) there is no
+ramification. At two the inertia image meets \(Z\) trivially.
+Otherwise lift an inertia element giving \(z_*\) back to \(C/uC\).
+Its difference from the identity times the corresponding
+difference for a generator at that place would have leading
+term \(y^3 n_j\ne0\), contradicting the ordered identity for two
+inertia elements. The linear coefficient there is a single
+\(n_j\) times \(\xi\), by the three unit residues \(1,1,7\).
+Its kernel on \(P\) is \(\langle z_*\rangle\). Hence inertia has
+order two and \(F/\Omega(i)\) is unramified.
+
+Take the compositum with any field of the stated kind.
+The relative commutators over \(\Omega\) are still central,
+and the compositum is unramified over \(\Omega(i)\).
+Every quadratic character over \(\Omega\) in this compositum
+comes from a unit. Indeed its dyadic inertia is trivial or
+that of \(-1\), giving even valuations there as well as at odd
+places. Use odd class number of \(\Omega\).
+There are at most three independent characters by signature
+\((0,3)\). Thus lifts of the three inertia generators still
+generate the relative \(2\)-group. They are independent on the
+known quotient and every proper subgroup lies in one of index
+two. Choose them cyclically conjugate by a lift of order three,
+obtained by powering a lift of a three-cycle. They remain
+involutions and their commutators agree by centrality and have
+order at most two. The same bound of sixteen proves maximality.
+
+\emph{The octic field.}
+The common kernel of the pairwise sums of the three Kummer
+coordinates gives
+\[
+ F^Z=\Omega(\sqrt{-\eta_1},\sqrt{-\eta_2},\sqrt{-\eta_3}).
+\]
+Choose the roots with product one. Their four signed sums with
+an even number of minus signs have the quartic in the statement
+as polynomial. They are distinct since the \(\eta_j\) are
+distinct, and recover the roots by pairwise addition and division
+by two. Thus \(F^Z\) is the splitting field. Its group of order
+24 is \(S_4\), with \(A_4\) fixing \(k_0\).
+The stabiliser of a root in \(A_4\) has order three, so \(M\)
+has degree eight. Its subgroup \(H\) in the full group is the
+preimage of this order-three subgroup. It is cyclic of order
+twelve since an order-three lift centralises \(Z\).
+Inertia at two meets \(H\) trivially by \(H\cap P=Z\). Inertia
+at \(N\) already acts faithfully on \(k_0\). Thus \(F/M\)
+is unramified.
+
+\emph{The two readings.}
+Each probe projects to a three-cycle in \(S_4\), fixing one
+quartic root, and splits in \(k_0\). Hence there are two primes
+of degree one in \(M\). Choosing one conjugates Frobenius into
+\(H\). Its order-three component is nontrivial and its \(Z\)
+component generates \(Z\) since \(\xi=1\). These are the four
+generators of \(H\). Inversion preserves trace by determinant
+one. Multiplication by \(z_*\) exchanges the two inverse pairs
+and adds \(y^2\) to the trace. Thus either choice gives the
+same inverse pair, and \(\beta_t=[c_s\ne c_t]\).
+Multiplication by \(z_*\) exchanges the two sets of conjugacy
+classes, giving equal densities by Chebotarev.
+
+Finally every nontrivial normal subgroup of \(\Gal(F/\Q)\)
+contains \(z_*\). A nontrivial intersection with \(P\) must
+meet its cyclic centre nontrivially by the class equation.
+Otherwise the subgroup centralises \(P\), impossible since
+\(S_3\) acts faithfully on the linear coordinates.
+If a finite Galois field does not contain \(F\), this lets us
+lift \(z_*\) fixing that field. Chebotarev realises Frobenius
+elements differing by this lift, with different readings.
+In particular even fixing all first-order matrix entries and
+any finite abelian readings over \(\Omega\) cannot suffice.
+One can lift \(z_*\) as an actual commutator in \(G_\Omega\),
+which fixes all those data.
+\end{proof}
+
+\paragraph{The same two operators.}
+Use the Artin map \cite[Theorems 0.4 and 0.8]{MilneCFT}.
+At \(5791\) the quartic is \(z^4-158z^2-8z-2651\).
+The octic class group is cyclic of order \(132\), certified
+by \texttt{bnfcertify}. The degree-one prime classes at 79 and
+163 reduce modulo 12 to \(\{\pm5\}\) and \(\{\pm1\}\) respectively,
+up to changing the generator. At \(59471\) a reduced quartic is
+\(z^4-19z^2-32z+4\). For suitable primes above 79 and 163 the
+ratio of their ideals is principal times a twelfth power, checked
+by an exact ideal identity without assuming the full class group.
+This proves the two products at the start of this subsection.
+
+The script \texttt{check\_cubic\_marks.py} constructs both
+fields from the units of Section~\ref{sec:normal} and
+Appendix~\ref{sec:59471}. Its separate symbol mode repeats the
+cuts in Appendix~\ref{sec:primecheck} and Appendix~\ref{sec:59471}
+and evaluates both operators on the selected spaces.
+At \(59471\) the two shifts are already equal. At \(5791\)
+their product differs from the square by the nonzero cube.
+
 \Needspace{16\baselineskip}
 \section{Two class directions and the limits of reconstruction}\label{sec:products}
 
@@ -6593,11 +6785,9 @@ so \(T_2J_C\not\subset J_C\).
 \subsection{Integral comparison with a surviving kernel cube}\label{sec:7223}
 
 At \(7223=31\cdot233\) the tame markings are still forced.
-We first force a length of at least 24 and a nonzero cube
-using sign quotients and one relative norm. A separate
-Hecke calculation supplies the presentation and low weights
-used in the deformation comparison. For the upper bound we
-recover the leading
+A modular-symbol calculation gives the length, a nonzero
+kernel cube and the low weights used in the deformation
+comparison. For the upper bound we recover the leading
 off-diagonal coefficient of an adjusted Frobenius from an
 integral sign quotient. This goes beyond the range of
 Corollary~\ref{th:position} since \(|c|=2\).
@@ -6639,184 +6829,6 @@ to \(q\). These class data follow also from the cyclic
 quadratic class group of order 84, genus theory and the fact
 that neither ramified ideal is principal (use the principal
 norm form).
-
-\emph{The lower bound without symbols.}
-We first prove \(\dim A\ge24\) and \((q+v)^3\ne0\)
-using the field, the sign theorems and a norm.
-Use the genus grading for \(233\). Write \(B\subset D_0\)
-for the invariant parts of \(C\subset A\). Adjoining \(Y\)
-doubles both, with \(Y^2=q\), since \(1+Y\) is a homogeneous
-unit of nontrivial degree.
-The rows on \(-1,\eta,233\) of \(u,v\) are
-\((1,1,0),(0,1,0)\), and \(Y\) reads one on 233.
-Hence \(B\) is generated by \(u,v,q\), with radical
-\(\mathfrak b\). Put \(a_0=u+v,\ b_0=q+v\). The trace
-kernel in \(B\) is \(J_0=(a_0,b_0)\), since this leaves
-exactly the class quotient with basis \(1,q\).
-
-Take the matrices \(H,F_*=F(I+H)\) as below with entries
-of genus degree zero, using the matrix units of
-\hyperref[pr:products]{Stage IV of Theorem~\ref{th:oddorder}}. In coordinates with the exceptional
-line first, put
-\[
- H=\begin{pmatrix}h&j\\k&h\end{pmatrix},\qquad
- F_*=\begin{pmatrix}a&g\\l&d\end{pmatrix}.
-\]
-The tangent readings and class images give, modulo \(\mathfrak b^2\),
-\[
- H=a_0 I+b_0 e_{12},\qquad F_*=(1+u)I.
-\]
-Indeed the linear level terms are computed below, and the
-coefficient of \(q\) follows on setting \(u=v=q\) in
-the class quotient. Thus \(h,j\) generate \(J_0\), since
-\(\mathfrak b^2\subset\mathfrak b J_0\) by \(q^2=b_0^2\).
-The ordered equation gives \(tJ_0\subset\mathfrak b J_0\).
-The doubled class quotient and the ordinary polynomial
-now give \(D_0/B=\langle t,qt\rangle\) as vector spaces,
-free for either sign since both act by \(q\) there.
-
-Each sign acts freely on \(D_0\) by Theorem~\ref{th:free}
-and the direct sum decomposition, hence also on \(B\)
-by splitting off the free quotient. Put \(s=\dim B/vB\).
-Then \(D_0/vD_0\) has length \(s+1\) and type at least three.
-Indeed the socle of \(A\) is \(Y\soc D_0\), and multiplication
-by \(v\) identifies the quotient by \(v\) with its annihilator.
-Also \(\dim A=4(s+1)\).
-
-The natural map \(B/vB\to D_0/vD_0\) is injective by
-the splitting and has codimension one. In particular
-the socle of \(B/vB\) has dimension at least two by
-intersecting with the larger ring's socle.
-
-We exclude \(s\le4\). For \(s\le3\) the type bound forces
-length four with square-zero radical. In the torsion-free
-\(233\)-sign quotient used below, the integral identity
-\(2(d+\alpha^{-1})=(a-d)h+lj+gk\) is then impossible.
-Each product has one factor zero modulo two by the displayed
-matrices, and the other reduces into \((u,Y)\).
-Dividing by two would make \(\alpha\) constant modulo
-\((2,u,Y)\), contrary to the doubled class quotient.
-
-For \(s=4\), the length-five sign quotient has a one-dimensional
-radical square and multiplication on the cotangent space has
-rank one. Indeed there are at most three generators. With two,
-type three would force the entire radical square into the socle
-and a linear socle element as well, leaving only one possible
-product to span a two-dimensional square. With three, the square
-is a line killed by the radical and at least two linear
-directions annihilate the radical.
-Since \(t^2=0\) there by the determinant and ordinary equation
-(the radical cube vanishes),
-and \(u^2=0\), only \(q^2\) can be nonzero. Thus \(B\) has
-basis \(1,u,q,q^2\) and their \(v\)-multiples. In \(B\)
-we have
-\[
-                 uq=vq+\alpha_0 uv+\beta_0 vq^2 .
-\]
-Indeed \(uq\in vB\), with no linear term in \(v\).
-The coefficient of \(vq\) is one since otherwise
-\(uB\) would have dimension less than four.
-
-The Fricke shift has the same image and kernel as \(a_0\).
-By Theorem~\ref{th:frickequot}, \(a_0D_0\) has dimension three
-and on \(\ker a_0/a_0D_0\) multiplication by \(v\) has rank
-two. For the latter use the two regular class copies upstairs,
-on each of which \(v\) is the involution shift of rank two,
-and halve the rank by the genus decomposition.
-Here \(1+W_{7223}=(1+v)a_0\) and \(W_{233}\) translates
-by the ramified ideal.
-But \(a_0 B\) is spanned by \(a_0,uv,\beta_0 vq^2\).
-If \(\beta_0=1\), replace \(t\) by \(t'\in t+B\) killed by
-\(a_0\). On the kernel in \(B\), spanned by
-\(a_0,uv,q^2,vq,vq^2\), multiplication by \(v\) lands in
-the image. Only the pair \(t',vt'\) can contribute, giving
-rank at most one. If \(\beta_0=0\), the additional image
-line comes from \(a_0t\in\mathfrak b^2\) modulo \(a_0B\).
-It is killed modulo \(a_0B\) by \(q,v\), so is represented
-by \(vq^2\). Indeed in the basis above the \(q^2,vq\)
-coefficients vanish successively by multiplying by \(v,q\).
-No kernel element has a nonzero \(t\) coefficient modulo
-\(B+\langle vt\rangle\). Multiplying by \(v\) therefore
-leaves at most the class of \(vq\), again impossible.
-This proves \(s\ge5\).
-
-\emph{Forcing the named cube.}
-Suppose \(b_0^3=0\), so \(q^3=vq^2\). Then \(B/vB\)
-is a quotient of \(\F_2[u,q]/(u^2,q^3)\).
-Length six is impossible since that ring has type one and
-adjoining the one extra vector in \(D_0/vD_0\) gives socle
-dimension at most two. Thus \(s=5\), and the quotient kills
-precisely its socle \(uq^2\). In \(B\) a basis is
-\(1,u,q,uq,q^2\) and their \(v\)-multiples.
-In particular \(uvq^2=0\) and
-\(uq^2\in\langle uvq,vq^2\rangle\). To see the latter,
-write \(uq^2\in vB\) and multiply by \(u,q\) in turn.
-Consequently \(\mathfrak b^4=0\), the four quadratic
-monomials \(uq,vq,uv,q^2\) are independent modulo
-\(\mathfrak b^3\), and \(uvq,vq^2\) are independent.
-
-We compute the coefficient of \(qb_0\) in \(l\) modulo
-\(J_0^2\). In that quotient \(a_0,b_0\) freely generate
-the kernel over \(\F_2[q]/q^2\) by the displayed basis.
-Set \(a_0=0,\ b_0=\delta,\ \delta^2=0\). Upstairs this is
-the square-zero extension of \(\F_2[Y]/Y^4\), with
-\(u=v=q+\delta\). The section exists since \(Y^4=b_0^2\).
-The restriction argument of Theorem~\ref{th:norm} applies
-directly. Here are the inputs and the reading in these coordinates.
-
-On \(G_{\Q(\sqrt{233})}\) the induced representation is a
-scalar twist of the residual one since the even class powers
-have order at most two. Write the cocycle of the extension
-in degrees \(\delta,q\delta\). Conjugation by the other
-coset adds the projection of the first coefficient off the
-scalar line to the second, since the ratio of the two inducing
-characters gains the factor \(1+q\) in the adjoint action.
-As in that proof, Shapiro identifies the projected second
-coefficient with a square class over \(K(\sqrt{233})\)
-of relative norm \(-\eta\) modulo squares. Indeed the first
-coefficient reads the unit on upper inertia, and projection
-adds the norm to the cubic square class. The ambiguity \(233\)
-in descending the relative norm has nonsquare rational norm.
-The same inertia argument gives even valuations except possibly
-above the simple place at 31. Its two parities agree and
-multiplication by 31 removes them. Two such choices differ
-modulo squares by a class from \(K\), by the norm-one
-argument there. The ramified quadratic branch at 233 removes local
-ramification there, so its valuations are even away from the simple
-level places, so it is generated by rational classes and
-\(\eta\). All give equal readings against \(-2\) on the
-two nonexceptional dyadic embeddings.
-
-For \(y^3-y^2-2y-32=0\), use
-\[
- \begin{aligned}
- \eta&=-454909y^2+3111411y-5262795,\\
- w&=\frac{479y^2+1719y-13316}{2}
-   +\frac{-8077y^2-20833y+193758}{466}\sqrt{233}.
- \end{aligned}
-\]
-Its integral trace and norm \(-\eta\) make it a unit.
-At the two places with \(\eta=5\bmod8\) its components
-are respectively \(1,3\) and \(7,5\bmod8\).
-The lower entry is the sum of these two coordinates.
-Their \(-2\) bits differ, so the \(q\delta\) coefficient
-of \(l\) is one. The scalar factor \(1+q\) does not change
-this since the first lower coefficient vanishes.
-
-Thus \(l=qb_0+A a_0b_0+B' b_0^2+C'qa_0\bmod\mathfrak b^3\).
-In fact \(C'=0\). Apply the scalar map of
-Theorem~\ref{th:frickecancel}, which is available by
-\(tJ_0\subset J_0\). On the scalar twist the adjusted
-Frobenius remains scalar, \(a_0\) reads \((1+q)\delta\),
-\(b_0\) reads zero, and \(q\) is unchanged.
-The ordered equations below give \(jl=hl=0\) since
-\(g,k,l\in\mathfrak b^2\), \(a+d\in\mathfrak b^3\),
-and \((T+a)J_0\subset\mathfrak b^3\) with \(T=1+t\).
-Using \(a_0^2=b_0^3=0\), these two identities give
-\[
-              vq^2=A a_0q^2,\qquad uvq=(1+B')a_0q^2 .
-\]
-This contradicts independence. Hence \((q+v)^3\ne0\).
 
 \emph{The symbol check and the full presentation.}
 We give details of the separate symbol computation
@@ -6875,6 +6887,45 @@ matrix products. The first loss is in radical degree four.
 \(Y^2uv\) moves to degree five, where it equals the nonzero
 \(Y^4(u+v)\). This compares the initial quadrics with the
 block. The full refined deformation problem will give equality.
+
+\emph{Two equal linear terms.}
+Here is why one cannot assume both tame shifts have genus
+degree zero. Put \(D_s=T_s-1\) for good primes inert in the
+cubic. The same primary space gives, by direct evaluation
+in \texttt{check\_cubic\_marks.py},
+\[
+ D_{19}=u+(1+u)Y^4+(1+Y)vY^4,\qquad
+ D_{19}^2=0,\qquad D_{19}D_7=u(Y^2+Y^4).
+\]
+For the genus character of 233 the operator \(D_{19}\) has
+degree zero and \(1+Y\) has degree one. If both \(u,v\) had
+degree zero, the last summand in the first identity would be
+a nonzero term of degree one, a contradiction. Freeness for a
+level sign on the full algebra therefore cannot justify treating
+both signs as elements of the invariant algebra.
+
+There is still a class-group rule in degree three. For such
+primes \(s\equiv3\bmod4\) with \((233/s)=1\), write either
+class above \(s\) in the quadratic \(2\)-class group as the
+\(2b_s\)-th power of a generator. This is possible by the genus
+character. The row on \(-1,\eta,233\) is \((1,1,0)\), that of
+\(u\), since the unit has norm \(-1\). Modulo the cube of the
+trace radical the difference \(D_s-D_{19}\) lies in the span
+of \(q,uv,Yu,Yv\). Apply the derivation of Section~\ref{sec:grading}.
+It kills the difference, sends \(Y\) to \(1+Y\), and has zero
+residue on \(u,v\) by their class images. Modulo the radical
+square this forces the coefficients of \(Yu,Yv\) to vanish.
+In the class quotient the inverse odd character values add
+to one and the class factors coincide, giving \(D_s=b_s q\)
+there. Since \(D_{19}\) maps to \(q\), it follows that
+\[
+ D_s\equiv u+(1+b_s)q+c_s uv\bmod\m^3,\qquad
+ D_sD_{s'}\equiv(b_s+b_{s'})uY^2\bmod\m^4 .
+\]
+Here \(b_7=0,\ b_{19}=1\). The cubic survives by the radical
+dimensions above, since \(Y^3,uY^2,vY^2,uvY,tY^2\) span
+degree three. An arithmetic proof of the lower bound without
+the symbol calculation remains open.
 
 \emph{Lifting the first coefficients.}
 Take a sufficiently deep Artinian quotient \(S\) of
@@ -11384,7 +11435,9 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 
 \clearpage
 \paragraph{Reading the index.}
-\texttt{raised\_depth} checks norms at \(7223,17677,97079\).
+\texttt{raised\_depth} checks norms at \(17677,97079\).
+The octic classes at \(5791,59471\) and the cubic products there
+and at \(7223\) use \texttt{cubic\_marks}.
 \texttt{deep\_symbols} also checks both raises at \(17677,97079\).
 S means the checker supplies the input or constructs it on the fly.
 Other letters identify files under \texttt{data/}. For M read
