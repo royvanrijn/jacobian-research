@@ -1191,7 +1191,108 @@ verifies both marks. The two readings are \(bj,h+b'j\) with
 \(b=t^4+t,\ b'=1+t^2\). The coefficients
 \(\lambda,\lambda(1+b')/b\) are exactly \(t^6,t^5\) as in
 the matrix identity. This compares one relation on filtered
-forms, without constructing a derived Hecke action.
+forms. The next calculation supplies an action on group cochains.
+
+## The full derived Hecke image on group cohomology
+
+There are two different sources of degree in the calculation at
+17831. In the two-term complex above we chose a differential.
+In the following theorem the complex is fixed before specifying
+the operator. A stabiliser supplies the degree and the ordinary
+Hecke algebra supplies the coefficient.
+
+**Theorem (Central restriction on modular group cohomology).**
+Let \(N\) be odd squarefree and \(k\) a finite field of
+characteristic two. Set \(G=\mathrm{GL}_2(\mathbb A_f)\),
+\(U=K_0(N)\), \(\Gamma=\Gamma_0(N)\), \(\Delta=\{\pm I\}\),
+\(P=k[G/U]\). There is a model of \(R\Gamma(\Gamma,k)\) with a
+right action of a differential graded algebra computing
+\(\mathcal H^*=\operatorname{Ext}^*_{G,\mathrm{sm}}(P,P)\).
+All finite places are included. Localise cohomology at a system
+\(\chi\) of good eigenvalues over \(k\) with \(\chi(T_q)\ne0\)
+for infinitely many good \(q\equiv3\bmod4\). Absolute
+irreducibility and unramifiedness at 2 suffice by disjointness
+from \(\mathbb Q(i)\) and Chebotarev.
+
+Write \(V=H^1(\Gamma,k)_\chi\) and \(\mathbb T_\chi\) for the
+degree-zero image on \(V\). Then the localised cohomology is
+\(V[z]\) starting in degree one, with graded image
+\(\mathbb T_\chi[z]\), \(|z|=1\). On a degree-\(i\) label
+\(\alpha\) of a double coset, restrict to \(\Delta\) and
+multiply the ordinary operator by \(\alpha|_\Delta=a z^i\).
+For \(\Gamma/\Delta\) the localised cohomology is concentrated
+in degree one.
+
+[Theorem F.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=187)
+uses the following construction.
+
+1. Restrict a smooth injective resolution \(I\) of \(P\) to
+   the discrete group \(\Lambda=\mathrm{GL}_2^+(\mathbb Q)\).
+   For an injective resolution \(E\) of the trivial
+   \(\Lambda\)-module use \(\operatorname{Hom}^\bullet_\Lambda(I,E)\)
+   with precomposition by \(\operatorname{End}^\bullet_{G,\mathrm{sm}}(I)\).
+   Transitivity with stabiliser \(\Gamma\) gives the arithmetic
+   cochains. Evaluation on finite compact-subgroup orbits gives
+   pullback, cup with the restricted label and transfer.
+2. Multiplication by the central subgroup gives
+   \(\Gamma\times\Delta\to\Gamma\). In the pullback of a
+   degree-\(n\) class read the coefficient \(p_n\) of \(z^{n-1}\).
+   The coefficient of \(z^n\) vanishes on the invertible part
+   of \(T_q\) since the transfer index \(q+1\) is even.
+3. At \(Nq\) the lower right entry character splits off
+   \(\Delta\). The complementary group acts on the modular
+   tree with odd stabilisers. This makes \(p_n\) injective
+   where \(T_q\) is invertible. Conversely the \((n-1)\)-st
+   cup power of that character on the single \(T_q\) coset
+   maps \(V\) to classes with \(p_n\)-value \(T_q V\).
+   Projection to \(\chi\) proves surjectivity. For an arbitrary
+   label choose such a \(q\) away from its finite support.
+   Commutation at \(q\) and injectivity identify the answer
+   in every degree and show stability of the localised part.
+
+This uses [Venkatesh, §§2.2–2.5 and Lemma 2.11](https://arxiv.org/pdf/1608.07234v3#page=12),
+including the central restriction observation after (23).
+The argument keeps \(-I\) and uses injectives so it does not
+require averaging at 2. The image calculation is on cohomology.
+It says nothing about formality, or about a strict differential
+graded splitting of an ordinary projector.
+
+**Corollary (The degree-one operation at 17831).**
+Let \(\theta_3\) be the degree-one class on the \(T_3\) coset
+from the lower right entry modulo 3. In the order-seven system
+the graded cohomology has a subquotient \(W_0[z]\). In each
+successive pair of degrees the operator
+\[
+  \theta_3 T_3^{27}(1+t^{-2}T_{17}^2)
+\]
+kills \(W_1 z^j\) and gives an isomorphism
+\((W_0/W_1)z^j\longrightarrow W_1z^{j+1}\) of rank four over
+\(\mathbb F_8\).
+
+The [symbol replay](hecke-slice-profiles/replay/check_17831_symbols.py)
+uses one 48-dimensional binary plus space. The forgetful map
+from relative cohomology is injective there since \(T_3\)
+annihilates the cusp contribution. For the first coordinate
+\(\ell\), send \(v\) to \(a\mapsto\ell(av)\) on \(J\).
+The row ranks on \(C,J,J^2,Y^2J\) are \(36,24,12,12\).
+Thus the map to \(J^\vee\) is onto by binary duality and the
+field trace. The checker also verifies \(J+T_2J=J\),
+\(T_3^{28}=1\) and \(T_3 T_3^{27}(1+t^{-2}T_{17}^2)=Y^2\).
+[Corollary F.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=188)
+identifies the resulting coefficient with the transpose of the
+relation boundary. The checker verifies the module and ordinary
+coefficient. The degree shift is proved by central restriction.
+
+This action supplies no additional independent dual Selmer
+operator on localised cohomology. Removing the central
+stabiliser leaves no degree-two target. The coherent weight-one
+construction of [Harris and Venkatesh, §§2.4 and 3](https://arxiv.org/pdf/1706.03417v1#page=4)
+uses the Shimura class and assumes coefficient prime at least
+five. [Khare and Thorne, §6.5](https://arxiv.org/pdf/1409.7007v2#page=37)
+consider the image of ordinary operators in a derived category
+over a coefficient algebra. Identifying an operation independent
+of the central shift with a marked Galois obstruction in either
+of those settings at 2 remains open.
 
 ## Two characters at 354871
 

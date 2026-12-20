@@ -4,6 +4,27 @@
 
 ## Revision note
 
+### A derived Hecke operator at 17831
+
+From `392ca54a8`, [Appendix F.3](hecke-blocks.pdf#page=186)
+constructs the full smooth Ext action on modular group cochains
+and computes its image after localisation on cohomology. The
+degree-one shift comes from the central involution. Passing to
+the group acting effectively on the upper half-plane leaves
+cohomology in degree one only.
+
+At 17831 the operator at 3 gives the shift and the squared
+trace at 17 gives the [rank-four boundary](hecke-blocks.pdf#page=188).
+The new [row test](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-full-derived-hecke-image-on-group-cohomology)
+exhibits the required quotient of one plus space.
+The internal PARI/GP replay tests the ordinary coefficient.
+The cochain construction and central restriction are written
+proofs. For review check the finite-orbit transfer with
+stabilisers, the coefficient extraction after localisation
+and the passage from relative plus symbols to group cohomology.
+A comparison with derived deformation rings is open. This
+edition has not had an isolated PDF review.
+
 ### The least field and a multiplicity test
 
 From `b4d90fa15`, [Theorem 7.22](hecke-blocks.pdf#page=153)
@@ -411,7 +432,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
 | 4 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) · [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831) | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py) |
-| 4.5, B.3, F | [Symbols and a connecting map at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) · [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) |
+| 4.5, B.3, F | [Symbols, the boundary and the derived action at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) · [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) |
 | 3, 6, D | [Unit patterns and the tensor bound](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md#the-unit-patterns-and-the-tensor-bound) · [A length criterion at index two](../../research/arithmetic/HECKE_DYADIC_CLASS.md#index-two-in-a-cyclic-group) | [Field checks and prediction inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_residue_patterns.py) |
 | 6.5 | [The top layer at 345991](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-top-layer-at-345991) | [Two-operator certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_345991.py) · [input masks](../../research/arithmetic/hecke-slice-profiles/replay/masks_345991.txt) · [norm counter](../../research/arithmetic/hecke-slice-profiles/replay/theta_345991.cpp) |
 | 2.7 | [Weight lowering by Fricke](../../research/arithmetic/HECKE_DYADIC_CLASS.md#fricke-cancellation-and-survival) | [Field inputs at 546431](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_546431.py) |

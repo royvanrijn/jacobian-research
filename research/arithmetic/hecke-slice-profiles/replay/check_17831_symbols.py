@@ -4,7 +4,9 @@
 The length and pencil use T3, T17 and W1621. U11 and T2 check the
 coefficient operation on the full dual lattice separately. No recovered
 multiplication table, unit data or predicted dimension is used to
-select the space. The proof of indecomposability is in HECKE_DYADIC_CLASS.md.
+select the space. The final row tests a quotient of the plus space and the
+ordinary coefficient of the degree-one operator. Central restriction
+and the derived action are written arguments in HECKE_DYADIC_CLASS.md.
 """
 import json
 import subprocess
@@ -13,6 +15,7 @@ PROGRAM = r"""
 flat28(x)=Col(concat(Vec(x)));
 span28(gens,c)={my(L=[c^7,c,c^2],A=Mat(apply(flat28,L)),d=0,V,Z);while(d<#L,d++;for(i=1,#gens,V=gens[i]*L[d];Z=matconcat([A,flat28(V)]);if(matrank(Z)>#L,L=concat(L,[V]);A=Z)));L};
 rk28(X)=matrank(Mat(apply(flat28,X)));
+rowrank28(X)=matrank(Mat(apply(g->g[1,]~,X)));
 {
   Q=bnfinit(x^2-x+4458,1);
   if(!bnfcertify(Q)||Q.disc!=-17831||Q.cyc!=[140],error("quadratic field"));
@@ -59,7 +62,15 @@ rk28(X)=matrank(Mat(apply(flat28,X)));
   J2=concat([apply(g->g*B,J),apply(g->g*Bp,J)]);
   R=apply(g->g*Y^2,J);
   if(rk28(apply(g->g*Y^4,J)),error("square of differential"));
-  print([#span28([Y,B,Bp,ops[4]],t),#C,rk28(J),rk28(J2),rk28(R),rk28(concat([R,J2]))])
+  print([#span28([Y,B,Bp,ops[4]],t),#C,rk28(J),rk28(J2),rk28(R),rk28(concat([R,J2]))]);
+  L3=matinverseimage(P,T*P);
+  if(P*L3!=T*P||L3^28!=1,error("inverse at 3"));
+  D3=L3*L3^27*(1+t^5*ops[1]^2);
+  if(D3!=Y^2,error("degree-one coefficient"));
+  TJ=apply(g->ops[4]*g,J);
+  Dy=apply(g->g*D3,J);
+  if(rk28(apply(g->g*D3,J2))||rk28(apply(g->g*B,J2))||rk28(apply(g->g*Bp,J2)),error("second layer"));
+  print([rowrank28(C),rowrank28(J),rowrank28(J2),rowrank28(Dy),rk28(concat([J,TJ]))])
 }
 """
 
@@ -69,11 +80,14 @@ def main():
                          check=True, capture_output=True)
     if run.stderr:
         raise ValueError(run.stderr)
-    dims, ranks, layers = map(json.loads, run.stdout.splitlines())
+    dims, ranks, layers, quotient = map(json.loads, run.stdout.splitlines())
     if dims != [1624, 3245, 3, 48, 42, 42] or ranks != [6, 6, [6, 6, 6, 3, 6, 6, 6]]:
         raise ValueError((dims, ranks))
     if layers != [48, 36, 24, 12, 12, 12]:
         raise ValueError(layers)
+    if quotient != [36, 24, 12, 12, 24]:
+        raise ValueError(quotient)
+    print("PASS first row on C, J, J^2, D3 J and dimension of J+T2 J", quotient)
     print("PASS full, odd, kernel, square, image, sum and boundary coefficient", layers)
     print("PASS 17831 lattice, primary dimension, radical and dual ranks", dims)
     print("PASS Y^5, Y^3 B and pencil ranks over F2", ranks)

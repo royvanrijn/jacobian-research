@@ -2632,6 +2632,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A dyadic bound on multiplicity | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | An icosahedral multiplicity test | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Seventeen prime levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Central restriction on modular group cohomology | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| The degree-one operation at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

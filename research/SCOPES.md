@@ -98163,7 +98163,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal check of one relation on filtered cusp forms, without a derived Hecke action.
+**Verification limits:** The two-term complex compares one relation on filtered cusp forms. Its separate realisation on a subquotient of modular group cohomology is proved in ARITH-HECKE-DERIVED-17831.
 
 ### ARITH-HECKE-TWO-ORBITS-354871
 
@@ -99158,6 +99158,34 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal SageMath replay of the field inputs, the two support sets and completion residues for all seventeen. The arithmetic proof uses the unit-index argument in the manuscript. The optional homology calculation is not an input.
+
+### ARITH-HECKE-CENTRAL-DERIVED
+
+[Central restriction on modular group cohomology](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** For odd squarefree N and finite characteristic-two k there is a model of the group cochains of Gamma0(N) with an action of a differential graded algebra computing the smooth self-Ext of the permutation module at K0(N) at all finite places. On a good eigensystem invertible at infinitely many q congruent to 3 modulo four the graded image on cohomology is the ordinary image with one polynomial generator of degree one. Each label restricts to the central involution. The effective quotient has localised cohomology only in degree one. Absolutely irreducible systems unramified at two satisfy the prime hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The cochain action precedes localisation. Only the graded image is calculated after localisation. No formality, patching or comparison with a derived deformation ring is asserted.
+
+### ARITH-HECKE-DERIVED-17831
+
+[The degree-one operation at 17831](arithmetic/HECKE_DYADIC_CLASS.md)
+
+**Exact scope:** On the order-seven system at 17831 a graded subquotient of modular group cohomology is W0[z] starting in degree one. The lower right character on the T3 coset times T3^27 times the squared shifted trace Y^2 kills W1 and gives a rank-four isomorphism from W0/W1 to W1 one degree higher over F8. The degree comes from the central involution.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with PARI/GP 2.15.4 and Python 3.12. The first-coordinate ranks and ordinary coefficient are calculated on the plus space. The graded action and identification of the degree shift are written proofs. This does not produce a dual Selmer operator independent of the centre.
 
 ### Supporting statements and targets
 
@@ -100280,6 +100308,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-LEM-LOGARITHMIC-COVER | claim | proved / complete | The two auxiliary logarithmic spaces are free for the prescribed sign and effective diamond groups. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:middle |
 | ARITH-HECKE-LEM-RETRACTION | claim | proved / complete | An equivariant composite invertible on a projected summand splits the summand off a free module over a finite 2-group in characteristic two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:ret |
 | ARITH-HECKE-MS-BINARY-FLAT | claim | proved / complete | With trivial composition factors a finite binary module over an unramified extension of Q2 has a finite flat model exactly when inertia differences multiply to zero and their entries on inertia are unit characters after an unramified extension making the image equal to inertia. Every binary character factoring through the image of such a finite flat module is a unit character. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:flattest |
+| ARITH-HECKE-MS-CENTRAL-DERIVED | claim | proved / complete | For odd squarefree N and finite characteristic-two k there is a model of the group cochains of Gamma0(N) with an action of a differential graded algebra computing the smooth self-Ext of the permutation module at K0(N) at all finite places. On a good eigensystem invertible at infinitely many q congruent to 3 modulo four the graded image on cohomology is the ordinary image with one polynomial generator of degree one. Each label restricts to the central involution. The effective quotient has localised cohomology only in degree one. Absolutely irreducible systems unramified at two satisfy the prime hypothesis. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:centralderived |
 | ARITH-HECKE-MS-CYCLIC-SIGN-ORDER | claim | proved / complete | For a generically étale finite free local W(k)-order with w^2=2w, special fibre k[u,x]/(u^2,ux^(r-1),x^r) plus one socle line with u the reduction of w, r>=2, assume W(k)[w,x] contains 2T and has strictly smaller image at w=0. The sign ranks are r+1 and r-1. The divided element xq(x)/2 for the smaller sign polynomial generates T over the trace order. Every normalised Wiles defect is 2 min(1,v_pi(lambda(x))/e). | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:signorder |
 | ARITH-HECKE-MS-FOUR-MATRIX-DESCENT | claim | proved / complete | Over a complete Noetherian local ring B embedded in a finite product of local rings by local maps, representations of dimension two with the same absolutely irreducible residual model and traces in B descend to B, uniquely up to strict conjugacy for a fixed residual basis. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:fourmat |
 | ARITH-HECKE-MS-FRICKE-FIXED-POINTS | claim | proved / complete | For squarefree N > 4 congruent to 7 modulo 8, reduced geometric Fricke fixed points on X_0(N) in characteristic two are ordinary and form a torsor under Cl(Q(sqrt(-N))) after orientation. In the Serre–Tate coordinate Fricke inverts q and the different exponent is two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:frickefixed |
@@ -101804,6 +101833,7 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-INDEPENDENT-PAIR-NUMERATOR-TAIL | claim | proved / partial | For largeY, sum_(p>Y)n_p^2=O_E(1/((logY)^(1/5) loglogY)). Consequently two independent intrinsic-Haar vectors have simultaneous finite-zero numerator returns at only finitely many primes almost surely, with probability of any common return aboveY bounded by the same tail. A deterministic n_p=O_E((logp)^(-3/5)) follows from p dividingJ_(t_p+1), and the distribution bound gives the square tail. No cross-prime independence is assumed. This is a two-vector Haar tail, not the single-vector Hasse tail or a rational-target-pair asymptotic. | [arithmetic/ELLIPTIC_EXCEPTION_UNIFORM_OBSTRUCTION_PRIMES.md](arithmetic/ELLIPTIC_EXCEPTION_UNIFORM_OBSTRUCTION_PRIMES.md): EUP4 |
 | ARITH-ELLIPTIC-FIXED-FIELD-LOCAL-COEFFICIENTS | claim | proved / partial | On the existing exceptional elliptic slice, full field targets soluble at2,3,17 in quadratic fields with radicands(-3,-40637595,-6,-81275190) have respective leading coefficients(205/111748,1/84,205/2456,1/8) times C_E logB, with o(logB) error. Coefficients use the whole-slice normalization and sum to5321/23946. These give separate Hasse limsup upper bounds, not all-places asymptotics. | [arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_17_SIEVE.md](arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_17_SIEVE.md): J2174 |
 | ARITH-ABC-MOVING-BUDGET-COUNT | claim | proved / partial | For integral q>=128001 take H_q=2^(2^(3*2^(50q))) and lambda_q=1-64000/q. Given 0<lambda<1, set q=max(128001,ceil(64000/(1-lambda))) and Y=min(X,exp H_q). Then N_lambda(X)<=N_1(Y)=O_epsilon(Y^(1070000267/2000000686+epsilon)), even for lambda depending on X. | [arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md): Uniform counts and a moving radical budget |
+| ARITH-HECKE-MS-DERIVED-17831 | claim | proved / complete | On the order-seven system at 17831 a graded subquotient of modular group cohomology is W0[z] starting in degree one. The lower right character on the T3 coset times T3^27 times the squared shifted trace Y^2 kills W1 and gives a rank-four isomorphism from W0/W1 to W1 one degree higher over F8. The degree comes from the central involution. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:derivedpencil |
 | ARITH-HECKE-MS-LIFT-231519 | claim | proved / complete | For the split cubic x^3-x^2+58x-96 of discriminant -231519 in the ordinary full mod 2 weight-two block, take the trace coordinates X=1+1/tr(FR), Y=T11+1 and the odd trace kernel J of Corollary 4.2. The map X^2 from J/J^2 to J^2 vanishes exactly. The first norm gave zero only modulo Y^4. The coefficients in degrees 4 and 6 cancel in the ordered equations and odd degrees are absent. An additional norm in the degree-12 compositum and dyadic readings determine the two new coefficients independently of both projected norm choices. This computes one action. Appendix C.3 completes the presentation with additional arithmetic data. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:lift231519 |
 | ARITH-HECKE-MS-RECIPROCITY-231519 | claim | proved / complete | For the projected j class in Corollary 4.2 at 231519 use q=Y^2, S=F2[q]/q^4 and the inertia and Frobenius readings (a,1)=(K1,1) and (l,g)=(L1,G1). The first relative norm fixes (a,l,g) modulo q^2. Hilbert reciprocity against one explicitly certified element of the four-vertex compositum, applied to the class and its q-multiple, forces l_2=1 and l_3=a_2+g_2. Thus L1=K1 G1 in S and X^2 J=0. No second relative norm solution is needed. The first three bits alone do not force the identity on formal readings. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:reciprocity231519 |
 | ARITH-HECKE-MS-TWO-FACTOR-RANK-MINIMUM | claim | proved / complete | At levels 165783 and 67802599 the data P,c,lambda,b agree. Over every common coefficient extension the minimum rank of a square whose square is nonzero is 28 and 24 respectively. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:twofactorlimit |

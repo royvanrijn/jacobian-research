@@ -503,7 +503,9 @@ The corresponding products \(XY^2\) have orders five and seven
 intersection transports the integral comparison. Adding \(631\)
 creates a nonscalar direction, adding \(107\) does not
 (Theorems~\ref{th:transvection}--\ref{th:tworaise}).
-The patching and derived comparisons remain open.
+Appendix~\ref{sec:derivedaction} computes the derived Hecke
+image on modular group cohomology. The comparison with
+derived deformations remains open.
 
 \newpage
 \subsection{Six results and a guide to the proofs}\label{sec:chart}
@@ -612,7 +614,7 @@ Argument & Page & Calculation to look for\\
 \route{app:231519}{C. Reciprocity}{Two linear tests and the presentation at \(231519\)}
 \route{app:slices}{D. Local algebras}{Slice ranks and the tensor obstruction}
 \route{app:sign}{E. Sign actions}{Other weights, exact divisors and length growth}
-\route{app:boundary}{F. Connecting maps}{A scalar twist and an operation on forms}
+\route{app:boundary}{F. Derived action}{Central restriction and the boundary at 17831}
 \route{app:index}{G. Level index}{Defining fields and reproducible calculations}
 \bottomrule
 \end{tabular}
@@ -15512,14 +15514,15 @@ For instance \(c=29908\) gives
 Thus the specified congruence class has length at least 128.
 
 \Needspace{16\baselineskip}
-\section{Two connecting maps}\label{app:boundary}
+\section{Connecting maps and the derived Hecke action}\label{app:boundary}
 
 A polynomial relation can vanish on a quotient and still
 act nontrivially on an extension. We compute this action in
 two settings. Scalar descent forces one boundary to vanish.
 The products at \(17831\) give a nonzero operation, which
-we also describe on forms. Both computations concern the
-specified modules.
+we first describe on forms. We then realise it between
+successive cohomological degrees and determine which part of
+the operation survives on removing the central involution.
 
 \subsection{The scalar twist and its boundary}
 
@@ -15559,10 +15562,10 @@ The Fricke argument gives the stronger assertion for every
 odd index. The boundary vanishes here, whereas the kernel
 extension of Section~\ref{sec:marked} has nonzero boundary. These are
 calculations on modules over a polynomial presentation.
-A compatible action on the automorphic complex would require
-further work.
+We make no comparison of this scalar twist with a derived
+deformation ring.
 
-\subsection{The operation on forms at 17831}
+\subsection{The operation on forms at 17831}\label{sec:forms17831}
 
 Use \(Y,B,B',t\) of Proposition~\ref{prop:pencil} over
 \(k=\F_8\).
@@ -15608,9 +15611,8 @@ in the construction of Theorem~\ref{th:markedD4}.
 Here one may take the polynomial ring on \(Y,B,B'\) and
 the ideal \((Y^2,B,B')\), with quotient \(k[Y]/Y^2\).
 Since \(Y^2\) and \(X^2\) act identically on \(J\), it also
-tests the dyadic relation. This compares one boundary on
-a quotient of cusp forms. It gives no action of the full
-derived Hecke algebra.
+tests the dyadic relation. At this stage the shift in degree
+comes from the two-term complex chosen above.
 
 \paragraph{The coefficient of the pencil.}
 The field calculation predicts the displayed identity of
@@ -15626,6 +15628,295 @@ Since \(Y\mathfrak n J^2=0\), the cyclic presentation gives
  Y^3B=\lambda YBB'+\lambda(1+b')Y^5/b .
 \]
 Using \(\lambda=t+t^2\) gives precisely \(t^6,t^5\).
+
+\subsection{The derived Hecke action and the central involution}\label{sec:derivedaction}
+
+Can a degree-one Hecke operator give the map just computed?
+The answer depends on which complex one uses. On the open
+modular curve the localised target in degree two vanishes.
+Group cochains retain the stabiliser \(\Delta=\{I,-I\}\).
+They give the desired map, but the increase in degree comes
+entirely from \(\Delta\). We compute the image in every degree.
+
+Let \(N\) be odd and squarefree, \(k\) a finite field of
+characteristic two, \(\Gamma=\Gamma_0(N)\subset{\rm SL}_2(\Z)\)
+and \(\bar\Gamma=\Gamma/\Delta\). Use trivial coefficients.
+Put \(G={\rm GL}_2(\mathbb A_f)\), \(U=K_0(N)\), and
+\(P=k[G/U]\). Use the full graded algebra
+\[
+             \mathcal H^*=\operatorname{Ext}^*_{G,\mathrm{sm}}(P,P)
+\]
+in smooth \(k\)-representations, with all finite places included.
+This is the Ext construction of \cite[\S\S2.2--2.5]{VenDH}.
+In particular we will use restriction to a subgroup fixing
+\(G/U\) pointwise as in the remark after (23) there.
+We give the action directly since the usual free-cover
+argument and projectives obtained by averaging over pro-\(q\)
+subgroups need care at \(q=2\).
+
+Fix a system \(\chi\) of good eigenvalues over \(k\) for the
+\(T_\ell,\ \ell\nmid2N\). Use the simultaneous generalised
+eigenspace, denoted by a subscript \(\chi\). Assume there are
+infinitely many primes \(q\nmid2N\) with
+\[
+             q\equiv3\bmod4,\qquad \chi(T_q)\ne0 .
+\]
+This holds for an absolutely irreducible residual system
+unramified at \(2\). Its field is disjoint from \(\Q(i)\),
+and some element has nonzero trace since the matrices span
+the matrix algebra after scalar extension. Apply Chebotarev.
+Write \(V=H^1(\Gamma,k)_\chi\) and let \(\mathbb T_\chi\) be the
+image of the ordinary degree-zero algebra on \(V\).
+
+\Needspace{12\baselineskip}
+\begin{theorem}[Central restriction on modular group cohomology]\label{th:centralderived}
+The group cochain complex has a model with a right action of
+a differential graded algebra computing \(\mathcal H^*\).
+On cohomology the \(\chi\)-part is stable and has the description
+\[
+ H^{1+j}(\Gamma,k)_\chi=V z^j\quad(j\ge0),\qquad
+ H^0(\Gamma,k)_\chi=0,\qquad
+ \operatorname{im}\mathcal H^*=\mathbb T_\chi[z],\quad |z|=1.
+\]
+Here \(z\) records the generator of \(H^1(\Delta,k)\)
+taking value one at \(-I\). A double coset labelled by
+\(\alpha\) of degree \(i\) acts by its ordinary operator times
+\(a z^i\), where \(\alpha|_\Delta=a z^i\).
+For \(\bar\Gamma\) the localised cohomology is concentrated
+in degree one.
+\end{theorem}
+
+\begin{proof}
+\emph{The complex.}
+Let \(\Lambda={\rm GL}_2^+(\Q)\) be discrete.
+We have \(G/U=\Lambda/\Gamma\). Indeed the local lattices
+give a rational lattice by intersection. Choose a positively
+oriented basis and adjust it by \({\rm SL}_2(\Z)\) to match
+the lines at the primes of \(N\), using elementary matrices
+and the Chinese remainder theorem. The stabiliser is \(\Gamma\)
+since a positive rational unit at every finite place is one.
+
+Take bounded below injective resolutions \(P\to I^\bullet\)
+in smooth \(G\)-modules and \(k\to E^\bullet\) in
+\(k[\Lambda]\)-modules. Smooth injectives exist by taking
+the smooth vectors in the coinduction from the trivial group,
+a right adjoint to the exact forgetful functor. Use the complexes
+\[
+ \operatorname{Hom}^\bullet_\Lambda(I^\bullet|_\Lambda,E^\bullet)
+     \quad\text{and}\quad
+ \mathcal D=\operatorname{End}^\bullet_{G,\mathrm{sm}}(I^\bullet).
+\]
+Precomposition gives a right \(\mathcal D\)-action. In both
+Hom complexes one may replace the source by \(P\) up to
+quasi-isomorphism, since the targets are bounded below injective
+complexes and restriction is exact. Thus \(H^*\mathcal D=\mathcal H^*\)
+and the first complex computes \(R\Gamma(\Gamma,k)\) by
+induction and restriction. This constructs the action before
+taking any eigenpart.
+
+\emph{The labels.}
+For a representative \(g\) put \(U_g=U\cap gUg^{-1}\).
+Compact induction from \(U\) is exact, so its right adjoint
+preserves injectives. Evaluation at the base coset gives
+\[
+ \mathcal H^i=H^i_{\mathrm{cts}}(U,P)
+         =\bigoplus_{UgU} H^i_{\mathrm{cts}}(U_g,k).
+\]
+Indeed continuous cochains on the compact group have finite
+image, so one can decompose into finite orbits and apply
+Shapiro. On \(\Lambda\) the action of such a label is pullback,
+cup with the restricted class, then transfer, as in
+\cite[Lemma 2.11]{VenDH}. To see this with stabilisers, restrict
+the orbit to \(\Gamma\). For each \(\Gamma\)-orbit choose a
+representative \(aU\) with \(a\in\Lambda\). Evaluating an
+extension at that coset restricts its label, after conjugation,
+to \(\Gamma_a=\Gamma\cap a\Gamma a^{-1}\). Evaluation of the
+class being acted on there is pullback by
+\(\gamma\mapsto a^{-1}\gamma a\). Composition over
+\(\Gamma_a\) is cup product. Summing back over the orbit
+is transfer, since the permutation module is both induced
+and coinduced and the return map sums its coordinates.
+All these groups contain the same central \(\Delta\).
+
+Every label commutes with ordinary \(T_q\) outside a finite
+set of places. Indeed both the double coset and a continuous
+cocycle use only finitely many local factors by compactness.
+At a remaining place \(P\) is the external tensor product
+of the local permutation module and that for the other places.
+Tensoring an extension on the other factors with the local
+identity gives the original label by base-coset evaluation,
+and commutes with the local endomorphism.
+
+\emph{Removing the centre.}
+For \(q\) as in the hypothesis, \(T_q\) factors through
+\(H^*(\Gamma_0(Nq),k)\), and likewise modulo \(\Delta\).
+Indeed the orbit of \({\rm diag}(1,q)\) is a single
+\(\Gamma\)-orbit by surjectivity onto \({\rm SL}_2(\F_q)\).
+Its stabiliser is \(\Gamma_0(Nq)\).
+The latter subgroup modulo \(\Delta\) has cohomological
+dimension at most one over \(k\). Indeed it has no involution,
+since a trace-zero determinant-one lift would give a square
+root of \(-1\) modulo \(q\). In the tree for
+\({\rm PSL}_2(\Z)=C_2*C_3\) its stabilisers thus have odd order,
+and the augmented cellular chains give a projective resolution.
+Here the free product follows from the Euclidean algorithm
+with generators \(S:z\mapsto-1/z\) and \(ST\), \(T:z\mapsto z+1\).
+Up to cyclic conjugation the mixed reduced words are nonempty
+products of \(T\) and its lower triangular transpose, hence
+nonidentity. The coset graph of the two factors is a tree by
+the reduced word description. The same tree gives finite
+dimensional cohomology in each degree for \(\Gamma\) by using
+resolutions of the finite stabilisers. In degree zero
+\(T_q=q+1=0\). This proves the assertion for \(\bar\Gamma\).
+
+\emph{Reading one coefficient.}
+For \(n\ge1\) pull a class \(x\in H^n(\Gamma,k)\) back by
+multiplication \(\Gamma\times\Delta\to\Gamma\). In the
+K\"unneth expansion write
+\[
+          x\longmapsto 1\otimes x|_\Delta
+                     +p_n(x)\otimes z^{n-1}
+                     +\text{terms of smaller \(z\)-degree}.
+\]
+The polynomial ring \(H^*(\Delta,k)=k[z]\) follows also from
+the one-periodic resolution with differential \(1+(-I)\).
+These coefficients commute with restriction, conjugation
+fixing \(\Delta\), and transfer. For transfer, the inverse image of a subgroup
+\(H\) containing \(\Delta\) is \(H\times\Delta\), with
+coset representatives \((a,1)\). Thus pulling back the
+transfer gives the transfer on the first factor. In particular \(p_n\) commutes with ordinary
+Hecke operators. On the subspace where \(T_q\) is invertible
+we have \(x|_\Delta=0\), by the degree \(q+1\) on this
+coefficient.
+
+On this subspace \(p_n\) is injective. Pull back along the
+first leg at \(q\). The group \(\Gamma_0(Nq)\) splits as
+\(\Delta\) times the kernel of the quadratic character of
+the lower right entry modulo \(q\). The kernel identifies
+with the group modulo \(\Delta\) just treated. Hence a class
+restricting to zero on \(\Delta\) has only its
+\(H^1\otimes z^{n-1}\) component, detected by \(p_n\).
+If this vanishes then \(T_qx=0\), proving injectivity.
+
+For a degree-\(i\) label \(h\) with ordinary operator \(T\),
+the two highest coefficients in the cup product now give
+\[
+                   p_{n+i}(xh)=a\,p_n(x)T
+                \qquad(x|_\Delta=0).
+\]
+At the \(T_q\) coset, represented locally by
+\({\rm diag}(1,q)\), the lower right entry character defines
+a label \(\theta_q\) of degree one, with \(a=1\).
+Use its \((n-1)\)-st \emph{cup power on the same coset}.
+Applied to \(v\in V\) this gives a class with \(p_n\)-value
+\(vT_q\). Project to the \(\chi\)-part by the commuting
+ordinary operators. This preserves that value because \(p_n\)
+commutes with the projection. Invertibility of \(T_q\) on
+\(V\) proves surjectivity.
+
+Finally choose such a \(q\) away from the support of \(h\).
+Then \(xh\) remains in the \(T_q\)-invertible subspace for
+\(x\) in the \(\chi\)-part. Its \(p_{n+i}\)-value is in \(V\)
+since ordinary double cosets commute with the good spherical
+operators. Injectivity there proves stability and the formula.
+The inverse of \(T_q\) on \(V\) is a polynomial in \(T_q\),
+so \(\theta_q T_q^{-1}\) realises \(z\). This gives equality
+of the graded images. In particular different such choices of
+\(q\) give the same normalised operator on cohomology.
+\end{proof}
+
+\begin{corollary}[The degree-one operation at \(17831\)]\label{cor:derivedpencil}
+For each coefficient embedding in the order-seven example, the graded cohomology above has
+a subquotient \(W_0[z]\) starting in degree one. The operator
+\[
+           \mathcal D_3=\theta_3\, T_3^{27}
+                            (1+t^{-2}T_{17}^2)
+\]
+kills \(W_1 z^j\) and induces an isomorphism
+\[
+             (W_0/W_1) z^j \longrightarrow W_1 z^{j+1}
+                   \qquad (j\ge0).
+\]
+Its coefficient is the rank-four boundary of
+Section~\ref{sec:forms17831}.
+\end{corollary}
+
+\begin{proof}
+The trace at \(3\) is nonzero and the system is unramified at
+\(2\). Use one copy of the plus space of
+Proposition~\ref{prop:pencil} over \(k=\F_8\), denoted by \(V_+\).
+It embeds in \(V\). Indeed integral plus symbols are relative
+cohomology classes, with reduction injective by the path
+evaluation test there. Forgetting the cusps has kernel from
+functions on the cusps. The four cusps at this squarefree
+level are distinguished by denominator gcd, which the four
+branches of \(T_3\) preserve. Thus \(T_3\) kills that kernel
+modulo two. The open curve computes cohomology of
+\(\bar\Gamma\), since the factor \(11\) excludes elliptic
+stabilisers of both orders, and inflation in degree one is
+injective. These identifications respect the ordinary
+correspondences.
+
+On this space the ordinary image is \(A\). At the two
+level primes the involutions equal minus the corresponding
+\(U_p\) by newness. To see that this suffices for all double
+cosets, at an Iwahori prime scale an integral representative
+to have a unit entry. If the lower left entry is a unit, clear
+its row and column by upper triangular operations. Otherwise
+use a diagonal unit if available. In the remaining case use
+the upper right unit, clearing by lower operations divisible
+by \(p\). This gives a monomial representative. Up to central
+translations the diagonal cosets are powers of the \(U_p\)
+coset or its conjugate by the involution, since the indices
+of the successive powers are \(p^j\). The involution normalises
+the Iwahori and supplies the antidiagonal cosets. At good
+primes elementary divisors and the usual Hecke recursion
+suffice, and central translations act trivially.
+Thus \(V_+[z]\) is a graded submodule.
+
+We need a quotient of this particular space. Faithfulness
+alone would not give one. In the binary basis from the
+checker take the first coordinate \(\ell\). The map
+\[
+        V_+\longrightarrow\operatorname{Hom}_{\F_2}(J,\F_2),
+              \qquad v\longmapsto (a\mapsto\ell(av))
+\]
+is \(A\)-linear since \(T_2J\subset J\) by
+Theorem~\ref{th:oddorder}. Identify the target with
+\(J^\vee=W_0\) by the field trace. The first rows of the
+matrices in \(J\) span a binary space of dimension \(24\)
+in \texttt{check\_17831\_symbols.py}. This proves surjectivity.
+The corresponding ranks on \(J^2,Y^2J\) are both \(12\).
+Thus the quotient extends degree by degree with the full
+graded action. Here \(W_0\) has the dual action from the
+ideal \(J\). We do not apply \(T_2\) directly to an odd
+expansion with its even coefficients discarded.
+
+Finally \(T_3^{28}=1\) on \(V_+\) since \(Q(T_3)^3=0\)
+for \(Q(X)=X^3+X^2+1\) dividing \(X^7+1\).
+Theorem~\ref{th:centralderived} therefore gives
+\(\mathcal D_3=zY^2\) there. The coefficient kills \(W_1\)
+and carries the quotient onto \(W_1\) by the calculation
+on forms. It is independent of the coordinate used to realise
+the quotient.
+\end{proof}
+
+\paragraph{What survives removal of the centre?}
+The cochain action is defined before localisation. The
+polynomial description concerns its image on localised
+cohomology. It makes no formality assertion about \(\mathcal D\).
+The rank-four calculation recovers the transpose of the
+relation boundary after identifying consecutive copies by \(z\).
+On the effective quotient \(\bar\Gamma\) there is no such
+degree-one map. The ordinary coefficient \(Y^2\) carries the
+arithmetic information. The positive degree alone supplies no independent
+dual Selmer class. The coherent weight-one operation of
+Harris and Venkatesh \cite[\S\S2.4, 3.1--3.2]{HarVen}
+uses the Shimura class and assumes coefficient prime at
+least five. Patching complexes as in \cite[\S\S2.2, 6.3--6.5]{KhTh}
+also involves different information. Comparing such an action
+after removing the central contribution with derived deformations
+at two remains open.
 
 \clearpage
 \Needspace{16\baselineskip}
@@ -15817,6 +16108,18 @@ M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.h
 J. Voight, \href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion algebras}},
 Graduate Texts in Mathematics 288, Springer (2021), author edition
 v.1.0.7u (2026).
+\bibitem{VenDH}
+A. Venkatesh, \emph{Derived Hecke algebra and cohomology of
+arithmetic groups},
+\href{https://arxiv.org/abs/1608.07234v3}{arXiv:1608.07234v3}.
+\bibitem{HarVen}
+M. Harris and A. Venkatesh, \emph{Derived Hecke algebra for
+weight one forms},
+\href{https://arxiv.org/abs/1706.03417v1}{arXiv:1706.03417v1}.
+\bibitem{KhTh}
+C. Khare and J. A. Thorne, \emph{Potential automorphy and
+the Leopoldt conjecture},
+\href{https://arxiv.org/abs/1409.7007v2}{arXiv:1409.7007v2}.
 \bibitem{BKM}
 G. B\"ockle, C. B. Khare and J. Manning,
 \emph{Wiles defect of Hecke algebras via local-global arguments},
