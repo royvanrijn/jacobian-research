@@ -141520,6 +141520,25 @@
           "scope": "For the specified elliptic curve over Q(w), w^2=w+1, at level (491w-830) use cyclotomic determinant, strict lifts, inertia trace two at the level, finite flatness and both ordered and trace identities with variable ordinary unit at the inert dyadic place. The universal ring equals the parallel weight-two full integral ordinary block of trivial character. It has rank six, square-zero radical of dimension five modulo two and Fricke shift of rank one. For any finite set of further primes with norm 3 mod 4 and nonzero residual trace, unrestricted ramification there and level exponent two with residual U zero preserve the full refined comparison, adjoining one variable v with v^2+2v=0 per prime. The type stays five.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal field and definite quaternion checks in separate modes after prediction 93e20f4f6. No comparison on the unrestricted dyadic problem or universal claim about other Hilbert levels."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+          "artifact_hash": "sha256:ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py"
+          ],
+          "id": "ARITH-HECKE-MARKED-TOWER",
+          "title": "How much information do marked products carry in a twist tower?",
+          "scope": "At 67 times squares of 7 and r further primes in the specified order-five class, congruent to 7 modulo 8, take d=r+2. Among order-three probes the vanishing of (T_s-1)(T_t-1) requires and admits 2^d labels. The least Galois field for the test is the multiquadratic field of the d negative level primes. Fixed lists of 2r+2 probes realise every triangular array of r(r+1)/2 bits in degree-two relations along nested towers with identical unmarked rings at each height. Testing vanishing takes exactly 2d individual bits or 2d-1 arbitrary binary linear queries in the deterministic worst case. At 212651 use relative shifts or restrict raw shifts to Frobenius of order three in the entire old reduction. The short product rule itself is uniform.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof using simultaneous transport, the old tame tangent at 67 and Chebotarev. The finite checker uses only field arithmetic and the product formula. It does not recompute the raised Hecke action."
         }
       ],
       "open_questions": [
@@ -446771,7 +446790,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "The refined deformation problem"
           }
         ]
@@ -446819,7 +446838,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Separate regular-action calculation"
           }
         ]
@@ -446854,7 +446873,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "From a residual representation to a sign group"
           }
         ]
@@ -446889,7 +446908,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Even weights and exact divisors"
           }
         ]
@@ -446924,12 +446943,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "The refined deformation problem"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Tame markings at squarefree level"
           },
           {
@@ -447036,7 +447055,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -447909,12 +447928,12 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Changing ramification at several primes"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Transport of the refinement at 2"
           }
         ]
@@ -447937,7 +447956,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -448085,7 +448104,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -448399,7 +448418,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Integral specialisation and dual restriction"
           },
           {
@@ -448450,7 +448469,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Class characters and auxiliary primes"
           }
         ]
@@ -448485,7 +448504,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Class characters and auxiliary primes"
           },
           {
@@ -449041,7 +449060,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "The unrestricted prime at 37087"
           }
         ]
@@ -449099,12 +449118,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Predictions over three further cubic fields"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Prediction with a nonprincipal prime"
           },
           {
@@ -449192,7 +449211,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Predictions from the simple prime above q"
           },
           {
@@ -449268,7 +449287,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Distribution at a repeated root"
           }
         ]
@@ -449309,7 +449328,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -449387,7 +449406,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Adding each prime once"
           }
         ]
@@ -449445,7 +449464,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Integral comparison at 7223"
           }
         ]
@@ -449925,7 +449944,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+            "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
             "locator": "Prediction at 97079"
           }
         ]
@@ -450234,6 +450253,39 @@
             "path": "../unpublished/hecke-blocks/main.tex",
             "sha256": "8e3334d01429a6a1063c8d214e32b58098df6a49263fe8b74763ef0f3d55f4a2",
             "locator": "cor:hilberttwists"
+          }
+        ]
+      },
+      {
+        "id": "SRC-HECKE-MARKED-TOWER",
+        "title": "Finite checks of the marked twist tower",
+        "scope": "Order-three probes and two five-cycle classes in the 67 quintic. A complete prefix tree of depth three, unmarked and quadratic product counts and binary ranks through six coordinates. Uses the proved Hecke transport rule.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_certificate",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+            "sha256": "ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+            "locator": "cycle"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+            "sha256": "ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+            "locator": "parity_test"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+            "sha256": "ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+            "locator": "check_table"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+            "sha256": "ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+            "locator": "check_tree"
           }
         ]
       }
@@ -701255,7 +701307,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "From a residual representation to a sign group"
         }
       },
@@ -701292,7 +701344,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Even weights and exact divisors"
         }
       },
@@ -701336,7 +701388,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "The refined deformation problem"
         }
       },
@@ -701976,7 +702028,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Changing ramification at several primes"
         }
       },
@@ -702011,7 +702063,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Cubic at 4481"
         }
       },
@@ -702058,7 +702110,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Nondihedral system at 67"
         }
       },
@@ -702095,7 +702147,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Four branches over level 67"
         }
       },
@@ -702262,7 +702314,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Integral specialisation and dual restriction"
         }
       },
@@ -702299,7 +702351,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Class characters and auxiliary primes"
         }
       },
@@ -702647,7 +702699,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "The unrestricted prime at 37087"
         }
       },
@@ -702691,7 +702743,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Separate symbol checks"
         }
       },
@@ -702709,7 +702761,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Distribution at a repeated root"
         }
       },
@@ -702764,7 +702816,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Adding each prime once"
         }
       },
@@ -702797,7 +702849,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Integral comparison at 7223"
         }
       },
@@ -703113,7 +703165,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Corollary (Refined A5 comparisons)."
         }
       },
@@ -703172,8 +703224,27 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "locator": "Theorem (Hilbert comparison at norm 40289 and quadratic twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MARKED-TOWER",
+        "premises": [
+          "ARITH-HECKE-MS-ONE-PRIME-TRANSPORT",
+          "ARITH-HECKE-MS-A5-INTEGRAL",
+          "ARITH-HECKE-MS-SIGN-BALANCE-67",
+          "ARITH-HECKE-MS-RAMIFICATION-A5-67",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-MARKED-TOWER"
+        ],
+        "conclusion": "ARITH-HECKE-MARKED-TOWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
+          "locator": "Theorem (Marked products in a twist tower)."
         }
       }
     ],
@@ -810251,6 +810322,58 @@
               "locator": "Theorem 2.2.1, p. 5"
             }
           ]
+        },
+        {
+          "id": "REF-HECKE-DDK-RESIDUE-MATRICES",
+          "title": "Characterizations of quadratic, cubic, and quartic residue matrices",
+          "citation": "David S. Dummit, Evan P. Dummit and Hershy Kisilevsky, arXiv:1512.06480.",
+          "identifiers": {
+            "arxiv": "1512.06480"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1512.06480"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Towers of marked Hecke products, Comparison and finite checks, Theorem 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-MARKED-TOWER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected Theorem 1 and the induction for (a) implies (b). The finite quadratic sign matrices there have a skew and symmetric block description. Our tree construction imposes common probes and an extra Frobenius class directly."
+        },
+        {
+          "id": "REF-HECKE-NICOLAS-SERRE-STRUCTURE",
+          "title": "Formes modulaires modulo 2 : structure de l'algèbre de Hecke",
+          "citation": "Jean-Louis Nicolas and Jean-Pierre Serre, arXiv:1204.1039.",
+          "identifiers": {
+            "arxiv": "1204.1039"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1204.1039"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Towers of marked Hecke products, Comparison and finite checks, p. 5, remark 1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-MARKED-TOWER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Inspected the first remark after equation (12). A fixed coefficient at level one is Frobenian in a finite 2-extension unramified away from 2. Context for the separate least-field problem in the tower."
         }
       ],
       "internal_citations": [
@@ -1125702,7 +1125825,7 @@
         },
         {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "c0d670c5dffaaee59e14f37ba18cd0511946597ee63e448b399ccb53d8d1efc6",
+          "sha256": "e5cdf5ed69bb50970235a79f9b7b6ec28d27e93b6d6da48d764dd3ac56776017",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-GALOIS-SIGN-CRITERION",
@@ -1125721,7 +1125844,8 @@
             "ARITH-HECKE-431-RAISES",
             "ARITH-HECKE-431-RAISES-SYMBOLS",
             "ARITH-HECKE-A5-INTEGRAL",
-            "ARITH-HECKE-HILBERT-INTEGRAL"
+            "ARITH-HECKE-HILBERT-INTEGRAL",
+            "ARITH-HECKE-MARKED-TOWER"
           ],
           "dependencies": [
             "SRC-HECKE-GALOIS-SIGN-CRITERION",
@@ -1125772,7 +1125896,7 @@
             "SRC-HECKE-DEEP-SYMBOLS"
           ],
           "gaps": [],
-          "explanation": "The scope, proofs and limitations of the residual sign criterion, even-weight extension and integral comparison, with the separate modular-symbol check. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Integral specialisation and zero dual restriction at scalar primes. Separate split primes and integral sign control. The point image at 193 retains the old quadratic on the unit summand. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Pure Frobenius entries determine length and two fourth readings are certified. Includes the A5 integral comparisons and their two finite test inputs. Records the Hilbert prediction and the separate unit and automorphic checks.",
+          "explanation": "The scope, proofs and limitations of the residual sign criterion, even-weight extension and integral comparison, with the separate modular-symbol check. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Integral specialisation and zero dual restriction at scalar primes. Separate split primes and integral sign control. The point image at 193 retains the old quadratic on the unit summand. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Pure Frobenius entries determine length and two fourth readings are certified. Includes the A5 integral comparisons and their two finite test inputs. Records the Hilbert prediction and the separate unit and automorphic checks. Proves sharp probe-label and governing-field bounds and constructs a common sequence of probes across a tree of levels.",
           "statements": [
             {
               "locator": "Corollary (Residual representations).",
@@ -1125895,9 +1126019,19 @@
               "title": "Corollary (Refined A5 comparisons)."
             },
             {
+              "locator": "Theorem (Marked products in a twist tower).",
+              "nodes": [
+                "ARITH-HECKE-MARKED-TOWER"
+              ],
+              "mapping_kind": "exact-statement",
+              "kind": "theorem",
+              "line": 815,
+              "title": "Theorem (Marked products in a twist tower)."
+            },
+            {
               "locator": "Proposition (Integral control and the scalar restriction).",
               "kind": "proposition",
-              "line": 809,
+              "line": 1077,
               "title": "Proposition (Integral control and the scalar restriction).",
               "nodes": [
                 "ARITH-HECKE-SCALAR-CONTROL"
@@ -1125907,7 +1126041,7 @@
             {
               "locator": "Theorem (Class characters and auxiliary primes).",
               "kind": "theorem",
-              "line": 843,
+              "line": 1111,
               "title": "Theorem (Class characters and auxiliary primes).",
               "nodes": [
                 "ARITH-HECKE-SEPARATE-PRIMES"
@@ -1125917,7 +1126051,7 @@
             {
               "locator": "Proposition (Integral order on the modular points at 193).",
               "kind": "proposition",
-              "line": 895,
+              "line": 1163,
               "title": "Proposition (Integral order on the modular points at 193).",
               "nodes": [
                 "ARITH-HECKE-POINT-ORDER-193"
@@ -1126932,6 +1127066,18 @@
           ],
           "gaps": [],
           "explanation": "The equivalence for all stable lattices in crystalline representations of weights 0 and 1 over a finite extension of Q2 gives a finite flat model at every Artinian reduction of the Hecke lattice.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_marked_tower.py",
+          "sha256": "ceec48cf46ff66a3ee1d2e9d84f6adca4e32968b0b0f3d918adb1df2515e3a58",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-MARKED-TOWER"
+          ],
+          "gaps": [],
+          "explanation": "Order-three probes and two five-cycle classes in the 67 quintic. A complete prefix tree of depth three, unmarked and quadratic product counts and binary ranks through six coordinates. Uses the proved Hecke transport rule.",
           "statements": []
         }
       ]

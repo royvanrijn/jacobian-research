@@ -98683,6 +98683,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal field and definite quaternion checks in separate modes after prediction 93e20f4f6. No comparison on the unrestricted dyadic problem or universal claim about other Hilbert levels.
 
+### ARITH-HECKE-MARKED-TOWER
+
+[How much information do marked products carry in a twist tower?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** At 67 times squares of 7 and r further primes in the specified order-five class, congruent to 7 modulo 8, take d=r+2. Among order-three probes the vanishing of (T_s-1)(T_t-1) requires and admits 2^d labels. The least Galois field for the test is the multiquadratic field of the d negative level primes. Fixed lists of 2r+2 probes realise every triangular array of r(r+1)/2 bits in degree-two relations along nested towers with identical unmarked rings at each height. Testing vanishing takes exactly 2d individual bits or 2d-1 arbitrary binary linear queries in the deterministic worst case. At 212651 use relative shifts or restrict raw shifts to Frobenius of order three in the entire old reduction. The short product rule itself is uniform.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using simultaneous transport, the old tame tangent at 67 and Chebotarev. The finite checker uses only field arithmetic and the product formula. It does not recompute the raised Hecke action.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -2598,6 +2598,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 | Integral A5 comparisons with a variable ordinary unit | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral Hilbert comparison at norm 40289 and quadratic twists | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| How much information do marked products carry in a twist tower? | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

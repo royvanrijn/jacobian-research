@@ -641,7 +641,7 @@ The refined comparison at 4481 and its relaxation at 7 give
 the full integral blocks at 4481 and 219569 with the specified
 upper localisation. The cubic is irreducible modulo 7. The
 new special fibre has length 16 and Hilbert function \((1,5,7,3)\).
-For the lower coordinates of Theorem 5.1 the four new quadratic
+For the lower coordinates of Theorem 3.1 the four new quadratic
 classes are \(vt,va,vb,vc\). In the canonical splitting
 \(T_3^++T_3^0=vb\) modulo 2 since \((3/7)=-1\).
 Here \(a=T_7^0-1\) uses the recovered old trace. The upper
@@ -651,7 +651,7 @@ Here \(a=T_7^0-1\) uses the recovered old trace. The upper
 
 **Corollary (An A5 system at 67).**
 
-Fix either residual system of Corollary 3.3 over \(\mathbb F_4\).
+Fix either residual system of Corollary 7.1 over \(\mathbb F_4\).
 The image is \(A_5\). With cyclotomic determinant, trace two
 on inertia at 67, crystallinity of weights 0 and 1 at 2 and
 ramification allowed only at \(2,67,\infty\), take the image
@@ -693,7 +693,7 @@ Modulo 2 the ring is \(k[u,v,w]/(u^2,v^2,w^2)\), with \(u\)
 the **diagonal** \(U_{67}^0-1\), and Hilbert function \((1,3,3,1)\).
 
 In [§7.3](../../unpublished/hecke-blocks/main.tex) the five theta
-series of Corollary 3.3 through 70 give polynomial identities for
+series of Corollary 7.1 through 70 give polynomial identities for
 \(171T_{23}\) and \(171T_5\) in \(T_7\). The first gives
 \(T_{23}\equiv1\bmod2B\). The second gives
 \(a=T_5^\emptyset=(1+2r,-3)\) on the two lines, with
@@ -742,7 +742,7 @@ comparison.
   uses Python 3.12 from the repository root. Run
   `python3 research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py`.
   It verifies the local signs, the elementary norm certificates, the
-  factorisation of the polynomial in Corollary 3.3 and the predicted
+  factorisation of the polynomial in Corollary 7.1 and the predicted
   layer counts. The lower inputs are from the
   [existing sign and cubic proofs](HECKE_ATKIN_LEHNER_FREENESS.md).
   This script uses no modular forms or multiplication tables.
@@ -796,6 +796,277 @@ sign products. The theta calculation also checks the T2 polynomial
 on the quartic factor at 67. There is no upper-level calculation
 or assertion about the unrefined unrestricted ring.
 
+## Towers of marked Hecke products
+
+A fixed formula can take a growing amount of input. Here even the
+zero test for a product needs one more bit per prime added to the
+level. A second construction holds the names of the operators fixed
+and varies the level. It encodes an arbitrary triangular array in
+linear relations between products of degree two.
+
+Take either level-67 system above over \(k=\mathbb F_4\). Write
+\(\Omega\) for the splitting field of \(X^5+2X^3-4X^2+6X-4\), with
+group \(A_5\). Start at \(q_0=67,\ q_1=7\). Append distinct primes
+\(q_i\equiv7\bmod8\) in the Frobenius conjugacy class of 7 in
+\(\Omega\) (order five). At height \(r\ge0\) put \(d=r+2\) and
+\[
+ N_r=67(7q_2\cdots q_{r+1})^2,\qquad
+ K_d=\mathbb Q(\sqrt{-q_0},\ldots,\sqrt{-q_{d-1}}).
+\]
+Let \(A_r\) be the reduction modulo two of the full weight-two block at
+\(N_r\) of Theorem 7.2, with residual \(U_q=0\) at each added prime.
+Write \(\mathfrak m\) for its radical. Use as probes all odd primes
+\(\ell\ne67\) of Frobenius order three in \(\Omega\). They stay good
+at every height. Put
+\[
+ D_\ell=T_\ell-1,\qquad P_{st}=D_sD_t,\qquad
+ [P_{st}]=P_{st}\bmod\mathfrak m^3.
+\]
+
+**Theorem (Marked products in a twist tower).**
+
+1. At every height, the \(P_{st}\) span \(\mathfrak m^2\) of dimension
+   \(2^d-1-d\). Their quadratic classes span a space of dimension
+   \(\binom d2\). Whether two products agree, or one vanishes, can
+   already be decided in this quadratic space.
+2. Suppose a decoder, allowed to depend on the level, receives only
+   one label per probe and must decide \(P_{st}=0\) from the two
+   labels. The minimum alphabet has \(2^d\) elements. Among finite
+   Galois extensions of \(\mathbb Q\) whose Frobenius classes suffice as
+   labels, \(K_d\) is the least by inclusion. These bounds persist
+   after discarding finitely many probes. In a separate model,
+   the sharp worst-case numbers of deterministic queries for this
+   same decision are \(2d\) individual symbol bits or \(2d-1\)
+   arbitrary binary linear queries.
+3. There is a single sequence of distinct probes
+   \(a,b,h_1,\ell_1,h_2,\ell_2,\ldots\) such that **every** infinite
+   binary array \((b_{ji})_{1\le i\le j}\) occurs on a nested tower.
+   At every height \(r\), the \(r+1\) products
+   \([P_{ab}],[P_{a h_1}],\ldots,[P_{a h_r}]\) are independent and
+   \[
+     [P_{a\ell_i}]=[P_{ab}]+\sum_{j=i}^r b_{ji}[P_{a h_j}]
+                      \qquad(1\le i\le r).
+   \]
+   The block up to unmarked isomorphism and all pairwise Legendre
+   symbols among the level primes are fixed at each height. All the
+   displayed products are nonzero.
+
+### Why the good operators are group elements
+
+By Corollaries 7.1 and 7.11 the old reduction is \(k[u]/u^2\),
+\(u=U_{67}-1\). The tangent calculation at the end of the proof of
+Corollary 7.11 says that after strict conjugation the only possible
+variation of the representation is a scalar twist by
+\(1+c u\,\epsilon_{67}\), where
+\((-1)^{\epsilon_q(\ell)}=(\ell/q)\). Here \(c\in k\) is nonzero.
+Indeed the two \(T_7\) roots differ by twice a unit and generate the
+order of congruent pairs (the proof of the level-67 point comparison).
+In particular \(T_7\) generates the old reduction over \(k\), which
+would be impossible for the constant representation. Set \(x_0=cu\).
+This choice avoids having to identify the tangent coordinate with
+the tame sign itself. An element of order three in
+\(\mathrm{SL}_2(k)\) has trace 1. Thus \(T_\ell^0=1+x_0\epsilon_{67}(\ell)\)
+at every probe.
+
+Theorem 7.2 now gives, with \(x_i=v_{q_i}\) for \(i>0\),
+\[
+ A_r=k[x_0,\ldots,x_{d-1}]/(x_0^2,\ldots,x_{d-1}^2),\qquad
+ T_\ell=g_{v(\ell)},\quad g_v=\prod_i(1+x_i)^{v_i},\quad
+ v_i(\ell)=\epsilon_{q_i}(\ell).
+\]
+Forgetting the last prime sets the last variable to zero. The \(g_v\)
+are the group basis of \(k[\mathbb F_2^d]\), by expansion in squarefree
+monomials. Each new generator costs one square-zero relation.
+The prime valuations give \([K_d:\mathbb Q]=2^d\). Since \(A_5\)
+is perfect, \(\Omega\) is disjoint from every abelian extension of
+\(\mathbb Q\). Chebotarev gives every vector \(v\) with relative
+density \(2^{-d}\) among probes.
+
+### What the products determine
+
+Writing \(v=v(s)\), \(w=v(t)\), one has
+\[
+ P_{st}=1+g_v+g_w+g_{v+w},\qquad [P_{st}]=v\wedge w
+\]
+where \(e_i\wedge e_j\) denotes \(x_ix_j\) for \(i<j\) in the quadratic
+space over \(k\). The shifts \(g_v-1\) span the augmentation ideal
+\(\mathfrak m\), giving the two span assertions by counting monomials.
+For dependent vectors the product vanishes. Otherwise the full
+product is the sum over their binary plane. The wedge determines
+that plane, since its exterior annihilator in degree one intersected
+with \(\mathbb F_2^d\) is precisely the plane. Conversely all binary
+bases of the plane have determinant one. Thus there are
+\((2^d-1)(2^d-2)/6\) distinct nonzero products even after truncation.
+
+The zero vector has an all-zero row of products. For \(v\ne0\)
+the zeros occur exactly at \(0,v\). As \(d\ge2\) all \(2^d\) rows
+are different. This proves the alphabet bound, attained by \(v\).
+In fact zero and equality together recover addition without any
+coordinates. For distinct nonzero \(v,w\), the only third nonzero
+label \(z\ne v,w\) giving the same product with \(v\) as \(w\)
+does is \(v+w\). Even the binary nonvanishing matrix on one probe
+per label has rank \(2^d-2\). Deleting the zero row and column leaves
+the identity plus the all-ones matrix of odd size, with kernel the
+constant vectors. This also excludes a uniformly bounded sum of
+separated binary functions of the two probes.
+
+If instead the decoder may adaptively ask for one symbol bit of
+either probe at a time, the sharp worst case is \(2d\) bits. At
+\(v=w=(1,\ldots,1)\), changing any single bit reverses the answer.
+All these inputs are realised, even with distinct primes. Reading
+all coordinates suffices.
+
+Even allowing any binary linear form on the two vectors as a
+single yes/no query, the sharp deterministic cost is \(2d-1\).
+Indeed the \((2^d-1)(2^d-2)\) ordered independent pairs have
+cardinality \(2\bmod 4\). A consistent leaf reached in at most
+\(2d-2\) queries is an affine space of size divisible by four,
+even if the forms are chosen adaptively. Such leaves cannot
+partition the independent pairs. Conversely read both vectors
+through coordinate \(d-2\), omitting only the last coordinate.
+If these prefixes have rank two or zero the answer is settled.
+At rank one, ask whether the unique nonzero binary dependence
+of the prefixes also kills the two last bits. This model permits,
+for example, combining residue symbols by multiplication before
+returning a bit. The only input about the two primes is through
+the allowed queries.
+
+Suppose a finite Galois field \(E\) suffices. If \(K_d\) were not
+contained in \(\Omega E\), choose an automorphism \(\sigma\) of
+\(\Omega E K_d\) fixing \(\Omega E\) and moving \(K_d\). For any
+\(g\) above a three-cycle, \(g\) and \(g\sigma\) give the same
+class in \(E\) and different vectors in \(K_d\). Chebotarev
+realises both by probes, contradicting the different rows.
+Finally \(\operatorname{Gal}(\Omega E/E)\) is trivial or \(A_5\)
+by simplicity and normality. Its restriction to the abelian \(K_d\)
+is trivial. Thus \(K_d\subseteq E\), and the reverse sufficiency is
+the formula for \(v\).
+
+### Prescribing bits while keeping the probes fixed
+
+Construct the whole finitely branching tree of levels at once.
+At the root choose \(a,b\) with vectors \(e_0,e_1\).
+Inductively, there are only finitely many level primes anywhere
+through height \(j-1\). Choose fresh probes \(h_j,\ell_j\) with
+vectors \(0,e_1\), respectively, at **every** one of those nodes.
+The signs prescribed at a shared prime agree. The same disjointness
+and Chebotarev argument works for the union of the finite lists.
+
+For each node and each possible next row, choose a fresh
+\(q_{j+1}\) as above. Make the new coordinate zero on \(a,b\)
+and all previous \(h_i\), one on \(h_j\), and \(b_{ji}\) on
+\(\ell_i\) for \(1\le i\le j\). Also require
+\((q_t/q_{j+1})=1\) for every \(0\le t\le j\) on this path.
+These prescriptions use distinct odd primes. With \(q_{j+1}\)
+fixed modulo 8, quadratic reciprocity turns each into a choice
+of square or nonsquare modulo that odd prime. The Chinese remainder
+theorem and disjointness of \(\Omega\) from the resulting cyclotomic
+field allow all choices together with the specified Frobenius
+class. There are infinitely many candidates by Chebotarev.
+
+At height \(r\) the resulting vectors are
+\[
+ e_0,\quad e_1,\quad v(h_i)=e_{i+1},\quad
+ v(\ell_i)=e_1+\sum_{j=i}^r b_{ji}e_{j+1}.
+\]
+Taking the wedge with \(e_0\) proves the asserted equations.
+No identification between the algebras at different nodes is
+needed to read the coefficients. In particular there are at least
+\(2^{r(r+1)/2}\) pairwise nonisomorphic blocks **with the same
+\(2r+2\) operator names marked** at height \(r\). An isomorphism
+preserving those names would preserve the displayed relations in
+the intrinsic radical filtration. A summary supplying all the
+level-dependent information to a fixed decoder for these probes
+therefore needs at least \(r(r+1)/2\) bits at fixed width.
+
+At the first fork take \(a=53,\ b=89,\ h_1=29,\ \ell_1=257\).
+At level \(67(7q_2)^2\) the difference
+\([P_{53,257}]-[P_{53,89}]\) is zero for \(q_2=3391\) and equals
+the nonzero \([P_{53,29}]\) for \(q_2=6359\). The two rings both
+have dimension eight. Every individual product displayed in the
+theorem lies in the same automorphism orbit at a given height. A change
+of binary basis takes any ordered independent pair to any other.
+It is the relations among the named products that vary.
+
+### What a uniform rule can do
+
+The growing input is elementary abelian. No higher nonabelian
+extension is needed. The products are determined by the marked
+linear terms and the square-zero presentation. Allowing the decoder
+to read the level primes and evaluate Legendre symbols on demand
+gives one uniform rule, with at most four group basis terms per
+product. The lower bounds concern the information supplied to the
+rule. They say nothing about the length of its program.
+
+### Raw products at a system scalar at 2
+
+At 212651 take the quintic of Corollary 7.11 and \(d\ge2\) added
+primes congruent to 7 modulo 8, all in a single order-five class
+of its \(A_5\) field. Here \(K_d\) uses the **added primes only**.
+For probes of residual order three the relative shifts
+\(T_\ell(T_\ell^0)^{-1}-1\), using the diagonal section of the old
+block, are exactly \(g_{v(\ell)}-1\) by Theorem 7.2. The old
+operator is a unit. The twist algebra is a tensor factor whose
+inclusion still injects modulo radical cubes, by the retraction
+reducing the old factor to its residue field. Thus the same proof
+applies to relative products, including leastness of \(K_d\).
+
+One can also keep the raw \(T_\ell-1\) on a smaller, fixed set of
+probes. Let \(F\) be the field cut out by the representation over
+the **entire old block modulo two** of Corollary 7.11. It is finite
+and unramified outside \(2,212651\). Select probes of order three
+in \(\operatorname{Gal}(F/\mathbb Q)\). They exist because the
+kernel of reduction to \(A_5\) is a 2-group by the radical
+filtration. Raising a lift of a three-cycle to a suitable power
+of two gives order three. For such a Frobenius matrix \(G\),
+\(G-I\) is invertible by residual order three, so
+\(G^2+G+I=0\). Cayley–Hamilton with determinant one gives
+\(T_\ell^0=\operatorname{tr}G=1\). The raw and relative shifts
+now coincide.
+
+Every nontrivial quadratic subfield of \(K_d\) is ramified at an
+added prime. Hence \(F\cap K_d=\mathbb Q\), also for any finite
+union of lists of added primes. Chebotarev still supplies every
+vector, including the common probes in the tree construction.
+Start the tree with two fixed added primes, using their two
+coordinates for \(a,b\), and fix the symbols against 212651 as
+well by the same congruence choice. The span dimensions refer to
+the twist factor. The alphabet and query bounds are unchanged.
+If a Galois field \(E\) suffices for the restricted probes, the
+two-lifts argument now gives \(K_d\subseteq FE\), whence
+\([E:\mathbb Q]\ge[FE:F]\ge2^d\), attained by \(K_d\).
+This gives minimum degree. We do not assert leastness by inclusion
+on this restricted set, or a formula for all raw shifts at 212651.
+
+### Comparison and finite checks
+
+For context, [Dummit, Dummit and Kisilevsky, Theorem 1](https://arxiv.org/abs/1512.06480)
+characterise finite quadratic residue matrices. The induction above
+keeps one list of probes common to all branches and imposes an
+additional \(A_5\) class. [Nicolas and Serre, p. 5, remark 1](https://arxiv.org/abs/1204.1039)
+describe the Frobenian dependence of fixed Hecke coefficients
+at level one. Here the least field is determined for a specific
+two-prime question as the level grows.
+
+From this directory run
+
+```sh
+python3 hecke-slice-profiles/replay/check_marked_tower.py
+```
+
+The [checker](hecke-slice-profiles/replay/check_marked_tower.py)
+uses only the Python standard library (tested with 3.12.3).
+It tests Frobenius in the quintic by iterating the \(p\)-power
+map, distinguishing the two five-cycle classes by the sign of the
+Vandermonde in orbit order. The discriminant is \((16\cdot67)^2\).
+A cyclic rotation is even and the centraliser of a five-cycle
+contains only even permutations, so this sign distinguishes the
+classes. The checker recovers all 2, 8 and 64 arrays through heights
+1, 2 and 3, finds all 32 labels at one height-three node through
+prime 2657, and checks the product counts, parity test and binary ranks for
+\(2\le d\le6\). These are field and algebra checks using transport.
+They do not compute the upper-level Hecke action independently.
+
 ## Separate regular-action calculation
 
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)
@@ -820,14 +1091,14 @@ uses this numerical check.
 **Proposition (Integral control and the scalar restriction).**
 
 For the prime-level cubic problem and one eligible auxiliary prime
-of Theorem 7.3, the integral upper cusp lattice is the lower
+of Theorem 7.2, the integral upper cusp lattice is the lower
 lattice tensored with \(\mathbb Z_2[C_2]\) for the inertia sign
 \(\delta_q\). The quotient by \(\delta_q-1\) is the original
 lattice. If \((N/q)=-1\), the actual level involution \(W_N\)
 acts by \(W_N^0\delta_q\) and its integral sign action is free.
 The auxiliary diamond action here is trivial.
 
-The [proof of Proposition 7.7](../../unpublished/hecke-blocks/main.tex)
+The [proof of Proposition 7.6](../../unpublished/hecke-blocks/main.tex)
 uses coefficient duality over the integral order. The quotient
 by the inertia sign specialises by augmentation. Pullback of a
 lower functional gives the norm copy. These maps differ integrally.
@@ -875,12 +1146,12 @@ Any missing copy would force a nonzero class character to die in the
 normal closure, impossible by ramification. This group has no trivial
 quotient, so one can prescribe pairs of independent columns and the
 cyclotomic condition simultaneously by Chebotarev. See
-[Theorem 7.8](../../unpublished/hecke-blocks/main.tex) for the local
+[Theorem 7.7](../../unpublished/hecke-blocks/main.tex) for the local
 models and the full argument.
 
 Keep **all** old operators at these primes at
 \(M=N\prod t^2\). At a separate regular scalar prime \(q\) of
-Theorem 7.3 with \((N/q)=-1\), the order with residual \(U_q=0\)
+Theorem 7.2 with \((N/q)=-1\), the order with residual \(U_q=0\)
 at \(Mq^2\) is \(\mathcal T_M[C_2]\). Integral cusp lattices are
 free over the level sign, with scalar augmentation giving the
 lattice at \(M\). On each full space of divisor translates the
@@ -948,11 +1219,11 @@ values and prime-to-2 compatibility, and
 [Saito](sources/saito-hilbert-0612077.pdf), Theorem 1, at 2.
 Old and new primitive systems contributing at this residual
 system have precisely these local conditions. The ordinary
-finite-flat and ordered identities are those of §7.1, unchanged
+finite-flat and ordered identities are those of §3.5, unchanged
 by the new prime. Conversely each modular point as specified
 contributes its entire space of divisor translates at \(M\).
 
-The trace argument of §7.1 works in the simultaneous order.
+The trace argument of §3.5 works in the simultaneous order.
 Four residual matrices span the matrix algebra. Lifting them
 and using the inverse trace Gram matrix expresses the
 multiplication constants and every group element in terms of
