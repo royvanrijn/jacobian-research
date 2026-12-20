@@ -145,7 +145,10 @@ bits=vector(4,j,vector(3,k,select(q->idealval(B,u[j]-q[1]-q[2]*w,v[k])>=3,L)[1])
 P=select(t->t.e==2,idealprimedec(B,p));
 if(#P!=1||P[1].f!=1||nfmodpr(B,w,P[1])!=3448,error("ramified prime"));
 U=vector(4,j,nfmodpr(B,u[j],P[1])^((p-1)/2)!=1);
-print([bits,U])
+L5=idealprimedec(B,5);L7=idealprimedec(B,7);
+if(vecsort(apply(t->t.f,L5))!=[1,2]||#L7!=1||L7[1].f!=6,error("trace primes"));
+t5=select(t->t.f==2,L5)[1];
+print([bits,U,apply(q->nfmodpr(B,q,t5)^12!=1,u),apply(q->nfmodpr(B,q,L7[1])^((7^6-1)/2)!=1,u)])
 }
 """
 
@@ -155,7 +158,9 @@ def rows():
         ["gp", "-fqs", "256M"], input=FIELD, text=True, capture_output=True, check=True
     )
     assert not g.stderr, g.stderr
-    v, U = json.loads(g.stdout)
+    v, U, r5, r7 = json.loads(g.stdout)
+    assert r5 == [0, 0, 0, 1] and r7 == [0, 1, 0, 0]
+    assert [a ^ b for a, b in zip(r5, r7)] == U
     assert U == [0, 1, 0, 1]
     # The three primes may be returned in any order.
     slots = list(zip(*v))
@@ -267,6 +272,10 @@ def hecke():
         matrix(GF(2), [t.list() for t in shifts + [identity_matrix(GF(2), 6)]]).rank()
         == 6
     )
+    # The tangent rows identify the tame shift with this sum.
+    fricke = shifts[1] + shifts[4]
+    assert fricke.rank() == 2 and fricke**2 == 0
+    print("Fricke shift on the selected quaternionic module: rank 2")
     print(
         "Curve traces",
         ev,

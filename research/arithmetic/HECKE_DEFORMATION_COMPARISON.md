@@ -552,8 +552,12 @@ Allow no other finite ramification. The universal ring maps
 isomorphically to the full integral parallel weight-two ordinary
 Hecke order of trivial character and level \(\Gamma_0(\mathfrak p)\).
 Its rank is six, its special fibre has a five-dimensional square-zero
-radical, and its Fricke shift has rank one. There is no free Fricke
-action on this block.
+radical, and multiplication by the Fricke shift has rank one on the
+special fibre. On the six-dimensional quaternionic module modulo two
+the same operator has rank two. The nonsquare rows at \(2+w,7\) are
+0001 and 0100 in the unit basis of the proof. Their sum gives the
+tame shift, so it acts as \(T_{(2+w)}+T_{(7)}+1\). There is no free
+Fricke action on either module.
 
 One may allow ramification at any finite set of further primes with
 norm 3 modulo 4 and nonzero residual Frobenius trace. Take level
@@ -875,6 +879,103 @@ The symbol cuts give 35443,58,32 and binary rank eight for the
 sign products. The theta calculation also checks the T2 polynomial
 on the quartic factor at 67. There is no upper-level calculation
 or assertion about the unrefined unrestricted ring.
+
+## Testing more than one direction at prime level
+
+**Theorem (A finite comparison by multiplication chains).**
+
+Keep the ordinary prime-level problem of §7.9 with trivial restriction
+at 2 and the residual Fricke criterion. Write \(S=\mathcal R/(2,u)\)
+and \(B=A/uA\). If the completion at \(p\) is \(\mathbb Q_p(\sqrt p)\),
+\(\dim V_{\rm pr}=2\) and some line has independent dyadic columns,
+a linear combination \(Y\) of shifted good traces cutting out that line
+has \(d=\dim_k S/YS=4\). In particular multiplicity is at most two.
+
+For any finite such \(d\), even without the completion and tangent
+conditions, choose \(e\ge1\) with \(Y^eB=0\). The comparison holds
+exactly when the kernel of multiplication by \(Y\) in \(S/Y^{e+1}S\)
+maps with rank \(d\) into \(B\). Equivalently, test the images of
+these elements multiplied by \(u\) against \(d\) linear forms on \(A\).
+This needs a deformation-side calculation as well as a Hecke reading.
+
+The [proof of Theorem 7.16](../../unpublished/hecke-blocks/main.tex)
+uses the dyadic identities after one linear cut. The extra power
+forces termination by Nakayama. If \(B\) has exactly \(d\) chains
+of lengths \(h_i\), take lifts \(b_i\) of their initial vectors.
+Each condition \(Y^{h_i} b_i\in Y^{h_i+1}S\) lets us adjust the lift by
+a multiple of \(Y\) so the chain ends exactly. Together these conditions
+are necessary and sufficient. No bound on \(e\) independent of the
+system is claimed.
+
+**Proposition (A scalar direction and three chains at 169019).**
+
+For the 17 explicit quintics in the [field and symbol checker](hecke-slice-profiles/replay/check_a5_readings.py),
+\(\dim_{\mathbb F_4} V_{\rm pr}\le1\). This is a finite list found
+with the PARI nflistdata tables. It contains the levels
+169019, 200483, 209939, 212651, 263083, 322403, 489659, 624731,
+691931, 821971, 854083, 903527, 923179, 947707, 948659, 961643 and
+966379. The degree-15 character has zero orbit sum over the quintic.
+Extension and norm identify the 2-primary class groups by the
+certified equality of their orders. This forces the character's
+ideal class to vanish even when the class groups have even order.
+The ten split-prime tests on units leave four classes per field.
+Two nonscalar directions require at least sixteen classes in the
+image. This excludes the displayed list, with no completeness claim.
+
+At 169019 use \(x^5-x^4+7x^3+x^2+376x-128\).
+The completion at the level is \(\mathbb Q_p(\sqrt{-p})\). The
+surviving scalar twist is unramified at 2. Cutting by \(Y=T_7+1\)
+removes it, and \(\dim V_{\rm pr}=1\). Use
+\(Z=T_2+1+Y+\bar a_3Y^2\), \(W=T_{11}+1+Y+Y^2\). The coefficient
+\(\bar a_3\) lies outside the prime field. The primary cuts have
+binary dimensions \(28171,78,72\). The Hecke image has binary
+dimension 36, saturating the integral bound, and
+\[
+  B=\mathbb F_4[Y,Z,W]/(Y^5,Y^2 Z,Y^2 W,Z^2,ZW,W^2).
+\]
+The three ends \(Y^4,YZ,YW\) multiplied by the sign shift have
+binary rank six including their coefficient multiples. See
+[Proposition 7.17](../../unpublished/hecke-blocks/main.tex).
+In \(S\) use the ordinary unit for \(T_2\) and good traces at 7
+and 11. The three tests are
+\(Y^5\in Y^6 S\) and \(Y^2 Z,Y^2 W\in Y^3 S\).
+
+**Theorem (Refined integral comparison at 169019).**
+
+For this system the full refined comparison holds over the Witt
+vectors of \(\mathbb F_4\), of rank eighteen and multiplicity two.
+The local problem is the one in §7.9 with variable ordinary unit,
+finite flat underlying module, both dyadic identities and no chosen
+line. The Hecke input is the nine-dimensional quotient above.
+
+[Theorem 7.18](../../unpublished/hecke-blocks/main.tex) proves the
+three vanishings in the extension obtained by dividing the kernel
+of \(S\to B\) by its product with the radical. Nakayama then kills
+the kernel. Removing the first scalar twist along the length-five
+chain leaves a second coefficient whose trace is the character of
+\(-p\). For its lower entry one must allow two odd valuations at
+the three unramified places over \(p\) and weights six or ten at
+split probes where the character is nontrivial. Of 1536 classes,
+108 survive and give 36 dyadic pairs. They force the relative
+positions \((h,b,l)=(1,1,0)\), and every survivor is nonsquare
+at four of the six ramified places. Thus the tame coefficient
+\(\beta_2\) is nonzero. Its appearance one degree later in the
+scalar inertia term forces \(Y^5=0\) in the extension. The checker
+verifies the rank-five linear system for all 16 remaining choices
+of \(d,g\). The passage from the third cocycle to scalar inertia
+is a written argument. This is an internal calculation, with no
+claim of a blind prediction.
+
+Run from the replay directory with Sage 10.9 and assertions enabled.
+
+~~~sh
+sage -python check_a5_readings.py
+sage -python check_a5_readings.py --symbols
+~~~
+
+The first command also accepts a list of the displayed primes.
+The second constructs relative symbols at 169019 from scratch.
+No example with two nonscalar directions has been established here.
 
 ## Towers of marked Hecke products
 

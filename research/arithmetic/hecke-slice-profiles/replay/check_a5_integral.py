@@ -48,8 +48,19 @@ def sextic(P):
     return M
 
 
-def reg(P, B):
-    r = [a for a in roots(P, 1350) if a.imag().contains_zero() or a.imag() > 0]
+def reg(P, B, precision=1350):
+    r = [a for a in roots(P, precision) if a.imag().contains_zero() or a.imag() > 0]
+    if precision > 1350:
+        # Refine the isolating boxes for large units. The derivative
+        # on the box contains its average on the segment from the
+        # midpoint to the root, so interval Newton encloses the root.
+        for j, z in enumerate(r):
+            for _ in range(3):
+                c = z.parent()(z.center())
+                d = P.derivative()(z)
+                assert not d.contains_zero()
+                z = c - P(c) / d
+            r[j] = z
     us = [R(str(u.lift())) for u in B.bnf_get_fu()]
     assert len(us) == len(r) - 1
     for u in B.bnf_get_fu():
@@ -88,6 +99,17 @@ def dec(B, l):
     return sorted((int(t[2]), int(t[3])) for t in B.idealprimedec(l))
 
 
+def resolvent(P):
+    # The remaining four roots of P give a cubic resolvent after fixing t.
+    pari(
+        "mk(P)={my(m=polcoef(P,4),b=polcoef(P,3),c=polcoef(P,2),d=polcoef(P,1),t=Mod(y,P),A=t+m,B=A*t+b,C=B*t+c,D=C*t+d,Z=B-x);return(polresultant(P,lift(Z^3-B*Z^2+(A*C-4*D)*Z+4*B*D-A^2*D-C^2),y)*(-1))}"
+    )
+    L = pari("mk(" + str(P).replace("x", "y") + ")")
+    assert L.poldegree() == 15 and L.polisirreducible()
+    F = R(str(L.polredbest()))
+    return F
+
+
 def field(p):
     P = quintics[p]
     assert ZZ(p).is_prime() and P.is_irreducible() and len(P.real_roots()) == 1
@@ -105,13 +127,7 @@ def field(p):
         for t in rr:
             s = GF(p)(-2 * (P(t) / p)) / GF(p)(P.derivative(2)(t))
             assert s and s.is_square()
-    # The remaining four roots of P give a cubic resolvent after fixing t.
-    pari(
-        "mk(P)={my(m=polcoef(P,4),b=polcoef(P,3),c=polcoef(P,2),d=polcoef(P,1),t=Mod(y,P),A=t+m,B=A*t+b,C=B*t+c,D=C*t+d,Z=B-x);return(polresultant(P,lift(Z^3-B*Z^2+(A*C-4*D)*Z+4*B*D-A^2*D-C^2),y)*(-1))}"
-    )
-    L = pari("mk(" + str(P).replace("x", "y") + ")")
-    assert L.poldegree() == 15 and L.polisirreducible()
-    F = R(str(L.polredbest()))
+    F = resolvent(P)
     assert (
         pari(F).nfdisc() == p**6 * (2**18 if p == 67 else 1)
         and len(F.real_roots()) == 3

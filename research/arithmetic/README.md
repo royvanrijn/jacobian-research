@@ -2605,6 +2605,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unbounded relative governing degree for one product in a squarefree tower | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Higher readings at a repeated root by reciprocity in degree 24 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Independent cubic products in the joint old image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A finite comparison by multiplication chains | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A scalar direction and three chains at 169019 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Refined integral comparison at 169019 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

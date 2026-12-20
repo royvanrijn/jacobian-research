@@ -4,6 +4,56 @@
 
 ## Revision note
 
+### Audit of Theorem 7.10 through Theorem 7.12
+
+Three separate AI readers worked from the PDF at `4b68aff85` and
+public references without the repository proofs or checkers. This was
+an internal audit of those statements. It gives no review of the
+new §7.12 on multiplication chains or of the rest of the paper.
+
+* **Theorem 7.10.** No blocking gap found. The audit checked the
+  scalar kernel under strict conjugacy, finite flat binary
+  subquotients, the ordered product and recovery of weight one.
+  The text now distinguishes coefficient Frobenius from squaring
+  the form, following [Wiese, §2](https://arxiv.org/abs/1102.2302).
+  [Wiese, Corollaries 4.2 and 4.4](https://arxiv.org/abs/math/0612318)
+  uses the full maximal ideal for multiplicity. The multiplicity
+  implication from weight one needs that occurrence at 2.
+* **Corollary 7.11.** A separate reconstruction checked the two
+  resolvents and regulator estimates, the theta identity at 67
+  and the relative symbol cuts at 212651. The dimensions were
+  35443, 58 and 32, with eight independent binary sign products.
+  The new text spells out the factorisation and index at 67.
+  Khare–Wintenberger supplies weight two. The infinitesimal test
+  at 212651 supplies the further weight-one input.
+* **Theorem 7.12.** The Hilbert reader checked the units, the two
+  inertia rows, the crystalline lattice argument and the definite
+  calculation with 672 orbits. The rank of the Fricke shift depends
+  on the module. The reader found rank two by the permutation
+  action. The retained checker recovers it from two good-prime
+  rows. Rank one refers to multiplication on the regular special
+  fibre. Both ranks rule out freeness. No identification of
+  lattices is used.
+
+### Testing a second direction
+
+Theorem 7.16 reduces the comparison for a two-dimensional projective
+tangent space to four readings under a local independence hypothesis.
+Proposition 7.17 gives a boundary case. At 169019 the sign quotient
+has chains of lengths 5, 2 and 2, but only one nonscalar tangent.
+The [three deformation tests](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level)
+are proved in Theorem 7.18, giving the full refined integral
+comparison of rank eighteen. The proof uses the second scalar
+coefficient to align the dyadic rows and detect tame Frobenius.
+The most sensitive points are the binary weight test with changed
+determinant and the scalar part of the third cocycle after changing
+the W coordinate. The proof uses a modular-symbol input, and is
+outside the audit above. None of the 17 tested fields supplies two
+directions.
+This draft has no external review or formal verification.
+
+### Earlier results in the current draft
+
 Starting from `f6f9f6f78`, Theorem 5.5 gives the commutator
 calculation and four explicit probes at 3431. Theorem 7.14 uses
 one fixed product to read arbitrarily many independent bits in a
@@ -151,6 +201,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.8 | [Four further fields](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_primes.py) | [Upper symbols and the radical cube](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_symbols.py) |
 | 7.9 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 7.10 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
+| 7.12 | [Testing more than one direction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level) | [Seventeen field tests and the three chains at 169019](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
