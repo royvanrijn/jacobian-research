@@ -1417,6 +1417,104 @@ treats normal unramified quaternion extensions of quadratic fields.
 Here the base of the unramified quaternion extension is
 \(\Omega(i)\), of degree twelve.
 
+## Independent commutators with the abelian readings fixed
+
+Consider one variable good prime. Fix its residual representation,
+linear traces and any prescribed finite set of abelian readings over
+the residual field. In the scalar-twist tower these data determine
+all displayed quadratic products. Here a product still varies in
+degree three.
+
+**Theorem (Independent cubic readings).**
+
+In a binary local block with
+a determinant-one representation of full residual image \(S_3\), let
+\(F\) be the field of the representation modulo the radical cube,
+\(\Omega\) the residual field and \(B\) the maximal subfield of \(F\)
+abelian over \(\Omega\). Let \(W\) be the span of tangent classes of
+transposition traces and \(W^2\) the span of their pairwise products
+in degree two. Then
+\[
+  [\mathrm{Gal}(F/\Omega),\mathrm{Gal}(F/\Omega)]=(1+W^2)I.
+\]
+At residual order three the trace differences with fixed Frobenius
+class in \(B\) run over exactly \(W^2\) modulo the radical cube. For
+linear readings of products of this difference with fixed radical
+elements, the rank of the induced map on \(W^2\) gives the base-two
+logarithm of the least relative governing degree. Every output occurs
+equally often in relative natural density. The formula persists on
+fixing a class in any finite Galois enlargement of \(B\) abelian over
+\(\Omega\).
+
+[Theorem 5.5](../../unpublished/hecke-blocks/main.tex) uses squares of
+transposition lifts. Recognising a common class requires conjugation
+inside the finite image. At \(3431\), put \(a=T_7,b=T_{23}\).
+The last columns record \(a(T_\ell-T_5), b(T_\ell-T_5)\) modulo
+the fourth radical power in units of \(a^3\). All zero entries
+in those columns are also zero in the full algebra.
+
+| Probe | Trace difference in degree two | First | Second |
+|---:|:---|---:|---:|
+| 421 | 0 | 0 | 0 |
+| 13 | \(ab\) | 0 | 1 |
+| 29 | \(a^2\) | 1 | 0 |
+| 701 | \(a^2+ab\) | 1 | 1 |
+
+All four agree with 5 in \(B\), modulo eight and in their symbols
+at 47 and 73. The two commutators use conjugates of the squares
+of Frobenius at \(7,7\) and \(7,23\). The field degree over \(B\)
+for these cubic readings is exactly four. The proof of the common
+class uses the cubic row bound and the symbol calculation. It does
+not construct \(F\) independently by class field theory.
+
+**Theorem (One product in a squarefree tower).**
+
+For the fixed
+residual cubic \(y^3-y-8\) there is a sequence of distinct eligible
+primes \(q_0=37,q_1,\ldots\) such that at every level
+\(431\prod_{i=0}^r q_i\) the full block with added roots one has
+\(r\) independent binary readings of
+\[
+          (U_{37}+1)(T_\ell-T_3)\pmod{\mathfrak m^4}.
+\]
+The input class in \(B\) is that of 3. After any further finite
+abelian choices as above, all words occur with relative density
+\(2^{-r}\). Each reading factors through a six-dimensional quotient.
+The governing field for the joint readings needs exactly \(2^r\)
+relative degree over the fixed input. This gives a lower bound for
+the entire product.
+
+[Theorem 7.14](../../unpublished/hecke-blocks/main.tex) uses three
+steps. Choose the generators of the simple primes with dyadic readings
+\(1,1,3\) and zero quadratic bits at the earlier degree-two primes.
+Hilbert reciprocity gives the reverse zeroes. Next take the
+one-prime quotient \(\mathbb F_2[c_i]/c_i^3\) from the equal-pair
+argument of Theorem 7.9. Every other added trace there is
+\(d_{ik}c_i^2\). The old presentation lets us send every added
+shift except the one at 37 to \(d_{ik}c_i\). Retain \(w=U_{37}+1\)
+with \(w^2=(1+w)d_{i0}c_i^2\). Finally the commutator of inertia
+at \(q_i\) with a suitable conjugate changes the coefficient of
+\(wc_i^2\) and is trivial in the other quotients. The proof uses
+old quotients of a single simultaneous block. No equality
+between that block and its old part is needed.
+
+For comparison, Nicolas and Serre, p. 5, remark 1, use finite
+Frobenius data for individual coefficients in level one. Stevenhagen,
+§9, uses a common base for governing fields of varying quadratic
+class groups. Here separate inertia images give independent
+translations on Hecke products. The old translates used in the proof
+are those of Darmon, Diamond and Taylor, Theorem 1.22. The ray prime
+and reciprocity inputs are the same as for Theorem 7.9.
+
+Run [the checker](hecke-slice-profiles/replay/check_independent_flips.py)
+with Python 3.12 and PARI/GP. It constructs the 3431 action from
+relative Manin symbols, checks the four pairs and verifies the
+arithmetic of \(37,9421,14821,15053,123853,186709\) including
+all 36 degree-two residues. No simultaneous high-level symbol
+calculation, independent review or formal verification is claimed.
+The exact degree for the unprojected product beyond the lower
+bound remains open.
+
 ## Separate regular-action calculation
 
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)

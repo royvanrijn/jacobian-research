@@ -4,6 +4,16 @@
 
 ## Revision note
 
+Starting from `f6f9f6f78`, Theorem 5.5 gives the commutator
+calculation and four explicit probes at 3431. Theorem 7.14 uses
+one fixed product to read arbitrarily many independent bits in a
+squarefree tower over 431. [Proof guide and scope](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#independent-commutators-with-the-abelian-readings-fixed).
+The 3431 symbol calculation is internal. Only field inputs were
+tested for the displayed tower prefix. For review check the
+conjugation inside the Galois image, the reciprocity in both
+directions and the six-dimensional quotients at the simultaneous
+level. This edition has not had an isolated PDF review.
+
 Section 7.10 proves the full refined comparison at a Hilbert modular
 level of norm 40289. The special fibre has type five. At `93e20f4f6`
 the square-zero presentation was predicted from units before computing
@@ -29,7 +39,7 @@ internal proof and computation, with no external review.
 
 The current draft incorporates the structural branch through `16b3b88a6` by fast-forward. The prime-level revision starts from that source. The [field-only prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) for 59471 was committed at `1287312c9` before computing modular symbols. The two older controls 2351 and 5791 were already known.
 
-The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
+The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on pages 5–6 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
 
 The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
@@ -167,6 +177,7 @@ python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
 python3 replay/check_cubic_marks.py
 python3 replay/check_cubic_marks.py --symbols
+python3 replay/check_independent_flips.py
 python3 replay/check_raised_depth.py
 sage -python replay/check_deep_symbols.py
 sage -python replay/check_354871_symbols.py

@@ -361,7 +361,7 @@ over a real quadratic field. There a single Fricke sign has
 rank one on a six-dimensional block.
 
 \newpage
-\subsection{Five results and a guide to the proofs}\label{sec:chart}
+\subsection{Six results and a guide to the proofs}\label{sec:chart}
 
 \begin{enumerate}
 \item \emph{Which signs act freely?} Theorem~\ref{th:free}
@@ -386,6 +386,12 @@ length eight at \(5791,59471\) and ten at \(10487\).
 At the two length-eight levels \(T_{79}-1,T_{163}-1\) have
 equal linear terms. Theorem~\ref{th:markedcubic} distinguishes
 their products in degree three by ideal classes in octic fields.
+\item \emph{How much do the marks record?} At \(3431\) two products vary independently
+(Theorem~\ref{th:flips}). Along a squarefree tower above
+\(431\) a single product \((U_{37}+1)(T_\ell-T_3)\) carries
+arbitrarily many independent bits in degree three, even after
+fixing abelian data over the residual field
+(Theorem~\ref{th:fliptower}).
 \item \emph{When do different characters give the same algebra?}
 Characters of orders three and five at \(12599\) and \(6527\)
 respectively give blocks that
@@ -416,6 +422,7 @@ socle dimension, \(s=\dim uA\) and \(M\) is the multiplicity in
 Theorem~\ref{th:free}. At \(354871\) the two blocks have different multiplication
 but the same sign congruence dimension, \(s=(16-2\cdot4)/2=4\).
 
+\Needspace{30\baselineskip}
 \paragraph{Reading guide.}
 The opening result uses Sections~\ref{sec:geometry}--\ref{sec:reconstruct} and Appendix~\ref{app:certificate}.
 For the integral order at \(127\), go directly to Section~\ref{sec:defect}.
@@ -438,6 +445,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:raised431}{Varying a prime}{Densities for lengths and a quadratic product}
 \route{sec:icosa}{Beyond dihedral image}{Weight one and integral comparison at \(212651\)}
 \route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
+\route{sec:fliptower}{One product in a tower}{Independent commutators and six-dimensional quotients}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -5379,6 +5387,157 @@ and evaluates both operators on the selected spaces.
 At \(59471\) the two shifts are already equal. At \(5791\)
 their product differs from the square by the nonzero cube.
 
+\Needspace{12\baselineskip}
+\subsection{Two independent changes in one block}\label{sec:flips}
+
+How many products can vary when one prime moves and all the
+abelian readings stay fixed? Put \(D_\ell=T_\ell-1\) at every good prime of residual
+order three. At \(3431\) take \(a=T_7,\ b=T_{23}\) and compare \(aD_\ell,bD_\ell\) with \(aD_5,bD_5\).
+The four answers below come from a single Frobenius class
+in the maximal abelian part over the residual field, in a
+precise sense we now give. Entries are taken modulo \(\m^4\).
+\[
+\begin{array}{c|cc}
+ \ell & a(D_\ell-D_5) & b(D_\ell-D_5)\\ \hline
+ 421 & 0 & 0\\
+ 13  & 0 & a^3\\
+ 29  & a^3 & 0\\
+ 701 & a^3 & a^3
+\end{array}
+\qquad a^3\notin\m^4 .
+\]
+
+Let \(A\) be a finite commutative local \(\F_2\)-algebra with residue
+field \(\F_2\), and \(\rho:G_\Q\to{\rm SL}_2(A)\) continuous,
+unramified outside finitely many places, with full residual
+image \(S_3\). Write \(T_\ell\) for the good Frobenius traces.
+Let \(\Omega\subset F\) be the fields cut out by reduction
+modulo \(\m,\m^3\), respectively. Put
+\[
+ P=\Gal(F/\Omega),\qquad B=F^{[P,P]},\qquad
+ W=\langle T_p\bmod\m^2:\bar\rho(\operatorname{Frob}_p)
+                       \text{ a transposition}\rangle .
+\]
+Thus \(B\) is the largest subfield of \(F\) abelian over
+\(\Omega\). Write \(W^2\subset\m^2/\m^3\) for the span of
+all pairwise products, including squares.
+
+\begin{theorem}[Independent cubic readings]\label{th:flips}
+One has
+\[
+           [P,P]=\{(1+z)I:z\in W^2\}.
+\]
+Fix a good prime \(s\) with residual Frobenius of order three.
+For good \(\ell\) of residual order three, the Frobenius classes
+of \(\ell,s\) in \(B/\Q\) agree exactly when
+\(T_\ell-T_s\bmod\m^3\) belongs to \(W^2\).
+
+On this class take the products
+\(a_j(T_\ell-T_s)\bmod\m^4\) for fixed \(a_j\in\m\).
+Allow any fixed linear readings of the resulting tuple.
+Let \(L\) be the map on \(W^2\) given by multiplication by
+the \(a_j\) followed by these readings, of rank \(r\).
+The answers are the \(2^r\) elements of \({\rm im}\,L\),
+each of relative natural density \(2^{-r}\).
+
+This remains true on fixing any one class above the given
+class in a finite Galois extension \(B'/\Q\) containing \(B\)
+and abelian over \(\Omega\). Among finite Galois fields over
+\(\Q\) containing \(B'\) whose Frobenius classes determine
+the answers there up to finitely many primes, the least is
+\(B'F^{\ker L}\), of degree \(2^r\) over \(B'\).
+\end{theorem}
+
+\begin{proof}
+\emph{The commutator image.}
+For \(h\in P\) the linear part of \(h-I\) has the form
+\(\left(\begin{smallmatrix}d&b\\c&d\end{smallmatrix}\right)\)
+by the determinant. Taking \(\Tr(hg)-\Tr g\) for lifts of
+\(I+E_{21},I+E_{12}\) reads \(b,c\), respectively.
+Both belong to \(W\) by Chebotarev. Modulo \(\m^3\) the
+commutator of \(h,h'\) is \((1+bc'+cb')I\).
+Conversely take two transposition Frobenius elements \(g,g'\),
+conjugated separately to have the two residual matrices above.
+Cayley--Hamilton gives \(g^2=I+(\Tr g)g\). Hence
+\([g^2,(g')^2]=(1+\Tr g\Tr g')I\), even when the primes
+coincide. This proves equality and centrality.
+
+\emph{Recognising the class.}
+Over the same class in \(B\), conjugate the two representatives
+so they differ by \((1+z)I\). Their trace difference is \(z\)
+since the residual trace is one. Conversely use this scalar
+to match traces and conjugate to align the residual matrices.
+It remains to conjugate inside \(\Gal(F/\Q)\), not just in
+the ambient matrix group.
+
+Suppose two representatives agree modulo \(\m^i\), \(i=1,2\).
+Their ratio has leading difference \(M\) in degree \(i\),
+with \(\Tr M=\Tr(MR)=0\) for the common residual matrix \(R\).
+Write \(\theta={\rm Ad}(R)\). Then
+\(M+\theta M+\theta^2 M\) centralises \(R\). In the span of
+\(I,R\) the two trace conditions force it to vanish. Thus
+\(M=(1-\theta)\theta M\). The layer of the congruence subgroup
+in the image is stable under \(\theta\), so conjugating by a lift
+of \(\theta M\) gives agreement one degree further. This proves
+the converse.
+
+\emph{The field bound.}
+We have \(F\cap B'=B\) by maximality. Above a representative
+of the prescribed class in \(B'\), the lifts in \(FB'\)
+are translates by the full central group \(W^2\). Translation
+preserves class sizes and the traces distinguish the translates.
+Chebotarev gives the densities. The quotient by \(\ker L\)
+suffices. If another proposed field misses part of this quotient,
+in its compositum with \(FB'\) some element fixing the proposed
+field translates by a \(z\) with \(Lz\ne0\). Multiply a lift
+of the prescribed representative by this element. Chebotarev
+realises both classes infinitely often, with equal proposed
+labels and different answers.
+\end{proof}
+
+\paragraph{Checking the four rows.}
+Use the representation of Section~\ref{sec:orders} at \(3431\)
+for the cubic polynomial \(x^3-x^2+14x-16\).
+The row space of Section~\ref{sec:selmer} gives
+\(\dim W\le2\). Indeed \(\dim\mathcal X\le2+1+2\) by units,
+the class group \(C_2\) and the two allowed valuation bits.
+Degree-two rows kill all three independent rational classes
+\(-1,47,73\), including their product \(D\). Independence
+follows from the odd degree. The row map to the full
+cotangent space factors through the odd one.
+
+Here are the symbol inputs, reproducible by
+\texttt{check\_independent\_flips.py}. As at \(7223\), the
+prime \(47\equiv-1\bmod12\) excludes elliptic stabilisers.
+On \(593\) relative symbols the generalised kernel of \(T_3+1\)
+has dimension \(48\). It misses the rational cusp boundary
+and contains the desired system since \(3\) is inert in the
+cubic. The five commuting nilpotents
+\(T_2+1,T_3+1,D_5,a,b\) generate with the identity an algebra
+of dimension \(24\) with Hilbert function \((1,5,8,7,3)\).
+This exhausts the integral rank by the two copies on cuspidal
+homology and the coefficient pairing. Thus the reduction is
+faithful and the selected algebra local. We find
+\[
+ \begin{aligned}
+ &0\ne D_5\bmod\m^2,\qquad
+ b^2=a^2,\quad a^2,ab\ \text{independent in degree two},\\
+ &a^2b=0,\qquad ab^2=a^3\ne0\quad\text{in degree three}.
+ \end{aligned}
+\]
+Here the equalities in degrees two and three are in the
+associated graded ring. Both \(7,23\) are transpositions. Hence \(W=\langle a,b\rangle\)
+in degree one and \(W^2=\langle a^2,ab\rangle\).
+In table order the differences \(D_\ell-D_5\) modulo \(\m^3\)
+are \(0,ab,a^2,a^2+ab\). Thus the theorem certifies a common
+class even before choosing the two product tests. The primes
+also agree modulo eight and in their symbols at \(47,73\).
+The commutators from \(7,7\) and \(7,23\) change exactly the
+first and second answer, respectively. The two tests thus have rank two and the least relative
+degree over \(B\) is four. In these four rows the
+zero entries remain zero in \(A\), as checked separately.
+The density assertion concerns the readings modulo \(\m^4\).
+
 \Needspace{16\baselineskip}
 \section{Two class directions and the limits of reconstruction}\label{sec:products}
 
@@ -9877,6 +10036,171 @@ squares to zero, so the socle is the old socle times the
 product of all the added variables.
 \end{proof}
 
+\Needspace{28\baselineskip}
+\subsection{Unbounded information in a single cubic product}\label{sec:fliptower}
+
+Return to \(431\). The example at \(3431\) needed two
+multipliers to read two coordinates. In a tower even the
+multiplier can be fixed. The issue is whether raising at
+one prime pushes a square from an earlier level into the
+radical cube. We choose the primes to prevent this in both
+directions.
+
+\begin{theorem}[One product in a squarefree tower]\label{th:fliptower}
+Let \(\Omega\) be the splitting field of \(y^3-y-8\).
+There are distinct primes \(q_0=37,q_1,q_2,\ldots\) such that,
+in the full mod-\(2\) block \(A_r\) of this residual system at
+\[
+ N_r=431\prod_{i=0}^r q_i,\qquad
+ U_{q_i}\equiv1\bmod\m_r,
+\]
+the single product
+\[
+       (U_{37}+1)(T_\ell-T_3)\pmod{\m_r^4}
+\]
+admits \(r\) independent binary linear readings on
+\(\m_r^3/\m_r^4\). Here \(\ell\) runs through good primes
+with the same Frobenius class as \(3\) in the field \(B\)
+of Theorem~\ref{th:flips} for \(A_r\). In particular all
+\(T_\ell-1\) agree modulo \(\m_r^2\).
+
+Even on fixing any further finite abelian data over \(\Omega\)
+as in that theorem, every binary word occurs with relative
+density \(2^{-r}\). A governing field over the fixed input
+needs relative degree at least \(2^r\) for the product and
+exactly \(2^r\) suffices for the readings. Each reading
+factors through a six-dimensional quotient of the block.
+\end{theorem}
+
+\begin{proof}
+\emph{Choosing compatible primes.}
+Use the notation of Theorem~\ref{th:raised431} at \(p=431\).
+Here \(K=\Q(y)\) with \(y^3-y-8=0\) has class number one. Order the dyadic places by
+the residues \(3,1,5\) of \(\eta=6y-13\). Choose the normalised
+generators \(x_i\) of the simple primes \(\mathfrak p_i\) so that
+\[
+ \operatorname{Nm}x_i=-q_i,\qquad
+ x_i\bmod8=(1,1,3),\qquad
+ \nu_{\mathfrak l_j}(x_i)=0\quad\text{for all }i,j ,
+\]
+where \(\mathfrak l_j\) is the degree-two prime above \(q_j\)
+and \(\nu\) denotes the nonsquare bit.
+All \(q_i\) are inert in the quadratic field. Start with
+\(x_0=-7y^2+11y+9\) at \(37\).
+
+For each new prime prescribe the same dyadic residues, residues
+at \(\mathfrak r,\mathfrak s\) above \(431\), and real sign as
+\(x_0\). Prescribe residue one at each earlier \(\mathfrak l_j\).
+The Chinese remainder theorem with the real sign gives a
+representative for a ray class with these generator conditions. Take a new
+degree-one prime therein by the ray class prime theorem
+\cite[Theorems 0.5 and 0.8]{MilneCFT}\cite[8.30--8.31]{MilneANT}.
+Its generator has negative norm, and its norm modulo \(431\)
+gives the same quadratic inertness as for \(37\). The dyadic
+residues give \(q_i\equiv5\bmod8\). The normalisation in
+Theorem~\ref{th:raised431} gives eligibility and the diagonal
+condition \(\nu_{\mathfrak l_i}(x_i)=0\).
+
+For the reverse condition, apply Hilbert reciprocity to
+\(x_i,x_j\) in the cubic for \(i\ne j\). The real and dyadic
+contributions are both one in additive notation. The two
+remaining possible bits at the simple primes are therefore equal.
+The same reasoning over \(\Q\) for \(-q_i,-q_j\) gives equality
+of the rational bits \cite[III, Theorem 4.4 and V, Example 5.4]{MilneCFT}.
+At \(q_j\) the rational bit for \(-q_i\) is the sum of the
+simple and degree-two bits for \(x_i\), by the residue norm.
+Thus \(\nu_{\mathfrak l_j}(x_i)=\nu_{\mathfrak l_i}(x_j)\).
+For a concrete prefix one can follow \(37\) by
+\(9421,14821,15053,123853,186709\).
+The script \texttt{check\_independent\_flips.py} checks the
+normalisations and all ordered pairs directly.
+
+\emph{Keeping one square.}
+For each \(1\le i\le r\) take the full single raise at \(431q_i\).
+We claim it has a quotient
+\[
+                 H_i=\F_2[c_i]/c_i^3
+\]
+in which inertia at \(q_i\) has nonzero linear term
+\(c_i J\) in the cyclic basis, and \(T_{q_j}\in(c_i^2)\)
+for \(j\ne i\).
+
+Here are the details from the proof of Theorem~\ref{th:raised431}.
+Write \(c=c_i,\ v=U_{q_i}+1,\ u=U_{431}+1,\ t=T_2+1\),
+\(s=v^2/(1+v)\) and \(I=(u,t,s,c)\) in that proof. The remaining pair is \(1,1\), so \(\lambda=0\).
+In the quotient by \((u,v)\) the dimension squeeze there gives a basis
+\(1,T,c,\ldots,c^{e-1}\) with stopping order \(e\ge3\),
+and \(s=0,\ T=t\). Modulo \(I^3\) we have \(cT=0\).
+Also \(t^2=0\) there. Indeed the linear term of Frobenius
+minus the identity at \(2\) is \(cE_3\) of determinant zero,
+and \(t^2/(1+t)\) is the determinant of that difference.
+Thus \(I^3\) is generated by \(c^3\) here
+(\(I^2=(c^2)\) and \(cT\in I^3\), then use Nakayama).
+Killing \(T\) and \(I^3\) leaves exactly \(H_i\).
+The scalar correction \(cv\) vanishes. The inertia formula
+gives \(cJ\) to first order. At \(q_j\) the moving orbit
+reads \(\nu_{\mathfrak l_j}(x_i)c=0\), proving the claim.
+
+\emph{Restoring the other marks.}
+In the full block at \(N_r\) take the old quotient from
+\(431q_i\), then pass to \(H_i\). The old-image argument of
+Theorem~\ref{th:once} applies even though \(q_i\) need not
+belong to the residual conductor. Indeed the independent
+translates of each newform at the smaller level, including
+any earlier old multiplicities, gain a separate two-dimensional
+factor at each new prime \cite[Theorem 1.22]{DDT}.
+The companion matrices commute with the original action and
+their squarefree monomials on the last translate form a basis.
+This proves the same free presentation over the smaller order
+before reduction. All added roots reduce to one.
+
+Write \(T_{q_k}=d_{ik}c_i^2\) in \(H_i\) for \(k\ne i\),
+where \(d_{ik}\in\F_2\). The added equation for
+\(w_k=U_{q_k}+1\) is \(w_k^2=(1+w_k)d_{ik}c_i^2\).
+Send \(w_k\) to \(d_{ik}c_i\) for \(k\ne0,i\) and retain
+\(w=w_0\). This gives a surjection
+\[
+ A_r\twoheadrightarrow
+ H_i[w]/(w^2-(1+w)d_{i0}c_i^2).
+\]
+The right side is free on \(1,w\) over \(H_i\). Its radical
+fourth power vanishes since \(w^4=c_iw^2=c_i^3=0\), and its
+third power has basis \(wc_i^2\).
+Taking this coefficient defines the \(i\)-th reading.
+
+\emph{Separating the commutators.}
+Use the trace representation of Section~\ref{sec:orders}
+at the top level. With old multiplicities the good traces
+still act by scalars on each newform component, so the same
+four-matrix argument applies. In the \(i\)-th quotient its
+traces agree on every group element with those from the single
+raise, by agreement at good primes and Chebotarev. The
+trace pairing on four residual basis matrices identifies the
+two matrix algebras with their group elements, so we may
+compute scalar commutators in the smaller representation.
+
+For each \(i\) take a tame inertia generator at \(q_i\) and
+a conjugate whose residual change of basis carries \(J\)
+to a different nonzero square-zero matrix. Both elements
+fix \(\Omega\). Their commutator maps to \((1+c_i^2)I\)
+in the \(i\)-th quotient by the matrix calculation of
+Theorem~\ref{th:flips}. In every other quotient the
+representation is unramified at \(q_i\), giving the identity.
+Since \(3\) is inert in the cubic, the trace at \(3\) is a unit.
+Translation by this commutator therefore changes the product
+by \(wc_i^2\) in exactly one quotient. The resulting matrix
+of readings is the identity. Theorem~\ref{th:flips} proves
+the assertions. For the lower bound one may even start with
+less abelian data. Adjoining \(B\) to both the input and a
+governing field can only decrease the relative degree.
+\end{proof}
+
+The six-dimensional quotients test one coordinate each.
+Their bounded size is compatible with an unbounded degree for
+the field deciding the joint answer. The argument does not
+give the length of the simultaneous block or an upper bound
+of \(2^r\) for the field deciding the entire product.
+
 \appendix
 
 \clearpage
@@ -11378,6 +11702,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & unit pattern & \texttt{residue\_patterns} & S\\
     & raises at \(13,37\) & symbols, products & \texttt{squarefree\_431} & S\\
+    & tower starting at \(37\) & six prime inputs & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
     & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
 503 & \(x^3-13x-20\) & raise at \(37\) & \texttt{raised\_primes} & S\\
@@ -11391,6 +11716,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
 3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
 3431 & \(x^3-x^2+14x-16\) & ramified bits & \texttt{ramified\_classes} & S\\
+     & same system & four products & \texttt{independent\_flips} & S\\
 3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
 4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators} & M\\
 5791 & \(x^3-x^2-6x+32\) & field, depth & \texttt{prime\_depth} & S\\

@@ -2601,6 +2601,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | How much information do marked products carry in a twist tower? | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A zero square and a nonzero cubic product at 7223 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A nonabelian field test for cubic Hecke products with fixed linear terms | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Independent commutators detected by cubic Hecke products | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Unbounded relative governing degree for one product in a squarefree tower | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
