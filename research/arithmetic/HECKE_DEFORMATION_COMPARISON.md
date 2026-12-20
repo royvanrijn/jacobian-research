@@ -1,7 +1,7 @@
 # Residual signs and an integral deformation comparison
 
 The [paper](../../unpublished/hecke-blocks/hecke-blocks.pdf) gives the full
-proofs in §§2–3 and 5–7. The [source](../../unpublished/hecke-blocks/main.tex)
+proofs in §§2–3 and 5–8. The [source](../../unpublished/hecke-blocks/main.tex)
 specifies the lattices, the row computation and every local equation.
 The claims below have internal written proofs. Independent review of
 the new deformation argument remains outstanding.
@@ -119,6 +119,77 @@ the local quadrics once completeness is proved.
 The [two-factor case at 26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-26855)
 also satisfies the refined comparison. Its length is 160. The lower
 bound uses two signs acting on the dihedral kernel.
+
+## Comparing relations and computing the defect
+
+**Theorem (Reconstruction and Wiles defect).**
+
+[Theorem A](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=38)
+starts with a surjection \(R\to T\) of complete Noetherian local
+\(W(k)\)-algebras, with common finite residue field \(k\) of
+characteristic two and \(T\) finite free. One must construct this
+map for the specified marked deformation problem. Remove any
+square-zero signs in \(R/2\) over whose truncated polynomial algebra
+\(T/2\) is free, possibly none. Call the resulting quotients \(S,B\)
+and write \(K=\ker(S\to B)\).
+
+* Comparison is equivalent to equality of dimensions in the single
+  surjection \(S_*=S/\mathfrak m_S K\to B\). Indeed its kernel is
+  \(K/\mathfrak m_S K\). Nakayama gives \(S=B\), sign freeness
+  restores equality modulo two and torsion freeness lifts it.
+* With common minimal coordinates \(S=\Lambda/P,\ B=\Lambda/Q\)
+  over \(\Lambda=k[[\mathbf X]]\), \(\mathfrak t=(\mathbf X)\),
+  the kernel of the exact linear test for obstructions to lifting
+  along the one-dimensional pushouts of
+  \(\Lambda/\mathfrak t Q\to B\) is
+  \((K/\mathfrak m_S K)^\vee\subseteq(Q/\mathfrak t Q)^\vee\).
+  Correcting lifted coordinates by socle elements leaves
+  \(P\subseteq\mathfrak t^2\) unchanged. Hence liftability means
+  annihilating the image of \(P\). The rank needed for comparison
+  is the dimension of the space of minimal relations.
+* For \(I=(\mathbf Y)\subseteq\mathfrak m_S\) with \(S/I\) finite
+  and \(I^lB=0\), it suffices to check injectivity into \(B\) on
+  the annihilator of \(I\) in \(S/I^{l+1}\). Every nonzero kernel
+  meets that annihilator. Alternatively, lift a basis of \(B/IB\)
+  spanning \(S/I\), then test each generating relation of
+  \(\operatorname{gr}_I B\) over \(k[\mathbf Y]\) in its own degree
+  on \(S_*\). Equality of the graded pieces gives equality of lengths.
+
+For a generically étale order of rank \(n>1\), extend scalars to a
+finite DVR extension \(\mathcal O/W(k)\) with uniformiser \(\pi\)
+and \(e=v_\pi(2)\). For the kernel \(J\) of an eigenpoint of
+\(E=T\otimes\mathcal O\), take \(b\ge0\) with \(J^2\subseteq\pi^bJ\).
+Then \(L=\pi^{-b}J\) is closed under products. If \(c\) is the
+least nonnegative exponent clearing the denominator in \(L\) of
+the identity of \(J[1/\pi]\), the two lengths are
+\((n-1)b+\ell(L/L^2)\) and \(b+c\). Consequently
+\[
+ e\,\delta_\lambda(E)=(n-2)b+\ell(L/L^2)-c.
+\]
+If multiplication by some \(x/\pi^b\), \(x\in J\), on \(J/\pi J\)
+has square-free characteristic polynomial with nonzero constant term,
+it is invertible and generates the reduced complementary algebra
+modulo \(\pi\). Thus \(\mathcal O+L\) is étale and all geometric
+points have defect \((n-2)b/e\). Each independent factor
+\(v^2+2v=0\) adds \(e\) to both lengths. The formula requires
+integral multiplication. The orders \(\mathbb Z_2+2^b\mathbb Z_2^n\)
+for \(b>0\) have identical special fibres and defect \((n-2)b\).
+
+**Lemma (A cyclic trace order with two signs).**
+
+Suppose \(T\) as above has \(w^2=2w\) and special fibre
+\(k[u,\bar x]/(u^2,u\bar x^{r-1},\bar x^r)\oplus kz\),
+where \(u=\bar w,\ r\ge2\) and \(z\) annihilates the radical.
+Require \(2T\subset C_0=W(k)[w,x]\) and a strict inclusion of
+the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
+\(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
+of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
+\(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
+The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=158)
+locates the length-one index on the larger sign and uses the resulting
+basis for both the differentials and the supported eigenlines.
+The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
+supplies the integral hypotheses and the interpretation at 2.
 
 ## Adjoint classes and the next relation
 
@@ -701,6 +772,50 @@ and cuts to 7,7,7,6,6 dimensions, with five independent shifts and
 zero pair products. These are separate internal computations.
 No doubled-space lifting or Goren–Oort lower bound is assumed.
 
+**Corollary (The integral order at norm 40289).**
+
+The full order at this level is
+\[
+ \mathbb Z_2\cdot1+2\left(\mathbb Z_2\times\mathbb Z_2\times
+ W(\mathbb F_{16})\right).
+\]
+The six geometric points have normalised Wiles defect four. The
+value persists on all branches of the quadratic twists above.
+
+Subtract the elliptic curve eigenvalues from the five operators
+in Theorem 7.12 to obtain a basis of the augmentation ideal \(J\).
+The square-zero radical gives \(J^2\subseteq 2J\). The
+[divided multiplication check](hecke-slice-profiles/replay/check_hilbert_defect.py)
+computes multiplication by \((T_{(2+w)}-2)/2\) on \(J/2J\).
+The five rows as binary masks, first column least significant, are
+\(18,4,5,9,10\). The polynomial \((Z+1)(Z^4+Z^3+1)\) has
+irreducible quartic factor. Thus Theorem A gives the complementary
+unramified factors of degrees one and four and lengths five and one.
+
+Run from the root after the field and quaternion checks.
+
+```sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py
+```
+
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=136)
+identifies a rank-six summand by a unit minor of size 666. The
+checker restricts the integral matrices modulo four and repeats
+with a different cut modulo sixteen. It verifies all 25 products
+at each precision.
+
+As a cross-check, the same script uses the seven-dimensional cut
+by the first operator alone, this time on column vectors modulo
+\(128\). The constant eigenfunction contributes the factor \(Z-4\)
+for \(T_{(2+w)}-2\). Remove this factor from the characteristic
+polynomial, leaving \(g\) of degree six. Then
+\[
+  2^{-6}g(2Z)\bmod 2=Z(Z+1)(Z^4+Z^3+1).
+\]
+The curve contributes \(Z\). This checks the spectrum using the
+same Brandt implementation. The products modulo four are needed
+to identify the lattice.
+
 ## Changing ramification at several primes
 
 **Theorem (Simultaneous changes of ramification).**
@@ -1011,13 +1126,12 @@ these elements multiplied by \(u\) against \(d\) linear forms on \(A\).
 This needs a deformation-side calculation as well as a Hecke reading.
 
 The [proof of Theorem 7.16](../../unpublished/hecke-blocks/main.tex)
-uses the dyadic identities after one linear cut. The extra power
-forces termination by Nakayama. If \(B\) has exactly \(d\) chains
-of lengths \(h_i\), take lifts \(b_i\) of their initial vectors.
-Each condition \(Y^{h_i} b_i\in Y^{h_i+1}S\) lets us adjust the lift by
-a multiple of \(Y\) so the chain ends exactly. Together these conditions
-are necessary and sufficient. No bound on \(e\) independent of the
-system is claimed.
+uses the dyadic identities after one linear cut. Theorem A with
+\(I=(Y)\) gives the finite test. When \(B\) has \(d\) chains of
+lengths \(h_i\), lift their initial vectors to \(b_i\) in \(S\).
+Test \(Y^{h_i} b_i\in Y^{h_i+1}S_*\) for each chain. These are
+exactly the graded module relations in this case. No bound on \(e\)
+independent of the system is claimed.
 
 **Proposition (A scalar direction and three chains at 169019).**
 
@@ -1240,7 +1354,7 @@ and the integral comparison are written arguments.
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=141)
+problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=148)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated
@@ -1278,7 +1392,7 @@ the nonscalar count.
 | 631 | 5 | 2 | at least 40 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
-The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=142)
+The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150)
 uses the split exact sequence over the old sign to retain
 \(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
 give a representation whose first variation is in degree two

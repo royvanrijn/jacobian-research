@@ -2624,6 +2624,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A common plane for the class characters | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Fourteen directions at one prime | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | An upper bound for the tail | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Reconstruction and Wiles defect | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A cyclic trace order with two signs | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The integral order at norm 40289 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
