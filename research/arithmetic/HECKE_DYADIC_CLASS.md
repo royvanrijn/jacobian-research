@@ -241,7 +241,7 @@ relations, the descended map gives
   (\lambda(L),\lambda(W))=(0,1).
 \]
 
-**Proof.** Compare [§12 and §12.1](../../unpublished/hecke-blocks/main.tex).
+**Proof.** Compare [§§2.7 and 6.5](../../unpublished/hecke-blocks/main.tex).
 Modulo \(\delta\) the trace is dihedral. Modulo \(z^2\) the
 cotangent class of \(-1\) and the genus grading give the map
 on \(C\). For \(r=1\) a relation expressing \(Y^2h\) in
@@ -275,7 +275,7 @@ proves both assertions. For an integral candidate \(G_0\) set
 \(D_k u=a\partial u-ku\partial a\). Compare \(aD_4 B\) and
 \(a^3D_2G_0\) modulo 2. They have trivial character and retain
 only the odd coefficients. Apply [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
-in weight eight. Theorem 12.1 proves descent to weight two under
+in weight eight. Theorem 2.8 proves descent to weight two under
 the field hypotheses. In particular a finite-flat deformation in the
 larger ring by itself does not prove that the prescription is
 modular in weight two.
@@ -530,7 +530,7 @@ index-two theorem, independently of the quaternary theta column,
 the length and the multiplication table at 14351. The original
 weight-one dihedral class series still enter the argument.
 
-**Proof.** See [the geometric part of Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
+**Proof.** See [the geometric part of Theorem 2.8](../../unpublished/hecke-blocks/main.tex)
 for the reduction to residues. A weight-four cusp form with zero odd
 coefficients is a square. Divide by the fourth power of the
 Hasse invariant and take the square root in the function field.
@@ -778,7 +778,7 @@ square relation above 2, and the two ramified classes at 7 and
 311 with the required nonsquare bit at 7. This leaves 56 or 64 before weight lowering. The checker also tests the unit at
 the degree-two place at 13 and the trivial projected class of
 the inert cubic prime 359. Writing \(Y=T_{83}+1,\ Z=T_{251}+1\),
-the rows in §12.2 and the identification of the fibre by
+the rows in §6.5 and the identification of the fibre by
 multiplication by \(Z\) give
 \[
  ZY^3T_{13}^2=ZY^{11}\ne0,\qquad
@@ -821,8 +821,13 @@ has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 The refined integral comparison is an isomorphism. The proof uses
 no modular-form computation at the target level.
 
-The [proof of scalar descent in Theorem 12.1](../../unpublished/hecke-blocks/main.tex)
+The [proof of scalar descent in Theorem 2.8](../../unpublished/hecke-blocks/main.tex)
 uses the following reduction of the weight-four obstruction.
+We describe its cubic specialisation. For a character of any odd
+order \(n>1\) as in §2.4, the proof takes binary readings on the
+whole trace orbit first. Only the bilinear pairing extends to the
+splitting field, where the distinct trace components are orthogonal.
+The trace pairing then recovers the reading on a chosen component.
 
 1. Work modulo squares, precisely the forms with zero odd terms.
    Pass to the odd-degree diamond cover obtained after quotienting
@@ -932,7 +937,7 @@ The evaluation basis is integral and saturated at 2. Intersect
 generalised eigenspaces until the indicated dimensions. There are
 two equal Jordan blocks. Any proper local summand would have one
 block and hence a monogenic algebra by multiplicity one in
-characteristic zero, contradicting Theorem 6.3. See [§12.3](../../unpublished/hecke-blocks/main.tex).
+characteristic zero, contradicting Theorem 5.1. See [Appendix B.2](../../unpublished/hecke-blocks/main.tex).
 
 The additional Fricke check uses \(x=T_3-\bar T_3,\ u=1+U_N\).
 In order 2351, 5791 the ranks of \(ux^i\) are \(2,1,0\)
@@ -991,10 +996,10 @@ No analogue of the cubic unit or sign hypotheses is assumed.
 **Proposition (Order-five character at 6527).**
 The [predicted](https://github.com/royvanrijn/jacobian-research/blob/2b769a643d795abd7d65f0b792048082bafdd8c0/research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-five-class-character-at-6527)
 length is 40 over \(\mathbb F_4\). The symbol proof is given here as a separate check on the
-field proof in [§13.2](../../unpublished/hecke-blocks/main.tex).
+field proof in [§4.6](../../unpublished/hecke-blocks/main.tex).
 The two copies
 of the dual class algebra over a splitting field, constructed in
-§13.1 using all coefficient conjugates, give at least
+§2.4 using all coefficient conjugates, give at least
 32 dimensions per conjugate system. Both level primes carry
 residual inertia, so there are no old contributions. On binary
 sign-plus symbols the successive generalised kernels of
@@ -1005,7 +1010,7 @@ sign-plus symbols the successive generalised kernels of
 A complement has dimension at most 16, so all four long chains
 are outside it and \(D^2\) kills it. Then \(U\) is surjective
 and nilpotent there, proving there is no complement. This is
-a length calculation. Corollary 13.2 proves the square identity in the reduced order
+a length calculation. Corollary 4.6 proves the square identity in the reduced order
 from field data. The symbol calculation alone would not justify
 that inference.
 
@@ -1037,7 +1042,7 @@ The unit gives nonproportional dyadic matrices. Its upper right
 Frobenius coefficient differs from the sign coefficient at 1621.
 This prediction uses no Hecke data at this level.
 
-[Corollary 13.2](../../unpublished/hecke-blocks/main.tex)
+[Corollary 4.6](../../unpublished/hecke-blocks/main.tex)
 proves the prediction. The field argument uses no modular symbols.
 The [separate symbol test](#the-symbol-pencil-at-17831) checks
 the prediction and a further coefficient.
@@ -1051,7 +1056,7 @@ trivial above 2. Take its residual induction in characteristic
 two. Suppose the degree-\(n\) reflection field has odd class
 number. Use the matrices \(D,G\) obtained from the two dyadic
 bits of a unit by summing against the reflection matrices in
-[§13.1](../../unpublished/hecke-blocks/main.tex). Assume
+[§4.1](../../unpublished/hecke-blocks/main.tex). Assume
 \(a^2=\det D\ne0\) and put \(\lambda=\operatorname{tr}(DG)/a^2\).
 Use a set of level primes representing \(c^{m/2}\), where
 \(m=|c|\). Its coefficient \(b\) is the sum of the weighted
@@ -1059,7 +1064,7 @@ nonsquare readings divided by \(a\), corrected by the sum of
 the bits of the character of \(\mathbb Q(i)\). Require
 \(b\ne\lambda\) when \(m=4\), or \(b\ne0\) when \(m\ge8\).
 
-Theorem 13.1 gives the two free rank-two layers over the trace-zero
+Theorem 4.1 gives the two free rank-two layers over the trace-zero
 class quotient, cube-zero odd kernel stable under \(T_2\), type
 three, lengths \(|P|+8|P|/m,\ 2|P|+8|P|/m\) and the refined
 integral comparison. Length is measured over the residue field
@@ -1090,7 +1095,7 @@ gives no bound on \(j^2J\) modulo the radical times \(J^3\).
 ## Multiplication for three dihedral images
 
 **Corollary (Four dihedral blocks).**
-For the four fields in [§13.2](../../unpublished/hecke-blocks/main.tex)
+For the four fields in [§4.6](../../unpublished/hecke-blocks/main.tex)
 put \(Y=T_v/\bar T_v+1\).
 
 | Level | Image order | \(v\) | \(m\) | Full length | \(Y^2J\) |
@@ -1154,7 +1159,7 @@ or unit readings. The binary ranks are as follows.
 | \(Y^5+t^i Y^3B\) for \(1\le i\le7\) | 6, 6, 6, 3, 6, 6, 6 |
 | Algebra on \(Y,B,B'\), then also \(T_2\) | 36, 48 |
 
-As explained in [§13.3](../../unpublished/hecke-blocks/main.tex),
+As explained in [Appendix B.3](../../unpublished/hecke-blocks/main.tex),
 a splitting of the primary part would force two exceptional
 ratios counted with multiplicity. Coincidence would give rank
 zero. Thus the desired system exhausts this part. The degree
@@ -1203,12 +1208,12 @@ Let \(t=\bar T_7,\ Y=T_7/t+1\).
 In both cases the odd length is 12 and the type is three.
 Changing the character changes whether the projected unit
 has \(\lambda=0\). In the second orbit \(\lambda=\det D\ne0,1\)
-and \(b=1\). In the first \(b\ne0\). Apply Theorem 13.1
+and \(b=1\). In the first \(b\ne0\). Apply Theorem 4.1
 including its cyclic presentation. In degree two it kills
 \(hj\) only in the second row, so no change of coordinates
 or common coefficient extension erases the distinction.
 
-[§13.4](../../unpublished/hecke-blocks/main.tex) gives the
+[§4.5 and Appendix A](../../unpublished/hecke-blocks/main.tex) gives the
 polynomial, odd class number proof and projected coefficients.
 The [field checker](hecke-slice-profiles/replay/check_order17_orbits.py)
 checks the 17-gon by symmetric divisibility. It certifies the
@@ -1231,7 +1236,7 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py
 ## Geometric classification and its limit
 
 **Corollary (Cyclic classification and a two-factor obstruction).**
-For cyclic \(P=\langle c\rangle\) in Theorem 13.1 the geometric
+For cyclic \(P=\langle c\rangle\) in Theorem 4.1 the geometric
 algebra depends only on \(m,\lambda,b\). For \(m\ge8\) and
 fixed \(m\), precisely the vanishing of \(\lambda\) matters.
 Scale \(X\) by \(d\) and \(h,j\) together by \(v\).
@@ -1246,7 +1251,7 @@ at 165783 and 67802599 have \(P=C_4^2,\ c\) the first
 generator, \(\lambda=0,\ b=1\). The minimum rank of
 multiplication by \(a^2\) over radical elements with \(a^4\ne0\)
 is 28 and 24 respectively over every coefficient extension.
-[Section 13.5](../../unpublished/hecke-blocks/main.tex) bounds
+[Corollary 6.5](../../unpublished/hecke-blocks/main.tex) bounds
 the rank using the class quotient and two kernel layers.
 The minimum is attained by \(X\) since
 \(X^2 A\cap J=j^2L+X^2J\). This distinguishes the unmarked

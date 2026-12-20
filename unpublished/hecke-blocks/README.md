@@ -8,6 +8,10 @@ This single-paper draft starts from `5078cb2be3a0eef97b82c7a2c7910eaf7e03b787` o
 
 The reading revision starts at `80e6eb875` on this branch. Start with pages 1–5. The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
 
+The referee revision starts at `5d84324e9`. Theorems 2.7 and 2.8 now treat the odd-order induction of §2.4 directly. The first counts the Fricke defect. The second requires \(T_2J\subset C\) and supplies the functional for Theorem 4.1. The proof of reconstruction can now invoke it without repeating the descent. The auxiliary retraction diagram opens the proof in §2.1.
+
+At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
+
 **Main claim.** Under the stated splitting, class-number, unit and sign hypotheses, a reader can compute a presentation of the ordinary mod 2 block after scalar extension from the field and the residual character before computing modular forms at that level.
 
 | Part | Purpose |
@@ -26,7 +30,7 @@ The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeat
 **Three expert checks**
 
 1. Audit Lemma 2.6, especially the quaternion exclusion, the different at a fixed point and the count of two generic lattices per class.
-2. Check Theorem 4.1 where the binary Fricke pairing passes to the trace orbit and where normalising the rotation and complex conjugation removes the last coboundary.
+2. Check the passage from the binary orbit to one trace component in Theorem 2.8, especially linearity of the half sum. In Proposition 5.3 check the genus summand separately from realisation of cubic class characters.
 3. Check the regulator comparison and the common indexing of the two kinds of local readings in Appendix A. These are the field inputs on which the opening example depends.
 
 This is an internal editorial review. A blind PDF reading and external verification remain outstanding.
@@ -115,6 +119,8 @@ python3 replay/check_index_two_complement.py
 python3 replay/check_fricke_546431.py
 python3 replay/check_index_two_tables.py
 ```
+
+The referee pass reran the three stored tables, the dihedral field checks, the order-17 certificate and the 17831 symbols. At 13823 the stored block gives Fricke rank 22 and a conductor quotient of dimension eight. The replay checks the stored multiplication, including the relation \(b^2=y^4\ne0\).
 
 For the structural revision the scripts for the two dihedral field tests, residue patterns, one cyclic factor, the 26855 field, the dyadic positions, the opening operators and the 17831 symbols passed locally. The symbol ranks at 17831 over the binary field are 6 and 6. The seven pencil ranks are 6, 6, 6, 3, 6, 6, 6. Each rank over the trace field is one third of the binary rank.
 

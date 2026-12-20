@@ -1,6 +1,6 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See the [paper, §§6.3–6.4](../../unpublished/hecke-blocks/hecke-blocks.pdf)
+See the [paper, §5 and Corollary E.2](../../unpublished/hecke-blocks/hecke-blocks.pdf)
 and [complete proofs](../../unpublished/hecke-blocks/main.tex).
 The two results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
@@ -139,11 +139,11 @@ norm by valuation parity and positivity. Its inertia bits vanish.
 The [relative norm kernel](HECKE_TWO_CYCLIC_FACTORS.md#completeness-of-the-reciprocity-tests)
 has dimension \(h+1\), so the inertia image has dimension one.
 The scalar class of −1 adds the other possible direction.
-Theorem 6.3 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
+Theorem 5.1 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
 with \(V^2=0,\ \dim V=h\). Here \(P=1\), so the trace radical
 \(J\) maps onto \(V\). For any preimage \(x\) of \(0\ne v\in V\),
 \(T_2x\) maps to \(v+tv\) outside the image \(k\oplus V\)
-of \(C\). Thus the hypothesis of Theorem 12.1 fails. These
+of \(C\). Thus the hypothesis of Theorem 2.8 fails. These
 observations leave the actual rank of realised inertia open.
 
 ## Field checks
@@ -174,7 +174,7 @@ class number. Consequently
                  \dim A=2|P|+2\dim uA .
 \]
 
-[Section 12.4](../../unpublished/hecke-blocks/main.tex) counts
+[Section 2.6](../../unpublished/hecke-blocks/main.tex) counts
 the fixed points by comparing the two possible lattices per
 complex ideal class with the double special-fibre fixed points.
 The ordinary fixed set is a class group torsor. Logarithmic
@@ -186,9 +186,13 @@ A good Hecke correspondence can introduce poles outside this
 set. The proof removes them in pairs by pulling back a differential
 from the quotient, balancing the residues at a branch point.
 Only stable subgroups remain, giving the class translations.
-Localising selects the two inverse cubic characters. This
-argument uses the fixed-point geometry from the proof of
-Theorem 12.1 independently of its trace hypothesis.
+Localising selects the two inverse cubic characters. More generally
+Theorem 2.7 applies to a nontrivial odd-order class character
+\(\psi\) of the imaginary quadratic field, trivial above 2, at
+negative odd squarefree discriminant. On the regular class module
+the split-prime trace functions select exactly \(\psi,\psi^{-1}\).
+The dimensions are over the trace field of one system. The proof
+uses Lemma 2.6 independently of the trace hypothesis in Theorem 2.8.
 
 ## A prime-level normal form
 
@@ -204,14 +208,14 @@ cotangent space. Then
 where \(f\) has zero constant term and degree less than \(r-1\)
 if nonzero. The full length is \(2r\) and type is three.
 
-The two inertia entries generate the trace radical by Theorem 6.3.
+The two inertia entries generate the trace radical by Theorem 5.1.
 The ordered identity makes it stable under \(T_2\), so scalar
 descent applies. This is the prime specialisation of the
 [odd-class-number conductor argument](HECKE_SLICE_PROFILES.md#the-kernel-of-the-dihedral-quotient).
 Both \(uC\) and \(C/uC\) are cyclic over \(\mathbb F_2[x]\).
 Their socle bound and the lower type bound force a socle lift of
 \(T_2-1\) modulo \(C\). Hence \(uA=uC\) and the Fricke quotient
-gives \(\dim uC=r-1\). See [§12.5](../../unpublished/hecke-blocks/main.tex).
+gives \(\dim uC=r-1\). See [§5.2](../../unpublished/hecke-blocks/main.tex).
 The auxiliary sign of Proposition 7.7 specialises back to the
 original sign and supplies no further power relation.
 
@@ -244,13 +248,27 @@ class number, \(e(D_1)=h\) and
 Indeed \(A/\mathfrak f\) is free quadratic over \(D_1\) by the
 ordinary equation and comparison of the linear remainder.
 All dyadic inertia differences die in \(D_1\). The unramified
-row bound is attained by Theorem 6.3. The quadratic adds one
+row bound is attained by Theorem 5.1. The quadratic adds one
 cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
 This reduces the missing two directions to the image of the
 conductor. Its rank for arbitrary \(h>0\) is open.
 
-At the composite level 13823, on the stored named block,
-[§12.6](../../unpublished/hecke-blocks/main.tex) gives
+At squarefree composite level put \(d=\omega(N)-1\). In the
+row injection let \(U_K\) denote the subspace of ordinary
+cubic class characters in the tangent space of \(D_1\).
+Then
+\[
+ e(D_1)=d+\dim U_K,\qquad d\le e(D_1)\le d+h .
+\]
+The class quotient realises every genus character. Subtracting
+their simple valuation bits leaves classes unramified at every
+finite prime and split at the real place. Proposition 5.3 gives
+the direct sum and the dyadic norm argument. Full realisation
+of the cubic class characters is open in this generality.
+
+At \(13823=23\cdot601\) the stored block gives \(e(D_1)=2\),
+attaining the bound with \(d=h=1\).
+[Proposition 5.3](../../unpublished/hecke-blocks/main.tex) gives
 \[
     D_1=\mathbb F_2[y,b]/(y^2b,b^2+y^4),
     \qquad y=T_7+1,\quad b=T_5 .
