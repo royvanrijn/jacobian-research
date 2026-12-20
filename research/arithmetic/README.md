@@ -2613,6 +2613,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A finite comparison by multiplication chains | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A scalar direction and three chains at 169019 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Refined integral comparison at 169019 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Two nonscalar directions and refined integral comparison at 3407 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

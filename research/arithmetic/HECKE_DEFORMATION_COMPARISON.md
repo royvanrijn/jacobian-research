@@ -1087,7 +1087,46 @@ sage -python check_a5_readings.py --symbols
 
 The first command also accepts a list of the displayed primes.
 The second constructs relative symbols at 169019 from scratch.
-No example with two nonscalar directions has been established here.
+
+## Two nonscalar directions at 3407
+
+**Theorem (Refined integral comparison at 3407).**
+For the system of \(x^3-x^2+10x+16\) use the ordinary problem of
+§7.9 with finite flat underlying module, both dyadic identities and
+variable ordinary unit. The full refined integral map is an
+isomorphism of rank sixteen over \(\mathbb Z_2\). The marked tangent
+after fixing the tame sign has dimension three. Removing the free
+mark leaves two nonscalar directions. Multiplicity is two.
+
+[Theorem 7.19](../../unpublished/hecke-blocks/main.tex) gives the proof.
+With \(y=T_5,\ x=T_5+T_{17},\ t=T_2+1,\ u=U_{3407}+1\), the sign
+has rank seven. The free-sign hypothesis of Theorem 7.16 fails.
+The full special fibre has \(y\)-chains from \(1,t,u,x+y^3\)
+of lengths \(6,5,3,2\). The two trace directions interact through
+\(xy^2=y^5\ne0\).
+
+The universal calculation tests the possible cubic in the third
+graded piece. If present, a linear functional evaluates triple
+products on \(x=y=1,\ u=t=0\) while killing \(x^2,y^2\).
+This gives a primitive of a cup product on the cubic field, with
+even local parity away from the level. An explicit norm solution
+has odd parity at two primes over 2 and one over 499. Their product
+is nontrivial in the class group modulo two, even allowing either
+prime over the level. The two primitives cannot differ by a global
+character. Hence the cubic vanishes in degree three. Injectivity
+on the fourth power in the extension by the kernel modulo its
+radical multiple then makes the equality with the fifth power exact.
+
+Run `python3 check_prime_boundaries.py` with Python 3 and PARI/GP from
+the replay directory. The internal check uses Python 3.12.3
+and PARI/GP 2.15.4, with assertions enabled. It certifies the
+class group, readings, norm identity, ideal classes, Manin cut,
+chains, products and socle. The universal argument is a written
+proof. [Kilford–Wiese, Appendix B](https://arxiv.org/pdf/math/0612317#page=40)
+already list dimension 16, embedding dimension 4 and defect 2.
+Their Corollary 2.5 and Proposition 2.6 give the multiplicity
+interpretation. The two-direction case with Fricke freeness
+and the completion in Theorem 7.16 remains open here.
 
 ## Towers of marked Hecke products
 

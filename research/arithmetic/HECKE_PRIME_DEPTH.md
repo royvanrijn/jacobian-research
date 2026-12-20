@@ -546,7 +546,10 @@ uses two different arguments.
   of Taylor's arXiv:2001.01814v1. It rules out the stronger bound four
   as worded in Theorem 4.2 of that version and Theorem 2.4.2 of the thesis.
 
-Neither test decides the refined integral comparison at these levels.
+The dimension test alone does not decide the integral comparison.
+At 3407 the [two-direction argument](HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407)
+now proves it using the same homology cut, a cubic obstruction and
+the full class group modulo two. No such deduction at 23 is made here.
 
 ## Other boundaries
 

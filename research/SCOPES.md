@@ -98597,7 +98597,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal field and relative-symbol calculation. The radical layers saturate the characteristic-zero bound at 3407. The Selmer row bound proves generation of the trace algebra. Two class forms fill the space at 23. No claim about the integral comparison outside its hypotheses.
+**Verification limits:** Internal field and relative-symbol calculation. The radical layers saturate the characteristic-zero bound at 3407. The Selmer row bound proves generation of the trace algebra. Two class forms fill the space at 23. For the refined comparison at 3407 see the separate proof of Theorem 7.19.
 
 ### ARITH-HECKE-FRICKE-QUOTIENT
 
@@ -98863,7 +98863,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal proof. The rank test needs source annihilations. Existence of an example with two nonscalar directions remains open.
+**Verification limits:** Internal proof. The rank test needs source annihilations. The example at 3407 keeps the tame sign. A two-direction example with both the specified completion and Fricke freeness remains open here.
 
 ### ARITH-HECKE-A5-READINGS
 
@@ -98892,6 +98892,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof and exact field and symbol tests. Scalar removal changes the trace of the second coefficient. A nonzero tame reading forces the final chain to end. Not a two-nonscalar example.
+
+### ARITH-HECKE-INTEGRAL-3407
+
+[Two nonscalar directions and refined integral comparison at 3407](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** For the dihedral cubic system of X^3-X^2+10X+16 with the finite flat ordinary conditions and variable unit of section 7.9, the marked tangent after fixing U_p=1 has dimension three, including only a pure mark in the scalar and mark subspace. The full refined integral comparison is an isomorphism of rank sixteen over Z2. On the special fibre the T5-chains have lengths 6,5,3,2 and (T5+T17) T5^2=T5^5 is nonzero. The multiplicity is two. Fricke freeness fails.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof with relative symbols, certified cubic class group and explicit norm identity. A functional on the third radical layer gives a forbidden parity vector. The argument keeps the tame sign and excludes the extension by the kernel modulo its radical multiple. This is outside the free-sign test.
 
 ### Supporting statements and targets
 
@@ -100372,6 +100386,7 @@ Tracked obligations from the catalogue:
 | OSCT-ACTUAL-GCD-NO-VALUATION-ONE | claim | proved / partial | For every ACTUAL ordered positive square-full pair u+v=N, its h=gcd(u,v) has each prime valuation t=0 or t>=2. The coprime quotient normalization is exactly the existing HBFT injection; this no-valuation-one fact is required for the new all-q floor estimate, not asserted for an arbitrary integer h. | [arithmetic/ERDOS_943_ORIGINAL_SUM_CUBE_DIVISOR_TRANSFER.md](arithmetic/ERDOS_943_ORIGINAL_SUM_CUBE_DIVISOR_TRANSFER.md): Actual gcd normalization; equation(3) |
 | ARITH-HECKE-PROP-RESIDUAL-SPLITTING | claim | proved / complete | At either equivariant lower projector with both good residues nonzero, the trace and cusp composite gives a retraction of the upper free space onto the lower summand. At squarefree trivial-character level the two primes may coincide. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:split |
 | ARITH-HECKE-MS-DYADIC-CONTACT | claim | proved / complete | Over a complete local algebra over its finite residue field of characteristic two take a determinant-one representation at an unramified dyadic place, trivial residually and finite flat on Artinian reductions. Inertia entries annihilate all trace differences between Frobenius lifts. In embedding dimension one with a nonzero square-zero inertia direction, one such difference generates the ideal Delta. The ordinary image is C=B/Delta and the marked ring is C[z]/(m_C z,z^2). A nonzero Delta is the socle and has order one less than the flat length. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:contact |
+| ARITH-HECKE-MS-INTEGRAL-3407 | claim | proved / complete | For the dihedral cubic system of X^3-X^2+10X+16 with the finite flat ordinary conditions and variable unit of section 7.9, the marked tangent after fixing U_p=1 has dimension three, including only a pure mark in the scalar and mark subspace. The full refined integral comparison is an isomorphism of rank sixteen over Z2. On the special fibre the T5-chains have lengths 6,5,3,2 and (T5+T17) T5^2=T5^5 is nonzero. The multiplicity is two. Fricke freeness fails. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:3407 |
 | ARITH-HECKE-MS-TRACE-PARITY | claim | proved / complete | For the odd-class-number split negative prime cubic with repeated unit pattern, in the specified one-parameter determinant-one finite flat lift of length r at least three, with order-two level inertia and primitive dyadic nilpotent, the trace of any residual-kernel matrix M with Tr(HM)=0 belongs to (x^(r-1)). | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:wordparity |
 | ARITH-HECKE-MS-FRICKE-RESIDUES | claim | proved / complete | For squarefree N>4 congruent to 7 modulo eight, the Fricke quotient on all weight-two differentials over the algebraic closure of F2 is the augmentation kernel on the geometric fixed points. Away from 2N inert primes act by zero and split primes by the sum of two inverse ideal translations. T2 acts by squaring points. The level involutions act by permutation. An absolutely irreducible non-dihedral good odd system and any T2 refinement have zero defect and are free for Fricke. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:frickequot, first two assertions |
 | ARITH-HURWITZ-ARBITRARY-INPUT-OVERLAP-ONE | claim | proved / partial | For every fullcycle polynomial DT tuple generatingA_N,N>5, there is a braid to adjacent supports intersecting in exactlyone label. Move an odd-overlap pair adjacent unchanged. In the overlap3 case its five-vertex path has5cycle product; treeconnectedness supplies an external factor and at most8pairmoves rotate a unique fixedcorevertex to give overlap1. | [arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md](arithmetic/PAIRED_HURWITZ_LEAF_EXTRACTION.md): Theorem5 |
