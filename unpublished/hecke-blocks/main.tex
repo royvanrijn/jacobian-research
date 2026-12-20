@@ -57,6 +57,9 @@ only on \(r\). The refined integral \(R=\mathbb T\) has type
 three and the residual multiplicity is two. At every depth the normalised Wiles defect is twice
 the normalised depth of dyadic triviality at the eigenpoint.
 It takes both values one and two at \(2351\).
+For cubic class groups of \(2\)-rank one an independence test at
+\(2\) suffices for multiplicity two. At \(83591\) an ideal class
+predicts a graded cubic relation before computing modular forms.
 At prime level and in a repeated-root family, the depth
 is the order of a dyadic trace difference on the finite flat
 deformation ring. Imposing ordinarity removes its socle
@@ -420,7 +423,8 @@ On the other half it survives modulo the radical cube.
 Reciprocity predicted lengths \(28,32\) at \(7327,175547\)
 and explains length \(36\) at \(17677\).
 
-At \(3407\) an ideal class rules out an extra cubic
+At \(3407,83591\) an ideal class rules out a graded cubic.
+The corresponding products \(XY^2\) have orders five and seven
 (Theorem~\ref{th:3407}). For \(A_5\) at \(212651\) the old--new
 intersection transports the integral comparison. Adding \(631\)
 creates a nonscalar direction, adding \(107\) does not
@@ -485,7 +489,7 @@ Dihedral, \(m\ge4\) & \ref{th:oddorder} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
 Real pair & \ref{th:real} & 8 & 4 & 3\\
 \(A_5\) at \(212651\) & \ref{cor:icosa} & 8 & 4 & 3\\
 \(A_5\) at \(169019\) & \ref{th:169019} & 18 & 9 & 3\\
-Cubic, \(h(K)=4\) at \(3407\) & \ref{th:3407} & 16 & 7 & 3\\
+Cubic, \(3407,83591\) & \ref{th:3407} & \(16,24\) & \(7,11\) & 3\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -520,7 +524,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:icosa}{Beyond dihedral image}{Weight one and integral comparison at \(212651\)}
 \route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
 \route{sec:fliptower}{One product in a tower}{Independent commutators and the simultaneous quotient}
-\route{sec:cut}{More than one reading}{Integral comparison at \(169019\) and \(3407\)}
+\route{sec:cut}{More than one reading}{Integral comparisons at \(169019,3407,83591\)}
 \route{sec:transvection}{Adding a transvection}{An \(A_5\) block with two nonscalar directions}
 \route{sec:flatdepth}{Lifting and type}{One stopping rule, multiplicity and the Wiles defect}
 \midrule
@@ -4989,6 +4993,46 @@ by two has a representative \(\mathfrak a\) with
 \(\beta\mathfrak a\) is a product of rational ideals and powers
 of the sole ramified prime \((\sqrt{-N})\). Thus every such
 class is trivial.
+
+\phantomsection
+\begin{corollary*}[Multiplicity from one dyadic test]\label{cor:dyadictype}
+Under Theorem~\ref{th:oct} suppose \(\rho_K=1\).
+For \(b\in\operatorname{Sel}_2(K)\) let
+\(\varepsilon(b),\gamma(b)\) be its three Kummer bits at
+\(-1,2\), respectively, at the dyadic places.
+If for some \(b\) their images in
+\(\F_2^3/\langle111\rangle\) are independent, then
+\(t(A)=3\) and the residual multiplicity on \(J_0(N)\) is two.
+\end{corollary*}
+
+\begin{proof}
+Complete \(-1,b\) to a basis of the three-dimensional Selmer space.
+By dualising the tangent injection in Theorem~\ref{th:oct} we obtain
+generators of the cotangent space, one for each of these coordinates
+and one for the mark \(t=T_2-1\). They may be dependent.
+Kill a lift \(Y\) of the third Selmer coordinate in \(A\).
+Modulo the radical square of this quotient let \(s,x\) be the
+remaining two Selmer coordinates. By the row rule,
+\[
+ H=sI+xD,\qquad F-I=xG,\qquad
+ D=\mathsf M(\varepsilon(b)),\quad G=\mathsf M(\gamma(b)).
+\]
+Indeed \(-1\) has bits \(111,000\). The off-diagonal entries
+identify the quotient by \(111\) with \(\F_2^2\).
+Thus \(I,D,G,DG\) are independent, the last matrix having
+nonzero trace. In degree two \(H(F-I-tI)=0\) gives
+\(sx=x^2=st=xt=0\). Squaring inertia and using
+\(\det(F-I)=t^2/(1+t)\) give \(s^2=t^2=0\).
+The radical square therefore vanishes by Nakayama. Hence
+\[
+ t(A)\le\dim\ker(Y:A\to A)=\dim A/YA\le4 .
+\]
+Theorem~\ref{th:free} with the trivial subgroup gives
+\(t(A)=2M-1\ge3\), forcing \(M=2\). Apply
+\cite[Corollary 2.5 and Proposition 2.6]{KW} for \(J_0(N)\).
+This uses neither freeness of the Fricke sign nor an integral
+deformation comparison.
+\end{proof}
 
 \paragraph{A limit at prime level.}
 In Theorem~\ref{th:oct} take \(E=K,\ F=\Q\) in the
@@ -11603,275 +11647,329 @@ At \(169019\) three independent chain ends arise from just
 one nonscalar direction. We now treat two such directions.
 The sign has to stay in the calculation.
 
-\subsubsection{Two nonscalar directions at 3407}\label{sec:3407}
+\subsubsection{An ideal class that stops a cubic chain}\label{sec:3407}
 
-Let \(p=3407\), \(D=-p\), and take the cubic system of
+At \(3407\) and \(83591\) there are two nonscalar directions
+and the Fricke sign is not free. We prove the same graded cubic
+relation in both cases before using modular forms. The products
+survive at different depths in the full rings.
+
+\paragraph{A primitive with prescribed local parity.}
+For a number field \(K\) in which \(2\) splits completely,
+let \(\eta\in K^\times\) have even valuations at all finite places
+and local square classes \(1\) or \(-1\) at the dyadic places.
+Write \(\chi_b\) for the additive Kummer character of \(b\).
+Put
 \[
-           K=\Q(\theta),\qquad \theta^3-\theta^2+10\theta+16=0 .
+ (\eta)=\mathfrak b^2,\qquad
+ \omega(\eta)=[\mathfrak b]+
+ \sum_{\substack{\mathfrak p\mid2\\\eta\sim-1\ {\rm at}\ \mathfrak p}}
+ [\mathfrak p]\quad\text{in }\operatorname{Cl}(K)/2.
 \]
-Use the full refined deformation problem of Section~\ref{sec:icosa},
-including finite flatness and the variable ordinary unit at \(2\).
-Put \(R_2=\mathcal R/2\) and use the following elements in \(R_2\)
-and their images in \(A\), writing \(T_\ell\) for good Frobenius traces.
-\[
-      u=U_p+1,\qquad t=\alpha+1,\qquad
-      y=T_5,\qquad x=T_5+T_{17}.
-\]
+Compare McCallum and Sharifi \cite[Theorem 2.4]{McS} for the ideal
+formula in the \(S\)-class group with the dyadic places inverted.
+Here the local restriction at those places contributes the sum.
 
-\begin{theorem}[Integral comparison with two nonscalar directions]\label{th:3407}
-At \(3407\) the marked tangent space with \(u=0\) has dimension
-three, with \(\dim_{\F_2} V_{\rm pr}=2\). The full map
-\(\mathcal R\to\mathcal T\) is an isomorphism of rank sixteen over
-\(\Z_2\). In the special fibre the \(y\)-chains starting at
-\(1,t,u,x+y^3\) have lengths \(6,5,3,2\), respectively, and
-together form a basis. In particular \(xy^2=y^5\ne0\).
-The residual multiplicity on \(J_0(p)\) is two.
-\end{theorem}
-
-Kilford and Wiese already record dimension \(16\), embedding
-dimension \(4\) and Gorenstein defect \(2\) in \cite[Appendix B]{KW}.
-Here the completion at \(p\) is \(\Q_p(\sqrt{-p})\) and
-\(\dim uA=7\). The free-sign reduction of Theorem~\ref{th:cut}
-does not apply. We will rule out a further layer in the full
-ring. The only arithmetic obstruction we need beyond degree two
-is an ideal class in \(\operatorname{Cl}(K)/2\).
+\phantomsection
+\begin{lemma*}[Parity of a primitive]\label{lem:halfideal}
+The equation \(\partial z=\chi_\eta\smile\chi_{-\eta}\) on \(G_K\)
+has a binary solution vanishing on odd inertia and giving a unit
+character at every dyadic place if and only if \(\omega(\eta)=0\).
+There is no condition at infinity.
+\end{lemma*}
 
 \begin{proof}
-\emph{The Hecke input.}
-The field and matrix checks below use
-\texttt{check\_prime\_boundaries.py}.
-In the relative homology of Appendix~\ref{app:symbols} take the
-successive generalised eigenspaces for \(3,5,7,11,13,2\)
-with eigenvalues \(1,0,1,1,0,1\), given by the splitting types
-and ordinarity. The first cut removes the boundary.
-The dimension is \(32\). Lifting the projector and counting
-the two homology copies by characteristic-zero multiplicity one
-at prime level gives rank sixteen for the Hecke order on this cut.
-Its reduction surjects onto the algebra of the reduced action.
-The sixteen proposed chain vectors are independent matrices there
-and the indicated next multiples vanish. The radical powers
-have dimensions \(16,15,11,7,4,2,0\) starting at power zero.
-Thus the action sees the whole reduction, which is local.
-The cubic system occurs by the class forms of
-Section~\ref{sec:negative}, so this algebra is \(A\).
+Take \(w^2=r,\ r^2=\eta,\ l^2=-\eta\).
+Define \(z_0(g)\) by the sign in \(g(w)=\pm w\) when \(g(r)=r\),
+and \(g(w)=\pm l/w\) otherwise. Composition gives
+\(\partial z_0=\chi_{-\eta}\smile\chi_\eta\). Adding the pointwise
+product of the two characters reverses the order. The correction
+vanishes on odd inertia and on every dyadic decomposition group.
 
-The matrix identities we will need in \(A\) are
-\[
- x^2=xy,\quad xt=0,\quad
- ux=uy+xy^2+y^4,\quad ut=y^3t+y^4t .
-\]
-In degrees two and three the respective graded bases are
-\(y(u,x,t,y)\) and \(y^2(u,t,y)\).
-These calculations specify exactly what must be excluded upstairs.
+At an odd place both \(r,l\) lie in an unramified extension.
+The inertia restriction is the sign on \(\sqrt r\), with parity
+\(v(\eta)/2\bmod2\). At a dyadic place where \(\eta\) is square
+the local character is \(\chi_r\) with the same parity.
+Where \(-\eta\) is square, \(w+l/w\) transforms by the sign
+\(z_0\) and has square \(2l\), giving parity \(1+v(\eta)/2\).
+Thus the class of the parity divisor is \(\omega(\eta)\).
+Any other primitive differs by \(\chi_\beta\) for some
+\(\beta\in K^\times\), changing that divisor by a principal
+divisor modulo two. Conversely the class vanishes precisely
+when such a change cancels all parities. This proves independence
+of the primitive, including any choice of norm solution.
+\end{proof}
 
-\emph{The marked tangent space.}
-Here \(K\) has discriminant \(D\), class group \(C_4\), and three
-dyadic places. Apply the row argument of Section~\ref{sec:selmer}
-to \(R_2\). It uses the inertia trace at \(p\), the
-\hyperref[lem:flattest]{finite flat test} at \(2\) and strict
-equivalence. In \(\mathcal X/\langle D\rangle\) we may require
-even valuations everywhere by adjusting at the simple prime
-above \(p\). This gives dimension three, two from units modulo
-squares and one from \(\operatorname{Cl}(K)[2]\).
-Use the classes
+\paragraph{Field hypotheses for the cubic.}
+Return to the prime setting of Theorem~\ref{th:oct}, writing
+\(p=N\), \(D=-p\). Suppose the \(2\)-part of the class group of
+\(K\) is cyclic of order divisible by four. Take a Selmer basis
+\(-1,a,\eta\) with the following rows, after numbering the
+dyadic places. Write \(u=1+U_p\).
 \[
-        -1,\qquad a=4\theta+5,\qquad
-        b=(-3\theta^2+7\theta-40)/2 .
-\]
-Here \(a\) is a unit of norm \(1\) and \((b)=\mathfrak p_1^4\)
-with norm of \(b\) equal to \(-16\), numbering the dyadic
-primes as below.
-The following readings prove independence. The triples
-give the bits at \(-1,2\) under dyadic reciprocity. The last
-three columns use the ramified prime over \(p\) and the
-degree-two primes over \(5,17\), respectively.
-\[
- \begin{array}{c|cc|ccc}
- &\varepsilon&\gamma&u&T_5&T_{17}\\ \hline
- -1&111&000&1&0&0\\
- a &000&101&0&1&1\\
- b &001&101&0&0&1
+ \begin{array}{c|cc|c}
+       &\varepsilon&\gamma&u\\ \hline
+ -1    &111&000&1\\
+ a     &000&101&0\\
+ \eta  &001&000&0
  \end{array}
 \]
-A tangent with zero underlying class can only change the mark
-\(t\). Conversely changing just this mark satisfies both local
-identities over the dual numbers since the dyadic restriction
-is residually trivial.
-The upper bound four is attained already in \(A\).
-Rational scalar characters are generated by \(-1,p\), since the
-dyadic valuation must be even. Their product \(D\) gives a
-coboundary, and the remaining scalar direction changes \(u\).
-Thus fixing \(u\) and dividing out the mark leaves the two
-directions dual to \(x,y\).
+Even valuations and the dyadic bits give the norms of \(a,\eta\)
+square classes \(1,-1\). In particular \(\chi_a\)
+is unramified at finite places and trivial at the real place.
+It lifts to an everywhere unramified \(\Z/4\)-character by the
+Hilbert class field theorem \cite[Theorem 0.4]{MilneCFT}.
+The table forces \(\omega(\eta)\ne0\).
+Indeed \([\mathfrak b]\) is killed by two, hence divisible by
+two in this class group. Only the third dyadic prime contributes
+to the sum. Its Frobenius has \(\chi_a=1\) by the third bit of
+\(\gamma(a)\). The rows distinguish all eight Selmer classes, so
+fixing them leaves no choice of square class.
+Also \(a\eta\) passes the \hyperref[cor:dyadictype]{multiplicity test}.
 
-Relabel the matrices of Section~\ref{sec:selmer} so that place three
-corresponds to \(E=e_{12}\) and place two to \(e_{21}\).
-Write \(G=I+e_{21}\) and \(\m=\m_{R_2}\).
-The table gives
-\[
- H=\rho(\tau)-I\equiv uI+xE,\qquad
- F-I\equiv(x+y)G\pmod{\m^2}.
-\]
-Thus \(y=0\) selects a line with independent off-diagonal columns.
-Since \(I,E,G,EG\) are independent, the ordered equation
-\(H(F-\alpha I)=0\), the tame sign and the determinant
-\(\det(F-I)=\Tr F=t^2/(1+t)\) give in degree two
-\[
- u^2=ut=xt=0,\qquad ux=uy,\quad x^2=xy,\quad t^2=xy+y^2 .
-\]
-In fact \(u^2=0\) exactly. Consequently \(\m^2=y\m\)
-by Nakayama, and \(R_2/yR_2\) has basis \(1,t,u,x\).
+Use \(R_2=\mathcal R/2\) for the full refined problem of
+Section~\ref{sec:icosa}, with radical \(\m\) and \(t=1+\alpha\).
+Write \(V,X\) for lifts of the two coordinate functions dual to
+\(a,\eta\), respectively, and put \(Y=X+V\). These functions
+are defined by the injection of the marked tangent into
+\(\operatorname{Sel}_2(K)\oplus\F_2\), by the same row argument
+as in Theorem~\ref{th:oct}. It uses finite flatness, trace two
+on level inertia and strict equivalence, all imposed in
+\(\mathcal R\). Thus \(u,V,X,t\) generate \(\m\) even if some
+directions are absent.
 
-\emph{Detecting a possible extra cubic.}
-We claim that \(xy^2\in\m^4\).
-Otherwise \(y^2(u,t,y,x)\) is a basis in degree three.
-It spans by \(\m^2=y\m\), and the first three images are a
-basis downstairs while \(xy^2\) maps to \(y^5\).
-Let \(L\) be the tangent vector with
-\(L(x)=L(y)=1,\ L(u)=L(t)=0\).
-There is a binary linear functional \(\phi\) on \(\m/\m^4\)
-satisfying
+\phantomsection
+\begin{lemma*}[The graded cubic relation]\label{lem:classcubic}
+Under these field hypotheses the following relations hold in
+\(\operatorname{gr}_{\m}R_2\), and hence in the graded Hecke block:
 \[
- \phi(v_1v_2v_3)=L(v_1)L(v_2)L(v_3)\quad(v_i\in\m),
- \qquad \phi(x^2)=\phi(y^2)=0 .
+ u^2=ut=uV=Xt=XV=0,\qquad t^2=V^2,\qquad
+                       XY^2=X^3=0 .
 \]
-Indeed assign \(0,0,1,1\) on the cubic basis. The quadratic
-reductions above preserve evaluation at \(L\) and reduce every
-triple to this basis. Extend by zero on \(x^2,y^2\), which are
-independent modulo \(\m^3\) already in \(A\), then linearly.
-This probes cubic coefficients without assuming a lift of \(L\)
-to a one-variable ring.
+In each degree \(n\ge4\) the two monomials \(V^n,tV^{n-1}\)
+span. No assertion of nonvanishing is needed.
+\end{lemma*}
 
-Use the embedding of \(K\) fixed by \(I+E\). Choose level inertia
-above the simple prime and normalise its generator to \(I+E\)
-exactly, using the basis formed by its difference applied to a
-lift of the second basis vector and the lift itself. On \(G_K\) write
-\[
- s=\chi_D,\qquad a_g=\rho(g)_{11},\quad b_g=\rho(g)_{12},
- \qquad Z_g=\rho(g)_{21}/a_g .
-\]
-Here \(\chi\) denotes an additive Kummer character.
-In direction \(L\) the representation is
-\((I+\epsilon\left(\begin{smallmatrix}d_g&p_g\\c_g&d_g\end{smallmatrix}\right))
- (I+s_g E)\) over the dual numbers. Put \(\eta=ab\).
-The fixed coordinate of the permutation module is \(d+p\)
-and the sum of the moving coordinates is \(c\). As in
-Section~\ref{sec:depthreadings}, this gives
-\[
-            d+p=\chi_\eta,\qquad c=\chi_{-\eta}.
-\]
-Indeed the norm of \(\eta\) is \(-16\) and the ambiguity by
-\(s\) is excluded on the normalised level inertia.
-For arbitrary tangent vectors the lower entry has no scalar
-or mark contribution, so \(Z_g\bmod\m^2\) lies in the span
-of \(x,y\). Hence \(\phi(Z_g^2)=0\).
+\begin{proof}
+Match places \(1,2,3\) to \(n_3,n_2,n_1\) respectively in
+Section~\ref{sec:selmer}, so place three gives \(E=e_{12}\).
+Write \(G=I+e_{21}\). To first order the table gives
+\(H=uI+XE,\ F-I=VG\).
+As \(I,E,G,EG\) are independent, the ordered equation
+\(H(F-I-tI)=0\) gives the four mixed quadratic relations.
+The other two follow from \(u^2=0\) and
+\(\det(F-I)=t^2/(1+t)\).
 
-The determinant-one slope identity gives
+\emph{Removing the quadratic correction.}
+Work in \(R_2/\m^4\). Choose the embedding of \(K\) fixed
+by \(I+E\) and normalise a tame generator above the simple
+prime of \(p\) to \(I+E\) by the \hyperref[lem:tamemark]{tame basis}.
+On \(G_K\) write \(s=\chi_D,\ A_g=\rho(g)_{11},\
+B_g=\rho(g)_{12},\ Z_g=\rho(g)_{21}/A_g\).
+Write the linear part as
 \[
- Z_{gh}=Z_g+\frac{Z_h}{a_g^2+a_g b_g Z_h}.
+ \rho(g)\equiv
+ \left(I+\begin{pmatrix}d_g&p_g\\ c_g&d_g\end{pmatrix}\right)
+ (I+s_gE)\pmod{\m^2}.
 \]
-Put \(z(g)=\phi(Z_g)\).
-Through degree three the correction to \(Z_g+Z_h\) is
+The fixed coordinate and the sum of the moving coordinates of
+the permutation module give
 \[
-    s_g Z_h^2+(a_g-1)^2 Z_h+
-    (a_g b_g-s_g)Z_h^2+s_g Z_h^3 .
+ d_g+p_g=\chi_{-1}(g)u+\chi_a(g)V+\chi_\eta(g)X,\qquad
+ c_g=\chi_a(g)V+\chi_{-\eta}(g)X .
 \]
-The first term disappears under \(\phi\). Since
-\(L(a_g-1)=d_g,\ L(a_g b_g-s_g)=p_g,\ L(Z_h)=c_h\),
-the other three give \(d_g c_h,p_g c_h,s_g c_h\). Therefore
+Indeed the total is the character of the norm, and normalisation
+at the simple prime removes the ambiguity by \(s\) since all
+three classes are unramified there. Also
+\(d_g+\chi_{-1}(g)u\) is in the span of \(X,V\).
+To see this, on any tangent killing \(X,V\) only the scalar
+twist and pure mark can remain. A conjugacy preserving the
+normalised inertia centralises \(I+E\), hence the entire
+residual image of \(G_K\). It has no effect on these entries.
+
+By determinant one,
+\(Z_{gh}=Z_g+Z_h/(A_g^2+A_gB_gZ_h)\).
+Expanding through degree three gives
 \[
-       \partial z=\chi_\lambda\smile\chi_\mu,\qquad
-                  \lambda=D\eta,\quad\mu=-\eta .
+ \partial Z(g,h)=s_g Z_h^2+d_g^2 c_h+p_g c_h^2+s_g c_h^3.
 \]
-At every dyadic place one of \(\lambda,\mu\) is square,
-since \(D\) is square and the classes of \(\eta\) are \(1,1,-1\).
-Thus \(z\) is locally additive. It factors through the image
-of the matrix representation modulo \(\m^4\), so is a unit
-character. This is the character assertion of the
-\hyperref[lem:flattest]{finite flat test}. Outside \(2p\) the cochain
-vanishes on inertia.
-
-\emph{An impossible principal ideal.}
-We now construct a second primitive of the same cup product
-and compare its local parities. Take
+Here \(A_gB_g-s_g\) has linear part \(p_g\). Matrix multiplication
+gives \(\partial d(g,h)=s_g c_h\) to first order. Squaring kills the
+error in \(\m^2\), so
+\(\partial((A-1)^2)(g,h)=s_g Z_h^2\) modulo \(\m^4\).
+The equalities \(XV=uV=0\) in degree two and \(u^2=0\) now give
 \[
- C=\frac{-5\theta^2+77\theta+438}{998},\qquad
- Q=\frac{3965\theta^2+58699\theta-23982}{13600744}.
+ \begin{aligned}
+ Z'_g&=Z_g+(A_g-1)^2+(X^2+V^2)d_g,\\
+ \partial Z'&=(\chi_a\smile\chi_a)V^3+
+                    (\chi_\eta\smile\chi_{-\eta})X^3 .
+ \end{aligned}
 \]
-Direct reduction gives \(C^2-\lambda Q^2=\mu\).
-Choose \(r^2=\lambda,\ l^2=\mu,\ w^2=C+Qr\).
-Define \(z_0(g)\) by the sign in
-\(g(w)=(-1)^{z_0(g)}w\) if \(g(r)=r\),
-and \(g(w)=(-1)^{z_0(g)}l/w\) otherwise.
-Composition gives \(\partial z_0=\chi_\mu\smile\chi_\lambda\).
-Thus \(z'=z_0+\chi_\lambda\chi_\mu\), adding a pointwise
-product, has the same differential as \(z\).
-Their sum is \(\chi_\beta\) for some \(\beta\in K^\times\).
+Indeed \((X^2+V^2)c_h=c_h^3\), and
+\(d_g^2 c_h=(d_g+\chi_{-1}(g)u)c_h^2\).
+All products of three linear entries here are independent of
+their lifts. The square in \(Z'\) frees the functional below
+from any constraint on quadratic values. The last summand removes
+the term \(\chi_D\smile\chi_{-\eta}\) from the \(X^3\) coefficient.
 
-Write \(\mathfrak p_i\) for the dyadic primes in the order
-of the table. The ideal checks are
+\emph{The two local conditions.}
+Let \(j\) be the high bit of the unramified quartic lift of
+\(\chi_a\). Binary addition gives \(\partial j=\chi_a\smile\chi_a\).
+If \(X^3\ne0\) in degree three, take a binary functional on
+\(\m/\m^4\) reading one there and apply it to \(Z'+jV^3\).
+This gives a primitive of \(\chi_\eta\smile\chi_{-\eta}\).
+It vanishes on odd inertia. At \(p\) the simple inertia is
+upper unipotent in the chosen basis and ramified-place inertia
+is conjugate to its square, acting trivially.
+At each dyadic place the differential vanishes because one
+character is zero. After unramified extension killing the
+quartic lift, this local character factors through the finite
+matrix image. The \hyperref[lem:flattest]{finite flat test}
+makes it a unit character, and valuation parity is unchanged
+by unramified extension. The \hyperref[lem:halfideal]{parity lemma}
+contradicts \(\omega(\eta)\ne0\). This proves the cubic relation.
+The spanning assertion follows by reducing monomials.
+\end{proof}
+
+\paragraph{Two short chains.}
+Keep \(Y\) fixed. In degree two \(Y\) times \(X,u,V,t\) gives
+\(X^2,uX,V^2,tV\). Thus \(\m^2=Y\m\) by Nakayama.
+The graded relations give
 \[
- (\eta)=\mathfrak p_1^4,\qquad
- (C)=\mathfrak p_2^3\mathfrak p_3^3/\mathfrak q,\qquad
- {\rm N}\mathfrak q=499 .
+  Y^2X\in\m^4=Y^2\m^2,\qquad Y^3u\in\m^5=Y^3\m^2 .
 \]
-In \(\operatorname{Cl}(K)/2\) the three dyadic classes are
-\(1,0,1\), the class of \(\mathfrak q\) is \(1\), and both
-primes over \(p\) have class zero. We determine the valuations
-of \(\beta\) modulo two away from \(p\).
+Hence there are lifts \(X',u'\) of the same linear classes with
+\(Y^2X'=Y^3u'=0\) exactly. This changes neither \(Y\) nor the
+tame condition. Here \(u'\) is only a module generator.
+In \(A\) the four elements \(1,t,u',X'\) generate over \(\F_2[Y]\),
+as they span modulo \(Y\). Consequently at most three Jordan blocks
+of \(Y\) have length above two and at most two have length above
+three, by counting generators of \(Y^2A,Y^3A\).
+Nothing forces \(Y^2X\) itself to be zero.
 
-\begin{itemize}
-\item At the first two dyadic places \(r\) is local,
-so \(z'=\chi_{C+Qr}\). The two conjugate values have sum
-\(2C\) and product \(\mu\). At the first place the valuations
-are \(1,3\) in some order, and at the second both are zero.
-\item At the third place \(l\) is local. The element \(w+l/w\)
-transforms by the sign \(z'\) and has square \(2(C+l)\)
-of valuation one, since \(C\) has valuation three there.
-\item At \(\mathfrak q\) the sum has valuation \(-1\)
-and the product is a unit. The roots have valuations \(-1,1\)
-and hence are local, giving odd parity. At all other odd
-places away from \(p\), \(r,l\) lie in an unramified extension
-and \(C+Qr\) is a unit there by its sum and product.
-Consequently \(z'\) vanishes on inertia there.
-\end{itemize}
-Since \(z\) contributes even parity throughout this list,
-the principal ideal of \(\beta\) has class
-\([\mathfrak p_1]+[\mathfrak p_3]+[\mathfrak q]=1\)
-modulo two, a contradiction. This proves \(xy^2\in\m^4\).
-
-\emph{Closing all four chains.}
-Put \(J=\ker(R_2\to A)\) and work in \(R_*=R_2/\m J\).
-Every equality downstairs holds here after multiplication by
-a radical element. In particular \(y^7=y^4u=0\).
-Multiply \(xy^2=y^5\) by \(x\) and use \(x^2=xy\) after
-multiplication by \(y^2\). This gives
+\paragraph{Returning from an automorphic lower bound.}
+There is a useful sufficient test using only three products in
+\(A\). Let \(h,k\ge4,\ h+2\le3k-2\). Assume the preceding field
+hypotheses and suppose that in the Hecke block, with radical
+\(\mathfrak n\),
 \[
-             y^6=xy^3=x^2y^2=xy^5=y^8=0 .
+ \dim A\ge 2h+6,\quad X^3\equiv V^h\bmod\mathfrak n^{h+1},
+             \qquad XV,Xt\in\mathfrak n^k .
 \]
-Multiply the relation for \(ux\) by \(u\), using \(u^2=0\)
-and \(y^4u=0\). We obtain
-\(0=y^2ux=y^3u+xy^4+y^6=y^3u\).
-Multiplying the same relation by \(t\) and using the ones for
-\(xt,ut\) gives \(0=yut+y^4t=y^5t\).
+Then \(\mathcal R\simeq\mathcal T\) of rank \(2h+6\).
 
-The fourth radical power in \(R_*\) is now spanned by
-\(y^4,y^3t,y^5,y^4t\), since \(\m^2=y\m\).
-These images are independent in \(A\). Thus the map is
-injective on this power, and the cubic calculation gives
-\(xy^2=y^5\) in \(R_*\). All four chains stop. Their starting
-vectors span modulo \(y\), so \(R_*\) has length at most
-sixteen. It follows that \(J=\m J\), whence \(J=0\).
-The \hyperref[lem:integral]{special fibre lemma}
-now gives the comparison.
+Indeed put \(J=\ker(R_2\to A)\) and work in \(R_*=R_2/\m J\),
+still writing \(\m\) for the radical. For \(n\ge4\), Nakayama
+and the \hyperref[lem:classcubic]{graded cubic relation} give
+\(\m^n=(V^n,tV^{n-1})\).
+The product bounds hold upstairs up to errors in \(J\), killed
+by \(\m\). Thus \(X\m^n\subset\m^{n+k-1}\) for \(n\ge4\).
+Multiplying the relation for \(X^3\) by \(V,t\) gives
+\[
+  V^{h+1},\,tV^h\in X^2\m^k+\m^{h+2}
+              \subset\m^{3k-2}+\m^{h+2}=\m^{h+2}.
+\]
+It follows that \(\m^{h+1}=0\). The first four graded dimensions
+are bounded by \(1,4,4,3\) and each remaining one by two.
+This gives \(2h+6\) in all. Hence \(R_*\to A\) is bijective,
+\(J=\m J\), and \(J=0\). The \hyperref[lem:integral]{special fibre lemma}
+gives the integral assertion.
 
-The four last vectors span \(\ker y\) in \(A\). The first three
-\(y^5,y^4t,y^2u\) are killed by the radical, while
-\(x\cdot y(x+y^3)=y^5\) by the matrix identities.
-Thus the type is three. The representation is ordinary and
-irreducible with unique quadratic subfield \(\Q(\sqrt{-p})\),
-so \cite[Corollary 2.5 and Proposition 2.6]{KW} give multiplicity
-two on both Jacobians.
+\begin{theorem}[Integral comparison with two nonscalar directions]\label{th:3407}
+For the following two cubic systems the full refined comparison
+is an isomorphism. The table gives its rank and the radical order
+of \(XY^2\), with \(Y=X+V\).
+\[
+\begin{array}{c|c|c|c|c|c|c}
+ p&\text{polynomial of }\theta&X&V&h&\text{rank}&
+       \operatorname{ord}(XY^2)\\ \hline
+ 3407&Z^3-Z^2+10Z+16&T_5+T_{17}&T_{17}&5&16&5\\
+ 83591&Z^3-Z^2-4Z+224&T_{37}&T_7&9&24&7
+\end{array}
+\]
+In each algebra \(X^3=V^h\ne0\) and \(XY\) has radical order two.
+The \(Y\)-chains have lengths \(h+1,h,3,2\).
+After fixing \(u=0\) the marked tangent has dimension three,
+with two nonscalar directions. Multiplicity on \(J_0(p)\) is two.
+\end{theorem}
+
+At \(3407\) Kilford and Wiese \cite[Appendix B]{KW} already
+give dimension sixteen, embedding dimension four and Gorenstein
+defect two. The
+\href{https://github.com/royvanrijn/jacobian-research/blob/3bc0e35ce352f682fa103a882226d6cb70b9af8a/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prediction-at-83591}{prediction at \(83591\)}
+preceded the modular-symbol calculation. The field test predicted
+that \(XY^2\) vanishes in degree three. Survival of \(XY\) in
+degree two and the first four Hilbert coefficients were separate
+predictions. Neither the order seven nor the rank was predicted.
+
+\begin{proof}
+\emph{Arithmetic inputs.}
+Both fields have discriminant \(-p\), split completely at \(2\)
+and have class group \(C_4\). Take
+\[
+\begin{array}{c|l|l}
+ p&a&\eta\\ \hline
+ 3407&4\theta+5&(\theta^2-5\theta-8)/2\\
+ 83591&-465505976\theta^2-3089502044\theta-1864816787&
+ (-289\theta^2+2013\theta-10852)/4
+\end{array}
+\]
+The script \texttt{check\_cubic\_parity.py} certifies the class
+groups and checks the rows by local Hilbert symbols.
+The norms are \(1,-16\) and the valuations are even.
+Number the places as in the field hypotheses. Their classes
+modulo two are \(1,0,1\), and \([\mathfrak b]=0\), so
+\(\omega(\eta)=1\) in each field.
+The level row and the dyadic rows prove independence.
+On \((-1,a,\eta)\) the rows of \(T_5,T_{17}\) at \(3407\)
+are \(011,010\), and those of \(T_{37},T_7\) at \(83591\)
+are \(001,010\). Thus the displayed traces are valid lifts.
+Multiplicity follows already from the
+\hyperref[cor:dyadictype]{dyadic test}.
+
+\emph{The Hecke input.}
+The script \texttt{check\_cubic\_chains.py} uses the relative
+homology of Appendix~\ref{app:symbols}. At both levels \(3\) is inert in \(K\).
+The generalised eigenspace for \(T_3=1\) has dimension \(32,48\), respectively.
+This removes the boundary. The class forms of
+Section~\ref{sec:negative} put the desired system in this cut.
+Lifting the projector and counting the two homology copies by
+characteristic-zero multiplicity one gives rank \(2h+6\)
+for the order on the cut. In the reduced action the matrices
+\[
+ 1,V,\ldots,V^h,\quad t,tV,\ldots,tV^{h-1},\quad
+ X,X^2,u,uX,uX^2
+\]
+are independent. Hence the action sees the full reduction.
+The four generators commute and are nilpotent, so their algebra
+is local and fills the cut. This identifies it with \(A\).
+
+For completeness here is the multiplication. In addition to
+\(u^2=V^{h+1}=tV^h=0,\ X^3=V^h\), the checked relations are
+\[
+\begin{array}{c|l|l}
+ &3407&83591\\ \hline
+ XV &0& V^6+V^8+tV^6\\
+ Xt &0& V^7+V^9+tV^5\\
+ uV &V^4+V^5& V^8+t(V^5+V^6+V^8)\\
+ ut &t(V^3+V^4)& V^6+V^7+V^8+t(V^6+V^8)\\
+ t^2 &(1+t)V^2&(1+t)(V^2+V^4)
+\end{array}
+\]
+These relations span by the displayed basis, reducing first
+the mixed products and then the powers of \(t\).
+The comparison test applies with \(k=4,6\), respectively.
+Thus the graded bounds are attained and \(XY^2\) is
+\(V^5\) at \(3407\) and \(V^7+tV^7\) at \(83591\).
+For \(Y\) the checked chain starts in decreasing order of length are
+\[
+ (1,t,u,X+V^3),\qquad (1,t,u+tV^4+tV^5,X+V^5+tV^5).
+\]
+Finally a scalar tangent in the Selmer space can only come from
+\(-1\) modulo \(D\), by the rational square classes unramified
+outside \(2p\) with even dyadic valuation. It changes \(u\).
+Thus fixing \(u\) leaves a three-dimensional tangent space
+whose scalar subspace consists just of the pure mark.
 \end{proof}
 
 \subsection{Two nonscalar directions in an icosahedral block}\label{sec:transvection}
@@ -14428,9 +14526,9 @@ constructs an independent Hecke action. A table test reads a stored
 algebra. Rows for level changes name the base system.
 
 \begin{center}
-\fontsize{9}{10}\selectfont
-\renewcommand{\arraystretch}{0.82}
-\setlength{\tabcolsep}{2.3pt}
+\fontsize{10}{11.6}\selectfont
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{1.35pt}
 \begin{tabular}{@{}rlllc@{}}
 \toprule
 Level & Defining polynomial or system & Claim or input & Script stem & Data\\
@@ -14454,7 +14552,8 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
 3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
 3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
-     & same system & chains, ideal test & \texttt{prime\_boundaries} & S\\
+     & same system & trace image & \texttt{prime\_boundaries} & S\\
+     & same system & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
 3431 & \(x^3-x^2+14x-16\) & ramified bits & \texttt{ramified\_classes} & S\\
      & same system & four products & \texttt{independent\_flips} & S\\
 3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
@@ -14467,6 +14566,19 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 10487 & \(x^3-x^2+2x-40\) & quartic reading & \texttt{10487\_field} & S\\
 10567 & \(x^3-x^2-14x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
 10799 & \(x^3-x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\begin{center}
+\fontsize{10}{11.6}\selectfont
+\renewcommand{\arraystretch}{1.14}
+\setlength{\tabcolsep}{1.35pt}
+\begin{tabular}{@{}rlllc@{}}
+\toprule
+Level & Defining polynomial or system & Claim or input & Script stem & Data\\
+\midrule
 11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators} & M\\
 12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
 13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables} & T\\
@@ -14483,6 +14595,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 40289 & norm over \(\Q(\sqrt5)\) & units, full order & \texttt{hilbert\_40289} & S\\
 59471 & \(x^3-x^2+26x-88\) & norm, depth & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
+83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
 169019 & \(A_5\), Prop.~\ref{prop:169019} & sieve, three chains & \texttt{a5\_readings} & S\\
 212651 & \(A_5\), Cor.~\ref{cor:icosa} & both quintics, signs & \texttt{a5\_integral} & S\\
@@ -14501,7 +14614,6 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \end{tabular}
 \end{center}
 
-\clearpage
 \paragraph{Reading the index.}
 \texttt{raised\_depth} checks norms at \(17677,97079\).
 \texttt{raised\_reciprocity} checks the fields and readings
@@ -14701,6 +14813,10 @@ and \href{https://stacks.math.columbia.edu/tag/0E97}{Tag 0E97}.
 \bibitem{Stein}
 W. Stein, \href{https://wstein.org/books/modform/modform/newforms.html}{\emph{Modular Forms, a Computational Approach}},
 Grad. Stud. Math. 79, Amer. Math. Soc., 2007.
+\bibitem{McS}
+W. G. McCallum and R. T. Sharifi,
+\href{https://www.math.ucla.edu/~sharifi/publ/pairing.pdf}{\emph{A cup product in the Galois cohomology of number fields}},
+author version, 2003.
 \bibitem{MilneADT}
 J. S. Milne, \href{https://www.jmilne.org/math/Books/ADTnot.pdf}{\emph{Arithmetic Duality Theorems}},
 2nd ed., BookSurge, 2006.

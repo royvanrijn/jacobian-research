@@ -1090,43 +1090,88 @@ The second constructs relative symbols at 169019 from scratch.
 
 ## Two nonscalar directions at 3407
 
+The [manuscript](../../unpublished/hecke-blocks/main.tex) gives a
+multiplicity test in §5.1 and the integral comparisons in §7.12.1.
+Throughout, \(K\) has negative prime discriminant \(-p\), with 2
+split completely. The refined problem retains finite flatness,
+both ordered dyadic equations, the ordinary unit and the tame sign.
+
+**Corollary (Multiplicity from one dyadic test).**
+Suppose the class group has 2-rank one. For a Selmer class with
+even valuations, take the three Hilbert bits against \(-1\)
+and those against 2. If the two columns are independent modulo
+\(111\), the full block has socle dimension three and residual
+multiplicity two on \(J_0(p)\). Kill the third Selmer coordinate
+after choosing the scalar and this class. The four independent
+matrix coefficients in the ordered equation force a square-zero
+radical in this quotient of dimension at most four. The socle is
+in the kernel of multiplication by the killed generator, so has
+dimension at most four. Its dimension is odd and at least three
+by Theorem 1.1. This argument needs no symbol computation.
+
+**Lemma (Parity of a primitive).**
+For any number field with 2 split completely let
+\((\eta)=\mathfrak b^2\) and assume \(\eta\sim\pm1\) at each
+dyadic place. The obstruction to solving
+\(\partial z=\chi_\eta\smile\chi_{-\eta}\) with zero restriction
+to odd inertia and unit characters at 2 is exactly
+\[
+  \omega(\eta)=[\mathfrak b]+
+  \sum_{\mathfrak p\mid2,\ \eta\sim-1}[\mathfrak p]\in\mathrm{Cl}(K)/2.
+\]
+Use the fourth root of \(\eta\). At the exceptional dyadic places
+the relevant square root is of \(2\sqrt{-\eta}\), giving the extra
+valuation. Changing a primitive adds a quadratic character, hence a
+principal divisor modulo two. The vanishing criterion concerns this
+one cochain problem. It does not assert the existence of a deformation.
+
+**Lemma (The graded cubic relation).**
+Assume the 2-primary class group is cyclic of order divisible by four.
+On a Selmer basis \((-1,a,\eta)\) require
+the triples of dyadic columns and tame bits
+\((111,000,1),(000,101,0),(001,000,0)\), respectively. In the
+universal special fibre use the dual generators \(u,V,X\) along
+with the ordinary mark \(t\), and put \(Y=X+V\). Then
+\(XY^2=X^3=0\) in the third graded piece. From degree four on only
+\(V^n,tV^{n-1}\) are needed to span each layer.
+
+The rows force \(\omega(\eta)\ne0\). The half-ideal class is killed
+by two, hence divisible by two. The exceptional dyadic prime has
+nontrivial Frobenius under the unramified character of \(a\).
+This also explains why the test does not require finding a norm solution.
+
+In the proof the lower slope is corrected by a square and a
+multiple of the linear diagonal entry. Its differential through
+degree three is
+\((\chi_a\smile\chi_a)V^3+(\chi_\eta\smile\chi_{-\eta})X^3\).
+A cyclic quartic lift removes the first term. Any functional
+reading one on \(X^3\) now gives the forbidden primitive. In
+particular no prior independence in degree two is needed.
+
+There is a literal bound on chains as well. In degree two,
+\(Y(X,u,V,t)=(X^2,uX,V^2,tV)\), hence \(\mathfrak m^2=Y\mathfrak m\).
+Thus \(Y^2X\in Y^2\mathfrak m^2\) and \(Y^3u\in Y^3\mathfrak m^2\).
+Change \(X,u\) by radical squares to get module generators killed
+by \(Y^2,Y^3\) respectively, keeping \(Y\) fixed. Along with
+\(1,t\) they span over the polynomial ring in \(Y\).
+At most two chains exceed length three, and at most three exceed
+length two. The named operators need no such correction to state
+the graded result.
+
+The sufficient comparison test in §7.12.1 uses three Hecke products
+and the dimension lower bound. Passing to the extension by the
+kernel modulo its radical multiple prevents an extra infinitesimal
+layer. Neither application assumes Fricke freeness.
+
 **Theorem (Refined integral comparison at 3407).**
-For the system of \(x^3-x^2+10x+16\) use the ordinary problem of
-§7.9 with finite flat underlying module, both dyadic identities and
-variable ordinary unit. The full refined integral map is an
-isomorphism of rank sixteen over \(\mathbb Z_2\). The marked tangent
-after fixing the tame sign has dimension three. Removing the free
-mark leaves two nonscalar directions. Multiplicity is two.
-
-[Theorem 7.19](../../unpublished/hecke-blocks/main.tex) gives the proof.
-With \(y=T_5,\ x=T_5+T_{17},\ t=T_2+1,\ u=U_{3407}+1\), the sign
-has rank seven. The free-sign hypothesis of Theorem 7.16 fails.
-The full special fibre has \(y\)-chains from \(1,t,u,x+y^3\)
-of lengths \(6,5,3,2\). The two trace directions interact through
-\(xy^2=y^5\ne0\).
-
-The universal calculation tests the possible cubic in the third
-graded piece. If present, a linear functional evaluates triple
-products on \(x=y=1,\ u=t=0\) while killing \(x^2,y^2\).
-This gives a primitive of a cup product on the cubic field, with
-even local parity away from the level. An explicit norm solution
-has odd parity at two primes over 2 and one over 499. Their product
-is nontrivial in the class group modulo two, even allowing either
-prime over the level. The two primitives cannot differ by a global
-character. Hence the cubic vanishes in degree three. Injectivity
-on the fourth power in the extension by the kernel modulo its
-radical multiple then makes the equality with the fifth power exact.
-
-Run `python3 check_prime_boundaries.py` with Python 3 and PARI/GP from
-the replay directory. The internal check uses Python 3.12.3
-and PARI/GP 2.15.4, with assertions enabled. It certifies the
-class group, readings, norm identity, ideal classes, Manin cut,
-chains, products and socle. The universal argument is a written
-proof. [Kilford–Wiese, Appendix B](https://arxiv.org/pdf/math/0612317#page=40)
+For \(K\) defined by \(Z^3-Z^2+10Z+16\) the full refined comparison
+is an isomorphism of rank sixteen over \(\mathbb Z_2\). The marked
+tangent after fixing the tame sign has dimension three, including two
+nonscalar directions. Multiplicity is two. With \(X=T_5+T_{17}\)
+and \(V=T_{17}\), the sign has rank seven. The \(Y=T_5\) chains
+have lengths \(6,5,3,2\), and \(XY^2=X^3=V^5=Y^5\ne0\).
+[Kilford–Wiese, Appendix B](https://arxiv.org/pdf/math/0612317#page=40)
 already list dimension 16, embedding dimension 4 and defect 2.
-Their Corollary 2.5 and Proposition 2.6 give the multiplicity
-interpretation. The prime-level two-direction case with Fricke freeness
-and the completion in Theorem 7.16 remains open here.
 
 ### Prediction at 83591
 
@@ -1150,6 +1195,45 @@ the half-ideal of \(\eta\) has even class.
   \(XY\ne0\) in \(\mathfrak m^2/\mathfrak m^3\), with the first
   four Hilbert coefficients \(1,4,4,3\). This part needs a check.
   No length, type or integral comparison is assumed here.
+
+### Outcome of the prediction
+
+**Theorem (Refined integral comparison at 83591).**
+The full refined integral comparison for the system above is an
+isomorphism of rank 24 over \(\mathbb Z_2\). The sign has rank
+eleven. After fixing it, there are two nonscalar directions and
+the pure mark. Multiplicity is two. The \(Y\)-chains have lengths
+\(10,9,3,2\), and in the full block
+\[
+ XY^2=V^7+tV^7\ne0,\qquad X^3=V^9\ne0 .
+\]
+
+The [prediction](https://github.com/royvanrijn/jacobian-research/blob/3bc0e35ce352f682fa103a882226d6cb70b9af8a/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prediction-at-83591)
+preceded the first symbol run here. The radical orders of \(XY,XY^2,X^3\)
+are \(2,7,9\), and the Hilbert function starts \(1,4,4,3\).
+Both predictions hold. Modular symbols supplied the higher terms,
+the length and the lower bound. For the comparison test take
+\((h,k)=(5,4),(9,6)\) in increasing order of level. The proof
+and the remaining products are in Theorem 7.19. Recovering these
+higher terms from arithmetic alone remains open.
+
+From [replay](hecke-slice-profiles/replay/) run the following with
+assertions enabled. The internal checks used Python 3.12.3 and
+PARI/GP 2.15.4.
+
+```sh
+python3 check_cubic_parity.py
+python3 check_cubic_chains.py
+python3 check_prime_boundaries.py
+```
+
+The first checks the fields, ideal classes, local bits and trace
+coordinates without modular forms. The second constructs the relative
+homology actions from scratch using `check_59471_symbols.py` and
+checks the full multiplication, chain bases, radical layers, sign
+and socle. The third retains the alternative norm calculation at
+3407 and the trace image for Proposition 8.4. The cochain correction
+and the integral comparison are written arguments.
 
 ## Adding a prime with transvection Frobenius
 

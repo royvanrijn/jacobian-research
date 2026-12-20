@@ -2617,6 +2617,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two nonscalar directions and refined integral comparison at 3407 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Passing integral comparison through transvection primes | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Two nonscalar directions in a raised icosahedral block | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Multiplicity two from one pair of dyadic columns | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| An ideal class test for a primitive with unit dyadic restrictions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| An arithmetic cubic relation in the universal special fibre | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A predicted cubic relation and full integral comparison at 83591 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
