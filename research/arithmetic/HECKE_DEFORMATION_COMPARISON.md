@@ -315,6 +315,40 @@ is \(3\bmod4\) and satisfies \((59/17)=1\).
 Deleting the third residue predicts length 16 at 33983 and
 \((T_{59}+1)^2=0\). This prediction precedes the symbol calculation.
 
+## Predictions at 7327 and 175547
+
+The field calculation below calls **length 28 at 7327** and
+**length 32 at 175547** in the full block with added root one.
+The first nonzero lower coefficients after the inertia shear
+are predicted in degrees four and five respectively.
+
+| Base and added prime | Cubic | Generator of the simple prime | Unit | Residues ordered by unit 3,1,5 |
+|---|---|---|---|---|
+| 431, 17 | \(y^3-y-8\) | \(19y^2-y-87\) | \(6y-13\) | 171 |
+| 503, 349 | \(y^3-13y-20\) | \(-y^2-y+21\) | \(-8y^2+14y+83\) | 131 |
+
+The input is arithmetic. I found no prior block calculation for
+either pair in the project. In particular the earlier norm search
+at 7327 supplied field data only. The known length at 17677 is
+a control and is excluded from the blind tests.
+
+In the normal closure \(\Omega\), take
+\(L=\Omega(\sqrt{x_2},\sqrt{x_3})\). Restriction to \(G_L\)
+makes slope coefficients through degree six characters. Use
+Hilbert reciprocity against \(S\)-units for \(S\) above \(2q\).
+The three fibres with four places each are the two completely
+split dyadic fibres and the fibre dividing \(x_1\) at \(q\).
+In deck coordinates \(b,d\) put \(C=b+d\) and \(R=bd\).
+Allow an independent translation on each fibre. Inertia readings
+in degrees three to six there are \(C,0,R+tC,C(d+u)\) for
+unknown constants \(t,u\) per fibre. At 7327 the cubic lower
+entry vanishes. Assuming the fourth vanishes forces zero scalar
+quadratic coefficient, then the degree-five reciprocity equations
+are inconsistent. At 175547 the third and fourth lower entries
+vanish. Including the first-order conjugation constraint at the
+ramified dyadic places forces the fifth to be one. The field-only
+solver and proof will specify the local rows.
+
 ## Prediction at 97079
 
 Take \(p=503,\ q=193,\ a=3\). In \(K\) given by
