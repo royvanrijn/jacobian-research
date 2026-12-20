@@ -284,7 +284,7 @@ and \((3/q)=1\). These predictions precede the upper symbol checks.
 | \(p,q\) | Defining polynomial | \(x\) | Residues | Length | \((T_3+1)^2\) |
 | --- | --- | --- | --- | --- | --- |
 | 503,37 | \(y^3-13y-20\) | \(-3y^2+y+49\) | 571 | 16 | zero |
-| 1559,37 | \(y^3+y^2-30y-56\) | \(63y^2+193y-1543\) | 553 | 20 | outside the radical cube |
+| 1559,37 | \(y^3+y^2-30y+56\) | \(63y^2+193y-1543\) | 553 | 20 | outside the radical cube |
 | 1607,11 | \(y^3+y^2-18y-40\) | \(71y^2+403y+607\) | 131 | at least 28 | outside the radical cube |
 
 Delete the unique entry in \(3,7\). Unequal remaining entries
