@@ -9,7 +9,7 @@ unit \(\eta\) and the notation \(u=1+U_N,\ r=\dim C/uC\) of
 
 The two controls 2351 and 5791 are known. The following proposed
 rules concern the full repeated-pattern samples. The test is
-retrospective and no new level is authorised by this record.
+retrospective. The separate field selection at 59471 came later.
 
 * For \(557\), predict \(r=3\). At the exceptional dyadic embedding,
   the first coefficient on the adjusted Frobenius is the identity.
@@ -71,8 +71,9 @@ identify this Hecke depth with a universal lifting depth.
 The field-only search started above the retained prime file's upper
 limit of 40000. The first 117 candidates 40559, 55127 and 59063
 did not give a positive certificate in the unit search. We make no
-claim about their lengths. At 59471 no prior Hecke calculation was
-found in the project inventory or Git history. This test is selected
+claim about their lengths. At 59471 no prior block calculation was
+found in the project inventory or commit subjects. The claim of a
+fresh prediction concerns the multiplication test within this project. This test is selected
 by a positive field certificate, not a random draw.
 
 For \(K=\mathbb Q[y]/(y^3-y^2+26y-88)\) the class number is one.
@@ -97,11 +98,32 @@ The full cuspidal homology component should have dimension sixteen
 by characteristic-zero multiplicity one. No choice of primary component
 may be made by matching this dimension.
 
+## Outcome at 59471
+
+The prediction was fixed in `1287312c9a6e30be872df05912f0b4a95e8240c6` before
+the [symbol calculation](hecke-slice-profiles/replay/check_59471_symbols.py).
+The script uses no field data beyond the level and the residual trace at 3.
+It constructs relative homology by Manin symbols, eliminates a spanning
+tree and takes successive preimages of zero under \(x\) to stabilisation.
+The space has dimension 16 inside 9913. The ranks of \(x^i\) are
+16, 12, 8, 4, 0. Those of \(ux^i\) are 6, 4, 2, 0. These are ranks on
+full homology, double the regular ranks for these particular operators.
+The two cubic operators are independent. The matrices in the prediction
+span eight dimensions. Appendix B.4 explains why no second system can
+occur, using the leading terms of the two shifts and complex conjugation
+on the four free chains. Among the 65536 candidate endomorphisms on the
+top only zero and the identity are commuting idempotents.
+
+Reading further products gave \(z=T_2+1+x^2\), \(T_5=1\) and
+\(T_7=1+x+x^2+x^3\). These identities were not predicted.
+
 ## Replay and limits
 
 Run from the root of the repository.
 
 ~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py
+python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
@@ -185,6 +207,38 @@ This rules out a numerical deduction from the displayed mod 2 relations alone.
   discriminant prime to the square of the local prime at sufficiently
   large primes. Requiring a single prime discriminant is a global sieve
   condition. The cited average does not give the needed tail statement.
-* With 2 inert the splitting hypothesis and ordinary fixed-point
-  calculation both fail. The split calculation makes no prediction of
-  a correction term. No new inert or even-class-number computation was used.
+
+## A check outside the splitting hypothesis
+
+For \(N=59\), \(D=-59\equiv5\bmod8\), the quadratic field has class
+number three and 2 is inert. Take either nontrivial class character,
+which gives the same residual system up to inversion. Its trace at 3
+is one modulo 2. Indeed 3 splits and the principal form
+\(a^2+ab+15b^2\) does not represent 3. The two forms \(g\Theta_0,g^2\)
+of §2.4 still reduce to independent forms with odd coefficients
+given respectively by the class form and zero. Odd Hecke actions
+are scalar on their span. The inert Euler factor gives
+\(a_{2m}=a_{m/2}\) modulo 2, using zero at nonintegral indices.
+Thus \(T_2\) interchanges them and the length is at least two.
+
+The following PARI/GP check is entirely in characteristic zero until
+the characteristic polynomial is reduced. It needs no choice of an
+integral symbol basis.
+
+~~~gp
+K=bnfinit(x^2+x+15,1);
+if(K.disc!=-59||K.no!=3||!bnfcertify(K)||#idealprimedec(K,2)!=1,error("field"));
+M=msinit(59,2,1);
+if(msdim(M)!=6||msatkinlehner(M,59)!=-matid(6),error("Fricke"));
+if(charpoly(mshecke(M,3))!=x^6-2*x^5-16*x^4+21*x^3+57*x^2-53*x+4,error("trace"));
+print("PASS 59 field, Fricke and T3")
+~~~
+
+The polynomial modulo 2 is \(x(x+1)^2(x^3+x+1)\).
+The boundary contributes no eigenvalue one. Multiplicity one on
+prime-level cuspidal plus symbols therefore bounds the length by two.
+Fricke is minus the identity, so \(u=0\) and \(A\) is the dual numbers
+by the two-form action. Thus \(\dim A=2|P|+2\dim uA=2\) here.
+This rules out a converse based solely on the equality. The proof
+via ordinary fixed points still requires splitting. One example
+does not determine the general inert formula.

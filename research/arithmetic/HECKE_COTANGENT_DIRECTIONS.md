@@ -219,22 +219,21 @@ gives \(\dim uC=r-1\). See [§5.2](../../unpublished/hecke-blocks/main.tex).
 The auxiliary sign of Proposition 7.7 specialises back to the
 original sign and supplies no further power relation.
 
-The pattern \(135\) gives \(r=2\). The repeated patterns
-\(117,557\) give \(r\ge3\) without symbols. Indeed take
-\(P_\tau=\rho(\tau)+1\) for inertia corresponding to \(-1\).
-Choose \(F_*\) equal to Frobenius or its product with that
-inertia element so the first order is scalar. If
-\(\mathfrak n^2=0\) then \(F_*=dI+2Q\) in the integral full
-order for a trace-ring entry \(d\). The exact identities
-\(P_\tau F_*=\alpha P_\tau,\ \operatorname{tr}P_\tau=2\)
-give \(\alpha-d=\operatorname{tr}(P_\tau Q)\) by cancellation
-of 2 before reduction. This would put \(T_2\) in the trace
-image because \(\mathfrak n\) is a full ideal, a contradiction.
+The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
+\(r=2\) for 135 and \(r=3\) for 557. For 117 it gives \(r\ge4\),
+with equality if the relative norm certificate has even valuation
+and nonzero Frobenius bit. In all three determined cases \(f=0\).
+The key is to show that adjusted Frobenius remains nonscalar on
+the integral minus-sign image after reduction. Twisting away the
+level eigenvalue then separates pure powers from the possible
+correction. The degree-two and degree-three cochains are slopes
+of the restricted representation.
 
-The [two symbol checks](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
-give \(f=0\) with \(x=T_3-\bar T_3\) and \(r=3,4\) at
-2351 and 5791. Neither a field-only formula for \(r\) nor
-general vanishing of \(f\) follows.
+At 2351, 5791 and 59471 the exponents are 3, 4 and 4 for
+\(x=T_3-\bar T_3\). The [two known controls](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
+and the [new symbol test](hecke-slice-profiles/replay/check_59471_symbols.py)
+check the presentations separately. Higher depths and general
+vanishing of \(f\) remain open.
 
 ## Inertia and the conductor
 

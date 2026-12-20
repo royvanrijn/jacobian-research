@@ -4,9 +4,9 @@
 
 ## Revision note
 
-This single-paper draft starts from `5078cb2be3a0eef97b82c7a2c7910eaf7e03b787` on a separate worktree and branch, `editorial/hecke-structure`.
+The current draft incorporates the structural branch through `16b3b88a6` by fast-forward. The prime-level revision starts from that source. The [field-only prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) for 59471 was committed at `1287312c9` before computing modular symbols. The two older controls 2351 and 5791 were already known.
 
-The reading revision starts at `80e6eb875` on this branch. Start with pages 1–5. The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
+The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
 
 The referee revision starts at `5d84324e9`. Theorems 2.7 and 2.8 now treat the odd-order induction of §2.4 directly. The first counts the Fricke defect. The second requires \(T_2J\subset C\) and supplies the functional for Theorem 4.1. The proof of reconstruction can now invoke it without repeating the descent. The auxiliary retraction diagram opens the proof in §2.1.
 
@@ -64,6 +64,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 4.4 | [Transfer from marked finite quotients](../../research/arithmetic/HECKE_DYADIC_CLASS.md#transfer-from-marked-finite-quotients) | The larger quotient uses two elementary abelian steps and the local map at 2. |
 | 2.6, 5 | [Fricke quotient, normal form and conductor](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient) | [Fricke ranks and conductor quotient](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py) |
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
+| 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
 | 4 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) · [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831) | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py) |
 | 4.5, B.3, F | [Symbols and a connecting map at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) · [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) |
@@ -112,6 +113,10 @@ python3 replay/check_dihedral_fields.py
 python3 replay/check_order17_orbits.py
 python3 replay/check_17831_symbols.py
 python3 replay/check_prime_directions.py
+python3 replay/check_prime_depth.py
+python3 replay/check_prime_sample.py
+python3 replay/check_59471_field.py
+python3 replay/check_59471_symbols.py
 python3 replay/check_index_two_14351.py
 python3 replay/check_supersingular_14351.py
 python3 replay/check_index_two_345991.py
@@ -123,6 +128,8 @@ python3 replay/check_index_two_tables.py
 The referee pass reran the three stored tables, the dihedral field checks, the order-17 certificate and the 17831 symbols. At 13823 the stored block gives Fricke rank 22 and a conductor quotient of dimension eight. The replay checks the stored multiplication, including the relation \(b^2=y^4\ne0\).
 
 For the structural revision the scripts for the two dihedral field tests, residue patterns, one cyclic factor, the 26855 field, the dyadic positions, the opening operators and the 17831 symbols passed locally. The symbol ranks at 17831 over the binary field are 6 and 6. The seven pencil ranks are 6, 6, 6, 3, 6, 6, 6. Each rank over the trace field is one third of the binary rank.
+
+The prime-level revision reran every checker listed in Appendix G, including the field and symbol checks at 59471. The order-17 script requires Python with python-flint. For §5.2, an expert reader should check nonscalarity after sign projection, the use of inertia characters after twisting and the ambiguity of the cubic cochain. The comparison at 59471 is internal. It does not answer the general question of higher depth for 117.
 
 PARI's `nfisisom` verified that the two polynomial pairs at 5791 and 2351 describe the same respective fields. In the alternate generators used by the existing dyadic-position checker, the roots for the paper's polynomials are \((-x^2+x+10)/8\) and \((-x^2-2x+24)/16\), respectively. The earlier extrapolations of length 10 at both levels failed.
 

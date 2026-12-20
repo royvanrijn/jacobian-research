@@ -330,6 +330,9 @@ system without assuming its length. It recovers dimension \(16\)
 over \(\F_8\) and separates the predicted products \(Y^5,Y^3B\),
 where \(Y=T_{17}/\bar T_{17}+1\) and \(B=U_{1621}+1+Y^2\).
 This tests the method on a different field.
+At prime level \(59471\) we recorded the independence of two
+cubic products before computing the Hecke action.
+Appendix~\ref{sec:59471} gives both calculations.
 
 The integral comparison uses the refined ordinary problem of
 Section~\ref{sec:deform}. Its general map is a surjection.
@@ -359,7 +362,8 @@ presentations over \(\F_2\).
 \item \emph{What survives at prime level?} For negative prime
 discriminant and odd cubic class number, Theorem~\ref{th:primenormal}
 gives a normal form for \(C\) and a single extra socle direction
-in \(A\). The exponent \(r=\dim C/uC\) remains an input.
+in \(A\). The unit pattern \(557\) forces length six. A relative
+norm and one dyadic bit certify length eight at \(5791\) and \(59471\).
 \item \emph{When do different characters give the same algebra?}
 Characters of orders three and five at \(12599\) and \(6527\)
 respectively give blocks that
@@ -407,7 +411,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:galois}{Galois equations}{The two real cubics and the refined comparison}
 \route{sec:reconstruct}{Reconstruction}{From a unit to a presentation}
 \route{sec:orbits}{Character orbits}{The two ranks at \(354871\)}
-\route{sec:prime}{Prime level}{The missing sign at \(2351\) and \(5791\)}
+\route{sec:prime}{Prime level}{Two norm equations and a test at \(59471\)}
 \route{sec:products}{Two directions}{A mixed product equal to a pure power at \(26855\)}
 \route{sec:twists}{Changing level}{Four integral branches above \(67\)}
 \midrule
@@ -527,7 +531,10 @@ Eisenstein deformations to vanishing of Massey powers. Our residual
 representation is absolutely irreducible. We use the second-order
 cochain equation together with local constraints on an ordinary
 parameter. Section~\ref{sec:pair} shows how these constraints give
-the two matrices of Section~\ref{sec:matrices}.
+the two matrices of Section~\ref{sec:matrices}. At prime level
+we also compute the cubic obstruction. In that case the unit
+direction lives in the trace quotient with the level sign fixed.
+The calculation concerns lifts occurring in that quotient.
 
 \Needspace{20\baselineskip}
 \section{Sign actions and the Fricke fixed points}\label{sec:geometry}
@@ -1285,6 +1292,12 @@ The defect of freeness uses the number of fixed points.
 Weight lowering uses their local parameters and the action of
 ideal isogenies. We establish the geometric input before making
 any hypothesis about multiplication by \(T_2\).
+Deuring's reduction theorem predicts ordinary reduction for CM
+by either order of conductor \(1\) or \(2\) in the split case,
+and the loss of the factor \(2\) in the conductor at good reduction
+\cite[Theorem 3.9]{Delfs}. We give a direct argument on the
+special fibre to account also for the marking, the multiplicity
+of each fixed point and the ideal action.
 
 \begin{lemma}[Fricke fixed points]\label{lem:frickefixed}
 Let \(N>4\) be squarefree with \(N\equiv7\bmod8\). On the
@@ -1743,7 +1756,11 @@ At a zero of \(a\), the numerator \(2\mathcal Q\) equals
 Multiply by \(\tilde g(\tilde x)^2/\tilde K_x^2\) and sum.
 The first term disappears. The second gives
 \(\sum R_x^2=-2\sum_{x<y}R_xR_y\).
-Only now divide by 2 and reduce. Thus the obstruction is
+This is an equality over the unramified integer ring. The
+individual \(R_x\) need not be even. It is the square of the
+zero sum that makes the sum of squares divisible by 2.
+Cancel 2 from the summed equality in that torsion-free ring
+and only then reduce. Thus the obstruction is
 \[
         \mathcal E_\Sigma(\overline{\mathcal Q},g)=
         \sum_{x<y} r_xr_y,\qquad
@@ -3707,7 +3724,12 @@ two columns of the action of \(Y^2\), in the bases \(h,j\) and
 \[
                 \lambda\begin{pmatrix}1&1\\0&1\end{pmatrix}.
 \]
-As \(\dim L=2\), the ranks over the trace field are zero and four.
+In particular, under these cyclic hypotheses the rank is zero
+exactly when \(EH^{16}=HE^{16}\), equivalently \(H/E\in\F_{16}\).
+Otherwise the displayed matrix is invertible over \(L\) and the
+rank is four since \(\dim L=2\). The hypothesis on \(b\) ensures
+the presentation applies. It is \(\lambda\) that distinguishes
+the actions.
 
 To forget the operators, take the quadratic parts of the cyclic
 presentation. Since \(b\ne0\), the equation \(X^4=b^2j^2\)
@@ -4122,8 +4144,8 @@ unit patterns \(117,557\), respectively. The formula would
 give 10 at both levels, whereas the lengths are 8 and 6.
 Already the dimension of \(L\) is one instead of two.
 
-The independent rank calculation in Appendix~\ref{sec:primecheck}
-will be used only for the two numerical specialisations.
+We will recover both lengths and the power relations from
+the fields. Appendix~\ref{sec:primecheck} gives a separate check.
 
 \Needspace{10\baselineskip}
 \subsection{A prime-level normal form}\label{sec:normal}
@@ -4144,10 +4166,24 @@ and \(z=T_2-1\bmod C\). In particular
 \[
                 \dim A=2r,\qquad t(A)=3 .
 \]
-In fact \(r=2\) exactly for the pattern \(135\). In the
-two repeated patterns \(117,557\) we have \(r\ge3\).
-For \(N=2351,5791\) take \(x=T_3-\bar T_3\). Then \(r=3,4\)
-respectively and \(f=0\) in both cases.
+Let \(\eta\) be a fundamental unit of norm \(-1\). Then
+\[
+\begin{array}{c|ccc}
+ \text{residues of }\eta\bmod 8&135&557&117\\ \hline
+ r&2&3&\ge4
+\end{array}
+\]
+In the first two columns \(f=0\). In the third we have
+\(r=4,\ f=0\) under the following sufficient condition.
+There is a unit \(w\) in \(K(\sqrt{D\eta})\) of relative
+norm \(-\eta\) such that at the embedding \(\eta\equiv7\bmod8\)
+the number
+\[
+          \operatorname{Tr}_{K(\sqrt{D\eta})/K}(w)+2\sqrt{-\eta}
+\]
+has even valuation and odd part \(3\) or \(5\bmod8\).
+For \(N=2351,5791,59471\) take \(x=T_3-\bar T_3\).
+Then \(r=3,4,4\) respectively and \(f=0\) in all three cases.
 \end{theorem}
 
 \begin{proof}
@@ -4181,48 +4217,272 @@ constant term would put \(u\) in \(\mathfrak n^2\). The resulting
 presentation spans at most \(r+(r-1)\) words, giving equality.
 
 The distinct pattern gives \(r=2\) by Theorem~\ref{th:elementary}.
-For the converse there is an integral obstruction. In the
-notation of Section~\ref{sec:rows}, before reduction take
-\[
-  P_\tau=\rho(\tau)+I,\qquad
-  F_*=\rho(\sigma)\ \text{or}\ \rho(\sigma\tau)
-\]
-for \(117,557\), respectively. The inertia element corresponds
-to \(-1\), so its cyclotomic value is \(-1\). Hence
+For the repeated patterns we first prove that the adjusted Frobenius
+must be nonscalar on the trace quotient with fixed sign. We then calculate its first possible
+nonscalar coefficients in \(K\).
+
+\paragraph{An integral lower bound on the sign quotient.}
+Take \(\tau,\sigma\) as in Section~\ref{sec:rows}. Set
+\(\sigma_*=\sigma\) for \(117\) and \(\sigma_*=\sigma\tau\)
+for \(557\), and put \(F_*=\rho(\sigma_*)\).
+We claim \(F_*\) is nonscalar even over \(C/uC\).
+
+Project the integral order to its image on the characteristic-zero
+space \(W_N=-1\), then reduce that image modulo \(2\). This
+kills \(u\) since \(U_N=-W_N\). In this reduction \(T_2\)
+still lies outside the image of \(C\). Indeed, for \(P=1\)
+the cubic class form \(g\) has rational integral coefficients.
+Both \(g\Theta_0\) and \(g^2\) of Section~\ref{sec:negative}
+have sign \(-1\), by squaring the common transformation factor
+\(\sqrt N\,\tau/i\) from the binary norm lattices in the proof
+of Theorem~\ref{th:frickecancel}. Use the saturated lattice of
+forms in this sign space with integral expansions and apply
+the local idempotent. Their independent reductions already
+belong to the selected system. The odd traces act by scalars
+on their span and \(T_2\) interchanges them.
+
+In this torsion-free image order put \(P_\tau=\rho(\tau)+I\).
+The ordered identity before reduction gives
 \[
  \Tr P_\tau=2,\qquad P_\tau F_*=\alpha P_\tau .
 \]
-We claim \(F_*\) cannot be scalar in \(M_2(A)\). Otherwise take
-\(d\) its first diagonal entry in \(C_0\) and write
-\(F_*=dI+2Q\) with \(Q\in M_2(\mathcal T)\).
-Taking traces gives \(2(\alpha-d)=2\Tr(P_\tau Q)\).
-Cancel 2 in the torsion-free order. After reduction the right
-side of \(\alpha-d=\Tr(P_\tau Q)\) belongs to \(\mathfrak n\),
-since every entry of \(P_\tau\) reduces into \(\mathfrak n\)
-and this is now an ideal of \(A\). This would give \(T_2\in C\),
-contrary to the doubled quotient.
+Indeed the cyclotomic value at \(\tau\) is \(-1\).
+If \(F_*\) were scalar modulo \(u\) in \(C\), in the integral
+image we could write \(F_*=dI+2Q\), with \(d\) the first
+diagonal entry. Taking traces and cancelling 2 gives
+\(\alpha-d=\Tr(P_\tau Q)\). After reduction the right side is
+in the image of \(\mathfrak n\), now an ideal of \(A\).
+This would put the image of \(T_2\) in that of \(C\).
 
-But \(F_*\) is scalar modulo \(\mathfrak n^2\). For \(117\)
-the unit Frobenius bits are zero. For \(557\) the sum of its
-Frobenius and inertia triples is constant, and the same is true
-on rational classes. These first orders exhaust the rows.
-Thus \(\mathfrak n^2\ne0\), excluding \(r=2\).
+On the other hand \(F_*\) is scalar modulo \(\mathfrak n^2\).
+For \(117\) all unit Frobenius bits are zero. For \(557\)
+adding the inertia bits to them gives a constant triple.
+The rational direction also gives a scalar. Hence \(r\ge3\).
 
-For the last assertion use the two primary spaces in Appendix~\ref{sec:primecheck}.
-The additional checks in \texttt{check\_dyadic\_position.py}
-give ranks \(2,1,0\) and \(3,2,1,0\) for \(ux^i\), starting
-at zero. The matrices
+\paragraph{Removing the level sign.}
+It matters whether a calculation in \(C/uC\) holds in \(C\)
+itself. Write \(\xi\) for the additive character of \(\Q(i)\)
+and set
 \[
-  1,x,\ldots,x^{r-1},\quad u,ux,\ldots,ux^{r-2},\quad T_2-1
+ R(g)=(1+u\xi(g))\rho(g),\qquad C'=\F_2[\Tr R(g):g\in G_\Q]\subset C .
 \]
-are linearly independent. Their number is the full length, so
-these actions are faithful. They give the required basis modulo
-\(uC\), and the observed \(x^r=0\) now holds in the algebra.
+We now use the reduced representation. The twist
+has determinant one and preserves inertia at \(N\). It makes
+the coinvariant eigenvalue there one since \(\xi(\operatorname{Frob}_N)=1\).
+We have \(C=C'[u]\) and \(C'\to C/uC\) is onto.
+By the trace-pairing construction of Section~\ref{sec:orders}
+we may take \(R\) over \(C'\) up to conjugation over \(C\).
+Indeed the four residual basis matrices still give an invertible
+trace pairing over \(C'\), and the matrix units lift there.
+
+We check the dyadic restriction on tangents of \(C'\) without
+assuming finite flatness of a twisted deformation. Every local
+quadratic character whose restriction to inertia factors through
+the inertia image of \((\rho,\xi)\) is a unit class. To see this,
+make a finite unramified extension killing the image of a power
+of Frobenius, so the remaining image is the inertia image.
+On the binary space \(V=C^2\) put
+\(V_0=\sum_{i\in I_2}(\rho(i)-I)V\).
+Products of two inertia differences vanish by ordinarity, so
+\(V_0\) is fixed. For \(v\notin V_0\) and a nonzero binary
+functional \(\ell\) on \(V_0\), the character
+\(i\mapsto\ell((\rho(i)-I)v)\) occurs on
+\((\F_2 v+V_0)/\ker\ell\).
+This is a finite flat subquotient by the lattice argument of
+Section~\ref{sec:rows}, applied to the quotient \(C_0\to C\).
+The order-four argument there works over an unramified base,
+where 2 is still a uniformiser. Thus each entry is a unit
+class. The image embeds additively by the entries and \(\xi\),
+itself a unit class, so every character of the image is a
+linear combination of these. Valuation parity is unchanged by
+unramified extension and unramified quadratic characters are
+unit classes. This proves the assertion.
+
+Every tangent of \(C'\) therefore satisfies the same row bound
+as in Section~\ref{sec:selmer}. Away from 2 the ramification
+conditions are unchanged, and the level row vanishes identically.
+This costs one dimension since it is nonzero on \(-1\).
+Consequently \(C'\) has embedding dimension one. Choose a
+parameter \(x\) generating \(C'\), so its image generates
+\(C/uC\). For now all expansions in \(x\) are in the truncated
+polynomial ring \(C'\), whose length could exceed \(r\).
+
+Order the dyadic embeddings with the residue \(7\) of \(\eta\)
+first. Take \(E=n_1=e_{12}\). Choose the conjugate of level
+inertia whose transposition fixes this embedding and normalise
+\(R(\tau_N)=I+E\) exactly. Indeed \(R(\tau_N)-I\) squares to
+zero and one may use the basis \((R(\tau_N)-I)y,y\) with
+\(y\) lifting the second basis vector. Put
+\[
+ H'=R(\tau)-I,\qquad M=R(\sigma_*).
+\]
+The tangent class is \(\eta\) up to multiplication by \(-1\)
+and the ambiguity \(D\). Its inertia coefficient is \(E+aI\)
+for \(a\in\F_2\). Since \((H')^2=0\) and \(x^2\ne0\),
+\(a=0\). Thus \(H'=xE+O(x^2)\).
+In particular the full tangent is represented by \(\eta\).
+The class \(-\eta\) will occur in one matrix entry.
+
+\paragraph{How a lower entry determines the length.}
+Removing the scalar factors in \eqref{eq:ord} gives
+\[
+ H'M+MH'=\Tr(M)(H'+uI)
+\]
+since \(H=uI+(1+u)H'\). Suppose
+\(M=dI+x^j B+O(x^{j+1})\) with \(j<r\) and \(B_{21}=1\).
+Modulo \(u\) the first diagonal entry on the left is
+\(x^{j+1}\) modulo \(x^{j+2}\), while the right starts in
+degree \(j+2\). Hence \(r=j+1\). Now \(ux^j=0\), so the
+same calculation in \(C\) gives \(x^{j+1}\in(x^{j+2})\),
+whence \(x^{j+1}=0\) by nilpotence. This also proves \(f=0\).
+Every other complement has the form \(xP(x)+uQ(x)\) and its
+\(r\)-th power still vanishes.
+
+\paragraph{Two norm equations.}
+Now work modulo \(u\). For \(g\in G_K\) the residual matrix
+is \(I+s_g E\), where \(s=\chi_D\). Here \(\chi_a\) denotes
+the additive Kummer character of \(a\) over \(K\). Write
+\[
+\begin{aligned}
+ R(g)&=\left(I+x\begin{pmatrix}d_g&p_g\\ c_g&d_g\end{pmatrix}
+       +O(x^2)\right)(I+s_gE),\\
+ Z_g&=\frac{R(g)_{21}}{R(g)_{11}}
+       =xc_g+x^2 Z_2(g)+x^3 Z_3(g)+\cdots .
+\end{aligned}
+\]
+Use \(Z_i\) only when \(i<r\). The row description gives
+\(d+p=\chi_\eta,\ c=\chi_{-\eta}\).
+Indeed on the splitting field the first is coordinate one of
+\(\mathsf M\), the second the sum of the other two, and
+\(\operatorname{Nm}\eta=-1\). On \(G_K\) both are characters
+by the cocycle rule. The possible difference \(s\) is excluded
+by evaluation at \(\tau_N\), where the normalised first-order
+matrix vanishes and the units are unramified.
+
+Put \(a_g=R(g)_{11}, b_g=R(g)_{12}\). The determinant gives
+\[
+ Z_{gh}=Z_g+\frac{Z_h}{a_g^2+a_g b_g Z_h}.
+\]
+As \(a_g^2=1+x^2d_g+O(x^4)\) and
+\(a_g b_g=s_g+xp_g+O(x^2)\), comparison of coefficients gives
+\[
+ \partial Z_2=s\smile c=\partial d,\qquad
+ \partial Z_3=(d+p+s)\smile c
+              =\chi_{D\eta}\smile\chi_{-\eta}.
+\]
+Here \(\partial z(g,h)=z(gh)+z(g)+z(h)\).
+In degree three the term from \(Z_h^2\) uses \(c_h^2=c_h\)
+and has no cubic coefficient. The first cup product has the
+explicit norm solution
+\[
+ \operatorname{Nm}_{K(\sqrt D)/K}(\eta\eta_2)=-\eta ,
+\]
+where \(\eta_2\) is either other conjugate. For the second
+we will use a unit of norm \(-\eta\) from \(K(\sqrt{D\eta})\).
+The global cup products alone do not specify the local readings.
+
+The character \(\theta=Z_2+d\) is in the span of
+\(\chi_{-1},\chi_\eta\). At the simple prime over \(N\) this
+follows for the inertia restriction from the normalisation,
+and at the ramified prime the inertia generator is conjugate
+to a square acting trivially. Other odd primes are unramified.
+At the dyadic places the unit argument above applies, as
+\(\theta\) factors locally through the matrix image. Now use
+odd class number and the unit theorem.
+
+\paragraph{The distinction between \(557\) and \(117\).}
+For \(557\), suppose \(x^3\ne0\) in \(C'\).
+The cubic coefficient of \((H')^2=0\) forces
+\(Z_2(\tau)=0\). Indeed, writing \(H'=xE+x^2V+\cdots\),
+the diagonal of \(EV+VE\) reads \(V_{21}\).
+Thus \(\theta(\tau)=0\). At the first embedding both
+\(-1\) and \(\eta\) have class \(7\bmod8\), so \(\theta\)
+vanishes locally there. The linear coefficient of \(M\)
+is \(I\) since the sum of the two bit triples is \((1,1,1)\).
+Therefore \(Z_2(\sigma_*)=d_{\sigma_*}=1\).
+The lower-entry calculation with \(j=2\) forces \(x^3=0\),
+a contradiction. Hence \(r=3\) and \(f=0\).
+
+For \(117\) the linear coefficient of \(M\) is zero.
+At all three dyadic embeddings \(d\) and \(\theta\) vanish
+on the chosen conjugates of \(\sigma\), by the first-order
+matrix and the unit bits. Thus \(Z_2\) vanishes there.
+The quadratic coefficient of \(M\) preserves the three
+residual lines, because conjugation at its first possible
+degree uses only the residual matrices. It is scalar.
+Nonscalarity over \(C/uC\) forces \(r\ge4\).
+
+\paragraph{Reading the cubic coefficient in pattern \(117\).}
+Write \(A_*=D\eta,\ B_*=-\eta\) and take a unit \(w\) as
+in the statement. In an algebraic closure define a bit \(b(g)\) by
+\[
+ g\sqrt w=(-1)^{b(g)}
+  (\sqrt {B_*})^{\chi_{A_*}(g)}
+  (\sqrt w)^{(-1)^{\chi_{A_*}(g)}} .
+\]
+Composition gives \(\partial b=\chi_{B_*}\smile\chi_{A_*}\).
+Adding the pointwise product \(\chi_{A_*}\chi_{B_*}\) gives
+a cochain \(\beta\) with \(\partial\beta=\partial Z_3\).
+
+At each dyadic place one of \(A_*,B_*\) is square. Thus both
+cochains are locally characters. For \(Z_3\) the unit argument
+applies again. At the two places where \(A_*\) splits, \(\beta\)
+is the character of a component of the unit \(w\).
+At the exceptional place \(B_*\) splits, and the action on
+\(\sqrt w+\sqrt{B_*}/\sqrt w\) identifies \(\beta\) with the
+character of \(q+2\sqrt{B_*}\), \(q=\operatorname{Tr}(w)\).
+The product of the two sign choices is \(A_*\) times a square.
+Since \(A_*\equiv7\bmod8\) here, both valuation parity and
+the bit against \(2\) are independent of this choice.
+
+The character \(Z_3+\beta\) has even valuations at the dyadic
+places by the hypothesis on this last reading. It is unramified
+at odd primes away from \(N\) and also at the ramified prime
+over \(N\), where \(A_*\) has valuation two, \(B_*,w\) are
+units and level inertia squares to one. The possible odd
+valuation at the simple prime is removed by \(D\), locally
+square at 2. Thus the difference is in the span of the characters
+of \(D,-1,\eta\), all zero on \(\sigma\).
+Consequently \(Z_3(\sigma)=\beta(\sigma)\), independently of
+the admissible solution. A unit part \(3\) or \(5\bmod8\)
+gives one. The lower-entry calculation with \(j=3\) proves
+\(r=4,\ f=0\).
+
+\paragraph{The two controls.}
+For a root \(y\) of the respective polynomial in
+Section~\ref{sec:units} take
+\[
+ \eta_{2351}=355y^2-483y-1657,\qquad
+ \eta_{5791}=3y^2-y-39 .
+\]
+At 5791 a certificate is \(w=(q+(t/N)\sqrt{A_*})/2\), with
+\[
+\begin{aligned}
+ q&=3127387867501y^2+760778295641y-34446251444344,\\
+ t&=-28726707576545y^2+18734951322471y+400385744540770 .
+\end{aligned}
+\]
+Indeed \(q^2-A_*(t/N)^2=4B_*\), so the integral trace and
+unit norm make \(w\) a unit. At \(y\equiv174\bmod512\)
+the two readings (valuation, odd part modulo eight) are
+\((2,5),(8,3)\). At 2351 the pattern is \(557\), so no
+second solution is needed. The script
+\texttt{check\_prime\_depth.py} checks these field inputs.
+At 3 the indicated units are nonsquares at the primes of
+degrees three and two respectively, so the shifted \(T_3\)
+is a complement by the row rule. The same test applies to
+\(59471\) by the field certificate at the start of
+Appendix~\ref{sec:59471}. Only the subsequent check there uses
+modular symbols.
 \end{proof}
 
-The theorem leaves \(r\) and the correction \(f\) to be determined
-arithmetically. It explains how the length is recovered from one
-trace quotient. The two equal Jordan blocks in the examples are on
+The last nonzero power of the unit parameter modulo \(u\)
+has degree \(r-1\). The first failed extension of this
+parameter from length \(r\) to \(r+1\) is in degree \(r\).
+This concerns the Hecke quotient. We have not identified
+the sequence of all refined Galois lifts with it.
+
+The two equal Jordan blocks in the examples are on
 plus symbols. In the regular algebra when \(f=0\) the sizes are
 \(r,r-1,1\). Raising the level as in
 Proposition~\ref{prop:scalarcontrol} gives the free sign
@@ -5258,7 +5518,13 @@ The odd parts of the class groups are not among these marks.
  67802599&113&4027&5&11&1&0&0&0
 \end{array}
 \]
-The rank is from \(J/J^2\) to \(J^2\). The field checker
+The rank is from \(J/J^2\) to \(J^2\). One local sum already
+separates the rows. For \(537\) the Frobenius bits in positions
+one and three are \(1,0\), whereas for \(771\) they are \(0,0\).
+Thus \(\alpha\) changes from one to zero. Since \(n=4\), the
+matrix \(\alpha Y^2\mathsf U\) is exact and the image has
+dimension \(2\dim Y^2L=8\) or zero.
+The field checker
 \texttt{check\_two\_factors.py} gives residues \(771,177\)
 for a norm solution in the second row, with the cubic roots
 ordered \(108,210,195\bmod256\). The class at \(v\) is
@@ -6764,9 +7030,12 @@ old operators at \(\mathcal U\) follows from this argument.
 At \(354871\) the field and the character determine the action
 of a squared trace on two layers of known size. At prime level
 the extra sign gained upstairs disappears on specialisation.
-Can the field determine \(r=\dim C/(1+U_N)C\) and the correction
-\(f\) of Theorem~\ref{th:primenormal}? Even with \(P=1\), the
-exponents at \(2351\) and \(5791\) are different, three and four.
+For \(557\) the quadratic reading of Theorem~\ref{th:primenormal}
+settles the length. For \(117\) the cubic reading can already
+force \(r=4\), as at \(5791\). The tables also contain larger
+exponents. When this test is inconclusive, which higher local
+readings determine the first nonzero lower entry, and can the
+correction \(f\) ever survive?
 
 \appendix
 
@@ -6853,11 +7122,12 @@ of the integer multiples. In particular \(h_K\) is odd.
 \Needspace{16\baselineskip}
 \section{Modular-symbol checks}\label{app:symbols}
 
-The calculations in this appendix start from modular symbols.
+This appendix checks predictions using modular symbols.
 For \(4481,11321\) they give an alternative check of multiplication.
-For \(2351,5791\) they supply the numerical parameters in the
-prime-level normal form. For \(17831\) they test a prediction
-from the unit calculation. None uses the degree-\(17\) certificate
+For \(2351,5791\) they check the two arithmetic determinations
+of the prime-level parameters. For \(17831\) they test a prediction
+from the unit calculation. At \(59471\) we give the arithmetic
+prediction first. None uses the degree-\(17\) certificate
 of Appendix~\ref{app:certificate}.
 
 \subsection{The operators at 4481 and 11321}\label{sec:realcheck}
@@ -6943,6 +7213,14 @@ There are two equal Jordan blocks. A proper nonzero summand
 would have a single block of size \(b\), so the powers through
 degree \(b-1\) of the shifted operator would span the algebra
 of length \(b\). This contradicts Theorem~\ref{th:oct}.
+As a check of the presentation, put \(x=T_3-\bar T_3\).
+The ranks of \(ux^i\), starting with \(i=0\), are \(2,1,0\)
+at 2351 and \(3,2,1,0\) at 5791. In each case the matrices
+\[
+  1,x,\ldots,x^{r-1},\quad u,ux,\ldots,ux^{r-2},\quad T_2-1
+\]
+are linearly independent. Their number is the full length, so
+the action is faithful and the observed \(x^r=0\) holds in the algebra.
 
 \subsection{An independent replay at 17831}\label{sec:pencil}
 
@@ -7014,6 +7292,93 @@ of operators in the reduced order.
 In particular, no member of the pencil has rank zero. Since
 \(Y^3B\) itself has rank two, this proves the independence
 predicted in Corollary~\ref{cor:dihedral}.
+
+\Needspace{16\baselineskip}
+\subsection{A prediction before modular symbols at 59471}\label{sec:59471}
+
+The field calculation uses \(y^3-y^2+26y-88\), of field
+discriminant \(-59471\) and class number one. A fundamental unit is
+\[
+ \eta=-6681116846821y^2+1349389099077587y-3758271130585003 .
+\]
+Its pattern is \(117\). At \(y\equiv146\bmod512\) the two
+readings in Theorem~\ref{th:primenormal} are \((2,5),(6,3)\).
+The exact norm witness is in \texttt{check\_59471\_field.py}.
+The prime 3 is inert in the cubic and \(\eta\) is nonsquare
+there. Thus with \(x=T_3+1,\ u=1+W_N\) the prediction is
+\[
+ C=\F_2[u,x]/(u^2,ux^3,x^4),\qquad \dim A=8,
+ \qquad x^3,\ ux^2\ \text{independent}.
+\]
+The project recorded these predictions before the symbol calculation
+in the accompanying \texttt{HECKE\_PRIME\_DEPTH.md}. We selected the level by the
+positive norm test, outside the prime table range.
+
+\paragraph{Constructing the space.}
+The separate script \texttt{check\_59471\_symbols.py} uses full
+relative homology. We recall the integral calculation so that
+the lattice and the separation of systems can be checked.
+Use Manin symbols indexed by bottom rows in \(\mathbf P^1(\F_N)\)
+as in \cite[Theorem 3.13]{Stein}. The order-two and order-three
+permutations are
+\[
+ (c,d)\mapsto(d,-c),\qquad(c,d)\mapsto(d,-c-d).
+\]
+The second cycles the edges of the triangle with vertices
+\(0,1,\infty\). Neither permutation has fixed points since
+\(N\equiv11\bmod12\). After orienting each paired edge, the
+triangle relations form a signed incidence matrix with one
+column for each edge and one row for each triangle. A spanning
+tree eliminates all but one of the triangle equations, the last
+being redundant. Thus there is no torsion to remove. The
+relative dimension is \((N+1)/6+1=9913\).
+
+For the free edges \([s:1]\) use paths \(\{0,1/s\}\).
+Apply the \(p+1\) maps \(z\mapsto pz,(z+a)/p\) for \(0\le a<p\)
+and reduce by continued fractions. Fricke sends this path to
+\(\{\infty,-s/N\}\) and complex conjugation replaces \(s\) by
+\(-s\). Take the full generalised kernel of \(x\) by successive
+preimages until stable. The Eisenstein boundary has \(T_3=4\)
+and disappears. On this space \(V\) the ranks are
+\[
+\begin{array}{c|rrrrr}
+ i&0&1&2&3&4\\\hline
+ x^i&16&12&8&4&0\\
+ ux^i&6&4&2&0&0
+\end{array}
+\]
+
+\paragraph{Why this isolates one system.}
+The first row makes \(V\) free of rank four over
+\(\F_2[x]/x^4\). Put \(t=T_2+1\) and let \(s_*\) denote
+complex conjugation plus one. In a lifted basis of \(V/xV\)
+the operators \(u,t+x^2,s_*\) start in degrees \(1,3,0\)
+respectively. Their leading matrices have the following
+columns, written as binary integers with first coordinate
+least significant.
+\[
+ \begin{array}{c|rrrr}
+ u&11&7&12&12\\
+ t+x^2&10&6&2&13\\
+ s_*&15&15&12&12
+ \end{array}
+\]
+Any Hecke projector commutes with these operators, hence its
+reduction modulo \(x\) commutes with the three leading matrices.
+Of the \(2^{16}\) binary matrices only zero and the identity are
+idempotents commuting with all three. An idempotent reducing
+to zero is nilpotent, and we argue likewise for its complement.
+Thus \(V\) is a single component. The given cubic system occurs
+in it by its trace at 3. Integral projection preserves rank and
+prime-level cuspidal homology has two copies per eigenform
+in characteristic zero, so the length is eight.
+
+Finally the matrices \(1,x,x^2,x^3,u,ux,ux^2,t\) span eight
+dimensions. They therefore act faithfully and in particular
+separate the two cubic products. The check gives \(u^2=0\)
+and \(z=t+x^2\) annihilates \(u,x,z\). It also gives
+\(T_5+1=0,\ T_7+1=x+x^2+x^3\). These last operator identities
+were read from the action after the prediction.
 
 \Needspace{16\baselineskip}
 \section{Reciprocity and the full presentation at 231519}\label{app:231519}
@@ -7665,6 +8030,26 @@ The 22 positive deficits occur in all 13 records from the
 squarefree-level file and nine of the 140 from the prime-level
 file. The last entry is level 3471. Its length is 16 and the
 largest Gorenstein quotient has length eight.
+The prime file also checks the scope of Theorem~\ref{th:primenormal}.
+All 140 records have even length and type three. Restrict to
+negative prime discriminants with odd cubic class number and
+one record on each side of the match by level. We exclude
+\(28279\) with four records on each side. The resulting 77
+comparisons, grouped by unit pattern and half-length, are
+\[
+\begin{array}{c|rrrrrr}
+ &2&3&4&5&6&7\\\hline
+ 135&35&0&0&0&0&0\\
+ 557&0&30&0&0&0&0\\
+ 117&0&0&8&2&1&1
+\end{array}
+\]
+All have \(\m_A^r=0\), consistent with \(f=0\).
+The script \texttt{check\_prime\_sample.py} uses the decoded
+tables and \texttt{class\_field\_fingerprint.json}.
+It neither identifies eigensystems independently nor measures
+\(r\) separately from the length.
+
 
 The field calculation explains this last deficit. For
 \(3471=3\cdot13\cdot89\) the cubic \(x^3-x^2+6x-24\)
@@ -8135,55 +8520,67 @@ Using \(\lambda=t+t^2\) gives precisely \(t^6,t^5\).
 \Needspace{16\baselineskip}
 \section{Levels and reproducible inputs}\label{app:index}
 
-The accompanying calculation files use the naming convention
-\texttt{check\_}\(s\)\texttt{.py}, with \(s\) the stem in the last column.
+Scripts are named
+\texttt{check\_}\(s\)\texttt{.py}, with \(s\) the stem in the script column.
 A field test supplies the inputs to a written proof. A symbol test
 constructs an independent Hecke action. A table test reads a stored
 algebra. Rows for level changes name the base system.
 
 \begin{center}
-\fontsize{9}{11}\selectfont
-\setlength{\tabcolsep}{3pt}
-\begin{tabular}{@{}rlll@{}}
+\fontsize{9}{10}\selectfont
+\setlength{\tabcolsep}{2.3pt}
+\begin{tabular}{@{}rlllc@{}}
 \toprule
-Level & Defining polynomial or system & Claim or input & Script stem\\
+Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \midrule
-67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness}\\
-431 & \(x^3-x-8\) & unit pattern & \texttt{residue\_patterns}\\
-2351 & \(x^3-x^2+6x+16\) & symbols, length 6 & \texttt{dyadic\_position}\\
-2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields}\\
-3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns}\\
-3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns}\\
-3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting}\\
-4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators}\\
-5791 & \(x^3-x^2-6x+32\) & symbols, length 8 & \texttt{dyadic\_position}\\
-6527 & quintic, Cor.~\ref{cor:dihedral} & field, \(Y^2J=0\) & \texttt{dihedral\_fields}\\
-7223 & \(x^3-x^2-2x-32\) & table, \(J_A^3\ne0\) & \texttt{index\_two\_tables}\\
-11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators}\\
-12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields}\\
-13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables}\\
-14351 & \(x^3-x^2-20x-92\) & field, length 48 & \texttt{index\_two\_14351}\\
-17831 & septic, Cor.~\ref{cor:dihedral} & field, length 16 & \texttt{dihedral\_fields}\\
-      & same system & symbols, pencil & \texttt{17831\_symbols}\\
-23991 & \(x^3-x^2+28x+96\) & field, length 80 & \texttt{one\_cyclic\_factor}\\
-26855 & \(x^3-x^2-30x-80\) & field, level marks & \texttt{field\_26855}\\
-      & same system & kernel, theta check & \texttt{kernel\_26855}, \texttt{mixed\_26855}\\
-36191 & \(x^3+41x-106\) & class characters & \texttt{prime\_directions}\\
-37087 & \(x^3-x^2+28x+128\) & auxiliary primes & \texttt{separate\_primes}\\
-38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor}\\
-165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors}\\
-231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519}\\
-      & same system & test rows & \texttt{reciprocity\_231519}\\
-345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns}\\
-354871 & degree 17, App.~\ref{app:certificate} & field, two orbits & \texttt{order17\_orbits}\\
-433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement}\\
-546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431}\\
-893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position}\\
-67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors}\\
-24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions}\\
+67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
+431 & \(x^3-x-8\) & unit pattern & \texttt{residue\_patterns} & S\\
+2351 & \(x^3-x^2+6x+16\) & field, depth & \texttt{prime\_depth} & S\\
+      & same system & symbols, length 6 & \texttt{dyadic\_position} & S\\
+2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
+3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
+3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
+3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
+4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators} & M\\
+5791 & \(x^3-x^2-6x+32\) & field, depth & \texttt{prime\_depth} & S\\
+      & same system & symbols, length 8 & \texttt{dyadic\_position} & S\\
+6527 & quintic, Cor.~\ref{cor:dihedral} & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
+7223 & \(x^3-x^2-2x-32\) & table, \(J_A^3\ne0\) & \texttt{index\_two\_tables} & T\\
+11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators} & M\\
+12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
+13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables} & T\\
+14351 & \(x^3-x^2-20x-92\) & field, length 48 & \texttt{index\_two\_14351} & S\\
+17831 & septic, Cor.~\ref{cor:dihedral} & field, length 16 & \texttt{dihedral\_fields} & S\\
+      & same system & symbols, pencil & \texttt{17831\_symbols} & S\\
+23991 & \(x^3-x^2+28x+96\) & field, length 80 & \texttt{one\_cyclic\_factor} & P\\
+26855 & \(x^3-x^2-30x-80\) & field, level marks & \texttt{field\_26855} & P\\
+      & same system & kernel, theta & \texttt{kernel\_26855}, \texttt{mixed\_26855} & P\\
+36191 & \(x^3+41x-106\) & class characters & \texttt{prime\_directions} & S\\
+37087 & \(x^3-x^2+28x+128\) & auxiliary primes & \texttt{separate\_primes} & S\\
+38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
+59471 & \(x^3-x^2+26x-88\) & norm, depth & \texttt{59471\_field} & S\\
+      & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
+165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
+231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519} & S\\
+      & same system & test rows & \texttt{reciprocity\_231519} & S\\
+345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
+354871 & degree 17, App.~\ref{app:certificate} & field, two orbits & \texttt{order17\_orbits} & S\\
+433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement} & S\\
+546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
+893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
+67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors} & S\\
+24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions} & S\\
 \bottomrule
 \end{tabular}
 \end{center}
+
+S means the checker supplies the input or constructs it on the fly.
+Other letters identify files under \texttt{data/}. For M read
+\texttt{replay/hecke\_mod2\_}\(N\)\texttt{.json.gz}. For T use
+\texttt{named/named\_}\(N\)\texttt{.json} and \texttt{dihedral\_quotient.json}.
+P records a prediction in \texttt{pilot/prediction\_}\(n\)\texttt{.json}
+with \(n=38519\) for the one-factor script and \(26855\) otherwise.
+
 
 The upper levels over \(67\) are \(3283,35443,1736707\).
 The changes over \(4481\) use \(219569\) and \(195734561\).
@@ -8203,6 +8600,11 @@ The author also used Claude (Anthropic) through Claude Code.
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1.1pt}\setlength{\parsep}{0pt}
 \raggedright
+\bibitem{Delfs}
+C. Delfs,
+\href{https://d-nb.info/1093683937/34}{\emph{Isogenies and Endomorphism Rings of
+Abelian Varieties of Low Dimension}}, doctoral dissertation,
+University of Oldenburg (2015).
 \bibitem{AVS}
 A. V. Sutherland,
 \href{https://math.mit.edu/classes/18.785/2021fa/LectureNotes19.pdf}{\emph{The analytic class number formula}},
