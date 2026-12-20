@@ -162,7 +162,7 @@ restriction, the ordered product in the next degree is independent
 of both unknown top coefficients. This gives another obstruction
 even when the group-law equations admit a correction.
 
-Compare [Wang-Erickson, Theorems 3.1.1 and 3.4.1 and §13.1](https://arxiv.org/pdf/1809.02484v2)
+Compare [Wang-Erickson, Theorems 3.1.1 and 3.4.1 and §§13.1–13.2](https://arxiv.org/pdf/1809.02484v2)
 on coherent higher operations and stable conditions,
 [Calegari–Emerton, Corollary 1.6](https://arxiv.org/pdf/math/0311368)
 on truncated Eisenstein lifts, and
@@ -170,7 +170,14 @@ on truncated Eisenstein lifts, and
 on squarefree Eisenstein signs. Passing to Hecke multiplication
 requires a comparison for the same local problem. In the
 [prime case](HECKE_PRIME_DEPTH.md#arithmetic-conclusions) this
-follows by excluding a nonzero small extension of the Hecke block.
+follows by forcing both top relations in every sufficiently deep
+radical quotient of the universal special fibre. In Wang-Erickson
+§13.2 the stable ordinary condition for fixed determinant uses a
+ratio of local residual characters of order at least three. Here
+it has order one. At fixed tame marks in Theorems 5.2 and 7.9
+the [last underlying representation](HECKE_PRIME_DEPTH.md#one-further-finite-flat-lift)
+actually continues one step with finite flatness at 2. The group-law
+defect is soluble in the degree where the ordered defect is forced.
 
 ## Tame markings at squarefree level
 

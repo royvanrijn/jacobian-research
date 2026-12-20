@@ -309,7 +309,7 @@ and the [new symbol test](hecke-slice-profiles/replay/check_59471_symbols.py)
 check the presentations separately. Short arithmetic tests beyond
 the fourth reading remain open.
 
-The [small extension argument](HECKE_PRIME_DEPTH.md#arithmetic-conclusions)
+The [universal special-fibre argument](HECKE_PRIME_DEPTH.md#arithmetic-conclusions)
 proves the refined integral comparison under these same hypotheses.
 Before fixing the sign the lower left entry of the ordered equation
 forces \(ux^{r-1}=0\), and the two diagonal entries force \(x^r=0\).

@@ -4,26 +4,35 @@
 
 ## Revision note
 
-### Lifting the trace parameter
+### The first failed lift determines the prime block
 
-[§3.7](hecke-blocks.pdf#page=36) separates adjoint cochains, the
-ordinary unit and the extra local tests. The proof on
-[page 61](hecke-blocks.pdf#page=61) upgrades Theorem 5.2 to the
-integral comparison for the refined problem of §3.5. In particular
-the largest marked lifting length is \(r\). [Theorem 7.9](hecke-blocks.pdf#page=104)
-has the same fixed-mark quotient with exponent \(j\).
-The lift with the last coefficient of the socle variable set to zero
-continues until the terminal degree. No identification with a
-nonzero unrestricted global Massey power is claimed.
+Under [Theorem 5.2](hecke-blocks.pdf#page=58), lift one trace parameter
+with the tame sign fixed and the ordinary unit marked. Failure first
+at length \(r+1\) determines the whole mod-2 algebra of length \(2r\)
+before fixing the sign. [Page 62](hecke-blocks.pdf#page=62) proves
+both top relations in the universal special fibre. The Hecke input
+is the leading lower Frobenius coefficient and the bound on its trace.
+Torsion freeness of the target then yields the integral comparison.
 
-The proof is internal. Check especially the transfer of the four
-matrix entries through a small extension before fixing the sign,
-and the distinction between the last lower reading and failure one
-degree later. There has been no isolated PDF review of this edition.
+[Pages 65–66](hecke-blocks.pdf#page=65) compare the last lifts at
+431 and 10487. The allowed choices of ordinary unit give the same
+next defect. [§3.7](hecke-blocks.pdf#page=37) explains the role of
+the mark and the precedent in Wang-Erickson §§13.1–13.2.
+[Theorem 7.9](hecke-blocks.pdf#page=106) gives the same fixed-mark
+presentation for the eligible repeated-root family.
+
+[Theorem 8.1](hecke-blocks.pdf#page=138) shows in these two settings
+that keeping finite flatness and dropping both dyadic ordinary
+equations and the mark permits exactly one further degree. The global
+matrix Massey power vanishes for this defining system. The main
+points to audit are the universal twisted trace bound, the scalar
+dyadic obstruction and the simultaneous Kummer corrections.
+These are internal proofs. There has been no isolated PDF review
+of this edition.
 
 ### Prime level and the shallow eigenspace
 
-[Theorem 5.2](hecke-blocks.pdf#page=57) gives the dimensions
+[Theorem 5.2](hecke-blocks.pdf#page=58) gives the dimensions
 \(2,4,\ldots,2r\) for the spaces killed by successive powers
 of one shallow maximal ideal. The first step is the doubling of
 [Kedlaya and Medvedovsky, Proposition 14](https://doi.org/10.2140/obs.2019.2.325).
@@ -121,7 +130,11 @@ internal proof and computation, with no external review.
 
 The current draft incorporates the structural branch through `16b3b88a6` by fast-forward. The prime-level revision starts from that source. The [field-only prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) for 59471 was committed at `1287312c9` before computing modular symbols. The two older controls 2351 and 5791 were already known.
 
-The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on pages 5–6 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
+Page 1 states the lifting criterion and the resulting presentation.
+Page 2 contrasts the rank split at 354871 with two blocks that
+even have the same Hilbert function. The linked guide on pages 6–7
+leads to the proofs and appendices. Each running header links back
+to the guide and the level index.
 
 The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
@@ -131,17 +144,20 @@ Section 5.4 gives a field test for the first cubic difference at two good operat
 
 At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
 
-**Main claim.** Under the stated splitting, class-number, unit and sign hypotheses, a reader can compute a presentation of the ordinary mod 2 block after scalar extension from the field and the residual character before computing modular forms at that level.
+**Main claim.** In the prime family of Theorem 5.2, the first failure
+of a marked trace lift determines the full mod-2 Hecke block.
+The argument compares integral rings before fixing the sign.
 
 | Part | Purpose |
 |---|---|
-| §1 | The rank split at 354871 leads to five results. The two real cubic examples show what the Hilbert function can miss. |
+| §1 | The first failed lift determines the prime block. At 354871 equal length leaves the multiplication undecided. The two real cubic examples show what the Hilbert function can miss. |
 | §2 | Prove sign freeness. Lemma 2.6 supplies the fixed-point geometry to the Fricke quotient and scalar descent separately. |
 | §3 | Establish the ordered equations, elementary presentation, refined deformation map and reciprocity theorem. |
 | §4 | Prove reconstruction once for odd-order inductions, then specialise to cubics and give the transfer and cyclic classification results. |
 | §5 | Keep the prime-level quotient, normal form and conductor together with the Kilford–Wiese question. |
 | §6 | Test the limits of classification with two factors, marked products and boundary examples. |
 | §7 | Separate changes of level and integral control from the reconstruction proof. |
+| §8 | Separate the first ordinary obstruction from the global matrix lifting problem. |
 | Appendices A–G | Field certificate, modular symbols, 231519, slice and tensor tests, sign extensions, connecting maps and level index. |
 
 The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeated patterns the unit gives \(a=1,\lambda=0\), and the norm cancels the simple-prime correction in \(b\). This removes the second length proof and the enumeration of smaller presentations. The elementary case needs its own proof because \(m<4\). At 26855 only the coordinate calculation and ramified derivative need separate arguments. The symbol replay at 17831 tests the method on another system. A separate symbol calculation now verifies the two Hilbert functions at 354871. The marked kernel ranks still use the written proof.
@@ -150,7 +166,7 @@ The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeat
 
 1. Audit Lemma 2.6, especially the quaternion exclusion, the different at a fixed point and the count of two generic lattices per class.
 2. Check the passage from the binary orbit to one trace component in Theorem 2.9, especially linearity of the half sum. In Proposition 5.3 check the genus summand separately from realisation of cubic class characters.
-3. Check the regulator comparison and the common indexing of the two kinds of local readings in Appendix A. These are the field inputs on which the opening example depends.
+3. Check the regulator comparison and the common indexing of the two kinds of local readings in Appendix A. These are the field inputs for the rank split at 354871.
 
 This is an internal editorial review. A blind PDF reading and external verification remain outstanding.
 
@@ -221,7 +237,8 @@ The linked supporting proofs retain some references to the starting edition. The
 | 2.6 | [Opposite signs and the non-dihedral application](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#common-reductions-of-opposite-signs) | [Level 127, both signs and the integral index](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_127.py) |
 | 2.6, 5 | [Fricke quotient, normal form and conductor](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient) | [Fricke ranks and conductor quotient](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py) |
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
-| 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
+| 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [431, 2351 and 5791 fields](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
+| 8 | [The extra finite flat lift](../../research/arithmetic/HECKE_PRIME_DEPTH.md#one-further-finite-flat-lift) | Written proof for the two specified families |
 | 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
 | 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |

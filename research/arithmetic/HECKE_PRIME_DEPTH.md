@@ -67,41 +67,37 @@ at the top of this note. Pattern 135 is the elementary case. For
 117 and 557 the following argument uses the Hecke normal form,
 including the integral lower entry and word parity proved in §5.2.
 
-If \(B=\mathcal R/2\) has nonzero kernel \(K_0\) over \(A\), put
-\(S=B/\mathfrak m_B K_0\). Its kernel \(J\) over \(A\) is nonzero
-and killed by the radical. By trace descent and the flat row bound
-in Theorem 3.3, the trace image \(C_S\) has at most two generators.
-It maps onto \(C\) of embedding dimension two, so we can take \(u\)
-and a lift of the sheared upper inertia entry \(x=w\) of the twisted
-system. The original inertia entries still generate the trace radical.
-Thus the ordered identity gives
-\((\alpha-1)\mathfrak m_{C_S}\subset\mathfrak m_{C_S}^2\).
-The ordinary polynomial and \(S=C_S[\alpha]\) leave at most one
-additional dimension.
-
-In the twisted trace ring downstairs, now isomorphic to
-\(\mathbb F_2[x]/x^r\) by word parity, the sheared inertia difference
-and Frobenius have entries
+In every sufficiently deep radical quotient \(S\) of
+\(B=\mathcal R/2\), the trace ring \(C_S\) has embedding dimension
+two by the row bound and its quotient \(C\). Inertia entries generate
+its radical, so the ordered identity and ordinary polynomial give
+\(\dim S\le\dim C_S+1\). Twist by \(1+u\xi\), with \(\xi\) the
+character of \(\mathbb Q(i)\). The twisted traces generate a
+monogenic ring \(C'_S\). Indeed the level row vanishes and the
+inertia characters are unit classes by finite flatness of the
+**original** module and vanishing of inertia products. Thus
+\(C_S=C'_S[u]\). Normalise and shear over \(C'_S\), reducing the
+chosen basis downstairs. With \(x\) the upper inertia entry,
 \[
+ C'_S=\mathbb F_2[x]/x^L,\quad L\ge r,\quad
  H_0=\begin{pmatrix}0&x\\\kappa&0\end{pmatrix},\qquad
- M_0=\begin{pmatrix}d&b\\x^{r-1}&d+s\end{pmatrix},\qquad
- \kappa,s\in(x^{r-1}),\quad b\in(x^2).
+ M_0=\begin{pmatrix}d&b\\\ell&d+s\end{pmatrix}.
 \]
-Lift these entries polynomially. Write
-\(\beta=(1+u\xi(\sigma_*))\alpha\), with \(\xi\) the character of
-\(\mathbb Q(i)\). In the lifted basis the original ordered identity
-gives
+We have \(x\kappa=0,\ b\in(x^2)\). Reduction modulo \(x^r\)
+gives \(\ell=x^{r-1}e\) for a unit \(e\) and \(s\in(x^{r-1})\).
+Set \(\beta=(1+u\xi(\sigma_*))\alpha\). In \(S\) itself
 \[
- (uI+(1+u)H_0)(M_0-\beta I)=0
+ (uI+(1+u)H_0)(M_0-\beta I)=0.
 \]
-exactly, since both factors are radical and all errors are in \(J\).
-We have \(x^r\in J\), so \(x^{r+1}=ux^r=0\). The upper right entry
-gives \(x(d+\beta)\in(x^r,ux^2)\). Multiply by \(x^{r-2}\), using
-\(r\ge3\), to kill both terms. The lower left now gives
-\(ux^{r-1}=0\). The lower right gives \(u(d+\beta)=0\), since
-\(\kappa b=us=0\), and the upper left gives \(x^r=0\).
-Thus \(\dim S\le2r=\dim A\), a contradiction. Torsion freeness of
-the target gives the integral isomorphism by Nakayama.
+Write \(\kappa=xk\). Multiply the upper right equation by \(k\).
+Since \(x^2 k=0\) we get \(\kappa(d+\beta)=0\).
+The lower left gives \(u\ell=0\), hence \(ux^{r-1}=0\).
+Now \(us=\kappa b=0\), so the lower right gives \(u(d+\beta)=0\).
+The upper left gives \(x\ell=0\), hence \(x^r=0\). These relations
+pass to the inverse limit. They bound every such \(S\) by \(2r\),
+already attained by \(A\). Torsion freeness of the integral target
+and Nakayama give the isomorphism. The zero relations are asserted
+modulo two.
 
 **A lifting invariant.** With \(U_N=1\) the special fibre is
 \(\mathbb F_2[x,z]/(x^r,xz,z^2)\). The largest length \(n\)
@@ -121,6 +117,42 @@ marked lift in degree five.
 treat Eisenstein deformations at \(p>3\) with specified defining
 systems. The comparison above supplies the separate input required
 for the present irreducible system at 2.
+
+## One further finite flat lift
+
+[Theorem 8.1](../../unpublished/hecke-blocks/main.tex) applies after
+setting the tame marks to one in Theorems 5.2 and 7.9. Write
+\(h=r,j\) respectively, \(X=x,c\) and \(D_n=\mathbb F_2[t]/t^n\).
+Keep the determinant, ramification, tame equations and finite
+flatness. Remove the dyadic mark and both ordinary identities.
+The resulting ring is \(D_{h+1}\) via \(X=t\), and
+\[
+ \operatorname{Tr}\rho(\tau\sigma_*)-\operatorname{Tr}\rho(\sigma_*)=t^h.
+\]
+Thus the global matrix defining system extends when ordinarity
+first fails. The following step is excluded by the nonzero
+\(H(M-I)H=t^{h+1}e_{12}\) since finite flatness forces products
+of inertia differences to vanish.
+
+The proof uses the scalar dyadic restriction of the determinant-one
+obstruction. Under Shapiro its three invariants above 2 coincide.
+The odd cubic class number gives injective localisation and the
+sum of invariants is zero by Milne, *Arithmetic Duality Theorems*,
+I, Theorem 4.10. The local cup computation forces the last inertia
+coefficient to be strictly upper triangular. Adjust by global
+Kummer classes to restore unit entries at 2, the level mark and
+the extra tame conditions when present. The finite flat argument
+uses closure and quotient as in III, Appendix B, Lemma B.1.
+The complete argument and conditions are in §8. The global
+vanishing is for this defining system only.
+
+At 431 use the field of \(y^3-y-8\), unit \(6y-13\), and \(T_3+1\).
+The last rings at 431 and 10487 are \(D_2,D_5\), with lower
+Frobenius entries \(t,t^4\). For each, the ordinary unit may be
+\(M_{22}+a t^{h-1}\) for either binary coefficient before it is
+prescribed. Both give next ordered defect one in degree \(h\).
+The unit ambiguity of the corrected primitive at 10487 has zero
+Frobenius reading. Neither example is a fresh blind prediction.
 
 ## The fourth reading at 10487
 
@@ -282,7 +314,12 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
 ~~~
 
 * The [field certificate](hecke-slice-profiles/replay/check_prime_depth.py)
-  uses PARI/GP. It certifies the fields, alternative polynomials, fundamental
+  uses PARI/GP. At all 20 primes below 431 congruent to 7 modulo 8
+  the dyadic class generates the quadratic class group, precluding
+  a nontrivial unramified cubic character killing it. At 431 the
+  class has order 7 in a group of order 21. The script certifies
+  the cubic, unit, tame and trace rows there. For 2351 and 5791
+  it certifies the fields, alternative polynomials, fundamental
   units, residues, the row of \(T_3\) and the explicit norm identity at
   5791. The two sign choices give (valuation, odd residue) equal to
   \((2,5),(8,3)\). It reads no modular forms. The proof gives lengths
