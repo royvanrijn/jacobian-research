@@ -52,7 +52,7 @@ def basis(matrices):
     return keep
 
 
-def profile(ops, size):
+def profile(ops, size, *, expected_type=None):
     """Build the whole algebra, then take powers of its augmentation ideal."""
     for a, b in combinations(ops, 2):
         assert mul(a, b) == mul(b, a)
@@ -72,6 +72,13 @@ def profile(ops, size):
             break
         algebra = enlarged
     assert len(algebra) * 2 == size
+    if expected_type is not None:
+        # Stack all radical products for each basis element. The kernel
+        # of this one linear map is the simultaneous annihilator.
+        columns = ([row for g in ops for row in mul(a, g)] for a in algebra)
+        socle = len(algebra) - len(basis(columns))
+        print("Full socle dimension", socle)
+        assert socle == expected_type
     hilbert = []
     while algebra:
         smaller = basis(times_generators(algebra))
@@ -97,7 +104,7 @@ def calculate(q):
     for l in [7, 2, 11, q] if q else [7, 2, 11, 13, 37]:
         a = restrict(M.hecke(l), selected)
         matrices[l] = shift(a) if l in (2, 11, q) else a
-    hilbert = profile(list(matrices.values()), len(selected))
+    hilbert = profile(list(matrices.values()), len(selected), expected_type=3)
     if not q:
         assert matrices[13] == matrices[37] and any(matrices[13])
     a = matrices[3]

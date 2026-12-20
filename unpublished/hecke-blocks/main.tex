@@ -51,10 +51,10 @@ Fix the tame sign and lift one trace parameter to \(t\) over
 \(\F_2[t]/t^n\), keeping finite flatness and an ordinary unit at \(2\).
 If the first failure is at \(n=r+1\), the block before fixing the
 sign has length \(2r\) and an explicit presentation depending
-only on \(r\). We prove the refined integral \(R=\mathbb T\).
-Removing the dyadic ordinary conditions allows exactly one further
-step. At \(431\) and \(10487\) the ordinary equation first fails
-in degrees two and five respectively.
+only on \(r\). The refined integral \(R=\mathbb T\) has type
+three and the residual multiplicity is two. At \(r=2\) the
+normalised Wiles defect is two at every eigenpoint. Removing
+ordinarity allows exactly one further step.
 
 For odd-order dihedral systems with trivial dyadic restriction
 we compute the defect of Fricke freeness. Under additional
@@ -63,12 +63,11 @@ descent to weight two give a presentation. At \(354871\), two
 characters of one extension yield blocks of length sixteen with
 five and four independent quadratic products respectively, even
 over \(\overline{\F}_2\). Modular symbols check both dimensions.
-For a family of cubic systems we also vary a prime
-added once to the level. With the old trace fixed and nonzero
-in the radical, a ray class calculation gives relative densities
-\(1/2,1/4,1/4\) for lengths \(16,20,\ge24\).
-The first nonzero lower entry of a normalised Frobenius
-determines the exact length in the last range.
+Varying a prime \(q\) gives infinitely many non-Gorenstein
+integral comparisons with one irreducible residual system at
+levels \(431q\). A Frobenius coefficient determines the rank,
+with densities \(1/8,1/16,1/16\) among primes for ranks
+\(16,20,\ge24\) respectively.
 At prime level with trivial dyadic restriction, under local,
 sign and tangent hypotheses, failure of multiplicity one is
 equivalent to a refined integral \(R=\mathbb T\). We verify
@@ -110,7 +109,12 @@ Here \(z\) represents the extra direction from the unit.
 The depth determines the abstract algebra. Identifying individual
 operators in it is a further question. The integral comparison
 keeps the tame sign free and proves completeness even on
-infinitesimal deformations.
+infinitesimal deformations. The full order has type three.
+This gives multiplicity exactly two on \(J_0(N)\). With the
+system at \(431\) fixed, the same type persists at infinitely
+many squarefree levels \(431q\) (Theorem~\ref{th:fulltype}).
+At prime level and \(r=2\), the integral ordinary identity
+also determines the Wiles defect (Theorem~\ref{th:wiles}).
 
 At \(431\) a unit gives \(r=2\). At \(10487\) a corrected norm
 calculation gives \(r=5\). In each case the last representation
@@ -482,7 +486,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
 \route{sec:fliptower}{One product in a tower}{Independent commutators and the simultaneous quotient}
 \route{sec:cut}{More than one reading}{Integral comparison of rank eighteen at \(169019\)}
-\route{sec:flatdepth}{Removing ordinarity}{The extra lift and the trace that detects it}
+\route{sec:flatdepth}{Lifting and type}{The extra lift, multiplicity and the Wiles defect}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -4663,9 +4667,14 @@ Their Conjecture~13(iii)(a) asks for
 They prove this imaginary quadratic case by doubling weight one
 \cite[\S6, Conjecture 13(iii)(a) and Proposition 14]{KM}.
 Taylor proves the full conjecture \cite[Theorem 1.1]{NT}.
-Theorem~4.2 of his preprint states the stronger bound four
-and cites Proposition~14, which supplies two independent forms.
-Here the bound four follows independently from \(r\ge2\).
+Theorem~4.2 of his preprint and his thesis
+\cite[Theorem 2.4.2]{NTthesis} state the stronger bound four
+and cite Proposition~14, which supplies two independent forms.
+At \(23\) the shallow dimension is exactly two
+(Proposition~\ref{prop:boundaries}), as allowed by
+\cite[Theorem 1.1(3)(a)]{NT}. Thus four does not hold in
+the generality of those two stronger statements. In our
+split cubic subfamily it follows independently from \(r\ge2\).
 
 We determine the dimension and each step of the generalised
 eigenspace for the following cubic subfamily. Write
@@ -11481,7 +11490,9 @@ one nonscalar direction. Finding a prime-level example with
 two such directions remains open.
 
 \clearpage
-\section{One more lift after removing ordinarity}\label{sec:flatdepth}
+\section{Lifting, multiplicity and the Wiles defect}\label{sec:flatdepth}
+
+\subsection{One more lift after removing ordinarity}
 
 Does the global group law fail when the ordered product first
 obstructs a marked lift? We isolate one trace that detects
@@ -11730,6 +11741,262 @@ the trace recurrence gives all dyadic trace identities from
 \(\alpha+\alpha^{-1}=s\), yielding \(D_h[z]/(z^2+s z)\).
 The ordered equations add exactly \(Xz=0\)
 by Section~\ref{sec:obstructions}.
+
+\subsection{An infinite family of non-Gorenstein comparisons}\label{sec:type}
+
+The common quotient \(B_h=k[X,z]/(X^h,Xz,z^2)\) obtained by
+fixing the tame marks has socle \(\langle X^{h-1},z\rangle\).
+A Gorenstein ring can have such a quotient. We therefore compute
+the socle again with all the operators present.
+
+\begin{theorem}[Type of the full order]\label{th:fulltype}
+In both Theorems~\ref{th:primenormal} and~\ref{th:raised431}
+the refined integral \(R=\mathcal T\) has type three. In particular
+it is non-Gorenstein and fails to be a complete intersection.
+\begin{enumerate}
+\item At prime level the full ideal \(\m\), including the dyadic
+operator, satisfies
+\[
+ J_0(N)[\m](\overline{\Q})\simeq\bar\rho^{\oplus2}.
+\]
+\item Fix \(K=\Q(y)\), \(y^3-y-8=0\). For every odd prime \(q\)
+inert in \(\Q(\sqrt{-431})\) with \(6y-13\) nonsquare at the
+degree-two prime of \(K\) above \(q\), this gives an integral
+comparison at \(431q\) for the same absolutely irreducible
+residual \(S_3\) representation. The ranks are \(16,20,\ge24\)
+on sets of primes of natural densities \(1/8,1/16,1/16\)
+respectively among all primes. The exact rank is \(4(j+2)\)
+with the stopping rule of Theorem~\ref{th:raised431}.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+The dual of the finite free \(\Z_2\)-order reduces to the
+\(k\)-dual of \(A\). Its minimal number of generators is therefore
+\(\dim_k\soc A\), by duality and Nakayama. This computes the
+type. A complete intersection is Gorenstein.
+
+At prime level \(\soc C=\langle ux^{r-2},x^{r-1}\rangle\)
+by the monomial basis. Passing to \(A\) adds the independent
+socle vector \(z\). Thus \(e(C)=2,\ e(A)=3,\ t(A)=3\), also for
+\(r=2\). Theorem~\ref{th:free} gives \(2M-1=3\) on \(J_1(N)\).
+The system has trivial character and is irreducible, so
+\cite[Proposition 2.6]{KW} identifies this multiplicity with
+the one on \(J_0(N)\).
+
+At raised level write \(u=U_p+1,\ v=U_q+1,\ s=v^2/(1+v)\)
+and \(I=(u,s,c,t)\) as in Theorem~\ref{th:raised431}.
+Since \(\ker u=uA\), multiplication by \(u\) identifies the
+socle of \(R_1=A/uA\) with that of \(A\). In \(R_1\) we have
+\[
+  \dim R_1=2j+4,\qquad I^2\subset(c),\qquad sI=0,\qquad
+  (s)=\langle s,vs\rangle,\qquad (s)\cap(c)=0.
+\]
+Indeed the unequal case gives \(I^2=0\). For the equal case
+the first row calculation in \(B_0\) gives \(s^2=sT=0\),
+and \(sc=0\) with \(T\equiv t\bmod c\). In both cases
+\(R_1/I=k[v]/v^2\), and the old quotient modulo \(u\)
+kills \(c\) and separates \(s,vs\).
+
+Put \(D=R_1/(s)\). It has dimension \(2(j+1)\), with \(v^2=0\)
+and \(D/vD=B_j\) of dimension \(j+1\). Hence \(D\) is free over
+\(k[v]/v^2\). Multiplying by \(v\) identifies the socle of
+\(B_j\) with that of \(D\). Lift \(c^{j-1},z\) to \(y_1,y_2\in I\)
+in \(R_1\), possible since \(R_1/(v,I)=k\). Then \(vy_i\)
+already lie in \(\soc R_1\). Indeed \(v^2I=0\), and
+\(Ivy_i\subset I^2\) maps to zero in \(D\), so lies in
+\((c)\cap(s)\). The kernel on socles is exactly \(kvs\),
+which gives the third vector. Finally \(K\) at \(431\)
+has class number one and fundamental unit \(6y-13\) with
+residues \(3,1,5\) in the required order. Multiply the relative
+densities by \(1/4\) to obtain the assertion.
+\end{proof}
+
+\paragraph{Comparison with earlier results.}
+Kilford \cite[Theorems 2 and 3]{Kil} found non-Gorenstein
+Hecke algebras at \(431,503\). In the presence of the Katz
+weight-one form, Wiese \cite[Corollary 4.4]{Wmult} already
+excludes multiplicity one at scalar Frobenius.
+The calculation here gives equality to two in the prime-level
+subfamily of Question~1.9 of \cite{KW}. At the raised levels
+the old space intervenes and we make no such deduction from type.
+For related rank arguments at squarefree level see
+\cite[Theorem 1.5.1]{WWEsq} and the explicit comparisons
+of Hsu, Wake and Wang-Erickson
+\cite[Theorem 1.1.1]{HWW1}, \cite[Theorem 1.2.1]{HWW2}.
+Their setting is Eisenstein at primes at least five.
+Here the varying prime leaves the irreducible residual system
+fixed, and the mark at \(2\) enters the integral comparison.
+
+\subsection{A Wiles defect from the ordinary equation}\label{sec:wiles}
+
+Choose the integers \(\cO\) of a finite splitting extension
+of \(\Q_2\), put \(e=\ell_{\cO}(\cO/2)\), and let
+\(\lambda:E\to\cO\) be a point of a generically split
+\'etale order over \(\cO\). For \(J=\ker\lambda\) use
+the normalisation of \cite[\S2]{BKM}, here at \(2\),
+\[
+ \Phi_E=J/J^2,\quad \Psi_E=\cO/\lambda(\operatorname{Ann}_E J),
+ \qquad \delta_\lambda(E)=(\ell_{\cO}\Phi_E-\ell_{\cO}\Psi_E)/e.
+\]
+The following calculation uses the integral representation
+before reducing its entries.
+
+\begin{theorem}[Defect at depth two]\label{th:wiles}
+In Theorem~\ref{th:primenormal} with \(r=2\), at every
+characteristic-zero eigenpoint,
+\(\delta_\lambda(\mathcal T\otimes_{\Z_2}\cO)=2\).
+\end{theorem}
+
+\begin{proof}
+Write \(T=\mathcal T\) and \(\mathfrak n=\m_T\).
+This order has rank four and is generically \'etale by newness.
+We first construct a larger order which is monogenic on each
+sign. The special fibre gives \(\mathfrak n^2\subset 2T\).
+In fact \(\mathfrak n^2\subset 2\mathfrak n\). Otherwise
+some \(a,b\in\mathfrak n\) have \(ab=2\) after rescaling by a
+unit. For every \(d\in\mathfrak n\), \(ad\in 2T=abT\), so
+cancelling the non-zero-divisor \(a\) makes \(\mathfrak n\)
+principal, impossible in embedding dimension three modulo two.
+Thus
+\[
+ S=\tfrac12\mathfrak n\subset T[1/2]\quad\text{is an order},
+ \qquad 2S=\mathfrak n,\qquad T=\Z_2+2S .
+\]
+
+Take integral \(u=1+U_N,\ t=T_2-1\) and a lift of \(x\) in
+the trace order \(C_0\). Then \(1,u/2,x/2,t/2\) span \(S/2S\)
+since \(u,x,t\) span \(\mathfrak n/2T\). We eliminate the
+last generator multiplicatively. Use \(\tau,\sigma,F,\alpha\)
+as in Section~\ref{sec:ordinary}, now integrally, and set
+\[
+ P=(\rho(\tau)+I)/2,\qquad Q=(F-I)/2 .
+\]
+The residual representation at \(2\) is trivial, so these
+matrices have entries in \(S\). Modulo \(2S\) their entries lie
+in the span of \(1,u/2,x/2\). Indeed the numerators have entries
+in \(C_0\) reducing into \(\m_C=\langle u,x\rangle\) in \(T/2T\),
+and an error in \(2T\) contributes only a scalar after division.
+The inertia trace is zero, so \(\Tr P=1\). The integral ordered
+identity gives \(P(F-\alpha I)=0\), whence
+\[
+  (\alpha-1)/2=\Tr(PQ),\qquad t/2=\Tr(PQ)+\alpha^{-1}.
+\]
+Consequently \(u/2,x/2\) generate \(S/2S\) as an algebra.
+The first is an integral idempotent since \(U_N^2=1\).
+On each nonzero factor \(x/2\) generates the order by Nakayama.
+Its characteristic polynomial on that factor presents it
+by the equality of ranks.
+
+Extend \(S,T\) to \(\cO\) and project to any one generic point.
+For \(I_\lambda=\ker(\lambda|_S)\) we have
+\(\ker(\lambda|_T)=2I_\lambda\). Since \(I_\lambda^2\) has
+full rank three in \(I_\lambda\),
+\[
+ \ell\Phi_T=\ell\Phi_S+3e,\qquad
+ \ell\Psi_T=\ell\Psi_S+e .
+\]
+For the second identity the annihilator consists of elements
+supported on this single point. If \(a+2s\in T\), \(a\in\cO\),
+has that support, evaluation at any other point gives \(a\in2\cO\).
+Thus the annihilator for \(T\) is twice the one for \(S\).
+On the selected monogenic factor of \(S\) with polynomial \(f\)
+and root \(b\), both modules are \(\cO/(f'(b))\), by
+linearisation and the annihilator generator \(f(X)/(X-b)\).
+Other factors contribute zero. Subtracting proves the formula.
+\end{proof}
+
+\paragraph{Why higher depth needs integral information.}
+Even with the sign specified there are comparison orders with
+the same special fibre and different defects. Choose distinct
+nonzero even integers \(a_1,\ldots,a_{r-1}\), put
+\(p=x\prod_i(x-a_i),\ q=p/(x-a_{r-1})\), and impose over
+\(\Z_2\), for \(b\ge1\),
+\[
+ p=u(u+2)=uq=xz=uz=z(z-2^b)=0.
+\]
+The monomial basis from Theorem~\ref{th:primenormal} spans,
+and is independent by evaluation on the roots of \(p,q\) at
+\(u=0,-2\) respectively with \(z=0\), and at \((0,0,2^b)\).
+At the origin put \(s=\sum_i v_2(a_i)\). Linearisation gives
+length \(s+1+b\). A function supported there restricts on the
+first branch to a multiple of \(p/x\). Its value on the second
+branch can be cancelled by adding a multiple of \(u\), since
+\(p/x\equiv-a_{r-1}q/x\bmod q\). Cancellation at the isolated
+point requires exactly divisibility of the value at zero by
+\(2^b\). Thus the congruence length is \(\max(s,b)\) and the
+defect is \(1+\min(s,b)\). These orders need not be modular.
+A formula for deeper Hecke blocks would have to use further
+information such as the integral identity above.
+
+\subsection{Two boundaries of the prime-level formula}\label{sec:boundaries}
+
+Put \(d=\dim C/uC\), taking both \(C\) and \(A\) over the
+residue field of one ordinary refinement.
+
+\begin{proposition}[Failure of the length equality]\label{prop:boundaries}
+Dropping either the odd class number or the complete splitting
+hypothesis in Theorem~\ref{th:primenormal} can destroy the
+equality \(\dim A=2d\). For the following negative prime
+discriminants the dimensions are
+\[
+\begin{array}{c|c|c|c|r|r|r|r}
+ N& K\text{ defined by}&h(K)&2\text{ in }K&\dim C&\dim uC&2d&\dim A\\ \hline
+ 3407&x^3-x^2+10x+16&4&\text{split}&11&5&12&16\\
+ 23&x^3-x-1&1&\text{inert}&1&0&2&1
+\end{array}
+\]
+These examples test only the dimension equality.
+\end{proposition}
+
+\begin{proof}
+The script \texttt{check\_prime\_boundaries.py} certifies the
+fields and computes the following relative homology cut at
+\(3407\). Use Appendix~\ref{sec:59471} with \(N\equiv11\bmod12\).
+For \(3,5,7,11,13,2\) take successive generalised eigenspaces
+with eigenvalues \(1,0,1,1,0,1\), given by the cubic splitting
+types and ordinarity. The first cut removes the boundary.
+The resulting dimension is \(32\), so the total Hecke length
+is \(16\) by lifting this projector and counting the two
+homology copies at prime level. More explicitly, on the lifted
+summand characteristic-zero multiplicity one gives rank sixteen
+for the Hecke order. Its reduction surjects onto the algebra
+of the reduced action.
+
+The shifts together with \(u=1+W_N\) already generate a matrix
+algebra of dimension \(16\). The powers of the ideal they
+generate, starting at power zero, have dimensions
+\(16,15,11,7,4,2,0\). Thus the action sees the whole reduction,
+which is local. The selected cubic system occurs by the two
+class forms of Section~\ref{sec:negative}. Omitting the dyadic
+shift gives a subalgebra \(C_*\subset C\) of dimension \(11\)
+with \(\dim uC_*=5\). To see equality, \(e(A)=4\) forces the
+image of the radical of \(C_*\) in \(\m_A/\m_A^2\) to have
+dimension at least three. But \(e(C)\le3\) by the row bound
+of Section~\ref{sec:selmer} and the computation of the Selmer
+dimension in Theorem~\ref{th:oct}, since \(\operatorname{Cl}(K)=C_4\).
+Thus the shifts from \(C_*\) span the cotangent space of \(C\)
+itself and generate \(C\).
+
+At \(23\) the cubic class form \(g\) has \(a_2(g)=1\bmod2\)
+since dyadic Frobenius has order three. The two forms
+\(g\Theta_0,g^2\) constructed as in Section~\ref{sec:negative}
+are independent by their leading terms and fill the space of
+dimension two. The odd operators act by scalars, with \(u=0\).
+Coefficient extraction at \(2\) sends the first reduction to
+the sum of the two, and the second to the first. Thus
+\(T_2\) has polynomial \(X^2+X+1\), giving two distinct
+one-dimensional blocks over \(\F_4\). The shallow system
+still has dimension two. As a separate check, PARI gives
+\(X^2+X-1\) for the characteristic polynomial of \(T_2\)
+on the characteristic-zero space.
+\end{proof}
+
+\paragraph{Which distribution?}
+Theorems~\ref{th:raised431} and~\ref{th:fliptower} vary composite
+levels over a fixed field. At prime level the imaginary quadratic
+\(2\)-class group is trivial by genus theory. Neither unboundedness
+nor a distribution law for \(r\) follows here.
 
 \appendix
 
@@ -13245,6 +13512,7 @@ algebra. Rows for level changes name the base system.
 \toprule
 Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \midrule
+23 & \(x^3-x-1\) & field, dimension & \texttt{prime\_boundaries} & S\\
 67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
@@ -13262,6 +13530,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
 3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
 3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
+     & same system & symbols, trace algebra & \texttt{prime\_boundaries} & S\\
 3431 & \(x^3-x^2+14x-16\) & ramified bits & \texttt{ramified\_classes} & S\\
      & same system & four products & \texttt{independent\_flips} & S\\
 3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
@@ -13373,6 +13642,11 @@ de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
 F. Calegari and J. Specter, \emph{Pseudo-representations of
 weight one are unramified},
 \href{https://arxiv.org/pdf/1906.10473}{arXiv:1906.10473}.
+\bibitem{BKM}
+G. B\"ockle, C. B. Khare and J. Manning,
+\emph{Wiles defect of Hecke algebras via local-global arguments},
+with an appendix by N. Fakhruddin and C. Khare,
+\href{https://arxiv.org/abs/2108.09729v2}{arXiv:2108.09729v2}.
 \bibitem{CI}
 J. B. Conrey and H. Iwaniec, \emph{Spacing of zeros of Hecke
 \(L\)-functions and the class number problem},
@@ -13439,10 +13713,24 @@ ramified covers of curves},
 K. S. Kedlaya and A. Medvedovsky,
 \href{https://doi.org/10.2140/obs.2019.2.325}{\emph{Mod-2 dihedral Galois representations of prime conductor}},
 Open Book Ser. 2 (2019), 325--342.
+\bibitem{Kil}
+L. J. P. Kilford, \emph{Some non-Gorenstein Hecke algebras
+attached to spaces of modular forms},
+\href{https://arxiv.org/abs/math/0105181v2}{arXiv:math/0105181v2}.
 \bibitem{KW}
 L. J. P. Kilford and G. Wiese, \emph{On the failure of the
 Gorenstein property for Hecke algebras of prime weight},
 \href{https://arxiv.org/abs/math/0612317}{arXiv:math/0612317}.
+\bibitem{HWW1}
+C. Hsu, P. Wake and C. Wang-Erickson,
+\emph{Explicit non-Gorenstein \(R=T\) via rank bounds I.
+Deformation theory},
+\href{https://arxiv.org/abs/2209.00536v3}{arXiv:2209.00536v3}.
+\bibitem{HWW2}
+C. Hsu, P. Wake and C. Wang-Erickson,
+\emph{Explicit non-Gorenstein \(R=T\) via rank bounds II.
+Computational aspects},
+\href{https://arxiv.org/abs/2209.00556v2}{arXiv:2209.00556v2}.
 \bibitem{HPW}
 C. Hsu, A. Pozzi and C. Wang-Erickson,
 \emph{Universal modularity conjectures for elliptic modular forms:
@@ -13490,6 +13778,9 @@ version 4.03 (2020).
 \bibitem{Stevenhagen}
 P. Stevenhagen, \emph{R\'edei reciprocity, governing fields and negative Pell},
 \href{https://arxiv.org/pdf/1806.06250}{arXiv:1806.06250}.
+\bibitem{NTthesis}
+N. Taylor, \href{https://knowledge.uchicago.edu/records/hk2aq-fnz66}{\emph{Lifts of modular forms coming from mod 2 Galois representations}},
+Ph.D. thesis, University of Chicago (2021).
 \bibitem{NT}
 N. Taylor, \emph{On seven conjectures of Kedlaya and Medvedovsky},
 J. Number Theory 231 (2022), 333--348.

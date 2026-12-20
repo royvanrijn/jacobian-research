@@ -2589,6 +2589,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Relations from marked adjoint lifting equations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | One further finite flat lift after dropping the ordinary unit and equations | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Full type three at prime level and in an infinite squarefree family | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Normalised Wiles defect two at prime depth two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two boundaries of the prime-level dimension equality | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Relative symbols at nine predicted levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Ray class distribution and a marked comparison at a repeated root | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

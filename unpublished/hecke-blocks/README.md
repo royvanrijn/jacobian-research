@@ -4,6 +4,31 @@
 
 ## Revision note
 
+### Infinite non-Gorenstein comparisons and a Wiles defect
+
+[Theorem 8.2](hecke-blocks.pdf#page=141) computes type three for
+the full refined integral orders at prime level and in Theorem 7.9.
+The prime-level residual multiplicity on \(J_0(N)\) is exactly two.
+Infinitely many squarefree levels \(431q\) have the same absolutely
+irreducible residual system and non-Gorenstein \(R=\mathbb T\).
+The old space at these levels requires a separate multiplicity argument.
+
+[Theorem 8.3](hecke-blocks.pdf#page=142) uses the integral ordinary
+identity to compute normalised Wiles defect two at every prime-level
+eigenpoint with \(r=2\) under Theorem 5.2. The special fibre alone
+does not determine the defect of a lift.
+[Proposition 8.4](hecke-blocks.pdf#page=143) shows the length
+equality fails at 3407 and per ordinary refinement at 23.
+An internal symbol calculation also gives socle dimension three
+at 431, 5603 and 15947. At 23 the full shallow space has dimension
+two. This attains Taylor's main bound and excludes the stronger
+wording in Theorem 4.2 of the preprint and Theorem 2.4.2 of the thesis.
+The field and relative-symbol checks were run internally. Please
+check especially the two lifts of socle vectors in the raised block,
+the generation of the larger order on each sign, and the identification
+of the odd trace algebra at 3407. The distribution of prime depths
+and a defect formula for higher depths remain open here.
+
 ### The first failed lift determines the prime block
 
 Under [Theorem 5.2](hecke-blocks.pdf#page=58), lift one trace parameter
@@ -247,6 +272,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.9 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 7.10 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
 | 7.12 | [Testing more than one direction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level) | [Seventeen field tests and the three chains at 169019](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
+| 8 | [Full type and the defect at depth two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
@@ -314,6 +340,7 @@ python3 replay/check_order17_orbits.py
 python3 replay/check_17831_symbols.py
 python3 replay/check_prime_directions.py
 python3 replay/check_prime_depth.py
+python3 replay/check_prime_boundaries.py
 python3 replay/check_prime_sample.py
 python3 replay/check_59471_field.py
 python3 replay/check_59471_symbols.py

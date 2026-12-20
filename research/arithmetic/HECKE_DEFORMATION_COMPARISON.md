@@ -510,6 +510,35 @@ unit correction at 1607 and the nonprincipal prime at 1999. Its
 finite ray count checks the combinatorics. Equidistribution uses
 Chebotarev and ray class theory in the proof.
 
+### The full socle at a repeated root
+
+For [Theorem 8.2](../../unpublished/hecke-blocks/main.tex) use the
+same hypotheses as Theorem 7.9, with \(j=2\) for unequal bits.
+The full integral comparison is non-Gorenstein of type three.
+At 431, varying the eligible prime gives infinitely many such
+levels with the same residual system. Among all primes the densities
+of eligible primes giving ranks \(16,20,\ge24\) are
+\(1/8,1/16,1/16\). The last bin uses the stopping test for its
+individual ranks.
+
+The fixed-mark socle of dimension two alone would not prove this.
+Pass to \(R_1=A/uA\) using freeness in the old sign. In \(R_1\)
+the ordered equations give \(sI=0,\ I^2\subset(c)\), and the old
+quotient separates \(s,vs\) while killing \(c\). Thus \((s)\)
+has dimension two and meets \((c)\) trivially. The quotient by
+\(s\) is free over \(k[v]/v^2\) by its dimension \(2(j+1)\)
+and the length \(j+1\) after killing \(v\). Its two socle
+generators lift as \(vy\) with \(y\in I\) since
+\(v^2I=0\) and \(Ivy\subset(s)\cap(c)\). The kernel on socles
+is the line \(kvs\). Multiplication by \(u\) identifies the
+result with the full socle. The proof applies before fixing any
+of the marks and makes no multiplicity assertion for the old space.
+
+The internal symbol replay in `check_squarefree_431.py` checks the
+dimension directly for levels 431, 5603 and 15947. Stack multiplication
+by all the shifted generators on one basis of the full algebra. The
+nullity is three at each level, with lengths 4, 16 and 24 respectively.
+
 ### A reciprocity test through degree six
 
 **Proposition (Higher readings at a repeated root).**
