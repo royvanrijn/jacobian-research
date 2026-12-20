@@ -273,6 +273,29 @@ dyadic embedding is predicted to kill the next power.
 The two rows are fixed before attempting their modular symbols.
 The cases \(q=13,37\) were known controls.
 
+## Predictions over three further cubic fields
+
+In each row order the dyadic places by a norm minus one fundamental
+unit with residues \(3,1,5\). Use the same normalisation at the
+ramified prime over \(p\) and the quadratic prime over \(q\) as
+above. The three fields have class number one. In each, 3 is inert
+and \((3/q)=1\). These predictions precede the upper symbol checks.
+
+| \(p,q\) | Defining polynomial | \(x\) | Residues | Length | \((T_3+1)^2\) |
+| --- | --- | --- | --- | --- | --- |
+| 503,37 | \(y^3-13y-20\) | \(-3y^2+y+49\) | 571 | 16 | zero |
+| 1559,37 | \(y^3+y^2-30y-56\) | \(63y^2+193y-1543\) | 553 | 20 | outside the radical cube |
+| 1607,11 | \(y^3+y^2-18y-40\) | \(71y^2+403y+607\) | 131 | at least 28 | outside the radical cube |
+
+Delete the unique entry in \(3,7\). Unequal remaining entries
+predict 16 and two fives predict 20. Two ones predict at least 24.
+In the last row the relative norm from \(K(\sqrt{-1607x})\) to \(11x\)
+gives an extra test. On the first and third dyadic places its
+components read opposite bits against \(-2\). The trace at the
+quadratic prime over 11 is a nonsquare unit. Correcting by the
+fundamental unit cancels the difference. This predicts that even
+length 24 is too small, without prescribing the final length.
+
 ## The square at a repeated root above 431
 
 **Theorem (A square after raising 431).**
