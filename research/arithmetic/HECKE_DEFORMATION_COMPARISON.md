@@ -457,6 +457,35 @@ places the quotient multiplies length by \(2^s\) and preserves
 socle dimension. Finding an actual non-Gorenstein full block and
 proving an integral comparison require more input.
 
+## Prediction at norm 40289
+
+Put \(F=\mathbb Q(w)\), \(w^2=w+1\), and take the prime
+\(\mathfrak p=(-830+491w)\) of norm \(40289\). Use the system on
+\(E[2]\) for
+\[
+  E:\ y^2+xy=x^3-(1+w)x^2+x+(w-1).
+\]
+Take parallel weight two, trivial character, full ordinary level
+\(\Gamma_0(\mathfrak p)\), with the dyadic operator included.
+The prediction before the quaternion calculation is
+\(\mathbb F_2[X_1,\ldots,X_5]/(X_1,\ldots,X_5)^2\),
+length six and type five. This is a prediction of attainment.
+
+The field calculation uses the relative cubic of the 2-division
+points. Its absolute discriminant is \(125\cdot40289\), its class
+number is one and 2 splits into three places over the inert dyadic
+place of \(F\). In unit coordinates the two inertia differences,
+the marked Frobenius difference and the tame shift have first parts
+\[
+ \begin{pmatrix}x&0\\z&x\end{pmatrix},\qquad
+ \begin{pmatrix}y&z+s\\z&y\end{pmatrix},\qquad
+ \begin{pmatrix}t&s\\s&t\end{pmatrix},\qquad y.
+\]
+The entries of pairwise products span all fifteen quadratics. This
+suggests using the ordered ordinary problem with the finite flat
+condition, fixed cyclotomic determinant and tame trace two. The
+calculation alone gives no automorphic lower bound.
+
 ## Changing ramification at several primes
 
 **Theorem (Simultaneous changes of ramification).**
