@@ -99,11 +99,18 @@ Infinitely many squarefree levels \(431q\) have the same absolutely
 irreducible residual system and non-Gorenstein \(R=\mathbb T\).
 The old space at these levels requires a separate multiplicity argument.
 
-[Theorem 8.3](hecke-blocks.pdf#page=150) uses the integral ordinary
-identity to compute normalised Wiles defect two at every prime-level
-eigenpoint with \(r=2\) under Theorem 5.2. The special fibre alone
-does not determine the defect of a lift.
-[Proposition 8.4](hecke-blocks.pdf#page=151) shows the length
+[Theorem 8.3](hecke-blocks.pdf#page=150) gives the Wiles defect at
+every depth under Theorem 5.2. It is twice the normalised depth of
+triviality of the representation at 2. The sign ranks are
+\(r+1,r-1\) and a single divided element completes the trace order.
+At [2351](hecke-blocks.pdf#page=153) four eigenpoints have defect
+one and two have defect two. Both occur within Fricke sign minus.
+The [field and sign checks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#two-defects-at-2351)
+were run internally, including a comparison of both lengths by
+multiplication matrices using the proved basis. No blind or external
+review of this revision has taken place.
+
+[Proposition 8.4](hecke-blocks.pdf#page=153) shows the length
 equality fails at 3407 and per ordinary refinement at 23.
 An internal symbol calculation also gives socle dimension three
 at 431, 5603 and 15947. At 23 the full shallow space has dimension
@@ -111,9 +118,9 @@ two. This attains Taylor's main bound and excludes the stronger
 wording in Theorem 4.2 of the preprint and Theorem 2.4.2 of the thesis.
 The field and relative-symbol checks were run internally. Please
 check especially the two lifts of socle vectors in the raised block,
-the generation of the larger order on each sign, and the identification
+the primitive supported vector at each sign, and the identification
 of the odd trace algebra at 3407. The distribution of prime depths
-and a defect formula for higher depths remain open here.
+remains open here.
 
 ### Prime level and the shallow eigenspace
 
@@ -242,7 +249,7 @@ The argument compares integral rings before fixing the sign.
 | §5 | Keep the prime-level quotient, normal form and conductor together with the Kilford–Wiese question. |
 | §6 | Test the limits of classification with two factors, marked products and boundary examples. |
 | §7 | Separate changes of level and integral control from the reconstruction proof. |
-| §8 | Compute both depths from the relaxed problem and deduce type, multiplicity and the depth-two defect. |
+| §8 | Compute both depths from the relaxed problem and deduce type, multiplicity and the defect at each prime-level eigenpoint. |
 | Appendices A–G | Field certificate, modular symbols, 231519, slice and tensor tests, sign extensions, connecting maps and level index. |
 
 The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeated patterns the unit gives \(a=1,\lambda=0\), and the norm cancels the simple-prime correction in \(b\). This removes the second length proof and the enumeration of smaller presentations. The elementary case needs its own proof because \(m<4\). At 26855 only the coordinate calculation and ramified derivative need separate arguments. The symbol replay at 17831 tests the method on another system. A separate symbol calculation now verifies the two Hilbert functions at 354871. The marked kernel ranks still use the written proof.
@@ -325,7 +332,8 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.12 | [Testing more than one direction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level) | [Seventeen field tests and the three chains at 169019](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
 | 7.13 | [Integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Two raises of 212651](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 7.12.1 | [Two nonscalar directions at 3407](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Cubic obstruction and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
-| 8 | [Full type and the defect at depth two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
+| 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
+| 8 | [Full type and multiplicity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |

@@ -98571,11 +98571,11 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. The two fixed-mark socle generators lift after multiplication by the new shift modulo the old sign. The old quotient separates the remaining line. The J0 comparison uses Kilford–Wiese at prime level only.
 
-### ARITH-HECKE-DEPTH-TWO-DEFECT
+### ARITH-HECKE-PRIME-WILES-DEFECT
 
-[Normalised Wiles defect two at prime depth two](arithmetic/HECKE_PRIME_DEPTH.md)
+[Wiles defect and dyadic triviality at all prime depths](arithmetic/HECKE_PRIME_DEPTH.md)
 
-**Exact scope:** At every characteristic-zero eigenpoint under Theorem 5.2 with r=2 the normalised Wiles defect of the full refined integral order equals two after extension to a splitting DVR.
+**Exact scope:** Under Theorem 5.2, at every eigenpoint of the full refined prime-level order the normalised Wiles defect is twice the largest depth of dyadic triviality divided by the ramification index. It equals 2 min(1,v2(lambda(x))) for any complementary trace parameter and v2(2)=1. In particular it is two at depth two. The Fricke signs minus and plus have ranks r+1 and r-1 and a single divided element completes the trace order.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -98583,7 +98583,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Halving the maximal ideal gives an order monogenic on each sign by the integral ordered identity. Comparing the point ideals increases the cotangent and congruence lengths by 3e and e. No deeper formula or identification with an adjoint L-value.
+**Verification limits:** Internal written proof. The integral ordinary equation and the class forms determine the trace index and sign ranks. The supported lattices and the cotangent lengths are computed separately on each sign. No identification of a congruence ideal with an adjoint L-value.
+
+### ARITH-HECKE-WILES-2351
+
+[Two Wiles defects within one Fricke sign at 2351](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** At 2351 with depth three and x=T3-1 the two linear factors on Fricke sign minus have normalised Wiles defect two and the quadratic factor on each sign has defect one. Thus depth and a fixed field regulator cannot suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 modular symbols and prime field tests. The Newton polygons and Theorem 8.3 give both values. The separate multiplication check uses the sign basis of the proof and calculates the two lengths via maximal minors.
 
 ### ARITH-HECKE-PRIME-BOUNDARIES
 
@@ -101371,8 +101385,8 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-PROP-ELIMINATION-CRITERION | claim | proved / complete | For negative cubic discriminant with odd cubic class number, norm -1 pattern 117, P=C_m times an elementary complement, m=\|c\| at least four and independent level rows, the complementary level products give the required sign. The closed presentation, length 2^d(m+4), type three, Hilbert series and refined integral comparison follow. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:elim |
 | ARITH-HECKE-THM-MIXED-POWER | claim | proved / complete | For w=T_23+1 and z=T_3 T_23^4+1 the common nonzero class w^16 z^2=z^6=z^4+w^16 belongs to J^2. The powers z^4 and w^16 are independent over any extension. The ordinary block has length 160 and type three. The vanishing bounds and obstruction to separating these lifts hold over all extensions. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:mixed |
 | ARITH-HECKE-MS-431-RAISES | claim | proved / complete | For cubic discriminant -p, p prime 7 mod 8, split 2, odd class number and norm -1 fundamental unit pattern 315, the eligible added primes q of Theorem 7.9 have density 1/4. The same nonzero old trace gives relative densities 1/2, 1/4 and 1/4 for lengths 16, 20 and at least 24 even fixing q mod 8. For a fixed inert a=3 mod 4 with (a/q)=1, (Ta+1)^2 is zero in the first case and survives modulo the radical cube otherwise. A corrected relative norm distinguishes 24 from at least 28. For equal pairs the first nonzero normalised lower Frobenius coefficient of degree j-1 gives length 4(j+2) in the fixed-mark trace ring. The marked integral comparison holds at every depth under these hypotheses. Fixing U_p=U_q=1 modulo two gives F2[c,z]/(c^j,cz,z^2), with j=2 for unequal bits. The maximal length of a lift sending the inertia coefficient to the parameter is j. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:raised431 |
-| ARITH-HECKE-MS-DEPTH-TWO-DEFECT | claim | proved / complete | At every characteristic-zero eigenpoint under Theorem 5.2 with r=2 the normalised Wiles defect of the full refined integral order equals two after extension to a splitting DVR. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:wiles |
 | ARITH-HECKE-MS-PRIME-READINGS | claim | proved / complete | Under Theorem 5.2 the depths for patterns 135, 557 and 117 are respectively 2, 3 and at least 4. A sufficient norm test gives equality for 117. The depths at 431, 2351, 5791, 59471 and 10487 are 2, 3, 4, 4 and 5. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:primereadings |
+| ARITH-HECKE-MS-PRIME-WILES-DEFECT | claim | proved / complete | Under Theorem 5.2, at every eigenpoint of the full refined prime-level order the normalised Wiles defect is twice the largest depth of dyadic triviality divided by the ramification index. It equals 2 min(1,v2(lambda(x))) for any complementary trace parameter and v2(2)=1. In particular it is two at depth two. The Fricke signs minus and plus have ranks r+1 and r-1 and a single divided element completes the trace order. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:wiles |
 | ARITH-HURWITZ-SINGLETON-ANTIPODAL-COVER | claim | proved / partial | For a positive global polynomial DT orbit minimum with cuts (1,t;2t), even t>=4, the two middle roots are antipodal in the complementary middle cycle. The terminal-middle edges project modulo t to exactly the terminal tree. Each terminal-middle factor meets the minimizer in zero or two labels at every complementary twist; an odd minimizer contact can only be a middle-middle one-contact. The natural antipodal matching is broken by terminal-middle generators. No global invariant code or remaining singleton exclusion is asserted. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Lemma 18. Saturated singleton covers force antipodal roots |
 | ARITH-DEGREE26-AFFINE-CURVE-ARITHMETIC-S12 | claim | proved / partial | At t2 the exact primitive polynomial has separable irreducible factor degrees12 at17,1+11 at47,1+2+9 at71. Every factor product and Rabin power/gcd certificate is replayed. The explicit integral monic a^11*f2(X/a) meets Dedekind hypotheses at all three unit primes. Transitivity, the11cycle and the ninth-power transposition giveS12, which embeds at the good specialization into the generic arithmetic group. | [arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md](arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md): Section2, Frobenius certificates and good specialization |
 | ARITH-DEGREE26-AFFINE-CURVE-MODULAR-DISCRIMINANT-IDENTITY | claim | proved / partial | The full F29 bivariate discriminant equals the retained polynomial of degree3036. Independently,3169 distinct good values in F29^3 match ordinary univariate Euclidean resultant discriminants; the proven coefficient-degree bound is3168, so this proves the entire polynomial identity. The exact gcd extractor has multiplicity-one part ofdegree2124, squarefree and coprime to LC_sF, including factors with multiplicity divisible by29. | [arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md](arithmetic/Q26_HIGH_GENUS_AFFINE_TRACE_CURVE.md): Section3, equations4-8 and exact independent interpolation |

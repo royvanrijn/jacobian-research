@@ -2590,7 +2590,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | One further finite flat lift after dropping the ordinary unit and equations | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Full type three at prime level and in an infinite squarefree family | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
-| Normalised Wiles defect two at prime depth two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Wiles defect and dyadic triviality at all prime depths | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two Wiles defects within one Fricke sign at 2351 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two boundaries of the prime-level dimension equality | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Relative symbols at nine predicted levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

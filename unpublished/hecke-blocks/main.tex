@@ -54,8 +54,9 @@ Fix the tame sign and lift one trace parameter to \(t\) over
 If the first failure is at \(n=r+1\), the block before fixing the
 sign has length \(2r\) and an explicit presentation depending
 only on \(r\). The refined integral \(R=\mathbb T\) has type
-three and the residual multiplicity is two. At \(r=2\) the
-normalised Wiles defect is two at every eigenpoint.
+three and the residual multiplicity is two. At every depth the normalised Wiles defect is twice
+the normalised depth of dyadic triviality at the eigenpoint.
+It takes both values one and two at \(2351\).
 At prime level and in a repeated-root family, the depth
 is the order of a dyadic trace difference on the finite flat
 deformation ring. Imposing ordinarity removes its socle
@@ -120,8 +121,14 @@ infinitesimal deformations. The full order has type three.
 This gives multiplicity exactly two on \(J_0(N)\). With the
 system at \(431\) fixed, the same type persists at infinitely
 many squarefree levels \(431q\) (Theorem~\ref{th:fulltype}).
-At prime level and \(r=2\), the integral ordinary identity
-also determines the Wiles defect (Theorem~\ref{th:wiles}).
+At prime level write \(v_2(2)=1\) and lift the trace parameter
+\(x\) to the integral trace order. Theorem~\ref{th:wiles} gives
+\[
+           \delta_\lambda=2\min\{1,v_2(\lambda(x))\}.
+\]
+It measures how long the representation at \(\lambda\) stays
+trivial at \(2\). At \(2351\) even the eigenpoints of Fricke
+sign \(-1\) have two different defects.
 
 \paragraph{One trace in two families.}
 Keep the tame marks fixed, but at \(2\) require only finite
@@ -12661,106 +12668,267 @@ Their setting is Eisenstein at primes at least five.
 Here the varying prime leaves the irreducible residual system
 fixed, and the mark at \(2\) enters the integral comparison.
 
-\subsection{A Wiles defect from the ordinary equation}\label{sec:wiles}
+\subsection{The Wiles defect at every prime depth}\label{sec:wiles}
 
-Choose the integers \(\cO\) of a finite splitting extension
-of \(\Q_2\), put \(e=\ell_{\cO}(\cO/2)\), and let
-\(\lambda:E\to\cO\) be a point of a generically split
-\'etale order over \(\cO\). For \(J=\ker\lambda\) use
-the normalisation of \cite[\S2]{BKM}, here at \(2\),
+The depth \(r\) gives the length \(2r\) of the whole special
+fibre. A different question concerns one characteristic-zero point.
+How far does its restriction at \(2\) remain trivial? This determines
+the excess of its cotangent length over its congruence length.
+
+Let \(\cO\) be the integers of a finite extension of \(\Q_2\),
+with uniformiser \(\pi\), valuation \(\nu(\pi)=1\) and \(e=\nu(2)\).
+For an augmentation \(\lambda:E\to\cO\) of a generically \'etale
+finite flat order put \(J=\ker\lambda\). We use the normalisation
+of B\"ockle, Khare and Manning \cite[\S2]{BKM} at \(2\),
 \[
  \Phi_E=J/J^2,\quad \Psi_E=\cO/\lambda(\operatorname{Ann}_E J),
  \qquad \delta_\lambda(E)=(\ell_{\cO}\Phi_E-\ell_{\cO}\Psi_E)/e.
 \]
-The following calculation uses the integral representation
-before reducing its entries.
+Their Theorem~1.1 at \(p>2\) measures local scalar congruences at
+auxiliary Steinberg primes. Here the local measurement is at the
+coefficient prime itself. We calculate both lengths in the order.
 
-\begin{theorem}[Defect at depth two]\label{th:wiles}
-In Theorem~\ref{th:primenormal} with \(r=2\), at every
-characteristic-zero eigenpoint,
-\(\delta_\lambda(\mathcal T\otimes_{\Z_2}\cO)=2\).
+\begin{theorem}[Wiles defect and dyadic triviality]\label{th:wiles}
+Under Theorem~\ref{th:primenormal}, at any eigenpoint
+\(\lambda:\mathcal T\to\cO\), let
+\[
+ t_\lambda=\max\{j:\rho_\lambda|_{G_{\Q_2}}\equiv I\bmod\pi^j\}.
+\]
+Take any \(x\in C_0\) lifting a trace parameter as in that theorem.
+Then
+\[
+ \boxed{\displaystyle
+ \delta_\lambda(\mathcal T\otimes_{\Z_2}\cO)
+   =\frac{2t_\lambda}{e}
+   =2\min\{1,\nu(\lambda(x))/e\}.}
+\]
+The value is constant on a \(2\)-adic Galois orbit and equals
+two throughout a block of depth two.
+
+The Fricke signs \(-1,+1\) have ranks \(r+1,r-1\), respectively.
+If \(q\) is the characteristic polynomial of \(x\) on the positive
+sign, the integral order is
+\[
+  \mathcal T=\Z_2[1-U_N,x,xq(x)/2],\qquad
+  C_0=\Z_2[1-U_N,x],\qquad [\mathcal T:C_0]=2 .
+\]
 \end{theorem}
 
 \begin{proof}
-Write \(T=\mathcal T\) and \(\mathfrak n=\m_T\).
-This order has rank four and is generically \'etale by newness.
-We first construct a larger order which is monogenic on each
-sign. The special fibre gives \(\mathfrak n^2\subset 2T\).
-In fact \(\mathfrak n^2\subset 2\mathfrak n\). Otherwise
-some \(a,b\in\mathfrak n\) have \(ab=2\) after rescaling by a
-unit. For every \(d\in\mathfrak n\), \(ad\in 2T=abT\), so
-cancelling the non-zero-divisor \(a\) makes \(\mathfrak n\)
-principal, impossible in embedding dimension three modulo two.
-Thus
-\[
- S=\tfrac12\mathfrak n\subset T[1/2]\quad\text{is an order},
- \qquad 2S=\mathfrak n,\qquad T=\Z_2+2S .
-\]
+Put \(T=\mathcal T\), \(E=T\otimes_{\Z_2}\cO\), \(d=r-1\) and \(w=1-U_N=1+W_N\).
+Thus \(w^2=2w\) and \(\bar w=u\). We show that the full order
+is obtained from the two sign polynomials of \(x\) by adjoining
+one divided element. This will give a basis for computing supported
+elements and a presentation for linearising the relations.
 
-Take integral \(u=1+U_N,\ t=T_2-1\) and a lift of \(x\) in
-the trace order \(C_0\). Then \(1,u/2,x/2,t/2\) span \(S/2S\)
-since \(u,x,t\) span \(\mathfrak n/2T\). We eliminate the
-last generator multiplicatively. Use \(\tau,\sigma,F,\alpha\)
-as in Section~\ref{sec:ordinary}, now integrally, and set
+\emph{The trace order and the local depth.}
+Use the integral representation over \(C_0\) of
+Section~\ref{sec:orders}, and the inertia element \(\tau\),
+Frobenius \(F\) and unit root \(\alpha\) of Section~\ref{sec:ordinary}.
+In particular \(\chi_{\rm cyc}(\tau)=-1\), \(\det F=1\) and
+\(\Tr\rho(\tau)=0\). We have \(T=C_0[\alpha]\) since
+\(T_2=\alpha+2/\alpha\) and the unit root lifts uniquely.
+Writing \(\mathfrak n_0=\m_{C_0}\), the ordered identity gives
 \[
- P=(\rho(\tau)+I)/2,\qquad Q=(F-I)/2 .
+ 2(\alpha-1)=\Tr\big((\rho(\tau)+I)(F-I)\big)\in\mathfrak n_0^2.
 \]
-The residual representation at \(2\) is trivial, so these
-matrices have entries in \(S\). Modulo \(2S\) their entries lie
-in the span of \(1,u/2,x/2\). Indeed the numerators have entries
-in \(C_0\) reducing into \(\m_C=\langle u,x\rangle\) in \(T/2T\),
-and an error in \(2T\) contributes only a scalar after division.
-The inertia trace is zero, so \(\Tr P=1\). The integral ordered
-identity gives \(P(F-\alpha I)=0\), whence
-\[
-  (\alpha-1)/2=\Tr(PQ),\qquad t/2=\Tr(PQ)+\alpha^{-1}.
-\]
-Consequently \(u/2,x/2\) generate \(S/2S\) as an algebra.
-The first is an integral idempotent since \(U_N^2=1\).
-On each nonzero factor \(x/2\) generates the order by Nakayama.
-Its characteristic polynomial on that factor presents it
-by the equality of ranks.
+Both factors vanish residually. Since \(\alpha^2-(\Tr F)\alpha+1=0\),
+we obtain \(2T\subset C_0\) and \(2T\subset 2C_0+\mathfrak n_0^2\).
+Now \(C_0/2T=C\) has codimension one in \(T/2T\), so
+\([T:C_0]=2\). The trace cotangent basis lifts by Nakayama to
+\(\mathfrak n_0=(2,w,x)\) and \(C_0=\Z_2[w,x]\).
 
-Extend \(S,T\) to \(\cO\) and project to any one generic point.
-For \(I_\lambda=\ker(\lambda|_S)\) we have
-\(\ker(\lambda|_T)=2I_\lambda\). Since \(I_\lambda^2\) has
-full rank three in \(I_\lambda\),
+By Step~1 of the prime-level proof the entries of
+\(\rho(\tau)-I\) span the trace cotangent space modulo two.
+Their sum on the diagonal is \(-2\), so they generate
+\(\mathfrak n_0\) itself. All dyadic differences \(\rho(g)-I\)
+have entries in this ideal. Hence
 \[
- \ell\Phi_T=\ell\Phi_S+3e,\qquad
- \ell\Psi_T=\ell\Psi_S+e .
+ t_\lambda=\nu(\lambda(\mathfrak n_0))=\min(e,\nu(b)),
+ \qquad b=\lambda(x),
 \]
-For the second identity the annihilator consists of elements
-supported on this single point. If \(a+2s\in T\), \(a\in\cO\),
-has that support, evaluation at any other point gives \(a\in2\cO\).
-Thus the annihilator for \(T\) is twice the one for \(S\).
-On the selected monogenic factor of \(S\) with polynomial \(f\)
-and root \(b\), both modules are \(\cO/(f'(b))\), by
-linearisation and the annihilator generator \(f(X)/(X-b)\).
-Other factors contribute zero. Subtracting proves the formula.
+since \(\lambda(w)\) is zero or two. This also proves independence
+of the parameter and invariance under coefficient conjugation.
+
+\emph{Separating the signs.}
+Denote the images of \(T,C_0\) on the sign \(w=i\) by
+\(S_i,D_i\) respectively, for \(i=0,2\). Put
+\(n_i=\operatorname{rank}_{\Z_2}S_i\).
+The full order has rank \(2r\) and is generically \'etale by
+newness. It embeds in \(S_0\times S_2\) and projects onto each factor.
+The common quotient, obtained from either factor by dividing out
+elements supported on that sign, has dimension \(d\) over \(\F_2\). Indeed \(T\) contains twice the
+product by multiplication by \(w,2-w\). Every class in
+\((S_0\times S_2)/T\) has a representative \((0,t')\). Sending
+this representative to \((0,2t')\bmod 2T\) identifies the quotient
+with \(uA\), since \((0,2t')\in2T\) exactly when \((0,t')\in T\)
+and \(T\) projects onto \(S_2\). This gives \(d\) by the basis
+of Theorem~\ref{th:primenormal}.
+
+On each sign \(D_i=\Z_2[x]\) is monogenic, with monic polynomial
+reducing to \(X^{n_i}\). The trace order in the product consists
+of pairs agreeing modulo \((2,X^{\min(n_0,n_2)})\). Indeed it
+contains twice the product and reduces there to simultaneous
+polynomials. Write \([S_i:D_i]=2^{a_i}\). Comparing indices gives
+\[
+ d+1=\min(n_0,n_2)+a_0+a_2,\qquad n_i\ge d .
+\]
+The two class forms on \(W_N=-1\) in Step~2 of the prime-level
+proof give \(a_0\ge1\). Their odd traces act by scalars modulo two
+while \(T_2\) interchanges them. This argument also applies at
+\(r=2\). Thus \(a_0=1,\ a_2=0\) and the smaller rank is \(d\).
+The common quotient is already reached by simultaneous polynomials
+because \(D_2=S_2\) on the second sign. On the first sign these
+factor through \(D_0/2S_0\), of dimension \(n_0-1\). Consequently
+\(n_0=d+2,\ n_2=d\).
+
+\emph{The divided element.}
+Write \(f,q\in\Z_2[X]\) for the sign polynomials at \(w=0,2\)
+respectively. Set \(G=Xq\). Since \(x^{d+1}=0\) modulo two,
+\[
+                     y=G(x)/2\in T,\qquad wy=0 .
+\]
+Its first projection lies outside the monogenic trace image,
+since \(G\) is monic of degree \(d+1<\deg f\). Thus adjoining
+\(y\) exhausts the index two. In the first sign image a basis is
+\(1,x,\ldots,x^d,y\). In \(A\), the annihilator of \(u\) is
+\((u)+\langle x^d,z\rangle\) by the prime-level presentation.
+In particular \(\bar y^2=0\) and \(\bar x\bar y\in uA\).
+
+Choose \(a\in2\Z_2\) so \((X-a)G-f\) has degree at most \(d\).
+Its coefficients are divisible by four. Indeed on the first sign
+\((x-a)y\) vanishes modulo two and is represented by half that
+polynomial in the basis just given. Write
+\[
+ f=(X-a)G-4L,\qquad
+ Q=\frac{q(X)-q(a)}{X-a},\qquad H=q+aQ=\frac{G(X)-G(a)}{X-a}.
+\]
+The order \(T\) has generators \(w,x,y\) with relations
+\[
+\begin{gathered}
+ w^2=2w,\quad wq=wy=0,\quad G=2y,\quad
+ (x-a)y=(2-w)L,\\
+ y^2=qL+(2-w)(a/2)QL+(G(a)/2)y .
+\end{gathered}                                                    \tag{*}
+\]
+Polynomials here are evaluated at \(x\). The last identity follows
+by substituting \(G=(X-a)H+G(a)\) in \(2y^2\) and cancelling two.
+The span of the \(x^i\) for \(0\le i\le d\), the \(wx^i\)
+for \(0\le i<d\), and \(y\)
+is stable under \(x,w\) by the first line and then under \(y\)
+by the second. Its \(2d+2\) generators are independent by rank,
+so the presentation is complete. Reducing the last relation modulo \((2,w)\) gives
+\(0=x^d L(0)\), so \(L(0)\) is even.
+
+\emph{Lengths on the smaller sign.}
+We may extend to a splitting DVR since both modules commute with
+flat extension and normalised lengths are unchanged. Congruence
+ideals are values of elements supported at the selected point.
+For \(w=2,\ q(b)=0\), elements supported on that sign form
+\(2\cO[X]/q\) there, by the common quotient of dimension \(d\).
+Thus \(\ell\Psi_E=e+\nu(q'(b))\), since a single point in the
+monogenic order is cut out by \(q/(X-b)\).
+
+For \(\Phi_E\) linearise \((*)\) at \((w,x,y)=(2,b,0)\).
+First work in the sublattice with generators
+\(dw,dy,V=q'(b)\,dx\), of colength \(\nu(q'(b))\).
+The first five equations give
+\[
+ 2dw=2dy=2V=0,\qquad bV=0,\qquad b\,dy+L(b)\,dw=0 .
+\]
+The remaining row is
+\(-L(b)V+(a/2)Q(b)L(b)\,dw-(G(a)/2)\,dy=0\).
+It adds nothing. Indeed \(L(b)\in(2,b)\) kills \(V\),
+\(G(a)/2\) is even, and \(Q(b)L(b)\) is even since
+\(Q\equiv X^{d-1}\bmod2\) and \(b^d\in2\cO\).
+The \(V\)-summand has length \(t_\lambda\). On the two other
+generators the final row above has entries generating \((b)\) modulo two,
+leaving length \(e+t_\lambda\). Thus the excess is \(2t_\lambda\).
+
+\emph{Lengths on the larger sign.}
+Now \(w=0,\ f(b)=0\). Write \(c=G(b)/2\) and \(t=t_\lambda\).
+Both \(q(b)\) and \(c\) lie in \(2\cO\). For \(\nu(b)\ge e\)
+this is immediate. Otherwise \(\nu(b-a)=\nu(b)\) and
+\((b-a)c=2L(b)\) with \(L(b)\in(2,b)\) gives \(\nu(c)\ge e\).
+Then \(bq(b)=2c\) gives \(\nu(q(b))>e\).
+The linearised equations first give \(2dw=0\), and then
+\[
+ G'(b)\,dx-2dy=0,\qquad
+ (c-2L'(b))\,dx+(b-a)\,dy+L(b)\,dw=0 .
+\]
+The last equation of \((*)\) is redundant also here. Twice its
+left side minus twice its right side equals
+\[
+ H\big((x-a)y-(2-w)L\big)-y(G-2y)-wqL.
+\]
+After differentiation the coefficients \(H(b),c,q(b)L(b)\)
+are even, so its row is an integral combination of the preceding
+rows. The displayed two rows on \(dx,dy\) have determinant
+\(f'(b)\). Hence \(\ell\Phi_E=e+\nu(f'(b))\).
+
+In the first sign the lattice of elements supported there has
+basis \(2,2x,\ldots,2x^{d-1},q,y\), by projection to the second
+sign in the basis of \((*)\). Indeed the polynomial part of degree
+at most \(d\) must vanish modulo \((2,q)\), and a remainder
+divisible by two is cancelled on the smaller sign using \(w\).
+For a polynomial \(P\) put
+\(P_b=(P(X)-P(b))/(X-b)\). The single-point line is spanned by
+\[
+ \frac{f(X)}{X-b}=2y+(b-a)q+b(b-a)q_b-4L_b .
+\]
+The least valuation of its coordinates in this lattice is
+\(2t-e\). If \(t<e\), the monic \(q_b\) of degree \(d-1\)
+gives this value on \(2x^{d-1}\), with no cancellation from
+\(4L_b\). If \(t=e\), all coordinates are divisible by two
+and the \(y\)-coordinate is exactly two. Scaling the line to
+its primitive vector gives
+\(\ell\Psi_E=\nu(f'(b))-(2t-e)\). Again the excess is \(2t\).
+
+Finally if \(r=2\), the polynomial \(q\) is linear, and
+\(q(b)\in2\cO\) on both signs forces \(b\in2\cO\).
 \end{proof}
 
-\paragraph{Why higher depth needs integral information.}
-Even with the sign specified there are comparison orders with
-the same special fibre and different defects. Choose distinct
-nonzero even integers \(a_1,\ldots,a_{r-1}\), put
-\(p=x\prod_i(x-a_i),\ q=p/(x-a_{r-1})\), and impose over
-\(\Z_2\), for \(b\ge1\),
+\Needspace{17\baselineskip}
+\paragraph{Two defects at \(2351\).}\label{par:wilesexample}
+Already at \(r=3\) the defect varies within a single Fricke sign.
+Use the field of the \hyperref[cor:primereadings]{prime-level readings}
+at \(2351\).
+Take \(x=T_3-1\). The cubic is irreducible modulo three and the
+fundamental unit is a nonsquare at the prime above three.
+Its level row is zero and its \(T_3\) row is one, so this is a
+trace parameter (Section~\ref{sec:selmer}).
+On the rational cuspidal modular symbols of complex-conjugation
+sign \(+1\), compute the characteristic polynomial of \(x\)
+on each Fricke sign using the pairing of Appendix~\ref{sec:realcheck}.
+Here are the coefficients in increasing order modulo \(64\),
+through the first odd coefficient, and the positive root
+valuations normalised by \(v_2(2)=1\).
 \[
- p=u(u+2)=uq=xz=uz=z(z-2^b)=0.
+\begin{array}{c|c|c|c|c}
+ W_N&\dim&\text{coefficients}&v_2(b)&\delta_\lambda\\ \hline
+ -1&129&0,20,26,42,51&\infty,1,1/2,1/2&2,2,1,1\\
+ +1&67&22,40,7&1/2,1/2&1,1
+\end{array}
 \]
-The monomial basis from Theorem~\ref{th:primenormal} spans,
-and is independent by evaluation on the roots of \(p,q\) at
-\(u=0,-2\) respectively with \(z=0\), and at \((0,0,2^b)\).
-At the origin put \(s=\sum_i v_2(a_i)\). Linearisation gives
-length \(s+1+b\). A function supported there restricts on the
-first branch to a multiple of \(p/x\). Its value on the second
-branch can be cancelled by adding a multiple of \(u\), since
-\(p/x\equiv-a_{r-1}q/x\bmod q\). Cancellation at the isolated
-point requires exactly divisibility of the value at zero by
-\(2^b\). Thus the congruence length is \(\max(s,b)\) and the
-defect is \(1+\min(s,b)\). These orders need not be modular.
-A formula for deeper Hecke blocks would have to use further
-information such as the integral identity above.
+The first constant term is exactly zero. The Newton polygons give
+six roots reducing to zero, counted with multiplicity. The block
+already accounts for six by Theorem~\ref{th:primenormal}, so
+no other residual system enters. The calculation is reproducible
+with \texttt{check\_wiles\_2351.py}. A second calculation from
+the integral basis above gives
+\((\ell\Phi_E/e,\ell\Psi_E/e)=(3,1)\) on the two linear factors
+and \((7/2,5/2)\) on both quadratic factors.
+Here is how to check these lengths without linearising \((*)\).
+Subtract the value at \(\lambda\) from each nonconstant basis
+element to obtain a basis of \(J\). Products give \(J^2\).
+The six values of \(x\) are distinct, checked by the discriminant
+of the product of the two lifted sign factors. Hence multiplication
+\(m\) by \(x-b\) has kernel \(\operatorname{Ann}_E J\), so
+\(\Psi_E\simeq m(E)/m(J)\). The checker takes maximal minors in
+the same lattice \(J\) for both images.
+In particular the depth and any invariant of the cubic field alone,
+including a fixed unit regulator, cannot determine the defect of an
+eigenpoint.
 
 \subsection{Two boundaries of the prime-level formula}\label{sec:boundaries}
 
@@ -14281,6 +14449,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 1999 & \(x^3-17x-32\) & raise at \(17\) & \texttt{raised\_primes} & S\\
     & all four raises & symbols, products & \texttt{raised\_symbols} & S\\
 2351 & \(x^3-x^2+6x+16\) & field, depth & \texttt{prime\_depth} & S\\
+2351 & same field & two Wiles defects & \texttt{wiles\_2351} & S\\
       & same system & symbols, length 6 & \texttt{dyadic\_position} & S\\
 2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
 3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
