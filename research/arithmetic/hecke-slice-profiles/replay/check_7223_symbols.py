@@ -24,12 +24,12 @@ from check_59471_symbols import (
 
 
 class Composite(Manin):
-    def __init__(self):
-        self.N = 7223
-        self.ps = (31, 233)
+    def __init__(self, p1=31, p2=233):
+        self.N = p1 * p2
+        self.ps = (p1, p2)
         self.lookup = {p: [0] + [pow(i, -1, p) for i in range(1, p)] for p in self.ps}
         # Disjoint charts, d dividing N, indexed by c mod N/d.
-        count = 32 * 234
+        count = (p1 + 1) * (p2 + 1)
         edges = [(s, 1) for s in range(self.N)]
         for d in self.ps:
             edges.extend(
@@ -56,7 +56,7 @@ class Composite(Manin):
                     order.append(w)
         assert len(order) == len(faces)
         self.free = sorted(set(edge) - set(parent.values()))
-        assert len(self.free) == 1249
+        assert len(self.free) == count // 6 + 1
         val = {e: 1 << j for j, e in enumerate(self.free)}
         for v in reversed(order[1:]):
             e = parent[v]

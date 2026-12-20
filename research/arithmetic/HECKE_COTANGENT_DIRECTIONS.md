@@ -112,6 +112,13 @@ its fourth power by the determinant of local Frobenius and the ordinary
 equation. Nakayama gives length at most two. But
 \(\dim A/(x)=\dim\operatorname{Ann}_A(x)\ge3\) by the socle bound.
 
+For prime \(N\equiv7\bmod8\) the quadratic field
+\(\mathbb Q(\sqrt{-N})\) has trivial 2-class group. Inversion of ideal
+classes by conjugation and principality of the only ramified prime
+give a direct proof after Theorem 5.1. Thus the cubic class group in
+the prime-level unboundedness question cannot be replaced by this
+quadratic class group.
+
 ## What remains at prime level
 
 [Kilford–Wiese, Question 1.9 and §5](https://arxiv.org/pdf/math/0612317#page=23)
@@ -306,6 +313,28 @@ their simple valuation bits leaves classes unramified at every
 finite prime and split at the real place. Proposition 5.3 gives
 the direct sum and the dyadic norm argument. Full realisation
 of the cubic class characters is open in this generality.
+
+There is an explicit subspace at every such level. Let \(V_{\rm ram}\)
+be the span of the ramified prime ideals of the cubic in
+\(V=\operatorname{Cl}(K)/2\). Then \(V_{\rm ram}^\perp\subset U_K\)
+and the free quadratic class quotient of Theorem 5.1 holds with
+\(V/V_{\rm ram}\) in place of \(V\). For the proof see
+[Proposition 5.3](../../unpublished/hecke-blocks/main.tex).
+In the octahedral extension for a nonzero character \(\lambda\),
+the local decomposition group at \(p\mid N\) is cyclic or Klein four
+according as \(\lambda([\mathfrak r_p])=0\) or \(1\), where
+\(p\mathcal O_K=\mathfrak s_p\mathfrak r_p^2\). By Bhargava–Ghate,
+Theorem 3.1 and Proposition 3.3, the least complex lift conductor is
+\(N\prod_{\lambda([\mathfrak r_p])=1}p\). This tests the weight-one
+route to a class direction. It does not give a necessary condition
+for occurrence modulo two.
+
+The [field calculation](hecke-slice-profiles/replay/check_ramified_classes.py)
+certifies class group \(C_2\) at both \(3431\) and \(13823\), with ramified
+bits \((0,0)\) and \((1,1)\) respectively. At \(3431\) the degree-two
+prime over 7 gives the nontrivial class. Hence \(e(D_1)=2\),
+\(T_7\in J_C\) and \((T_2-1)T_7\) is nonzero modulo \(C\).
+At \(13823\) the minimum complex conductor is \(13823^2\).
 
 At \(13823=23\cdot601\) the stored block gives \(e(D_1)=2\),
 attaining the bound with \(d=h=1\).

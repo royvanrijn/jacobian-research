@@ -2588,6 +2588,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cotangent image of the conductor and the mixed square at 13823 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Dyadic refinements and doubling over a totally real base | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The old quotient and smooth marked local conditions for squarefree raises | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Refined integral comparison with a nonzero kernel cube at 7223 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The integral non-dihedral Fricke order at 127 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Common reductions of opposite Fricke signs | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |

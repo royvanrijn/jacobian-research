@@ -205,6 +205,68 @@ Run from the root with Python 3.12 and PARI/GP 2.15.4.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py
 ~~~
 
+## Adding each prime once
+
+**Theorem (The old quotient and the smooth case).**
+For weight two, trivial character, odd squarefree \(N\), absolutely
+irreducible residual system of prime-to-2 conductor \(N\), and a finite
+set \(Q\) of primes away from \(2N\), the old image at \(N\prod_{q\in Q}q\)
+from a full integral base block \(B\) is
+\[
+ B[U_q:q\in Q]/(U_q^2-T_q^{(0)}U_q+q:q\in Q).
+\]
+Keep all new marks together. For nonzero residual traces at every
+added prime this gives the full upper order. This condition is
+equivalent to formal smoothness at the chosen roots for the local
+framed marked matrix problems with cyclotomic determinant. It says
+nothing about unobstructedness of the global deformation problem.
+
+See [Theorem 7.8](../../unpublished/hecke-blocks/main.tex). The proof
+uses the two old translates at each prime, recovery of the old trace
+as \(U_q+q/U_q\), and exclusion of new lines by the trace
+\(\pm(q+1)\). At a repeated root a residual transvection gives
+the relation \(b(U_q+1)^2=0\) in characteristic two with \(b\)
+the free inertia entry. For scalar residual Frobenius incompatible
+off-diagonal directions already obstruct lifting modulo a cube.
+
+The [relative symbol calculation](hecke-slice-profiles/replay/check_squarefree_431.py)
+starts with the cubic \(x^3-x-8\) at \(431\).
+The added primes \(13,37\) are both 5 modulo eight with
+\((431/q)=-1\) and transposition Frobenius. The old operators
+\(T_{13}^{(0)},T_{37}^{(0)}\) agree and are nonzero in the mod-2
+algebra of length four. Both old quotients have length eight.
+
+| Level | Relative dimensions through the two cuts | Full Hilbert function | \((T_3+1)^2\) |
+| --- | --- | --- | --- |
+| 431 | 73, 8, 8 | 1, 3 | zero |
+| 5603 | 1009, 36, 32 | 1, 4, 4, 3, 3, 1 | zero |
+| 15947 | 2737, 124, 48 | 1, 4, 6, 6, 5, 2 | nonzero |
+
+The cuts are the generalised kernels of \(T_3+1,T_5+1\).
+The commuting nilpotent shifts generate with the identity an algebra
+of half the final homology dimension in each case. The integral
+primary projector and coefficient pairing give the matching upper
+bound. The pair disproves determination by these mod-2 data at a
+repeated root. It does not test a global smoothness assumption.
+The square-level twist comparison below has different local conditions.
+
+## Fixed dyadic refinements over a totally real field
+
+Assume a normalised parallel weight-one cuspidal eigenform over a
+finite local algebra \(B\) in characteristic two at odd level with
+trivial character, generating good eigenvalues away from the level
+and 2, nilpotent dyadic eigenvalues \(a_v\), and a matching
+determinant-one representation unramified at every \(v\mid2\).
+The ring of marks of the fixed representation and the operator
+image on the doubled weight-two forms both equal
+\(B[U_v:v\mid2]/(U_v^2+a_vU_v+1:v\mid2)\).
+The proof at the [end of §6.7](../../unpublished/hecke-blocks/main.tex)
+uses Cayley–Hamilton and the partial Frobenius formulas of
+Dimitrov–Wiese, Proposition 3.6 and Lemma 3.7. For \(s\) dyadic
+places the quotient multiplies length by \(2^s\) and preserves
+socle dimension. Finding an actual non-Gorenstein full block and
+proving an integral comparison require more input.
+
 ## Changing ramification at several primes
 
 **Theorem (Simultaneous changes of ramification).**

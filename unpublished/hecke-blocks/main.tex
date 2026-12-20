@@ -4307,6 +4307,17 @@ embedding dimension in this negative prime-discriminant family
 is equivalent to unbounded cubic class group 2-rank in the same
 family. We prove neither unboundedness assertion at prime level.
 
+The quadratic class group cannot supply such a sequence. Indeed
+in \(\Q(\sqrt{-N})\) conjugation inverts classes. A class killed
+by two has a representative \(\mathfrak a\) with
+\(\overline{\mathfrak a}=(\alpha)\mathfrak a\), where
+\(\alpha\bar\alpha=1\) by positivity. Write
+\(\alpha=\beta/\bar\beta\) (take \(1+\alpha\) unless
+\(\alpha=-1\), then take \(\sqrt{-N}\)). The invariant ideal
+\(\beta\mathfrak a\) is a product of rational ideals and powers
+of the sole ramified prime \((\sqrt{-N})\). Thus every such
+class is trivial.
+
 \paragraph{A limit at prime level.}
 In Theorem~\ref{th:oct} take \(E=K,\ F=\Q\) in the
 reciprocity theorem. If \(\rho_K>0\), the \(\rho_K\) unramified
@@ -4878,6 +4889,18 @@ Then
  T(D_1)=G_{\rm gen}\oplus U_K,\qquad
  e(D_1)=d+\dim U_K,\qquad d\le e(D_1)\le d+\rho_K.
 \]
+For each \(p\mid N\) write
+\(p\cO_K=\mathfrak s_p\mathfrak r_p^2\) and put
+\(V_{\rm ram}=\langle[\mathfrak r_p]:p\mid N\rangle\subset V\).
+Then
+\[
+ V_{\rm ram}^{\perp}\subset U_K,\qquad
+ A\twoheadrightarrow
+   \big(\F_2\oplus(V/V_{\rm ram})\big)[t]/(t^2).
+\]
+Here the vector summand is square-zero and the trace rule of
+Theorem~\ref{th:oct} holds modulo \(V_{\rm ram}\).
+In particular \(e(D_1)\ge d+\rho_K-\dim V_{\rm ram}\).
 At prime level \(U_K=V^\vee\), so
 \[
   e(D_1)=\rho_K,\qquad
@@ -4928,6 +4951,52 @@ the row of \(p^*\), since the three equal coordinates in
 \(\mathsf M\) give a scalar matrix. The good traces generate
 \(D_1\), proving the asserted decomposition.
 
+\emph{Which octahedral lifts have level \(N\)?}
+For \(0\ne\lambda\in V^\vee\), use the same three conjugate
+square roots as in the proof of Theorem~\ref{th:oct}. The
+argument giving projective image \(S_4\), oddness and
+unramifiedness over the normal closure works prime by prime.
+We claim that the minimum conductor of a complex lift is
+\[
+             N\prod_{\substack{p\mid N\\
+                   \lambda([\mathfrak r_p])=1}}p .
+\]
+Indeed the local splitting field at \(p\) is the ramified
+quadratic completion \(K_{\mathfrak r_p}\). The simple branch
+contributes nothing further, since
+\([\mathfrak s_p]=-2[\mathfrak r_p]\) in the class group.
+On each of the other two branches the extension is split or
+the unique unramified quadratic extension of that completion,
+according to the bit \(\lambda([\mathfrak r_p])\).
+Thus the projective decomposition group has order two or
+four. It centralises the transposition generating inertia,
+so in the latter case it is Klein four. The tame conductor
+exponents are respectively one and two, and the local minima
+can be attained simultaneously
+\cite[Theorem 3.1 and Proposition 3.3]{BG}.
+
+For characters killing \(V_{\rm ram}\) choose these minimal
+lifts. At every ramified prime the fixed line forces determinant
+\(-1\) on a generator of inertia, hence the global determinant
+is \(\chi_{-N}\). Langlands--Tunnell
+\cite[Theorem 2.1]{BG} and multiplication by the principal
+theta series now give the same four-cycle readings and free
+pair \(1,T_2\) as at prime level. Combining a basis of
+\(V_{\rm ram}^{\perp}\) gives the claimed quotient by the same
+Chebotarev argument (use the residual class quotient if the
+basis is empty). Its odd projection kills \(\mathfrak f\)
+by freeness on the pair, proving the inclusion.
+
+For example, at \(3431=47\cdot73\) take \(x^3-x^2+14x-16\).
+The class group is \(C_2\), the two ramified bits are zero
+and the degree-two prime over \(7\) is nonprincipal.
+Hence \(e(D_1)=2\). The image of \(T_7\) generates the
+square-zero summand, so \((T_2-1)T_7\ne0\) even modulo \(C\).
+In fact \(T_7\in J_C\) since \(7\) is inert in the quadratic
+field. At \(13823\) both ramified bits are one, so the minimum
+conductor for the nonzero character is \(13823^2\).
+The field checks are in \texttt{check\_ramified\_classes.py}.
+
 \emph{Prime level.}
 The quotient in Theorem~\ref{th:oct} is free quadratic over
 its odd image \(B\), with basis \(1,T_2\). Thus its odd
@@ -4962,10 +5031,10 @@ prime is principal and 601 is a nonsquare modulo 7. These
 are precisely the two dual readings claimed.
 \end{proof}
 
-At a general composite level the missing input for equality
-in the upper bound is realisation of all the cubic class
-characters. The lifting criterion used in Theorem~\ref{th:oct}
-assumes prime conductor \cite[Theorem 8.2, case (c1)]{BG}.
+Thus the conductor test is exact for this complex lift. The
+table at \(13823\) shows that the corresponding mod-2 direction
+can occur even when the lift needs higher level. Determining
+the remaining directions and their products in general is open.
 
 \Needspace{16\baselineskip}
 \section{Two class directions and the limits of reconstruction}\label{sec:products}
@@ -6598,9 +6667,57 @@ cocycles by restriction to the kernel of the model.
 Deo, Dimitrov and Wiese \cite[Theorem 0.1]{DDW} give
 dyadic unramifiedness for the cuspidal parallel weight-one
 Hilbert pseudo-representation at level prime to the coefficient
-prime. A parallel weight-two comparison would also need
-the ordered local equations at every dyadic place and
-a lower bound on the Hilbert modular side.
+prime. We can compare the dyadic marks themselves as follows.
+
+Let \(F\) be totally real, \(k\) a finite field of characteristic
+two, and \(B\) a finite local \(k\)-algebra with residue \(k\).
+Suppose there is a normalised parallel weight-one cuspidal
+eigenform over \(B\) (in the Katz space tensored with \(B\)),
+of odd level \(\mathfrak N\) and trivial character. Assume its
+good eigenvalues away from \(2\mathfrak N\) generate \(B\)
+and write \(a_v\in\m_B\) for its eigenvalues at \(v\mid2\).
+Suppose a matching determinant-one representation over \(B\)
+is unramified at each \(v\mid2\) with Frobenius trace \(a_v\).
+Then both the ring of dyadic refinements of this fixed
+representation and the image of the good and dyadic operators
+on its doubled weight-two forms are
+\[
+  B[U_v:v\mid2]/(U_v^2+a_vU_v+1:v\mid2).
+\]
+
+Indeed the unramified representation has a finite \'{e}tale
+model. The trace condition at Frobenius gives the quadratic.
+For all powers the trace follows by recurrence and the ordered
+product by Cayley--Hamilton, since each difference is divisible
+by the corresponding linear factor in Frobenius. Continuity
+gives both identities on the whole group.
+
+On the form side take the partial Frobenius translates
+\(V_{\mathfrak d}f\) for squarefree \(\mathfrak d\mid2\),
+including the Hasse multiple. Use Dimitrov--Wiese
+\cite[Proposition 3.6, Lemma 3.7 and Proposition 4.1]{DWH}
+with \(p=2\). Their operator formulas extend by linearity.
+The coefficients at the same squarefree ideals form a triangular
+matrix with diagonal one, since the coefficient at \(\mathfrak b\)
+is that of \(f\) at \(\mathfrak b/\mathfrak d\), zero for
+nonintegral index. Good operators act by the original scalars.
+At \(v\) the operator sends a translate indexed by a multiple
+of \(v\) to the one with \(v\) removed. For \(v\nmid\mathfrak d\)
+it sends \(V_{\mathfrak d}f\) to
+\(a_vV_{\mathfrak d}f+V_{v\mathfrak d}f\). Applying squarefree products
+to the translate indexed by all dyadic primes gives the basis.
+This proves faithfulness of the displayed algebra on this
+subspace, including for nonreduced \(B\).
+
+For \(s\) dyadic primes the length is \(2^s\dim_k B\).
+Reduction over \(B\) gives \(k[x_v]/(x_v^2:v\mid2)\) with
+\(x_v=U_v+1\). The type of the displayed algebra is that of
+\(B\). Indeed its socle lies in the free span of squarefree
+monomials with coefficients in \(\soc(B)\), where the \(x_v\)
+kill exactly the common top monomial with those coefficients.
+Thus a field-valued packet alone gives type one. This calculation
+identifies a quotient on the forms side. It gives neither an
+upper bound on the full block nor an integral comparison.
 
 \Needspace{19\baselineskip}
 \section{Changing local conditions}\label{sec:twists}
@@ -6618,7 +6735,10 @@ change-of-level formula, return to \(67\) with two new primes,
 and apply it to the real cubic at \(4481\). This last example
 uses the integral comparison of Theorem~\ref{th:comparison}.
 The application at \(67\) uses only the quotient detected by
-characteristic-zero points.
+characteristic-zero points. At the end we compare this
+square-level change with adjoining each prime just once.
+The latter always has a predictable old quotient. Two raises
+of \(431\) show what can be lost in passing to that quotient.
 
 \subsection{An application at prime level 67}
 
@@ -7577,6 +7697,150 @@ Here unrestricted primes supply the dual restriction and
 a separate scalar prime controls the lattice. No smoothness
 of the unrestricted local rings or comparison with the full
 old operators at \(\mathcal U\) follows from this argument.
+
+\subsection{Adding each prime once}\label{sec:once}
+
+For a squarefree change the old forms already carry a new
+operator. We first determine its algebra, then ask when new
+forms can contribute. Throughout this subsection the weight
+is two and the character is trivial.
+
+\begin{theorem}[The old quotient and the smooth case]\label{th:once}
+Let \(N\) be odd squarefree and \(B\) a full integral Hecke
+block over the integers of a finite unramified extension of
+\(\Q_2\). Assume absolute residual irreducibility and residual
+prime-to-2 conductor \(N\). Take a finite set \(Q\) of primes
+away from \(2N\). At \(N\prod_{q\in Q}q\) retain the same
+residual good system, dyadic and original level marks, leaving
+all the added marks together. Write \(T_q^{(0)}\) for the
+operator at level \(N\).
+
+The image on the old space from \(B\) is canonically
+\[
+  B[U_q:q\in Q]\big/
+       (U_q^2-T_q^{(0)}U_q+q:q\in Q).
+\]
+It is free on squarefree monomials, independently of the order
+of addition. The formula commutes with coefficient change for
+this quotient. If all residual traces at \(Q\) are nonzero,
+this is the entire upper order. After unramified extension
+splitting the residual quadratics, each choice of roots then
+gives one copy of the base block.
+
+Nonzero residual trace at \(q\) is equivalent to formal
+smoothness of the following local problem at any residual
+root, after extending the residue field. Take framed lifts of
+the unramified residual representation at \(q\) with determinant
+cyclotomic and impose the marked trace and ordered matrix
+identities of Section~\ref{sec:deform} with unramified mark
+\(U_q\). No global smoothness assertion is made.
+\end{theorem}
+
+\begin{proof}
+\emph{The old image.} In characteristic zero take the translates
+\(f(dz)\), \(d\mid\prod_{q\in Q}q\), of each base eigenform
+\cite[Theorem 1.22]{DDT}. On each pair with indices \(d,dq\),
+\(q\nmid d\), the two columns of \(U_q\) are
+\((a_q,-q)^t,(1,0)^t\). Hence \(U_q\) is a unit in the
+integral image (its characteristic polynomial has unit constant
+term). The old scalar \(T_q^{(0)}\) is recovered there as
+\(U_q+qU_q^{-1}\). All other base operators act unchanged.
+This gives a surjection from the displayed free \(B\)-algebra.
+Applying the squarefree monomials to the translate with maximal
+index gives every basis vector exactly once. Thus the action
+is faithful after inverting 2 and hence integrally.
+
+\emph{Excluding new lines.} At a new prime of exponent one,
+local compatibility gives Frobenius trace
+\(\pm(1+q)\) on the semisimplified local representation
+\cite[Theorems 1.27 and 3.1(e)]{DDT}. This is zero residually.
+Thus for nonzero traces all lines come from the base level,
+since the original conductor primes cannot be dropped. The
+order acts faithfully there and the roots separate by Hensel's
+lemma.
+
+\emph{The marked local ring.} Write \(U=U_q\), let \(F\) be
+arithmetic Frobenius and \(1+P\) a generator of the pro-2
+tame inertia image. Other inertia is trivial by residual
+unramifiedness. Besides \(\det F=q\) the equations are
+\[
+ \Tr F=U+q/U,\quad
+ \Tr P=0,\quad P^2=0,\quad
+ (F-q/U)P=P(F-U)=0,\quad (U^2-1)P=0 .
+\]
+Indeed the last equality is the tame relation \(FP=qPF\)
+using the ordered products. Conversely these equations give
+\(\det(1+P)=1\) and the tame relation. For Frobenius alone
+the ordered identity follows by Cayley--Hamilton. For a word
+\((1+P)^iF^j\) the extra term is \(iU^jP\), of trace zero.
+It gives zero in all the ordered products by the displayed
+equations, first for integer powers and then by continuity.
+
+For nonzero residual trace, \(U^2-1\) is a unit. Inertia
+vanishes and the simple root lifts uniquely, leaving only
+the smooth fixed-determinant matrix \(F\).
+At trace zero work in characteristic two and put \(v=U+1\).
+If residual Frobenius is nonscalar, lift a cyclic vector \(y\)
+and use the basis \(y,Fy\). Then
+\[
+ F=\begin{pmatrix}0&-q\\1&U+q/U\end{pmatrix},\qquad
+ P=b\binom{-U}{1}\begin{pmatrix}1&U\end{pmatrix},
+ \qquad bv^2=0 .
+\]
+The two ordered products force this shape by a row and a
+column elimination with unit pivot. The first column of \(P\) fixes
+the scalar \(b\) by its bottom entry. Taking \(b=v=x\) over
+\(k[x]/x^3\) cannot lift modulo \(x^4\), even allowing a
+change of cyclic basis since one may keep \(y\) fixed.
+If residual Frobenius is scalar, take
+\(F=I+xE_{12},\ P=xE_{21},\ U=1\) modulo \(x^2\).
+In any lift modulo \(x^3\), \((F-q/U)P\) has nonzero
+coefficient \(E_{11}\) at \(x^2\). Here \(E_{ij}\) are
+matrix units. Both failures already occur over the residue
+field \(k\), proving necessity.
+\end{proof}
+
+\Needspace{12\baselineskip}
+\paragraph{Equal old traces, different products.}
+At \(431\) use the cubic \(x^3-x-8\). The primes \(13,37\)
+are both \(5\bmod8\), have \((431/q)=-1\), and give
+transpositions. Even the operators \(T_{13}^{(0)},T_{37}^{(0)}\)
+are equal and nonzero in the mod-2 base algebra of length four.
+Thus both old quotients modulo two have length eight with
+\((U_q+1)^2=T_q^{(0)}U_q\). The full blocks differ already
+on a named square.
+\[
+\begin{array}{c|c|c|c|c}
+ q&431q&\text{Hilbert function}&\text{length}&(T_3+1)^2\\ \hline
+ 13&5603 &(1,4,4,3,3,1)&16&0\\
+ 37&15947&(1,4,6,6,5,2)&24&\ne0
+\end{array}
+\]
+The local marked problems over characteristic two are isomorphic
+by the equations above. Thus the base algebra, marked mod-2
+trace, residual Frobenius class, congruence modulo eight and
+quadratic splitting data do not determine the full raise at
+a repeated root. Both examples are outside the smooth case.
+
+Here are details of the certificate \texttt{check\_squarefree\_431.py}.
+Use the relative Manin symbols described at \(7223\).
+The factor \(431\equiv11\bmod12\) excludes both elliptic
+stabilisers, and \(T_3+1\) removes the rational cusp boundary
+modulo two. The cubic is irreducible at \(3,5\), so the desired
+system occurs in the successive generalised kernels of
+\(T_3+1,T_5+1\) by the old forms. The dimensions are
+\[
+ 73\to8\to8,\qquad1009\to36\to32,\qquad2737\to124\to48 .
+\]
+The commuting nilpotent shifts of \(T_3,T_5,T_7,T_2,T_{11}\)
+and \(U_q\) (at the base use \(T_{13},T_{37}\) instead of
+\(U_q\)) together with the identity generate algebras
+of dimensions \(4,16,24\). The integral primary projectors lift. Their
+cuspidal ranks are half the final homology dimensions by the
+two conjugate copies. By the coefficient pairing these are
+also the ranks of the full orders. Equality proves faithfulness
+after reduction and nilpotence gives locality. Taking powers
+of the generated radical gives the table.
 
 \paragraph{The remaining prime-level question.}
 At \(354871\) the field and the character determine the action
@@ -9080,6 +9344,7 @@ algebra. Rows for level changes name the base system.
 
 \begin{center}
 \fontsize{9}{10}\selectfont
+\renewcommand{\arraystretch}{0.94}
 \setlength{\tabcolsep}{2.3pt}
 \begin{tabular}{@{}rlllc@{}}
 \toprule
@@ -9088,11 +9353,13 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & unit pattern & \texttt{residue\_patterns} & S\\
+    & raises at \(13,37\) & symbols, products & \texttt{squarefree\_431} & S\\
 2351 & \(x^3-x^2+6x+16\) & field, depth & \texttt{prime\_depth} & S\\
       & same system & symbols, length 6 & \texttt{dyadic\_position} & S\\
 2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
 3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
 3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
+3431 & \(x^3-x^2+14x-16\) & ramified bits & \texttt{ramified\_classes} & S\\
 3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
 4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators} & M\\
 5791 & \(x^3-x^2-6x+32\) & field, depth & \texttt{prime\_depth} & S\\
@@ -9104,6 +9371,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators} & M\\
 12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
 13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables} & T\\
+      & same system & ramified bits & \texttt{ramified\_classes} & S\\
 14351 & \(x^3-x^2-20x-92\) & field, length 48 & \texttt{index\_two\_14351} & S\\
 17831 & septic, Cor.~\ref{cor:dihedral} & field, length 16 & \texttt{dihedral\_fields} & S\\
       & same system & symbols, pencil & \texttt{17831\_symbols} & S\\
@@ -9137,14 +9405,12 @@ P records a prediction in \texttt{pilot/prediction\_}\(n\)\texttt{.json}
 with \(n=38519\) for the one-factor script and \(26855\) otherwise.
 
 
-The upper levels over \(67\) are \(3283,35443,1736707\).
-The changes over \(4481\) use \(219569\) and \(195734561\).
-The change at \(7\) over \(67\) and \(4481\) also has a check
-in \texttt{check\_ramification\_7.py}. The general squarefree
-construction in Corollary~\ref{cor:growth} uses a proof by
-congruences. The complete survey is indexed separately in
-Appendix~\ref{app:slices}.
+The upper levels over \(67\) are \(3283,35443,1736707\),
+over \(431\) they are \(5603,15947\), and over \(4481\)
+they are \(219569,195734561\). See also \texttt{check\_ramification\_7.py}
+for \(67,4481\) and Appendix~\ref{app:slices} for the survey.
 
+\enlargethispage{12pt}
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
@@ -9206,6 +9472,10 @@ in Modular Forms and Fermat's Last Theorem, Springer, 1997, 313--326.
 S. V. Deo, M. Dimitrov and G. Wiese, \emph{Unramifiedness of
 weight one Hilbert Hecke algebras},
 \href{https://arxiv.org/abs/1911.11196}{arXiv:1911.11196}.
+\bibitem{DWH}
+M. Dimitrov and G. Wiese, \emph{Unramifiedness of Galois representations
+attached to weight one Hilbert modular eigenforms mod \(p\)},
+\href{https://arxiv.org/abs/1508.07722}{arXiv:1508.07722}.
 \bibitem{DV}
 D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks

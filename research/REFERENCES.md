@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2403 cited resources; 715 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2404 cited resources; 716 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6850 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6852 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2625,6 +2625,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Unique Games hardness of Quantum Max-Cut, and a conjectured vector-valued Borell’s inequality](https://hwangy.github.io/files/vector_borell.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-PIS-HNPTW-VECTOR-BORELL-REDUCTION-AND-CUT-TRANSFERS, PIS-GAUSSIAN-CONE-SPECTATOR-ANGULAR-SLICE-COMPARISON, PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS, PIS-HEILMAN-PRODUCT-STATE-QUANTUM-CUT-SDP-GAP, PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS, PIS-HEILMAN-VECTOR-BORELL-ON-CERTIFIED-INTERVALS |
 | [Units on product varieties](https://math.stanford.edu/~conrad/papers/unitthm.pdf) | paper | source_read | [foundations/extended-geometry/sources/conrad-units-on-product-varieties.pdf](foundations/extended-geometry/sources/conrad-units-on-product-varieties.pdf) :: Theorem1.1/Corollary1.2 physical1 | 1 uses; RHT-UNITS-PULLBACK-TO-CHARACTERS, SRC-RHT-CONRAD-ROSENLICHT-UNITS |
 | [Universal modularity conjectures for elliptic modular forms: obstructions](https://arxiv.org/abs/2612.04287v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; SRC-HECKE-REFINED-DEFORMATION-COMPARISON |
+| [Unramifiedness of Galois representations attached to Hilbert modular forms mod p of weight 1](https://arxiv.org/abs/1508.07722) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HECKE-HILBERT-DOUBLING |
 | [Unramifiedness of weight one Hilbert Hecke algebras](https://arxiv.org/abs/1911.11196) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |
 | [Unrestricted smaller-source survival on Collatz excursions with a free continuation](https://rstation.ai/problems/collatz/papers/339) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-SIX-STEPS |
 | [Upper bounds for the numbers of solutions of certain Diophantine equations](https://ir.cwi.nl/pub/2463) | paper | source_read | [arithmetic/sources/evertse-uniform-thue-mahler-1985.pdf](arithmetic/sources/evertse-uniform-thue-mahler-1985.pdf) :: Theorem6 printed84/PDF14 and complete supplied derivation printed85/PDF15 | 7 uses; AKF-FIXED-VERTEX-PRIMITIVE-ROOT-MULTIPLICITY, ARITH-ABC-GENERIC-PRIMITIVE-PAIR-CROSS-COMPARISON-FRESH-RADICAL-FLOOR, ARITH-ABC-LEAST-REPAIRED-PAIR-ODDS-AND-REDUCED-TARGET-NORM-COUNT, ARITH-ERDOS943-FIXED-TARGET-CUBE-DIVISOR-BOUND, ARITH-ERDOS943-SEVENTH-POWER-PRESCRIBED-SUMS-TWO-SEVENTHS, ARITH-MIXED-POWER-RECOVERED-KERNEL-GCD-WEIGHTED-CYCLE-TAIL, DMP-COMMON-EXPONENT-PRIMITIVE-PARAMETER-BOUND, DMP-UNIFORM-PRIMITIVE-FIXED-PAIR-COUNTS, EXT-ABC-EVERTSE-THUE-MAHLER-THREE-GEOMETRIC-FACTORS, HBFT-NONPROPORTIONAL-LINE-UNIFORM-COUNT, HBFT-UNIFORM-FIXED-LEVEL-LINE-COUNT, MPR-THUE-FIXED-LEVEL-ROOT-LIFTS, TCC-FIXED-VERTEX-PRIMITIVE-FORM-MULTIPLICITY |

@@ -37,6 +37,8 @@ The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeat
 
 This is an internal editorial review. A blind PDF reading and external verification remain outstanding.
 
+The revision from commit c78092448 adds three checks on the scope of the method. Proposition 5.3 detects the cubic class characters obtained by minimal complex lifts. At 3431 it forces a nonzero mixed product, while the stored example at 13823 goes beyond those lifts. The end of §6.7 compares refinements of a fixed Hilbert packet with the doubled weight-two image. Theorem 7.8 treats primes added once. The raises of 431 agree on the old mod-2 trace but differ on a named square. Review the projective decomposition group at a ramified cubic prime, the fixed-packet restriction in the Hilbert calculation, and the rank argument with old forms in §7.7. These additions have internal checks only.
+
 ## Results and evidence
 
 The linked supporting proofs retain some references to the starting edition. The left column uses the current section numbers. In the text, Theorem 4.1 replaces the old general Theorem 13.1. Its cubic and one-factor consequences are 4.2 and 4.3. The old 12.1 and 12.3 become 2.9 and 2.7. The old Corollary 13.5 is split into 4.7 and 6.5.
@@ -69,6 +71,8 @@ The linked supporting proofs retain some references to the starting edition. The
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
+| 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
+| 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
 | 4 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) · [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831) | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py) |
@@ -101,6 +105,8 @@ cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
 python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
+python3 replay/check_squarefree_431.py
+python3 replay/check_ramified_classes.py
 python3 replay/check_fricke_127.py
 python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
