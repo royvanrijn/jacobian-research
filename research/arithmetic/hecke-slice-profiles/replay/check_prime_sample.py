@@ -57,11 +57,14 @@ def main():
         r = info["n"] // 2
         assert info["nil"] == r - 1 and info["e"] == 3, (n, info)
         assert {"135": r == 2, "557": r == 3, "117": r >= 4}[p], (n, p, r)
+        # For j >= 2 the predicted shallow and full radical powers
+        # agree. The table alone does not mark the shallow operators.
+        assert info["hilb"] == [1, 3] + [2] * (r - 2), (n, info["hilb"])
         counts[p, r] += 1
     assert counts == {("135", 2): 35, ("557", 3): 30, ("117", 4): 8,
                       ("117", 5): 2, ("117", 6): 1, ("117", 7): 1}
     print("PASS 140 prime tables, even length and type three")
-    print("PASS 77 singleton comparisons by level, excluding 28279, all m^r zero")
+    print("PASS 77 singleton comparisons by level, excluding 28279, full Hilbert functions (1,3,2,...,2)")
     print(sorted(counts.items()))
 
 

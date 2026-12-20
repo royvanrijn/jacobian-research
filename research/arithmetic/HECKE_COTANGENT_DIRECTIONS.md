@@ -249,11 +249,34 @@ Write \(C\) for the good odd trace image, \(u=1+U_N\),
 \(r=\dim C/uC\). Choose \(x\) completing \(u\) in the trace
 cotangent space. Then
 \[
- C=\mathbb F_2[u,x]/(u^2,ux^{r-1},x^r-u f(x)),\qquad
+ C=\mathbb F_2[u,x]/(u^2,ux^{r-1},x^r),\qquad
  A=C\oplus\mathbb F_2 z,\qquad z\mathfrak m_A=0 ,
 \]
-where \(f\) has zero constant term and degree less than \(r-1\)
-if nonzero. The full length is \(2r\) and type is three.
+of full length \(2r\) and type three. For the maximal ideal
+\(\mathfrak a\) of the shallow Hecke algebra attached to this system,
+\(\dim S_2(N)[\mathfrak a^j]=2\min(j,r)\) over
+\(\overline{\mathbb F}_2\) for \(j\ge1\).
+
+[Kedlaya and Medvedovsky, §§4 and 6](https://doi.org/10.2140/obs.2019.2.325)
+count systems away from \(2N\). Here \(N\equiv7\bmod8\) and the
+inducing field is \(\mathbb Q(\sqrt{-N})\). Their Conjecture 13(iii)(a)
+gives the baseline two, proved for this field by Proposition 14.
+[Taylor, Theorem 1.1 and Proposition 1.2](https://arxiv.org/pdf/2001.01814)
+proves the conjecture and relates the localised dimension to the
+full factors. Theorem 4.2 of the preprint states four and cites
+Proposition 14, which constructs two forms. In this subfamily the
+bound four follows from the normal form itself.
+
+By §2.4 the shallow ideal has a single full system above it, with
+residual \(T_2=U_N=1\) and residue field \(\mathbb F_2\).
+Under coefficient duality the space killed by \(\mathfrak a^j\)
+is dual after scalar extension to \(A/\mathfrak m_C^j A\).
+For \(1\le j\le r\) this quotient has the \(j\) powers of \(x\)
+starting with 1, the \(j-1\) classes \(ux^i\) for \(0\le i<j-1\)
+and \(z\). Thus the first two doubled forms exhaust the eigenspace
+and the whole generalised eigenspace has dimension \(2r\).
+This explains an excess of \(2(r-1)\) per such system in the
+level-wide multiplicity \(m(N,1)\) of §7 of their paper.
 
 The two inertia entries generate the trace radical by Theorem 5.1.
 The ordered identity makes it stable under \(T_2\), so scalar
@@ -270,8 +293,10 @@ The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
 \(r=2\) for 135 and \(r=3\) for 557. For 117 it gives \(r\ge4\),
 with equality if the relative norm certificate has even valuation
 and nonzero Frobenius bit. At 10487 the [fourth reading](HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487)
-gives \(r=5\). For either repeated pattern \(f=0\) exactly when
-\(u\operatorname{tr}F=0\). This forces \(f=0\) through \(r=5\).
+gives \(r=5\). In the intermediate presentation \(x^r=u f(x)\)
+the [word parity argument](HECKE_PRIME_DEPTH.md#arithmetic-conclusions)
+gives \(u\operatorname{tr}F=0\) for the repeated patterns and
+eliminates the correction at every depth.
 The key is to show that adjusted Frobenius remains nonscalar on
 the integral minus-sign image after reduction. Twisting away the
 level eigenvalue then separates pure powers from the possible
@@ -281,8 +306,8 @@ of the restricted representation.
 At 2351, 5791 and 59471 the exponents are 3, 4 and 4 for
 \(x=T_3-\bar T_3\). The [two known controls](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
 and the [new symbol test](hecke-slice-profiles/replay/check_59471_symbols.py)
-check the presentations separately. Higher depths and general
-vanishing of \(f\) remain open.
+check the presentations separately. Short arithmetic tests beyond
+the fourth reading remain open.
 
 ## Inertia and the conductor
 

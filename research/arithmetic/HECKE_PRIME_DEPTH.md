@@ -238,7 +238,11 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   matches by level with negative discriminant and odd cubic class number,
   the 35 cases of 135 have length four and the 30 of 557 have length six.
   The 12 of 117 have half-lengths 4, 5, 6, 7 with counts 8, 2, 1, 1.
-  In all 77 the radical to the power of the half-length is zero.
+  All 77 have full Hilbert function \((1,3,2,\ldots,2)\) with
+  \(r-2\) twos. This checks the predicted dimensions from the second
+  power onward since \(\mathfrak m_A^j=\mathfrak m_C^j A\) for
+  \(j\ge2\) in the normal form. It does not identify the shallow
+  ideal in the raw tables.
   Matching by level does not certify individual eigensystems. Four records
   at 28279 are excluded from this comparison. These counts concern the
   retained data only.

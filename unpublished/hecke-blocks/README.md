@@ -4,6 +4,17 @@
 
 ## Revision note
 
+### Prime level and the shallow eigenspace
+
+[Theorem 5.2](hecke-blocks.pdf#page=55) gives the dimensions
+\(2,4,\ldots,2r\) for the spaces killed by successive powers
+of one shallow maximal ideal. The first step is the doubling of
+[Kedlaya and Medvedovsky, Proposition 14](https://doi.org/10.2140/obs.2019.2.325).
+Their Table 2 reports frequencies of excess multiplicity at a level.
+Appendix D.1 uses [77 stored comparisons](../../research/arithmetic/HECKE_PRIME_DEPTH.md#replay-and-limits)
+from Kilford–Wiese instead. The full Hilbert functions were checked
+internally. The matches are by level and do not give a population law.
+
 ### Audit of Theorem 7.10 through Theorem 7.12
 
 Three separate AI readers worked from the PDF at `4b68aff85` and
