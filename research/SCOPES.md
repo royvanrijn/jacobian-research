@@ -99005,6 +99005,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Graded prediction committed at 3bc0e35ce before the first internal symbol computation. Higher terms and the dimension lower bound use symbols. The proof in the universal ring is written.
 
+### ARITH-HECKE-NORM-PLANE
+
+[A common plane for the class characters](arithmetic/HECKE_COTANGENT_DIRECTIONS.md)
+
+**Exact scope:** For a cubic of negative odd prime discriminant with 2 split, one integral field generator theta suffices to represent every ordinary unramified quadratic character by a-b theta. The maximum rank of the residue matrices on good degree-two prime classes is the cubic 2-class rank. Each nonsingular minor provides good cotangent shifts independent of T2-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written trace form proof with Hilbert reciprocity. The generator is allowed to vary with the field. No uniform growth conclusion.
+
+### ARITH-HECKE-PRIME-FOURTEEN
+
+[Fourteen directions at one prime](arithmetic/HECKE_COTANGENT_DIRECTIONS.md)
+
+**Exact scope:** At N=9150211199044732107852562243564202986835133128423 the displayed split cubic has at least thirteen independent ordinary class characters. In its full mod 2 weight-two block, T2-1 and the thirteen good operators in §5.1.1 are independent modulo the radical square, giving e at least 14 and length at least 28.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internally replayed the self-contained integer certificate and cross-checked the field and the thirteen primes in PARI/GP. No input from modular forms computations, no assumption on elliptic curve rank and no exact class rank claimed.
+
+### ARITH-HECKE-PRIME-TAIL
+
+[An upper bound for the tail](arithmetic/HECKE_COTANGENT_DIRECTIONS.md)
+
+**Exact scope:** For X at least 3 and integer d at least 4, the number of split-at-two cubic fields of negative prime discriminant of absolute value below X whose block has embedding dimension at least d is O(X/((2^(d-3)-1) log X)), uniformly in d. This bounds the number of distinct such prime levels as well.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The quartic count is an imported theorem. The bound is absolute, with no assertion of a limiting distribution or an unbounded sequence.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -101202,6 +101244,9 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-TWIST-SQUARE-67 | claim | proved / complete | For either A5 class at 67 with T7 reducing to alpha in F4, the twists at 7 and 23 give the integral full Hecke order at 1736707 with residual U7 = U23 = 0 and the characteristic-zero point quotient under the level-67 conditions. In the lower order B, edge differences must belong to 2B and the alternating sum to 4B. Modulo 2 the ring is F4[u,v,w]/(u^2,v^2,w^2), where u is the diagonal U67 minus one. Under the coordinate sections the four-level difference of T5 equals the diagonal T5 times vw and reduces to vw + alpha uvw. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:square67 |
 | ARITH-HECKE-MS-CLASS-RANK-ONE-TYPE | claim | proved / complete | For a negative prime-discriminant cubic split at two of class rank one, if a Selmer class has independent dyadic columns against -1 and 2 modulo 111, the full block has type three and the residual multiplicity on J0 is two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:dyadictype |
 | ARITH-HECKE-MS-CONDUCTOR-INERTIA | claim | proved / complete | For cubic fields of negative odd squarefree discriminant -N split completely at 2, the conductor quotient D1 has embedding dimension omega(N)-1 plus the dimension of the subspace of realised unramified cubic class characters. At prime level this is the cubic class group 2-rank and the conductor image in the full cotangent space has dimension delta. The stored quotient at 13823 attains the upper bound 1+1. For y=T7+1 and b=T5 it has y^2 b=0 and b^2=y^4 nonzero. Its Fricke shift is yb+y^5 and b detects the unramified cubic character. At squarefree level the characters killing the span of ramified cubic primes occur, by the minimum conductor formula for their complex projective lifts. At 3431 this proves e(D1)=2 and (T2-1)T7 nonzero modulo the odd algebra. At 13823 the complex lift needs conductor 13823 squared despite the mod-2 tangent direction. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:conductor |
+| ARITH-HECKE-MS-NORM-PLANE | claim | proved / complete | For a cubic of negative odd prime discriminant with 2 split, one integral field generator theta suffices to represent every ordinary unramified quadratic character by a-b theta. The maximum rank of the residue matrices on good degree-two prime classes is the cubic 2-class rank. Each nonsingular minor provides good cotangent shifts independent of T2-1. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:normplane |
+| ARITH-HECKE-MS-PRIME-FOURTEEN | claim | proved / complete | At N=9150211199044732107852562243564202986835133128423 the displayed split cubic has at least thirteen independent ordinary class characters. In its full mod 2 weight-two block, T2-1 and the thirteen good operators in §5.1.1 are independent modulo the radical square, giving e at least 14 and length at least 28. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:fourteen |
+| ARITH-HECKE-MS-PRIME-TAIL | claim | proved / complete | For X at least 3 and integer d at least 4, the number of split-at-two cubic fields of negative prime discriminant of absolute value below X whose block has embedding dimension at least d is O(X/((2^(d-3)-1) log X)), uniformly in d. This bounds the number of distinct such prime levels as well. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:primetail |
 | ARITH-HECKE-MS-REFINED-DEFORMATION-COMPARISON | claim | proved / complete | For the natural residual representation of a cubic field of odd squarefree discriminant ±N split at 2, take strict equivalence, cyclotomic determinant, ramification allowed at 2N and infinity, inertia trace 2 at level primes, finite flatness at 2 and a chosen unramified unit with both the local trace and ordered matrix equations in the refined deformation problem. R surjects onto the ordinary integral full Hecke factor. For allowed H the mod 2 vector-space bound is 2M\|H\|, or M\|H\| for unrestricted fixed determinant without a parameter. The refined map is an isomorphism for 4481 and 11321 and under the hypotheses of the elementary presentation. At odd level primes with nontrivial residual inertia, the ordered matrix condition with marked Frobenius value and fixed cyclotomic determinant is equivalent on Artinian rings to inertia trace two. The tame marks are unique, whereas the dyadic unit and finite flatness remain separate conditions. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:comparison |
 | ARITH-HURWITZ-REFINED-POSITIVE-MINIMUM-CUTS | claim | proved / partial | At every minimizing factor of a positive global orbit minimum of a full-cycle polynomial DT tuple with N>=15, equal terminal sizes s>1 require odd middle size ell dividing s. Singleton terminals (1,t), t>1, require ell=t or ell=2t with even t in the latter case. Equal-terminal ratio three is excluded by exact phase alignment, complete pair rotations and reapplication of Corollary 11 to two new minimizers. Singleton ratios 3/2 and 4/3 are excluded by simultaneous residue preservation in the connected terminal tree. No full alternating hypothesis or middle-middle attachment assumption is required. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Corollary 13. Ratio three is excluded in the residual degree range |
 | CGR-SQUARE-QUOTIENT-WEIGHTED-CYCLE-TAIL | claim | proved / partial | For actual positive coprime squarefree-kernel selected graphs with caps1<=Ri,Ki<=n and2(R1R2)^2<n, the sum of W=alpha^3/sqrt(e) over all shared-right paths in simpleC6 is O_epsilon(n^epsilon K1 R1^2 R2). Cycles with some W>=Y number O_epsilon(n^epsilon K1 R1^2 R2/Y) for EVERY REALY>0. Wneednotbe>=1. Uniformity is per fixed positive coefficient pair; sides may be swapped. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section9,Theorem4,equations18--19 |

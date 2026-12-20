@@ -60,6 +60,8 @@ It takes both values one and two at \(2351\).
 For cubic class groups of \(2\)-rank one an independence test at
 \(2\) suffices for multiplicity two. At \(83591\) an ideal class
 predicts a graded cubic relation before computing modular forms.
+A residue matrix gives fourteen independent cotangent directions
+in a single prime-level block.
 At prime level and in a repeated-root family, the depth
 is the order of a dyadic trace difference on the finite flat
 deformation ring. Imposing ordinarity removes its socle
@@ -132,6 +134,12 @@ At prime level write \(v_2(2)=1\) and lift the trace parameter
 It measures how long the representation at \(\lambda\) stays
 trivial at \(2\). At \(2351\) even the eigenpoints of Fricke
 sign \(-1\) have two different defects.
+
+For even cubic class number the number of generators itself
+becomes a question. In Section~\ref{sec:normplane} thirteen
+unramified characters and the ordinary unit give embedding
+dimension at least fourteen at a single prime. The certificate
+needs no modular forms at that level.
 
 \paragraph{One trace in two families.}
 Keep the tame marks fixed, but at \(2\) require only finite
@@ -5065,6 +5073,201 @@ Already the dimension of \(L\) is one instead of two.
 
 We will recover both lengths and the power relations from
 the fields. Appendix~\ref{sec:primecheck} gives a separate check.
+
+\subsubsection{How many generators can one prime require?}\label{sec:normplane}
+
+Kilford and Wiese \cite[\S5]{KW} record embedding dimensions
+\(3,4,5\) and ask whether there is a uniform bound. We give a
+prime-level lower bound of fourteen. The certificate uses only
+values of a binary cubic and quadratic residue tests at small
+primes. We first explain in what sense this search is complete.
+
+For an algebraic integer \(\theta\) with \(K=\Q(\theta)\), consider
+nonzero \(a-b\theta\) with \(a,b\in\Z\), square norm, even finite
+valuations and dyadic unit parts \(1\bmod4\). These conditions make
+the associated quadratic character everywhere unramified and split
+at the real place. For a finite list form a binary matrix with
+rows indexed by the list. A column at a good rational prime of type
+\((1,2)\) evaluates each character at its degree-two prime.
+At a place of even valuation read the unit part.
+
+\phantomsection
+\begin{lemma*}[A common plane for the class characters]\label{lem:normplane}
+In Theorem~\ref{th:oct} the maximum rank of these matrices,
+allowing the generator, list and primes to vary, is \(\rho_K\).
+One generator suffices for all characters simultaneously.
+A nonsingular minor of size \(s\) gives \(s\) independent good
+Hecke shifts in the cotangent space, independent also of \(T_2-1\).
+\end{lemma*}
+
+\begin{proof}
+The rank bound and independence follow by evaluating the quotient
+of Theorem~\ref{th:oct}. The degree-two classes span, as proved
+there. It remains to put all the characters into one plane.
+We give the short trace-form argument, including the needed
+special case of Hecke's theorem on the different. We use that
+a nonsingular rational ternary form is isotropic if it is so at all
+but one place. Also, two such forms with identical isotropy at all
+but one place agree there on isotropy. Indeed diagonalisation
+reduces the local test to a Hilbert symbol, whose product is one
+\cite[Proposition 14.2.1 and \S14.3]{VQ}.
+
+Write \(\mathfrak P\) for the ramified prime of \(K\) above \(N\).
+The different is \(\mathfrak P\) by tame ramification. To see that
+its class is a square, let \(\alpha\) represent an unramified
+quadratic character split at infinity. Compare
+\(q_\alpha(y)=\Tr_{K/\Q}(\alpha y^2)\) with \(q_1\).
+At odd primes away from \(N\), remove local squares to make
+\(\alpha\) a unit. The trace lattice is unimodular, so its
+reduction has a nonsingular zero and Hensel applies.
+At infinity the complex factor gives isotropy. At \(2\) the
+three square classes are \(1\) or \(5\) with square product.
+The forms are isometric since \(\langle5,5\rangle\simeq
+\langle1,1\rangle\) by the two columns \((1,2),(-2,1)\).
+
+Thus the isotropy tests agree at \(N\). Locally \(K\) is the
+product of \(\Q_N\) and \(\Q_N(\sqrt{-N})\).
+The simple component of \(\alpha\) is square by the norm, and
+a rational unit \(b\) represents the ramified component.
+The form is \(\langle1,2b,-2Nb\rangle\). It is isotropic exactly
+when \(-2b\) is square modulo \(N\), by reduction of a primitive
+zero and Hensel lifting. Comparison with \(b=1\) forces \(b\)
+square. Every character therefore kills \([\mathfrak P]\).
+
+Choose \(d\in K^\times\) with \((d)=\mathfrak P^{-1}\mathfrak a^2\).
+For every such \(\alpha\), including \(1\), the ternary form
+\(\Tr(d\alpha y^2)\) is isotropic at infinity and at every odd
+prime. Indeed, after removing local squares the coefficient
+generates the codifferent, so the trace pairing is unimodular
+even at \(N\). The all-but-one test gives a nonzero rational
+zero \(y_\alpha\in K\). The plane
+\[
+ y_1^{-2}\ker\bigl(z\mapsto\Tr(dz)\bigr)
+\]
+contains \(1\) and \(\alpha(y_\alpha/y_1)^2\) for every character.
+Complete \(1\) to a basis with an integral \(\theta\).
+It generates the cubic field. Clearing denominators by rational
+squares proves the assertion.
+\end{proof}
+
+\phantomsection
+\begin{corollary*}[Fourteen directions at one prime]\label{cor:fourteen}
+Let
+\[
+ \begin{aligned}
+ N&=9150211199044732107852562243564202986835133128423,\\
+ F(Z)&=Z^3+5Z^2-3014625194819268192Z\\
+     &\hspace{35mm}{}+2277342231454624604806748160 .
+ \end{aligned}
+\]
+The field of \(F\) satisfies Theorem~\ref{th:oct} and has
+\(\rho_K\ge13\). In the corresponding block \(T_2-1\) and the
+following \(T_\ell\) are independent modulo the radical square:
+\[
+      \ell=5,29,53,59,61,67,71,73,79,89,101,103,113 .
+\]
+In particular \(e(A)\ge14\) and \(\dim A\ge28\).
+\end{corollary*}
+
+\begin{proof}
+The following certificate is replayed by
+\texttt{check\_prime\_fourteen.py}. It proves primality by the
+Lucas criterion. The cubic is irreducible modulo \(7\) and has
+discriminant \(-1824^2N\), with \(1824=2^5\cdot3\cdot19\).
+At \(2,3,19\) there is a simple root modulo the prime. The remaining
+quadratic algebra has square class of discriminant \(-N\), so
+it splits at \(2,3\) and is unramified nonsplit at \(19\).
+Thus the field discriminant is \(-N\).
+
+For a root \(\theta\), take the seventeen elements
+\(4n-d^2\theta\) given by the pairs \((n,d)\) below. They come
+from the abscissae \(n/d^2\) in Rubinstein's Mestre data
+\cite{RubData}. Only the displayed integers are needed.
+\[
+\begin{array}{rr|rr|rr}
+n&d&n&d&n&d\\ \hline
+128328863922&1&-670899675318&61&281278494&1\\
+7626258134&1&-1533106462296&55&317563059&1\\
+1296264336&1&-398265942283&28&779886054&1\\
+366200171266&25&50675795&1&-82452714759&16\\
+347293522504&57&139274954&1&-879413016&5\\
+-141229203246&49&236367728&1&&
+\end{array}
+\]
+Read down each pair of columns. All norms are positive squares.
+Outside \(2,3,19\) the order is maximal and the two coefficients
+are coprime locally. A prime dividing a linear value must come
+from a single linear factor, so its valuation is even, also at \(N\).
+
+On the binary space of products take all valuation parities above
+\(2,3,19\) and the bits of the dyadic unit parts modulo four.
+As masks with the first entry least significant the distinct
+nonzero rows are
+\[
+               89343,\quad94866,\quad127205,\quad69005 .
+\]
+These have rank four. At \(19\) the valuation on the quadratic
+component is half the norm valuation left after removing the
+linear component. At each displayed good prime there is one
+linear and one quadratic factor. Test squareness on the latter
+by taking the quadratic residue bit of the finite-field norm.
+Appending the thirteen rows to the four masks gives rank
+seventeen. Thus the good primes give an isomorphism on the
+thirteen-dimensional local kernel. The products need no longer be linear.
+Apply Theorem~\ref{th:oct} directly to their characters.
+At a transposition the residual trace is zero. The dimension bound uses the doubled
+class quotient.
+\end{proof}
+
+\phantomsection
+\begin{corollary*}[An upper bound for the tail]\label{cor:primetail}
+Write \(A_K\) for the block of Theorem~\ref{th:oct}.
+Uniformly for \(X\ge3\) and integers \(d\ge4\),
+\[
+ \#\{K:\ |\operatorname{disc} K|<X,\ e(A_K)\ge d\}
+ \ \ll\ \frac{X}{(2^{d-3}-1)\log X}.
+\]
+Here we count isomorphism classes of the eligible cubic fields.
+The same bound holds for the number of distinct prime levels
+supporting such a block.
+\end{corollary*}
+
+\begin{proof}
+Recall the part of Heilbronn's correspondence used in
+\cite[Corollary 7.12]{BG}. The proof of Theorem~\ref{th:oct}
+gives \(2^{\rho_K}-1\) distinct \(S_4\)-quartic fields of
+discriminant \(-N\) with cubic resolvent \(K\). To check
+distinctness, partition the four sign triples according to
+one coordinate. The three partitions recover the three
+embeddings of \(K\). The stabiliser of a partition acts on
+its two parts by the original quadratic character, since
+it fixes that coordinate index. This recovers the character
+unambiguously as \(K\) has no nontrivial automorphisms.
+For the count use
+\(\rho_K\ge d-3\) and sum over resolvents. Bhargava and Ghate
+\cite[Theorem 7.11]{BG} bound the total number of \(S_4\)-quartics
+of prime absolute discriminant below \(X\) by \(O(X/\log X)\).
+\end{proof}
+
+\paragraph{The remaining growth problem.}
+At the prime above, the thirteen independent characters give at
+least \(8191\) quartics with one resolvent. Unbounded embedding
+dimension here is equivalent to unbounded matrix rank in the lemma. This requires genuinely global input.
+For complex cubic fields with finitely many local specifications,
+Bhargava and Varma \cite[Theorem 1(b)]{BVrank} obtain mean
+\(\#\operatorname{Cl}(K)[2]=3/2\). Thus at least half in lower
+density have odd class number. A prime discriminant is a global
+restriction outside that argument. Gillibert and Levin
+\cite[Theorem 1.6]{GLrank} obtain rank at least eleven in a
+family of complex cubics without requiring prime discriminant.
+Nor does reflection by itself force growth. For the normal closure
+\(E\) of \(K\), Lemmermeyer's decomposition
+\cite[\S5, (5)]{Lemrank} gives
+\(\operatorname{Cl}(E)_{(2)}\simeq\operatorname{Cl}(K)_{(2)}^2\),
+since the quadratic factor has odd class number.
+Finally an odd polynomial discriminant for a monic integral cubic
+is impossible here. It would make the order maximal at \(2\)
+and require three distinct roots over \(\F_2\).
 
 \Needspace{10\baselineskip}
 \subsection{A prime-level normal form}\label{sec:normal}
@@ -14610,6 +14813,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
 67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors} & S\\
 24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions} & S\\
+49 digits & Section~\ref{sec:normplane} & \(e(A)\ge14\) & \texttt{prime\_fourteen} & S\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -14684,6 +14888,25 @@ de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
 F. Calegari and J. Specter, \emph{Pseudo-representations of
 weight one are unramified},
 \href{https://arxiv.org/pdf/1906.10473}{arXiv:1906.10473}.
+\bibitem{BVrank}
+M. Bhargava and I. Varma,
+\emph{On the mean number of 2-torsion elements in the class groups,
+narrow class groups, and ideal groups of cubic orders and fields},
+\href{https://arxiv.org/abs/1402.5738v1}{arXiv:1402.5738v1}.
+\bibitem{GLrank}
+J. Gillibert and A. Levin, \emph{Elliptic surfaces over
+\(\mathbb P^1\) and large class groups of number fields},
+\href{https://arxiv.org/abs/1811.08166v2}{arXiv:1811.08166v2}.
+\bibitem{Lemrank}
+F. Lemmermeyer, \emph{Class groups of dihedral extensions},
+\href{https://arxiv.org/abs/math/0301387v1}{arXiv:math/0301387v1}.
+\bibitem{RubData}
+M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html\#mestre}{\emph{Elliptic curves by rank}},
+\S4, Mestre rank 17 data, 8 December 2026, line 5474 including header.
+\bibitem{VQ}
+J. Voight, \href{https://jvoight.github.io/quat-book.pdf}{\emph{Quaternion algebras}},
+Graduate Texts in Mathematics 288, Springer (2021), author edition
+v.1.0.7u (2026).
 \bibitem{BKM}
 G. B\"ockle, C. B. Khare and J. Manning,
 \emph{Wiles defect of Hecke algebras via local-global arguments},

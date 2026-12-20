@@ -2621,6 +2621,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An ideal class test for a primitive with unit dyadic restrictions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | An arithmetic cubic relation in the universal special fibre | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A predicted cubic relation and full integral comparison at 83591 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A common plane for the class characters | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Fourteen directions at one prime | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| An upper bound for the tail | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
