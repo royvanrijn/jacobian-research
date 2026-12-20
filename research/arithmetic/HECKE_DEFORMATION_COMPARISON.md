@@ -481,7 +481,12 @@ the first one. This is the step shared with the prime-level
 matrix calculation. The \(v\)-layers and the old quotient supply
 the extra dimension bounds here. The common
 [field stopping rule](HECKE_PRIME_DEPTH.md#one-field-calculation-for-both-depths)
-then computes the precision from finite Galois data.
+then computes the precision from finite Galois data. In
+[Theorem 3.8](HECKE_PRIME_DEPTH.md#dyadic-contact) the trace
+difference on the flat ring is independent of the Frobenius
+lift. Theorem 8.1 identifies its order with \(j\). This
+description applies after fixing both tame marks. The term
+involving \(vc\) remains necessary before doing that.
 
 For all eligible primes, put \(j=2\) for the unequal pair.
 Fix \(U_p=U_q=1\). The comparison gives the same quotient as in
