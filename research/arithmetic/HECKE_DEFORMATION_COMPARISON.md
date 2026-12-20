@@ -183,6 +183,18 @@ action detects the full block. Its trace subalgebra has dimension 20.
 The [stored table](HECKE_DYADIC_CLASS.md#comparison-of-the-three-tables)
 informed the choice of relations but is not an input of this checker.
 
+The lower bound and survival of the named cube have a separate
+arithmetic proof in the same section. In genus degree zero write
+\(B\) for the trace part. The sign quotients and the action of
+the 233 sign on Fricke homology give \(\dim B/vB\ge5\).
+If \((q+v)^3=0\), this quotient has length five, and the two
+products \(uvq,vq^2\) must be independent. The
+[norm over the cubic field](hecke-slice-profiles/replay/check_raised_depth.py)
+forces the coefficient of \(q(q+v)\) in the adjusted lower
+entry. The ordered equations would put both products on one line.
+This proof uses no measured dimension or product. The example
+was known before the argument.
+
 For the other direction the trace presentation is homogeneous for
 weights \(1,2,2\) on \(Y,u,v\). It has no relations below weight
 six beyond the sign squares. Thus the low coefficients in any deep
@@ -354,7 +366,7 @@ The length proportions apply with or without the symbol condition
 on \(a\), even after fixing any odd \(q\bmod8\).
 [Theorem 7.9](../../unpublished/hecke-blocks/main.tex) gives a
 relative norm test distinguishing length 24 from at least 28 in the
-last row. The integral comparison at lengths 16, 20 and 24 uses
+last row. The integral comparison at every depth uses
 the refined universal problem with the mark at \(q\), finite flatness
 and chosen ordinary unit at two. No smoothness at \(q\) is assumed.
 
@@ -367,7 +379,27 @@ The norm test corrects valuation parity and then uses the square of
 Frobenius at \(q\) to remove a remaining unit ambiguity. At \(431,37\)
 the odd dyadic correction forces length 24. At \(1607,11\) the
 unit correction cancels the reading, so the proof gives at least 28.
-Predicting the exact length there from the field remains open.
+The all-order test uses the lower entry \(\ell\) of the
+adjusted dyadic Frobenius after the inertia shear. In either
+equal pair put \(j=1+\operatorname{ord}_c\ell\). The length
+is \(4(j+2)\). The proof compares the same matrix identity
+modulo \(uI^2\) and modulo \(u\). In the first quotient the
+old sign forces \(vc^j\ne0\). In the second, killing \(v\)
+forces \(c^j=0\). The pure trace ring has length \(j\).
+A separate uniqueness argument identifies its coefficients
+using only finite Kummer towers and local tests. This gives
+a termination proof without a uniform bound on the tower.
+
+The [fourth coefficient](hecke-slice-profiles/replay/check_raised_depth.py)
+uses a norm of one conjugate of the generator from the square
+root of another over the normal closure. The corrected unit
+parts are 7 at 17677 and 3 at 97079. Thus the explicit field
+bound at 17677 improves retrospectively to 32. The vanishing
+fifth and nonzero sixth lower coefficients there are inferred
+from symbols. Short norm certificates for these two bits remain
+open. At 97079 the fourth coefficient is one. The
+[prediction](#prediction-at-97079) at 809c50f47 preceded
+any symbol computation there.
 
 The [431 inputs](hecke-slice-profiles/replay/check_431_raises_field.py)
 and [other fields](hecke-slice-profiles/replay/check_raised_primes.py)
@@ -398,8 +430,13 @@ at half the selected homology dimension. Here \(a=3\) except at
 | 57683 | 9881, 64, 40 | 1, 4, 6, 5, 3, 1 | outside the cube |
 | 17677 | 3217, 76, 72 | 1, 4, 6, 6, 5, 4, 4, 4, 2 | outside the cube |
 | 33983 | 6001, 32 | 1, 4, 4, 3, 3, 1 | zero |
+| 97079 | 16297, 112, 96, 56 | 1, 4, 6, 6, 5, 4, 2 | outside the cube |
 
-All six product tests and length predictions agree. These are
+The [two deep symbol calculations](hecke-slice-profiles/replay/check_deep_symbols.py)
+also impose \(U_p=U_q=1\). The quotient dimensions and first
+vanishing exponents of \(T_3+1\) are \((8,7)\) and \((6,5)\)
+at 17677 and 97079 respectively. All seven tests agree with the
+predictions, including the original lower bound at 17677. These are
 internal calculations by a second method. The Hilbert functions
 and the exact length 36 at 17677 are measured values.
 

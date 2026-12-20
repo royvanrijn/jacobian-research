@@ -1224,13 +1224,23 @@ class number by an interval calculation using the
 [first limit formula](sources/duke-imamoglu-toth-kronecker.pdf)
 and [analytic class number formula](sources/sutherland-analytic-class-number.pdf).
 The degree-17 class number reported by a conditional class
-group routine is not a premise. No Hecke space at 354871
-was computed.
+group routine is not a premise. The field argument uses no Hecke space at 354871.
+
+A [separate symbol computation](hecke-slice-profiles/replay/check_354871_symbols.py)
+now checks the quadratic dimensions directly. The cuts at 2, 3
+and 7 have binary dimensions 1369, 265 and 256. Each quartic at
+7 selects 128 dimensions and the generated operator algebra has
+dimension 64 over the binary field. In the order of Theorem 4.5
+the radical layers over the residue field have dimensions
+\((1,4,5,3,2,1)\) and \((1,4,4,3,3,1)\).
+This internal check does not identify the marked kernel ranks.
+Use Sage 10.9 with Python and Pillow for the symbol script.
 
 Run from the repository root with PARI/GP 2.15.4, Python 3.12
 and python-flint 0.9.0 for the last command.
 
 ~~~sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_354871_symbols.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py
 .venv/bin/python research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py
 ~~~

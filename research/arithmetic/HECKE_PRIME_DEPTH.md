@@ -87,10 +87,32 @@ image there, contradicting the two class forms. Hence
 \[
            (x^r)=(us),\qquad f=0\ \Longleftrightarrow\ u\operatorname{tr}F=0 .
 \]
-This test is separate from finding \(r\). In pattern 117 the
-determinant gives \(s=O(x^4)\) modulo \(u\), so the correction
-vanishes through \(r=5\). Deciding whether it ever survives at
-higher depth remains open.
+The trace test can be settled for **all** depths in Theorem 5.2.
+Here is the key step of the [proof](../../unpublished/hecke-blocks/main.tex).
+For both repeated patterns the residual kernel modulo \(u\)
+is generated in the image by three conjugate inertia involutions.
+Its binary characters have even valuations everywhere finite
+by the local conditions. The normal closure has odd class
+number by descent over \(K\), so the units bound the number
+of generators by three. The linear matrix coefficients attain
+this bound on the three conjugates.
+
+For a suitable parameter \(y\), even words have trace in
+\(\mathbb F_2[y^2]\) and odd words in
+\((y^2+y^3)\mathbb F_2[y^2]\). This follows from the trace
+identity for determinant-one matrices and the products of
+at most three distinct letters. The ordinary equation says
+that multiplying Frobenius by the inertia generator leaves
+the trace unchanged. Thus the trace belongs to both spaces,
+whose intersection lies in \((y^{r-1})\) modulo \(y^r\).
+Consequently \(u\operatorname{tr}F=0\) and \(f=0\).
+The unmarked algebra is determined by the length. The end of §7.8 gives a terminating
+search for \(r\) using only finite Galois data. In pattern 117
+fix the parameter by pairing the inertia difference with a lift
+of a three-cycle. The level mark and this pairing separate the
+two tangent classes. The first precision with a nonzero sheared
+lower Frobenius entry is exactly \(r\). Finding short norm tests
+beyond the fourth reading remains open.
 
 For \(K\) defined by \(y^3-y^2+2y-40\) the class number is one and
 its normal closure \(\Omega\) has class number 27. The conjugate
@@ -175,11 +197,26 @@ top only zero and the identity are commuting idempotents.
 Reading further products gave \(z=T_2+1+x^2\), \(T_5=1\) and
 \(T_7=1+x+x^2+x^3\). These identities were not predicted.
 
+The [deeper prime-level symbol tests](hecke-slice-profiles/replay/check_deep_symbols.py)
+give the following cases with class number one and unit pattern 711.
+These are measured depths. The vanishing of the two lower
+readings follows from Theorem 5.2.
+
+| Level | Cubic | Length | r | Rank of (T₂+1)² on homology | u Tr F |
+| --- | --- | --- | --- | --- | --- |
+| 10567 | x³−x²−14x−40 | 12 | 6 | 0 | 0 |
+| 10799 | x³−x−40 | 14 | 7 | 4 | 0 |
+
+Multiplying by the unit \(T_2\) reduces the last test to
+\(u(T_2+1)^2\). The second case has nonzero square but zero
+correction. These are checks of the general trace argument.
+
 ## Replay and limits
 
 Run from the root of the repository.
 
 ~~~sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_deep_symbols.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py

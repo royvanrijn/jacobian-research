@@ -10,7 +10,7 @@ The first page distinguishes the two blocks at 354871 by the number of quadratic
 
 The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
-The squarefree comparison revision starts at `f1b8cc807`. Section 3.5 identifies the tame data on Artinian rings. Section 6.7 proves the integral comparison at 7223, including the case of a nonzero kernel cube. Its lower bound and low-weight coefficients use a modular-symbol calculation. The prime-level test in §5.2 instead obtains length ten at 10487 from field arithmetic. This level was selected from a known table.
+The squarefree comparison revision starts at `f1b8cc807`. Section 3.5 identifies the tame data on Artinian rings. Section 6.7 proves the integral comparison at 7223, including the case of a nonzero kernel cube. The lower bound and cube survival follow from the signs and a relative norm. The full presentation and low-weight transfer still use modular symbols. The prime-level test in §5.2 instead obtains length ten at 10487 from field arithmetic. This level was selected from a known table.
 
 At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
 
@@ -27,7 +27,7 @@ At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and t
 | §7 | Separate changes of level and integral control from the reconstruction proof. |
 | Appendices A–G | Field certificate, modular symbols, 231519, slice and tensor tests, sign extensions, connecting maps and level index. |
 
-The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeated patterns the unit gives \(a=1,\lambda=0\), and the norm cancels the simple-prime correction in \(b\). This removes the second length proof and the enumeration of smaller presentations. The elementary case needs its own proof because \(m<4\). At 26855 only the coordinate calculation and ramified derivative need separate arguments. The symbol replay at 17831 tests the method on another system. No modular verification at 354871 is claimed.
+The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeated patterns the unit gives \(a=1,\lambda=0\), and the norm cancels the simple-prime correction in \(b\). This removes the second length proof and the enumeration of smaller presentations. The elementary case needs its own proof because \(m<4\). At 26855 only the coordinate calculation and ramified derivative need separate arguments. The symbol replay at 17831 tests the method on another system. A separate symbol calculation now verifies the two Hilbert functions at 354871. The marked kernel ranks still use the written proof.
 
 **Three expert checks**
 
@@ -39,7 +39,34 @@ This is an internal editorial review. A blind PDF reading and external verificat
 
 The revision from commit c78092448 adds three checks on the scope of the method. Proposition 5.3 detects the cubic class characters obtained by minimal complex lifts. At 3431 it forces a nonzero mixed product, while the stored example at 13823 goes beyond those lifts. The end of §6.7 compares refinements of a fixed Hilbert packet with the doubled weight-two image. Theorem 7.8 treats primes added once. The raises of 431 agree on the old mod-2 trace but differ on a named square. Review the projective decomposition group at a ramified cubic prime, the fixed-packet restriction in the Hilbert calculation, and the rank argument with old forms in §7.7. These additions have internal checks only.
 
-The revision from 2d5b15382 replaces the three residue patterns above 431 by Theorem 7.9 for cubic fields of discriminant \(-p\) with the stated splitting, unit and odd-class-number hypotheses. A trace-form identity gives fixed ray conditions, so the same proof counts the outcomes for a varying prime. The proportions for lengths 16, 20 and at least 24 are one half, one quarter and one quarter. One ordered product calculation serves both higher steps. The norm test gives opposite answers at 15947 and 17677. At the latter the field bound is 28 and the measured length is 36.
+The revision from 2d5b15382 replaces the three residue patterns above 431 by Theorem 7.9 for cubic fields of discriminant \(-p\) with the stated splitting, unit and odd-class-number hypotheses. A trace-form identity gives fixed ray conditions, so the same proof counts the outcomes for a varying prime. The proportions for lengths 16, 20 and at least 24 are one half, one quarter and one quarter. One ordered product calculation serves both higher steps. The norm test gives opposite answers at 15947 and 17677. At the latter the cubic test gives 28 as a lower bound and the quartic test raises it to 32. The measured length is 36.
+
+Starting from 736437a85, the stopping rule in Theorem 7.9
+identifies the exact length with the first nonzero normalised
+lower Frobenius coefficient. The field search terminates, but
+constructing its full tower can be costly. The
+[prediction at 97079](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prediction-at-97079)
+was committed at 809c50f47 before computing the block.
+Two norms predicted length 28. Symbols give 28 with pure
+depth five. At 17677 the last two readings are inferred from
+symbols. The prime-level examples 10567 and 10799 reach depths
+six and seven with zero correction.
+
+For review, check the lift uniqueness and shear in §7.8, the
+two inertia evaluations in the fourth test, and the use of
+the Fricke quotient and relative norm before symbols in §6.7.
+The checks are internal. No general density inside the last
+quarter is asserted.
+
+Theorem 5.2 now eliminates the correction at every depth.
+Three conjugate inertia involutions generate the image of the
+residual kernel modulo the sign. Multiplying by inertia switches
+word parity while preserving the trace of Frobenius. The even
+and odd trace spaces intersect only in the top power, so the
+unmarked prime-level algebra is determined by length. Check the
+descent of unramified characters in the normal closure and the
+last power in this intersection. The measured cases 10567 and
+10799 give separate tests of the conclusion.
 
 The [six recorded predictions and symbol tests](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#separate-symbol-checks) include a nonprincipal prime at 1999. All six matched. The next review should check the local terms of the trace form, cancellation on the filtered sign module, and the use of the Frobenius square to remove the unit ambiguity in the norm test. The internal review covered the written argument, both sets of field and symbol scripts, and the rebuilt PDF. A separate blind reading remains outstanding.
 
@@ -111,6 +138,9 @@ cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
 python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
+python3 replay/check_raised_depth.py
+sage -python replay/check_deep_symbols.py
+sage -python replay/check_354871_symbols.py
 python3 replay/check_squarefree_431.py
 python3 replay/check_431_raises_field.py
 sage -python replay/check_431_raises_symbols.py

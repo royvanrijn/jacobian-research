@@ -57,12 +57,15 @@ Local equations bound the length from above. Sign freeness and
 descent to weight two force equality. At level \(354871\), two
 characters of one extension yield blocks of length sixteen with
 five and four independent quadratic products, respectively, even
-over \(\overline{\F}_2\). The calculation at this level uses field
-data. A separate modular-symbol calculation tests the method at
-\(17831\). For a family of cubic systems we also vary a prime
+over \(\overline{\F}_2\). Modular symbols check both dimensions.
+At negative prime discriminant in the split cubic case with
+odd cubic class number, length determines the algebra.
+For a family of cubic systems we also vary a prime
 added once to the level. With the old trace fixed and nonzero
 in the radical, a ray class calculation gives relative densities
 \(1/2,1/4,1/4\) for lengths \(16,20,\ge24\).
+The first nonzero lower entry of a normalised Frobenius
+determines the exact length in the last range.
 \end{abstract}
 
 \section{One extension, two multiplication laws}\label{sec:intro}
@@ -325,24 +328,23 @@ The obstruction is supported on the doubled supersingular divisor.
 Fricke symmetry makes it vanish (Theorem~\ref{th:frickecancel}).
 
 \paragraph{What can be checked by a second method?}
-At \(354871\) we certify field inputs (Appendix~\ref{app:certificate}).
-The separate symbol test at \(17831\) isolates the order-seven
-system without assuming its length. It recovers dimension \(16\)
-over \(\F_8\) and separates \(Y^5,Y^3B\), where
-\(Y=T_{17}/\bar T_{17}+1\), \(B=U_{1621}+1+Y^2\)
-(Proposition~\ref{prop:pencil}). At \(59471\) we predicted
-two independent cubic products before computing the Hecke
-action (Appendix~\ref{sec:59471}).
+At \(354871\) modular symbols check both quadratic dimensions
+independently of the field calculation (Section~\ref{sec:orbits}).
+At \(17831\) they recover length \(16\) over \(\F_8\) and
+separate \(Y^5,Y^3B\) (Proposition~\ref{prop:pencil}).
+At \(59471\) we predicted two independent cubics before
+computing the Hecke action (Appendix~\ref{sec:59471}).
 
 Now fix the system and vary the level. Above \(431\), take
 primes \(q\) inert in \(\Q(\sqrt{-431})\) with the same nonzero
 old trace and \((3/q)=1\). On half of these raises
 \((T_3+1)^2=0\). On the other half it survives modulo the
-radical cube. Theorem~\ref{th:raised431} counts these outcomes
-by ray classes for a family of prime-level systems.
+radical cube. Theorem~\ref{th:raised431} gives the densities
+and an exact stopping test. At \(97079\) two norms predict
+length \(28\) before the symbol calculation.
 
-The refined integral comparison of Section~\ref{sec:deform}
-holds even at \(7223\) with \(J^3\ne0\), using symbols
+At \(7223\) arithmetic forces \(J^3\ne0\) and symbols supply
+the presentation for the integral comparison
 (Section~\ref{sec:7223}). The \(A_5\) application in
 Section~\ref{sec:twists} uses a characteristic-zero point
 quotient. The patching and derived comparisons remain open.
@@ -366,8 +368,9 @@ Corollaries~\ref{th:position} and~\ref{prop:elim} give cubic
 presentations over \(\F_2\).
 \item \emph{What survives at prime level?} For negative prime
 discriminant and odd cubic class number, Theorem~\ref{th:primenormal}
-gives a normal form for \(C\) and a single extra socle direction
-in \(A\). Pattern \(557\) forces length six. Norms certify
+shows that length determines the unmarked algebra by comparing
+even and odd words in inertia. Pattern \(557\) forces length six.
+Norms certify
 length eight at \(5791,59471\) and ten at \(10487\).
 \item \emph{When do different characters give the same algebra?}
 Characters of orders three and five at \(12599\) and \(6527\)
@@ -3944,6 +3947,34 @@ This proves the distinction of Section~\ref{sec:intro} without
 computing either Hecke space.
 \end{proof}
 
+\paragraph{An independent calculation of the quadratic dimensions.}
+We can check the last column directly, without the unit
+calculation or a dimension assumption. In
+\texttt{check\_354871\_symbols.py} the relative Manin space
+has binary dimension \(64525\). Both elliptic stabilisers are
+excluded at \(11\). Cut successively by the primary spaces for
+\(T_2+1,T_3\) and the product of the two displayed quartics
+at \(T_7\). The dimensions are \(1369,265,256\).
+Here \(3\) is inert in the quadratic field and \(2\) has
+trivial residual Frobenius. The last cut removes the boundary.
+Each quartic leaves dimension \(128\).
+
+On either space \(T_7^{256}\) generates the residue field
+inside the operator algebra. Subtract the corresponding
+field values from the operators at \(2,3,5,7,11,13\).
+The shifted products with field scalars span binary dimension
+\(64\), attaining half the homology dimension. Indeed the
+primary summand lifts integrally by idempotent lifting and
+in characteristic zero the two conjugate copies give this
+upper bound by coefficient duality. Thus the local image is
+the full reduction, as in Appendix~\ref{sec:59471}.
+Spanning successive radical powers gives, in table order,
+\[
+            (1,4,5,3,2,1),\qquad (1,4,4,3,3,1)
+\]
+over \(\F_{16}\). This checks the unmarked distinction.
+It does not compute the action on the marked kernel.
+
 \subsection{Four blocks from the same calculation}\label{sec:examples}
 
 Changing the character can alter the algebra at a fixed level.
@@ -4367,11 +4398,11 @@ Put \(u=1+U_N\). Choose any \(x\) completing \(u\) to a basis
 of \(\mathfrak n/\mathfrak n^2\). For
 \(r=\dim C/uC\ge2\) there is a presentation
 \[
- C=\F_2[u,x]/(u^2,ux^{r-1},x^r-u f(x)),\qquad
+ C=\F_2[u,x]/(u^2,ux^{r-1},x^r),\qquad
  A=C\oplus\F_2 z,\qquad z\m_A=0 ,
 \]
-where \(f\in x\F_2[x]\) has degree less than \(r-1\) or is zero,
-and \(z=T_2-1\bmod C\). In particular
+where \(z\) lifts \(T_2-1\bmod C\). Thus length determines
+the unmarked algebra in this family, with
 \[
                 \dim A=2r,\qquad t(A)=3 .
 \]
@@ -4382,8 +4413,7 @@ Let \(\eta\) be a fundamental unit of norm \(-1\). Then
  r&2&3&\ge4
 \end{array}
 \]
-In the first two columns \(f=0\). In the third we have
-\(r=4,\ f=0\) under the following sufficient condition.
+In the third column \(r=4\) under the following sufficient condition.
 There is a unit \(w\) in \(K(\sqrt{D\eta})\) of relative
 norm \(-\eta\) such that at the embedding \(\eta\equiv7\bmod8\)
 the number
@@ -4394,10 +4424,7 @@ has even valuation and odd part \(3\) or \(5\bmod8\).
 For \(N=2351,5791,59471\) take \(x=T_3-\bar T_3\).
 Then \(r=3,4,4\) respectively. At \(10487\) the fourth
 reading below gives \(r=5\). For either repeated pattern
-\[
- f=0\quad\Longleftrightarrow\quad u\,\Tr F=0 .
-\]
-In particular \(f=0\) for all \(r\le5\).
+we also have \(u\,\Tr F=0\).
 \end{theorem}
 
 \begin{proof}
@@ -4426,9 +4453,12 @@ Writing \(s_0=\dim uC\), Theorem~\ref{th:frickequot} gives
 \[
                r+s_0+1=2+2s_0,\qquad s_0=r-1 .
 \]
-Thus \(x^r=uf(x)\) with the indicated degree bound. A nonzero
+Thus \(x^r=uf(x)\) for a possible correction \(f\) of
+degree less than \(r-1\) or zero. A nonzero
 constant term would put \(u\) in \(\mathfrak n^2\). The resulting
 presentation spans at most \(r+(r-1)\) words, giving equality.
+The main issue is to exclude the correction. We will compare
+traces of even and odd words in three inertia involutions.
 
 The distinct pattern gives \(r=2\) by Theorem~\ref{th:elementary}.
 For the repeated patterns we first prove that the adjusted Frobenius
@@ -4586,13 +4616,92 @@ Here \(s\) differs from \(\Tr F\) by a unit factor since
 \(\Tr(FH)=0\), and \(\operatorname{Ann}_C(u)=(u,x^{r-1})\).
 The condition is independent of the complement since
 \((xP(x)+uQ(x))^r=x^r P(x)^r\) for \(P(0)=1\).
-Modulo \(u\) we have \(ds=(1+d)^2\) by the determinant.
-In particular for \(117\) the linear coefficient of \(M\)
-vanishes, so \(s\in (x^4)\) modulo \(u\) and \(f=0\)
-whenever \(r\le5\). For either repeated pattern, if the
-first nonscalar coefficient of \(M\) has a nonzero lower
-entry, the shear leaves this leading lower entry unchanged.
-Its degree is therefore \(r-1\).
+For either repeated pattern, if the first nonscalar
+coefficient of \(M\) has a nonzero lower entry, the shear
+leaves this leading lower entry unchanged. Its degree
+is therefore \(r-1\).
+
+\paragraph{Three inertia involutions eliminate the correction.}
+We show that \(s\) vanishes modulo \((u,x^{r-1})\) for
+both repeated patterns. Work in \(C/uC=\F_2[x]/x^r\),
+where the scalar twist is trivial. Let \(\Omega\) be the
+normal closure of \(K\). The image \(G\) of \(G_\Omega\)
+is a finite \(2\)-group, being trivial modulo \(x\).
+We first explain why three conjugates of \(R(\tau)\) generate it.
+
+Every binary character of \(G\) is a square class of \(\Omega\)
+with even valuations at all finite places. At the level prime
+the residual and lifted tame inertia both have order two, so
+restriction to \(\Omega\) kills inertia. At \(2\) use complete
+splitting and the unit argument above at each conjugate place.
+The remaining primes are unramified.
+
+In this situation \(\Omega\) has odd class number. Otherwise
+the involution over \(K\) fixes a nonzero unramified quadratic
+character, since it acts on a nonzero binary space. Its field
+is Galois of degree four over \(K\). At the simple prime above
+\(N\) inertia has order two and maps onto
+\(\operatorname{Gal}(\Omega/K)\), excluding the cyclic group
+of order four. A second quadratic subfield over \(K\) is
+therefore unramified at finite places except possibly there.
+Multiply its defining class by \(D\) if necessary to remove
+this last ramification. Indeed \(\Omega=K(\sqrt D)\) ramifies
+at that simple prime and at no other finite prime of \(K\).
+The resulting class is a unit modulo squares by odd class
+number of \(K\). None of \(-1,\eta,-\eta\) is everywhere
+unramified at \(2\), since each has some residue \(3\bmod4\).
+This is a contradiction.
+
+Thus every character of \(G\) comes from a unit, giving
+at most three independent characters by signature \((0,3)\).
+Choose a matrix \(V\) in the global image of order three
+lifting a residual three-cycle, by powering a lift. Put
+\[
+       D_i=V^i H' V^{-i},\qquad S_i=I+D_i\quad (i=0,1,2).
+\]
+The three involutions belong to \(G\). Their linear
+coefficients are the three independent nilpotents \(n_i\)
+in some order. Hence the entries of the first coefficient
+give three independent additive characters on them. They
+generate \(G\), since a proper subgroup of a finite \(2\)-group
+is contained in an index-two subgroup.
+
+Put \(y=\Tr(H'V)\). Its linear term is \(x\), since the
+three-cycle moves the line of \(E\). For \(i\ne k\),
+\[
+ \Tr(D_i D_k)=y^2,\qquad \Tr(D_0D_1D_2)=y^3 .
+\]
+Indeed \(V^{-1}=I+V\) and \(\Tr H'=0\). The determinant
+of \(H'\) is zero, so \(H'V H'=yH'\) by Cayley--Hamilton
+on \(H'V\). The triple trace is \(\Tr((H'V)^3)\), with
+the same value in reverse order using \(V^{-1}\).
+
+It follows that every word in the \(S_i\) has trace in
+\[
+ \begin{cases}
+  \F_2[y^2] &\text{for even length},\\
+  (y^2+y^3)\F_2[y^2] &\text{for odd length}.
+ \end{cases}
+\]
+For words with no repeated letter expand directly. Otherwise
+cyclically write the word as \(S_i B S_i C_1\) and use
+\[
+ \Tr(S_i B S_i C_1)=
+ \Tr(S_i B)\Tr(S_i C_1)+\Tr(B^{-1} C_1).
+\]
+This follows from the determinant-one trace identity and
+\(S_i^2=I\). It proves the assertion by induction since
+reversing a word gives its inverse and the product of two
+odd trace spaces lies in the even space.
+
+Now \(M\in G\) since the residual dyadic action is trivial.
+The ordered identity gives \(\Tr(H'M)=0\), so \(M\) and
+\(S_0M\) have the same trace. They have word expressions
+of opposite parity. In the truncated ring the two displayed
+spaces intersect only in \((y^{r-1})\). Indeed if
+\((1+y)P(y^2)\) has no odd terms, then \(yP(y^2)=0\).
+Thus \(s\in(x^{r-1})\) modulo \(u\), proving \(f=0\).
+This leaves only \(r\) to determine the unmarked algebra.
 
 \paragraph{Two norm equations.}
 Now work modulo \(u\). For \(g\in G_K\) the residual matrix
@@ -4828,6 +4937,28 @@ Now \(Z_4(\sigma)=1\) gives \(r=5\), and the trace test gives
 vanishes, with no modular-form input at this level.
 \end{proof}
 
+\paragraph{Beyond the fourth reading.}
+The script \texttt{check\_deep\_symbols.py} checks two further
+prime levels with class number one and unit pattern \(7,1,1\).
+Here the input for the depth is modular symbols.
+\[
+\begin{array}{r|l|c|c|c|c}
+ N&\text{polynomial}&\dim A&r&\operatorname{rank}(T_2+1)^2&u\,\Tr F\\\hline
+ 10567&x^3-x^2-14x-40&12&6&0&0\\
+ 10799&x^3-x-40&14&7&4&0
+\end{array}
+\]
+Ranks are on full local homology. We cut by the residual
+operators at \(2,3,5,7,11,13\), starting with an inert cubic
+prime. At \(10567\) two fixed triangles each kill their edge
+since three is a unit. The shifts and Fricke attain half the
+homology dimension as in Appendix~\ref{sec:59471}.
+We test \(u(T_2+1)^2\) since \(T_2\Tr F=(T_2+1)^2\).
+The measured depths force both lower readings to vanish.
+The final column checks the trace argument independently.
+Section~\ref{sec:raised431} gives a terminating search for the
+depth. Which short norm test will predict it in this range?
+
 The last nonzero power of the unit parameter modulo \(u\)
 has degree \(r-1\). The first failed extension of this
 parameter from length \(r\) to \(r+1\) is in degree \(r\).
@@ -4835,7 +4966,7 @@ This concerns the Hecke quotient. We have not identified
 the sequence of all refined Galois lifts with it.
 
 The two equal Jordan blocks in the examples are on
-plus symbols. In the regular algebra when \(f=0\) the sizes are
+plus symbols. In the regular algebra the sizes are
 \(r,r-1,1\). Raising the level as in
 Proposition~\ref{prop:scalarcontrol} gives the free sign
 \(W_N^0\delta_q\), whose shift still squares to zero. The scalar
@@ -6448,10 +6579,11 @@ so \(T_2J_C\not\subset J_C\).
 \subsection{Integral comparison with a surviving kernel cube}\label{sec:7223}
 
 At \(7223=31\cdot233\) the tame markings are still forced.
-We give a comparison using a small Hecke calculation as
-input. The calculation supplies the lower bound and detects
-where the quadratic equations cease to suffice. The upper
-bound on deformations requires more. We recover the leading
+We first force a length of at least 24 and a nonzero cube
+using sign quotients and one relative norm. A separate
+Hecke calculation supplies the presentation and low weights
+used in the deformation comparison. For the upper bound we
+recover the leading
 off-diagonal coefficient of an adjusted Frobenius from an
 integral sign quotient. This goes beyond the range of
 Corollary~\ref{th:position} since \(|c|=2\).
@@ -6482,7 +6614,7 @@ The lengths are 20 and 24. We have
 \end{theorem}
 
 \begin{proof}
-\emph{The Hecke input.}
+\emph{The field input.}
 The field calculation in Section~\ref{sec:limits} gives class
 number one, unit residues \(7,5,5\) in the order used here,
 and nonsquare ramified residues at both level primes.
@@ -6494,6 +6626,185 @@ quadratic class group of order 84, genus theory and the fact
 that neither ramified ideal is principal (use the principal
 norm form).
 
+\emph{The lower bound without symbols.}
+We first prove \(\dim A\ge24\) and \((q+v)^3\ne0\)
+using the field, the sign theorems and a norm.
+Use the genus grading for \(233\). Write \(B\subset D_0\)
+for the invariant parts of \(C\subset A\). Adjoining \(Y\)
+doubles both, with \(Y^2=q\), since \(1+Y\) is a homogeneous
+unit of nontrivial degree.
+The rows on \(-1,\eta,233\) of \(u,v\) are
+\((1,1,0),(0,1,0)\), and \(Y\) reads one on 233.
+Hence \(B\) is generated by \(u,v,q\), with radical
+\(\mathfrak b\). Put \(a_0=u+v,\ b_0=q+v\). The trace
+kernel in \(B\) is \(J_0=(a_0,b_0)\), since this leaves
+exactly the class quotient with basis \(1,q\).
+
+Take the matrices \(H,F_*=F(I+H)\) as below with entries
+of genus degree zero, using the matrix units of
+\hyperref[pr:products]{Stage IV of Theorem~\ref{th:oddorder}}. In coordinates with the exceptional
+line first, put
+\[
+ H=\begin{pmatrix}h&j\\k&h\end{pmatrix},\qquad
+ F_*=\begin{pmatrix}a&g\\l&d\end{pmatrix}.
+\]
+The tangent readings and class images give, modulo \(\mathfrak b^2\),
+\[
+ H=a_0 I+b_0 e_{12},\qquad F_*=(1+u)I.
+\]
+Indeed the linear level terms are computed below, and the
+coefficient of \(q\) follows on setting \(u=v=q\) in
+the class quotient. Thus \(h,j\) generate \(J_0\), since
+\(\mathfrak b^2\subset\mathfrak b J_0\) by \(q^2=b_0^2\).
+The ordered equation gives \(tJ_0\subset\mathfrak b J_0\).
+The doubled class quotient and the ordinary polynomial
+now give \(D_0/B=\langle t,qt\rangle\) as vector spaces,
+free for either sign since both act by \(q\) there.
+
+Each sign acts freely on \(D_0\) by Theorem~\ref{th:free}
+and the direct sum decomposition, hence also on \(B\)
+by splitting off the free quotient. Put \(s=\dim B/vB\).
+Then \(D_0/vD_0\) has length \(s+1\) and type at least three.
+Indeed the socle of \(A\) is \(Y\soc D_0\), and multiplication
+by \(v\) identifies the quotient by \(v\) with its annihilator.
+Also \(\dim A=4(s+1)\).
+
+The natural map \(B/vB\to D_0/vD_0\) is injective by
+the splitting and has codimension one. In particular
+the socle of \(B/vB\) has dimension at least two by
+intersecting with the larger ring's socle.
+
+We exclude \(s\le4\). For \(s\le3\) the type bound forces
+length four with square-zero radical. In the torsion-free
+\(233\)-sign quotient used below, the integral identity
+\(2(d+\alpha^{-1})=(a-d)h+lj+gk\) is then impossible.
+Each product has one factor zero modulo two by the displayed
+matrices, and the other reduces into \((u,Y)\).
+Dividing by two would make \(\alpha\) constant modulo
+\((2,u,Y)\), contrary to the doubled class quotient.
+
+For \(s=4\), the length-five sign quotient has a one-dimensional
+radical square and multiplication on the cotangent space has
+rank one. Indeed there are at most three generators. With two,
+type three would force the entire radical square into the socle
+and a linear socle element as well, leaving only one possible
+product to span a two-dimensional square. With three, the square
+is a line killed by the radical and at least two linear
+directions annihilate the radical.
+Since \(t^2=0\) there by the determinant and ordinary equation
+(the radical cube vanishes),
+and \(u^2=0\), only \(q^2\) can be nonzero. Thus \(B\) has
+basis \(1,u,q,q^2\) and their \(v\)-multiples. In \(B\)
+we have
+\[
+                 uq=vq+\alpha_0 uv+\beta_0 vq^2 .
+\]
+Indeed \(uq\in vB\), with no linear term in \(v\).
+The coefficient of \(vq\) is one since otherwise
+\(uB\) would have dimension less than four.
+
+The Fricke shift has the same image and kernel as \(a_0\).
+By Theorem~\ref{th:frickequot}, \(a_0D_0\) has dimension three
+and on \(\ker a_0/a_0D_0\) multiplication by \(v\) has rank
+two. For the latter use the two regular class copies upstairs,
+on each of which \(v\) is the involution shift of rank two,
+and halve the rank by the genus decomposition.
+Here \(1+W_{7223}=(1+v)a_0\) and \(W_{233}\) translates
+by the ramified ideal.
+But \(a_0 B\) is spanned by \(a_0,uv,\beta_0 vq^2\).
+If \(\beta_0=1\), replace \(t\) by \(t'\in t+B\) killed by
+\(a_0\). On the kernel in \(B\), spanned by
+\(a_0,uv,q^2,vq,vq^2\), multiplication by \(v\) lands in
+the image. Only the pair \(t',vt'\) can contribute, giving
+rank at most one. If \(\beta_0=0\), the additional image
+line comes from \(a_0t\in\mathfrak b^2\) modulo \(a_0B\).
+It is killed modulo \(a_0B\) by \(q,v\), so is represented
+by \(vq^2\). Indeed in the basis above the \(q^2,vq\)
+coefficients vanish successively by multiplying by \(v,q\).
+No kernel element has a nonzero \(t\) coefficient modulo
+\(B+\langle vt\rangle\). Multiplying by \(v\) therefore
+leaves at most the class of \(vq\), again impossible.
+This proves \(s\ge5\).
+
+\emph{Forcing the named cube.}
+Suppose \(b_0^3=0\), so \(q^3=vq^2\). Then \(B/vB\)
+is a quotient of \(\F_2[u,q]/(u^2,q^3)\).
+Length six is impossible since that ring has type one and
+adjoining the one extra vector in \(D_0/vD_0\) gives socle
+dimension at most two. Thus \(s=5\), and the quotient kills
+precisely its socle \(uq^2\). In \(B\) a basis is
+\(1,u,q,uq,q^2\) and their \(v\)-multiples.
+In particular \(uvq^2=0\) and
+\(uq^2\in\langle uvq,vq^2\rangle\). To see the latter,
+write \(uq^2\in vB\) and multiply by \(u,q\) in turn.
+Consequently \(\mathfrak b^4=0\), the four quadratic
+monomials \(uq,vq,uv,q^2\) are independent modulo
+\(\mathfrak b^3\), and \(uvq,vq^2\) are independent.
+
+We compute the coefficient of \(qb_0\) in \(l\) modulo
+\(J_0^2\). In that quotient \(a_0,b_0\) freely generate
+the kernel over \(\F_2[q]/q^2\) by the displayed basis.
+Set \(a_0=0,\ b_0=\delta,\ \delta^2=0\). Upstairs this is
+the square-zero extension of \(\F_2[Y]/Y^4\), with
+\(u=v=q+\delta\). The section exists since \(Y^4=b_0^2\).
+The restriction argument of Theorem~\ref{th:norm} applies
+directly. Here are the inputs and the reading in these coordinates.
+
+On \(G_{\Q(\sqrt{233})}\) the induced representation is a
+scalar twist of the residual one since the even class powers
+have order at most two. Write the cocycle of the extension
+in degrees \(\delta,q\delta\). Conjugation by the other
+coset adds the projection of the first coefficient off the
+scalar line to the second, since the ratio of the two inducing
+characters gains the factor \(1+q\) in the adjoint action.
+As in that proof, Shapiro identifies the projected second
+coefficient with a square class over \(K(\sqrt{233})\)
+of relative norm \(-\eta\) modulo squares. Indeed the first
+coefficient reads the unit on upper inertia, and projection
+adds the norm to the cubic square class. The ambiguity \(233\)
+in descending the relative norm has nonsquare rational norm.
+The same inertia argument gives even valuations except possibly
+above the simple place at 31. Its two parities agree and
+multiplication by 31 removes them. Two such choices differ
+modulo squares by a class from \(K\), by the norm-one
+argument there. The ramified quadratic branch at 233 removes local
+ramification there, so its valuations are even away from the simple
+level places, so it is generated by rational classes and
+\(\eta\). All give equal readings against \(-2\) on the
+two nonexceptional dyadic embeddings.
+
+For \(y^3-y^2-2y-32=0\), use
+\[
+ \begin{aligned}
+ \eta&=-454909y^2+3111411y-5262795,\\
+ w&=\frac{479y^2+1719y-13316}{2}
+   +\frac{-8077y^2-20833y+193758}{466}\sqrt{233}.
+ \end{aligned}
+\]
+Its integral trace and norm \(-\eta\) make it a unit.
+At the two places with \(\eta=5\bmod8\) its components
+are respectively \(1,3\) and \(7,5\bmod8\).
+The lower entry is the sum of these two coordinates.
+Their \(-2\) bits differ, so the \(q\delta\) coefficient
+of \(l\) is one. The scalar factor \(1+q\) does not change
+this since the first lower coefficient vanishes.
+
+Thus \(l=qb_0+A a_0b_0+B' b_0^2+C'qa_0\bmod\mathfrak b^3\).
+In fact \(C'=0\). Apply the scalar map of
+Theorem~\ref{th:frickecancel}, which is available by
+\(tJ_0\subset J_0\). On the scalar twist the adjusted
+Frobenius remains scalar, \(a_0\) reads \((1+q)\delta\),
+\(b_0\) reads zero, and \(q\) is unchanged.
+The ordered equations below give \(jl=hl=0\) since
+\(g,k,l\in\mathfrak b^2\), \(a+d\in\mathfrak b^3\),
+and \((T+a)J_0\subset\mathfrak b^3\) with \(T=1+t\).
+Using \(a_0^2=b_0^3=0\), these two identities give
+\[
+              vq^2=A a_0q^2,\qquad uvq=(1+B')a_0q^2 .
+\]
+This contradicts independence. Hence \((q+v)^3\ne0\).
+
+\emph{The symbol check and the full presentation.}
 We give details of the separate symbol computation
 \texttt{check\_7223\_symbols.py}. Use the integral Manin
 presentation as in Appendix~\ref{sec:59471}, now on
@@ -7894,7 +8205,14 @@ without changing the proportions.
 
 In the last row one relative norm test, given below, decides
 between length \(24\) and length at least \(28\).
-At lengths \(16,20,24\) the integral Hecke order represents
+For either equal pair there is a terminating field test.
+Let \(j\) be the first precision at which the normalised
+lower Frobenius entry in the search below is nonzero.
+Then
+\[
+                        \dim A=4(j+2).
+\]
+For every eligible \(q\) the integral Hecke order represents
 the refined problem of Section~\ref{sec:deform} with the
 unramified mark \(U_q\) and ordered identities of
 Theorem~\ref{th:once} at \(q\). In particular we keep finite
@@ -8200,47 +8518,166 @@ cube. Modulo \(uA+I^3\) that cube lies in the span of
 and the determinant equation. The old quotient detects
 \(v^3=vs\) there, and \(vc^2\) is independent of \(c^2\).
 
-\emph{The stopping test.}
-We give one calculation for \(j=3,4\). Assume \(w,vw\)
-belong to \(L_j\), allowing new coefficients \(\alpha,\beta\).
-Use \(j=4\) only when the pure quadratic coefficient of \(M\)
-is scalar. By pure coefficients we mean those obtained by
-setting \(u=s=0\) in the trace ring. They are defined through
-degree \(j-1\). Indeed in \(A/uA\) one has \(sI\subset I^j\)
-for \(j=3\), and we will check this for \(j=4\) before its
-use. Killing \(s\) therefore loses only \(s,vs\) through
-these degrees, by the old quotient. Since \(R\) is over the
-ring generated by \(u,s,c\), its remaining coefficients are
-binary in \(\F_2[c]/c^j\).
-
-Write \(V\) for the pure coefficient of \(c^{j-1}\) in \(M\).
-For \(j=4\) absorb the scalar quadratic term \(a_2 c^2\)
-into \(T\), writing \(T'=T+a_2 c^2\). For \(j=3\) take
-\(T'=T\). In both cases \(cT'\in uI+I^j\) on entry to the
-step. Modulo \(uI^2+I^{j+1}\) the ordered product is
+\emph{The stopping test in every degree.}
+We now determine the length without assuming a bound on the
+order of the first nonscalar coefficient. Choose coordinates
+\(E_i=e_{12}=E,\ E_1=e_{21}\), and use the two rings
 \[
- us(E_1+E_3)+uT'\mathbf1+\nu ucN+
- s^2E_1E_3+sT'E_1+cT'N+c^j NV=0 .
+             D_0=A/uI^2,\qquad B_0=S/uS
 \]
-Indeed \(sI^2\subset uI^2\) by the description of \(I^2\).
-Thus nonlinear terms involving \(s,u\) disappear. The pure
-nonlinear terms of \(H\) multiply \(s,u,T'\) or \(c^{j-1}\)
-and disappear too. The coefficient of \(s\) in \(M-\mathbf1\)
-is \((1+\nu)E_1+E_3\) and that of \(u\) is \(\nu\mathbf1\),
-giving the displayed \(us\)-term. On the image of \(I^2\)
-in this quotient \(v^2=0\).
+(the second may also be taken with \(S=A\)). In both,
+\(sI^2=0\) since \(sc=0\) and \(I^2=uI+(c^2)\).
+All entries of \(H,M\) are polynomials in \(u,s,c\).
+Choose such expressions upstairs, and denote their pure
+parts, obtained by setting \(u=s=0\) in the expressions,
+by \(H_c,M_c\). We will show exactly how many coefficients
+are intrinsic.
 
-If \(V_{21}=1\) in coordinates \(E_i=e_{12}, E_1=e_{21}\),
-reduce modulo \(u\) and then modulo \(v\) on the \(j\)-th
-layer. The last four columns form a basis, by the same
-two image lines as before. Thus \(I^j=0\) modulo \(u\)
-by Nakayama. The length is exactly \(2(2+6+2(j-2))\).
-If \(V\) is upper triangular and traceless, \(NV\) is a
-multiple of \(N\) over \(\Lambda\) since \(NE_i=\epsilon vN\).
-The functional used above puts a pair \(w,vw\) in \(L_{j+1}\).
-Also \(s^2,sT'\in uI+I^{j+1}\), and for scalar \(V=a_j\mathbf1\)
-we get \(c(T'+a_j c^{j-1})\in uI+I^{j+1}\).
-This justifies the induction for a scalar quadratic term.
+As in Section~\ref{sec:normal} use the lower shear with
+entry \((H_c)_{11}/(H_c)_{12}\), dividing in the power
+series ring before evaluation. The numerator has order at
+least two and the denominator, reusing \(w\), is \(w=c+O(c^2)\).
+Take the pure inertia expression traceless. After the shear
+write the two pure parts as
+\[
+ H_c=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
+ M_c=\begin{pmatrix}d&b_0\\ \ell&d+m_0\end{pmatrix},
+ \qquad m_0=\Tr M_c .
+\]
+In either ring \(w\kappa=0\). Indeed in squaring \(H\)
+the discarded first-order terms are \(u\mathbf1+sE_1\).
+Their square and their cross terms with \(H_c\) vanish,
+and every other discarded term belongs to \(uI+(s^2)\),
+annihilated by \(I\). Thus \(c\kappa=0\) and \(\kappa T=0\).
+For the latter use \(\kappa\in(c^2)\) and
+\(cT\in uI+I^3\), with \(I^3=(c^3)\) in both rings by
+multiplication and Nakayama.
+
+Put \(z=\epsilon v c/w\), using the unit \(w/c\).
+On \(I^2\) one has \(z^2=0\). In the ordered product the
+terms outside the pure part and the mark are exactly
+\[
+ us(E_1+E_3)+uT\mathbf1+\nu ucN+
+ s^2E_1E_3+sT E_1 .
+\]
+Indeed the linear \(s,u\) terms of \(M\) are
+\(s((1+\nu)E_1+E_3)+\nu u\mathbf1\).
+The shear changes their products only by terms in
+\(sI^2+uI^2\). The other part of the product is
+\[
+ w(E+z\mathbf1)\big(M_c+(1+T+\lambda c)\mathbf1\big).
+\]
+The functional \(X\mapsto X_{11}+z X_{12}\) ignores the
+second row and kills \(E+z\mathbf1\). Its value on the
+last display is
+\[
+                   P_*=w\ell+\epsilon vc\,m_0 .
+\]
+The extra trace term is important when \(q\equiv1\bmod4\).
+
+In \(D_0\) this gives \(P_*=u(T+\alpha s+\beta c)\)
+for some coefficients, as before. In particular
+\(vP_*=vw\ell\ne0\), and \(cvP_*=0\). Let
+\(j=1+\operatorname{ord}_c\ell\) in the chosen expressions.
+Thus \(j\) is finite, \(vc^j\ne0\) and \(vc^{j+1}=0\)
+in \(D_0\). Here \(vP_*\ne0\) follows by cancelling \(u\) modulo
+\(uI^2\) and passing to the old quotient exactly as above,
+and \(cvP_*=0\) follows from \(cI\subset I^2\).
+The earlier pairs \(c^a,vc^a\), \(1\le a<j\),
+are jointly independent modulo \(uA\). In any dependence,
+the right side in \(uA\) lies in \(uI\) by the old quotient.
+Take the least exponent \(a\), multiply by \(c^{j-a}\)
+and pass to \(D_0\). If its ordinary coefficient is nonzero
+multiply also by \(v\). In either case we get \(vc^j=0\).
+The old quotient also separates \(1,s,T\) and their
+\(v\)-multiples. Consequently \(\dim A/uA\ge 2j+4\).
+
+In \(B_0\) the first row gives \(P_*=0\) and
+\[
+ w(d+m_0+1+T+\lambda c+z b_0)=0.
+\]
+These two identities kill the second row of the pure product
+as well, by \(z^2 I^2=0\). Hence \(s^2=sT=0\) by independence
+of \(E_1E_3,E_1\). In particular \(\dim sB_0\le2\).
+First take \(S=A\). Killing \(v\) also kills \(s\) and gives
+\(c^j=0\). The remaining ring is spanned by
+\(1,T,c,\ldots,c^{j-1}\), using the first row for \(cT\)
+and the ordinary polynomial for \(T^2\).
+Since \(v^2=0\) modulo \(s\), we have
+\[
+  2j+4\le\dim A/uA\le 2+2\dim A/(u,v)\le 2j+4 .
+\]
+Thus all pure coefficients through degree \(j-1\) exist
+in the trace subring \(\F_2[c]/c^j\) of \(A/(u,v)\).
+Choosing the expressions in \(S\) and mapping them to \(A\)
+gives the same argument. The very same leading term of
+\(\ell\) kills \(c^j\) in \(S/(u,v)\). Therefore
+\[
+                  \dim S\le 2(2j+4)=\dim A
+\]
+by \(u^2=0\) and sign freeness. This proves the upper bound
+at arbitrary depth, including when a nonscalar upper entry
+appears before the lower one.
+
+\emph{A field-only definition of the stopping order.}
+Here is a finite search at each precision \(n\ge2\).
+Over \(k_n=\F_2[c]/c^n\) seek a determinant-one lift of
+the residual system, unramified outside \(2,p,q,\infty\),
+with the following tests.
+\begin{enumerate}
+\item At \(p\) require trace zero on inertia and eigenvalue
+one on the tame coinvariant line. At \(q\) require Frobenius
+\(F_q\) of trace zero and
+\(R(\tau_q)-\mathbf1=c(F_q+\mathbf1)\), with the same
+local lifts as above.
+\item At \(2\) require trace zero on inertia and zero products
+of inertia differences. Over a finite unramified extension
+killing the image of a power of Frobenius, require the additive
+entries of the inertia differences to be characters of unit
+square classes. This condition is unchanged on further
+unramified extension by valuation parity.
+\end{enumerate}
+Use the same shear and stop at the first nonzero lower entry
+of \(R(\sigma_*)\) after shearing. At precision \(n\) the
+shear is determined modulo \(c^{n-1}\), enough since the
+residual Frobenius is scalar. The tests require no ordinary
+mark or Hecke input. For example, starting from the normal
+closure of \(K\), successively adjoin all quadratic extensions
+unramified outside the indicated places, \(n-1\) times.
+Each step is finite by Kummer theory and the unit and ideal
+class groups. Every candidate factors through this tower
+since successive congruence kernels are elementary abelian.
+Local tests can use the decomposition and inertia groups
+of this finite extension and local reciprocity.
+
+To see why the search works, the representation in
+\(A/(u,v)\) provides a candidate for every \(n\le j\).
+The zero products follow by the triangular ordinary identity
+on characteristic-zero lines and reduction. The unit property
+follows from the dyadic inertia argument.
+Any two candidates are strictly conjugate. Induct on \(n\),
+aligning them first modulo \(c^{n-1}\). Their difference in
+the last coefficient is a trace-zero cocycle. Its class at
+the dyadic places is a unit by taking a common unramified
+extension in the test. The trace condition at \(p\) removes
+ramified-branch valuation as in Section~\ref{sec:selmer}.
+At \(q\) the prescribed inertia matrices agree to the last
+coefficient since the Frobenius difference is multiplied by
+\(c\). Thus modulo the discriminant only \(-1,\eta\) remain.
+The level row at \(p\) and trace row at \(q\) vanish on
+the difference and separate these two characters. The
+coboundary can be removed by strict conjugation, proving
+the induction. This uses all matrix coboundaries.
+
+Finally a strict conjugation between two sheared descriptions
+has lower left entry in \((c^{n-1})\), by comparing the
+top left entries of the inertia intertwining identity,
+since \(c\kappa=0\). It therefore changes the lower
+Frobenius entry only by a unit factor modulo \(c^n\). This proves choice
+independence. The search stops precisely at \(n=j\) and
+the length is \(4(j+2)\). The tower gives a termination
+argument. For small orders we can determine the necessary
+entries much more economically.
 
 \emph{The quadratic coefficient.}
 Work first in the pure ring through degree two.
@@ -8295,8 +8732,9 @@ calculation at length \(20\) for two fives.
 For two ones the same calculation at all three conjugates
 of \(\sigma_*\) gives zero, since the linear coefficient
 vanishes. The quadratic coefficient preserves all three lines,
-hence is scalar. The stopping test gives length at least
-\(24\) and permits the step \(j=4\).
+hence is scalar. Thus \(j\ge4\), giving length at least
+\(24\). The shear does not change the cubic coefficient in
+this case.
 
 \emph{The norm test for two ones.}
 Here is a rule using only the field and the generator.
@@ -8372,24 +8810,105 @@ The three forms \(\Tr(E_j\,\cdot)\) sum to trace. Hence
 stopping test, using tracelessness when the entry vanishes.
 
 \emph{Integral comparison.}
-In the three exact cases the same upper bound holds in \(S/uS\).
-For unequal bits this was the quadratic calculation. Otherwise
-each layer after the first has at most the pair \(c^a,vc^a\)
-by that calculation. The map to \(A/uA\) attains every bound
-through degree \(j-1\) at the stopping step \(j\), hence is
-an isomorphism through that degree. The representations correspond
-up to strict conjugacy. Thus the same pure coefficients and
-ordered product kill the next layer in \(S/uS\). Restoring
-\(u\) at most doubles length since \(u^2=0\), meeting the
-lower bound in \(A\). Completeness and torsion freeness of
-the integral Hecke order finish as in Theorem~\ref{th:comparison}.
+For unequal bits \(I^2=uI\) bounds \(S/uS\) by eight
+dimensions, so \(\dim S\le16\). For equal bits the stopping
+argument already proved the matching upper bound in \(S\).
+Completeness and torsion freeness of the integral Hecke
+order finish as in Theorem~\ref{th:comparison}.
 \end{proof}
+
+\paragraph{A fourth coefficient and a prediction.}
+We calculate the next test in the two examples
+\((p,q)=(503,193),(1607,11)\). In both \(\Delta=0\),
+so \(j\ge5\). For the first take
+\[
+ y^3-13y-20=0,\quad \eta=-8y^2+14y+83,\quad x=5y^2-11y-43 .
+\]
+The two nonexceptional component pairs are both \(3,5\),
+the exceptional valuations are \(10,2\), and \(h_0=1,e=0\).
+For the second see the cubic norm calculation below.
+
+In the normal closure \(\Omega\) label the conjugates so
+\(x_1\) is exceptional at the chosen dyadic place and has
+matrix \(e_{12}\). Write \(Z_i\) for the slope coefficients
+in the parameter chosen above with \(Z_2=d\).
+On \(G_\Omega\) the linear entries are
+\(d=\chi_{x_3},\ C=\chi_{x_2}+\chi_{x_3},\
+p_g=(\chi_{x_1}+\chi_{x_3})(g)\).
+Exactly as at \(10487\), interchanging the axes gives
+\((R_2(g))_{12}+d_gp_g=d_g\) for the second matrix
+coefficient. The fourth term of the slope law gives
+\[
+                 \partial Z_4=\chi_{x_3}\smile\chi_{x_2}.
+\]
+Thus solve \(C_4^2-x_3 H_4^2=x_2\) in \(\Omega\).
+Correct the norm cochain by \(\chi_{h_4}\), using
+\(h_4=1\) in the first case and
+\(h_4=(-y_3^2+3y_3+8)/2\) in the second, with \(y_3\)
+the root giving \(x_3\). Call the corrected cochain \(\beta_4\).
+
+Here are the exact inputs checked by
+\texttt{check\_raised\_depth.py}. The closure has odd class
+number and the three conjugate units give a basis modulo
+squares. The norm solution has integral trace, and \(h_4\)
+is integral of absolute norm \(1,4\) respectively.
+At all six dyadic places one cup factor is square and
+the corrected readings have even valuation. At the two
+places with \(x_1\) exceptional the components have residue
+\(3\) in the first example and \(7\) in the second.
+At the prime dividing \(x_1\), the other two \(x_i\)
+are local squares, the corrected component is square and
+the three unit bits are \(0,1,1\).
+
+Indeed \(Z_4+\beta_4\) is a character with even valuations
+away from \(q\). At \(2\) use the unit condition as before,
+at \(p\) the square of tame inertia, and elsewhere integrality
+and the norm. Thus it is spanned by the three units and the
+\(x_i\), which generate the three primes above \(q\).
+On the Frobenius square at the prime dividing \(x_1\)
+all \(x_i\) read zero by their rational product, and \(Z_4\)
+vanishes since \(F_q^2=\mathbf1\). Hence the last two unit
+coefficients agree. The coefficient of \(x_1\) is zero
+by inertia there. To see this, the inertia difference begins
+with \(ce_{12}\), with diagonal of order at least two and
+no quadratic upper term by the formula for \(R_2\).
+In its square the cubic and quintic diagonal coefficients
+force the second and fourth lower entries to vanish.
+At \(q\) this comparison is legitimate even for \(j=5\),
+since the difference divided by the original parameter
+is \(F_q+\mathbf1\), square-zero through degree four.
+At \(2\) the same comparison uses \(w\kappa=0\) in \(D_0\)
+and \(vc^5\ne0\). Indeed the pure square is scalar and
+unchanged by the shear, and no nonzero pure series of
+order at most five vanishes there. Thus \(Z_4\) vanishes on both inertia
+generators in question. The corrected norm is unramified
+at the prime dividing \(x_1\).
+
+At the exceptional dyadic place \(\eta_1\) has residue one
+and the other units have residues \(3,5\). The two equal
+coefficients therefore cancel on \(\sigma\), and \(x_2,x_3\)
+are square. Since \(Z_4\) is a local character there,
+\[
+ [c^4]\ell=Z_4(\sigma_*)=Z_4(\sigma)=\beta_4(\sigma)
+ =\begin{cases}1& (503,193),\\0&(1607,11).\end{cases}
+\]
+The first equality uses the vanishing linear term, scalar
+quadratic term and traceless upper triangular cubic term.
+The shear affects the lower entry only from degree five,
+and reparametrisation preserves the first nonzero coefficient.
+
+Thus the \href{https://github.com/royvanrijn/jacobian-research/blob/809c50f47cb69a69e506c1e30f07add096d2f5c3/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#prediction-at-97079}{prediction at \(97079\)}
+is exactly \(28\). At \(17677\) this calculation gives at
+least \(32\). There the separate symbol computation gives
+\(36\), so the fifth lower coefficient vanishes and the sixth
+is one. Finding short field certificates for these last two
+bits remains open.
 
 \paragraph{Two norm tests with opposite answers.}
 Take \(a=3\) except in the final row, where \(a=59\).
 The field calculations use
 \texttt{check\_431\_raises\_field.py} and
-\texttt{check\_raised\_primes.py}. All but the last row have class number one. In the first four \(K\) is given by \(y^3-y-8\)
+\texttt{check\_raised\_primes.py} and the fourth-coefficient check. All but the last row have class number one. In the first four \(K\) is given by \(y^3-y-8\)
 and \(\eta=6y-13\). The prediction column uses only the theorem.
 \[
 \begin{array}{r|r|c|c|c|c}
@@ -8400,7 +8919,8 @@ and \(\eta=6y-13\). The prediction column uses only the theorem.
     &373&535&20&20&\notin\m_A^3\\
  503&37&571&16&16&0\\
  1559&37&553&20&20&\notin\m_A^3\\
- 1607&11&131&\ge28&36&\notin\m_A^3\\
+ 1607&11&131&\ge32&36&\notin\m_A^3\\
+ 503&193&171&28&28&\notin\m_A^3\\
  1999&17&153&16&16&0
 \end{array}
 \]
@@ -8435,8 +8955,10 @@ is nonprincipal. Its fifth power has normalised generator
 pair is \(1,5\). The prime \(59\) is inert and \((59/17)=1\).
 
 \paragraph{Separate tests.}
-The first two rows were known. For the other six,
-we recorded the predictions before computing upper operators.
+The first two rows were known. For the other seven
+we recorded predictions before computing upper operators.
+At \(17677\) that earlier prediction was only \(\ge28\).
+The fourth reading there is retrospective.
 See the
 \href{https://github.com/royvanrijn/jacobian-research/blob/c3e819e7f343b5c75cbb4d1b1f1abb0b279c8749/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#predictions-from-the-simple-prime-above-q}{next two predictions}
 and the
@@ -8444,7 +8966,7 @@ and the
 together with the nonprincipal case above.
 The scripts \texttt{check\_431\_raises\_symbols.py} and
 \texttt{check\_raised\_symbols.py} use the rank argument of
-Section~\ref{sec:once}. For the first seven rows the base primes are \(11\bmod12\), and \(T_3+1\) removes the boundary.
+Section~\ref{sec:once}. For the first eight rows the base primes are \(11\bmod12\), and \(T_3+1\) removes the boundary.
 For the first two runs the primary cuts at \(3,5\) give
 \(13105\to88\to32\) and \(26929\to72\to40\).
 For rows five to seven use \(3,5,7,2,11,13,q\), omitting
@@ -8453,6 +8975,13 @@ duplicates. Suppressing unchanged dimensions gives
  3193\to60\to56\to32,\quad 9881\to64\to40,\quad
  3217\to76\to72 .
 \]
+At \(97079\) the dimensions drop as
+\(16297\to112\to96\to56\). In the algebras at \(17677,97079\)
+we also impose \(u=v=0\), using the partial involution
+\(W_p\) and \(U_q\). The quotient dimensions are \(8,6\)
+and the first vanishing powers of \(T_3+1\) are \(7,5\),
+as checked by \texttt{check\_deep\_symbols.py}.
+Indeed \(T_3+1=c+O(c^2)\) in the pure ring.
 In the last row \(1999\equiv3\bmod4\) and \(17\equiv2\bmod3\)
 exclude the two stabilisers separately. The prime \(5\) is inert in the cubic field and \(T_5+1\) cuts \(6001\) directly to \(32\).
 The remaining shifts use \(3,7,2,11,13,17,59\).
@@ -8460,17 +8989,36 @@ The shifted operators and the identity attain half the final
 dimension in each case. The test for the square uses the span
 of \emph{all} radical words of length at least three.
 
-\Needspace{10\baselineskip}
-\paragraph{The remaining prime-level question.}
-At \(354871\) the field and the character determine the action
-of a squared trace on two layers of known size. At prime level
-the extra sign gained upstairs disappears on specialisation.
-For \(557\) the quadratic reading of Theorem~\ref{th:primenormal}
-settles the length. For \(117\) the cubic reading can already
-force \(r=4\), as at \(5791\). At \(10487\) it vanishes,
-and the fourth reading gives \(r=5\). Can one predict the
-next reading from the field when both vanish? In that range
-can \(u\,\Tr F\) be nonzero, giving a nonzero correction \(f\)?
+\Needspace{16\baselineskip}
+\paragraph{A terminating search for \(r\).}
+The same search also applies at prime level in
+Theorem~\ref{th:primenormal}. We give the changes explicitly
+for \(117\). Omit \(q\) and its mark. Work over
+\(\F_2[X]/X^n\) with the same determinant, ramification
+and local tests at \(p=N\) and \(2\) as in the field search
+above. Fix an element \(\gamma\) with residual image a
+three-cycle. Impose
+\[
+             \Tr((R(\tau)-I)R(\gamma))=X .
+\]
+This test fixes the parameter without choosing matrix entries.
+Through \(n=r\) the trace quotient \(C/uC\) gives solutions,
+since the expression has nonzero linear term by the inertia
+calculation of Section~\ref{sec:normal}. In the last-coefficient
+argument for uniqueness the two possible classes are again
+\(-1,\eta\). The level mark removes \(-1\), and the new trace
+row detects \(\eta\) since \(\Tr(E\bar\rho(\gamma))=1\).
+
+Shear as before and stop at the first nonzero lower entry of
+\(R(\sigma)\). The same intertwining argument gives independence
+of the solution. By the last lower entry calculation of
+Theorem~\ref{th:primenormal} the first such precision is
+exactly \(r\). Thus the field determines the whole unmarked
+algebra by a terminating procedure. This proves neither that
+arbitrary lifts are modular nor that the search is economical.
+In particular the depths at \(10567,10799\) above were measured
+using symbols. Short norm tests beyond the fourth reading
+would avoid building the larger towers.
 
 \appendix
 
@@ -9963,7 +10511,7 @@ algebra. Rows for level changes name the base system.
 
 \begin{center}
 \fontsize{9}{10}\selectfont
-\renewcommand{\arraystretch}{0.84}
+\renewcommand{\arraystretch}{0.82}
 \setlength{\tabcolsep}{2.3pt}
 \begin{tabular}{@{}rlllc@{}}
 \toprule
@@ -9994,6 +10542,8 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 7223 & \(x^3-x^2-2x-32\) & presentation, \(J^3\ne0\) & \texttt{7223\_symbols} & S\\
      & same system & slice rank & \texttt{index\_two\_tables} & T\\
 10487 & \(x^3-x^2+2x-40\) & quartic reading & \texttt{10487\_field} & S\\
+10567 & \(x^3-x^2-14x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
+10799 & \(x^3-x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
 11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators} & M\\
 12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
 13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables} & T\\
@@ -10014,6 +10564,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
       & same system & test rows & \texttt{reciprocity\_231519} & S\\
 345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
 354871 & degree 17, App.~\ref{app:certificate} & field, two orbits & \texttt{order17\_orbits} & S\\
+ & same system & Hilbert functions & \texttt{354871\_symbols} & S\\
 433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement} & S\\
 546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
 893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
@@ -10023,6 +10574,10 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \end{tabular}
 \end{center}
 
+\clearpage
+\paragraph{Reading the index.}
+\texttt{raised\_depth} checks norms at \(7223,17677,97079\).
+\texttt{deep\_symbols} also checks both raises at \(17677,97079\).
 S means the checker supplies the input or constructs it on the fly.
 Other letters identify files under \texttt{data/}. For M read
 \texttt{replay/hecke\_mod2\_}\(N\)\texttt{.json.gz}. For T use
@@ -10032,12 +10587,11 @@ with \(n=38519\) for the one-factor script and \(26855\) otherwise.
 
 
 The upper levels are \(3283,35443,1736707\) over \(67\),
-\(5603,15947,78011,160763\) over \(431\), \(18611,57683,17677,33983\) over \(503,1559,1607,1999\)
+\(5603,15947,78011,160763\) over \(431\), \(18611,57683,17677,33983,97079\) over \(503,1559,1607,1999,503\)
 respectively and \(219569,195734561\)
 over \(4481\). See also \texttt{check\_ramification\_7.py}
 and Appendix~\ref{app:slices}.
 
-\clearpage
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
 exposition, proof review and verification code.
