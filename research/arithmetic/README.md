@@ -2604,6 +2604,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent commutators detected by cubic Hecke products | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Unbounded relative governing degree for one product in a squarefree tower | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Higher readings at a repeated root by reciprocity in degree 24 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Independent cubic products in the joint old image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

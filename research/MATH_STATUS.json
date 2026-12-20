@@ -141642,6 +141642,23 @@
           "scope": "For the four eligible inputs 7327, 97079, 175547, 17677 the first nonzero lower coefficients have degrees 4, 4, 5, 6, giving lengths 28, 28, 32, 36. The proof uses the first-order conjugation constraint on the ramified dyadic pairs. No assertion that these tests suffice in every field.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal written proof and exact field calculation. The prediction at 7327 and 175547 preceded the separate symbol test. The derivation at 17677 uses a known example without its symbol table as input. No comparison beyond the sixth degree by this small field."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JOINT-QUOTIENT",
+          "title": "Independent cubic products in the joint old image",
+          "scope": "With t at least two added primes in the 431 tower, the joint image in the residual old quotient and the t single-raise quotients with all remaining old marks has Hilbert series (1+tX)(1+X)^t. The t(t-1) off-diagonal cubic products are independent. One varying probe with multiplier U_Q+1 gives t independent readings under fixed abelian data. The product in this quotient has least relative governing degree 2^t.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof by old images and Chebotarev. At 150236687 the quotient has dimension 12 and all four words occur. No claim about a full simultaneous symbol computation, full length or the exact governing degree of unprojected products."
         }
       ],
       "open_questions": [
@@ -446160,7 +446177,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:transport"
           }
         ]
@@ -446589,7 +446606,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "lem:middle"
           }
         ]
@@ -446606,7 +446623,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "lem:ret"
           }
         ]
@@ -446623,7 +446640,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:split"
           }
         ]
@@ -446640,7 +446657,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:free"
           }
         ]
@@ -446657,7 +446674,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:sign"
           }
         ]
@@ -446674,7 +446691,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:elim"
           }
         ]
@@ -446691,7 +446708,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:real"
           }
         ]
@@ -446708,7 +446725,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:elementary"
           }
         ]
@@ -446725,7 +446742,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:mixed"
           }
         ]
@@ -446742,7 +446759,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:criterion"
           }
         ]
@@ -446777,7 +446794,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:67"
           }
         ]
@@ -446817,7 +446834,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:frob"
           }
         ]
@@ -446852,7 +446869,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:indecomp"
           }
         ]
@@ -446888,12 +446905,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Representability."
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "The refined deformation problem"
           }
         ]
@@ -446936,12 +446953,12 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "The same laws from modular symbols"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Separate regular-action calculation"
           }
         ]
@@ -446958,7 +446975,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:galois"
           }
         ]
@@ -446976,7 +446993,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "From a residual representation to a sign group"
           }
         ]
@@ -446993,7 +447010,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:weights"
           }
         ]
@@ -447011,7 +447028,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Even weights and exact divisors"
           }
         ]
@@ -447028,7 +447045,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:comparison"
           }
         ]
@@ -447046,17 +447063,17 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "The refined deformation problem"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Tame markings at squarefree level"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Recovering every tame marking."
           }
         ]
@@ -447107,7 +447124,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "The integral comparison at 26855."
           }
         ]
@@ -447125,7 +447142,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "The trace retained modulo 2."
           },
           {
@@ -447135,7 +447152,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Which octahedral lifts have level"
           }
         ]
@@ -447153,12 +447170,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Scope over a totally real base."
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -447175,7 +447192,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:growth"
           }
         ]
@@ -447210,7 +447227,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:oct"
           }
         ]
@@ -447268,7 +447285,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:kernel"
           }
         ]
@@ -447291,7 +447308,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:kernel"
           }
         ]
@@ -447337,7 +447354,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:position"
           }
         ]
@@ -447354,7 +447371,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:norm"
           }
         ]
@@ -447377,7 +447394,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:norm"
           }
         ]
@@ -447417,7 +447434,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:lift231519"
           }
         ]
@@ -447440,7 +447457,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:lift231519"
           }
         ]
@@ -447486,7 +447503,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem Stevenhagen"
           }
         ]
@@ -447503,7 +447520,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -447526,22 +447543,22 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "The order-four quotient."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Projecting the finite system."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Why four columns suffice."
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -447581,7 +447598,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:rowspace"
           }
         ]
@@ -447604,7 +447621,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:rowspace"
           },
           {
@@ -447632,7 +447649,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem MilneANT"
           }
         ]
@@ -447660,7 +447677,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Finding a certificate at 231519."
           }
         ]
@@ -447678,7 +447695,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:position"
           },
           {
@@ -447701,7 +447718,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:indextwo"
           },
           {
@@ -447809,7 +447826,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:indextwo"
           }
         ]
@@ -447837,7 +447854,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:powers231519"
           },
           {
@@ -447875,7 +447892,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Does the dyadic class determine the unit pattern?"
           }
         ]
@@ -447916,7 +447933,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:tensorslice"
           },
           {
@@ -447943,7 +447960,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:tensorslice"
           }
         ]
@@ -447960,7 +447977,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:powers231519"
           }
         ]
@@ -448026,17 +448043,17 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:transport"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Changing ramification at several primes"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Transport of the refinement at 2"
           }
         ]
@@ -448059,7 +448076,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -448082,7 +448099,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:change67"
           }
         ]
@@ -448105,12 +448122,12 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:change67"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:hilbertfull"
           }
         ]
@@ -448133,7 +448150,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:change67"
           }
         ]
@@ -448150,7 +448167,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:transport"
           }
         ]
@@ -448167,7 +448184,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:change4481"
           }
         ]
@@ -448184,7 +448201,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:change67"
           }
         ]
@@ -448207,7 +448224,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -448224,7 +448241,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:square67"
           }
         ]
@@ -448247,12 +448264,12 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "eq:dirhilb"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "eq:indhilb"
           }
         ]
@@ -448303,7 +448320,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "eq:ssobstruction"
           }
         ]
@@ -448431,7 +448448,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem KatzST"
           },
           {
@@ -448453,7 +448470,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickecancel"
           }
         ]
@@ -448476,17 +448493,17 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickecancel"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "eq:frickehalf"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "eq:ssobstruction"
           }
         ]
@@ -448503,7 +448520,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -448521,12 +448538,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Integral specialisation and dual restriction"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -448544,7 +448561,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem Stacks"
           },
           {
@@ -448572,7 +448589,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Class characters and auxiliary primes"
           }
         ]
@@ -448589,7 +448606,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:separateprimes"
           }
         ]
@@ -448607,12 +448624,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Class characters and auxiliary primes"
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:separateprimes"
           }
         ]
@@ -448629,7 +448646,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:markedD4"
           }
         ]
@@ -448652,7 +448669,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:markedD4"
           }
         ]
@@ -448702,7 +448719,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:position"
           }
         ]
@@ -448730,7 +448747,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:position"
           }
         ]
@@ -448747,7 +448764,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:transfer"
           }
         ]
@@ -448770,7 +448787,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:transfer"
           }
         ]
@@ -448847,7 +448864,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem MilneANT"
           }
         ]
@@ -448887,7 +448904,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:oddorder"
           }
         ]
@@ -448905,7 +448922,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:oddorder"
           },
           {
@@ -448927,7 +448944,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:dihedral"
           }
         ]
@@ -448945,7 +448962,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:dihedral"
           },
           {
@@ -448973,7 +448990,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem DIT"
           }
         ]
@@ -448996,7 +449013,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem AVS"
           }
         ]
@@ -449059,7 +449076,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:pencil"
           }
         ]
@@ -449082,7 +449099,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:pencil"
           }
         ]
@@ -449099,7 +449116,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:orbit17"
           }
         ]
@@ -449122,7 +449139,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:orbit17"
           }
         ]
@@ -449145,7 +449162,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "An automorphic boundary at 17831"
           }
         ]
@@ -449163,7 +449180,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "The unrestricted prime at 37087"
           }
         ]
@@ -449180,7 +449197,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickequot"
           }
         ]
@@ -449203,7 +449220,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickequot"
           }
         ]
@@ -449221,12 +449238,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Predictions over three further cubic fields"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Prediction with a nonprincipal prime"
           },
           {
@@ -449261,7 +449278,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Predictions at 7327 and 175547"
           }
         ]
@@ -449301,7 +449318,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:raised431"
           }
         ]
@@ -449319,7 +449336,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Predictions from the simple prime above q"
           },
           {
@@ -449390,12 +449407,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:raised431"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Distribution at a repeated root"
           }
         ]
@@ -449431,12 +449448,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "Scope over a totally real base."
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -449453,7 +449470,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:once"
           }
         ]
@@ -449509,12 +449526,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:once"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Adding each prime once"
           }
         ]
@@ -449549,7 +449566,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:smallindex"
           }
         ]
@@ -449567,12 +449584,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:smallindex"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Integral comparison at 7223"
           }
         ]
@@ -449623,7 +449640,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "A non-dihedral block at"
           },
           {
@@ -449664,7 +449681,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:frickesigns"
           },
           {
@@ -449686,7 +449703,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:frickesigns"
           }
         ]
@@ -449704,7 +449721,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickequot"
           },
           {
@@ -449726,7 +449743,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:frickequot, first two assertions"
           }
         ]
@@ -449743,7 +449760,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:primenormal"
           }
         ]
@@ -449766,7 +449783,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:primenormal"
           },
           {
@@ -449879,7 +449896,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:conductor"
           }
         ]
@@ -449902,7 +449919,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "prop:conductor"
           }
         ]
@@ -449919,7 +449936,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:geomclasses"
           }
         ]
@@ -449942,7 +449959,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:geomclasses"
           }
         ]
@@ -449959,7 +449976,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "lem:frickefixed"
           }
         ]
@@ -449976,7 +449993,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:twofactorlimit"
           }
         ]
@@ -450052,7 +450069,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+            "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
             "locator": "Prediction at 97079"
           }
         ]
@@ -450156,7 +450173,7 @@
           },
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "bibitem KhW"
           }
         ]
@@ -450173,7 +450190,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:icosa"
           }
         ]
@@ -450190,7 +450207,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:icosa"
           }
         ]
@@ -450257,7 +450274,7 @@
           {
             "path": "../unpublished/hecke-blocks/main.tex",
             "locator": "bibitem Allen5",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b"
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed"
           }
         ]
       },
@@ -450280,7 +450297,7 @@
           {
             "path": "../unpublished/hecke-blocks/main.tex",
             "locator": "bibitem DV5",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b"
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed"
           }
         ]
       },
@@ -450303,7 +450320,7 @@
           {
             "path": "../unpublished/hecke-blocks/main.tex",
             "locator": "bibitem FLS5",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b"
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed"
           }
         ]
       },
@@ -450326,7 +450343,7 @@
           {
             "path": "../unpublished/hecke-blocks/main.tex",
             "locator": "bibitem Liu5",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b"
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed"
           }
         ]
       },
@@ -450342,7 +450359,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:hilbertfull"
           }
         ]
@@ -450359,7 +450376,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "cor:hilberttwists"
           }
         ]
@@ -450462,7 +450479,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:markedcubic"
           }
         ]
@@ -450540,7 +450557,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:flips"
           }
         ]
@@ -450557,7 +450574,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-blocks/main.tex",
-            "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
             "locator": "th:fliptower"
           }
         ]
@@ -450587,6 +450604,23 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py",
             "sha256": "1d6d80437811924ff2bbf7158afb9355bbb9775aae9d017fd6b6ebbb518a1f24",
             "locator": "force"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-HECKE-MS-JOINT-QUOTIENT",
+        "title": "The simultaneous quotient",
+        "scope": "With t at least two added primes in the 431 tower, the joint image in the residual old quotient and the t single-raise quotients with all remaining old marks has Hilbert series (1+tX)(1+X)^t. The t(t-1) off-diagonal cubic products are independent. One varying probe with multiplier U_Q+1 gives t independent readings under fixed abelian data. The product in this quotient has least relative governing degree 2^t.",
+        "kind": "claim",
+        "topic": "arithmetic",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-blocks/main.tex",
+            "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
+            "locator": "cor:joint"
           }
         ]
       }
@@ -701310,7 +701344,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "lem:middle"
         }
       },
@@ -701324,7 +701358,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "lem:ret"
         }
       },
@@ -701341,7 +701375,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:split"
         }
       },
@@ -701360,7 +701394,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:free"
         }
       },
@@ -701376,7 +701410,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:sign"
         }
       },
@@ -701397,7 +701431,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:elim"
         }
       },
@@ -701414,7 +701448,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:real"
         }
       },
@@ -701432,7 +701466,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:elementary"
         }
       },
@@ -701453,7 +701487,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:mixed"
         }
       },
@@ -701490,7 +701524,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:criterion"
         }
       },
@@ -701523,7 +701557,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:67"
         }
       },
@@ -701552,7 +701586,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:frob"
         }
       },
@@ -701591,7 +701625,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:indecomp"
         }
       },
@@ -701608,7 +701642,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "From a residual representation to a sign group"
         }
       },
@@ -701624,7 +701658,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:galois"
         }
       },
@@ -701645,7 +701679,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Even weights and exact divisors"
         }
       },
@@ -701665,7 +701699,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:weights"
         }
       },
@@ -701689,7 +701723,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "The refined deformation problem"
         }
       },
@@ -701710,7 +701744,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:comparison"
         }
       },
@@ -701765,7 +701799,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:growth"
         }
       },
@@ -701804,7 +701838,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:oct"
         }
       },
@@ -701848,7 +701882,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:kernel"
         }
       },
@@ -701911,7 +701945,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:norm"
         }
       },
@@ -701980,7 +702014,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:lift231519"
         }
       },
@@ -702032,7 +702066,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:reciprocity231519"
         }
       },
@@ -702049,7 +702083,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:rowspace"
         }
       },
@@ -702136,7 +702170,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:indextwo"
         }
       },
@@ -702193,7 +702227,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:tensorslice"
         }
       },
@@ -702216,7 +702250,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:powers231519"
         }
       },
@@ -702312,7 +702346,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:transport"
         }
       },
@@ -702329,7 +702363,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Changing ramification at several primes"
         }
       },
@@ -702346,7 +702380,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:change4481"
         }
       },
@@ -702364,7 +702398,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Cubic at 4481"
         }
       },
@@ -702387,7 +702421,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:change67"
         }
       },
@@ -702411,7 +702445,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Nondihedral system at 67"
         }
       },
@@ -702429,7 +702463,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:square67"
         }
       },
@@ -702448,7 +702482,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Four branches over level 67"
         }
       },
@@ -702558,7 +702592,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:frickecancel"
         }
       },
@@ -702599,7 +702633,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:scalarcontrol"
         }
       },
@@ -702615,7 +702649,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Integral specialisation and dual restriction"
         }
       },
@@ -702636,7 +702670,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:separateprimes"
         }
       },
@@ -702652,7 +702686,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Class characters and auxiliary primes"
         }
       },
@@ -702669,7 +702703,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:markedD4"
         }
       },
@@ -702708,7 +702742,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:position"
         }
       },
@@ -702742,7 +702776,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:transfer"
         }
       },
@@ -702839,7 +702873,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:oddorder"
         }
       },
@@ -702870,7 +702904,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:dihedral"
         }
       },
@@ -702905,7 +702939,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:pencil"
         }
       },
@@ -702941,7 +702975,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:orbit17"
         }
       },
@@ -703000,7 +703034,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "The unrestricted prime at 37087"
         }
       },
@@ -703024,7 +703058,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:frickequot"
         }
       },
@@ -703045,7 +703079,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Separate symbol checks"
         }
       },
@@ -703063,7 +703097,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Distribution at a repeated root"
         }
       },
@@ -703087,7 +703121,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:raised431"
         }
       },
@@ -703102,7 +703136,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "Scope over a totally real base."
         }
       },
@@ -703118,7 +703152,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Adding each prime once"
         }
       },
@@ -703134,7 +703168,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:once"
         }
       },
@@ -703151,7 +703185,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Integral comparison at 7223"
         }
       },
@@ -703173,7 +703207,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:smallindex"
         }
       },
@@ -703222,7 +703256,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:frickesigns"
         }
       },
@@ -703240,7 +703274,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:frickequot"
         }
       },
@@ -703278,7 +703312,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:primenormal"
         }
       },
@@ -703321,7 +703355,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "prop:conductor"
         }
       },
@@ -703355,7 +703389,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:geomclasses"
         }
       },
@@ -703389,7 +703423,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "lem:frickefixed"
         }
       },
@@ -703408,7 +703442,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:twofactorlimit"
         }
       },
@@ -703427,7 +703461,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:icosa"
         }
       },
@@ -703447,7 +703481,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:icosa"
         }
       },
@@ -703463,7 +703497,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Corollary (Refined A5 comparisons)."
         }
       },
@@ -703487,7 +703521,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:hilbertfull"
         }
       },
@@ -703506,7 +703540,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "cor:hilberttwists"
         }
       },
@@ -703522,7 +703556,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Theorem (Hilbert comparison at norm 40289 and quadratic twists)."
         }
       },
@@ -703541,7 +703575,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Theorem (Marked products in a twist tower)."
         }
       },
@@ -703558,7 +703592,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Proposition (A class-group test for cubic products at 7223)."
         }
       },
@@ -703573,7 +703607,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Theorem (Cubic products from an unramified cyclic extension of an octic field)."
         }
       },
@@ -703593,7 +703627,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:markedcubic"
         }
       },
@@ -703610,7 +703644,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Theorem (Independent cubic readings)."
         }
       },
@@ -703624,7 +703658,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:flips"
         }
       },
@@ -703639,7 +703673,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "locator": "Theorem (One product in a squarefree tower)."
         }
       },
@@ -703661,7 +703695,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "th:fliptower"
         }
       },
@@ -703677,8 +703711,40 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "locator": "sec:depthsix"
+        }
+      },
+      {
+        "id": "RULE-HECKE-JOINT-QUOTIENT",
+        "premises": [
+          "ARITH-HECKE-MS-JOINT-QUOTIENT",
+          "ARITH-HECKE-FLIP-TOWER"
+        ],
+        "conclusion": "ARITH-HECKE-JOINT-QUOTIENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
+          "locator": "Corollary (The simultaneous quotient)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MS-JOINT-QUOTIENT",
+        "premises": [
+          "ARITH-HECKE-MS-FLIP-TOWER",
+          "ARITH-HECKE-MS-INDEPENDENT-FLIPS",
+          "ARITH-HECKE-MS-ONCE",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-MS-JOINT-QUOTIENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-blocks/main.tex",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
+          "locator": "cor:joint"
         }
       }
     ],
@@ -1125438,7 +1125504,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/README.md",
-          "sha256": "4e2a0586635141d55459b76a4f14a1d05ea65ca55a0f8d5d337ea0b405473497",
+          "sha256": "d255215dad64426e5803f6cd01d970be3d01dce32ef7235aab8ec66691cd0f2e",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1125483,7 +1125549,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/metadata.json",
-          "sha256": "2f8bd4e0cda0bedfb4682e3c3bbc33201399023af24baaf4fac29175325a7e66",
+          "sha256": "63fd6d0a9e79ba3419ee141ba61798a812e32f899bc64830470ad6aec9a06ca4",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1125528,7 +1125594,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/hecke-blocks.pdf",
-          "sha256": "6bf5d5fb073555e4f98a518038720fded36d2280af01fb8d9d9e9fe029b4d9ed",
+          "sha256": "1b80feac7d5a1a524977d69b74ab3573e927a816bf290a45b5703e10d4127b9e",
           "role": "documentation",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1125591,7 +1125657,7 @@
         },
         {
           "path": "../unpublished/hecke-blocks/main.tex",
-          "sha256": "c8b730469410208ba6f6035969007679bc34515eff91cd20cb96c39e4aa8b74b",
+          "sha256": "1833b088f6f6212b29b8258473302cf799cbeebb03c551cc9374cd8e04b50fed",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1125689,7 +1125755,8 @@
             "ARITH-HECKE-MS-HILBERT-SQUARE-LEVELS",
             "ARITH-HECKE-MS-CUBIC-MARKS",
             "ARITH-HECKE-MS-INDEPENDENT-FLIPS",
-            "ARITH-HECKE-MS-FLIP-TOWER"
+            "ARITH-HECKE-MS-FLIP-TOWER",
+            "ARITH-HECKE-MS-JOINT-QUOTIENT"
           ],
           "dependencies": [
             "SRC-HECKE-ATKIN-LEHNER-FREENESS",
@@ -1125828,7 +1125895,7 @@
             "SRC-HECKE-RAISED-RECIPROCITY"
           ],
           "gaps": [],
-          "explanation": "One paper. Section 2 proves the ordinary fixed-point and Fricke results. Section 4 reconstructs odd-order systems under explicit unit and sign hypotheses. Section 5 computes the first two prime obstructions. Section 6 documents the limits of abelian marks. Section 7 changes local conditions. The 17831 replay is separate from the 354871 field certificate. The 59471 field prediction precedes the full symbol calculation. The fixed-point formula before localisation gives the opposite-sign corollary and the level-127 integral order. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. A normal-closure norm pair gives the fourth reading at 10487. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The minimum octahedral conductor detects a subspace of cubic directions. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Theorem 7.9 gives a stopping test in all degrees. Separate modular symbols now check the quadratic split at 354871. Section 7.9 isolates the weight-one criterion and two refined A5 integral comparisons. At norm 40289 the integral Hilbert comparison uses relative cubic units and the definite quaternionic rank. Theorem 5.4 gives an octic class test for the marked cubic difference. The 7223 lower bound uses symbols. The commutator rank controls cubic products with abelian data fixed. The tower uses projections from a simultaneous block to read independent inertia changes. Reciprocity in degree 24 determines the first nonzero lower coefficients at four repeated roots.",
+          "explanation": "One paper. Section 2 proves the ordinary fixed-point and Fricke results. Section 4 reconstructs odd-order systems under explicit unit and sign hypotheses. Section 5 computes the first two prime obstructions. Section 6 documents the limits of abelian marks. Section 7 changes local conditions. The 17831 replay is separate from the 354871 field certificate. The 59471 field prediction precedes the full symbol calculation. The fixed-point formula before localisation gives the opposite-sign corollary and the level-127 integral order. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. A normal-closure norm pair gives the fourth reading at 10487. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The minimum octahedral conductor detects a subspace of cubic directions. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Theorem 7.9 gives a stopping test in all degrees. Separate modular symbols now check the quadratic split at 354871. Section 7.9 isolates the weight-one criterion and two refined A5 integral comparisons. At norm 40289 the integral Hilbert comparison uses relative cubic units and the definite quaternionic rank. Theorem 5.4 gives an octic class test for the marked cubic difference. The 7223 lower bound uses symbols. The commutator rank controls cubic products with abelian data fixed. The tower uses projections from a simultaneous block to read independent inertia changes. Reciprocity in degree 24 determines the first nonzero lower coefficients at four repeated roots. The simultaneous quotient keeps all the old marks and separates ordered cubic products.",
           "statements": [
             {
               "locator": "th:free",
@@ -1126311,9 +1126378,19 @@
               "title": "One product in a squarefree tower"
             },
             {
+              "locator": "cor:joint",
+              "nodes": [
+                "ARITH-HECKE-MS-JOINT-QUOTIENT"
+              ],
+              "mapping_kind": "exact-statement",
+              "kind": "corollary",
+              "line": 10461,
+              "title": "The simultaneous quotient"
+            },
+            {
               "locator": "prop:pencil",
               "kind": "proposition",
-              "line": 10647,
+              "line": 10750,
               "title": "The pencil at 17831",
               "nodes": [
                 "ARITH-HECKE-MS-PENCIL-17831"
@@ -1126323,7 +1126400,7 @@
             {
               "locator": "th:lift231519",
               "kind": "theorem",
-              "line": 10817,
+              "line": 10920,
               "title": "A lift through degree seven",
               "nodes": [
                 "ARITH-HECKE-MS-LIFT-231519"
@@ -1126333,7 +1126410,7 @@
             {
               "locator": "th:reciprocity231519",
               "kind": "theorem",
-              "line": 11068,
+              "line": 11171,
               "title": "Reciprocity at 231519",
               "nodes": [
                 "ARITH-HECKE-MS-RECIPROCITY-231519"
@@ -1126343,7 +1126420,7 @@
             {
               "locator": "th:powers231519",
               "kind": "theorem",
-              "line": 11253,
+              "line": 11356,
               "title": "Complete presentation at 231519",
               "nodes": [
                 "ARITH-HECKE-MS-PRESENTATION-231519"
@@ -1126353,7 +1126430,7 @@
             {
               "locator": "prop:tensorslice",
               "kind": "proposition",
-              "line": 11411,
+              "line": 11514,
               "title": "A deficit from the tensor factor",
               "nodes": [
                 "ARITH-HECKE-MS-TENSOR-SLICE"
@@ -1126363,7 +1126440,7 @@
             {
               "locator": "prop:frob",
               "kind": "proposition",
-              "line": 11528,
+              "line": 11631,
               "title": "Frobenius obstruction",
               "nodes": [
                 "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION"
@@ -1126373,7 +1126450,7 @@
             {
               "locator": "th:indecomp",
               "kind": "theorem",
-              "line": 11554,
+              "line": 11657,
               "title": "Level 26855",
               "nodes": [
                 "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
@@ -1126383,7 +1126460,7 @@
             {
               "locator": "th:weights",
               "kind": "theorem",
-              "line": 11651,
+              "line": 11754,
               "title": "Even weights and exact divisors",
               "nodes": [
                 "ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS"
@@ -1126393,7 +1126470,7 @@
             {
               "locator": "cor:growth",
               "kind": "corollary",
-              "line": 11757,
+              "line": 11860,
               "title": "Many level primes",
               "nodes": [
                 "ARITH-HECKE-MS-SQUAREFREE-BLOCK-GROWTH"
@@ -1126404,7 +1126481,7 @@
         },
         {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "946c36294c2c351c0116eeb6b24666c9ae7b1c9a379b27442adcc9ede3fbf63c",
+          "sha256": "a3bc29ec6e74c520539ee2da1102b3b139cf3890f4785e8a2ed02fc947534bc8",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-GALOIS-SIGN-CRITERION",
@@ -1126429,7 +1126506,8 @@
             "ARITH-HECKE-CUBIC-MARKS",
             "ARITH-HECKE-INDEPENDENT-FLIPS",
             "ARITH-HECKE-FLIP-TOWER",
-            "ARITH-HECKE-RAISED-RECIPROCITY"
+            "ARITH-HECKE-RAISED-RECIPROCITY",
+            "ARITH-HECKE-JOINT-QUOTIENT"
           ],
           "dependencies": [
             "SRC-HECKE-GALOIS-SIGN-CRITERION",
@@ -1126480,7 +1126558,7 @@
             "SRC-HECKE-DEEP-SYMBOLS"
           ],
           "gaps": [],
-          "explanation": "The scope, proofs and limitations of the residual sign criterion, even-weight extension and integral comparison, with the separate modular-symbol check. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Integral specialisation and zero dual restriction at scalar primes. Separate split primes and integral sign control. The point image at 193 retains the old quadratic on the unit summand. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Pure Frobenius entries determine length and two fourth readings are certified. Includes the A5 integral comparisons and their two finite test inputs. Records the Hilbert prediction and the separate unit and automorphic checks. Proves sharp probe-label and governing-field bounds and constructs a common sequence of probes across a tree of levels. In degree three the same tangent data allow different products at 7223 and in a prime-level family governed by an unramified cyclic extension of an octic field. The commutator rank controls cubic products with abelian data fixed. The tower uses projections from a simultaneous block to read independent inertia changes. Reciprocity in degree 24 determines the first nonzero lower coefficients at four repeated roots.",
+          "explanation": "The scope, proofs and limitations of the residual sign criterion, even-weight extension and integral comparison, with the separate modular-symbol check. The simultaneous twist theorem recovers the integral order and commuting projections. The square at 67 gives the mixed coefficient of T5 using the characteristic-zero point quotient. Integral specialisation and zero dual restriction at scalar primes. Separate split primes and integral sign control. The point image at 193 retains the old quadratic on the unit summand. The squarefree comparison identifies tame markings. At 7223 it uses a symbol presentation and a weighted filtration. The old image at squarefree raises is compared with two full blocks over 431. Hilbert doubling compares only fixed dyadic marks. The distribution proof uses ray classes, a sign and a corrected relative norm. The symbol calculations are independent checks of the products and lengths. Pure Frobenius entries determine length and two fourth readings are certified. Includes the A5 integral comparisons and their two finite test inputs. Records the Hilbert prediction and the separate unit and automorphic checks. Proves sharp probe-label and governing-field bounds and constructs a common sequence of probes across a tree of levels. In degree three the same tangent data allow different products at 7223 and in a prime-level family governed by an unramified cyclic extension of an octic field. The commutator rank controls cubic products with abelian data fixed. The tower uses projections from a simultaneous block to read independent inertia changes. Reciprocity in degree 24 determines the first nonzero lower coefficients at four repeated roots. The simultaneous quotient keeps all the old marks and separates ordered cubic products.",
           "statements": [
             {
               "locator": "Corollary (Residual representations).",
@@ -1126663,9 +1126741,19 @@
               "title": "Theorem (One product in a squarefree tower)."
             },
             {
+              "locator": "Corollary (The simultaneous quotient).",
+              "nodes": [
+                "ARITH-HECKE-JOINT-QUOTIENT"
+              ],
+              "mapping_kind": "exact-statement",
+              "kind": "corollary",
+              "line": 1584,
+              "title": "Corollary (The simultaneous quotient)."
+            },
+            {
               "locator": "Proposition (Integral control and the scalar restriction).",
               "kind": "proposition",
-              "line": 1605,
+              "line": 1649,
               "title": "Proposition (Integral control and the scalar restriction).",
               "nodes": [
                 "ARITH-HECKE-SCALAR-CONTROL"
@@ -1126675,7 +1126763,7 @@
             {
               "locator": "Theorem (Class characters and auxiliary primes).",
               "kind": "theorem",
-              "line": 1639,
+              "line": 1683,
               "title": "Theorem (Class characters and auxiliary primes).",
               "nodes": [
                 "ARITH-HECKE-SEPARATE-PRIMES"
@@ -1126685,7 +1126773,7 @@
             {
               "locator": "Proposition (Integral order on the modular points at 193).",
               "kind": "proposition",
-              "line": 1691,
+              "line": 1735,
               "title": "Proposition (Integral order on the modular points at 193).",
               "nodes": [
                 "ARITH-HECKE-POINT-ORDER-193"
@@ -1140211,13 +1140299,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:weights; reference lem:middle at line 11707",
+          "locator": "proof of th:weights; reference lem:middle at line 11810",
           "conclusion": "ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-LEM-LOGARITHMIC-COVER",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "lem:middle",
-          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11670",
+          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11773",
           "routes": [
             "RULE-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS"
           ]
@@ -1140225,13 +1140313,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:weights; reference lem:ret at line 11719",
+          "locator": "proof of th:weights; reference lem:ret at line 11822",
           "conclusion": "ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-LEM-RETRACTION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "lem:ret",
-          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11670",
+          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11773",
           "routes": [
             "RULE-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS"
           ]
@@ -1140239,13 +1140327,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:weights; reference th:criterion at line 11734",
+          "locator": "proof of th:weights; reference th:criterion at line 11837",
           "conclusion": "ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RESIDUAL-SIGN-CRITERION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:criterion",
-          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11670",
+          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11773",
           "routes": [
             "RULE-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS"
           ]
@@ -1140253,13 +1140341,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:weights; reference prop:split at line 11722",
+          "locator": "proof of th:weights; reference prop:split at line 11825",
           "conclusion": "ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-PROP-RESIDUAL-SPLITTING",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "prop:split",
-          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11670",
+          "proof_locator": "proof of th:weights beginning at ../unpublished/hecke-blocks/main.tex:11773",
           "routes": [
             "RULE-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS"
           ]
@@ -1140519,6 +1140607,20 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
+          "locator": "proof of cor:joint; reference th:flips at line 10544",
+          "conclusion": "ARITH-HECKE-MS-JOINT-QUOTIENT",
+          "conclusion_path": "../unpublished/hecke-blocks/main.tex",
+          "dependency": "ARITH-HECKE-MS-INDEPENDENT-FLIPS",
+          "dependency_path": "../unpublished/hecke-blocks/main.tex",
+          "reference": "th:flips",
+          "proof_locator": "proof of cor:joint beginning at ../unpublished/hecke-blocks/main.tex:10484",
+          "routes": [
+            "RULE-HECKE-MS-JOINT-QUOTIENT"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-blocks/main.tex",
+          "source_path": "../unpublished/hecke-blocks/main.tex",
           "locator": "proof of th:kernel; reference th:oddorder at line 5925",
           "conclusion": "ARITH-HECKE-MS-KERNEL-MAP-26855",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
@@ -1140575,13 +1140677,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:position at line 10864",
+          "locator": "proof of th:lift231519; reference th:position at line 10967",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140589,13 +1140691,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:position at line 10892",
+          "locator": "proof of th:lift231519; reference th:position at line 10995",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140603,13 +1140705,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:position at line 10966",
+          "locator": "proof of th:lift231519; reference th:position at line 11069",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140617,13 +1140719,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:norm at line 10855",
+          "locator": "proof of th:lift231519; reference th:norm at line 10958",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140631,13 +1140733,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:norm at line 10962",
+          "locator": "proof of th:lift231519; reference th:norm at line 11065",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140645,13 +1140747,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:norm at line 10983",
+          "locator": "proof of th:lift231519; reference th:norm at line 11086",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140659,13 +1140761,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:lift231519; reference th:norm at line 11001",
+          "locator": "proof of th:lift231519; reference th:norm at line 11104",
           "conclusion": "ARITH-HECKE-MS-LIFT-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10830",
+          "proof_locator": "proof of th:lift231519 beginning at ../unpublished/hecke-blocks/main.tex:10933",
           "routes": [
             "RULE-HECKE-MS-LIFT-231519"
           ]
@@ -1140771,13 +1140873,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:powers231519; reference th:position at line 11307",
+          "locator": "proof of th:powers231519; reference th:position at line 11410",
           "conclusion": "ARITH-HECKE-MS-PRESENTATION-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:powers231519 beginning at ../unpublished/hecke-blocks/main.tex:11277",
+          "proof_locator": "proof of th:powers231519 beginning at ../unpublished/hecke-blocks/main.tex:11380",
           "routes": [
             "RULE-HECKE-MS-PRESENTATION-231519"
           ]
@@ -1140785,13 +1140887,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:powers231519; reference th:position at line 11376",
+          "locator": "proof of th:powers231519; reference th:position at line 11479",
           "conclusion": "ARITH-HECKE-MS-PRESENTATION-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:powers231519 beginning at ../unpublished/hecke-blocks/main.tex:11277",
+          "proof_locator": "proof of th:powers231519 beginning at ../unpublished/hecke-blocks/main.tex:11380",
           "routes": [
             "RULE-HECKE-MS-PRESENTATION-231519"
           ]
@@ -1140981,13 +1141083,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:reciprocity231519; reference th:position at line 11086",
+          "locator": "proof of th:reciprocity231519; reference th:position at line 11189",
           "conclusion": "ARITH-HECKE-MS-RECIPROCITY-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11084",
+          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11187",
           "routes": [
             "RULE-HECKE-MS-RECIPROCITY-231519"
           ]
@@ -1140995,13 +1141097,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:reciprocity231519; reference th:position at line 11178",
+          "locator": "proof of th:reciprocity231519; reference th:position at line 11281",
           "conclusion": "ARITH-HECKE-MS-RECIPROCITY-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11084",
+          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11187",
           "routes": [
             "RULE-HECKE-MS-RECIPROCITY-231519"
           ]
@@ -1141009,13 +1141111,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:reciprocity231519; reference th:norm at line 11089",
+          "locator": "proof of th:reciprocity231519; reference th:norm at line 11192",
           "conclusion": "ARITH-HECKE-MS-RECIPROCITY-231519",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11084",
+          "proof_locator": "proof of th:reciprocity231519 beginning at ../unpublished/hecke-blocks/main.tex:11187",
           "routes": [
             "RULE-HECKE-MS-RECIPROCITY-231519"
           ]
@@ -1141191,13 +1141293,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of cor:growth; reference th:free at line 11806",
+          "locator": "proof of cor:growth; reference th:free at line 11909",
           "conclusion": "ARITH-HECKE-MS-SQUAREFREE-BLOCK-GROWTH",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-LOCAL-FREENESS",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:free",
-          "proof_locator": "proof of cor:growth beginning at ../unpublished/hecke-blocks/main.tex:11766",
+          "proof_locator": "proof of cor:growth beginning at ../unpublished/hecke-blocks/main.tex:11869",
           "routes": [
             "RULE-HECKE-MS-SQUAREFREE-BLOCK-GROWTH"
           ]
@@ -1141205,13 +1141307,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:indecomp; reference prop:frob at line 11633",
+          "locator": "proof of th:indecomp; reference prop:frob at line 11736",
           "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-MS-FROBENIUS-TENSOR-OBSTRUCTION",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "prop:frob",
-          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11564",
+          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11667",
           "routes": [
             "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
           ]
@@ -1141219,13 +1141321,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:indecomp; reference th:mixed at line 11565",
+          "locator": "proof of th:indecomp; reference th:mixed at line 11668",
           "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11564",
+          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11667",
           "routes": [
             "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
           ]
@@ -1141233,13 +1141335,13 @@
         {
           "entrypoint": "../unpublished/hecke-blocks/main.tex",
           "source_path": "../unpublished/hecke-blocks/main.tex",
-          "locator": "proof of th:indecomp; reference th:mixed at line 11594",
+          "locator": "proof of th:indecomp; reference th:mixed at line 11697",
           "conclusion": "ARITH-HECKE-MS-TENSOR-INDECOMPOSABLE-26855",
           "conclusion_path": "../unpublished/hecke-blocks/main.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-blocks/main.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11564",
+          "proof_locator": "proof of th:indecomp beginning at ../unpublished/hecke-blocks/main.tex:11667",
           "routes": [
             "RULE-HECKE-MS-TENSOR-INDECOMPOSABLE-26855"
           ]

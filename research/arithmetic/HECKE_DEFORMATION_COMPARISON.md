@@ -1599,6 +1599,50 @@ calculation, independent review or formal verification is claimed.
 The exact degree for the unprojected product beyond the lower
 bound remains open.
 
+**Corollary (The simultaneous quotient).**
+For \(t\ge2\) added
+primes in this tower put \(Q=\prod_{i=0}^{t-1}q_i\). A quotient
+of the full block has Hilbert series \((1+tX)(1+X)^t\).
+There are \(t(t-1)\) independent cubic classes represented by
+named products. For one varying prime in the prescribed class
+the single product
+\[
+           (U_Q+1)(T_\ell-T_3)\pmod{\mathfrak m^4}
+\]
+admits \(t\) independent readings, each word of relative density
+\(2^{-t}\), even after fixing further abelian data as in Theorem 5.5.
+
+[Corollary 7.15](../../unpublished/hecke-blocks/main.tex) keeps
+all the old translates over each \(H_i\) and takes the joint
+image together with the old residual quotient. The difference
+of two traces with and without inertia at \(q_i\) isolates
+\(X_i=c_i\) on the \(i\)-th component after a quadratic correction.
+Writing \(w_j=U_{q_j}+1\), the relations are
+\[
+ X_iX_k=0\ (i\ne k),\qquad X_i^3=X_iw_i=0,\qquad
+ w_j^2=(1+w_j)\sum_{i\ne j}d_{ij}X_i^2.
+\]
+Squarefree products in the marks are independent on the base component.
+In the remaining terms one \(X_i\) or \(X_i^2\) multiplies a squarefree
+monomial avoiding \(w_i\). The free bases over \(H_i\) separate those
+terms. Reduction never lowers degree. The commutator at \(q_i\)
+changes the quadratic trace by \(X_i^2\), so the ordered pairs
+give the distinct classes \(X_i^2w_j\). With a single probe one
+gets one independently variable coordinate per \(i\). These
+coordinates determine the entire product in the quotient. Indeed the
+trace difference in each old projection comes from \(H_i\) and lies in
+the square of the radical, so is a multiple of \(c_i^2\). The least
+relative governing degree for the projected product is \(2^t\) by
+Theorem 5.5. This gives a lower bound for the product in the full block.
+
+For just \(37,9421\) the level is \(150236687\). Read \(X_0^2w_1\)
+and \(X_1^2w_0\) in the two products with multipliers \(w_1,w_0\).
+The identity and the two commutators and their product give all
+four pairs. This uses the proved old projections and Chebotarev.
+The dimension 12 is that of the joint quotient. Neither the length
+of the full block nor numerical probe primes at this level are
+claimed.
+
 ## Separate regular-action calculation
 
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)

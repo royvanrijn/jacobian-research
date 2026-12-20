@@ -8,6 +8,10 @@ Starting from `f6f9f6f78`, Theorem 5.5 gives the commutator
 calculation and four explicit probes at 3431. Theorem 7.14 uses
 one fixed product to read arbitrarily many independent bits in a
 squarefree tower over 431. [Proof guide and scope](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#independent-commutators-with-the-abelian-readings-fixed).
+Corollary 7.15 keeps all the old translates together. For \(t\)
+added primes the joint quotient has Hilbert series
+\((1+tX)(1+X)^t\) and \(t(t-1)\) independent cubic classes.
+At 150236687 the four pairs follow from the two old projections.
 The 3431 symbol calculation is internal. Only field inputs were
 tested for the displayed tower prefix. For review check the
 conjugation inside the Galois image, the reciprocity in both

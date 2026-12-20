@@ -342,24 +342,22 @@ separate \(Y^5,Y^3B\) (Proposition~\ref{prop:pencil}).
 At \(59471\) we predicted two independent cubics before
 computing the Hecke action (Appendix~\ref{sec:59471}).
 
-Now fix the system and vary the level. Above \(431\), take
-primes \(q\) inert in \(\Q(\sqrt{-431})\) with the same nonzero
-old trace and \((3/q)=1\). On half of these raises
+Above \(431\), for the eligible primes \(q\) of
+Theorem~\ref{th:raised431} with \((3/q)=1\), the same
+nonzero old trace gives two outcomes. On half the raises
 \((T_3+1)^2=0\). On the other half it survives modulo the
-radical cube. Theorem~\ref{th:raised431} gives the densities
-and an exact stopping test. Reciprocity in degree \(24\)
-predicts lengths \(28,32\) at \(7327,175547\) before the
-symbol calculations and explains length \(36\) at \(17677\).
+radical cube. The theorem gives an exact stopping test.
+Reciprocity in degree \(24\) predicted lengths \(28,32\) at
+\(7327,175547\) before the symbol calculations and explains
+length \(36\) at \(17677\).
 
-At \(7223\) modular symbols give \(J^3\ne0\) and the
-presentation used for the integral comparison
-(Section~\ref{sec:7223}). For \(A_5\), Theorem~\ref{th:icosa}
-reduces the refined integral comparison to detecting one
-infinitesimal change of the ordinary unit. It applies at
-\(212651\). The patching and derived comparisons remain open.
-Section~\ref{sec:hilbertfull} gives a different lower bound
-over a real quadratic field. There a single Fricke sign has
-rank one on a six-dimensional block.
+At \(7223\) the integral comparison uses the presentation
+from modular symbols (Section~\ref{sec:7223}). For \(A_5\)
+at \(212651\) it hinges on an infinitesimal change of the
+ordinary unit (Theorem~\ref{th:icosa}). Over a real quadratic
+field a single Fricke sign has rank one on a six-dimensional
+block (Section~\ref{sec:hilbertfull}). The patching and derived
+comparisons remain open.
 
 \newpage
 \subsection{Six results and a guide to the proofs}\label{sec:chart}
@@ -392,7 +390,9 @@ their products in degree three by ideal classes in octic fields.
 \(431\) a single product \((U_{37}+1)(T_\ell-T_3)\) carries
 arbitrarily many independent bits in degree three, even after
 fixing abelian data over the residual field
-(Theorem~\ref{th:fliptower}).
+(Theorem~\ref{th:fliptower}). With \(t\ge2\) added primes
+Corollary~\ref{cor:joint} gives \(t(t-1)\) independent
+cubic classes and \(t\) independent readings at one probe.
 \item \emph{When do different characters give the same algebra?}
 Characters of orders three and five at \(12599\) and \(6527\)
 respectively give blocks that
@@ -446,7 +446,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:raised431}{Varying a prime}{Densities for lengths and a quadratic product}
 \route{sec:icosa}{Beyond dihedral image}{Weight one and integral comparison at \(212651\)}
 \route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
-\route{sec:fliptower}{One product in a tower}{Independent commutators and six-dimensional quotients}
+\route{sec:fliptower}{One product in a tower}{Independent commutators and the simultaneous quotient}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -10451,6 +10451,109 @@ Their bounded size is compatible with an unbounded degree for
 the field deciding the joint answer. The argument does not
 give the length of the simultaneous block or an upper bound
 of \(2^r\) for the field deciding the entire product.
+
+\paragraph{Two primes suffice for two independent readings.}
+The prime \(37\) played a different role from the others only
+because we wanted the same multiplier at every height. Keeping
+all the old translates gives a quotient in which every ordered
+pair of distinct primes contributes a cubic class.
+
+\begin{corollary}[The simultaneous quotient]\label{cor:joint}
+In Theorem~\ref{th:fliptower} put \(t=r+1\ge2\),
+\(Q=\prod_{i=0}^{t-1}q_i,\ U_Q=\prod_{i=0}^{t-1}U_{q_i}\)
+and \(w_j=U_{q_j}+1\).
+The block has a quotient with Hilbert series
+\[
+                        (1+tX)(1+X)^t .
+\]
+There are good primes \(\ell_i\) over the class of \(3\) in
+\(B\) for which the \(t(t-1)\) classes
+\[
+         w_j(T_{\ell_i}-T_3)\quad(i\ne j)
+\]
+are linearly independent in \(\m_r^3/\m_r^4\).
+For a \emph{single} varying probe \(\ell\), the product
+\[
+                 (U_Q+1)(T_\ell-T_3)\pmod{\m_r^4}
+\]
+has \(t\) independent readings under the same abelian restrictions,
+with all words of relative density \(2^{-t}\). The product
+in this quotient has least relative governing degree \(2^t\).
+\end{corollary}
+
+\begin{proof}
+Take the old quotient from the base block reduced to its
+residue field and, separately, those from each \(H_i\),
+now including \(i=0\). Denote them by
+\[
+ \begin{split}
+ D_*&=\F_2[w_j:0\le j<t]/(w_j^2:j<t),\\
+ D_i&=H_i[w_j:j\ne i]/
+       (w_j^2-(1+w_j)d_{ij}c_i^2:j\ne i).
+ \end{split}
+\]
+In \(D_i\) we have \(w_i=0\). Use the image of \(A_r\) in their product.
+This distinction matters since the quotients have a common
+residual system.
+
+There is an element \(X_i\) supported on the \(i\)-th component
+with value \(c_i\). Indeed take the trace difference on
+\(\tau_i g,g\) for inertia at \(q_i\) and
+\(\Tr(J\bar\rho(g))=1\) in its cyclic basis. Such a \(g\)
+exists by the full residual image. All other components are
+unramified at \(q_i\). In \(D_i\) both traces come from \(H_i\),
+so the difference is \(c_i+\alpha c_i^2\). Add \(\alpha\)
+times its square. These trace arguments use the same
+identification on old components as in the theorem.
+
+The image is generated by the \(X_i,w_j\). After matching
+the \(D_*\)-component by a polynomial in the \(w_j\), each
+remaining component vanishes modulo \(c_i\), since reduction
+there gives the same values on good traces, \(T_2\),
+\(U_{431}\) and all the surviving marks as in \(D_*\) with \(w_i=0\). Such components
+are generated separately by the \(X_i\) and their multiples.
+The complete relations are
+\[
+ X_iX_k=0\ (i\ne k),\quad X_i^3=w_iX_i=0,\qquad
+ w_j^2=(1+w_j)\sum_{i\ne j}d_{ij}X_i^2 .
+\]
+Indeed, writing \(w_S=\prod_{j\in S}w_j\), reduction gives
+\[
+ w_S,\qquad X_iw_S,\ X_i^2w_S\quad(i\notin S
+ \text{ in the last two families}).
+\]
+Each substitution reduces the number of \(w\)-factors
+and never lowers total degree. Projection first to \(D_*\),
+then to the monic free bases in \(D_i\), proves independence.
+These are therefore bases by radical degree as well, giving
+\((1+X)^t+t(X+X^2)(1+X)^{t-1}\).
+
+Choose \(\ell_i\) by Chebotarev to represent the product of
+the \(i\)-th inertia commutator with Frobenius at \(3\) in
+the finite image through degree two. The commutator is
+trivial on \(B\). The trace difference is in \(\m_r^2\)
+and has image \(X_i^2\) modulo the third power. Thus the
+displayed classes map to distinct basis monomials. Finally
+\(U_Q+1\equiv\sum_j w_j\bmod\m_r^2\). For each \(i\) read
+the coefficient of \(X_i^2w_j\) with \(j=(i+1)\bmod t\).
+The commutators give the identity matrix on these readings.
+Conversely \(T_\ell-T_3\) vanishes in \(D_*\) and comes from
+\(H_i\) in \(D_i\). Since it lies in \(\m_r^2\), its image
+is \(\sum_i\epsilon_i X_i^2\) for bits \(\epsilon_i\).
+The readings recover precisely these bits, so determine even
+the whole product in this quotient. Theorem~\ref{th:flips}
+gives the density and least degree.
+\end{proof}
+
+For example, take just \(37,9421\) at level \(150236687\).
+Read the coefficients of \(X_0^2w_1,X_1^2w_0\) in
+\((U_{9421}+1)(T_\ell-T_3)\) and
+\((U_{37}+1)(T_\ell-T_3)\), respectively. The two
+commutators and their product, together with the identity,
+give \(10,01,11,00\) relative to the probe \(3\).
+All four occur with relative density \(1/4\).
+This is a deduction from the old quotients. The explicit
+small-level symbol test remains the one at \(3431\).
 
 \appendix
 
