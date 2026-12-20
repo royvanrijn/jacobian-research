@@ -1128,6 +1128,29 @@ Their Corollary 2.5 and Proposition 2.6 give the multiplicity
 interpretation. The prime-level two-direction case with Fricke freeness
 and the completion in Theorem 7.16 remains open here.
 
+### Prediction at 83591
+
+Before computing the modular symbols, use the system of
+\(\theta^3-\theta^2-4\theta+224=0\) at \(p=83591\). Put
+\(u=1+U_p,\ t=1+T_2,\ X=T_{37},\ V=T_7,\ Y=X+V\).
+The [field check](hecke-slice-profiles/replay/check_cubic_parity.py)
+gives the same ordered dyadic bits and ideal class obstruction as
+at 3407. The trace coordinates \(u,V,X\) are dual to
+\(-1,a,\eta\). The exceptional dyadic prime has odd class while
+the half-ideal of \(\eta\) has even class.
+
+* Arithmetic prediction in the full block, with the sign retained:
+  \(XY^2=X^3=0\) in \(\mathfrak m^3/\mathfrak m^4\).
+  The correction to the slope is the square of the upper left
+  entry minus one. Its differential leaves the two diagonal cup
+  products. The unramified one has a cyclic quartic lift, while the
+  other has the nonzero class obstruction. This predicts a graded
+  chain end and does not predict literal zero in the full block.
+* Separate lower-bound prediction by analogy with 3407:
+  \(XY\ne0\) in \(\mathfrak m^2/\mathfrak m^3\), with the first
+  four Hilbert coefficients \(1,4,4,3\). This part needs a check.
+  No length, type or integral comparison is assumed here.
+
 ## Adding a prime with transvection Frobenius
 
 **Theorem (Integral comparison at a transvection).**
