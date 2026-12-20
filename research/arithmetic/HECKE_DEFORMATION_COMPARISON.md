@@ -250,6 +250,29 @@ bound. The pair disproves determination by these mod-2 data at a
 repeated root. It does not test a global smoothness assumption.
 The square-level twist comparison below has different local conditions.
 
+## Predictions from the simple prime above q
+
+For the residual system of \(y^3-y-8\) at 431 use the marked
+weight-two problem at \(431q\) with \(U_q=1\) residually. Order the
+dyadic places by the residues \(3,1,5\) of \(\eta=6y-13\).
+Use the generator \(x_q\) of the simple prime above \(q\) that
+is square at the ramified prime over 431 and at the degree-two
+prime over \(q\), modulo squares. The unit \(\eta\) is nonsquare
+at the latter. Both primes are \(5\bmod8\), \(1\bmod3\)
+and inert in the quadratic field.
+
+| \(q\) | \(431q\) | \(x_q\) | residues mod 8 | predicted length | predicted \((T_3+1)^2\) |
+| --- | --- | --- | --- | --- | --- |
+| 181 | 78011 | \(-19y^2+37y+9\) | 1,7,5 | 16 | zero |
+| 373 | 160763 | \(-9y^2-5y+53\) | 5,3,5 | 20 | nonzero modulo the radical cube |
+
+The predictions use the ordinary equations with the free 431 sign.
+For 175 the quadratic system closes after taking sign coinvariants.
+For 535 it leaves one square, and the second slope at the middle
+dyadic embedding is predicted to kill the next power.
+The two rows are fixed before attempting their modular symbols.
+The cases \(q=13,37\) were known controls.
+
 ## Fixed dyadic refinements over a totally real field
 
 Assume a normalised parallel weight-one cuspidal eigenform over a
