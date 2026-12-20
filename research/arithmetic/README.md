@@ -2596,6 +2596,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The integral non-dihedral Fricke order at 127 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Common reductions of opposite Fricke signs | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
+| Integral A5 comparisons with a variable ordinary unit | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

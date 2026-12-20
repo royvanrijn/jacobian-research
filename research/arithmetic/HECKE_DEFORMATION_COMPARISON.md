@@ -705,6 +705,49 @@ comparison.
   Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py`.
   The identification of the raised orders uses the written proof.
 
+### Integral comparisons at 67 and 212651
+
+**Corollary (Refined A5 comparisons).**
+
+Use the two quintics in [§7.9 of the paper](../../unpublished/hecke-blocks/main.tex)
+and either embedding of the trace field. Over the Witt vectors of
+F4 take strict lifts with cyclotomic determinant, inertia trace two at
+the level prime, finite flatness at 2 on the underlying module, the
+variable ordinary unit and both ordered and trace equations of §3.5.
+Allow no other finite ramification. The universal ring maps
+isomorphically to the full weight-two block at both levels.
+This extends to simultaneous changes at every finite set of primes
+congruent to 3 modulo 4 with nonzero residual Frobenius trace, added
+to exponent two with residual U zero.
+
+The proof is Theorem 7.10 and Corollary 7.11 in the paper. At 67
+Frobenius has distinct residual eigenvalues and the order is the
+group ring of the sign. The separate crystalline point argument above
+has different hypotheses. At 212651 the representation at 2 is trivial.
+The degree-15 test bounds the sign quotient by four and the Hecke
+action attains that bound. The pure change of ordinary unit therefore
+descends to Hecke operators. Taking a square root gives weight one.
+Sign freeness and multiplicity force integral equality, of rank eight
+over the Witt vectors, with multiplicity two. The field sieve bounds
+possible tangents. It does not construct the automorphic direction.
+
+From this directory run
+
+```sh
+cd hecke-slice-profiles/replay
+python3 check_sign_freeness.py
+sage -python check_a5_integral.py
+sage -python check_a5_integral.py --symbols
+```
+
+The internal run used Sage 10.9, PARI 2.17.3 and Pillow 12.3.
+The two sieves leave 1 and 4 classes including zero. The two
+dyadic supports in the latter case have sizes 12,12 and intersection 9.
+The symbol cuts give 35443,58,32 and binary rank eight for the
+sign products. The theta calculation also checks the T2 polynomial
+on the quartic factor at 67. There is no upper-level calculation
+or assertion about the unrefined unrestricted ring.
+
 ## Separate regular-action calculation
 
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)

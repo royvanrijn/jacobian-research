@@ -4,6 +4,20 @@
 
 ## Revision note
 
+Section 7.9 (from `92d644ebf`) distinguishes two uses of the sign.
+At 67 the ordinary roots are distinct. At 212651 the residual
+representation at 2 is trivial. Theorem 7.10 reduces the full refined
+comparison to a single infinitesimal test under sign, local and
+tangent hypotheses, with no restriction to a particular image.
+In that regime the comparison is equivalent to failure of multiplicity
+one. A degree-15 field test handles the tangent hypothesis for A5.
+Corollary 7.11 applies it and carries the comparisons
+through the simultaneous square-level changes. For review, check
+the binary character kernel, the unit-index certificate and the
+passage from the ordinary parameter to Katz weight one. The
+calculation at 212651 uses a small Hecke projection. This is an
+internal proof and computation, with no external review.
+
 The current draft incorporates the structural branch through `16b3b88a6` by fast-forward. The prime-level revision starts from that source. The [field-only prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) for 59471 was committed at `1287312c9` before computing modular symbols. The two older controls 2351 and 5791 were already known.
 
 The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
@@ -105,6 +119,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
 | 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
 | 7.8 | [Four further fields](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_primes.py) | [Upper symbols and the radical cube](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_symbols.py) |
+| 7.9 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |

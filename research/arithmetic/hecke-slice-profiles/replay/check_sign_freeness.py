@@ -204,6 +204,10 @@ def square_67(R, S, h23, det):
     powers = [[row[0] for row in R]]
     for _ in range(4):
         powers.append(apply(powers[-1]))
+    # T_2 on the four-dimensional factor of the T_7 polynomial.
+    diff = [57*row[1]-sum(x*y for x, y in zip([-10, -75, 2, 8], col))
+            for row, col in zip(R, zip(*powers))]
+    require(all(x+2*y == 0 for x, y in zip(apply(diff), diff)), "T_2 on quartic")
     p5 = [70, 332, 220, -63, -28]
     p23 = [47, -878, 50, 66, 4]
     require(h23 == [-8, -28, 26, 24, -6], "theta coefficients at 23")

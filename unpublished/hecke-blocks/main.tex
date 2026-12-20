@@ -66,6 +66,11 @@ in the radical, a ray class calculation gives relative densities
 \(1/2,1/4,1/4\) for lengths \(16,20,\ge24\).
 The first nonzero lower entry of a normalised Frobenius
 determines the exact length in the last range.
+At prime level with trivial dyadic restriction, under local,
+sign and tangent hypotheses, failure of multiplicity one is
+equivalent to a refined integral \(R=\mathbb T\). We verify
+the comparison for an \(A_5\) system at \(212651\) and its
+simultaneous quadratic twists.
 \end{abstract}
 
 \section{One extension, two multiplication laws}\label{sec:intro}
@@ -345,9 +350,10 @@ length \(28\) before the symbol calculation.
 
 At \(7223\) arithmetic forces \(J^3\ne0\) and symbols supply
 the presentation for the integral comparison
-(Section~\ref{sec:7223}). The \(A_5\) application in
-Section~\ref{sec:twists} uses a characteristic-zero point
-quotient. The patching and derived comparisons remain open.
+(Section~\ref{sec:7223}). For \(A_5\), Theorem~\ref{th:icosa}
+reduces the refined integral comparison to detecting one
+infinitesimal change of the ordinary unit. It applies at
+\(212651\). The patching and derived comparisons remain open.
 
 \newpage
 \subsection{Five results and a guide to the proofs}\label{sec:chart}
@@ -393,6 +399,7 @@ Elementary \(P\) & \ref{th:elementary} & \(4|P|\) & \(|P|\) & 3\\
 Cubic, \(m\ge4\) & \ref{th:position} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
 Dihedral, \(m\ge4\) & \ref{th:oddorder} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
 Real pair & \ref{th:real} & 8 & 4 & 3\\
+\(A_5\) at \(212651\) & \ref{cor:icosa} & 8 & 4 & 3\\
 \bottomrule
 \end{tabular}
 \end{center}
@@ -421,6 +428,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:products}{Two directions}{A mixed product equal to a pure power at \(26855\)}
 \route{sec:twists}{Changing level}{Four integral branches above \(67\)}
 \route{sec:raised431}{Varying a prime}{Densities for lengths and a quadratic product}
+\route{sec:icosa}{Beyond dihedral image}{Weight one and integral comparison at \(212651\)}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -7051,9 +7059,11 @@ the old block has dimension two. We then prove the general
 change-of-level formula, return to \(67\) with two new primes,
 and apply it to the real cubic at \(4481\). This last example
 uses the integral comparison of Theorem~\ref{th:comparison}.
-The application at \(67\) uses only the quotient detected by
-characteristic-zero points. At the end we compare this
-square-level change with adjoining each prime just once.
+The first comparison at \(67\) uses characteristic-zero points.
+Section~\ref{sec:icosa} returns to the full refined deformation
+ring, both at \(67\) and at \(212651\), where the representation
+is trivial at 2. We also compare the square-level change with
+adjoining each prime just once.
 The latter always has a predictable old quotient. Two raises
 of \(431\) show what can be lost in passing to that quotient.
 Section~\ref{sec:raised431} recovers the missing product by
@@ -7146,8 +7156,9 @@ Image & Levels & Lengths & Nonzero product modulo 2\\
 In the first row the product survives modulo the radical cube.
 In the second it spans the radical square. The cubic comparison
 uses a refined universal deformation ring (Corollary~\ref{cor:change4481}).
-For \(A_5\) we use the characteristic-zero point quotient, formed
-before reduction (Corollary~\ref{cor:change67}).
+For \(A_5\) the point quotient suffices here
+(Corollary~\ref{cor:change67}). Corollary~\ref{cor:icosa}
+also proves the refined integral comparison.
 
 Let \(B\) be the lower integral Hecke block and \(A_0=B/2B\).
 The two ways to lift each eigenform are to remove the coefficients
@@ -7589,11 +7600,10 @@ By Corollary~\ref{cor:67} the lower fibre is \(k[u]/u^2\).
 The basis \(1,v\) over this fibre gives the stated product.
 \end{proof}
 
-The comparison at 67 concerns the image on characteristic-zero
-points before reduction. It does not exclude additional torsion
-or nilpotents in an unrestricted deformation ring. The change
-of condition itself holds over Artinian rings and uses no
-dihedral coordinates.
+This proof concerns the image on characteristic-zero points.
+Section~\ref{sec:icosa} bounds infinitesimal lifts for the
+finite flat ordinary problem. We make no integral comparison
+for the unrestricted ring.
 
 \paragraph{The square of twists.}
 The same four subsets index two different operations.
@@ -9019,6 +9029,424 @@ arbitrary lifts are modular nor that the search is economical.
 In particular the depths at \(10567,10799\) above were measured
 using symbols. Short norm tests beyond the fourth reading
 would avoid building the larger towers.
+
+\subsection{An integral comparison from a weight-one form}\label{sec:icosa}
+
+What would distinguish the full ring from its image on eigenlines?
+When \(\bar\rho|_{G_2}=1\), keep the representation constant over
+\(k[e]/e^2\) and change only the ordinary unit to \(1+e\).
+The trace is unchanged and the two factors in the ordered
+identity are multiples of \(e\). This direction always exists on
+the deformation side. We give a setting where detecting this one
+direction on the Hecke side suffices for the integral comparison.
+
+Let \(k\) be finite of characteristic two and \(\cO=W(k)\).
+Take an absolutely irreducible representation
+\(\bar\rho:G_\Q\to{\rm SL}_2(k)\) with splitting field
+\(\Omega\), ordinary of weight two and trivial character at prime
+level \(p>3,\ p\equiv3\bmod4\). Assume transvection inertia at \(p\).
+Take \(k\) to be the trace field. Use the full block
+\(\mathcal T\) at this system and write
+\(A=\mathcal T/2\), \(u=U_p-1\).
+Over Artinian local \(\cO\)-algebras with residue field \(k\)
+we impose the conditions of Section~\ref{sec:deform}. We use
+strict equivalence, cyclotomic
+determinant, unramified outside \(2,p,\infty\), inertia trace two
+at \(p\), underlying finite flat module at 2, both ordinary
+identities there and a variable unit \(\alpha\) lifting the
+residue of \(T_2\). There is no marked line or extra condition
+at infinity. The representability argument and the construction
+of \(\mathcal R\twoheadrightarrow\mathcal T\) in
+that section apply over \(\cO\) with
+\(\alpha-[\bar a_2]\) as parameter, where brackets denote
+Teichm\"uller lift. Absolute irreducibility supplies the matrix
+basis, ordinarity supplies the unit root and transvection inertia
+recovers \(U_p\) over every quotient. In particular \(U_p^2=1\)
+already in \(\mathcal R\).
+
+\paragraph{What to test on other residual images.}
+Suppose \(\bar\rho|_{G_2}=1\). Take the tangent space of the
+refined problem with \(U_p=1\), on \(k[e]/e^2\). Divide out
+the subspace where the underlying representation is strictly
+equivalent to a scalar twist of \(\bar\rho\), allowing any
+admissible mark. Call the quotient \(V_{\rm pr}\). Choose
+\(\tau,F\) lifting dyadic reciprocity of \(-1,2\), with
+\(\tau\) in inertia and \(F\) arithmetic Frobenius. The
+first-order matrices at these elements are well defined modulo
+scalars on \(V_{\rm pr}\), since the residual action is trivial.
+They are traceless and hence specified modulo scalars by
+their two off-diagonal entries. We impose two conditions.
+\begin{enumerate}
+\item The Fricke subgroup satisfies Theorem~\ref{th:criterion}.
+\item We have \(\dim_k V_{\rm pr}\le1\), and for a nonzero class its
+two columns of off-diagonal entries at \(\tau,F\) are
+independent in \(k^2\).
+\end{enumerate}
+
+\Needspace{12\baselineskip}
+\begin{theorem}[A weight-lowering criterion for the integral comparison]\label{th:icosa}
+Suppose 2 splits completely in \(\Omega\) and the completion
+at \(p\) is \(\Q_p(\sqrt p)\). Under the two tests above,
+each of the following conditions implies the other three.
+\begin{enumerate}
+\item The ordinary unit direction above factors through \(A\).
+\item The residual system away from 2 occurs in Katz weight one
+at level \(p\) with trivial diamonds.
+\item The multiplicity on \(J_1(p)\) exceeds one.
+\item The map \(\mathcal R\to\mathcal T\) is an isomorphism.
+\end{enumerate}
+When these hold, \(\mathcal T\) has rank eight over \(\cO\),
+\(A/uA\) has radical of dimension three and square zero,
+and the multiplicity is two. Otherwise \(\dim_k A\in\{2,4\}\).
+\end{theorem}
+
+\begin{proof}
+The main work is the upper bound. We will leave at most
+three parameters after removing the Fricke sign and then
+annihilate all their products.
+
+\emph{The local equations after fixing the sign.}
+In \(\mathcal R/(2,u)\) a scalar tangent character is a
+\(k\)-linear combination of the characters of \(-1,p\) since
+only \(2,p,\infty\) can ramify and the dyadic valuation
+is even. Indeed each binary component of the local scalar
+character occurs on a two-dimensional binary subquotient
+of the finite flat tangent module. Take one vector outside
+\(e k^2\), add \(e k^2\), and divide by the kernel on \(e k^2\)
+of the chosen linear functional. The order-four argument of
+Section~\ref{sec:rows} gives a unit class. Take a Frobenius at \(p\) with
+trivial residual image, possible since the decomposition group
+equals inertia. On the deformed inertia quotient a scalar twist
+evaluates there by its scalar. The character of \(p\) vanishes
+there by the specified completion, and that of \(-1\) is
+nonzero since \(p\equiv3\bmod4\). Hence \(u=0\) leaves only
+the character of \(p\), which takes value one on \(\tau\).
+
+Write \(\mathfrak n\) for the radical of \(\mathcal R/(2,u)\). Modulo
+\(\mathfrak n^2\), with \(I\) the identity, we can therefore write
+\[
+ \rho(\tau)-I=xI+yD,\qquad
+ \rho(F)-\alpha I=tI+yG
+\]
+where \(D,G\) are traceless with independent off-diagonal
+columns. Indeed take representatives of a basis of the tangent
+image modulo scalar and mark directions, absorbing the scalar
+entries in \(x,t\). If there is no such direction
+put \(y=0\) and choose any independent pair of columns.
+A tangent invisible here is scalar. Its character is zero by
+the inertia test and then its mark is zero. Thus \(x,y,t\)
+span \(\mathfrak n/\mathfrak n^2\).
+
+In degree two the ordered product gives
+\[
+               xt I+ytD+xyG+y^2DG=0 .
+\]
+The first three matrices span the traceless matrices and
+\(\Tr(DG)\ne0\). Thus all four coefficients vanish. The two
+squares give \(x^2=t^2=0\), since \(\rho(\tau)-I\) squares
+to zero and \(\alpha^{-1}-\alpha\in\mathfrak n^2\).
+Consequently \(\mathfrak n^2=0\) by Nakayama. The length
+is at most four, and \(u^2=0\) modulo 2 gives the bound eight
+before fixing the sign.
+
+\emph{From the infinitesimal test to weight one.}
+Assume (1). Take the coefficient of \(e\) on Hecke operators.
+It vanishes at all odd indices, including the tame powers.
+By coefficient duality it gives a weight-two cusp form with
+coefficients
+\[
+       a_{2^j n}=(j\bmod2)\bar a_n\qquad (n\text{ odd}),
+\]
+since \(T_{2^j n}=T_2^j T_n\) modulo 2. Here \(\bar a_n\)
+are the residual eigenvalues. On the smooth fine curve at
+level \(\Gamma_1(p)\) this form is a square. After division by the
+square of the Hasse invariant the resulting function has zero
+differential by its expansion at infinity, hence is a square
+over the perfect constant field. The meromorphic weight-one
+root is regular and cuspidal by orders of vanishing. Uniqueness
+preserves the diamonds. After coefficient Frobenius its odd
+coefficients are \(\bar a_n\), and its coefficients at
+\(2^j n\) alternate between \(\bar a_n\) and zero. These are
+the weight-one eigenform recursions with \(T_2=0\). This gives (2).
+
+\emph{Forcing equality.}
+By (2) and scalar Frobenius, \cite[Situation 1.1(II),
+Corollary 4.4]{Wmult} gives (3). Here the Katz form is a
+hypothesis of that corollary at 2.
+
+Even without (2), \cite[Corollary 4.2]{Wmult} gives type
+\(2M-1\) at \(\Gamma_1(p)\) for our irreducible ordinary
+system of multiplicity \(M\). Since \((p-1)/2\) is odd,
+the trivial even diamond summand gives exactly our block.
+The ordinary residue is one by the local quotient and newness
+fixes the tame residue. By Theorem~\ref{th:criterion} the
+quotient \(A/uA\) still has type \(2M-1\) and half the length.
+It has square-zero radical by the upper bound. Thus its type
+is its length minus one unless it is a field. For \(M=1\)
+this gives length one or two. Under (3) its length is at least
+four, so exactly four, with \(M=2\). The length of \(A\)
+is then eight. As in Section~\ref{sec:deform}, the kernel of
+the integral surjection lies in \(2\mathcal R\), so equals
+twice itself by torsion freeness of the target and vanishes
+by Nakayama. This gives (4), which immediately gives (1).
+\end{proof}
+
+\paragraph{Checking the tangent hypothesis for \(A_5\).}
+Suppose \(k=\F_4\) and the image is \({\rm SL}_2(k)\simeq A_5\).
+Let \(H\) be the upper unitriangular subgroup, the stabiliser
+of the first basis vector, and put \(E=\Omega^H\), of degree 15.
+Take the square classes of \(E\) of even valuation at every
+finite place. At each of a chosen finite list of odd rational
+primes splitting completely in \(\Omega\), retain only classes
+nonsquare at either zero or eight of the fifteen places.
+Call the resulting \emph{set} \(\Sigma\). If 2 splits completely,
+record two binary rows at its fifteen places for each survivor.
+For a local unit representative \(a\), their entries are
+\[
+       (a-1)/2,\qquad (a^2-1)/8\pmod2 .
+\]
+By the dyadic Hilbert symbol they evaluate the quadratic character on local reciprocity
+of \(-1\) and \(2\). Let \(S_-,S_2\) be the respective unions
+of supports over \(\Sigma\).
+
+Both tests hold if \(\Sigma\) has at most four elements
+and \(S_-,S_2\) are nonempty and distinct. For the first test,
+\(A_5\) has no abelian quotient, so Chebotarev permits an
+order-three element together with \(l\equiv3\bmod4\) and
+\((-p/l)=-1\). We prove the second test next.
+
+\emph{Detecting nonscalar tangents.}
+Allow all tangents for the moment, even those moving
+\(U_p\). Write a tangent lift as \((1+eZ)\bar\rho\). The determinant
+makes \(Z\) traceless. Its upper and lower off-diagonal entries
+\((b,d)\) form a cocycle with values in the column representation
+with action \(\bar\rho^{(2)}\) obtained by squaring the entries.
+On \(G_E\) the function \(d\) is additive and unchanged by
+matrix coboundaries. Associate to the tangent the square class
+over \(E\) of \({\rm Tr}_{k/\F_2}d\).
+
+The kernel consists precisely of the admissible scalar twists
+with their marks. Indeed if this binary character vanishes, conjugate
+elements of \(G_\Omega\) by diagonal matrices. All nonzero
+multiples of \(d\) then have zero binary trace there, so \(d=0\),
+and interchanging coordinates gives \(b=0\). The projected
+cocycle therefore comes from \(A_5\). On \(H\), with upper entry
+\(s\), its value is \((f(s),0)\) by the order-two relation, with
+\(f\) additive. Write \(f(s)=a s+b' s^2\). The linear term is
+the projection of the matrix coboundary of
+\({\rm diag}(a,0)\), and the quadratic term is a column
+coboundary. After the first subtraction, restriction detects
+the cohomology class by corestriction since the index is odd.
+Every column coboundary lifts to a matrix coboundary. What
+remains is a scalar additive character. Here strict conjugation
+uses all matrices, even when the determinant of the representation
+is fixed.
+
+At an odd prime above \(p\) either a tame generator has residual
+image in \(H\), in which case the inertia trace equation kills
+its lower entry, or one restricts to its square, whose lift is
+the identity by Cayley--Hamilton. Elsewhere away from 2 the
+character is unramified. At 2 all the binary entries are unit
+classes. Indeed the action is \(1+eZ\) and any entry, after
+binary evaluation, is realised on the subquotient obtained
+from one lifted vector and \(e k^2\) by killing the kernel
+of the corresponding functional on \(e k^2\). Apply the
+finite flat order-four argument of Section~\ref{sec:rows}.
+
+At a completely split prime, Frobenius lies in \(G_\Omega\).
+On its conjugates the lower entries are all fifteen nonzero
+\(k\)-linear forms on the column, once each, given by the
+bottom rows of the squared matrices indexed by \(H\backslash A_5\).
+Their binary traces have weight zero or eight. Thus our map
+lands in \(\Sigma\). It is binary linear with a \(k\)-linear
+kernel. The space modulo this kernel has dimension at most one
+over \(k\).
+
+If there is a nonscalar direction, its four multiples exhaust
+\(\Sigma\). At 2 fix lifts \(\tau,F\) of reciprocity of \(-1,2\)
+with \(\tau\) in inertia and \(F\) arithmetic Frobenius.
+Taking the four multiples before taking binary traces shows
+that the union of supports for each element consists exactly
+of the forms nonzero on its column. Distinct nonempty supports imply the two
+columns are independent over \(k\). This is the reason for
+keeping both rows.
+
+\begin{corollary}[Two icosahedral comparisons]\label{cor:icosa}
+Over \(\F_4\), take the \(A_5\) systems of the following quintics, allowing
+either coefficient embedding.
+\[
+\begin{array}{rl}
+67:& x^5+2x^3-4x^2+6x-4,\\
+212651:& x^5-2x^4+67x^3+150x^2-3240x+6912 .
+\end{array}
+\]
+At both levels the refined integral map is an isomorphism.
+At \(67\) the ring is \(\cO[C_2]\) and the residual ordinary
+characters at 2 are distinct. At \(212651\) the local
+representation at 2 is trivial and Theorem~\ref{th:icosa}
+applies with all four conditions true.
+
+For either system and every finite set \(Q\) as in
+Theorem~\ref{th:transport}, including \(Q=\{7,23\}\), allow
+ramification at \(Q\). Then at level \(p\prod_{q\in Q}q^2\)
+with residual \(U_q=0\) the full integral comparison is
+\[
+  \mathcal R_Q\simeq\mathcal T_Q\simeq
+  \mathcal T[v_q:q\in Q]/(v_q^2+2v_q:q\in Q).
+\]
+\end{corollary}
+
+\begin{proof}
+\emph{Identifying the systems.}
+We give the finite checks below. Both quintics are irreducible
+with square discriminant and a three-cycle. Hence their groups
+are \(A_5\), acting on the five points of \(\mathbf P^1(k)\).
+Use its identification with \({\rm SL}_2(k)\). The quintic
+field discriminants are \(536^2,212651^2\). The only odd
+ramification is transvection inertia at the displayed level,
+with conductor exponent one. At \(212651\) the two double
+roots \(r\) of the polynomial \(P\) at \(p\) both give
+\(-2P(r)/(pP''(r))\) a square unit for integral representatives.
+Substitution \(x=r+\sqrt p\,z\) and Hensel lifting give
+exactly the required local quadratic field. At 2 all five
+roots split.
+
+For \(67\) the dyadic indices \((e,f)\) are \((4,1),(1,1)\)
+in the quintic and \((4,3),(1,3)\) in \(E\). Thus the
+decomposition group lies in a point stabiliser and has order
+at least twelve, so is \(A_4\), with inertia \(V_4\).
+The representation is finite flat at 2. Indeed over the
+unramified cubic base the three nonzero quadratic components
+of the upper unipotent action are cyclically permuted and sum
+to zero. Their valuation parities agree, hence vanish. Each
+binary entry gives a finite flat extension of \(\Z/2\) by
+\(\mu_2\) from a unit \(a\) by taking the two fibres \(z^2=a^i\)
+for \(i=0,1\), multiplying coordinates and dividing by \(a\)
+on a carry. Pullback and addition of these extensions give
+the matrix of entries on the underlying binary module.
+Restriction of scalars back to \(\Z_2\) contains the original
+generic representation by the diagonal adjunction map.
+Take the finite flat closure.
+
+Thus \cite[Theorem 1.2(2)]{KhW} supplies weight two at level
+\(\Gamma_1(p)\) in both cases. Khare and Wintenberger explicitly
+separate this conclusion from Katz weight one in the discussion
+following their theorem. The character is even and reduces
+to one, hence trivial as \((p-1)/2\) is odd. At 67 the trace
+at 7 selects Corollary~\ref{cor:67} since the cycle has order
+five. With \(A=SR^{-1}\) from the same five cusp forms
+and \(h_1,h_2\) the first two columns of \(R\), the theta counts give
+\[
+ (A+2I)\big(57h_2-(8A^3+2A^2-75A-10I)h_1\big)=0 .
+\]
+On the quartic factor this gives \(T_2\equiv T_7\) in the
+residue field. The unit is ordinary and the two Frobenius
+roots are distinct. At \(212651\) the traces at \(3,5\)
+have orders one and three in \(k^\times\), respectively.
+The check below gives \(T_2\equiv1\) on this whole selection.
+
+\emph{The two field tests.}
+The script \texttt{check\_a5\_integral.py} uses the quintic and
+the cubic resolvent of the other four roots after fixing one.
+The three pairings of four points have stabiliser \(V_4\)
+in \(A_4\), giving \(E\). Both fields \(E\) have odd class
+number, so it suffices to test units modulo squares, a space
+of binary dimension nine. In order, the split primes and the
+surviving counts including zero are
+\[
+\begin{array}{rll}
+67&311,1163,1453,2399,3083 &112,40,13,4,1\\
+212651&491,773,1433,1487,2251 &124,43,13,10,4 .
+\end{array}
+\]
+For \(212651\) the last four form a plane. The support sets
+have sizes \(12,12\) with intersection of size nine.
+
+Here are details certifying the parity input. At \(67\) PARI
+certifies class number one directly. For \(212651\) let \(K\)
+be the quintic and \(D\) the sextic fixed by a dihedral group
+of order ten. The latter is obtained by squaring the difference
+of the sums of pair products along a pentagon and its complement.
+The six resulting values give the polynomial by interval arithmetic
+and integrality. The permutation characters on \(15,5,6\)
+letters satisfy \(\chi_{15}+2=\chi_5+2\chi_6\), by counting
+fixed points on the four cycle types. Taking inertia invariants
+and Frobenius gives the zeta identity at all primes. The signatures
+of \(E,K,D\) are \((3,6),(1,2),(2,2)\) and the discriminants
+\(p^6,p^2,p^2\). Thus the class number formula
+\cite[Theorem 19.12]{AVS} gives
+\[
+                h_E R_E=h_K R_K(h_D R_D)^2 .
+\]
+Here \(R\) denotes regulator. PARI certifies \(h_K=3,h_D=2\)
+and their unit bases. For \(E\) take eight candidate units,
+verify integrality and norms, and write \(R'\) for their regulator.
+Their quadratic residue bits at the test primes, together with
+those of \(-1\), have binary rank nine. Thus their index \(i\)
+modulo torsion is odd. Interval determinants give
+\(0<R'<2^{60}\) and \(|h_KR_K(h_DR_D)^2/R'-1|<2^{-600}\).
+The quotient is \(h_E/i\). To bound its denominator, omit
+one coordinate of the weighted logarithm lattice. No nonzero
+vector has sup norm below \(2^{-55}\). Otherwise the omitted
+coordinate would have size at most \(8\cdot2^{-55}\), and at a real
+embedding the unit would be within \(2^{-50}\) of one of
+\(\pm1\). All other conjugates differ from that sign by less
+than three, contradicting the nonzero integral norm of the
+difference. Packing cubes gives \(R_E\ge2^{-440}\). Hence
+\(i<2^{500}\), so \(h_E=i\). This uses no conditional class
+number for \(E\).
+
+\emph{Finishing at \(67\).}
+The lower-entry test above uses complete
+dyadic splitting only for the dyadic step. Here the two primes
+of \(E\) over 2 are fixed by the order-three normaliser quotient
+\(N(H)/H\). The three conjugates of the binary character sum to
+zero by diagonal scaling, so both valuation bits vanish.
+The sieve leaves only zero. In a scalar tangent the trace
+identity on inertia times Frobenius at 2 forces the twisting
+character to be unramified there, since the residual Frobenius
+trace is nonzero. The mark is determined by the trace, by the
+distinct roots. Only the character of \(-67\) remains, up to
+\(k\)-multiples. Thus the cotangent dimension is at most one.
+The sign \(u\) is nonzero in the cotangent space of the target
+by Corollary~\ref{cor:67}, hence generates the source modulo
+2, with \(u^2=0\). Equality and integral injectivity follow
+as before. The surjection from \(\cO[C_2]\) sending the generator
+to \(U_{67}\) is an isomorphism by equal rank.
+
+\Needspace{20\baselineskip}
+\emph{Finishing at \(212651\).}
+Only four independent classes modulo the sign are needed.
+With \texttt{--symbols} the script uses the relative Manin
+symbols of Appendix~\ref{sec:59471} (again \(p\equiv11\bmod12\)).
+The primary cuts at \(T_3+1,T_5^2+T_5+1\) give binary dimensions
+\(35443,58,32\). The first cut removes the boundary.
+On the final space put
+\[
+   a=T_5^4,\qquad V=(1,T_2+1,T_3+1,T_5+a),\qquad U=1+W_p .
+\]
+One checks \(a^2+a+1=0\), that the last three entries of \(V\)
+square to zero, and that \(UV,aUV\) have combined binary rank
+eight as matrices. Since \(U^2=0\), adjoining \(V,aV\) doubles
+the rank. The integral Hecke order on this selection has
+binary residual dimension sixteen by characteristic-zero
+multiplicity one on homology (two copies). Thus the sixteen
+matrices exhaust its reduction, even without assuming that
+reduction acts faithfully. They generate a local algebra over
+\(\F_4\), so the selection contains just the specified system
+up to coefficient Frobenius. The four entries of \(V\) are
+independent modulo \(u\), since \(u\) acts by \(U\).
+Thus the surjection \(\mathcal R/(2,u)\to A/uA\) is an
+isomorphism by the length-four bound. The pure mark kills \(u\),
+so already factors through this small quotient. Apply (1) of
+Theorem~\ref{th:icosa}. Weight one was not assumed in this check.
+
+Finally the cycle orders at \(7,23\) are \(5,3\) for the first
+quintic and \(3,5\) for the second. Theorem~\ref{th:transport}
+applies with the mark transported and finite flatness preserved.
+There are infinitely many eligible primes by disjointness
+from \(\Q(i)\). No calculation at an upper level is required.
+\end{proof}
 
 \appendix
 
@@ -10560,6 +10988,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 59471 & \(x^3-x^2+26x-88\) & norm, depth & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
+212651 & \(A_5\), Cor.~\ref{cor:icosa} & both quintics, signs & \texttt{a5\_integral} & S\\
 231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519} & S\\
       & same system & test rows & \texttt{reciprocity\_231519} & S\\
 345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
