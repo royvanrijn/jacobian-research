@@ -7,7 +7,8 @@ nor any stored factor enters this computation.
 """
 
 from functools import reduce
-from itertools import product
+from itertools import combinations, product
+from math import gcd, prod
 from operator import xor
 
 from check_59471_symbols import (
@@ -24,17 +25,21 @@ from check_59471_symbols import (
 
 
 class Composite(Manin):
-    def __init__(self, p1=31, p2=233):
-        self.N = p1 * p2
-        self.ps = (p1, p2)
+    def __init__(self, p1=31, p2=233, *others):
+        self.ps = (p1, p2, *others)
+        assert len(set(self.ps)) == len(self.ps) and min(self.ps) > 2
+        self.N = prod(self.ps)
         self.lookup = {p: [0] + [pow(i, -1, p) for i in range(1, p)] for p in self.ps}
         # Disjoint charts, d dividing N, indexed by c mod N/d.
-        count = (p1 + 1) * (p2 + 1)
+        count = prod(p + 1 for p in self.ps)
         edges = [(s, 1) for s in range(self.N)]
-        for d in self.ps:
-            edges.extend(
-                (s if s % d else s + self.N // d, d) for s in range(self.N // d)
-            )
+        # By size first, retaining the original two-prime chart order.
+        divisors = (prod(t) for n in range(1, len(self.ps)) for t in combinations(self.ps, n))
+        for d in divisors:
+            for s in range(self.N // d):
+                while gcd(s, d) != 1:
+                    s += self.N // d
+                edges.append((s, d))
         edges.append((1, 0))
         self.base = {self.key(c, d): i for i, (c, d) in enumerate(edges)}
         assert len(edges) == len(self.base) == count

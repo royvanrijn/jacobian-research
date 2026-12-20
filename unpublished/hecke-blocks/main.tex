@@ -15,7 +15,8 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \newtheorem{corollary}[theorem]{Corollary}
 \newtheorem*{corollary*}{Corollary}
 \newtheorem*{lemma*}{Lemma}
-\newtheorem*{theorem*}{Theorem A}
+\newcommand{\mainletter}{A}
+\newtheorem*{theorem*}{Theorem \mainletter}
 \newcommand{\F}{\mathbb F}
 \newcommand{\Q}{\mathbb Q}
 \newcommand{\Z}{\mathbb Z}
@@ -65,8 +66,12 @@ hypotheses. At level \(354871\) two characters of the same
 extension give blocks of length sixteen with different
 multiplication even over an algebraic closure. Their spaces of
 quadratic products have dimensions five and four.
-We also give a finite criterion for integral comparison and
-apply it to icosahedral systems and a Hilbert modular example.
+
+For absolutely irreducible residual systems at odd level we prove
+weak level raising without multiplicity one. For ordinary
+squarefree systems unramified at \(2\),
+simultaneous raises at transvection primes preserve multiplicity
+and realise every added sign pattern.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -149,6 +154,17 @@ to the integral Hecke block \(\mathcal T\) is an isomorphism.
 The comparison includes infinitesimal deformations. It follows
 once the upper bound on \(\mathcal R/2\) equals the lower bound
 on \(A\), since \(\mathcal T\) has no \(2\)-torsion.
+
+\paragraph{Changing the level without recomputing the block.}
+In the prime family add any finite set of odd primes inert in
+\(\Q(\sqrt{-N})\), each once. Every pattern of signs at the
+added primes occurs on forms new at all of them. The full
+multiplicity stays two. Moreover for any \(a\ge1\) one can
+choose the primes so that \emph{each} new sign image maps onto
+the original order modulo \(2^a\). Adding \(t\) such primes
+gives length at least \(2r\cdot4^t\). The proof applies beyond dihedral systems
+(\hyperref[th:branches]{Theorem B} and its
+\hyperref[cor:allsigns]{corollary}).
 
 \subsection{When the Hilbert function agrees}\label{sec:matrices}
 
@@ -413,15 +429,11 @@ this line and adjoining the mark restores a socle line.
 Theorem~\ref{th:flatdepth} gives lengths \(2h\) and \(4(h+2)\)
 respectively before fixing marks.
 
-The Wiles defect requires integral information. In the prime
-family, for a lift of \(x\) to the integral trace order and
-\(v_2(2)=1\), Theorem~\ref{th:wiles} gives
-\[
-                  \delta_\lambda=2\min\{1,v_2(\lambda(x))\}.
-\]
-It measures how long the representation at the eigenpoint
-\(\lambda\) stays trivial at \(2\). Even among the eigenpoints
-of Fricke sign \(-1\) at \(2351\) both values one and two occur.
+At a prime-level eigenpoint \(\lambda\), Theorem~\ref{th:wiles}
+gives the Wiles defect \(2\min\{1,v_2(\lambda(x))\}\), where
+\(v_2(2)=1\) and \(x\) lifts the trace parameter. This measures
+dyadic triviality. Both values one and two occur on the same
+Fricke sign at \(2351\).
 
 \newpage
 \subsection{Length, signs and a guide to the proofs}\label{sec:chart}
@@ -483,7 +495,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:hilbertfull}{Hilbert modular forms}{From five products to the integral order}
 \route{sec:fliptower}{One product in a tower}{Old quotients and independent commutators}
 \route{sec:cut}{More than one reading}{Integral comparisons at \(169019,3407,83591\)}
-\route{sec:transvection}{Adding a transvection}{An \(A_5\) block with two nonscalar directions}
+\route{th:branches}{Theorem B}{Simultaneous level raising, signs and multiplicity}
 \route{sec:whole}{The least field}{Mixed inertia products and two later probe changes}
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{One stopping rule, multiplicity and the Wiles defect}
@@ -611,7 +623,11 @@ Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe signs in level
 raising for elliptic curves under their Assumption 2.1(1--4).
 At odd conductor their condition (4) requires nontrivial restriction
 of the residual representation at 2. Complete splitting here makes
-that restriction trivial.
+that restriction trivial. In \hyperref[th:branches]{Theorem B}
+we prescribe only the added signs, require nonidentity
+Frobenius at all but at most one added prime, and permit
+non-elliptic systems. The \hyperref[lem:newquot]{one-prime
+result} applies even without ordinarity.
 
 \paragraph{Multiplicity and modularity lifting.}
 Wiese's scalar-Frobenius result
@@ -9490,6 +9506,98 @@ field \(k\), proving necessity.
 \end{proof}
 
 \Needspace{12\baselineskip}
+\paragraph{Raising a weak eigenform without multiplicity one.}
+A weak eigenform here is a homomorphism from the full integral
+Hecke algebra to a local coefficient ring. Newness means
+factorisation through the image on the characteristic-zero new
+space. This does not require the homomorphism to lift to one
+characteristic-zero eigenform.
+
+Tsaknias and Wiese \cite[Theorem 5, Corollary 6 and the discussion
+after Proposition 11]{TWweak} exclude unramified scalar Frobenius
+at \(2\) in residue characteristic two. They ask whether this
+hypothesis is needed. The difficulty is proving faithfulness
+on the torsion killed by an arbitrary eigenform ideal. At odd
+level it suffices to work with one endomorphism, invertible
+rationally on the old space. This also handles scalar Frobenius
+at the \emph{added} prime.
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{lemma*}[The integral new quotient]\label{lem:newquot}
+Let \(B\) be a full weight-two block of \(\Gamma_0(N)\) at \(2\)
+with \(N\) odd and \(\bar\rho\) absolutely irreducible. Here
+\(N\) need not be squarefree and ordinarity is unnecessary.
+Let \(q\nmid 2N\) have residual trace zero. Work over \(W(k)\)
+with the residual system defined over \(k\). Write \(T\) for the
+block at \(Nq\) retaining all the other marks, \(U=U_q\equiv1\)
+residually, and \(\delta=U^2-1\). If \(D\) and \(E\) are the
+images on the \(q\)-old and \(q\)-new spaces, respectively, then
+\[
+ D=B[U]/(U^2-T_q^{(0)}U+q),\qquad E=T/(\delta),\qquad
+ 0\longrightarrow D\xrightarrow{\ \delta\ } T
+       \longrightarrow E\longrightarrow0 .
+\]
+The injection multiplies any lift by \(\delta\). In particular
+for a local Artinian \(W(k)\)-algebra \(S\), an old system given
+by \(\theta:B\to S\) and a proposed root \(a\in S^\times\)
+also occurs \(q\)-new with this root exactly when
+\[
+             a^2=1,\qquad \theta(T_q^{(0)})=(q+1)a .
+\]
+\end{lemma*}
+
+\begin{proof}
+The translate argument of Theorem~\ref{th:once} uses only
+\(q\nmid N\) for the old image. All earlier translate
+multiplicities are retained. The other marks determine the
+lower block since the missing good operator is \(U+q/U\)
+in the old image. In characteristic zero \(\delta\) is zero
+on the new space and a unit on the old space. Indeed a root
+\(\pm1\) on the latter would give \(T_q^{(0)}=\pm(q+1)\),
+excluded by the Weil bound. Thus multiplication by \(\delta\)
+embeds \(D\) into the kernel on the new space. We must prove
+that this inclusion is saturated at \(2\).
+
+Use Ribet's description of the intersection of the old and new
+subvarieties of \(J_0(Nq)\)
+\cite[\S2, Propositions 1--2, (3) and Theorem 2]{RibRaise}.
+On two copies of \(J_0(N)\) the map to the old subvariety is the
+sum of the degeneracy pullbacks. With \(T_0=T_q^{(0)}\), the
+operator \(U\) and the composite with the dual map are
+\[
+ L=\begin{pmatrix}T_0&q\\-1&0\end{pmatrix},\qquad
+ G=\begin{pmatrix}q+1&T_0\\T_0&q+1\end{pmatrix},\qquad
+ L^2-I=\begin{pmatrix}-1&T_0\\0&-1\end{pmatrix}G .
+\]
+On the selected \(2\)-primary part the map is injective and
+the intersection is exactly the image of \(\ker G\).
+Indeed the antidiagonal Shimura kernel and the Cartier dual
+discarded in taking its perpendicular both disappear.
+A good \(T_s-(s+1)\) invertible on our block by absolute
+irreducibility and Chebotarev kills the kernel, and also the dual
+by self-adjointness for the polarisation pairing. The quadratic
+for \(L\) has just one residual root.
+
+Let \(M\) be the lower summand of the \(2\)-adic Tate module
+over \(W(k)\). The action of \(B\) on \(M\) is saturated.
+Agashe--Ribet--Stein \cite[Proposition 5.10]{ARSsat} give
+saturation in the endomorphism ring at \(2\nmid N\).
+An endomorphism killing \(J_0(N)[2]\) factors through
+multiplication by two. Thus the action modulo two is faithful,
+also after flat scalar extension and projection to a direct
+factor. Clearing powers of two proves saturation. The same
+holds for \(D\) on \(M^2\) since the bottom row of \(aI+cL\)
+recovers both coefficients.
+
+On \(M[1/2]^2/M^2\) the intersection is therefore
+\(\delta^{-1}M^2/M^2\). An element of \(T\) killing the new
+space kills that group. Its old component divided by \(\delta\)
+preserves \(M^2\), so belongs to \(D\). This proves the
+sequence. The common quotient is \(D/(\delta)\), which gives
+the two conditions by substitution.
+\end{proof}
+
+\Needspace{12\baselineskip}
 \paragraph{Equal old traces, different products.}
 At \(431\) use the cubic \(x^3-x-8\). The primes \(13,37\)
 are both \(5\bmod8\), have \((431/q)=-1\), and give
@@ -12444,31 +12552,329 @@ Thus fixing \(u\) leaves a three-dimensional tangent space
 whose scalar subspace consists just of the pure mark.
 \end{proof}
 
-\subsection{Two nonscalar directions in an icosahedral block}\label{sec:transvection}
+\subsection{Simultaneous level raising and multiplicity}\label{sec:transvection}
 
-At \(212651\) there is one nonscalar direction. We will keep
-it and add a second by permitting ramification at \(631\).
-The same construction at \(107\) adds no such direction.
-The distinction is whether an inertia parameter is already
-visible to first order or is a unit times the square of a mark.
-We first prove the integral comparison in both cases without
-knowing the length.
+There are two different questions about the primes added to a
+level. Can one be new at all of them at once, with specified
+signs? How does the multiplicity at the full maximal ideal
+change? The first answer uses the integral new quotient. For
+the second we need its complementary ideal. We compute this
+ideal by lifting inertia invariants on the Jacobian.
 
-\subsubsection{Passing the comparison through a repeated root}
+Let \(N\) be odd squarefree and \(B\) an ordinary full integral
+weight-two block of \(\Gamma_0(N)\) over \(W(k)\). Suppose that
+\(\bar\rho\) is absolutely irreducible and unramified at \(2\).
+It may be scalar there. Keep all original marks, including
+\(T_2\). Take a finite set \(Q\) of primes away from \(2N\)
+of residual trace zero. Write \(T\) for the full upper block
+at \(N\prod_{q\in Q}q\), with all \(U_q\) residually one.
+Put \(\delta_q=U_q^2-1\). A transvection prime means that
+ \(\bar\rho(\operatorname{Frob}_q)\ne I\). Its characteristic
+polynomial is \((X-1)^2\). Throughout, new and old images
+are taken integrally on the specified rational subspaces.
+We write \(S\) for a local Artinian \(W(k)\)-algebra.
 
-Use the full weight-two orders of trivial character, over
-\(\cO=W(k)\) for a finite field \(k\) of characteristic two,
-with the chosen residual system defined over \(k\). Work at odd
-squarefree level \(N\) with absolutely irreducible residual
-representation. Start with the refined ordinary problem of
-Section~\ref{sec:deform}, with transvection inertia at the
-conductor primes. We allow previously added primes with the
-marked equations of Theorem~\ref{th:once}. Write \(D_0\) for the
-lower Hecke order. Take \(q\nmid 2N\) where residual Frobenius
-is a nonidentity transvection. Thus the new mark \(U=U_q\)
-has residual value one. At level \(Nq\) keep all the old marks
-and impose the same marked equations at \(q\), allowing both old
-and new forms.
+\Needspace{15\baselineskip}\phantomsection
+\renewcommand{\mainletter}{B}
+\begin{theorem*}[Simultaneous old and new conditions]\label{th:branches}
+Suppose at most one prime of \(Q\) is not a transvection prime.
+The integral image new at every added prime is
+\[
+                     T^{Q\text{-new}}=T/(\delta_q:q\in Q).
+\]
+In particular a map \(\theta:B\to S\) to a local Artinian
+\(W(k)\)-algebra with roots \(a_q\) occurs on both the full
+old space from \(N\) and the simultaneous new space exactly when
+\[
+       a_q^2=1,\qquad \theta(T_q^{(0)})=(q+1)a_q
+                              \quad(q\in Q).
+\]
+Every choice of the added \(U_q\)-signs occurs in characteristic
+zero above the residual system.
+
+If all the primes are transvection primes, write \((b_q)\)
+for the ideal of entries of the inertia differences at \(q\).
+For disjoint sets \(O,J\subseteq Q\) the integral image old at \(O\),
+new at \(J\), with the other primes unrestricted, is
+\[
+              T/\big((b_q)_{q\in O}+(\delta_q)_{q\in J}\big).
+\]
+In particular a map \(T\to S\) factors through the old
+image at \(O\) exactly when its representation is unramified
+there. All the displayed mixed orders have the type of \(B\).
+The residual multiplicity at the full ideal on \(J_0\)
+is unchanged from level \(N\).
+No deformation-ring comparison is assumed.
+\end{theorem*}
+
+\begin{proof}
+\emph{One transvection prime.}
+Absorb the other primes into the lower level for now.
+Write \(A=T/2T,\ b=b_q,\ \delta=\delta_q\), and use
+\(D,E\) from the \hyperref[lem:newquot]{integral new quotient lemma}.
+We will prove
+\[
+             \ker(T\to D)=(b),\qquad
+             (0:b)=(\delta),\qquad (0:\delta)=(b).
+             \tag{*}
+\]
+The first assertion is the key. Even a system with nilpotent
+coefficients must be old if it is unramified at \(q\).
+
+Take arithmetic Frobenius \(F\) and a generator \(\tau\) of
+the pro-\(2\) tame inertia quotient at \(q\). In a cyclic
+basis for \(F\), writing \(U=U_q\), we have
+\[
+ F=\begin{pmatrix}0&-q\\1&U+q/U\end{pmatrix},\qquad
+ \rho(\tau)-I=b\binom{-U}{1}\begin{pmatrix}1&U\end{pmatrix},
+ \qquad b\delta=0 .
+\]
+Indeed \hyperref[lem:fourmat]{trace descent} applies to the
+primitive representations with all translates retained. On
+old translates use Cayley--Hamilton and on new lines use the
+triangular representation \cite[Theorem 3.1(d,e)]{DDT}.
+The ordered equations of Theorem~\ref{th:once} hold in the
+integral order by its faithful rational action. Row and column
+elimination gives the formula, with a unit entry in the matrix
+multiplying \(b\). In particular \(b\) vanishes on the old
+part and is invertible on the rational new part by conductor
+exponent one. This proves the middle assertion of \((*)\)
+by the lemma.
+
+\emph{Why inertia has full rank modulo two.}
+Let \(V\) be the upper localised \(2\)-adic Tate lattice over \(W(k)\)
+and \(V_k=V/2V\).
+The action of the Galois group extends to an action of
+\(M_2(T)\) on \(V\). In fact the four group matrices in trace
+descent span this algebra over \(T\). Their multiplication
+identities hold on the rational Tate module, a sum of the
+corresponding two-dimensional representations with translate
+multiplicities \cite[Theorem 1.22 and (3.1.1)]{DDT}, hence on
+the lattice. The matrix units identify \(V\) with two copies of
+one module. The displayed outer product has a primitive column
+and a primitive row. Consequently the rank of \(b\) is twice
+that of \(\tau-1\), both rationally and modulo two.
+
+Every inertia-fixed element of \(V_k\) lifts to an inertia-fixed
+element of \(V\). Indeed, over the strict henselisation at \(q\)
+the N\'eron model identifies unramified \(2^n\)-torsion with
+geometric \(2^n\)-torsion of the special fibre. Multiplication by
+\(2^n\) is \'etale there, so torsion points lift uniquely with
+specified reduction. The component group disappears on this
+summand by Ribet \cite[Theorem 3.12]{RibComp}, since every good
+\(T_s-(s+1)\) kills it and one is a unit. On the identity component multiplication by two is
+surjective on geometric points, being \'etale with open image
+in a connected group.
+Thus one can take successive halves, projecting to the summand
+at each stage. This proves the lifting assertion. Inertia here
+acts through the pro-\(2\) tame quotient by residual
+unramifiedness and the matrix action above. Hence \(\tau-1\)
+has the same rank in both characteristics, and so does \(b\).
+
+\emph{From the Jacobian to the order.}
+Put \(d=\operatorname{rank}_{W(k)}D\). The rational old Tate
+space has dimension \(2d\) by the two translates and
+the coefficient pairing. It is the kernel of \(b\). Thus
+\(\dim_k V_k[b]=2d\).
+We need the corresponding dimension on \(A\). Use the exact
+sequence of \(A\)-modules
+\[
+                0\longrightarrow A\longrightarrow V_k
+                     \longrightarrow A^\vee\longrightarrow0 .
+\]
+Here is the fixed-character passage in detail. At \(\Gamma_1\)
+use \cite[Situation 1.1(II), Corollary 2.3]{Wmult} with
+trivial residual diamonds. The outside terms are the full
+upstairs algebra and its dual. They are free over the effective
+diamond \(2\)-group by Proposition~\ref{prop:split} and the
+coefficient pairing of Section~\ref{sec:local}. Indeed at the
+upper level \(M\) we can take auxiliary primes \(l\equiv3\bmod4\)
+and \(s\equiv1\bmod M\) with nonzero traces. The image of the
+kernel of the cyclotomic character modulo \(M\) contains a
+nonidentity element of odd order. Otherwise this normal
+\(2\)-group would act trivially by absolute irreducibility,
+leaving an abelian image. Such an element has nonzero trace.
+Inertia at \(2\) fixes the residual field and \(\Q(\zeta_M)\)
+and can change the residue modulo four. Chebotarev now gives
+both primes. Thus taking diamond invariants is exact on this
+sequence by splitting over the group algebra. The norm and the
+fixed-character calculation of Section~\ref{sec:local} identify
+the outer terms, since dualising coinvariants gives
+invariants of the dual. The middle term is the full
+localised \(J_0(M)[2]\) by \cite[proof of Proposition 2.6]{KW}.
+No condition of newness was used here.
+
+The lemma gives \(\dim_k\delta A=d\) by saturation, and the
+rank on \(A^\vee\) is also \(d\). Thus \(\delta V_k\) has
+dimension at least \(2d\). But it lies in \(V_k[b]\), of
+dimension exactly \(2d\). Equality forces
+\[
+            A[b]=A\cap\delta V_k=\delta A .
+\]
+Indeed the projection of \(\delta V_k\) has rank \(d\), leaving
+exactly \(d\) dimensions in \(A\). Therefore \(bA\) has the
+dimension of the kernel on the old quotient. That kernel
+commutes with reduction since \(D\) is free. Nakayama gives
+\(\ker(T\to D)=bT\), proving \((*)\) since \(\delta\) is
+invertible on the rational old part. Both annihilator identities
+survive reduction because the two quotients are free.
+
+\emph{Imposing conditions in any order.}
+An old condition removes that prime and adjoins its unramified
+root by a monic quadratic. This is free base change. At the
+other primes the inertia ideals pull back by uniqueness in
+trace descent, and the \(\delta_q\) pull back by definition.
+Thus after any old conditions, at each remaining transvection
+prime the two-periodic complex with alternating maps
+\(b_q,\delta_q\) is exact in every degree.
+
+This exactness persists after imposing new conditions. Induct
+on their number. If \(i\) is the next such prime and \(R\)
+the current order, there is a short exact sequence
+\[
+       0\longrightarrow R/(b_i)
+         \xrightarrow{\ \delta_i\ }R\longrightarrow R/(\delta_i)
+         \longrightarrow0 .
+\]
+If a scalar prime is present take it \emph{first}, replacing
+\(R/(b_i)\) here by the old image from the integral new
+quotient lemma. All previously imposed old conditions may be
+adjoined by free base change. For a transvection prime the
+sequence follows from the current annihilator identities.
+At any remaining transvection prime the periodic complexes
+on the left and in the middle are exact by induction, including
+the extra old condition on the left. The homology sequence
+gives exactness on the right. For a transvection cut the right
+term embeds back into \(R\) by \(b_i\), hence is torsion-free.
+In the scalar step this follows from the lemma. The generic
+fibre selects precisely the required forms, so torsion-freeness
+identifies the quotient with the integral image. This proves
+both image formulas. Taking the common quotient with the old
+image from \(N\) gives the stated equations.
+
+\emph{Signs and type.}
+For a sign vector \(\epsilon\), the element
+\[
+                 n_\epsilon=\prod_{q\in Q}(1+\epsilon_q U_q)
+\]
+kills the other sign spaces in the simultaneous new image.
+There is a surjection from this image to \(k[(C_2)^Q]\)
+by the common quotient, sending the \(U_q\) to the standard
+generators. The image of \(n_\epsilon\) is the sum of the basis
+elements, so is nonzero even in characteristic two. This
+proves occurrence of every sign vector.
+
+For transvection primes alone the periodic complexes at each
+stage remain exact modulo two, since both complementary images
+are free over \(W(k)\). For either pair \(a,b\) of complementary
+maps in the special fibre, multiplication by \(b\) identifies
+the quotient by \(a\) with the annihilator of \(a\), which
+contains the entire socle. Thus each cut preserves type.
+The all-old order has the type of \(B\) since its successive
+monic extensions have fibre \(k[v]/v^2\). Explicitly, first
+take the annihilator of the base radical in the free basis and
+then the kernel of \(v\) on each copy of this fibre.
+Finally \cite[Corollary 2.5 and Proposition 2.6]{KW} give
+type \(2M_{\rm res}-1\) at both full levels. Induction from
+\(\Q(i)\) is excluded by unramifiedness at two, since an
+inertia element would exchange the inducing lines. This proves
+the multiplicity assertion.
+\end{proof}
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{corollary*}[The entire base order on each sign]\label{cor:allsigns}
+In \hyperref[th:branches]{Theorem B} let \(C\) be any nonzero
+Artinian quotient of \(B\) in which \(q+1=T_q^{(0)}=0\) for
+all \(q\in Q\). The image new at every added prime surjects
+onto \(C[(C_2)^Q]\). For each sign vector the integral image
+on that characteristic-zero sign subspace surjects onto \(C\),
+preserving every base operator away from \(Q\).
+Writing \(d_C=\dim_k(C/2C)\), each
+such sign image has rank at least \(d_C\). The full upper order
+has rank at least \(4^{|Q|}d_C\).
+
+If residual complex conjugation is nontrivial, for every
+\(a\ge1\) there is a positive-density set of primes from which
+one may take any finite \(Q\) with \(C=B/2^aB\).
+\end{corollary*}
+
+\begin{proof}
+Use the group generators as roots in the common quotient.
+For the sign assertion let \(f\) vanish on that sign. Then
+\(n_\epsilon f=0\) on the simultaneous new space. In the group
+algebra the coefficient at the identity of this product is
+the evaluation of \(f\) at \(\epsilon\). Thus evaluation factors
+through the integral sign image, with no division by \(2^{|Q|}\).
+Surjectivity follows since the omitted \(T_q^{(0)}\) map to
+zero. Reduction modulo two gives the rank bound.
+
+For each \(J\subseteq Q\) apply this to \(J\) alone. At the
+other primes retain both old translates. The old image adjoins
+one root by a monic quadratic at each step, including on each
+chosen sign space. Thus the \(2^{|J|}\) sign spaces new at \(J\)
+and old elsewhere contribute at least
+\(2^{|J|}2^{|Q|-|J|}d_C\) in all. Different \(J\)'s have
+disjoint rational support by the conductor at the added primes.
+Summing gives the full bound.
+
+Use the Chebotarev argument of \cite[Corollary 7]{TWweak}
+with the entire base representation modulo \(2^aB\).
+Take the conjugacy class of complex conjugation.
+The trace is zero and determinant \(-1\) integrally by oddness
+on each characteristic-zero constituent. Hence \(T_q^{(0)}=0\)
+and \(q=-1\) in \(C\). The residual involution is a transvection.
+\end{proof}
+
+In the prime family of Theorem~\ref{th:primenormal} complex
+conjugation is nontrivial. Thus the full rank is at least
+\(2r\cdot4^{|Q|}\) for these primes, with multiplicity two.
+We do not assert that every weak map lifts to a classical eigenform.
+
+\paragraph{The distinction at a scalar prime.}
+At \(431\) take the field \(y^3-y-8=0\). Frobenius is a
+transvection at \(7,13\) and scalar at \(41\). Here are the
+dimensions and types of the reductions of the integral images.
+\[
+\begin{array}{c|c|c|c}
+ \text{level}&\text{new at}&\dim&\text{type}\\ \hline
+ 431\cdot7\cdot13&\varnothing&64&3\\
+                 &7\text{ or }13\text{ separately}&32&3\\
+                 &7,13&16&3\\
+ 431\cdot41&\varnothing&52&3\\
+           &41&44&9
+\end{array}
+\]
+The empty set leaves all the forms. At \(41\) only the new
+quotient has type nine. In the full algebra at \(431\cdot41\) the
+annihilator of \(\delta_{41}\) needs three generators.
+Thus neither principality nor preservation of type on imposing
+newness extends to scalar Frobenius in general.
+
+To reproduce the calculation, use \texttt{check\_squarefree\_431.py}
+as in Section~\ref{sec:once}. The successive dimensions for
+\(T_3+1,T_5+1\) are \(8065,376,128\) and \(3025,136,104\).
+Use \(T_2,T_3,T_5,T_7,T_{13}\) in both cases and
+\(T_{17},T_{23},U_{41}\) also in the second, writing \(T_l=U_l\)
+at a level prime. The generated local matrix algebras reach
+half the final dimensions. For a requested set of primes take
+\(I=\sum_q\delta_q A\), using \hyperref[th:branches]{Theorem B}
+or the \hyperref[lem:newquot]{one-prime lemma}. Stack the
+multiplications \(A\to A/I\) by the shifted generators.
+Subtract their joint rank from \(\dim A/I\) to obtain the type.
+At \(41\) the kernel \(K\) of multiplication by \(\delta_{41}\)
+has dimension \(44\), with \(\dim\m_A K=41\).
+
+\subsubsection{Passing the integral comparison through a repeated root}
+
+We return to the refined problem of Section~\ref{sec:deform}
+over \(\cO=W(k)\) at odd squarefree level with transvection
+inertia at the conductor primes. We allow earlier added primes
+with the equations of Theorem~\ref{th:once}. Let \(D_0\) be the
+lower order. Add one transvection prime \(q\), keeping both old
+and new forms, with \(U=U_q\) residually one. The forward
+comparison below needs only the one-prime lemma, so does not
+require the extra residual hypothesis at \(2\) of
+\hyperref[th:branches]{Theorem B}.
 
 \begin{theorem}[Integral comparison at a transvection]\label{th:transvection}
 If the full refined map at \(N\) is an isomorphism, so is
@@ -12483,7 +12889,11 @@ such that in either upper ring
 Here \(T_q^{(0)}\) is the good operator at the lower level.
 The congruence quotient common to the old and new orders is
 \(D/(\delta)\). The comparison iterates at any finite set of
-such primes.
+such primes. Under the hypotheses of
+\hyperref[th:branches]{Theorem B} the converse holds as well.
+After a base comparison, imposing any of the simultaneous old
+and new conditions at transvection primes gives the corresponding integral
+comparison by the same equations.
 \end{theorem}
 
 \begin{proof}
@@ -12519,65 +12929,13 @@ calculation. Thus the kernel of restriction to old forms in
 \(T_+\) is \((b)\).
 
 \emph{The annihilator on the Hecke side.}
-Over the fraction field the order splits into old and new
-parts by newform theory. On the old part \(\delta\) is invertible since
-a root \(U=\pm1\) would give \(T_q^{(0)}=\pm(q+1)\), excluded
-by the Weil bound. On the new part \(\delta=0\) and \(b\)
-generates the unit ideal there. Indeed the kernel on the old
-part becomes the entire new factor, even in the presence of
-earlier translates, since the primitive systems are disjoint.
-Consequently \(\operatorname{Ann}_{T_+}(\delta)=(b)\), and
-\(\operatorname{Ann}_{T_+}(b)\) is the kernel on the new part.
-It injects into \(D\) and contains \(\delta T_+\). To prove
-equality we have to prove divisibility in the old \emph{order}.
-
-Set \(J=J_0(N)\). We use Ribet's description of the intersection
-of the old and new abelian subvarieties
-\cite[\S2, Propositions 1--2, (3) and Theorem 2]{RibRaise}.
-On two copies of \(J\), the map to the old subvariety is the
-sum of the two degeneracy pullbacks. The operator \(U\) and the
-composite with the dual map are respectively
-\[
- L=\begin{pmatrix}T&q\\-1&0\end{pmatrix},\qquad
- G=\begin{pmatrix}q+1&T\\T&q+1\end{pmatrix},
- \qquad T=T_q^{(0)} .
-\]
-On the selected 2-primary part the intersection is exactly
-the image of \(\ker G\), and the map is injective there.
-Indeed the kernel in Ribet's formula is the antidiagonal
-Shimura subgroup, and the other discarded quotient is its
-Cartier dual. Both disappear. A good \(T_s-(s+1)\) acts
-invertibly on our block by absolute irreducibility and
-Chebotarev, and kills the Shimura subgroup. It kills the
-dual quotient too, by self-adjointness of \(T_s\) for the
-polarisation pairing defining the perpendicular. The quadratic
-for \(L\) has just one residual root, so no additional projection
-at \(q\) discards any of this part.
-
-Let \(M\) be the lower summand of the 2-adic Tate module of
-\(J\), extending coefficients to \(\cO\). The action of \(D_0\)
-in \(\operatorname{End}_{\cO}(M)\) is saturated. Indeed
-Agashe--Ribet--Stein \cite[Proposition 5.10]{ARSsat} give
-saturation in the endomorphism ring of \(J\) at 2 since
-\(2\nmid N\). An endomorphism killing \(J[2]\) factors through
-multiplication by 2, so the action modulo 2 is faithful. This
-persists under flat scalar extension and projection to a
-direct factor. It implies the asserted saturation by clearing
-powers of 2. On \(M^2\) the old order \(D\) is saturated as
-well, since the bottom row of \(aI+cL\) reads \((-c,a)\).
-No freeness of \(M\) over \(D_0\) is needed.
-
-Now
-\[
- L^2-I=\begin{pmatrix}-1&T\\0&-1\end{pmatrix}G .
-\]
-Thus on \(M[1/2]^2/M^2\) the intersection is the kernel of
-\(\delta\), namely \(\delta^{-1}M^2/M^2\).
-Every \(a\in\operatorname{Ann}_{T_+}(b)\) kills this group
-since it kills the new subvariety. Hence its old component
-divided by \(\delta\) preserves \(M^2\) and belongs to \(D\)
-by saturation. Lifting this quotient through \(T_+\to D\)
-gives \(a\in\delta T_+\), as required.
+On the rational old part \(\delta\) is invertible. On the new
+part \(b\) generates the unit ideal since the kernel of the old
+projection does so by newform theory. Thus
+\(\operatorname{Ann}_{T_+}(\delta)=(b)\), and
+\(\operatorname{Ann}_{T_+}(b)\) is the kernel on the new part,
+which is \((\delta)\) by the \hyperref[lem:newquot]{integral
+new quotient lemma}.
 
 \emph{Returning to the universal ring.}
 Put \(I=\ker(R_+\to T_+)\). The old comparison gives
@@ -12587,10 +12945,22 @@ The universal relation \(b\delta=0\) gives \(I=bI\).
 Since \(b\) is in the maximal ideal, Nakayama gives \(I=0\).
 The common quotient is obtained by killing both kernels.
 All the hypotheses at the remaining primes persist, proving
-the assertion about iteration.
+the assertion about iteration. Conversely, under
+\hyperref[th:branches]{Theorem B}, killing \(b\) in an upper
+isomorphism gives the lower map with a monic quadratic
+adjoined on both sides. Comparing the free bases \(1,U\)
+gives the lower isomorphism. The simultaneous assertion for
+transvection primes follows by taking the indicated ideals
+on both sides. Here the new condition means \(U_q^2=1\),
+allowing unramified specialisations on its intersection with
+the old quotient.
 \end{proof}
 
 \subsubsection{Which prime adds a direction?}
+
+At \(212651\) we add \(107\) or \(631\). Both changes
+preserve multiplicity two. Only \(631\) adds a nonscalar
+direction to the marked tangent space.
 
 Use \(p=212651\), \(k=\F_4\) and the representation of
 Corollary~\ref{cor:icosa}. Its local restriction at 2 is trivial.
@@ -12602,6 +12972,7 @@ at \(q\). As at prime level, quotient by tangents whose underlying
 representation is a scalar twist up to strict equivalence, including
 all pure changes of marks. Write \(V_{\rm pr}(q)\) for the result.
 
+\Needspace{12\baselineskip}
 \begin{theorem}[Two directions at \(212651\cdot631\)]\label{th:tworaise}
 The full refined integral comparison is an isomorphism at both
 levels in the table. The marked tangent dimensions are after
@@ -13683,6 +14054,7 @@ residual \(S_3\) representation. The ranks are \(16,20,\ge24\)
 on sets of primes of natural densities \(1/8,1/16,1/16\)
 respectively among all primes. The exact rank is \(4(j+2)\)
 with the stopping rule of Theorem~\ref{th:raised431}.
+The full ideal on \(J_0(431q)\) has multiplicity two.
 \end{enumerate}
 \end{theorem}
 
@@ -13700,32 +14072,16 @@ The system has trivial character and is irreducible, so
 \cite[Proposition 2.6]{KW} identifies this multiplicity with
 the one on \(J_0(N)\).
 
-At raised level write \(u=U_p+1,\ v=U_q+1,\ s=v^2/(1+v)\)
-and \(I=(u,s,c,t)\) as in Theorem~\ref{th:raised431}.
-Since \(\ker u=uA\), multiplication by \(u\) identifies the
-socle of \(R_1=A/uA\) with that of \(A\). In \(R_1\) we have
-\[
-  \dim R_1=2j+4,\qquad I^2\subset(c),\qquad sI=0,\qquad
-  (s)=\langle s,vs\rangle,\qquad (s)\cap(c)=0.
-\]
-Indeed the unequal case gives \(I^2=0\). For the equal case
-the first row calculation in \(B_0\) gives \(s^2=sT=0\),
-and \(sc=0\) with \(T\equiv t\bmod c\). In both cases
-\(R_1/I=k[v]/v^2\), and the old quotient modulo \(u\)
-kills \(c\) and separates \(s,vs\).
-
-Put \(D=R_1/(s)\). It has dimension \(2(j+1)\), with \(v^2=0\)
-and \(D/vD=B_j\) of dimension \(j+1\). Hence \(D\) is free over
-\(k[v]/v^2\). Multiplying by \(v\) identifies the socle of
-\(B_j\) with that of \(D\). Lift \(c^{j-1},z\) to \(y_1,y_2\in I\)
-in \(R_1\), possible since \(R_1/(v,I)=k\). Then \(vy_i\)
-already lie in \(\soc R_1\). Indeed \(v^2I=0\), and
-\(Ivy_i\subset I^2\) maps to zero in \(D\), so lies in
-\((c)\cap(s)\). The kernel on socles is exactly \(kvs\),
-which gives the third vector. Finally \(K\) at \(431\)
-has class number one and fundamental unit \(6y-13\) with
-residues \(3,1,5\) in the required order. Multiply the relative
-densities by \(1/4\) to obtain the assertion.
+Each eligible prime is inert in the quadratic field, so its
+residual Frobenius is a transposition. Apply
+\hyperref[th:branches]{Theorem B} to the prime-level result.
+The full multiplicity remains two and the type remains
+three after adding any finite set of distinct odd inert primes. The type
+assertion includes every mixed old and new image. Finally
+\(K\) at \(431\) has class number one and fundamental unit
+\(6y-13\) with residues \(3,1,5\) in the required order.
+Multiply the relative densities of Theorem~\ref{th:raised431}
+by \(1/4\) to obtain the assertion.
 \end{proof}
 
 \paragraph{Comparison with earlier results.}
@@ -13734,8 +14090,8 @@ Hecke algebras at \(431,503\). In the presence of the Katz
 weight-one form, Wiese \cite[Corollary 4.4]{Wmult} already
 excludes multiplicity one at scalar Frobenius.
 The calculation here gives equality to two in the prime-level
-subfamily of Question~1.9 of \cite{KW}. At the raised levels
-the old space intervenes and we make no such deduction from type.
+subfamily of Question~1.9 of \cite{KW}. At raised level it is the full ideal, including
+the added marks, that gives the unchanged multiplicity.
 For related rank arguments at squarefree level see
 \cite[Theorem 1.5.1]{WWEsq} and the explicit comparisons
 of Hsu, Wake and Wang-Erickson
@@ -15850,7 +16206,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
-    & raises at \(13,37\) & symbols, products & \texttt{squarefree\_431} & S\\
+    & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
     & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
@@ -16137,6 +16493,10 @@ version 4.03 (2020).
 \bibitem{Ram}
 R. Ramakrishna, \href{https://www.numdam.org/article/CM_1993__87_3_269_0.pdf}{\emph{On a variation of Mazur's deformation functor}},
 Compositio Math. 87 (1993), 269--286.
+\bibitem{RibComp}
+K. A. Ribet, \href{https://math.berkeley.edu/~ribet/Articles/invent_100.pdf}{\emph{On
+modular representations of \(\mathrm{Gal}(\overline{\Q}/\Q)\) arising from
+modular forms}}, Invent. Math. 100 (1990), 431--476.
 \bibitem{RibRaise}
 K. A. Ribet, \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{\emph{Raising
 the levels of modular representations}}, in \emph{S\'eminaire de
@@ -16177,6 +16537,11 @@ References use \href{https://arxiv.org/pdf/2001.01814}{arXiv:2001.01814v1}.
 \bibitem{NTindex}
 N. Taylor, \emph{The index of \(\mathbb T^{\rm an}_2\) inside
 \(\mathbb T_2\)}, \href{https://arxiv.org/abs/2103.00649v1}{arXiv:2103.00649v1}.
+\bibitem{TWweak}
+P. Tsaknias and G. Wiese, \emph{Topics on modular Galois representations
+modulo prime powers}, in Algorithmic and Experimental Methods in Algebra,
+Geometry, and Number Theory, Springer (2018), 741--763.
+\href{https://arxiv.org/pdf/1612.05017}{arXiv:1612.05017}.
 \bibitem{Tung}
 S.-N. Tung, \emph{On the modularity of 2-adic potentially semi-stable deformation rings},
 \href{https://arxiv.org/abs/1908.06174v3}{arXiv:1908.06174v3}.

@@ -2634,6 +2634,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Seventeen prime levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Central restriction on modular group cohomology | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | The degree-one operation at 17831 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| The integral new quotient | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Simultaneous old and new conditions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The entire base order on each sign | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The scalar boundary at 41 over 431 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

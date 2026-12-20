@@ -10,35 +10,37 @@ the upper and lower bounds meet, the comparison holds integrally.
 
 - [Two characters at 354871](hecke-blocks.pdf#page=57) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
 - [Theorem A](hecke-blocks.pdf#page=36) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Prime level](hecke-blocks.pdf#page=68) and [a repeated root](hecke-blocks.pdf#page=114) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=158) explains this difference and gives the prime-level defect.
+- [Prime level](hecke-blocks.pdf#page=68) and [a repeated root](hecke-blocks.pdf#page=115) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=162) explains this difference and gives the prime-level defect.
 - [Changing level](hecke-blocks.pdf#page=101) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
-- [Appendix F](hecke-blocks.pdf#page=185) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [One added prime](hecke-blocks.pdf#page=114) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=149) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=152) retains a whole quotient on each sign.
+- [Appendix F](hecke-blocks.pdf#page=187) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-Starting from `605b2ec61` on `main`, the title and abstract now cover
-both dihedral and non-dihedral comparisons. The opening leads from
-354871 to the completeness problem. The level-67 calculation uses two
-traces already needed for the square of twists. The three quadratic
-class checks remain optional. Sections 5 and 7 share a single calculation
-of the radical square at 2. The tower now takes its one-prime quotients
-directly from Theorem 7.9. Corollary F.2 separates the binary row
-calculation from projection onto a coefficient embedding.
+This revision starts from `174e6563d` on `main`. The calculation of
+the integral new quotient now precedes the comparison with deformation
+rings. Theorem B proves simultaneous level raising and replaces the
+separate raised socle proof in §8. The result on every sign uses
+a prime set chosen for each fixed precision. For these primes every
+added prime gives a factor of at least four in full rank, by counting
+all exact choices of new primes and old translates. A weak eigenform need
+not lift to a single characteristic-zero eigenform.
 
-This revision internally replayed the arithmetic at 354871, the theta
-identities at 67 and real cubic relations, the ramification checks at 7,
-the cubic readings and squarefree raise above 431, the seventeen
-icosahedral field tests and the plus symbols at 17831. The binary ranks
-on the odd algebra, kernel, kernel square and image at 17831 are
-36, 24, 12 and 12. The larger symbol calculation at 354871 was run
-in an earlier edition. This edition has not had an isolated PDF reading,
-external review or formal verification.
+The internal symbol replay at 431, 5603, 15947, 17671 and 39221 checks
+the three-dimensional full socles. At 39221 the image new at both
+added primes also has type three. At 17671 the image new at 41 has
+type nine. These image identifications use the written proof.
+The 7223 symbols and the independent cubic readings also passed.
+The preceding edition replayed the arithmetic at 354871, the level-67
+theta identities, the seventeen icosahedral field tests and the plus
+symbols at 17831. The 354871 symbol calculation is older. This edition
+has no isolated PDF reading, external review or formal verification.
 
 Three points for a referee deserve particular attention.
 
 1. Does the weight-lowering argument in Theorem 2.9 supply the entire coefficient algebra used in Theorem 4.1?
 2. Do the ordered relations in Theorem 5.2 hold in the universal quotient, and does Theorem 8.1 produce the extra finite flat lift with all tame marks fixed?
-3. Does coefficient extraction commute with transfer in Theorem F.1, and does the quotient at 17831 respect the full degree-zero action?
+3. Check the passage from inertia on the Tate lattice to the ordinary fixed-character sequence, then the order of the scalar and transvection cuts in Theorem B.
 
 ### Predictions and controls
 
@@ -121,6 +123,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.10 | [Integral order and defect](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Divided multiplication](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py) |
 | 7.10 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
 | 7.12 | [Testing more than one direction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level) | [Seventeen field tests and the three chains at 169019](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
+| 7.7, 7.13 | [Simultaneous level raising](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#simultaneous-level-raising-and-multiplicity) | [Scalar and simultaneous new quotients](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 7.13 | [Integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Two raises of 212651](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |

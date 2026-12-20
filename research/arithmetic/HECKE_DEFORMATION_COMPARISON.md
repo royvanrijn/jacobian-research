@@ -185,7 +185,7 @@ the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
 \(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
 of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
 \(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
-The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=163)
+The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=167)
 locates the length-one index on the larger sign and uses the resulting
 basis for both the differentials and the supported eigenlines.
 The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
@@ -601,18 +601,11 @@ of eligible primes giving ranks \(16,20,\ge24\) are
 \(1/8,1/16,1/16\). The last bin uses the stopping test for its
 individual ranks.
 
-The fixed-mark socle of dimension two alone would not prove this.
-Pass to \(R_1=A/uA\) using freeness in the old sign. In \(R_1\)
-the ordered equations give \(sI=0,\ I^2\subset(c)\), and the old
-quotient separates \(s,vs\) while killing \(c\). Thus \((s)\)
-has dimension two and meets \((c)\) trivially. The quotient by
-\(s\) is free over \(k[v]/v^2\) by its dimension \(2(j+1)\)
-and the length \(j+1\) after killing \(v\). Its two socle
-generators lift as \(vy\) with \(y\in I\) since
-\(v^2I=0\) and \(Ivy\subset(s)\cap(c)\). The kernel on socles
-is the line \(kvs\). Multiplication by \(u\) identifies the
-result with the full socle. The proof applies before fixing any
-of the marks and makes no multiplicity assertion for the old space.
+Theorem B applies because every inert Frobenius acts by a
+transposition. The prime-level type and multiplicity persist for
+any finite set of such primes, even without the unit test needed
+to compute lengths. The full multiplicity is two. The type statement
+also holds on each mixed old and new image.
 
 The internal symbol replay in `check_squarefree_431.py` checks the
 dimension directly for levels 431, 5603 and 15947. Stack multiplication
@@ -798,7 +791,7 @@ Run from the root after the field and quaternion checks.
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py
 ```
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=136)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=137)
 identifies a rank-six summand by a unit minor of size 666. The
 checker restricts the integral matrices modulo four and repeats
 with a different cut modulo sixteen. It verifies all 25 products
@@ -1150,7 +1143,7 @@ distinct unions of supports at dyadic reciprocity of \(-1,2\).
 One may impose the vanishing orbit sum under the cubic group
 over the quintic before testing.
 
-[Theorem 7.24](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=156)
+[Theorem 7.24](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=160)
 uses Tate's projective lift with prescribed inertia as in Bhargava
 and Ghate, Theorem 3.1 and Proposition 3.3, and Khare and
 Wintenberger, Theorem 10.1(ii) and §10.2. The odd Artin
@@ -1176,7 +1169,7 @@ class number and unit-index argument of §7.12. Each support has
 size twelve, with intersection nine or twelve. The two double-root
 residues determine the ramified completion. The default field test
 is separate from the optional homology calculation at 169019.
-[Corollary 7.25](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=157)
+[Corollary 7.25](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=161)
 uses the seventeen specified inputs without an exhaustiveness claim.
 
 ## Testing more than one direction at prime level
@@ -1422,12 +1415,129 @@ and socle. The third retains the alternative norm calculation at
 3407 and the trace image for Proposition 8.4. The cochain correction
 and the integral comparison are written arguments.
 
+## Simultaneous level raising and multiplicity
+
+**Lemma (The integral new quotient).**
+
+At any odd base level \(N\),
+let \(B\) be a full weight-two block at 2 with trivial character and
+absolutely irreducible residual representation. Add \(q\nmid 2N\) with
+residual trace zero. With \(T\) the upper block, \(U=U_q\) and
+\(\delta=U^2-1\), the old image is \(D=B[U]/(U^2-T_q^{(0)}U+q)\).
+Multiplication by \(\delta\) identifies \(D\) with the kernel on
+the new subspace. Thus the new image is \(T/(\delta)\). No comparison
+or ordinarity hypothesis is needed. The common quotient tests weak
+eigenforms even at scalar Frobenius at 2 or at \(q\).
+
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=114)
+combines [Ribet, §2, equation (3), Propositions 1–2 and Theorem 2](sources/ribet-raising-levels.pdf)
+with [Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12).
+The old companion matrix \(L\) gives \(L^2-I\) equal to the degeneracy
+composite up to a left unit. After the Shimura terms disappear the
+intersection is exactly the kernel of \(\delta\) on the old divisible
+group. Killing it forces divisibility by \(\delta\) in the old order by
+saturation at 2. This bypasses the arbitrary ideal-kernel faithfulness
+question after Proposition 11 of [Tsaknias–Wiese, Theorem 5 and Corollary 6](https://arxiv.org/pdf/1612.05017).
+In particular with \(a=\pm1\), the equation
+\(\theta(T_q^{(0)})=(q+1)a\) suffices for a weak raise at odd level
+also in their excluded residual case. This does not lift the weak
+map to an individual characteristic-zero eigenform.
+
+**Theorem (Simultaneous old and new conditions).**
+
+In addition take
+\(N\) squarefree, \(B\) ordinary and the residual representation
+unramified at 2. Add any finite set \(Q\) of odd good primes with
+trace zero residually, at most one with scalar residual Frobenius.
+The simultaneous new image is the quotient by all \(\delta_q\).
+The old and new images admit the same marked map with values in a
+local Artinian coefficient algebra exactly when
+\(a_q^2=1,\ \theta(T_q^{(0)})=(q+1)a_q\) for every \(q\).
+All added sign patterns occur in characteristic zero.
+
+If every added Frobenius is a transvection, the inertia ideal at
+each \(q\) is principal, say \((b_q)\). It cuts out precisely the
+old image. Killing \(b_q\) or \(\delta_q\) independently at any
+disjoint sets of primes gives the integral images with those old or
+new conditions. All have the type of \(B\). The full ideal on the
+upper Jacobian has the original multiplicity. These are assertions
+about Hecke algebras before comparison with deformation rings.
+
+The steps to audit in [Theorem B](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=149) are the following.
+
+1. [Ribet, Theorem 3.12](https://math.berkeley.edu/~ribet/Articles/invent_100.pdf#page=20)
+   annihilates the component group for \(J_0(Nq)\) by every good
+   \(T_s-(s+1)\). We use this only at \(\Gamma_0\). Lifting torsion
+   on the identity component preserves the rank of the inertia
+   difference on reduction. Matrix units transfer this to \(b_q\)
+   without assuming freeness over the Hecke algebra.
+2. Use [Wiese, Situation 1.1(II) and Corollary 2.3](https://arxiv.org/pdf/math/0612318)
+   at the full ordinary upstairs system. The effective diamond
+   retraction in Proposition 2.5 makes the outer terms free over
+   the 2-group so invariants are exact here. The identification of
+   the middle term and the full multiplicity formula use
+   [Kilford–Wiese, proof of Proposition 2.6 and Corollary 2.5](https://arxiv.org/pdf/math/0612317).
+   With \(d\) the old rank, \(\delta_q\) has rank \(d\) on both
+   outer terms and the middle \(b_q\)-kernel has dimension \(2d\).
+   This forces equality, including on the algebra itself.
+3. At a transvection the alternating multiplications by \(b_q,\delta_q\)
+   are exact. After arbitrary old cuts use free base change. Take any
+   scalar new condition first, then propagate exactness at the other
+   primes by the short exact sequence above. The complementary
+   multiplication embeds each next quotient in a torsion-free order.
+   No step asserts the same periodic complex at a scalar prime.
+
+**Corollary (The entire base order on each sign).**
+
+If \(C\ne0\) is an
+Artinian quotient of \(B\) on which all \(q+1,T_q^{(0)}\) vanish,
+the simultaneous new image surjects onto \(C[(C_2)^Q]\) and its
+integral image on each added sign subspace surjects onto \(C\).
+Multiplying by the product of the unnormalised sign sums and reading
+the coefficient at the identity proves descent. With nontrivial
+residual complex conjugation, the Frobenius class of complex
+conjugation modulo \(2^aB\) works for \(C=B/2^aB\), for each fixed
+\(a\ge1\). See the [proof and examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=152).
+The prime set may depend on \(a\). This uses the Chebotarev
+argument of [Tsaknias–Wiese, Corollary 7](https://arxiv.org/pdf/1612.05017#page=8)
+on the entire base order.
+
+In particular the full rank is at least \(4^{|Q|}\dim_k(C/2C)\).
+For a subset \(J\subseteq Q\) take each of the \(2^{|J|}\) new
+signs at \(J\) and retain the \(2^{|Q|-|J|}\) translates at the
+other primes. The rational spaces for distinct \(J\) are disjoint
+by the conductor. For \(C=B/2^aB\) this gives at least \(4^{|Q|}\)
+times the original rank.
+
+### The scalar boundary at 41
+
+Run [the symbol checker](hecke-slice-profiles/replay/check_squarefree_431.py)
+with Python 3.12 and PARI/GP 2.15.4 from the replay directory.
+The input cubic is \(y^3-y-8\). The symbol charts use each denominator
+\(d\mid N\) and one numerator per residue modulo \(N/d\), coprime
+to \(d\). This lists the product of local projective lines once by
+the Chinese remainder theorem. The factor 431 excludes elliptic
+stabilisers. The \(T_3+1,T_5+1\) primary dimensions are
+\(8065,376,128\) at \(39221\) and \(3025,136,104\) at \(17671\).
+The commuting shifts generate a local algebra of half the final
+dimension in each case, saturating the cusp-rank bound of §7.7.
+
+At \(431\cdot7\cdot13\) the full, separately new and simultaneously
+new dimensions are \(64,32,32,16\), all of type three. At
+\(431\cdot41\) the full algebra has dimension 52 and type three.
+The new quotient has dimension 44 and type **nine**. The kernel
+of \(\delta_{41}\) has dimension 44 and its product with the radical
+has dimension 41. This requires three generators, against one for
+7 and 13 in the joint block. These checks use the integral new
+quotient result to identify the quotients. The type nine is not a
+claim of higher multiplicity at the full ideal.
+
 ## Adding a prime with transvection Frobenius
 
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=148)
+problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=153)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated
@@ -1436,19 +1546,12 @@ the step iterates. For \(\delta=U_q^2-1\) and a generator \(b\) of
 the inertia ideal, \(\operatorname{Ann}(b)=(\delta)\) and
 \(\operatorname{Ann}(\delta)=(b)\) integrally.
 
-The proof of Theorem 7.20 uses [Ribet, §2, equation (3), Propositions
-1–2 and Theorem 2](sources/ribet-raising-levels.pdf). The degeneracy
-composite \(G\) and old matrix \(L\) satisfy
-\(L^2-I=\left(\begin{smallmatrix}-1&T_q\\0&-1\end{smallmatrix}\right)G\).
-After removing the Eisenstein terms the intersection is the
-\(\delta\)-kernel on the two copies of the lower divisible group.
-[Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12)
-gives saturation at 2 in the lower Jacobian endomorphisms since
-the lower level is odd. The bottom row of \(aI+cL\) recovers both
-coefficients. Thus killing the intersection forces divisibility by
-\(\delta\) in the old order. The universal equation is \(b\delta=0\).
-The comparison kernel \(I\) lies in \((b)\) by the old comparison,
-hence \(I=bI=0\).
+Use the [integral new quotient and simultaneous conditions](#simultaneous-level-raising-and-multiplicity).
+The universal equation is \(b\delta=0\). The comparison kernel
+\(I\) lies in \((b)\) by the old comparison, hence \(I=bI=0\).
+Under Theorem B the converse also holds by killing \(b\) on both
+sides and comparing free quadratic bases. A base comparison then
+passes to every mixed transvection quotient.
 
 **Theorem (Two nonscalar directions over the icosahedral system at 212651).**
 
@@ -1465,7 +1568,7 @@ the nonscalar count.
 | 631 | 5 | 2 | at least 40 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
-The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150)
+The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=154)
 uses the split exact sequence over the old sign to retain
 \(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
 give a representation whose first variation is in degree two
@@ -2274,7 +2377,7 @@ nonzero linear combination of added shifts. With a product of
 \(s\) distinct shifts, the first change in the product is in
 degree \(s+2\), with the same least field.
 
-[Theorem 7.22](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=152)
+[Theorem 7.22](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=156)
 bounds the space \(W\) of linear transposition traces by the \(t\)
 inertia parameters. Lift the Kummer cocycles simultaneously over
 the polynomial ring in the \(c_i\) truncated after degree two.
@@ -2336,7 +2439,7 @@ over \(\Omega\), while
 \((U_{37}+1)(T_\ell-T_3)\) has exact radical order \(d\).
 The multiplier stays linear.
 
-[Corollary 7.23](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=156)
+[Corollary 7.23](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=159)
 uses the moving rows \(000,001,010\). They force the inertia
 parameter at 9421 into the radical square. In the old quotient
 assign it weight two using the new mark relation at 12653.

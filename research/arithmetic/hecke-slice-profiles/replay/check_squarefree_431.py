@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Compare the full squarefree raises of 431 at 13 and 37, without tables.
+"""Compare old and new quotients above 431, without tables.
 
 Use Python 3.12 and PARI/GP. The manuscript explains why saturation at
 half the selected homology dimension certifies the entire local algebra.
@@ -13,9 +13,11 @@ from check_59471_symbols import (
     Manin,
     add,
     divide,
+    echelon,
     flat,
     mul,
     primary,
+    rank,
     restrict,
     shift,
 )
@@ -30,6 +32,7 @@ for(i=1,2,l=[3,11][i];if(kronecker(-1,l)!=-1 || kronecker(-37,l)!=-1,error("norm
 print([K.disc,#polrootspadic(K.pol,2,70)]);
 forprime(l=3,11,print([l,vecsort(apply(a->a.f,idealprimedec(K,l)))]))
 for(i=1,2,q=[13,37][i];print([q,q%8,kronecker(431,q),vecsort(apply(a->a.f,idealprimedec(K,q)))]))
+for(i=1,3,q=[17,23,41][i];print([q,vecsort(apply(a->a.f,idealprimedec(K,q)))]))
 """
     res = subprocess.run(
         ["gp", "-fq"], input=gp, text=True, capture_output=True, check=True
@@ -43,6 +46,9 @@ for(i=1,2,q=[13,37][i];print([q,q%8,kronecker(431,q),vecsort(apply(a->a.f,idealp
         "[11, [3]]",
         "[13, 5, -1, [1, 2]]",
         "[37, 5, -1, [1, 2]]",
+        "[17, [1, 2]]",
+        "[23, [3]]",
+        "[41, [1, 1, 1]]",
     ]
 
 
@@ -153,7 +159,82 @@ def calculate(q):
     assert hilbert == {0: [1, 3], 13: [1, 4, 4, 3, 3, 1], 37: [1, 4, 6, 6, 5, 2]}[q]
 
 
+def new_quotients(matrices, primes, dimensions, types, generators):
+    """Quotient the full regular algebra by the indicated U_q^2 - 1.
+
+    Reduce each column separately modulo the ideal. The rank of the
+    stacked maps from A to copies of A/I is dim A/I minus its type.
+    Also compute the number of generators of Ann(U_q^2 - 1) in A.
+    """
+    shifts = list(matrices.values())
+    size = len(shifts[0])
+    powers = []
+    profile(shifts, size, powers=powers)
+    algebra = powers[0]
+    width = size**2
+    squares = {q: mul(matrices[q], matrices[q]) for q in primes}
+    for q, delta in squares.items():
+        images = [flat(mul(delta, a)) for a in algebra]
+        relations = echelon(images)[1]
+        kernel = []
+        for mask in relations:
+            a = [0] * size
+            for i, b in enumerate(algebra):
+                if mask >> i & 1:
+                    a = add(a, b)
+            assert not any(mul(delta, a))
+            kernel.append(a)
+        assert len(basis(kernel)) == len(kernel)
+        radical_times_kernel = basis([mul(a, b) for a in kernel for b in shifts])
+        count = len(kernel) - len(radical_times_kernel)
+        assert count == generators
+        print("q, rank on symbols, rank on algebra, annihilator generators",
+              q, rank(delta), len(algebra) - len(kernel), count)
+        assert rank(delta) == 2 * (len(algebra) - len(kernel))
+    for mask in range(1 << len(primes)):
+        subset = [q for i, q in enumerate(primes) if mask >> i & 1]
+        ideal, _ = echelon([flat(mul(squares[q], a)) for q in subset for a in algebra])
+        dim = len(algebra) - len(ideal)
+        stacked = [
+            sum(divide(ideal, flat(mul(a, g)))[0] << (j * width)
+                for j, g in enumerate(shifts))
+            for a in algebra
+        ]
+        socle = dim - rank(stacked)
+        print("New at", subset, "dimension", dim, "type", socle)
+        assert (dim, socle) == (dimensions[mask], types[mask])
+
+
+def boundary(primes):
+    """Transvections at 7 and 13, scalar Frobenius at 41."""
+    M = Composite(431, *primes)
+    selected = [1 << i for i in range(len(M.free))]
+    dims = [len(selected)]
+    matrices = {}
+    for p in (3, 5):
+        a = restrict(shift(M.hecke(p)), selected)
+        sub = primary(a)
+        selected = mul(selected, sub)
+        dims.append(len(selected))
+        matrices = {j: restrict(b, sub) for j, b in matrices.items()}
+        matrices[p] = restrict(a, sub)
+    print("Level", M.N, "relative symbols and primary dimensions", dims)
+    for p in ([2, 7, 13] if primes == (7, 13) else [2, 7, 13, 17, 23, 41]):
+        a = restrict(M.hecke(p), selected)
+        matrices[p] = shift(a) if p in primes or p in (2, 23) else a
+    if primes == (7, 13):
+        assert dims == [8065, 376, 128]
+        new_quotients(matrices, primes, [64, 32, 32, 16], [3, 3, 3, 3], 1)
+    else:
+        assert primes == (41,) and dims == [3025, 136, 104]
+        new_quotients(matrices, primes, [52, 44], [3, 9], 3)
+
+
 if __name__ == "__main__":
+    if not __debug__:
+        raise RuntimeError("Enable assertions")
     field()
     for q in (0, 13, 37):
         calculate(q)
+    boundary((41,))
+    boundary((7, 13))
