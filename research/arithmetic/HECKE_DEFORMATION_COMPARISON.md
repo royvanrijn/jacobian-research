@@ -296,6 +296,17 @@ quadratic prime over 11 is a nonsquare unit. Correcting by the
 fundamental unit cancels the difference. This predicts that even
 length 24 is too small, without prescribing the final length.
 
+## Prediction with a nonprincipal prime
+
+Take \(p=1999,\ q=17,\ a=59\). For \(y^3-17y-32=0\) the
+class number is five. The simple prime above 17 is nonprincipal.
+Its fifth power has normalized generator \(-27y^2+63y+277\),
+with residues \(1,5,3\) in the order \(3,1,5\) of
+\(\eta=-y^2+3y+9\). The prime 59 is inert in the cubic field,
+is \(3\bmod4\) and satisfies \((59/17)=1\).
+Deleting the third residue predicts length 16 at 33983 and
+\((T_{59}+1)^2=0\). This prediction precedes the symbol calculation.
+
 ## The square at a repeated root above 431
 
 **Theorem (A square after raising 431).**
