@@ -4,6 +4,25 @@
 
 ## Revision note
 
+### A second icosahedral direction
+
+Starting from `11d7a1cd5`, [Theorem 7.20](hecke-blocks.pdf#page=141)
+passes the full refined integral comparison to squarefree raises
+with transvection Frobenius. The proof uses the integral
+annihilator on the old–new intersection. Check in particular
+saturation on the lower Tate lattice and the universal relation
+before applying Nakayama.
+
+[Theorem 7.21](hecke-blocks.pdf#page=142) compares two raises
+of the same system at 212651. At 631 a second nonscalar
+direction multiplies nontrivially with \(T_5+T_5^4\) modulo the
+radical cube. At 107 the inertia parameter is already a multiple
+of the square of the new mark. The full lengths are at least 40
+and exactly 32 respectively. The base symbols and both field
+tests were replayed internally. There is no raised symbol input
+and no external review of this argument. Check the extraction
+of the quadratic coefficient with the added mark forgotten.
+
 ### Reading the comparison proof
 
 Revision from `0404cd599`. The [notation guide](hecke-blocks.pdf#page=7)
@@ -16,7 +35,7 @@ In [Theorem 5.2](hecke-blocks.pdf#page=63) the Fricke count gives
 the length. The integral sign image and parity control the two
 entries needed to restore the sign. Check especially the division by
 two in the integral sign image. The ordinary trace difference already
-vanishes on the sign quotient. [Theorem 8.1](hecke-blocks.pdf#page=141)
+vanishes on the sign quotient. [Theorem 8.1](hecke-blocks.pdf#page=145)
 uses the extra flat lift to force a nonzero trace ideal.
 
 The [note on level 23](hecke-blocks.pdf#page=62) refers specifically
@@ -57,10 +76,10 @@ Revision from `e2c861dc0`. The existing theorem numbers are unchanged.
   needs the socle bound to identify \(uA=uC\). In
   [Theorem 7.9](hecke-blocks.pdf#page=108) the extra trace term
   before fixing the second mark is essential.
-* [Theorem 8.1](hecke-blocks.pdf#page=141) proves nonvanishing
+* [Theorem 8.1](hecke-blocks.pdf#page=145) proves nonvanishing
   of the trace ideal on the two global flat rings. The preceding
   lemma isolates the exact space of scalar local obstructions.
-  [§8.1.1](hecke-blocks.pdf#page=144) stops on a trace computed
+  [§8.1.1](hecke-blocks.pdf#page=148) stops on a trace computed
   from the previous precision. The distribution beyond the first
   two decisions is an open question.
 
@@ -73,18 +92,18 @@ review only, with no isolated PDF reading or external verification.
 
 ### Infinite non-Gorenstein comparisons and a Wiles defect
 
-[Theorem 8.2](hecke-blocks.pdf#page=145) computes type three for
+[Theorem 8.2](hecke-blocks.pdf#page=149) computes type three for
 the full refined integral orders at prime level and in Theorem 7.9.
 The prime-level residual multiplicity on \(J_0(N)\) is exactly two.
 Infinitely many squarefree levels \(431q\) have the same absolutely
 irreducible residual system and non-Gorenstein \(R=\mathbb T\).
 The old space at these levels requires a separate multiplicity argument.
 
-[Theorem 8.3](hecke-blocks.pdf#page=146) uses the integral ordinary
+[Theorem 8.3](hecke-blocks.pdf#page=150) uses the integral ordinary
 identity to compute normalised Wiles defect two at every prime-level
 eigenpoint with \(r=2\) under Theorem 5.2. The special fibre alone
 does not determine the defect of a lift.
-[Proposition 8.4](hecke-blocks.pdf#page=147) shows the length
+[Proposition 8.4](hecke-blocks.pdf#page=151) shows the length
 equality fails at 3407 and per ordinary refinement at 23.
 An internal symbol calculation also gives socle dimension three
 at 431, 5603 and 15947. At 23 the full shallow space has dimension
@@ -304,6 +323,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.9 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 7.10 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
 | 7.12 | [Testing more than one direction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#testing-more-than-one-direction-at-prime-level) | [Seventeen field tests and the three chains at 169019](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
+| 7.13 | [Integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Two raises of 212651](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 7.12.1 | [Two nonscalar directions at 3407](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Cubic obstruction and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
 | 8 | [Full type and the defect at depth two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
@@ -337,6 +357,9 @@ The manuscript build command is in [metadata.json](metadata.json). From the repo
 ```sh
 cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
+sage -python replay/check_a5_integral.py
+sage -python replay/check_a5_integral.py --symbols
+sage -python replay/check_a5_transvection.py
 python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
 python3 replay/check_cubic_marks.py

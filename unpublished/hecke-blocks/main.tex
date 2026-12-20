@@ -76,8 +76,10 @@ with densities \(1/8,1/16,1/16\) among primes for ranks
 At prime level with trivial dyadic restriction, under local,
 sign and tangent hypotheses, failure of multiplicity one is
 equivalent to a refined integral \(R=\mathbb T\). We verify
-the comparison for an \(A_5\) system at \(212651\) and its
-simultaneous quadratic twists. Over \(\Q(\sqrt5)\) we prove a
+the comparison for an \(A_5\) system at \(212651\).
+It persists on adding primes with transvection Frobenius.
+At \(212651\cdot631\) two nonscalar directions have a
+nonzero quadratic product. Over \(\Q(\sqrt5)\) we prove a
 full refined integral comparison with special fibre of type
 five at a prime of norm \(40289\).
 \end{abstract}
@@ -411,14 +413,12 @@ On the other half it survives modulo the radical cube.
 Reciprocity predicted lengths \(28,32\) at \(7327,175547\)
 and explains length \(36\) at \(17677\).
 
-At \(7223\) the comparison uses symbols (Section~\ref{sec:7223}). For \(A_5\)
-at \(212651\) it hinges on an infinitesimal change of the
-ordinary unit (Theorem~\ref{th:icosa}). At \(3407\) two nonscalar
-directions interact. An ideal class rules out an extra cubic
-and gives integral equality even without Fricke freeness
-(Theorem~\ref{th:3407}). Over a real quadratic field the Fricke shift has
-rank one on the algebra and two on the quaternionic module
-(Section~\ref{sec:hilbertfull}). The patching and derived comparisons remain open.
+At \(3407\) an ideal class rules out an extra cubic
+(Theorem~\ref{th:3407}). For \(A_5\) at \(212651\) the old--new
+intersection transports the integral comparison. Adding \(631\)
+creates a nonscalar direction, adding \(107\) does not
+(Theorems~\ref{th:transvection}--\ref{th:tworaise}).
+The patching and derived comparisons remain open.
 
 \newpage
 \subsection{Six results and a guide to the proofs}\label{sec:chart}
@@ -514,6 +514,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
 \route{sec:fliptower}{One product in a tower}{Independent commutators and the simultaneous quotient}
 \route{sec:cut}{More than one reading}{Integral comparison at \(169019\) and \(3407\)}
+\route{sec:transvection}{Adding a transvection}{An \(A_5\) block with two nonscalar directions}
 \route{sec:flatdepth}{Lifting and type}{One stopping rule, multiplicity and the Wiles defect}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
@@ -11866,6 +11867,341 @@ so \cite[Corollary 2.5 and Proposition 2.6]{KW} give multiplicity
 two on both Jacobians.
 \end{proof}
 
+\subsection{Two nonscalar directions in an icosahedral block}\label{sec:transvection}
+
+At \(212651\) there is one nonscalar direction. We will keep
+it and add a second by permitting ramification at \(631\).
+The same construction at \(107\) adds no such direction.
+The distinction is whether an inertia parameter is already
+visible to first order or is a unit times the square of a mark.
+We first prove the integral comparison in both cases without
+knowing the length.
+
+\subsubsection{Passing the comparison through a repeated root}
+
+Use the full weight-two orders of trivial character, over
+\(\cO=W(k)\) for a finite field \(k\) of characteristic two,
+with the chosen residual system defined over \(k\). Work at odd
+squarefree level \(N\) with absolutely irreducible residual
+representation. Start with the refined ordinary problem of
+Section~\ref{sec:deform}, with transvection inertia at the
+conductor primes. We allow previously added primes with the
+marked equations of Theorem~\ref{th:once}. Write \(D_0\) for the
+lower Hecke order. Take \(q\nmid 2N\) where residual Frobenius
+is a nonidentity transvection. Thus the new mark \(U=U_q\)
+has residual value one. At level \(Nq\) keep all the old marks
+and impose the same marked equations at \(q\), allowing both old
+and new forms.
+
+\begin{theorem}[Integral comparison at a transvection]\label{th:transvection}
+If the full refined map at \(N\) is an isomorphism, so is
+\(\mathcal R_{Nq}\to\mathcal T_{Nq}\). Put \(\delta=U^2-1\).
+There is a generator \(b\) of the ideal of ramification at \(q\)
+such that in either upper ring
+\[
+ \operatorname{Ann}(b)=(\delta),\qquad
+ \operatorname{Ann}(\delta)=(b),\qquad
+ \mathcal T_{Nq}/(b)=D:=D_0[U]/(U^2-T_q^{(0)}U+q).
+\]
+Here \(T_q^{(0)}\) is the good operator at the lower level.
+The congruence quotient common to the old and new orders is
+\(D/(\delta)\). The comparison iterates at any finite set of
+such primes.
+\end{theorem}
+
+\begin{proof}
+\emph{The relation that must hold upstairs.}
+Write \(R_+=\mathcal R_{Nq}\), \(T_+=\mathcal T_{Nq}\).
+The construction of Theorem~\ref{th:comparison} gives the
+surjection also here. On old translates use Cayley--Hamilton
+for unramified Frobenius and on new lines the triangular local
+representation, as in Theorem~\ref{th:raised431}. The equations
+hold on the full integral lattice by the faithful rational
+action. In particular we keep the whole space of translates
+at every earlier prime. Trace descent uses the good operators
+and each additional mark supplies the corresponding \(U\).
+The finite flat argument at 2 is unchanged.
+
+Let \(F\) be arithmetic Frobenius at \(q\), and \(1+P\)
+the image of a generator of pro-2 tame inertia. In a cyclic
+basis for \(F\) the local computation of Theorem~\ref{th:once}
+gives in \(R_+\)
+\[
+ F=\begin{pmatrix}0&-q\\1&U+q/U\end{pmatrix},\qquad
+ P=b\begin{pmatrix}-U&-U^2\\1&U\end{pmatrix},\qquad b\delta=0 .
+\]
+Here \(b\) is the bottom left entry in the chosen basis.
+Its ideal is intrinsic since it is generated by the entries
+of \(P\). The ordered identities give the displayed row and
+column, and \(FP=qPF\) gives \(b(U^2-1)=0\), before passage
+to any Hecke quotient.
+On killing \(b\) only the unramified quadratic for \(U\) remains.
+The base comparison therefore identifies \(R_+/(b)\) with \(D\),
+and this maps isomorphically to the old order by the translate
+calculation. Thus the kernel of restriction to old forms in
+\(T_+\) is \((b)\).
+
+\emph{The annihilator on the Hecke side.}
+Over the fraction field the order splits into old and new
+parts by newform theory. On the old part \(\delta\) is invertible since
+a root \(U=\pm1\) would give \(T_q^{(0)}=\pm(q+1)\), excluded
+by the Weil bound. On the new part \(\delta=0\) and \(b\)
+generates the unit ideal there. Indeed the kernel on the old
+part becomes the entire new factor, even in the presence of
+earlier translates, since the primitive systems are disjoint.
+Consequently \(\operatorname{Ann}_{T_+}(\delta)=(b)\), and
+\(\operatorname{Ann}_{T_+}(b)\) is the kernel on the new part.
+It injects into \(D\) and contains \(\delta T_+\). To prove
+equality we have to prove divisibility in the old \emph{order}.
+
+Set \(J=J_0(N)\). We use Ribet's description of the intersection
+of the old and new abelian subvarieties
+\cite[\S2, Propositions 1--2, (3) and Theorem 2]{RibRaise}.
+On two copies of \(J\), the map to the old subvariety is the
+sum of the two degeneracy pullbacks. The operator \(U\) and the
+composite with the dual map are respectively
+\[
+ L=\begin{pmatrix}T&q\\-1&0\end{pmatrix},\qquad
+ G=\begin{pmatrix}q+1&T\\T&q+1\end{pmatrix},
+ \qquad T=T_q^{(0)} .
+\]
+On the selected 2-primary part the intersection is exactly
+the image of \(\ker G\), and the map is injective there.
+Indeed the kernel in Ribet's formula is the antidiagonal
+Shimura subgroup, and the other discarded quotient is its
+Cartier dual. Both disappear. A good \(T_s-(s+1)\) acts
+invertibly on our block by absolute irreducibility and
+Chebotarev, and kills the Shimura subgroup. It kills the
+dual quotient too, by self-adjointness of \(T_s\) for the
+polarisation pairing defining the perpendicular. The quadratic
+for \(L\) has just one residual root, so no additional projection
+at \(q\) discards any of this part.
+
+Let \(M\) be the lower summand of the 2-adic Tate module of
+\(J\), extending coefficients to \(\cO\). The action of \(D_0\)
+in \(\operatorname{End}_{\cO}(M)\) is saturated. Indeed
+Agashe--Ribet--Stein \cite[Proposition 5.10]{ARSsat} give
+saturation in the endomorphism ring of \(J\) at 2 since
+\(2\nmid N\). An endomorphism killing \(J[2]\) factors through
+multiplication by 2, so the action modulo 2 is faithful. This
+persists under flat scalar extension and projection to a
+direct factor. It implies the asserted saturation by clearing
+powers of 2. On \(M^2\) the old order \(D\) is saturated as
+well, since the bottom row of \(aI+cL\) reads \((-c,a)\).
+No freeness of \(M\) over \(D_0\) is needed.
+
+Now
+\[
+ L^2-I=\begin{pmatrix}-1&T\\0&-1\end{pmatrix}G .
+\]
+Thus on \(M[1/2]^2/M^2\) the intersection is the kernel of
+\(\delta\), namely \(\delta^{-1}M^2/M^2\).
+Every \(a\in\operatorname{Ann}_{T_+}(b)\) kills this group
+since it kills the new subvariety. Hence its old component
+divided by \(\delta\) preserves \(M^2\) and belongs to \(D\)
+by saturation. Lifting this quotient through \(T_+\to D\)
+gives \(a\in\delta T_+\), as required.
+
+\emph{Returning to the universal ring.}
+Put \(I=\ker(R_+\to T_+)\). The old comparison gives
+\(I\subseteq bR_+\). For \(br\in I\) the image of \(r\)
+lies in \(\delta T_+\), so \(r\in\delta R_++I\).
+The universal relation \(b\delta=0\) gives \(I=bI\).
+Since \(b\) is in the maximal ideal, Nakayama gives \(I=0\).
+The common quotient is obtained by killing both kernels.
+All the hypotheses at the remaining primes persist, proving
+the assertion about iteration.
+\end{proof}
+
+\subsubsection{Which prime adds a direction?}
+
+Use \(p=212651\), \(k=\F_4\) and the representation of
+Corollary~\ref{cor:icosa}. Its local restriction at 2 is trivial.
+Let \(A_q=\mathcal T_{pq}/2\) for the raise just described,
+\(u=U_p+1\), \(B=A_q/uA_q\), \(v=U_q+1\).
+Use \(b\) from Theorem~\ref{th:transvection} in these rings.
+For tangents of \(B\) keep both unit marks variable, at 2 and
+at \(q\). As at prime level, quotient by tangents whose underlying
+representation is a scalar twist up to strict equivalence, including
+all pure changes of marks. Write \(V_{\rm pr}(q)\) for the result.
+
+\begin{theorem}[Two directions at \(212651\cdot631\)]\label{th:tworaise}
+The full refined integral comparison is an isomorphism at both
+levels in the table. The marked tangent dimensions are after
+fixing \(U_p=1\).
+\[
+\begin{array}{c|c|c|c|c}
+ q&\dim_k\m_B/\m_B^2&\dim_k V_{\rm pr}(q)&
+          \text{inertia in }B&\dim_k A_q\\ \hline
+ 107&4&1&(b)=(v^2),\ b^2=0&32\\
+ 631&5&2&b\notin\m_B^2,\ b^2\ne0&\ge40
+\end{array}
+\]
+At \(631\) the classes of \(Y=T_5+T_5^4\) and \(b\) are
+coordinates on the two nonscalar directions. Their product
+satisfies \(bY\notin\m_B^3+(b^2)\).
+\end{theorem}
+
+\begin{proof}
+\emph{Freeness at the original prime.}
+In the degree-fifteen field \(E\) of Section~\ref{sec:icosa},
+both \(q\)'s have three places of degree one and six of degree
+two, all unramified. Thus residual Frobenius is a transvection
+and Theorem~\ref{th:transvection} applies. Also \((-p/q)=-1\).
+As in the geometric step of Theorem~\ref{th:raised431},
+\(W_p\) has no fixed points at level \(pq\). A fixed noncusp
+would give a degree \(p\) endomorphism \(\beta\) preserving
+a line on \(q\)-torsion with \(\beta^2=[p]a\) for an automorphism
+\(a\). As \((\Tr\beta)^2=p(2+\Tr a)\) and \(p>4\), this
+forces \(\beta^2=-p\), impossible on that line. The logarithmic
+differential argument there applies with a good auxiliary
+operator of nonzero residual trace, available since the
+residual image is \(A_5\). The conductor at \(p\) forces
+\(p\)-newness and the added root is unique. Hence \(A_q\)
+is free over \(k[u]/u^2\).
+
+\emph{The two possible trace readings.}
+We need the derivative of \(\Tr F\) on two kinds of
+determinant-one first-order representations, retaining the
+conditions at \(p,2\). For this calculation alone leave off
+the marked trace equation at \(q\). On a tame generator
+allow either trivial inertia or
+\[
+            1+e\lambda(\bar F-I),\qquad e^2=0,\quad\lambda\ne0 .
+\]
+Write the lift as \((1+eZ)\bar\rho\). As in the proof of the
+tangent bound in Section~\ref{sec:icosa}, use the quadratic
+character \(\Tr_{k/\F_2}Z_{21}\) on \(G_E\). At the three
+degree-one places conjugate \(\bar F\) to
+\(\left(\begin{smallmatrix}1&s\\0&1\end{smallmatrix}\right)\).
+The inertia reading is zero. The trace derivative is \(sZ_{21}(F)\).
+The three values of \(s\) run over \(k^\times\): the fixed
+bottom rows are the three nonzero multiples of one row, and
+diagonal conjugation scales \(s\) by all nonzero squares.
+Thus the three Frobenius bits have weight zero exactly when
+the trace derivative vanishes, and otherwise weight two.
+
+In the ramified case the binary inertia readings at the six
+degree-two places have weight four. Indeed on all fifteen
+conjugates the nonzero inertia column gives eight ones by
+the linear-form count of Section~\ref{sec:icosa}. The three
+fixed rows give zero and the remaining readings agree on each
+pair, since inertia commutes with Frobenius in this lift at
+\(q\). Away from \(q\) all valuations are even as before.
+
+Here is the finite test in \texttt{check\_a5\_transvection.py}.
+The odd class number and the nine unit generators modulo squares
+are certified as in Corollary~\ref{cor:icosa}. The six moving
+primes are principal, checked by ideal equality. Thus we need
+only the units in the unramified case, and in the ramified
+case their products with four of the six generators. At the
+ten split primes in the first row retain binary residue vectors
+of weight zero or eight. The counts in the last two rows start
+from \(\binom64\,2^9=7680\).
+\[
+\begin{array}{c|rrrrrrrrrr}
+ &491&773&1433&1487&2251&2309&2393&2441&4957&5051\\ \hline
+107&1524&621&234&84&42&21&15&12&12&12\\
+631&1500&561&234&114&51&39&24&21&18&12
+\end{array}
+\]
+The four surviving unit classes give zero at all three fixed
+places for both \(q\)'s. The twelve ramified candidates have
+weight two there at \(107\) and zero at \(631\).
+We use only necessity of these tests.
+
+\emph{The two alternatives in the ring.}
+Write \(B_0=\mathcal T_p/(2,u)\). Its radical has dimension
+three and square zero by Corollary~\ref{cor:icosa}. The old
+trace \(T_q^{(0)}\) vanishes in \(B_0\) since it has zero residue
+and the unit test gives zero on every tangent. Thus
+\[
+ B/(b)=D_*:=B_0[v]/v^2,\qquad
+ \operatorname{Ann}_B(b)=(v^2),\qquad v^2\in(b).
+\]
+For the middle equality, the integral sequence
+\((b)\hookrightarrow\mathcal T_{pq}\twoheadrightarrow D\)
+stays exact on reduction modulo 2 since \(D\) is torsion-free.
+It then splits as a sequence of \(k[u]/u^2\)-modules since
+the old order modulo 2 is free over the sign by the base
+comparison and the monic old quadratic. Hence the ideal still
+injects after killing \(u\). Tensoring the presentation of
+that ideal by multiplication by \(b\) with kernel \((\delta)\)
+now gives the stated annihilator.
+
+Write \(v^2=bc\). If \(b\notin\m_B^2\), a tangent detecting
+it has the indicated ramified inertia and zero trace derivative
+since \(\Tr F=v^2/(1+v)\). This excludes \(107\).
+Conversely, suppose \(b\in\m_B^2\). The first-order data are
+then exactly the old ones with the additional mark \(v\).
+Choose three coordinates \(x,y,t\) lifting a basis of
+\(\m_{B_0}\) from the good traces and dyadic mark, so the pure
+\(v\)-tangent kills them. All six products among \(x,y,t\)
+vanish in \(\m_B^2/\m_B^3\). Indeed the first-order matrices
+at 2 are the same \(xI+yD_1,tI+yG_1\) as in
+Theorem~\ref{th:icosa} after a linear change among the three
+coordinates. The independent columns give
+\(xt=yt=xy=y^2=0\) in degree two and the squares give
+\(x^2=t^2=0\).
+
+Now \(b\ne0\) by its annihilator. If \(v^2\) vanished in
+degree two, every cubic would vanish in degree three and
+Nakayama would give \(\m_B^3=0\). The remaining products
+\(vx,vy,vt\) are independent already in \(D_*\), leaving
+no kernel. Hence \(v^2\) survives, independently of those
+three products by projection to \(D_*\). In particular \(c\)
+is a unit. Modulo \(\m_B^3\) the ideal generated by \(x,y,t\)
+is spanned by them and their three \(v\)-multiples. Killing
+this ideal leaves \(k[v]/v^3\). The representation there is constant modulo \(v^2\)
+after strict conjugation, since \(v\) moves only the mark.
+The coefficient of \(v^2\) therefore gives a first-order
+representation with ramified inertia and trace derivative one.
+Indeed the matrices lie in \(k+k v^2\) and inherit
+the dyadic unit condition by restriction to this submodule.
+The ordinary mark at 2 also lies there. At \(q\) the mark
+is deliberately forgotten. This excludes \(631\).
+
+The old four tangents comprise the two marks, one scalar
+direction and one nonscalar direction. A scalar twist cannot
+produce the nonzero inertia column, proving both dimension
+counts. Moreover \(Y\) is nonzero on the old nonscalar
+direction by the base symbol calculation. It is nonzero
+in \(\m_{B_0}\), kills the pure marks, and kills the surviving
+scalar twist since \(p\equiv1\bmod5\).
+
+\emph{Multiplication and length.}
+The new inertia parameter can itself be read by traces.
+In characteristic two \(P=b(F-UI)\), so for a group element
+\(g\) with \(\Tr((\bar F-I)\bar\rho(g))\ne0\) we have
+\[
+ b=\frac{\Tr((1+P)\rho(g))-\Tr\rho(g)}
+          {\Tr(F\rho(g))-U\Tr\rho(g)} .
+\]
+Such \(g\) exists by absolute irreducibility. All these traces
+are good Hecke readings by Chebotarev in the finite image.
+
+Multiplication by \(b\) identifies \(D_*\) with
+\((b)/(b^2)\), since \((v^2)\subseteq(b)\).
+Thus \(B/(b^2)\) has length sixteen. At \(107\) the equality
+\((b)=(v^2)\) gives \(b^2=0\). At \(631\) we have
+\(c\in\m_B\), so \(b\notin(v^2)\) by Nakayama and \(b^2\ne0\).
+In \(B/(b^2)\) the old radical cube vanishes on projection,
+so \(\m_B^3\subseteq (b)\). More precisely, every product
+of two lifts of elements of \(\m_{B_0}\), and also \(v^2\),
+belongs to \(b\m_B\) modulo \(b^2\), since \(b\) is a
+cotangent generator. Every triple of the lifted generators
+and \(v\) contains such a pair. It follows that
+\(\m_B^3\subseteq b\m_B^2+(b^2)\), whereas \(bY\) is outside
+this subspace by the identification with \(D_*\).
+
+Finally \(\operatorname{Ann}_B(b^2)=(c)\). Indeed \(b^2c=0\),
+and \(b^2a=0\) gives \(ba=bcd\) for some \(d\), hence
+\(a-cd\in(bc)\). Hence \(\dim_k(b^2)=\dim_k B/(c)\)
+is at least \(\dim_k D_*/(\bar c)\ge4\), since every radical
+element of \(D_*\) squares to zero. Doubling by sign freeness
+gives the table. The exact length at \(631\) remains open.
+\end{proof}
+
 \clearpage
 \section{Lifting, multiplicity and the Wiles defect}\label{sec:flatdepth}
 
@@ -13981,6 +14317,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
 169019 & \(A_5\), Prop.~\ref{prop:169019} & sieve, three chains & \texttt{a5\_readings} & S\\
 212651 & \(A_5\), Cor.~\ref{cor:icosa} & both quintics, signs & \texttt{a5\_integral} & S\\
+ & raises at \(107,631\) & inertia and traces & \texttt{a5\_transvection} & S\\
 231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519} & S\\
       & same system & test rows & \texttt{reciprocity\_231519} & S\\
 345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
@@ -14028,6 +14365,11 @@ The author also used Claude (Anthropic) through Claude Code.
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1.1pt}\setlength{\parsep}{0pt}
 \raggedright
+\bibitem{ARSsat}
+A. Agashe, K. A. Ribet and W. A. Stein,
+\href{https://www.math.fsu.edu/~agashe/math/moddeg3.pdf}{\emph{The modular degree,
+congruence primes, and multiplicity one}}, in \emph{Number Theory,
+Analysis and Geometry}, Springer (2012), 19--49.
 \bibitem{Allen5}
 P. B. Allen, \emph{Modularity of nearly ordinary 2-adic residually
 dihedral Galois representations},
@@ -14170,6 +14512,11 @@ K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
 \bibitem{Ram}
 R. Ramakrishna, \href{https://www.numdam.org/article/CM_1993__87_3_269_0.pdf}{\emph{On a variation of Mazur's deformation functor}},
 Compositio Math. 87 (1993), 269--286.
+\bibitem{RibRaise}
+K. A. Ribet, \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{\emph{Raising
+the levels of modular representations}}, in \emph{S\'eminaire de
+th\'eorie des nombres, Paris 1987--88}, Progr. Math. 81,
+Birkh\"auser (1990), 259--271.
 \bibitem{Rouse}
 J. Rouse, \emph{Integers represented by positive-definite quadratic
 forms and Petersson inner products},

@@ -1125,8 +1125,74 @@ chains, products and socle. The universal argument is a written
 proof. [Kilford–Wiese, Appendix B](https://arxiv.org/pdf/math/0612317#page=40)
 already list dimension 16, embedding dimension 4 and defect 2.
 Their Corollary 2.5 and Proposition 2.6 give the multiplicity
-interpretation. The two-direction case with Fricke freeness
+interpretation. The prime-level two-direction case with Fricke freeness
 and the completion in Theorem 7.16 remains open here.
+
+## Adding a prime with transvection Frobenius
+
+**Theorem (Integral comparison at a transvection).**
+
+For the odd squarefree, weight-two, trivial-character refined ordinary
+problem of [§7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=141)
+with absolutely irreducible residual representation, suppose the full
+integral comparison holds at the base. Add a good odd prime \(q\)
+with nonidentity transvection Frobenius once, keeping the repeated
+mark and the old and new forms. The comparison still holds, and
+the step iterates. For \(\delta=U_q^2-1\) and a generator \(b\) of
+the inertia ideal, \(\operatorname{Ann}(b)=(\delta)\) and
+\(\operatorname{Ann}(\delta)=(b)\) integrally.
+
+The proof of Theorem 7.20 uses [Ribet, §2, equation (3), Propositions
+1–2 and Theorem 2](sources/ribet-raising-levels.pdf). The degeneracy
+composite \(G\) and old matrix \(L\) satisfy
+\(L^2-I=\left(\begin{smallmatrix}-1&T_q\\0&-1\end{smallmatrix}\right)G\).
+After removing the Eisenstein terms the intersection is the
+\(\delta\)-kernel on the two copies of the lower divisible group.
+[Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12)
+gives saturation at 2 in the lower Jacobian endomorphisms since
+the lower level is odd. The bottom row of \(aI+cL\) recovers both
+coefficients. Thus killing the intersection forces divisibility by
+\(\delta\) in the old order. The universal equation is \(b\delta=0\).
+The comparison kernel \(I\) lies in \((b)\) by the old comparison,
+hence \(I=bI=0\).
+
+**Theorem (Two nonscalar directions over the icosahedral system at 212651).**
+
+Keep \(k=\mathbb F_4\), the same residual system, both unit marks
+and the same finite flat problem at 2. At both raised levels the
+full integral comparison follows from the preceding theorem and
+Corollary 7.11. The tangent calculation is in \(B=A_q/(U_p+1)\)
+for \(p=212651\). Remove all scalar twists and pure marks to obtain
+the nonscalar count.
+
+| Added prime | Marked dimension | Nonscalar dimension | Full length over \(k\) |
+|---:|---:|---:|---:|
+| 107 | 4 | 1 | 32 |
+| 631 | 5 | 2 | at least 40 |
+
+At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
+The proof in [Theorem 7.21](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=142)
+uses the split exact sequence over the old sign to retain
+\(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
+give a representation whose first variation is in degree two
+of the mark, with Frobenius trace derivative one after forgetting
+the mark. All ramified candidates at 631 give zero. At 107 the
+opposite reading excludes a ramified tangent. The test only uses
+necessary character conditions. This is a squarefree raise. The
+prime-level question of Theorem 7.16 remains distinct.
+
+From the replay directory run
+[the field checker](hecke-slice-profiles/replay/check_a5_transvection.py)
+with `sage -python check_a5_transvection.py` (Sage 10.9, PARI 2.17.3).
+It uses the certified unit index and regulator bound at 212651,
+checks the six principal ideals directly and filters 7680 candidates
+per prime to 12 with the ten split tests. The three fixed places
+give terminal weights 2 and 0 respectively. The four old classes
+give zero in both tests. The base symbol check is the one above.
+No raised symbols enter. For review check the old lattice saturation
+and the passage from a missing tangent to the quadratic mark quotient.
+The remaining length at 631 is twice \(16+\dim_k B/(c)\) for
+\((U_q+1)^2=bc\). The dimension of this last quotient is open.
 
 ## Towers of marked Hecke products
 
