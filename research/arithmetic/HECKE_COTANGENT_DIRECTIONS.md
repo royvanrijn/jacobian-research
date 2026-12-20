@@ -143,7 +143,7 @@ Theorem 5.1 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
 with \(V^2=0,\ \dim V=h\). Here \(P=1\), so the trace radical
 \(J\) maps onto \(V\). For any preimage \(x\) of \(0\ne v\in V\),
 \(T_2x\) maps to \(v+tv\) outside the image \(k\oplus V\)
-of \(C\). Thus the hypothesis of Theorem 2.8 fails. These
+of \(C\). Thus the hypothesis of Theorem 2.9 fails. These
 observations leave the actual rank of realised inertia open.
 
 ## Field checks
@@ -165,34 +165,74 @@ tables. The proof and computations have internal review only.
 ## The Fricke quotient
 
 **Theorem (Fricke quotient).**
-In the negative squarefree cubic setting, let \(u=1+W_N\)
-in the mod 2 block. Over a splitting field the good odd traces
-on \(\ker u/uA\) act on two regular copies of the dihedral
-class algebra \(k[P]\), without a restriction on the cubic
-class number. Consequently
+For squarefree \(N>4\) with \(N\equiv7\bmod8\), set \(u=1+W_N\).
+On all regular differentials \(S\) of the geometric special fibre
+of \(X_0(N)\) there is an isomorphism
 \[
-                 \dim A=2|P|+2\dim uA .
+  \ker(u|S)/uS \simeq
+  \ker\bigl(\overline{\mathbb F}_2[D_f]\longrightarrow
+           \overline{\mathbb F}_2\bigr)
 \]
+where the map sums coefficients on the reduced fixed set.
+Good odd primes inert in \(k_0=\mathbb Q(\sqrt{-N})\) act by zero.
+Split primes act by two inverse translations of the class torsor.
+On basis points \(T_2\) is the squaring permutation and the
+Atkin–Lehner operators permute the markings. No action by all
+bad-prime Hecke operators on the old space is asserted.
 
-[Section 2.6](../../unpublished/hecke-blocks/main.tex) counts
-the fixed points by comparing the two possible lattices per
-complex ideal class with the double special-fibre fixed points.
-The ordinary fixed set is a class group torsor. Logarithmic
-differentials at that set are free over the involution by
-Hurwitz and Riemann–Roch. Compare [Köck, Corollary 4.8](sources/koeck-weak-ramification.pdf).
+[Theorem 2.7](../../unpublished/hecke-blocks/main.tex) uses
+Lemma 2.6 independently of scalar descent in Theorem 2.9.
+Logarithmic differentials at the fixed points are free for Fricke
+by Hurwitz and Riemann–Roch. Compare [Köck, Corollary 4.8](sources/koeck-weak-ramification.pdf).
 The connecting map sends a sum-zero residue vector to the norm
 of a logarithmic lift modulo norms of regular differentials.
-A good Hecke correspondence can introduce poles outside this
-set. The proof removes them in pairs by pulling back a differential
-from the quotient, balancing the residues at a branch point.
-Only stable subgroups remain, giving the class translations.
-Localising selects the two inverse cubic characters. More generally
-Theorem 2.7 applies to a nontrivial odd-order class character
-\(\psi\) of the imaginary quadratic field, trivial above 2, at
-negative odd squarefree discriminant. On the regular class module
-the split-prime trace functions select exactly \(\psi,\psi^{-1}\).
-The dimensions are over the trace field of one system. The proof
-uses Lemma 2.6 independently of the trace hypothesis in Theorem 2.8.
+Remove nonfixed poles of a Hecke translate by pulling back from
+the quotient and balancing the residues at a branch point.
+Only stable subgroups remain. For \(T_2\) linearise Cartier by
+coefficient Frobenius before taking residues.
+
+The odd trace support consists only of class-character inductions
+and possibly the zero-trace system. An absolutely irreducible
+non-dihedral system therefore has zero defect, including after
+refining by \(T_2\). For the nontrivial odd-order unramified
+character \(\psi\) trivial above 2 of §2.4, localisation selects
+\(\psi,\psi^{-1}\), giving two regular copies of the 2-class
+algebra after scalar extension. Hence on this full block
+\(\dim A=2|P|+2\dim uA\) over the trace field of one system.
+
+## Common reductions of opposite signs
+
+**Corollary (Congruences between opposite Fricke signs).**
+For a Fricke-stable integral cusp summand \(M\) over \(W(k)\)
+the quotient \(M/(M^++M^-)\) is killed by 2 and is isomorphic
+via \(1+W_N\bmod2\) to \(u\bar M=\overline{M^+}\cap\overline{M^-}\)
+in \(\bar M=M/2M\). Indeed, if \((1+W_N)x=2y\), torsion freeness
+gives \(y\in M^+\) and \(x-y\in M^-\). If \(a,b\) of opposite signs
+agree modulo 2, then \((1+W_N)((a-b)/2)=a\) for \(a\in M^+\).
+The common dimension is half the lattice rank less half the
+defect. In the dihedral setting above it is \(\dim_k A/2-|P|\).
+This is a dimension of common reductions, not an eigenform count.
+
+## A non-dihedral block at 127
+
+At a root of \(X^3+X^2+1\) for \(T_3\) the cusp lattice has rank
+two over \(W(\mathbb F_8)\). The inert prime 3 acts by zero on the
+fixed-point module. Hence the lattice is a free Fricke line by
+lifting. The full Hecke order on this block equals
+\(W(\mathbb F_8)[W_{127}]=W(\mathbb F_8)[T_3]\).
+The eigenvalue difference generates the ideal of 2. The odd
+determinants at 3, 5 and 7 exclude all possible quadratic inducing
+fields by the three independent residue-symbol rows.
+
+The [level-127 checker](hecke-slice-profiles/replay/check_fricke_127.py)
+runs with Python 3 and PARI/GP 2.15.4. It verifies the rational
+factorisation and determinants on cusp forms, checks the signs on
+both forms and modular symbols, and saturates the sign spaces
+separately in coefficients through 19. The combined Smith factors
+are seven units and three twos. This accounts for the three
+conjugate systems over \(\mathbb F_2\). See the example after
+[Corollary 2.8](../../unpublished/hecke-blocks/main.tex) for the
+argument from the integral lattice to the order.
 
 ## A prime-level normal form
 

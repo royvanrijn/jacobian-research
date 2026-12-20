@@ -2587,7 +2587,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two obstructions to the prime-level inertia strategy | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Cotangent image of the conductor and the mixed square at 13823 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
-| Two copies of the class algebra in the Fricke quotient | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| The integral non-dihedral Fricke order at 127 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Common reductions of opposite Fricke signs | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Integral depth of the multiplication tensor of a split order | Internal result | proved | [Source](HECKE_SLICE_PROFILES.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.

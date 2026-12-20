@@ -8,7 +8,7 @@ The current draft incorporates the structural branch through `16b3b88a6` by fast
 
 The first page distinguishes the two blocks at 354871 by the number of quadratic products. Page 2 explains the eight-dimensional examples. Pages 3–4 show why equal kernel layers can still give different multiplication and where the lower bound enters. The linked guide on page 5 leads to the proofs and appendices. Each running header links back to that guide and to the level index.
 
-The referee revision starts at `5d84324e9`. Theorems 2.7 and 2.8 now treat the odd-order induction of §2.4 directly. The first counts the Fricke defect. The second requires \(T_2J\subset C\) and supplies the functional for Theorem 4.1. The proof of reconstruction can now invoke it without repeating the descent. The auxiliary retraction diagram opens the proof in §2.1.
+The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
 At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
 
@@ -30,14 +30,14 @@ The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeat
 **Three expert checks**
 
 1. Audit Lemma 2.6, especially the quaternion exclusion, the different at a fixed point and the count of two generic lattices per class.
-2. Check the passage from the binary orbit to one trace component in Theorem 2.8, especially linearity of the half sum. In Proposition 5.3 check the genus summand separately from realisation of cubic class characters.
+2. Check the passage from the binary orbit to one trace component in Theorem 2.9, especially linearity of the half sum. In Proposition 5.3 check the genus summand separately from realisation of cubic class characters.
 3. Check the regulator comparison and the common indexing of the two kinds of local readings in Appendix A. These are the field inputs on which the opening example depends.
 
 This is an internal editorial review. A blind PDF reading and external verification remain outstanding.
 
 ## Results and evidence
 
-The linked supporting proofs retain some references to the starting edition. The left column uses the current section numbers. In the text, Theorem 4.1 replaces the old general Theorem 13.1. Its cubic and one-factor consequences are 4.2 and 4.3. The old 12.1 and 12.3 become 2.8 and 2.7. The old Corollary 13.5 is split into 4.7 and 6.5.
+The linked supporting proofs retain some references to the starting edition. The left column uses the current section numbers. In the text, Theorem 4.1 replaces the old general Theorem 13.1. Its cubic and one-factor consequences are 4.2 and 4.3. The old 12.1 and 12.3 become 2.9 and 2.7. The old Corollary 13.5 is split into 4.7 and 6.5.
 
 | Sections | Argument | Reproducible part |
 |---|---|---|
@@ -62,6 +62,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | C.3 | [Full presentation at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#the-presentation-at-231519) | [Level readings and orientation](../../research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py) |
 | 6.3 | [Recovering the dyadic restrictions](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#recovering-the-dyadic-restrictions) | [Matched fields and products](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
 | 4.4 | [Transfer from marked finite quotients](../../research/arithmetic/HECKE_DYADIC_CLASS.md#transfer-from-marked-finite-quotients) | The larger quotient uses two elementary abelian steps and the local map at 2. |
+| 2.6 | [Opposite signs and the non-dihedral application](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#common-reductions-of-opposite-signs) | [Level 127, both signs and the integral index](../../research/arithmetic/hecke-slice-profiles/replay/check_fricke_127.py) |
 | 2.6, 5 | [Fricke quotient, normal form and conductor](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient) | [Fricke ranks and conductor quotient](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py) |
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
@@ -94,6 +95,7 @@ The manuscript build command is in [metadata.json](metadata.json). From the repo
 ```sh
 cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
+python3 replay/check_fricke_127.py
 python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
 python3 replay/check_one_cyclic_factor.py

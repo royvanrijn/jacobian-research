@@ -349,11 +349,10 @@ the patching and derived comparisons open.
 gives the cubic case and Theorem~\ref{th:criterion} a residual
 criterion. Each allowed sign group divides the length by its
 order on passage to coinvariants and preserves the socle dimension.
-\item \emph{What happens to Fricke?} Put \(u=1+W_N\).
-For the odd-order inductions of Section~\ref{sec:mainresults},
-Theorem~\ref{th:frickequot} identifies \(\ker u/uA\) with two
-copies of the class algebra over the good odd traces after scalar
-extension. No class-number parity or unit test is needed.
+\item \emph{What happens to Fricke?} Theorem~\ref{th:frickequot}
+computes the defect for \(u=1+W_N\) on the fixed set.
+It vanishes at irreducible non-dihedral systems.
+Corollary~\ref{cor:frickesigns} counts congruences between signs.
 \item \emph{How do we get a presentation?} Theorem~\ref{th:oddorder}
 uses the two bounds of Section~\ref{sec:how}. It also identifies
 the refined integral deformation ring with the local Hecke order.
@@ -390,15 +389,13 @@ Real pair & \ref{th:real} & 8 & 4 & 3\\
 \end{center}
 Each row assumes the hypotheses of its cited result. Type is the
 socle dimension, \(s=\dim uA\) and \(M\) is the multiplicity in
-Theorem~\ref{th:free}. In the dihedral row, \(2\dim uA=\dim A-2|P|\) by Theorem~\ref{th:frickequot}. At \(354871\),
-\(\dim uA=(16-2\cdot4)/2=4\) for both characters.
+Theorem~\ref{th:free}. At \(354871\) the two blocks have different multiplication
+but the same sign congruence dimension, \(s=(16-2\cdot4)/2=4\).
 
-\paragraph{Where to find the calculations.}
-For the proof of the opening result read
-Sections~\ref{sec:geometry}--\ref{sec:reconstruct} and
-Appendix~\ref{app:certificate}. The sections that follow ask what
-changes if we remove a sign, add a class direction, or allow
-ramification at new primes.
+\paragraph{Reading guide.}
+The opening result uses Sections~\ref{sec:geometry}--\ref{sec:reconstruct} and Appendix~\ref{app:certificate}.
+For the integral order at \(127\), go directly to Section~\ref{sec:defect}.
+
 
 \begin{center}
 \small
@@ -496,8 +493,14 @@ newspace \cite[Proposition 1.4 and Theorem 3.3]{Martin}, with additional
 conditions at 2 and 3 in the sign formula. Our projector fixes one
 residual congruence class before the signs are counted. The sign
 multiplicities in the corollary are dimensions inside that class.
-Martin also studies congruences with prescribed signs using quaternionic
-ideal classes \cite[Theorems 1.1 and 1.3]{MartinC}.
+For squarefree levels with an odd number of prime factors,
+Martin \cite[Theorems 1.1 and 1.3]{MartinC} gives congruent
+eigenforms with prescribed signs under splitting hypotheses,
+and in weight two a representative with all signs negative
+in the augmented space. Corollary~\ref{cor:frickesigns} measures
+the intersection of the reductions of two entire sign lattices
+in one block. It also applies at \(354871\), with two prime
+factors.
 Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe signs in level
 raising for elliptic curves under their Assumption 2.1(1--4).
 At odd conductor their condition (4) requires nontrivial restriction
@@ -1400,36 +1403,64 @@ ideal is principal. The count proves the claim.
 
 \subsection{The defect of the Fricke sign}\label{sec:defect}
 
-Take the odd-order dihedral system of Section~\ref{sec:negative}.
-For the one excluded sign we can count the Jordan blocks of size
-one exactly. Dimensions are over \(k\).
-Write \(u=1+W_N=1+\prod_{p\mid N}U_p\) in \(A\). For a module
-with this involution write \(\widehat H(M)=\ker(u|M)/uM\).
+We first keep the whole curve. This separates the reason
+Fricke can fail to act freely from the choice of a residual
+system. Let \(N>4\) be squarefree, \(N\equiv7\bmod8\), and
+write \(D_f\) for the reduced geometric fixed set. Put
+\[
+ S=H^0(X_0(N)_{\overline{\F}_2},\Omega^1),\qquad
+ u=1+W_N,\qquad \widehat H(V)=\ker(u|V)/uV
+\]
+for a space \(V\) in characteristic two with Fricke action.
+We use the good odd operators \(T_v\), \(v\nmid2N\), to
+localise. The formula also records \(T_2\).
 
 \begin{theorem}[Fricke quotient]\label{th:frickequot}
-For the system of Section~\ref{sec:negative}, after scalar extension there is an isomorphism
+There is a Hecke-equivariant isomorphism
+\[
+ \widehat H(S)\ \simeq\
+ \ker\left(\overline{\F}_2[D_f]\xrightarrow{\ \sum\ }\overline{\F}_2\right).
+\]
+On the class torsor of Lemma~\ref{lem:frickefixed}, \(T_v\)
+acts by zero for \(v\) inert in \(k_0=\Q(\sqrt{-N})\) and by
+the sum of the two ideal translations above \(v\) for \(v\)
+split. On basis points \(T_2\) acts by the squaring map on
+geometric points and \(W_d\) by its permutation of \(D_f\).
+
+In particular a good odd summand with absolutely irreducible
+non-dihedral residual representation is free over
+\(\overline{\F}_2[\langle W_N\rangle]\). The same holds for
+any refinement by \(T_2\). No auxiliary prime is required.
+
+For the system of Section~\ref{sec:negative}, on the full
+algebra \(A\) we have \(u=1+\prod_{p\mid N}U_p\) modulo two
+and, after scalar extension,
 \[
            \widehat H(A)\simeq\mathcal D\oplus\mathcal D ,
        \qquad \dim A=2|P|+2\dim uA .
 \]
-The good odd traces act on both copies by the class projection of
-Section~\ref{sec:negative}. In particular \(J_C\ker(u|A)\subset uA\).
+The good odd traces act on both copies by the class projection
+of Section~\ref{sec:negative}. In particular
+\(J_C\ker(u|A)\subset uA\).
 \end{theorem}
 
 \begin{proof}
 \emph{The fixed set.}
-Work over an algebraic closure of \(\F_2\) on the good reduction
-of \({\mathsf X}=X_0(N)\). Write \(w\) for Fricke, \(D_f\) for its reduced
-fixed set and \(Y_f={\mathsf X}/w\). Lemma~\ref{lem:frickefixed}
-identifies \(D_f\) with an ideal-class torsor and gives the
-different exponent. We first compute the defect by residues
-and then identify the Hecke action on those residues.
+Write \({\mathsf X}=X_0(N)_{\overline{\F}_2}\),
+\(w=W_N\) and \(Y_f={\mathsf X}/w\).
+The space \(S\) is the reduction of the integral cusp lattice
+after extension of scalars. Indeed the integral expansion
+criterion on the smooth proper model follows from the single
+vertical component and reduction commutes with regular
+differentials by duality. Lemma~\ref{lem:frickefixed} gives
+the fixed set and different. We compute the quotient by
+residues, then determine the operators on those residues.
 
 \emph{Logarithmic differentials.}
 The freeness calculation here is a special case of the weakly
 ramified setting of \cite[Corollary 4.8]{Koeck}. We give it
 directly to keep track of the Hecke action. Put
-\(S=H^0({\mathsf X},\Omega_{\mathsf X}^1)\) and \(V=H^0({\mathsf X},\Omega_{\mathsf X}^1(D_f))\).
+\(V=H^0({\mathsf X},\Omega_{\mathsf X}^1(D_f))\).
 Invariant rational differentials descend through the separable
 quotient. The order of a pullback at a fixed point is twice the
 order downstairs plus two. Thus \(V^w\) consists of the
@@ -1473,29 +1504,156 @@ and give zero when \(v\) is inert. All normalising factors
 reduce to one. This proves equivariance of the residue
 description, including the correction outside the fixed set.
 
+\emph{The operator at 2.}
+Every \(W_d\) commutes with \(w\) and permutes the poles,
+so equivariance follows from functoriality of residues.
+For \(T_2\) let \(\Phi\) square coefficients relative to the
+\(\F_2\)-model and let \(\operatorname{Car}\) denote Cartier.
+In a separating variable \(t\) the rule is
+\[
+ \operatorname{Car}((a^2+b^2t)\,dt)=b\,dt .
+\]
+Indeed \(1,t\) form a basis over squares. For \(z=A^2+B^2t\)
+this rule kills \(dz\) and sends \(z\,dz\) to \(dz\), so
+it is independent of the variable since \(\operatorname{Car}(b^2\omega)=b\operatorname{Car}(\omega)\). It preserves logarithmic poles and takes the
+square root of their residues by Laurent expansion.
+At the rational cusp infinity, \(\operatorname{Car}\Phi\) replaces
+\(a_n\) by \(a_{2n}\) in the expansion against \(dq/q\).
+Thus it agrees on \(S\) with \(T_2\). On \(V\) it commutes
+with \(w\) and carries the residue at \(x\) unchanged to
+the point obtained by squaring its coordinates. This proves
+the asserted action. We make no assertion about \(U_p\) on
+the entire old space for \(p\mid N\).
+
 \emph{Localising the fixed set.}
-Extend to a splitting field of the odd part \(H_0\) of
-\(\operatorname{Cl}(k_0)\). The sum-zero condition removes
-only a trivial quotient, excluded by the nonzero trace of a
-generating rotation. Choosing an origin on the torsor identifies its module with the regular class module. This contains one copy of the
-regular \(P\)-module for each character \(\chi\) of \(H_0\).
-On it the good split prime with class \((a,d)\in H_0\times P\)
-acts by
+Choose an origin on the torsor. Write the class group as
+\(H_0\times P\) with \(H_0\) of odd order. The regular class
+module contains one copy of the regular \(P\)-module for
+each character \(\chi\) of \(H_0\). The sum-zero condition
+replaces just the trivial-character copy by its augmentation
+ideal. On the \(\chi\)-copy a split prime of class
+\((a,d)\in H_0\times P\) acts by
 \[
                      \chi(a)d+\chi(a)^{-1}d^{-1}.
 \]
-Its residue is \(\chi(a)+\chi(a)^{-1}\). Chebotarev tests every
-\(a\), so independence of the characters of \(H_0\) selects
-precisely \(\psi,\psi^{-1}\). They are distinct since \(n>1\)
-is odd. Inverting the group basis on the second summand identifies
-both actions with the projection of Section~\ref{sec:negative}.
-That section also shows that this localisation selects the full
-projector. Localisation commutes with kernels and images.
-Coefficient duality transfers the result
-to \(A\) since Fricke acts by the level product modulo 2
-on the new summand and the regular class module is self-dual.
-Finally \(u^2=0\) gives the length formula.
+Its residual value is \(\chi(a)+\chi(a)^{-1}\). For
+\(\chi=1\) every good odd trace is zero. Otherwise the
+traces are those of the induction of \(\chi\) from \(k_0\).
+These systems cannot coincide with the traces of an absolutely
+irreducible non-dihedral representation, by Chebotarev and
+Brauer--Nesbitt. Here the determinants all equal one, so
+traces determine the characteristic polynomials, including
+in the zero-trace case represented by \(1\oplus1\).
+
+Projectors commuting with \(w\) commute with the formation
+of \(\widehat H\). Outside this support the quotient is zero,
+so all Jordan blocks of \(u\) have size two. This proves
+freeness, also on each \(T_2\)-summand.
+
+For the system in Section~\ref{sec:negative}, Chebotarev
+tests every \(a\), so independence of the characters of
+\(H_0\) selects precisely \(\psi,\psi^{-1}\). They are
+distinct since \(n>1\) is odd. Inverting the group basis on
+the second summand identifies both actions with the class
+projection. The same section shows that the good odd
+projector is already the full projector. Coefficient duality
+transfers the result to \(A\) since Fricke acts by the level
+product modulo two on the new summand and the regular class
+algebra is self-dual via the coefficient of the identity in
+a product. Finally \(u^2=0\) gives the length formula.
 \end{proof}
+
+\begin{corollary}[Congruences between opposite Fricke signs]\label{cor:frickesigns}
+Let \(M\) be a Fricke-stable integral cusp summand over
+\(\cO=W(k)\), \(k\) finite of characteristic two. Put
+\(M^\pm=\ker(W_N\mp1|M)\). With bars denoting images in
+\(\bar M=M/2M\), we have
+\[
+ \frac{M}{M^++M^-}
+ \ \xrightarrow[\ \sim\ ]{\ 1+W_N\bmod 2\ }\ u\bar M
+ \ =\ \overline{M^+}\cap\overline{M^-}.
+\]
+This respects operators commuting with Fricke. The common
+dimension is \((\operatorname{rank}_{\cO}M-\dim_k\widehat H(\bar M))/2\).
+For one system of Section~\ref{sec:negative} it is
+\(\tfrac12\dim_k A-|P|\). For a non-dihedral summand as in
+Theorem~\ref{th:frickequot} it is half the lattice rank and
+\(M\) is free over \(\cO[\langle W_N\rangle]\).
+\end{corollary}
+
+\begin{proof}
+Both signs together contain \(2M\), since
+\(2x=(1+W_N)x+(1-W_N)x\). If \((1+W_N)x=2y\),
+torsion freeness gives \(y\in M^+\) and \(x-y\in M^-\).
+This proves the kernel assertion. The two signed sums have
+the same reduction. Conversely, if \(a\in M^+\) and \(b\in M^-\)
+have the same reduction, then \(x=(a-b)/2\in M\) satisfies
+\((1+W_N)x=a\). Rank-nullity gives the dimension formula.
+Apply Theorem~\ref{th:frickequot}, using coefficient duality
+on the dihedral block. In the free case lift a modular free
+basis. Nakayama gives a surjection and equal lattice ranks
+make it an isomorphism.
+\end{proof}
+
+Several eigenforms can share one common reduction. At \(354871\)
+the two blocks give the same dimension four over \(\F_{16}\)
+by Theorem~\ref{th:orbit17}, although their multiplication differs.
+
+\paragraph{A non-dihedral block at \(127\).}
+Set \(h=X^3+X^2+1\) over \(\F_2\) and fix a root \(\alpha\)
+in \(k=\F_8\).
+We claim the part with residual \(T_3=\alpha\) is one block,
+with full order
+\[
+ W(k)[T_3]=W(k)[W_{127}]
+ \simeq \{(a,b)\in W(k)^2:a\equiv b\bmod2\}.
+\]
+
+The characteristic polynomial of \(T_3\) on the cusp space is
+\(g f\), where
+\[
+\begin{aligned}
+ g&=X^3+3X^2-3,\\
+ f&=X^7-3X^6-12X^5+39X^4+26X^3-128X^2+64X+16 .
+\end{aligned}
+\]
+On \(\ker g(T_3)\) the determinants of \(T_3,T_5,T_7\)
+are \(3,-1,3\). These rational calculations are in
+\texttt{check\_fricke\_127.py}. Since \(g\) reduces to the
+irreducible binary cubic \(h\) and \(f\) to \(X^4 h\), the
+\(\alpha\)-lattice has rank two over \(W(k)\).
+Now 3 is inert in \(\Q(\sqrt{-127})\). Thus \(T_3\) acts by
+zero on the residue module and invertibly on this summand.
+Lifting gives a free line over \(W(k)[\langle W_{127}\rangle]\).
+As all forms are new, \(W_{127}=-U_{127}\). The full order
+contains the group ring and acts by its module endomorphisms
+on this line, so equals it. Evaluation at the two signs gives
+the displayed local order.
+
+For the generator assertion, let \(a,b\) be the simple lifts
+of \(\alpha\) in \(g,f\), respectively. Since
+\(f\bmod g=82X^2+136X-176\), we have \(f(a)/2\equiv\alpha^2\).
+The factor \(f(X)/(X-b)\) is a unit at \(a\), so \(a-b\)
+generates \(2W(k)\). Thus \(T_3\) generates the order.
+
+Reducibility over \(\overline{\F}_2\) would give two odd-order
+characters unramified at 127 by unipotent inertia
+\cite[Theorem 3.1(e)]{DDT}, hence trivial by class field theory
+since unramified outside 2. The trace at 3 excludes this. If the image were dihedral,
+the inducing quadratic field would be unramified outside
+\(2,127,\infty\), and all three primes \(3,5,7\) would split
+by the nonzero traces on the cubic factor. The nonsquare bits
+of \(-1,2,127\) at these primes are the rows
+\((1,1,0),(0,1,1),(1,0,0)\), of rank three.
+This excludes every such field.
+
+As a check, the script saturates the two sign spaces on
+coefficients \(a_1,\ldots,a_{19}\). These detect integrality
+at 2 since a nonzero differential in genus ten cannot vanish
+to order 19. The combined lattice has three Smith factors
+\(2\) and seven units, giving one congruence dimension per
+root of \(h\) and exhausting the global count
+\((10-5+1)/2=3\) since the class number is five.
 
 \subsection{Weight lowering by Fricke cancellation}\label{sec:descent}
 
@@ -8534,6 +8692,7 @@ algebra. Rows for level changes name the base system.
 Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \midrule
 67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
+127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & unit pattern & \texttt{residue\_patterns} & S\\
 2351 & \(x^3-x^2+6x+16\) & field, depth & \texttt{prime\_depth} & S\\
       & same system & symbols, length 6 & \texttt{dyadic\_position} & S\\
