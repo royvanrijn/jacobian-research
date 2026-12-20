@@ -293,15 +293,12 @@ The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
 \(r=2\) for 135 and \(r=3\) for 557. For 117 it gives \(r\ge4\),
 with equality if the relative norm certificate has even valuation
 and nonzero Frobenius bit. At 10487 the [fourth reading](HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487)
-gives \(r=5\). In the intermediate presentation \(x^r=u f(x)\)
-the [word parity argument](HECKE_PRIME_DEPTH.md#arithmetic-conclusions)
-gives \(u\operatorname{tr}F=0\) for the repeated patterns and
-eliminates the correction at every depth.
-The key is to show that adjusted Frobenius remains nonscalar on
-the integral minus-sign image after reduction. Twisting away the
-level eigenvalue then separates pure powers from the possible
-correction. The cochains through degree four are coefficients of slopes
-of the restricted representation.
+gives \(r=5\). The integral minus-sign image and
+[word parity](HECKE_PRIME_DEPTH.md#arithmetic-conclusions) supply the two
+Frobenius readings on \(C/uC\). Lemma 3.7 then gives both top relations
+in every sufficiently deep quotient of the universal special fibre.
+The [stopping rule](HECKE_PRIME_DEPTH.md#one-field-calculation-for-both-depths)
+uses the relaxed Galois ring of Theorem 8.1.
 
 At 2351, 5791 and 59471 the exponents are 3, 4 and 4 for
 \(x=T_3-\bar T_3\). The [two known controls](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)

@@ -475,9 +475,13 @@ is \(4(j+2)\). The proof compares the same matrix identity
 modulo \(uI^2\) and modulo \(u\). In the first quotient the
 old sign forces \(vc^j\ne0\). In the second, killing \(v\)
 forces \(c^j=0\). The pure trace ring has length \(j\).
-A separate uniqueness argument identifies its coefficients
-using only finite Kummer towers and local tests. This gives
-a termination proof without a uniform bound on the tower.
+Lemma 3.7(2) keeps the trace term \(\epsilon vc\,m_0\) and
+shows that the second row of the pure product is a multiple of
+the first one. This is the step shared with the prime-level
+matrix calculation. The \(v\)-layers and the old quotient supply
+the extra dimension bounds here. The common
+[field stopping rule](HECKE_PRIME_DEPTH.md#one-field-calculation-for-both-depths)
+then computes the precision from finite Galois data.
 
 For all eligible primes, put \(j=2\) for the unequal pair.
 Fix \(U_p=U_q=1\). The comparison gives the same quotient as in

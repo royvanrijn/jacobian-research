@@ -4,20 +4,43 @@
 
 ## Revision note
 
+### One proof of the top relations and one stopping rule
+
+The revision from `dafaa0c02` keeps the theorem numbers stable.
+
+* [Lemmas 3.6 and 3.7](hecke-blocks.pdf#page=39) isolate the twist
+  on Artinian quotients and the two row calculations. The raised
+  case keeps its extra trace term and uses the old quotient.
+* [Theorem 5.2](hecke-blocks.pdf#page=59) counts the Hecke length
+  first. The integral sign image and word parity supply the lower
+  entry and trace. The top relations are then proved once, in the
+  universal special fibre. [§5.2.1](hecke-blocks.pdf#page=63) computes
+  depths from norms after the structure theorem.
+* [§8.1.1](hecke-blocks.pdf#page=139) gives the common finite flat
+  stopping rule and the last lifts at 431 and 10487. The local
+  flatness test and the finite Kummer construction justify the
+  search. [Appendix B](hecke-blocks.pdf#page=144) explains the shared
+  homology bound. [B.4](hecke-blocks.pdf#page=146) records the dated
+  prediction and its internal replay.
+
+The main audit points are the trace descent after twisting, the
+two hypotheses on the lower row at the repeated root, and strict
+conjugacy in the flat search. These are internal written arguments.
+
 ### Infinite non-Gorenstein comparisons and a Wiles defect
 
-[Theorem 8.2](hecke-blocks.pdf#page=141) computes type three for
+[Theorem 8.2](hecke-blocks.pdf#page=140) computes type three for
 the full refined integral orders at prime level and in Theorem 7.9.
 The prime-level residual multiplicity on \(J_0(N)\) is exactly two.
 Infinitely many squarefree levels \(431q\) have the same absolutely
 irreducible residual system and non-Gorenstein \(R=\mathbb T\).
 The old space at these levels requires a separate multiplicity argument.
 
-[Theorem 8.3](hecke-blocks.pdf#page=142) uses the integral ordinary
+[Theorem 8.3](hecke-blocks.pdf#page=141) uses the integral ordinary
 identity to compute normalised Wiles defect two at every prime-level
 eigenpoint with \(r=2\) under Theorem 5.2. The special fibre alone
 does not determine the defect of a lift.
-[Proposition 8.4](hecke-blocks.pdf#page=143) shows the length
+[Proposition 8.4](hecke-blocks.pdf#page=142) shows the length
 equality fails at 3407 and per ordinary refinement at 23.
 An internal symbol calculation also gives socle dimension three
 at 431, 5603 and 15947. At 23 the full shallow space has dimension
@@ -31,7 +54,7 @@ and a defect formula for higher depths remain open here.
 
 ### The first failed lift determines the prime block
 
-Under [Theorem 5.2](hecke-blocks.pdf#page=58), lift one trace parameter
+Under [Theorem 5.2](hecke-blocks.pdf#page=59), lift one trace parameter
 with the tame sign fixed and the ordinary unit marked. Failure first
 at length \(r+1\) determines the whole mod-2 algebra of length \(2r\)
 before fixing the sign. [Page 62](hecke-blocks.pdf#page=62) proves
@@ -39,14 +62,14 @@ both top relations in the universal special fibre. The Hecke input
 is the leading lower Frobenius coefficient and the bound on its trace.
 Torsion freeness of the target then yields the integral comparison.
 
-[Pages 65–66](hecke-blocks.pdf#page=65) compare the last lifts at
+[Page 139](hecke-blocks.pdf#page=139) compares the last lifts at
 431 and 10487. The allowed choices of ordinary unit give the same
 next defect. [§3.7](hecke-blocks.pdf#page=37) explains the role of
 the mark and the precedent in Wang-Erickson §§13.1–13.2.
 [Theorem 7.9](hecke-blocks.pdf#page=106) gives the same fixed-mark
 presentation for the eligible repeated-root family.
 
-[Theorem 8.1](hecke-blocks.pdf#page=138) shows in these two settings
+[Theorem 8.1](hecke-blocks.pdf#page=136) shows in these two settings
 that keeping finite flatness and dropping both dyadic ordinary
 equations and the mark permits exactly one further degree. The global
 matrix Massey power vanishes for this defining system. The main
@@ -57,7 +80,7 @@ of this edition.
 
 ### Prime level and the shallow eigenspace
 
-[Theorem 5.2](hecke-blocks.pdf#page=58) gives the dimensions
+[Theorem 5.2](hecke-blocks.pdf#page=59) gives the dimensions
 \(2,4,\ldots,2r\) for the spaces killed by successive powers
 of one shallow maximal ideal. The first step is the doubling of
 [Kedlaya and Medvedovsky, Proposition 14](https://doi.org/10.2140/obs.2019.2.325).
@@ -177,12 +200,12 @@ The argument compares integral rings before fixing the sign.
 |---|---|
 | §1 | The first failed lift determines the prime block. At 354871 equal length leaves the multiplication undecided. The two real cubic examples show what the Hilbert function can miss. |
 | §2 | Prove sign freeness. Lemma 2.6 supplies the fixed-point geometry to the Fricke quotient and scalar descent separately. |
-| §3 | Establish the ordered equations, elementary presentation, refined deformation map and reciprocity theorem. |
+| §3 | Establish the ordered equations, elementary presentation, refined deformation map, reciprocity theorem and sign lemmas. |
 | §4 | Prove reconstruction once for odd-order inductions, then specialise to cubics and give the transfer and cyclic classification results. |
 | §5 | Keep the prime-level quotient, normal form and conductor together with the Kilford–Wiese question. |
 | §6 | Test the limits of classification with two factors, marked products and boundary examples. |
 | §7 | Separate changes of level and integral control from the reconstruction proof. |
-| §8 | Separate the first ordinary obstruction from the global matrix lifting problem. |
+| §8 | Compute both depths from the relaxed problem and deduce type, multiplicity and the depth-two defect. |
 | Appendices A–G | Field certificate, modular symbols, 231519, slice and tensor tests, sign extensions, connecting maps and level index. |
 
 The old Theorems 10.1 and 7.1 become Corollaries 4.2 and 4.3. For the two repeated patterns the unit gives \(a=1,\lambda=0\), and the norm cancels the simple-prime correction in \(b\). This removes the second length proof and the enumeration of smaller presentations. The elementary case needs its own proof because \(m<4\). At 26855 only the coordinate calculation and ramified derivative need separate arguments. The symbol replay at 17831 tests the method on another system. A separate symbol calculation now verifies the two Hilbert functions at 354871. The marked kernel ranks still use the written proof.
@@ -214,21 +237,11 @@ the conjugation relation at the two ramified dyadic places.
 The prime-level examples 10567 and 10799 reach depths
 six and seven with zero correction.
 
-For review, check the lift uniqueness and shear in §7.8, the
+For review, check lift uniqueness and the shear in §8.1.1, the
 two inertia evaluations in the fourth test, and the use of
 the Fricke quotient and relative norm before symbols in §6.7.
 The checks are internal. No general density inside the last
 quarter is asserted.
-
-Theorem 5.2 now eliminates the correction at every depth.
-Three conjugate inertia involutions generate the image of the
-residual kernel modulo the sign. Multiplying by inertia switches
-word parity while preserving the trace of Frobenius. The even
-and odd trace spaces intersect only in the top power, so the
-unmarked prime-level algebra is determined by length. Check the
-descent of unramified characters in the normal closure and the
-last power in this intersection. The measured cases 10567 and
-10799 give separate tests of the conclusion.
 
 The [six recorded predictions and symbol tests](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#separate-symbol-checks) include a nonprincipal prime at 1999. All six matched. The next review should check the local terms of the trace form, cancellation on the filtered sign module, and the use of the Frobenius square to remove the unit ambiguity in the norm test. The internal review covered the written argument, both sets of field and symbol scripts, and the rebuilt PDF. A separate blind reading remains outstanding.
 
@@ -264,7 +277,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [431, 2351 and 5791 fields](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 8 | [The extra finite flat lift](../../research/arithmetic/HECKE_PRIME_DEPTH.md#one-further-finite-flat-lift) | Written proof for the two specified families |
-| 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
+| 5.2 | [The fourth reading at 10487](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
 | 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
 | 7.8 | [Degree-24 test](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py) | Four fields through degree six, including two new predictions |
