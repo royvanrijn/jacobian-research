@@ -698,7 +698,9 @@ respectively.
 | 14351 | 1 | 16, 8 | 5, 5, 7 | 16, 16 | 8, 8 | 0 | 20 / 22 |
 
 At 7223 the numerical agreement with the one-factor length formula
-coexists with a nonzero cube. At 13823 the odd kernel is not an
+coexists with a nonzero cube. The [integral comparison at 7223](HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223)
+now establishes the ring presentation by a separate computation
+on full relative homology and an integral sign argument. At 13823 the odd kernel is not an
 ideal of the full block. In all three tables the [second-socle
 certificate](HECKE_SLICE_PROFILES.md) attains the extra deficit of
 two. The same checker gives ranks \(8,22,8\) for \(1+W_N\) and

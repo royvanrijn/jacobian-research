@@ -10,6 +10,8 @@ The first page distinguishes the two blocks at 354871 by the number of quadratic
 
 The Fricke revision starts at `47570f9af`. Theorem 2.7 gives the equivariant fixed-point formula before projecting to one system. Corollary 2.8 measures common reductions of opposite signs. The example on the same page computes an integral local order at 127 by this method. Theorem 2.9 uses the trace-ideal condition for scalar descent. Only the last of these arguments requires that condition.
 
+The squarefree comparison revision starts at `f1b8cc807`. Section 3.5 identifies the tame data on Artinian rings. Section 6.7 proves the integral comparison at 7223, including the case of a nonzero kernel cube. Its lower bound and low-weight coefficients use a modular-symbol calculation. The prime-level test in §5.2 instead obtains length ten at 10487 from field arithmetic. This level was selected from a known table.
+
 At composite level Proposition 5.3 counts \(\omega(N)-1\) genus directions and the subspace of cubic class characters realised in the conductor quotient. Full realisation at arbitrary composite levels remains open. The stored quotient at \(13823=23\cdot601\) attains the upper bound with one direction of each kind.
 
 **Main claim.** Under the stated splitting, class-number, unit and sign hypotheses, a reader can compute a presentation of the ordinary mod 2 block after scalar extension from the field and the residual character before computing modular forms at that level.
@@ -66,6 +68,8 @@ The linked supporting proofs retain some references to the starting edition. The
 | 2.6, 5 | [Fricke quotient, normal form and conductor](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#the-fricke-quotient) | [Fricke ranks and conductor quotient](../../research/arithmetic/hecke-slice-profiles/replay/check_index_two_tables.py) |
 | 4.7, 6.3 | [Cyclic classification and its limit](../../research/arithmetic/HECKE_DYADIC_CLASS.md#geometric-classification-and-its-limit) | [Relative norm inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_two_factors.py) |
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [Two field certificates](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
+| 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
+| 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
 | 4 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) · [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831) | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py) |
 | 4.5, B.3, F | [Symbols and a connecting map at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [two characters at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) · [order-17 field checker](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) |
@@ -95,6 +99,8 @@ The manuscript build command is in [metadata.json](metadata.json). From the repo
 ```sh
 cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
+python3 replay/check_10487_field.py
+python3 replay/check_7223_symbols.py
 python3 replay/check_fricke_127.py
 python3 replay/check_opening_operators.py
 python3 replay/check_genus_splitting.py
@@ -130,6 +136,8 @@ python3 replay/check_index_two_tables.py
 The referee pass reran the three stored tables, the dihedral field checks, the order-17 certificate and the 17831 symbols. At 13823 the stored block gives Fricke rank 22 and a conductor quotient of dimension eight. The replay checks the stored multiplication, including the relation \(b^2=y^4\ne0\).
 
 For the structural revision the scripts for the two dihedral field tests, residue patterns, one cyclic factor, the 26855 field, the dyadic positions, the opening operators and the 17831 symbols passed locally. The symbol ranks at 17831 over the binary field are 6 and 6. The seven pencil ranks are 6, 6, 6, 3, 6, 6, 6. Each rank over the trace field is one third of the binary rank.
+
+For the new proofs, check the trace division in the torsion-free 233-sign quotient, and the coordinate swap and odd-valuation corrections over the sextic normal closure at 10487. The symbol checker at 7223 shares the path and linear algebra routines of the 59471 checker. An altered norm and a false vanishing assertion were both rejected in internal negative controls.
 
 The prime-level revision reran every checker listed in Appendix G, including the field and symbol checks at 59471. The order-17 script requires Python with python-flint. For §5.2, an expert reader should check nonscalarity after sign projection, the use of inertia characters after twisting and the ambiguity of the cubic cochain. The comparison at 59471 is internal. It does not answer the general question of higher depth for 117.
 

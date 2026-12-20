@@ -88,11 +88,11 @@ unrestricted fixed-determinant problem without the parameter the
 bound is \(M|H|\), also for framed lifts. The comparison map for
 the specified refined problem is an **integral isomorphism** at
 [4481 and 11321](HECKE_ATKIN_LEHNER_FREENESS.md), under the
-[elementary hypotheses](HECKE_GENUS_AND_SLICES.md) of Theorem 6.1
+[elementary hypotheses](HECKE_GENUS_AND_SLICES.md) of Theorem 3.2
 and under the [one higher cyclic factor hypotheses](HECKE_ONE_CYCLIC_FACTOR.md)
-of Theorem 7.1.
+of Corollary 4.3.
 
-Theorem 7.2 uses absolute irreducibility for global representability
+Theorem 3.3 uses absolute irreducibility for global representability
 and subquotient closure for the local finite-flat condition.
 The trace ring together with the unit generates every Artinian
 quotient modulo 2. The trace pairing and the embedded flat trace
@@ -111,7 +111,7 @@ from the special fibre. The resulting obstruction to formal
 smoothness concerns the refined problem only.
 
 The local ordered equation has a quadratic term depending only
-on the first-order cochains and the extra parameter. Section 5.4
+on the first-order cochains and the extra parameter. Section 3.1
 explains why this contains information beyond the unrestricted
 global cup class. The opening matrices are the annihilator of
 the local quadrics once completeness is proved.
@@ -119,6 +119,91 @@ the local quadrics once completeness is proved.
 The [two-factor case at 26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-26855)
 also satisfies the refined comparison. Its length is 160. The lower
 bound uses two signs acting on the dihedral kernel.
+
+## Tame markings at squarefree level
+
+For this problem the trace condition on each odd level inertia is
+equivalent on Artinian rings to marking the unramified quotient
+eigenvalue and imposing the two ordered identities above at that
+prime. The mark is unique. The proof in
+[§3.5](../../unpublished/hecke-blocks/main.tex) uses nontrivial
+residual inertia. For a pro-2 tame generator the difference
+\(P=\rho(\tau)-1\) squares to zero and \((Py,y)\) is a basis for a
+suitable \(y\). Thus the image and kernel are the same free line.
+Frobenius acts by \(pU_p,U_p\) on the successive lines, giving
+\(U_p^2=1\). Conversely putting inertia in the left factor forces
+the marked quotient character on the coinvariants. This argument
+commutes with base change. It applies for example to the integral
+comparison at 4481 and to both primes at 7223.
+
+Compare Hsu, Pozzi and Wang-Erickson,
+[Definition 4.3.4](https://arxiv.org/html/2612.04287v1#S4.SS3)
+and [Definition 5.2.4](https://arxiv.org/html/2612.04287v1#S5.SS2).
+They allow residue characteristic at least three in §§4–5 and
+assume at least five in the main conjectures. We use the matrix
+identities directly with the fixed cyclotomic determinant. The
+ordinary unit at 2 is genuine extra data, even on the constant
+representation over the binary dual numbers. Finite flatness of
+the underlying module is retained separately. No equivalence of
+unrestricted pseudodeformation theories is used.
+
+## Integral comparison at 7223
+
+**Theorem (The block at 7223).** For the cubic \(X^3-X^2-2X-32\)
+the refined map is an integral isomorphism. Put \(Y=T_3+1,\ q=Y^2\),
+\(u=U_{31}+1,\ v=U_{233}+1,\ t=T_2+1\). The trace ring and then
+the full block are presented in characteristic two by
+
+\[
+ \begin{aligned}
+ u^2=v^2=q^3&=0,&quv&=q^2(u+v),\\
+ t^2&=0,&t(u+v)&=uv+quv,\\
+ &&t(q+v)&=qu+uv+q^2v .
+ \end{aligned}
+\]
+
+The trace kernel \(J=(u+v,q+v)\) is already its extension to the
+full block. We get \(J^4=0\) but \((q+v)^3=q^2v\ne0\).
+The initial ordinary and sign quadrics predict Hilbert values
+\(1,4,5,5,5,\ldots\). The actual values are \(1,4,5,5,4,3,2\).
+The first discrepancy is \(Y^2uv=Y^4(u+v)\) moving from radical
+degree four to five. The full refined conditions give equality
+with the Hecke ring, including this product.
+
+**Proof and inputs.** [Theorem 6.7](../../unpublished/hecke-blocks/main.tex)
+uses the [field rows](hecke-slice-profiles/replay/check_index_two_14351.py)
+and a [fresh symbol calculation](hecke-slice-profiles/replay/check_7223_symbols.py).
+The latter uses the binary elimination, restriction and path routines
+in [the prime checker](hecke-slice-profiles/replay/check_59471_symbols.py),
+with new bottom rows modulo 31 and 233. It constructs 1249 full relative
+generators and successive primary spaces of dimensions 176 and 48.
+The commuting shifts generate a local algebra of dimension 24,
+meeting the characteristic-zero rank on that projector, so the
+action detects the full block. Its trace subalgebra has dimension 20.
+The [stored table](HECKE_DYADIC_CLASS.md#comparison-of-the-three-tables)
+informed the choice of relations but is not an input of this checker.
+
+For the other direction the trace presentation is homogeneous for
+weights \(1,2,2\) on \(Y,u,v\). It has no relations below weight
+six beyond the sign squares. Thus the low coefficients in any deep
+deformation quotient agree with the verified Hecke ones. Twisting away
+the 31 sign removes the scalar variable from the leading lower entry
+of adjusted dyadic Frobenius. The two candidates are zero and
+\(q(q+v)\). Division of the integral trace by two on the free
+233-sign quotient forces the latter, because the ordinary unit
+survives in the doubled class quotient at \(Y=0\). The ordered
+identities then impose both weight-six relations on the associated
+graded deformation ring. This bounds the trace length by 20 and the
+full length by 24. Torsion freeness and Nakayama finish the integral
+comparison. This argument depends on modular input. A field-only
+reconstruction at 7223 remains open.
+
+Run from the root with Python 3.12 and PARI/GP 2.15.4.
+
+~~~sh
+(cd research/arithmetic/hecke-slice-profiles/replay && python3 -c 'import check_index_two_14351 as c; c.fields()')
+python3 research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py
+~~~
 
 ## Changing ramification at several primes
 

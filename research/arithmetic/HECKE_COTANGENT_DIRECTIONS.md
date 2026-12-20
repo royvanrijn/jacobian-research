@@ -262,11 +262,13 @@ original sign and supplies no further power relation.
 The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
 \(r=2\) for 135 and \(r=3\) for 557. For 117 it gives \(r\ge4\),
 with equality if the relative norm certificate has even valuation
-and nonzero Frobenius bit. In all three determined cases \(f=0\).
+and nonzero Frobenius bit. At 10487 the [fourth reading](HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487)
+gives \(r=5\). For either repeated pattern \(f=0\) exactly when
+\(u\operatorname{tr}F=0\). This forces \(f=0\) through \(r=5\).
 The key is to show that adjusted Frobenius remains nonscalar on
 the integral minus-sign image after reduction. Twisting away the
 level eigenvalue then separates pure powers from the possible
-correction. The degree-two and degree-three cochains are slopes
+correction. The cochains through degree four are coefficients of slopes
 of the restricted representation.
 
 At 2351, 5791 and 59471 the exponents are 3, 4 and 4 for

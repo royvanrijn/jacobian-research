@@ -66,6 +66,64 @@ Eisenstein deformations with different coefficients and local conditions.
 Their result motivates looking for higher cochains. It does not
 identify this Hecke depth with a universal lifting depth.
 
+## The fourth reading at 10487
+
+The level was selected retrospectively from the 117 sample because
+its stored half-length was five. The following proof uses only field
+inputs in addition to the general prime-level argument. It does not
+use the table as a lower bound.
+
+In the twisted trace coordinates, shear the inertia difference so that
+its diagonal is zero. Its upper entry \(w\) generates the parameter
+ideal and its lower entry is killed by \(x\). Write \(\ell\) for the
+lower entry of the adjusted Frobenius in this basis and \(s\) for
+its trace. The commutator gives \(w\ell=us\). Modulo \(u\) the entry
+\(\ell\) must be precisely \(x^{r-1}\). If it vanished one could
+subtract a multiple of the inertia difference to kill the upper
+entry. The diagonal trace error pairs with a diagonal entry of
+\(\rho(\tau)+I\) divisible by two on the integral minus-sign image.
+After division by two the ordinary unit would lie in the trace
+image there, contradicting the two class forms. Hence
+\[
+           (x^r)=(us),\qquad f=0\ \Longleftrightarrow\ u\operatorname{tr}F=0 .
+\]
+This test is separate from finding \(r\). In pattern 117 the
+determinant gives \(s=O(x^4)\) modulo \(u\), so the correction
+vanishes through \(r=5\). Deciding whether it ever survives at
+higher depth remains open.
+
+For \(K\) defined by \(y^3-y^2+2y-40\) the class number is one and
+its normal closure \(\Omega\) has class number 27. The conjugate
+units \(\eta_1,\eta_2,\eta_3\) have residues \(7,1,1\) at the
+chosen dyadic place. Normalise the slope by \(Z_2=d\) using the
+parameter change \(x\mapsto x+x^2\) if needed. On \(G_\Omega\)
+the third and fourth cochain equations are
+\[
+ \partial Z_3=\chi_{\eta_1}\smile\chi_{-\eta_1},\qquad
+ \partial Z_4=\chi_{\eta_3}\smile\chi_{\eta_2}.
+\]
+The fourth is used only after proving \(r>4\). Conjugating by a
+lift of the residual coordinate swap identifies the second upper
+slope coefficient with \(d\) as well, since the commutator error
+is scalar. This removes the unknown coefficient in the fourth
+equation. The full calculation is in [§5.2](../../unpublished/hecke-blocks/main.tex).
+
+The [certificate](hecke-slice-profiles/replay/check_10487_field.py)
+checks the three conjugate units and the explicit integral
+unit of norm \(\eta_2\) over \(\Omega(\sqrt{\eta_3})\). The first
+norm is immediate from the polynomial of \(\sqrt{\eta_1}\). The two corrections
+use a generator of a prime over 2 in \(K\) and a generator of the
+27th power of a prime over 2 in \(\Omega\). All six valuations are
+then even. At both places with exceptional first embedding, the
+two cubic odd parts are 7 and 1 while the two quartic odd parts are
+5 and 5. The cochain differences are global unit characters modulo
+squares since the class number is odd. All unit characters vanish
+on the chosen Frobenius, proving independence of the corrected
+readings. The shear affects the lower entry only from degree five
+onward. Thus \(Z_3(\sigma)=0\), \(Z_4(\sigma)=1\) give \(r=5,f=0\)
+and length ten. This is a retrospective arithmetic determination,
+with no fresh modular-symbol replay at this level.
+
 ## Prediction at 59471 before constructing any modular symbols
 
 The field-only search started above the retained prime file's upper
@@ -122,6 +180,7 @@ Reading further products gave \(z=T_2+1+x^2\), \(T_5=1\) and
 Run from the root of the repository.
 
 ~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py
 python3 research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py
@@ -151,8 +210,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   The prediction commit precedes the comparison with the other tables,
   not the construction of the tables themselves.
 
-For 117 with inconclusive cubic test we do not determine the next
-obstruction or prove \(f=0\). Nothing here establishes a universal
+The fourth reading at 10487 does not settle all 117 cases with
+vanishing cubic bit. Nothing here establishes a universal
 integral comparison in the prime-level family.
 
 ## Why the special fibre cannot determine the Wiles defect
