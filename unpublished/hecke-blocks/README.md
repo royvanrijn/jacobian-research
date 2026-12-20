@@ -4,9 +4,26 @@
 
 ## Revision note
 
+### Lifting the trace parameter
+
+[§3.7](hecke-blocks.pdf#page=36) separates adjoint cochains, the
+ordinary unit and the extra local tests. The proof on
+[page 61](hecke-blocks.pdf#page=61) upgrades Theorem 5.2 to the
+integral comparison for the refined problem of §3.5. In particular
+the largest marked lifting length is \(r\). [Theorem 7.9](hecke-blocks.pdf#page=104)
+has the same fixed-mark quotient with exponent \(j\).
+The lift with the last coefficient of the socle variable set to zero
+continues until the terminal degree. No identification with a
+nonzero unrestricted global Massey power is claimed.
+
+The proof is internal. Check especially the transfer of the four
+matrix entries through a small extension before fixing the sign,
+and the distinction between the last lower reading and failure one
+degree later. There has been no isolated PDF review of this edition.
+
 ### Prime level and the shallow eigenspace
 
-[Theorem 5.2](hecke-blocks.pdf#page=55) gives the dimensions
+[Theorem 5.2](hecke-blocks.pdf#page=57) gives the dimensions
 \(2,4,\ldots,2r\) for the spaces killed by successive powers
 of one shallow maximal ideal. The first step is the doubling of
 [Kedlaya and Medvedovsky, Proposition 14](https://doi.org/10.2140/obs.2019.2.325).
@@ -301,7 +318,7 @@ The prime-level revision reran every checker listed in Appendix G, including the
 
 PARI's `nfisisom` verified that the two polynomial pairs at 5791 and 2351 describe the same respective fields. In the alternate generators used by the existing dyadic-position checker, the roots for the paper's polynomials are \((-x^2+x+10)/8\) and \((-x^2-2x+24)/16\), respectively. The earlier extrapolations of length 10 at both levels failed.
 
-Earlier internal runs included the 231519 norm, row and power calculations, the 26855 kernel and theta controls, and the index-two field, theta and table checks. The 14351 operators were selected using the table. The separate theta verification does not use it. The default survey checks all top ranks and recomputes 134 of the 142 stored distributions. Use the full flag for the remaining eight. The complete prime-level comparison is open. The auxiliary-prime example at 193 in the [supporting note](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-unrestricted-prime-at-37087) concerns modular points.
+Earlier internal runs included the 231519 norm, row and power calculations, the 26855 kernel and theta controls, and the index-two field, theta and table checks. The 14351 operators were selected using the table. The separate theta verification does not use it. The default survey checks all top ranks and recomputes 134 of the 142 stored distributions. Use the full flag for the remaining eight. The prime-level comparison in §5.2 assumes negative discriminant, complete splitting at 2 and odd cubic class number. The auxiliary-prime example at 193 in the [supporting note](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-unrestricted-prime-at-37087) concerns modular points.
 
 The 17831 prediction is recorded in revision 3b880b410 and the 546431 prediction in 8fbe53198fe78e87e76c0198d414ca0725a309f8. An earlier internal reader checked the nonprimitive sign argument. These checks do not constitute an independent review of the revised proof.
 

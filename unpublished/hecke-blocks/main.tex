@@ -59,7 +59,10 @@ characters of one extension yield blocks of length sixteen with
 five and four independent quadratic products, respectively, even
 over \(\overline{\F}_2\). Modular symbols check both dimensions.
 At negative prime discriminant in the split cubic case with
-odd cubic class number, length determines the algebra.
+odd cubic class number, we prove the refined integral comparison.
+With tame sign fixed, a trace parameter lifts through degree
+\(r-1\) and fails in degree \(r\). The block has length \(2r\), which
+determines its algebra modulo \(2\).
 For a family of cubic systems we also vary a prime
 added once to the level. With the old trace fixed and nonzero
 in the radical, a ray class calculation gives relative densities
@@ -375,9 +378,10 @@ Corollaries~\ref{th:position} and~\ref{prop:elim} give cubic
 presentations over \(\F_2\).
 \item \emph{What survives at prime level?} For negative prime
 discriminant, complete splitting at \(2\) and odd cubic class number,
-Theorem~\ref{th:primenormal} gives the exact dimension of the
-generalised eigenspace of Kedlaya and Medvedovsky and recovers
-the unmarked algebra from it. Pattern \(557\) forces length six.
+Theorem~\ref{th:primenormal} proves the integral comparison
+and gives the dimension \(2r\) of the generalised eigenspace
+of Kedlaya and Medvedovsky. Here \(r\) is the maximal lifting
+length of one trace parameter. Pattern \(557\) forces length six.
 Norms certify length eight at \(5791,59471\) and ten at \(10487\).
 At the two length-eight levels \(T_{79}-1,T_{163}-1\) have
 equal linear terms. Theorem~\ref{th:markedcubic} distinguishes
@@ -564,15 +568,24 @@ modular system and use a length argument in place of patching
 for the specific comparison in Section~\ref{sec:deform}. We make no general
 claim about when patching is possible.
 
-Wake and Wang-Erickson \cite[Theorem 14.0.1]{WWE} relate higher
-Eisenstein deformations to vanishing of Massey powers. Our residual
-representation is absolutely irreducible. We use the second-order
-cochain equation together with local constraints on an ordinary
-parameter. Section~\ref{sec:pair} shows how these constraints give
-the two matrices of Section~\ref{sec:matrices}. At prime level
-we compute cubic and quartic readings. The unit
-direction lives in the trace quotient with the level sign fixed.
-The calculation concerns lifts occurring in that quotient.
+Calegari and Emerton \cite[Theorem 1.5 and Corollary 1.6]{CEram}
+measure Eisenstein ramification by lifts to truncated polynomial
+rings. Their case at \(2\) uses a reducible representation and
+a marked line. For \(p>3\), Wake and Wang-Erickson
+\cite[Theorems 1.2.1 and 14.0.1]{WWE} give cup and higher
+Massey criteria for the Eisenstein rank and finer invariants.
+Their squarefree results \cite[\S1.4 and Theorem 1.5.1]{WWEsq}
+also track signs and generators of the Eisenstein ideal.
+
+Here the representation is absolutely irreducible. The tangent
+of the ordinary unit can be invisible in adjoint cohomology.
+Section~\ref{sec:obstructions} explains how to retain this
+parameter in the lifting equations. The same two-variable
+quotient occurs at prime level and after a repeated-root raise.
+In both cases a Frobenius coefficient in degree \(h-1\)
+obstructs the ordered local equation in degree \(h\).
+The two ways of proving that this coefficient survives use
+different geometry.
 
 \Needspace{20\baselineskip}
 \section{Sign actions and the Fricke fixed points}\label{sec:geometry}
@@ -2133,9 +2146,10 @@ on matrices over the integral order. For cubic fields, a calculation
 with square classes turns those equations into relations on Hecke
 operators. This proves the two length-eight examples. For the
 general dihedral argument we will also need the class grading
-and the refined deformation problem. The final reciprocity result
-can be read separately when computing the products in
-Appendix~\ref{app:231519}.
+and the refined deformation problem. The reciprocity test
+feeds Appendix~\ref{app:231519}. We end with a lifting test
+that distinguishes a global obstruction from the failure
+of a local equation.
 
 \subsection{From a field to a multiplication table}\label{sec:rows}
 
@@ -2902,6 +2916,170 @@ is \(S\)-linear,
 Only the row on the unknown coordinates is prescribed. Its
 values on the known coordinates supply the answer. When
 \(2\nu<t\), the omitted quadratic term can survive.
+
+\subsection{Adjoint classes and the next relation}\label{sec:obstructions}
+
+A tangent calculation gives generators. To recover multiplication
+we must decide which simultaneous lifts of those generators exist.
+We explain the role of the local conditions, then give a test
+which will apply twice.
+
+\paragraph{Which part comes from the class group?}
+Over a splitting field \(k\) of characteristic two write
+\(\bar\rho=\operatorname{Ind}_{k_0}^{\Q}\psi\) as in
+Section~\ref{sec:negative}, and let \(\sigma\) denote conjugation.
+In the inducing basis the diagonal and off-diagonal matrices give
+\[
+ \operatorname{End}(\bar\rho)=
+ k[\Gal(k_0/\Q)]\oplus
+ \operatorname{Ind}_{k_0}^{\Q}(\psi/\psi^\sigma).
+\]
+Indeed conjugation interchanges the diagonal units, and the two
+off-diagonal lines carry reciprocal characters. The first summand
+is a nonsplit extension of the trivial module by itself. Its
+trace-zero line is scalar. In passing from trace-zero cocycles
+to strict equivalence we must also divide by the coboundary of
+a diagonal matrix unit, the additive quadratic character times
+the identity. This is the ambiguity \(D\) in Section~\ref{sec:selmer}.
+
+The quotient \(k[P]\) parametrises unramified changes of the
+inducing character by \(P\to1+\m_B\) on local Artin \(k\)-algebras
+\(B\). This follows from class field theory and the universal
+property of the group algebra. Its tangent is
+\(\operatorname{Hom}(P,k^+)\). On restriction to \(G_{k_0}\)
+the two character changes are inverse, hence equal to first
+order. These classes are diagonal. The off-diagonal summand
+measures different deformations. Already for \(P=1\) a unit
+of the cubic field will give a nonzero trace tangent.
+
+\paragraph{Lifting with local conditions.}
+Let \(G\) be a global Galois group with ramification restricted
+to a finite set including the dyadic and infinite places.
+Use an absolutely irreducible residual representation over a
+finite field \(k\) of characteristic two. Assume the marked
+deformation problem is represented in characteristic two by a
+complete Noetherian local \(k\)-algebra \(B\) with residue field
+\(k\). Allow fixed determinant, finite flatness and the matrix
+and mark equations of Section~\ref{sec:deform}. One can also
+fix some marks. The image of the tangent in \(H^1(G,\operatorname{End}(\bar\rho))\)
+consists of the classes admitting the linearised local conditions
+and determinant. This is the adjoint Selmer space for those
+conditions. The kernel consists of variations of the marks with
+constant representation. Thus the parameters of a presentation
+are dual to the full tangent, including this kernel.
+
+Wang-Erickson \cite[Theorems 3.1.1 and 3.4.1, \S4.1 and
+Proposition 13.1.1]{WEinf} gives presentations using coherent
+\(A_\infty\)-operations and treats stable conditions, including
+finite flatness. We use the elementary small-extension argument
+below to keep the ordered equations and the marks explicit.
+It requires the residual matrices and local restrictions as
+well as cohomology.
+
+For a small extension with kernel \(J\) killed by the maximal
+ideal, lift the matrices as continuous functions and lift the marks.
+Record the defects of the group law and all the imposed equations.
+Changing the tentative lifts adds the linearised equations on
+continuous matrix cochains and mark increments with values in \(J\).
+Take the defects modulo this image. The result is a class in
+\(W\otimes_k J\), where \(W\) is the space of equation values
+over \(k\) modulo those linearised changes. This works even for
+infinitely many equations since \(J\) is finite dimensional.
+
+For finite flatness include the action of every element of
+the intersection of the annihilators in \(k[[G_v]]\) of finite
+flat local modules. These are linear tests on the matrix
+function, extended continuously to the completed group algebra.
+Indeed, for a representation killing this intersection, its
+open annihilator contains a finite intersection by compactness.
+The quotient by that finite intersection embeds as a left
+module into a sum of copies of the corresponding flat modules
+by evaluation on bases. The given module is a quotient of a
+finite sum of such regular modules. Closure under subquotients
+and sums proves sufficiency. Necessity follows by definition.
+
+\begin{proposition}[Relations from a small extension]\label{prop:relations}
+Choose minimal coordinates \(B=\Lambda/I\) with \(\Lambda=k[[X_1,\ldots,X_e]]\),
+\(\mathfrak t=(X_1,\ldots,X_e)\) and \(I\subset\mathfrak t^2\).
+Suppose \(\Lambda/I_n=B/\m_B^n\) is known, \(n\ge2\).
+Lift its universal pair tentatively to \(\Lambda/\mathfrak t I_n\),
+and let \(o\) be the defect class above, with
+\(J=I_n/\mathfrak t I_n\). Then
+\[
+ I_{n+1}/\mathfrak t I_n
+   =\operatorname{im}\big(W^\vee\xrightarrow{\ \lambda\mapsto
+     (\lambda\otimes1)o\ }J\big).
+\]
+Thus the successive tests recover \(B\) in the chosen coordinates, starting with \(I_2=\mathfrak t^2\).
+For a Hecke quotient the conclusion requires a comparison with
+the same marked problem.
+\end{proposition}
+
+\begin{proof}
+For \(J_0\subset J\) the class dies modulo \(J_0\) precisely
+when all equations can be corrected there. A change of residual
+lifting basis at the previous stage lifts to the new ring.
+Thus by representability the criterion is existence of a map
+from \(B\) to \((\Lambda/\mathfrak t I_n)/J_0\) lifting the projection.
+Such a map changes each coordinate from the tautological lift
+by an element of \(J/J_0\). This leaves every element of
+\(\mathfrak t^2\) unchanged, so the criterion is precisely that
+\(I\) die there. The smallest possible \(J_0\) is the displayed
+image. It equals the image of \(I\), since
+\(I_n=I+\mathfrak t^n\) and
+\(I+\mathfrak t I_n=I+\mathfrak t^{n+1}\).
+\end{proof}
+
+\paragraph{Massey powers and local readings.}
+On \(k[t]/t^n\) write
+\(\rho=(1+\sum_{i=1}^{n-1}a_it^i)\bar\rho\).
+The group law gives the repeated defining system
+\[
+  da_i=\sum_{j=1}^{i-1}a_j\smile a_{i-j},\qquad
+  (a\smile b)(g,h)=a(g)\,g b(h)
+\]
+with conjugation action and matrix multiplication. The sum
+for \(i=n\) represents the matrix Massey power for this
+defining system. Its class tests the group law alone.
+For example at a trivial dyadic restriction the degree \(n\)
+defect of the ordered product is the sum of products of
+coefficients of positive degrees adding to \(n\). Neither
+unknown degree \(n\) matrix enters. This component can
+obstruct the lift even without evaluating the global class.
+
+\paragraph{One trace parameter and one free choice to first order.}
+Here is the common calculation we will use. Suppose that after
+fixing the tame marks the trace image is \(k[X]/X^h\), \(h\ge2\),
+and the full ring is generated over it by the dyadic mark
+\(\alpha\equiv1\), with a nonzero tangent varying only that
+mark. Suppose inertia difference and adjusted Frobenius have
+matrices over the trace image
+\[
+ H=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
+ M=\begin{pmatrix}d&b\\ \ell&d+s\end{pmatrix}\equiv I\bmod X,
+ \quad (w)=(X),\quad \det M=1 .
+\]
+Then \(H(M-\alpha I)=0\) gives \(X\ell=Xz=0\)
+for \(z=\alpha+d+s\). Hence \(b\ell=0\) and
+\(d(d+s)=1\). The ordinary polynomial for \(\alpha\)
+gives \(z(z+s)=0\), so \(z^2=0\). The mark tangent now gives
+\[
+       B_{\rm fix}\simeq k[X,z]/(X^h,Xz,z^2).
+\]
+Consequently the largest \(n\) allowing \(X\mapsto t\)
+in \(k[t]/t^n\) is \(h\). For \(2\le n\le h\) the choices
+are exactly \(z\mapsto a t^{n-1}\), \(a\in k\). Only the
+choice \(a=0\) can continue one more step when \(n<h\).
+If \(\ell\ne0\), the upper left entry \(w\ell\) of the
+ordered product has a nonzero coefficient in degree \(h\)
+on every attempted extension to length \(h+1\).
+Indeed the two factors have zero constant term, so this
+coefficient is already fixed at length \(h\).
+The reading of \(\ell\) has degree \(h-1\). When \(h>2\)
+the new relation spaces of Proposition~\ref{prop:relations}
+have dimensions two in degree two and one in degree \(h\),
+and vanish elsewhere. The two quadrics are \(Xz,z^2\).
+For \(h=2\) all three relations are quadratic.
 
 \Needspace{16\baselineskip}
 \section{Reconstruction for odd order class characters}\label{sec:reconstruct}
@@ -4438,7 +4616,10 @@ eigenspace for the following cubic subfamily. Write
 
 \begin{theorem}[One sign at prime level]\label{th:primenormal}
 Suppose \(N\) is prime, \(D=-N\), 2 splits completely in \(K\)
-and the cubic class number is odd. Then \(T_2\mathfrak n\subset
+and the cubic class number is odd. For the finite flat ordinary
+problem of Section~\ref{sec:deform} with the chosen dyadic unit,
+the natural map \(\mathcal R\to\mathcal T\) is an integral
+isomorphism. We have \(T_2\mathfrak n\subset
 \mathfrak n\) for \(\mathfrak n=\m_C\), so scalar descent applies.
 Put \(u=1+U_N\). Choose any \(x\) completing \(u\) to a basis
 of \(\mathfrak n/\mathfrak n^2\). For
@@ -4457,6 +4638,12 @@ More precisely, for \(j\ge1\),
 \[
          \dim_{\overline{\F}_2} S_2(N)[\mathfrak a^j]=2\min(j,r).
 \]
+Equivalently, \(r\) is the largest \(n\) for which a refined
+deformation over \(\F_2[t]/t^n\) with \(U_N=1\) sends \(x\)
+to \(t\). Here \(x\) may be lifted by the same expression in
+good traces. For the repeated patterns the degree \(r\)
+obstruction is already visible in the ordered equation at \(2\).
+
 Let \(\eta\) be a fundamental unit of norm \(-1\). Then
 \[
 \begin{array}{c|ccc}
@@ -4479,6 +4666,11 @@ we also have \(u\,\Tr F=0\).
 \end{theorem}
 
 \begin{proof}
+We derive the presentation on the Hecke side. To prove the
+integral comparison we will then test whether the presentation
+admits even one extra infinitesimal layer. The mixed relation
+requires us to keep the level sign throughout that test.
+
 First see how the presentation answers the dimension question.
 By Section~\ref{sec:negative} the good odd traces select a
 single full system, with \(T_2=U_N=1\) residually and residue
@@ -4770,6 +4962,82 @@ spaces intersect only in \((y^{r-1})\). Indeed if
 Thus \(s\in(x^{r-1})\) modulo \(u\), proving \(f=0\).
 This leaves only \(r\) to determine the unmarked algebra.
 
+\paragraph{The integral comparison before fixing the sign.}
+For \(135\) apply Theorem~\ref{th:comparison} with \(P=1\).
+In the other cases \(r\ge3\). We have proved in the Hecke
+ring that the twisted trace ring \(C'\) maps isomorphically
+onto \(C/uC\), since its generator has \(r\)-th power zero.
+Use \(x=w\) as that generator. Thus in the sheared matrices
+above, already before killing \(u\),
+\[
+ \kappa\in(x^{r-1}),\qquad b\in(x^2),\qquad
+ \ell=x^{r-1},\qquad s\in(x^{r-1}) \quad\text{in } C'.
+\]
+Here the final inclusion uses word parity.
+
+Put \(B=\mathcal R/2\mathcal R\). If the kernel \(K_0\) of
+\(B\to A\) is nonzero, pass to \(S=B/\m_B K_0\). Its kernel
+\(J\) over \(A\) is nonzero by Nakayama, is killed by \(\m_S\),
+and is finite dimensional. We use the small extension in
+Proposition~\ref{prop:relations} in the reverse direction,
+asking whether the Galois ring can be larger than its Hecke quotient.
+
+As in Theorem~\ref{th:comparison}, write \(C_S\) for the trace
+ring. We have \(S=C_S[\alpha]\), \(u=1+U_N\in C_S\),
+\(u^2=0\). The row bound gives embedding dimension at most two
+for \(C_S\), attained in its quotient \(C\). Hence \(u\) and
+any lift of \(x\) to \(C_S\) generate it as an algebra.
+The entries of \(\rho(\tau)-I\) still generate its radical
+by the same cotangent isomorphism. The ordered equation
+therefore gives \((\alpha-1)\m_{C_S}\subset\m_{C_S}^2\).
+The ordinary polynomial then gives \(\dim S\le\dim C_S+1\).
+
+Lift the sheared basis to \(S\). Keep \(x\) for the lift and
+use the indicated polynomials in \(x\) for the entries of
+\(H_0,M_0\), taking \(d\) with constant term one. Put
+\(\beta=(1+u\xi(\sigma_*))\alpha\).
+The original inertia difference and the twisted Frobenius
+minus \(\beta I\) reduce respectively to
+\(uI+(1+u)H_0\) and \(M_0-\beta I\) modulo \(J\).
+Both have entries in the radical. Thus the ordered product
+holds \emph{exactly} with these polynomial lifts. No flatness
+assertion about a scalar twist is involved. Its four entries are
+\[
+ \begin{aligned}
+ u(d+\beta)+(1+u)x\ell&=0,&
+ ub+(1+u)x(d+s+\beta)&=0,\\
+ (1+u)\kappa(d+\beta)+u\ell&=0,&
+ (1+u)\kappa b+u(d+s+\beta)&=0 .
+ \end{aligned}
+\]
+Since \(x^r\in J\), we have \(x^{r+1}=ux^r=0\).
+The upper right entry gives
+\(x(d+\beta)\in(x^r,ux^2)\).
+Multiplying by \(x^{r-2}\) kills this ideal because \(r\ge3\).
+The lower left entry now forces \(ux^{r-1}=0\).
+Then \(us=\kappa b=0\), so the lower right gives
+\(u(d+\beta)=0\) and the upper left gives \(x^r=0\).
+These two top relations leave \(\dim C_S\le2r-1\).
+Thus \(\dim S\le2r=\dim A\), contradicting \(J\ne0\).
+Torsion freeness of \(\mathcal T\) and Nakayama give the
+integral isomorphism as in Theorem~\ref{th:comparison}.
+
+\paragraph{The first impossible lift.}
+With \(U_N=1\) the representing ring modulo \(2\) is now
+\[
+               A/uA=\F_2[x,z]/(x^r,xz,z^2).
+\]
+In particular a change of trace parameter is just substitution
+by a polynomial with nonzero linear term. This gives the stated
+maximum \(r\) for all three patterns. In the repeated cases
+apply Section~\ref{sec:obstructions} to \(H_0,M_0\) with \(u=0\).
+The upper left entry on an attempted lift has coefficient one
+in degree \(r\), from \(x\ell\). Changing the last coefficient
+of the mark cannot affect it. This proves an obstruction for
+every admissible defining system with the prescribed trace
+parameter. It does not assert nonvanishing of an unrestricted
+Massey power in global \(H^2\).
+
 \paragraph{Two norm equations.}
 Now work modulo \(u\). For \(g\in G_K\) the residual matrix
 is \(I+s_g E\), where \(s=\chi_D\). Here \(\chi_a\) denotes
@@ -5026,11 +5294,12 @@ The final column checks the trace argument independently.
 Section~\ref{sec:raised431} gives a terminating search for the
 depth. Which short norm test will predict it in this range?
 
-The last nonzero power of the unit parameter modulo \(u\)
-has degree \(r-1\). The first failed extension of this
-parameter from length \(r\) to \(r+1\) is in degree \(r\).
-This concerns the Hecke quotient. We have not identified
-the sequence of all refined Galois lifts with it.
+At \(10487\), for example, the cup
+\(\chi_{\eta_3}\smile\chi_{\eta_2}\) is a coboundary.
+The local value of its corrected primitive gives a fourth
+coefficient. The resulting failure of the marked lift is in
+degree five. Conflating those three statements would lose
+the stopping criterion.
 
 The two equal Jordan blocks in the examples are on
 plus symbols. In the regular algebra the sizes are
@@ -8487,6 +8756,15 @@ the refined problem of Section~\ref{sec:deform} with the
 unramified mark \(U_q\) and ordered identities of
 Theorem~\ref{th:once} at \(q\). In particular we keep finite
 flatness and the chosen unit at \(2\).
+
+Fix \(U_p=U_q=1\) in the special fibre. With \(j=2\) for
+the unequal pair, the resulting ring for every eligible prime is
+\[
+     A/(U_p+1,U_q+1)\simeq\F_2[c,z]/(c^j,cz,z^2).
+\]
+Here \(c\) is the inertia coefficient at \(q\) defined below.
+The largest \(n\) allowing a refined lift with these tame
+marks and \(c\mapsto t\) over \(\F_2[t]/t^n\) is \(j\).
 \end{theorem}
 
 Two parts of the argument serve different purposes. A comparison
@@ -9085,6 +9363,24 @@ dimensions, so \(\dim S\le16\). For equal bits the stopping
 argument already proved the matching upper bound in \(S\).
 Completeness and torsion freeness of the integral Hecke
 order finish as in Theorem~\ref{th:comparison}.
+
+\emph{The same lifting problem as at prime level.}
+In \(A/(u,v)\) we have \(s=0\) and the scalar twist is
+trivial. The trace image is generated by \(c\).
+For equal bits the length equalities above give dimension
+\(j+1\) with basis \(1,c,\ldots,c^{j-1},t\).
+Apply Section~\ref{sec:obstructions} with \(X=c\) and the
+sheared \(H_c,M_c\). The ordinary mark is \(\alpha=1+t\),
+and the trace image has length \(j\). The last reading
+\(\ell\) therefore obstructs the next step exactly as in
+Theorem~\ref{th:primenormal}. For unequal bits the quotient
+has radical square zero since \(I^2=uI\). It is spanned by
+\(1,c,t\). These are independent since \(1,t\) survive on
+the old quotient and \(c,vc\) were independent modulo \(u\)
+together with the six old classes. Indeed multiplication by
+\(v\) on their eight-dimensional span has image generated by
+\(v,vs,vt,vc,s\), using \(v^2=(1+v)s\) and \(sI=0\) there.
+This gives the formula with \(j=2\).
 \end{proof}
 
 \paragraph{A fourth coefficient and a prediction.}
@@ -9534,8 +9830,10 @@ Shear as before and stop at the first nonzero lower entry of
 of the solution. By the last lower entry calculation of
 Theorem~\ref{th:primenormal} the first such precision is
 exactly \(r\). Thus the field determines the whole unmarked
-algebra by a terminating procedure. This proves neither that
-arbitrary lifts are modular nor that the search is economical.
+algebra by a terminating procedure. The search omits the
+ordinary mark. The comparison in Theorem~\ref{th:primenormal}
+concerns lifts satisfying all the refined conditions. Neither
+argument gives a complexity bound.
 In particular the depths at \(10567,10799\) above were measured
 using symbols. Short norm tests beyond the fourth reading
 would avoid building the larger towers.
@@ -9575,6 +9873,10 @@ recovers \(U_p\) over every quotient. In particular \(U_p^2=1\)
 already in \(\mathcal R\).
 
 \paragraph{What to test on other residual images.}
+The mark-only tangent of Section~\ref{sec:obstructions} has
+zero underlying adjoint class. The next criterion asks whether
+that tangent occurs on forms. Once it does, quadratic relations
+suffice under the following independence hypothesis.
 Suppose \(\bar\rho|_{G_2}=1\). Take the tangent space of the
 refined problem with \(U_p=1\), on \(k[e]/e^2\). Divide out
 the subspace where the underlying representation is strictly
@@ -10271,6 +10573,17 @@ The sum of these two shifts has matrix rank two on the
 six-dimensional primary space. Faithfulness of this action
 does not identify the module with the regular representation.
 \end{proof}
+
+\paragraph{How many equations does the lifting test detect?}
+For a square-zero radical of dimension \(e\), the image in
+Proposition~\ref{prop:relations} at \(n=2\) is the entire
+space of \(e(e+1)/2\) quadrics. Thus we obtain fifteen here
+and six after fixing the sign in the rank-eight case of
+Theorem~\ref{th:icosa}. These counts include the local equations
+and the dyadic mark. They give no count of independent ordinary
+cup classes in global cohomology. In each application it is
+the automorphic lower bound that justifies passing from the
+deformation ring to the Hecke algebra.
 
 \begin{corollary}[Changing Hilbert level]\label{cor:hilberttwists}
 Let \(Q\) be any finite set of primes \(\mathfrak q\nmid2\mathfrak p\)
@@ -12683,6 +12996,10 @@ MIT 18.785, Lecture 19 (2021).
 M. Bhargava and E. Ghate, \href{https://mathweb.tifr.res.in/~eghate/exotic.pdf}{\emph{On the average number of
 octahedral newforms of prime level}},
 Math. Ann. 344 (2009), 749--768.
+\bibitem{CEram}
+F. Calegari and M. Emerton, \emph{On the ramification of Hecke
+algebras at Eisenstein primes},
+\href{https://arxiv.org/abs/math/0311368v1}{arXiv:math/0311368v1}.
 \bibitem{CG}
 F. Calegari and D. Geraghty, \emph{Modularity lifting beyond
 the Taylor--Wiles method},
@@ -12819,6 +13136,11 @@ N. Taylor, \emph{The index of \(\mathbb T^{\rm an}_2\) inside
 \bibitem{Tung}
 S.-N. Tung, \emph{On the modularity of 2-adic potentially semi-stable deformation rings},
 \href{https://arxiv.org/abs/1908.06174v3}{arXiv:1908.06174v3}.
+\bibitem{WEinf}
+C. Wang-Erickson, \emph{Presentations of non-commutative deformation
+rings via \(A_\infty\)-algebras and applications to deformations
+of Galois representations and pseudorepresentations},
+\href{https://arxiv.org/abs/1809.02484v2}{arXiv:1809.02484v2}.
 \bibitem{Wdi}
 G. Wiese, \emph{Dihedral Galois representations and Katz modular
 forms}, \href{https://arxiv.org/abs/math/0402163}{arXiv:math/0402163}.
@@ -12832,6 +13154,10 @@ G. Wiese, \emph{On Galois representations of weight one},
 \bibitem{WWE}
 P. Wake and C. Wang-Erickson, \emph{The rank of Mazur's
 Eisenstein ideal}, \href{https://arxiv.org/abs/1707.01894}{arXiv:1707.01894}.
+\bibitem{WWEsq}
+P. Wake and C. Wang-Erickson, \emph{The Eisenstein ideal with
+squarefree level},
+\href{https://arxiv.org/abs/1804.06400v3}{arXiv:1804.06400v3}.
 \bibitem{Xiao}
 S. Y. Xiao, \href{https://ora.ox.ac.uk/objects/uuid:3b384b81-e797-47e2-93f4-119b22885bd8/files/md7981a2ab74cfc3e84bc81578d2e10a7}{\emph{Square-free values of decomposable forms}},
 Canad. J. Math. 70 (2018), 1390--1415.

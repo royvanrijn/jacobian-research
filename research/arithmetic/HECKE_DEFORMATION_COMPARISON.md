@@ -120,6 +120,58 @@ The [two-factor case at 26855](HECKE_MIXED_PRODUCT.md#integral-comparison-at-268
 also satisfies the refined comparison. Its length is 160. The lower
 bound uses two signs acting on the dihedral kernel.
 
+## Adjoint classes and the next relation
+
+[Proposition 3.5](../../unpublished/hecke-blocks/main.tex) applies
+to pro-represented characteristic-two problems with matrix and mark
+equations and the finite flat condition. Its input includes the
+local restrictions of defining cochains. The adjoint Selmer space
+records tangent classes of the underlying representations. The
+full tangent can also include changes of marks, even with constant
+representation. In the dihedral case the diagonal part of the full
+adjoint is the two-dimensional permutation module of the quadratic
+quotient. The two diagonal entries of an infinitesimal unramified
+change of inducing character coincide. The group algebra of the
+quadratic 2-class group represents these character changes, whereas
+the off-diagonal lines form the induced ratio representation.
+
+Here is the proof of the relation test. Let \(B=\Lambda/I\) be
+minimal with \(\Lambda=k[[X_1,\ldots,X_e]]\), maximal ideal
+\(\mathfrak t\), and \(I_n=I+\mathfrak t^n\), \(n\ge2\).
+Lift the universal system over \(\Lambda/I_n\) to arbitrary
+functions and marks over \(\Lambda/\mathfrak t I_n\). The defects
+modulo simultaneous linear corrections give a class in
+\(W\otimes J\) for \(J=I_n/\mathfrak t I_n\), where \(W\) is the
+cokernel of the linearised equations. Include the action of the
+common annihilator of finite flat local modules. These linear tests
+suffice because each finite quotient killing the common annihilator
+factors through a quotient by a finite intersection of annihilators,
+by compactness. Its regular module is then a subquotient of sums of
+flat modules by evaluation on bases.
+
+For \(J_0\subset J\), vanishing modulo \(J_0\) means a lift exists
+there. By representability this is equivalent to killing \(I\) there.
+Indeed changing lifts of generator images by \(J/J_0\) cannot change
+any element of \(\mathfrak t^2\). The smallest such \(J_0\) is
+both the image of the dual tests \(W^\vee\to J\) and
+\(I_{n+1}/\mathfrak t I_n\). This recovers the next truncation
+from the equations. The group-law component along a polynomial
+parameter has the matrix Massey defining system
+\(da_i=\sum_{0<b<i}a_b\smile a_{i-b}\). At a trivial dyadic
+restriction, the ordered product in the next degree is independent
+of both unknown top coefficients. This gives another obstruction
+even when the group-law equations admit a correction.
+
+Compare [Wang-Erickson, Theorems 3.1.1 and 3.4.1 and §13.1](https://arxiv.org/pdf/1809.02484v2)
+on coherent higher operations and stable conditions,
+[Calegari–Emerton, Corollary 1.6](https://arxiv.org/pdf/math/0311368)
+on truncated Eisenstein lifts, and
+[Wake–Wang-Erickson, §1.4 and Theorem 1.5.1](https://arxiv.org/pdf/1804.06400v3)
+on squarefree Eisenstein signs. Passing to Hecke multiplication
+requires a comparison for the same local problem. In the
+[prime case](HECKE_PRIME_DEPTH.md#arithmetic-conclusions) this
+follows by excluding a nonzero small extension of the Hecke block.
+
 ## Tame markings at squarefree level
 
 For this problem the trace condition on each odd level inertia is
@@ -419,6 +471,21 @@ forces \(c^j=0\). The pure trace ring has length \(j\).
 A separate uniqueness argument identifies its coefficients
 using only finite Kummer towers and local tests. This gives
 a termination proof without a uniform bound on the tower.
+
+For all eligible primes, put \(j=2\) for the unequal pair.
+Fix \(U_p=U_q=1\). The comparison gives the same quotient as in
+the prime-level calculation, namely
+\(\mathbb F_2[c,z]/(c^j,cz,z^2)\). For equal bits the proof gives
+a basis \(1,c,\ldots,c^{j-1},t\) with \(t=\alpha-1\).
+In the sheared matrices the upper inertia entry generates \((c)\),
+so the first row of the ordered identity gives \(c\ell=cz=0\)
+for \(z=\alpha+M_{22}\). The determinant gives
+\(M_{11}M_{22}=1\), and the ordinary polynomial then gives
+\(z^2=z\operatorname{tr}M=0\). For unequal bits the quotient
+has radical square zero with basis \(1,c,t\), by the eight
+independent classes modulo \(u\) and the image of multiplication
+by \(v\) in the proof of Theorem 7.9. Thus \(j\) is precisely
+the largest length allowing \(c\) to map to the parameter.
 
 The [fourth coefficient](hecke-slice-profiles/replay/check_raised_depth.py)
 uses a norm of one conjugate of the generator from the square

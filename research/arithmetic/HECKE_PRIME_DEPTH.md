@@ -29,8 +29,7 @@ The norm-one class \(-\eta\) appears in a projected lower entry.
 Its full tangent has invertible first inertia matrix, precluding a
 lift with a nonzero parameter square. The first failed extension
 from length \(r\) to length \(r+1\) has obstruction in degree \(r\).
-Equating the maximal length on the Galois side with the Hecke
-length still requires a lower bound or comparison.
+The comparison below proves maximality among refined lifts.
 
 ## Arithmetic conclusions
 
@@ -60,11 +59,68 @@ valuation and odd part 3 or 5 modulo eight. The cochain difference
 is a character in the span of \(D,-1,\eta\), hence invisible on that
 Frobenius. The test is independent of the admissible solution.
 
-This is a calculation with the actual traces. [Wake and Wang-Erickson,
-Theorem 14.0.1](https://arxiv.org/pdf/1707.01894#page=51) treat
-Eisenstein deformations with different coefficients and local conditions.
-Their result motivates looking for higher cochains. It does not
-identify this Hecke depth with a universal lifting depth.
+**Integral comparison at all depths.** For the fixed determinant
+finite flat ordinary problem of [§3.5](../../unpublished/hecke-blocks/main.tex)
+with a chosen dyadic unit and trace two on tame inertia, the natural
+map \(\mathcal R\to\mathcal T\) is an isomorphism under the hypotheses
+at the top of this note. Pattern 135 is the elementary case. For
+117 and 557 the following argument uses the Hecke normal form,
+including the integral lower entry and word parity proved in §5.2.
+
+If \(B=\mathcal R/2\) has nonzero kernel \(K_0\) over \(A\), put
+\(S=B/\mathfrak m_B K_0\). Its kernel \(J\) over \(A\) is nonzero
+and killed by the radical. By trace descent and the flat row bound
+in Theorem 3.3, the trace image \(C_S\) has at most two generators.
+It maps onto \(C\) of embedding dimension two, so we can take \(u\)
+and a lift of the sheared upper inertia entry \(x=w\) of the twisted
+system. The original inertia entries still generate the trace radical.
+Thus the ordered identity gives
+\((\alpha-1)\mathfrak m_{C_S}\subset\mathfrak m_{C_S}^2\).
+The ordinary polynomial and \(S=C_S[\alpha]\) leave at most one
+additional dimension.
+
+In the twisted trace ring downstairs, now isomorphic to
+\(\mathbb F_2[x]/x^r\) by word parity, the sheared inertia difference
+and Frobenius have entries
+\[
+ H_0=\begin{pmatrix}0&x\\\kappa&0\end{pmatrix},\qquad
+ M_0=\begin{pmatrix}d&b\\x^{r-1}&d+s\end{pmatrix},\qquad
+ \kappa,s\in(x^{r-1}),\quad b\in(x^2).
+\]
+Lift these entries polynomially. Write
+\(\beta=(1+u\xi(\sigma_*))\alpha\), with \(\xi\) the character of
+\(\mathbb Q(i)\). In the lifted basis the original ordered identity
+gives
+\[
+ (uI+(1+u)H_0)(M_0-\beta I)=0
+\]
+exactly, since both factors are radical and all errors are in \(J\).
+We have \(x^r\in J\), so \(x^{r+1}=ux^r=0\). The upper right entry
+gives \(x(d+\beta)\in(x^r,ux^2)\). Multiply by \(x^{r-2}\), using
+\(r\ge3\), to kill both terms. The lower left now gives
+\(ux^{r-1}=0\). The lower right gives \(u(d+\beta)=0\), since
+\(\kappa b=us=0\), and the upper left gives \(x^r=0\).
+Thus \(\dim S\le2r=\dim A\), a contradiction. Torsion freeness of
+the target gives the integral isomorphism by Nakayama.
+
+**A lifting invariant.** With \(U_N=1\) the special fibre is
+\(\mathbb F_2[x,z]/(x^r,xz,z^2)\). The largest length \(n\)
+admitting \(x\mapsto t\) over \(\mathbb F_2[t]/t^n\) is \(r\).
+For \(2\le n\le r\) the extra mark permits \(z=0\) or \(t^{n-1}\).
+In the repeated patterns the upper left entry of the ordered product
+has coefficient one in degree \(r\) on every attempted extension
+from length \(r\) to \(r+1\). This test uses \(x\ell\) and neither
+unknown coefficient of degree \(r\). See the [common lifting
+calculation](HECKE_DEFORMATION_COMPARISON.md#adjoint-classes-and-the-next-relation)
+for the difference between this local equation and a global Massey
+power. In particular at 10487 a cup which is a coboundary supplies
+a fourth reading via a corrected primitive. It obstructs the
+marked lift in degree five.
+
+[Wake and Wang-Erickson, Theorem 14.0.1](https://arxiv.org/pdf/1707.01894)
+treat Eisenstein deformations at \(p>3\) with specified defining
+systems. The comparison above supplies the separate input required
+for the present irreducible system at 2.
 
 ## The fourth reading at 10487
 
@@ -252,8 +308,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   not the construction of the tables themselves.
 
 The fourth reading at 10487 does not settle all 117 cases with
-vanishing cubic bit. Nothing here establishes a universal
-integral comparison in the prime-level family.
+vanishing cubic bit. The integral comparison uses the general
+argument above, independently of these individual checks.
 
 ## Why the special fibre cannot determine the Wiles defect
 

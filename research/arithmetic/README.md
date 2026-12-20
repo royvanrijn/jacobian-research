@@ -2586,6 +2586,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unramified cubic class characters in the prime-level Hecke tangent space | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Two obstructions to the prime-level inertia strategy | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Cotangent image of the conductor and the mixed square at 13823 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Relations from marked adjoint lifting equations in characteristic two | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Relative symbols at nine predicted levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
