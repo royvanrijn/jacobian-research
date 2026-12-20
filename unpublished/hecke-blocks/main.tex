@@ -71,7 +71,11 @@ For absolutely irreducible residual systems at odd level we prove
 weak level raising without multiplicity one. For ordinary
 squarefree systems unramified at \(2\),
 simultaneous raises at transvection primes preserve multiplicity
-and realise every added sign pattern.
+and realise every added sign pattern. For a fixed icosahedral
+representation of conductor \(212651\), we construct squarefree
+levels with \(t\) added primes where even the new block has
+embedding dimension \(4+2t\). After removing scalar twists
+and marks, \(1+t\) tangent directions remain.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -114,15 +118,11 @@ changes the weights given to its local values. As a result one
 product moves from degree two to degree three.
 
 \paragraph{Why should a predicted product survive?}
-The local equations of a Galois representation give relations
-between Hecke operators. Even if every proposed relation holds,
-there might be others. We use the geometry of modular curves
-to bound the block from below. A group of level involutions acting freely
-allows us to work with a smaller quotient, keeping track of
-exactly how much length we removed. When the Fricke involution
-has fixed points, we count their contribution instead.
-In the examples below these bounds certify that the
-local equations give a presentation.
+Local equations bound the length from above. A free group
+of level involutions lets us divide the length by its order.
+When Fricke has fixed points, we count their contribution
+instead. Together with descent to weight two this can supply
+the matching lower bound and prove completeness.
 
 \paragraph{An entire algebra from one lifting test.}
 For a cubic field of discriminant \(-N\) with \(N\) prime,
@@ -165,6 +165,14 @@ the original order modulo \(2^a\). Adding \(t\) such primes
 gives length at least \(2r\cdot4^t\). The proof applies beyond dihedral systems
 (\hyperref[th:branches]{Theorem B} and its
 \hyperref[cor:allsigns]{corollary}).
+
+One can also make the number of generators grow while keeping
+multiplicity two. For the \(A_5\) system at \(212651\) we choose
+primes so that each adds two parameters, an old root and a
+genuinely ramified deformation. Both survive on the new quotient.
+A reciprocity calculation over a degree-fifteen field controls the
+Frobenius reading at the very prime where the deformation ramifies
+(\hyperref[th:icosagrowth]{Theorem C}).
 
 \subsection{When the Hilbert function agrees}\label{sec:matrices}
 
@@ -393,47 +401,38 @@ over \(\F_8\) and separates \(Y^5,Y^3B\)
 (Proposition~\ref{prop:pencil}).
 
 \paragraph{A finite test for completeness.}
-More generally, suppose that \(\mathcal R\twoheadrightarrow
-\mathcal T\) has been constructed. Reduce modulo two and take
-coinvariants only for signs proved free on \(A\). Call the map
-\(S\twoheadrightarrow B\), with kernel \(K\). The quotient
-\(S/\m_S K\) retains precisely the possible extra layer
-\(K/\m_S K\). It is enough to rule out this layer.
-
-Choose a filtration by powers of an ideal in \(S\). First
-check equality in degree zero. Then lift generators of
-\emph{all} the graded module relations of \(B\) and test each
-in its own degree in \(S/\m_S K\)
+Reduce \(\mathcal R\twoheadrightarrow\mathcal T\) modulo two
+and take coinvariants only for signs proved free on \(A\).
+For the resulting map \(S\twoheadrightarrow B\) with kernel
+\(K\), it suffices to kill \(K/\m_S K\).
+Filter by powers of an ideal in \(S\). Check degree zero,
+then lift generators of all graded module relations of \(B\)
+and test each in its own degree in \(S/\m_S K\)
 (\hyperref[th:master]{Theorem A}). For a principal ideal these
-are the ends of multiplication chains. At \(169019\) their
-lengths are \(5,2,2\). The two short chains only need a
-calculation through degree two. At \(3407\) and \(83591\)
-the sign must stay in the calculation. For the Hilbert block
-of norm \(40289\) over \(\Q(\sqrt5)\) the entire test consists
-of fifteen quadratic relations on five tangent coordinates.
+are the ends of multiplication chains. Their lengths at
+\(169019\) are \(5,2,2\). At \(3407\) and \(83591\) the sign
+stays in the calculation. At norm \(40289\) over \(\Q(\sqrt5)\)
+the test uses fifteen quadrics in five tangent coordinates.
 
 \paragraph{How much precision is needed?}
-With tame marks fixed, both the prime family and the repeated
-root of Theorem~\ref{th:raised431} give
+With tame marks fixed, the prime family and the repeated root
+of Theorem~\ref{th:raised431} both give
 \[
              B_h=\F_2[X,z]/(X^h,Xz,z^2),\qquad h\ge2.
 \]
-There are always two generators and three minimal relations.
 Only the exponent of \(X\) records where lifting stops.
-On the finite flat ring with the ordinary condition relaxed,
-the trace difference
-\(\Tr\rho(\tau\sigma)-\Tr\rho(\sigma)\), for inertia \(\tau\)
-corresponding to \(-1\) and a dyadic Frobenius lift \(\sigma\),
-generates the socle in degree \(h\). Imposing ordinarity removes
-this line and adjoining the mark restores a socle line.
-Theorem~\ref{th:flatdepth} gives lengths \(2h\) and \(4(h+2)\)
-respectively before fixing marks.
+On the finite flat ring before imposing ordinarity, the trace
+difference \(\Tr\rho(\tau\sigma)-\Tr\rho(\sigma)\) generates
+the socle in degree \(h\), with \(\tau\) corresponding to
+\(-1\) and \(\sigma\) a dyadic Frobenius lift. Ordinarity
+kills this line and the mark adds another. Before fixing marks
+the lengths are \(2h\) and \(4(h+2)\)
+(Theorem~\ref{th:flatdepth}).
 
 At a prime-level eigenpoint \(\lambda\), Theorem~\ref{th:wiles}
-gives the Wiles defect \(2\min\{1,v_2(\lambda(x))\}\), where
-\(v_2(2)=1\) and \(x\) lifts the trace parameter. This measures
-dyadic triviality. Both values one and two occur on the same
-Fricke sign at \(2351\).
+gives defect \(2\min\{1,v_2(\lambda(x))\}\), where \(v_2(2)=1\)
+and \(x\) lifts the trace parameter. Both one and two occur
+on the same Fricke sign at \(2351\).
 
 \newpage
 \subsection{Length, signs and a guide to the proofs}\label{sec:chart}
@@ -496,6 +495,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:fliptower}{One product in a tower}{Old quotients and independent commutators}
 \route{sec:cut}{More than one reading}{Integral comparisons at \(169019,3407,83591\)}
 \route{th:branches}{Theorem B}{Simultaneous level raising, signs and multiplicity}
+\route{th:icosagrowth}{Theorem C}{Unbounded cotangent dimension at fixed \(A_5\) image}
 \route{sec:whole}{The least field}{Mixed inertia products and two later probe changes}
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{One stopping rule, multiplicity and the Wiles defect}
@@ -646,7 +646,7 @@ in \cite[Theorem 4.3 and Remark 4.13]{CG} is especially close.
 The proposed adaptation at 2 there excludes dihedral image.
 The 2-adic lifting theorem of Khare and Wintenberger
 \cite[Theorem 4.1(1)]{KhW} assumes nonsolvable residual image.
-Here the image is solvable and dihedral. We start with an existing
+For the dihedral comparisons the image is solvable. We start with an existing
 modular system and use a length argument in place of patching
 for the specific comparison in Section~\ref{sec:deform}. We make no general
 claim about when patching is possible.
@@ -12959,7 +12959,7 @@ the old quotient.
 \subsubsection{Which prime adds a direction?}
 
 At \(212651\) we add \(107\) or \(631\). Both changes
-preserve multiplicity two. Only \(631\) adds a nonscalar
+preserve multiplicity two. Of these, only \(631\) adds a nonscalar
 direction to the marked tangent space.
 
 Use \(p=212651\), \(k=\F_4\) and the representation of
@@ -13149,6 +13149,280 @@ is at least \(\dim_k D_*/(\bar c)\ge4\), since every radical
 element of \(D_*\) squares to zero. Doubling by sign freeness
 gives the table. The exact length at \(631\) remains open.
 \end{proof}
+
+\subsubsection{Unbounded cotangent dimension at fixed icosahedral image}
+\label{sec:icosagrowth}
+
+Adjoining repeated old roots already gives arbitrarily many
+changes of marks. We ask how many directions remain when we
+forget the marks and divide out scalar twists. We will gain one
+such direction per prime, even on the simultaneous new quotient.
+
+Keep \(p=212651,\ k=\F_4\) and either system of
+Corollary~\ref{cor:icosa}. For a finite set \(Q\) of added
+transvection primes write \(A_Q\) for the full block modulo
+two at \(p\prod_{q\in Q}q\), and \(B_Q=A_Q/(U_p-1)\).
+Write \(e(D)=\dim_k\m_D/\m_D^2\). Define \(V_{\rm pr}(Q)\)
+on \(B_Q\) as for one prime.
+
+\Needspace{14\baselineskip}\phantomsection
+\renewcommand{\mainletter}{C}
+\begin{theorem*}[Cotangent growth with multiplicity two]\label{th:icosagrowth}
+There is an infinite sequence of distinct transvection primes
+beginning with \(631,3319\) such that for every finite subset
+\(Q\) of size \(t\),
+\[
+ e(A_Q)=4+2t,\qquad e(B_Q)=3+2t,\qquad
+                   \dim_k V_{\rm pr}(Q)=1+t .
+\]
+These dimensions are unchanged on passing to the reduction
+of the integral image new at every added prime. Imposing
+\(U_q=1\) for all \(q\in Q\) in the special fibre subtracts
+\(t\) from both embedding dimensions and leaves \(V_{\rm pr}(Q)\)
+unchanged. The full integral comparison is an isomorphism,
+and the multiplicity at the full ideal stays two. After the
+initial pair each step admits a positive-density set of choices.
+\end{theorem*}
+
+We first prove the arithmetic step. It is independent of the
+class number of the degree-fifteen field. The use of a quadratic
+obstruction and of Chebotarev to keep earlier classes is related
+to Le Hung--Li \cite[Lemmas 8.5--8.7 and Proposition 8.8]{LHL}.
+They increase the Selmer rank in a family of abelian varieties.
+Here the module is the trace-zero adjoint of one fixed residual
+representation. The obstruction will compare two local trace
+derivatives of the \emph{same} cocycle.
+
+Let \(\bar\rho:G_\Q\twoheadrightarrow {\rm SL}_2(k)\),
+\(M=\mathfrak{sl}_2(k)\) with the conjugation action.
+Write a lift over \(k[e]/e^2\) as
+\((1+eZ)\bar\rho\). At a prime unramified in the residual field with transvection Frobenius \(v\)
+choose arithmetic Frobenius \(\sigma_v\), put \(F_v=\bar\rho(\sigma_v)\),
+\(N_v=F_v-I\), and write
+\[
+             d_v(Z)=\Tr(Z(\sigma_v)F_v).
+\]
+For \(Z(\tau_v)=\lambda_v N_v\) on a tame generator
+this is independent of the Frobenius lift, since
+\(\Tr(N_v F_v)=0\). Both readings are invariant under strict
+equivalence. By the local equations of Theorem~\ref{th:once},
+these inertia values and \(d_v=0\) are precisely the first-order
+conditions at \(v\). Indeed the ordered equations put the image
+of the inertia variation in \(\ker N_v\) and kill
+\(\operatorname{im} N_v\), the same line. The mark is free
+because \(U_v+v/U_v\) has zero derivative.
+
+\Needspace{11\baselineskip}\phantomsection
+\begin{lemma*}[Two prescribed inertia values]\label{lem:icosapair}
+Fix a transvection prime \(l\) and a finite set \(S\) of
+places away from \(l\) containing \(2,\infty\) and the residual
+ramification. Fix any finite list of \(M\)-cocycles unramified
+outside \(S\cup\{l\}\) with inertia proportional to \(N_l\)
+at \(l\). For a positive-density set of transvection primes
+\(q\) outside \(S\cup\{l\}\), each listed cocycle has the same
+trace derivative at \(q\) as at \(l\). There is also a cocycle
+\(Z\) unramified outside \(S\cup\{l,q\}\), locally a coboundary
+on \(S\), with
+\[
+    Z(\tau_l)=N_l,\quad Z(\tau_q)=N_q,\qquad d_l(Z)=d_q(Z)=0 .
+\]
+\end{lemma*}
+
+\begin{proof}
+\emph{Matching Frobenius and one ray class.}
+Choose coordinates with \(F_l=I+X\), \(X=E_{12}\). Write
+\(H=\{h_s=I+sX:s\in k\}\) and \(E=\Omega^H\), where
+\(\Omega\) is the residual splitting field. The decomposition group at
+\(l\) lies in \(G_E\) and specifies a degree-one prime \(L\)
+of \(E\). Choose a ray modulus on \(E\) at all places over
+\(S\) and at every place over \(l\) \emph{except} \(L\).
+Include positivity at the real places and take the finite
+exponents large enough for elements congruent to one to be
+local squares.
+
+Take the Galois closure over \(\Q\) of the compositum of
+the ray class field, \(\Omega\) and the fields of the listed
+homomorphisms \((Z_i,\bar\rho)\) into
+\(M\rtimes{\rm SL}_2(k)\). In this finite group take the image
+of the chosen \emph{lift} \(\sigma_l\), even if the closure
+ramifies at \(l\). Chebotarev gives a positive-density set of
+unramified \(q\) with this conjugacy class. Choose a place
+realising that element itself. This gives the prescribed
+derivatives, \(F_q=F_l\), and a degree-one prime \(P\) of \(E\)
+over \(q\). In the ray field the two restrictions are Frobenius
+at \(P,L\), since \(L\) was omitted. Thus
+\(P/L=(\alpha)\) with \(\alpha\) satisfying the ray conditions
+\cite[V, Theorems 3.5--3.6]{MilneCFT}.
+
+\emph{Producing the inertia values.}
+Let \(\chi:G_E\to\F_2\) be the character of \(\sqrt\alpha\).
+Corestrict \(X\chi\) to \(G_\Q\), obtaining \(Z\).
+Explicitly, for representatives \(g_i\) of the left cosets
+of \(G_E\), sum
+\[
+       (g_{\sigma i}\cdot X)
+       \chi(g_{\sigma i}^{-1}\sigma g_i)
+\]
+over \(i\) to obtain \(Z(\sigma)\). This is a cocycle by
+additivity and \(H\)-invariance of \(X\). Changing the
+representatives adds a coboundary, by the same formula.
+Locally choose representatives along each decomposition orbit
+starting from one fixed representative for that orbit. The
+arguments of \(\chi\) then belong to the corresponding local
+group in \(G_E\). Thus a local character which is zero
+contributes nothing, in particular at all places over \(S\).
+At primes unramified in the residual field inertia fixes each coset, so only
+ramified characters contribute to inertia.
+
+At \(l,q\) only the identity coset has odd valuation, giving
+the two claimed values. At \(l\) all other local characters
+are trivial, so the Frobenius value is a multiple of \(X\)
+up to a coboundary and \(d_l=0\). The construction leaves
+\(d_q\) undetermined. Matching Frobenius in the earlier fields
+cannot prescribe this last reading, since \(\alpha\) depends on \(q\).
+
+\emph{The self-pairing at the new prime.}
+We calculate a central lifting obstruction over \(E\).
+Write \(D=(a,b,c)\) for the matrix with diagonal \(a,a\)
+and upper and lower entries \(b,c\). On \(M\times k\) use the
+group law
+\[
+ (D,r)(D',r')=(D+D',r+r'+aa'+bc').
+\]
+The extra term is bilinear. Lift conjugation by \(h_s\) to
+\[
+ (a,b,c,r)\longmapsto
+     (a+sc,\ b+s^2c,\ c,\ r+s(ac+b^2)).
+\]
+Indeed the change in \(aa'+bc'\) is \(s(ac'+ca')\), the
+polarisation of the last correction. In composing two lifts
+the extra terms cancel by \(s^4=s\). Taking the semidirect
+product with \(H\) gives a central extension of \(M\rtimes H\)
+by the additive group of \(k\). Pull it back along
+\((Z,\bar\rho)|_{G_E}\).
+
+At places above \(S\) the obstruction vanishes by conjugacy to
+the residual lift. At every other place away from \(l,q\) the
+map is unramified, so we can lift Frobenius freely. Consider
+\(v=l,q\). On the fifteen cosets \(F_v\) fixes three and
+exchanges six pairs, as seen on the nonzero columns of \(k^2\).
+At a fixed place use the corresponding conjugate coordinates
+with residual Frobenius \(h_s\), \(s\ne0\). The inertia value
+is \(sX\) and the Frobenius cocycle value is \(D\), so
+\(d_v=sc\). The lift \((sX,0)\) has order two. Conjugation
+by a lift of Frobenius changes its central coordinate by
+\[
+           s(s^2)+sc=1+d_v .
+\]
+Here the first term comes from \(h_s\) and the second from
+the group commutator. This is the defect in the tame relation,
+since \(v\) is odd. At a degree-two place residual Frobenius
+is trivial and its cocycle value is conjugate to
+\(D_0+F_v\cdot D_0\) with \(D_0=Z(\sigma_v)\), by the cocycle
+rule for \(\sigma_v^2\). This commutes
+in the extension with a lift of \(N_v\), since the commutator
+is the matrix trace pairing and \(F_v\) fixes \(N_v\).
+The defect there is zero.
+
+To read these defects as local invariants, push out by any
+binary linear functional on \(k\), identifying \(\F_2\) with
+\(\mu_2\). The resulting local class vanishes exactly when
+the defect bit vanishes. Indeed wild inertia has odd order
+in every finite quotient and any lift here kills it. Changing
+either tame lift by a central element leaves the relation
+unchanged, and the tame presentation suffices for existence.
+Thus the local Brauer invariant is half the defect bit.
+Summing over \(E\) by \cite[VIII, Theorem 4.2]{MilneCFT}
+gives \(3(1+d_l)+3(1+d_q)=0\) in \(k\), since this holds
+after every binary functional. Hence \(d_q=d_l=0\).
+\end{proof}
+
+\begin{proof}[Proof of Theorem C]
+\emph{The first two primes.}
+Use Theorem~\ref{th:tworaise} at \(l=631\). Normalise a tangent
+with nonzero inertia to have \(\lambda_l=1\), and set its
+added mark to one. The proof works also at \(3319\).
+Here are the additional checks in \texttt{check\_a5\_transvection.py}.
+We have \((-p/3319)=-1\), the same splitting degrees, six
+principal moving primes and the same vanishing on the four
+old classes. With the ten test primes in the same order the
+successive counts are
+\[
+             1860,\ 669,\ 264,\ 120,\ 69,\ 27,\ 15,\ 15,\ 12,\ 12 .
+\]
+All twelve read zero at the three fixed places. Thus the
+argument excluding a missing ramified tangent applies unchanged.
+Moreover at \emph{either} prime the twelve candidates for
+the other prime all read zero at the three fixed places.
+The three-row trace test therefore gives zero for both cross
+derivatives. This last test is needed to keep both tangents
+at the joint level.
+
+\emph{Induction.}
+Maintain a basis of the base tangents with \(U_p=1\) and
+one cocycle \(Z_i\) per selected prime \(q_i\), with inertia
+coefficients \(\lambda_{q_j}(Z_i)=\delta_{ij}\), unramified
+outside \(2,p,q_i\). All derivatives at the selected primes
+vanish, including on the base tangents. Use the
+\hyperref[lem:icosapair]{two-prime lemma} with this list,
+\(l=631\) and \(S\) consisting of \(2,p,\infty\) and the other
+selected primes. The old derivatives still vanish at the new
+prime \(q\). Add the cocycle
+\[
+                         Z_q=Z+Z_l .
+\]
+Here \(Z_l\) denotes the normalised cocycle at \(631\).
+The two inertia values at \(l\) cancel, while the value at
+\(q\) is \(N_q\). All derivatives vanish by construction.
+At \(2,p\) this tangent is locally equivalent to the original
+\(Z_l\), so use its ordinary unit and original tame mark.
+In particular finite flatness is retained. The new class
+satisfies the local equations with all added marks one.
+Since each \(Z_i\) is unramified at every other added prime,
+the construction works on every finite subset, even after
+omitting \(l\).
+
+\emph{Counting and passing to Hecke algebras.}
+Theorem~\ref{th:transvection} applies successively by the
+base comparison of Corollary~\ref{cor:icosa}. Hence these are
+actual Hecke tangents. On the tangent space with \(U_p=1\)
+the map to \(k^Q\) given by inertia is onto. Its kernel is
+exactly the three base tangents together with the \(t\) pure
+added marks. Indeed vanishing inertia gives a base lift, and
+all base derivatives at the added primes vanish. The kernel
+modulo scalar twists and marks has dimension one. No scalar
+twist accounts for nonzero \(\lambda_q N_q\). This proves
+the formulas for \(B_Q\) and \(V_{\rm pr}(Q)\). Releasing
+\(U_p\) adds exactly one. The scalar tangent of \(-p\)
+is unramified at two, moves \(U_p\) by the local calculation
+of Theorem~\ref{th:icosa}, and has zero trace derivative
+at every transvection. Indeed a Frobenius at \(p\) trivial
+on \(\sqrt p\) acts nontrivially on \(\sqrt{-1}\). At two
+the twist is unramified and its binary module is finite
+\'etale. All the added marks can vary
+independently even with the representation fixed.
+
+Finally \hyperref[th:branches]{Theorem B} preserves full
+multiplicity two and cuts out the simultaneous new image
+by \(U_q^2-1\). Modulo two these equations are squares in
+the radical, so they remove no tangent. All forms are already
+new at \(p\) by residual ramification. Fixing the added marks
+in this special fibre is a further quotient. We make no
+identification of that quotient with reduction of an individual
+characteristic-zero sign space.
+\end{proof}
+
+For example, the full and new blocks at
+\(212651\cdot631\cdot3319\) both have embedding dimension eight.
+After fixing \(U_p\) and both added marks the dimension is five,
+of which three directions are nonscalar. Even good traces detect
+all three. More generally the \(t\) inertia classes are detected
+by the trace differences in Theorem~\ref{th:tworaise}, and the
+old nonscalar class by \(Y\). The image of the good trace
+algebra therefore has embedding dimension at least \(t+1\).
+Here the residual conductor stays prime but the Hecke level
+grows. The prime-level question of Kilford--Wiese
+\cite[Question 1.9]{KW} remains separate.
 
 \subsection{The least field for the whole product}\label{sec:whole}
 
@@ -16286,6 +16560,9 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \end{center}
 
 \paragraph{Reading the index.}
+For \(212651\) with added primes \(107,631,3319\) the field
+tests and both cross readings are in \texttt{a5\_transvection}.
+The infinite sequence uses no further numerical inputs.
 \texttt{raised\_depth} checks norms at \(17677,97079\).
 \texttt{raised\_reciprocity} checks the fields and readings
 at \(7327,97079,175547,17677\), with \texttt{raised\_symbols}

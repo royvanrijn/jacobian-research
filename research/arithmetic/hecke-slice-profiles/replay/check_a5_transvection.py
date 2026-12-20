@@ -1,4 +1,4 @@
-"""One transvection at a time above 212651. Run with sage -python.
+"""Transvections and the initial pair above 212651. Run with sage -python.
 
 The base comparison uses check_a5_integral.py --symbols separately.
 Here we bound binary lower-entry characters, without any raised symbols.
@@ -16,6 +16,7 @@ SPLIT = tests[P] + [2309, 2393, 2441, 4957, 5051]
 COUNTS = {
     107: [1524, 621, 234, 84, 42, 21, 15, 12, 12, 12],
     631: [1500, 561, 234, 114, 51, 39, 24, 21, 18, 12],
+    3319: [1860, 669, 264, 120, 69, 27, 15, 15, 12, 12],
 }
 
 
@@ -51,6 +52,9 @@ def main():
            if all(evaluate(v, r).bit_count() in (0, 8) for r in rows)]
     assert len(old) == 4 and all(v ^ w in old for v in old for w in old)
     assert P % 5 == 1
+    # A proposed additional prime with a different cycle type.
+    assert ZZ(3853).is_prime() and dec(B, 3853) == [(1, 3)] * 5
+    print("3853: order three, excluded")
     for q, expected in COUNTS.items():
         assert ZZ(q).is_prime() and kronecker(-P, q) == -1
         assert dec(B, q) == [(1, 1)] * 3 + [(1, 2)] * 6
@@ -77,6 +81,13 @@ def main():
         assert counts == expected
         terminal = {evaluate(v, end) for v in new}
         assert terminal == ({3, 5, 6} if q == 107 else {0})
+        if q in (631, 3319):
+            other = 3319 if q == 631 else 631
+            there = [t for t in B.idealprimedec(other) if t[3] == 1]
+            assert len(there) == 3
+            cross = residues(B, units + gens, there)
+            assert {evaluate(v, cross) for v in new} == {0}
+            print(q, "at", other, "all twelve readings zero")
         print(q, "old 4, terminal weight 0; new", counts,
               "terminal weights", sorted({w.bit_count() for w in terminal}))
 

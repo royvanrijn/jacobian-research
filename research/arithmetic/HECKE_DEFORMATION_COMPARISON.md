@@ -185,7 +185,7 @@ the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
 \(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
 of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
 \(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
-The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=167)
+The [proof in §8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=171)
 locates the length-one index on the larger sign and uses the resulting
 basis for both the differentials and the supported eigenlines.
 The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
@@ -1143,7 +1143,7 @@ distinct unions of supports at dyadic reciprocity of \(-1,2\).
 One may impose the vanishing orbit sum under the cubic group
 over the quintic before testing.
 
-[Theorem 7.24](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=160)
+[Theorem 7.24](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=163)
 uses Tate's projective lift with prescribed inertia as in Bhargava
 and Ghate, Theorem 3.1 and Proposition 3.3, and Khare and
 Wintenberger, Theorem 10.1(ii) and §10.2. The odd Artin
@@ -1169,7 +1169,7 @@ class number and unit-index argument of §7.12. Each support has
 size twelve, with intersection nine or twelve. The two double-root
 residues determine the ramified completion. The default field test
 is separate from the optional homology calculation at 169019.
-[Corollary 7.25](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=161)
+[Corollary 7.25](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=164)
 uses the seventeen specified inputs without an exhaustiveness claim.
 
 ## Testing more than one direction at prime level
@@ -1590,6 +1590,91 @@ No raised symbols enter. For review check the old lattice saturation
 and the passage from a missing tangent to the quadratic mark quotient.
 The remaining length at 631 is twice \(16+\dim_k B/(c)\) for
 \((U_q+1)^2=bc\). The dimension of this last quotient is open.
+
+## Unbounded cotangent dimension at fixed icosahedral image
+
+**Theorem (Cotangent growth with multiplicity two).**
+
+Fix either embedding of the \(A_5\) system at \(p=212651\) over
+\(k=\mathbb F_4\). There is an infinite sequence of distinct
+transvection primes starting with \(631,3319\). For any finite
+subset \(Q\), write \(t=|Q|\), let \(A_Q\) be the full special
+fibre at \(p\prod_{q\in Q}q\), and set \(B_Q=A_Q/(U_p-1)\).
+The [proof of Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=156)
+gives
+\[
+ e(A_Q)=4+2t,\qquad e(B_Q)=3+2t,\qquad
+ \dim_k V_{\rm pr}(Q)=1+t .
+\]
+Here \(e\) is the embedding dimension and \(V_{\rm pr}\) divides
+the tangent space of \(B_Q\) by the scalar twists with all
+admissible marks. The full refined integral comparison holds and
+the full residual multiplicity remains two. Each step after the
+initial pair admits a positive-density set of choices depending on
+the prefix. There is no density claim for the infinite sequence.
+
+The same three dimensions hold on the reduction of the integral
+new image. By [Theorem B](#simultaneous-level-raising-and-multiplicity)
+the new relations \(U_q^2-1\) are in the square of the radical
+modulo two. Setting the added marks equal to one in this special
+fibre then removes \(t\) pure directions. The good traces still
+detect all \(1+t\) nonscalar directions by the inertia differences
+and \(Y\) at the base. No fixed characteristic-zero sign quotient
+is identified by this argument. The levels are squarefree with
+fixed prime residual conductor. This leaves prime level open.
+
+**Lemma (Two prescribed inertia values).**
+
+Write \(\Omega\) for any splitting field of a surjection to
+\(\mathrm{SL}_2(k)\), and let \(E\) be fixed by its upper
+unipotent subgroup. Fix a transvection prime \(l\) and a finite
+set \(S\) away from \(l\) containing \(2,\infty\) and all residual
+ramification. There is a positive-density set of new primes \(q\)
+for which a trace-zero adjoint cocycle \(Z\) is locally a coboundary
+on \(S\), unramified elsewhere outside \(l,q\), and has inertia
+\(\bar F_v-I\) and trace derivative zero at both \(v=l,q\).
+One can simultaneously match the trace derivatives at \(l\)
+of any fixed finite list of such adjoint cocycles unramified
+outside \(S\cup\{l\}\) with inertia proportional to \(\bar F_l-I\).
+
+The [two-prime proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=157)
+uses a Frobenius lift at \(l\) in the compositum with a ray
+field of \(E\). Omit one degree-one prime \(L\) over \(l\) from
+the modulus. A matching degree-one prime \(P\) over \(q\)
+makes \(P/L\) ray principal. Corestrict its generator's quadratic
+character times the fixed nilpotent. This gives both inertia
+columns and derivative zero at \(l\). Over \(E\), lift the upper
+unipotent action to the central extension with factor
+\(aa'+bc'\) on trace-zero matrices with entries \(a,b,c\).
+At each fixed place the tame defect is \(1+d_v\), where \(d_v\)
+is the trace derivative. The moving places contribute zero.
+The three fixed places over each prime and global Brauer
+reciprocity give \(d_q=d_l\). The field inputs are
+[Milne, V.3.5–3.6 and VIII.4.2](sources/milne-cft403.pdf).
+Compare [Le Hung–Li, Lemmas 8.5–8.7 and Proposition 8.8](https://arxiv.org/abs/1501.01344)
+for their different Selmer conditions.
+
+At \(l=631\), adding the original normalised tangent cancels
+the inertia there. The result ramifies only at the new prime
+among the added primes. The earlier cocycles still obey the
+trace equations at \(q\). Thus every subset retains one inertia
+coordinate per prime. The kernel consists of the three base
+tangents with \(U_p=1\) and the pure added marks. Releasing
+\(U_p\) adds the scalar twist of \(-p\).
+
+### Initial pair and controls
+
+Run [the field checker](hecke-slice-profiles/replay/check_a5_transvection.py)
+as above. The additional counts at \(3319\) are
+\(1860,669,264,120,69,27,15,15,12,12\). All twelve candidates
+have zero fixed-place readings there. The twelve candidates for
+each of \(631,3319\) have zero readings at the other prime as well.
+These are necessary tests. Existence uses the missing-tangent
+argument at [one transvection](#adding-a-prime-with-transvection-frobenius).
+No upper modular symbols are used. At \(3853\) the degree-fifteen
+field has five residue degrees three, so this prime is excluded.
+The base replay uses the [integral checker](hecke-slice-profiles/replay/check_a5_integral.py)
+with §7.9's field and symbol inputs.
 
 ## Towers of marked Hecke products
 
@@ -2377,7 +2462,7 @@ nonzero linear combination of added shifts. With a product of
 \(s\) distinct shifts, the first change in the product is in
 degree \(s+2\), with the same least field.
 
-[Theorem 7.22](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=156)
+[Theorem 7.22](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=159)
 bounds the space \(W\) of linear transposition traces by the \(t\)
 inertia parameters. Lift the Kummer cocycles simultaneously over
 the polynomial ring in the \(c_i\) truncated after degree two.
@@ -2439,7 +2524,7 @@ over \(\Omega\), while
 \((U_{37}+1)(T_\ell-T_3)\) has exact radical order \(d\).
 The multiplier stays linear.
 
-[Corollary 7.23](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=159)
+[Corollary 7.23](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=163)
 uses the moving rows \(000,001,010\). They force the inertia
 parameter at 9421 into the radical square. In the old quotient
 assign it weight two using the new mark relation at 12653.

@@ -2638,6 +2638,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous old and new conditions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The entire base order on each sign | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The scalar boundary at 41 over 431 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Two prescribed inertia values | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Unbounded cotangent dimension at fixed icosahedral image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
