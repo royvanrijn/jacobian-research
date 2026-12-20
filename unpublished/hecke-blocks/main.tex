@@ -70,7 +70,9 @@ At prime level with trivial dyadic restriction, under local,
 sign and tangent hypotheses, failure of multiplicity one is
 equivalent to a refined integral \(R=\mathbb T\). We verify
 the comparison for an \(A_5\) system at \(212651\) and its
-simultaneous quadratic twists.
+simultaneous quadratic twists. Over \(\Q(\sqrt5)\) we prove a
+full refined integral comparison with special fibre of type
+five at a prime of norm \(40289\).
 \end{abstract}
 
 \section{One extension, two multiplication laws}\label{sec:intro}
@@ -354,6 +356,9 @@ the presentation for the integral comparison
 reduces the refined integral comparison to detecting one
 infinitesimal change of the ordinary unit. It applies at
 \(212651\). The patching and derived comparisons remain open.
+Section~\ref{sec:hilbertfull} gives a different lower bound
+over a real quadratic field. There a single Fricke sign has
+rank one on a six-dimensional block.
 
 \newpage
 \subsection{Five results and a guide to the proofs}\label{sec:chart}
@@ -429,6 +434,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:twists}{Changing level}{Four integral branches above \(67\)}
 \route{sec:raised431}{Varying a prime}{Densities for lengths and a quadratic product}
 \route{sec:icosa}{Beyond dihedral image}{Weight one and integral comparison at \(212651\)}
+\route{sec:hilbertfull}{Hilbert modular forms}{A square-zero radical over \(\Q(\sqrt5)\)}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -7041,8 +7047,10 @@ Reduction over \(B\) gives \(k[x_v]/(x_v^2:v\mid2)\) with
 monomials with coefficients in \(\soc(B)\), where the \(x_v\)
 kill exactly the common top monomial with those coefficients.
 Thus a field-valued packet alone gives type one. This calculation
-identifies a quotient on the forms side. It gives neither an
-upper bound on the full block nor an integral comparison.
+identifies a quotient on the forms side. To reach a full
+integral block we need different bounds. In
+Section~\ref{sec:hilbertfull} we obtain them over \(\Q(\sqrt5)\)
+from relative cubic units and definite quaternionic forms.
 
 \Needspace{19\baselineskip}
 \section{Changing local conditions}\label{sec:twists}
@@ -9448,6 +9456,376 @@ There are infinitely many eligible primes by disjointness
 from \(\Q(i)\). No calculation at an upper level is required.
 \end{proof}
 
+\subsection{An integral comparison over a real quadratic field}\label{sec:hilbertfull}
+
+Doubling a fixed field-valued weight-one system at the end of
+Section~\ref{sec:products} gives length two if there is just one
+dyadic place. We now compute a full Hilbert block of length six
+with five independent tangent directions. The second inertia
+generator at the inert dyadic place is decisive for the upper
+bound. For the lower bound we use definite quaternionic forms.
+In fact the level involution cannot act freely on this block.
+
+Write \(F=\Q(w)\), \(w^2=w+1\), with \(w>0\). The field has
+narrow class number one by Minkowski and the unit of norm \(-1\).
+Let \(v=(2)\) and put
+\[
+ \mathfrak p=(491w-830),\quad {\rm N}\mathfrak p=40289,\qquad
+ E:\ y^2+xy=x^3-(1+w)x^2+x+w-1 .
+\]
+Use \(\bar\rho=E[2]\) and parallel weight two, trivial character.
+Let \(\mathcal T\) be the full integral Hecke order on the ordinary
+cuspidal block of level \(\Gamma_0(\mathfrak p)\) with this residual
+system, including \(T_v\) and \(U_{\mathfrak p}\). We take the order
+generated on characteristic-zero forms and complete at the residual
+ideal. No lifting assertion about all mod 2 Hilbert forms is involved.
+
+Over Artinian local \(\Z_2\)-algebras with residue \(\F_2\)
+use strict lifts of \(\bar\rho\) with cyclotomic determinant,
+unramified at finite places outside \(v,\mathfrak p\), with
+inertia trace two at \(\mathfrak p\). At \(v\) require the
+underlying module to have a finite flat model over \(\cO_{F_v}\).
+Mark a variable unit \(\alpha\equiv1\), with unramified
+character \(\psi\) of arithmetic Frobenius value \(\alpha\).
+Require for all \(g,h\in G_{F_v}\), with \(\chi\) cyclotomic,
+\[
+ \begin{split}
+ \Tr\rho(g)&=\chi(g)\psi(g)^{-1}+\psi(g),\\
+ (\rho(g)-\chi(g)\psi(g)^{-1}I)(\rho(h)-\psi(h)I)&=0 .
+ \end{split}
+\]
+There are no additional conditions at infinity. Denote the
+representing ring by \(\mathcal R\).
+
+\Needspace{11\baselineskip}
+\begin{theorem}[A Hilbert block of type five]\label{th:hilbertfull}
+The natural map \(\mathcal R\longrightarrow\mathcal T\) is an
+isomorphism of finite free \(\Z_2\)-algebras of rank six. It
+takes \(\alpha\) to the unit root of \(X^2-T_vX+4\). Both
+special fibres are
+\[
+                 \F_2[X_1,\ldots,X_5]/(X_1,\ldots,X_5)^2 .
+\]
+The five generators can be taken to be the operators at
+\((2),(2+w),(3),(4-w),(7)\), each shifted by its residue.
+The Fricke shift \(1+W_{\mathfrak p}\) has rank one.
+\end{theorem}
+
+\begin{proof}
+\emph{The residual system.}
+The discriminant of the displayed equation is \(491w-830\).
+Its valuation one gives multiplicative reduction at \(\mathfrak p\),
+and the curve has good reduction elsewhere. The nonzero
+2-division points give a relative cubic field \(K\) by setting
+\(X=4x\), with polynomial
+\[
+          X^3-(3+4w)X^2+16X+64(w-1).
+\]
+Its discriminant is \(256(491w-830)\). Below we check that it
+is irreducible, with \(v\) split completely in \(K/F\).
+Hence the image is \(S_3={\rm GL}_2(\F_2)\), absolutely
+irreducible, with transvection inertia at \(\mathfrak p\)
+and trivial restriction at \(v\). In particular the conductor
+away from 2 is \(\mathfrak p\). The curve is ordinary at \(v\)
+with trace \(-1\).
+
+By Freitas, Le Hung and Siksek \cite[Theorem 1]{FLS5} the
+curve is modular. Its compatible system fixes the central
+character and level by the determinant and local compatibility
+away from the coefficient prime, varying the latter
+\cite[\S2.4.1]{Allen5}. This places the specified system in
+our space. Every characteristic-zero constituent in the block
+is new at \(\mathfrak p\) by residual ramification. The
+local factor is an unramified twist of Steinberg, since the
+conductor exponent is one and the central character is trivial.
+Thus the tame mark is the Frobenius value on inertia
+coinvariants and equals \(U_{\mathfrak p}=\pm1\).
+
+\emph{The map on integral rings.}
+The argument of Section~\ref{sec:deform} for representability
+applies over \(F\), using finiteness of the square classes
+unramified outside a finite set over the splitting field.
+The trace-pairing construction of Section~\ref{sec:orders}
+gives a representation over the order. Good traces determine
+all traces by Chebotarev and closedness. Absolute irreducibility
+allows the matrix units to be lifted from the residue field.
+The tame marking argument works with \(40289\) in the tame
+relation. It recovers \(U_{\mathfrak p}\) even over the order
+generated by operators away from \(\mathfrak p\). It remains to check the condition at \(v\).
+
+On each eigenline the ordinary stabilisation at \(v\) has
+unit eigenvalue \(\alpha\) as in the statement. In parallel
+weight two the ordinary quotient of the Galois representation
+is unramified with that Frobenius value
+\cite[\S2.4.1, arithmetic Frobenius convention]{Allen5}.
+The other character is \(\chi\psi^{-1}\). Hence both identities
+hold on the order by its integral embedding into the product of
+the rings of integers. Saito \cite[Theorems 0 and 1]{Saito}
+applies in even degree because \(\mathfrak p\) supplies a
+discrete-series place. At \(v\) the local factor is spherical,
+so the potentially semistable representation has trivial
+Weil--Deligne inertia and zero monodromy, hence is crystalline.
+We use the Tate-module normalisation. The characters give weights \(0,1\) at both embeddings in the
+convention of cyclotomic weight one.
+
+Now regard \(\mathcal T^2\) as a single \(\Z_2\)-lattice.
+Its rational representation at \(v\) is crystalline with
+these weights. The lattice theorem \cite[Theorem 2.2.1]{Liu5}
+realises this very lattice as the Tate module of a
+Barsotti--Tate group over \(\cO_{F_v}\). Finite quotients
+are subquotients of its finite flat torsion, so the flat
+condition holds on all Artinian reductions. This step controls
+the integral lattice across congruent eigenlines.
+We obtain a surjection \(\mathcal R\to\mathcal T\), since the
+image contains the tame operator, the good odd traces and
+\(T_v=\alpha+4/\alpha\).
+
+\emph{Four unit directions and one mark.}
+As in Section~\ref{sec:selmer}, write a first-order lift as
+\((1+eZ)\bar\rho\), \(e^2=0\). The three nonzero square-zero
+matrices form a permutation basis of the traceless matrices.
+Shapiro identifies the cohomology class with a square class
+of \(K\). Allowing all matrix coboundaries kills the class
+of \(491w-830\), the sign character on the stabiliser of a
+letter. Away from \(v,\mathfrak p\) all valuations are even.
+At the ramified prime above \(\mathfrak p\) the two exchanged
+coordinates sum to zero on tame inertia by the trace condition,
+giving even valuation there too. At \(v\) the order-four
+subquotient argument of Section~\ref{sec:rows} applies since
+\(F_v/\Q_2\) is unramified and the residual action is trivial.
+The one free valuation at the simple prime over \(\mathfrak p\)
+is removed by the sign class. As \(K\) has class number one,
+only units modulo squares remain. These have dimension four
+by signature \((2,2)\). With the mark this bounds the tangent
+dimension by five. We require no realisation assertion about
+these classes for the upper bound.
+
+Here are reproducible inputs for the local calculation.
+Take \(Y\) with minimal polynomial
+\(Y^6-Y^5-2Y^4-9Y^3-15Y^2-14Y-4\). In increasing order of
+powers of \(Y\) the coefficients of ten times \(w,a,b\) are
+\[
+  \begin{pmatrix}
+  28&39&28&4&7&-4\\
+  -26&-38&-31&-8&-4&3\\
+  2&16&27&6&-2&-1
+  \end{pmatrix}.
+\]
+The cubic root is \(Y^4-2Y^3-Y^2-6Y-4\). The checker verifies
+the equations, degree, signature and absolute discriminant
+\(125\cdot40289\), certifies class number one by PARI and
+checks the unit basis \((-1,w,a,b)\) modulo squares.
+At the three dyadic primes the residues modulo 8, written
+as pairs in \(1,w\), are
+\[
+ \begin{array}{c|ccc}
+ -1&(7,0)&(7,0)&(7,0)\\
+ w &(0,1)&(0,1)&(0,1)\\
+ a &(7,1)&(1,7)&(5,0)\\
+ b &(3,4)&(5,7)&(3,6)
+ \end{array}.
+\]
+For a local unit \(d\) read the two binary coordinates of
+\((d^3-1)/2\bmod2\). These are the evaluations on two fixed
+inertia elements. Indeed cubing removes the residue group,
+and these two additive coordinates on unit square classes
+have common kernel the unramified line. To see the kernel,
+units \(1+4c\) give the equation \(Z^2+Z=c\) on extracting
+a square root. They are square or unramified according to the
+residue trace of \(c\), by Hensel. Both coordinates are onto
+jointly by testing \(1+2c\). Local Kummer duality now gives
+the required inertia elements. For a Frobenius lift from
+reciprocity of 2 the bit is
+\(({\rm N}_{F_v/\Q_2}(d)^2-1)/8\bmod2\) by compatibility of
+Hilbert symbols with norm.
+
+Use cotangent coordinates \(d_1,\ldots,d_4\) dual to the
+listed units and set
+\(x=d_1+d_4,\ y=d_2+d_4,\ z=d_3,\ s=d_4,\ t=\alpha-1\).
+These denote images in the cotangent space, without presuming
+independence. Applying the matrix \(\mathsf M\) of
+Section~\ref{sec:selmer} to each triple gives the two inertia
+differences and the Frobenius difference from \(\alpha I\)
+to first order.
+\[
+ A=\begin{pmatrix}x&0\\z&x\end{pmatrix},\qquad
+ B=\begin{pmatrix}y&z+s\\z&y\end{pmatrix},\qquad
+ C=\begin{pmatrix}t&s\\s&t\end{pmatrix}.
+\]
+The nonsquare bits at the ramified prime are \(0,1,0,1\),
+so \(U_{\mathfrak p}-1\) has first part \(y\).
+Indeed a Frobenius lift with trivial residual action reads
+one exchanged coordinate on the deformed coinvariant line.
+
+In the associated graded of \(\mathcal R/2\) every ordered
+product of these matrices vanishes in degree two, since
+\(\alpha^{-1}=\alpha\) to first order. From \(AC\) we get
+\(xt=xs=zt=zs=0\). Then \(AB\) gives
+\(xy=xz=yz=z^2=0\), and \(BC\) gives
+\(yt=s^2=ys=st=0\). The squares give \(x^2=y^2=t^2=0\).
+Thus the radical has square zero by Nakayama, and length is
+at most six.
+
+\emph{The independent lower bound.}
+The prediction of this square-zero algebra was recorded
+\href{https://github.com/royvanrijn/jacobian-research/commit/93e20f4f648741f1ac8e495b6e7cb59aae855628}{before computing the Hecke action}.
+The two parts of \texttt{check\_hilbert\_40289.py} use separate
+inputs. The automorphic part uses the curve and level, with
+no unit or deformation data.
+
+Use the definite method of Demb\'el\'e and Voight
+\cite[Theorem 3.9, Examples 4.4 and 4.6]{DV5}. The Hamilton
+algebra over \(F\) ramifies precisely at the two real places.
+The maximal order with basis
+\[
+  1,\ i,\ k,\ ik,\qquad k=((1+w)+wi+j)/2,\qquad
+  i^2=j^2=-1,\quad ij=-ji
+\]
+has class number one. Its norm-one units modulo signs give
+\(\Gamma\) of order 60. Use the integral permutation module
+on \(\Gamma\backslash\mathbf P^1(\F_{40289})\).
+In characteristic zero the cuspidal part gives the entire
+Hilbert cusp space, since the finite discriminant is one.
+
+Reduce \(w\) to \(3448\), take \(i={\rm diag}(r,-r)\) with
+\(r^2=-1\), and \(j=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\).
+The 672 orbits index the columns. For a totally positive
+generator \(\pi\) of a good prime, send an orbit representative
+\(P\) to the sum of the orbits of \(\gamma P\) for the
+elements of norm \(\pi\) modulo left norm-one units.
+To enumerate, write \(2\gamma\) in Hamilton coordinates over
+\(\Z[w]\) and require the sum of their squares to equal
+\(4\pi\), checking membership in the order. The search is
+exhaustive since \(\Tr((m+nw)^2)=m^2+(m+n)^2+2n^2\).
+The checker verifies \(1+{\rm N}(\pi)\) cosets and also
+reproduces the five matrices of \cite[Example 4.4]{DV5}
+at norm 61 up to a common permutation.
+
+The following cuts take the generalised eigenspace at the
+curve trace modulo 2, in the order displayed. The final row
+counts independent shifts cumulatively on the last space.
+\[
+ \begin{array}{c|rrrrr}
+ \pi&2&2+w&3&4-w&7\\ \hline
+ a_\pi(E)&-1&2&-4&3&-5\\
+ \text{dimension after cut}&7&7&7&6&6\\
+ \text{rank of span}&1&2&3&4&5
+ \end{array}
+\]
+The cut at \(4-w\) excludes the constant system, since
+\(1+11\) is even and the curve trace is odd.
+
+The selected lattice has rank six by lifting the primary
+idempotents in the finite Hecke order. On this lattice first
+take just the order generated away from \(\mathfrak p\).
+The characteristic-zero Hecke isomorphism identifies the
+two generated orders, since a polynomial relation with integral
+coefficients can be tested after inverting 2. By simultaneous
+diagonalisation this order has rank at most six. Its reduction
+has image of dimension at least six, since the five shifts have
+pairwise zero products and are independent together with the
+identity. Thus the reduction acts faithfully and is local.
+The selection is a single residual system containing \(E\).
+Its tame operator is recovered integrally as above. No
+identification of the two lattices was required.
+We have equality in the upper bound. The kernel of the integral
+surjection lies in \(2\mathcal R\) and equals twice itself by
+torsion freeness of \(\mathcal T\), hence vanishes.
+
+Finally the tangent bound is attained, so \(y\ne0\).
+On the Steinberg new line \(W_{\mathfrak p}=-U_{\mathfrak p}\).
+Indeed in the model by functions on the local projective line
+modulo constants the Fricke matrix exchanges the two Iwahori
+orbits. The untwisted \(U\) acts by one, as seen by summing
+the translates of the characteristic function of the integers
+over the residue classes. The unramified twist multiplies both
+operators by its uniformiser value. Thus the shift generates
+a one-dimensional ideal. Freeness would require dimension three.
+\end{proof}
+
+\begin{corollary}[Changing Hilbert level]\label{cor:hilberttwists}
+Let \(Q\) be any finite set of primes \(\mathfrak q\nmid2\mathfrak p\)
+of \(F\) with \({\rm N}\mathfrak q\equiv3\bmod4\) and
+\(\Tr\bar\rho({\rm Frob}_{\mathfrak q})\ne0\).
+Allow arbitrary ramification at \(Q\) in the preceding problem.
+At level \(\mathfrak p\prod_Q\mathfrak q^2\) take the same residual
+system away from \(Q\), with residual \(U_{\mathfrak q}=0\).
+Then
+\[
+ \mathcal R_Q\simeq\mathcal T_Q\simeq
+ \mathcal T[v_{\mathfrak q}:\mathfrak q\in Q]/
+ (v_{\mathfrak q}^2+2v_{\mathfrak q}:\mathfrak q\in Q).
+\]
+The rank is \(6\cdot2^{|Q|}\) and the special fibre has type
+five. For instance \((4-w)\) gives rank twelve, while the
+conjugate prime over 11 has zero residual trace.
+\end{corollary}
+
+\begin{proof}
+A quadratic character ramified at just \(\mathfrak q\) among
+finite primes exists by taking the quadratic residue symbol
+of a totally positive generator of each ideal prime to
+\(\mathfrak q\). Such generators exist and differ by unit
+squares. The resulting narrow ray character has nontrivial
+inertia by approximation. At infinity a sign twist preserves
+parallel weight two and trivial central character.
+
+The tame argument of Theorem~\ref{th:transport} uses only the
+residue cardinality and nonzero residual trace. Untwisting the
+scalar inertia actions and transporting the ordinary mark
+therefore gives the asserted deformation ring, with flatness
+preserved by the same unramified descent. There are infinitely
+many eligible primes. The unique quadratic subfield of the splitting field
+ramifies at \(\mathfrak p\) and so differs from \(F(\sqrt{-1})\).
+Use a three-cycle and
+nontrivial action on \(\sqrt{-1}\) in Chebotarev.
+
+We detail the local Hecke assertion. Residual ramification at
+\(\mathfrak p\) still forces a discrete-series factor there.
+At each added prime, compatibility away from 2 and the scalar
+inertia calculation on finite reductions show that a constituent
+is spherical or its twist by the chosen quadratic character.
+Indeed untwisting gives trivial inertia and zero monodromy,
+and hence a spherical principal series. Untwisting globally
+therefore recovers a lower constituent. Conversely all subsets
+of twists occur by the following local computation.
+
+Write \(q={\rm N}\mathfrak q\) and let \(\varpi\) be a uniformiser.
+In the induced model for the spherical principal series the
+three double cosets for the upper Borel and \(K_0(\varpi^2)\)
+have representatives
+\[
+  1,\quad n=\begin{pmatrix}1&0\\\varpi&1\end{pmatrix},
+  \quad j=\begin{pmatrix}0&-1\\1&0\end{pmatrix},
+\]
+according to the bottom row modulo \(\varpi^2\), up to a unit.
+For inducing characters \(\mu,\nu\) in normalised induction,
+sum right translations by
+\(\left(\begin{smallmatrix}\varpi&b\\0&1\end{smallmatrix}\right)\)
+over residue representatives \(b\). At \(1,n\) all terms reduce
+to the first coset since \(1+\varpi b\) is a unit. At \(j\)
+only \(b=0\) returns to its coset and all other terms reduce to
+the middle one. The triangular action thus has eigenvalues
+\(\sqrt q\,\mu(\varpi),0,\sqrt q\,\nu(\varpi)\), up to a
+common normalising power of \(q\). The nonzero roots are
+2-adic units by the good Hecke polynomial, so only the simple
+zero survives. In the ramified twist the first and last cosets
+have stabilisers with arbitrary unit determinant. On the middle
+one the two diagonal residues of a stabilising triangular
+matrix agree, so its determinant is a square modulo \(\varpi\).
+This gives exactly one invariant line, supported on the middle
+coset, with \(U_{\mathfrak q}=0\) by evaluation at \(n\).
+
+The trace ratio of Theorem~\ref{th:transport} now recovers
+each scalar \(1+v_{\mathfrak q}\) inside the upper order by
+Chebotarev over \(F\). Removing these scalars from the operators
+and the Frobenius traces at the omitted primes recovers the
+diagonal lower order. This proves the integral assertion by
+Theorem~\ref{th:hilbertfull}. After reduction each added variable
+squares to zero, so the socle is the old socle times the
+product of all the added variables.
+\end{proof}
+
 \appendix
 
 \clearpage
@@ -10985,6 +11363,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 36191 & \(x^3+41x-106\) & class characters & \texttt{prime\_directions} & S\\
 37087 & \(x^3-x^2+28x+128\) & auxiliary primes & \texttt{separate\_primes} & S\\
 38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
+40289 & norm over \(\Q(\sqrt5)\) & units, full order & \texttt{hilbert\_40289} & S\\
 59471 & \(x^3-x^2+26x-88\) & norm, depth & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
@@ -11031,6 +11410,10 @@ The author also used Claude (Anthropic) through Claude Code.
 \begin{thebibliography}{99}
 \setlength{\itemsep}{1.1pt}\setlength{\parsep}{0pt}
 \raggedright
+\bibitem{Allen5}
+P. B. Allen, \emph{Modularity of nearly ordinary 2-adic residually
+dihedral Galois representations},
+\href{https://arxiv.org/abs/1301.1113v2}{arXiv:1301.1113v2}.
 \bibitem{Delfs}
 C. Delfs,
 \href{https://d-nb.info/1093683937/34}{\emph{Isogenies and Endomorphism Rings of
@@ -11071,6 +11454,9 @@ equations (15)--(19).
 H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
 in Elliptic Curves, Modular Forms and Fermat's Last Theorem,
 International Press, 1997, 2--140.
+\bibitem{DV5}
+L. Demb\'el\'e and J. Voight, \emph{Explicit methods for Hilbert
+modular forms}, \href{https://arxiv.org/abs/1010.5727v2}{arXiv:1010.5727v2}.
 \bibitem{DW}
 S. V. Deo and G. Wiese, \emph{Dihedral universal deformations},
 \href{https://arxiv.org/pdf/1805.05438}{arXiv:1805.05438}.
@@ -11091,6 +11477,10 @@ D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks
 of units}, appendix with R. Foote,
 \href{https://arxiv.org/pdf/1702.00092}{arXiv:1702.00092}.
+\bibitem{FLS5}
+N. Freitas, B. V. Le Hung and S. Siksek,
+\emph{Elliptic curves over real quadratic fields are modular},
+\href{https://arxiv.org/abs/1310.7088v4}{arXiv:1310.7088v4}.
 \bibitem{Ghitza}
 A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
 modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
@@ -11122,6 +11512,10 @@ obstructions}, \href{https://arxiv.org/abs/2612.04287v1}{arXiv:2612.04287v1}.
 \bibitem{LHL}
 B. V. Le Hung and C. Li, \emph{Level raising mod 2 and arbitrary
 2-Selmer ranks}, \href{https://arxiv.org/abs/1501.01344}{arXiv:1501.01344}.
+\bibitem{Liu5}
+T. Liu, \href{https://www.math.purdue.edu/~tongliu/pub/2BT.pdf}{\emph{The
+correspondence between Barsotti--Tate groups and Kisin modules when
+\(p=2\)}}, Theorem 2.2.1.
 \bibitem{Martin}
 K. Martin, \emph{Refined dimensions of cusp forms, and equidistribution
 and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.

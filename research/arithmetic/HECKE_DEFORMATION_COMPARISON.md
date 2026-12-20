@@ -454,37 +454,56 @@ The proof at the [end of §6.7](../../unpublished/hecke-blocks/main.tex)
 uses Cayley–Hamilton and the partial Frobenius formulas of
 Dimitrov–Wiese, Proposition 3.6 and Lemma 3.7. For \(s\) dyadic
 places the quotient multiplies length by \(2^s\) and preserves
-socle dimension. Finding an actual non-Gorenstein full block and
-proving an integral comparison require more input.
+socle dimension. The next result supplies separate upper and lower bounds for a
+full block over a real quadratic field.
 
-## Prediction at norm 40289
+## Integral Hilbert comparison at norm 40289
 
-Put \(F=\mathbb Q(w)\), \(w^2=w+1\), and take the prime
-\(\mathfrak p=(-830+491w)\) of norm \(40289\). Use the system on
-\(E[2]\) for
-\[
-  E:\ y^2+xy=x^3-(1+w)x^2+x+(w-1).
-\]
-Take parallel weight two, trivial character, full ordinary level
-\(\Gamma_0(\mathfrak p)\), with the dyadic operator included.
-The prediction before the quaternion calculation is
-\(\mathbb F_2[X_1,\ldots,X_5]/(X_1,\ldots,X_5)^2\),
-length six and type five. This is a prediction of attainment.
+**Theorem (Hilbert comparison at norm 40289 and quadratic twists).**
 
-The field calculation uses the relative cubic of the 2-division
-points. Its absolute discriminant is \(125\cdot40289\), its class
-number is one and 2 splits into three places over the inert dyadic
-place of \(F\). In unit coordinates the two inertia differences,
-the marked Frobenius difference and the tame shift have first parts
-\[
- \begin{pmatrix}x&0\\z&x\end{pmatrix},\qquad
- \begin{pmatrix}y&z+s\\z&y\end{pmatrix},\qquad
- \begin{pmatrix}t&s\\s&t\end{pmatrix},\qquad y.
-\]
-The entries of pairwise products span all fifteen quadratics. This
-suggests using the ordered ordinary problem with the finite flat
-condition, fixed cyclotomic determinant and tame trace two. The
-calculation alone gives no automorphic lower bound.
+Put \(F=\mathbb Q(w)\), \(w^2=w+1\), \(\mathfrak p=(491w-830)\).
+Use the action on the 2-torsion of
+\(y^2+xy=x^3-(1+w)x^2+x+w-1\).
+Over local Artinian \(\mathbb Z_2\)-algebras with residue \(\mathbb F_2\)
+require strict lifts, cyclotomic determinant, inertia trace two at
+\(\mathfrak p\), a finite flat underlying module at the inert dyadic
+place, and the variable ordinary unit with both identities of §7.10.
+Allow no other finite ramification. The universal ring maps
+isomorphically to the full integral parallel weight-two ordinary
+Hecke order of trivial character and level \(\Gamma_0(\mathfrak p)\).
+Its rank is six, its special fibre has a five-dimensional square-zero
+radical, and its Fricke shift has rank one. There is no free Fricke
+action on this block.
+
+One may allow ramification at any finite set of further primes with
+norm 3 modulo 4 and nonzero residual Frobenius trace. Take level
+exponent two and residual U zero at these primes. The comparison
+persists, with one variable satisfying \(v^2+2v=0\) per prime.
+For example \(4-w\) gives rank twelve.
+
+The proof is [Theorem 7.12 and Corollary 7.13](../../unpublished/hecke-blocks/main.tex).
+The [prediction](../../unpublished/hecke-blocks/README.md#revision-note)
+was recorded in this note at commit `93e20f4f648741f1ac8e495b6e7cb59aae855628`
+before computing the Hecke action. The field was selected because its
+local matrices kill every quadratic. The field test alone does not
+prove the lower bound. On the automorphic side the definite quaternion
+calculation uses characteristic-zero Jacquet–Langlands and proves
+faithfulness after reduction by the rank bound on the generated order.
+
+Run the two parts of [the checker](hecke-slice-profiles/replay/check_hilbert_40289.py)
+from the repository root with SageMath 10.9 and PARI/GP 2.15.4 on PATH.
+
+```sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py --field
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py --hecke
+```
+
+The field calculation certifies class number one and a rank-15 space
+of quadrics. The second reproduces the norm-61 Brandt matrices in
+Dembélé–Voight, Example 4.4. At norm 40289 it starts with 672 orbits
+and cuts to 7,7,7,6,6 dimensions, with five independent shifts and
+zero pair products. These are separate internal computations.
+No doubled-space lifting or Goren–Oort lower bound is assumed.
 
 ## Changing ramification at several primes
 
