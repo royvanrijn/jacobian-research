@@ -347,7 +347,7 @@ quadratic coefficient, then the degree-five reciprocity equations
 are inconsistent. At 175547 the third and fourth lower entries
 vanish. Including the first-order conjugation constraint at the
 ramified dyadic places forces the fifth to be one. The field-only
-solver and proof will specify the local rows.
+solver and proof below specify the local rows.
 
 ## Prediction at 97079
 
@@ -424,10 +424,8 @@ The [fourth coefficient](hecke-slice-profiles/replay/check_raised_depth.py)
 uses a norm of one conjugate of the generator from the square
 root of another over the normal closure. The corrected unit
 parts are 7 at 17677 and 3 at 97079. Thus the explicit field
-bound at 17677 improves retrospectively to 32. The vanishing
-fifth and nonzero sixth lower coefficients there are inferred
-from symbols. Short norm certificates for these two bits remain
-open. At 97079 the fourth coefficient is one. The
+bound at 17677 improves retrospectively to 32. The degree-24 test below now determines both
+remaining coefficients. At 97079 the fourth coefficient is one. The
 [prediction](#prediction-at-97079) at 809c50f47 preceded
 any symbol computation there.
 
@@ -438,6 +436,53 @@ unit correction at 1607 and the nonprincipal prime at 1999. Its
 finite ray count checks the combinatorics. Equidistribution uses
 Chebotarev and ray class theory in the proof.
 
+### A reciprocity test through degree six
+
+**Proposition (Higher readings at a repeated root).**
+For the four eligible inputs of §7.8, the first nonzero lower
+coefficient in the normalised parameter occurs as follows.
+
+| \(p,q\) | \(l_3\) | \(l_4\) | \(l_5\) | \(l_6\) | Length | Status of the field calculation |
+|---|---|---|---|---|---|---|
+| 431, 17 | 0 | 1 | — | — | 28 | predicted |
+| 503, 193 | 0 | 1 | — | — | 28 | control for the norm calculation |
+| 503, 349 | 0 | 0 | 1 | — | 32 | predicted |
+| 1607, 11 | 0 | 0 | 0 | 1 | 36 | retrospective |
+
+[The proof in §7.8](../../unpublished/hecke-blocks/main.tex) uses
+only the pure lift guaranteed by Theorem 7.9 up to the first
+nonzero reading. It never uses the observed size of a symbol space.
+In \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\) the slope starts in
+degree three and its composition law is additive through degree six.
+Global reciprocity therefore gives necessary linear equations
+at each of these orders. The inertia rows are translates on
+three four-point fibres. Use the same translation at every order.
+
+The key extra equation at degree five is
+\(r_{2,1}+r_{3,0}=l_5+b_3 h\) in the notation of the proof.
+It compares the first-order changes of frame at two ramified dyadic
+places with one split inertia reading. At both 175547 and 17677 the
+other constraints used here permit both fifth bits. With the equation,
+one field stops in degree five and the other reaches degree six.
+At 7327 and 97079 assuming a zero fourth bit already makes the
+fifth-degree equations inconsistent. The resulting length in each
+row is four times the stopping degree plus twelve.
+
+The [field checker](hecke-slice-profiles/replay/check_raised_reciprocity.py)
+runs with Python 3 and PARI/GP. It checks the cubic field, unit,
+normalised generator, degree-24 embeddings and supporting ideals.
+Every proposed square class is checked for even valuations off
+the primes above \(2q\). The proof needs neither a full Selmer
+basis nor a class-number computation in degree 24. It does use
+a certified class number in degree three. Existence of an actual
+lift is essential when excluding an earlier stop by contradiction.
+The degree-seven slope law has extra terms, so the small field
+does not replace the full finite search at arbitrary depth.
+
+The [two new predictions](#predictions-at-7327-and-175547)
+were recorded in 6b1ccca8a before the symbol runs. The test at
+17677 is an arithmetic explanation of a known answer.
+
 ### Separate symbol checks
 
 The [two predictions over 431](#predictions-from-the-simple-prime-above-q)
@@ -447,10 +492,11 @@ and the [nonprincipal case](#prediction-with-a-nonprincipal-prime)
 in 923ebba58. Each revision preceded its corresponding upper symbol
 calculation. The cases 13 and 37 over 431 were known controls.
 The [431 replay](hecke-slice-profiles/replay/check_431_raises_symbols.py)
-and [four further replays](hecke-slice-profiles/replay/check_raised_symbols.py)
+and [six further replays](hecke-slice-profiles/replay/check_raised_symbols.py)
 use Sage 10.9, relative Manin symbols, primary cuts and saturation
 at half the selected homology dimension. Here \(a=3\) except at
-33983 where \(a=59\). Repeated dimensions are suppressed.
+33983 where \(a=59\) and 7327 where \(a=19\).
+Repeated dimensions are suppressed.
 
 | Level | Dimensions | Hilbert function | \(Z^2\) |
 | --- | --- | --- | --- |
@@ -461,14 +507,18 @@ at half the selected homology dimension. Here \(a=3\) except at
 | 17677 | 3217, 76, 72 | 1, 4, 6, 6, 5, 4, 4, 4, 2 | outside the cube |
 | 33983 | 6001, 32 | 1, 4, 4, 3, 3, 1 | zero |
 | 97079 | 16297, 112, 96, 56 | 1, 4, 6, 6, 5, 4, 2 | outside the cube |
+| 7327 | 1297, 88, 56 | 1, 4, 6, 6, 5, 4, 2 | outside the cube |
+| 175547 | 29401, 80, 64 | 1, 4, 6, 6, 5, 4, 4, 2 | outside the cube |
 
 The [two deep symbol calculations](hecke-slice-profiles/replay/check_deep_symbols.py)
 also impose \(U_p=U_q=1\). The quotient dimensions and first
 vanishing exponents of \(T_3+1\) are \((8,7)\) and \((6,5)\)
-at 17677 and 97079 respectively. All seven tests agree with the
+at 17677 and 97079 respectively. All nine tests agree with the
 predictions, including the original lower bound at 17677. These are
 internal calculations by a second method. The Hilbert functions
-and the exact length 36 at 17677 are measured values.
+are measured. At 7327, \(3\) fails the symbol condition and the
+nonzero square of \(T_3+1\) belongs to the radical cube. The square
+of \(T_{19}+1\) survives modulo that cube as predicted.
 
 ## Fixed dyadic refinements over a totally real field
 

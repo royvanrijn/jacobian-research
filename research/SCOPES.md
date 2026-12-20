@@ -98545,9 +98545,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-431-RAISES-SYMBOLS
 
-[Six predicted products on relative symbols](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+[Relative symbols at nine predicted levels](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 
-**Exact scope:** At 78011, 160763, 18611, 57683, 17677, 33983 saturated relative-symbol algebras have lengths 16, 20, 16, 20, 36, 16. The square of the shift at 3 (at 59 for 33983) is zero at length 16 and outside the radical cube in the other three tests. At 97079 the length is 28 and the square survives modulo the radical cube. The pure quotient exponents at 17677 and 97079 are 7 and 5.
+**Exact scope:** At 78011, 160763, 18611, 57683, 17677, 33983 saturated relative-symbol algebras have lengths 16, 20, 16, 20, 36, 16. The square of the shift at 3 (at 59 for 33983) is zero at length 16 and outside the radical cube in the other three tests. At 97079 the length is 28 and the square survives modulo the radical cube. The pure quotient exponents at 17677 and 97079 are 7 and 5. At 7327 and 175547 the lengths are 28 and 32. The respective squares at 19 and 3 survive modulo the radical cube. The square at 3 for 7327 is nonzero inside the cube.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -98555,7 +98555,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Sage 10.9 primary-space calculation and exact ranks after recording the predictions at c3e819e7f, 2189e808b and 923ebba58. Only a lower bound was predicted at 17677. Internal computation without external review. Prediction 809c50f47 at 97079 preceded the new primary-space calculation.
+**Verification limits:** Sage 10.9 primary-space calculation and exact ranks after recording the predictions at c3e819e7f, 2189e808b and 923ebba58. Only a lower bound was predicted at 17677. Internal computation without external review. Prediction 809c50f47 at 97079 preceded the new primary-space calculation. Prediction 6b1ccca8a at 7327 and 175547 preceded both symbol tests. Hilbert functions are measured.
 
 ### ARITH-HECKE-431-RAISES
 
@@ -98569,7 +98569,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Explicit fourth norm-cochain readings force 28 at 97079 and at least 32 at 17677. Only symbols here give 36. No general density within the last quarter or implementation of the full tower search.
+**Verification limits:** Internal written proof. Explicit fourth norm-cochain readings force 28 at 97079 and at least 32 at 17677. The separate degree-24 test supplies the last two coefficients at 17677. No general density within the last quarter or implementation of the full tower search.
 
 ### ARITH-HECKE-HILBERT-MARKS
 
@@ -98752,6 +98752,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Uses the equal-pair single-raise calculation, reciprocity, the old translate presentation and independent inertia commutators. The finite computation checks only field inputs for the prefix, not any simultaneous level or the infinitude assertion.
+
+### ARITH-HECKE-RAISED-RECIPROCITY
+
+[Higher readings at a repeated root by reciprocity in degree 24](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** For the four eligible inputs 7327, 97079, 175547, 17677 the first nonzero lower coefficients have degrees 4, 4, 5, 6, giving lengths 28, 28, 32, 36. The proof uses the first-order conjugation constraint on the ramified dyadic pairs. No assertion that these tests suffice in every field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact field calculation. The prediction at 7327 and 175547 preceded the separate symbol test. The derivation at 17677 uses a known example without its symbol table as input. No comparison beyond the sixth degree by this small field.
 
 ### Supporting statements and targets
 

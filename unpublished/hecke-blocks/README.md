@@ -83,8 +83,12 @@ constructing its full tower can be costly. The
 [prediction at 97079](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prediction-at-97079)
 was committed at 809c50f47 before computing the block.
 Two norms predicted length 28. Symbols give 28 with pure
-depth five. At 17677 the last two readings are inferred from
-symbols. The prime-level examples 10567 and 10799 reach depths
+depth five. The [degree-24 reciprocity calculation](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#a-reciprocity-test-through-degree-six)
+now gives length 36 at 17677 retrospectively. It also predicted
+lengths 28 at 7327 and 32 at 175547 in 6b1ccca8a. Separate
+relative-symbol runs recovered both lengths. For review check
+the conjugation relation at the two ramified dyadic places.
+The prime-level examples 10567 and 10799 reach depths
 six and seven with zero correction.
 
 For review, check the lift uniqueness and shear in §7.8, the
@@ -139,6 +143,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 5.2 | [The fourth reading and the correction](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
 | 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
+| 7.8 | [Degree-24 test](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py) | Four fields through degree six, including two new predictions |
 | 7.8 | [Four further fields](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_primes.py) | [Upper symbols and the radical cube](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_symbols.py) |
 | 7.9 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 7.10 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
@@ -179,6 +184,7 @@ python3 replay/check_cubic_marks.py
 python3 replay/check_cubic_marks.py --symbols
 python3 replay/check_independent_flips.py
 python3 replay/check_raised_depth.py
+python3 replay/check_raised_reciprocity.py
 sage -python replay/check_deep_symbols.py
 sage -python replay/check_354871_symbols.py
 python3 replay/check_squarefree_431.py

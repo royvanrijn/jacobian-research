@@ -347,8 +347,9 @@ primes \(q\) inert in \(\Q(\sqrt{-431})\) with the same nonzero
 old trace and \((3/q)=1\). On half of these raises
 \((T_3+1)^2=0\). On the other half it survives modulo the
 radical cube. Theorem~\ref{th:raised431} gives the densities
-and an exact stopping test. At \(97079\) two norms predict
-length \(28\) before the symbol calculation.
+and an exact stopping test. Reciprocity in degree \(24\)
+predicts lengths \(28,32\) at \(7327,175547\) before the
+symbol calculations and explains length \(36\) at \(17677\).
 
 At \(7223\) modular symbols give \(J^3\ne0\) and the
 presentation used for the integral comparison
@@ -9126,10 +9127,243 @@ The shear affects the lower entry only from degree five,
 and reparametrisation preserves the first nonzero coefficient.
 
 Thus the \href{https://github.com/royvanrijn/jacobian-research/blob/809c50f47cb69a69e506c1e30f07add096d2f5c3/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#prediction-at-97079}{prediction at \(97079\)}
-is exactly \(28\). At \(17677\) this calculation gives at
-least \(32\). There the separate symbol computation gives
-\(36\), so the fifth lower coefficient vanishes and the sixth
-is one. Finding short field certificates for these last two
+is exactly \(28\). At \(17677\) these two norms give at
+least \(32\). We next determine where the growth stops.
+
+\paragraph{A reciprocity test through degree six.}\label{sec:depthsix}
+The two norms leave a real ambiguity. At \(17677\) and
+\(175547\) the first four lower coefficients vanish. We will
+separate these cases by a single relation between two ramified
+dyadic places. Restriction to a field of degree \(24\)
+turns the slope calculation through order six into a test of
+quadratic characters.
+
+\emph{Claim.} For the four inputs below the first nonzero lower
+coefficient and hence the length are as follows. The field
+calculation uses no modular forms.
+\[
+\begin{array}{r|r|l|c|c}
+ p&q&x&\operatorname{ord}_c\ell&\dim A\\ \hline
+ 431&17 &19y^2-y-87&4&28\\
+ 503&193&5y^2-11y-43&4&28\\
+ 503&349&-y^2-y+21&5&32\\
+ 1607&11&71y^2+403y+607&6&36
+\end{array}
+\]
+For \(431\) take \(y^3-y-8=0,\ \eta=6y-13\). For \(503\)
+use the field and unit above, and for \(1607\) take
+\(y^3+y^2-18y-40=0,\ \eta=363y^2-611y-5083\).
+
+\emph{Restriction makes the readings linear.}
+Here is the test for the pair of ones, with exceptional
+residue \(e=3\) or \(7\). Order the conjugates locally so
+\((\eta_1,\eta_2,\eta_3)\equiv(1,3,5)\bmod8\) and
+\(x_1\) is exceptional, as in these examples. Use axes with
+matrices \(e_{12},e_{21},J\) in this order, now denoted by
+\(N_1,N_2,N_3\). Put
+\[
+ L=\Omega(\sqrt{x_2},\sqrt{x_3}),\qquad \nu=[e=3].
+\]
+The two radicals are independent by their valuations at \(q\).
+To test degree \(n\), assume the lower coefficients below it
+vanish. The stopping theorem gives the pure lift through
+degree \(n\). Use \(Z_2=d\) and take slopes \emph{before}
+the dyadic shear. On \(G_L\) both \(C,d\) vanish, so
+\(Z=R_{21}/R_{11}=O(c^3)\) and \(R_{11}=1+O(c^2)\).
+For \(g,h\in G_L\) we have
+\[
+ Z(gh)-Z(g)=
+ \frac{R_{11}(g)^{-2}Z(h)}
+      {1+(R_{12}/R_{11})(g) Z(h)}
+ \equiv Z(h)\pmod {c^7},
+\]
+truncated at the available precision. Thus \(Z_3,\ldots,Z_6\)
+as far as defined are characters. The first possible error
+has order seven.
+
+\emph{Local rows.}
+In the sheared frame write the inertia difference at \(\tau\)
+as \(w e_{12}\). Indeed \(w\kappa=0\) in \(D_0\) and
+\(vc^j\ne0\) there, so \(\kappa=0\bmod c^j\).
+Write the adjusted Frobenius as
+\[
+ M=(1+a c^2)\mathbf1+O(c^3),\qquad
+ b_i=[c^i]M_{12},\quad l_i=[c^i]M_{21}.
+\]
+Its trace starts with \(a c^4\) and has no quintic term by
+the determinant. We use degrees five and six only if \(a=0\).
+Thus through each test degree \(n\) the lower entry and trace
+have order at least \(n\).
+
+At \(2\) each inertia difference is additive and has zero
+products with \(w e_{12}\) on both sides. Hence up to degree
+\(n-1\) it is strictly upper triangular. Conjugation by \(M\)
+fixes it through degree \(n\), since the trace and lower entry
+multiply terms of positive order. Each binary inertia entry
+therefore extends to a local character by choosing its value
+on Frobenius. It has unit square class by the unit test of
+Theorem~\ref{th:raised431}, since valuation parity persists
+under unramified extension. Unit characters restrict to a
+one-dimensional space on inertia, detected by \(\tau\).
+In particular all these entries vanish on the inertia of
+\(\Q_2(\sqrt e)\), and \(\sigma_*=\sigma\tau^\nu\) fixes
+\(\sqrt e\) by the dyadic Hilbert formula.
+
+There are two split fibres at \(2\), with \(x_1\) exceptional,
+and one at \(q\), where \(x_1\) has odd valuation. Each consists
+of four places of \(L\) over one place of \(\Omega\).
+Use coordinates \((b,d)\) for changes of sign of the two radicals.
+On each fibre the origin is unknown. Use one translation per
+fibre for \emph{all} degrees. Write \(C=b+d,\ R_*=bd\).
+The readings on the inertia generator in these coordinates are
+\[
+\begin{array}{c|cccc}
+ n&3&4&5&6\\ \hline
+ Z_n & C &0&R_*+tC&C(d+u')
+\end{array}
+\]
+with two free bits \(t,u'\) per fibre. Neither bit is
+required to agree across different fibres.
+
+To verify the table write the local inertia difference in
+global coordinates as
+\[
+ w\begin{pmatrix}AB&A^2\\B^2&AB\end{pmatrix},
+\]
+where \((A,B)^t\) is the first column of a determinant-one
+frame reducing to first column \((1,0)^t\). At \(q\) use the
+primitive square-zero matrix \(F_q+1\), absorbing the parameter
+change into \(w\). In each case \(w=c+O(c^3)\), since the
+quadratic upper entry vanishes by the formula for \(R_2\)
+above. A translation changes \(B_1=[c]B\) by \(C\).
+Among translations with \(C=0\), it changes \(B_2=[c^2]B\)
+by \(d\), by \(Z_2=d\). Choose the origin with \(B_1=B_2=0\)
+and rescale the column to give \(A_1=0\), changing \(w\)
+by a square unit. At the translated place
+\[
+ A_1=d,\qquad B_1=C,\qquad B_2=d(1+C)=R_* .
+\]
+Expand \(wB^2/(1+wAB)\), using \(CR_*=0\). This gives
+\(t=1+[c^3]w,\ u'=[c^4]w\).
+
+For Frobenius write the bottom row of the local frame as
+\((B,D')\). The lower entry after conjugation is
+\[
+             B^2 M_{12}+(D')^2 M_{21}+BD'\Tr M.
+\]
+At a split dyadic place the readings of \(\sigma_*\) in
+degrees \(3,4\) are \(l_n\), and in degrees \(5,6\) they are
+\(l_n+C b_{n-2}\). In these last degrees the denominator
+of the slope is \(1+O(c^3)\) and the numerator starts in
+degree five. Changing the first column by a unit and keeping
+determinant one leaves \(b_3,b_4\) unchanged.
+
+At the remaining dyadic places let \(i=2,3\) index the
+exceptional conjugate and \(j'=[\eta_1\equiv3\bmod8]\).
+For each pair there are two places. Label them by \(s=1\)
+if the nonexceptional radical among the two is \(1\bmod4\)
+and \(s=0\) otherwise. Now \(B_0=1,\ D'_0=1+j'\), since the
+residual frame permutes the three nonzero vectors. The
+readings of \(\sigma_*\) are
+\[
+ \begin{cases}
+ b_n+(1+j')(l_n+[n=4]a), & n=3,4,\\
+ r_{i,j'}+s b_{n-2},&n=5,6 .
+ \end{cases}
+\]
+Indeed the change of \(s\) adds one to \(B_1\), by applying
+the other transvection \(N_k\), \(k\in\{2,3\}\setminus\{i\}\),
+to the residual first column. At degree six division by the
+upper left entry can contribute a product of two cubic
+coefficients. Both depend only on the residual permutation,
+so this contribution is constant within the pair. Allow new
+constants \(r_{i,j'}\) in each degree.
+
+\emph{One relation between places.}
+At degree five the four constants cannot vary freely. Let \(h\)
+be the cubic inertia reading on the first split dyadic fibre
+(\(\eta_2\equiv3\bmod8\)) at the place with both radicals
+\(-1\bmod4\). Then
+\[
+                      r_{2,1}+r_{3,0}=l_5+b_3 h .
+\]
+To see this choose the radical signs at that reference place.
+For a global element with residual permutation \(\pi\), write
+\(\xi_i\) for the sign on the radical sent to index \(i\),
+including the third radical \(\sqrt{x_1}\). The tangent
+cocycle equals
+\[
+             \sum_i\xi_i N_i + K_0+\pi K_0\pi^{-1}
+\]
+for a fixed binary matrix \(K_0\). Indeed the signed
+permutation cocycle has the required restriction to \(G_\Omega\).
+The difference factors through \(S_3\) and
+\(H^1(S_3,M_2(\F_2))=0\) for conjugation. Average over the
+subgroup of order three. Its centraliser has basis the two
+order-three matrices, interchanged by a reflection, so the
+remaining module is regular for the quotient of order two.
+
+Write \(v\) for the first-order column at the reference place
+plus \(K_0 e_1\), with \(e_1\) the first basis vector.
+At a translated place with \(s=0\) the lower coordinate of the
+first-order column equals that of \(\pi v+K_0\pi e_1\). The only possible sign contributions
+are from index one and the exceptional index. The former has
+zero lower row and the latter kills \(\pi e_1\), so neither
+contributes to the coordinate in question. At the reference
+place \(h=v_2+(K_0)_{21}\). The lower coordinates for
+\((2,1),(3,0)\) are
+\[
+ v_1+(K_0)_{22},\qquad v_1+v_2+(K_0)_{21}+(K_0)_{22}.
+\]
+They sum to \(h\). At order five the lower entry at \(s=0\)
+is \(b_5+B_1b_3+(1+j')l_5\), which proves the relation.
+
+\emph{Elimination by reciprocity.}
+Pair \(Z_n\) with any global square class of \(L\) of even
+valuation outside \(2q\). At split dyadic places a test
+\(2^v u_0\) contributes
+\[
+ ([u_0\equiv3\bmod4]+\nu v) Z_n(\tau)+v Z_n(\sigma_*).
+\]
+At ramified dyadic places use just the normalised valuation
+times \(Z_n(\sigma_*)\). At \(q\), all the moving components
+are squares. The chosen Frobenius square acts trivially on
+the lift and corresponds to \(q\) in the unramified quadratic
+completion of \(\Omega\) by transfer. It fixes the radicals
+since each is a local square or a rational square class
+by the norm of \(x\). Thus at the split fibre only the
+nonsquare bit of the unit part against inertia contributes.
+Above either other prime at \(q\) inertia is squared and
+Frobenius is still this square, giving zero. Elsewhere the
+characters are unramified, including above \(p\) by the
+square of tame inertia. There are no real places.
+The sum must vanish by reciprocity
+\cite[III, Theorem 4.4 and V, Example 5.4]{MilneCFT}.
+
+The checker \texttt{check\_raised\_reciprocity.py} verifies
+the cubic data and constructs test classes from factored
+\(S\)-units, checking directly that the ideal away from \(2q\)
+is a square. No completeness assertion about these classes
+is needed. It tries the \(4^3\) translations, then the
+displayed binary constants. On split fibres it labels each
+root by its residue modulo four at \(2\), or by which half
+of \([1,q-1]\) contains its nonzero residue trace at \(q\).
+All four cases force \(l_3=0\). The remaining alternatives are
+\[
+\begin{array}{c|c|c|c}
+ pq &(l_4,a)& l_5\text{ if }l_4=0 & l_6\text{ if }l_4=l_5=0\\ \hline
+ 7327,97079 &(0,0),(1,1)&\varnothing&-\\
+ 175547 &(0,0)&1&-\\
+ 17677 &(0,0)&0&1
+\end{array}
+\]
+An empty next row excludes the assumed zero because the
+stopping theorem supplies a lift to that precision. In the
+last two cases omitting the relation between places allows
+both fifth bits in these tests. The resulting orders give the
+claimed lengths by \(4(\operatorname{ord}_c\ell+3)\).
+For a different field this test may leave several possibilities.
+In particular it gives no bound on the depth in the family.
 bits remains open.
 
 \paragraph{Two norm tests with opposite answers.}
@@ -9137,17 +9371,17 @@ Take \(a=3\) except in the final row, where \(a=59\).
 The field calculations use
 \texttt{check\_431\_raises\_field.py} and
 \texttt{check\_raised\_primes.py} and the fourth-coefficient check. All but the last row have class number one. In the first four \(K\) is given by \(y^3-y-8\)
-and \(\eta=6y-13\). The prediction column uses only the theorem.
+and \(\eta=6y-13\). The field column uses the theorem and the readings above.
 \[
 \begin{array}{r|r|c|c|c|c}
- p&q&x\bmod8&\text{prediction}&\text{symbols}&(T_a+1)^2\\ \hline
+ p&q&x\bmod8&\text{field}&\text{symbols}&(T_a+1)^2\\ \hline
  431&13 &175&16&16&0\\
     &37 &113&24&24&\notin\m_A^3\\
     &181&175&16&16&0\\
     &373&535&20&20&\notin\m_A^3\\
  503&37&571&16&16&0\\
  1559&37&553&20&20&\notin\m_A^3\\
- 1607&11&131&\ge32&36&\notin\m_A^3\\
+ 1607&11&131&36&36&\notin\m_A^3\\
  503&193&171&28&28&\notin\m_A^3\\
  1999&17&153&16&16&0
 \end{array}
@@ -9172,8 +9406,8 @@ Now the two readings against \(-2\) differ. But the trace is
 a nonsquare unit at \(\mathfrak l\). Since the norm has
 valuation one there, the unit component reduces to the trace,
 so \(e=1\). The residues \(3,5\) of \(\eta\) cancel the
-difference. Thus \(\Delta=0\). The exact length \(36\)
-here uses modular symbols.
+difference. Thus \(\Delta=0\). The higher readings above supply the
+exact length \(36\).
 
 The \href{https://github.com/royvanrijn/jacobian-research/blob/923ebba58cd0a3b5b18b016c40e786a85b212e85/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#prediction-with-a-nonprincipal-prime}{last prediction}
 tests why we took the \(h\)-th power. In the field given by
@@ -9186,7 +9420,7 @@ pair is \(1,5\). The prime \(59\) is inert and \((59/17)=1\).
 The first two rows were known. For the other seven
 we recorded predictions before computing upper operators.
 At \(17677\) that earlier prediction was only \(\ge28\).
-The fourth reading there is retrospective.
+The fourth through sixth readings there are retrospective.
 See the
 \href{https://github.com/royvanrijn/jacobian-research/blob/c3e819e7f343b5c75cbb4d1b1f1abb0b279c8749/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#predictions-from-the-simple-prime-above-q}{next two predictions}
 and the
@@ -9216,6 +9450,23 @@ The remaining shifts use \(3,7,2,11,13,17,59\).
 The shifted operators and the identity attain half the final
 dimension in each case. The test for the square uses the span
 of \emph{all} radical words of length at least three.
+The two new
+\href{https://github.com/royvanrijn/jacobian-research/blob/6b1ccca8a1bfb8ff9522ced2e94e895c0b9a8687/research/arithmetic/HECKE_DEFORMATION_COMPARISON.md\#predictions-at-7327-and-175547}{predictions}
+from the degree-\(24\) field give a separate test. The same
+symbol calculation gives
+\[
+\begin{array}{c|l|l|c}
+ pq&\text{primary dimensions}&\text{Hilbert function}&\dim A\\ \hline
+ 7327&1297\to88\to56&1,4,6,6,5,4,2&28\\
+ 175547&29401\to80\to64&1,4,6,6,5,4,4,2&32
+\end{array}
+\]
+The two lengths were fixed in advance. The Hilbert functions
+are measured. At \(7327\) the symbol condition matters.
+\((T_{19}+1)^2\) survives modulo the radical cube, whereas
+\((T_3+1)^2\) is nonzero inside it. Here \((19/17)=1\)
+and \((3/17)=-1\). At \(175547\) take \(a=3\).
+
 
 \Needspace{16\baselineskip}
 \paragraph{A terminating search for \(r\).}
@@ -11762,6 +12013,9 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \clearpage
 \paragraph{Reading the index.}
 \texttt{raised\_depth} checks norms at \(17677,97079\).
+\texttt{raised\_reciprocity} checks the fields and readings
+at \(7327,97079,175547,17677\), with \texttt{raised\_symbols}
+for the two predictions at \(7327,175547\).
 The octic classes at \(5791,59471\) and the cubic products there
 and at \(7223\) use \texttt{cubic\_marks}.
 \texttt{deep\_symbols} also checks both raises at \(17677,97079\).
@@ -11775,7 +12029,7 @@ with \(n=38519\) for the one-factor script and \(26855\) otherwise.
 
 The upper levels are \(3283,35443,1736707\) over \(67\),
 \(5603,15947,78011,160763\) over \(431\), \(18611,57683,17677,33983,97079\) over \(503,1559,1607,1999,503\)
-respectively and \(219569,195734561\)
+respectively, \(7327,175547\) over \(431,503\), and \(219569,195734561\)
 over \(4481\). See also \texttt{check\_ramification\_7.py}
 and Appendix~\ref{app:slices}.
 

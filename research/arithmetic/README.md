@@ -2588,7 +2588,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cotangent image of the conductor and the mixed square at 13823 | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Prime-level normal form for odd cubic class number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Fricke residues before localisation and the dihedral class modules | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
-| Six predicted products on relative symbols | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Relative symbols at nine predicted levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Ray class distribution and a marked comparison at a repeated root | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Dyadic refinements and doubling over a totally real base | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The old quotient and smooth marked local conditions for squarefree raises | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
@@ -2603,6 +2603,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A nonabelian field test for cubic Hecke products with fixed linear terms | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Independent commutators detected by cubic Hecke products | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Unbounded relative governing degree for one product in a squarefree tower | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Higher readings at a repeated root by reciprocity in degree 24 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
