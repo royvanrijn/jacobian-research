@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2467 cited resources; 791 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2468 cited resources; 792 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2183,6 +2183,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Semigroups corresponding to branches at infinity of coordinate lines in the affine plane](https://ergarcia.webs.ull.es/Semigroup-Forum.pdf) | paper | source_read | [jacobian/monodromy-theory/sources/garcia-gwozdziewicz-ploski-coordinate-lines-2015.pdf](jacobian/monodromy-theory/sources/garcia-gwozdziewicz-ploski-coordinate-lines-2015.pdf) :: Proposition 3.4 and Lemma 3.5 | 2 uses; EXT-GGP-PLANE-COORDINATE-DEGREE-REDUCTION, JAC-QUINTIC-KELLER-PURE-CYCLIC-SOURCE-COMPLETION, JAC-QUINTIC-KELLER-QUADRATIC-SOURCE-COMPLETION |
 | [Semigroups, Presburger formulas, and languages](https://msp.org/pjm/1966/16-2/pjm-v16-n2-p09-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PADIC-BOUNDED-ROW-PACKING |
 | [Semisimple algebraic groups over real closed fields](https://arxiv.org/abs/2601.07732) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; MATHIEU-GROUND-FIELDS-REAL-GROUP |
+| [Sequence of Exact Zero-Divisors](https://arxiv.org/abs/1112.2353) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-MS-EXACT-PAIRS |
 | [Serre's question on thin sets in projective space](https://arxiv.org/pdf/2506.13471v2) | paper | source_read | [arithmetic/sources/buggenhout-et-al-thin-projective-2506.13471v2.pdf](arithmetic/sources/buggenhout-et-al-thin-projective-2506.13471v2.pdf) :: Theorem1.1 PDFp4 | 3 uses; ARITH-AMBIENT-LOCAL-GLOBAL-COUNT-ORDER, ARITH-FIXED-PLANE-LOCAL-HASSE-COUNTS, ARITH-RATIONAL-PLANE-SECTION-CLASSIFICATION, EXT-PROJECTIVE-THIN-COVER-BOUND |
 | [Serre's uniformity conjecture for elliptic curves with rational cyclic isogenies](https://arxiv.org/abs/1702.01985) | paper | source_read | [arithmetic/sources/lemos-cyclic-isogeny-1702.01985v2.pdf](arithmetic/sources/lemos-cyclic-isogeny-1702.01985v2.pdf) :: Theorem 1.1, comparison at primes above 37 | 1 uses; ARITH-ABC-FREY-FULL-RESIDUAL-IMAGE-ODD-GE5 |
 | [Serre, Local Fields, Chapter VI, §2](https://link.springer.com/book/10.1007/978-1-4612-2241-9) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

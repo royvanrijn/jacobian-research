@@ -1001,7 +1001,7 @@ at two and three. Here the count is within one residual block.
 **Corollary (Two global degrees).**
 At 5603 the two lines in this block with \(W_{431}=-1\) have global
 coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
-The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
 uses the irreducible characteristic polynomials of \(T_2\) on
 the rational sign pieces. Every conjugate has the same signs.
 
@@ -1045,7 +1045,7 @@ At either \(\ell=2,3\) the individual coefficient degree is at least
 each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
-[Theorem 15.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=184)
+[Theorem 15.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
 also determines how long the new line descends to level 431.
 This part applies to **every** unequal pair, including exceptional
 position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)
@@ -1148,23 +1148,17 @@ The fixed-mark quotient has two more tangent directions.
 
 On the two \(U_p=1\) lines the image is
 \(R=\mathbf Z_2[U_q]\), the pairs congruent modulo two.
-The part of \(E\) supported there is precisely \(2R\).
-Indeed \(u\) produces \(2R\), and multiplication by \(u\) embeds
-\(R/2R\) into \(E/2E\) since \(uv\ne0\).
-The projector \(u(1+\sigma U_q)/4\) thus has exact denominator four.
-For \(J=\ker\lambda_\sigma\), write \(J=\mathbf Z_2(U_q-\sigma)+\ker(E\to R)\).
-Squaring the first generator and multiplying the kernel by
-\(1-U_p\) give \(2J\subseteq J^2\). This is what makes the
-four-dimensional cotangent space give integral length four.
-In the quotient fixing both signs the image of \(J\) comes
-from \(\ker(E\to R)\), killed by \(1+U_p=2\). Both torsion
-summands there have order two.
-Finally \(u(E/2E)\) has basis \(u,uv\), so reduction modulo \(v\)
-leaves dimension four. Lifting a basis makes \(E\) free of rank
-four over \(R\). Specialising \(U_q\) removes one tangent direction
-and changes the projector to \(u/2\).
+Theorem D gives one regular summand. Hence the projector
+\(u(1+\sigma U_q)/4\) has exact denominator four, giving the
+congruence length. For \(J=\ker\lambda_\sigma\), write
+\(J=\mathbf Z_2(U_q-\sigma)+\ker(E\to R)\). Squaring the first
+generator and multiplying the kernel by \(1-U_p\) give
+\(2J\subseteq J^2\). Thus the four-dimensional cotangent space
+gives integral length four. The [signed quotient](#the-ideal-supported-on-prescribed-signs)
+is the integral image at \(U_q=\sigma\). It loses one tangent
+direction and retains a regular pair at \(p\), so the remaining
+projector \(u/2\) has denominator two.
 
-These lengths concern the Hecke order on the newspace.
 [Böckle–Khare–Manning, Theorem 1.1](https://arxiv.org/pdf/2108.09729v2#page=3)
 assumes an odd coefficient prime. Its local term at an added
 prime measures congruence of Frobenius to a scalar. Here \(q\)
@@ -2268,7 +2262,7 @@ the new subspace. Thus the new image is \(T/(\delta)\). No comparison
 or ordinarity hypothesis is needed. The common quotient tests weak
 eigenforms even at scalar Frobenius at 2 or at \(q\).
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=146)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=147)
 combines [Ribet, §2, equation (3), Propositions 1–2 and Theorem 2](sources/ribet-raising-levels.pdf)
 with [Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12).
 The old companion matrix \(L\) gives \(L^2-I\) equal to the degeneracy
@@ -2294,15 +2288,16 @@ local Artinian coefficient algebra exactly when
 \(a_q^2=1,\ \theta(T_q^{(0)})=(q+1)a_q\) for every \(q\).
 All added sign patterns occur in characteristic zero.
 
-If every added Frobenius is a transvection, the inertia ideal at
-each \(q\) is principal, say \((b_q)\). It cuts out precisely the
-old image. Killing \(b_q\) or \(\delta_q\) independently at any
-disjoint sets of primes gives the integral images with those old or
-new conditions. All have the type of \(B\). The full ideal on the
+At a transvection prime the inertia ideal \((b_q)\) cuts out
+precisely the old image. Multiplication alternately by \(b_q\)
+and \(\delta_q\) is exact integrally and modulo two after any old
+or new conditions at other transvections, including after a scalar
+new condition taken first. If all primes are transvections the
+mixed images all have the base type, and the full ideal on the
 upper Jacobian has the original multiplicity. These are assertions
 about Hecke algebras before comparison with deformation rings.
 
-The steps to audit in [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=147) are the following.
+The steps to audit in [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=146) are the following.
 
 1. [Ribet, Theorem 3.12](https://math.berkeley.edu/~ribet/Articles/invent_100.pdf#page=20)
    annihilates the component group for \(J_0(Nq)\) by every good
@@ -2319,12 +2314,36 @@ The steps to audit in [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pd
    With \(d\) the old rank, \(\delta_q\) has rank \(d\) on both
    outer terms and the middle \(b_q\)-kernel has dimension \(2d\).
    This forces equality, including on the algebra itself.
-3. At a transvection the alternating multiplications by \(b_q,\delta_q\)
-   are exact. After arbitrary old cuts use free base change. Take any
-   scalar new condition first, then propagate exactness at the other
-   primes by the short exact sequence above. The complementary
-   multiplication embeds each next quotient in a torsion-free order.
-   No step asserts the same periodic complex at a scalar prime.
+3. Apply the [exact-pair lemma](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=147)
+   with \(x_i=b_i,\ y_i=\delta_i\). Exactness after the other
+   old conditions follows by free quadratic base change. To impose
+   a scalar new condition use the old injection at that prime first.
+   No periodicity at a scalar prime is claimed.
+
+### The algebra of successive conditions
+
+Suppose \(R\) is finite free and local over \(W(k)\) with radical
+pairs \(x_i,y_i\). Assume each pair generates mutual annihilators
+even after killing any subset of the other \(x_j\).
+This is a strong sequence in the sense of
+[Dibaei–Gheibi, Definition 4.1](https://arxiv.org/pdf/1112.2353v3#page=12).
+For any choice of one equation \(a_i\) from each of \(s\) distinct
+pairs, let \(c_i\) be its partner and \(I=(a_i)\). Then
+\[
+ R/I\xrightarrow[\sim]{\ \prod c_i\ }(0:I)=\bigcap_i c_iR .
+\]
+Indeed, use the exact sequence from \(R/(x_i)\) into \(R\) by
+\(y_i\) with quotient \(R/(y_i)\). The homology sequence for
+another pair propagates exactness from the first two terms to
+the third. Both quotients embed into the middle term, so induction
+preserves freeness over the coefficient ring and reduction remains
+exact. Each multiplication identifies the quotient by its equation
+with the annihilator of that equation. Iterating proves the formula.
+The joint annihilator contains the entire socle in the special fibre.
+Tensoring the one-sided periodic resolutions gives the minimal
+resolution of \(R/I\) over \(R\), with rank series \((1-z)^{-s}\)
+integrally and after reduction. This is a relative series, distinct
+from the residue-field series below.
 
 **Corollary (The entire base order on each sign).**
 
@@ -2336,7 +2355,7 @@ Multiplying by the product of the unnormalised sign sums and reading
 the coefficient at the identity proves descent. With nontrivial
 residual complex conjugation, the Frobenius class of complex
 conjugation modulo \(2^aB\) works for \(C=B/2^aB\), for each fixed
-\(a\ge1\). See the [proof and examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=149).
+\(a\ge1\). See the [proof and examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150).
 The prime set may depend on \(a\). This uses the Chebotarev
 argument of [Tsaknias–Wiese, Corollary 7](https://arxiv.org/pdf/1612.05017#page=8)
 on the entire base order.
@@ -2397,6 +2416,33 @@ on the full Jacobian, either over 431 with inert raises or in
 Theorem E. Theorem D also treats the original Fricke involution
 for inert raises, where the base need not be free for that sign.
 
+### The ideal supported on prescribed signs
+
+At transvection primes the [signed table](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=165)
+uses the freeness just proved. Choose one row per selected prime.
+
+| Condition | Equation \(a_q\) | Partner \(c_q\) |
+| --- | --- | --- |
+| Old | \(b_q\) | \(\delta_q\) |
+| New | \(\delta_q\) | \(b_q\) |
+| New with \(U_q=\sigma\) | \(U_q-\sigma\) | \(b_q(U_q+\sigma)\) |
+
+First make the unsigned cuts. Both one-prime sequences split over
+the group ring of signs to be fixed elsewhere because the old and
+new terms are free over that ring. Thus specialisation preserves
+exactness. Write \(x=U_q-\sigma,\ y=U_q+\sigma\). Then \(xy=\delta_q\)
+and \((0:x)\) lies in \(b_qR\simeq R/(\delta_q)\). On this last
+module \(x,y\) are exact partners by sign freeness. Pulling back
+gives \((0:x)=b_qyR,\ (0:b_qy)=xR\). In the prime-level
+icosahedral case of the sign corollary we can specialise the
+original sign first for the same reason.
+
+The product formula identifies the integral image on the chosen
+rational subspace with the supported ideal \((\prod c_q)\) as
+a module. In particular the Manin projection has a single
+generator. Its application to the cohomology lattice requires
+the separate projection argument in Chapter 20.
+
 ### Betti numbers under change of level
 
 **Corollary (Betti numbers under change of level).**
@@ -2410,7 +2456,7 @@ The full and simultaneous new rings have identical series since
 the new equations are squares modulo two. The normalised expression
 also persists on imposing added signs at primes required to be new.
 
-In the [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=165)
+In the [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=166)
 use [Avramov–Henriques–Şega, §3.1 and Theorem 6.1](https://arxiv.org/pdf/1010.2143v4#page=14).
 For a quasi-complete-intersection quotient, the residue-field series
 times \((1-z)^e/(1-z^2)^{\mathrm{depth}}\) is unchanged. At each
@@ -2419,8 +2465,8 @@ annihilators. Both are proper, hence nonzero, so either generator
 is an exact zero-divisor. Compare an old root \(1+X\) with the
 base by killing either the monic old polynomial or \(X\) in the
 same local polynomial ring. Both are regular. All the compared
-finite fibres have depth zero. For signs the regular pair gives
-a self-paired exact zero-divisor. The scalar cut in Theorem C
+finite fibres have depth zero. Each signed row is itself an
+exact pair by the preceding argument. The scalar cut in Theorem C
 has no such general annihilator assertion.
 
 ### The series at every prime depth
@@ -2479,7 +2525,12 @@ new dimensions are \(64,32,32,16\), all of type three. At
 The new quotient has dimension 44 and type **nine**. The kernel
 of \(\delta_{41}\) has dimension 44 and its product with the radical
 has dimension 41. This requires three generators, against one for
-7 and 13 in the joint block. These checks use the integral new
+7 and 13 in the joint block. At 39221 the checker chooses each
+\(b_q\) by lifting a basis of the top of \((0:\delta_q)\). It tests
+the nine combinations of the three rows in both orders by ranks and
+compares the product ideal with the joint kernel. The two signs
+specialise to the same equation modulo two. Identifying the computed
+ideals with inertia uses Theorem C. These checks use the integral new
 quotient result to identify the quotients. The type nine is not a
 claim of higher multiplicity at the full ideal.
 
@@ -2488,7 +2539,7 @@ claim of higher multiplicity at the full ideal.
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [Theorem 11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150)
+problem of [Theorem 11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=151)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated

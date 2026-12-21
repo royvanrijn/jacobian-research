@@ -950,7 +950,7 @@ lattice over \(\mathbb Z_2\) is the pullback of a Néron differential
 exactly when \(a_2(h)\equiv a_1(h)\pmod2\). This test applies to the
 form **after projection to that local block**.
 
-The [proof of Theorem 20.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
+The [proof of Theorem 20.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=213)
 uses [Česnavičius, Proposition 3.15, (3.16.2), (5.7.1) and Proposition 5.8](https://arxiv.org/pdf/1703.02951v3).
 For the order \(T\) and its étale cohomology lattice \(H\), let
 \(c_e\) measure the length lost by splitting the lattice at the
@@ -983,7 +983,7 @@ normalisation. The Lie lattice on the quotient enlarges this order
 by the single generator \((T_2-1)/2\).
 
 Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py`
-with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=223)
+with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=222)
 uses the first 72 operators on the lower space. It checks the
 projector denominators and both the quadratic and full coefficient
 orders at 2. It takes neither
@@ -1036,7 +1036,7 @@ step, every subset of size \(t\) gives the pair starting at
 \(t+\dim_{\mathbb F_2}\operatorname{Cl}(K)[2]\), with \(K\) a cubic
 subfield of \(\mathbb Q(V)\).
 
-The [proof of Theorem F](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=189)
+The [proof of Theorem F](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=188)
 reverses [Le Hung–Li, Assumption 2.1(4)](https://arxiv.org/pdf/1501.01344#page=4).
 Their Remark 2.5 isolates the uses of that hypothesis. Here Theorem C
 raises the level. At odd primes of the original conductor the toric
@@ -1070,7 +1070,7 @@ All three dimensions decrease by one and the maximising line
 is unchanged. Prescribing a single rank still requires control
 of the connected line.
 
-The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=190)
+The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=189)
 use [the field and torsion checker](hecke-slice-profiles/replay/check_selmer_line.py).
 From the repository root run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py`
@@ -1135,7 +1135,7 @@ Each new column, including its diagonal and the new vector entry, is
 uniform over all binary possibilities in relative natural density among
 fresh transvection primes.
 
-The [matrix proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=193)
+The [matrix proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=192)
 works even after an earlier prime contributes a nonzero diagonal.
 
 1. Choose the evaluations at \(R\) dual to a basis \(a_p\) of the base
@@ -1176,7 +1176,7 @@ condition. Each previous vertex contributes one free edge bit.
 Use the [same PARI checker](hecke-slice-profiles/replay/check_selmer_line.py)
 and command as for the local lines. For \(y^3-y-8=0,\ u=13-6y\)
 and \(q=73,79,239,743\) in that order, the
-[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
+[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=194)
 uses \(z_q=q w_q u^{e_q}\) with
 \[
   w=(9-4y,\ 2y+3,\ 2y^2+2y-13,\ 4y+7),\qquad e=(0,1,0,0).
@@ -1242,7 +1242,7 @@ of the uniform line law with
 \]
 The mean strict group size is \(3/2+(2^{b_0}-3/2)2^{-t}\).
 
-[Theorem 17.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
+[Theorem 17.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=194)
 uses the [matrix lemma](#how-to-choose-the-next-prime). For the three fixed
 dyadic lines the ranks are nullities of \(M,\ M+vv^t\) and \(M\) bordered
 by \(v\) with diagonal zero. Each gets a uniform symmetric border.
@@ -1446,7 +1446,7 @@ This gives the lower bound \(n\) with all chosen primes still at
 exponent one. The twist can depend on the form. Nonvanishing
 at the original squarefree level remains a separate problem.
 
-[Theorem 18.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
+[Theorem 18.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
 keeps the following explicit subspace. Impose zero localisation on
 \(S^-(Q)\) at each prime of \(d\), at a cost of at most the dimension
 of the Frobenius coinvariants, at most two per prime. Take \(d\) to be
@@ -1477,7 +1477,7 @@ For all sufficiently large \(X\) some negative fundamental discriminant
 in this class with \(X\le |d|\le2X\) has at most five prime factors and
 gives nonzero central value.
 
-The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
+The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
 uses [Hamdar–Leung, Lemma 2.1](https://arxiv.org/pdf/2609.26786v1#page=4)
 with \(r=0\) and \(u=h^2\), and adapts
 [Hua, §4](https://arxiv.org/pdf/2611.17848v1#page=4). Both are preprints.
@@ -1508,7 +1508,7 @@ analytic and algebraic rank zero. The classes in \(S^-(Q)\) vanishing
 locally at all primes of \(d'\) inject into the binary Sha of the twist,
 giving \(\dim_{\mathbb F_2}\mathrm{Sha}[2]\ge n\).
 
-[Corollary 18.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
+[Corollary 18.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=199)
 uses [Mazur–Rubin, Lemmas 2.10 and 2.11](https://arxiv.org/pdf/0904.3709#page=7)
 and [Klagsbrun–Mazur–Rubin, Lemmas 5.2 and 5.4](https://arxiv.org/pdf/1111.2321#page=12).
 The ramified twist line is transverse to the old unramified line
@@ -1542,7 +1542,7 @@ The following two curves have rank zero and
 | \([1,-142,1,-263892,-41639165]\) | \(431\cdot1327\cdot2963\) | \((6.69719,6.69720)\) |
 | \(E^{(-79\cdot113)}\) | \(431\cdot79^2\cdot113^2\) | \((0.90187,0.90188)\) |
 
-[Proposition 18.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
+[Proposition 18.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
 uses \(y^3-y-8=0\). For the first curve a division root is
 \((567y^2+1165y)/8\), giving connected index 3. For the second,
 \(-8927\equiv1\bmod8\) leaves index 2 unchanged. Each pair has
@@ -1594,7 +1594,7 @@ asymptotic to a positive constant times \(X^{1/2}/(\log X)^{2/3}\).
 These are restricted twist populations. They do not give the distribution
 for unrestricted squarefree level raising.
 
-[Theorem G](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
+[Theorem G](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
 uses [Morgan, Lemma 2.8 and Proposition 3.3](https://doi.org/10.1112/plms.70066).
 His Theorem 5.8 prescribes one pairing. Here the spaces can overlap.
 [Tong, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.04853v1)
@@ -1641,7 +1641,7 @@ graph occur simultaneously for one common prime twist. To embed the
 kernels of all induced subgraphs at once one may add a disjoint set
 of \(\dim K_S\) isolated vertices for each subset.
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=204)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
 uses the local part of the elliptic twist calculation above.
 The connected line remains fixed because the twist at two is
 unramified and inversion acts trivially on the finite flat two-torsion.
@@ -1664,7 +1664,7 @@ kernel is precisely the subspace lifting to 4-Selmer.
 
 On [the four-cycle](#the-cycle-at-431) the two opposite pairs and
 the full cycle have independent exterior squares. The
-[example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=209)
+[example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
 gives relative proportion \(1/8\) for each triple. For a direct check run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --pairings`
 from the repository root with PARI/GP 2.15.4.
@@ -1709,8 +1709,8 @@ Thus entries on independent wedges are jointly uniform. In
 particular on a single curve the second form is uniform on the
 given radical.
 
-[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=206)
-uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
+[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=205)
+uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
 as Theorem E. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
 and [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
 For \(D_j=\operatorname{Sel}_{2^j}\), the pairing on
@@ -1768,7 +1768,7 @@ and full 2-primary group
 \[
               2^{\binom{s-a}2-\binom s2}P_{s-a}P_a .
 \]
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=207)
 uses the [first count](#graph-kernels-at-rank-zero) for radical
 exactly \(R\) and then requires the second form on it to be perfect.
 The exponent uses the dimension of \(S/R\), since that is where the
@@ -1804,7 +1804,7 @@ the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
 and let \(d\le e\) be maximal with inertia at \(q\) trivial
 modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
 quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
-divisible subgroup, [Theorem 19.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210)
+divisible subgroup, [Theorem 19.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=209)
 gives the following table.
 
 | Newform root number | Finite Selmer dimension | Corank | \(X\) |
@@ -1862,7 +1862,7 @@ This is the step that measures length over ramified coefficient rings.
 ### Four split sign spaces
 
 **Proposition (Four split sign spaces).**
-For the split raises in [Proposition 19.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=213),
+For the split raises in [Proposition 19.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212),
 every negative line equals the global line and has finite rank one.
 All positive lines have nonzero central value. Entries count embeddings
 over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
@@ -1896,7 +1896,7 @@ can occur even with a principal polarisation.
 
 ## Rank zero at squarefree levels
 
-The auxiliary primes of the [two pairing constructions](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
+The auxiliary primes of the [two pairing constructions](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
 are three-cycles. Their residual trace one rules out a squarefree new
 raise at those primes. Even at another good odd prime, quadratic twist
 inertia contains \(-I\) on four-torsion, whereas Steinberg inertia
@@ -2031,12 +2031,12 @@ exactly one to \(v_2 I(g)\). There are infinitely many such primes,
 beginning with the seed 71. The quotients are semistable, absolutely
 simple and pairwise geometrically nonisogenous.
 
-[Theorem 20.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=219)
+[Theorem 20.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=218)
 uses the two-projector comparison above in a new setting. On the full
 block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
-this part equals the image of \(b_q(1+\sigma U_q)\). For the order,
-combine the old kernel in Theorem C with freeness for the added sign.
+this part equals the image of \(b_q(1+\sigma U_q)\). For the order
+this is the [signed new row](HECKE_DEFORMATION_COMPARISON.md#the-ideal-supported-on-prescribed-signs).
 The [shared projection argument](#the-manin-index-at-431-and-its-quadratic-twists)
 gives the cohomology assertion and cancels the determinant corrections. The rank-one \(U_p=1\) sign has denominator two, so
 removing that line and one rational elliptic line leaves a discrepancy
@@ -2064,7 +2064,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 20.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=218)
+[Proposition 20.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=217)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

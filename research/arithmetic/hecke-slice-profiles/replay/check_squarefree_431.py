@@ -6,7 +6,7 @@ half the selected homology dimension certifies the entire local algebra.
 """
 
 import subprocess
-from itertools import combinations
+from itertools import combinations, product
 
 from check_7223_symbols import Composite
 from check_59471_symbols import (
@@ -159,6 +159,33 @@ def calculate(q):
     assert hilbert == {0: [1, 3], 13: [1, 4, 4, 3, 3, 1], 37: [1, 4, 6, 6, 5, 2]}[q]
 
 
+def mixed_cuts(algebra, pairs):
+    """Check both orders of the old, new and fixed-sign cuts at 39221.
+
+    The generators of Ann(delta) come from linear algebra on symbols.
+    Identification with the inertia ideals is a theorem, not an input here.
+    """
+    assert len(pairs) == 2
+    width = len(algebra[0])**2
+
+    def ideal(x):
+        return [flat(mul(x, a)) for a in algebra]
+
+    for left, right in product(*pairs):
+        x, y = left
+        z, w = right
+        assert not any(mul(x, y)) and not any(mul(z, w))
+        X, Z = ideal(x), ideal(z)
+        dim = len(algebra) - rank(X + Z)
+        # Exactness at each prime after imposing the other condition.
+        for I, a, b in ((X, z, w), (Z, x, y)):
+            assert rank(I + ideal(a)) + rank(I + ideal(b)) == len(algebra) + rank(I)
+        # Compare the product ideal with the joint kernel on the full ring.
+        joint = len(algebra) - rank([a | (b << width) for a, b in zip(X, Z, strict=True)])
+        assert rank(ideal(mul(y, w))) == joint == dim
+    print("PASS nine mixed cuts in both orders and joint annihilators")
+
+
 def new_quotients(matrices, primes, dimensions, types, generators):
     """Quotient the full regular algebra by the indicated U_q^2 - 1.
 
@@ -173,6 +200,7 @@ def new_quotients(matrices, primes, dimensions, types, generators):
     algebra = powers[0]
     width = size**2
     squares = {q: mul(matrices[q], matrices[q]) for q in primes}
+    pairs = []
     for q, delta in squares.items():
         images = [flat(mul(delta, a)) for a in algebra]
         relations = echelon(images)[1]
@@ -191,6 +219,13 @@ def new_quotients(matrices, primes, dimensions, types, generators):
         print("q, rank on symbols, rank on algebra, annihilator generators",
               q, rank(delta), len(algebra) - len(kernel), count)
         assert rank(delta) == 2 * (len(algebra) - len(kernel))
+        if count == 1:
+            pivots = echelon([flat(a) for a in radical_times_kernel])[0]
+            b = next(a for a in kernel if divide(pivots, flat(a))[0])
+            v = matrices[q]  # U_q + 1 in the special fibre
+            pairs.append(((b, delta), (delta, b), (v, mul(b, v))))
+    if pairs:
+        mixed_cuts(algebra, pairs)
     for mask in range(1 << len(primes)):
         subset = [q for i, q in enumerate(primes) if mask >> i & 1]
         ideal, _ = echelon([flat(mul(squares[q], a)) for q in subset for a in algebra])
