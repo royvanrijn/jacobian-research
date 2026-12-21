@@ -1570,7 +1570,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=41).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=43).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -1638,7 +1638,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=66).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
@@ -2182,7 +2182,7 @@ model \(A_f\). Assume \(b_Q=0\). On the positive root number sign
 
 Here \(e_\lambda=v_{\pi_\lambda}(2)\). The connected and global
 lines agree exactly when \(d_Q<e_\lambda\).
-[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=32)
+[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=34)
 combines the preceding finite parity argument with simultaneous oldness.
 Corank parity and the bound of one give a finite cyclic primary group.
 Modulo \(\pi^{d_Q}\) the base sign and the eligible old trace kill the
@@ -2210,7 +2210,7 @@ five plus the common bit of five. Put \(a=v_2(q+1-a_q(E))\).
 | \(i=2,\nu=1\) | \(j-2\) | one or two |
 | \(i=2,\nu=0\) | at most \(j-3\), equality for \(a=2\) | at most \(j-3\) |
 
-[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=33)
+[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35)
 uses the characteristic polynomial \(P\) of the inertia generator \(c\)
 on the positive sign order. The integral sign quotient is saturated here.
 Killing inertia imposes the old quadratic on the original sign quotient,
@@ -2243,7 +2243,7 @@ outside these conclusions.
 At 7327 and 20257 the positive split sign has a single contributing
 local orbit with primary group \((\mathbb Z/2)^2\) and \(\mathbb Z/2\),
 respectively. Every line in each selected space has nonzero central value.
-[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=34)
+[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36)
 use PARI/GP 2.15.4 with a 6 GB stack. Run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --semistable`.
 At 7327 the first two shifts leave ten dimensions. Adding \(T_{19}-5\)
@@ -2295,7 +2295,7 @@ This is a lower bound. Neither the degree of the orbit nor the
 order of the primary component has been determined exactly.
 
 **Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
-and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35).
+and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37).
 Write \(x\) for the normalised generator, of residues \(11e'\)
 in unit order \(315\). In the normal closure \(\Omega\), take
 the conjugates in unit order \(531\) at one dyadic place and set
@@ -2408,6 +2408,107 @@ degrees 1 and 106 and binary primary ranks 1 and 2.
 Run [check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py)
 with `--semistable` for the two sets of finite inputs. The checker
 does not compute a global Manin index or certify the infinite step.
+
+## A four-torsion test for the Manin index
+
+**Theorem (Four-torsion criterion for the Manin index).**
+Take a weight-two newform \(g\) with trivial character and \(4\nmid M\)
+at level \(M\), the optimal quotient \(\pi:J=J_0(M)\to A=A_g\) and its
+connected kernel \(B\). For any of these varieties let
+\[
+ D(Y)=2\{P\in Y[4](\overline{\mathbb Q}_2):
+             \sigma P=\chi_4(\sigma)P\text{ for every }\sigma\in I_2\}.
+\]
+Here \(I_2\) is inertia and \(\chi_4\) is cyclotomic modulo four.
+For the index of the pulled-back Néron differentials in the integral
+Fourier lattice of the rational orbit,
+\[
+ v_2 I(g)=\dim_{\mathbb F_2}D(A)/\pi D(J)
+         =\dim_{\mathbb F_2}(D(J)\cap B[2])/D(B).
+\]
+Thus a two-torsion point of the kernel having a cyclotomic half in
+the Jacobian but none in the kernel detects even index. At squarefree
+level every odd part vanishes. No ordinary or multiplicity condition
+enters. The test needs the marked torsion map. There is no assertion
+that a list of Atkin–Lehner eigenvalues determines the index.
+
+[Theorem 20.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
+and [its proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=28)
+use the following reduction. In any short exact sequence of abelian
+varieties over \(\mathbb Q_2\) with semistable middle term, Raynaud
+already tests smoothness by the multiplicative parts in
+[Abbes–Ullmo, Appendix A, Corollary A.1](https://www.numdam.org/item/CM_1996__103_3_269_0.pdf#page=17).
+To recover the multiplicative two-torsion from geometric points, use
+Lemma A.1 in the same appendix. In the unramified quotient by the
+connected group, an inertia element inverting \(\mu_4\) forces
+\(2P\) to vanish. In the connected group \(2P\) is unramified, so
+extends as a map from \(\mu_2\) after finite unramified base change
+by full faithfulness on connected groups (p. 280). Conversely each
+multiplicative point lifts with the cyclotomic action. Equations
+(10) and (11) on p. 284 make the Lie cokernel the cokernel on
+multiplicative Lie algebras and kill it by two. After unramified
+splitting the same matrix acts on the multiplicative Tate lattices.
+Its mod-two cokernel therefore gives the length. The multiplicative
+heights add by isogeny, giving the kernel expression.
+[Česnavičius, Corollary 3.12, Lemma 5.4 and Theorem 5.19](https://arxiv.org/pdf/1703.02951v3)
+give the dual equality of lengths, the saturated Fourier comparison
+including \(2\parallel M\), and the odd-prime conclusion.
+
+**Smaller input.** Write \(Y=A^\vee\) and mark \(U=Y[2]\subset V=J^\vee[2]\).
+The same length is the dimension of the image of the connecting
+map for \(Y[4](-1)\) on \(U^{I_2}\) intersected with the kernel of
+\(H^1(I_2,U)\to H^1(I_2,V)\). Indeed the connecting map has kernel
+\(D(Y)\) and is functorial. Evaluate the cocycles on generators
+of the joint finite inertia image as on [p. 29](../../unpublished/hecke-blocks/hecke-companion.pdf#page=29).
+This uses four-torsion only on \(Y\). The rank-one image at the
+binary block of 431 follows from the earlier local-degree and
+projector calculation. It has not been recomputed from its division field.
+
+**Local check of the need for four-torsion.** The two shears in the
+companion give isomorphic Galois sequences on two-torsion, with
+Lie losses zero and one. This concerns local semistable sequences
+over \(\mathbb Q_2\), without modular realisation. One can check
+the result directly on the middle four-torsion using
+[Tate's uniformisation, Theorem 1](https://people.math.harvard.edu/~ctm/home/text/others/tate/tate-unif/tate-unif.pdf).
+For period 16 the basis of \(E[8]\) is \(\zeta_8,\sqrt2\).
+Inertia acts through the four units modulo eight, with
+\(\sqrt2=\zeta_8+\zeta_8^{-1}\) changing sign for 3 and 5.
+Represent a point of the middle four-torsion by two such pairs
+whose quadruple lies in the graph. The quotient to \(E\) doubles
+the second pair. This Python 3 calculation enumerates all 256
+classes for each shear. It tests the direct formula against the
+dual calculation in the proof, using equality of the two Lie losses.
+
+~~~python
+from itertools import product
+
+def twice(x):
+    return tuple(2*t % 8 for t in x)
+
+def act(x, u):
+    a, b, c, d = x
+    h = 4 if u in (3, 5) else 0
+    return ((u*a+h*b) % 8, b, (u*c+h*d) % 8, d)
+
+for upper in (True, False):
+    def shear(a, b):
+        return ((a+b) % 2, b) if upper else (a, (a+b) % 2)
+
+    graph = [tuple(4*t for t in (*shear(a, b), a, b))
+             for a, b in product(range(2), repeat=2)]
+
+    def rep(x):
+        return min(tuple((v+w) % 8 for v, w in zip(x, y)) for y in graph)
+
+    points = {rep(x) for x in product(range(8), repeat=4)
+              if twice(twice(x)) in graph}
+    signed = {rep(twice(x)) for x in points
+              if all(rep(act(x, u)) == rep(tuple(u*v for v in x))
+                     for u in (1, 3, 5, 7))}
+    image = {twice(x[2:]) for x in signed}
+    assert (len(points), len(signed)) == (256, 4)
+    assert image == ({(0, 0), (4, 0)} if upper else {(0, 0)})
+~~~
 
 ## The Manin index and the connected lattice
 

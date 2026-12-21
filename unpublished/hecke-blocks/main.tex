@@ -113,8 +113,9 @@ determines the depth \(r\). The block is
 Wiles defects and prove simultaneous level raising without
 multiplicity one. Above \(431\), Selmer ranks encode every finite
 graph. Simultaneous Cassels--Tate pairings realise even-dimensional
-graph kernels at rank zero. We also construct infinitely many
-semistable, absolutely simple optimal quotients with even Manin index.
+graph kernels at rank zero. At squarefree level a four-torsion test gives
+the Manin index. It is even for infinitely many semistable,
+absolutely simple optimal quotients.
 \end{abstract}
 \phantomsection\pdfbookmark[0]{Part I. Local equations and reconstruction}{part.I}\label{part:I}
 \refstepcounter{chapter}\label{ch:1}\label{sec:intro}\label{start:1}
@@ -520,11 +521,11 @@ The degree-\(24\) quotient at \(431\) already occurs in
 \v{C}esnavi\v{c}ius's counterexamples to the higher-dimensional
 Manin conjecture. For the specified twists we find exactly
 one missing binary differential, cut out by
-\(a_2(h)\equiv a_1(h)\pmod2\). At the squarefree levels
-\(8623q\) we instead find a local contribution of one to the
-valuation of the index. This gives infinitely many semistable,
-absolutely simple quotients, pairwise nonisogenous even over
-\(\overline\Q\).
+\(a_2(h)\equiv a_1(h)\pmod2\). Levels \(8623q\) give infinitely many
+semistable, absolutely simple quotients with even index, pairwise
+nonisogenous over \(\overline\Q\). At every squarefree level the
+index is determined by the map on four-torsion at two
+(\booklink{th:maninfour}{Theorem~\ref*{th:maninfour}}).
 
 \proofs{\booklink{th:sharaise}{Central values}\quad
 \booklink{th:secondpair}{Second pairing}\quad
@@ -18590,9 +18591,9 @@ Agashe, Ribet and Stein formulated the higher-dimensional
 Manin conjecture \cite[Conjecture 3.12]{ARSManin}.
 \v{C}esnavi\v{c}ius restated it and gave counterexamples at
 \(431\) and \(2089\) \cite[Conjecture 5.2 and Theorem 5.10]{CesManin}.
-Here we compute the index at two throughout a twist family.
-We then vary the bad primes to obtain geometrically distinct
-semistable quotients.
+We compute the index in a twist family, vary the bad primes to
+obtain geometrically distinct semistable quotients and end with
+a four-torsion test at every level \(M\) with \(4\nmid M\).
 
 \section{The Manin index at 431 and its quadratic twists}\label{sec:manintwists}
 
@@ -18606,7 +18607,7 @@ to compare the same projectors on the order and on cohomology.
 The Wiles defect concerns a single eigenpoint and does not by
 itself make this comparison.
 
-For a newform \(g\) of odd level \(M\) and trivial character,
+For a newform \(g\) of level \(M\) and trivial character,
 write \(\pi_g:J_0(M)\to A_g\) for the optimal quotient and
 \(e\) for the projector onto its full rational orbit. Its Manin
 index \(I(g)\) is the index of the pulled-back invariant
@@ -18639,7 +18640,7 @@ at level \(3879\).
 \end{theorem}
 
 \paragraph{The two lattices.}
-Use the Albanese action as in \cite[\S2.1]{CesManin}.
+Here \(M\) is odd. Use the Albanese action of \cite[\S2.1]{CesManin}.
 Let \(T\) be a completed local factor at \(2\) of the full
 Hecke order and \(H\) the corresponding summand of
 \(H^1_{\rm et}(J_0(M)_{\overline\Q},\Z_2)\).
@@ -19165,18 +19166,47 @@ The option \texttt{-{}-semistable} of \texttt{check\_manin\_431.py}
 checks the field, dyadic differences, elliptic seed and the
 separate \(T_3\) calculation on the newspace at \(5603\).
 
-\paragraph{What limits this construction?}
-Theorem~\ref{th:maninconnected} measures the missing differentials by
-saturating the projected connected Tate lattice. In an ordinary
-block with absolutely irreducible residual representation and
-multiplicity two, Theorem~\ref{th:maninmult} and
-Corollary~\ref{cor:maninend} identify the contribution with the
-colength of the coefficient order in the endomorphism order.
-Here the latter is \(W(\F_4)\) at the specified block.
-By Proposition~\ref{prop:maninlines} the two rational lines in
-this projection can contribute at most one, however deep their congruence.
-Unboundedness of \(v_2 I(g)\) remains open here.
+\paragraph{Which quotients lose a differential?}
+For an abelian variety \(Y/\Q_2\), let \(I_2\) be inertia and
+\(\chi_4\) the cyclotomic character modulo four. On geometric torsion set
+\[
+  D(Y)=2\{P\in Y[4]:\sigma P=\chi_4(\sigma)P
+                         \ \text{for all }\sigma\in I_2\}\subset Y[2].
+\]
+Thus we keep a two-torsion point if it has a half with the indicated sign.
 
+\begin{theorem}[Four-torsion criterion for the Manin index]\label{th:maninfour}
+Let \(g\) be a weight-two newform of trivial character and level \(M\)
+with \(4\nmid M\). Put \(J=J_0(M)\), \(B=\ker(\pi_g:J\to A_g)\).
+Then
+\[
+ \boxed{\quad v_2 I(g)
+    =\dim_{\F_2}\frac{D(A_g)}{\pi_g D(J)}
+    =\dim_{\F_2}\frac{B[2]\cap D(J)}{D(B)} .\quad}
+\]
+Equivalently, let \(Y=A_g^\vee\) and let
+\(\beta:Y[2]^{I_2}\to H^1(I_2,Y[2])\) be the connecting map for
+\(0\to Y[2]\to Y[4](-1)\xrightarrow{2}Y[2]\to0\). Then
+\[
+ v_2 I(g)=\dim_{\F_2}\ker\bigl(\operatorname{im}\beta
+                        \longrightarrow H^1(I_2,J^\vee[2])\bigr),
+\]
+using the dual inclusion. For squarefree \(M\) the full index is two to this power.
+\end{theorem}
+
+Thus the index is even exactly when some point of \(B[2]\) has
+such a half in \(J\) but none in \(B\). The sign is dyadic inertia,
+distinct from the level involutions. The proof in the companion,
+P4, recovers Raynaud's multiplicative obstruction from generic
+four-torsion. The last formula needs four-torsion
+only on the dual newform quotient. A splitting of the inclusion
+on two-torsion over inertia suffices for odd index.
+
+
+At \(431\) the obstruction has dimension one. In the semistable
+family above we counted one local contribution, bounded by one
+for two complementary rational lines by Proposition~\ref{prop:maninlines}.
+Unboundedness of \(v_2 I(g)\) remains open here.
 
 \linespread{1}\normalsize\appendix
 
@@ -21172,10 +21202,10 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip{\large Proofs for Appendix D\par}
 \medskip Roy van Rijn
 \end{center}
-\noindent The numbered statements and their hypotheses are in Appendix~D
+\noindent The supplementary statements and their hypotheses are in Appendix~D
 of \emph{Reconstructing Hecke Algebras at 2}. Match the number on
 a statement to the same number here. For instance, P1.5 concerns
-the prime-level tangent and P4.3 the endomorphism order. References
+the prime-level tangent. P4 opens with the proof of Theorem~\ref{th:maninfour}. References
 to Chapters 1--20 and Appendices A--E are to the book.
 
 \smallskip
@@ -23574,11 +23604,167 @@ The action truncates \(R_{\rm glob}\). These bounds depend on
 the derived local conditions. Effective homology, concentrated
 in degree one, cannot detect these classes by raising degree.
 
-\chapter{How much can congruent lines contribute?}\label{sup:manin}
+\chapter{The Manin index and the connected lattice}\label{sup:manin}
 
-First we project the connected Tate lattice and measure the
-loss of saturation. We then read this loss from the endomorphism
-order and bound it in terms of the number of rational lines.
+\section{Recognising the multiplicative part on four-torsion}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninfour}
+\begin{proof}[\textbf{Theorem~\ref{th:maninfour}\quad Four-torsion criterion for the Manin index}]
+We prove the local formula for any exact sequence of abelian
+varieties \(0\to B\to J\xrightarrow{\pi} A\to0\) over \(\Q_2\)
+with \(J\) semistable. Only the last step uses modularity.
+Raynaud already gives the smoothness test in terms of the
+multiplicative subgroups of the N\'eron models
+\cite[Appendix A, Corollary A.1(4)--(5)]{AUManin}.
+We explain why the finite Galois modules in the statement recover
+these subgroups on two-torsion, and why the test counts the entire loss.
+
+\emph{The local calculation.}
+All three varieties are semistable. For each \(Y\) write
+\(G_Y^c\) and \(G_Y^\mu\) for the connected and multiplicative
+\(2\)-divisible groups of its N\'eron model, formed from the
+finite parts as in \cite[pp.~280--282]{AUManin}. They sit in
+\(Y[2^\infty]\) on the generic fibre. We claim, on geometric points,
+\[
+                     D(Y)=G_Y^\mu[2](\overline\Q_2).
+\]
+Indeed the multiplicative group splits over the strict henselisation
+at each finite stage by Cartier duality. Its two-torsion points
+have halves in \(G_Y^\mu[4]\) on which inertia acts by \(\chi_4\).
+
+Conversely, suppose \(P\) is such a signed point in \(Y[4]\).
+The quotient of \(Y[2^\infty]\) by the generic fibre of \(G_Y^c\)
+is unramified by \cite[Appendix A, Lemma A.1]{AUManin}.
+An inertia element acting by inversion on \(\mu_4\) exists since
+\(\Q_2(i)/\Q_2\) is totally ramified. Its action on the image
+of \(P\) gives \(2P\in G_Y^c[2]\). Inertia fixes \(2P\),
+so this point is defined over a finite unramified extension.
+Over that extension it defines a generic morphism
+\(\mu_2\to G_Y^c[2]\) by sending \(-1\) to \(2P\).
+Both models are connected. At absolute ramification \(1=2-1\)
+full faithfulness on connected finite flat groups
+\cite[p.~280]{AUManin} extends the morphism. It factors through
+the maximal multiplicative subgroup, proving the claim.
+Merely requiring inertia to fix the original two-torsion point
+would miss the step putting it in the connected group.
+
+\emph{Counting the loss.}
+Work over the completed maximal unramified extension, with integers
+\(R\). Put \(m_Y=\operatorname{ht}G_Y^\mu\). The maps on the
+split multiplicative groups are matrices over \(\Z_2\).
+By \cite[Appendix A, Lemmas A.2--A.3 and (10)--(11)]{AUManin},
+the biconnected Lie sequence is exact and the cokernel on Lie
+algebras of the N\'eron models is the cokernel on the multiplicative
+parts. Indeed the connected parts have the full Lie algebras and
+the quotient by each multiplicative part is biconnected.
+The snake lemma gives the identification. This cokernel is
+killed by two by Raynaud's Theorem A.1 there. Hence its length
+equals the dimension of the cokernel modulo two. The same matrix
+acts on the generic multiplicative Tate lattices, since raising
+to a \(2\)-adic power acts by that scalar on both. Reduction
+modulo two gives exactly \(D(J)\to D(A)\), so
+\[
+ \ell_{\Z_2}\operatorname{coker}(\operatorname{Lie}\mathcal J
+           \to\operatorname{Lie}\mathcal A)
+       =m_A-\dim_{\F_2}\pi D(J).
+\]
+Here \(\mathcal J,\mathcal A\) denote the N\'eron models before
+base change. Unramified base change preserves length.
+Since \(J\) is isogenous to \(B\times A\), functoriality and
+an inverse up to multiplication give \(m_J=m_B+m_A\).
+Rank-nullity now gives the second expression.
+
+\emph{A smaller input on the middle variety.}
+Use the dual sequence \(0\to Y=A^\vee\to J^\vee\to B^\vee\to0\).
+Its Lie cokernel has the same length by
+\cite[Corollary 3.12]{CesManin}. For any \(Z\) in this sequence
+the connecting homomorphism
+\[
+ \beta_Z: Z[2]^{I_2}\longrightarrow H^1(I_2,Z[2]),\qquad
+ b\longmapsto[\,\sigma\mapsto\sigma\widetilde b
+                          -\chi_4(\sigma)\widetilde b\,],
+ \quad 2\widetilde b=b,
+\]
+is the Bockstein for \(Z[4](-1)\), since the mod-two twist is
+trivial and \(\chi_4^{-1}=\chi_4\). Changing the half adds a
+coboundary, and \(\ker\beta_Z=D(Z)\). The kernel expression
+already proved for the dual sequence is therefore the dimension of
+\[
+ \operatorname{im}\beta_Y\ \cap\
+ \ker\bigl(H^1(I_2,Y[2])\to H^1(I_2,J^\vee[2])\bigr).
+\]
+Indeed a class \(\beta_Y(b)\) dies precisely when the image of
+\(b\) lies in \(D(J^\vee)\), by naturality. The second space
+in the intersection is itself the image of the connecting map
+from \(B^\vee[2]^{I_2}\), since the dual sequence is exact on
+geometric two-torsion. In particular any inertia-equivariant
+retraction on two-torsion forces the Lie cokernel to vanish.
+
+\emph{The modular step.}
+The Jacobian is semistable at two when \(4\nmid M\)
+\cite[\S2.1]{CesManin}, and optimality makes \(B\) connected.
+By \cite[Lemma 5.4]{CesManin} the integral Fourier lattice on the
+newform orbit equals the saturation of the pulled-back differentials
+also when \(2\parallel M\). Transposing the Lie map in Smith bases
+therefore gives \(v_2 I(g)\). At squarefree level every odd part
+vanishes by \cite[Theorem 5.19]{CesManin}.
+All statements concern the full newform orbit. No multiplicity or
+residual irreducibility condition enters.
+\end{proof}
+
+\paragraph{One binary calculation.}
+Take generators \(\Sigma\) of the joint finite inertia image
+on \(Y[4],J^\vee[2],\mu_4\). Set \(U=Y[2]\subset V=J^\vee[2]\).
+For a basis of \(U^{I_2}\) choose arbitrary halves in \(Y[4]\).
+Let \(W\subset U^\Sigma\) be the span of the resulting columns
+of cocycle values, and for \(L=U,V\) put
+\(R_L=\{((\sigma-1)x)_{\sigma\in\Sigma}:x\in L\}\).
+Then the answer is
+\[
+             \dim_{\F_2}\big((W+R_U)\cap R_V\big)-\dim_{\F_2} R_U .
+\]
+Equality to a coboundary on generators suffices on the entire
+group, since these cocycles factor through the chosen image.
+Adding elements of \(R_U\) to the columns changes nothing.
+Thus we need the actual inclusion \(U\subset V\), but never a
+four-division field of the whole Jacobian.
+
+On an ordinary block of odd level the multiplicative part is the
+whole connected part. With the notation of P4.1 the map on these
+points is \(C/2C\to S_e/2S_e\). Thus the finite test and the
+projector calculation measure the same defect. For instance, in
+the binary block at \(431\) the degree-\(24\) orbit has local degree
+two and loses one dimension. The map there has rank one.
+
+\paragraph{Why go to four?}
+Even the isomorphism class of the exact sequence on geometric
+two-torsion with Galois action does not suffice in the local theorem.
+Take the Tate curve \(E/\Q_2\) of period \(16\).
+In the basis given by \(i,2\) on \(E[4]\) the action is
+\(\operatorname{diag}(\chi_4,1)\) by \cite[Theorem 1]{TateManin}.
+On \(E[2]\) use the doubled basis \(e_1,e_2\). Write
+\(\eta=(\chi_4-1)/2\bmod2\), nonzero on inertia.
+Then \(\operatorname{im}\beta_E=\langle\eta e_2\rangle\).
+
+For \(\phi=1+E_{12}\) or \(1+E_{21}\), using matrix units, set
+\(L_\phi=(E\times E)/\{(\phi t,t):t\in E[2]\}\).
+This is semistable by isogeny. Use as the dual sequence
+\[
+  0\longrightarrow E\xrightarrow{x\mapsto[x,0]}L_\phi
+           \xrightarrow{[x,y]\mapsto2y}E\longrightarrow0 .
+\]
+On two-torsion lift \(b\in E[2]\) by \([x,y]\) with
+\(2x=\phi b,\ 2y=b\), first for basis vectors. Their classes
+have order two, so extend the resulting section linearly.
+For \(P=\operatorname{diag}(1,0)\), the Galois difference is
+represented by \((\eta P\phi b,\eta P b)\). Subtracting the graph
+gives the connecting class \(\eta(P\phi+\phi P)b\).
+Thus in this section the two off-diagonal blocks are \(\eta E_{12}\) and
+\(\eta E_{21}\), conjugate by swapping the basis on both ends.
+The images of the connecting maps meet \(\langle\eta e_2\rangle\) in dimensions zero
+and one. These are the Lie losses for the dualised sequences.
+The swap does not preserve the line selected by four-torsion.
+This example concerns semistable varieties over \(\Q_2\) alone.
 
 \section{Saturation of the connected part}
 
@@ -27324,6 +27510,12 @@ M. T. Dibaei and M. Gheibi,
 \href{https://arxiv.org/abs/1112.2353}{arXiv:1112.2353}.
 \fi
 \ifnotes
+\bibitem{AUManin}
+A. Abbes and E. Ullmo, \href{https://www.numdam.org/item/CM_1996__103_3_269_0.pdf}{\emph{\`A propos de la conjecture de Manin pour les courbes elliptiques modulaires}},
+Compositio Math. 103 (1996), 269--286, Appendix A after M. Raynaud.
+\bibitem{TateManin}
+J. Tate, \href{https://people.math.harvard.edu/~ctm/home/text/others/tate/tate-unif/tate-unif.pdf}{\emph{A review of non-Archimedean elliptic functions}},
+in Elliptic Curves, Modular Forms, \& Fermat's Last Theorem (1995), 162--184.
 \bibitem{AllenWatkins}
 P. B. Allen, \href{https://patrick-allen.github.io/research/watkins.pdf}{\emph{Powers of 2 in the modular degree via 2-adic \(R=T\)}}, author's manuscript.
 \bibitem{IKMprimes}

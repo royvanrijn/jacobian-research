@@ -529,7 +529,7 @@ It requires no prior finiteness of the global ring, patching theorem
 or bound on the tangent dimension.
 
 [Statement P10.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=59).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=61).
 For \(\tau,F\) over the reciprocity arguments \(-1,2\), put
 \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
 The traces are \(-2,\alpha^{-1}-\alpha\). The six minors of
@@ -565,7 +565,7 @@ four generators and seven relations. The class-rank growth
 problem at prime level remains open.
 
 [Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=61).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=63).
 This route uses theorems proved by patching.
 
 * With one global frame, full local base at the \(s=\omega(N)+2\)
@@ -628,7 +628,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=54).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=56).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1579,7 +1579,7 @@ generators for the ideal.
 
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=52)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=54)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.
