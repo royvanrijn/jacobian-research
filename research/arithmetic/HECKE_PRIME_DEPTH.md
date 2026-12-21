@@ -731,6 +731,76 @@ geometric isogeny class. A nonempty twist introduces nonsemistable
 reduction. Infinitely many semistable counterexamples remain a
 separate problem.
 
+## Selmer ranks with scalar restriction at two
+
+**Theorem (Selmer ranks with scalar restriction at two).**
+Here the base can have any odd squarefree conductor \(N\).
+Let \(E/\mathbb Q\) have negative discriminant and surjective
+\(V=E[2]\) of Serre conductor \(N\), trivial at 2. Add any finite set
+\(Q\) of good odd primes with transvection Frobenius. Consider all
+weight-two newforms of trivial character at \(N\prod_{q\in Q}q\)
+in the ordinary block with \(U_q=+1\) at the added primes.
+Theorem B supplies such forms. Use the abelian variety \(A\)
+with maximal real multiplication and the prime \(\lambda\) of residue
+field \(k\) as in Le Hung and Li. For every \(n\ge0\), infinitely many
+such levels confine **all** these \(\lambda\)-Selmer ranks to
+\(\{n,n+1\}\). Along a sequence with positive-density choices at each
+step, every subset of size \(t\) gives the pair starting at
+\(t+\dim_{\mathbb F_2}\operatorname{Cl}(K)[2]\), with \(K\) a cubic
+subfield of \(\mathbb Q(V)\).
+
+The [proof of Theorem 8.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=187)
+reverses [Le Hung–Li, Assumption 2.1(4)](https://arxiv.org/pdf/1501.01344#page=4).
+At 2 use the two conditions \(U=[5]V\) and \(U^+=[5]V+[-1]V\).
+Away from 2 impose the unramified conditions and the split toric
+lines at the added primes. Write \(b_Q\) for the dimension with \(U\).
+The larger group maps onto a single line \(D_Q\subset V\) by the
+coefficient of \([-1]\), by the dual Selmer size formula. The connected
+line \(W_A\subset V\otimes k\) in the ordinary finite flat model gives
+\[
+  \mathcal L_2(A)=[5](V\otimes k)+[-1]W_A,\qquad
+  \dim_k\operatorname{Sel}_\lambda(A)=b_Q+\mathbf1_{W_A=D_Q\otimes k}.
+\]
+For \(\tau\) corresponding to \(-1\) on dyadic inertia, the first
+nonzero reduction of \(\rho(\tau)-1\) has image \(W_A\). Its trace is
+\(-2\), so three further trace pairings modulo 4 suffice even with
+ramified coefficients. This test is at an integral eigenpoint.
+
+To raise the minimum, use the fixed quadratic conditions of \(E\)
+and [Lemmas 8.5–8.7](https://arxiv.org/pdf/1501.01344#page=28)
+on a reference Selmer group. Choose primes killing localization of
+the **larger** groups for every previous subset. This preserves the
+global line and raises the minimum without specifying the connected
+line of any eigenpoint. To lower the minimum, detect a nonzero class
+in the smaller group and use Lemma 7.1(2) on all three binary lines.
+Lower only after the growth steps. Prescribing a single rank at
+infinitely many levels still requires control of the last indicator.
+
+The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=188)
+use [the field and torsion checker](hecke-slice-profiles/replay/check_selmer_line.py).
+From the repository root run
+`python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py`
+with Python 3 and PARI/GP 2.15.4. The equations suggested by Cremona's
+ecdata are included. No database or Selmer rank is an input.
+The checker certifies class numbers and fundamental units, tests the
+two local components at 41 using the norm and the degree-two residue,
+and computes the connected line both by reduction and by halving.
+The rank column applies the written descent to these inputs.
+All four curves have \(a_2=-1\).
+
+| Conductor | \(b_Q\) | Global line index | Connected index | Rank |
+|---|---:|---:|---:|---:|
+| 431 | 0 | 1 | 1 | 1 |
+| 431 | 0 | 1 | 2 | 0 |
+| 503 | 0 | 2 | 3 | 0 |
+| 20623 | 1 | 2 | 2 | 2 |
+
+The checker also factors the division polynomial in
+[Remark 7.3](https://arxiv.org/pdf/1501.01344#page=25).
+The three roots at 11 are distinct and rational, so that example
+has identity Frobenius. The pair at 503 and \(503\cdot41\)
+exhibits the jump of two with order-two Frobenius.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from

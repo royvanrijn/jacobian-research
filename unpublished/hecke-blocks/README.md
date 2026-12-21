@@ -18,11 +18,22 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Theorem C](hecke-blocks.pdf#page=161) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=162) computes the last trace derivative by reciprocity.
 - [Opposite root numbers](hecke-blocks.pdf#page=179) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=181) the two global degrees are 108 and 87.
 - [The Manin index](hecke-blocks.pdf#page=182) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
-- [Appendix F](hecke-blocks.pdf#page=203) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=187) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
+- [Appendix F](hecke-blocks.pdf#page=206) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `9f2c25a25` on `main`. Section 8.6
+This revision starts from `2259f0c82` on `main`. Section 8.7
+separates the local Kummer condition from the global line.
+The cases at 431, 503 and 20623 use actual curves, with
+connected lines checked by reduction and by inertia on halves.
+The ranks follow by the written descent. For review, check the
+integral recovery of the connected line at ramified coefficient
+primes and the use of the fixed quadratic conditions only during
+rank raising. Forcing a chosen connected line on a classical form
+at the raised level remains open.
+
+Section 8.6
 compares the integral Hecke order and the Jacobian lattice.
 The level-431 replay gives projector denominator exponents 1 and 3,
 a quadratic order of discriminant valuation 7 and normalisation
@@ -152,6 +163,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.13 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
+| 8.7 | [Selmer ranks with scalar restriction at two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-with-scalar-restriction-at-two) | [Local lines and cubic descent](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.6 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.4 | [Signs after removing oldforms](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#newforms-with-opposite-root-numbers) | [Local lines and global degrees at 5603, sign ranks at 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
 | 8 | [Full type and multiplicity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
@@ -209,6 +221,7 @@ sage -python replay/check_354871_symbols.py
 python3 replay/check_squarefree_431.py
 python3 replay/check_431_signs.py
 python3 replay/check_manin_431.py --symbols
+python3 replay/check_selmer_line.py
 python3 replay/check_431_signs.py --new  # same sign counts via msnew, allow 16 GiB
 python3 replay/check_431_raises_field.py
 sage -python replay/check_431_raises_symbols.py

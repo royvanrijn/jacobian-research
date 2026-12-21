@@ -2647,6 +2647,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A norm bit from a density | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 | The largest Fourier exponent | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | A missing differential in every twist | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Selmer ranks with scalar restriction at two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
