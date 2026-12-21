@@ -389,7 +389,7 @@ At 1031 the six quadrics span, giving \(r=2,\ z=T_3-1\) and the
 integral comparison. At 8699 they have rank four. If \(r\ge3\) at
 8699 then \((T_3-1)^2\ne0\), so a correction really is required.
 
-[P7.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
+[P7.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232)
 gives the input polynomials and the two linear maps. The split-at-three
 dihedral fields \(E\) of degree ten have discriminant \((-N)^5\).
 Their quadratic and quintic subfields have certified class numbers
@@ -532,7 +532,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=46).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=49).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1450,7 +1450,7 @@ hypotheses \(A\) has length \(2r+2\), type five and presentation
  \qquad P\in(s^3),\quad Q\in(s^2).
 \]
 The common eigenspace on \(M\) has dimension three. The proof in
-[Appendix D, P8.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
+[Appendix D, P8.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232)
 uses a good prime inert in \(F(i)\) with residual trace one to kill
 the radical of the weighted orbit pairing. This uses the
 [definite correspondence](https://arxiv.org/abs/1010.5727v2)
@@ -1483,7 +1483,7 @@ generators for the ideal.
 
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=44)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=47)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.

@@ -17126,7 +17126,10 @@ The fixed-line law describes a prescribed local condition.
 Theorem~\ref{th:selmerline} uses the connected line of the
 actual eigenpoint, which can vary with the level and the form.
 Theorem~\ref{th:conductorlaw} gives the strict law in conductor order. Corollary~\ref{cor:actualranks}
-shows why the two lines cannot be independent on the negative sign at \(431\).
+shows why the lines are dependent on the negative sign at \(431\).
+For a positive-sign selection, Theorem~\ref{th:parityfrequency}
+gives finite ranks zero, one and two in proportions \(8:10:1\)
+on a family specified by two dyadic readings.
 
 \paragraph{Comparison.}
 Klagsbrun, Mazur and Rubin \cite[Theorem A and Definition 2.1]{KMRmarkov}
@@ -20585,6 +20588,47 @@ For arbitrary choices of points, bounds use iterated lower
 and upper limits.
 \end{corollary}
 
+\paragraph{Selecting a point by its inertia depth.}
+Stay above \(431\), with \(U_q=1\) at every added prime.
+Write \(L=D_Q\) and let \(\Phi\) read the coefficient of \([5]\)
+at two, just as \(D_Q\) records the image of the \([-1]\) coefficient.
+Define an affine translate \(\mathcal A_Q\) of \(S^+(Q)\) by changing
+only the conditions at \(q\in Q\). In the unramified and split basis
+\(f_q,t_q\) of Chapter~17 require the \(f_q\)-coordinate to be
+\(\mu_q=(q+1-a_q(E))/2\bmod2\), for \(E=[1,0,0,0,-1]\).
+Keep the levels where
+\[
+  \Phi(S^-(Q))\subseteq L,\quad
+  \ker(\Phi|_{S^-(Q)})=0,\quad 0\notin\Phi(\mathcal A_Q).                            \tag{*}
+\]
+These are tests on the cubic field and level. The first implies \(b_Q\le1\).
+
+\begin{theorem}[Finite parity on a family selected by dyadic readings]\label{th:parityfrequency}
+In the level count of Theorem~\ref{th:conductorlaw}, the test
+\((*)\) has limiting mass \(19\pi_0/32\).
+At each retained level choose a point of positive root number
+minimising \(d_Q/e\), breaking ties arbitrarily. Counting each
+retained level once gives
+\[
+ \begin{array}{c|c|c|c|c}
+ b_Q&\text{depth}&H&(-1)^H\ne w(f)&\text{limiting proportion}\\ \hline
+ 0&d_Q=e&0&\text{no}&8/19\\
+ 0&d_Q<e&1&\text{yes}&10/19\\
+ 1&d_Q<e&2&\text{no}&1/19
+ \end{array}
+\]
+Thus among the selected points with \(d_Q<e\) finite parity fails
+with limiting probability \(10/11\).
+Without \((*)\), for the same minimising rule,
+\[
+ \tfrac7{16}-o(1)\ \le\ \Pr(d_Q<e\mid b_Q=0)\
+     =\Pr(H=1\mid b_Q=0)\ \le\ \tfrac12+o(1).
+\]
+The assertions also hold under successive selection as the
+number of primes grows. They do not weight levels by their number
+of eigenpoints.
+\end{theorem}
+
 \proofgroup{7}{The ordinary unit in odd characteristic}
 Let \(p\) be odd and \(N>3\) prime, \(N\equiv3\bmod4\),
 \(p\nmid N(N-1)\). Take an ordinary weight-\(p\) block of character
@@ -23961,6 +24005,341 @@ Corollary~\ref{cor:actualranks} bounds the error outside a
 negligible set. In particular a selection with \(d_Q=e\)
 on a density-one set would have the displayed distribution.
 No such selection is assumed or constructed here.
+
+\section{A parity frequency from two dyadic readings}\label{sec:frequency}
+
+The difference between the two systems of local conditions in
+Theorem~\ref{th:parityfrequency}
+is the first digit of the trace change from the original elliptic
+curve to a split Steinberg point. An inertia entry of valuation
+below \(e\) gives the homogeneous system. Dividing by \(2\) at
+full depth gives its translate. The
+main issue is to prove that the translated system sometimes
+allows too few solutions for all positive points to have full depth.
+
+\Needspace{5\baselineskip}\phantomsection\label{pf:th:parityfrequency}
+\begin{proof}[\textbf{\ref{th:parityfrequency}\quad Finite parity on a family selected by dyadic readings}]
+\leavevmode\par\nobreak
+\emph{The two systems.}
+Write \(t=|Q|,\ b=b_Q\) and take \(P_1,P_2\) as basis, with the
+dyadic ordering of Theorem~\ref{th:finiteparity}.
+In the \hyperref[lem:selmermatrix]{matrix lemma} use \(d=P_1,c=P_2\)
+and \(R=\varnothing\). Write \(M,v\) for the matrix and extra
+column, and \(\delta=\operatorname{diag}M\).
+Then \(S^+(Q)\) and \(\mathcal A_Q\) are respectively
+\[
+  Mx+yv=0,\qquad Mx+yv=\delta,
+  \qquad \ell(x,y)=yP_1+(v^tx)P_2
+\]
+where \(\ell\) reads \([-1]\). We verify the diagonal
+and the Frobenius reading together.
+
+At each transvection prime choose \(x_q\) generating the simple
+prime of the cubic field, square at the ramified factor of \(431\)
+and \(1\bmod4\) at the first dyadic place. The normalisation in
+Theorem~\ref{th:raised431} works before imposing eligibility.
+Write its \(-1\) bits as \(0,\epsilon_{2q},\epsilon_{3q}\).
+The unit \(\eta=6y_K-13\), with \(y_K^3-y_K-8=0\), gives the old
+norm-one class \(a_*=-\eta\). The proof there gives
+\(v_q=\epsilon_{2q}+\epsilon_{3q}\) and the nonsquare bit
+\(\epsilon_{2q}\epsilon_{3q}\) of \(x_q\) at the quadratic factor.
+Thus the normalised class in the matrix lemma is
+\[
+ a_q=x_q\operatorname{Nm}(x_q)\,a_*^{\epsilon_{3q}} .
+\]
+It has dyadic coefficient \(v_qP_2\). At the quadratic prime
+strip the uniformiser from the norm factor, whose remaining
+rational unit is square there. The diagonal is consequently
+\(\epsilon_{2q}\epsilon_{3q}+v_q\epsilon_{3q}=\epsilon_{3q}\).
+This equals \(\mu_q\) by the \hyperref[par:both431]{derivative test}:
+its reciprocity proof needs only the normalisation, even if neither
+or both of the last two bits are set.
+In these coordinates
+\[
+ \Phi(x,y)=yP_2+\sum_q x(q)\Phi(a_q),\qquad
+ \Phi(a_q)=\epsilon_{3q}P_2+\sum_i\gamma_i(x_q)P_i .
+\]
+Indeed multiplying by the norm adds the same bit at each place
+and \(\sum P_i=0\). Here \(x(q)\) denotes the coordinate of the
+vector \(x\), distinct from the chosen generator \(x_q\).
+
+Since \(z^tMz=\delta^tz\) on binary vectors,
+\(\delta\in\operatorname{im}M\). Fix \(Mx_0=\delta\).
+Then \(\delta^tx_0=\operatorname{rank}M\bmod2\): split the
+symmetric form into norm-one lines and an alternating remainder
+by successive orthogonal complements. Each line contributes one
+and the remainder has even rank and contributes zero.
+In particular \(\mathcal A_Q=(x_0,0)+S^+(Q)\).
+Also \(\ker\ell\) on \(S^+(Q)\) is \(S^-(Q)\), and its image is \(L\).
+
+\emph{First derivatives of the traces.}
+Take the integral order \(C\) generated by the good traces on \(E\)
+and all positive split new points together. The
+\hyperref[lem:fourmat]{four-matrix lemma} gives matrices over \(C\).
+At a point the lattice is the Tate lattice up to homothety by
+absolute residual irreducibility. Let \(u=U_{431}+1\) and let
+\(c_q\) be the inertia entry divided by a unit entry of \(F_q-I\)
+as in Theorem~\ref{th:finiteparity}. These elements lie in \(C\)
+by the \hyperref[lem:tamemark]{tame mark} and the
+\hyperref[par:unitpivot]{unit pivot}. In characteristic zero
+\(c_q=0\) on \(E\) and the inertia ideal on each new point is
+generated by \(c_q\). We put \(x=(c_q)_q\) in the formulas below.
+
+We spell out the choice of the last trace coordinate.
+As in Section~\ref{sec:selmer}, tangents of \(C/2\) inject into
+the square classes with possible odd valuations also above \(Q\),
+modulo the discriminant. The dyadic unit condition follows from
+the \hyperref[lem:flattest]{finite flat test} on the joint lattice
+as in Theorem~\ref{th:finiteparity}. At \(q\) the unit pivot gives
+\(\rho(\tau_q)-I=c_q(F_q-I)\bmod 2C\).
+Thus its tangent is a multiple of the fixed nilpotent, with
+zero moving entries. Only the simple prime can have odd valuation.
+The class number is one, and the possible classes therefore have
+coordinates on \(-1,\eta,(x_q)_q\). The first coordinate is read
+by \(u\), the last ones by the \(c_q\). Choose a linear combination
+of shifted traces \(s\) reading the \(\eta\)-coordinate on this
+subspace, and put \(y=s+\delta^tx\). All shifts are from \(E\).
+Consequently \(2,u,x,y\) generate the maximal ideal \(\mathfrak n\)
+of \(C\), even if some of their classes are dependent.
+
+Write \(H_2=\rho(\tau)-I,\ B_2=\rho(\sigma)-I\) for the dyadic
+arguments corresponding to \(-1,2\). Denote by \(n_i\) the
+nilpotent with kernel \(P_i\) sending the other nonzero binary
+vectors to \(P_i\). Modulo \(\mathfrak n^2\) we have
+\[
+\begin{split}
+ (\Tr F_q-a_q(E))_q&=Mx+yv,\\
+ H_2&=2\operatorname{diag}(1,0)+(u+\delta^tx)I+y n_1+(v^tx)n_2,\\
+ B_2&\equiv \mathcal N(\Phi(x,y))\pmod{\text{scalar matrices}},
+ \qquad\mathcal N(aP_1+b'P_2)=a n_1+b'n_2 .
+\end{split}                                                     \tag{D}
+\]
+Indeed each trace row reads the quadratic prime, so switching
+from \(s\) to \(y\) adds the unit exactly as in \(a_q\).
+The inertia contribution of \(x_q\) is
+\(\epsilon_{2q}n_2+\epsilon_{3q}n_3\) and \(n_3=I+n_1+n_2\).
+The Frobenius row uses the \(5\)-bits, with \(-1\) contributing
+zero. These derivatives are independent of infinitesimal basis
+changes because both residual matrices are identity. Evaluation
+at \(E\) supplies the constant terms: \(H_2(E)/2\) is the
+projector computed in Theorem~\ref{th:finiteparity}, and
+\(B_2(E)/2\) is scalar modulo two by the derivative calculation
+in the proof of Theorem~\ref{th:semisha}.
+
+\emph{Which line can occur?}
+At a new point \(u=2h\) with
+\(h\equiv t+1\bmod2\) on the positive sign, since
+\(w(f)=(-1)^{t+1}W_{431}\). The left hand trace row in (D)
+equals \((q+1-a_q(E))_q\). Thus the minimum valuation of
+\(\mathfrak n\) at the point is \(d_Q\). Indeed if \(y\)
+had smaller valuation, dividing \(H_2,B_2\) by that power would
+give nonzero multiples of \(n_1,n_2\) modulo scalars. The first is nilpotent since
+the inertia difference has determinant zero and trace \(-2\).
+It would force \(W_A=\langle P_1\rangle\) while the second must preserve \(W_A\),
+an impossibility.
+
+When \(d_Q<e\), divide by \(\pi^{d_Q}\) and reduce. The leading
+pair \(\alpha\) of \(x,y\) is nonzero in \(S^+(Q)\otimes k\).
+The leading inertia matrix has square zero. Its image, if nonzero,
+is \(W_A\), and the leading Frobenius difference preserves \(W_A\).
+If \(\ell(\alpha)\ne0\), the inertia matrix modulo scalars
+is a nonzero multiple of \(n_L\), the binary nilpotent for \(L\).
+Its square forces the scalar correction to vanish.
+If \(\ell(\alpha)=0\) and \(\Phi\) embeds \(S^-\) in \(L\),
+then \(\Phi(\alpha)\ne0\) belongs to
+\(L\otimes k\), so the Frobenius matrix modulo scalars is a
+nonzero multiple of \(n_L\). Its only invariant line is \(L\).
+In both cases \(W_A=L\otimes k\).
+
+When \(d_Q=e\), divide by \(2\) and reduce. The divided pair belongs
+to the affine space \((x_0,0)+S^+(Q)\otimes k\). The divided
+inertia \(J\) is a rank-one projector, since its trace is one
+and its image lies in \(W_A\). On the entire affine space it varies
+as \(J_0+z n_L\), where \(z\) is the coordinate of the change in
+\(\ell\) along \(L\). Moreover \(J_0\) acts by \(b\bmod2\) on \(L\).
+Here are the two matrix checks, writing \(r=\operatorname{rank}M\).
+At \((x_0,0)\),
+\[
+ J_0=\operatorname{diag}(1,0)+(h+r)I+(v^tx_0)n_2.
+\]
+If \(v\notin\operatorname{im}M\), then \(L=\langle P_2\rangle\),
+\(b=t-r-1\), and translations have \(y=\delta^tx=0\).
+If \(v=Mw\), put \(a=v^tw=\delta^tw=v^tx_0\).
+Now \(L=\langle P_1+aP_2\rangle,\ b=t-r\), and translations
+have \(v^tx=\delta^tx=ay\). Their matrix is
+\(y(n_1+a n_2+aI)=y n_L\). These formulas also show that all
+the indicated \(J\)'s are projectors.
+
+If \((*)\) holds and \(b=1\), we have
+\(L=\Phi(S^-)\subseteq\Phi(S^+)\). Since the affine image omits
+zero in the binary plane, \(\Phi(S^+)=L\) and
+\(\Phi(x_0,0)\notin L\). Full depth would give a projector with image \(L\).
+But the divided Frobenius cannot preserve it. Indeed
+\(\mathcal N(w')\) preserves the binary line \(L\) precisely
+when \(w'\in L\otimes k\), and \(\Phi\) modulo \(L\) is constant
+nonzero on the affine space. Thus every positive point has
+\(d_Q<e\). At \(b=0\) the projector has kernel \(L\), hence its image
+differs from \(L\). Thus at strict dimension zero on this sign,
+\(H=1\) precisely at depth below \(e\): in the homogeneous case
+the nonzero leading pair cannot be strict.
+This argument includes \(v=0\).
+
+\emph{Producing a point at strict dimension zero.}
+Suppose \(b=0\). Write \(s_1\) for the nonzero binary
+vector of \(S^+\), put \(g=\Phi(s_1)\), \(g_0=\Phi(x_0,0)\).
+We show that the minimum is strictly below one when
+\[
+           g\in L,\qquad (g_0,g)\ne(0,0).                         \tag{R}
+\]
+In particular this applies under \((*)\) when \(g\in L\).
+Conversely \(g\notin L\) forces full
+depth everywhere: in the homogeneous case the inertia gives
+\(W_A=L\otimes k\) and Frobenius would not preserve it.
+
+The trace row in (D) has rank \(t\) in the \(t+1\) variables.
+Write its entries as integral series in \(u,x,y\), possible by
+completeness. Substitute the fixed \(u=2h\) and the new trace
+values, and use as free coordinate \(Z\) a binary linear form
+taking value one at \(s_1\), lifted integrally and translated by
+twice its value at \((x_0,0)\) so that the latter is the origin
+after division. The augmented linear system is invertible modulo
+two. Successively solving by degree in \((2,Z)\) expresses all
+variables as integral series in \(Z\), valid on every point
+since all variables have positive valuation. At \(Z=2Y\) the
+divided pair reduces to \((x_0,0)+Y s_1\). Distinct geometric
+points give distinct \(Z\), since the good traces separate
+newforms. Full depth is equivalent to \(v_2(Z)\ge1\).
+
+Take a lift \(l\) of the nonzero vector of \(L\), and a lift
+\(p\) of a complementary binary vector. Since \(J_0\) kills
+\(L\), the column \(H_2p/2\) at \(Z=2Y\) reduces to
+\(p+(\beta+Y)l\) for a bit \(\beta\).
+Ordinarity makes the following integral restricted series vanish
+at all full-depth parameters:
+\[
+    \left.\frac{\det(H_2p,B_2H_2p)}8\right|_{Z=2Y}.
+\]
+Indeed both matrices after substitution have coefficients divisible
+by two, tending to zero. Modulo two the series reduces to
+\[
+ \det\big(p+(\beta+Y)l,\,
+         \mathcal N(g_0+Yg)(p+(\beta+Y)l)\big).
+\]
+Its quadratic coefficient is nonzero if \(g_0\notin L\), since
+\(\mathcal N(g)\) modulo scalars is a multiple of \(n_L\).
+If \(g_0\in L\), this polynomial is the coordinate of
+\(g_0+Yg\) on \(L\). By (R) it is nonzero of degree at most two.
+There are therefore at most two full-depth points: in a common
+splitting field divide out each integral root by its monic
+linear factor. The quotient is still integral and restricted,
+by summing the convergent tails of the coefficients, so reduction
+bounds the number of such factors. The
+\hyperref[cor:localpairs]{sign count} gives at least three
+positive points: the two original sign dimensions differ by two
+and both are positive. This proves existence. Theorem~\ref{th:selmerline}
+now gives \(H=b+1\) at depth below \(e\) under \((*)\), and
+\(H=0\) for the remaining selected points.
+
+\emph{Counting the readings.}
+In the successive model, conditional on \(M,v\), the vectors
+\(\Phi(a_q)\) are independent and uniform in \(V\). Indeed the
+\hyperref[par:raycounts]{ray count} before eligibility gives
+independent bits \(\epsilon_2,\epsilon_3,\gamma_1,\gamma_2,\gamma_3\)
+at a reflection. They give the two bits \(v_q,\delta_q\)
+and two independent coordinates of \(\Phi(a_q)\). Earlier edges
+remain independent of these ray data by the disjoint inertia
+argument of Corollary~\ref{cor:semigraph}.
+
+For conductor order the replacement of the last columns in
+Theorem~\ref{th:conductorlaw} holds with these two extra bits
+per prime. In the two-prime estimate they enter only the separate
+weights. In the one-prime estimate enlarge the fixed field \(F_0\)
+by the normal closure of the ray field. A nontrivial ray test alone
+has mean zero on reflections by the preceding count. With a
+nonempty sum of earlier edges the field of the corresponding
+cocycle still has group \(V\) over this enlarged field, by
+inertia at any one of the selected earlier primes. Its three
+quadratic subfields over the fixed field remain conjugate.
+Thus the same zeta factorisation excludes an exceptional zero
+approaching one, the discriminant bound is unchanged up to fixed
+constants, and \cite[Theorems 1.1 and 3.1]{TZuniform} gives
+the same estimate. The extra \(4^t\) characters fit the same
+Fourier bound.
+
+To see why the retained small primes do not bias this calculation,
+let \(s,h'\) be the counts of retained and resampled primes.
+Except with conditional probability at most \(4\cdot2^{s-h'}\)
+in the replacement model, projection of
+\[
+              Mx+yv=\lambda\delta,\qquad\lambda\in\F_2
+\]
+to the \(h'\) fresh coordinates of \(x\) is injective.
+For any nonzero \((x,y,\lambda)\) supported on the old coordinates
+of \(x\), each fresh row gives an independent fair condition,
+using the cross entries, vector bit or diagonal. Take a union bound.
+The expected bound tends to zero by (3) in the proof of
+Theorem~\ref{th:conductorlaw}, with weights \(2,1/2\).
+In successive selection take \(s=0\). Thus even after fixing
+the matrix, vector and retained data outside this negligible event,
+the readings on a basis of \(S^+\) and at \((x_0,0)\)
+are independent uniform vectors: the fresh coefficient vectors
+are independent. In particular \(v\ne0\).
+
+At \(b=0\), \((*)\) says \(g_0\notin\langle g\rangle\).
+Of the sixteen pairs, three pass with \(g=0\), two with \(g\)
+generating \(L\), and four with \(g\notin L\). The first five
+give depth below \(e\) by (R), the last four give full depth.
+At \(b=1\) the strict generator must map to the nonzero vector
+of \(L\), a relaxed complement into \(L\), and \((x_0,0)\) outside
+\(L\). This has probability \((1/4)(1/2)(1/2)=1/16\).
+Since \(\pi_1=\pi_0/2\), the three masses before conditioning
+are \(4\pi_0/16,5\pi_0/16,\pi_0/32\), respectively.
+Without \((*)\), (R) covers seven of the sixteen pairs at
+\(b=0\), and \(g\in L\) covers eight.
+\end{proof}
+
+\paragraph{Bounds without the field test.}
+Keep the positive sign and minimise \(d_Q/e\) at every nonempty
+level. Let \(A,B\) be the masses at \(d_Q<e\) failing and
+satisfying finite parity respectively. Up to \(o(1)\),
+\[
+ \frac{7\pi_0}{16}\le A\le 1-\frac{\pi_0}2-\frac{\pi_1}4,
+ \qquad \frac{\pi_1}{16}\le B\le 1-\pi_0.
+\]
+Indeed at \(b=0\) the only contribution is to \(A\). At \(b=1\)
+the event that the strict generator maps to the generator of \(L\)
+has probability \(1/4\) conditional on this dimension. It rules
+out a contribution to \(A\): a nonstrict leading pair gives \(L\)
+by inertia and a strict one gives \(L\) by Frobenius, regardless
+of the reading on a complement. The lower bound for \(B\) uses
+the last row of the theorem. Thus the lower and upper limits of
+\(A/(A+B)\) lie between \(7\pi_0/(16-9\pi_0)\) and
+\(1-\pi_0/(32-19\pi_0)\). A pooled error rate alone would still
+leave its allocation across strict dimensions to be determined.
+
+\paragraph{Two levels with the same global line.}
+Use \(Q=\{7,43\}\) and \(Q=\{7,43,47\}\).
+In the order \(a_*,a_7,a_{43},a_{47}\) the dyadic readings and
+the local rows are
+\[
+  \ell=(P_1,0,P_2,P_2),\quad
+  \Phi=(P_2,P_3,P_3,P_1),\quad
+  M=\mathbf1\mathbf1^t,\quad v=(0,1,1)^t
+\]
+where \(\mathbf1\) is the all-ones vector. Delete \(47\) for the
+first example. The classes \(a_q\) are represented by \(q w_q\)
+times \(a_*\) at \(7,47\), and by \(q w_q\) at \(43\), with
+\[
+ w_7=2y_K^2+4y_K+7,\quad w_{43}=y_K^2+y_K+1,\quad
+ w_{47}=y_K^2+3y_K-11 .
+\]
+In both cases \(L=\langle P_2\rangle\) and \(a_7\) is in the
+affine system with reading \(P_3\). A relaxed generator is
+\(a_7a_{43}\) with zero reading. The second level adds the
+strict generator \(a_{43}a_{47}\) with reading \(P_2\).
+Thus the rule gives ranks one and two. The script
+\texttt{check\_parity\_frequency.py} verifies the field inputs
+and the finite linear algebra independently of the eigenpoints.
 
 \chapter{The ordinary unit in odd characteristic}\label{sup:oddmark}
 

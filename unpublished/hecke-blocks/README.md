@@ -27,13 +27,13 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 | P4 | The connected lattice and the Manin index | [228](hecke-blocks.pdf#page=228) | [24](hecke-companion.pdf#page=24) |
 | P5 | Rank zero at squarefree levels | [229](hecke-blocks.pdf#page=229) | [28](hecke-companion.pdf#page=28) |
 | P6 | Counting levels by conductor | [230](hecke-blocks.pdf#page=230) | [32](hecke-companion.pdf#page=32) |
-| P7 | The ordinary unit in odd characteristic | [231](hecke-blocks.pdf#page=231) | [37](hecke-companion.pdf#page=37) |
-| P8 | Two chains at Hilbert prime level | [231](hecke-blocks.pdf#page=231) | [41](hecke-companion.pdf#page=41) |
-| P9 | Minimal dihedral comparison | [232](hecke-blocks.pdf#page=232) | [46](hecke-companion.pdf#page=46) |
+| P7 | The ordinary unit in odd characteristic | [231](hecke-blocks.pdf#page=231) | [40](hecke-companion.pdf#page=40) |
+| P8 | Two chains at Hilbert prime level | [232](hecke-blocks.pdf#page=232) | [44](hecke-companion.pdf#page=44) |
+| P9 | Minimal dihedral comparison | [233](hecke-blocks.pdf#page=233) | [49](hecke-companion.pdf#page=49) |
 
 - [Theorem A](hecke-blocks.pdf#page=43) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Minimal dihedral comparison](hecke-blocks.pdf#page=232) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=49) include order five at depths two and three.
-- [The Hilbert prime family](hecke-blocks.pdf#page=231) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=44) give depths two, four and six. Only the depth-two cases have integral comparisons here.
+- [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=52) include order five at depths two and three.
+- [The Hilbert prime family](hecke-blocks.pdf#page=232) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=47) give depths two, four and six. Only the depth-two cases have integral comparisons here.
 - [Theorem B at prime level](hecke-blocks.pdf#page=56) and [a repeated root](hecke-blocks.pdf#page=62) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [The contact calculation](hecke-blocks.pdf#page=68) explains the lengths. The defect also needs the integral eigenpoint.
 - [A Frobenius word](hecke-blocks.pdf#page=70) determines prime depth. For pattern 117 a [Hilbert symbol](hecke-blocks.pdf#page=71) detects depth four and an order-eight quotient detects five. [All twelve stored comparisons](hecke-blocks.pdf#page=72) agree with the first decision. [The tail model](hecke-blocks.pdf#page=140) proves a law for random words and proposes a conditional heuristic for cubic fields.
 - [Two characters at 354871](hecke-blocks.pdf#page=89) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
@@ -55,6 +55,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [The graph construction](hecke-blocks.pdf#page=187) encodes any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=190) uses 73, 79, 239 and 743.
 - [Successive prime choices](hecke-blocks.pdf#page=190) and [counting each level once by conductor](hecke-blocks.pdf#page=230) give the same limiting law for the strict dimension and the global line. The mean strict group size tends to 3/2.
 - [Actual Selmer ranks](hecke-blocks.pdf#page=230) above 431 rule out independent lines for the negative root number. At strict dimension zero both lines agree and the finite Selmer dimension and corank are one. This event has limiting mass 62.91%. Already for one added prime, a set of relative density 3/16 has both Selmer ranks zero and one on the positive sign.
+- [Finite parity at smaller inertia depth](hecke-blocks.pdf#page=231) fails with limiting frequency \(10/11\) after two dyadic tests retain 37.35% of the levels above 431. Each contributes one positive point of minimum normalised depth with all added signs split. The [proof](hecke-companion.pdf#page=36) gives the full finite Selmer law on the retained family and bounds without the two tests.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=193) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=195) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=196) have rank zero and two independent classes each.
 - [Theorem G](hecke-blocks.pdf#page=197) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=199) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=204) has three independent tests of lifting to 4-Selmer.
 - [Theorem H](hecke-blocks.pdf#page=201) counts the next lifts on the prescribed radical. The [exponent-four corollary](hecke-blocks.pdf#page=203) gives relative frequency 1/64 for three simultaneous rank-zero groups of type (4,4) at two, in the restricted family of squarefree twists.
@@ -141,7 +142,8 @@ written proofs.
   correction to the Selmer matrix and the refinement test for nonunits.
   For the conductor average in P6, check the two-prime cancellation,
   the uniform single-prime estimate and the parity test on the quotient
-  by the divisible part. The finite Selmer
+  by the divisible part. In P6.3 audit the joint trace order, the bound
+  of two full-depth points and the extra ray conditions. The finite Selmer
   correction at 15947 leaves corank parity intact. The rank-zero sieve
   needs uniformity at square arguments and preservation of old local
   conditions. The certificate for 79 and 113 concerns a twist of conductor
@@ -265,6 +267,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 17 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 14, D (P7) | [The ordinary unit at odd primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-ordinary-unit-at-odd-primes) | [Two inertia planes and six quadratic relations](../../research/arithmetic/hecke-slice-profiles/replay/check_odd_mark.py) |
 | 17, D (P6) | [Selmer ranks in conductor order](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-in-conductor-order) | Written proof with separate estimates for one prime and two primes |
+| 17, D (P6.3) | [Parity at smaller inertia depth](../../research/arithmetic/HECKE_PRIME_DEPTH.md#a-parity-frequency-from-dyadic-readings) | [Field rows, projectors and finite counts](../../research/arithmetic/hecke-slice-profiles/replay/check_parity_frequency.py) |
 | 17 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [The second pairing](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-second-pairing-in-conductor-order) and [exponent four](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-through-exponent-four) | Written proof by two fixed primes |
@@ -329,6 +332,7 @@ python3 replay/check_431_signs.py --depths
 python3 replay/check_manin_431.py --symbols --semistable
 python3 replay/check_selmer_line.py
 python3 replay/check_selmer_line.py --parity
+python3 replay/check_parity_frequency.py
 python3 replay/check_selmer_line.py --semistable
 python3 replay/check_selmer_line.py --sha
 python3 replay/check_selmer_line.py --pairings

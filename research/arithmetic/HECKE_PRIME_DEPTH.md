@@ -1424,11 +1424,88 @@ Rounding the strict rank up to parity \(w\) predicts the distribution
 error is the probability of a finite parity error up to \(o(1)\), bounded
 by \(\Pr(d_Q<e)+o(1)\). The coupling gives one inequality and testing
 the other parity gives the reverse. The conclusions also hold for
-iterated selection as the number of primes grows. A full distribution
+iterated selection as the number of primes grows. The unscreened distribution
 for actual points remains open. On the negative sign the first unknown
 mass is \(\xi_1\) and \(\Pr(H=1)=\pi_0+\pi_1-\xi_1(X)+o(1)\).
 These are level averages. Counting all eigenpoints with equal weight
 requires a different measure.
+
+## A parity frequency from dyadic readings
+
+**Theorem (Finite parity on a family selected by dyadic readings).**
+Above 431 use the nonempty levels of the [conductor count](#selmer-ranks-in-conductor-order)
+with all added \(U_q=1\). Take one positive root number eigenpoint per
+level minimising \(d_Q/e\), with arbitrary ties. Here \(d_Q\) is the
+minimum of the added inertia depths truncated at \(e\), the absolute
+ramification index. The test on the level uses no eigenpoints.
+
+Let \(L=D_Q\) be the line of \([-1]\) coefficients of the relaxed
+classes \(S^+\) at two, and read the \([5]\) coefficient by \(\Phi\).
+Translate the relaxed conditions at the added primes by requiring
+unramified coordinate \((q+1-a_q(E))/2\bmod 2\) in the unramified
+and split basis, with \(E=[1,0,0,0,-1]\). Write \(\mathcal A_Q\) for
+the resulting affine space. Keep the level if \(\Phi\) embeds the
+strict space \(S^-\) into \(L\) and \(0\notin\Phi(\mathcal A_Q)\).
+The test retains a fraction \(19\pi_0/32\) in the limit. Within it
+the joint law of strict dimension, joint depth and
+\(H=\dim_k\operatorname{Sel}_\lambda\) is
+
+| \(b_Q\) | Depth | \(H\) | Finite parity fails | Mass |
+|---:|:---:|---:|:---:|---:|
+| 0 | \(e\) | 0 | No | 8/19 |
+| 0 | below \(e\) | 1 | Yes | 10/19 |
+| 1 | below \(e\) | 2 | No | 1/19 |
+
+Hence the conditional failure rate below \(e\) is \(10/11\).
+The same law holds under successive selection as the number of primes
+grows. The measure weights levels equally. These are finite Selmer
+dimensions. No distribution of Mordell–Weil ranks is asserted.
+
+**Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36).
+The first trace derivatives in the common order of \(E\) and the
+positive points give a homogeneous system below \(e\). At full
+depth division by two gives its translate by the diagonal of the
+symmetric matrix. The divided inertia projector acts on \(L\)
+by \(b_Q\bmod 2\). At \(b_Q=1\) the field test makes its image
+incompatible with Frobenius. At \(b_Q=0\) the relaxed generator
+has reading \(g\) and an affine lift has reading \(g_0\).
+If \(g\notin L\), Frobenius rules out smaller depth. If \(g\in L\)
+and the pair is nonzero, eliminating the trace equations leaves one
+parameter. On the full-depth disc the divided determinant testing
+the connected line reduces to a nonzero polynomial of degree at
+most two. At least three geometric points occur on this sign,
+so the minimum depth ratio is below one.
+
+Adjoining the fixed ray field in P6.1 preserves the independent
+inertia of earlier edges. The same uniform Chebotarev estimate
+of Thorner and Zaman applies. Except on a set of vanishing mass,
+projection to the fresh columns is injective on the span of the
+relaxed and translated systems. Thus the readings of a relaxed
+basis and one translate become independent uniform binary vectors
+in the plane. With strict dimension zero four of sixteen pairs give
+the first row and five give the second. With strict dimension one
+four of sixty-four triples give the last row. Use \(\pi_1=\pi_0/2\).
+
+**Remaining uncertainty.** Without the field test, at strict dimension
+zero only \(g=g_0=0\) is undecided by this argument. The limiting
+bounds on the fraction below \(e\) there are \(7/16\) and \(1/2\).
+At all strict dimensions together the lower and upper limits of
+the failure rate conditional on \(d_Q<e\) lie between
+\(7\pi_0/(16-9\pi_0)\) and \(1-\pi_0/(32-19\pi_0)\).
+The full law requires failure masses by strict dimension.
+
+Run the [field and matrix checker](hecke-slice-profiles/replay/check_parity_frequency.py)
+with Python 3 and PARI/GP.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_parity_frequency.py
+~~~
+
+It checks the field rows for \(Q=\{7,43\}\) and \(\{7,43,47\}\),
+the projector identities through four primes and the finite counts.
+The trace comparison, determinant bound and distributional estimates
+are written proofs. There is no independent eigenpoint replay here.
 
 ## Rank zero after bounded extra ramification
 
