@@ -18775,7 +18775,7 @@ Theorem~\ref{th:semisha}
 gives a set of primes \(q\) of density \(1/32\) with
 \(X_\lambda\simeq(\Z/2)^{j-2}\), \(j\ge4\), on one totally ramified
 orbit at \(431q\). Theorem~\ref{th:singleorbit} gives exactly five binary dimensions
-at \(q=2131\) and at least six at \(8447\) and \(38921\).
+at \(q=2131\) and exactly seven at \(8447\) and \(38921\).
 
 \chapter{Optimal newform quotients with even Manin index}\label{ch:20}
 
@@ -20862,14 +20862,11 @@ Then \(j\ge7\), with \(j\ge8\) if \(\epsilon=0\) or \(e'=7\).
 On the positive split sign one totally ramified local orbit of degree
 \(j-1\) contributes. Its variety is semistable, absolutely simple
 and of rank zero, with \(\Sha(A_f/\Q)[\lambda^\infty]\simeq(\Z/2)^{j-2}\).
-In particular
-\[
-\begin{array}{c|ccc}
- q&2131&8447&38921\\ \hline
- (e',\epsilon)&(3,1)&(7,0)&(7,1)\\
- j&7&\ge8&\ge8
-\end{array}
-\]
+The depths at \(q=2131,8447,38921\) are \(7,9,9\),
+with \((e',\epsilon)=(3,1),(7,0),(7,1)\), respectively.
+Without requiring witnesses, for pattern \(117\) each possible Frobenius class in the maximal
+elementary abelian \(2\)-extension of \(\Omega\) unramified outside
+\(2,431\), taken over \(\Q\), occurs at both depths four and nine.
 \end{theorem}
 
 \proofgroup{6}{Counting levels by conductor}
@@ -21396,8 +21393,8 @@ P8 & five Hilbert primes & ends and defects & \texttt{hilbert\_primes} & S\\
 546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
 893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
 918461 & \(431\cdot2131\) & \(j=7\) & \texttt{918461\_symbols} & S\\
-3640657 & \(431\cdot8447\) & \(j\ge8\) & \texttt{raised\_reciprocity} & S\\
-16774951 & \(431\cdot38921\) & \(j\ge8\) & \texttt{raised\_reciprocity} & S\\
+3640657 & \(431\cdot8447\) & \(j=9\) & \texttt{raised\_brandt} & S\\
+16774951 & \(431\cdot38921\) & \(j=9\) & \texttt{raised\_brandt} & S\\
 67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors} & S\\
 24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions} & S\\
 49 digits & Section~\ref{sec:normplane} & \(e(A)\ge14\) & \texttt{prime\_fourteen} & S\\
@@ -25067,11 +25064,6 @@ by the calculation in P6.3.
 
 \section{Depth and primary groups on one orbit}
 
-The first two rows leave a possible scalar in degree two.
-A pair of places on the extra flat lift removes it. In degree
-six another scalar appears. We calculate its contribution before
-deciding whether we need its value.
-
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:singleorbit}
 \begin{proof}[\textbf{\ref{th:singleorbit}\quad Depth and primary groups on one orbit}]
 Use the \hyperref[sec:depthsix]{slope calculation in P2}.
@@ -25118,7 +25110,7 @@ Theorem~\ref{th:flatdepth} supplies a flat lift modulo \(c^6\).
 If \(l_4=0\), the ordinary lift already reaches that precision.
 In either case keep both tame marks.
 Lift the parameter and the sheared
-frame compatibly with the representation modulo \(c^5\). The argument for additivity
+frame compatibly modulo \(c^5\). Additivity
 of \(Z_5\) on \(G_L\) uses only the first two matrix coefficients,
 hence applies to this lift. We check its inertia carefully.
 
@@ -25247,46 +25239,64 @@ is exceptional, \(i=2,3\). Even valuation makes the unit test
 independent of this choice since unit squares are one modulo two.
 The classes need not exhaust the square-class space.
 
-At \(918461\), \texttt{check\_918461\_symbols.py} takes relative
-binary Manin symbols modulo complex conjugation
-\([c:d]\mapsto[-c:d]\). The factor \(431\) rules out elliptic
-stabilisers. Pairing also by the order-two Manin relation leaves
-\(230258\) edges. The triangle relations have rank \(153504\)
-by forest elimination, leaving dimension \(76754\).
-The generalised kernel of \(T_3+1\) there has dimension \(36\).
-It contains the image of the required block since \(3\) is inert
-in the cubic. Before coinvariants this block has dimension
-\(2\dim A\) by the integral projector and the two cuspidal copies
-with all old translates. The boundary has \(T_3=4\) since the
-level is squarefree. The primary projector commutes with conjugation, so it descends
-to coinvariants. Conjugation preserves each summand and
-its difference from one squares to zero. Hence the image has
-dimension at least \(\dim A=4(j+2)\). Thus \(j=7\), forcing
-\(a_3=1\) here. Apply Theorems~\ref{th:semimulti} and~\ref{th:semisha}.
+\emph{One sign suffices.}
+Before imposing newness at \(q\), the proof of
+\hyperref[th:signlattice]{Theorem D} gives freeness for both signs,
+hence rank \(4(j+2)/4=j+2\) per pattern. Use the definite algebra
+of discriminant \(431\), level \(q\). Its cusp space transfers to the
+\(431\)-new space including both old translates \cite[Theorem 3.9 and \S4]{DV5}.
+The ramified uniformiser acts as \(-W_{431}\) \cite[p.~8]{MartinC}
+and edge reversal as \(W_q\). The good projector including \(T_2\)
+selects the block on integral functions invariant under both permutations,
+since the conductor forces \(431\)-newness and both old roots and
+new signs reduce to one at \(q\). Since \(3\) is inert in the cubic,
+reduction gives a direct summand of the generalised kernel of \(T_3+1\)
+by the same idempotent. Constants have \(T_3=4\).
+
+In \texttt{check\_raised\_brandt.py} the 37 right ideal classes of the
+maximal order on \(1,i,(1+J)/2,i(1+J)/2\), \(i^2=-1,J^2=-431,iJ=-Ji\),
+exhaust mass \(430/12\) \cite[Theorem 25.1.1]{VQ}. Mark a line modulo
+\(q\) up to units. Relative norms \(3,431\) transport lines modulo target
+units, norm \(q\) pairs kernel and image lines. Successive kernels
+in the orbit basis give
+\[
+\begin{array}{c|ccccc}
+q&991&1801&2131&8447&38921\\ \hline
+\text{orbits}&8992&16311&19255&75772&349164\\
+\text{block sizes}&2,2,2&4,2&4,3,2&9,2&5,4,2
+\end{array}
+\]
+The bounds \(j\ge4,4,7,8,8\) exhaust the first three columns and
+leave at most one dimension in each of the last two. A one-dimensional
+complement would require a size-one block. Thus \(j=4,4,7,9,9\).
+Apply Theorems~\ref{th:semimulti} and~\ref{th:semisha}.
 \end{proof}
 
-The proof leaves two distinct questions. Forcing even the same
-three tests at infinitely many primes requires controlling classes
-in the varying field \(L\). Going past degree six also changes
-the slope law. On \(G_L\), write \(P_1=[c]R_{12}\) and
-\(A_2=[c^2]R_{11}\). If the lift reaches degree seven then
-\[
-           \partial Z_7=(A_2+P_1)\smile Z_3 .
-\]
-Indeed \(R_{11}^{-2}\) contributes \(A_2c^4\) and the denominator
-in the slope law contributes \(P_1(g)Z_3(h)c^4\). Multiply by
-\(Z_3(h)c^3\) and use that its bit squares to itself.
-This defect is nonzero as a cochain, even though its cohomology
-class is zero. Indeed \(A_2,P_1\) are characters on \(G_L\)
-by matrix multiplication. The commutator of two inertia elements
-over \(\Omega\) with distinct first-order matrices \(N_2,N_3\)
-at \(q\) belongs to \(G_L\) and has quadratic matrix
-\(N_2N_3+N_3N_2=\mathbf1\). Thus \(A_2+P_1\) reads one there.
-On a split fibre \(Z_3\) reads one on two of the four inertia
-generators. Restricting to the quadratic extension of \(L\)
-cut out by \(A_2+P_1\) makes \(Z_7\) a character again. This
-identifies a next field of degree \(48\). It does not force any
-further vanishing, and unboundedness remains open.
+\emph{The fixed quadratic data.}
+The controls \(991,1801\) match \(8447,38921\), respectively,
+in the binary ray group of Chapter~10. For \(117\) only the
+norm sign varies, since inertness fixes the last odd bit given
+the sign. Both occur. Let \(V\) be the Galois group over
+\(\Omega\) of the stated elementary extension. Align two
+Frobenii above the transposition \(\tau\) fixing \(K\).
+Complex conjugation lifts \(\tau\) with order two, so each
+\(\tau\)-invariant character of \(V\) extends over \(K\).
+It factors through that ray group since local squares contain
+\(1+8\Z_2\) and odd principal units. Thus matching Frobenii
+differ by an element of \((1+\tau)V\), the annihilator of the
+invariant characters. This is precisely conjugacy by \(V\).
+
+Infinitude remains open. On \(G_L\) put \(P_1=[c]R_{12}\),
+\(A_2=[c^2]R_{11}\), both characters. Through degree seven
+the slope law gives \(\partial Z_7=(A_2+P_1)\smile Z_3\):
+the inverse square and denominator contribute \(A_2(g)c^4\)
+and \(P_1(g)Z_3(h)c^4\) against \(Z_3(h)c^3\).
+This cochain is nonzero. The commutator of two inertia elements
+over \(\Omega\) at \(q\) with linear matrices \(N_2,N_3\) lies in
+\(G_L\) with quadratic matrix \(N_2N_3+N_3N_2=\mathbf1\).
+Also \(Z_3\) detects two split inertia generators per fibre.
+Killing \(A_2+P_1\) restores additivity in a varying field of
+degree \(48\).
 
 \chapter{From successive choices to conductor order}\label{sup:conductors}
 
