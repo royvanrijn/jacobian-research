@@ -767,15 +767,15 @@ nonzero reduction of \(\rho(\tau)-1\) has image \(W_A\). Its trace is
 \(-2\), so three further trace pairings modulo 4 suffice even with
 ramified coefficients. This test is at an integral eigenpoint.
 
-To raise the minimum, use the fixed quadratic conditions of \(E\)
-and [Lemmas 8.5–8.7](https://arxiv.org/pdf/1501.01344#page=28)
-on a reference Selmer group. Choose primes killing localization of
-the **larger** groups for every previous subset. This preserves the
-global line and raises the minimum without specifying the connected
-line of any eigenpoint. To lower the minimum, detect a nonzero class
-in the smaller group and use Lemma 7.1(2) on all three binary lines.
-Lower only after the growth steps. Prescribing a single rank at
-infinitely many levels still requires control of the last indicator.
+The [graph theorem](#graphs-from-selmer-ranks) gives simultaneous
+growth on every subset by taking an edgeless graph. Isolated
+vertices and disjoint edges give each minimum at least the base
+value at infinitely many levels. For lower values, detect a
+nonzero strict class and apply [Le Hung–Li, Lemma 7.1(2)](https://arxiv.org/pdf/1501.01344#page=24)
+to each of the three self-dual binary conditions at two.
+All three dimensions decrease by one and the maximising line
+is unchanged. Prescribing a single rank still requires control
+of the connected line.
 
 The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=196)
 use [the field and torsion checker](hecke-slice-profiles/replay/check_selmer_line.py).
@@ -801,6 +801,111 @@ The checker also factors the division polynomial in
 The three roots at 11 are distinct and rational, so that example
 has identity Frobenius. The pair at 503 and \(503\cdot41\)
 exhibits the jump of two with order-two Frobenius.
+
+## Graphs from Selmer ranks
+
+**Theorem (Graphs from Selmer ranks).**
+Use the hypotheses and signs of the [Selmer line theorem](#selmer-ranks-with-scalar-restriction-at-two).
+Put \(b=b_\varnothing\). The transvection primes with
+\(b_{\{q\}}=b+1\) have natural density \(2^{-b-3}\) among all
+primes. On this set put an edge between \(p,q\) if the rank of any
+qualifying form at the level raised by both is at most \(b+1\).
+There is always a qualifying form by Theorem B. All such forms give
+the same edge decision. For every finite vertex set \(S\),
+with \(M[S]\) its induced adjacency matrix,
+\[
+ S^-(S)/S^-(\varnothing)\simeq\ker M[S],\qquad
+ b_S=b+\operatorname{nullity}_{\mathbb F_2} M[S],\qquad
+ D_S=D_\varnothing .
+\]
+Each prescribed neighbourhood on \(m\) previous vertices has
+relative natural density \(2^{-m}\). Thus every finite or countable
+simple graph occurs as an induced subgraph. At 431 one has \(b=0\).
+These are successive prime densities with the previous primes fixed.
+
+### How to choose the next prime
+
+The [proof of Theorem 8.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
+uses only one relaxation for each vertex.
+
+1. Require \(B^+=S^+(\varnothing)\) to vanish locally at the candidate
+   transvection prime. The dual Selmer group then stays unchanged on
+   relaxing the strict problem there. By the Selmer size formula one
+   new class \(a_q\) appears modulo \(B^-=S^-(\varnothing)\).
+   Its localisation is the ramified split vector plus a diagonal bit
+   times the unramified vector. Other vertices read only the unramified
+   bit. Global reciprocity makes these readings symmetric, and the
+   ramification bits identify the strict quotient with the kernel.
+2. Keep diagonal zero. For \(Y^2=F(X)\) from a minimal equation, this
+   requires \(F'\) at the unique fixed root to be a square locally.
+   Translation acts by \(z\mapsto F'(a)/z\) in the shifted coordinate.
+   The matrix square computes the Brauer boundary as \((q,F'(a))\).
+   This uses the quadratic form of [Le Hung–Li, Definition 8.1 and
+   Lemma 8.6](https://arxiv.org/pdf/1501.01344#page=27). The strict
+   condition at 2 lies in the original Kummer condition.
+3. Put \(B=-\operatorname{disc} F>0\). The diagonal is evaluation of
+   the norm-square cubic class \(BF'(\theta)\) plus the rational
+   character of \(B\). The cubic splits at 2, so \(B\) has
+   dyadic square class \(-1\) and cannot be a rational square.
+   Thus \(\mathbb Q(\sqrt B)\) is real quadratic and independent of
+   the cocycle evaluations over the residual field. The latter have
+   group a sum of copies of \(V\), by the argument of
+   [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9).
+   The old classes and previous vertex classes are independent by
+   ramification. The respective density factors are \(1/2\) for the
+   residual reflection, \(2^{-b-1}\) for vanishing on \(B^+\),
+   \(1/2\) for the diagonal, and \(2^{-m}\) for the edges.
+
+### The cycle at 431
+
+Use the [same PARI checker](hecke-slice-profiles/replay/check_selmer_line.py)
+and command as for the local lines. For \(y^3-y-8=0,\ u=13-6y\)
+and \(q=73,79,239,743\) in that order, the
+[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=199)
+uses \(z_q=q w_q u^{e_q}\) with
+\[
+  w=(9-4y,\ 2y+3,\ 2y^2+2y-13,\ 4y+7),\qquad e=(0,1,0,0).
+\]
+The script checks global norms, valuations and dyadic bits. At
+each selected prime it tests the two residue components after
+stripping uniformisers on every unit and vertex combination.
+These exhaust the candidates since the cubic has class number
+one, the norm fixes the real sign and the degree-one valuation
+is even. Ordered by subset bit mask with 73 first (least significant),
+the strict dimensions are
+\[
+   0,1,1,0,1,2,0,1,1,0,2,1,0,1,1,2 .
+\]
+The computed matrix has edges \(73\)--\(79\)--\(239\)--\(743\)--\(73\).
+The separate prime 7 passes the old-class test but has diagonal one.
+The script computes field inputs and strict ranks. It does not choose
+connected lines on raised eigenforms or establish the density.
+
+### Constructing a prescribed graph
+
+Run from the root with one comma-separated binary row per vertex.
+
+```sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --graph 0101,1010,0101,1010
+```
+
+The input must be symmetric with zero diagonal. At each step the search
+takes the first larger prime passing the two vertex tests and the edges
+to the existing vertices. For the degree-one prime choose an integral
+generator \(w\) of positive norm and use \(qw\) or \(qwu\) according
+to the dyadic bits. Existence of the relaxed class guarantees one of
+these choices since the field has class number one. The script checks
+the matrix again by evaluating the new columns at all earlier primes.
+It returns the primes in vertex order, the computed matrix and the
+class representatives in the basis \(1,y,y^2\). The default prime
+cutoff is one million. Reaching `--limit` gives no nonexistence test.
+
+The search reproduces the four primes above. It also realises the cycles
+of lengths five through ten in cyclic vertex order. For example, at
+length ten the primes are
+\(73,79,239,421,641,1429,2999,19031,20143,41057\).
+The two tests per edge here are residue computations. Only the four-cycle
+has the additional exhaustive strict-group check.
 
 ## Two failures of the prime length equality
 

@@ -48,41 +48,33 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \begin{document}
 \maketitle
 \begin{abstract}
-We determine multiplication in families of ordinary weight-two
-Hecke algebras at \(2\). Local equations bound the size of a
-marked deformation ring. Atkin--Lehner signs and descent to
-weight two supply the opposite bound on the Hecke algebra.
-When the bounds agree they also give an integral isomorphism.
+Local equations bound the size of a marked deformation ring at
+\(2\). Atkin--Lehner signs and descent to weight two supply a
+lower bound on the ordinary Hecke algebra. Matching the bounds
+determines multiplication and gives an integral isomorphism.
 
-For a cubic field of negative prime discriminant, odd class
-number and complete splitting at \(2\), the first failed lift of
-one trace with the tame sign fixed determines the full block
-modulo \(2\). Failure at length \(r+1\) gives length \(2r\),
-socle dimension three and residual multiplicity two. One
-Fourier coefficient detects the forms attaining the maximal
-power \(r-1\) of \(\log\log X\) in the count of odd coefficients.
+For cubic fields of negative prime discriminant and odd class
+number with \(2\) split completely, one lifting test determines
+the block modulo \(2\). If the first failure with tame sign fixed
+is at length \(r+1\), the block has length \(2r\), type three and
+multiplicity two. A single Fourier coefficient detects the forms
+attaining the maximal power \(r-1\) of \(\log\log X\) in the count
+of odd coefficients.
 
-For dihedral inductions of odd-order class characters we give
-a presentation under explicit class group, unit and sign
-hypotheses. At level \(354871\) two characters of the same
-extension give blocks of length sixteen with different
-multiplication even over an algebraic closure. Their spaces of
-quadratic products have dimensions five and four. Squared
-Hecke shifts distinguish the two kernel actions at a set of
-primes of density \(4/17\).
+We reconstruct dihedral blocks under explicit class group, unit
+and sign hypotheses. At \(354871\) two characters of the same
+extension give length-sixteen algebras with spaces of quadratic
+products of dimensions five and four. Squared Hecke shifts
+distinguish their kernel actions at primes of density \(4/17\).
 
 We prove weak level raising at odd level without multiplicity
-one for absolutely irreducible systems. For inert dihedral
-raises we determine the sign lattice and exhibit the extra
-class forcing maximal projector denominators in the reconstructed families. At \(431q\),
-primes of density \(1/8\) yield congruent newforms with opposite
-root numbers and completions \(\Q_2\). At \(431q^2\), primes
-of density \(1/6\) yield twists of a simple \(24\)-dimensional
-quotient with Manin index of \(2\)-adic valuation one.
-For a fixed icosahedral system we construct raises by \(t\)
-primes with \(4+2t\) generators and \(7+2t\) minimal relations
-in both full and new special fibres, and compute every
-residue-field Betti number.
+one and determine the integral sign lattice for inert dihedral
+raises. A fixed icosahedral system gives full and new algebras
+with \(4+2t\) generators and \(7+2t\) relations after \(t\) raises.
+Above \(431\) every finite graph occurs in the Selmer ranks of
+newforms with split signs. At every vertex subset the rank is
+the binary nullity of the induced adjacency matrix or one more.
+The ranks at pairs of vertices recover all edges.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -515,6 +507,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{Wiles defect, Manin index and Selmer ranks}
 \route{th:signlattice}{Theorem D}{Integral sign lattices and congruences after raising}
+\route{th:selmergraph}{Graphs from ranks}{Recovering all edges from two-prime raises}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -647,10 +640,12 @@ Theorem~\ref{th:primenormal}. The \hyperref[lem:newquot]{one-prime
 result} applies even without ordinarity.
 For curves of negative discriminant with full binary image,
 odd squarefree minimal conductor and trivial restriction at
-\(2\), Theorem~\ref{th:selmerline} confines the
-raised \(\lambda\)-Selmer rank with split signs to any pair \(n,n+1\)
-at infinitely many levels. A line recovered modulo \(4\)
-decides between them.
+\(2\), Theorem~\ref{th:selmerline} leaves a choice of two
+consecutive Selmer ranks, decided by a line recovered modulo
+\(4\). Theorem~\ref{th:selmergraph} prescribes the lower
+endpoints at many levels simultaneously. Starting at \(431\),
+one can read any finite graph from the ranks at the levels
+raised by pairs of its vertices.
 
 \paragraph{Multiplicity and modularity lifting.}
 Wiese's scalar-Frobenius result
@@ -16410,17 +16405,6 @@ and the global rank are
 The integral representation modulo \(2\pi\) determines \(W_A\).
 If \(K\) is a cubic subfield of \(\Q(V)\), then
 \(b_\varnothing=\dim_{\F_2}\operatorname{Cl}(K)[2]\).
-
-There is an infinite sequence of distinct transvection primes,
-with positive-density choices at each step, such that every
-finite subset \(Q\) satisfies
-\[
-       b_Q=b_\varnothing+|Q|,\qquad D_Q=D_\varnothing .
-\]
-For every \(n\ge0\) there are infinitely many squarefree levels
-with \(b_Q=n\) and the same \(D_Q=D_\varnothing\).
-At each such level every newform specified above has
-\(\lambda\)-Selmer rank \(n\) or \(n+1\).
 \end{theorem}
 
 \begin{proof}
@@ -16507,54 +16491,6 @@ split at the real place has positive norm with even valuations.
 Thus the norm condition is automatic here and class field
 theory gives the asserted class rank.
 
-\emph{Raising all subsets at once.}
-Keep the Kummer condition of \(E\) at \(2\) for an auxiliary
-binary Selmer group, even after changing the odd conditions.
-Use throughout the local quadratic forms of \(E\)
-\cite[Section 8, Remark 8.3]{LHL}.
-Initially the local conditions are maximal totally isotropic.
-Given a finite prefix, choose the next prime \(q\) with
-Frobenius conjugate to complex conjugation in the compositum of
-the following finite Galois fields. Include the field of \(V\)
-with square roots of all ordered differences of the three
-division roots, and the fields cut out by
-\[
-       g\longmapsto (a(g),\bar\rho(g))\in V\rtimes S_3
-\]
-for cocycles representing bases of \(S^+(J)\) for every subset
-\(J\) of the prefix. Chebotarev gives positive density after
-excluding earlier primes and \(2N\).
-The new Frobenius is a transvection. Its square fixes the
-specified square roots, so the new split line at \(q\) is totally
-isotropic by \cite[Lemma 8.6]{LHL}. Every indicated class
-localizes to zero at \(q\), since it is unramified there and
-its value on complex conjugation is a coboundary.
-
-It follows that \(S^+(J)\subseteq S^+(J\cup\{q\})\), hence the
-two image lines agree. For the auxiliary group the rank rises
-by one by \cite[Lemma 8.5]{LHL}, since the old and new lines
-at \(q\) are distinct and the old localization is zero.
-The indicator for the fixed line \(W_E\) is unchanged, so
-\(b_{J\cup\{q\}}=b_J+1\). This proves the induction without
-assuming that any raised form retains \(W_E\).
-
-\emph{Lowering to a specified pair.}
-If \(b_Q>0\), choose a nonzero strict class. Its restriction to
-\(G_{\Q(V)}\) maps onto \(V\), by irreducibility and
-\(H^1(S_3,V)=0\) (use the normal subgroup of order three).
-Multiply complex conjugation \(c\) by an element of this kernel
-of \(\bar\rho\) so the class has nonzero value in
-\(V/(c-1)V\). Chebotarev supplies a fresh transvection prime
-with this nonzero localization. For each of the three binary
-lines \(D\subset V\), impose \(U+[-1]D\) at \(2\).
-These three conditions are self-dual, by the alternating
-pairing on \(V\) and the Hilbert symbol. All three groups
-contain the chosen class, so all three dimensions drop by one
-on imposing the new split condition, by \cite[Lemma 7.1(2)]{LHL}.
-Their minimum is \(b_Q\) and the unique maximum occurs at
-\(D_Q\). Thus the minimum falls by one and the line stays fixed.
-Starting from arbitrarily long prefixes and only then lowering
-gives the assertion for \(n\), with unbounded numbers of primes.
 \end{proof}
 
 \paragraph{A jump of two at a transvection prime.}\label{par:selmer503}
@@ -16648,9 +16584,247 @@ when the odd part of the difference is \(3\bmod4\). Filling the missing coordina
 by the even-sum rule gives the images of \(H/2\bmod2\),
 with connected indices \(3,2,1,2\) in the order above.
 
-The two \(431\) curves show that even with level and ordinary unit fixed both ranks can occur. To prescribe a single
-rank in the infinite family one still needs control of the
-connected line on classical eigenpoints.
+The two \(431\) curves show that both ranks can occur with
+level and ordinary unit fixed. We next prescribe the lower
+endpoint at many levels without having to predict the
+connected line of any individual newform.
+
+\subsection{Graphs from Selmer ranks}\label{sec:selmergraph}
+
+At base level \(431\), take two primes from the set we will
+construct. At the level raised by both, a rank of zero or one
+means they are adjacent. A rank of two or three means they are
+not. One can use \emph{any} of the qualifying newforms at that
+level. This works simultaneously for the pairs of any prescribed
+graph, and the same edges determine the two candidate ranks for
+every larger subset.
+
+Keep the hypotheses and the split signs \(U_q=+1\) of
+Theorem~\ref{th:selmerline}. Write \(b=b_\varnothing\),
+\(D=D_\varnothing\) and \(B^\pm=S^\pm(\varnothing)\).
+For a finite set \(S\) of primes write \(M[S]\) for a principal
+submatrix and \(\nu\) for nullity over \(\F_2\), with
+\(\nu(\varnothing)=0\).
+
+\Needspace{17\baselineskip}
+\begin{theorem}[Graphs from Selmer ranks]\label{th:selmergraph}
+The set
+\[
+           \mathcal P=\{q\nmid 2N:\operatorname{Frob}_q
+               \text{ is a transvection on } V,\ b_{\{q\}}=b+1\}
+\]
+has natural density \(2^{-b-3}\) among all primes. It carries a
+canonical simple graph with adjacency matrix \(M\) such that,
+for every finite \(S\subset\mathcal P\),
+\[
+ D_S=D,\qquad
+ S^-(S)/B^-\simeq\ker M[S],\qquad
+ \dim_k\operatorname{Sel}_\lambda(A/\Q)
+      = b+\nu(M[S])+\mathbf1_{\{W_A=D\otimes k\}} .
+\]
+For any \(m\) distinct vertices, every prescribed pattern of
+adjacencies to them occurs with relative natural density
+\(2^{-m}\) in \(\mathcal P\). In particular every finite or
+countable simple graph occurs as an induced subgraph.
+\end{theorem}
+
+For \(b=0\) this gives the adjacency nullity itself as the
+strict dimension. In general subtract \(b\) from a two-prime
+rank to apply the test above. The density is for the next
+prime with the earlier vertices fixed.
+
+\paragraph{Relation to other rank constructions.}
+Le Hung and Li \cite[Lemmas 8.5--8.7]{LHL} arrange an isotropic
+new line and zero localisation on the previous Selmer group to
+raise the rank. Here we retain a separate class for each prime
+and prescribe its localisation at every later prime. We use the
+evaluation argument of Mazur and Rubin \cite[Lemma 3.5]{MRtwists}.
+Graphs also occur in isogeny descent on twists. For example
+Feng and Xiong \cite[Lemma 1 and p.~15]{FXgraph} count even
+partitions using a graph Laplacian. Here deleting a prime just
+deletes its row and column. The diagonal is a local quadratic
+obstruction fixed before any neighbours are chosen.
+
+\begin{proof}
+\emph{One class for each vertex.}
+At a transvection prime \(q\nmid2N\) let \(f_q\) and \(t_q\) be
+the nonzero elements of the unramified and split toric lines
+in \(H^1(\Q_q,V)\). These form a basis, paired to one by local
+Tate duality. Indeed the fixed vector is in the image of
+Frobenius minus one, so its unramified character dies, while its
+ramified character survives on inertia. Write \(\ell_q\) for
+the unramified coordinate. On a class unramified at \(q\) it
+is evaluation at Frobenius in \(V/(\operatorname{Frob}_q-1)V
+\simeq\F_2\).
+
+First work with the larger set \(\mathcal P_0\) of transvection
+primes where \(\operatorname{loc}_q B^+=0\). Relax the strict
+problem at just \(q\), allowing the full local plane. Its
+dual problem imposes zero there on \(B^+\), so is unchanged.
+The size formula \cite[Theorem 2.18]{DDT} gives one extra
+dimension. Choose a representative \(a_q\) outside \(B^-\).
+It is ramified at \(q\) and has localisation
+\(t_q+d_q f_q\). The representative is unique modulo \(B^-\).
+Every prime where \(b_{\{q\}}=b+1\) belongs to \(\mathcal P_0\).
+Indeed a new strict class there must have localisation \(t_q\),
+and global reciprocity pairs it to zero against every class
+in \(B^+\) locally at \(q\). Thus all those classes vanish there.
+
+For \(p,q\in\mathcal P_0\) put \(M_{pq}=\ell_p(a_q)\),
+including \(M_{qq}=d_q\). The entries are independent of
+representatives. For \(p\ne q\) the local pairings of
+\(a_p,a_q\) vanish away from these two primes, including at
+\(2\) since \(U\subset U^\perp\). The two remaining terms
+are \(M_{pq},M_{qp}\), so reciprocity makes \(M\) symmetric.
+
+For any finite \(S\subset\mathcal P_0\), a strict class at \(S\)
+can be made unramified everywhere by subtracting the \(a_q\)
+with matching ramification. The remainder is in \(B^-\).
+Conversely \(\sum_{q\in S}x_q a_q\) satisfies the split conditions
+exactly when \(M[S]x=0\). The inverse to this parametrisation
+records the inertia bits. Moreover \(B^+\subset S^+(S)\), so
+the image lines agree by Theorem~\ref{th:selmerline}. This
+proves the formulas even with diagonal entries allowed.
+In particular \(\mathcal P\) consists exactly of the vertices
+in \(\mathcal P_0\) with \(d_q=0\).
+
+\emph{The diagonal.}
+Complete the square in a minimal equation for \(E\) to write
+\(Y^2=F(X)\) with \(F\) monic cubic. At \(q\) let \(a\) be
+its unique rational local root and put \(\Delta_q=F'(a)\),
+a unit. We claim that \(d_q\) is the nonsquare bit of
+\(\Delta_q\) in \(\Q_q\).
+
+Use the quadratic form of \cite[Definition 8.1]{LHL}, the Brauer
+boundary for translation by \(E[2]\) on the \(X\)-line. Its
+polar form is the Tate pairing. All local values on \(a_q\)
+away from \(q\) vanish, since the local conditions there lie
+in the Kummer conditions of \(E\) \cite[Remark 8.3]{LHL}.
+Global reciprocity therefore gives
+\[
+       0=\mathcal Q_q(t_q+d_q f_q)=\mathcal Q_q(t_q)+d_q .
+\]
+In the coordinate \(X-a\), translation by \((a,0)\) acts by
+\(z\mapsto\Delta_q/z\), as in \cite[proof of Lemma 8.6]{LHL}.
+Represent \(t_q\) by this point times the quadratic character
+of \(q\). The matrix of the involution squares to
+\(\Delta_q I\), so the boundary is the cyclic algebra
+\((q,\Delta_q)\). Its bit is the nonsquare bit of the unit
+\(\Delta_q\), as claimed.
+
+\emph{Independently prescribing the neighbours and the diagonal.}
+Fix \(q_1,\ldots,q_m\in\mathcal P_0\). For a new transvection
+prime the zero tests on \(B^+\) and the edge tests on the
+\(a_{q_i}\) give \(b+1+m\) independent evaluations. The
+underlying classes are independent by ramification at each
+\(q_i\). To separate the diagonal as well, take a root
+\(\theta\) of \(F\) in the cubic field and set
+\[
+       B=\operatorname{Norm}_{K/\Q}F'(\theta)
+            =-\operatorname{disc} F,\qquad
+       \alpha=B F'(\theta).
+\]
+The norm \(B^4\) makes \(\alpha\) a class in \(H^1(\Q,V)\).
+At a fresh transvection prime it is unramified. In the even-sum
+module the coordinate of the fixed letter identifies the
+Frobenius coinvariants with \(\F_2\). Thus the degree-one
+residue of \(\alpha\) gives
+\[
+             d_q=\ell_q(\alpha)+\chi_B(q)
+                  \qquad(q\in\mathcal P_0),
+\]
+where \(\chi_B\) is the additive quadratic character of \(B\).
+
+For clarity, let \(C_*\) be the span of \(B^+\), the \(a_{q_i}\)
+and \(\alpha\), allowing \(\alpha\) to be dependent. Over
+\(L=\Q(V)\) restriction of a basis of \(C_*\) cuts out the
+full group \(V^{\dim C_*}\). Indeed restriction is injective
+since \(H^1(S_3,V)=0\) by the odd rotation subgroup. Its joint
+image is an \(S_3\)-submodule. A proper submodule would be
+killed by a nonzero equivariant map to \(V\), since a sum of
+simple modules is semisimple. Such a map is a binary linear
+combination of projections by \(\operatorname{End}_{S_3}V=\F_2\),
+contradicting independence.
+
+Here \(B>0\) and \(B\) has square class \(-1\) at \(2\)
+since \(F\) splits there. Thus \(B\) is nonsquare and
+\(\Q(\sqrt B)\) is real quadratic, whereas
+the unique quadratic subfield of \(L\) is imaginary. Adjoining
+\(\sqrt B\) over \(L\) is independent of the preceding extension,
+since \(V^{\dim C_*}\) has no trivial \(S_3\)-quotient. For each fixed
+residual reflection its lifts therefore give uniform evaluations
+on \(C_*^\vee\) and a separate fair bit \(\chi_B\). Indeed
+multiplication by elements over \(L\) translates the cocycle
+values freely before passing to coinvariants. The binary
+evaluations are conjugacy invariant, so Chebotarev gives the
+same proportions on primes. Even after fixing all evaluations
+the diagonal bit is uniform.
+
+Reflections have density \(1/2\). Requiring zero on \(B^+\),
+a specified diagonal and \(m\) specified edges gives density
+\[
+                 \tfrac12\,2^{-(b+1)}\,2^{-1}\,2^{-m}.
+\]
+Taking diagonal zero gives both assertions on densities.
+Choosing vertices successively in any enumeration realises
+the desired induced graph.
+\end{proof}
+
+\paragraph{All ranks in pairs.}
+An infinite edgeless graph now gives \(b_S=b+|S|\) and \(D_S=D\)
+simultaneously for all finite subsets. More generally every
+\(n\ge0\) occurs as \(b_Q\) with \(D_Q=D\) at infinitely many
+levels. For \(n\ge b\) take \(n-b\) isolated vertices and
+arbitrarily many disjoint edges. For \(n<b\) start with those
+edges alone and lower the minimum one step at a time.
+When \(b_Q>0\), choose a nonzero strict class. Its restriction
+over \(\Q(V)\) surjects onto \(V\) by the same evaluation
+argument. Choose a fresh transvection prime detecting it.
+For each binary line \(D'\subset V\) impose \(U+[-1]D'\)
+at two. These three conditions are self-dual by the alternating
+pairing on \(V\) and the Hilbert symbol. All three groups contain
+the detected class. Each dimension therefore drops by one on
+imposing the new split line \cite[Lemma 7.1(2)]{LHL}.
+The minimum drops and the unique maximising line stays fixed.
+Thus every specified newform at the resulting levels has rank
+\(n\) or \(n+1\).
+
+\Needspace{17\baselineskip}
+\paragraph{A four-cycle at \(431\).}\label{par:selmercycle}
+In \(K=\Q(y)\), \(y^3-y-8=0\), take \(u=13-6y\) as above.
+Here \(b=0\) and \(B^+=\langle u\rangle\). At each prime in
+the table \(u\) is a square at the degree-two place. Put
+\(z_q=q w_q u^{e_q}\). Each integral \(w_q\) has norm \(q\),
+so \(z_q\) has square norm and valuations \(2,1\) at the
+degree-one and degree-two places. Its three dyadic residues
+put it in the strict condition. Thus it represents \(a_q\).
+\[
+\begin{array}{c|r|c|c|c}
+ q&w_q&e_q&z_q\bmod8&M_{\cdot q}\\ \hline
+ 73 &9-4y&0&155&0101\\
+ 79 &2y+3&1&155&1010\\
+ 239&2y^2+2y-13&0&515&0101\\
+ 743&4y+7&0&155&1010
+\end{array}
+\qquad
+\vcenter{\hbox{\begin{tikzpicture}[x=1.6cm,y=1.12cm,
+every node/.style={fill=white,inner sep=2pt}]
+\draw[ink,thick] (0,1) -- (1,1) -- (1,0) -- (0,0) -- cycle;
+\node at (0,1) {\(73\)}; \node at (1,1) {\(79\)};
+\node at (1,0) {\(239\)}; \node at (0,0) {\(743\)};
+\end{tikzpicture}}}
+\]
+To read row \(p\) of column \(q\), test \(z_q\) for nonsquareness
+at the degree-two place of \(p\), dividing first by \(p\) if
+\(p=q\). Indeed the toric line restricts from rational square
+classes there, so removing the uniformiser leaves a square on
+that line. The four columns give the cycle
+\(73,79,239,743,73\). The nullities are one for singletons
+and triples, zero for edges, two for opposite pairs and two
+for the whole cycle. Thus the full level gives rank two or
+three. The script \texttt{check\_selmer\_line.py} also counts
+the strict classes directly for all sixteen subsets and checks
+a nonzero diagonal at \(7\).
 
 \appendix
 
@@ -18731,6 +18905,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
     & degree-\(24\) orbit & integral projectors & \texttt{manin\_431} & S\\
     & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
+    & \(73,79,239,743\) & Selmer four-cycle & \texttt{selmer\_line} & S\\
     & \(13,37\) & new sign dimensions & \texttt{431\_signs} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
@@ -18963,6 +19138,11 @@ D. S. Dummit and J. Voight, \emph{The 2-Selmer group of a number
 field and heuristics for narrow class groups and signature ranks
 of units}, appendix with R. Foote,
 \href{https://arxiv.org/pdf/1702.00092}{arXiv:1702.00092}.
+\bibitem{FXgraph}
+K. Feng and M. Xiong,
+\href{https://www.math.hkust.edu.hk/~mamsxiong/fx2.pdf}{\emph{On Selmer
+groups and Tate--Shafarevich groups for elliptic curves
+\(y^2=x^3-n^3\)}}, Lemma 1 and p.~15.
 \bibitem{FLS5}
 N. Freitas, B. V. Le Hung and S. Siksek,
 \emph{Elliptic curves over real quadratic fields are modular},
@@ -19049,6 +19229,10 @@ and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.
 \bibitem{MartinC}
 K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
 \(S\)-ideal classes}, \href{https://arxiv.org/abs/1701.07864}{arXiv:1701.07864}.
+\bibitem{MRtwists}
+B. Mazur and K. Rubin, \emph{Ranks of twists of elliptic curves
+and Hilbert's tenth problem},
+\href{https://arxiv.org/abs/0904.3709}{arXiv:0904.3709}.
 \bibitem{McS}
 W. G. McCallum and R. T. Sharifi,
 \href{https://www.math.ucla.edu/~sharifi/publ/pairing.pdf}{\emph{A cup product in the Galois cohomology of number fields}},

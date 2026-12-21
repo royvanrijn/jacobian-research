@@ -2,15 +2,18 @@
 """Check the binary Selmer-line examples from equations with PARI/GP.
 
 Run with Python 3 and gp (tested with PARI 2.15). No curve database or
-rank input. The output ranks use the local and global proof in the paper.
+rank input. The cycle tests both local components for all 16 subsets.
+The output ranks use the local and global proof in the paper.
 Matrices of (tau-1)/2 mod 2 have columns indexed by the nonzero points
 P_i, in even-sum coordinates. Column i is the Kummer class of P_i
 evaluated at local reciprocity of -1.
 """
+import argparse
+import json
 import subprocess
 
 
-GP = r"""
+COMMON = r"""
 require(b,s)=if(!b,error(s));
 line(j)=vector(3,i,i!=j);
 dy(a)=vector(3,i,lift(subst(a,y,roots[i]))%8);
@@ -47,9 +50,55 @@ curve(v,N,a,kernel,d,b)={
   print([N,kernel,d,b,b+(line(kernel)==d)])
 };
 K=prepare(y^3-y-8,431,[24,13,27],13-6*y);
+"""
+
+GP = r"""
 d=bits(13-6*y);
 curve([1,0,0,0,-1],431,(y^2-1)/4,1,d,0)
 curve([1,-1,1,-9,-8],431,(3*y^2+7*y)/8,2,d,0)
+/* A four-cycle and a prime with diagonal one. Use the same division
+   root as the first 431 curve. Do not use any Selmer rank as input. */
+{
+  my(Q=[73,79,239,743,7],n=#Q,P,Z,u=13-6*y,a=(y^2-1)/4);
+  my(w=[9-4*y,2*y+3,2*y^2+2*y-13,4*y+7,2*y^2+4*y+7],e=[0,1,0,0,1]);
+  my(delta=3*a^2+a/2, M, H, J, nr, ct, oddpart);
+  require(nfeltnorm(K,delta)==431/16,"division derivative");
+  P=vector(n,i,idealprimedec(K,Q[i]));
+  Z=vector(n,i,Q[i]*w[i]*u^e[i]);
+  for(i=1,n,
+    my(q=Q[i],p=P[i],h=nfmodpr(K,delta,P[i][1]));
+    require(isprime(q)&&#p==2&&p[1].f==1&&p[2].f==2,"reflection");
+    require(nfeltnorm(K,w[i])==q&&nfeltnorm(K,Z[i])==q^4,"global norms");
+    require(idealval(K,Z[i],p[1])==2&&idealval(K,Z[i],p[2])==1,"ramification");
+    require(bits(Z[i])==[0,0,0],"strict dyadic class");
+    require(nfmodpr(K,u,p[2])^((q^2-1)/2)==1,"old class localisation");
+    require(h^((q-1)/2)==if(i==5,-1,1),"quadratic obstruction"));
+  M=matrix(n,n,i,j,
+    my(q=Q[i],aij=Z[j]/if(i==j,q,1),t=nfmodpr(K,aij,P[i][2]));
+    require(t!=0,"strip uniformizer");
+    t^((q^2-1)/2)!=1);
+  require(M==M~&&M[5,5]==1,"reciprocity and diagonal control");
+  H=vecextract(M,15,15);
+  require(H==[0,1,0,1;1,0,1,0;0,1,0,1;1,0,1,0],"cycle");
+  /* Directly test the two local components on every candidate,
+     including the empty support and the choice of unit. */
+  ct=vector(16);
+  for(mask=0,15,
+    my(I=select(i->bittest(mask,i-1),[1,2,3,4]),count=0);
+    for(sub=0,15,if(bitand(sub,mask)==sub,
+      for(l=0,1,
+        my(z=u^l*prod(i=1,4,if(bittest(sub,i-1),Z[i],1)),ok=1);
+        if(bits(z)!=[0,0,0],next);
+        for(k=1,#I,
+          my(i=I[k],q=Q[i],m=bittest(sub,i-1));
+          if(nfmodpr(K,z/q^(2*m),P[i][1])^((q-1)/2)!=1,ok=0);
+          if(nfmodpr(K,z/q^m,P[i][2])^((q^2-1)/2)!=1,ok=0));
+        count+=ok)));
+    nr=if(mask,#I-matrank(Mod(vecextract(H,mask,mask),2)),0);
+    require(count==2^nr,"strict order and nullity");
+    ct[mask+1]=nr);
+  print("431 cycle, strict dimensions by subset mask: ",ct)
+}
 u=5*y^2+y-9;
 K=prepare(y^3-y^2+2*y+8,503,[4,26,3],u);
 w=y^2+5*y+5; z=-41*w;
@@ -72,18 +121,95 @@ print("2351 at 11: split completely")
 
 EXPECTED = """[431, 1, [0, 1, 1], 0, 1]
 [431, 2, [0, 1, 1], 0, 0]
+431 cycle, strict dimensions by subset mask: [0, 1, 1, 0, 1, 2, 0, 1, 1, 0, 2, 1, 0, 1, 1, 2]
 [503, 3, [1, 0, 1], 0, 0]
 [20623, 2, [1, 0, 1], 1, 2]
 2351 at 11: split completely"""
 
 
-def main():
-    run = subprocess.run(["gp", "-fq", "-s", "256M"], input=GP, text=True,
+# The search reads existing columns at fresh primes. After constructing
+# the new column, test it in the reverse direction at every earlier prime.
+SEARCH = r"""
+n=#target; u=13-6*y; a=(y^2-1)/4; delta=3*a^2+a/2;
+Q=vector(n); Z=vector(n); places=vector(n);
+reading(z,P)={
+  my(q=P.p,t=nfmodpr(K,z,P));
+  require(t!=0,"nonunit at reading");
+  return(t^((q^P.f-1)/2)!=1)
+};
+{
+  my(q=1,P,w,z,found);
+  for(i=1,n,
+    found=0;
+    while(!found,
+      q=nextprime(q+1);
+      if(q>bound,error("search limit exceeded at vertex ",i));
+      if(q==2||kronecker(-431,q)!=-1,next);
+      P=idealprimedec(K,q);
+      require(#P==2&&P[1].f==1&&P[2].f==2,"reflection");
+      if(reading(u,P[2])||reading(delta,P[1]),next);
+      found=1;
+      for(j=1,i-1,if(reading(Z[j],P[2])!=target[i][j],found=0;break)));
+    require(isprime(q),"prime");
+    w=lift(nfbasistoalg(K,bnfisprincipal(K,P[1])[2]));
+    if(nfeltnorm(K,w)<0,w=-w);
+    z=q*w;
+    if(bits(z)!=[0,0,0],z*=u);
+    require(bits(z)==[0,0,0]&&nfeltnorm(K,z)==q^4,"strict class");
+    require(idealval(K,z,P[1])==2&&idealval(K,z,P[2])==1,"valuations");
+    Q[i]=q; Z[i]=z; places[i]=P);
+  print(Q);
+  print(vector(n,i,vector(n,j,
+    reading(Z[j]/if(i==j,Q[i],1),places[i][2]))));
+  print(vector(n,i,vector(3,j,polcoef(lift(Mod(Z[i],K.pol)),j-1,y))))
+}
+"""
+
+
+def gp(script):
+    run = subprocess.run(["gp", "-fq", "-s", "256M"], input=script, text=True,
                          capture_output=True, check=True)
-    if run.stderr or run.stdout.strip() != EXPECTED:
-        raise SystemExit(run.stderr + run.stdout)
+    if run.stderr:
+        raise SystemExit(run.stderr)
+    return run.stdout.strip()
+
+
+def realize(rows, bound):
+    n = len(rows)
+    if not n or any(len(row) != n or set(row) - {"0", "1"} for row in rows):
+        raise ValueError("expected a square binary adjacency matrix")
+    target = [list(map(int, row)) for row in rows]
+    if any(target[i][i] or target[i] != list(col)
+           for i, col in enumerate(zip(*target))):
+        raise ValueError("expected a symmetric matrix with zero diagonal")
+    setup = COMMON + f"target={target}; bound={int(bound)};\n"
+    primes, matrix, classes = map(json.loads, gp(setup + SEARCH).splitlines())
+    if (len(primes) != n or primes != sorted(set(primes)) or
+            primes[-1] > bound or matrix != target):
+        raise ValueError("constructed primes do not realize the requested graph")
+    return dict(primes=primes, adjacency=matrix, classes_in_power_basis=classes)
+
+
+def main():
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--graph", help="comma-separated adjacency rows, e.g. 010,101,010")
+    parser.add_argument("--limit", type=int, default=1_000_000,
+                        help="largest prime to try in graph mode")
+    args = parser.parse_args()
+    if args.graph is not None:
+        try:
+            result = realize(args.graph.split(","), args.limit)
+        except ValueError as exc:
+            parser.error(str(exc))
+        print(json.dumps(result))
+        return
+    result = gp(COMMON + GP)
+    if result != EXPECTED:
+        raise SystemExit(result)
+    if realize(["0101", "1010", "0101", "1010"], 743)["primes"] != [73, 79, 239, 743]:
+        raise SystemExit("four-cycle search mismatch")
     print("[conductor, connected index, global vector, strict dimension, Selmer dimension]")
-    print(run.stdout.strip())
+    print(result)
 
 
 if __name__ == "__main__":
