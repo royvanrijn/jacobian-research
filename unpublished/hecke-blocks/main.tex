@@ -18548,7 +18548,9 @@ is nonzero, without assuming a principal polarisation.
 Theorem~\ref{th:semisha}
 gives a set of primes \(q\) of density \(1/32\) with
 \(X_\lambda\simeq(\Z/2)^{j-2}\), \(j\ge4\), on one totally ramified
-orbit at \(431q\). No twist is needed.
+orbit at \(431q\). The three reciprocity tests of
+Theorem~\ref{th:singleorbit} give at least five binary dimensions
+in one such orbit at \(431\cdot2131\).
 
 \chapter{Optimal newform quotients with even Manin index}\label{ch:20}
 
@@ -20524,6 +20526,47 @@ all single-prime choices while retaining rank zero on the specified
 signs for every nonempty finite subset.
 \end{corollary}
 
+\paragraph{Three reciprocity tests.}
+Take an eligible \(q\) above \(431\) with normalised residues
+\(11e'\), \(e'=3\) or \(7\), in the order \(315\) for \(\eta\).
+In the normal closure \(\Omega\) label the conjugates so that
+\(\eta_1,\eta_2,\eta_3\) read \(5,3,1\) at a chosen place over two.
+Put \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\). The two dyadic places of
+\(\Omega\) with \(x_1\) exceptional each split into four in \(L\).
+The remaining eight places of \(L\) over two are ramified over \(\Q_2\).
+
+Test square classes of \(L\) with even valuations outside \(2q\)
+and square unit parts at the four places over \(q\) where \(x_1\)
+has odd valuation. At a split dyadic place write \(2^v u\) and
+record \(I=[u\equiv3\bmod4]+[e'=3]v\) and \(V=v\bmod2\).
+At ramified places count odd valuations modulo two, both in total
+(\(D\)) and where \(\eta_1\equiv1\bmod8\) (\(D_0\)).
+Use the following three tests, with stars denoting unrestricted bits.
+\[
+\begin{array}{c|cc|cc}
+ &I& V&D&D_0\\ \hline
+ A&\text{all one}&\text{all zero}&0&1\\
+ B&\text{all zero}& *&1&*\\
+ C&\text{all zero}&\text{one pair}&0&0
+\end{array}
+\]
+For \(C\) the odd split valuations occur at exactly two places
+in one fibre interchanged by changing a single radical sign.
+At each ramified place require even valuation and unit part
+\(1\bmod2\) after removing a uniformiser power.
+
+\begin{theorem}[Five binary dimensions on one orbit]\label{th:singleorbit}
+If all three tests have witnesses, then \(j\ge7\).
+They do at \(q=2131\). At \(918461=431\cdot2131\) the positive
+split sign therefore has a single contributing local orbit,
+totally ramified of degree \(j-1\). Its variety is semistable,
+absolutely simple and of Mordell--Weil rank zero, with
+\[
+  \Sha(A_f/\Q)[\lambda^\infty]\simeq(\Z/2)^{j-2},
+                  \qquad j-2\ge5 .
+\]
+\end{theorem}
+
 \proofgroup{6}{Counting levels by conductor}
 Count each level once, irrespective of how many eigenpoints it carries.
 
@@ -20927,6 +20970,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement} & S\\
 546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
 893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
+918461 & \(431\cdot2131\) & \(j\ge7\), one orbit & \texttt{raised\_reciprocity} & S\\
 67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors} & S\\
 24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions} & S\\
 49 digits & Section~\ref{sec:normplane} & \(e(A)\ge14\) & \texttt{prime\_fourteen} & S\\
@@ -20935,19 +20979,17 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \end{center}
 
 \small\paragraph{Reading the index.}
-For \(212651\) with added primes \(107,631,3319\) the field
-tests and both cross readings are in \texttt{a5\_transvection}.
-The infinite sequence uses no further numerical inputs.
-At \(212651\) and \(5603\), \texttt{hecke\_betti} constructs
-the first four free covers from the symbol matrices.
-\texttt{raised\_depth} checks norms at \(17677,97079\).
-\texttt{raised\_reciprocity} checks the fields and readings
-at \(7327,97079,175547,17677\), with \texttt{raised\_symbols}
-for the two predictions at \(7327,175547\).
+For the primes \(107,631,3319\) above \(212651\),
+\texttt{a5\_transvection} checks the fields and both cross readings.
+At \(212651,5603\), \texttt{hecke\_betti} constructs the first four
+free covers. At \(17677,97079\) use \texttt{raised\_depth} for norms
+and \texttt{deep\_symbols} for the symbol checks.
+\texttt{raised\_reciprocity} checks the P2 readings at
+\(7327,97079,175547,17677\). Add \texttt{-{}-single-orbit} for P5.5.
+For the predictions at \(7327,175547\) use \texttt{raised\_symbols}.
 The octic classes at \(5791,59471\) and the cubic products there
 and at \(7223\) use \texttt{cubic\_marks}.
-\texttt{deep\_symbols} also checks both raises at \(17677,97079\).
-S means the checker supplies the input or constructs it on the fly.
+S denotes inputs supplied or constructed by the checker.
 Other letters identify files under \texttt{data/}. For M read
 \texttt{replay/hecke\_mod2\_}\(N\)\texttt{.json.gz}. For T use
 \texttt{named/named\_}\(N\)\texttt{.json} and \texttt{dihedral\_quotient.json}.
@@ -20955,19 +20997,12 @@ P records a prediction in \texttt{pilot/prediction\_}\(n\)\texttt{.json}
 with \(n=38519\) for the one-factor script and \(26855\) otherwise.
 
 
-The levels above \(67\) are \(3283,35443,1736707\).
-Those above \(431\) include \(5603,15947,78011,160763\).
-The remaining single raises include \(503\cdot37\),
-\(1559\cdot37\), \(1607\cdot11\), \(1999\cdot17\) and
-\(503\cdot193\). The two predictions are above \(431,503\)
-respectively, and \(219569,195734561\) lie above \(4481\).
-See also \texttt{check\_ramification\_7.py}
-and Chapter~\ref{app:slices}.
-
-For the four-cycle, \texttt{-{}-pairings} checks the first
-pairings and \texttt{-{}-lifting} checks finite radical counts
-and the four-torsion isogeny calculation. The distribution
-in Theorem H uses the written proof.
+The levels \(3283,35443,1736707\) lie above \(67\) and
+\(219569,195734561\) above \(4481\).
+See also \texttt{check\_ramification\_7.py} and Chapter~\ref{app:slices}.
+For the four-cycle, \texttt{-{}-pairings} checks the first pairings
+and \texttt{-{}-lifting} the finite radical counts and four-torsion
+isogeny calculation. The distribution in Theorem H uses the written proof.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -23630,6 +23665,155 @@ Indeed \(a_{37}=-37(-7y^2+11y+9)(13-6y)\) adds the old class to
 the split class to give dyadic vector \(P_2\). At the simple root
 \(y=17\bmod47\) this gives \(18=21^2\bmod47\), so the evaluation
 vanishes. Thus rank zero holds also on the indicated sign at \(749509\).
+
+\section{Five binary dimensions on one orbit}
+
+We need to exclude a stop in degree four. If the ordinary
+lift ends there, the flat lift still supplies a fifth coefficient.
+Two split places recover the missing fourth coefficient from that
+extra term.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:singleorbit}
+\begin{proof}[\textbf{\ref{th:singleorbit}\quad Five binary dimensions on one orbit}]
+Use the \hyperref[sec:depthsix]{slope calculation in P2}.
+We change the unit order there from \(1,3,5\) to \(5,3,1\).
+The exceptional conjugate is still \(x_1\). The index
+\(j'=[\eta_1\equiv3\bmod8]\) still distinguishes the two
+nonexceptional positions, and \(1+j'=[\eta_1\equiv1\bmod8]\)
+at ramified places. The frame calculation only uses these
+permutations. The places over \(q\) have exactly the same local
+description by the square conditions of Theorem~\ref{th:raised431}.
+
+Write \(M\) for adjusted Frobenius in the sheared frame and
+\(l_n,b_n\) for its lower and upper coefficients.
+The pair \(11\) gives \(j\ge4\) and
+\(M=(1+ac^2)\mathbf1+O(c^3)\). At the available precision the determinant gives
+\(\Tr M=ac^4+O(c^6)\).
+In the original frame the coefficients \(Z_n\) of the slope
+on \(G_L\) are characters through degree six whenever defined.
+We pair each with the indicated global class. At a split dyadic
+place the two entries of the row are the coefficients of the
+inertia and adjusted Frobenius readings. Contributions at \(q\)
+vanish by the unit test and the trivial Frobenius square as in P2.
+
+\emph{The first two rows.}
+For a test with \(I\) constant on the eight split places, the
+inertia sum vanishes in degrees three and four. On each four-point
+fibre the cubic bits are a translate of \(0,1,1,0\) and the
+quartic bits are zero. The remaining pairing in degree \(n=3,4\)
+is
+\[
+          (\textstyle\sum V)l_n+D b_n+D_0(l_n+[n=4]a).
+\]
+Here and below we use the ordinary lift through the test degree
+once all earlier lower coefficients vanish. Row \(A\) first gives
+\(l_3=0\), then \(B\) gives \(b_3=0\). Row \(A\) in degree four
+now gives \(l_4=a\).
+
+\emph{The fifth character on a flat lift.}
+Suppose \(l_4=1\), so \(j=5\). By Theorem~\ref{th:flatdepth}
+the same representation without the ordinary mark lifts modulo
+\(c^6\), keeping both tame marks. Lift the parameter and the sheared
+frame compatibly with the representation modulo \(c^5\). The argument for additivity
+of \(Z_5\) on \(G_L\) uses only the first two matrix coefficients,
+hence applies to this lift. We check its inertia carefully.
+
+Over \(\Q_2\) write an inertia difference as \(H(g)\).
+Its entries are additive on inertia by finite flatness.
+Modulo \(c^5\) the matrix is a fixed matrix times the unit
+character of \(e'\) on inertia by the local calculation in P2.
+Indeed the lower entry and trace of \(M\) have order four, so
+conjugation fixes inertia through degree four. The entries in
+degree five are invariant under the square of Frobenius, since
+\(M^2\) is scalar modulo \(c^6\). They therefore extend to unit
+characters over the unramified quadratic field \(E_2\).
+For this last assertion extend across Frobenius and apply the
+\hyperref[lem:flattest]{unit test} after further unramified
+extension. Valuation parity is unchanged there.
+
+At a split place \(Z_5\) on inertia differs from a degree-five
+entry only by a multiple of the same unit character, since its
+positive powers all agree as functions on inertia. Thus its square class is a unit.
+At a ramified place \(F=\Q_2(\sqrt{e'})\), the lower-degree
+inertia terms vanish on \(I_F\). The restriction of \(Z_5\)
+there is just a degree-five entry. It kills \(1+2\cO_F\).
+Indeed lift such a unit by norm from \(1+2\cO_{FE_2}\),
+possible by surjectivity of the residue trace on successive
+unit quotients. Its norm to \(E_2\) is in \(1+4\cO_{E_2}\),
+since \(\Tr_{F/\Q_2}\cO_F\subset2\Z_2\). This group pairs
+trivially with unit classes, as its square roots are unramified.
+Apply compatibility with norm twice
+\cite[III, Lemma 3.2]{MilneCFT}, restricting the character from
+\(F\) to \(FE_2\) and then evaluating the character from \(E_2\).
+In this quadratic setting the norm rule also follows from the
+norm criterion. The pullback of a quadratic symbol by norm kills
+norms from the compositum by transitivity. If the quadratic field
+does not split upstairs, the pullback is nontrivial since distinct
+quadratic fields have distinct norm groups. This identifies the
+pulled-back symbol.
+This explains the extra unit requirement in \(C\).
+
+Only the two specified Frobenius values now enter the pairing
+with \(C\). In the bottom row \((B',D')\) of the local frame
+we have \(B'=B'_1c+O(c^2)\), \(D'=1+O(c)\).
+The lower entry in the original frame is
+\[
+       (B')^2 M_{12}+(D')^2 M_{21}+B'D'\Tr M .
+\]
+The denominator of the slope is \(1+O(c^2)\) and its numerator
+starts in degree four. Hence the fifth reading is
+\(l_5+B'_1(b_3+a)\), where \(l_5\) now refers to the flat lift.
+Changing one radical sign adds one to \(B'_1\) by the tangent
+matrix of P2. The change of frame reduces to the identity and its linear
+matrix is \(N_2\) or \(N_3\), both with lower entry one.
+The two values sum to \(b_3+a=1\), contradicting
+reciprocity. Thus \(l_4=a=0\).
+
+\emph{Returning to the ordinary lift.}
+We now have \(j\ge6\). In degree five the ordinary inertia sum
+for \(A\) again vanishes. On each split fibre the sum is one
+by the formula \(bd+t(b+d)\) in the two sign bits, independently
+of translation. There are two fibres. At the ramified places
+the Frobenius reading is \(b_5+(1+j')l_5\). Indeed the trace has
+order at least six and both cubic off-diagonals vanish.
+The pairing therefore gives \(l_5=0\), proving \(j\ge7\).
+
+\emph{The certificate.}
+For \(y^3-y-8=0\) take \(x=21y^2-57y+25\) and
+\(\eta=6y-13\). The checker \texttt{check\_raised\_reciprocity.py}
+with \texttt{-{}-single-orbit} verifies eligibility, residues
+\(113\) and the embeddings in degree \(24\). It checks even
+valuations off \(2q\) on the proposed classes, then solves three
+binary systems on their local rows. For the last row it uses
+\(1+\sqrt{x_i}\) as uniformiser where \(x_i\) is exceptional
+and \(i=2,3\). A change of uniformiser does not affect the
+unit test at even valuation since every unit square is one
+modulo two there. No completeness of the list of classes is
+required. Apply Theorems~\ref{th:semimulti} and~\ref{th:semisha}.
+\end{proof}
+
+The proof leaves two distinct questions. Forcing even the same
+three tests at infinitely many primes requires controlling classes
+in the varying field \(L\). Going past degree six also changes
+the slope law. On \(G_L\), write \(P_1=[c]R_{12}\) and
+\(A_2=[c^2]R_{11}\). If the lift reaches degree seven then
+\[
+           \partial Z_7=(A_2+P_1)\smile Z_3 .
+\]
+Indeed \(R_{11}^{-2}\) contributes \(A_2c^4\) and the denominator
+in the slope law contributes \(P_1(g)Z_3(h)c^4\). Multiply by
+\(Z_3(h)c^3\) and use that its bit squares to itself.
+This defect is nonzero as a cochain, even though its cohomology
+class is zero. Indeed \(A_2,P_1\) are characters on \(G_L\)
+by matrix multiplication. The commutator of two inertia elements
+over \(\Omega\) with distinct first-order matrices \(N_2,N_3\)
+at \(q\) belongs to \(G_L\) and has quadratic matrix
+\(N_2N_3+N_3N_2=\mathbf1\). Thus \(A_2+P_1\) reads one there.
+On a split fibre \(Z_3\) reads one on two of the four inertia
+generators. Restricting to the quadratic extension of \(L\)
+cut out by \(A_2+P_1\) makes \(Z_7\) a character again. This
+identifies a next field of degree \(48\). It does not force any
+further vanishing, and unboundedness remains open.
 
 \chapter{From successive choices to conductor order}\label{sup:conductors}
 

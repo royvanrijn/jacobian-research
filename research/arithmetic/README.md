@@ -2687,6 +2687,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Local data with growing multiplier quotient | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Simultaneous rank zero at squarefree levels | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Primary groups at squarefree raises | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Five binary dimensions on one orbit | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two squarefree sign checks | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prescribing the single-prime groups on a graph | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Selmer matrices in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
@@ -2703,7 +2704,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Minimal dihedral comparison | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four minimal levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
-**Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 227 unresolved; 87 resolved within their exact scope.
 
 
 Scope limits:
@@ -3061,5 +3062,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Which even parts of mod 2 Hecke factors of S_3 cubic fields fall short of their type bound? Nine prime levels and the composite level 7223 are known; 13 further composite levels are listed as tests.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT
 - **mathematical / open:** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER
 - **mathematical / open:** [Does the mod 2 Hecke factor at squarefree level N carry, for every d | N, a derivation acting on T_p as multiplication by [chi_d(p) = -1]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL
+- **mathematical / open:** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

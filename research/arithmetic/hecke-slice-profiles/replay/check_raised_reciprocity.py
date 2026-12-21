@@ -1,5 +1,8 @@
 #!/usr/bin/env python3
-"""Force the first nonzero lower entry using reciprocity in degree 24.
+"""Check lower Frobenius coefficients using reciprocity in degree 24.
+
+The default checks the four cases in P2. Use --single-orbit for the
+three square classes at 431 * 2131 in P5.5. The latter is a lower bound.
 
 Python 3 + PARI/GP. No modular symbols, prior lengths or norm solutions
 are used as inputs. We need necessary relations only: verify the support
@@ -7,6 +10,7 @@ of each candidate square class directly, without assuming that bnfinit
 has found a complete system of S-units in the large field.
 """
 
+import argparse
 import json
 import subprocess
 from itertools import product
@@ -18,6 +22,8 @@ FIELDS = {
     (503, 349): ("y^3-13*y-20", "-8*y^2+14*y+83", "-y^2-y+21"),
     (1607, 11): ("y^3+y^2-18*y-40", "363*y^2-611*y-5083", "71*y^2+403*y+607"),
 }
+
+FIELDS[431, 2131] = ("y^3-y-8", "6*y-13", "21*y^2-57*y+25")
 
 GP = r"""
 bit(a,t)={my(m=nfmodpr(K,a,t));if(!m,error("nonunit"));m^((t.p^t.f-1)/2)!=1};
@@ -31,9 +37,10 @@ r=select(t->t.e==2,idealprimedec(K,p))[1]; l=select(t->t.f==2,idealprimedec(K,q)
 if(!bit(u0,l)||bit(x0,l)||bit(x0,r),error("eligibility"));
 dy=idealprimedec(K,2);if(#dy!=3,error("2"));
 xs=apply(i->res(x0,select(t->res(u0,t)==i,dy)[1]),[3,1,5]);
-if(xs[1]!=1||xs[3]!=1||!setsearch([3,7],xs[2]),error("pattern"));
-nu=(xs[2]==3);
-if(kronecker(if(p==431,19,3),q)!=1,error("test prime"));
+orbit=(p==431&&q==2131);exc=2+orbit;
+if(xs[1]!=1||xs[5-exc]!=1||!setsearch([3,7],xs[exc]),error("pattern"));
+nu=(xs[exc]==3);
+if(!orbit&&kronecker(if(p==431,19,3),q)!=1,error("test prime"));
 print([xs,select(t->t!=q&&idealprimedec(K,t)[1].f==3,[3,5,7,11,13,19])]);
 }
 T=polredbest(polcompositum(P,y^2+p)[1]);
@@ -67,9 +74,14 @@ for(i=1,#SU,
  J0=idealhnf(L,a0);
  for(j=1,#S,t=S[j];J0=idealdiv(L,J0,idealpow(L,t,idealval(L,a0,t))));
  if(!idealispower(L,J0,2),error("odd valuation away from 2q"));
- row=vector(28);
+ row=vector(28+8*orbit);
  for(j=1,8,
-  row[20+j]=idealval(L,a0,DR[j])%2;
+  w=idealval(L,a0,DR[j]);row[20+j]=w%2;
+  if(orbit,
+   pi0=1+if(ram(DR[j])[1]==2,sb,sd);
+   if(idealval(L,pi0,DR[j])!=1,error("ramified uniformiser"));
+   row[28+j]=(idealval(L,a0-pi0^w,DR[j])==w+1)
+  );
   t=DT[j];v=idealval(L,a0,t);
   row[j]=((idealval(L,a0/2^v-1,t)==1)+nu*v)%2;row[j+8]=v%2
  );
@@ -97,8 +109,13 @@ def field(p, q):
     if job.stderr:
         raise ValueError(job.stderr)
     info, ram, *rows = [json.loads(s) for s in job.stdout.splitlines()]
-    assert sorted(map(tuple, ram)) == list(product((2, 3), BIT, BIT))
-    assert rows and all(len(row) == 28 and set(row) <= set(BIT) for row in rows)
+    if sorted(map(tuple, ram)) != list(product((2, 3), BIT, BIT)):
+        raise ArithmeticError("ramified places")
+    width = 36 if (p, q) == (431, 2131) else 28
+    if not rows or any(len(row) != width or not set(row) <= set(BIT) for row in rows):
+        raise ArithmeticError("bad local row")
+    if width == 36 and info[0] != [1, 1, 3]:
+        raise ArithmeticError("wrong dyadic residues")
     print(p, q, "residues and inert primes in test list", info, "rows", len(rows))
     return ram, rows
 
@@ -177,8 +194,82 @@ def force(ram, rows):
     return 6
 
 
+def witness(rows, wanted):
+    """Express a specified row as a product of the checked square classes."""
+    pivots = {}
+    for i, row in enumerate(rows):
+        v, mask = row, 1 << i
+        while v:
+            k = v.bit_length()
+            if k not in pivots:
+                pivots[k] = (v, mask)
+                break
+            u, combination = pivots[k]
+            v ^= u
+            mask ^= combination
+    v, mask = wanted, 0
+    while v:
+        if v.bit_length() not in pivots:
+            return None
+        u, combination = pivots[v.bit_length()]
+        v ^= u
+        mask ^= combination
+    check = 0
+    indices = []
+    for i, row in enumerate(rows):
+        if mask >> i & 1:
+            check ^= row
+            indices.append(i + 1)
+    if check != wanted:
+        raise ArithmeticError("row reduction")
+    return indices
+
+
+def one_orbit():
+    """Three products of S-units in P5.5. No assumption on S-class ranks."""
+    ram, rows = field(431, 2131)
+    # First 8 columns are split inertia coefficients, next 8 valuations,
+    # then 4 q symbols, 8 ramified valuations and 8 ramified unit bits.
+    # B needs only odd total ramified valuation, since A already kills l3.
+    def encode(bits):
+        return sum(x << i for i, x in enumerate(bits))
+
+    def ab(row):
+        return encode(row[:20] + [
+            sum(row[20:28]) % 2,
+            sum(bit * (1-j) for bit, (_, j, _) in zip(row[20:28], ram)) % 2,
+        ])
+
+    ab_rows = list(map(ab, rows))
+    # Keep every split valuation separately in A. In B only the inertia,
+    # q symbols and parity of the total ramified valuation are prescribed.
+    a = witness(ab_rows, 255 | (1 << 21))
+    b = witness([v & ~((255 << 8) | (1 << 21)) for v in ab_rows], 1 << 20)
+    # C has exactly two odd split valuations in one fibre. Changing
+    # one radical sign interchanges them. Its other 34 bits are zero.
+    all_rows = list(map(encode, rows))
+    for k in range(8):
+        for flip in (1, 2):
+            c = witness(all_rows, (1 << (8+k)) | (1 << (8+(k ^ flip))))
+            if c is not None:
+                if not a or not b:
+                    raise ArithmeticError("missing A or B")
+                print("Class products, one-based PARI indices", {"A": a, "B": b, "C": c})
+                print("C split valuations at", k, k ^ flip, "(zero-based)")
+                print("P5.5 field tests passed at 431 * 2131 = 918461")
+                return
+    raise ArithmeticError("missing C")
+
+
 if __name__ == "__main__":
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--single-orbit", action="store_true")
+    if parser.parse_args().single_orbit:
+        one_orbit()
+        raise SystemExit
     for case in FIELDS:
+        if case == (431, 2131):
+            continue
         n = force(*field(*case))
         print("  first nonzero", n, "length", 4*(n+3))
         assert n == {(431, 17): 4, (503, 193): 4, (503, 349): 5, (1607, 11): 6}[case]

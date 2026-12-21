@@ -26,14 +26,14 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 | P3 | Group cohomology and the Wiles defect | [227](hecke-blocks.pdf#page=227) | [17](hecke-companion.pdf#page=17) |
 | P4 | The connected lattice and the Manin index | [228](hecke-blocks.pdf#page=228) | [24](hecke-companion.pdf#page=24) |
 | P5 | Rank zero at squarefree levels | [229](hecke-blocks.pdf#page=229) | [28](hecke-companion.pdf#page=28) |
-| P6 | Counting levels by conductor | [230](hecke-blocks.pdf#page=230) | [32](hecke-companion.pdf#page=32) |
-| P7 | The ordinary unit in odd characteristic | [231](hecke-blocks.pdf#page=231) | [40](hecke-companion.pdf#page=40) |
-| P8 | Two chains at Hilbert prime level | [232](hecke-blocks.pdf#page=232) | [44](hecke-companion.pdf#page=44) |
-| P9 | Minimal dihedral comparison | [233](hecke-blocks.pdf#page=233) | [49](hecke-companion.pdf#page=49) |
+| P6 | Counting levels by conductor | [231](hecke-blocks.pdf#page=231) | [33](hecke-companion.pdf#page=33) |
+| P7 | The ordinary unit in odd characteristic | [232](hecke-blocks.pdf#page=232) | [41](hecke-companion.pdf#page=41) |
+| P8 | Two chains at Hilbert prime level | [232](hecke-blocks.pdf#page=232) | [45](hecke-companion.pdf#page=45) |
+| P9 | Minimal dihedral comparison | [233](hecke-blocks.pdf#page=233) | [50](hecke-companion.pdf#page=50) |
 
 - [Theorem A](hecke-blocks.pdf#page=43) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=52) include order five at depths two and three.
-- [The Hilbert prime family](hecke-blocks.pdf#page=232) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=47) give depths two, four and six. Only the depth-two cases have integral comparisons here.
+- [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=53) include order five at depths two and three.
+- [The Hilbert prime family](hecke-blocks.pdf#page=232) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=48) give depths two, four and six. Only the depth-two cases have integral comparisons here.
 - [Theorem B at prime level](hecke-blocks.pdf#page=56) and [a repeated root](hecke-blocks.pdf#page=62) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [The contact calculation](hecke-blocks.pdf#page=68) explains the lengths. The defect also needs the integral eigenpoint.
 - [A Frobenius word](hecke-blocks.pdf#page=70) determines prime depth. For pattern 117 a [Hilbert symbol](hecke-blocks.pdf#page=71) detects depth four and an order-eight quotient detects five. [All twelve stored comparisons](hecke-blocks.pdf#page=72) agree with the first decision. [The tail model](hecke-blocks.pdf#page=140) proves a law for random words and proposes a conditional heuristic for cubic fields.
 - [Two characters at 354871](hecke-blocks.pdf#page=89) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
@@ -53,19 +53,20 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [Two independent congruence depths](hecke-blocks.pdf#page=179) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
 - [Theorem F on the connected line](hecke-blocks.pdf#page=184) gives unbounded Selmer ranks under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
 - [The graph construction](hecke-blocks.pdf#page=187) encodes any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=190) uses 73, 79, 239 and 743.
-- [Successive prime choices](hecke-blocks.pdf#page=190) and [counting each level once by conductor](hecke-blocks.pdf#page=230) give the same limiting law for the strict dimension and the global line. The mean strict group size tends to 3/2.
-- [Actual Selmer ranks](hecke-blocks.pdf#page=230) above 431 rule out independent lines for the negative root number. At strict dimension zero both lines agree and the finite Selmer dimension and corank are one. This event has limiting mass 62.91%. Already for one added prime, a set of relative density 3/16 has both Selmer ranks zero and one on the positive sign.
-- [Finite parity at smaller inertia depth](hecke-blocks.pdf#page=231) fails with limiting frequency \(10/11\) after two dyadic tests retain 37.35% of the levels above 431. Each contributes one positive point of minimum normalised depth with all added signs split. The [proof](hecke-companion.pdf#page=36) gives the full finite Selmer law on the retained family and bounds without the two tests.
+- [Successive prime choices](hecke-blocks.pdf#page=190) and [counting each level once by conductor](hecke-blocks.pdf#page=231) give the same limiting law for the strict dimension and the global line. The mean strict group size tends to 3/2.
+- [Actual Selmer ranks](hecke-blocks.pdf#page=231) above 431 rule out independent lines for the negative root number. At strict dimension zero both lines agree and the finite Selmer dimension and corank are one. This event has limiting mass 62.91%. Already for one added prime, a set of relative density 3/16 has both Selmer ranks zero and one on the positive sign.
+- [Finite parity at smaller inertia depth](hecke-blocks.pdf#page=231) fails with limiting frequency \(10/11\) after two dyadic tests retain 37.35% of the levels above 431. Each contributes one positive point of minimum normalised depth with all added signs split. The [proof](hecke-companion.pdf#page=37) gives the full finite Selmer law on the retained family and bounds without the two tests.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=193) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=195) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=196) have rank zero and two independent classes each.
 - [Theorem G](hecke-blocks.pdf#page=197) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=199) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=204) has three independent tests of lifting to 4-Selmer.
 - [Theorem H](hecke-blocks.pdf#page=201) counts the next lifts on the prescribed radical. The [exponent-four corollary](hecke-blocks.pdf#page=203) gives relative frequency 1/64 for three simultaneous rank-zero groups of type (4,4) at two, in the restricted family of squarefree twists.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=205) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=208) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
 - [Simultaneous rank zero](hecke-blocks.pdf#page=229) at squarefree levels uses the minimum inertia depth and a vanishing strict group. At [one added prime](hecke-blocks.pdf#page=230) a set of density 3/64 gives one nonzero local primary group of order two. A disjoint set of density 1/32 gives at least two binary classes on one orbit. [The graph construction](hecke-blocks.pdf#page=230) allows each vertex to carry any of three ranges of primary dimension while retaining the prescribed strict dimensions. Joint prescription of pairings as in G and H remains open.
+- [At 918461](hecke-blocks.pdf#page=230) a single totally ramified orbit carries at least five binary dimensions of the primary Tate–Shafarevich group. The [proof](hecke-companion.pdf#page=31) uses the extra flat lift and three global square classes. Unboundedness at levels 431q remains open.
 - [The Manin index](hecke-blocks.pdf#page=209) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Semistable quotients with even Manin index](hecke-blocks.pdf#page=213) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=213) a separate sign calculation gives an example of dimension 106.
 - [The connected lattice](hecke-blocks.pdf#page=228) gives the local Manin contribution in ordinary blocks. At multiplicity two with irreducible residual representation it equals the colength of the coefficient order in the endomorphism order. [Two rational lines](hecke-blocks.pdf#page=229) contribute at most one. [Local examples](hecke-blocks.pdf#page=229) have unbounded multiplier quotient. Global realisation remains open.
 - [Theorem P3.1](hecke-blocks.pdf#page=227) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. On the saturated prime-level eigenlattice the [index in degree three](hecke-blocks.pdf#page=228) is the Wiles defect times the ramification index. Passing to the effective group removes the shift. The derived deformation comparison remains open.
-- [The ordinary unit in odd characteristic](hecke-blocks.pdf#page=231) supplies a socle direction in weight \(p\) under an injectivity test on inertia. At 1031 six quadratic relations give the full integral comparison in weight three. At 8699 the same socle argument works, while the depth still needs an additional input.
+- [The ordinary unit in odd characteristic](hecke-blocks.pdf#page=232) supplies a socle direction in weight \(p\) under an injectivity test on inertia. At 1031 six quadratic relations give the full integral comparison in weight three. At 8699 the same socle argument works, while the depth still needs an additional input.
 
 ## Revision and review
 
@@ -143,7 +144,9 @@ written proofs.
   For the conductor average in P6, check the two-prime cancellation,
   the uniform single-prime estimate and the parity test on the quotient
   by the divisible part. In P6.3 audit the joint trace order, the bound
-  of two full-depth points and the extra ray conditions. The finite Selmer
+  of two full-depth points and the extra ray conditions. In P5.5 check the
+  ramified unit calculation on the extra flat lift and the change of
+  frame between the two split places. The finite Selmer
   correction at 15947 leaves corank parity intact. The rank-zero sieve
   needs uniformity at square arguments and preservation of old local
   conditions. The certificate for 79 and 113 concerns a twist of conductor
@@ -275,6 +278,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 19 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 20 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 19, D (P5) | [Rank zero at squarefree levels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-at-squarefree-levels) | [Two positive sign spaces at 7327 and 20257](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
+| 19, D (P5.5) | [Five binary dimensions on one orbit](../../research/arithmetic/HECKE_PRIME_DEPTH.md#five-binary-dimensions-on-one-orbit) | [Three products of square classes in degree 24](../../research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py) |
 | 20, D (P4) | [The Manin index and the connected lattice](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-and-the-connected-lattice) | Written proofs P4.1–P4.6. The applications use the existing 431 and semistable calculations. |
 | 20 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | B, D (P3) | [Symbols, the boundary and the derived action at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [group cohomology](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-full-derived-hecke-image-on-group-cohomology) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) |
@@ -324,6 +328,7 @@ python3 replay/check_cubic_marks.py --symbols
 python3 replay/check_independent_flips.py
 python3 replay/check_raised_depth.py
 python3 replay/check_raised_reciprocity.py
+python3 replay/check_raised_reciprocity.py --single-orbit
 sage -python replay/check_deep_symbols.py
 sage -python replay/check_354871_symbols.py
 python3 replay/check_squarefree_431.py

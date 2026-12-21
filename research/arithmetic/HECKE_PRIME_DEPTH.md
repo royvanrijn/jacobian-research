@@ -1312,7 +1312,7 @@ Every fixed positive integral moment of \(2^{b_Q}\) tends to its stationary
 moment, including the mean \(3/2\). With exactly \(t\ge1\) added primes
 fixed, the limit is the \(t\)-step law from the initial level.
 
-[Appendix D, P6.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
+[Appendix D, P6.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
 gives the proof. A fixed small prime need not disappear as the bound
 grows. To control this, choose the auxiliary set \(R\) in the
 [matrix lemma](#how-to-choose-the-next-prime) far out. First exclude
@@ -1388,7 +1388,7 @@ On the positive sign, a set of limiting mass \(\pi_0\) satisfies the
 Indeed avoiding eligible primes costs \(O((\log X)^{-1/4})\) in relative
 proportion by the same counting theorem.
 
-[Appendix D, P6.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
+[Appendix D, P6.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
 also treats arbitrary \(b_Q\). In the presence of an eligible prime
 and with simultaneous inertia depth \(d_Q=e\), the old quotient gives
 a binary representation modulo two. For every unit rescaling the
@@ -1462,7 +1462,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -2093,6 +2093,79 @@ no edge. Evaluate \(-37(-7y^2+11y+9)(13-6y)\) at the simple root
 \(17\bmod47\) to get \(18=21^2\bmod47\). Thus the positive split
 choice at \(431\cdot37\cdot47=749509\) also gives rank zero.
 The group at this joint level depends on the minimum inertia depth.
+
+### Five binary dimensions on one orbit
+
+**Theorem (Five binary dimensions on one orbit).**
+In the \(i=3\) case above 431 with retained residues \(11\), the
+three square-class tests below imply \(j\ge7\). They hold for
+\(q=2131\). Thus at the squarefree level \(918461=431\cdot2131\)
+there is a single contributing local orbit on the positive split sign.
+It is totally ramified of degree \(j-1\ge6\). The semistable absolutely
+simple variety has Mordell–Weil rank zero and
+\[
+  \Sha(A_f/\mathbb Q)[\lambda^\infty]\simeq(\mathbb Z/2)^{j-2},
+                      \qquad j-2\ge5 .
+\]
+This is a lower bound. Neither the degree of the orbit nor the
+order of the primary component has been determined exactly.
+
+**Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
+and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=31).
+Write \(x\) for the normalised generator, of residues \(11e'\)
+in unit order \(315\). In the normal closure \(\Omega\), take
+the conjugates in unit order \(531\) at one dyadic place and set
+\(L=\Omega(\sqrt{x_2},\sqrt{x_3})\). Use square classes of \(L\)
+of even valuation off \(2q\), with trivial unit bits at the four
+places over \(q\) where \(x_1\) has odd valuation.
+
+* At each of the eight split dyadic places record the bits
+  \(I=[u\equiv3\bmod4]+[e'=3]v\) and \(V=v\bmod2\) for \(2^v u\).
+* At the eight ramified places let \(D\) count odd valuations
+  modulo two and let \(D_0\) restrict the count to the places
+  with \(\eta_1\equiv1\bmod8\).
+
+The first class has all \(I=1,V=0\) and \(D=0,D_0=1\). The second
+has all \(I=0\) and \(D=1\). The third has all \(I=0\), with
+\(V=1\) at exactly two places in a single fibre exchanged by
+one radical sign. At every ramified place the third class must have
+even valuation and unit part \(1\bmod2\).
+
+In the notation of P2 the first two reciprocity sums force
+\(l_3=b_3=0\) and \(l_4=a\), where \(a\) is the quadratic scalar of
+adjusted Frobenius. If \(l_4=1\), the extra flat lift in Theorem 5.4
+still gives a fifth slope character. At ramified dyadic places
+it kills \(1+2\mathcal O\) by norm compatibility through the
+unramified quadratic extension. At the two selected split places
+its Frobenius readings differ by \(b_3+a=1\), contradicting the
+third class. Thus \(l_4=a=0\). Returning to the ordinary lift,
+the first class now gives \(l_5=0\). Theorem 5.3 gives \(j\ge7\)
+and P5.1–P5.2 give the assertion about the orbit.
+
+For \(y^3-y-8=0\) take \(x=21y^2-57y+25\) and \(\eta=6y-13\).
+Run the [degree-24 checker](hecke-slice-profiles/replay/check_raised_reciprocity.py)
+with Python 3 and PARI/GP.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py --single-orbit
+~~~
+
+The checker verifies residues \(113\), radical embeddings, support and
+three products of candidate classes by binary elimination. The units
+are checked individually. No assumption about completeness of that
+list or input from modular symbols is needed.
+
+**What changes in degree seven.** On \(G_L\) the slope law gives
+\(\partial Z_7=(A_2+P_1)\smile Z_3\) when the lift exists to this
+precision, with \(A_2=[c^2]R_{11}\), \(P_1=[c]R_{12}\). These are
+characters. The first factor detects the commutator of two distinct
+tangent inertia matrices at \(q\). The second detects two split
+dyadic inertia generators in each fibre. Thus the cochain is nonzero
+although it is a coboundary. Passing to the quadratic extension
+cut out by \(A_2+P_1\) restores additivity. Neither this degree-48
+field nor the degree-24 field stays fixed as \(q\) varies. They ramify
+above \(q\). We have no prime-selection argument forcing the tests
+infinitely often or extending them to unbounded depth.
 
 ## Semistable quotients with even Manin index
 

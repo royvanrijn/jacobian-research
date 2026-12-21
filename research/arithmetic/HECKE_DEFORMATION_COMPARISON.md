@@ -317,7 +317,7 @@ two on \(J_1(Np)\). If \(\det H\) has two distinct linear factors then,
 over their splitting field, \(C=k'[X,Y]/(XY,X^a,Y^b)\) for \(a,b\ge2\).
 A quadratic self-twist interchanging the null lines forces \(a=b\).
 
-[Appendix D, P7.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
+[Appendix D, P7.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232)
 uses [Wiese, Corollary 4.4](https://arxiv.org/pdf/math/0612318)
 and [Kilford–Wiese, Theorem 1.3 and Corollary 2.5](https://arxiv.org/pdf/math/0612317)
 for the lower bound of three on the socle. At \(p=3\) induction from
@@ -376,7 +376,7 @@ since both factors vanish residually and the fixed determinant kills
 the first trace variation. The quadrics are the initial equations
 already upstairs. The radical square vanishes by Nakayama. The socle
 bound gives equality downstairs and torsion freeness gives integral
-equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231).
+equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232).
 
 **Proposition (Two weight-three blocks).**
 For \(p=3,\ k=\mathbb F_9,\ N=1031,8699\), induce an order-five class
@@ -532,7 +532,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=49).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=50).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1466,7 +1466,7 @@ minimal relations of \(A\), they present the full integral
 is \(4t_\lambda/e_\lambda\), where \(t_\lambda\) measures triviality
 at the dyadic place on the stable lattice. For 222 the test is
 automatic and all defects are four. The proof in
-[Appendix D, P8.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232)
+[Appendix D, P8.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=233)
 uses [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
 Proposition 4.2 on the generic matrix, and Theorem 2.28 and
 Lemma 2.29 on cutting by a regular sequence. Regularity at each
@@ -1483,7 +1483,7 @@ generators for the ideal.
 
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=47)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=48)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.
