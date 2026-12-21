@@ -2679,6 +2679,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Multiplicity from the relative class group | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A linear test for all the unramified directions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Good primes detect the entire projective tangent | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The connected lattice formula | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The dyadic multiplier ring | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Endomorphisms of the optimal quotient | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The cost of joint projection | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Quadratic coefficient orders | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Local data with growing multiplier quotient | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

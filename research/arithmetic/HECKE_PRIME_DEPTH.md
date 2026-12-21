@@ -1694,6 +1694,120 @@ Run [check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py)
 with `--semistable` for the two sets of finite inputs. The checker
 does not compute a global Manin index or certify the infinite step.
 
+## The Manin index and the connected lattice
+
+Work at two on an ordinary full block \(T\) of odd level and trivial
+character. Let \(V\) be the covariant Tate lattice, \(C\) its
+multiplicative part and \(L^0=L[1/2]\). Use the modified Weil pairing
+of the [projection argument](#the-manin-index-at-431-and-its-quadratic-twists).
+For an idempotent \(X\) in \(T^0\) put \(O_X=XT\),
+\(S_X=XV\cap XC^0\), \(i(X)=c_X(V)/2-c_X(T)\). The full orbit
+projector \(e\) gives the Manin contribution by
+[Česnavičius, Proposition 5.8](https://arxiv.org/pdf/1703.02951v3).
+After principal projection to \(P\) we may also use \(X=P-e\).
+
+**Theorem (The connected lattice formula).**
+\(C=Tv\) is free of rank one, \(2S_X\subset XC\) and
+\[
+ i(X)=\ell_{\mathbb Z_2}(S_X/XC)
+ =\dim_{\mathbb F_2}\ker(O_X/2O_X\longrightarrow XV/2XV,\ t\mapsto tv).
+\]
+The local differential quotient itself is killed by two.
+For new support \(i(X)\le\dim_{\mathbb F_2}O_X/(2,T_2^2-1)\).
+
+[P4.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=23)
+uses the ordinary filtration as in [Wiese, Theorem 2.1(a)](https://arxiv.org/pdf/math/0612318).
+Over the completed maximal unramified extension the multiplicative
+Tate lattice and Lie lattice have the same Hecke matrices. Descend
+freeness from Proposition 2.2(i) of Česnavičius. Duality against \(C\)
+gives \(c_X(V)=2\ell(S_X/(C\cap XC^0))\). Inertia with cyclotomic
+character \(-1\) minus the identity sends \(V\) into \(C\) and acts
+on it by \(-2\). Frobenius of cyclotomic character one minus the
+ordinary unit likewise sends \(V\) into \(C\) and acts there by the
+difference between the reciprocal unit and the unit. This gives
+both annihilators. Optimality and unramified base change identify
+the elementary divisors with those of the differential index group.
+
+**Theorem (The dyadic multiplier ring).**
+Assume absolute residual irreducibility and new support. In the
+integral matrix representation over \(O_X\) choose a generator
+\(w\) of the generic connected line, the image of the inertia
+difference above. Set \(J=O_Xw_1+O_Xw_2\). Then \(2(J:J)\subset O_X\)
+and \(i(X)\ge\ell((J:J)/O_X)\), with equality at residual multiplicity
+\(M\le2\). Here and below lengths are over \(\mathbb Z_2\).
+
+In [P4.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=24)
+the four matrix units identify \(V=L^2\). The rank of \(L/\mathfrak m L\)
+and the socle dimension of \(L/2L\) are both \(M\), by duality.
+The inclusion \(C\to V\) with dual quotient forces the socle
+dimension of \(T/2T\) to be at least \(2M-1\). If the two coordinates
+of \(v\) span only \(r\) dimensions on \(L/\mathfrak m L\), this
+socle injects into \(r\) copies of the socle of \(L/2L\).
+Thus \(r=M\) when \(M\le2\). With \(w=Xv\) we have
+\(J\subseteq XL,\ S_X=(XL:J)\), and \(J=XL\) in the equality case.
+
+**Corollary (Endomorphisms of the optimal quotient).**
+For \(X=e\), the completed rational endomorphism order
+\(\mathcal E\) of the optimal quotient satisfies \(2\mathcal E\subset O_e\)
+and \(\ell(\mathcal E/O_e)\le i_T(g)\). At multiplicity at most two
+\(\mathcal E=(J:J)\) and equality holds. The proof in
+[P4.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=25)
+identifies \(\mathcal E=(eL:eL)\). Good Frobenius polynomials force
+commutation with the coefficient field. A scalar preserving the
+Tate lattice gives an integral endomorphism after clearing denominators
+and factoring through multiplication by the same power of two.
+Compare [Česnavičius, Corollary 5.18](https://arxiv.org/pdf/1703.02951v3)
+under the regularity or Gorenstein hypotheses. At 431 the completed
+order on the affected block is intermediate of index two on each
+side. In the semistable family at \(8623q\) it is \(W(\mathbb F_4)\).
+
+**Proposition (The cost of joint projection).**
+For binary residue field, let \(X=P-e\) be \(n\ge1\) rational
+\(2\)-adic lines with the same absolutely irreducible reduction,
+and \(d=\ell(\mathbb Z_2^n/O_X)\). Then \(i_T(g)\le n-1\).
+It equals \(d\) precisely for joint surjectivity of the projected
+Tate lattice onto the \(n\) separate projections, requiring \(n\le M\).
+Independence modulo \(2PT\) of the minimally integral multiples of
+the projectors gives
+\[
+ i_T(g)=d-\ell\left((\bigoplus_i e_iV)/XV\right).
+\]
+Indeed each projected connected vector is primitive by saturation.
+Thus \(S_X/XC\) embeds in \((\mathbb Z_2^n/O_X)[2]\). Independent
+multiples span the order intersection. On cohomology the loss
+from combining the projections appears twice by self-duality.
+At \(M=2\) independence forces pairwise surjectivity and at most
+three lines by the binary plane of generators. Three lines give
+\(d=2\) or \(3\) and cost two. See
+[P4.4](../../unpublished/hecke-blocks/hecke-companion.pdf#page=25).
+
+**Corollary (Quadratic coefficient orders).**
+Let \(R\) be a local order finite flat over \(\mathbb Z_2\).
+Inside a quadratic order \(R\oplus R\theta\), take
+\(O_X=R+I\theta\) for an ideal \(I\) of finite colength and
+\(w=(1,a+b\theta)^t\) with \(a,b\in R\).
+Then \(2b\in I\) and \(i(X)\ge\ell((I+bR)/I)\), with equality
+when \(M\le2\). The two entries generate a ring as an \(O_X\)-module,
+namely \(R+(I+bR)\theta\). For two rational lines and \(M=2\),
+[P4.5](../../unpublished/hecke-blocks/hecke-companion.pdf#page=26)
+gives \(i_T(g)=d-\min(d,v_2(t_1-t_2))\) for the two connected slopes
+in a common integral chart. This is at most one even for deep congruences.
+
+**Lemma (Local data with growing multiplier quotient).**
+For \(h=2^{s-2},\ s\ge3\), put \(u=\zeta_{2^s}+\zeta_{2^s}^{-1}\),
+\(R=\mathbb Z_2[u]\) and \(\theta=(1+\sqrt5)/2\).
+Then \(R\) is totally ramified of rank \(h\) and \(S=R[\theta]\)
+is unramified quadratic over it. In [P4.6](../../unpublished/hecke-blocks/hecke-companion.pdf#page=27)
+the dyadic ordinary representation uses the projector onto
+\((1,\theta)^t\) along the second coordinate. The two characters
+differ by a multiple of two. This gives an integral model over
+\(O=R+2S\) with finite flat reductions by closure and quotient.
+Separate local coefficients \(-1,u,2\theta\) at \(2,3,5\) generate
+\(O\) and satisfy the archimedean bounds. Here \(J=S\) and
+\(\ell(S/O)=h\). These are local data only. No global representation,
+newform or orbit with this prescribed growing contribution has been
+constructed. Unboundedness of \(v_2 I(g)\) remains open here.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from

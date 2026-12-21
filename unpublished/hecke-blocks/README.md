@@ -16,8 +16,8 @@ to Selmer ranks and the missing differential. The [contents](hecke-blocks.pdf#pa
 give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
-contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2)
-and the derived Hecke action (P3). Keep both PDFs in one directory for cross-links.
+contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2),
+the derived Hecke action (P3) and the Manin index calculation (P4). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
 - [Theorem A](hecke-blocks.pdf#page=45) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
@@ -47,11 +47,12 @@ The book closes with the level index in Appendix E.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=211) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=214) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
 - [The Manin index](hecke-blocks.pdf#page=215) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Semistable quotients with even Manin index](hecke-blocks.pdf#page=220) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=219) a separate sign calculation gives an example of dimension 106.
+- [The connected lattice](hecke-companion.pdf#page=23) gives the local Manin contribution in ordinary blocks. At multiplicity two with irreducible residual representation it equals the colength of the coefficient order in the endomorphism order. [Two rational lines](hecke-companion.pdf#page=25) contribute at most one. [Local examples](hecke-companion.pdf#page=27) have unbounded multiplier quotient. Global realisation remains open.
 - [Companion P3](hecke-companion.pdf#page=18) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `40f246606` on `main`. The checks are internal.
+This revision starts from `f8734469a` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -238,6 +239,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 18 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 19 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 20 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
+| 20, companion P4 | [The Manin index and the connected lattice](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-and-the-connected-lattice) | Written proofs P4.1–P4.6. The applications use the existing 431 and semistable calculations. |
 | 20 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | B, companion P3 | [Symbols, the boundary and the derived action at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [group cohomology](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-full-derived-hecke-image-on-group-cohomology) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) |
 | C | [Lifting the zero at 231519](../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md#lifting-the-zero-at-231519) | [Projected finite system and one-unit norm test](../../research/arithmetic/hecke-slice-profiles/replay/check_lift_231519.py) |
