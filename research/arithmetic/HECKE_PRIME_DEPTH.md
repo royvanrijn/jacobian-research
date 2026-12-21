@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=75)
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=76)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -1668,7 +1668,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=44).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=45).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -1789,7 +1789,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=70).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
@@ -2407,7 +2407,7 @@ model \(A_f\). Assume \(b_Q=0\). On the positive root number sign
 
 Here \(e_\lambda=v_{\pi_\lambda}(2)\). The connected and global
 lines agree exactly when \(d_Q<e_\lambda\).
-[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=34)
+[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35)
 combines the preceding finite parity argument with simultaneous oldness.
 Corank parity and the bound of one give a finite cyclic primary group.
 Modulo \(\pi^{d_Q}\) the base sign and the eligible old trace kill the
@@ -2435,7 +2435,7 @@ five plus the common bit of five. Put \(a=v_2(q+1-a_q(E))\).
 | \(i=2,\nu=1\) | \(j-2\) | one or two |
 | \(i=2,\nu=0\) | at most \(j-3\), equality for \(a=2\) | at most \(j-3\) |
 
-[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35)
+[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36)
 uses the characteristic polynomial \(P\) of the inertia generator \(c\)
 on the positive sign order. The integral sign quotient is saturated here.
 Killing inertia imposes the old quadratic on the original sign quotient,
@@ -2468,7 +2468,7 @@ outside these conclusions.
 At 7327 and 20257 the positive split sign has a single contributing
 local orbit with primary group \((\mathbb Z/2)^2\) and \(\mathbb Z/2\),
 respectively. Every line in each selected space has nonzero central value.
-[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36)
+[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37)
 use PARI/GP 2.15.4 with a 6 GB stack. Run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --semistable`.
 At 7327 the first two shifts leave ten dimensions. Adding \(T_{19}-5\)
@@ -2527,7 +2527,7 @@ conductor \((431q)^{\dim A_f}\) by
 [Darmon–Diamond–Taylor, Theorem 1.52](https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf#page=47).
 
 **Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
-and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37).
+and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=38).
 Use \(\eta=6y-13\), with residues of \(x\) in unit order \(315\).
 In the normal closure \(\Omega\), take the conjugates in unit order
 \(531\) at one dyadic place and put \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\).
@@ -2670,6 +2670,102 @@ degrees 1 and 106 and binary primary ranks 1 and 2.
 Run [check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py)
 with `--semistable` for the two sets of finite inputs. The checker
 does not compute a global Manin index or certify the infinite step.
+
+## Manin index four at prime level
+
+**Theorem (Manin index four at 1319).**
+The unique degree-69 orbit in weight two with trivial character at
+prime level 1319 has a semistable, absolutely simple optimal quotient
+with Manin index four. The differential quotient is a single
+\(\mathbb F_4\)-line, hence \((\mathbb Z/2)^2\). After projecting
+to the \(T_3^2+T_3+1\) primary part at two, the pullback in the
+saturated orbit lattice is defined by
+\[
+        a_2(h)=a_1(h),\qquad a_6(h)=a_3(h)\pmod2 .
+\]
+There are no conditions on the other components.
+
+See [Theorem 20.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
+and [P4.g](../../unpublished/hecke-blocks/hecke-companion.pdf#page=33).
+[Česnavičius, Proposition 5.8 and Theorems 5.10 and 5.19](https://arxiv.org/pdf/1703.02951v3)
+gives the comparison, the examples at 431 and 2089 with valuation one,
+and saturation at odd primes for squarefree level.
+
+**Proof and reusable test.** On an ordinary block in the
+[connected lattice formula](#the-manin-index-and-the-connected-lattice),
+let \(e\) project to a newform orbit, \(O=eT\) have binary rank
+\(r=\operatorname{rank}_{\mathbb Z_2}O\) and put
+\(\mathfrak f=T\cap eT^0\). Suppose \(2e\in T\) and \(2e\) has
+rank \(2r\) on \(V/2V\). Then \(2eV=V\cap eV^0\) by saturation.
+Intersect with the rational connected subspace. In the coordinate
+given by the projected connected generator,
+\[
+ S_e=\tfrac12\mathfrak f,\qquad
+ i(e)=r-\operatorname{rank}_{\mathbb F_2}(2e\mid T/2T),
+\]
+since the image of \(2e\) on the order modulo two is
+\(2O/2\mathfrak f\). In particular if \(T\) is local with
+residue degree \(f\), \(r=2f\) and \(e\ne0,1\), this gives \(i(e)=f\).
+The image length is a multiple of \(f\), positive since \(e\notin T\),
+and smaller than \(r\) since \(\mathfrak f\ne O\).
+
+At 1319 the cuspidal polynomial of \(T_3\) has simple factors of
+degrees \(2,2,4,33,69\). Take the last factor. The action of \(2e\)
+is integral with the following ranks modulo two.
+
+| Lattice | Total rank | Rank on the \(X^2+X+1\) primary part |
+|---|---:|---:|
+| Hecke order | 33 | 2 |
+| Integral cohomology | 70 | 8 |
+
+The primary summand is ordinary. There \(r=4\) and
+\(O/2O=\mathbb F_2[X]/(X^2+X+1)^2\) via \(T_3\).
+Thus the rank test gives \(i=2\). The colength-two ideal
+\(\mathfrak f\) is the maximal ideal. In fact for
+\(W=W(\mathbb F_4)\) the two unramified factors give
+\(O=W\times_{\mathbb F_4}W\) and \(S_e=W^2\).
+The radical modulo two has basis \(T_2-1,T_3(T_2-1)\) over
+\(\mathbb F_2\). Dualising the added Lie lattice gives the stated
+coefficient conditions. Since \(2e\) is integral the two global
+ranks are the splitting lengths. The difference \(70/2-33=2\)
+excludes any other contribution by nonnegativity. The inertia argument
+of [Theorem 20.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=213)
+gives semistability and absolute simplicity.
+
+**Reproduction.** The [checker](hecke-slice-profiles/replay/check_manin_1319.py)
+uses PARI/GP 2.15.4 via Python 3. It reconstructs the regular lattice
+from all Hecke operators through 220 using
+[Stein, Theorem 9.23](https://wstein.org/books/modform/modform/newforms.html),
+and computes cohomology on full relative symbols. The extra boundary
+line has \(T_3=4\) and is disjoint at two from the target.
+P4.g explains the finite precision, the two quadratic lifts and the
+passage to connected lattices. The ranks are internal computations.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_1319.py
+~~~
+
+**Where larger residue degree fails to suffice.** The optional
+\(\texttt{--screen}\) flag checks three further prime levels. The
+entries count multiplicities of the indicated binary factor in the
+rational cuspidal factors of \(T_3\), in the order shown.
+
+| Level | Binary factor | Orbit degrees | Multiplicities |
+|---:|---|---|---|
+| 5591 | \(X^3+X+1\) | 184, 282 | 1, 3 |
+| 7103 | \(X^3+X^2+1\) | 2, 256, 334 | 0, 1, 3 |
+| 8111 | \(X^5+X^4+X^2+X+1\) | 278, 398 | 1, 3 |
+
+Each indicated primary part contributes zero. Indeed the orbit of
+multiplicity one projects onto the full unramified integer ring
+generated by \(T_3\), by the simple residual factor in that orbit.
+The ideal supported there is principal, so the
+[principal projection argument](#the-manin-index-at-431-and-its-quadratic-twists)
+gives discrepancy zero. The complementary orbit has the same
+discrepancy by symmetry. This calculation concerns only these primary
+parts. The growing-rank model in P4.6 has different local fields from
+the split pair at 1319. Global realisation for unbounded \(f\) or
+unbounded total valuation remains open.
 
 ## A four-torsion test for the Manin index
 

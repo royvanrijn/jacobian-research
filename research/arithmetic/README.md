@@ -2683,6 +2683,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A linear test for all the unramified directions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Good primes detect the entire projective tangent | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four-torsion criterion for the Manin index | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Manin index four at 1319 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Integral cohomology under transvection raises | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The binary Eisenstein block | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The connected lattice formula | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |

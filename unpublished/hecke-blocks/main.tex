@@ -115,8 +115,8 @@ multiplicity one. Above \(431\), Selmer ranks encode every finite
 graph. Higher Cassels--Tate pairings realise every finite symplectic
 \(2\)-group as the full \(2\)-primary Tate--Shafarevich group at rank
 zero, with prescribed lifting subspaces. At squarefree level a four-torsion test gives
-the Manin index. It is even for infinitely many semistable,
-absolutely simple optimal quotients.
+the Manin index. It equals four on the degree-\(69\) quotient at
+\(1319\) and is even for infinitely many semistable, absolutely simple optimal quotients.
 \end{abstract}
 \phantomsection\pdfbookmark[0]{Part I. Local equations and reconstruction}{part.I}\label{part:I}
 \refstepcounter{chapter}\label{ch:1}\label{sec:intro}\label{start:1}
@@ -525,7 +525,8 @@ The degree-\(24\) quotient at \(431\) already occurs in
 \v{C}esnavi\v{c}ius's counterexamples to the higher-dimensional
 Manin conjecture. For the specified twists we find exactly
 one missing binary differential, cut out by
-\(a_2(h)\equiv a_1(h)\pmod2\). Levels \(8623q\) give infinitely many
+\(a_2(h)\equiv a_1(h)\pmod2\). At \(1319\) a missing line over
+\(\F_4\) gives index four (\booklink{th:manin1319}{Theorem~\ref*{th:manin1319}}). Levels \(8623q\) give infinitely many
 semistable, absolutely simple quotients with even index, pairwise
 nonisogenous over \(\overline\Q\). At every squarefree level the
 index is determined by the map on four-torsion at two
@@ -19352,18 +19353,20 @@ Equivalently, let \(Y=A_g^\vee\) and let
 using the dual inclusion. For squarefree \(M\) the full index is two to this power.
 \end{theorem}
 
-Thus the index is even exactly when some point of \(B[2]\) has
-such a half in \(J\) but none in \(B\). The sign is dyadic inertia,
-distinct from the level involutions. The proof in the companion,
-P4, recovers Raynaud's multiplicative obstruction from generic
-four-torsion. The last formula needs four-torsion
-only on the dual newform quotient. A splitting of the inclusion
-on two-torsion over inertia suffices for odd index.
+Thus even index detects a point of \(B[2]\) with such a half in
+\(J\) and none in \(B\). The sign here is dyadic inertia. Both
+proofs are in P4. At \(431\) one binary dimension is missing.
+The next example loses a line over a larger residue field.
 
-
-At \(431\) the obstruction has dimension one. In the semistable
-family above we counted one local contribution, bounded by one
-for two complementary rational lines by Proposition~\ref{prop:maninlines}.
+\begin{theorem}[Manin index four at \(1319\)]\label{th:manin1319}
+The unique degree-\(69\) newform orbit at level \(1319\) with
+trivial character gives a semistable, absolutely simple optimal
+quotient with Manin index \(4\). The differential quotient is
+\((\Z/2)^2\). On the \(T_3^2+T_3+1\) primary summand at two
+the pullback inside the saturated orbit lattice consists of the
+forms \(h\) with \(a_2(h)\equiv a_1(h)\) and
+\(a_6(h)\equiv a_3(h)\bmod2\). All other summands are saturated.
+\end{theorem}
 Unboundedness of \(v_2 I(g)\) remains open here.
 
 \linespread{1}\normalsize\appendix
@@ -21249,6 +21252,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
     & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
 503 & \(x^3-13x-20\) & raise at \(37\) & \texttt{raised\_primes} & S\\
     & at \(41\), also base \(431\) & Selmer lines & \texttt{selmer\_line} & S\\
+1319 & degree-\(69\) orbit & Manin index \(4\) & \texttt{manin\_1319} & S\\
 1559 & \(x^3+x^2-30x+56\) & raise at \(37\) & \texttt{raised\_primes} & S\\
 1607 & \(x^3+x^2-18x-40\) & norm at \(11\) & \texttt{raised\_primes} & S\\
 1999 & \(x^3-17x-32\) & raise at \(17\) & \texttt{raised\_primes} & S\\
@@ -21368,8 +21372,8 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip{\large Proofs for Appendix D\par}
 \medskip Roy van Rijn
 \end{center}
-\noindent P1--P11 follow the numbering of Appendix~D. P4 and P10 also prove
-Theorems~\ref{th:maninfour} and~\ref{th:univbetti}, respectively.
+\noindent P1--P11 follow the numbering of Appendix~D. P4 also proves
+Theorems~\ref{th:maninfour} and~\ref{th:manin1319}, P10 Theorem~\ref{th:univbetti}.
 P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}, P13 Theorem~\ref{th:unified}.
 
 \smallskip
@@ -24292,6 +24296,132 @@ coefficients on a newform would leave the full coefficient order,
 the connected line in a common integral basis and the orbit
 projection to check. Unboundedness requires simultaneous
 realisation with unbounded rank.
+
+\section{Two missing differentials at prime level}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:manin1319}
+\begin{proof}[\textbf{Theorem~\ref{th:manin1319}\quad Manin index four at \(1319\)}]
+A missing line over \(\F_4\) costs two binary dimensions.
+We first give a criterion for detecting the entire connected lattice
+from the action of twice a projector. We then check that the resulting
+line accounts for the global index.
+
+\emph{The rank test.}
+In the notation of Theorem~\ref{th:maninconnected} suppose
+\(2e\in T\), and write \(O=eT\), \(r=\operatorname{rank}_{\Z_2}O\)
+and \(\mathfrak f=T\cap eT^0\).
+Use \(ev\) as coordinate on the rational connected part.
+If \(2e\) has binary rank \(2r\) on \(V/2V\), then
+\[
+  S_e=\tfrac12\mathfrak f,\qquad
+  i(e)=r-\operatorname{rank}_{\F_2}(2e\mid T/2T).
+\]
+Indeed \(2eV\) has its full rational rank after reduction, so it
+equals \(V\cap eV^0\). Intersect with the connected subspace.
+Saturation of \(C=Tv\) gives \(2S_e=\mathfrak f v\).
+The image of \(2e\) on \(T/2T\) is \(2O/2\mathfrak f\).
+Taking lengths between \(2O,\mathfrak f,O\) proves the formula.
+In particular, suppose \(T\) is local with residue degree \(f\),
+\(e\ne0,1\) and \(r=2f\). Under this rank hypothesis \(i(e)=f\).
+Indeed the rank on the order is a multiple of \(f\), is positive
+since \(e\notin T\), and is less than \(r\) since
+\(\mathfrak f\ne O\). Thus a single such projection suffices
+for a factor \(2^f\).
+
+\emph{Which orbit?}
+On weight-two cusp forms of level \(1319\), \(T_3\) has
+squarefree characteristic polynomial \(P\) with irreducible
+factor degrees \(2,2,4,33,69\). All forms are new.
+Thus the factor \(R\) of degree \(69\) defines a single rational
+orbit, with projector \(e\). Semistability and absolute simplicity
+follow by the inertia argument at the end of the proof of
+Theorem~\ref{th:semimanin}.
+Let \(\phi=X^2+X+1\). Its multiplicities in \(P,R\) modulo two
+are \(4,2\). We write a subscript \(\phi\) for the corresponding
+primary summand for \(T_3\). On the full order and cohomology the
+integral operator \(2e\) has the following binary ranks.
+\[
+\begin{array}{c|rr|rr}
+ &\multicolumn{2}{c|}{\text{lattice rank}}&
+   \multicolumn{2}{c}{\text{rank of }2e\bmod2}\\
+ &\text{total}&\phi&\text{total}&\phi\\ \hline
+ \text{order}&110&8&33&2\\
+ \text{cohomology}&220&16&70&8
+\end{array}
+\]
+Duality gives the same ranks on the Tate lattice.
+On the \(\phi\)-part \(T_2-1\) is nilpotent modulo two, so this
+part is ordinary. On its projected order \(O\) of rank four the
+binary ranks of \(\phi(T_3),\phi(T_3)^2,T_2-1,(T_2-1)^2\)
+are \(2,0,2,0\). Thus the minimal polynomial of \(T_3\) on
+\(O/2O\) is \(\phi^2\), of degree four. In particular
+\(O/2O=\F_2[X]/\phi^2\), a local ring. The rank test adds over local factors and applies on
+the whole primary summand, with \(r=4\), giving
+\[
+                  i(e)=4-2=2,\qquad S_e=\tfrac12\mathfrak m_O .
+\]
+Indeed \(\mathfrak f\) has colength two in \(O\), so is its maximal
+ideal. The radical modulo two has binary basis
+\(T_2-1,T_3(T_2-1)\) since it is a line over \(\F_4\).
+The connected calculation of Theorem~\ref{th:maninconnected}
+identifies the added Lie lattice modulo \(O\) with this radical
+by multiplication by two. The coefficient pairing of
+Section~\ref{sec:manintwists} therefore gives the two asserted
+conditions, using \(T_3T_2=T_6\).
+
+For every lattice \(L\) on which \(2e\) is integral,
+multiplication by two identifies \(eL/(L\cap eL^0)\)
+with the image of \(2e\) on \(L/2L\).
+Thus the global contribution at two is \(70/2-33=2\)
+by \cite[Proposition 5.8]{CesManin}. Nonnegativity excludes
+any further contribution. The odd parts vanish by
+\cite[Theorem 5.19]{CesManin} since the level is squarefree.
+
+\emph{The local order.}
+In fact put \(W=W(\F_4)\). The coefficient order and its
+connected saturation in this calculation are
+\[
+ O=\{(a,b)\in W^2:a\equiv b\bmod 2W\},\qquad S_e=W^2 .
+\]
+Modulo eight, \(R\) is divisible by
+\((X^2+5X+3)(X^2+3X+5)\) with quotient prime to \(\phi\)
+modulo two. Over \(W\) each root of either quadratic lifts to
+a root of \(R\) congruent modulo four by Hensel's lemma.
+Indeed the other quadratic has value of valuation one there,
+so \(R'\) has valuation one. The two roots over the same
+residue differ by twice a unit. Hence the local algebra is
+a product of two unramified quadratic fields. By Nakayama
+\(O=\Z_2[T_3]\) on this summand. Matching the residue embeddings,
+it contains the diagonal \(W\) by lifting a primitive cube
+root of unity. The difference of the two \(T_3\) values now
+gives the claimed order and \(S_e=\tfrac12\mathfrak m_O=W^2\).
+
+\emph{Reproducing the ranks.}
+The calculation in \texttt{check\_manin\_1319.py} uses PARI/GP
+\(2.15.4\). Remove the boundary factor \(X-4\) from the rational
+plus symbols to obtain \(P\). On those symbols take the vector
+\((T_3-4)(1,2,\ldots,111)^t\). Its images under \(T_j\) through
+\(220\) span rank \(110\), so their Hermite basis represents the
+full order by the integration pairing and the generation bound
+\cite[Chs.~8--9 and Theorem 9.23]{Stein}.
+For cohomology use full relative symbols of rank \(221\).
+As at \(431\), the effective group has no elliptic stabilisers,
+and path evaluations are integral of full rank modulo two.
+The boundary has eigenvalue \(4\) and \(R(4)\) is odd, so it
+adds nothing to either projector rank.
+
+Put \(h=(X-4)P/R\), \(E=h(h^{-1}\bmod R)\). The coefficient
+denominator of \(E\) at two is \(16\). Evaluate \(16E(T_3)\)
+modulo \(32\) on both lattices. All entries are divisible by
+eight, giving \(Z=2e\bmod4\) after division. The primary rank
+on its binary image is the nullity of \(\phi(T_3)^8\) there.
+For the projected order reduce modulo two the vectors \(u\)
+with \(Zu=0\bmod4\). Indeed a class maps to zero in \(eT/2eT\)
+exactly when it admits such a lift, since \(eu\in2T\) implies
+\(eu\in2eT\). The resulting kernel has dimension \(41\).
+Taking the primary part of the quotient gives the four operator
+ranks above.
+\end{proof}
 
 \chapter{Rank zero and primary groups at squarefree level}\label{sup:semisha}
 
