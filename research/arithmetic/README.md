@@ -2720,6 +2720,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One excess equation over an imaginary quadratic field | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 | A finite precision test with torsion | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 | The dual generator obstruction | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
+| Exponent four on a squarefree elliptic factor above 431 | Internal result | proved | [Source](HECKE_SQUAREFREE_FOUR.md) |
 
 **Computed obligations:** 231 unresolved; 88 resolved within their exact scope.
 

@@ -2711,10 +2711,12 @@ good trace radical. Binary matrices then give invariant refinements for
 all multiples of \(\pi^{e-d_Q}\). A prime attaining the minimum rules out
 the preceding power by the socle test when \(d_Q<e\).
 
-All these primary
-groups are killed by two, so the ordinary image from 4-Selmer in
-2-Selmer vanishes at this place. Exponent four here would require
-positive strict dimension if the other hypotheses are retained.
+All these primary groups are killed by two. With the other hypotheses
+retained, exponent four requires positive strict dimension. At
+\(Q=\{31,211,1741\}\) the [squarefree example](HECKE_SQUAREFREE_FOUR.md)
+has \(b_Q=1\), matching lines and a rational newform of rank zero with
+\(\Sha[2^\infty]\simeq(\mathbb Z/4)^2\). The intersection of two quadrics
+there gives one class. Tangent planes obstruct any further halving.
 
 **Theorem (Primary groups at squarefree raises).**
 At \(431q\) take one eligible prime and the positive split sign.

@@ -100391,6 +100391,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Audit the shifts and the compatibility of the duality with the marked operators before any application.
 
+### ARITH-HECKE-SQUAREFREE-FOUR
+
+[Exponent four on a squarefree elliptic factor above 431](arithmetic/HECKE_SQUAREFREE_FOUR.md)
+
+**Exact scope:** The curve [1,-112,1,-218274,-33716537] has conductor 431 times 31 times 211 times 1741, the 431 residual representation, all added signs U=1, positive root number, strict dimension one and coincident lines. Its rank is zero and its full two-primary Tate–Shafarevich group is (Z/4)^2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and exact PARI/GP checks. A locally soluble intersection of quadrics cannot be halved in Sha by a Hilbert reciprocity obstruction. The Kummer sequence and Cassels pairing force the group. No analytic order formula, infinitude or higher exponent is assumed.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
