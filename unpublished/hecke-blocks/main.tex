@@ -579,8 +579,8 @@ E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
 \shortpath{\routes}
 \paragraph{Where to find the proofs.}
 The companion gives proofs P1--P11 for Appendix~\ref{app:chainsummary}.
-For Theorem~\ref{th:univbetti} see P10.c, and for the cohomology bounds in Chapters~11 and~14 see P12.
-Page numbers here refer to this book.
+For Theorem~\ref{th:univbetti} see P10.c, for cohomology see P12,
+and for Theorem~\ref{th:unified} see P13.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
 \noindent{\Large\bfseries Notation and dimensions\par}
 \paragraph{Localisation.}
@@ -15834,9 +15834,7 @@ calculation at \(212651\) gives a separate check there.
 
 \Needspace{14\baselineskip}
 \paragraph{The seventeen fields.}\label{tab:a5fields}
-The quintics in Corollary~\ref{cor:seventeen} are
-\(x^5+\sum_{j=0}^4 c_j x^j\). Each tuple starts at the constant
-term, as in \texttt{check\_a5\_readings.py}.
+In Corollary~\ref{cor:seventeen} use \(x^5+\sum_{j=0}^4 c_j x^j\), constant coefficient first.
 {\small
 \[
 \begin{array}{r|r@{\quad}r|r}
@@ -15853,18 +15851,9 @@ term, as in \texttt{check\_a5\_readings.py}.
 \end{array}
 \]}
 
-\paragraph{What remains at prime level.}
-In Theorem~\ref{th:artinmult} the comparison of
-\ref{th:minimalns} gives multiplicity two, including the three
-cases missed by the column test. Combining it with \ref{th:a5prime}
-gives \(e(A)=a+4\), where \(a\) counts the unramified directions
-computed in \ref{prop:a5code}. Thus \(e(A)=4\) for all seventeen.
-Is the difference of the two class ranks unbounded?
-This now suffices for growth at prime level.
-
-\paragraph{When the full socle grows.}
-Theorem E keeps multiplicity two. Allowing a reducible system
-gives unbounded socles even on the compact curve.
+By \ref{th:minimalns} and \ref{th:a5prime} all seventeen have
+multiplicity two and \(e(A)=4\), even where the column test
+is inconclusive. For reducible systems the socle can grow.
 
 \begin{theorem}[The binary Eisenstein block]\label{th:coheis}
 Let \(N\) be odd squarefree with \(t\ge2\) prime factors.
@@ -15883,9 +15872,33 @@ The last count is \(t\) if every \(p_i\equiv1\bmod8\), and
 \(\sum_{i=1}^{t-2}d_i\). On \(Y_0(N)\) at least \(2^t-1\)
 generators are needed over the full image on open cohomology.
 \end{theorem}
-The compact bound uses the Shimura subgroup, the open bound
-uses residues. See P12. Unbounded absolutely irreducible
-multiplicity remains open here.
+P12 uses the Shimura subgroup and cusp residues. Unbounded
+irreducible multiplicity remains open here.
+
+\begin{theorem}[Class group multiplicity and embedding dimension]\label{th:unified}
+Take the minimal problem of \ref{th:threeclasses} before the rank test.
+Write \(G\) for the residual image, \(\Omega=\overline\Q^{\ker\bar\rho}\) for its splitting field,
+\(t=\mathbf1_{\Omega\text{ totally real}}\) and \(s=\omega(N)\). Put
+\[
+ V=\operatorname{ad}^0\bar\rho/kI,\qquad
+ m_V=\dim_k\operatorname{Hom}_{k[G]}
+       ((\mathrm{Cl}(\Omega)/2)\otimes_{\F_2} k,V).
+\]
+For nonsolvable image \(G={\rm SL}_2(k)\), the comparison of \ref{th:minimalns} gives
+\[
+ e(A)=m_V+s+3+t-\epsilon,\qquad 0\le\epsilon\le1 .
+\]
+Here \(\epsilon\) is the rank of transgression on these maps into
+\(H^2(G,V)\). It vanishes for \(A_5\), giving \(e(A)=m_V+4\)
+in \ref{th:a5prime}. For dihedral image with odd rotation order \(e(\mathcal R/2)=m_V+s+2+t\).
+In the cubic family of Theorem~\ref{th:oct} we have \(m_V=\rho_K\)
+and \(m_V+1\le e(A)\le m_V+3\) even without a comparison.
+\end{theorem}
+Thus at prime level in either the cubic or the nonsolvable family,
+unbounded embedding dimension is equivalent to unbounded multiplicity
+of \(V\) in the largest semisimple quotient of the class group modulo
+two over \(k\). In \ref{th:a5prime} the relative rank satisfies \(m_V\le(\rho_E-\rho_K)/2\le2m_V+1\). P13 tests \(\epsilon\) with two involutions.
+Unboundedness itself remains open here.
 
 \chapter{Congruent newforms and coefficient fields}\label{ch:15}
 
@@ -21281,7 +21294,7 @@ The author also used Claude (Anthropic) through Claude Code.
 \end{center}
 \noindent P1--P11 follow the numbering of Appendix~D. P4 and P10 also prove
 Theorems~\ref{th:maninfour} and~\ref{th:univbetti}, respectively.
-P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}.
+P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}, P13 Theorem~\ref{th:unified}.
 
 \smallskip
 \noindent\small
@@ -21297,6 +21310,7 @@ P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}.
 \noindent\hyperref[sup:minimal]{P10\enspace Minimal lifting and the three resolutions}\dotfill\pageref{sup:minimal}\par
 \noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
 \noindent\hyperref[sup:cohomology]{P12\enspace Integral cohomology and multiplicity}\dotfill\pageref{sup:cohomology}\par
+\noindent\hyperref[sup:unified]{P13\enspace Class groups and embedding dimension}\dotfill\pageref{sup:unified}\par
 \medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
@@ -27437,6 +27451,157 @@ This is the maximal order of the number of independent quadratic
 Shimura characters at odd squarefree levels, since any such level
 with \(t\) prime factors is at least \(N_t\). Other classes in
 the same eigenspace are not counted by this argument.
+
+\clearpage
+\chapter{Class groups and embedding dimension}\label{sup:unified}
+The class group enters through its simple quotients. The only possible
+loss in passing from these quotients to unramified cocycles is an
+extension class. We compute its rank using two elements of the
+residual group. This differs in scope from the vanishing criterion
+of Deo and Wiese \cite[Theorem 1.5]{DW}, which excludes the residue
+characteristic from the allowed ramification.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:unified}
+\begin{proof}[\textbf{\ref{th:unified}\quad Class group multiplicity and embedding dimension}]\leavevmode\par\nobreak
+\emph{The local contribution.}
+Keep all marks variable in the problem of \ref{th:threeclasses}.
+Write \(s=\omega(N)\), \(S=\{2,\infty\}\cup\{p:p\mid N\}\).
+For \(Z=\left(\begin{smallmatrix}a&b\\c&a\end{smallmatrix}\right)\), the column \((b,c)^t\) identifies \(V\) with the column representation
+with entries squared. Thus \(V\) is absolutely simple and self-dual.
+Let \(S_0\subset H^1(G_{\Q,S},V)\) impose unramifiedness at every
+finite place and zero at infinity. For \(S_f\) allow Kummer classes
+of units in both coordinates at two and all classes at infinity.
+We claim
+\[
+ e(\mathcal R/2)=\dim_k S_f+s+1=\dim_k S_0+s+2+t .
+\]
+
+First count cocycles, before strict conjugacy. As in \ref{th:a5prime},
+write a lift as \((1+\varepsilon Z)\bar\rho\),
+\(\varepsilon^2=0\), with \(Z\) trace zero. At each level prime
+normalise residual inertia to \(u(1)\), where
+\(u(x)=\left(\begin{smallmatrix}1&x\\0&1\end{smallmatrix}\right)\).
+The inertia trace equation kills the lower entry on a generator,
+exactly the coboundary condition for the projected cocycle on inertia.
+The \hyperref[lem:tamemark]{tame mark} is then determined.
+At two the \hyperref[lem:flattest]{finite flat test} requires unit
+characters. At trivial residual restriction both factors of each ordinary product vanish modulo \(\varepsilon\), and the
+ordinary trace identity has both sides zero. At infinity an
+involution of determinant one in characteristic two has trace zero.
+
+Conversely, every cocycle representing a class in \(S_f\) lifts.
+The obstruction through \(\operatorname{ad}^0\bar\rho\) is scalar.
+At two and at a trivial real restriction use a linear section.
+For nontrivial complex conjugation \(V\) is free over \(k[C_2]\),
+so lift a coboundary. At a level prime first lift and subtract a coboundary to kill inertia. The remaining Frobenius value lies on the upper line.
+The tame relation at odd residue size shows that the whole decomposition group centralises \(u(1)\), hence fixes
+the upper matrix unit lifting that line. This works even when
+decomposition exceeds inertia. Elsewhere lift unramified classes.
+Brauer injectivity \cite[VIII, Theorem 4.2]{MilneCFT} now gives
+a global lift, since \(k\) is a sum of copies of \(\mu_2\).
+Remove any extra odd ramification, necessarily scalar on inertia, by the quadratic characters of the
+offending primes and the scalar valuation at two by that of \(2\).
+Scalar changes preserve the tame trace. The remaining scalar choices have basis the characters of \(-1\)
+and the \(s\) level primes. To \(\dim S_f\) add two coboundary
+dimensions since \(V^G=0\), these \(s+1\) choices and one ordinary
+unit. Subtract three for conjugation by all matrices modulo scalars.
+
+For the second equality pair \(V\) by determinant followed by binary
+trace. The global image \(J\) in the sum of local \(H^1\)'s is
+self-annihilating \cite[I, Theorem 4.10(b)]{MilneADT}. The local
+conditions satisfy \(L_0^\perp=L_f\supset L_0\). At each level
+prime the unramified line is isotropic and self-annihilating
+as in \ref{th:a5prime}. Indeed the fixed line gives one unramified dimension and tame inertia adds at most one by coinvariants. At two the Hilbert symbol pairs unramified
+classes trivially with precisely the units. For a trivial real action \(H^1(C_2,V)=V\), while a transvection gives zero. The real group has
+dimension \(2t\). Hence \(\dim L_f/L_0=2+2t\), and
+\(((J\cap L_f)+L_0)/L_0\simeq S_f/S_0\) is self-annihilating
+there since \((J\cap L_f)^\perp=J+L_0\). Its dimension is \(1+t\).
+
+\clearpage
+\emph{Descent from the ordinary class group.}
+Set \(C=\mathrm{Cl}(\Omega)/2\) and
+\(D=\operatorname{Hom}_{\F_2[G]}(C,V)\), of \(k\)-dimension \(m_V\).
+This counts copies of \(V\) in the maximal semisimple quotient of
+\(C\otimes k\). Restriction gives an exact sequence
+\[
+ 0\longrightarrow H^1(G,V)\longrightarrow S_0
+ \longrightarrow D\xrightarrow{\partial}H^2(G,V).
+\]
+Indeed ordinary class field theory identifies \(C\) with the Galois
+group over \(\Omega\) of its maximal elementary abelian two-extension
+unramified at finite places and split at real places. Write
+\(\Gamma\) for the group over \(\Q\). A map \(\phi\in D\) extends
+to a cocycle precisely when the pushout of
+\(C\to\Gamma\to G\) by \(\phi\) splits. For a set-theoretic section the
+image of its factor set must be the coboundary of the proposed
+values on the section. This defines \(\partial\). The extended
+class lies in \(S_0\) since any surviving inertia or real image
+in \(G\) has order two and \(H^1(C_2,V)=0\) for that action.
+Conversely \(S_0\) restricts to ordinary class maps, with kernel the inflated classes.
+
+For odd-order dihedral induction the rotations have odd order
+and \(V\) has no rotation invariants. Averaging gives
+\(H^i(G,V)=0\) for \(i>0\). Thus \(e(\mathcal R/2)=m_V+s+2+t\),
+also \(e(A)\) whenever the
+comparison holds. For \(S_3\) the permutation module on three
+letters is \(k\oplus V\). Shapiro identifies \(S_0\) for this
+permutation module with ordinary class characters of \(K\)
+\cite[Theorems 0.4, 0.8 and II, Proposition 1.11]{MilneCFT}.
+Indeed the inertia orbits test inertia at each place above the
+given prime, and the real condition tests splitting. The trivial
+summand contributes zero over \(\Q\). This gives \(m_V=\rho_K\).
+Theorem~\ref{th:oct} supplies the Hecke bounds independently of
+any integral comparison.
+
+\emph{The nonsolvable images.}
+By \cite[Lemma 4.3(2)]{KhWII} the projective image is
+\({\rm PGL}_2(\F_{2^f})\), \(f\ge2\). Determinant-one
+representatives are unique and realise every trace in that field,
+so \(G={\rm SL}_2(k)\) up to conjugacy, \(k=\F_{2^f}\).
+Restriction to \(U=\{u(x):x\in k\}\) is injective on cohomology
+by odd index \cite[II, Corollary 1.33]{MilneCFT}.
+Write \(X_i(x)=x^{2^i}\), \(0\le i<f\). These form a basis of
+\(H^1(U,k)\) by the root bound. The cohomology ring is
+\(k[X_0,\ldots,X_{f-1}]\) by K\"unneth from the cyclic groups
+of order two, each with a degree-one polynomial generator by
+the periodic resolution. In the upper-line sequence for \(V\)
+the connecting maps multiply by \(X_1\) since \(u(x)e_2=e_2+x^2e_1\).
+They are injective. Hence
+\[
+ H^i(U,V)=e_1\big(k[X_0,\ldots,X_{f-1}]/(X_1)\big)_i .
+\]
+Under \({\rm diag}(a,a^{-1})\) the weights of \(e_1,X_j\)
+are \(2,-2^{j+1}\). Restrictions from \(G\) are invariant under this torus. In degree one the sole invariant monomial
+is \(e_1X_0\), attained by the projected matrix coboundary of
+\({\rm diag}(1,0)\). In degree two we need
+\(2^i+2^j\equiv1\bmod(2^f-1)\), hence \(i=j=f-1\).
+For \(f=2\) this monomial is killed. Thus \(\dim_k H^1(G,V)=1\)
+and \(\epsilon=\operatorname{rank}_k\partial\le1\), zero for \(A_5\).
+Consequently \(\dim S_0=m_V+1-\epsilon\). Now \ref{th:minimalns} gives the stated Hecke formula. In
+\ref{th:a5prime} this identifies \(a=m_V\), so
+\(m_V\le(\rho_E-\rho_K)/2\le2m_V+1\).
+
+\emph{Testing the correction.}
+For \(f\ge3\) take any \(b\in k^\times\) with \(b^3\ne1\),
+and lifts \(r,s'\in\Gamma\) of \(u(1),u(b)\). Use \([r,s']=rs'r^{-1}(s')^{-1}\). The rank
+\(\epsilon\) equals the rank on \(D\) of
+\[
+ \phi\longmapsto
+ \phi([r,s'])+b^2\phi(r^2)+b^{-2}\phi((s')^2)
+ \quad\text{in }ke_1 .
+\]
+Indeed in the pushout write the two squares as \(A e_1,B e_1\).
+Left multiply the lifts by \(A e_2,b^{-2}B e_2\), respectively.
+They become involutions. Their commutator is the displayed value,
+since \((u(x)-1)e_2=x^2e_1\). It is the square of their product,
+so lies on the upper line. Other involutive lifts differ by fixed
+vectors and give the same answer. On the possible cohomology
+generator \(e_1X_{f-1}^2\), the factor set
+\((x,y)\mapsto e_1(xy)^{2^{f-1}}\) is symmetric and the squares
+at \(1,b\) are \(e_1,b e_1\). Thus the test gives
+\((b^2+b^{-1})e_1\ne0\). One pair detects the entire correction,
+although each nontrivial cyclic subgroup of \(U\) alone has zero second cohomology.
+\end{proof}
 
 \fi
 

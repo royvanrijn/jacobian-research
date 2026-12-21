@@ -2099,6 +2099,105 @@ would suffice for unbounded Hecke embedding dimension. It remains
 to produce the fields. The [cubic quotient](HECKE_COTANGENT_DIRECTIONS.md#the-cubic-class-group-inside-the-prime-level-tangent-space)
 realises class directions by a different argument.
 
+## Class groups and embedding dimension
+
+**Theorem (Class group multiplicity and embedding dimension).**
+Take the [minimal problem](#minimal-lifting-at-two) of P10 before imposing
+a comparison test. In particular the conductor \(N>4\) is odd squarefree,
+the weight-two system is ordinary of trivial character and absolutely
+irreducible over its trace field \(k\), and the residual representation
+is trivial at two with transvection inertia at each level prime.
+Write \(G\) for the residual image, \(\Omega\) for the field cut out by
+\(\bar\rho\), \(s=\omega(N)\), and \(t=1\) if \(\Omega\) is totally real
+and zero otherwise. Use the ordinary class group and put
+\[
+ V=\operatorname{ad}^0\bar\rho/kI,\qquad
+ C=\mathrm{Cl}(\Omega)/2,\qquad
+ D=\operatorname{Hom}_{\mathbb F_2[G]}(C,V),\qquad m_V=\dim_k D .
+\]
+This is the multiplicity in the maximal semisimple quotient of
+\(C\otimes_{\mathbb F_2} k\). Other composition factors need not lift
+to maps from \(C\). With all marks variable,
+\[
+\begin{aligned}
+ e(A)&=m_V+s+3+t-\epsilon &&(G\text{ nonsolvable}),\\
+ e(\mathcal R/2)&=m_V+s+2+t &&(G\text{ dihedral with odd rotation order}).
+\end{aligned}
+\]
+Here \(\epsilon=\operatorname{rank}_k(D\to H^2(G,V))\) under
+transgression is at most one, zero for \(A_5\). The first equality
+uses P10.2. The second gives the Hecke dimension wherever the
+minimal comparison holds. At prime level this yields the following
+equivalences without having to assume that comparison in the cubic case.
+
+- In the [negative cubic family](HECKE_COTANGENT_DIRECTIONS.md#the-cubic-class-group-inside-the-prime-level-tangent-space)
+  the three-letter module is \(k\oplus V\). Local Shapiro gives
+  \(m_V=\rho_K\), and Theorem 5.1 gives \(m_V+1\le e(A)\le m_V+3\).
+- In [P1.5](#prime-level-growth-for-a-fixed-icosahedral-image),
+  \(a=m_V\), \(e(A)=m_V+4\), and \(m_V\le d\le 2m_V+1\).
+  Thus the two relative ranks already bound the relevant multiplicity.
+- For every nonsolvable image in P10.2 at prime conductor,
+  \(3\le e(A)-m_V\le5\). In each of these families unboundedness
+  on either side is equivalent to unboundedness on the other.
+  Producing fields with unbounded \(m_V\) remains open here.
+
+[Theorem 14.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
+and [P13](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
+give the argument. For \(S_0\) impose unramifiedness everywhere and
+splitting at infinity. Relaxing to unit coordinates at two and allowing
+all real classes adds \(1+t\) by local duality and Poitou–Tate. Counting
+cocycles before quotienting by all strict matrix conjugations adds
+\(s+1\) more, including the ordinary unit. Restriction gives
+\[
+ 0\longrightarrow H^1(G,V)\longrightarrow S_0
+ \longrightarrow D\xrightarrow{\partial}H^2(G,V).
+\]
+For \(G=\mathrm{SL}_2(k)\), \(k=\mathbb F_{2^f}\), the upper unipotent
+subgroup has degree-one coordinates \(X_i(x)=x^{2^i}\). The upper line
+sequence kills \(X_1\) in cohomology. The diagonal torus leaves \(X_0\)
+in degree one and at most \(X_{f-1}^2\) in degree two, the latter lost
+for \(f=2\). For dihedral image the odd rotations give zero in both degrees.
+
+**How to decide the one possible correction.** For \(f\ge3\) take
+\(b\in k^\times\) with \(b^3\ne1\). In the Galois group over
+\(\mathbb Q\) of the elementary two-part of the ordinary Hilbert class
+field of \(\Omega\), take lifts \(r,s'\) of the upper unipotents
+with entries \(1,b\). Then \(\epsilon\) is the rank on \(D\) of
+\[
+ \phi\longmapsto\phi([r,s'])+b^2\phi(r^2)+b^{-2}\phi((s')^2).
+\]
+All three arguments lie in \(C\). This computes the commutator after
+making the two lifts involutions in the pushout by \(\phi\). It is
+independent of the lifts. The possible degree-two generator gives
+\(b^2+b^{-1}\) on the upper line. This supplies a test even though
+each cyclic restriction vanishes.
+
+As an internal algebra check, in the model with factor set
+\(m(xy)^{2^{f-1}}e_1\) take \(m=0,1\) and vary both lower coordinates
+of the lifts. The upper coordinates cancel. This GP calculation tests
+96, 896 and 7680 choices respectively, including the excluded values of
+\(b\) as controls. It makes no claim that a nonsplit model is realised
+by a residual number field.
+
+~~~gp
+{
+for(f=2,4,
+  q=2^f; a=ffgen((x^f+x+1)*Mod(1,2),'a); M=0;
+  for(i=0,q-2,
+    b=a^i;
+    for(m=0,1,for(j=0,q-1,for(k=0,q-1,
+      c=if(j,a^j,0*a); d=if(k,a^k,0*a);
+      r2=c+m; s2=b^2*d+m*b;
+      comm=d+b^2*c;
+      z=comm+b^2*r2+s2/b^2;
+      if(z!=m*(b^2+1/b) || (z==0)!=(m==0 || b^3==1),error("lift"));
+      M++
+    )))
+  ); print(q," ",M)
+)
+}
+~~~
+
 ## Testing more than one direction at prime level
 
 **Theorem (A finite comparison by multiplication chains).**
