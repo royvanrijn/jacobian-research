@@ -315,7 +315,7 @@ two on \(J_1(Np)\). If \(\det H\) has two distinct linear factors then,
 over their splitting field, \(C=k'[X,Y]/(XY,X^a,Y^b)\) for \(a,b\ge2\).
 A quadratic self-twist interchanging the null lines forces \(a=b\).
 
-[Companion P7.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37)
+[Companion P7.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=39)
 uses [Wiese, Corollary 4.4](https://arxiv.org/pdf/math/0612318)
 and [Kilford–Wiese, Theorem 1.3 and Corollary 2.5](https://arxiv.org/pdf/math/0612317)
 for the lower bound of three on the socle. At \(p=3\) induction from
@@ -374,7 +374,7 @@ since both factors vanish residually and the fixed determinant kills
 the first trace variation. The quadrics are the initial equations
 already upstairs. The radical square vanishes by Nakayama. The socle
 bound gives equality downstairs and torsion freeness gives integral
-equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=39).
+equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=41).
 
 **Proposition (Two weight-three blocks).**
 For \(p=3,\ k=\mathbb F_9,\ N=1031,8699\), induce an order-five class
@@ -387,7 +387,7 @@ At 1031 the six quadrics span, giving \(r=2,\ z=T_3-1\) and the
 integral comparison. At 8699 they have rank four. If \(r\ge3\) at
 8699 then \((T_3-1)^2\ne0\), so a correction really is required.
 
-[P7.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=39)
+[P7.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=41)
 gives the input polynomials and the two linear maps. The split-at-three
 dihedral fields \(E\) of degree ten have discriminant \((-N)^5\).
 Their quadratic and quintic subfields have certified class numbers

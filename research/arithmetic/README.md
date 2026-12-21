@@ -2694,6 +2694,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A socle line from the ordinary unit | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Six quadrics at an odd prime | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Two weight-three blocks | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A derived Hecke index for the Wiles defect | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Three correspondences at 2351 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

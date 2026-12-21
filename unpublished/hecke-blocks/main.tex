@@ -6884,7 +6884,8 @@ product of the lifted sign factors shows that the six \(x\)-values
 are distinct. Thus multiplication \(m\) by \(x-b\) has kernel
 \(\operatorname{Ann}_E J\) and \(\Psi_E\simeq m(E)/m(J)\).
 The checker takes maximal minors in \(J\) for both images.
-Even with depth, field and regulator fixed, the defect varies.
+For a cohomological measurement see
+\href{hecke-companion.pdf#theorem.P3.3}{Companion P3.3}.
 
 \par\phantomsection\shortpath{For the Selmer application go to \hyperref[part:III]{Part III}. For several class directions continue to Part II.}\label{route:end5}
 
@@ -20348,7 +20349,7 @@ go to that volume. The proof of the chain comparisons begins
 below. Section~\ref{sec:primea5} asks which directions remain at
 prime level. P2 (p.~\pageref{sup:raised}) works out the higher
 readings of the repeated root. P3 (p.~\pageref{app:boundary})
-treats the derived action. P4 (p.~\pageref{sup:manin})
+treats the derived action and the Wiles defect. P4 (p.~\pageref{sup:manin})
 computes the Manin contribution from a dyadic line. P5
 (p.~\pageref{sup:semisha}) treats rank zero at squarefree levels.
 P6 (p.~\pageref{sup:conductors}) counts levels by conductor.
@@ -22274,6 +22275,219 @@ least five. Patching complexes as in \cite[\S\S2.2, 6.3--6.5]{KhTh}
 also involves different information. Comparing such an action
 after removing the central contribution with derived deformations
 at two remains open.
+
+\section{The defect as an index in degree three}\label{sec:deriveddefect}
+
+The two points of view meet at \(2351\). On a fixed Fricke sign
+the defect can be one or two. The eigenpoints have the same
+residual system, so its derived action over the residue field
+cannot distinguish them. We first take the integral eigenlattice.
+A degree-one operator followed by a Bockstein then detects the
+difference. The degree still comes from the centre.
+
+Work under Theorem~\ref{th:primenormal}. Take an eigenpoint
+\(\lambda\) as in Theorem~\ref{th:wiles} with coefficient ring
+\(\cO\), uniformiser \(\pi\) and \(e=\nu_\pi(2)\).
+In \(H^1(\Gamma,\cO)\), \(\Gamma=\Gamma_0(N)\), take the
+saturated lattice \(L_\lambda\) in the characteristic-zero
+parabolic eigenspace. Write \(\eta\) for a fundamental unit of \(K\) of norm \(-1\).
+
+For a good prime \(q\nmid 2N\) let \(s=v_2(q-1)\).
+On the \(T_q\) correspondence use the lower right entry modulo
+\(q\) followed by a surjection
+\(\F_q^\times\to\Z/2^s\hookrightarrow\cO/2^s\).
+Write \(\theta_q\) for the resulting degree-one operator by
+pullback, cup product and transfer. With \(\beta_j\) the
+connecting map for multiplication by \(2^j\) on \(\cO\), put
+\[
+  D_q(v)=\beta_s\big(\theta_q(v\bmod 2^s)\big)
+      \in H^3(\Gamma,\cO),\qquad v\in L_\lambda .
+\]
+This uses the correspondence of \cite[Lemma 2.11]{VenDH}
+on group cochains as in Theorem~\ref{th:centralderived}.
+The label is local at \(q\). Put
+\[
+ Z_\lambda=\sum_{q\nmid2N}D_q(L_\lambda),\qquad
+ Z_\lambda^0=\sum_{\substack{q\nmid2N\\ \bar a_q=0}}D_q(L_\lambda).
+\]
+Here \(\bar a_q\) is the residual trace. We take images of
+the lattice, without projecting torsion onto a rational eigenpoint.
+
+\begin{theorem}[A derived Hecke index for the Wiles defect]\label{th:deriveddefect}
+Let \(H_2\) be the closed normal subgroup of \(G_\Q\) generated
+by a decomposition group at two. Give \(L_\lambda\) the Galois
+action by comparison on compact curve cohomology. There are
+identifications of \(\cO\)-modules
+\[
+ Z_\lambda\simeq L_\lambda/2L_\lambda,\qquad
+ Z_\lambda/Z_\lambda^0\simeq (L_\lambda)_{H_2}
+                = L_\lambda/\pi^{t_\lambda}L_\lambda .
+\]
+In particular
+\[
+ \boxed{\quad \ell_\cO(Z_\lambda/Z_\lambda^0)
+       =\ell_\cO\Phi_E-\ell_\cO\Psi_E=e\,\delta_\lambda(E),
+       \qquad E=\mathcal T\otimes_{\Z_2}\cO .\quad}
+\]
+One prime generates \(Z_\lambda^0\) at every point of the block.
+Take any \(q\) of splitting type \((1,2)\) in \(K\) for which
+\(\eta\) is nonsquare at the degree-two
+prime. Then \(D_q(L_\lambda)=Z_\lambda^0\).
+These primes have relative natural density \(1/4\) for each
+fixed \(s\ge1\) among primes with \(v_2(q-1)=s\).
+
+If \(t_\lambda<e\), the indicated unit test is also necessary
+among primes of trace zero modulo two. For a prime passing the
+test, the nonzero image first occurs at \(j=s\) among Bocksteins
+of degree-one labels at \(q\) with coefficients \(\cO/2^j\).
+\end{theorem}
+
+\begin{proof}
+\emph{The integral target.}
+Since \(N\equiv7\bmod8\), the lower right quadratic character
+at \(N\) splits off \(\Delta=\{\pm I\}\). The quotient by
+\(\Delta\) has cohomological dimension at most one at two by
+the tree argument in Theorem~\ref{th:centralderived}.
+The same holds at level \(Nq\).
+The cyclic resolution gives \(H^2(\Delta,\cO)=\cO/2\) and
+vanishing in odd degrees. Thus restriction identifies
+\(H^2(\Gamma,\cO)\) with \(\cO/2\), and likewise at \(Nq\).
+If \(c\) restricts to \(1\), cup product gives
+\[
+ H^1(\Gamma,\cO)/2 \xrightarrow{\ \smile c\ } H^3(\Gamma,\cO).
+\]
+This is an isomorphism. Indeed the only term in total degree
+three in the extension spectral sequence is
+\(H^1(\bar\Gamma,\cO/2)\), and reduction onto it from
+\(H^1(\bar\Gamma,\cO)\) is surjective by cohomological dimension.
+The parabolic lattice is obtained by killing the cusp restrictions.
+It is saturated, and \(L_\lambda\) has rank two by
+\cite[Theorem 1.22 and Lemma 1.37]{DDT}, since every form here
+is new. Thus its reduction embeds under the displayed map.
+
+At finite coefficients the pullback, cup and transfer description
+uses exactly the restriction and induction argument above, valid
+over \(\cO/2^j\) since the permutation modules are free over the
+coefficient ring. On integral inputs the composite with \(\beta_j\)
+is, up to sign, the correspondence labelled by the Bockstein of
+the local character. This follows by lifting that character as a
+cochain, taking its coboundary and dividing by \(2^j\).
+
+The label at \(q\) takes value \(2^{s-1}\) at \(-I\).
+Its Bockstein restricts to \(1\) by the cyclic resolution
+and hence equals the pullback of \(c\) on the correspondence.
+The projection formula now gives
+\[
+              D_q(v)=\lambda(T_q)\,v\smile c .
+\]
+The possible sign disappears on this two-torsion group.
+For \(j<s\), \(-I\) is a \(2^j\)-th power of a scalar unit
+in the local stabiliser at \(q\). Every degree-one label from
+this group with values in \(\cO/2^j\) therefore restricts to
+zero on \(\Delta\), so its Bockstein acts by zero here.
+This threshold concerns production from degree one. The
+integral degree-two label itself can be reduced directly.
+
+\emph{The index.}
+Some good trace is a unit, by Chebotarev on the three-cycles.
+Thus \(Z_\lambda\) is precisely the image under cup product
+above of \(L_\lambda/2L_\lambda\). Residual trace zero means
+splitting type \((1,2)\) or \((1,1,1)\). Every such trace
+belongs to the maximal ideal \((2,1-U_N,x)\) of the integral
+good order by Theorem~\ref{th:wiles}. Its value therefore has
+valuation at least \(t_\lambda\).
+
+The row map in Section~\ref{sec:selmer} is an isomorphism here.
+Both sides have dimension two by odd class number and
+Theorem~\ref{th:primenormal}. In the basis of square classes
+\(-1,\eta\) the sign shift \(u\) reads one on \(-1\), whereas
+a trace of type \((1,2)\) reads zero there since \(-1\) is
+square over \(\F_{q^2}\). Thus this trace complements \(u\)
+exactly for the stated nonsquare. Type \((1,1,1)\) gives the
+zero row. For a complement we can take \(x=T_q\) in Theorem~\ref{th:wiles}.
+Consequently its image is exactly \(\pi^{t_\lambda}Z_\lambda\).
+Otherwise \(T_q\in(2,1-U_N,x^2)\), since the kernel
+\(2\mathcal T\) of \(C_0\to C\) lies in
+\(2C_0+\m_{C_0}^2\) by the same proof. For \(t_\lambda<e\)
+its valuation is strictly larger. This proves the index formula
+once we know complements exist.
+
+\emph{The primes.}
+Let \(\Omega\) be the normal closure of \(K\). The three conjugates
+of the unit give independent square classes over \(\Omega\).
+Their product is \(-1\), nonsquare since \(\Omega\) is unramified
+at two. A relation of weight two would make all classes equal,
+hence equal to \(-1\). But the negative of a fundamental unit
+is nonsquare in \(K\) and cannot define \(\Omega/K\), which
+ramifies at an odd prime. A relation of weight one is excluded
+by conjugation and the product. Adjoining the three roots thus
+gives the full signed permutation group \(C_2^3\rtimes S_3\).
+Its abelianisation has order four, with quadratic generators
+\(\Q(i)\) and \(\Q(\sqrt{-N})\). Its field meets the
+two-power cyclotomic tower exactly in \(\Q(i)\).
+Fixing \(q\bmod 2^{s+1}\) with exact valuation \(s\) fixes
+only the sum of the three sign bits. Half the permutations
+are transpositions. Above each, the sum on the moving pair
+remains uniform, and is the unit bit by squaring Frobenius.
+Chebotarev gives \(1/4\).
+
+\emph{The Galois quotient.}
+By duality with the Tate module, \(L_\lambda\) affords the dual
+of the representation of Theorem~\ref{th:wiles}
+\cite[Lemma 1.39 and (3.1.1)]{DDT}. Duality leaves the ideal of
+matrix differences unchanged. Stable lattices are homothetic by
+residual absolute irreducibility. The \(\cO\)-span of the global
+image is the full matrix algebra by reduction and Nakayama.
+The relations defining coinvariants under \(H_2\) are the global
+translates of \((g-1)L_\lambda\) for \(g\in G_{\Q_2}\).
+They therefore generate \(\pi^{t_\lambda}L_\lambda\), since the
+entries of the differences generate \((\pi^{t_\lambda})\).
+Cup product followed by passage to the quotient has just this
+kernel. Normal closure is essential to this argument.
+\end{proof}
+
+\paragraph{Three correspondences at \(2351\).}
+Use the polynomial and unit of the \hyperref[cor:primereadings]{prime-level readings}.
+At \(q=13,47,163\) the linear roots are \(3,33,119\).
+The norms of the unit on the quadratic factor are \(7,23,131\)
+respectively, nonsquares for the first two only. Here are the
+valuations \(v_2(a_q)\) on the two signs with \(v_2(2)=1\).
+\[
+\begin{array}{c|c|c|c|c}
+ q&s&W_N=-1&W_N=+1&\text{image on the ramified points}\\\hline
+ 13&2&2,1,1/2,1/2&1/2,1/2&\pi Z_\lambda\\
+ 47&1&2,1,1/2,1/2&1/2,1/2&\pi Z_\lambda\\
+ 163&1&1,1,1,1&1,1&0
+\end{array}
+\]
+Here we use the minimal coefficient rings, of ramification
+index two on the quadratic factors. On the two rational points
+all three images vanish. The first two correspondences recover
+defects one and two within the negative sign. At \(13\) a
+degree-one label modulo two alone would miss this difference.
+
+For the table, \texttt{check\_derived\_2351.py} computes the
+three ordinary matrices on plus cuspidal symbols and applies
+the proved cup product formula. On each sign work modulo \(64\).
+If \(X=T_3-1\) has zero-primary dimension \(k\) modulo two,
+\(X^{6k}\) kills that summand and is invertible on the other.
+Compute the characteristic polynomials on the quotient by its
+image and take Newton polygons. The two rational eigenpoints have
+integral valuations, so the four half-valuations account for
+both quadratic factors. The defect calculation in
+\hyperref[par:wilesexample]{the prime chapter} uses \(T_3\)
+and the sign order.
+
+\paragraph{Scope.}
+For a fixed point of defect less than two the required
+coefficient precisions in degree one are unbounded as \(q\)
+varies, by the density assertion. This concerns labels local
+at \(q\). The index uses ordinary traces and a central degree
+shift, which disappears on the effective quotient.
+The comparison of Galatius and Venkatesh
+\cite[\S13.1(7), Theorem 15.2]{GalVen} assumes, among other
+conditions, a prime larger than the Weyl group order and the
+absence of congruences at the chosen point.
 
 \chapter{How much can congruent lines contribute?}\label{sup:manin}
 
@@ -24299,6 +24513,9 @@ G. Wiese, \emph{On Galois representations of weight one},
 S. Y. Xiao, \href{https://ora.ox.ac.uk/objects/uuid:3b384b81-e797-47e2-93f4-119b22885bd8/files/md7981a2ab74cfc3e84bc81578d2e10a7}{\emph{Square-free values of decomposable forms}},
 Canad. J. Math. 70 (2018), 1390--1415.
 \ifnotes
+\bibitem{GalVen}
+S. Galatius and A. Venkatesh, \emph{Derived Galois deformation rings},
+\href{https://arxiv.org/abs/1608.07236v3}{arXiv:1608.07236v3}.
 \bibitem{FIMRspin}
 J. Friedlander, H. Iwaniec, B. Mazur and K. Rubin,
 \href{https://arxiv.org/abs/1110.6331}{\emph{The spin of prime ideals}},
