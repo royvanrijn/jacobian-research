@@ -653,7 +653,7 @@ at two and three. Here the count is within one residual block.
 **Corollary (Two global degrees).**
 At 5603 the two lines in this block with \(W_{431}=-1\) have global
 coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
-The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=181)
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
 uses the irreducible characteristic polynomials of \(T_2\) on
 the rational sign pieces. Every conjugate has the same signs.
 
@@ -672,6 +672,87 @@ counts are for `--new` in the same sign order.
 | 431 | 8, 28 | 1, 3 | 1, 3 |
 | 5603 | 107, 129, 108, 87 | 3, 4, 2, 1 | 3, 3, 1, 1 |
 | 15947 | 316, 350, 329, 296 | 13, 14, 12, 11 | 5, 5, 3, 3 |
+
+### Wiles defect on the two new lines
+
+**Corollary (Wiles defect on the two new lines).**
+Use the negative prime discriminant, odd cubic class number,
+complete splitting at two and unit pattern \(3,1,5\) of Theorem 7.9.
+Take its eligible primes \(q\) giving the unequal pair \(1,5\).
+For each base \(p\), including 431, these have density \(1/8\)
+among primes. In the full integral \(q\)-new image \(E\) at \(pq\)
+the two lines \(\lambda_\sigma\) with \(U_p=1,\ U_q=\sigma=\pm1\)
+have root numbers \(-\sigma\). Both have
+\[
+  \Phi_{\lambda_\sigma}\simeq\mathbf F_2^4,\qquad
+  \Psi_{\lambda_\sigma}\simeq\mathbf Z_2/4,\qquad
+  \delta_{\lambda_\sigma}=2 .
+\]
+In the integral image at fixed \(U_q=\sigma\) the lengths are
+three and one, so the defect stays two.
+
+The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=181)
+uses a common quotient of the old and new orders. Write
+\(u=1+U_p,\ v=1+U_q,\ t=1+T_2\). On the old side imposing
+\(U_q^2=1\) modulo two kills exactly the base variable \(T_q^{(0)}\).
+By the integral new quotient lemma, \(E/2E\) therefore surjects
+onto \(\mathbf F_2[u,t,v]/((u,t)^2,v^2)\).
+This detects \(uv\) and the two independent linear terms \(u,v\).
+The fixed-mark quotient has two more tangent directions.
+
+On the two \(U_p=1\) lines the image is
+\(R=\mathbf Z_2[U_q]\), the pairs congruent modulo two.
+The part of \(E\) supported there is precisely \(2R\).
+Indeed \(u\) produces \(2R\), and multiplication by \(u\) embeds
+\(R/2R\) into \(E/2E\) since \(uv\ne0\).
+The projector \(u(1+\sigma U_q)/4\) thus has exact denominator four.
+For \(J=\ker\lambda_\sigma\), write \(J=\mathbf Z_2(U_q-\sigma)+\ker(E\to R)\).
+Squaring the first generator and multiplying the kernel by
+\(1-U_p\) give \(2J\subseteq J^2\). This is what makes the
+four-dimensional cotangent space give integral length four.
+In the quotient fixing both signs the image of \(J\) comes
+from \(\ker(E\to R)\), killed by \(1+U_p=2\). Both torsion
+summands there have order two.
+Finally \(u(E/2E)\) has basis \(u,uv\), so reduction modulo \(v\)
+leaves dimension four. Lifting a basis makes \(E\) free of rank
+four over \(R\). Specialising \(U_q\) removes one tangent direction
+and changes the projector to \(u/2\).
+
+These lengths concern the Hecke order on the newspace.
+[Böckle–Khare–Manning, Theorem 1.1](https://arxiv.org/pdf/2108.09729v2#page=3)
+assumes an odd coefficient prime. Its local term at an added
+prime measures congruence of Frobenius to a scalar. Here \(q\)
+is inert in the quadratic resolvent, so its residual Frobenius
+is a transposition in \(\mathrm{GL}_2(\mathbf F_2)\).
+It already fails that scalar test modulo two. The positive
+defect computed here uses the integral sign images at two.
+The symbol checks above verify the sign ranks at particular levels.
+
+As a check at \(5603\), use the [relative-symbol routines](hecke-slice-profiles/replay/check_squarefree_431.py)
+from their directory in Python 3 with assertions enabled. Cut out the joint primary part
+at \(3,5\), form the saturated algebra as in the sign calculation,
+then quotient the algebra by \(v^2\). The check tests the Hilbert
+function \((1,4,3)\) of the new special fibre and the survival of
+\(uv\). The integral lengths use the argument above.
+
+```python
+from check_squarefree_431 import Composite, shift, restrict, primary, mul, profile, flat, rank
+
+M = Composite(431, 13)
+B = [1 << i for i in range(len(M.free))]
+for l in (3, 5):
+    B = mul(B, primary(restrict(shift(M.hecke(l)), B)))
+assert len(B) == 32
+ops = [restrict(M.hecke(l), B) for l in (3, 5, 7, 2, 11, 431, 13)]
+ops = [shift(a) if i != 2 else a for i, a in enumerate(ops)]  # T_7 has residue zero
+u, v = ops[-2:]
+powers = []
+profile(ops, len(B), powers=powers)
+I = [flat(mul(mul(v, v), a)) for a in powers[0]]
+dims = [rank(I + list(map(flat, layer))) - rank(I) for layer in powers]
+assert dims[:4] == [8, 7, 3, 0]
+assert rank(I + [flat(mul(u, v))]) == rank(I) + 1
+```
 
 ### A reciprocity test through degree six
 

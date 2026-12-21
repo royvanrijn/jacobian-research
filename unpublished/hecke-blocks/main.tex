@@ -176,8 +176,9 @@ base order modulo \(2^a\), giving length at least \(2r\cdot4^t\)
 \hyperref[cor:allsigns]{corollary}). At \(431q\), two of the
 four new sign spaces are lines for a set of \(q\) of density
 \(1/8\). The corresponding coefficient fields each have a
-degree-one place above \(2\). At \(q=13\) their global degrees
-are \(108\) and \(87\) (Section~\ref{sec:localpairs}).
+degree-one place above \(2\). Both lines have Wiles defect two
+on the \(q\)-new order. At \(q=13\) their global degrees are
+\(108\) and \(87\) (Section~\ref{sec:localpairs}).
 
 For the \(A_5\) system at \(212651\), each chosen prime adds an
 old root and a ramified parameter. Both survive on the new quotient.
@@ -15217,6 +15218,101 @@ For \(\epsilon=-1\) it has exactly two nonzero cyclic summands
 by the structure theorem over \(\Z_2\).
 Thus the two lines at \(j=2\) cannot be read off by simply fixing
 the signs modulo two.
+
+\Needspace{15\baselineskip}\phantomsection
+\begin{corollary*}[Wiles defect on the two new lines]\label{cor:raiseddefect}
+Take \(p,q\) as in Theorem~\ref{th:raised431} with \(j=2\).
+Let \(E\) be the integral \(q\)-new Hecke image in this block,
+retaining both signs. For \(\sigma=\pm1\), let
+\(\lambda_\sigma:E\to\Z_2\) be the line with
+\(U_p=1,\ U_q=\sigma\), of root number \(-\sigma\).
+The lengths at this point, in the notation of
+\hyperref[th:master]{Theorem A}, are
+\[
+\begin{array}{c|ccc}
+ \text{order}&\ell\Phi&\ell\Psi&\delta_{\lambda_\sigma}\\ \hline
+ E&4&2&2\\
+ E_\sigma=E/(U_q-\sigma)&3&1&2
+\end{array}
+\]
+Here \(E_\sigma\) is the integral image on the indicated \(q\)-sign.
+For each such \(p\), including \(431\), these \(q\) have natural
+density \(1/8\) among primes.
+\end{corollary*}
+
+\begin{proof}
+\emph{The mixed sign survives.}
+Write \(k=\F_2\), \(\bar E=E/2E\), \(u=1+U_p,\ v=1+U_q\)
+and \(t=1+T_2\). Let \(D\) be the old image. The
+\hyperref[lem:newquot]{integral new quotient lemma} gives
+\[
+ \bar E\twoheadrightarrow D/(2,U_q^2-1)
+       =k[u,t,v]/\bigl((u,t)^2,v^2\bigr).
+\]
+Indeed the base radical has square zero and basis \(u,t,T_q^{(0)}\)
+by the two geometric inputs in Theorem~\ref{th:raised431}.
+With \(U_q^2=1\) the old polynomial reduces to \(T_q^{(0)}U_q\),
+so we kill just \(T_q^{(0)}\).
+Thus \(uv\ne0\) in \(\bar E\), and \(u,v\) are independent
+modulo the square of its radical. Fixing both signs already
+imposes \(U_q^2=1\), so Theorem~\ref{th:raised431} gives
+\(\bar E/(u,v)=k[c,z]/(c,z)^2\). Consequently
+\(\bar E\) has embedding dimension four.
+
+\emph{The integral sign lattice.}
+By the sign table and newform multiplicity one, \(E[1/2]\)
+is \'etale of dimension eight. Its \(U_p=1\) part consists of
+our two lines. The image there is
+\[
+ R=\Z_2[U_q]=\{(a,b)\in\Z_2^2:a\equiv b\bmod2\}.
+\]
+Indeed all eigenvalues agree modulo two and \(1,U_q\) give
+\((1,1),(1,-1)\). Write \(S\) for the image at \(U_p=-1\).
+Inside \(R\times S\) we have
+\[
+ E\cap(R\times0)=2R\times0,\qquad
+ E=R\times_{R/2R}S .
+\]
+Multiplication by \(u\) gives the inclusion of \(2R\times0\).
+Conversely, if \((a,0)\in E\), lift \(a\) by a polynomial in
+\(U_q\). Its product with \(u\) is \(2(a,0)\in2E\).
+Multiplication by \(u\) from \(R/2R=k[v]/v^2\) into \(\bar E\)
+is injective since its kernel is an ideal and \(uv\ne0\).
+Thus \(a\in2R\). This defines \(S\to R/2R\) by lifting to \(E\)
+and reducing the first coordinate. The intersection just computed
+gives the asserted fibre product.
+
+For \(J=\ker\lambda_\sigma\), the annihilator of \(J\) consists
+of the elements supported on this one line. The projector
+\[
+                e_\sigma=\tfrac14 u(1+\sigma U_q)
+\]
+has exact denominator four, since its numerator reduces to \(uv\).
+Hence \(\lambda_\sigma(\operatorname{Ann}_E J)=4\Z_2\).
+
+\emph{The integral cotangent module.}
+For \(K=\ker(E\to R)\) we have \(J=\Z_2(U_q-\sigma)+K\).
+Now \((U_q-\sigma)^2=-2\sigma(U_q-\sigma)\) and
+\(2K=(1-U_p)K\subset J^2\). Thus \(2J\subset J^2\).
+The augmentation splits off \(\Z_2\), so \(J\cap2E=2J\).
+Reduction therefore identifies \(J/J^2\) with the cotangent
+space of \(\bar E\), giving length four. This also settles the
+torsion above. In \(E/(U_p-1,U_q-\sigma)\) the image of \(J\)
+is the image of \(K\), killed by \(u\), now equal to two. Both
+cyclic summands thus have order two.
+
+\emph{Fixing only the added sign.}
+The ideal \(u\bar E\) has basis \(u,uv\), since \(uE\) has
+rank two and the two reductions are independent. In \(\bar E/(v)\)
+only \(u\) survives of this basis, by the old quotient above.
+Hence \(\dim_k\bar E/(v)=1+3=4\).
+Nakayama over \(R\) gives a surjection \(R^4\to E\), an
+isomorphism by equality of \(\Z_2\)-ranks. Thus \(E_\sigma\)
+is torsion-free and equals the sign image. Its projector \(u/2\)
+has exact denominator two. The cotangent module is still killed
+by two, and fixing \(U_q\) removes the one direction \(v\).
+Both defects follow since the ramification index is one.
+\end{proof}
 
 \Needspace{16\baselineskip}\phantomsection
 \begin{corollary*}[Two global degrees]\label{cor:localsigns}
