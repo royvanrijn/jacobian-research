@@ -17,7 +17,7 @@ give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
 contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2),
-the derived Hecke action (P3), the Manin index calculation (P4) and primary groups at squarefree levels (P5). Keep both PDFs in one directory for cross-links.
+the derived Hecke action (P3), the Manin index calculation (P4), primary groups at squarefree levels (P5) and the conductor law (P6). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
 - [Theorem A](hecke-blocks.pdf#page=45) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
@@ -40,7 +40,8 @@ The book closes with the level index in Appendix E.
 - [Two independent congruence depths](hecke-blocks.pdf#page=185) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
 - [Theorem F on the connected line](hecke-blocks.pdf#page=190) gives unbounded Selmer ranks under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
 - [The graph construction](hecke-blocks.pdf#page=193) encodes any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=196) uses 73, 79, 239 and 743.
-- [Successive prime choices](hecke-blocks.pdf#page=196) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
+- [Successive prime choices](hecke-blocks.pdf#page=196) and [counting each level once by conductor](hecke-companion.pdf#page=32) give the same limiting law for the strict dimension and the global line. The mean strict group size tends to 3/2.
+- [Actual Selmer ranks](hecke-companion.pdf#page=35) above 431 rule out independent lines for the negative root number. At strict dimension zero both lines agree and the finite Selmer dimension and corank are one. This event has limiting mass 62.91%. Already for one added prime, a set of relative density 3/16 has both Selmer ranks zero and one on the positive sign.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=199) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=201) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=202) have rank zero and two independent classes each.
 - [Theorem G](hecke-blocks.pdf#page=203) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=205) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=210) has three independent tests of lifting to 4-Selmer.
 - [Theorem H](hecke-blocks.pdf#page=207) counts the next lifts on the prescribed radical. The [exponent-four corollary](hecke-blocks.pdf#page=209) gives relative frequency 1/64 for three simultaneous rank-zero groups of type (4,4) at two, in the restricted family of squarefree twists.
@@ -53,7 +54,7 @@ The book closes with the level index in Appendix E.
 
 ## Revision and review
 
-This revision starts from `3d31c28ed` on `main`. The checks are internal.
+This revision starts from `6c6672832` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -115,7 +116,9 @@ written proofs.
   use Theorem C and the one-prime lemma.
 - For Chapters 16–19 check the ramified coefficient lattices, the quadratic
   correction to the Selmer matrix and the refinement test for nonunits.
-  The transition law uses iterated prime averages. The finite Selmer
+  For the conductor average in P6, check the two-prime cancellation,
+  the uniform single-prime estimate and the parity test on the quotient
+  by the divisible part. The finite Selmer
   correction at 15947 leaves corank parity intact. The rank-zero sieve
   needs uniformity at square arguments and preservation of old local
   conditions. The certificate for 79 and 113 concerns a twist of conductor
@@ -234,6 +237,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 15 | [Signs after removing oldforms](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#newforms-with-opposite-root-numbers) | [Local lines and global degrees at 5603, sign ranks at 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
 | 16 | [Selmer ranks with scalar restriction at two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-with-scalar-restriction-at-two) | [Local lines and cubic descent](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 17 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
+| 17, companion P6 | [Selmer ranks in conductor order](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-in-conductor-order) | Written proof with separate estimates for one prime and two primes |
 | 17 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [The second pairing](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-second-pairing-in-conductor-order) and [exponent four](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-through-exponent-four) | Written proof by two fixed primes |

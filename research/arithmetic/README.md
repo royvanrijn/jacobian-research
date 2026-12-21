@@ -2689,6 +2689,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Primary groups at squarefree raises | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two squarefree sign checks | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prescribing the single-prime groups on a graph | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Selmer matrices in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Actual ranks and the two lines | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

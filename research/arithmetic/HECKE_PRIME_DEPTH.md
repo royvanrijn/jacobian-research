@@ -1133,9 +1133,8 @@ mass weighted by \(2^j\), bounding the chance of no line refresh.
 
 The strict law describes the lower endpoint shared by all qualifying
 forms. For a fixed binary line the limiting mass at \(j\) is
-\((2\pi_j+\pi_{j-1})/3\), with \(\pi_{-1}=0\). The connected line of
-an eigenpoint can move. Its distribution relative to \(D_Q\) and a count
-by conductor remain open here.
+\((2\pi_j+\pi_{j-1})/3\), with \(\pi_{-1}=0\). For the actual
+line and the passage to conductor order see the [next result](#selmer-ranks-in-conductor-order).
 
 ### Comparison and replay
 
@@ -1168,6 +1167,136 @@ each set. The fields give the following counts without a transition input.
 
 The replay checks strict ranks and global lines only. The density and
 convergence assertions use the proof above.
+
+## Selmer ranks in conductor order
+
+**Theorem (Selmer matrices in conductor order).**
+Use the [split-sign family](#selmer-ranks-with-scalar-restriction-at-two).
+Count each newform level \(Nm\) once for \(m\le X\) a squarefree product
+of transvection primes away from \(2N\). Then \((b_Q,D_Q)\) tends in
+total variation to the preceding product law. In particular
+\(\Pr(b_Q=j,D_Q=L)\to\pi_j/3\) for each binary line \(L\).
+Every fixed positive integral moment of \(2^{b_Q}\) tends to its stationary
+moment, including the mean \(3/2\). With exactly \(t\ge1\) added primes
+fixed, the limit is the \(t\)-step law from the initial level.
+
+[Companion P6.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=32)
+gives the proof. A fixed small prime need not disappear as the bound
+grows. To control this, choose the auxiliary set \(R\) in the
+[matrix lemma](#how-to-choose-the-next-prime) far out. First exclude
+these primes. Put \(L_X=\log\log X,\ Y=\exp L_X^3,\ Z=\exp L_X^{12}\).
+Keep the matrix and vector through \(Z\). Replace all bits involving a
+larger prime by independent fair bits, keeping symmetry.
+
+For at most \(A L_X\) factors the joint replacement error in total
+variation, including the counts in the three ranges, is smaller than
+every fixed negative power of \(\log X\). Expand in binary characters.
+For a character involving a replaced bit there are two cases.
+
+1. An edge joins two primes above \(Y\). By cubic Kummer theory its
+   sign is the quadratic character attached to the class at \(p\),
+   evaluated on the degree-one prime over \(q\). Inertia forces
+   ramification at the degree-two prime over \(p\). For dyadic ranges
+   \(P\le H\), the estimate with arbitrary bounded separate weights
+   is \(O(P^{1-1/18}H)\). Adapt the high power method of
+   [Friedlander–Iwaniec–Mazur–Rubin, §7](https://arxiv.org/abs/1110.6331).
+   In each narrow class ninth powers of the sums use ideal products of
+   bounded multiplicity, represented after a fixed multiplication by
+   balanced positive generators in a cube of side \(O(H^3)\).
+   Cauchy and completion give second moment \(O(PH^9+P^4H^6)\).
+   For distinct primes the complete period cancels by ramification.
+   Ordering and product cutoffs cost a logarithm via Fourier expansion.
+2. Otherwise a selected prime above \(Z\) sees only the fixed classes,
+   the diagonal bit and primes at most \(Y\). This is one nontrivial
+   test, of bounded degree with log discriminant \(O_A(1+L_X^4)\).
+   Over the fixed residual field with the quadratic bit adjoined, the
+   variable nontrivial extension is biquadratic with three conjugate
+   quadratic subfields. The zeta factorisation excludes a simple zero
+   tending to one. [Thorner–Zaman, Theorems 1.1 and 3.1](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf)
+   now give a saving \(\exp(-c L_X^6)\) on the endpoint scale.
+
+Both savings absorb the harmonic sum over the other factors and
+\(\exp(O_A(L_X^2))\) character tests. Normalise by the squarefree count
+of order \(X/\sqrt{\log X}\) from
+[Bellaïche–Soundararajan, Theorem 6](https://arxiv.org/pdf/1508.02095#page=6).
+For counts \(s,h\) through and above \(Z\), summing by a prime divisor
+with weight \(\log p\) and bounding the remaining Euler product gives
+\[
+  \mathbb E\,u^s v^h\ll_{u,v,R}
+   (\log X)^{(v-1)/2}(\log Z)^{(u-v)/2}\qquad(u,v>0).
+\]
+This handles the tail in the number of factors. From the retained
+corner the strict dimension is at most \(b_\varnothing+s\).
+After \(h\) borders the error in the \(k\)-th moment is
+\(O_k(2^{-h}(1+2^{k(b_\varnothing+s)}))\) by the triangular moment
+recursion. Its mean tends to zero, as does the total variation bound.
+Restoring a product \(r\) on \(R\) costs at most \(\omega(r)\) in strict
+dimension with limiting weight proportional to \(1/r\). The error
+vanishes on moving \(R\) out. At fixed \(t\), a factor at most \(Z\)
+already costs \(O_t(\log\log Z/L_X)\) in relative proportion.
+
+**Corollary (Actual ranks and the two lines).**
+Above 431 choose either root number and any one qualifying
+\((f,\lambda)\) per nonempty level, with \(U_q=1\) on the added primes.
+Both signs exist. Choices can depend on the level. Compare the lines
+over an algebraic closure. With \(H=\dim_k\operatorname{Sel}_\lambda\)
+and \(\xi_j(X)=\Pr(b_Q=j,W_A=D_Q)\), the line theorem gives
+\[
+ \Pr(H=j)=\pi_j-\xi_j(X)+\xi_{j-1}(X)+o(1),\qquad \xi_{-1}=0 .
+\]
+On the negative sign the event \(b_Q=0\) forces \(H=r_\lambda=1\)
+by [corank parity](#finite-selmer-parity-and-the-depth-of-inertia).
+Hence each binary diagonal pair on this event has limiting mass
+\(\pi_0/3\), and agreement has lower limiting probability at least
+\(\pi_0=0.62913\ldots\). The product of the marginals gives at most
+\(1/3+o(1)\). Even fair sign sampling contradicts independence
+conditional on \(b_Q=0\). Corank one does not identify Mordell–Weil rank.
+On the positive sign, a set of limiting mass \(\pi_0\) satisfies the
+[rank-zero and primary group formula](#rank-zero-at-squarefree-levels).
+Indeed avoiding eligible primes costs \(O((\log X)^{-1/4})\) in relative
+proportion by the same counting theorem.
+
+[Companion P6.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35)
+also treats arbitrary \(b_Q\). In the presence of an eligible prime
+and with simultaneous inertia depth \(d_Q=e\), the old quotient gives
+a binary representation modulo two. For every unit rescaling the
+binary quadratic form supplies an invariant refinement. The diagonal
+identity of Morgan–Smith in the parity proof then makes each cyclic
+submodule isotropic in the finite Selmer quotient by its divisible
+part, since every nonunit is a difference of units. Perfect balance
+pairs off elementary divisors by splitting a maximal cyclic submodule
+together with a partner detecting its socle. Thus \(H\) has the parity
+of the root number \(w\), and \(W_A=D_Q\) exactly when \((-1)^{b_Q}\ne w\).
+
+Already with one added prime the sign matters. On the negative sign
+the hold at zero has relative frequency \(3/4\). The largest global
+line frequency is \(1/2\). With any fixed \(t\ge2\), the chance of
+no hold is at most \(2^{-t}\), so the largest line frequency is at
+most \(1/3+(2/3)2^{-t}\). The monotone coupling from zero gives at
+least \(\pi_0\) at zero. Thus independence fails at each fixed \(t\).
+
+On the positive sign there are two different choices even within
+a level. Conditional on a transvection prime, impose eligibility,
+equal retained residues, and either \(i=3\) or \(i=2,\nu=1\)
+in [P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=29).
+The relative density is \((1/2)(1/2)(1/2+1/4)=3/16\). Of the
+\(j+1\) geometric points in that theorem, respectively two or one
+have inertia depth \(e\), by the valuations of the roots of the
+inertia polynomial. Exactly these have \(H=0\). The others have
+\(H=1\) and \(j\ge3\). Two rules choosing these different ranks
+on this set and agreeing elsewhere have rank-one frequencies
+differing by \(3/16+o(1)\).
+
+Rounding the strict rank up to parity \(w\) predicts the distribution
+\(\nu_w(j)=\mathbf1_{(-1)^j=w}(\pi_j+\pi_{j-1})\). Its total variation
+error is the probability of a finite parity error up to \(o(1)\), bounded
+by \(\Pr(d_Q<e)+o(1)\). The coupling gives one inequality and testing
+the other parity gives the reverse. The conclusions also hold for
+iterated selection as the number of primes grows. A full distribution
+for actual points remains open. On the negative sign the first unknown
+mass is \(\xi_1\) and \(\Pr(H=1)=\pi_0+\pi_1-\xi_1(X)+o(1)\).
+These are level averages. Counting all eigenpoints with equal weight
+requires a different measure.
 
 ## Rank zero after bounded extra ramification
 
