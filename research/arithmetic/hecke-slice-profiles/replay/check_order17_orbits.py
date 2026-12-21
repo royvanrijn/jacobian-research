@@ -71,6 +71,33 @@ PROGRAM = r"""
   if(odd!=[0,0,0,0,0,1,1,0,0],error("nonsquare bits"));
   ff=factor(Mod(polcyclo(17),2))[,1];
   if(#ff!=2||poldegree(ff[1])!=8||poldegree(ff[2])!=8,error("orbits"));
+  /* Orient the path from the unique rational root at each inert prime.
+     The two possible starting neighbours give conjugate roots. */
+  probes=[23,97,151,3881];
+  den=denominator(content(u))*prod(j=0,2,denominator(content(polcoef(f,j))));
+  for(k=1,4,
+    q=probes[k];
+    if(!isprime(q)||kronecker(-N,q)!=-1||K.index*den%q==0,error("inert input"));
+    aa=ffgen(ffinit(q,2,'v),'v);
+    roots=polrootsmod(p,q);
+    if(#roots!=1,error("fixed vertex"));
+    a=vector(17);a[1]=lift(roots[1])+0*aa;
+    for(i=1,16,
+      z=polrootsmod(subst(f,y,a[i]),aa);
+      if(#z!=2,error("edge"));
+      a[i+1]=z[if(i==1||z[1]!=a[max(1,i-1)],1,2)]);
+    if(#Set(a)!=17||subst(subst(f,y,a[17]),x,a[1])!=0,error("cycle"));
+    for(i=1,17,if(subst(p,x,a[i])!=0,error("root")));
+    for(i=1,8,if(a[i+1]^q!=a[18-i],error("moving pair")));
+    bits=vector(8,i,my(v=subst(u,x,a[i+1])^((q^2-1)/2));
+      if(v^2!=1,error("unit"));v!=1);
+    ans=vector(2,i,my(X=Mod(x,ff[i]));
+      [Vec(liftall(minpoly(X+X^16,y))),sum(j=1,8,bits[j]*(X^j+X^(17-j)))!=0]);
+    print([q,bits,ans]));
+  /* For this field the map on moving bits alone is bijective. */
+  values=vector(256,k,vector(2,i,my(X=Mod(x,ff[i]));
+    Vec(liftall(sum(j=1,8,bittest(k-1,j-1)*(X^j+X^(17-j)))))));
+  if(#Set(values)!=256,error("joint trace map"));
   for(i=1,2,
     X=Mod(x,ff[i]);
     E=sum(j=0,16,(residues[j+1]\2%2)*X^j);
@@ -118,7 +145,7 @@ def main():
     if run.stderr:
         raise ValueError(run.stderr)
     poly, forms, *rows = map(json.loads, run.stdout.splitlines())
-    if len(rows) != 10 or len(forms) != 476:
+    if len(rows) != 14 or len(forms) != 476:
         raise ValueError("GP output")
     with ctx.workprec(3072):
         reg = unit_regulator(poly, rows[:8])
@@ -127,10 +154,22 @@ def main():
         if not (reg > 0 and abs(reg-hreg) < arb(10)**-150):
             raise ValueError((reg, hreg, reg-hreg))
         print("PASS odd class number, regulator of unit subgroup", reg.str(28))
-    orbits = sorted(rows[8:])
+    orbits = sorted(rows[12:])
     if orbits != [[[1, 0, 0, 1, 1], [1, 1, 0, 0, 1, 0, 1], [], [1, 0, 0, 1, 1, 1, 1, 1]],
                   [[1, 1, 1, 1, 1], [1, 1, 0, 1, 0, 0], [1, 1, 0, 1, 0, 0], [1]]]:
         raise ValueError(orbits)
+    expected = [
+        (23, "10000010", [1, 1]),
+        (97, "00010011", [1, 0]),
+        (151, "10000111", [0, 1]),
+        (3881, "00000000", [0, 0]),
+    ]
+    for row, (q, bits, flags) in zip(rows[8:12], expected, strict=True):
+        if row[:2] != [q, list(map(int, bits))] or sorted(row[2]) != [
+            [orbit[0], flag] for orbit, flag in zip(orbits, flags, strict=True)
+        ]:
+            raise ValueError(row)
+        print("PASS inert prime, moving bits, nonzero unit readings", q, bits, flags)
     print("PASS T7 polynomial, determinant, lambda, b (descending)", orbits)
 
 

@@ -9,49 +9,47 @@ the upper and lower bounds meet, the comparison holds integrally.
 ## Reading the draft
 
 - [Two characters at 354871](hecke-blocks.pdf#page=58) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
-- [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=96) from a rank density.
+- [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=98) from a rank density.
 - [Theorem A](hecke-blocks.pdf#page=37) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Prime level](hecke-blocks.pdf#page=71) and [a repeated root](hecke-blocks.pdf#page=120) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=173) explains this difference and gives the prime-level defect.
-- [Fourier support](hecke-blocks.pdf#page=77) gives the leading term for squarefree good indices and all indices. A single coefficient detects the largest exponent, for example `a_663` at 5791.
-- [Changing level](hecke-blocks.pdf#page=106) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
-- [One added prime](hecke-blocks.pdf#page=119) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=154) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=157) retains a whole quotient on each sign.
-- [The added signs](hecke-blocks.pdf#page=157) give exact simultaneous congruence exponent \(2^t\). The [change of level formula](hecke-blocks.pdf#page=159) gives identical residue-field Betti numbers on the full and new fibres at transvection primes.
-- [Theorem C](hecke-blocks.pdf#page=163) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=164) computes the last trace derivative by reciprocity.
-- [Every Betti number at 212651](hecke-blocks.pdf#page=166) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
-- [Theorem D](hecke-blocks.pdf#page=182) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for any \(t>0\) eligible primes.
-- [Opposite root numbers](hecke-blocks.pdf#page=181) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=184) on the q-new order. At [5603](hecke-blocks.pdf#page=185) the two global degrees are 108 and 87.
-- [The Manin index](hecke-blocks.pdf#page=186) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
-- [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=191) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
-- [How large is a typical block?](hecke-blocks.pdf#page=211) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
-- [Appendix F](hecke-blocks.pdf#page=215) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Prime level](hecke-blocks.pdf#page=71) and [a repeated root](hecke-blocks.pdf#page=122) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=176) explains this difference and gives the prime-level defect.
+- [Inert traces](hecke-blocks.pdf#page=77) form a principal ideal in the three reconstructed families. At 354871 the two characters attain maximal inert rank independently, each with probability \(15/16\) conditional on inertness.
+- [Fourier support](hecke-blocks.pdf#page=79) gives the leading term for squarefree good indices and all indices. A single coefficient detects the largest exponent, for example `a_663` at 5791.
+- [Changing level](hecke-blocks.pdf#page=108) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
+- [One added prime](hecke-blocks.pdf#page=121) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=156) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=159) retains a whole quotient on each sign.
+- [The added signs](hecke-blocks.pdf#page=159) give exact simultaneous congruence exponent \(2^t\). The [change of level formula](hecke-blocks.pdf#page=161) gives identical residue-field Betti numbers on the full and new fibres at transvection primes.
+- [Resolutions](hecke-blocks.pdf#page=161) give \(\beta_i=3^i\) throughout Theorem 5.2. The elementary, prime and 212651 cases give the same series after normalising by embedding dimension.
+- [Theorem C](hecke-blocks.pdf#page=166) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=166) computes the last trace derivative by reciprocity.
+- [Every Betti number at 212651](hecke-blocks.pdf#page=169) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
+- [Theorem D](hecke-blocks.pdf#page=185) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for every nonempty set of \(t\) inert primes in the families of Theorems 3.2, 4.1 and 5.2.
+- [Opposite root numbers](hecke-blocks.pdf#page=184) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=188) on the q-new order. At [5603](hecke-blocks.pdf#page=189) the two global degrees are 108 and 87.
+- [The Manin index](hecke-blocks.pdf#page=190) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
+- [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=195) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
+- [How large is a typical block?](hecke-blocks.pdf#page=214) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=218) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `5df73aec2` on `main`. Section 7.13
-now proves freeness for all added signs in Theorem B. Theorem D
-uses the same equivariant map for the old pair. At 212651 the
-original sign can be included from the start. Check the integral
-change of basis, the order of the scalar cut and the persistence
-of the complementary annihilators in each mixed special fibre.
-The new resolution checker computes through degree four at 212651
-and on the full and new images at 5603. The higher coefficients
-and the raised icosahedral results follow from the proofs.
+This revision starts from `59a721c7d` on `main`. The proof in
+§5.2.1 now serves both the Fourier calculation and the lower bound
+for simultaneous signs. Check the action of the ordinary mark on
+the scalar quotient and the independence of the rotation characters.
+The polygon checker tests four inert primes in the field at 354871.
+It does not compute new Hecke operators. Section 7 uses a single
+integral matrix calculation for tame transvections. The new
+resolution argument in §7.13 applies before changing level.
+The finite resolution checks cover degrees through four at 212651
+and on the full and new images at 5603.
 
-Theorem D
-replaces a count of sign dimensions by an integral decomposition.
-It tracks the original Fricke involution and every added sign.
-At composite base level the individual original signs remain
-outside the statement. For review check the principal-parts
-argument on the full summand and the change of basis making
-the old quotient map equivariant for the added involution.
-The symbol calculation tests the resulting product ranks modulo
-two at 5603, 15947 and 39221. The integral elementary divisors
-follow from the proof.
+Theorem D keeps the original Fricke sign and all added signs.
+At composite level the individual original signs remain outside
+the statement. The symbol checks at 5603, 15947 and 39221 measure
+product ranks modulo two. The integral elementary divisors follow
+from the proof.
 
 Section 8.4
 computes the Wiles defect on the two raised lines. The key checks
-are that the mixed sign product survives in the common old and
-new quotient and that the integral cotangent module is killed by
+are that the mixed sign product survives on a regular
+summand and that the integral cotangent module is killed by
 two. Keeping both signs gives lengths 4 and 2. Fixing only the
 added sign gives 3 and 1. The proof applies throughout the
 unequal-pair case of Theorem 7.9.
@@ -193,6 +191,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [431, 2351 and 5791 fields](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 3.9 | [Dyadic contact](../../research/arithmetic/HECKE_PRIME_DEPTH.md#dyadic-contact) | Local theorem and a two-variable counterexample |
 | 8 | [The extra finite flat lift](../../research/arithmetic/HECKE_PRIME_DEPTH.md#one-further-finite-flat-lift) | Written proof for the two specified families |
+| 5.2.1 | [Inert traces and joint ranks](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-inert-trace-ideal) | [Moving pairs and character readings at 354871](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) |
 | 5.2.2 | [Fourier support from the prime depth](../../research/arithmetic/HECKE_PRIME_DEPTH.md#fourier-support-from-the-prime-depth) | [Squarefree indices and quartic fields](../../research/arithmetic/hecke-slice-profiles/replay/check_fourier_support.py) |
 | 5.2 | [The fourth reading at 10487](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
@@ -210,7 +209,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 8.7 | [Selmer ranks with scalar restriction at two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-with-scalar-restriction-at-two) | [Local lines and cubic descent](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.6 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.4 | [Wiles defect of the raised lines](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#wiles-defect-on-the-two-new-lines) | Written proof using the integral sign lattice |
-| 7.13 | [Added signs](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-congruences-for-the-added-signs) and [residue-field series](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#residue-field-resolutions-at-212651) | [First four free covers on symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_hecke_betti.py) |
+| 7.13 | [Added signs](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-congruences-for-the-added-signs), [prime depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-series-at-every-prime-depth) and [residue-field series](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#residue-field-resolutions-at-212651) | [First four free covers on symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_hecke_betti.py) |
 | 8.4 | [Integral sign lattice](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-integral-sign-lattice) | [Product ranks at three levels](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#checking-the-sign-products-on-relative-symbols) |
 | 8.4 | [Signs after removing oldforms](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#newforms-with-opposite-root-numbers) | [Local lines and global degrees at 5603, sign ranks at 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
 | 8 | [Full type and multiplicity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
