@@ -71,19 +71,18 @@ extension give length-sixteen algebras with spaces of quadratic
 products of dimensions five and four. Squared Hecke shifts
 distinguish their kernel actions at primes of density \(4/17\).
 
-We prove weak level raising at odd level without multiplicity
-one and determine the integral sign lattice for inert dihedral
-raises. A fixed icosahedral system gives full and new algebras
-with \(4+2t\) generators and \(7+2t\) relations after \(t\) raises.
-Above \(431\) every finite graph occurs in the Selmer ranks of
-newforms with split signs. At every vertex subset the rank is
-the binary nullity of the induced adjacency matrix or one more.
-Two-prime ranks recover all edges. The lower endpoint and the
-global line follow a Markov law. Twists of the raised forms at
-no more than five further primes give rank zero with arbitrarily
-large residual torsion in the Tate--Shafarevich group.
-At infinitely many squarefree levels \(8623q\) we construct
-absolutely simple optimal quotients with even Manin index,
+We prove weak level raising without multiplicity one. After
+\(t\) raises one icosahedral system gives \(4+2t\) generators
+and \(7+2t\) relations. At \(431q\) two congruent newforms with
+opposite root numbers and completions \(\Q_2\) have simultaneously
+unbounded \(a_2\)-degrees. Their congruence depths with one
+elliptic curve vary independently on a prime set of density \(1/16\).
+
+Above \(431\) all finite graphs occur in Selmer ranks, with edges
+read at two-prime levels. Twisting at up to five further primes
+gives rank zero with arbitrarily large residual torsion in the
+Tate--Shafarevich group. Infinitely many squarefree levels \(8623q\)
+give absolutely simple optimal quotients with even Manin index,
 pairwise nonisogenous over \(\overline\Q\).
 \end{abstract}
 
@@ -182,12 +181,10 @@ base order modulo \(2^a\), giving length at least \(2r\cdot4^t\)
 determines the integral sign lattice. Including the original
 sign gives simultaneous congruence exponent \(2^{t+1}\) for
 \emph{every} such set with \(t>0\).
-At \(431q\), two of the
-four new sign spaces are lines for a set of \(q\) of density
-\(1/8\). The corresponding coefficient fields each have a
-degree-one place above \(2\). Both lines have Wiles defect two
-on the \(q\)-new order. At \(q=13\) their global degrees are
-\(108\) and \(87\) (Section~\ref{sec:localpairs}).
+At \(431q\) two lines over \(\Q_2\) of opposite root numbers
+have defect two on the new order (Section~\ref{sec:localpairs}).
+For any integer \(B\ge1\) a set of primes of density \(2^{-4B}\)
+gives both \(a_2\)-degrees greater than \(B\) (Theorem~\ref{th:pairdegrees}).
 
 For the \(A_5\) system at \(212651\), each prime chosen in
 \hyperref[th:icosagrowth]{Theorem C} adds a root and a ramified
@@ -18047,6 +18044,262 @@ separate \(T_3\) calculation on the newspace at \(5603\).
 The construction forces one missing differential in a prescribed
 block. Unboundedness of \(v_2 I(g)\) remains open here.
 
+\subsection{Large coefficient fields on two prescribed lines}\label{sec:pairdegrees}
+
+At \(5603\) the two lines in Section~\ref{sec:localpairs} have
+global degrees \(108\) and \(87\). We can make both degrees large
+by making both forms close to one elliptic curve. The difficulty
+is that a congruence with an elliptic curve allows equality at any
+given Fourier coefficient. We prove that the coefficients at two
+and three each detect the exact depth of the congruence.
+
+Let \(E=[1,-1,1,-9,-8]\) be the conductor-\(431\) curve with
+\(U_{431}=1\) and \(a_2=-1,\ a_3=3\). Take
+\(K=\Q(y)\), \(y^3-y-8=0\), ordering the dyadic roots by
+\(24,13,27\bmod32\). Let \(\mathcal Q\) consist of the odd
+primes inert in \(\Q(\sqrt{-431})\) for which the normalised
+generator in Theorem~\ref{th:raised431} has residues
+\[
+                  (1,*,5)\quad\text{or}\quad (5,*,1),
+                  \qquad *\in\{3,7\}.
+\]
+Thus \(i=2,\ j=2\) in that theorem. For \(\sigma=\pm1\),
+write \(f_\sigma\) for the new line in the block of \(E[2]\)
+at level \(431q\) with \(U_{431}=1,\ U_q=\sigma\).
+At its specified place above two put
+\[
+ \Delta_\sigma=\sigma(q+1)-a_q(E),\qquad
+                   d_\sigma=v_2(\Delta_\sigma).
+\]
+
+\begin{theorem}[Two independent congruence depths]\label{th:pairdegrees}
+For \(q\in\mathcal Q\) the two newforms have root numbers
+\(-\sigma\) and coefficient field completions \(\Q_2\).
+They satisfy
+\[
+ \begin{aligned}
+ a_n(f_\sigma)&\equiv a_n(E)\pmod{2^{d_\sigma}}
+                                             &&(q\nmid n),\\
+ v_2(a_2(f_\sigma)+1)&=v_2(a_3(f_\sigma)-3)=d_\sigma
+                                             &&(d_\sigma\ge2).
+ \end{aligned}
+\]
+The set \(\mathcal Q\) has natural density \(1/16\). Within it
+\(d_+-2,d_--2\) are independent with mass \(2^{-k-1}\) at \(k\ge0\).
+Equivalently, for \(s,t\ge2\) the density among all primes is
+\[
+         \operatorname{dens}\{q\in\mathcal Q:
+                d_+\ge s,\ d_-\ge t\}=2^{-s-t}.
+\]
+For \(\ell=2,3\) each form satisfies
+\[
+ [\Q(a_\ell(f_\sigma)):\Q]\ \ge\
+    \frac{d_\sigma}{\log_2(|a_\ell(E)|+2\sqrt\ell)} .
+\]
+In particular for each integer \(B\ge1\) a set of primes of
+density \(2^{-4B}\) gives \emph{both} \(a_2\)-degrees greater
+than \(B\), with the same residual system and the sign orders
+of the \hyperref[cor:raiseddefect]{raised defect corollary}.
+\end{theorem}
+
+Dieulefait, Jim\'enez Urroz and Ribet \cite[Theorem 1 and
+\S\S2,4]{DJRlarge} obtain large coefficient fields at squarefree
+levels with any prescribed number of factors. Their two-prime
+argument uses a varying Eisenstein prime. We use the same norm
+estimate with a fixed absolutely irreducible residual representation
+at two. The two forms are singled out before any degree estimate.
+Martin's Conjecture~A \cite{MartinMaeda} concerns all squarefree
+levels with a fixed number of prime factors. Levels \(431q\) have
+relative density zero among the two-prime levels. Even for
+\(q\in\mathcal Q\), irreducibility of \(T_2\) on each entire
+rational sign space on a common positive-density set remains open.
+
+\begin{proof}
+\emph{The first two bits.}
+The \hyperref[cor:localpairs]{sign calculation} gives the lines,
+their local fields and their root numbers. In the ray count of
+Theorem~\ref{th:raised431}, fixing \(i=2\) selects half of the
+unequal pairs. The exceptional entry and the real sign of the
+generator \(z\) are independent free bits. Taking the norm shows
+that \(q\bmod8\) is uniform on the four odd classes in \(\mathcal Q\).
+
+We claim \(4\mid\#E(\F_q)\). Complete the square on \(E\) and
+write
+\[
+ F(X)=X^3-\tfrac34X^2-\tfrac{17}2 X-\tfrac{31}4,\qquad
+ a=(3y^2+7y)/8,\qquad D=F'(a).
+\]
+Here \(F(a)=0\), \(\operatorname{Nm}D=431/16\), and at the three
+dyadic places \(D\) has valuations \(0,-4,0\) and odd parts
+\(1,1,7\bmod8\). Its only odd prime divisor is the ramified
+prime over \(431\), where \(z\) is square. The real value of
+\(D\) is positive. Reciprocity for \((D,z)\) now gives a square
+\(D\) at the degree-one prime over \(q\), since the only possible
+dyadic contribution is at the third place and \(z_3\equiv1\bmod4\).
+The unique nonzero rational two-torsion point is therefore divisible
+by two. Indeed the differences from its root to the other two
+are conjugate in \(\F_{q^2}\), with product \(D\). The duplication
+criterion of Section~\ref{sec:selmerline} tests their square
+class there, equivalently that of their norm in \(\F_q\).
+This gives \(d_\sigma\ge2\) for both signs. The Hasse bound
+makes both depths finite.
+
+\emph{The common quotient measures the precision on a line.}
+Fix \(\sigma\), abbreviating \(d=d_\sigma,\ \Delta=\Delta_\sigma\).
+Let \(S\) be the base block with \(U_{431}=1\). This is the
+integral image on that sign, since \(1-U_{431}\) generates the
+kernel by the denominator-two calculation of
+Section~\ref{sec:manintwists}. Let \(R\) be the \(q\)-new
+order in our block modulo \(U_{431}-1,U_q-\sigma\), retaining
+all torsion. By \hyperref[th:signlattice]{Theorem D} and
+Theorem~\ref{th:raised431},
+\[
+ R=\Z_2\oplus J,\qquad J\simeq\F_2^2,\qquad J^2=0 ,
+\]
+where the augmentation \(\lambda\) is evaluation on \(f_\sigma\).
+Indeed the integral sign module gives the two torsion summands,
+and \(J\) injects modulo two where the radical squares to zero.
+
+Write \(b\in R\) for the image of the inertia generator at \(q\)
+in \hyperref[th:branches]{Theorem B}. Taking the common quotient
+of the old and new orders, then fixing the signs, gives
+\[
+ R/(b)= S/(T_q^{(0)}-\sigma(q+1)).
+ \tag{*}
+\]
+Here the old Hecke operator is at the base level. On the old side
+impose \(U_q^2=1\) and use the old quadratic at \(U_q=\sigma\).
+On the new side impose unramifiedness by killing \(b\).
+All operators away from \(q\), including \(T_2\), agree in this
+quotient. Since \(b\) lies in the maximal ideal and \(\lambda(b)\ne0\)
+by newness, \(bR=\Z_2 b\) meets \(J\) trivially. The left length
+in \((*)\) is therefore \(v_2(\lambda(b))+2\).
+
+To compute the right length put \(x=T_3-3\) and
+\(X=T_q^{(0)}-a_q(E)\) in \(S\). Both generate the same trace
+order \(\Z_2[x]=\Z_2[X]\). Indeed the base radical has basis
+\(1+U_{431},1+T_2,T_q^{(0)}\) modulo two by eligibility in
+Theorem~\ref{th:raised431}. The row of \(T_3\) on the unit is
+nonzero by inertness and the nonsquare norm \(-1\bmod3\).
+Thus either trace supplies the parameter of
+Theorem~\ref{th:wiles} after fixing the sign. In particular
+\(X=x\,u(x)\) for a polynomial with odd constant term, by the
+augmentation at \(E\) and the nonzero tangent.
+
+On the two remaining embeddings of \(S\), the quadratic factor
+in the \hyperref[par:manincert]{calculation at \(431\)} becomes
+\(x^2+40x+240\bmod256\) after translation by three. Hence
+\(v_2(x)=v_2(X)=2\) on each. On the elliptic embedding \(X=0\).
+Taking the determinant of multiplication by \(X-\Delta\) gives
+\[
+ \ell_{\Z_2} S/(X-\Delta)\ge d+4,\qquad
+       v_2(\lambda(b))\ge d+2 ,
+\]
+with equality in both for \(d>2\). The determinant is nonzero
+by the Weil bound at \(q\). In particular \(\lambda\bmod 2^{d+2}\)
+factors through the old order in \((*)\). This accounts for the
+two torsion summands before passing to the characteristic-zero line.
+
+\emph{Two individual coefficients.}
+Under this map \(X\) goes to \(\Delta\), so the image of \(x\)
+has exact valuation \(d\). By Theorem~\ref{th:wiles}, \(S\)
+has basis \(1,x,y'\) with \(2y'=x(x+2)\), since the other
+sign has \(T_3=1\). Thus \(y'\equiv x\bmod2^{d+1}\) in the target.
+Both \(x,y'\) vanish at \(E\). This proves the claimed congruence
+at every index prime to \(q\).
+
+Write \(T_2+1=A x+B y'\) in \(S\). In the quadratic image
+\(O=\Z_2[T_3]\) the translated polynomial gives
+\(y'\equiv-19x-120\equiv x\bmod 2O\). The same
+\hyperref[par:manincert]{integral calculation} gives
+\(T_2\equiv T_3\bmod 2O\). Since \(x\ne0\bmod 2O\), we have
+\(A+B\) odd. Thus \(T_2+1\) also has exact valuation \(d\)
+on the raised line.
+
+\emph{Joint distribution.}
+We must count the higher trace and determinant digits while keeping
+the ray classes fixed. The image of \(G_\Q\) on \(T_2 E\) is
+\({\rm GL}_2(\Z_2)\). Indeed inertia at \(431\) is unipotent
+by modularity \cite[Theorem 0.4]{WilesMod} and \cite[Theorem 3.1(e)]{DDT}. It contains a transvection
+nontrivial modulo two since the cubic discriminant is \(-431\).
+Conjugate it to one with a different residual fixed line using
+the residual \(S_3\). Taking primitive generators of the two
+fixed lines as basis, the two unipotents are upper and lower
+elementary matrices with unit entries off the diagonal. Their
+closed cyclic subgroups give both elementary groups. These
+generate \({\rm SL}_2(\Z_2)\) by elimination, and the determinant
+is cyclotomic.
+
+Over \(K\) the image is the preimage of the stabiliser of the
+first basis vector modulo two, choosing this vector to correspond
+to the root \(a\). Fix one allowed ray class modulo squares in
+the count above. Its Frobenius matrices \(g\) reduce to the
+nonidentity upper transvection. In the joint image of the ray
+group and the Tate representation, the kernel of projection to
+the ray group maps onto a subgroup containing
+\[
+               I+4e_{21},\qquad I+8M_2(\Z_2).
+\]
+Indeed every square in the image over \(K\) lifts to this kernel.
+The first matrix is \((I+2e_{21})^2\), and matrices congruent to
+\(I\) modulo eight have square roots congruent to \(I\) modulo
+four, by the convergent binomial series.
+
+At each finite precision Chebotarev over \(K\) counts the joint
+image uniformly for the conjugacy-invariant conditions in use
+\cite[8.30--8.31]{MilneANT}. Degree-one primes suffice and
+there is precisely one above each selected rational prime.
+Right multiplication by \(I+4e_{21}\) fixes the determinant and
+changes the trace by \(4g_{12}\equiv4\bmod8\). Higher digits
+of trace and determinant are jointly uniform. For \(n\ge3\),
+multiplication by \(I+2^n Z\) adds the two digits
+\[
+            \Tr(\bar g\bar Z),\qquad \Tr(\bar Z)
+\]
+modulo two, independently because \(\bar g\) is nonscalar.
+These permutations are used on elements of the finite image
+before collecting conjugacy classes.
+
+Consequently, conditional on \(\mathcal Q\), the determinant
+\(q\) is uniform on odd residues, and given \(q\) the trace
+\(a_q(E)\) is uniform subject to \(a_q(E)\equiv q+1\bmod4\).
+All uniformity statements mean at each fixed finite precision.
+Hence
+\[
+       U=(q+1)/2,\qquad V=(a_q(E)-(q+1))/4
+\]
+are independent uniform \(2\)-adic integers in this sense.
+The pair \((V,V+U)\) is again uniform, and the two depths
+are \(2+v_2(V),\,2+v_2(V+U)\). This proves the density formula.
+
+\emph{Global degrees.}
+The algebraic integer \(a_\ell(f_\sigma)-a_\ell(E)\) is nonzero
+and has valuation \(d_\sigma\) at the specified degree-one place.
+Thus its absolute norm from \(\Q(a_\ell(f_\sigma))\) is divisible
+by \(2^{d_\sigma}\). Every conjugate
+has absolute value at most \(|a_\ell(E)|+2\sqrt\ell\)
+by \cite[Th\'eor\`eme 8.2]{DelWeil}. Taking logarithms proves
+the bound. Take \(s=t=2B\) and use \(1+2\sqrt2<4\).
+\end{proof}
+
+Unequal depths also give the exact congruence exponent
+\(\min(d_+,d_-)\) between the two classical forms away from \(q\),
+detected already at two. At \(q\) the signs themselves differ.
+For instance \texttt{check\_431\_signs.py --depths} gives
+\[
+\begin{array}{c|c|r|rr}
+ q& U_q & d_\sigma &a_2\bmod256&a_3\bmod256\\ \hline
+ 13&+1&4&15&211\\
+ 13&-1&2&59&7\\
+ 31&+1&2&203&119\\
+ 31&-1&2&139&119
+\end{array}
+\]
+The calculation uses the dual of the two sign cuts on relative
+symbols as in Section~\ref{sec:finiteparity}. It divides out the
+images of high powers of \(T_3-1,T_5-1\) and checks the actions
+on the resulting free line modulo \(256\).
+
 \appendix
 
 \clearpage
@@ -20129,7 +20382,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
     & \(73,79,239,743\) & cycle and transitions & \texttt{selmer\_line} & S\\
     & \(13,31,43,37\) & lines and parity & \texttt{selmer\_line} & S\\
     & \(79,113,1327,2963\) & two values and \(\Sha[2]\) & \texttt{selmer\_line} & S\\
-    & \(13,37\) & new sign dimensions & \texttt{431\_signs} & S\\
+    & \(13,31,37\) & signs and depths & \texttt{431\_signs} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
     & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
@@ -20331,6 +20584,13 @@ J. B. Conrey and H. Iwaniec, \emph{Spacing of zeros of Hecke
 H. Darmon, F. Diamond and R. Taylor, \emph{Fermat's Last Theorem},
 in Elliptic Curves, Modular Forms and Fermat's Last Theorem,
 International Press, 1997, 2--140.
+\bibitem{DelWeil}
+P. Deligne, \href{https://www.numdam.org/item/PMIHES_1974__43__273_0.pdf}{\emph{La conjecture de Weil. I}},
+Publ. Math. IH\'ES 43 (1974), 273--307.
+\bibitem{DJRlarge}
+L. V. Dieulefait, J. Jim\'enez Urroz and K. A. Ribet,
+\href{https://doi.org/10.1007/s40993-015-0003-9}{\emph{Modular forms with large coefficient fields via congruences}},
+Res. Number Theory 1 (2015), Article 2.
 \bibitem{Delfs}
 C. Delfs,
 \href{https://d-nb.info/1093683937/34}{\emph{Isogenies and Endomorphism Rings of
@@ -20501,6 +20761,9 @@ Theorem 3.3 and Remark 3.4.
 \bibitem{Martin}
 K. Martin, \emph{Refined dimensions of cusp forms, and equidistribution
 and bias of signs}, \href{https://arxiv.org/abs/1609.05386}{arXiv:1609.05386}.
+\bibitem{MartinMaeda}
+K. Martin, \href{https://doi.org/10.1090/proc/15328}{\emph{An on-average Maeda-type conjecture in the level aspect}},
+Proc. Amer. Math. Soc. 149 (2021), 1373--1386.
 \bibitem{MartinC}
 K. Martin, \emph{Congruences for modular forms mod 2 and quaternionic
 \(S\)-ideal classes}, \href{https://arxiv.org/abs/1701.07864}{arXiv:1701.07864}.

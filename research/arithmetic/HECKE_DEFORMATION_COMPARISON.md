@@ -781,6 +781,71 @@ counts are for `--new` in the same sign order.
 | 5603 | 107, 129, 108, 87 | 3, 4, 2, 1 | 3, 3, 1, 1 |
 | 15947 | 316, 350, 329, 296 | 13, 14, 12, 11 | 5, 5, 3, 3 |
 
+### Large coefficient fields on two prescribed lines
+
+**Theorem (Two independent congruence depths).**
+Let \(E=[1,-1,1,-9,-8]\) at 431. Order the dyadic roots of
+\(y^3-y-8\) by \(24,13,27\bmod32\). Take the odd primes \(q\)
+inert in the quadratic resolvent for which the normalised generator
+of the [repeated-root theorem](#distribution-at-a-repeated-root)
+has residues \((1,*,5)\) or \((5,*,1)\), with \(*=3,7\).
+For \(U_{431}=1,U_q=\sigma\) the unique new line \(f_\sigma\)
+above \(E[2]\) has root number \(-\sigma\) and completion
+\(\mathbf Q_2\). Put \(d_\sigma=v_2(\sigma(q+1)-a_q(E))\).
+The congruence with \(E\) away from \(q\) has exact depth
+\[
+ v_2(a_2(f_\sigma)+1)=v_2(a_3(f_\sigma)-3)=d_\sigma\ge2.
+\]
+The selected primes have density \(1/16\). Conditional on this
+selection the two depths minus two are independent with mass
+\(2^{-k-1}\) at \(k\ge0\). For \(s,t\ge2\) the density among all
+primes of the selection with \(d_+\ge s,d_-\ge t\) is \(2^{-s-t}\).
+At either \(\ell=2,3\) the individual coefficient degree is at least
+\(d_\sigma/\log_2(|a_\ell(E)|+2\sqrt\ell)\). In particular for
+each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
+\(a_2\)-degrees greater than \(B\).
+
+[Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
+compares the old and new orders after fixing the two signs.
+Write \(S\) for the base order at \(U_{431}=1\), and \(R\)
+for the new quotient before removing torsion. For the inertia
+generator \(b\) and the eigenline \(\lambda\), Theorem B gives
+\(R/(b)=S/(T_q^{(0)}-\sigma(q+1))\). The left length is
+\(v_2(\lambda(b))+2\) because the two torsion summands have
+square-zero product. On the right, the elliptic factor contributes
+\(d_\sigma\) and each quadratic embedding contributes at least two.
+Here \(T_q^{(0)}-a_q(E)\) is a unit multiple of \(x=T_3-3\) and
+the quadratic polynomial of \(x\) is \(x^2+40x+240\bmod256\).
+Thus the eigenline factors through the old order modulo
+\(2^{d_\sigma+2}\). In the sign basis \(1,x,x(x+2)/2\) both
+nonconstant terms have the same image modulo \(2^{d_\sigma+1}\).
+The [integral input at 431](HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists)
+then detects the same valuation with \(T_2+1\).
+
+The division derivative of \(E\) has dyadic valuations \(0,-4,0\)
+and odd parts \(1,1,7\). Reciprocity gives \(4\mid\#E(\mathbf F_q)\).
+Transvections at 431 and the determinant give the full image on the 2-adic Tate module.
+Over the cubic field squares fix the elementary ray quotient.
+Multiplying by \(I+4e_{21}\) varies the trace modulo eight with
+determinant fixed. From precision eight on the two matrix digits
+vary independently. The conditional joint law follows by applying
+Chebotarev to \((q+1)/2\) and \((a_q(E)-q-1)/4\) at each finite
+precision and adding the first coordinate to the second.
+
+Run [check_431_signs.py](hecke-slice-profiles/replay/check_431_signs.py)
+with `--depths` for the elliptic, field and modular-symbol inputs.
+For \(q=13,31\) it gives depths \((4,2),(2,2)\) in \(U_q=+1,-1\)
+order. The lower quadratic order is checked by
+[check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py).
+These tests do not establish the density law.
+
+The norm bound adapts [Dieulefait–Jiménez Urroz–Ribet, §§2 and 4](https://doi.org/10.1007/s40993-015-0003-9)
+using a fixed irreducible system at two. [Martin, Conjecture A](https://doi.org/10.1090/proc/15328)
+averages over squarefree levels with fixed prime count. The family
+with one factor 431 has relative density zero there. Whether the two
+entire rational sign spaces are simultaneously single orbits for
+a positive proportion of these raising primes remains open here.
+
 ### Wiles defect on the two new lines
 
 **Corollary (Wiles defect on the two new lines).**

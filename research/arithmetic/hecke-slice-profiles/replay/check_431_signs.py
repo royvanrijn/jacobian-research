@@ -7,6 +7,8 @@ polynomial cannot have a root ±1 on cusp forms. T3 - 1 excludes the rational
 cusp boundary and the selected residual system has conductor 431. See the
 separate projector identification in check_squarefree_431.py.
 
+With --depths, check the old curve and read T2 and T3 modulo 256 on both
+raised lines at 5603 and 13361. Run this separately from the sign counts.
 With --new, start instead on PARI's whole cuspidal newspace, without using
 U_q. This slower cross-check needs considerably more memory at 15947.
 No full or old block dimensions or predicted sign ranks enter the GP code.
@@ -57,10 +59,93 @@ countsigns(15947)
 """
 
 
+DEPTHS = r"""
+require(t,msg)=if(!t,error(msg));
+E=ellinit([1,-1,1,-9,-8]); K=bnfinit(y^3-y-8,1);
+require(K.disc==-431&&K.no==1&&bnfcertify(K),"cubic");
+require(E.disc==-431&&ellglobalred(E)[1]==431&&ellap(E,431)==1,"old curve");
+require(ellap(E,2)==-1&&ellap(E,3)==3,"old traces");
+a=Mod((3*y^2+7*y)/8,K.pol); H=charpoly(a);
+require(H==x^3-3*x^2/4-17*x/2-31/4,"division polynomial");
+D0=subst(deriv(H),x,a); r=select(t->t.e==2,idealprimedec(K,431))[1];
+require(nfeltnorm(K,D0)==431/16&&idealval(K,D0,r)==1,"derivative norm");
+rs=polrootspadic(K.pol,2,64);
+roots=vector(3,i,select(t->lift(t)%32==[24,13,27][i],rs)[1]);
+at(z,i)=subst(lift(z),y,roots[i]);
+unitbit(z)=lift(z/2^valuation(z,2))%8;
+units(z)=vector(3,i,unitbit(at(z,i)));
+require(units(6*y-13)==[3,1,5],"unit ordering");
+require(vector(3,i,valuation(at(D0,i),2))==[0,-4,0]&&units(D0)==[1,1,7],"dyadic derivative");
+checkprime(q,w,b)={
+  my(P=idealprimedec(K,q),z=Mod(w,K.pol));
+  require(kronecker(-431,q)==-1 && isprime(q),"transposition");
+  require(abs(nfeltnorm(K,z))==q && idealval(K,z,P[1])==1,"linear prime");
+  require(nfmodpr(K,z,r)^215==1 && units(z)==b,"normalization");
+  require(nfmodpr(K,6*y-13,P[2])^((q^2-1)/2)==-1,"eligibility");
+};
+checkprime(13,y^2+y-7,[1,7,5])
+checkprime(31,-5*y^2+3*y+17,[1,3,5])
+checkline(M,L,n,s)={
+  my(d=#L,B=256,T=mshecke(M,3,L)-1,V=mshecke(M,5,L)-1);
+  require(denominator(T)%2 && denominator(V)%2,"unstable");
+  T=Mod(1,B)*T~; V=Mod(1,B)*V~;
+  my(C=concat(T^(8*d),V^(8*d)),rc=matindexrank(Mod(lift(C),2)),
+    a=rc[1],b=rc[2],m=d-#a,l=setminus([1..d],Vec(a)),D=vecextract(C,a,b));
+  require(m==1,"rank");
+  my(J=Mod(lift(Mod(lift(D),2)^-1),B));
+  for(z=1,3,J=J*(2-D*J));
+  require(J*D==matid(#a),"inverse");
+  my(R=vecextract(C,l,b)*J);
+  require(R*vecextract(C,a,[1..#C])==vecextract(C,l,[1..#C]),"quotient");
+  my(A=vector(2));
+  for(ell=2,3,
+    my(Y=mshecke(M,ell,L));
+    require(denominator(Y)%2,"denominator");Y=Mod(1,B)*Y~;
+    my(F=vecextract(Y,l,l)-R*vecextract(Y,a,l));
+    require(vecextract(Y,l,a)-R*vecextract(Y,a,a)==-F*R,"action");
+    A[ell-1]=lift(F[1,1]));
+  my(q=n/431,h=valuation(s*(q+1)-ellap(E,q),2));
+  require(h>=2 && h<8 && valuation(A[1]+1,2)==h && valuation(A[2]-3,2)==h,"depth");
+  print([n,s,h,A]);
+};
+pair(q)={
+  my(n=431*q,M=msinit(n,2,1),P=msatkinlehner(M,431),Q=msatkinlehner(M,q),U=mshecke(M,q));
+  forstep(s=1,-1,-2,
+    my(L=matrixqz(matker(matconcat([P+1;Q+s;U-s])),2));
+    require(matrank(Mod(1,2)*L)==#L,"sign basis");
+    checkline(M,L,n,s))
+};
+pair(13)
+pair(31)
+"""
+
+
+def check_depths():
+    proc = subprocess.run(
+        ["gp", "-fq", "-s", "2400M"], text=True, input=DEPTHS, capture_output=True, check=True
+    )
+    if proc.stderr:
+        raise RuntimeError(proc.stderr)
+    rows = [json.loads(line) for line in proc.stdout.splitlines()]
+    expected = [
+        [5603, 1, 4, [15, 211]], [5603, -1, 2, [59, 7]],
+        [13361, 1, 2, [203, 119]], [13361, -1, 2, [139, 119]],
+    ]
+    if rows != expected:
+        raise ArithmeticError(rows)
+    print("level Uq depth [a2,a3] modulo 256")
+    for row in rows:
+        print(*row)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--new", action="store_true", help="use msnew instead of U_q")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--depths", action="store_true", help="check the two signed depths")
+    mode.add_argument("--new", action="store_true", help="use msnew instead of U_q")
     args = parser.parse_args()
+    if args.depths:
+        return check_depths()
     proc = subprocess.run(
         ["gp", "-fq", "-s", "7G" if args.new else "2400M"],
         text=True,

@@ -2667,6 +2667,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Four split sign spaces | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Semistable quotients with even Manin index | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | A quotient of dimension 106 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two independent congruence depths | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 
