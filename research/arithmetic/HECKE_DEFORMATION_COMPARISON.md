@@ -529,7 +529,7 @@ It requires no prior finiteness of the global ring, patching theorem
 or bound on the tangent dimension.
 
 [Statement P10.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=62).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
 For \(\tau,F\) over the reciprocity arguments \(-1,2\), put
 \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
 The traces are \(-2,\alpha^{-1}-\alpha\). The six minors of
@@ -565,7 +565,7 @@ four generators and seven relations. The class-rank growth
 problem at prime level remains open.
 
 [Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=66).
 This route uses theorems proved by patching.
 
 * With one global frame, full local base at the \(s=\omega(N)+2\)
@@ -628,7 +628,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=57).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=59).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1579,7 +1579,7 @@ generators for the ideal.
 
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=55)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=57)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.
@@ -2142,7 +2142,7 @@ equivalences without having to assume that comparison in the cubic case.
   Producing fields with unbounded \(m_V\) remains open here.
 
 [Theorem 14.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
-and [P13](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74)
+and [P13](../../unpublished/hecke-blocks/hecke-companion.pdf#page=76)
 give the argument. For \(S_0\) impose unramifiedness everywhere and
 splitting at infinity. Relaxing to unit coordinates at two and allowing
 all real classes adds \(1+t\) by local duality and Poitou–Tate. Counting
@@ -2721,7 +2721,7 @@ relations. This includes all seventeen icosahedral prime systems,
 with \(e=4\) at the base. Type three by itself is not the hypothesis.
 
 [Theorem 13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=162)
-and [P10.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=67)
+and [P10.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=69)
 use two parameter ideals of the same ring \(C\). In P10.1 the rank
 test forces \(A=C/(f)\) with \(f\) regular. In P10.2 the tame and real
 hypersurfaces are included in the equations and two comes first in

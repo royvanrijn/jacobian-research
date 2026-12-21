@@ -20910,11 +20910,13 @@ with limiting probability \(10/11\).
 Without \((*)\), for the same minimising rule,
 \[
  \tfrac7{16}-o(1)\ \le\ \Pr(d_Q<e\mid b_Q=0)\
-     =\Pr(H=1\mid b_Q=0)\ \le\ \tfrac12+o(1).
+     =\Pr(H=1\mid b_Q=0)\ \le\ \tfrac{15}{32}+o(1).
 \]
-The assertions also hold under successive selection as the
-number of primes grows. They do not weight levels by their number
-of eigenpoints.
+Here at \(b_Q=0\) the positive sign has dimension \(3,4,\ge5\)
+with probabilities tending to \(1/2,1/4,1/4\).
+In dimension four \(d_Q/e=1/2,2/3,3/4,1\) with limiting weights
+\(4,2,1,1\) out of eight, giving failure rate \(7/8\).
+Both laws also hold for successive selection with growing prime count.
 \end{theorem}
 
 \proofgroup{7}{The ordinary unit in odd characteristic}
@@ -25207,9 +25209,10 @@ Theorem~\ref{th:parityfrequency}
 is the first digit of the trace change from the original elliptic
 curve to a split Steinberg point. An inertia entry of valuation
 below \(e\) gives the homogeneous system. Dividing by \(2\) at
-full depth gives its translate. The
-main issue is to prove that the translated system sometimes
-allows too few solutions for all positive points to have full depth.
+full depth gives its translate. At strict dimension zero a determinant compares
+the number of positive points with the sum of their normalised
+depths. Keeping the scalar part of Frobenius will decide this
+comparison for all but \(1/32\) of those levels in the limit.
 
 \Needspace{5\baselineskip}\phantomsection\label{pf:th:parityfrequency}
 \begin{proof}[\textbf{\ref{th:parityfrequency}\quad Finite parity on a family selected by dyadic readings}]
@@ -25378,74 +25381,193 @@ differs from \(L\). Thus at strict dimension zero on this sign,
 the nonzero leading pair cannot be strict.
 This argument includes \(v=0\).
 
-\emph{Producing a point at strict dimension zero.}
-Suppose \(b=0\). Write \(s_1\) for the nonzero binary
-vector of \(S^+\), put \(g=\Phi(s_1)\), \(g_0=\Phi(x_0,0)\).
-We show that the minimum is strictly below one when
-\[
-           g\in L,\qquad (g_0,g)\ne(0,0).                         \tag{R}
-\]
-In particular this applies under \((*)\) when \(g\in L\).
-Conversely \(g\notin L\) forces full
-depth everywhere: in the homogeneous case the inertia gives
-\(W_A=L\otimes k\) and Frobenius would not preserve it.
+\emph{The determinant counts all points at strict dimension zero.}
+Suppose \(b=0\). Write \(s_1\) for the nonzero vector of
+\(S^+(Q)\), \(g=\Phi(s_1)\) and \(g_0=\Phi(x_0,0)\).
+Let \(n\) be the dimension on the positive sign, with the added
+signs fixed as above. It is at least three by the
+\hyperref[cor:localpairs]{sign count}. We first give a determinant
+whose order modulo two is exactly \(n\). This will distinguish
+two levels even when their first projective readings both vanish.
 
 The trace row in (D) has rank \(t\) in the \(t+1\) variables.
-Write its entries as integral series in \(u,x,y\), possible by
-completeness. Substitute the fixed \(u=2h\) and the new trace
-values, and use as free coordinate \(Z\) a binary linear form
-taking value one at \(s_1\), lifted integrally and translated by
-twice its value at \((x_0,0)\) so that the latter is the origin
-after division. The augmented linear system is invertible modulo
-two. Successively solving by degree in \((2,Z)\) expresses all
-variables as integral series in \(Z\), valid on every point
-since all variables have positive valuation. At \(Z=2Y\) the
-divided pair reduces to \((x_0,0)+Y s_1\). Distinct geometric
-points give distinct \(Z\), since the good traces separate
-newforms. Full depth is equivalent to \(v_2(Z)\ge1\).
+Write the matrix entries as integral series in \(u,x,y\) by
+completeness. Substitute the sign \(u=2h\), \(h\in\{0,1\}\),
+and the required new traces. Take as free parameter \(Z\) an
+integral linear form taking value one modulo two at \(s_1\),
+translated by twice its value at \((x_0,0)\). The augmented
+linear system is invertible modulo two. Solving successively
+in \((2,Z)\) expresses all variables as integral series in \(Z\).
+At \(Z=2Y\) the divided pair reduces to \((x_0,0)+Ys_1\);
+since \(2,Z\) generate the maximal ideal on this sign,
+\(\min(1,v_2(Z))=d_Q/e\) by the valuation calculation above.
+Distinct geometric points have distinct \(Z\) by multiplicity
+one. Thus the image \(C_+\) of the good trace order on this
+sign is \(\Z_2[Z]/(P)\) for the monic product over those
+\(n\) values. In particular \(C_+/2=\F_2[Z]/Z^n\).
 
-Take a lift \(l\) of the nonzero vector of \(L\), and a lift
-\(p\) of a complementary binary vector. Since \(J_0\) kills
-\(L\), the column \(H_2p/2\) at \(Z=2Y\) reduces to
-\(p+(\beta+Y)l\) for a bit \(\beta\).
-Ordinarity makes the following integral restricted series vanish
-at all full-depth parameters:
+Use a basis lifting \(l,p\), with \(l\) generating \(L\).
+Put \(J=H_2,\ B=B_2\) and form the series
 \[
-    \left.\frac{\det(H_2p,B_2H_2p)}8\right|_{Z=2Y}.
+             D(Z)=\det(Jp,BJp).
 \]
-Indeed both matrices after substitution have coefficients divisible
-by two, tending to zero. Modulo two the series reduces to
+It vanishes at every point by ordinarity, so \(P\mid D\) by
+distinguished division. To see the reverse divisibility we
+must reduce the trace order itself. In the full integral sign
+order let \(\alpha\) denote the ordinary unit. Then
 \[
+             BJ=(\alpha^{-1}-1)J,\qquad
+             \Tr(JB)=-2(\alpha^{-1}-1).
+\]
+Here \(\alpha^{-1}\notin C_+\). Indeed the base block has a
+quotient \(\F_2[t]/t^2\) killing every good trace shift and
+\(U_{431}+1\), with \(T_2=1+t\), by the
+\hyperref[th:raised431]{base calculation}. Every old quadratic
+holds there at root one. By \hyperref[th:branches]{Theorem C}
+this quotient survives on fixing the added signs, and also the
+positive original sign since its integral cut is torsion-free
+by \hyperref[th:signlattice]{Theorem D}. Membership would imply
+\(T_2=\alpha+2/\alpha\in C_+\), a contradiction.
+
+Consequently \(\Tr(JB)\) is nonzero modulo \(2C_+\).
+It is killed there by \(w=J_{12}=Z+O(Z^2)\bmod2\), by the
+first identity. Indeed (D) gives linear inertia \(n_L\).
+Thus its reduction is \(Z^{n-1}\). For traceless \(J\) in
+characteristic two, expansion gives
+\[
+           D=w\Tr(JB)+\det(J)B_{12}.
+\]
+Take the series lift with trace \(-2\). Since \(\det J=0\)
+in \(C_+\) and \(B_{12}\) has zero residual value,
+\(D\equiv Z^n\bmod(2,Z^{n+1})\). Thus \(D/P\) is a unit.
+
+Write \(m\) for the least total degree in \(2,Z\) of \(D\),
+equivalently the minimum coefficient valuation of \(D(2Y)\).
+As in Theorem~\ref{th:semisha}, multiplying the linear factors
+and using additivity of coefficient minima gives
+\[
+ m=\sum_{\text{geometric points}}\min(1,v_2(Z))
+   =\sum_\lambda f_\lambda d_Q,\qquad
+ H_{\rm selected}=\mathbf1_{\{m<n\}} .
+\]
+Here \(f_\lambda\) denotes residue degree. When an eligible
+prime occurs, \(n-m\) is also the total binary dimension of
+the primary groups by Theorem~\ref{th:semimulti}.
+
+\emph{Recovering the scalar bit.}
+Retain the entire linear coefficient of \(B\) from (D).
+On the homogeneous direction \(s_1=(x,y)\) it is
+\[
+ G=(y+\delta^tx)(n_1+n_3)+
+             \sum_q x(q)\sum_i\gamma_i(x_q)n_i .
+\]
+This follows from the unit residues \(315\) and
+\(\sum_i n_i=I\) by the square-class rows of
+Section~\ref{sec:selmer}. If \(g\notin L\), then
+\(\Tr(n_L G)=1\), hence \(n=3\) by \(\Tr(JB)\).
+Otherwise \(n\ge4\). Write \(G=\kappa I+\nu n_L\),
+\(\sigma_*=\sigma\tau^\nu\). We claim
+\[
+          n=4\quad\text{if }\kappa=1,\qquad
+          n\ge5\quad\text{if }\kappa=0 .
+\]
+
+Work over \(C_+/2\). Identify the cubic with the fixed field
+of the stabiliser of \(l\). Normalise inertia at the simple
+place above \(431\) to \(I+e_{12}\) by the
+\hyperref[lem:tamemark]{tame mark}. This change of basis is
+the identity residually. For \(a\in G_K\) denote by \(d_a\)
+the first diagonal entry of the linear correction to the left
+of the residual matrix. Write \(Z_2(a)\) for the quadratic
+coefficient of \(\rho(a)_{21}/\rho(a)_{11}\).
+As in the \hyperref[sec:depthreadings]{slope identity},
+\(\partial Z_2=\chi_{-431}\smile c=\partial d\), where \(c\)
+is the linear lower entry. Thus we have a character
+\(\theta=Z_2+d\). At \(431\) use the normalisation and the
+square of inertia. At each simple place over \(q\) the
+character is unramified as well. Indeed \(F_q-I\) reduces to
+\(e_{12}\) there and squares to zero in \(C_+/2\), so its
+linear correction has zero lower entry. The inertia difference
+is a radical multiple of this matrix. At two the
+\hyperref[lem:flattest]{finite flat test} applies to the trace
+lattice as above, so \(\theta\) is a unit class.
+
+The quadratic places over \(Q\) are the only possible odd
+valuation bits. Since \(a_q\) has exactly the corresponding
+bit, the class number and unit calculation give
+\[
+            \theta=(-1)^\epsilon a_*^{y'}\prod_q a_q^{x'(q)}
+                  \quad\text{in }K^\times/K^{\times2}.
+\]
+Evaluate at each quadratic place on the square of a Frobenius
+lift corresponding to \(q\) by reciprocity. Its matrix is the
+identity. Transfer reads the same uniformiser \(q\) upstairs,
+so the diagonal is obtained by stripping \(q\), as in (D)
+(\(-1\) is square in the residue field). Hence
+\(Mx'+y'v=0\). This is the point of retaining all the quadratic
+places together. Their ambiguity belongs to \(S^+(Q)\), so
+its \([5]\) reading lies in \(L\). Here \(\sigma\) lifts the reciprocity image of \(2\).
+The individual \([5]\)
+bit at the embedding fixed by \(l\) is therefore zero. Indeed
+the three bits sum to zero by the square norm of the \(a\)'s,
+and \(-1\) contributes none. Of the even triples, only
+the zero triple and the one with zero at \(l\) and ones
+elsewhere project into \(L\).
+
+Also \(\theta(\tau)=0\). The linear term of \(J\) is \(e_{12}\),
+and the cubic coefficient of \(J^2=0\) kills its quadratic
+lower entry since \(n\ge4\). Thus \(\theta(\sigma_*)=0\).
+The linear term of \(\rho(\sigma_*)-I\) is \(\kappa I\),
+so its quadratic lower entry is \(Z_2(\sigma_*)=\kappa\).
+Its product with \(J\) has the same trace as \(JB\) since
+\(J^2=0\). The cubic trace coefficient is therefore \(\kappa\),
+proving the claim.
+
+\emph{Returning to the depth.}
+At \(Z=2Y\), \(Jp/2\) reduces to \(p+(\beta+Y)l\) for a bit
+\(\beta\), since the divided projector kills \(L\). Hence
+\[
+ D(2Y)/8\bmod2 =
  \det\big(p+(\beta+Y)l,\,
          \mathcal N(g_0+Yg)(p+(\beta+Y)l)\big).
 \]
-Its quadratic coefficient is nonzero if \(g_0\notin L\), since
-\(\mathcal N(g)\) modulo scalars is a multiple of \(n_L\).
-If \(g_0\in L\), this polynomial is the coordinate of
-\(g_0+Yg\) on \(L\). By (R) it is nonzero of degree at most two.
-There are therefore at most two full-depth points: in a common
-splitting field divide out each integral root by its monic
-linear factor. The quotient is still integral and restricted,
-by summing the convergent tails of the coefficients, so reduction
-bounds the number of such factors. The
-\hyperref[cor:localpairs]{sign count} gives at least three
-positive points: the two original sign dimensions differ by two
-and both are positive. This proves existence. Theorem~\ref{th:selmerline}
-now gives \(H=b+1\) at depth below \(e\) under \((*)\), and
-\(H=0\) for the remaining selected points.
+For \(g\in L\) the quadratic coefficient is one if
+\(g_0\notin L\). Otherwise the polynomial reads the coordinate
+of \(g_0+Yg\) on \(L\). Thus \(m=3\) for every nonzero pair
+with \(g\in L\), and \(m\ge4\) for the zero pair.
+The latter gives full depth if \(\kappa=1\), as then \(n=4\).
+When \(\kappa=0\) as well, the next test is
+\(D(2Y)/16\bmod2\), of degree at most three since \(n\ge5\).
+A nonzero polynomial forces smaller depth. If it vanishes
+and \(n=5\), all points have full depth. In general the exact
+test is membership of \(D\) in \((2,Z)^n\).
+
+For example, at \(q=17,373\) the normalised generators
+\(19y_K^2-y_K-87,-9y_K^2-5y_K+53\) read \(171,535\).
+Both have \(M=0,v=1,L=\langle P_2\rangle,x_0=0\) and
+\(g=g_0=0\). At \(373\) the three Frobenius bits are all
+one, so \(\kappa=1\) and \(m=n=4\). At \(17\) they are
+all zero. Proposition~\ref{prop:semicheck} gives \(n=6\)
+and \(n-m=2\), so the minimum is strictly smaller.
+
+Thus at \(b=0\) a nonzero pair with \(g\in L\) gives \(H=1\).
+At \(b=1\) under \((*)\) the earlier line argument gives
+\(H=2\) by Theorem~\ref{th:selmerline}.
 
 \emph{Counting the readings.}
-In the successive model, conditional on \(M,v\), the vectors
-\(\Phi(a_q)\) are independent and uniform in \(V\). Indeed the
+In the successive model, conditional on \(M,v\), the matrices
+\(\sum_i\gamma_i(x_q)n_i\) are independent and uniform in
+the traceless space. Indeed the
 \hyperref[par:raycounts]{ray count} before eligibility gives
 independent bits \(\epsilon_2,\epsilon_3,\gamma_1,\gamma_2,\gamma_3\)
 at a reflection. They give the two bits \(v_q,\delta_q\)
-and two independent coordinates of \(\Phi(a_q)\). Earlier edges
+and all three matrix coordinates since the \(n_i\) form a basis.
+Earlier edges
 remain independent of these ray data by the disjoint inertia
 argument of Corollary~\ref{cor:semigraph}.
 
 For conductor order the replacement of the last columns in
-Theorem~\ref{th:conductorlaw} holds with these two extra bits
+Theorem~\ref{th:conductorlaw} holds with these three extra bits
 per prime. In the two-prime estimate they enter only the separate
 weights. In the one-prime estimate enlarge the fixed field \(F_0\)
 by the normal closure of the ray field. A nontrivial ray test alone
@@ -25457,7 +25579,7 @@ quadratic subfields over the fixed field remain conjugate.
 Thus the same zeta factorisation excludes an exceptional zero
 approaching one, the discriminant bound is unchanged up to fixed
 constants, and \cite[Theorems 1.1 and 3.1]{TZuniform} gives
-the same estimate. The extra \(4^t\) characters fit the same
+the same estimate. The extra \(8^t\) characters fit the same
 Fourier bound.
 
 To see why the retained small primes do not bias this calculation,
@@ -25475,21 +25597,60 @@ The expected bound tends to zero by (3) in the proof of
 Theorem~\ref{th:conductorlaw}, with weights \(2,1/2\).
 In successive selection take \(s=0\). Thus even after fixing
 the matrix, vector and retained data outside this negligible event,
-the readings on a basis of \(S^+\) and at \((x_0,0)\)
-are independent uniform vectors: the fresh coefficient vectors
-are independent. In particular \(v\ne0\).
+the full readings on a basis of \(S^+\) and at \((x_0,0)\)
+are independent uniform matrices since the fresh coefficient
+vectors are independent. In particular \(v\ne0\).
+Projection gives uniform independent vectors in \(V\), and
+each fibre has a fair scalar bit.
 
 At \(b=0\), \((*)\) says \(g_0\notin\langle g\rangle\).
 Of the sixteen pairs, three pass with \(g=0\), two with \(g\)
 generating \(L\), and four with \(g\notin L\). The first five
-give depth below \(e\) by (R), the last four give full depth.
+give depth below \(e\) by the determinant, the last four give full depth.
 At \(b=1\) the strict generator must map to the nonzero vector
 of \(L\), a relaxed complement into \(L\), and \((x_0,0)\) outside
 \(L\). This has probability \((1/4)(1/2)(1/2)=1/16\).
 Since \(\pi_1=\pi_0/2\), the three masses before conditioning
 are \(4\pi_0/16,5\pi_0/16,\pi_0/32\), respectively.
-Without \((*)\), (R) covers seven of the sixteen pairs at
-\(b=0\), and \(g\in L\) covers eight.
+
+Without \((*)\), conditional on \(b=0\), count the two projected
+readings and the scalar bit of the first matrix. The last column
+counts cases out of \(32\).
+\[
+\begin{array}{c|c|c|c|c|r}
+ \text{condition}&\kappa& n&m&H&\#\\ \hline
+ g\notin L & - &3&3&0&16\\
+ g\in L,\ (g,g_0)\ne(0,0)&1&4&3&1&7\\
+ g\in L,\ (g,g_0)\ne(0,0)&0&\ge5&3&1&7\\
+ g=g_0=0&1&4&4&0&1\\
+ g=g_0=0&0&\ge5&\ge4&\mathbf1_{\{m<n\}}&1
+\end{array}
+\]
+In the first row \(m=3\) since \(3\le m\le n\).
+
+There is a finer count when \(n=4\). In the second row, let
+\(k\) be the degree of \(D(2Y)/8\bmod2\). It counts full-depth
+points since the normalised linear factors reduce to linear
+polynomials at these points and nonzero constants at the others.
+The seven cases give
+\[
+\begin{array}{c|c|c|c}
+  & k &\#& \min d_Q/e\\ \hline
+ g_0\notin L &2&4&1/2\\
+ g_0\in L,\ g\ne0 &1&2&2/3\\
+ g_0\in L,\ g=0 &0&1&3/4
+\end{array}
+\]
+Indeed \(1=n-m=\sum_\lambda f_\lambda(e_\lambda-d_Q)\),
+so just one orbit has smaller depth. It has residue degree one,
+ramification index \(4-k\) and depth \(3-k\). The eighth case,
+in the fourth row of the previous table, has full depth.
+This proves the asserted law independently of the tie rule.
+
+Thus the unrestricted probability is
+\(7/16+\theta_X/32+o(1)\), where \(\theta_X\) is the
+fraction of the last row with \(m<n\) at cutoff \(X\).
+The count does not establish convergence of this fraction.
 \end{proof}
 
 \paragraph{Bounds without the field test.}
@@ -25497,7 +25658,7 @@ Keep the positive sign and minimise \(d_Q/e\) at every nonempty
 level. Let \(A,B\) be the masses at \(d_Q<e\) failing and
 satisfying finite parity respectively. Up to \(o(1)\),
 \[
- \frac{7\pi_0}{16}\le A\le 1-\frac{\pi_0}2-\frac{\pi_1}4,
+ \frac{7\pi_0}{16}\le A\le 1-\frac{17\pi_0}{32}-\frac{\pi_1}4,
  \qquad \frac{\pi_1}{16}\le B\le 1-\pi_0.
 \]
 Indeed at \(b=0\) the only contribution is to \(A\). At \(b=1\)
@@ -25508,7 +25669,7 @@ by inertia and a strict one gives \(L\) by Frobenius, regardless
 of the reading on a complement. The lower bound for \(B\) uses
 the last row of the theorem. Thus the lower and upper limits of
 \(A/(A+B)\) lie between \(7\pi_0/(16-9\pi_0)\) and
-\(1-\pi_0/(32-19\pi_0)\). A pooled error rate alone would still
+\(1-\pi_0/(32-20\pi_0)\). A pooled error rate alone would still
 leave its allocation across strict dimensions to be determined.
 
 \paragraph{Two levels with the same global line.}

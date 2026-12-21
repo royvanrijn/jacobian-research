@@ -32,6 +32,18 @@ FIELDS = r"""
     require(S==[n-2,2],"strict rank and line");
     print([Q[1..n],S]))
 }
+{
+  my(R=select(r->r.e==2,idealprimedec(K,431))[1],E=ellinit([1,0,0,0,-1]));
+  for(i=1,2,
+    my(q=[17,373][i],w=[19*y^2-y-87,-9*y^2-5*y+53][i]);
+    my(z=nfeltnorm(K,w),T=vertex(q),a=w*z,B=dy(w));
+    require(isprime(q)&&abs(z)==q&&kronecker(-431,q)==-1,"reflection and generator");
+    require(nfmodpr(K,w,R)^215==1&&B==[[1,7,1],[5,3,5]][i],"normalisation");
+    require(bits(a)==line(2)&&localbit(T,u,0)==1&&localbit(T,a,1)==0,"M,v");
+    require((q+1-ellap(E,q))%4==0&&state([T])==[0,2],"diagonal and line");
+    require(vector(3,j,((B[j]^2-1)/8)%2)==vector(3,j,i-1),"scalar Frobenius");
+    print([q,B,i-1]))
+}
 """
 
 
@@ -106,6 +118,49 @@ def accepted(ker, aff, values):
     return all(reading(x, values) for x, _ in aff)
 
 
+def scalar_counts():
+    """Enumerate both traceless matrices over the two-prime system."""
+    delta, ker, aff = systems([3, 3], 2)
+    s1, = [xy for xy, line in ker if line == 2]
+    base = next(xy for xy, _ in aff if xy < 4)
+    # A three-bit mask indexes the basis n1,n2,n3. The identity
+    # has mask 7, and the fundamental unit contributes n1+n3.
+    counts = Counter()
+    degrees = Counter()
+    seen = set()
+    for cols in product(range(8), repeat=2):
+        def full(xy):
+            return reading(xy & 3, cols) ^ (5 if (xy >> 2) ^ dot(delta, xy) else 0)
+
+        a, b = full(s1), full(base)
+        seen.add((a, b))
+        g, g0 = (reading(z, (1, 2, 3)) for z in (a, b))
+        if g not in (0, 2):
+            counts[3, 3] += 1
+        else:
+            scalar = int(a in (7, 7 ^ 2))
+            need(a == (7 * scalar) ^ g, "scalar splitting at P2")
+            # A 5 or a 4 in the last bins is a lower bound.
+            counts[4 if scalar else 5, 3 if g or g0 else 4] += 1
+            if scalar:
+                # The degree of det(p+(beta+Y)l, G(Y)(p+(beta+Y)l))
+                # counts full-depth points if the reduction is nonzero.
+                # Here l=P2, p=P1, so it reads b21 + b12*(beta+Y)^2.
+                keys = set()
+                for beta in (0, 1):
+                    coefs = ((g0 >> 1) ^ ((g0 & 1) * beta), g >> 1, g0 & 1)
+                    keys.add(max((j for j, v in enumerate(coefs) if v), default=-1))
+                need(len(keys) == 1, "degree independent of translation")
+                degrees[keys.pop()] += 1
+    need(degrees == {2: 8, 1: 4, 0: 2, -1: 2}, "depth counts at n=4")
+    print("Dimension four, counts by degree (2,1,0,zero polynomial):",
+          [degrees[j] for j in (2, 1, 0, -1)])
+    need(len(seen) == 64, "independent matrix readings")
+    need(counts == {(3, 3): 32, (4, 3): 14, (5, 3): 14, (4, 4): 2, (5, 4): 2},
+         "unrestricted b=0 frequencies")
+    return counts
+
+
 def checks():
     # The two observed matrix pairs have independent x-projections on
     # the enlarged solution space. Enumerate all choices of the new columns.
@@ -139,3 +194,4 @@ if __name__ == "__main__":
     counts = checks()
     print("Accepted at b=0, full and smaller depth:", counts[0, False], counts[0, True], "of 16")
     print("Accepted at b=1, smaller depth:", counts[1, True], "of 64")
+    print("Unfiltered (n capped at 5, m capped at 4) out of 64:", dict(scalar_counts()))

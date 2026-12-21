@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71)
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=75)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -1676,29 +1676,81 @@ symmetric matrix. The divided inertia projector acts on \(L\)
 by \(b_Q\bmod 2\). At \(b_Q=1\) the field test makes its image
 incompatible with Frobenius. At \(b_Q=0\) the relaxed generator
 has reading \(g\) and an affine lift has reading \(g_0\).
-If \(g\notin L\), Frobenius rules out smaller depth. If \(g\in L\)
-and the pair is nonzero, eliminating the trace equations leaves one
-parameter. On the full-depth disc the divided determinant testing
-the connected line reduces to a nonzero polynomial of degree at
-most two. At least three geometric points occur on this sign,
-so the minimum depth ratio is below one.
+
+**All levels at strict dimension zero.** Let \(n\) be the dimension
+of the positive root number space with the added signs fixed.
+Elimination of the trace equations leaves one parameter \(Z\).
+With \(J,B\) the dyadic inertia and Frobenius differences and \(p\)
+a lift of a vector outside \(L\), put
+\[
+ D(Z)=\det(Jp,BJp),\qquad m=\operatorname{ord}_{(2,Z)}D.
+\]
+Ordinarity gives all \(n\) points as roots. In the integral good
+trace order on this sign the trace of \(JB\) survives modulo two
+because the inverse ordinary unit is outside the order. The upper
+inertia entry kills this trace modulo two and generates the radical.
+It follows that \(D\bmod2\) starts in degree \(n\), so there are no
+other roots in the open unit disc. Taking the minimum coefficient
+valuation of \(D(2Y)\) gives \(m=\sum_\lambda f_\lambda d_Q\), with
+\(f_\lambda\) the residue degree. Thus \(H=1\) for the minimiser
+exactly when \(m<n\).
+
+The Frobenius matrix in the relaxed direction, when \(g\in L\),
+is \(\kappa I+\nu n_L\) with \(n_L\) the binary nilpotent of kernel
+\(L\). The quadratic slope character on the cubic field has
+valuation support at the quadratic places over the added primes.
+Its Frobenius-square constraints put its reading in \(L\).
+This makes the cubic trace coefficient equal to \(\kappa\).
+The resulting comparison is
+
+| Readings | \(\kappa\) | \(n\) | \(m\) | \(H\) | Limiting mass given \(b_Q=0\) |
+|---|---:|---:|---:|---:|---:|
+| \(g\notin L\) | — | 3 | 3 | 0 | 16/32 |
+| \(g\in L,\ (g,g_0)\ne(0,0)\) | 1 | 4 | 3 | 1 | 7/32 |
+| \(g\in L,\ (g,g_0)\ne(0,0)\) | 0 | ≥5 | 3 | 1 | 7/32 |
+| \(g=g_0=0\) | 1 | 4 | 4 | 0 | 1/32 |
+| \(g=g_0=0\) | 0 | ≥5 | ≥4 | \(\mathbf1_{m<n}\) | 1/32 |
+
+Conditional on \(n=4\), the joint limiting law of the selected
+normalised depth and finite Selmer dimension is
+
+| \((d_Q/e,H)\) | \((1/2,1)\) | \((2/3,1)\) | \((3/4,1)\) | \((1,0)\) |
+|---|---:|---:|---:|---:|
+| Probability | 4/8 | 2/8 | 1/8 | 1/8 |
+
+In the seven failures the reduced polynomial \(D(2Y)/8\bmod2\)
+has degree \(k=2,1,0\) in four, two and one cases respectively.
+It counts \(k\) full-depth points. The deficit \(n-m=1\) leaves
+a single smaller-depth orbit with residue degree one and
+ramification index \(4-k\). Its connected line equals \(L\).
+In the eighth case every point has full depth and a different
+line from \(L\).
+
+At 373 the residues 535 put the level in the fourth row. At 17 the
+residues 171 put it in the last row, where P5.3 gives \(n=6,m=4\).
+The numbers 17 and 373 are the primes added to 431.
 
 Adjoining the fixed ray field in P6.1 preserves the independent
 inertia of earlier edges. The same uniform Chebotarev estimate
 of Thorner and Zaman applies. Except on a set of vanishing mass,
 projection to the fresh columns is injective on the span of the
 relaxed and translated systems. Thus the readings of a relaxed
-basis and one translate become independent uniform binary vectors
-in the plane. With strict dimension zero four of sixteen pairs give
+basis and one translate become independent uniform traceless matrices.
+Projection leaves a uniform scalar bit. With strict dimension zero four of sixteen pairs give
 the first row and five give the second. With strict dimension one
 four of sixty-four triples give the last row. Use \(\pi_1=\pi_0/2\).
 
-**Remaining uncertainty.** Without the field test, at strict dimension
-zero only \(g=g_0=0\) is undecided by this argument. The limiting
-bounds on the fraction below \(e\) there are \(7/16\) and \(1/2\).
+**Remaining uncertainty.** Without the field test, given strict dimension
+zero the limiting failure probability in dimension four is \(7/8\).
+Over all sign dimensions the failure probability is
+\(7/16+\theta_X/32+o(1)\), where \(\theta_X\) is the fraction
+in the last row with \(m<n\). The next test is
+\(D(2Y)/16\bmod2\). A nonzero polynomial forces \(m=4\). When
+it vanishes and \(n=5\) all points have full depth. The distribution
+of this polynomial and the higher orders is open.
 At all strict dimensions together the lower and upper limits of
 the failure rate conditional on \(d_Q<e\) lie between
-\(7\pi_0/(16-9\pi_0)\) and \(1-\pi_0/(32-19\pi_0)\).
+\(7\pi_0/(16-9\pi_0)\) and \(1-\pi_0/(32-20\pi_0)\).
 The full law requires failure masses by strict dimension.
 
 Run the [field and matrix checker](hecke-slice-profiles/replay/check_parity_frequency.py)
@@ -1709,8 +1761,9 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_parity_frequency.p
 ~~~
 
 It checks the field rows for \(Q=\{7,43\}\) and \(\{7,43,47\}\),
-the projector identities through four primes and the finite counts.
-The trace comparison, determinant bound and distributional estimates
+the scalar inputs at 17 and 373, the projector identities through four
+primes and all 64 pairs of full readings for the two-prime matrix.
+The trace comparison, slope argument and distributional estimates
 are written proofs. There is no independent eigenpoint replay here.
 
 ## Quadratic twists at a degree-one place
@@ -1736,7 +1789,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=68).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=70).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
