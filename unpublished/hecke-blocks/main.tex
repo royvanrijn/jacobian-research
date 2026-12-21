@@ -82,6 +82,9 @@ Two-prime ranks recover all edges. The lower endpoint and the
 global line follow a Markov law. Twists of the raised forms at
 no more than five further primes give rank zero with arbitrarily
 large residual torsion in the Tate--Shafarevich group.
+At infinitely many squarefree levels \(8623q\) we construct
+absolutely simple optimal quotients with even Manin index,
+pairwise nonisogenous over \(\overline\Q\).
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -432,21 +435,18 @@ of Theorem~\ref{th:raised431} both give
 \[
              B_h=\F_2[X,z]/(X^h,Xz,z^2),\qquad h\ge2.
 \]
-Only the exponent of \(X\) records where lifting stops.
-On the finite flat ring before imposing ordinarity, the trace
-difference \(\Tr\rho(\tau\sigma)-\Tr\rho(\sigma)\) generates
-the socle in degree \(h\), with \(\tau\) corresponding to
-\(-1\) and \(\sigma\) a dyadic Frobenius lift. Ordinarity
-kills this line and the mark adds another. Before fixing marks
-the lengths are \(2h\) and \(4(h+2)\)
-(Theorem~\ref{th:flatdepth}).
+The trace difference at two generates the finite flat socle in
+degree \(h\). Ordinarity kills this line and the mark adds another.
+Before fixing marks the lengths are \(2h\) and \(4(h+2)\)
+(Theorem~\ref{th:flatdepth}). At prime level the Wiles defect
+is \(2\min\{1,v_2(\lambda(x))\}\) for the trace parameter \(x\)
+(Theorem~\ref{th:wiles}).
 
-Theorem~\ref{th:wiles} gives defect \(2\min\{1,v_2(\lambda(x))\}\)
-at a prime-level eigenpoint, with \(v_2(2)=1\) and \(x\) a trace
-parameter. Both one and two occur on one sign at \(2351\).
-At \(431\), two elliptic projectors detect a missing N\'eron
-differential on a quotient of dimension \(24\) and its quadratic
-twists (Section~\ref{sec:manintwists}).
+Two elliptic projectors detect a missing differential at \(431\)
+and its twists (Section~\ref{sec:manintwists}). At infinitely
+many squarefree levels \(8623q\) a cubic norm and the ordinary
+equation force a nonmaximal quadratic order and an even Manin
+index (Theorem~\ref{th:semimanin}).
 
 \newpage
 \subsection{Length, signs and a guide to the proofs}\label{sec:chart}
@@ -17770,6 +17770,283 @@ theorem. The finite correction has additive order four,
 but its \(\lambda\)-torsion has dimension one.
 \end{proof}
 
+\subsection{Semistable quotients with even Manin index}\label{sec:semimanin}
+
+The twists in Section~\ref{sec:manintwists} become isogenous over
+\(\overline\Q\). Here we vary the bad reduction set. We will need
+one elliptic curve in a three-dimensional local sign space and
+a proof that the other two embeddings belong to one rational orbit.
+
+\begin{theorem}[Semistable quotients with even Manin index]\label{th:semimanin}
+Put \(p=8623\), \(m=2^{24}p\). For every prime
+\[
+ q=71l^3+8084l^2z+306432lz^2+3866624z^3,\qquad
+             (l,z)\equiv(1,0)\pmod m,
+\]
+there is a weight-two newform \(g\) of trivial character and level
+\(pq\) whose optimal quotient \(A_g\) has even Manin index.
+In the binary block specified below the contribution to \(v_2 I(g)\)
+is exactly one. The image of the coefficient order there is
+\(\Z_2+2W(\F_4)\) in the unramified quadratic extension of \(\Q_2\).
+There are infinitely many such \(q\). The quotients are semistable,
+absolutely simple and pairwise nonisogenous over \(\overline\Q\).
+\end{theorem}
+
+\paragraph{Passing the discrepancy through the new projector.}
+Use \(T,H,c_e,i_T\) as in Section~\ref{sec:manintwists}, now
+for any \(p,q\) of Theorem~\ref{th:raised431} with \(j=2\).
+Fix a sign \(U_q=\sigma\) on the newspace. Let \(P\) project to
+this part and kill the oldspace. Put \(B=PT,\ D=PH\). The
+\hyperref[cor:localpairs]{sign table} gives ranks one and three
+in \(B\) for \(U_p=1,-1\), respectively. Suppose a full rational
+newform orbit has projector \(e\) restricting on this block to
+the rank-two complement in \(P\) of the first line and a second
+\(\Q_2\)-line in the rank-three part. We claim \(i_T(g)=1\).
+
+The point is that \(P\) need not have scalar denominator on the
+two lattices in the sense used for twists. Instead take
+\[
+        a=b_q(1+\sigma U_q),\qquad
+        L\cap PL^0=aL\quad(L=T,H),
+\]
+where \(b_q\) generates the inertia ideal. To prove the equality
+for \(T\), use \hyperref[th:branches]{Theorem B}. The saturated
+ideal \(b_qT\) is the kernel of restriction to the oldspace and
+is isomorphic, by multiplication by \(b_q\), to the new order.
+On the latter, free over \(\Z_2[C_2(q)]\) by the
+\hyperref[cor:addedsigns]{added sign corollary}, the image of
+\(1+\sigma U_q\) is the whole integral eigenspace.
+
+For \(H\) use \cite[Proposition 3.15]{CesManin} with the inverse
+image of \((2,a)\) in the global order, taking the unit ideal on
+the other blocks. The de Rham lattice is \(T^\vee\oplus T\)
+as in Section~\ref{sec:manintwists}. Its rank for \(a\) modulo
+two is twice \(\dim_{\Q_2}B^0\) by the equality just proved for
+\(T\) and transposition. The comparison bounds the \'etale
+\emph{quotient} length from above. Hence the rank of \(a\) on
+\(H/2H\) is at least this large. This is its rational rank, so
+\(aH\) is saturated as well.
+
+On \(D\) the pairing \((x,y)\mapsto\langle ax,y\rangle\) is
+perfect since the original dual lattice of \(D\) in \(PH^0\)
+is \(H\cap PH^0=aD\). It keeps the Galois equivariance up to
+twist and the self-adjoint action. If \(x\in B\) sends \(D\)
+into \(2D\), then \(axH\subseteq2H\), so faithfulness modulo
+two on the full block gives \(ax\in2T\cap PT^0=2aT\).
+Thus \(x\in2B\) since \(a\) is invertible on \(P\) rationally.
+Finally \(L\cap eL^0=a(PL\cap eL^0)\) for either lattice, so
+\[
+ c_e(L)=c_e(PL)+v_2\det(a\mid eL^0).
+\]
+The determinant terms cancel in \(\tfrac12 c_e(H)-c_e(T)\)
+by rational multiplicity two. We can now use the comparison
+of the two projections in Section~\ref{sec:manintwists} on
+\(B,D\). For the first line \(2e_1=1+U_p\) in \(B\), with
+\(1\) denoting \(P\). Locality excludes \(e_1\in B\). Thus
+\(b_1=1\), the two reductions are independent and \(d=1\).
+This proves the claim. It is essential here to remove exactly
+two local lines from \(P\) and to identify the remainder with
+the restriction of a \emph{rational} orbit.
+
+\Needspace{10\baselineskip}
+\begin{proposition}[A quotient of dimension 106]\label{prop:manin5603}
+At \(5603=431\cdot13\) the degree-\(106\) newform orbit with
+\(W_{431}=W_{13}=1\) has even Manin index.
+\end{proposition}
+\begin{proof}
+Here \(j=2\). On this simultaneous new sign space the rational
+characteristic polynomial of \(T_3\) has simple factors of degrees
+\(1,106\), the first \(X+1\). Their multiplicities at \(X=1\)
+modulo two are \(1,2\). The cubic at \(431\) is inert at three,
+so the rank-three part of our block exhausts this primary space.
+The sign \(U_{13}=-1\) fixes \(P\). The \(U_{431}=1\) sign
+contributes the first line, and \(X+1\) the second. Apply the
+claim and nonnegativity at all remaining maximal ideals.
+\end{proof}
+
+\begin{proof}[Proof of Theorem~\ref{th:semimanin}]
+\emph{A prime and an elliptic curve together.}
+Take \(K=\Q(y)\), \(y^3-5y-36=0\), and set
+\[
+ a=(y^2+5y-4)/8,\qquad v=7l+256z,\qquad
+ \gamma=-(l+va)/4,\qquad h=-((l-v/4)a-va^2)/4 .
+\]
+The minimal polynomial of \(a\) is
+\(F=X^3+X^2/4-21X/2-59/4\). Our binary cubic is
+\[
+ -\operatorname{Nm}\gamma
+       =(4l^3-l^2v-42lv^2+59v^3)/256.
+\]
+It is irreducible over \(\Q\) by the degree of \(a\) and the
+invertible linear substitution. It is primitive, since \(71\)
+does not divide \(3866624\). The progression has no fixed prime
+divisor. The value at \((1,0)\) leaves only \(71\) to check, and
+\((0,1)\bmod71\) is compatible with the progression and excludes
+it. Thus the translated polynomial is also primitive.
+Heath-Brown and Moroz \cite[Theorem 1]{HBMcubic} give infinitely
+many prime values, including \(71\) by the initial pair.
+All are \(71\bmod m\), so \(({-p}/q)=(q/p)=-1\).
+
+Write subscripts for the three conjugates. Since
+\[
+             h_j-h_k=(a_j-a_k)\gamma_i
+             \qquad(\{i,j,k\}=\{1,2,3\}),
+\]
+the curve \(E:Y^2=\prod_j(X-h_j)\) has discriminant \(-pq^2\)
+and two-torsion labelled by the roots of \(F\). Indeed
+\(16\operatorname{disc} F=-p\). This equation is integral away
+from two. At \(q\) the cubic algebra is unramified of type
+\((1,2)\), and \(\gamma\) has valuation one at the linear prime
+and zero at the other. Exactly one pair of roots coalesces,
+giving multiplicative reduction. At \(p\) the reduction is fixed
+by the progression. At the seed \((1,0)\) the change
+\(X=X'+203/16,\ Y=Y'+X'/2\) gives
+\[
+                  [1,1,0,-105,-568],\qquad a_p=-1.
+\]
+The same change gives integral coefficients at two throughout
+the progression. Indeed \(a_i\in2^{-2}\Z_2\), so
+\(h_i-203/16\in2^{-6}\Z_2\) and each varies by an element of
+\(2^{18}\Z_2\). Even their triple product changes by a multiple
+of \(2^6\). The discriminant is odd. Thus \(E\) is semistable of
+conductor \(pq\). By \cite[Theorem 0.4]{WilesMod} it supplies a
+rational newform with \(U_p=-1\). Take \(\sigma=a_q(E)\).
+
+\emph{Which raised block?}
+The field has discriminant \(-8623\), class number one and
+dyadic roots \(y\equiv165,111,236\bmod512\), in this order.
+For the norm-\(-1\) fundamental unit
+\(\eta=2436709379y^2+5118968891y-54717071719\)
+the local data are
+\[
+\begin{array}{c|ccc}
+ &1&2&3\\ \hline
+ \eta\bmod8&3&1&5\\
+ v_2(\gamma)&-4&4&0\\
+ \text{odd part of }\gamma\bmod8&3&5&7
+\end{array}
+\]
+Both \(\eta,\gamma\) are square at the ramified prime over \(p\).
+These seed readings persist by the progression. In particular
+the dyadic valuations can be removed by a principal fractional
+ideal square. The normalised generator \(x\) of the degree-one
+prime over \(q\) has square class \(\eta\gamma\) and residues
+\(1,5,3\). The reciprocity identity in Theorem~\ref{th:raised431}
+gives \(\nu_{\mathfrak l}(\eta)=\varepsilon_2(x)+\varepsilon_3(x)=1\).
+Thus \(q\) is eligible, \(j=2\) and \(i=3\). The two-torsion
+identifies the residual representation with this cubic system.
+At two \(a_2(E)=1\) by the seed model modulo two, and both
+tame eigenvalues reduce to one. This fixes the full block.
+
+\emph{Forcing a quadratic factor.}
+Let \(\Gamma\) be the integral image on the rank-three part
+\(U_p=-1,\ U_q=\sigma\) in this block. It has an augmentation
+\(\lambda\) given by \(E\). Theorem~\ref{th:raised431} surjects
+its fixed-mark special fibre of length three onto \(\Gamma/2\),
+so this is an isomorphism. Its radical squares to zero. Hence
+\(\m_\Gamma^2\subseteq2\Gamma\), and applying \(\lambda\) gives
+\(\m_\Gamma^2\subseteq2\m_\Gamma\). It follows that
+\[
+       C=\tfrac12\m_\Gamma\ \text{is an order},\qquad
+       \Gamma=\Z_2+2C .
+\]
+Use the inertia parameter \(c\) at \(q\) and the ordinary unit
+\(\alpha\) at two. Put \(D_q=F_q-\sigma I\), where \(F_q\)
+is the chosen Frobenius matrix. Choose an off-diagonal unit
+entry of \(D_q\), possible by the residual transvection. Lift
+\(c\) by dividing the corresponding entry of the tame inertia
+difference by that unit. Indeed \(D_q\) maps into the Steinberg
+line at every point, and \(D_q^2=\sigma(q-1)D_q\).
+In the basis formed by the pivot column \(D_q e_b\) and \(e_b\),
+the inertia difference kills the first vector and sends the
+second to \(cD_qe_b\). This holds in the order by its faithful
+rational action. Thus modulo two the difference is \(cD_q\),
+as required for either sign. In \(C/2C\) put
+\[
+       y_0=(c-\lambda(c))/2,\qquad t=(\alpha-1)/2.
+\]
+Then \(1,y_0,t\) span \(C/2C\) over \(\F_2\). Indeed \(c,\alpha-1\) generate the radical
+modulo two by the fixed-mark calculation (the pure ordinary
+tangent changes only \(\alpha\)). Divide the generators of
+\(\m_\Gamma\) by two and use \(\m_\Gamma^2\subseteq2\m_\Gamma\).
+
+Write \(H=\rho(\tau)-I,\ M=\rho(\sigma_2)-I\) for the dyadic
+differences at \(-1,2\) as in Section~\ref{sec:rows}. Use the
+basis \(P_1,P_3\) of the labelled two-torsion. On \(E\), the
+odd parts of \(h_i-h_j\) with row \(j\), column \(i\), give
+\[
+ \begin{pmatrix} -&3&1\\5&-&5\\7&3&-\end{pmatrix}\pmod8,
+ \qquad
+ \lambda(H)/2=\begin{pmatrix}1&0\\1&0\end{pmatrix},\qquad
+ \lambda(M)/2=\begin{pmatrix}0&1\\1&0\end{pmatrix}\pmod2 .
+\]
+The differences at the seed have valuations \(-2,-2,2\)
+in some order, so the progression preserves these bits.
+For the matrices use the duplication formula of
+Section~\ref{sec:selmerline} on the halves of \(P_i\). Mark
+\(3,7\) for \(-1\) and \(3,5\) for \(2\), filling each diagonal
+by the even-sum rule.
+
+Subtract the elliptic augmentation before dividing by two.
+Modulo \(2\m_\Gamma\) these differences depend only on the
+tangent rows, since \(\m_\Gamma^2\subseteq2\m_\Gamma\).
+More explicitly, on the augmentation ideal the two coordinate
+vectors are \(c-\lambda(c),\alpha-\lambda(\alpha)\) modulo
+\(2\m_\Gamma\), by reduction modulo \(2\Gamma\) and the split
+augmentation. The second row contributes zero to the matrices.
+The \(c\)-direction contributes \(n_3\) to \(H\) and
+\(n_2+n_3=I+n_1\) to \(M\), by the ordered product calculation
+in Theorem~\ref{th:raised431} with \(u=v=s=0\) in its notation.
+These rows are independent of a lifting basis since the residual
+matrices at two are scalar. Thus in \(C/2C\), with \(\beta=1+y_0\),
+\[
+ H/2=\begin{pmatrix}1&0\\\beta&0\end{pmatrix},\qquad
+ M/2=\begin{pmatrix}y_0&\beta\\1&y_0\end{pmatrix}.
+\]
+Divide the ordered identity
+\((\rho(\sigma_2)-\alpha^{-1}I)H=0\) by four in the torsion-free
+order \(C\). The first column gives
+\[
+           t=y_0+\beta^2,\qquad 1=\beta(t+y_0)=\beta^3 .
+\]
+Thus \(\F_2[X]/(X^3+1)\to C/2C,\ X\mapsto\beta\), is onto
+and both dimensions are three. The factorisation
+\((X+1)(X^2+X+1)\) lifts by Hensel to give
+\(C\simeq\Z_2\times W(\F_4)\). Indeed the element \(\beta\) is a simple root modulo two and lifts in \(C\) and the resulting map of free orders is an isomorphism
+modulo two. The augmentation is the first factor.
+
+The quadratic factor therefore comprises two embeddings of
+one rational orbit, with the asserted image of \(\Gamma\).
+Neither of the removed lines can belong to that orbit. One
+has the opposite \(p\)-sign and the other is a rational newform.
+The \(q\)-sign is rational throughout the orbit and the form
+is new. The projection calculation now gives \(i_T(g)=1\).
+Other blocks contribute nonnegatively. We do not bound their
+combined contribution.
+
+Finally the newform quotient is simple over \(\Q\) and its
+Tate representations have unipotent inertia at the primes of
+the squarefree level, nontrivial at each, using auxiliary
+characteristic distinct from the prime tested
+\cite[Proposition 1.49 and Theorem 3.1]{DDT}.
+Intersecting the invariant subspace with the Tate lattice gives
+trivial inertia there and on the quotient. Thus the variety is
+semistable by \cite[IX, Proposition 3.5]{SGAsemi}.
+On the geometric endomorphisms of a
+product of any two such quotients inertia acts through a finite
+group and unipotently by conjugation on Tate modules. Hence
+it acts trivially. The field of definition is unramified at
+all finite primes and so is \(\Q\) by Minkowski. This proves
+absolute simplicity and also geometric nonisogeny for distinct
+\(q\), since the ramification sets differ.
+\end{proof}
+
+The option \texttt{--semistable} of \texttt{check\_manin\_431.py}
+checks the field, dyadic differences, elliptic seed and the
+separate \(T_3\) calculation on the newspace at \(5603\).
+The construction forces one missing differential in a prescribed
+block. Unboundedness of \(v_2 I(g)\) remains open here.
+
 \appendix
 
 \clearpage
@@ -19874,11 +20151,13 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
      & same system & four products & \texttt{independent\_flips} & S\\
 3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
 4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators} & M\\
+5603 & \(431\cdot13\) & orbit of degree \(106\) & \texttt{manin\_431} & S\\
 5791 & \(x^3-x^2-6x+32\) & field, depth & \texttt{prime\_depth} & S\\
       & same system & symbols, length 8 & \texttt{dyadic\_position} & S\\
 6527 & quintic, Cor.~\ref{cor:dihedral} & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
 7223 & \(x^3-x^2-2x-32\) & presentation, \(J^3\ne0\) & \texttt{7223\_symbols} & S\\
      & same system & slice rank & \texttt{index\_two\_tables} & T\\
+8623 & \(y^3-5y-36\) & field, seed at \(71\) & \texttt{manin\_431} & S\\
 10487 & \(x^3-x^2+2x-40\) & quartic reading & \texttt{10487\_field} & S\\
  & four fields in \S\ref{sec:fourier} & odd coefficients & \texttt{fourier\_support} & S\\
 10567 & \(x^3-x^2-14x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
@@ -20101,6 +20380,10 @@ distribution of random matrices over finite fields},
 S. Garai, S. Jha and S. Shekhar, \emph{\(p\)-parity conjecture
 for Panchishkin Galois representations},
 \href{https://arxiv.org/abs/2611.08316}{arXiv:2611.08316} (2026).
+\bibitem{SGAsemi}
+A. Grothendieck, \emph{Mod\`eles de N\'eron et monodromie},
+SGA 7 I, Expos\'e IX,
+\href{https://doi.org/10.1007/BFb0068688}{Lecture Notes in Math. 288}, Springer, 1972.
 \bibitem{Ghitza}
 A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
 modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
@@ -20116,6 +20399,10 @@ M. H. Hamdar and S.-K. Leung, \emph{Extreme values of central
 M. Harris and A. Venkatesh, \emph{Derived Hecke algebra for
 weight one forms},
 \href{https://arxiv.org/abs/1706.03417v1}{arXiv:1706.03417v1}.
+\bibitem{HBMcubic}
+D. R. Heath-Brown and B. Z. Moroz,
+\href{https://ora.ox.ac.uk/objects/uuid:f9bbed32-c170-427e-b683-8fd72a426827/files/m98f5c889f0f41496bdbd5f3cfca2b711}{\emph{On the representation of primes by cubic polynomials in two variables}},
+Proc. London Math. Soc. (3) 88 (2004), 289--312.
 \bibitem{HPW}
 C. Hsu, A. Pozzi and C. Wang-Erickson,
 \emph{Universal modularity conjectures for elliptic modular forms:
@@ -20325,6 +20612,9 @@ C. Wang-Erickson, \emph{Presentations of non-commutative deformation
 rings via \(A_\infty\)-algebras and applications to deformations
 of Galois representations and pseudorepresentations},
 \href{https://arxiv.org/abs/1809.02484v2}{arXiv:1809.02484v2}.
+\bibitem{WilesMod}
+A. Wiles, \href{https://doi.org/10.2307/2118559}{\emph{Modular elliptic curves and Fermat's Last Theorem}},
+Ann. of Math. (2) 141 (1995), 443--551.
 \bibitem{Wdi}
 G. Wiese, \emph{Dihedral Galois representations and Katz modular
 forms}, \href{https://arxiv.org/abs/math/0402163}{arXiv:math/0402163}.

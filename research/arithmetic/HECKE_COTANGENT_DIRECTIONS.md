@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem E.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=228)
+The [proof of Theorem E.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)

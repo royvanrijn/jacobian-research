@@ -1,9 +1,10 @@
 #!/usr/bin/env python3
-"""Finite Hecke-order inputs for the Manin index argument at 431 (PARI/GP).
+"""Finite Hecke-order inputs for the Manin index argument (PARI/GP).
 
 Compute in the full operator span on weight two. No modular degrees,
 congruence numbers or Jacobian lattices are inputs. With --symbols also
 compute the local cohomological congruence groups at 431 and 3879.
+With --semistable check the seed at 8623 and the newspace at 5603.
 """
 import argparse
 import subprocess
@@ -115,6 +116,59 @@ SMITH = """[431, 73, 73, 8, 8, [1, 1, 3, 3]]
 [3879, 865, 576, 16, 12, [2, 2, 4, 4]]"""
 
 
+SEMISTABLE = r"""
+p=8623; K=bnfinit(y^3-5*y-36,1); P=K.pol;
+if(!isprime(p)||K.disc!=-p||K.no!=1||!bnfcertify(K),error("field"));
+a=Mod((y^2+5*y-4)/8,P);
+if(charpoly(a)!=x^3+x^2/4-21*x/2-59/4,error("root"));
+u=Mod(2436709379*y^2+5118968891*y-54717071719,P);
+if(nfeltnorm(K,u)!=-1||abs(bnfisunit(K,u)[1])!=1,error("unit"));
+rr=polrootspadic(P,2,76);
+rr=vector(3,i,select(t->lift(t)%512==[165,111,236][i],rr)[1]);
+at(z,i)=subst(lift(z),y,rr[i]);
+bit(z)=lift(z/2^valuation(z,2))%8;
+bits(z)=vector(3,i,bit(at(z,i)));
+if(bits(u)!=[3,1,5],error("ordering"));
+r=select(t->t.e==2,idealprimedec(K,p))[1];
+sq(z)=nfmodpr(K,lift(z),r)^((p-1)/2)==1;
+g=-(1+7*a)/4; h=-((1-7/4)*a-7*a^2)/4;
+if(!sq(u)||!sq(g)||kronecker(71,p)!=-1||nfeltnorm(K,g)!=-71,error("odd places"));
+if(vector(3,i,valuation(at(g,i),2))!=[-4,4,0]||bits(g)!=[3,5,7]||bits(u*g)!=[1,5,3],error("dyadic places"));
+L=7*x+256*z;
+F=(4*x^3-x^2*L-42*x*L^2+59*L^3)/256;
+if(F!=71*x^3+8084*x^2*z+306432*x*z^2+3866624*z^3||!polisirreducible(subst(F,z,1)),error("binary cubic"));
+if(subst(subst(F,x,0),z,1)%71==0,error("fixed divisor"));
+print("8623: certified class number 1, unit 315, normalized generator 153");
+f=charpoly(h); E=ellinit([0,polcoef(f,2),0,polcoef(f,1),polcoef(f,0)]);
+E=ellchangecurve(E,[1,203/16,1/2,0]);
+if(vector(5,i,E[i])!=[1,1,0,-105,-568]||E.disc!=-p*71^2||ellglobalred(E)[1]!=p*71,error("seed"));
+if(ellap(E,p)!=-1||ellap(E,71)!=-1||ellap(E,2)!=1,error("signs"));
+A=vector(3,i,at(h,i)); D=matrix(3,3,j,i,if(i==j,0,bit(A[i]-A[j])));
+if(matrix(3,3,j,i,if(i==j,0,valuation(A[i]-A[j],2)))!=[0,-2,2;-2,0,-2;2,-2,0],error("precisions"));
+if(D!=[0,3,1;5,0,5;7,3,0],error("differences"));
+action(b)={
+  my(V=matrix(3,3,j,i,if(i==j,0,!!setsearch(b,D[j,i]))));
+  for(i=1,3,V[i,i]=sum(j=1,3,V[j,i])%2);
+  return(vecextract(V,[3,1],[1,3]));
+};
+if(action([3,7])!=[1,0;1,0]||action([3,5])!=[0,1;1,0],error("4-torsion"));
+print("8623*71: elliptic seed, signs -1 -1, H and F on halves");
+\\ The two positive Atkin--Lehner signs in the full newspace.
+M=msinit(5603,2,1); N=msnew(M);
+R=msatkinlehner(M,431,N); S=msatkinlehner(M,13,N);
+V=matrixqz(N[1]*matker(matconcat([R-1;S-1])),2);
+F=factor(charpoly(mshecke(M,3,V)));
+if(#V!=107||matsize(F)[1]!=2||F[1,1]!=x+1||poldegree(F[2,1])!=106,error("orbits"));
+if(F[1,2]!=1||F[2,2]!=1||valuation(Mod(F[2,1],2),x-1)!=2,error("primary ranks"));
+print("5603: signs ++, T3 simple, degrees 1 106, binary ranks 1 2");
+quit
+"""
+
+SEMISTABLE_EXPECTED = """8623: certified class number 1, unit 315, normalized generator 153
+8623*71: elliptic seed, signs -1 -1, H and F on halves
+5603: signs ++, T3 simple, degrees 1 106, binary ranks 1 2"""
+
+
 def run(code, expected, stack):
     result = subprocess.run(
         ["gp", "-fq", "-s", stack], input=code, capture_output=True, text=True, check=True
@@ -127,9 +181,12 @@ def run(code, expected, stack):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--symbols", action="store_true", help="also check both cohomology lattices")
+    parser.add_argument("--semistable", action="store_true", help="check the squarefree examples")
     args = parser.parse_args()
     print("Rational rows are [T3, U431, projector denominator exponent].")
     run(GP, EXPECTED, "256M")
+    if args.semistable:
+        run(SEMISTABLE, SEMISTABLE_EXPECTED, "3G")
     if args.symbols:
         print("[level, relative rank, rank after U3 cut, block rank, precision, exponents]")
         run(SYMBOLS, SMITH, "1500M")

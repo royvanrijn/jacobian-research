@@ -1232,6 +1232,66 @@ one-dimensional kernel of \(\pi\). Winding independence and
 give finiteness of the full Tate–Shafarevich group. This discrepancy
 concerns finite Selmer dimensions only.
 
+## Semistable quotients with even Manin index
+
+**Theorem (Semistable quotients with even Manin index).**
+For \(p=8623\) take any prime
+
+\[
+ q=71l^3+8084l^2z+306432lz^2+3866624z^3,\qquad
+ (l,z)\equiv(1,0)\pmod{2^{24}p}.
+\]
+
+At level \(pq\) there is an optimal newform quotient with even
+Manin index. Its coefficient order in the indicated cubic block
+has image \(\mathbf Z_2+2W(\mathbf F_4)\) and this block contributes
+exactly one to \(v_2 I(g)\). There are infinitely many such primes,
+beginning with the seed 71. The quotients are semistable, absolutely
+simple and pairwise geometrically nonisogenous.
+
+[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
+uses the two-projector comparison above in a new setting. On the full
+block take \(P\) projecting to the new part with a specified \(U_q\).
+On both the Hecke lattice and the étale lattice the intersection with
+this part equals the image of \(b_q(1+\sigma U_q)\). For the order,
+combine the old kernel in Theorem B with freeness for the added sign.
+For cohomology, Česnavičius, Proposition 3.15 bounds the quotient
+modulo two from above using the de Rham lattice. This forces the
+rational image rank also modulo two. The two determinant corrections
+then cancel. The rank-one \(U_p=1\) sign has denominator two, so
+removing that line and one rational elliptic line leaves a discrepancy
+of one if the remaining pair belongs to one rational orbit.
+
+In the cubic field of \(y^3-5y-36\) put \(a=(y^2+5y-4)/8\).
+For \(v=7l+256z\), the displayed cubic is the norm of
+\((l+va)/4\). It has no fixed prime divisor on this progression
+by the value 71 and the allowed class \((0,1)\bmod71\).
+[Heath-Brown and Moroz, Theorem 1](https://ora.ox.ac.uk/objects/uuid%3Af9bbed32-c170-427e-b683-8fd72a426827/files/m98f5c889f0f41496bdbd5f3cfca2b711)
+applies. The conjugates of \(-((l-v/4)a-va^2)/4\) are the roots
+of a semistable elliptic model of conductor \(pq\). With the
+normalised generator residues \(1,5,3\) one has \(j=2\). Use
+the elliptic augmentation on the rank-three sign order \(\Gamma\)
+to see that \(C=\mathfrak m_\Gamma/2\) (division inside the
+generic fibre) is an order. In \(C/2C\) the elliptic four-torsion
+and the raised tangent rows give a column \((1,\beta)\) and
+the ordered identity forces \(\beta^3=1\). This generator accounts
+for all three dimensions, giving a linear and an unramified
+quadratic factor. The latter isolates the required orbit. The
+squarefree conductor and the inertia action on endomorphisms give
+geometric distinctness. This argument leaves the total contribution
+of the other blocks at two undetermined.
+
+**Proposition (A quotient of dimension 106).**
+At \(5603=431\cdot13\) the degree-106 newform orbit with
+\(W_{431}=W_{13}=1\) has even Manin index.
+[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+uses the same projector, with the orbit condition verified by
+\(T_3\) on the positive sign pair. The two simple factors have
+degrees 1 and 106 and binary primary ranks 1 and 2.
+Run [check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py)
+with `--semistable` for the two sets of finite inputs. The checker
+does not compute a global Manin index or certify the infinite step.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from
