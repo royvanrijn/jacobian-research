@@ -2717,8 +2717,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Minimal comparison for nonsolvable image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Minimal dihedral comparison | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four minimal levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| One excess equation over an imaginary quadratic field | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
+| A finite precision test with torsion | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
+| The dual generator obstruction | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 
-**Computed obligations:** 230 unresolved; 88 resolved within their exact scope.
+**Computed obligations:** 231 unresolved; 88 resolved within their exact scope.
 
 
 Scope limits:
@@ -3080,5 +3083,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the strict real contribution in P3.5 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
+- **mathematical / open:** [For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

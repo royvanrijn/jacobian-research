@@ -62001,7 +62001,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 230 open; 87 proved / discharged.
+**Computed obligation progress:** 1 falsified; 231 open; 87 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -100349,6 +100349,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI/GP 2.15.4 calculation of fields and unit bits followed by symbol bounds. At 2039 and 4119 the latter are needed for exact depth. The comparisons are written proofs. Separate the two involutions in characteristic zero and compare primary dimensions at 5 with Theorem D. This tests ranks only.
 
+### ARITH-HECKE-BIANCHI-EXCESS
+
+[One excess equation over an imaginary quadratic field](arithmetic/HECKE_BIANCHI_COMPARISON.md)
+
+**Exact scope:** For the stated split dyadic residual problem over an imaginary quadratic field with tame detection, pointed fixed determinant, discrete marked inputs and finite classical special fibre, the derived ring has one excess equation. Only homotopy degrees zero and one can occur. The latter is free over Witt vectors of rank equal to the generic rank. A torsion quotient is discrete of type nine. At the restriction of the 431 system to Q(sqrt(-7)) a base-change quotient has rank four and the two dyadic marks give a tangent lower bound of four in total. Special-fibre finiteness remains open there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit the fixed determinant slice and relative cells. No finiteness or Hecke comparison at the proposed Bianchi level is claimed.
+
+### ARITH-HECKE-BIANCHI-PRECISION
+
+[A finite precision test with torsion](arithmetic/HECKE_BIANCHI_COMPARISON.md)
+
+**Exact scope:** For a given surjection from a finite Witt algebra to the Hecke image in the derived category of a perfect two-term complex with free first cohomology, equality of lengths through exponent s+1 with the image on both reduced groups at precision a+s+1 is necessary and sufficient. Here s bounds the torsion exponent logarithm and a bounds saturation on the free quotient. This does not construct the surjection.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal elementary divisor argument. Both degrees and the full image in the derived category are required. The elementary divisor test checks 13482 cyclic maps and 4590 off-diagonal cases. It is not used to deduce the general assertion.
+
+### ARITH-HECKE-BIANCHI-DUAL
+
+[The dual generator obstruction](arithmetic/HECKE_BIANCHI_COMPARISON.md)
+
+**Exact scope:** With the split dyadic Galois hypotheses and compatible duality of a nonzero shifted Bianchi complex, freeness over the derived ring on generators in degree zero is impossible for a lifted action. The dual needs nine generators per copy. In the purely torsion case integral comparison and a perfect symmetric self-adjoint linking pairing force at least four generators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit the shifts and the compatibility of the duality with the marked operators before any application.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -103532,6 +103574,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; open): Can the strict real contribution in P3.5 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE** (mathematical; open): At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?
 
 Tracked obligations from the catalogue:
 
@@ -103691,6 +103734,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION — mathematical; open.** [Can the strict real contribution in P3.5 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE — mathematical; open.** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md)
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?](arithmetic/HECKE_BIANCHI_COMPARISON.md)
 
 ## Formal verification
 
