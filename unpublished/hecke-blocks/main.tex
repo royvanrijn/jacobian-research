@@ -435,6 +435,9 @@ miss at least \(2^{t+1}\) dimensions modulo two
 At minimal level \booklink{th:minimalns}{P10.2} gives an integral
 comparison for nonsolvable images with trivial restriction at two
 without any restriction on the tangent dimension.
+At these minimal levels the embedding dimension determines
+every residue-field Betti number. The cohomology lattice
+always has the same series (\booklink{th:univbetti}{Chapter~13}).
 
 \proofs{\booklink{cor:allsigns}{All signs}\quad
 \booklink{cor:localpairs}{Two lines}\quad\booklink{th:pairdegrees}{Degrees}}
@@ -576,7 +579,7 @@ E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
 \shortpath{\routes}
 \paragraph{Where to find the proofs.}
 The companion gives proofs P1--P11 for Appendix~\ref{app:chainsummary}.
-P12 proves the cohomology bounds in Chapters~11 and~14.
+For Theorem~\ref{th:univbetti} see P10.c, and for the cohomology bounds in Chapters~11 and~14 see P12.
 Page numbers here refer to this book.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
 \noindent{\Large\bfseries Notation and dimensions\par}
@@ -14566,6 +14569,25 @@ the radical times the syzygy module. Thus
 \]
 \end{proof}
 
+\begin{theorem}[Three resolutions at minimal level]\label{th:univbetti}
+Let \(A\) be the special fibre in \ref{th:threeclasses} when
+the rank test succeeds, or in \ref{th:minimalns}. For \(R=A\)
+or any mixed special fibre in the \hyperref[cor:betti]{change of
+level formula}, including its allowed added signs, put
+\(e=e(R)\) and \(R^\vee=\operatorname{Hom}_k(R,k)\). Then
+\[
+ P_k^R(z)=\frac{1}{(1-3z)(1-z)^{e-3}},\qquad
+ P_{R^\vee}^R(z)=\frac{3-z}{1-3z}.
+\]
+Thus \(R\) has \(e+3\) minimal defining relations. The full residual
+multiplicity is two. For the lattices of Theorem~\ref{th:cohraise}
+before fixing signs,
+\(P_{H'}^{T'}(z)=4+8z/(1-3z)\).
+\end{theorem}
+Here \(P_M^L(z)=\sum_i\beta_i^L(M)z^i\). Only the first series
+sees \(e\). Section P10.c compares two parameter quotients of
+one ring. A type count alone would miss this step.
+
 \section{Keeping every original sign}
 
 At \(354871=11\cdot32261\) the two blocks differ in
@@ -21257,9 +21279,9 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip{\large Proofs for Appendix D\par}
 \medskip Roy van Rijn
 \end{center}
-\noindent P1--P11 follow the numbering of Appendix~D. P4 also proves
-Theorem~\ref{th:maninfour}. P12 proves Theorems~\ref{th:cohraise}
-and~\ref{th:coheis}. Chapter and appendix references point to the book.
+\noindent P1--P11 follow the numbering of Appendix~D. P4 and P10 also prove
+Theorems~\ref{th:maninfour} and~\ref{th:univbetti}, respectively.
+P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}.
 
 \smallskip
 \noindent\small
@@ -21272,7 +21294,7 @@ and~\ref{th:coheis}. Chapter and appendix references point to the book.
 \noindent\hyperref[sup:oddmark]{P7\enspace The ordinary unit in odd characteristic}\dotfill\pageref{sup:oddmark}\par
 \noindent\hyperref[sup:hilbertprimes]{P8\enspace Two chains at Hilbert prime level}\dotfill\pageref{sup:hilbertprimes}\par
 \noindent\hyperref[sup:mindih]{P9\enspace Minimal dihedral comparison}\dotfill\pageref{sup:mindih}\par
-\noindent\hyperref[sup:minimal]{P10\enspace Minimal lifting at two}\dotfill\pageref{sup:minimal}\par
+\noindent\hyperref[sup:minimal]{P10\enspace Minimal lifting and the three resolutions}\dotfill\pageref{sup:minimal}\par
 \noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
 \noindent\hyperref[sup:cohomology]{P12\enspace Integral cohomology and multiplicity}\dotfill\pageref{sup:cohomology}\par
 \medskip\normalsize
@@ -26851,6 +26873,91 @@ count allows one extra equation, and Theorem 10.1 of
 The sign and chain arguments of Chapters~4--6 and \ref{th:mindih}
 give other ways of proving integral equality in this case.
 The general dihedral comparison remains open here.
+
+\clearpage
+\section{Three resolutions from one dyadic ring}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:univbetti}
+\begin{proof}[\textbf{\ref{th:univbetti}\quad Three resolutions at minimal level}]
+\emph{Two parameter quotients.}
+In \ref{th:threeclasses} the rank test gives \(A=C/(f)\)
+with \(f\) a regular sequence of length \(d=\dim C\).
+In \ref{th:minimalns} put the tame and real hypersurface
+equations among the global equations as above. The sequence
+consisting of two followed by those \(d\) equations is regular.
+Reducing first by two therefore gives the same description.
+Here \(C\) is the dyadic ring modulo two with formal variables
+adjoined, and \(A\) is the actual Hecke special fibre by the
+integral comparison in each case.
+
+Kill the extra variables instead, together with
+\(t,H_{12},J_{21},H_{21}-J_{12}\). These \(d\) elements are
+regular by the free basis in \ref{th:threeclasses}. They give
+\[
+                  E=k[a,b,c]/(a,b,c)^2 .
+\]
+Thus \(\mathcal P(A)=\mathcal P(C)=\mathcal P(E)\) by
+\cite[Theorem 6.1]{AHS} with the normalisation of Chapter~13.
+This uses the actual embedding dimensions, even for equations
+with independent linear parts. Over \(E\) the first kernel of
+\(E\to k\) is \(k^3\), so \(P_k^E=1/(1-3z)\). Both endpoints
+have depth zero, giving the first formula. The change of level
+formula in Chapter~13 gives it for every indicated \(R\).
+Subtracting \(\binom{e}{2}\) from the quadratic coefficient
+as in that chapter gives \(e+3\) relations.
+
+\emph{The dual.}
+The residue-field theorem alone would not compute this series.
+For an Artin ring \(R\) here, duality over \(k\) identifies the
+dual of \(\operatorname{Tor}_i^R(k,R^\vee)\) with
+\(\operatorname{Ext}^i_R(k,R)\). For either parameter quotient
+\(S=A,E\), the dual Koszul complex and adjunction give
+\[
+        \operatorname{Ext}^i_S(k,S)
+            \simeq\operatorname{Ext}^{i+d}_C(k,C).
+\]
+Over \(E\) the dual needs three generators, since the socle
+of \(E\) has dimension three. Its minimal cover has kernel of
+dimension \(3\cdot4-4=8\), killed by the radical. This gives
+\(3+8z/(1-3z)\). For a cut by an exact zero-divisor \(x\) on
+a ring \(L\), the alternating resolution gives
+\(\operatorname{Ext}^{>0}_L(L/xL,L)=0\) and
+\((0:x)\simeq L/xL\). The same adjunction now has shift zero.
+The two regular cuts comparing an old root to its base have
+the same shift one. Thus every step of the change of level
+argument preserves the dual series.
+
+\emph{Cohomology.}
+Write \(V=H_\varnothing/2H_\varnothing\).
+Use the fixed-character passage in the proof of Theorem C
+at the base level. It only uses ordinarity, absolute irreducibility,
+odd squarefree level and residual unramifiedness at two. It gives
+\[
+                        0\to A\to V\to A^\vee\to0 .
+\]
+The matrix units there make \(V\) a sum of two isomorphic
+\(A\)-modules. Its minimal generator count is therefore even.
+It lies between three and four by the sequence, hence equals
+four. By the modified pairing this gives full multiplicity
+two. Also \(k\otimes_A A\to k\otimes_A V\) is injective. The Tor sequence gives the same positive Betti
+numbers for \(V\) and \(A^\vee\). Reducing by two preserves
+the Betti numbers of the integral lattice since two is regular
+on the order and on the lattice. Now apply Theorem~\ref{th:cohraise}
+to the mixed projections. No assertion about a further sign
+quotient of the cohomology lattice is needed.
+\end{proof}
+
+\paragraph{A check in three embedding dimensions.}
+In the dyadic ring modulo two set \(t=H_{21}-J_{12}=0\).
+With \(x=H_{12},\ y=J_{21}\), impose \(x^i=y^j=0\). The
+matrix of minors comes from
+\(\left(\begin{smallmatrix}a&x&b&c\\ c&a&y&b\end{smallmatrix}\right)\).
+The free basis gives length \(4ij\). These are local models.
+The first five free ranks for \(k\) at \((i,j)=(1,1),(2,1),(2,2)\)
+are respectively
+\[
+ (1,3,9,27,81),\qquad (1,4,13,40,121),\qquad (1,5,18,58,179).
+\]
+The dual has ranks \(3,8,24,72,216\) in all three cases.
 
 \chapter{Quadratic twists of a fixed newform}\label{sup:twistlaw}
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:twistlaw}

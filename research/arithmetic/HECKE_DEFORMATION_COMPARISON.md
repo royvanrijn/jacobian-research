@@ -2600,6 +2600,69 @@ and the original sign at 212651, it follows that
 Subtracting the independent Koszul classes from the second Betti
 number gives \(e+3\) minimal defining relations.
 
+### Three resolutions at minimal level
+
+**Theorem (Three resolutions at minimal level).**
+Take the [minimal marked problem](#minimal-lifting-at-two) of P10.
+Assume the rank-three test of P10.1 succeeds, or use P10.2 for
+nonsolvable image. Let \(R\) be the special fibre at that level
+or a mixed special fibre in the [transvection formula](#betti-numbers-under-change-of-level),
+including the allowed added signs. Put \(e=\dim_k\mathfrak m_R/\mathfrak m_R^2\)
+and \(R^\vee=\operatorname{Hom}_k(R,k)\). The full multiplicity
+is two. The series for the indicated modules are
+\[
+ P_k^R(z)=\frac{1}{(1-3z)(1-z)^{e-3}},\qquad
+ P_{R^\vee}^R(z)=\frac{3-z}{1-3z},\qquad
+ P_{H'}^{T'}(z)=4+\frac{8z}{1-3z}.
+\]
+The third formula concerns the integral projected lattices of
+[Theorem 11.2](HECKE_PRIME_DEPTH.md#integral-cohomology-and-the-full-ideal)
+before fixing signs. A minimal presentation of \(R\) has \(e+3\)
+relations. This includes all seventeen icosahedral prime systems,
+with \(e=4\) at the base. Type three by itself is not the hypothesis.
+
+[Theorem 13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=162)
+and [P10.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=66)
+use two parameter ideals of the same ring \(C\). In P10.1 the rank
+test forces \(A=C/(f)\) with \(f\) regular. In P10.2 the tame and real
+hypersurfaces are included in the equations and two comes first in
+the regular sequence. Thus in both cases \(C\) is the dyadic ring
+modulo two with extra formal variables. Removing these variables and
+the four free parameters gives \(E=k[a,b,c]/(a,b,c)^2\).
+By [Avramov–Henriques–Şega, Theorem 6.1](https://arxiv.org/pdf/1010.2143v4#page=14),
+the normalised residue-field series agrees along both cuts. At \(E\)
+it is \((1-z)^3/(1-3z)\). Linear parts need no special treatment.
+
+For the dual series use the Bass numbers. For \(S=A,E\), they
+are the dimensions of \(\operatorname{Ext}^{i+\dim C}_C(k,C)\)
+by Koszul adjunction. A cut by an exact zero-divisor has the same
+adjunction with shift zero by its alternating resolution. The old
+quadratic and the variable give the same shift of one. The dual
+of \(E\) has minimal cover with kernel \(k^8\), giving the second
+formula throughout. At the base the exact sequence of Theorem C
+places cohomology modulo two between \(A\) and its dual. Its number
+of generators lies between three and four and is even by the matrix
+units. The map on tops from \(A\) is therefore injective. Positive
+Betti numbers of cohomology equal those of the dual. Regular reduction
+by two and Theorem 11.2 give the integral statement.
+
+The [Sage checker](hecke-slice-profiles/replay/check_hecke_betti.py)
+takes the minors of the two rows \((a,x,b,c)\), \((c,a,y,b)\)
+with \(x^i=y^j=0\) over the binary field. It computes a quotient
+basis and iterates free covers, starting the dual calculation with
+the transposed multiplication operators. The first five ranks are
+
+| \((i,j)\) | Length | Residue field | Dual |
+|---|---:|---|---|
+| (1,1) | 4 | 1, 3, 9, 27, 81 | 3, 8, 24, 72, 216 |
+| (2,1) | 8 | 1, 4, 13, 40, 121 | 3, 8, 24, 72, 216 |
+| (2,2) | 16 | 1, 5, 18, 58, 179 | 3, 8, 24, 72, 216 |
+
+These are local models. The [separate symbol tests](#residue-field-resolutions-at-212651)
+check both series at 212651 and in the full and new rings at 5603.
+The cohomology series follows by proof, without identifying a
+cohomology resolution from the symbol tables.
+
 ### The scalar boundary at 41
 
 Run [the symbol checker](hecke-slice-profiles/replay/check_squarefree_431.py)
@@ -2802,7 +2865,8 @@ builds the Hecke multiplication from relative symbols, using the
 integral new quotient lemma for the new fibre at 5603. At each
 step lift a basis of the kernel modulo its radical multiple,
 form the free cover and compute its kernel in binary coordinates.
-The internal Sage 10.9 run gave \((1,4,13,40,121)\) at 212651
+The dual ranks through degree four are 3, 8, 24, 72, 216 on all three
+tables. For the residue field the internal Sage 10.9 run gave \((1,4,13,40,121)\) at 212651
 and on the full and new rings at 5603, of respective lengths
 8, 16 and 8. This tests the first four steps. The raised icosahedral
 assertions use the proof, with no raised symbol computation.

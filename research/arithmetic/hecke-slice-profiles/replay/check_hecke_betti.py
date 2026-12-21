@@ -3,9 +3,10 @@
 Run sage -python check_hecke_betti.py. Use actual relative symbols at 212651
 and 5603. For the new image at 5603 use the integral new quotient lemma.
 Test the prime normal forms at depths 2 to 5 directly from the presentation.
-No Poincare-series identity enters the construction of the free covers.
+Test both the residue field and the dual on P10 parameter quotients and
+on the three symbol tables. No Poincare-series identity enters the construction of the free covers.
 """
-from sage.all import GF, identity_matrix
+from sage.all import GF, PolynomialRing, identity_matrix
 
 from check_354871_symbols import packed, primary, reduced, restr, unpack
 from check_59471_symbols import Manin, apply, divide, echelon, mul, shift
@@ -76,7 +77,7 @@ def regular(basis, ideal):
     return table
 
 
-def betti(table, f, steps):
+def betti(table, f, steps, *, dual=False):
     """Iterate minimal free covers using binary coordinates, [k:F2] = f."""
     n = len(table)
     mask = (1 << n) - 1
@@ -91,9 +92,18 @@ def betti(table, f, steps):
             x ^= block << offset
         return y
 
-    kernel = [1 << i for i in range(f, n)]  # augmentation kernel
-    ranks = [1]
-    for _ in range(steps):
+    if dual:
+        # The F2-dual is the k-dual via the field trace. Only its initial
+        # cover uses transposes. All ensuing kernels sit in free modules.
+        action = [[sum(((a[j] >> i) & 1) << j for j in range(n))
+                   for i in range(n)] for a in table]
+        kernel = [1 << i for i in range(n)]
+        ranks = []
+    else:
+        action = table
+        kernel = [1 << i for i in range(f, n)]  # augmentation kernel
+        ranks = [1]
+    while len(ranks) <= steps:
         span, lifts = {}, []
 
         def insert(x):
@@ -102,21 +112,57 @@ def betti(table, f, steps):
                 span[r.bit_length()] = (r, 0)
             return bool(r)
 
-        for a in table[f:]:
+        for a in action[f:]:
             for x in kernel:
                 insert(times(a, x))
         for x in kernel:
             if insert(x):
                 lifts.append(x)
-                for a in table[1:f]:
+                for a in action[1:f]:
                     assert insert(times(a, x))
         assert len(span) == len(kernel)
-        columns = [times(a, x) for x in lifts for a in table]
+        columns = [times(a, x) for x in lifts for a in action]
+        action = table
         image, syzygies = echelon(columns)
         assert len(image) == len(kernel)
         kernel = syzygies
         ranks.append(len(lifts))
     return ranks
+
+
+def check_dual(table, f):
+    ranks = betti(table, f, 4, dual=True)
+    print("dual Betti", ranks, flush=True)
+    assert ranks == [3, 8, 24, 72, 216]
+
+
+def check_parameters():
+    """Cut the dyadic matrix ring at t = H21 - J12 = 0, x^i = y^j = 0."""
+    P = PolynomialRing(GF(2), names=("a", "b", "c", "x", "y"))
+    a, b, c, x, y = P.gens()
+    columns = [(a, c), (x, a), (b, y), (c, b)]
+    minors = [u*t - v*s for i, (u, v) in enumerate(columns)
+              for s, t in columns[i+1:]]
+    for i, j, expected in [(1, 1, [1, 3, 9, 27, 81]),
+                            (2, 1, [1, 4, 13, 40, 121]),
+                            (2, 2, [1, 5, 18, 58, 179])]:
+        ideal = P.ideal(minors + [x**i, y**j])
+        basis = list(ideal.normal_basis())
+        basis.remove(P.one())
+        basis.insert(0, P.one())
+        assert len(basis) == 4*i*j
+
+        def coords(v):
+            w = ideal.reduce(v)
+            return sum(int(w.monomial_coefficient(m)) << j0
+                       for j0, m in enumerate(basis))
+
+        table = [[coords(u*v) for v in basis] for u in basis]
+        assert table[0] == [1 << j0 for j0 in range(len(basis))]
+        ranks = betti(table, 1, 4)
+        print("dyadic cut", (i, j), "Betti", ranks, flush=True)
+        assert ranks == expected
+        check_dual(table, 1)
 
 
 def check_prime_depth(r):
@@ -137,6 +183,7 @@ def check_prime_depth(r):
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
+    check_parameters()
     for r in range(2, 6):
         check_prime_depth(r)
     full, delta = raised()
@@ -150,3 +197,4 @@ if __name__ == "__main__":
         b = betti(table, f, 4)
         print(name, "length", len(table)//f, "Betti", b, flush=True)
         assert b == [1, 4, 13, 40, 121]
+        check_dual(table, f)

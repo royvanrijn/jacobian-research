@@ -17,7 +17,7 @@ give the short route to connected lines and graph kernels.
 
 The 20 chapters and [Appendix D](hecke-blocks.pdf#page=226) contain all the numbered statements. For example, [P1.5](hecke-blocks.pdf#page=227) gives the prime-level tangent bounds and [P4.1–P4.3](hecke-blocks.pdf#page=228) relate the connected lattice to the Manin index and endomorphisms. Chapter 19 uses [P5.2](hecke-blocks.pdf#page=230) for one added prime. Appendix E indexes the levels.
 
-To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-companion.pdf) at the matching P number. The two PDFs can be distributed separately. P2 summarises four calculations. P4 opens with the proof of Theorem 20.4.
+To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-companion.pdf) at the matching P number. The two PDFs can be distributed separately. P2 summarises four calculations. P4 opens with the proof of Theorem 20.4. P10.c proves Theorem 13.1.
 
 | Group | Subject | Book | Proofs |
 |---|---|---:|---:|
@@ -31,8 +31,9 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 | P8 | Two chains at Hilbert prime level | [232](hecke-blocks.pdf#page=232) | [51](hecke-companion.pdf#page=51) |
 | P9 | Minimal dihedral comparison | [233](hecke-blocks.pdf#page=233) | [56](hecke-companion.pdf#page=56) |
 | P10 | Minimal lifting at two | [234](hecke-blocks.pdf#page=234) | [61](hecke-companion.pdf#page=61) |
-| P11 | Quadratic twists of a fixed newform | [234](hecke-blocks.pdf#page=234) | [66](hecke-companion.pdf#page=66) |
-| P12 | Integral cohomology and multiplicity | [147](hecke-blocks.pdf#page=147), [176](hecke-blocks.pdf#page=176) | [69](hecke-companion.pdf#page=69), [71](hecke-companion.pdf#page=71) |
+| P10.c | Three resolutions at minimal level | [162](hecke-blocks.pdf#page=162) | [66](hecke-companion.pdf#page=66) |
+| P11 | Quadratic twists of a fixed newform | [234](hecke-blocks.pdf#page=234) | [67](hecke-companion.pdf#page=67) |
+| P12 | Integral cohomology and multiplicity | [147](hecke-blocks.pdf#page=147), [176](hecke-blocks.pdf#page=176) | [70](hecke-companion.pdf#page=70), [72](hecke-companion.pdf#page=72) |
 
 - [Theorem A](hecke-blocks.pdf#page=43) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
 - [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=59) include order five at depths two and three.
@@ -47,7 +48,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [Theorem C](hecke-blocks.pdf#page=142) opens with the two complementary equations for old and new forms. The [exact-pair lemma](hecke-blocks.pdf#page=143) explains why transvection conditions commute. [One added prime](hecke-blocks.pdf#page=143) gives weak raising without multiplicity one. The [common quotient](hecke-blocks.pdf#page=146) detects every added sign.
 - [Changing ramification at 67](hecke-blocks.pdf#page=149) compares two problems. Corollary 12.3 treats crystalline points. Corollary 14.2 treats the full finite flat ordinary problem with the chosen unit.
 - [The added signs](hecke-blocks.pdf#page=160) give exact simultaneous congruence exponent \(2^t\). The [signed table](hecke-blocks.pdf#page=161) gives the ideal supported on any mixed selection at transvections. The [change of level formula](hecke-blocks.pdf#page=162) gives identical residue-field Betti numbers on the full and new fibres at transvection primes.
-- [Resolutions](hecke-blocks.pdf#page=162) give \(\beta_i=3^i\) throughout Theorem B.1. The elementary, prime and 212651 cases give the same series after normalising by embedding dimension.
+- [Theorem 13.1](hecke-blocks.pdf#page=162) gives \(P_k(z)=1/((1-3z)(1-z)^{e-3})\) when the rank test of P10.1 succeeds or P10.2 applies. The normalised series persists under the transvection cuts. [Three resolutions](hecke-companion.pdf#page=66) explains why the dual and integral cohomology have constant Betti numbers in each degree across this family. At prime depth in Theorem B.1 the independent trivial extension calculation gives \(\beta_i(k)=3^i\).
 - [Theorem D](hecke-blocks.pdf#page=163) determines the lattice for all original and added signs in the odd-order dihedral setting of §2.5. For \(t\ge0\) inert raises the joint congruence quotient has exponent exactly \(2^{\omega(N)+t}\).
 - [Theorem E](hecke-blocks.pdf#page=171) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=172) computes the last trace derivative by reciprocity.
 - [P10.1](hecke-blocks.pdf#page=234) gives an integral comparison without patching if three socle classes survive. It works with either residual image and requires Galois relations. [P10.2](hecke-companion.pdf#page=63) removes the test for nonsolvable images under the stated minimal ordinary hypotheses. It uses results proved by patching.
@@ -136,8 +137,8 @@ written proofs.
   require the proofs. The internal sign checks at 4119 and 7279
   compare the four characteristic-zero ranks before reduction. Check
   the stabiliser splitting and its integral lift separately.
-- The resolution checks through degree four cover 212651 and both
-  images at 5603. At 39221 the simultaneous new image has type three.
+- The residue-field and dual resolution checks through degree four cover
+  three dyadic parameter cuts, 212651 and both images at 5603. At 39221 the simultaneous new image has type three.
   At 17671 the image new at 41 has type nine. These image identifications
   use Theorem C and the one-prime lemma. At 39221 the checker tests
   all nine combinations of old, new and fixed-sign equations modulo two.
@@ -271,6 +272,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 12 | [Changing ramification at several primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#changing-ramification-at-several-primes) | [One-prime inputs](../../research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py) · [the level-67 coefficients for the square](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
 | 12 | [Integral sign control and dual restriction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-specialisation-and-dual-restriction) | At 37087 and 11 the sign controls the lattice but the dual unit class survives. |
 | 12 | [Class characters and auxiliary primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#class-characters-and-auxiliary-primes) | [Class columns and sign primes at 37087 and 36191](../../research/arithmetic/hecke-slice-profiles/replay/check_separate_primes.py) |
+| 13, P10.c | [Three resolutions at minimal level](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#three-resolutions-at-minimal-level) | [Residue-field and dual free covers](../../research/arithmetic/hecke-slice-profiles/replay/check_hecke_betti.py) |
 | 13 | [Added signs](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-congruences-for-the-added-signs), [prime depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-series-at-every-prime-depth) and [residue-field series](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#residue-field-resolutions-at-212651) | [First four free covers on symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_hecke_betti.py) |
 | 13 | [Integral sign lattice](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-integral-sign-lattice) | [Product ranks at three levels](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#checking-the-sign-products-on-relative-symbols) |
 | 14 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
@@ -287,7 +289,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 17 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [The second pairing](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-second-pairing-in-conductor-order) and [exponent four](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-through-exponent-four) | Written proof by two fixed primes |
-| 17, D (P11) | [Twist ranks at a degree-one place](../../research/arithmetic/HECKE_PRIME_DEPTH.md#quadratic-twists-at-a-degree-one-place) | [Smith’s module conditions, joint signs and the rank-one boundary](hecke-companion.pdf#page=66) |
+| 17, D (P11) | [Twist ranks at a degree-one place](../../research/arithmetic/HECKE_PRIME_DEPTH.md#quadratic-twists-at-a-degree-one-place) | [Smith’s module conditions, joint signs and the rank-one boundary](hecke-companion.pdf#page=67) |
 | 18 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 19 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 20 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
