@@ -4370,8 +4370,8 @@ gives the exact identity modulo 2
   1+W_{\mathfrak p}=T_{(2+w)}+(T_{(7)}+1).
 \]
 The sum of these two shifts has matrix rank two on the
-six-dimensional primary space. Faithfulness of this action
-does not identify the module with the regular representation.
+six-dimensional primary space. \href{hecke-companion.pdf#appendix.P8}{Companion P8}
+extends the calculation to a family and proves multiplicity three.
 \end{proof}
 
 \paragraph{How many equations does the lifting test detect?}
@@ -20344,7 +20344,7 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip Roy van Rijn
 \end{center}
 \noindent This companion uses the statements and notation of the
-\href{hecke-blocks.pdf}{monograph}. References outside P1--P7
+\href{hecke-blocks.pdf}{monograph}. References outside P1--P8
 go to that volume. The proof of the chain comparisons begins
 below. Section~\ref{sec:primea5} asks which directions remain at
 prime level. P2 (p.~\pageref{sup:raised}) works out the higher
@@ -20354,6 +20354,7 @@ computes the Manin contribution from a dyadic line. P5
 (p.~\pageref{sup:semisha}) treats rank zero at squarefree levels.
 P6 (p.~\pageref{sup:conductors}) counts levels by conductor.
 P7 (p.~\pageref{sup:oddmark}) tests the ordinary unit in weight three.
+P8 (p.~\pageref{sup:hilbertprimes}) treats Hilbert prime levels.
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
 \renewcommand{\theHchapter}{P\arabic{chapter}}
@@ -24087,6 +24088,411 @@ dimension would give \(r=3\). At \(8699\) our argument proves
 the shape and the socle splitting, leaving the depth and the
 integral comparison open by this method.
 
+\chapter{Two chains at Hilbert prime level}\label{sup:hilbertprimes}
+
+Over \(F=\Q(w)\), \(w^2=w+1\), the example of
+Theorem~\ref{th:hilbertfull} has five independent directions
+and no quadratic products. At two smaller prime norms, \(21529\)
+and \(27809\), products survive to degrees three and five.
+In both blocks only two chains survive beyond degree one.
+We give a field test for the change in the quadratic bound, a
+multiplicity argument valid at every depth with two full chains,
+and a separate test for the integral comparison. It is automatic
+in the first case. In the second it asks for two higher relations.
+
+\section{A pencil of unit readings}
+
+Take an elliptic curve over \(F\) with an integral equation whose
+discriminant is totally negative and generates a prime \(\mathfrak p\)
+of odd prime norm. Assume good ordinary reduction at \(v=(2)\).
+Suppose the cubic \(K/F\) of nonzero points of \(E[2]\) is a field
+of odd class number and \(v\) splits completely in it. The discriminant
+is nonsquare, so the residual image is \(S_3\). Use precisely the
+parallel weight-two order \(\mathcal T\) and refined problem
+\(\mathcal R\) of Theorem~\ref{th:hilbertfull}, with this curve
+and prime. In particular the unramified unit \(\alpha\) varies.
+Put \(k=\F_2,\ A=\mathcal T/2,\ \m=\operatorname{rad} A\).
+Let \(M\) be the reduction of the localised definite quaternionic
+orbit lattice of that theorem.
+
+For each of the three images of a unit \(d\) at \(v\) form a column
+in \(k^3\) from the two coordinates in \(1,w\) of
+\((d^3-1)/2\bmod 2\) and the bit
+\(({\rm N}_{F_v/\Q_2}(d)^2-1)/8\bmod 2\).
+If the columns are \(l_1,l_2,l_3\), put
+\[
+           H(d)=[\,l_1+l_3\quad l_2+l_3\,].
+\]
+Complete \(-1,w\) to a basis of units of \(K\) modulo squares by
+\(d,e\). The two base units stay independent by the odd relative
+degree. Write \(L=H(d),\,L'=H(e)\). Assume that
+\([L\ L']\) has rank three. Record the unordered triple of ranks
+of \(L,L',L+L'\). Changing the complementary basis permutes them.
+Changing the ordering of the primes acts by a common invertible
+column operation. In particular no generator of a relative unit
+group is distinguished.
+
+\begin{theorem}[Depth and quaternionic multiplicity]\label{th:hilbertchains}
+Suppose \(A\) has embedding dimension five and acts faithfully on
+\(M\). Put \(r=\min\{j:\m^j=0\}\).
+\begin{enumerate}
+\item For ranks \(222\) one has \(r=2\) and
+\(\mathcal R\simeq\mathcal T\) integrally.
+\item The only other triple is \(122\). In this case
+\(\dim_k\m^j/\m^{j+1}\le2\) for \(j\ge2\).
+For the following conclusions at \(r>2\) assume that
+\(\dim_k\m^{r-1}=2\) and \(\dim_k\soc A\ge5\).
+\end{enumerate}
+In both cases, with these hypotheses, one has
+\[
+ \begin{split}
+ A &\simeq k[s,a,z_1,z_2,z_3]/
+ (s^r,as^{r-1},a^2-P(s)-aQ(s),\,z_i(s,a,z_1,z_2,z_3):1\le i\le3),\\
+ &\hspace{12mm} P\in s^3k[s],\quad Q\in s^2k[s],\qquad
+ \dim_k A=2r+2,\quad \dim_k\soc A=5,\quad \dim_k M[\m]=3 .
+ \end{split}
+\]
+The last dimension counts simultaneous eigenvectors on the specified
+module. No assertion about a Jacobian is needed.
+\end{theorem}
+
+\begin{proof}
+\emph{The local bound.}
+The integral surjection and tangent calculation of
+Theorem~\ref{th:hilbertfull} apply here. Indeed the discriminant
+has valuation one, so the level is prime with transvection inertia.
+Modularity over the real quadratic field \cite[Theorem 1]{FLS5}
+and the ordinary and finite flat arguments there use only this
+Steinberg place and good ordinary reduction at \(v\). In the
+Kummer calculation one removes the simple valuation by the
+discriminant class. Odd class number makes the ideal itself principal whenever
+its square is principal. The signature is \((2,2)\),
+so the four unit classes and the mark bound the tangent dimension
+by five. Equality on \(A\) makes these coordinates independent
+on both sides.
+
+Let \(g_1,g_2\) be the two inertia elements and \(g_3\) the
+Frobenius lift from reciprocity of \(2\) used in that proof. Form
+\[
+ D_i=\rho(g_i)-\psi(g_i)I,\qquad D=[\,D_1\quad D_2\quad D_3\,].
+\]
+The trace relation turns the ordered identities into
+\(\operatorname{adj}(D_i)D_j=0\) for every \(i,j\), exactly the
+fifteen two-column minors. To first order in the special fibre
+the three matrices are traceless. Their three diagonal entries
+can be used as independent coordinates alongside the two
+complementary unit coordinates. Indeed the base units give the
+two inertia coordinate vectors, and the mark adds the third.
+The off-diagonal entries in the three rows are precisely the
+pencil spanned by \(L,L'\), by the permutation basis formula in
+Section~\ref{sec:selmer}.
+
+The surjection \(k^2\otimes k^2\to k^3\) sending the four basis
+tensors to the columns of \(L,L'\) has a kernel line. Its generator
+has matrix rank two or one. A decomposable kernel gives just one
+rank-one member of the pencil. An invertible kernel gives none.
+Row operations mix the \(D_i\), and the column operations on
+off-diagonal pairs come from conjugation modulo scalar matrices
+(the coefficients are squares over \(k\)). Indeed swapping the basis and adding one basis vector to the
+other induce the swap and a shear on pairs. These changes and
+changes of unit coordinates preserve the span of minors. Thus
+the two possible lists of off-diagonal pairs, in the order
+\(222,122\), are
+\[
+           ((s,z),(z,0),(0,s)),\qquad ((s,0),(z,0),(0,z)).
+\]
+Indeed the respective sole column relations have rank two and one.
+With diagonals \(a,b,c\), taking the minors kills all quadratic
+monomials in the first case. In the second it kills all except
+\(s^2,sa\). For instance the last two matrices kill
+\(b^2,c^2,bc,bz,cz,z^2\), and the first adds
+\(a^2,ab,ac,az,sz,sc,sb\).
+In the first case the bound six is attained by the cotangent
+hypothesis. The integral comparison follows by
+Theorem~\ref{th:master}. The defect computation follows in the next section.
+
+\emph{From the top degree to a presentation.}
+For \(r=2\) the presentation is immediate. Otherwise at each
+degree \(j\ge2\) the only possible generators are \(s^j,as^{j-1}\).
+Multiplication by \(s\) carries each pair to the next, so independence
+in the last degree forces independence throughout. In particular
+\(\m^2=s\m\), by Nakayama, and \(A/sA\) has length five.
+Thus \((0:s)\) has dimension five and equals the socle by
+hypothesis. As \(sb,sc,sz\in\m^3=s\m^2\), we may correct
+\(b,c,z\) by elements of \(\m^2\) into this socle. The expansion
+of \(a^2\in\m^3\) gives \(P,Q\). Reducing powers of \(a\) shows
+that the displayed quotient is spanned by \(1\), the two chains
+\(s,\ldots,s^{r-1}\) and \(a,\ldots,as^{r-2}\), and the three
+corrected generators. These \(2r+2\) classes are independent.
+
+\emph{The pairing at two.}
+We justify self-duality since the orbit weights need not be units.
+In characteristic zero the dimension of the selected space is
+the rank of the order by the definite correspondence
+\cite[Theorem 3.9]{DV5}, newness and multiplicity one.
+The diagonal pairing on orbit columns with weights
+\(|\Gamma_x|\), the projective stabiliser orders, makes the
+good operators self-adjoint. In fact count all elements of
+norm a fixed totally positive prime generator carrying the
+orbit of \(x\) into the orbit of \(y\), counting the starting
+point too. Conjugation of quaternions reverses this count.
+Dividing by the common number of left units gives
+\(|\Gamma x|T_{yx}=|\Gamma y|T_{xy}\), as required.
+
+The radical modulo two is spanned by orbits of even stabiliser.
+Choose a good prime inert in \(F(i)\), \(i^2=-1\), with residual
+Frobenius a three-cycle. Chebotarev applies since \(F(i)\) is
+ramified at \(v\), where the splitting field is trivial.
+Its Hecke operator kills each such orbit modulo two. Indeed an
+involution fixing \(x\) lifts to a norm-one unit \(u\) with
+\(u^2=-1\). Right multiplication by \(u\) pairs the left cosets
+in the Hecke sum without changing the target orbit. A fixed coset
+would give \(\gamma u=u'\gamma\), so the kernel line of the
+rank-one reduction of \(\gamma\) at the good prime would be
+\(u\)-stable, impossible by inertness. Rank one follows from
+valuation one of the norm in the split matrix order.
+The operator has residual eigenvalue one. Thus localisation
+removes the radical. The primary projector is self-adjoint, and
+the tame operator lies in the good order by trace descent.
+This proves the assertion about the pairing on \(M\).
+
+\emph{Counting eigenvectors.}
+Write \(U=\m M\), \(t=\dim M/U=\dim M[\m]\), by the pairing.
+The five socle operators factor through \(M/U\) into \(M[\m]\),
+so faithfulness gives \(t^2\ge5\). For \(r=2\), \(U\subset M[\m]\)
+and \(\dim M=6\). The five self-adjoint operators have images
+in \(U\), hence kill \(U^\perp\), forcing \((\dim U)^2\ge5\)
+and \(t=3\).
+
+For \(r>2\), the two independent top operators similarly force
+\(\dim s^{r-2}U=\dim\m^{r-1}M\ge2\). Since \(s^{r-1}U=0\),
+there are at least two Jordan blocks of size \(r-1\) on \(U\).
+Thus \(t\le4\). Equality would leave exactly these two blocks,
+so all five socle operators would have image in the two-dimensional
+kernel of \(s\) on \(U\). Self-adjointness bounds their span by
+four, a contradiction. This proves the multiplicity assertion.
+\end{proof}
+
+\section{Which two relations remain?}
+
+Use the presentation just obtained and write \(A=\Lambda/I\) with
+\(\Lambda=k[[s,a,z_1,z_2,z_3]]\), maximal ideal \(\mathfrak t\).
+Read the three matrices \(D_i\) on the Galois representation
+over \(A\). Lift their entries arbitrarily into \(\mathfrak t\).
+Taking minors gives a map
+\[
+             \partial:\bigwedge^2 k^6\longrightarrow I/\mathfrak t I .
+\]
+This test uses the local representation with the mark. Merely knowing
+the abstract multiplication table need not supply these matrices.
+
+\begin{theorem}[The Hilbert comparison by minors]\label{th:hilbertminors}
+Under the hypotheses of Theorem~\ref{th:hilbertchains}, if
+\(\partial\) is onto, then
+\[
+ \mathcal R\simeq\mathcal T\simeq
+ \Z_2[[s,a,z_1,z_2,z_3]]/I_2(\widetilde D),
+ \qquad
+ \delta_\lambda=\frac{4t_\lambda}{e_\lambda}
+\]
+at every eigenpoint. Here \(\widetilde D\) lifts the integral local
+matrix over \(\mathcal R\), \(e_\lambda=\nu_\pi(2)\), and \(t_\lambda\) is the largest
+\(j\) for which \(\rho_\lambda|_{G_{F_v}}\) is trivial modulo
+\(\pi^j\) on the stable lattice, unique up to scaling.
+For ranks \(222\) the test always passes and \(t_\lambda=e_\lambda\).
+For \(122\) and \(r>2\), after eliminating thirteen independent
+quadrics, a single bit of a local determinant, defined in the proof,
+tests both \(s^r\) and \(as^{r-1}\).
+\end{theorem}
+
+\begin{proof}
+Changing a lifted entry by an element of \(I\) changes each minor
+by an element of \(\mathfrak t I\). Residual basis changes act by
+invertible operations. The two sides of \(\partial\) have dimension
+fifteen. Indeed for \(r>2\) there are twelve monomials involving
+some \(z_i\) and the quadratic initial term \(a^2\). The two final
+relations are independent modulo these and \(\mathfrak t I\).
+After killing the \(z_i\), divide by the monic quadratic in \(a\).
+In the resulting free \(k[[s]]\)-module on \(1,a\) the two final
+generators span \(s^rk[[s]]\oplus as^{r-1}k[[s]]\), and multiplying
+by \(s,a\) kills both leading coefficients. For \(r=2\) all fifteen
+quadrics are minimal. The pencil calculation gives precisely the
+asserted ranks on projecting to degree two.
+
+\emph{One bit for both chain ends.}
+Here is an explicit test when \(r>2\). Use the normalised columns
+of the \(122\) calculation, whose linear parts in order are
+\[
+  (a,0),\quad(s,a),\quad(b,0),\quad(z,b),\quad(c,z),\quad(0,c).
+\]
+Write \([ij]\) for a minor with those column indices. The kernel on
+quadratic parts is spanned by
+\([13]\) and \([23]+[14]\). Their classes lie in the two-dimensional
+space of final relations. To read them set the three socle
+generators \(z_i\) to zero and substitute \(a=sY\) in
+\[
+   H=k[[s]][Y]\big/(Y^2-P(s)/s^2-YQ(s)/s).
+\]
+This is free of rank two and \(H/sH=k[Y]/Y^2\).
+The substitution takes \(I\) into \(s^rH\) and \(\mathfrak t I\)
+into \(s^{r+1}H\). Thus division by \(s^r\) followed by reduction
+modulo \(s\) sends the final relations to \(1,Y\), respectively.
+Write \(w_{ij}\) for the value on \([ij]\).
+
+Every column is divisible by \(s\) in \(H\). After division their
+residues are \((Y,0),(1,Y),0,0,0,0\), since \(b,c,z\) agree with
+the corrected socle coordinates to first order. The three-column
+identity
+\[
+       D^{(1)}[2j]+D^{(2)}[1j]+D^{(j)}[12]=0
+\]
+for the lifted columns \(D^{(i)}\), divided by \(s^{r+1}\) and
+read in its first row, gives \(w_{1j}=Yw_{2j}\) for \(j=3,4\).
+The two values sought are therefore
+\(Yw_{23}\) and \(w_{23}+Yw_{24}\). They span if and only if
+\[
+                \boxed{\quad w_{23}\bmod Y=1 .\quad}
+\]
+Equivalently, on the truncated representation in \(H/s^rH\),
+divide columns two and three by \(s\) and read the constant
+coordinate of the coefficient of \(s^{r-2}\) in their determinant.
+This uses only entries through degree \(r-1\).
+Independence of the lifts follows from the factorisation through
+\(I/\mathfrak t I\). For the fixed three local elements any
+adapted coordinates give the same bit, since it is one exactly
+when the intrinsic minors map is onto. A zero says that these
+minors alone do not generate the ideal. Other deformation
+equations could still complete the comparison.
+
+\emph{Passing to the integral ring.}
+Lift the five coordinates to \(\mathcal R\). They give a power
+series surjection by the tangent bound, so lift the universal
+matrix to this power series ring. Its minors vanish on \(\mathcal R\).
+Surjectivity of \(\partial\) and Nakayama say the minors generate
+\(I\) modulo two. Hence the quotient by the integral minors already
+maps isomorphically to \(\mathcal T\) modulo two. The target is
+torsion free, so Theorem~\ref{th:master} gives both integral
+isomorphisms.
+
+We explain why the defect survives this substitution.
+Extend coefficients to the eigenpoint DVR \(\cO\). Start with
+the generic two-by-six matrix ring
+\(\cO[[X]]/I_2(X)\), of dimension eight and Cohen--Macaulay
+\cite[\S4]{IKMprimes}. Adjoin our five coordinates and cut by
+the twelve entries of \(X-\widetilde D\). This is a regular
+sequence since the quotient is finite flat of dimension one.
+At the point the matrix has rank one over the fraction field.
+Indeed the first inertia element reads the class of \(-1\)
+nontrivially, so its trace difference is \(\chi(g_1)-1\)
+of valuation \(e_\lambda\). The generic matrix ring is smooth
+there. After inverting two the final local ring is a field by
+generic \'etaleness. Consequently the twelve equations form a
+regular system of parameters at the generic point of the section,
+and each intermediate ring is regular there. Adjoining variables
+does not change the defect (cut back by the variables minus
+their values). Each regular cut adds equal lengths to cotangent
+torsion and congruences by \cite[Theorem 2.28, Lemma 2.29
+and (2.36)]{IKMprimes}. Proposition 4.2 of the same paper gives
+four times the minimum entry valuation of \(D\) before normalisation.
+
+Finally the entries of \(D\) generate the maximal ideal of
+\(\mathcal T\). They contain two in their ideal by the inertia
+trace and span modulo two to first order by the pencil and the
+three independent diagonals. The same ideal is generated by the
+entries of all \(\rho(g)-I\) at \(v\) together with \(\alpha-1\).
+At an eigenpoint, if every \(\rho(g)-I\) is divisible by \(\pi^j\),
+so is \(\lambda(\alpha)-1\), an eigenvalue of the Frobenius
+difference. Thus adjoining the marked difference does not
+lower the minimum valuation, which is \(t_\lambda\).
+For \(r=2\) use the curve augmentation with kernel \(J\).
+Then \(J^2\subseteq 2J\), hence \(x^n\in2^{n-1}J\) for \(x\in J\).
+Every eigenvalue of \(x\) has valuation at least \(e_\lambda\).
+Since the maximal ideal is \((2,J)\), equality follows.
+\end{proof}
+
+\section{Five prime ideals}\label{sec:hilbertexamples}
+
+Write \([h,j]=h+jw\). Use \(y^2+xy=x^3+a_2x^2+a_4x+a_6\)
+and take the level generated by its discriminant. The last column
+records which points have a proved defect of four. The first
+three rows also give integral comparisons.
+\[
+\begin{array}{r|rrr|c|rr|l}
+ {\rm N}\mathfrak p&a_2&a_4&a_6&\text{ranks}&r&\dim A&\delta=4\\ \hline
+ 40289&[-1,-1]&[1,0]&[-1,1]&222&2&6&\text{all}\\
+ 99761&[1,-1]&[-1,1]&[-3,2]&222&2&6&\text{all}\\
+127649&[0,0]&[-3,-4]&[-4,-5]&222&2&6&\text{all}\\
+ 21529&[0,-1]&[1,1]&[-3,-5]&122&4&10&\text{curve}\\
+ 27809&[-1,1]&[1,2]&[0,-1]&122&6&14&\text{curve}
+\end{array}
+\]
+In each example one may take \(P=Q=0\). Thus the two longer
+algebras are the two-chain part of Theorem~\ref{th:primenormal}
+with three additional socle generators in place of one.
+The ranks \(122\) alone cannot distinguish depths four and six.
+
+\paragraph{Certificates.}
+The calculation in \texttt{check\_hilbert\_primes.py} starts with
+the equations. The field step uses the cubic
+\(X^3+(1+4a_2)X^2+16a_4X+64a_6\). It certifies the sextic
+field, class number one, splitting at \(v\) and the ranks from
+unit residues modulo eight. For the independent Hecke calculation
+use the orbit construction of Theorem~\ref{th:hilbertfull}. Take
+successive primary cuts at the curve traces in the order
+\(2,2+w,3,4-w,7,3+w,5-w\), stopping as indicated.
+\[
+\begin{array}{r|rrrrrrr}
+ 40289&7&7&7&6&6\\
+ 99761&7&6&6&6&6&6&6\\
+127649&7&7&7&7&6&6&6\\
+ 21529&15&11&10&10&10&10\\
+ 27809&33&21&15&14&14&14
+\end{array}
+\]
+An odd trace away from two excludes the constant system. Products
+of the commuting nilpotent shifts, together with the identity,
+span as many independent operators as the final dimension. As
+in the proof in Chapter~4, this forces a single block with faithful
+action. The span of products of at least two shifts has codimension
+six in the algebra. The simultaneous annihilator in the radical
+has dimension five. At the two longer levels put \(s=T_v+1\)
+and \(a=s+T_{(2+w)}\), adding \(s^2\) to \(a\) at \(27809\).
+The checker verifies \(a^2=s^r=as^{r-1}=0\), independence of
+both chains and that adjoining the socle exhausts the radical.
+It also obtains the three eigenvectors by a common kernel calculation.
+
+\Needspace{20\baselineskip}
+\paragraph{An integral check at the two curve points.}
+Lift the selected row lattice modulo \(2^9\). For a cut of
+dimension \(n\), the \(9n\)-th powers of the shifted operators
+kill that summand. A full complementary minor modulo two fixes
+the common kernel after normalising its pivot columns. The
+calculation checks invariance and every multiplication in this
+lifted basis. Use words in the shifts by the \emph{integral}
+curve traces to give a basis of \(J\), the augmentation ideal.
+Let \(B\) have rows the products of basis elements in this basis.
+Let \(L_J\) have columns the corresponding multiplication operators
+on \(J\), flattened, and append the identity to get \(L_J^+\).
+The positive valuations of nonzero Smith entries are
+\[
+\begin{array}{r|ccc|rr}
+ & B&L_J&L_J^+&\ell\Phi&\ell\Psi\\ \hline
+ 21529&1,1,1,1,6&1,1,1,1,6&1,1,1,1&10&6\\
+ 27809&1,1,1,1,3&1,1,1,1,3&1,1,1,1&7&3
+\end{array}
+\]
+All three ranks are \(n-1\) over \(\Q_2\), since \(J[1/2]\)
+is a product of fields with identity. Every finite valuation
+is below nine. The first sum measures \(J/J^2\). The second
+sum minus the third measures the index obtained by adjoining
+the identity to the multiplication lattice. Indeed an integer
+\(b\) belongs to the congruence ideal precisely when some
+\(y\in J\) acts by \(bI\) on \(J\), since then \(b-y\)
+annihilates \(J\). This gives both defects without the minors
+test. At these two levels the bit of
+Theorem~\ref{th:hilbertminors} remains to be evaluated on the
+local representation. The computations give no integral comparison there.
+
 \fi
 
 \clearpage\phantomsection\ifnotes\label{notes:bib}\else\label{book:bib}\fi
@@ -24513,6 +24919,10 @@ G. Wiese, \emph{On Galois representations of weight one},
 S. Y. Xiao, \href{https://ora.ox.ac.uk/objects/uuid:3b384b81-e797-47e2-93f4-119b22885bd8/files/md7981a2ab74cfc3e84bc81578d2e10a7}{\emph{Square-free values of decomposable forms}},
 Canad. J. Math. 70 (2018), 1390--1415.
 \ifnotes
+\bibitem{IKMprimes}
+S. B. Iyengar, C. B. Khare and J. Manning,
+\emph{The commutative algebra of congruence ideals and applications to number theory},
+\href{https://arxiv.org/abs/2510.05418v2}{arXiv:2510.05418v2}.
 \bibitem{GalVen}
 S. Galatius and A. Venkatesh, \emph{Derived Galois deformation rings},
 \href{https://arxiv.org/abs/1608.07236v3}{arXiv:1608.07236v3}.

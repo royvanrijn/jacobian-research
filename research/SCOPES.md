@@ -100055,6 +100055,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal calculation using Python 3 and PARI/GP 2.15.4. The ordinary matrices use the T3 block and the cubic of the previous Wiles calculation. This does not independently compute the cochain map.
 
+### ARITH-HECKE-HILBERT-CHAINS
+
+[Depth and quaternionic multiplicity](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** Over Q(sqrt(5)) for an ordinary curve of totally negative odd prime discriminant, split dyadic cubic of odd class number and rank-three unit pencil, assume the mod-two order has embedding dimension five and acts faithfully on the definite module. Ranks 222 give depth two and integral comparison. For ranks 122 assume at depth r>2 a two-dimensional last layer and socle dimension at least five. Then there are two chains and three additional socle generators, length 2r+2, type five and quaternionic multiplicity three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** P8.1 uses characteristic-zero multiplicity one and proves the residual pairing directly after localisation. The conclusion counts the common eigenspace on the definite module only.
+
+### ARITH-HECKE-HILBERT-MINORS
+
+[The Hilbert comparison by minors](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** Under the hypotheses of P8.1, surjectivity of the local minors on the minimal relations gives the full integral comparison and normalised defect 4t/e for dyadic triviality depth t. For ranks 222 this is automatic and every defect is four. For ranks 122 at depth above two a single coefficient of the rescaled determinant tests both final relations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** P8.2 gives a sufficient criterion for integral equality. Failure of the minor test need not imply failure of integral comparison. No evaluation of the higher determinant bit at 21529 or 27809 is asserted.
+
+### ARITH-HECKE-HILBERT-PRIMES
+
+[Five Hilbert prime ideals](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** At prime norms 40289, 99761 and 127649 the Hilbert comparison is integral, of rank six and defect four at every point. At 21529 and 27809 the special fibres have depths four and six and the distinguished curve points have defect four. All five presentations have P=Q=0 and quaternionic multiplicity three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath 10.9 and PARI/GP 2.15.4 calculation. The longer blocks use the definite Hecke computation. Their higher minors and full integral comparisons remain open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -101998,6 +102040,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-SIGN-BALANCE-67 | claim | proved / complete | For each root of X^2+X+1 in a splitting residue field at level 67 there is a unique weight-two residual system with that T_7 value. Each class has one characteristic-zero line per Fricke sign and algebra k[u]/u^2 on u=U_67-1. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:67 |
 | ARITH-HECKE-THM-LOCAL-FREENESS | claim | proved / complete | For the split-at-two cubic system the ordinary Hecke block is free on subgroups avoiding Fricke, and on the whole group for positive discriminant. The coinvariants have the same type. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:free |
 | ARITH-HECKE-MS-ODD-LEVELS | claim | proved / complete | In characteristic three, induce a class character of order five of the imaginary quadratic field of discriminant -1031 or -8699. Over F9 the weight-three block has two axes with equal truncation order r and one complementary socle line. At 1031 the six quadrics give r=2, z=T3-1 and integral equality for the stated refined problem. At 8699 their rank is four and (T3-1)^2 is nonzero if r>=3. The length at 8699 and integral equality there are not obtained from this criterion. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:oddlevels |
+| ARITH-HECKE-MS-HILBERT-CHAINS | claim | proved / complete | Over Q(sqrt(5)) for an ordinary curve of totally negative odd prime discriminant, split dyadic cubic of odd class number and rank-three unit pencil, assume the mod-two order has embedding dimension five and acts faithfully on the definite module. Ranks 222 give depth two and integral comparison. For ranks 122 assume at depth r>2 a two-dimensional last layer and socle dimension at least five. Then there are two chains and three additional socle generators, length 2r+2, type five and quaternionic multiplicity three. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:hilbertchains |
 | ARITH-HECKE-MS-HILBERT-SQUARE-LEVELS | claim | proved / complete | For any finite set of further primes with norm 3 mod 4 and nonzero residual trace, unrestricted ramification there and level exponent two with residual U zero preserve the full refined comparison, adjoining one variable v with v^2+2v=0 per prime. The type stays five. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:hilberttwists |
 | ARITH-HECKE-MS-ALL-SIGNS | claim | proved / complete | Under the simultaneous raising hypotheses each added sign image on the simultaneous new space surjects onto every nonzero Artinian base quotient killing all q+1 and lower T_q. The full rank is at least 4^\|Q\| times the dimension of that quotient modulo two. With nontrivial residual complex conjugation, for any fixed integer a ≥ 1 a positive-density set of primes works for every finite subset and the entire base order modulo 2^a. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:allsigns |
 | ARITH-HECKE-MS-SELMER-LINE | claim | proved / complete | Fix an elliptic curve over Q with negative discriminant and odd squarefree conductor N equal to the Serre conductor of its full S3 binary residual representation, trivial at 2. For all ordinary weight-two newforms of trivial character in that block raised at a set Q of transvection primes with all added U_q=+1, the lambda-Selmer rank equals the smaller binary dimension b_Q plus the indicator that the connected line equals the global line after scalar extension. The initial minimum is the 2-class rank of the cubic. The equality or inequality of lines on each form is detected modulo 4. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:selmerline |
@@ -102155,6 +102198,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-SQUAREFREE-BLOCK-GROWTH | claim | proved / complete | For every r>=1 infinitely many cubic fields of odd squarefree negative discriminant -N with 2 split completely have omega(N)>=r. The ordinary full weight-two mod 2 block has length at least 2^(omega(N)+1) and embedding dimension at least omega(N). The construction permits composite level. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:growth |
 | ARITH-HECKE-THM-ELEMENTARY-PRESENTATION | claim | proved / complete | Under the hypotheses of Theorem 3.2 the specified level shifts split off d dual-number factors with a remaining length-four square-zero radical algebra. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:elementary |
 | ARITH-HECKE-THM-REAL-PRESENTATIONS | claim | proved / complete | The fields and named operators of Section 1 give both complete length-eight algebras with Hilbert function (1,4,3), type three and multiplicity two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:real |
+| ARITH-HECKE-MS-HILBERT-MINORS | claim | proved / complete | Under the hypotheses of P8.1, surjectivity of the local minors on the minimal relations gives the full integral comparison and normalised defect 4t/e for dyadic triviality depth t. For ranks 222 this is automatic and every defect is four. For ranks 122 at depth above two a single coefficient of the rescaled determinant tests both final relations. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:hilbertminors |
 | ARITH-HECKE-MS-HILBERT-DEFECT | claim | proved / complete | For the marked parallel weight-two problem of Theorem 7.12 over Q(sqrt(5)), the full rank-six order is Z2 plus twice the product of two Z2 factors and the unramified quartic order. Every geometric eigenpoint has normalised Wiles defect four. This value persists at the square-level changes of Corollary 7.13. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:hilbertdefect |
 | ARITH-HECKE-MS-SELMER-BORDER | claim | proved / complete | For the elliptic systems of Theorem 8.6 with full S3 image, odd squarefree minimal conductor, negative discriminant and trivial restriction at 2, choose an auxiliary dual set of transvection primes disjoint from a fixed prefix. The strict group for any finite split set disjoint from the auxiliary set is the binary kernel of a symmetric matrix with one extra row. The same data recover the global line. With earlier primes fixed all new entries including the diagonal and extra bit are jointly uniform in relative natural density among fresh transvection primes. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:selmermatrix |
 | ARITH-HURWITZ-POSITIVE-MINIMUM-CUT-RESTRICTIONS | claim | proved / partial | Every positive global orbit minimum m of a full-cycle polynomial DT tuple satisfies 3m>=N-4. Unequal nonsingleton terminal sizes at a minimizing factor are possible only for (s,u,ell)=(2,3,4) or (3,4,6), up to terminal swap, in degrees nine or thirteen. For N>=15 terminals therefore have equal sizes or a singleton. Sizes (1,t) force ell=t; ell=2t with 2\|t; ell=3t/2 with 4\|t; or ell=4t/3 with 6\|t. Equal terminals force odd ell and ell/gcd(s,ell) in {1,3}. These are necessary conditions, not complete exclusion of full-alternating positive minima. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Corollary 11; coupled edge counts (28) and cyclic cover restrictions |

@@ -1342,6 +1342,93 @@ The curve contributes \(Z\). This checks the spectrum using the
 same Brandt implementation. The products modulo four are needed
 to identify the lattice.
 
+## Two chains at Hilbert prime level
+
+**Theorem (Depth and quaternionic multiplicity).**
+
+Use the marked parallel weight-two problem at a prime of
+\(F=\mathbb Q(\sqrt5)\) as at 40289. Take a curve with integral
+equation of totally negative prime discriminant of odd prime norm,
+ordinary at the inert dyadic place. Its cubic field of nonzero
+2-torsion must have odd class number and split there. Suppose the
+full special fibre \(A\) has embedding dimension five and acts
+faithfully on the localised definite quaternionic module \(M\).
+
+For each unit, take the three columns of dyadic bits of the proof
+at 40289. Subtract the third from the other two. The two units
+complementing the base units now give two three-by-two matrices.
+Require the combined matrix to have rank three. The ranks of the
+three nonzero linear combinations are either 222 or 122.
+
+* In case 222 the refined integral comparison holds and \(r=2\).
+* In case 122 at most two classes survive in each degree from two
+  on. For \(r>2\) require two in the last degree and socle dimension
+  at least five.
+
+Here \(r\) is the nilpotence index of the radical. Under these
+hypotheses \(A\) has length \(2r+2\), type five and presentation
+\[
+ k[s,a,z_1,z_2,z_3]/(s^r,as^{r-1},a^2-P(s)-aQ(s),z_i\mathfrak m),
+ \qquad P\in(s^3),\quad Q\in(s^2).
+\]
+The common eigenspace on \(M\) has dimension three. The proof in
+[Companion P8.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=43)
+uses a good prime inert in \(F(i)\) with residual trace one to kill
+the radical of the weighted orbit pairing. This uses the
+[definite correspondence](https://arxiv.org/abs/1010.5727v2)
+in characteristic zero. It gives no multiplicity assertion on the
+torsion of a Jacobian.
+
+**Theorem (The Hilbert comparison by minors).**
+
+In the preceding setting concatenate the three two-by-two local
+differences from the marked character. If their minors span the
+minimal relations of \(A\), they present the full integral
+\(\mathcal R=\mathcal T\). The normalised defect at every eigenpoint
+is \(4t_\lambda/e_\lambda\), where \(t_\lambda\) measures triviality
+at the dyadic place on the stable lattice. For 222 the test is
+automatic and all defects are four. The proof in
+[Companion P8.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=45)
+uses [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
+Proposition 4.2 on the generic matrix, and Theorem 2.28 and
+Lemma 2.29 on cutting by a regular sequence. Regularity at each
+generic section follows from the rank-one point and the final
+étale generic fibre.
+
+For 122 and \(r>2\), set the three extra socle generators to zero
+and put \(a=sY\) with \(Y^2=P/s^2+YQ/s\). After normalising as in
+P8.2 and dividing the columns by \(s\), use the constant coordinate
+of the coefficient of \(s^{r-2}\) in the minor on columns two and
+three. The three-column identity makes this one bit decide both
+missing relations. A zero only rules out this particular set of
+generators for the ideal.
+
+### Five Hilbert prime ideals
+
+[Companion P8.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=46)
+gives the equations and proof. Run the
+[checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
+SageMath 10.9 and PARI/GP.
+
+~~~sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_primes.py
+~~~
+
+| Prime norm | Ranks | Depth | Length | Integral comparison | Defect four |
+|---|---|---:|---:|---|---|
+| 40289, 99761, 127649 | 222 | 2 | 6 | Yes | All eigenpoints |
+| 21529 | 122 | 4 | 10 | Open here | Curve point |
+| 27809 | 122 | 6 | 14 | Open here | Curve point |
+
+All five have \(P=Q=0\) in suitable coordinates and quaternionic
+multiplicity three. At 21529 and 27809 the integral check modulo
+512 gives cotangent and congruence lengths \((10,6),(7,3)\).
+The proof uses the rank of the multiplication lattice over the
+fraction field to certify the finite precision. It does not evaluate
+the two higher local bits, one per level, or predict depth from
+the unit ranks alone. The field step uses no Hecke matrices and
+the Hecke step uses the curves directly. These are internal checks.
+
 ## Changing ramification at several primes
 
 **Theorem (Simultaneous changes of ramification).**

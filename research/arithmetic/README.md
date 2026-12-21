@@ -2696,6 +2696,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two weight-three blocks | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A derived Hecke index for the Wiles defect | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Three correspondences at 2351 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Depth and quaternionic multiplicity | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The Hilbert comparison by minors | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Five Hilbert prime ideals | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

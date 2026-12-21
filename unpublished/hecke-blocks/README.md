@@ -17,10 +17,11 @@ give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
 contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2),
-the derived Hecke action (P3), the Manin index calculation (P4), primary groups at squarefree levels (P5), the conductor law (P6) and the ordinary unit in odd characteristic (P7). Keep both PDFs in one directory for cross-links.
+the derived Hecke action (P3), the Manin index calculation (P4), primary groups at squarefree levels (P5), the conductor law (P6), the ordinary unit in odd characteristic (P7) and two chains at Hilbert prime level (P8). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
 - [Theorem A](hecke-blocks.pdf#page=45) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
+- [The Hilbert prime family](hecke-companion.pdf#page=43) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=46) give depths two, four and six. Only the depth-two cases have integral comparisons here.
 - [Theorem B at prime level](hecke-blocks.pdf#page=59) and [a repeated root](hecke-blocks.pdf#page=66) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [The contact calculation](hecke-blocks.pdf#page=72) explains the lengths. The defect also needs the integral eigenpoint.
 - [A Frobenius word](hecke-blocks.pdf#page=75) determines prime depth. For pattern 117 a single residue detects depth four and an order-eight quotient detects five. [The tail model](hecke-blocks.pdf#page=146) proves a law for random words and proposes a conditional heuristic for cubic fields.
 - [Two characters at 354871](hecke-blocks.pdf#page=94) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
@@ -116,6 +117,7 @@ written proofs.
   At 17671 the image new at 41 has type nine. These image identifications
   use Theorem C and the one-prime lemma.
 - For P3.3 check the integral coefficient maps, the eigenlattice before reduction and the distinction between local Bocksteins and direct degree-two labels.
+- For P8 check localisation of the stabiliser pairing, the two end relations after rescaling, and regularity at every intermediate cut. Evaluate the remaining local bit separately at 21529 and 27809. The curve-point defects do not supply this input.
 - For P7 check the tame projector and the ordinary quotient at odd primes, the trace socle argument and the orientation of local reciprocity. The dimensions in Kilford–Wiese are comparisons only.
 - For Chapters 16–19 check the ramified coefficient lattices, the quadratic
   correction to the Selmer matrix and the refinement test for nonunits.
@@ -192,6 +194,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 4 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) | Written proof |
 | 4 | [Integral order and defect](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Divided multiplication](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py) |
 | 4 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
+| 4, companion P8 | [Two chains at Hilbert prime level](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-chains-at-hilbert-prime-level) | [Unit pencils, definite modules and integral products](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_primes.py) |
 | 4 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
 | 5, 10 | [Squarefree levels and prime-level cotangent directions](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) | [Arithmetic examples](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_directions.py) |
 | 5, B, 9 | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [431, 2351 and 5791 fields](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
@@ -289,6 +292,7 @@ sage -python replay/check_a5_readings.py
 sage -python replay/check_a5_readings.py --symbols
 sage -python replay/check_a5_transvection.py
 sage -python replay/check_hilbert_40289.py
+sage -python replay/check_hilbert_primes.py
 sage -python replay/check_hilbert_defect.py
 python3 replay/check_10487_field.py
 python3 replay/check_7223_symbols.py
