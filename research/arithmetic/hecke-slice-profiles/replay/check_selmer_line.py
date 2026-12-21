@@ -166,6 +166,106 @@ reading(z,P)={
 """
 
 
+TRANSITIONS = r"""
+/* Each prime contributes a cubic class z, a dyadic vector and two
+   places. Neither the rank transition nor the graph law is an input. */
+u=13-6*y;
+vertex(q)={
+  my(P=idealprimedec(K,q),w,z);
+  require(#P==2&&P[1].f==1&&P[2].f==2,"reflection");
+  w=lift(nfbasistoalg(K,bnfisprincipal(K,P[1])[2]));
+  if(nfeltnorm(K,w)<0,w=-w);
+  z=q*w;
+  require(nfeltnorm(K,z)==q^4&&idealval(K,z,P[1])==2&&idealval(K,z,P[2])==1,"norm and valuations");
+  return([q,P,z,bits(z)])
+};
+localbit(v,z,m)={
+  my(q=v[1],x=nfmodpr(K,z/q^(2*m),v[2][1]),t=nfmodpr(K,z/q^m,v[2][2]));
+  require(x!=0&&t!=0,"local unit");
+  x=x^((q-1)/2); t=t^((q^2-1)/2);
+  require((x==1)==(t==1),"norm on the two local units");
+  return(x!=1)
+};
+state(T)={
+  my(n=#T,U=matrix(3,n+1,i,j,if(j==1,bits(u)[i],T[j-1][4][i])));
+  my(R=matrix(n,n+1,i,j,localbit(T[i],if(j==1,u,T[j-1][3]),i==j-1)));
+  my(H=if(n,matker(Mod(R,2)),Mod(matid(1),2)),J=U*H);
+  require(matrank(J)==1,"one global line");
+  my(d=select(i->J[i,]==0,[1,2,3]));
+  require(#d==1,"line index");
+  return([matsize(H)[2]-1,d[1]])
+};
+{
+  my(Q=[[],[73],[73,239],[7],[13],[7,13],[7,73]],n=#Q);
+  my(T=vector(n,i,apply(vertex,Q[i])),s=vector(n,i,state(T[i])));
+  my(ct=matrix(n,5),v,e,j);
+  forprime(q=3,99999,if(kronecker(-431,q)!=-1,next);
+    v=vertex(q);
+    for(i=1,n,if(setsearch(Set(Q[i]),q),next);
+      e=state(concat(T[i],[v]));
+      require(abs(e[1]-s[i][1])<=1,"dimension jump");
+      if(e[1]!=s[i][1],require(e[2]==s[i][2],"line on jump"));
+      j=if(e[1]==s[i][1],e[2]+1,if(e[1]<s[i][1],1,5));
+      ct[i,j]++));
+  for(i=1,n,print([Q[i],s[i],Vec(ct[i,])]))
+}
+"""
+
+TRANSITION_COUNTS = [
+    [[], [0, 1], [0, 1204, 1153, 1220, 1215]],
+    [[73], [1, 1], [2388, 602, 585, 620, 596]],
+    [[73, 239], [2, 1], [3578, 303, 294, 317, 298]],
+    [[7], [0, 1], [0, 1205, 1204, 1169, 1213]],
+    [[13], [0, 2], [0, 1174, 1187, 1237, 1193]],
+    [[7, 13], [0, 2], [0, 1223, 1186, 1188, 1193]],
+    [[7, 73], [1, 1], [2388, 604, 609, 596, 593]],
+]
+
+
+def matrix_state(rows, v):
+    """Count classes in each dyadic fibre directly from the two equations."""
+    fibres = [0] * 4
+    for x in range(1 << len(rows)):
+        y = sum(((r & x).bit_count() & 1) << i for i, r in enumerate(rows))
+        bit = (v & x).bit_count() & 1
+        if not y:
+            fibres[bit] += 1
+        if y == v:
+            fibres[bit + 2] += 1
+    k = fibres[0]
+    if k & (k - 1) or sorted(fibres[1:]) != [0, 0, k]:
+        raise ArithmeticError((rows, v, fibres))
+    return k.bit_length() - 1, fibres.index(k, 1)
+
+
+def check_borders(rows=(), v=0):
+    """Try every symmetric matrix and extra row up through size four."""
+    n = len(rows)
+    b, line = matrix_state(rows, v)
+    total = 0
+    counts = [0] * 5
+    for w in range(1 << n):
+        top = tuple(r | (((w >> i) & 1) << n) for i, r in enumerate(rows))
+        for z in range(2):
+            new = top + (w | (z << n),)
+            for e in range(2):
+                new_v = v | (e << n)
+                h, d = matrix_state(new, new_v)
+                if h == b:
+                    counts[d] += 1
+                elif abs(h - b) == 1 and d == line:
+                    counts[0 if h < b else 4] += 1
+                else:
+                    raise ArithmeticError((rows, v, w, z, e, h, d))
+                total += 1
+                if n < 3:
+                    total += check_borders(new, new_v)
+    unit = 1 << (n - b)
+    if counts != [(1 << (n + 2)) - 4 * unit] + [unit] * 4:
+        raise ArithmeticError((rows, v, counts))
+    return total
+
+
 def gp(script):
     run = subprocess.run(["gp", "-fq", "-s", "256M"], input=script, text=True,
                          capture_output=True, check=True)
@@ -192,10 +292,22 @@ def realize(rows, bound):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--graph", help="comma-separated adjacency rows, e.g. 010,101,010")
+    mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--transitions", action="store_true",
+                      help="count fresh transvection primes below 100000 at level 431")
+    mode.add_argument("--graph", help="comma-separated adjacency rows, e.g. 010,101,010")
     parser.add_argument("--limit", type=int, default=1_000_000,
                         help="largest prime to try in graph mode")
     args = parser.parse_args()
+    if args.transitions:
+        print("Verified symmetric borders:", check_borders())
+        rows = list(map(json.loads, gp(COMMON + TRANSITIONS).splitlines()))
+        if rows != TRANSITION_COUNTS:
+            raise SystemExit(f"transition counts changed: {rows}")
+        print("prefix | strict dimension, line | fall, holds by line 1/2/3, rise")
+        for prefix, state, counts in rows:
+            print(prefix, state, counts, sep=" | ")
+        return
     if args.graph is not None:
         try:
             result = realize(args.graph.split(","), args.limit)

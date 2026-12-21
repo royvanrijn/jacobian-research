@@ -24,21 +24,21 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Opposite root numbers](hecke-blocks.pdf#page=184) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=188) on the q-new order. At [5603](hecke-blocks.pdf#page=189) the two global degrees are 108 and 87.
 - [The Manin index](hecke-blocks.pdf#page=190) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=195) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
-- [Graphs from ranks](hecke-blocks.pdf#page=197) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=199) uses 73, 79, 239 and 743.
-- [How large is a typical block?](hecke-blocks.pdf#page=216) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
-- [Appendix F](hecke-blocks.pdf#page=220) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Graphs from ranks](hecke-blocks.pdf#page=197) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=200) uses 73, 79, 239 and 743.
+- [Successive prime choices](hecke-blocks.pdf#page=201) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
+- [How large is a typical block?](hecke-blocks.pdf#page=219) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=223) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `8725056ad` on `main`. Theorem 8.6
-isolates the connected line. Theorem 8.7 replaces the subset
-induction with one class for each prime. The earlier unbounded
-sequence is the edgeless case. Check the quadratic obstruction
-on the split line and the separate quadratic character in the
-density argument. The checker counts the strict classes at all
-16 subsets of the four-cycle and checks a nonzero diagonal
-at 7. It does not compute Selmer groups of individual newforms
-at these raised levels.
+This revision starts from `0905bfc39` on `main`. One matrix now proves
+the graph theorem and the distribution in §§8.8–8.9. The main review
+points are the dual basis at the auxiliary primes and the reciprocity
+correction to the new diagonal. The internal checks cover all 16 subsets
+of the four-cycle, 16,932 binary borders and seven starting sets at 431
+with fresh primes below 100,000. Theorem 8.8 uses iterated prime averages.
+The conductor-ordered distribution and the connected lines of individual
+raised eigenforms remain open here.
 
 The proof in
 §5.2.1 now serves both the Fourier calculation and the lower bound
@@ -217,6 +217,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.13 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
+| 8.9 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.8 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.7 | [Selmer ranks with scalar restriction at two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-with-scalar-restriction-at-two) | [Local lines and cubic descent](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.6 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
@@ -281,6 +282,7 @@ python3 replay/check_squarefree_431.py
 python3 replay/check_431_signs.py
 python3 replay/check_manin_431.py --symbols
 python3 replay/check_selmer_line.py
+python3 replay/check_selmer_line.py --transitions
 python3 replay/check_selmer_line.py --graph 0101,1010,0101,1010
 python3 replay/check_431_signs.py --new  # same sign counts via msnew, allow 16 GiB
 python3 replay/check_431_raises_field.py

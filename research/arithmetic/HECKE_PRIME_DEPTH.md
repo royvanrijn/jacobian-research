@@ -825,43 +825,65 @@ These are successive prime densities with the previous primes fixed.
 
 ### How to choose the next prime
 
-The [proof of Theorem 8.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
-uses only one relaxation for each vertex.
+**Lemma (A symmetric matrix with one extra row).**
+Under the [line theorem](#selmer-ranks-with-scalar-restriction-at-two)
+choose \(d\) generating \(D_\varnothing\) and \(c\) independent of \(d\).
+There is an auxiliary set \(R\) of \(b\) transvection primes avoiding any
+fixed prefix. There is a symmetric binary matrix and a vector indexed by
+all transvection primes, zero on the initial corner and entries at \(R\).
+On \(R\cup S\) for any finite \(S\) disjoint from \(R\), write \(M,v\)
+for their restrictions. Then
+\[
+ S^-(S)\simeq\ker M\cap v^\perp,\qquad
+ S^+(S)\simeq\{(x,t):Mx=tv\},\qquad
+ [-1]\text{ coefficient}=(v^tx)c+td .
+\]
+Each new column, including its diagonal and the new vector entry, is
+uniform over all binary possibilities in relative natural density among
+fresh transvection primes.
 
-1. Require \(B^+=S^+(\varnothing)\) to vanish locally at the candidate
-   transvection prime. The dual Selmer group then stays unchanged on
-   relaxing the strict problem there. By the Selmer size formula one
-   new class \(a_q\) appears modulo \(B^-=S^-(\varnothing)\).
-   Its localisation is the ramified split vector plus a diagonal bit
-   times the unramified vector. Other vertices read only the unramified
-   bit. Global reciprocity makes these readings symmetric, and the
-   ramification bits identify the strict quotient with the kernel.
-2. Keep diagonal zero. For \(Y^2=F(X)\) from a minimal equation, this
-   requires \(F'\) at the unique fixed root to be a square locally.
+The [matrix proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
+works even after an earlier prime contributes a nonzero diagonal.
+
+1. Choose the evaluations at \(R\) dual to a basis \(a_p\) of the base
+   strict group. Choose \(a_*\) with dyadic coefficient \(d\) vanishing
+   locally at \(R\). With split conditions at \(R\) and the self-dual
+   condition \(U+[-1]\langle c\rangle\) at two, the group is zero.
+   Pairing with each \(a_p\) kills ramification at \(p\), leaving a base
+   strict class zero at every auxiliary prime.
+2. Relaxing at \(q\) therefore gives a unique ramified class \(a_q\)
+   by the Selmer size formula. Reciprocity with \(a_*\) and the earlier
+   classes gives \(v_q=\ell_q(a_*)\) and \(M_{iq}=\ell_q(a_i)\) for
+   \(i\ne q\), where \(\ell_q\) reads the unramified coordinate. Writing
+   classes in this basis, the first \(b\) rows restore unramifiedness
+   at \(R\). The others impose the split conditions at \(S\).
+3. For \(Y^2=F(X)\) from a minimal equation put \(B=-\operatorname{disc} F\).
+   On the split local line the quadratic obstruction \(\delta_q\)
+   is the nonsquare bit of \(F'(a)\) at the unique fixed root \(a\).
    Translation acts by \(z\mapsto F'(a)/z\) in the shifted coordinate.
    The matrix square computes the Brauer boundary as \((q,F'(a))\).
-   This uses the quadratic form of [Le Hung–Li, Definition 8.1 and
-   Lemma 8.6](https://arxiv.org/pdf/1501.01344#page=27). The strict
-   condition at 2 lies in the original Kummer condition.
-3. Put \(B=-\operatorname{disc} F>0\). The diagonal is evaluation of
-   the norm-square cubic class \(BF'(\theta)\) plus the rational
-   character of \(B\). The cubic splits at 2, so \(B\) has
-   dyadic square class \(-1\) and cannot be a rational square.
-   Thus \(\mathbb Q(\sqrt B)\) is real quadratic and independent of
-   the cocycle evaluations over the residual field. The latter have
-   group a sum of copies of \(V\), by the argument of
-   [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9).
-   The old classes and previous vertex classes are independent by
-   ramification. The respective density factors are \(1/2\) for the
-   residual reflection, \(2^{-b-1}\) for vanishing on \(B^+\),
-   \(1/2\) for the diagonal, and \(2^{-m}\) for the edges.
+   See [Le Hung–Li, Definition 8.1 and Lemma 8.6](https://arxiv.org/pdf/1501.01344#page=27).
+   Global reciprocity gives
+   \(M_{qq}=\delta_q+\mathcal Q_2([-1]c)v_q+\sum_{p\in R}\delta_p M_{pq}\).
+4. The independent earlier classes give fair evaluation bits by the
+   argument of [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9)
+   and Chebotarev. The bit \(\delta_q\) is evaluation of the norm-square
+   cubic class \(BF'(\theta)\) plus the rational character of \(B\).
+   Adjoin the cubic class to the evaluation space first. Over the residual
+   field the resulting group is a sum of copies of \(V\), with no trivial
+   quotient. Since \(B>0\) has dyadic square class \(-1\), the real
+   quadratic field of \(\sqrt B\) supplies a separate fair bit.
+
+For the graph impose zero auxiliary entries, zero vector bit and zero
+diagonal. These cost \(b+2\) bits in addition to the transvection
+condition. Each previous vertex contributes one free edge bit.
 
 ### The cycle at 431
 
 Use the [same PARI checker](hecke-slice-profiles/replay/check_selmer_line.py)
 and command as for the local lines. For \(y^3-y-8=0,\ u=13-6y\)
 and \(q=73,79,239,743\) in that order, the
-[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=199)
+[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
 uses \(z_q=q w_q u^{e_q}\) with
 \[
   w=(9-4y,\ 2y+3,\ 2y^2+2y-13,\ 4y+7),\qquad e=(0,1,0,0).
@@ -906,6 +928,82 @@ length ten the primes are
 \(73,79,239,421,641,1429,2999,19031,20143,41057\).
 The two tests per edge here are residue computations. Only the four-cycle
 has the additional exhaustive strict-group check.
+
+## Selmer ranks under successive prime selection
+
+**Theorem (The strict dimension and the global line).**
+In the [split-sign family](#selmer-ranks-with-scalar-restriction-at-two)
+fix any finite prefix. Use relative natural density over fresh transvection
+primes, sending the last cutoff to infinity first with all earlier primes
+fixed. Under these iterated averages \((b_Q,D_Q)\) is a Markov chain.
+From strict dimension \(j\) the probabilities of a drop, hold and rise are
+\[
+ 1-2^{-j},\qquad 3\cdot2^{-j-2},\qquad 2^{-j-2}.
+\]
+A jump preserves the global line. A hold makes it uniform among all three
+binary lines. From initial dimension \(b_0\) the joint law after \(t\)
+steps is within \(O((1+2^{b_0})2^{-t})\) in total variation of the product
+of the uniform line law with
+\[
+ \pi_j=\prod_{i\ge2}(1+2^{-i})^{-1}\frac{2^{-j}}{\prod_{i=1}^{j}(2^i-1)} .
+\]
+The mean strict group size is \(3/2+(2^{b_0}-3/2)2^{-t}\).
+
+[Theorem 8.8](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
+uses the [matrix lemma](#how-to-choose-the-next-prime). For the three fixed
+dyadic lines the ranks are nullities of \(M,\ M+vv^t\) and \(M\) bordered
+by \(v\) with diagonal zero. Each gets a uniform symmetric border.
+A column detecting the common strict kernel drops all three ranks.
+Otherwise the two smaller ranks cannot drop. For nullity \(h\) the chance
+of a rise is \(2^{-h-1}\), since the column must kill the kernel and
+the last diagonal bit must vanish after elimination. The maximum has
+nullity \(j+1\), so its rise forces a common rise of probability
+\(2^{-j-2}\). Subtracting this from the rise probability of each smaller
+rank gives the probability of each switch. The remaining hold keeps the line.
+
+Detailed balance gives \(\pi_{j+1}/\pi_j=1/(2(2^{j+1}-1))\).
+The generating function is \(\prod_{i\ge2}(1+s2^{-i})/(1+2^{-i})\).
+The common quantile coupling preserves order and halves the expected
+distance in the coordinate \(2^j\). Removing holds also halves the expected
+mass weighted by \(2^j\), bounding the chance of no line refresh.
+
+The strict law describes the lower endpoint shared by all qualifying
+forms. For a fixed binary line the limiting mass at \(j\) is
+\((2\pi_j+\pi_{j-1})/3\), with \(\pi_{-1}=0\). The connected line of
+an eigenpoint can move. Its distribution relative to \(D_Q\) and a count
+by conductor remain open here.
+
+### Comparison and replay
+
+[Klagsbrun–Mazur–Rubin, Theorem A and Definition 2.1](https://arxiv.org/pdf/1303.6507#page=6)
+use a parity-reversing transition for quadratic twists.
+[Shu, (5.2) and Theorem 5.7](https://arxiv.org/pdf/2504.21274v2#page=19)
+gives the fixed-line transition numerically at \(q=2,\epsilon=1\)
+in a CM twist setting. The strict law corresponds formally to
+\(\epsilon=2\), outside those cases. The fixed-line limit also occurs for
+[uniform symmetric matrices, Fulman–Goldstein, (20) and Theorem 4.1](https://arxiv.org/pdf/1211.0504#page=13).
+
+Run from the root with Python 3 and PARI/GP.
+
+```sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --transitions
+```
+
+The [checker](hecke-slice-profiles/replay/check_selmer_line.py) enumerates
+16,932 borders through size four by directly counting dyadic fibres. It
+also computes the strict dimension and line from cubic classes at 431 for
+seven starting sets, trying all transvection primes below 100,000 outside
+each set. The fields give the following counts without a transition input.
+
+| Starting primes | Strict dimension | Drop | Hold | Rise |
+|---|---:|---:|---:|---:|
+| None | 0 | 0 | 3577 | 1215 |
+| 7 | 0 | 0 | 3578 | 1213 |
+| 73 | 1 | 2388 | 1807 | 596 |
+| 73, 239 | 2 | 3578 | 914 | 298 |
+
+The replay checks strict ranks and global lines only. The density and
+convergence assertions use the proof above.
 
 ## Two failures of the prime length equality
 

@@ -1223,7 +1223,7 @@ multiply the ordinary operator by \(\alpha|_\Delta=a z^i\).
 For \(\Gamma/\Delta\) the localised cohomology is concentrated
 in degree one.
 
-[Theorem F.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=222)
+[Theorem F.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=225)
 uses the following construction.
 
 1. Restrict a smooth injective resolution \(I\) of \(P\) to
@@ -1278,7 +1278,7 @@ The row ranks on \(C,J,J^2,Y^2J\) are \(36,24,12,12\).
 Thus the map to \(J^\vee\) is onto by binary duality and the
 field trace. The checker also verifies \(J+T_2J=J\),
 \(T_3^{28}=1\) and \(T_3 T_3^{27}(1+t^{-2}T_{17}^2)=Y^2\).
-[Corollary F.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=223)
+[Corollary F.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=226)
 identifies the resulting coefficient with the transpose of the
 relation boundary. The checker verifies the module and ordinary
 coefficient. The degree shift is proved by central restriction.
