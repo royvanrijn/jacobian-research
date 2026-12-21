@@ -8,22 +8,33 @@ the upper and lower bounds meet, the comparison holds integrally.
 
 ## Reading the draft
 
-- [Two characters at 354871](hecke-blocks.pdf#page=57) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
+- [Two characters at 354871](hecke-blocks.pdf#page=58) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
 - [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=96) from a rank density.
-- [Theorem A](hecke-blocks.pdf#page=36) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Prime level](hecke-blocks.pdf#page=70) and [a repeated root](hecke-blocks.pdf#page=120) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=171) explains this difference and gives the prime-level defect.
-- [Fourier support](hecke-blocks.pdf#page=76) gives the leading term for squarefree good indices and all indices. A single coefficient detects the largest exponent, for example `a_663` at 5791.
+- [Theorem A](hecke-blocks.pdf#page=37) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
+- [Prime level](hecke-blocks.pdf#page=71) and [a repeated root](hecke-blocks.pdf#page=120) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=171) explains this difference and gives the prime-level defect.
+- [Fourier support](hecke-blocks.pdf#page=77) gives the leading term for squarefree good indices and all indices. A single coefficient detects the largest exponent, for example `a_663` at 5791.
 - [Changing level](hecke-blocks.pdf#page=106) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
 - [One added prime](hecke-blocks.pdf#page=119) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=154) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=157) retains a whole quotient on each sign.
 - [Theorem C](hecke-blocks.pdf#page=161) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=162) computes the last trace derivative by reciprocity.
 - [Opposite root numbers](hecke-blocks.pdf#page=179) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=181) the two global degrees are 108 and 87.
 - [The Manin index](hecke-blocks.pdf#page=182) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=187) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
-- [Appendix F](hecke-blocks.pdf#page=206) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [How large is a typical block?](hecke-blocks.pdf#page=206) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=210) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `2259f0c82` on `main`. Section 8.7
+This revision starts from `44edd51a9` on `main`. Theorem E.3
+counts cubic fields up to isomorphism and hence distinct residual
+blocks. The two points to check are the uniform estimate for divisors
+near the square root and the transfer from quartic counts to the
+sign-weighted radical layers. The rank and length statistics are
+written proofs. The second probability measure uses the guaranteed
+dimension. The distribution of the actual length after removing
+the free signs remains open. No blind or external review has been
+performed for this edition.
+
+Section 8.7
 separates the local Kummer condition from the global line.
 The cases at 431, 503 and 20623 use actual curves, with
 connected lines checked by reduction and by inertia on halves.
@@ -127,6 +138,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 3.1–3.2, B.1 | The two matrices are dual to the local quadratic quotients | [Named operators and all products](../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py) · [4481](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_4481.json.gz) · [11321](../../research/arithmetic/hecke-slice-profiles/data/replay/hecke_mod2_11321.json.gz) |
 | 2.4, 3.3–3.4 | [Twists, the dihedral quotient and the elementary case](../../research/arithmetic/HECKE_GENUS_AND_SLICES.md) | [Field examples](../../research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py) |
 | 5.1.1 | [Thirteen class characters at one prime](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#certifying-large-embedding-dimension-by-residue-symbols) | [Integer certificate](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_fourteen.py) |
+| E.3 | [Statistics across cubic blocks](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#statistics-of-the-sign-bound-and-the-radical-layers) | Cubic and quartic counts, written proof |
 | 5, E | [Squarefree levels and prime-level cotangent directions](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) | [Arithmetic examples](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_directions.py) |
 | 4.3 | [One higher cyclic factor](../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) | [Field checks and a separate witness at 38519](../../research/arithmetic/hecke-slice-profiles/replay/check_one_cyclic_factor.py) |
 | 3.5 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) | Written proof |

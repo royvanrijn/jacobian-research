@@ -407,7 +407,7 @@ ones coprime to \(2N\). Then for both counts
   \frac{W_\star(f,X)(\log X)^{2/3}}{X(\log\log X)^{r-1}}
   =\frac{B_\star a_d(f)}{4^{r-1}(r-1)!}.
 \]
-The constants are positive. See the [proof and absolutely convergent products](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=76).
+The constants are positive. See the [proof and absolutely convergent products](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=77).
 In particular \(B_{\rm sf}\) contains the cube root of
 \(h(k_0)/(2h(K)R_K)\), where \(R_K\) is the absolute logarithm of
 the absolute real value of the fundamental unit. Exactly half the
@@ -430,7 +430,7 @@ An arbitrary presentation parameter can give a different socle line
 when \(r\) is even.
 
 For nonzero \(f\) the exponent on all indices is exactly the largest
-\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=78)
+\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=79)
 accounts for the sign and for the one form supported on even
 indices. On the squarefree restriction this form has empty support.
 The analytic input is [Bellaïche and Soundararajan, Definition 2 and Theorems 6–7](https://msp.org/ant/2015/9-8/ant-v9-n8-p03-s.pdf#page=8).

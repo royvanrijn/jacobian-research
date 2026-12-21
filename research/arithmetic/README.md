@@ -2648,6 +2648,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The largest Fourier exponent | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | A missing differential in every twist | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Selmer ranks with scalar restriction at two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Size and radical layers of cubic blocks | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

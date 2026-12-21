@@ -124,7 +124,7 @@ bound uses two signs acting on the dihedral kernel.
 
 **Theorem (Reconstruction and Wiles defect).**
 
-[Theorem A](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=36)
+[Theorem A](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=37)
 starts with a surjection \(R\to T\) of complete Noetherian local
 \(W(k)\)-algebras, with common finite residue field \(k\) of
 characteristic two and \(T\) finite free. One must construct this

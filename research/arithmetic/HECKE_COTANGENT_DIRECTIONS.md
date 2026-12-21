@@ -1,8 +1,8 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See the [paper, §5 and Corollary E.2](../../unpublished/hecke-blocks/hecke-blocks.pdf)
+See the [paper, §5 and Appendix E](../../unpublished/hecke-blocks/hecke-blocks.pdf)
 and [complete proofs](../../unpublished/hecke-blocks/main.tex).
-The two results have different level hypotheses. Throughout, \(A\)
+The results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
 character for a cubic field \(K\) of odd squarefree discriminant
 \(-N\) split completely at 2. Write \(e(A)=\dim\mathfrak m_A/\mathfrak m_A^2\).
@@ -44,6 +44,77 @@ with all but one level prime and multiplicity at least two.
 The embedding estimate is separate. The [dihedral quotient](HECKE_SLICE_PROFILES.md#the-dihedral-quotient)
 has \(\omega(N)-1\) independent class group directions and an extra
 ordinary parameter. This construction allows composite level.
+
+## Statistics of the sign bound and the radical layers
+
+**Theorem (Size and radical layers of cubic blocks).**
+Let \(\mathcal K(X)\) be the isomorphism classes in the negative
+odd squarefree family above, with \(N<X\). Count every residual
+block once, including distinct systems at the same level. Good
+traces recover the normal closure by absolute irreducibility, so
+two different fields here cannot give the same block.
+Put \(r=\omega(N)\), \(L=\log\log X\), \(w_K=2^{r+1}\) and
+\(h_j=\dim_{\mathbb F_2}\mathfrak m^j/\mathfrak m^{j+1}\). Then
+\[
+ |\mathcal K(X)|\sim\frac X{6\pi^2},\qquad
+ \sum_K\dim A_K\ge\sum_K w_K
+ \sim\frac{X\log X}{6\pi^2}\prod_{p>2}
+                      \left(1-\frac2{p(p+1)}\right).
+\]
+Sample uniformly (\(a=1\)) or in proportion to the sign bound
+(\(a=2\)). For each fixed \(J\), the variables
+\[
+ \frac{r-aL}{\sqrt{aL}},\qquad
+ \frac{h_j-(aL)^j/j!}{(aL)^{j-1/2}/(j-1)!}
+           \quad(1\le j\le J)
+\]
+converge jointly to the same standard Gaussian. Both measures
+satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
+\(\sum_K 2^{e(A_K)}\asymp X\log X\).
+
+The [proof of Theorem E.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=206)
+has three steps.
+
+1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
+   give fraction \(1/9\) at 2 within fundamental discriminants
+   and ramification probability \(1/(p+1)\) at odd primes.
+   Count small divisors and their complements. For a narrow
+   middle interval the subsets of large primes form an antichain.
+   Fields with few such primes are controlled by truncating the
+   increasing prime factors of a divisor at a fixed power of \(X\).
+   This uses only distribution at fixed exponents below \(1/2\).
+   Compare the related quadratic 6-torsion asymptotic in
+   [Koymans–Lemke Oliver–Sofos–Thorne, Theorem 1.1 and §3.1](https://arxiv.org/pdf/2512.21920v1).
+2. On pairs of a field and a short divisor, summing the local
+   weights for the least common multiple changes each prime's
+   model probability to \(2/(p+2)\). The moment argument of
+   [Lemke Oliver–Thorne, §3](https://arxiv.org/pdf/1408.1018v4)
+   then gives the two centres. Thus almost every field has
+   \(\dim A_K\ge(\log N)^{\log 2-o(1)}\), yet fields in the
+   window \(|r-2L|\le L^{2/3}\) supply almost all of the
+   guaranteed dimension. Their number is
+   \(X/(\log X)^{2\log 2-1+o(1)}\).
+3. Put \(\rho_K=\dim\operatorname{Cl}(K)[2]\). Nonzero class
+   characters inject into quartics of the same discriminant by
+   the field construction below, applied at every ramified prime.
+   Lemke Oliver–Thorne, Theorem 2.1 for degree four, and the same
+   divisor bound give \(\mathbb E 2^{\rho_K}\ll1\) for both measures.
+   The row bound and the elementary quotient of the doubled class
+   algebra give \(\binom rj\le h_j\le\binom{r+1+\rho_K+j}j\).
+   The gap between these polynomials is negligible at the stated
+   scale.
+
+For the quotient \(B\) by all but one of the level signs let \(s\)
+be the nilpotence index of its radical. If \(P\) has \(v\) cyclic
+factors of order at least four, projecting the signs onto \(P[2]\)
+gives \(e(B)\le3+\rho_K+v\). The doubled elementary quotient
+after imposing the signs gives \(s\ge v+2\). Thus
+\[
+ s\le \dim B=\frac{\dim A}{2^{r-1}}\le 2^{2s+\rho_K}.
+\]
+Tightness of these normalized lengths is equivalent to tightness
+of \(s\) under either measure. The limiting distribution and an
+asymptotic for the sum of the actual lengths remain open here.
 
 ## The cubic class group inside the prime-level tangent space
 

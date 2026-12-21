@@ -510,7 +510,7 @@ Argument & Page & Calculation to look for\\
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
 \route{app:231519}{C. Reciprocity}{Two linear tests and the presentation at \(231519\)}
 \route{app:slices}{D. Local algebras}{Slice ranks and the tensor obstruction}
-\route{app:sign}{E. Sign actions}{Other weights, exact divisors and length growth}
+\route{app:sign}{E. Sign actions}{Other weights, length growth and Gaussian laws}
 \route{app:boundary}{F. Derived action}{Central restriction and the boundary at 17831}
 \route{app:index}{G. Level index}{Defining fields and reproducible calculations}
 \bottomrule
@@ -585,8 +585,7 @@ where \(M\) is the multiplicity at the corresponding full ideal
 on \(J_1(N)\).
 \end{theorem}
 
-The proof concludes in Section~\ref{sec:local}, using the
-retraction constructed in Section~\ref{sec:down}.
+See Sections~\ref{sec:down}--\ref{sec:local} for the proof and Theorem~\ref{th:blockstats} for statistics as \(N\) varies.
 
 A single repeated eigenvalue modulo 2 gives no information about
 how the involution acts on generalised eigenvectors. For instance
@@ -17307,6 +17306,321 @@ For instance \(c=29908\) gives
 \(N=24151183615=5\cdot13\cdot29\cdot79\cdot157\cdot1033\).
 Thus the specified congruence class has length at least 128.
 
+\subsection{How large is a typical block?}\label{sec:distribution}
+
+Choose a field uniformly, or choose a pair consisting of a
+field and a sign character of a fixed maximal allowed group.
+The typical number of ramified primes doubles in the second count.
+This difference explains how a sparse set of blocks can supply
+almost the entire lower bound for the sum of the lengths.
+
+Let \(\mathcal K(X)\) consist of isomorphism classes of cubic
+fields of negative odd squarefree discriminant \(-N\), with
+\(N<X\) and complete splitting at \(2\). Each field gives a distinct
+block, even at a shared level. Indeed equality of good traces
+gives isomorphic
+residual representations by Chebotarev and Brauer--Nesbitt,
+hence the same normal closure. Its cubic subfields are conjugate.
+Write
+\[
+ r=\omega(N),\quad w_K=2^{r+1},\quad
+ h_j(K)=\dim_{\F_2}\m_{A_K}^j/\m_{A_K}^{j+1},\quad L=\log\log X .
+\]
+Here \(A_K\) is the full ordinary block of
+Section~\ref{sec:cubicsigns}. By Corollary~\ref{cor:growth}
+its length is at least \(w_K\). A maximal allowed group has
+\(2^{r-1}\) characters, so weighting by their number is
+equivalent to weighting by \(w_K\).
+
+\begin{theorem}[Size and radical layers of cubic blocks]\label{th:blockstats}
+Put
+\[
+ c_0=\frac1{6\pi^2},\qquad
+ G=\frac12\prod_{p>2}\left(1-\frac{2}{p(p+1)}\right).
+\]
+Then
+\[
+ |\mathcal K(X)|\sim c_0 X,\qquad
+ \sum_{K\in\mathcal K(X)}\dim A_K\ \ge\
+ \sum_{K\in\mathcal K(X)}w_K\ \sim\ 2c_0G X\log X .
+\]
+Use either uniform sampling (\(a=1\)) or probabilities proportional
+to \(w_K\) (\(a=2\)). In each case the variables
+\[
+ \frac{r-aL}{\sqrt{aL}},\qquad
+ \frac{h_j(K)-(aL)^j/j!}{(aL)^{j-1/2}/(j-1)!}
+           \quad(1\le j\le J)
+\]
+converge jointly, for fixed \(J\), to copies of the \emph{same}
+standard normal variable. In particular this gives the law of
+the embedding dimension \(h_1\). Under both rules
+\(\mathbb E(2^{h_1-r})\ll1\).
+\end{theorem}
+
+For all but a proportion tending to zero of the fields,
+\(\dim A_K\ge(\log N)^{\log 2-o(1)}\).
+Yet the fields with \(|r-2L|\le L^{2/3}\) alone supply
+\((1-o(1))\sum_K w_K\). Their number is
+\[
+              \frac{X}{(\log X)^{2\log 2-1+o(1)}} .
+\]
+Indeed on this set \(w_K=(\log X)^{2\log 2+o(1)}\).
+Use the windows of radius \(L^{2/3}\) about the two
+Gaussian centres. Using \(h_1\ge r\), the exponential bound also gives
+\(\sum_K 2^{h_1(K)}\asymp X\log X\) by the second sampling rule.
+
+\begin{proof}
+We first count fields with prescribed ramification, then pairs
+of a field and a divisor of its discriminant. Finally we control
+the difference between the ramification count and the actual
+Hecke dimensions.
+
+\emph{Ramification probabilities.}
+For odd squarefree \(d\) put \(g(d)=\prod_{p\mid d}(p+1)^{-1}\),
+and set \(g(d)=0\) otherwise. Write \(A_d(X)\) for the number
+of our fields with \(d\mid N\). For each fixed \(0<b<1/2\)
+there is \(\delta>0\) such that
+\begin{equation}\label{eq:statlevel}
+ A_d(X)=c_0 Xg(d)+R_d,\qquad
+ \sum_{d\le X^b}|R_d|\ll_b X^{1-\delta}.
+\end{equation}
+Use Bhargava--Taniguchi--Thorne
+\cite[(3), Theorems 1.3, 1.4 and Table 1]{BTTstats}.
+Specify total splitting at \(2\), partial ramification at
+primes of \(d\), and exclude total ramification elsewhere.
+At odd primes partial ramification is tame of index two and total ramification has discriminant exponent at least two,
+so these are precisely the required specifications, also at \(3\).
+Among fundamental discriminants the local fraction at \(2\) is
+\((2^2/6)/(2^2+2)=1/9\), multiplying \(3/(2\pi^2)\).
+At an odd prime the corresponding ratio is \(p/(p^2+p)\).
+In their averaged error take \(U=2,t=1\) and sum over \(r=d\).
+The result is \(O_\epsilon(X^{2/3+2b/3+\epsilon})\).
+The secondary terms cost \(O_\epsilon(X^{5/6+\epsilon})\)
+in total since the partial-ramification ratio for them is
+\(O(1/p)\) by the same table.
+
+\emph{Counting divisors supported on small primes.}
+We need the following observation both for these cubics and
+for quartics. On a collection of integers \(n\le X\) with
+repetitions suppose that for squarefree \(d\le X^\alpha\)
+the count of multiples is at most \(CXf(d)+|E_d|\), where
+\(f\) is nonnegative multiplicative, \(f(p)=1/p+O(p^{-2})\)
+apart from finitely many primes, and
+\(\sum |E_d|\ll X^{1-\beta}\) in that range,
+for fixed \(\alpha,\beta>0\). Then uniformly for \(2\le y\le X\),
+\begin{equation}\label{eq:statprefix}
+ \sum_n 2^{\#\{p\mid n:p\le y\}}\ll X\log y .
+\end{equation}
+The summand counts squarefree divisors supported on primes
+at most \(y\). Put \(\gamma=\alpha/2\). We may cap \(y\) at
+\(X^\gamma\) at cost \(2^{1/\gamma}\), since \(n\) has at most
+\(1/\gamma\) larger prime factors. Divisors up to \(X^\alpha\)
+contribute \(O(X\log y)\) by the Euler product and Mertens' estimate.
+In a larger divisor multiply the primes in increasing order
+until the product \(d\) first exceeds \(X^\gamma\).
+Thus \(X^\gamma<d\le X^\alpha\).
+If the last prime used in forming this prefix is \(p\), at most \(2^{\log X/\log p}\)
+completions are possible for a given \(n\).
+Since \(d\le p^p\), the multiplier is \(X^{o(1)}\)
+uniformly, so the total error is \(O(X^{1-\beta+o(1)})\).
+
+Group the last prime by \(Y^{1/2}<p\le Y\) with
+\(Y=y,y^{1/2},y^{1/4},\ldots\). For a fixed
+\(B>2\log(2)/\gamma\) the main term in one range is at most
+\[
+ CX\exp\left((2\log 2-B\gamma)\frac{\log X}{\log Y}\right)
+ \prod_{\ell\le Y}\left(1+f(\ell)\ell^{B/\log Y}\right)
+ \ll_B X\log Y ,
+\]
+where the product runs over primes. Indeed inserting
+\((d/X^\gamma)^{B/\log Y}\) gives the bound, and the change
+in the logarithm of the product is
+\(O_B(\sum_{\ell\le Y}(\log\ell)/(\ell\log Y))=O_B(1)\).
+Summing the geometric series proves \eqref{eq:statprefix}.
+
+\emph{Divisors near the square root.}
+The related asymptotic for \(6\)-torsion in quadratic fields
+is due to Koymans, Lemke Oliver, Sofos and Thorne
+\cite[Theorem 1.1 and \S3.1]{KLOSTstats}.
+For a leading term here one can work with
+\eqref{eq:statlevel} at fixed exponents below \(1/2\).
+A squarefree \(N\) has \(2^r\) divisors. We claim that
+\[
+ \lim_{\eta\downarrow0}\limsup_{X\to\infty}
+ \frac1{X\log X}\sum_K
+ \#\{d\mid N:X^{1/2-\eta}<d<X^{1/2+\eta}\}=0 .
+\]
+If \(k\) prime factors of \(N\) exceed \(X^{2\eta}\), fix the
+part of a divisor supported on the other primes.
+Admissible subsets of the \(k\) primes form an antichain,
+since adding even one prime multiplies the divisor by more
+than the ratio of the endpoints. A random ordering has at most one such initial
+segment, and a given subset of size \(j\) occurs with probability
+\(1/\binom kj\). Thus there are at most \(\binom{k}{\lfloor k/2\rfloor}\)
+subsets. For \(k\ge H\) this gives \(O(2^r/\sqrt H)\)
+per field. For \(k<H\) discard the large primes at cost
+\(2^H\). By \eqref{eq:statprefix} with \(y=X,X^{2\eta}\)
+the two bounds together cost
+\(O((H^{-1/2}+2^H\eta)X\log X)\).
+Take \(\eta\) to zero and then \(H\) to infinity.
+
+Set \(D=X^b,\ b=1/2-\eta\) for \(0<\eta<1/4\).
+The number of pairs \((K,d)\) with \(d\mid N,\ d\le D\) is
+\[
+ \sum_{d\le D} A_d(X)\sim c_0G X\log D .
+\]
+Indeed \(\sum_{d\le D}g(d)=G\log D+O(1)\) by convolution with
+\(1/n\), as detailed below. Count also the complementary divisors.
+Overlap requires \(N\le D^2\), costing \(o(X\log X)\)
+for fixed \(\eta\) by \eqref{eq:statprefix} at \(D^2\).
+All missed divisors lie in the middle interval.
+Letting \(\eta\downarrow0\) now gives
+\(\sum_K2^r\sim c_0G X\log X\).
+
+\emph{The two Gaussian laws for ramification.}
+Use the moment argument of Lemke Oliver and Thorne
+\cite[Theorem 1.1 and \S3]{LOTstats}.
+For \(a=1\) sample a field uniformly. For \(a=2\) first sample
+a uniform pair with \(d\le D\) as above, keeping \(b\) fixed.
+The two independent-prime models have probabilities
+\[
+           \nu_a(p)=\frac a{p+a}\quad(p>2).
+\]
+To see the change, for an odd squarefree \(q\) with at most
+\(m\) prime factors sum over the pairs with \(q\mid N\).
+Their main term divided by \(c_0 X\) is
+\begin{equation}\label{eq:tilt}
+ \sum_{d\le D}g(\operatorname{lcm}(d,q))
+ = G\nu_2(q)\log D+O_m\big(\nu_2(q)\log(2q)\big),
+\end{equation}
+extending \(\nu_a\) multiplicatively on odd squarefree integers.
+In fact after extracting \(g(q)\) the summand has local
+weight \(b_p=1\) at primes of \(q\) and \(b_p=g(p)\)
+elsewhere, supported on squarefree integers.
+It is the convolution of \(1/n\) with the multiplicative function \(v\) having
+local polynomials \((1-Z/p)(1+b_pZ)\).
+Outside \(q\) the nonconstant coefficients are \(O(p^{-2})\)
+at odd primes. Thus \(\sum_n|v(n)|\ll_m1\), and with a factor \(\log(2n)\)
+it is \(O_m(\log(2q))\). Summing the harmonic series gives
+\eqref{eq:tilt}, since at \(p\mid q\) the ratio including
+the extracted factor is \(2g(p)/(1+g(p))\).
+Taking \(q=1\) also proves the formula for \(G\).
+
+Put \(z=X^{\exp(-L^{1/4})}\). For every fixed \(m\), the
+first \(m\) moments of the number of odd primes up to \(z\)
+dividing \(N\) agree with those of the independent Bernoulli
+sum with probabilities \(\nu_a(p)\), up to \(o(L^{-B})\) for
+every fixed \(B\). Indeed expand a power into tuples and take
+\(q\) to be the product of their distinct primes. The errors in
+\eqref{eq:tilt} after normalization and summation are
+\(O_m((1+L)^m\log(2z)/\log X)\).
+For \eqref{eq:statlevel} choose any exponent strictly between
+\(b\) and \(1/2\), since \(Dz^m=X^{b+o(1)}\).
+Each error indexed by \(l=\operatorname{lcm}(d,q)\)
+occurs at most \(O_m(\tau(l)^2)\) times, where \(\tau\)
+counts divisors. This costs \(X^{o(1)}\).
+For uniform fields just take \(d=1\) and use \(g(q)=\nu_1(q)\).
+
+By Mertens, for primes up to \(z\) the model mean and variance are both
+\(a\log\log z+O(1)=aL+o(\sqrt L)\). After centering and
+scaling, the moments are Gaussian in the limit, since every
+fixed cumulant of order at least three before scaling is
+\(O_m(L)\). The normal law is determined by its moments.
+Primes between \(z\) and \(X^{\eta/2}\) contribute
+\(O_\eta(1+L^{1/4})\) in expectation by the same single-prime
+estimate (use \(DX^{\eta/2}<X^{1/2}\)), and there are at most \(2/\eta\) larger factors.
+This proves the limit for \(r\). For any event depending on
+the field, twice its short-pair count differs from its full
+pair count by at most the overlap and middle errors above. Letting \(\eta\downarrow0\) therefore gives the law
+under the full weight \(w_K\).
+
+\emph{From ramification to the Hecke algebra.}
+Write \(\rho_K=\dim_{\F_2}\operatorname{Cl}(K)[2]\).
+The row bound of Section~\ref{sec:selmer} gives
+\[
+ e(A_K)\le r+2+\rho_K .
+\]
+Indeed the \(r\) rational level primes supply exactly the
+possible simple valuation bits, the everywhere even classes
+have dimension \(2+\rho_K\), and dividing by the discriminant
+removes one dimension. Adjoining \(T_2\) costs at most one.
+
+Under either sampling rule \(\mathbb E(2^{\rho_K})\ll1\).
+Each of the \(2^{\rho_K}-1\) nontrivial class characters
+gives a distinct \(S_4\)-quartic of discriminant \(-N\).
+Only the field construction in Theorem~\ref{th:oct} is used.
+At each \(p\mid N\) inertia still maps isomorphically to a
+transposition, and the partition argument of the
+\hyperref[cor:primetail]{prime tail bound} recovers both
+\(K\) and its character. For the unweighted count there are
+\(O(X)\) such quartics. Weighted by \(2^{\omega(N)}\) their sum
+is \(O(X\log X)\) by \eqref{eq:statprefix} for all \(S_4\)-
+and \(A_4\)-quartics with \(n\) the absolute discriminant.
+Indeed \cite[Theorem 2.1]{LOTstats} gives
+\(f(p)=1-(1+p^{-1}+2p^{-2}+p^{-3})^{-1}\) and errors
+\(O_\epsilon(X^{1-1/240+\epsilon}d^{9/10})\), summable with
+a power saving up to \(X^{1/1000}\). This also gives the
+unweighted bound at \(d=1\).
+
+Finally project the class quotient of Section~\ref{sec:negative}
+onto the group ring of \(P/P^2\). There \(c=c^{-1}\),
+so the extra variable \(Y-c\) has square zero. By genus theory
+the resulting quotient has \(r\) square-zero variables and
+no other relations. Hence
+\[
+       \binom rj\ \le\ h_j(K)\ \le\
+       \binom{r+2+\rho_K+j-1}{j}.
+\]
+The right bound counts all monomials in generators of the
+radical. Since \(\rho_K\) is bounded in probability, both ends
+differ from \(r^j/j!\) by a quantity bounded in probability
+after division by \(L^{j-1}\), for fixed \(j\).
+Expansion about \(aL\) gives the claimed joint convergence.
+The upper bound at \(j=1\) gives \(2^{h_1-r}\le4\cdot2^{\rho_K}\).
+\end{proof}
+
+\paragraph{After dividing out the signs.}
+Fix \(H\) generated by all but one of the level primes, and
+write \(B_K=A_H\). Let \(s_K\) be the least \(s\) with
+\(\m_{B_K}^s=0\). Under either sampling rule we have
+\[
+  \Pr\big(\log_2\dim B_K>2s_K+t\big)\ll 2^{-t}\qquad(t\ge0).
+\]
+In particular the normalized lengths are bounded in probability
+if and only if these nilpotence indices are.
+
+Indeed let \(v\) be the number of cyclic factors of \(P\) of
+order at least four. The chosen signs project in the class
+quotient onto generators of \(P[2]\), whose image in \(P/P^2\)
+has rank \(r-1-v\). Their shifts thus remove at least that
+many tangent directions, giving \(e(B_K)\le 3+\rho_K+v\).
+On killing the signs the class quotient still maps onto
+the group algebra of \(P/(P[2]P^2)\) with one more
+square-zero variable \(Y-c\). This gives \(v+1\) square-zero
+variables with nonzero product. Hence \(s_K\ge v+2\) and
+\[
+  s_K\le\dim B_K\le\binom{s_K-1+e(B_K)}{e(B_K)}
+                     \le 2^{2s_K+\rho_K}.
+\]
+The expectation bound for \(2^{\rho_K}\) proves the tail estimate.
+
+Theorem~\ref{th:free} and the Fricke formula
+(Theorem~\ref{th:frickequot}) give another description,
+\[
+  \dim B_K=\frac{\dim A_K}{2^{r-1}}
+           =2|P^2|+\frac{2\dim((1+W_N)A_K)}{2^{r-1}}
+           \ \ge\ \max\{4,2|P^2|+1\}.
+\]
+Indeed the quotient of length \(2|P|\) in
+Section~\ref{sec:negative} is a complete intersection
+(truncated polynomial variables followed by a monic equation),
+whereas \(A_K\) has type at least three. Thus the inequality
+with \(2|P^2|\) is strict. Attaining the sign bound forces
+\(P\) elementary and \(\m_{B_K}^2=0\), since length four leaves
+the entire radical in the socle. The fixed-degree laws do not
+control \(s_K\). A limiting distribution for \(\dim B_K\)
+remains open here.
+
 \Needspace{16\baselineskip}
 \section{Connecting maps and the derived Hecke action}\label{app:boundary}
 
@@ -17899,6 +18213,10 @@ M. Bhargava and I. Varma,
 \emph{On the mean number of 2-torsion elements in the class groups,
 narrow class groups, and ideal groups of cubic orders and fields},
 \href{https://arxiv.org/abs/1402.5738v1}{arXiv:1402.5738v1}.
+\bibitem{BTTstats}
+M. Bhargava, T. Taniguchi and F. Thorne,
+\emph{Improved error estimates for the Davenport--Heilbronn theorems},
+\href{https://arxiv.org/abs/2107.12819v2}{arXiv:2107.12819v2}.
 \bibitem{BKM}
 G. B\"ockle, C. B. Khare and J. Manning,
 \emph{Wiles defect of Hecke algebras via local-global arguments},
@@ -18032,9 +18350,17 @@ Gorenstein property for Hecke algebras of prime weight},
 B. K\"ock, \emph{Galois structure of Zariski cohomology for weakly
 ramified covers of curves},
 \href{https://arxiv.org/abs/math/0207124v2}{arXiv:math/0207124v2}.
+\bibitem{KLOSTstats}
+P. Koymans, R. J. Lemke Oliver, E. Sofos and F. Thorne,
+\emph{Asymptotics for \(6\)-torsion and \(D_6\)-extensions},
+\href{https://arxiv.org/abs/2512.21920v1}{arXiv:2512.21920v1}.
 \bibitem{LHL}
 B. V. Le Hung and C. Li, \emph{Level raising mod 2 and arbitrary
 2-Selmer ranks}, \href{https://arxiv.org/abs/1501.01344}{arXiv:1501.01344}.
+\bibitem{LOTstats}
+R. J. Lemke Oliver and F. Thorne,
+\emph{The number of ramified primes in number fields of small degree},
+\href{https://arxiv.org/abs/1408.1018v4}{arXiv:1408.1018v4}.
 \bibitem{Lemrank}
 F. Lemmermeyer, \emph{Class groups of dihedral extensions},
 \href{https://arxiv.org/abs/math/0301387v1}{arXiv:math/0301387v1}.
