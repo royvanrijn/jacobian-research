@@ -2,7 +2,9 @@
 """Companion P9. Check the fields, then bound depths with one T_q each.
 
 Uses PARI/GP 2.15.4. No Hecke tables are inputs. The first calculation
-uses only fields and specified units. The second uses rational plus symbols.
+uses only fields and specified units. The second uses rational plus symbols. The last check separates the two
+original involutions at composite level before reduction, testing the sign
+ranks of Theorem D. It does not compute integral eigensublattice indices.
 """
 import json
 import subprocess
@@ -51,6 +53,25 @@ for(i=1,4,
 """
 
 
+SIGNS = r"""
+{
+for(i=1,2,
+ N=[4119,7279][i]; p=[3,29][i];
+ M=msinit(N,2,1); P=msatkinlehner(M,p);Q=msatkinlehner(M,N/p);
+ if(P^2!=matid(#P)||Q^2!=matid(#Q)||P*Q!=Q*P,error("signs"));
+ total=0;
+ forstep(j=1,-1,-2,forstep(l=1,-1,-2,
+  K=matker(matconcat([P-j;Q-l]));L=matrixqz(K,2);total+=#L;
+  if(#L!=#K||matrank(Mod(1,2)*L)!=#L,error("sign lattice"));
+  T=mshecke(M,5,L); if(denominator(T)%2==0,error("operator"));
+  A=Mod(1,2)*T; B=if(i==1,A+1,A^2+A+1);
+  while(matrank(B*B)!=matrank(B),B=B*B);
+  print([N,j,l,#L,#L-matrank(B)])));
+ if(total!=#P,error("sum")))
+}
+"""
+
+
 def calculate(program):
     run = subprocess.run(["gp", "-fqs", "1024M"], input=program, text=True,
                          check=True, capture_output=True)
@@ -72,13 +93,27 @@ def main():
     symbols = calculate(SYMBOLS)
     if symbols != [[1319, 3, 8], [2039, 3, 12], [7279, 5, 16], [4119, 5, 12]]:
         raise ValueError(symbols)
+    predicted = []
     for (level, n, [order], _, _, bits, q), (target, prime, dim) in zip(
             fields, symbols, strict=True):
         depth = 2 if any(bits) else 3  # lower bound
         length = 2 * (order & -order) * depth
         if (target, prime, dim) != (level, q, length * (2 if n == 5 else 1)):
             raise ValueError((level, q, dim))
+        if level in (4119, 7279):
+            # Two original signs. Both quadratic groups have 2-part of order two.
+            d = order & -order
+            a = (length - 2 * d) // 4
+            for j in (1, -1):
+                for l in (1, -1):
+                    rank = a + (d if j * l == -1 else 0)
+                    predicted.append((level, j, l, rank * (2 if n == 5 else 1)))
         print("PASS", level, "T", q, "primary", dim, "depth", depth, "length", length)
+
+    observed = [(N, j, l, rank) for N, j, l, _, rank in calculate(SIGNS)]
+    if sorted(predicted) != sorted(observed):
+        raise ValueError((predicted, observed))
+    print("PASS both original signs, binary dimensions", observed)
 
 
 if __name__ == "__main__":

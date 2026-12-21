@@ -285,12 +285,14 @@ invariants inject in the reduced space by saturation.
 
 On the special fibre the quotient by \(P\) is an étale torsor
 by [Stacks Tag 07S7](https://stacks.math.columbia.edu/tag/07S7).
-For \(V=\mathcal L_L\otimes k\), étale descent and Riemann–Roch
-with the nonempty cusp divisor give
-\(\dim V=|P|\dim V^P\). The dual has \(\dim V^P\) generators by
-coinvariants and Nakayama, so is free, and so is \(V\) by self-duality
-of the regular representation. Lifting a free basis gives freeness
-of \(\mathcal L_L\) over \(\mathcal O[P]\).
+Apply [Köck, Corollary 2.3](sources/koeck-weak-ramification.pdf)
+to the nonempty stable cusp set. There are no ramified points.
+The logarithmic space \(\mathcal L_L\otimes k\) is projective
+and hence free over the local ring \(k[P]\). Lifting a free basis
+gives freeness of \(\mathcal L_L\) over \(\mathcal O[P]\).
+For regular differentials and a general free action the kernel
+of a free cover of the augmentation ideal can be more complicated
+than a single trivial summand. Chapter 2 explains this for \(C_2^2\).
 
 Write \(C_R\) for the 2-part of \(\Delta_R\). Then \(C_L\subset P\)
 and \(P/C_L=H\). Taking \(C_L\)-invariants of the regular lattice

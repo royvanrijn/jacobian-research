@@ -2650,7 +2650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Selmer ranks with scalar restriction at two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Size and radical layers of cubic blocks | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Wiles defect on the two new lines | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
-| The integral sign lattice after inert raises | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The integral lattice for every original and added sign | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Integral freeness and simultaneous congruences for the added signs | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The normalised residue-field series for transvection level raising | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | All residue-field Betti numbers at fixed icosahedral conductor 212651 | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

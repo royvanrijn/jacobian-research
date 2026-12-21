@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=138)
+The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=137)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -215,7 +215,7 @@ unit parts \(1\bmod4\). Take the binary matrix of these characters
 on degree-two primes over good primes of type \((1,2)\). The
 maximum rank over finite lists of values and primes is exactly \(h\).
 
-The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=98)
+The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
 first shows that the different is square in the class group by
 comparing the isotropy of \(\operatorname{Tr}(\alpha y^2)\) and
 \(\operatorname{Tr}(y^2)\) away from \(N\) and then at \(N\).
@@ -240,7 +240,7 @@ we have \(h\ge13\), \(e(A)\ge14\) and \(\dim A\ge28\).
 The independent operators are \(T_2-1\) and \(T_\ell\) for
 \(\ell=5,29,53,59,61,67,71,73,79,89,101,103,113\).
 
-The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=98)
+The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
 uses seventeen square norms from the abscissae in
 [Rubinstein's Mestre tables](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre).
 The [integer checker](hecke-slice-profiles/replay/check_prime_fourteen.py)
@@ -356,13 +356,18 @@ bad-prime Hecke operators on the old space is asserted.
 
 [Theorem 2.9](../../unpublished/hecke-blocks/main.tex) uses
 Lemma 2.8 independently of scalar descent in Theorem 2.11.
-Logarithmic differentials at the fixed points are free for Fricke
-by Hurwitz and Riemann–Roch. Compare [Köck, Corollary 4.8](sources/koeck-weak-ramification.pdf).
-The connecting map sends a sum-zero residue vector to the norm
-of a logarithmic lift modulo norms of regular differentials.
-Remove nonfixed poles of a Hecke translate by pulling back from
-the quotient and balancing the residues at a branch point.
-Only stable subgroups remain. For \(T_2\) linearise Cartier by
+At each fixed point the displacement has order two, so the lower
+jump is one. By [Köck, Corollary 2.3](sources/koeck-weak-ramification.pdf)
+the logarithmic space with any finite stable pole set containing
+the fixed points is free for Fricke. In the sum-zero residue space
+each exchanged pair is the norm of one member plus a fixed point.
+Thus restriction of invariant residues to fixed points identifies
+the Fricke quotient with their augmentation space. The connecting
+map takes the norm of a logarithmic lift. It commutes with enlarging
+the pole set to contain all poles of a Hecke translate. Only stable
+subgroups remain. The original level involutions translate fixed
+points by ramified classes. Modulo Fricke these act freely.
+For \(T_2\) linearise Cartier by
 coefficient Frobenius before taking residues.
 
 The odd trace support consists only of class-character inductions
