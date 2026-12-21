@@ -9,25 +9,31 @@ the upper and lower bounds meet, the comparison holds integrally.
 ## Reading the draft
 
 - [Two characters at 354871](hecke-blocks.pdf#page=57) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
-- [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=93) from a rank density.
+- [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=96) from a rank density.
 - [Theorem A](hecke-blocks.pdf#page=36) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Prime level](hecke-blocks.pdf#page=70) and [a repeated root](hecke-blocks.pdf#page=117) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=168) explains this difference and gives the prime-level defect.
-- [Changing level](hecke-blocks.pdf#page=103) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
-- [One added prime](hecke-blocks.pdf#page=116) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=151) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=154) retains a whole quotient on each sign.
-- [Theorem C](hecke-blocks.pdf#page=158) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=159) computes the last trace derivative by reciprocity.
-- [Opposite root numbers](hecke-blocks.pdf#page=176) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=178) the two global degrees are 108 and 87.
-- [Appendix F](hecke-blocks.pdf#page=195) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Prime level](hecke-blocks.pdf#page=70) and [a repeated root](hecke-blocks.pdf#page=120) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=171) explains this difference and gives the prime-level defect.
+- [Fourier support](hecke-blocks.pdf#page=76) gives the leading term for squarefree good indices and all indices. A single coefficient detects the largest exponent, for example `a_663` at 5791.
+- [Changing level](hecke-blocks.pdf#page=106) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
+- [One added prime](hecke-blocks.pdf#page=119) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=154) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=157) retains a whole quotient on each sign.
+- [Theorem C](hecke-blocks.pdf#page=161) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=162) computes the last trace derivative by reciprocity.
+- [Opposite root numbers](hecke-blocks.pdf#page=179) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=181) the two global degrees are 108 and 87.
+- [Appendix F](hecke-blocks.pdf#page=198) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `245968865` on `main`. The calculation
-at 354871 checks the square action on all 952 elements of the
-class field group, for both orbits. It uses the cyclic presentation
-and the field certificate. The prime densities and field minimality
-are proved separately. The two-factor replay checks the field inputs
-at 165783 and 67802599. No blind reading of this edition, external
-review or formal verification has occurred.
+This revision starts from `0e52c7985` on `main`. Section 5.2.2
+uses the prime-level normal form to count odd coefficients. At
+431, 2351, 5791 and 10487 the field checks give the squarefree
+indices 13, 377, 663 and 214555. The asymptotic is proved using
+Bellaïche and Soundararajan, Theorem 7. The part to audit is
+the identification of the ideal of nonunit prime operators and
+the separation of the sign and dyadic factors at lower exponents.
+No blind reading of this edition, external review or formal
+verification has occurred.
 
+Earlier checks at 354871 covered all 952 elements of the class
+field group for both orbits inside the cyclic presentation.
+The two-factor replay checked field inputs at 165783 and 67802599.
 Earlier sign calculations over 431 gave 3, 3, 1, 1 at 5603 and
 5, 5, 3, 3 at 15947. The two routes share a residual projector.
 Earlier checks of Theorem C covered the base symbols at 212651,
@@ -119,6 +125,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 5, B.4, D | [Prime-level depth, limitations and prediction](../../research/arithmetic/HECKE_PRIME_DEPTH.md) | [431, 2351 and 5791 fields](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py) · [59471 field](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_field.py) · [59471 symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py) · [Stored sample](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_sample.py) |
 | 3.9 | [Dyadic contact](../../research/arithmetic/HECKE_PRIME_DEPTH.md#dyadic-contact) | Local theorem and a two-variable counterexample |
 | 8 | [The extra finite flat lift](../../research/arithmetic/HECKE_PRIME_DEPTH.md#one-further-finite-flat-lift) | Written proof for the two specified families |
+| 5.2.2 | [Fourier support from the prime depth](../../research/arithmetic/HECKE_PRIME_DEPTH.md#fourier-support-from-the-prime-depth) | [Squarefree indices and quartic fields](../../research/arithmetic/hecke-slice-profiles/replay/check_fourier_support.py) |
 | 5.2 | [The fourth reading at 10487](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487) | [Sextic field, dyadic corrections and norm at 10487](../../research/arithmetic/hecke-slice-profiles/replay/check_10487_field.py) |
 | 5.3 | [Ramified class criterion](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#inertia-and-the-conductor) | [3431 and 13823](../../research/arithmetic/hecke-slice-profiles/replay/check_ramified_classes.py) |
 | 7.8 | [Distribution at a repeated root](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#distribution-at-a-repeated-root) | [Field and relative norm](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_field.py) · [Held-out symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_431_raises_symbols.py) |
@@ -216,6 +223,7 @@ python3 replay/check_17831_symbols.py
 python3 replay/check_prime_directions.py
 python3 replay/check_prime_fourteen.py
 python3 replay/check_prime_depth.py
+python3 replay/check_fourier_support.py
 python3 replay/check_cubic_parity.py
 python3 replay/check_cubic_chains.py
 python3 replay/check_prime_boundaries.py
