@@ -429,8 +429,9 @@ At \(212651\) fix an icosahedral system. For any \(t\) primes
 from the sequence in \booklink{th:icosagrowth}{Chapter~14},
 the full and simultaneous new special fibres each require
 \(4+2t\) generators and \(7+2t\) relations. The full residual
-multiplicity stays two. This assertion concerns a growing
-family of levels with one fixed residual representation.
+multiplicity stays two. Yet any two vectors in integral cohomology
+miss at least \(2^{t+1}\) dimensions modulo two
+(\booklink{th:cohraise}{Chapter~11}).
 At minimal level \booklink{th:minimalns}{P10.2} gives an integral
 comparison for nonsolvable images with trivial restriction at two
 without any restriction on the tangent dimension.
@@ -574,9 +575,9 @@ E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
 \end{tabular*}
 \shortpath{\routes}
 \paragraph{Where to find the proofs.}
-Appendix~\ref{app:chainsummary} states results P1--P11. Their proofs and
-calculations are collected under the same numbers in the separate
-volume \emph{Proofs for Appendix D}. All page numbers here refer to this book.
+The companion gives proofs P1--P11 for Appendix~\ref{app:chainsummary}.
+P12 proves the cohomology bounds in Chapters~11 and~14.
+Page numbers here refer to this book.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
 \noindent{\Large\bfseries Notation and dimensions\par}
 \paragraph{Localisation.}
@@ -13210,6 +13211,35 @@ equations in Chapter~\ref{ch:13} in both orders modulo two.
 It lifts generators of \((0:\delta_q)/\m(0:\delta_q)\).
 Their identification with inertia uses Theorem C.
 
+\paragraph{How far from a free lattice?}
+Let \(H_Q\) be the localised \(H^1(X_0(N\prod_{q\in Q}q),\cO)\).
+Its generic rank over the full order is two. Write \(h\) for twice
+the residual multiplicity at the base.
+
+\begin{theorem}[Integral cohomology under transvection raises]\label{th:cohraise}
+In Theorem C take \(t\) transvection primes and no others. For
+any mixed image \(T'\) there, let \(H'\) be the projection of
+\(H_Q\) onto the corresponding rational summand. Then
+\[
+ H_Q\otimes_T T'=H',\qquad \operatorname{Tor}_i^T(H_Q,T')=0
+ \quad(i>0),\qquad \beta_i^{T'}(H')=\beta_i^B(H_\varnothing)
+ \quad(i\ge0).
+\]
+Here \(\beta_i\) counts generators in degree \(i\) of a minimal
+free resolution. Both the top and the socle of \(H'/2H'\)
+have dimension \(h\) over \(k\). On the common quotient \(R=k[(C_2)^Q]\),
+\(H'\otimes_{T'}R\simeq R^h\). Thus every \(T'\)-linear map
+\((T')^2\to H'\) misses at least \((h-2)2^t\) dimensions
+modulo two, with this minimum attained after passage to \(R\).
+If \(s\) of the added \(U_q\)'s are omitted from the generating
+operators of the full order, \(H_Q\) needs exactly \(h2^s\)
+generators over the resulting suborder.
+\end{theorem}
+At \(431\) and \(212651\) the Betti numbers are \(4,8,24,72,\ldots\).
+Every full-rank free pair therefore has \(\cO\)-colength at least
+\(2^{t+1}\) although the full multiplicity stays two. See P12 for
+the proof and the distinction between full and omitted operators.
+
 \chapter{Changing ramification}\label{ch:12}
 In Chapter~11 each added prime divided the level once. Here
 we allow its square. We fix the residual representation and
@@ -15809,6 +15839,31 @@ gives \(e(A)=a+4\), where \(a\) counts the unramified directions
 computed in \ref{prop:a5code}. Thus \(e(A)=4\) for all seventeen.
 Is the difference of the two class ranks unbounded?
 This now suffices for growth at prime level.
+
+\paragraph{When the full socle grows.}
+Theorem E keeps multiplicity two. Allowing a reducible system
+gives unbounded socles even on the compact curve.
+
+\begin{theorem}[The binary Eisenstein block]\label{th:coheis}
+Let \(N\) be odd squarefree with \(t\ge2\) prime factors.
+Order \(a_i=v_2(p_i-1)\) increasingly, put \(\epsilon=\mathbf1_{a_1>1}\)
+and \(d_i=a_i-\epsilon-\mathbf1_{i=1}\). At the binary system
+\(T_\ell=\ell+1\) for \(\ell\nmid N\), \(U_p=1\) for \(p\mid N\),
+let \(T\) be the full cuspidal block and \(H=H^1(X_0(N),\Z_2)_\m\).
+There is a quotient \(H\twoheadrightarrow\bigoplus_i\Z/2^{d_i}\)
+with scalar action \(T_\ell=\ell+1,\ U_p=p\). Thus
+\[
+ \dim_{\F_2}\soc(T/2T)+1\ \ge\
+ \dim_{\F_2} H/\m H=\dim_{\F_2}(H/2H)[\m]\ \ge\ \#\{i:d_i>0\}.
+\]
+The last count is \(t\) if every \(p_i\equiv1\bmod8\), and
+\(t-1\) otherwise. Any free pair in \(H\) has colength at least
+\(\sum_{i=1}^{t-2}d_i\). On \(Y_0(N)\) at least \(2^t-1\)
+generators are needed over the full image on open cohomology.
+\end{theorem}
+The compact bound uses the Shimura subgroup, the open bound
+uses residues. See P12. Unbounded absolutely irreducible
+multiplicity remains open here.
 
 \chapter{Congruent newforms and coefficient fields}\label{ch:15}
 
@@ -21202,11 +21257,9 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip{\large Proofs for Appendix D\par}
 \medskip Roy van Rijn
 \end{center}
-\noindent The supplementary statements and their hypotheses are in Appendix~D
-of \emph{Reconstructing Hecke Algebras at 2}. Match the number on
-a statement to the same number here. For instance, P1.5 concerns
-the prime-level tangent. P4 opens with the proof of Theorem~\ref{th:maninfour}. References
-to Chapters 1--20 and Appendices A--E are to the book.
+\noindent P1--P11 follow the numbering of Appendix~D. P4 also proves
+Theorem~\ref{th:maninfour}. P12 proves Theorems~\ref{th:cohraise}
+and~\ref{th:coheis}. Chapter and appendix references point to the book.
 
 \smallskip
 \noindent\small
@@ -21221,6 +21274,7 @@ to Chapters 1--20 and Appendices A--E are to the book.
 \noindent\hyperref[sup:mindih]{P9\enspace Minimal dihedral comparison}\dotfill\pageref{sup:mindih}\par
 \noindent\hyperref[sup:minimal]{P10\enspace Minimal lifting at two}\dotfill\pageref{sup:minimal}\par
 \noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
+\noindent\hyperref[sup:cohomology]{P12\enspace Integral cohomology and multiplicity}\dotfill\pageref{sup:cohomology}\par
 \medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
@@ -27055,6 +27109,228 @@ tests and \(B\ll 2^{m(m+1)/2}\). Taking
 saving with \(3\eta\) in place of \(\eta\), for arbitrarily small
 \(\eta>0\). No extra factor \(2^{-im}\) is needed.
 
+\clearpage
+\chapter{Integral cohomology and multiplicity}\label{sup:cohomology}
+
+Two measurements of a lattice are useful here. One asks how many
+generators it needs. The other asks how much of it two generators
+can cover. In a transvection tower the first number stays constant.
+A lower bound on the dimension missed by two generators doubles
+at each step when the base multiplicity exceeds one. To make the
+first number itself large we also consider an Eisenstein ideal.
+
+\section{The resolution of the cohomology lattice}
+Take the full operators, including \(T_2\). We can use geometric
+cohomology or the Tate lattice, suppressing the twist. The Weil
+pairing modified by Fricke makes the Hecke action self-adjoint
+\cite[proof of Corollary 3.16]{CesManin}. In particular the
+dimension of the quotient by the maximal ideal is the dimension
+of the simultaneous eigenspace on two-torsion. For a residual
+representation of multiplicity \(M\) in Theorem C this is \(2M\).
+The boundary disappears here by absolute irreducibility, so
+\(Y_0\) gives the same localised lattice.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:cohraise}
+\begin{proof}[\textbf{\ref{th:cohraise}\quad Integral cohomology under transvection raises}]
+\emph{The two maps on the lattice.}
+Take one \(q\), keeping the other primes in the lower level.
+Write \(V=H_Q\), \(b=b_q\), \(\delta=U_q^2-1\).
+Let \(D\) denote the order old at \(q\), of \(\cO\)-rank \(d\).
+We need exactness on \(V\) itself. Exactness on \(T\) alone
+would not justify tensoring a resolution with \(V\).
+
+We use both rank calculations from the proof of
+Theorem C. Lifting inertia invariants gives
+\(\dim_k(V/2V)[b]=2d\). On the submodule \(T/2T\) and on the
+quotient \((T/2T)^\vee\) of \(V/2V\), multiplication by \(\delta\)
+has rank \(d\) each. Since \(b\delta=0\), its rank on \(V/2V\)
+is exactly \(2d\). The two ranks are therefore the rational ones.
+Both integral images are saturated by Smith normal form. On
+rational cohomology the images are complementary, one old and
+one new. Hence
+\[
+             \ker b=\delta V,\qquad \ker\delta=bV .
+\]
+In particular the projection to the old space has kernel \(bV\)
+and the projection to the new space has kernel \(\delta V\).
+
+\emph{Identifying the old lattice.}
+Put \(B_0=T_{Q\setminus\{q\}}\) for the lower full order,
+\(V_0=H_{Q\setminus\{q\}}\). Multiplication by \(\delta\)
+identifies \(V/bV\) with the saturated old sublattice.
+The two degeneracy maps identify this sublattice with \(V_0^2\).
+Indeed their sum on Jacobians is injective on the selected
+two-primary torsion by the Shimura kernel calculation in the
+integral new quotient lemma of Chapter~11. Thus the
+Tate map is injective modulo two, and its rational image is the
+old space. In the matrix \(L\) of that lemma the first vector
+and its \(U_q\)-translate form a basis. Consequently
+\[
+                     V/bV\simeq V_0\otimes_{B_0}D .
+\]
+The remaining inertia ideals pull back from \(B_0\) under this
+free quadratic extension, as in Theorem C. Thus each remaining
+pair stays exact on the module after any old cuts. The induction
+of the exact-pair lemma of Chapter~11 applies to
+modules too. In the one-pair sequence the two outer modules are
+the two quotients by the partners, and exactness of a remaining
+periodic complex passes from the left and middle to the right.
+Hence arbitrary new cuts are allowed as well. Each quotient
+embeds in its predecessor by the partner, so is torsion-free.
+Its rational support identifies it with the projected lattice.
+
+\emph{Changing the order.}
+At each cut the alternating resolution of the quotient order
+remains exact in positive degrees after tensoring with the current
+module. Thus a minimal free resolution descends to a minimal free
+resolution at every step. This proves the claimed Tor vanishing
+and equality of all Betti numbers with those upstairs. To evaluate
+them, choose every prime old. Iterating the old identification
+gives \(H_\varnothing\otimes_B D_{\rm old}\), where the all-old
+order is free local over \(B\). Minimal resolutions extend along
+this map too. In particular every projection needs \(h\)
+generators. It also remains self-dual over \(\cO\) as a Hecke
+module. Indeed at each cut by \(x\) on a self-dual lattice \(L\),
+the dual of \(L/xL\) identifies with \(L[x]=yL\simeq L/xL\)
+by the partner \(y\). Reducing this perfect pairing gives the
+socle assertion.
+
+On killing the base maximal ideal in \(D_{\rm old}\) each quadratic
+becomes \((U_q-1)^2=0\), giving \(R\). Every \(b_q\) and every
+\(\delta_q\) dies, so this is a common quotient for all cuts.
+The same base change on the module gives \(R^h\).
+The image of two vectors has dimension at most \(2\dim_k R\)
+there. Equality on this quotient is attained by choosing two basis
+vectors of \(R^h\) and lifting them to \(H'\).
+Since the cokernel on \(R\) is a quotient of the cokernel modulo
+two, the index bound follows.
+\end{proof}
+
+\paragraph{The two base levels.}
+At \(431\), Theorem~\ref{th:primenormal} gives a length-four
+ring with radical square zero modulo two. At \(212651\),
+Theorem~\ref{th:icosa} and Corollary~\ref{cor:icosa} give this
+ring over \(k\) after also killing \(u=U_p-1\).
+Here \(A=B/2B\) has length eight, so \(u^2=0\) and
+\(\dim_k A/uA=4\) make \(A\) free over \(k[u]/u^2\).
+The same holds for the dual and hence for \(H_\varnothing/2\)
+by the submodule and quotient used above. Thus reducing first
+by the regular element two and then, when needed, by the
+exact pair \(u,u\) preserves the module Betti numbers.
+In both cases the remaining module has dimension eight and
+requires four generators. The kernel of its minimal cover
+has dimension \(4\cdot4-8=8\) and lies in the radical of the
+cover, so is killed by the radical. Each subsequent kernel
+triples in dimension. The series for the lattice is therefore
+\[
+                4+\frac{8z}{1-3z}.
+\]
+It differs from the series for the residue field in Chapter~13.
+
+\paragraph{If some operators are omitted.}
+For a subset \(S\subseteq Q\) take the closed \(\cO\)-subalgebra
+of \(T\) generated by all prime operators except \(U_q\) for
+\(q\in S\). Write \(\mathfrak n\) for its maximal ideal.
+The trace \(a_q\) of a Frobenius lift at \(q\) belongs to this
+subalgebra by continuity and Chebotarev at good primes.
+On old translates \(a_q\) is the lower good operator, and on
+new constituents it is \((q+1)U_q\) by the Steinberg condition.
+Thus \(U_q^2-a_qU_q+q=0\) on the full order by torsion-freeness.
+It follows that \(T/\mathfrak n T\) is a quotient of
+\(k[(C_2)^S]\). The reverse map follows from \(R\) by setting
+the other group generators to one. The two maps fix the
+generators. Hence \(H_Q/\mathfrak n H_Q\) is free of rank \(h\)
+over this group algebra, with successive radical dimensions
+\(h\binom{|S|}{i}\) in degree \(i\). Restoring the omitted
+operators cuts the generator count from \(h2^{|S|}\) to \(h\).
+
+For example, at \(431\cdot7\cdot13\) these counts are sixteen,
+eight and four when we keep zero, one and two of the added
+operators. With both operators retained any pair misses at
+least eight dimensions modulo two, even on the image new at
+both primes. As a check, on the \(128\) symbols of Chapter~11
+impose both complementary equations at each prime, the three
+good shifts at \(2,3,5\) and neither added sign. The powers
+of the ideal generated by the two shifted roots on this quotient
+have dimensions \(16,12,4,0\), starting with power zero.
+
+\clearpage
+\section{Growth at the full Eisenstein ideal}
+Here \(T\) acts on the compact curve. On the open curve we
+localise the full image there at the inverse image of the same
+residual system in the abstract Hecke algebra. We will not
+identify these two orders.
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:coheis}
+\begin{proof}[\textbf{\ref{th:coheis}\quad The binary Eisenstein block}]
+By Ling--Oesterl\'e \cite[Theorems 1 and 6]{LingO}, the geometric
+two-primary Shimura subgroup is the character dual of the two-part
+of \((\Z/N)^\times\) modulo \(-1\) and all roots of
+\[
+                    d^2+1,\qquad d^2+d+1,\qquad (d-1)^2 .
+\]
+The last two polynomials contribute nothing, by odd order and
+squarefreeness. Good operators act by \(\ell+1\) and \(U_p\)
+by \(p\). This includes \(T_2\) among the good operators.
+
+Start with cyclic factors of orders \(2^{a_i}\). If some prime is
+\(3\bmod4\), only the diagonal minus sign must be killed. Otherwise
+the roots of \(-1\) exist and differ by independent local signs.
+Kill those signs first, subtracting one from every exponent. All
+roots now have the same image, the diagonal element of order two.
+In either case killing that diagonal subtracts one from the smallest
+remaining exponent. Indeed, for generators \(e_i\) of orders
+\(2^{c_i}\) in increasing order replace \(e_1\) by
+\(\sum_i 2^{c_i-c_1} e_i\). The diagonal is \(2^{c_1-1}\) times
+this new generator. This gives the exponents \(d_i\).
+
+The subgroup is supported at the stated ideal. Dualising the
+inclusion into \(J_0(N)[2^\infty]\) gives the claimed quotient
+of \(H\) by the modified pairing. Now apply \v{C}esnavi\v{c}ius
+\cite[Corollary 3.16, (3.16.1) and (3.16.4)]{CesManin}, valid
+since \(2\nmid N\), to obtain the socle inequality and equality
+of dimensions. In the quotient any two Hecke generators span
+a subgroup of length at most \(d_t+d_{t-1}\) since all operators act by
+integers. Indeed a two-generator subgroup has at most two cyclic
+factors of order at least \(2^j\) and no more than the ambient
+number, by inclusion on the two-torsion of the \(2^{j-1}\)-multiples.
+Sum over \(j\) to get the index bound.
+
+For the open curve the residue sequence surjects from
+\(H^1(Y_0(N),\Z_2)\) onto degree-zero divisors on the cusps
+up to twist. The cusps are indexed by \(\gcd(c,N)\) for a
+reduced fraction \(a/c\). Good correspondences preserve each
+index with degree \(\ell+1\). For \(p\mid N\) use the \(p\)
+images \((a+ic)/(pc)\). If \(p\mid c\) they have the original
+index. Otherwise one has the original index and \(p-1\) have
+index multiplied by \(p\). Thus the action is the identity
+modulo two. The transpose correspondence gives the same
+conclusion by Fricke conjugation. Reduction of the residue
+quotient thus supplies \(2^t-1\) generators at this one ideal.
+\end{proof}
+
+For instance \(N=17\cdot41\cdot73\cdot89\) gives at least
+four generators on the compact curve and fifteen on the open
+curve. The exponents are \(1,2,2,3\), so the colength is at least three.
+More generally, for \(t\ge3\) primes congruent to
+\(1\bmod 2^{a+2}\), \(a\ge1\), the compact lattice surjects
+onto \((\Z/2^a)^t\) with scalar Hecke action. Even at fixed \(t\),
+the colength of any free pair is therefore unbounded as the
+primes vary. Dirichlet supplies the primes.
+
+\paragraph{As a function of level.}
+Take \(N_t\) to be the product of the first \(t\) odd primes.
+The prime number theorem gives
+\(\log N_t\sim t\log t\). On the compact curve alone the
+excess of the generator count over two and the type minus one
+are both at least
+\[
+                  (1-o(1))\,\frac{\log N_t}{\log\log N_t}.
+\]
+This is the maximal order of the number of independent quadratic
+Shimura characters at odd squarefree levels, since any such level
+with \(t\) prime factors is at least \(N_t\). Other classes in
+the same eigenspace are not counted by this argument.
+
 \fi
 
 \clearpage\phantomsection\ifnotes\label{notes:bib}\else\label{book:bib}\fi
@@ -27329,6 +27605,10 @@ R. J. Lemke Oliver and F. Thorne,
 \bibitem{Lemrank}
 F. Lemmermeyer, \emph{Class groups of dihedral extensions},
 \href{https://arxiv.org/abs/math/0301387v1}{arXiv:math/0301387v1}.
+\bibitem{LingO}
+S. Ling and J. Oesterl\'e,
+\href{https://doi.org/10.24033/ast.75}{\emph{The Shimura subgroup of \(J_0(N)\)}},
+Ast\'erisque 196--197 (1991), 171--203.
 \bibitem{Liu5}
 T. Liu, \href{https://www.math.purdue.edu/~tongliu/pub/2BT.pdf}{\emph{The
 correspondence between Barsotti--Tate groups and Kisin modules when

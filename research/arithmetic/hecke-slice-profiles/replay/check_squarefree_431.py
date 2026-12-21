@@ -159,7 +159,7 @@ def calculate(q):
     assert hilbert == {0: [1, 3], 13: [1, 4, 4, 3, 3, 1], 37: [1, 4, 6, 6, 5, 2]}[q]
 
 
-def mixed_cuts(algebra, pairs):
+def mixed_cuts(algebra, pairs, matrices):
     """Check both orders of the old, new and fixed-sign cuts at 39221.
 
     The generators of Ann(delta) come from linear algebra on symbols.
@@ -183,7 +183,29 @@ def mixed_cuts(algebra, pairs):
         # Compare the product ideal with the joint kernel on the full ring.
         joint = len(algebra) - rank([a | (b << width) for a, b in zip(X, Z, strict=True)])
         assert rank(ideal(mul(y, w))) == joint == dim
-    print("PASS nine mixed cuts in both orders and joint annihilators")
+        # P12.a. Test the symbol module separately from the regular algebra.
+        h = len(algebra[0])
+        assert h - rank(x + z) == 2 * dim
+        for image, a, b in ((x, z, w), (z, x, y)):
+            assert rank(image + a) + rank(image + b) == h + rank(image)
+    print("PASS nine mixed cuts in both orders on the ring and symbols")
+
+    # Retain the good shifts and both complementary equations at each
+    # added prime. Check the dimensions on forgetting either or both roots.
+    assert sorted(matrices) == [2, 3, 5, 7, 13]
+    common = [v for (b, delta), *_ in pairs for v in b + delta]
+    for omitted in ((), (7,), (13,), (7, 13)):
+        rels = common + [v for p, op in matrices.items() if p not in omitted for v in op]
+        assert h - rank(rels) == 4 * 2**len(omitted)
+        # Test each radical layer, including the first vanishing power.
+        power = [1 << i for i in range(h)]
+        dims = [h - rank(rels)]
+        for _ in range(len(omitted) + 1):
+            power = [v for p in omitted for v in mul(matrices[p], power)]
+            dims.append(rank(rels + power) - rank(rels))
+        assert dims == ([4, 0], [8, 4, 0], [16, 12, 4, 0])[len(omitted)]
+        print("Omitted", omitted, "dimensions of radical powers", dims)
+
 
 
 def new_quotients(matrices, primes, dimensions, types, generators):
@@ -225,7 +247,7 @@ def new_quotients(matrices, primes, dimensions, types, generators):
             v = matrices[q]  # U_q + 1 in the special fibre
             pairs.append(((b, delta), (delta, b), (v, mul(b, v))))
     if pairs:
-        mixed_cuts(algebra, pairs)
+        mixed_cuts(algebra, pairs, matrices)
     for mask in range(1 << len(primes)):
         subset = [q for i, q in enumerate(primes) if mask >> i & 1]
         ideal, _ = echelon([flat(mul(squares[q], a)) for q in subset for a in algebra])

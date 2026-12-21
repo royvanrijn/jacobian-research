@@ -681,6 +681,104 @@ The infinitude comes from the raised levels. See
 [the full socle at a repeated root](HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root).
 There is no assertion of infinitely many prime conductors here.
 
+## Integral cohomology and the full ideal
+
+**Theorem (Integral cohomology under transvection raises).**
+Use the hypotheses of [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=142)
+with all \(t\) added Frobenius elements transvections. Put \(H_Q\)
+for full localised integral cohomology, \(h\) for twice the base
+multiplicity. For any assignment of old, new or unrestricted at each
+added prime, projection is ordinary tensor product on this lattice
+with vanishing higher Tor. All the projected lattices have the
+base module Betti numbers. Both the top and the socle modulo two
+have dimension \(h\).
+
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=69)
+is that both complementary multiplications on the Tate lattice have
+the same rank rationally and modulo two. Hence both images are
+saturated. The exact-pair argument applies to the lattice, and at
+the all-old cut the degeneracy basis gives free extension of scalars
+from the base. Minimal resolutions compute the same ranks on either
+side. At each step the dual of the quotient by one equation is its
+annihilator, isomorphic to that quotient by the other equation.
+
+* At 431 and 212651 the series for **cohomology** is \(4+8z/(1-3z)\).
+  The full Hecke special fibre has type three. The two types of
+  Betti calculation in Chapters 11 and 13 concern different modules.
+* The common quotient \(k[C_2^t]\) sees a free module of rank \(h\).
+  Thus the cokernel of any pair of generators proposed for the
+  integral lattice has dimension at least \((h-2)2^t\) modulo two,
+  with equality achievable on this quotient. This gives a lower
+  bound on the integral colength of any full-rank free pair.
+* Omitting \(s\) of the added operators gives the exact generator count
+  \(h2^s\) over the resulting suborder of the full block. The Frobenius
+  traces in the smaller order impose monic quadratics. The common
+  quotient proves that all the resulting monomials survive.
+  This count does not measure multiplicity at the full ideal.
+
+Run [check_squarefree_431.py](hecke-slice-profiles/replay/check_squarefree_431.py)
+with Python 3 and PARI/GP. On the 128 selected symbols at 39221 it tests
+the nine pairs of cuts in both orders on the module as well as on
+the ring. Imposing the three good shifts and both complementary
+equations at each prime, the dimensions of powers of the remaining
+radical are 16, 12, 4, 0. Imposing one added root gives 8, 4, 0 for
+either choice. Imposing both gives 4, 0. This checks finite module
+calculations. The identification with the omitted-operator test
+and the integral assertion use the proof.
+
+**Theorem (The binary Eisenstein block).**
+At odd squarefree \(N\) with \(t\ge2\) prime factors take the system
+\(T_\ell=\ell+1,\ U_p=1\) modulo two at good and bad primes respectively.
+Sort \(a_i=v_2(p_i-1)\) increasingly and put
+\(d_i=a_i-\mathbf1_{a_1>1}-\mathbf1_{i=1}\). The compact cohomology
+at this full ideal surjects onto the direct sum of cyclic groups
+of orders \(2^{d_i}\) with scalar action \(T_\ell=\ell+1,\ U_p=p\).
+Consequently it needs at least \(s=\#\{i:d_i>0\}\) generators, the
+socle of the cuspidal order modulo two has dimension at least \(s-1\),
+and a pair of full rank has colength at least \(\sum_{i\le t-2}d_i\).
+Here \(s=t\) for primes all \(1\bmod8\) and \(t-1\) otherwise.
+The open curve requires at least \(2^t-1\) generators over its own
+Hecke image, by the residue quotient.
+
+[Ling and Oesterlé, Theorems 1 and 6](https://doi.org/10.24033/ast.75)
+give the Shimura characters and the full Hecke action. Killing all
+square roots of minus one kills each local sign when these roots
+exist. Then killing the remaining diagonal involution shortens one
+smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71)
+for the index bound and the order of growth along odd primorials.
+This furnishes unbounded full socles with reducible residual system.
+The question for absolutely irreducible residual representations
+is separate.
+
+As a finite check on the character computation, the following Python 3
+enumeration counts the elements killed by each power of two in 177
+sorted exponent lists. It uses the character relations directly,
+without assuming the diagonal change of basis.
+
+~~~python
+from itertools import combinations_with_replacement, product
+from math import lcm
+
+for t in range(2, 6):
+    for a in combinations_with_replacement(range(1, 6), t):
+        if sum(a) > 15:
+            continue
+        orders = [2**v for v in a]
+        signs = list(product((1, -1), repeat=t)) if min(a) >= 2 else []
+        counts = [0] * (max(a) + 1)
+        for x in product(*(range(d) for d in orders)):
+            if sum(x) % 2:
+                continue
+            if any(sum(u*v for u,v in zip(x,y)) % 4 for y in signs):
+                continue
+            j = lcm(*(d // (u & -u) if u else 1 for u,d in zip(x, orders))).bit_length() - 1
+            counts[j] += 1
+        for j in range(len(counts)):
+            predicted = sum(min(j, v-(a[0]>1)-(i==0)) for i,v in enumerate(a))
+            assert sum(counts[:j+1]) == 2**predicted
+~~~
+
 ## Wiles defect at every prime depth
 
 [Theorem B.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=75)
