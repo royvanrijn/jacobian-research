@@ -612,6 +612,67 @@ dimension directly for levels 431, 5603 and 15947. Stack multiplication
 by all the shifted generators on one basis of the full algebra. The
 nullity is three at each level, with lengths 4, 16 and 24 respectively.
 
+### Newforms with opposite root numbers
+
+**Corollary (Newforms with opposite root numbers).**
+In the prime family of Theorem 5.2 adjoin \(t>0\) distinct odd
+primes inert in \(\mathbf Q(\sqrt{-p})\). For any fixed added
+signs and \(W_p=\epsilon\), the dimension inside the residual
+newspace of total dimension \(D_Q\) is
+\[
+             D_Q/2^{t+1}+(-1)^{t+1}\epsilon .
+\]
+For a single eligible prime in Theorem 7.9 the four dimensions
+in order \(++,+-,-+,--\) are \(j+1,j+1,j-1,j-1\).
+Thus the \(j=2\) set, of natural density \(1/8\) among all primes,
+gives pairs of congruent weight-two newforms of opposite root
+numbers with coefficient field completions \(\mathbf Q_2\).
+
+The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=174)
+uses the good projector, which retains both old translates.
+At every nonempty sublevel inertness removes the fixed points of
+\(W_p\). For each other nonidentity involution a separate auxiliary
+prime gives trace zero by Theorem 2.1. The full dimensions are
+equal. Each lower new line contributes once for every extension
+of its signs. Inclusion–exclusion leaves precisely the base
+imbalance from Theorem 8.3, with alternating sign. At one eligible
+prime the full dimension per pattern is \(j+2\), and the old
+contributions are \(1,1,3,3\). Integrally the fixed-sign quotient
+has \(j+1\) generators as a module over \(\mathbf Z_2\). It is
+free for \(W_p=+1\) and has two cyclic torsion summands for
+\(W_p=-1\).
+
+The density measures the specified sufficient condition.
+[Le Hung–Li, Assumption 2.1(4) and Theorem 2.9](https://arxiv.org/pdf/1501.01344#page=4)
+require nontrivial restriction at two at odd conductor and
+prescribe added signs without specifying these local degrees.
+[Martin, Theorem 3.3](https://arxiv.org/pdf/1609.05386#page=9)
+counts the full squarefree newspace under additional assumptions
+at two and three. Here the count is within one residual block.
+
+**Corollary (Two global degrees).**
+At 5603 the two lines in this block with \(W_{431}=-1\) have global
+coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
+uses the irreducible characteristic polynomials of \(T_2\) on
+the rational sign pieces. Every conjugate has the same signs.
+
+Run [the sign checker](hecke-slice-profiles/replay/check_431_signs.py)
+with Python 3 and PARI/GP 2.15.4. The default computes rational plus
+symbols with \(U_q=-W_q\). The slower `--new` route starts on the
+cuspidal newspace. The calculations select signs in characteristic
+zero, verify odd denominators for both good operators and only then
+count joint primary dimensions modulo two. The [relative symbols](hecke-slice-profiles/replay/check_squarefree_431.py)
+identify the projector by saturation. Neither route uses subtraction
+of old dimensions or the prediction. The following intermediate
+counts are for `--new` in the same sign order.
+
+| Level | Before localisation | After \((T_3-1)\) | After both \(3,5\) |
+|---|---|---|---|
+| 431 | 8, 28 | 1, 3 | 1, 3 |
+| 5603 | 107, 129, 108, 87 | 3, 4, 2, 1 | 3, 3, 1, 1 |
+| 15947 | 316, 350, 329, 296 | 13, 14, 12, 11 | 5, 5, 3, 3 |
+
 ### A reciprocity test through degree six
 
 **Proposition (Higher readings at a repeated root).**

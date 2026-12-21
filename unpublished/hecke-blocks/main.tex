@@ -67,15 +67,17 @@ extension give blocks of length sixteen with different
 multiplication even over an algebraic closure. Their spaces of
 quadratic products have dimensions five and four.
 
-For absolutely irreducible residual systems at odd level we prove
-weak level raising without multiplicity one. For ordinary
-squarefree systems unramified at \(2\),
-simultaneous raises at transvection primes preserve multiplicity
-and realise every added sign pattern. For a fixed icosahedral
-representation of conductor \(212651\), we construct squarefree
-levels with \(t\) added primes where even the new block has
-embedding dimension \(4+2t\). After removing scalar twists
-and marks, \(1+t\) tangent directions remain.
+Weak level raising at odd level needs no multiplicity-one
+hypothesis for absolutely irreducible systems. For ordinary
+squarefree systems unramified at \(2\), transvection primes
+preserve multiplicity and realise all added signs. For a set
+of primes \(q\) of density \(1/8\), level \(431q\) gives
+newforms congruent modulo \(2\) with opposite root numbers
+and coefficient field completions \(\Q_2\).
+For a fixed icosahedral system of conductor \(212651\), we
+construct squarefree raises by \(t\) primes with new embedding
+dimension \(4+2t\), of which \(1+t\) directions remain after
+removing scalar twists and marks.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -156,22 +158,22 @@ once the upper bound on \(\mathcal R/2\) equals the lower bound
 on \(A\), since \(\mathcal T\) has no \(2\)-torsion.
 
 \paragraph{Changing the level without recomputing the block.}
-In the prime family add any finite set of odd primes inert in
-\(\Q(\sqrt{-N})\), each once. Every pattern of signs at the
-added primes occurs on forms new at all of them. The full
-multiplicity stays two. Moreover for any \(a\ge1\) one can
-choose the primes so that \emph{each} new sign image maps onto
-the original order modulo \(2^a\). Adding \(t\) such primes
-gives length at least \(2r\cdot4^t\). The proof applies beyond dihedral systems
+Add \(t\) distinct odd primes inert in \(\Q(\sqrt{-N})\) to the
+prime level above. Every added sign pattern occurs on newforms
+and the full multiplicity stays two. Given \(a\ge1\), we can
+choose the primes so that each new sign image surjects onto the
+base order modulo \(2^a\), giving length at least \(2r\cdot4^t\)
 (\hyperref[th:branches]{Theorem B} and its
-\hyperref[cor:allsigns]{corollary}).
+\hyperref[cor:allsigns]{corollary}). At \(431q\), two of the
+four new sign spaces are lines for a set of \(q\) of density
+\(1/8\). The corresponding coefficient fields each have a
+degree-one place above \(2\). At \(q=13\) their global degrees
+are \(108\) and \(87\) (Section~\ref{sec:localpairs}).
 
-One can also make the number of generators grow while keeping
-multiplicity two. For the \(A_5\) system at \(212651\) we choose
-primes so that each adds two parameters, an old root and a
-genuinely ramified deformation. Both survive on the new quotient.
-A reciprocity calculation over a degree-fifteen field controls the
-Frobenius reading at the very prime where the deformation ramifies
+For the \(A_5\) system at \(212651\), each chosen prime adds an
+old root and a ramified parameter. Both survive on the new quotient.
+Reciprocity over a degree-fifteen field controls the Frobenius
+reading at the prime of ramification
 (\hyperref[th:icosagrowth]{Theorem C}).
 
 \subsection{When the Hilbert function agrees}\label{sec:matrices}
@@ -247,17 +249,10 @@ four generators and the three surviving quadratic products are
 independent in their respective degrees. Theorem~\ref{th:real}
 carries out both calculations.
 
-At \(354871\) cubic products survive, so counting quadrics
-no longer bounds the length. We first separate the quotient
-coming from ideal classes. We then have to show that both
-layers of its kernel are as large as the local equations allow.
+At \(354871\) cubic products survive. To bound the length we
+separate the quotient visible to ideal classes and study its kernel.
 
 \subsection{The two layers of the dihedral kernel}\label{sec:mainresults}
-
-Return to imaginary quadratic fields. Here Fricke itself can have
-fixed points and higher products can survive. We will keep track of
-the part of the block already visible to ideal classes and determine
-what multiplication adds to it.
 
 Let \(k_0=\Q(\sqrt{-N})\) have odd squarefree discriminant \(-N\)
 with \(N>4\) and \(2\) split. Take an unramified class character
@@ -498,7 +493,7 @@ Argument & Page & Calculation to look for\\
 \route{th:icosagrowth}{Theorem C}{Unbounded cotangent dimension at fixed \(A_5\) image}
 \route{sec:whole}{The least field}{Mixed inertia products and two later probe changes}
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
-\route{sec:flatdepth}{Lifting and type}{One stopping rule, multiplicity and the Wiles defect}
+\route{sec:flatdepth}{Lifting and type}{Multiplicity, Wiles defect and newforms over \(\Q_2\)}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -14666,6 +14661,173 @@ In particular the depth and any invariant of the cubic field alone,
 including a fixed unit regulator, cannot determine the defect of an
 eigenpoint.
 
+\subsection{Pairs of newforms over the 2-adic field}\label{sec:localpairs}
+
+Raising the level balances the full space. Removing the old forms
+reverses the prime-level imbalance. We count inside one residual
+system, with one copy per embedding into \(\overline{\Q}_2\).
+
+\phantomsection
+\begin{corollary*}[Newforms with opposite root numbers]\label{cor:localpairs}
+For \(p,q,j\) as in Theorem~\ref{th:raised431}, including \(j=2\)
+for the unequal pair, the dimensions on the newspace at \(pq\) are
+\[
+\begin{array}{c|cc}
+     &W_q=+1&W_q=-1\\ \hline
+ W_p=+1&j+1&j+1\\
+ W_p=-1&j-1&j-1
+\end{array}
+\]
+For each such \(p\), in particular \(431\), a set of primes \(q\)
+of natural density \(1/8\) gives two normalised newforms of
+weight two and level \(pq\), congruent modulo \(2\) and of
+opposite root numbers. Each coefficient field has a place
+above \(2\) with completion \(\Q_2\).
+
+More generally take the prime system of Theorem~\ref{th:primenormal}
+at \(p\) and a nonempty set \(Q\) of \(t\) distinct odd primes inert
+in \(\Q(\sqrt{-p})\). Let \(D_Q\) be the dimension new at all
+primes of \(p\prod_{q\in Q}q\) in this system. For every choice of
+the added signs, the dimension with \(W_p=\epsilon\) is
+\[
+                  D_Q/2^{t+1}+(-1)^{t+1}\epsilon .
+\]
+\end{corollary*}
+
+\begin{proof}
+\emph{Balance before removing old forms.}
+For \(J\subseteq Q\) use the good projector, including \(T_2\),
+at \(N_J=p\prod_{q\in J}q\). Residual ramification forces
+\(p\)-newness. At each added prime, new roots reduce to one and
+the old polynomial reduces to \((X+1)^2\) since Frobenius is a
+transposition. Thus the projector retains exactly the desired
+block, including both old translates. It commutes with every
+\(W_d\), even though \(U_q\) need not commute with \(W_q\).
+
+Suppose \(J\ne\varnothing\). Every nonidentity \(W_d\) has trace
+zero here. For \(d=p\) use the fixed-point argument of
+Theorem~\ref{th:raised431}. Forgetting all but one added prime
+already excludes fixed points by inertness. The same descent
+of logarithmic differentials and projection away from cusp
+residues gives freeness modulo two. In particular the reduction
+of \(1+W_p\) has half rank. Both \(1+W_p\) and \(1-W_p\) have
+at least that rank in characteristic zero and their ranks sum
+to the dimension, so the two signs are balanced.
+
+For \(d\ne 1,p\), use Theorem~\ref{th:criterion} for
+\(\langle W_d\rangle\) alone. Choose a large auxiliary \(l\)
+with Frobenius a three-cycle in the Galois closure and
+\(l\equiv3\bmod4\). Then \(\lambda(T_l)=1\) and \((p/l)=-1\).
+We can prescribe the symbols \((q/l)\) so that \((d/l)=1\),
+since \(d\) contains an added prime. Indeed the multiquadratic
+field generated by \(i\) and the \(\sqrt q\) is disjoint from
+the Galois closure, whose only quadratic subfield is
+\(\Q(\sqrt{-p})\). Chebotarev gives such \(l\), with
+\((-d/l)=-1\). Character orthogonality now gives equal full
+dimensions for all \(2^{|J|+1}\) patterns.
+
+\emph{Subtraction one pattern at a time.}
+Fix all signs and restrict them at each sublevel. Write \(F_J,B_J\)
+for the full and new dimensions with these signs. A new line
+at a lower level contributes once to every extension of its
+signs. Indeed on adding \(q\) to level \(M\), \(W_q\) exchanges
+\(f(z)\) and \(qf(qz)\). A representative is
+\[
+ \begin{pmatrix}qa&b\\Mq&q\end{pmatrix}
+ =\begin{pmatrix}a&b\\M&q\end{pmatrix}
+   \begin{pmatrix}q&0\\0&1\end{pmatrix},\qquad qa-Mb=1 .
+\]
+An earlier \(W_d\), \(d\mid M\), acts with its original sign
+on both translates. A representative at level \(Mq\) is still
+one at \(M\), as is its conjugate by \(\operatorname{diag}(q,1)\).
+The oldform decomposition and inclusion--exclusion now give
+\[
+ F_J=\sum_{I\subseteq J} B_I,\qquad
+ B_Q=\sum_{J\subseteq Q}(-1)^{t-|J|}F_J .
+\]
+By Theorem~\ref{th:wiles} the only term that depends on a
+sign is \(F_\varnothing=r-\epsilon\). Its contribution in
+\(B_Q\) varies as \((-1)^{t+1}\epsilon\). The average of \(B_Q\)
+is \(D_Q/2^{t+1}\). For a single eligible prime the full dimension
+per pattern is \(4(j+2)/4=j+2\) and the base
+has \(r=2\) by the \(3,1,5\) pattern. Subtracting \(1,3\) gives the table.
+
+\emph{The two lines over \(\Q_2\).}
+By Theorems~\ref{th:raised431} and~\ref{th:fulltype} the case
+\(j=2\) has density \((1/4)(1/2)=1/8\). The good projector
+is defined over \(\Z_2\) since the residual system is binary.
+The two sign spaces with \(W_p=-1\) are therefore lines over
+\(\Q_2\). All Hecke operators act on each by scalars in
+\(\Q_2\). The normalised eigenform on each line thus has all
+coefficients in \(\Z_2\) and the completion they generate is
+\(\Q_2\). The reductions agree at every index, including the
+bad primes. In weight two the Fricke functional equation gives
+root number \(-W_pW_q\). The rational signs are Galois invariant,
+so the two forms belong to distinct global orbits.
+\end{proof}
+
+The density counts the primes selected by \(j=2\). Larger sign
+spaces might also contain lines over \(\Q_2\).
+Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe added signs
+under hypotheses including nontrivial restriction at \(2\)
+for odd conductor. Here the restriction is trivial.
+
+\paragraph{Fixing the signs integrally.}
+For one eligible prime let \(T\) be the full integral block.
+For \(\epsilon,\nu\in\{\pm1\}\) consider
+\(T/(U_p+\epsilon,U_q+\nu)\).
+Its special fibre has dimension \(j+1\) by
+Theorem~\ref{th:raised431}. Since \(U_q^2=1\) in the quotient,
+the \hyperref[lem:newquot]{integral new quotient lemma} puts it
+on the new space. After inverting two its rank is \(j+\epsilon\)
+by the table, since \(U_p=-W_p\) and \(U_q=-W_q\) there.
+The integral sign image is torsion-free, and the map to it becomes
+an isomorphism after inverting two. Its kernel is therefore the
+torsion subgroup. For \(\epsilon=+1\) this subgroup vanishes.
+For \(\epsilon=-1\) it has exactly two nonzero cyclic summands
+by the structure theorem over \(\Z_2\).
+Thus the two lines at \(j=2\) cannot be read off by simply fixing
+the signs modulo two.
+
+\Needspace{16\baselineskip}\phantomsection
+\begin{corollary*}[Two global degrees]\label{cor:localsigns}
+At \(5603\) the two newforms with \(W_{431}=-1\) in this block
+have coefficient fields of degrees \(108,87\) over \(\Q\) for
+\(W_{13}=+1,-1\), respectively. Neither comes from an elliptic
+curve over \(\Q\).
+\end{corollary*}
+
+\begin{proof}
+We check the new ranks directly at two levels.
+On rational plus modular symbols take the cuspidal newspace
+and split it by \(W_{431},W_q\). In each piece choose a lattice
+stable at \(2\) for \(T_3,T_5\). Count the generalised kernel
+of \(T_3-1\) modulo two, then impose \(T_5-1\) in the same way.
+These primary ranks lift by idempotent lifting. The relative
+symbol calculation preceding Section~\ref{sec:raised431}
+identifies the joint projector. In order \(++,+-,-+,--\),
+\[
+\begin{array}{c|c|c|c}
+ N &\text{new before localisation}&T_3&T_3,T_5\\ \hline
+ 5603 &(107,129,108,87)&(3,4,2,1)&(3,3,1,1)\\
+ 15947&(316,350,329,296)&(13,14,12,11)&(5,5,3,3)
+\end{array}
+\]
+On each of the last two rational pieces at \(5603\) the
+characteristic polynomial of \(T_2\) is irreducible over \(\Q\).
+Thus \(a_2\) alone has the indicated degree. All conjugates
+remain in the same rational sign space, so the coefficient
+field can be no larger.
+\end{proof}
+
+The script \texttt{check\_431\_signs.py} with \texttt{--new}
+gives the table. Its shorter route imposes \(U_q=-W_q\)
+on the sign spaces of all plus symbols. The old polynomial
+excludes these roots on the \(q\)-old cusp space, \(T_3-1\)
+removes the rational cusp boundary, and residual ramification
+excludes \(431\)-old forms. This gives the same final column.
+Both give base ranks \(1,3\) in order \(+,-\).
+
 \subsection{Two boundaries of the prime-level formula}\label{sec:boundaries}
 
 Put \(d=\dim C/uC\), taking both \(C\) and \(A\) over the
@@ -16481,6 +16643,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
     & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
+    & \(13,37\) & new sign dimensions & \texttt{431\_signs} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
     & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
