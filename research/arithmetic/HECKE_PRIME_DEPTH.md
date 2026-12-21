@@ -1164,6 +1164,116 @@ rounding on a binary grid for all 164664 and 741316 terms respectively.
 The proof of finiteness and the passage to Sha are separate from
 the finite calculations.
 
+## Simultaneous Cassels–Tate pairings
+
+**Theorem (Simultaneous Cassels–Tate pairings).**
+Take finitely many elliptic curves over \(\mathbb Q\) with the same
+marked two-torsion \(V\) of image \(S_3\). In \(H^1(\mathbb Q,V)\)
+let \(S_i\) be their 2-Selmer spaces. Set
+\[
+ U=\sum_i S_i,\qquad
+ L=\sum_i\bigwedge^2 S_i\subseteq\bigwedge^2 U,\qquad h=\dim L.
+\]
+Let \(\Sigma\) contain infinity, two and all bad primes. Use positive
+squarefree twists supported outside \(\Sigma\) on three-cycle primes,
+with the product locally square at \(\Sigma\). They preserve all
+\(S_i\). The changes of the first Cassels–Tate pairings are exactly
+the restrictions of one functional on \(L\). The \(2^h\) tuples
+are uniform among admissible primes and among admissible products
+ordered by maximum conductor. The latter family has counting function
+asymptotic to a positive constant times \(X^{1/2}/(\log X)^{2/3}\).
+These are restricted twist populations. They do not give the distribution
+for unrestricted squarefree level raising.
+
+[Theorem E](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
+uses [Morgan, Lemma 2.8 and Proposition 3.3](https://doi.org/10.1112/plms.70066).
+His Theorem 5.8 prescribes one pairing. Here the spaces can overlap.
+[Tong, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.04853v1)
+treat a family with rational two-torsion and varying marked spaces.
+
+1. Choose cocycles linearly. Only pairs from one \(S_i\) need a cup
+   primitive. At each extraneous odd prime remove its inertia character
+   by the quadratic character of that prime. For a relation among the
+   wedges the tensor sum is a sum of squares. The invariant refinement
+   equal to one away from zero supplies their primitives. These cancel
+   the local terms of Morgan's formula. The remaining character is
+   supported at \(\Sigma\) and vanishes on the admissible product.
+2. Fix the field \(F\) of \(V\), the cocycles of \(U\) and all quadratic
+   characters unramified outside \(\Sigma\). For a basis of \(L\) drawn
+   from the indicated pairs, the primitives cut out an extension of
+   relative degree \(2^h\). Commutators realise evaluations by all
+   decomposable dual wedges. They fix \(F\) and generate every shift.
+   Multiplying a three-cycle lift by such shifts proves minimality among
+   Galois governing fields containing \(F\).
+3. Count the joint Frobenius values of the basis readings and the
+   quadratic characters with the residual sign fixed. Chebotarev gives
+   uniformity at primes. Apply [Bellaïche–Soundararajan, Theorem 6](https://doi.org/10.2140/ant.2015.9.1825)
+   to this finite abelian label on the density \(1/3\) set. The conductor
+   multiplier is the square of the twisting integer.
+4. By [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5)
+   the radical of the resulting pairing is exactly the image of
+   4-Selmer. For \(s=\dim S_i\) and radical dimension \(a\),
+   the 4-Selmer group is \(C_4^a\oplus C_2^{s-a}\). If \(a=0\),
+   rank is zero and \(S_i\) maps isomorphically to the full 2-primary
+   Tate–Shafarevich group. This argument needs no analytic nonvanishing.
+
+## Graph kernels at rank zero
+
+**Corollary (Graph kernels at rank zero).**
+At \(E=[1,-1,1,-9,-8]\), for any finite vertex set \(S\) of
+[the graph](#graphs-from-selmer-ranks), let \(\Delta_S\) be its
+signed prime product congruent to one modulo four. The 2-Selmer
+space of \(E^{(\Delta_S)}\) is the original vertex kernel
+\(K_S=\ker\Gamma[S]\). For \(\dim K_S=2t\), the proportion of
+admissible twists with rank zero and \(K_S\) as the entire 2-primary
+Sha is \(\prod_{j=1}^t(1-2^{1-2j})\), in both orderings above.
+For odd nullity add one isolated vertex. All pair kernels of a finite
+graph occur simultaneously for one common prime twist. To embed the
+kernels of all induced subgraphs at once one may add a disjoint set
+of \(\dim K_S\) isolated vertices for each subset.
+
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210)
+uses the local part of the elliptic twist calculation above.
+The connected line remains fixed because the twist at two is
+unramified and inversion acts trivially on the finite flat two-torsion.
+Its index 2 differs from global index 1. The probability is that a
+uniform alternating matrix is nonsingular. In an \(s\)-dimensional
+space the probability that a fixed subspace of codimension \(2j\)
+is precisely the lifting space is
+\(2^{\binom{2j}{2}-\binom{s}{2}}\prod_{i=1}^{j}(1-2^{1-2i})\).
+Count the perfect forms on the quotient. Odd codimension is impossible.
+The wedges for nonedges
+are independent. For a subset and its added vertices prescribe the
+matrix with cross block the identity and added block zero. Those
+entries have independent wedges for the different subsets. The
+original kernel consists of the classes unramified at the added
+vertices. Separately, starting with isolated vertices one can
+prescribe any graph's adjacency matrix as the first pairing, so its
+kernel is precisely the subspace lifting to 4-Selmer.
+
+### Three simultaneous descent tests
+
+On [the four-cycle](#the-cycle-at-431) the two opposite pairs and
+the full cycle have independent exterior squares. The
+[example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
+gives relative proportion \(1/8\) for each triple. For a direct check run
+`python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --pairings`
+from the repository root with PARI/GP 2.15.4.
+
+The three signed products are \(-17447,58697,-1024086559\).
+One bit is half the third entry of
+[ellrank](https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank),
+which is the binary dimension of \(\mathrm{Sha}[2]/2\mathrm{Sha}[4]\).
+The checker first recovers the cycle, then verifies the prime conditions,
+conductors and Selmer dimensions. In order 000 through 111 the primes are
+19417, 2393, 15193, 7673, 3593, 8849, 36833 and 63097.
+All three planes give rank zero and elementary Sha at two at 63097.
+The untwisted triple is 011. For all 28 pairwise products the changes
+from 011 add. These 111 descents are internal checks on the tables.
+Zero bits give a lift, leaving the Mordell–Weil contribution open.
+Every auxiliary prime enters the conductor squared, so the construction
+does not give a semistable family.
+
 ## Finite Selmer parity and the depth of inertia
 
 **Theorem (Finite parity at a split raise).**
@@ -1175,7 +1285,7 @@ the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
 and let \(d\le e\) be maximal with inertia at \(q\) trivial
 modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
 quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
-divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
+divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
 gives the following table.
 
 | Newform root number | Finite Selmer dimension | Corank | \(X\) |
@@ -1233,7 +1343,7 @@ This is the step that measures length over ramified coefficient rings.
 ### Four split sign spaces
 
 **Proposition (Four split sign spaces).**
-For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211),
+For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215),
 every negative line equals the global line and has finite rank one.
 All positive lines have nonzero central value. Entries count embeddings
 over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
@@ -1282,7 +1392,7 @@ exactly one to \(v_2 I(g)\). There are infinitely many such primes,
 beginning with the seed 71. The quotients are semistable, absolutely
 simple and pairwise geometrically nonisogenous.
 
-[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=216)
 uses the two-projector comparison above in a new setting. On the full
 block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
@@ -1315,7 +1425,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=217)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

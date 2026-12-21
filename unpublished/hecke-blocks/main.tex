@@ -79,9 +79,10 @@ unbounded \(a_2\)-degrees. Their congruence depths with one
 elliptic curve vary independently on a prime set of density \(1/16\).
 
 Above \(431\) two-prime Selmer ranks encode every finite graph.
-Using preprints by Hamdar--Leung and Hua, we obtain rank zero
-and unbounded \(\dim_k\Sha[\lambda]\) by twisting at up to five
-further primes. Infinitely many squarefree levels \(8623q\)
+One common prime twist realises all pair kernels as \(2\)-primary
+Tate--Shafarevich groups of rank-zero curves. For raised newforms
+the rank-zero twist bound of five extra primes uses
+preprints of Hamdar--Leung and Hua. Infinitely many squarefree levels \(8623q\)
 give absolutely simple optimal quotients with even Manin index,
 pairwise nonisogenous over \(\overline\Q\).
 \end{abstract}
@@ -512,7 +513,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{Wiles defect, Manin index and Selmer ranks}
 \route{th:signlattice}{Theorem D}{Integral sign lattices and congruences after raising}
-\route{th:selmergraph}{Selmer ranks}{Graphs, a Markov law and rank-zero twists}
+\route{th:jointpair}{Theorem E}{Graphs, simultaneous pairings and rank-zero twists}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -656,7 +657,14 @@ the lower endpoint has an explicit limiting distribution
 one more good prime costs at most two strict dimensions.
 This turns a nonvanishing theorem with bounded twist support
 into a lower bound on \(\Sha[\lambda]\) at rank zero
-(Theorem~\ref{th:sharaise}). For one split raise above \(431\)
+(Theorem~\ref{th:sharaise}). For elliptic curves with a common
+\(S_3\) module, \hyperref[th:jointpair]{Theorem E} counts the
+possible changes of their Cassels--Tate pairings under one
+twist. The overlaps of their exterior squares give exactly the
+relations. For the \hyperref[par:cyclepair]{four-cycle}, a single
+prime controls three independent tests of lifting to \(4\)-Selmer.
+
+For one split raise above \(431\)
 we compute both the finite Selmer dimension and its difference
 from the corank. At \(431\cdot37\) a ramified cubic orbit has
 positive root number and finite Selmer dimension one
@@ -11676,7 +11684,7 @@ to \(U_{67}\) is an isomorphism by equal rank.
 \Needspace{20\baselineskip}
 \emph{Finishing at \(212651\).}
 Only four independent classes modulo the sign are needed.
-With \texttt{--symbols} the script uses the relative Manin
+With \texttt{-{}-symbols} the script uses the relative Manin
 symbols of Appendix~\ref{app:symbols} (again \(p\equiv11\bmod12\)).
 The primary cuts at \(T_3+1,T_5^2+T_5+1\) give binary dimensions
 \(35443,58,32\). The first cut removes the boundary.
@@ -12597,7 +12605,7 @@ the mark can remain. Hence \(\dim_k S/YS\le3\).
 As in Corollary~\ref{cor:icosa}, \cite[Theorem 1.2(2)]{KhW}
 gives weight two and the sign criterion holds by disjointness.
 Frobenius at \(3\) has order five and at \(5,7,11\) order
-three. The relative symbol calculation with \texttt{--symbols}
+three. The relative symbol calculation with \texttt{-{}-symbols}
 takes the primary parts at \(T_5+1,T_7+1\), of successive
 binary dimensions \(28171,78,72\) including the starting space.
 The first cut removes the boundary. On the final space take
@@ -15925,7 +15933,7 @@ remain in the same rational sign space, so the coefficient
 field can be no larger.
 \end{proof}
 
-The script \texttt{check\_431\_signs.py} with \texttt{--new}
+The script \texttt{check\_431\_signs.py} with \texttt{-{}-new}
 gives the table. Its shorter route imposes \(U_q=-W_q\)
 on the sign spaces of all plus symbols. The old polynomial
 excludes these roots on the \(q\)-old cusp space, \(T_3-1\)
@@ -16322,7 +16330,7 @@ towards that normalisation.
 
 \Needspace{26\baselineskip}
 \paragraph{A check on integral modular symbols.}
-The option \texttt{--symbols} computes the four exponents on
+The option \texttt{-{}-symbols} computes the four exponents on
 cohomology separately. Use the full relative symbols in weight
 two, of ranks \(73,865\) at \(431,3879\). The path evaluations
 of the PARI basis are integral of full rank modulo \(2\) on
@@ -17067,7 +17075,7 @@ outside the two cases of \cite[Theorem 5.7]{ShuCM}. The extra
 row and the line calculation here account for the difference.
 
 \paragraph{Direct count at \(431\).}
-The option \texttt{--transitions} of \texttt{check\_selmer\_line.py}
+The option \texttt{-{}-transitions} of \texttt{check\_selmer\_line.py}
 runs through the transvection primes below \(10^5\), omitting
 the prefix. The middle columns count holds by the resulting
 line \(\langle P_i\rangle\) of Section~\ref{sec:selmerline}.
@@ -17414,7 +17422,7 @@ Splitting the Mellin integral at \(1/\sqrt C\) gives
  \le 4x^{B+1}/(1-x),
 \]
 since \(|a_m|\le\sqrt m\,\tau(m)\le2m\).
-The \texttt{--sha} option of \texttt{check\_selmer\_line.py}
+The \texttt{-{}-sha} option of \texttt{check\_selmer\_line.py}
 uses exact coefficients through \(164664\) and \(741316\),
 respectively. It encloses \(\pi\) by Machin's formula with
 32 and 33 arctangent terms, bounds the exponential by Taylor
@@ -17423,6 +17431,351 @@ and summand outwards on a \(2^{-96}\) grid. The intervals in
 the statement include the tails. Kato and Kummer theory now
 give the result.
 \end{proof}
+
+\subsubsection{One twist for several Selmer spaces}\label{sec:jointpair}
+
+There is a way to retain \emph{every} strict class at \(431\)
+if the goal is algebraic rank zero and the full \(2\)-primary
+group. Instead of making a central value nonzero we prescribe
+which classes lift to \(4\)-Selmer. For the four-cycle of
+Section~\ref{sec:selmergraph}, one common prime will work for
+both opposite pairs and the full cycle. The three tests are
+independent even though the last space uses all four vertices.
+
+Morgan \cite[Theorem 5.8]{MorganTwist} varies the Cassels--Tate
+pairing while fixing one \(2\)-Selmer space. We use his local
+variation formula. The issue for several spaces is that classes
+in different spaces need not have zero cup product. We only take
+primitives for pairs that occur together. For a different
+simultaneous problem see Tong \cite[Theorems 1.1 and 1.2]{TongTwist},
+where the curves have a rational point of order two and the
+marked spaces vary with the twist.
+
+Let \(E_i/\Q\) be a finite nonempty list of elliptic curves with
+a common marked module \(V=E_i[2]\) of image \(S_3\). The markings
+preserve the Weil pairing \(e\), written additively. Inside
+\(H^1(\Q,V)\) put
+\[
+ S_i=\operatorname{Sel}_2(E_i/\Q),\qquad U=\sum_i S_i,\qquad
+ L=\sum_i\bigwedge\nolimits^2 S_i\ \subseteq\ \bigwedge\nolimits^2 U,
+ \qquad h=\dim_{\F_2}L .
+\]
+An alternating form on \(S_i\) is a functional on
+\(\bigwedge^2 S_i\). Write \(B_i\) for the Cassels--Tate pairing
+pulled back to \(S_i\), identifying \(\tfrac12\Z/\Z\) with
+\(\F_2\). It is alternating since the origin gives a rational
+theta divisor.
+
+Take \(\Sigma\) to consist of \(2,\infty\) and the bad primes
+of all the curves. Let \(\mathcal U\) be the primes outside
+\(\Sigma\) acting as three-cycles on \(V\). Call a positive
+squarefree \(m\) admissible if all its primes belong to
+\(\mathcal U\) and \(m\) is locally square throughout \(\Sigma\).
+The latter condition is on the product.
+
+\Needspace{16\baselineskip}\phantomsection
+\renewcommand{\mainletter}{E}
+\begin{theorem*}[Simultaneous Cassels--Tate pairings]\label{th:jointpair}
+For admissible \(m\), the curves \(E_i^{(m)}\) still have
+\(2\)-Selmer spaces \(S_i\) with their original markings.
+Their joint pairings run through exactly
+\[
+       \left(B_i+\xi|_{\wedge^2 S_i}\right)_i,
+                     \qquad \xi\in L^\vee .
+\]
+Each tuple has relative natural density \(2^{-h}\) among
+admissible primes. The same proportion holds among all admissible
+\(m\) ordered by the maximum conductor of the twists. The number
+up to conductor \(X\) is asymptotic to a positive constant times
+\(X^{1/2}/(\log X)^{2/3}\).
+
+Fix the field \(F\) of the action on \(V\), the cocycles in \(U\)
+and all quadratic characters unramified outside \(\Sigma\).
+The least finite Galois extension of \(\Q\) containing \(F\)
+whose Frobenius classes determine the tuples at admissible
+primes has degree \(2^h\) over \(F\).
+
+For a resulting form of radical dimension \(a_i\), precisely
+the radical lifts to \(4\)-Selmer, and for \(s_i=\dim S_i\)
+\[
+ \operatorname{Sel}_4(E_i^{(m)}/\Q)
+ \simeq(\Z/4)^{a_i}\oplus(\Z/2)^{s_i-a_i}.
+\]
+If \(a_i=0\), the twist has rank zero and Kummer identifies
+\(S_i\) with \(\Sha(E_i^{(m)}/\Q)[2^\infty]\).
+\end{theorem*}
+
+\begin{proof}
+\emph{Changes of the pairings.}
+Choose a linear section from \(U\) to cocycles, using the
+same letter for a class and its representative. These cocycles are unramified outside \(\Sigma\) by the good reduction
+condition. For \(a,b\) belonging to one \(S_i\), local isotropy
+and injectivity of Brauer localisation give a continuous cochain
+\(\gamma_{ab}\) with
+\[
+ d\gamma_{ab}(g,g')=e(a(g),g b(g')) .
+\]
+We can choose it unramified outside \(\Sigma\). At \(p\notin\Sigma\) its restriction to inertia is a quadratic character.
+If nonzero, subtract the character of \(\sqrt p\), which has
+the same restriction since \(p\) is odd. This introduces no
+other odd ramification. Only finitely many adjustments are needed.
+
+For \(\sigma\) over a three-cycle put
+\[
+ P_a=(\sigma-1)^{-1}a(\sigma),\qquad
+ \psi_{ab}(\sigma)=\gamma_{ab}(\sigma)+e(P_a,b(\sigma)).
+\]
+Morgan \cite[Lemma 2.8, Remark 3.2 and Proposition 3.3]{MorganTwist}
+gives equality of the Selmer spaces and the class function formula
+\[
+ (B_i^{(m)}+B_i)(a,b)=\sum_{p\mid m}\psi_{ab}(\operatorname{Frob}_p).
+\]
+Here the character is trivial at \(\Sigma\), and at the new
+primes \(V^{\operatorname{Frob}_p}=0\). In fact the full local
+\(H^1\) vanishes there.
+
+\emph{Why every relation in \(L\) persists.}
+Put \(A_\Sigma=\Q(\sqrt{-1},\sqrt2,\sqrt p:\ p\in\Sigma,\ p\text{ odd prime})\).
+This contains every quadratic field unramified outside \(\Sigma\).
+For admissible \(m\) the product of the Frobenius elements in
+\(A_\Sigma\) is trivial by quadratic reciprocity. Thus added
+characters of this field have zero sum.
+
+Suppose \(\sum_j a_j\wedge b_j=0\) for pairs used in the formula.
+The tensor \(\sum_j a_j\otimes b_j\) is a sum of squares
+\(x\otimes x\) in \(U\otimes U\), by polarisation in characteristic
+two. There is a canonical quadratic refinement \(q\) of \(e\)
+on \(V\), equal to one on the three nonzero vectors. It is
+Galois invariant. For a square the primitive is \(g\mapsto q(x(g))\),
+and
+\[
+       e(P_x,x(\sigma))=q((\sigma-1)P_x)=q(x(\sigma)).
+\]
+By bilinearity the sum of the chosen primitives differs from the
+sum of these square primitives by a character of \(A_\Sigma\).
+Consequently the sum of the changes is zero. The same character
+argument removes the choice of each primitive. The changes give a single \(\xi\in L^\vee\).
+
+\emph{Why there are no other relations.}
+Choose pairs \(a_j,b_j\) from individual spaces whose wedges form
+a basis of \(L\). Let \(F\) be cut out by \(A_\Sigma\), the action
+on \(V\), and the cocycles of a basis of \(U\). Over \(\Q(V)\)
+the cocycles alone give all of \(\operatorname{Hom}(U,V)\).
+Indeed \(H^1(S_3,V)=0\) by the normal subgroup of order three.
+The joint image is an \(S_3\)-submodule of a direct sum of simple
+copies of \(V\). A proper one would give a linear dependence by
+\(\operatorname{End}_{S_3}(V)=\F_2\). It has no trivial quotient,
+so adjoining \(A_\Sigma\) does not reduce this image.
+
+Adjoin also the \(h\) primitives to obtain a finite Galois
+extension \(F'/\Q\). More explicitly, on \(G_F\) the primitives
+are characters. For \(u\in G_F\) and \(g\in G_\Q\),
+the coboundary formula gives
+\(\gamma_{ab}(gug^{-1})=\gamma_{ab}(u)\), since \(u\) acts
+trivially on \(V\) and all the cocycles vanish on \(u\).
+Thus \(\Gal(F'/F)\) embeds in \(\F_2^h\). For \(g,g'\) fixing
+\(\Q(V)\), their commutator fixes \(F\) and
+\[
+ \gamma_{ab}([g,g'])=e(a(g),b(g'))+e(a(g'),b(g)).
+\]
+Choose \(g,g'\) with evaluations \(x\mapsto\alpha(x)v\),
+\(x\mapsto\beta(x)w\), where \(\alpha,\beta\in U^\vee\) and
+\(e(v,w)=1\). This gives evaluation by
+\(\alpha\wedge\beta\) on every basis wedge at once. These
+functionals span \(L^\vee\). Hence \([F':F]=2^h\), and above
+each element over a three-cycle the \(h\) readings run once
+through all bit strings. Multiplying by a lift from \(G_F\)
+adds its primitive values and fixes the terms involving \(P_a\).
+
+In particular this is the least governing field \emph{over
+\(F\)} for the joint pairings at admissible primes. If a
+finite Galois extension of \(\Q\) containing \(F\) misses part
+of \(F'\), work in the compositum. Multiply an admissible
+Frobenius lift by an element fixing the proposed field but
+acting nontrivially on \(F'\). This keeps the prescribed data
+and changes a reading. Chebotarev realises both conjugacy classes.
+
+\emph{Counting the twists.}
+Let \(H=\Gal(A_\Sigma/K_2)\), where \(K_2\) is the quadratic
+subfield of \(\Q(V)\). It lies in \(A_\Sigma\) and is the full
+intersection since \(S_3^{\rm ab}=C_2\). On \(\mathcal U\)
+record the Frobenius in \(H\) and the \(h\) basis readings.
+Every value of \(H\times\F_2^h\) has the same prime
+density by the preceding calculation and Chebotarev. The first
+coordinate of the product is trivial exactly for the local
+square conditions, by the tests modulo eight and quadratic
+reciprocity. This proves the prime assertion.
+
+For squarefree products apply Bella\"iche--Soundararajan
+\cite[Theorem 6]{BScoeff} to this surjective Frobenian map
+on the density-\(1/3\) set \(\mathcal U\). With \(m\le Y\)
+each target contributes asymptotically
+\(C_{\mathcal U}Y/(|H|2^h(\log Y)^{2/3})\) for a common
+positive \(C_{\mathcal U}\). At each new odd prime a ramified
+quadratic twist of good reduction has conductor exponent two
+by the tame conductor formula. Thus the maximum conductor is
+\(m^2\max_i N(E_i)\), as required.
+
+\emph{What lifts.}
+By Morgan--Smith \cite[Theorem 1.3 and Example 1.4]{MSct}
+the radical is the image of \(4\)-Selmer. Since there is no
+rational two-torsion, the map from \(2\)-Selmer into \(4\)-Selmer
+is injective and identifies it with the kernel of reduction,
+by the Kummer sequences. Indeed a class from \(H^1(\Q,V)\)
+mapping into \(4\)-Selmer already dies in every local \(H^1\)
+of the curve. Reduction followed by inclusion is multiplication
+by two, giving the stated elementary divisors.
+If the radical vanishes, rational points modulo two vanish
+since they lift. The rank is zero and \(S_i=\Sha[2]\).
+Any point of order four in \(\Sha\) would give a nonzero double
+lifting to \(4\)-Selmer, so the entire \(2\)-primary group is
+killed by two.
+\end{proof}
+
+\subsubsection{Graph kernels in the Tate--Shafarevich group}\label{sec:graphsha}
+
+Return to \(E=[1,-1,1,-9,-8]\) at \(431\).
+For a finite set \(S\) of vertices of Theorem~\ref{th:selmergraph},
+write \(\Delta_S\) for their signed product congruent to one modulo
+four, and \(K_S=\ker\Gamma[S]\), with zero coordinates off \(S\).
+The vertex classes identify these spaces in a common cohomology group.
+
+\Needspace{15\baselineskip}\phantomsection
+\begin{corollary*}[Graph kernels at rank zero]\label{cor:graphsha}
+If \(\dim K_S=2t\), a relative proportion
+\[
+                    \prod_{j=1}^t(1-2^{1-2j})
+\]
+of admissible primes \(\ell\) for \(E^{(\Delta_S)}\) give rank zero
+and an identification by the original vertex classes
+\[
+       K_S \ \simeq\ \Sha(E^{(\Delta_S\ell)}/\Q)[2^\infty].
+\]
+The same proportion holds for the admissible products ordered by
+conductor. For odd nullity one can realise \(K_S\oplus\F_2\)
+by adjoining one isolated vertex, retaining the original classes.
+
+More generally, for any finite graph on these primes, a single
+extra prime can realise the conclusion simultaneously on all
+its two-vertex subsets. For all induced subgraphs at once one
+can embed their kernels in the \(2\)-primary groups of rank-zero
+curves using a common extra prime and a separate set of
+\(\dim K_S\) isolated vertices for each subset \(S\).
+\end{corollary*}
+
+\begin{proof}
+\emph{The whole Selmer space.}
+We use only the local twist argument. At \(q\in S\) the split
+line is isotropic by the singleton test. The ramified twist
+line is transverse to the unramified line
+\cite[Lemma 2.11]{MRtwists} and isotropic for the same quadratic
+form \cite[Lemmas 5.2 and 5.4]{KMRsha}. In the hyperbolic plane
+this forces the split line. At \(431\) the odd discriminant
+valuation preserves the unramified condition under unramified
+twist \cite[Lemma 2.10]{MRtwists}. At two the twist is unramified, so the
+finite flat two-torsion is unchanged: the twisting automorphism
+\([-1]\) acts trivially on that group scheme. In particular
+the connected index stays \(2\), whereas the global line has
+index \(1\) by Theorem~\ref{th:selmergraph}. It follows that
+\[
+ \operatorname{Sel}_2(E^{(\Delta_S)}/\Q)=S^-(S)
+   =\left\{\sum_{q\in S}x_q a_q:x\in K_S\right\},
+\]
+using the singleton classes of the
+\hyperref[lem:selmermatrix]{matrix lemma}. These coordinates
+agree for every subset by ramification at each vertex.
+
+For a single space \hyperref[th:jointpair]{Theorem E} makes
+the resulting form uniform among all alternating forms.
+On a \(2t\)-space the first basis vector pairs nontrivially with
+probability \(1-2^{1-2t}\). Given this nonzero row, split off
+a hyperbolic plane. The remaining alternating block is uniform,
+since after fixing the second row it differs from a free block
+by a fixed matrix. Induction gives the product. Conversely
+rank zero with elementary \(2\)-primary group forces radical
+zero by the Kummer sequences. Adding an isolated vertex adds
+one independent coordinate, proving the odd case.
+
+The same count gives the distribution of the lifting space.
+For a fixed subspace \(W\) in an \(s\)-dimensional Selmer space,
+the probability that \emph{exactly} \(W\) lifts is zero in odd
+codimension. In codimension \(2j\) it is
+\[
+  2^{\binom{2j}{2}-\binom{s}{2}}\prod_{i=1}^{j}(1-2^{1-2i}),
+\]
+since such forms are precisely the pullbacks of perfect alternating
+forms on the quotient. This counts marked subspaces, before summing
+over equal dimensions.
+
+\emph{One prime for a list.}
+An edge has zero kernel. Each nonedge \(\{i,j\}\) has kernel
+spanned by the two coordinate vectors, and their wedges are
+independent over the list of nonedges. Thus any pattern of
+perfect and zero pairings on these planes occurs, with relative
+proportion \(2^{-b'}\) for \(b'\) nonedges. In particular one
+can make them all perfect.
+
+For every subset \(S\), add a separate set \(R_S\) of \(\dim K_S\)
+vertices, all isolated in the enlarged graph. Such a finite
+extension exists by Theorem~\ref{th:selmergraph}. Use the curves
+indexed by \(S\cup R_S\) in \hyperref[th:jointpair]{Theorem E}.
+In \(K_S\oplus\F_2^{R_S}\) prescribe the final pairing in chosen
+bases to have the form
+\[
+                     \begin{pmatrix} *& I\\ I&0\end{pmatrix}.
+\]
+Each prescribed entry involves a vertex of \(R_S\). Hence
+their wedges are independent across the list and independent
+of all wedges on the original vertices. Every such matrix is
+nonsingular regardless of the upper left block. One common
+prime therefore works for every subset, and its original
+kernel is exactly the subgroup unramified at its added vertices.
+\end{proof}
+
+There is also a direct \(4\)-Selmer interpretation on one curve.
+Start with isolated vertices, so the full \(2\)-Selmer space has
+the vertex basis. Prescribe any simple graph's adjacency matrix
+as the final pairing. Exactly the vectors in its kernel lift to
+\(4\)-Selmer. This graph can be chosen independently of the
+first graph. For three isolated vertices one sees the dependence across
+spaces too. The change on any pair equals the restriction of
+the change on the triple, so the four spaces give three free
+bits in total. A lift alone does not distinguish a rational
+point from a class in \(2\Sha[4]\).
+
+\Needspace{20\baselineskip}
+\paragraph{Three independent tests on the four-cycle.}\label{par:cyclepair}
+In the \hyperref[par:selmercycle]{cycle above}, order the vertices
+as \(73,79,239,743\). The opposite pairs and the full cycle give
+the three independent wedges
+\[
+ e_1\wedge e_3,\qquad e_2\wedge e_4,\qquad
+ (e_1+e_3)\wedge(e_2+e_4).
+\]
+Thus all eight patterns have relative density \(1/8\) in both
+orderings, without adding vertices. Here \(1\) means a
+perfect pairing and \(0\) means both basis classes lift.
+At \(\ell=19417\) all three \(4\)-Selmer groups are \((\Z/4)^2\).
+At \(\ell=63097\) they are \((\Z/2)^2\), and all three curves
+have rank zero with the prescribed planes as their entire
+\(2\)-primary Tate--Shafarevich groups.
+\[
+\begin{array}{c|rrrrrrrr}
+ \text{pattern}&000&001&010&011&100&101&110&111\\\hline
+ \ell&19417&2393&15193&7673&3593&8849&36833&63097
+\end{array}
+\]
+For a separate check, twist \(E\) by \(\ell\) times each of
+\(-17447,58697,-1024086559\). The option \texttt{-{}-pairings}
+of \texttt{check\_selmer\_line.py} checks admissibility and
+uses PARI/GP 2.15.4 \texttt{ellrank} \cite{PariRanks}.
+Its third entry is \(\dim_{\F_2}(\Sha[2]/2\Sha[4])\), twice the
+indicated bit for each of the 24 curves. The original pattern
+is \(011\). On all 28 products of two listed primes the checker
+also finds \(b(pq)=b(p)+b(q)+b(1)\) for the pattern \(b\),
+as predicted by the variation formula. This uses no analytic
+rank assertion. The auxiliary prime enters the conductor squared,
+so the construction leaves the semistable question open.
 
 \subsection{Finite Selmer parity and the depth of inertia}\label{sec:finiteparity}
 
@@ -18078,7 +18431,7 @@ absolute simplicity and also geometric nonisogeny for distinct
 \(q\), since the ramification sets differ.
 \end{proof}
 
-The option \texttt{--semistable} of \texttt{check\_manin\_431.py}
+The option \texttt{-{}-semistable} of \texttt{check\_manin\_431.py}
 checks the field, dyadic differences, elliptic seed and the
 separate \(T_3\) calculation on the newspace at \(5603\).
 The construction forces one missing differential in a prescribed
@@ -20927,6 +21280,9 @@ forms and Petersson inner products},
 \bibitem{RubData}
 M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html\#mestre}{\emph{Elliptic curves by rank}},
 \S4, Mestre rank 17 data, 8 December 2026, line 5474 including header.
+\bibitem{MorganTwist}
+A. Morgan, \href{https://doi.org/10.1112/plms.70066}{\emph{Hasse principle for Kummer varieties in the case of generic \(2\)-torsion}},
+Proc. Lond. Math. Soc. (3) 131 (2025), e70066.
 \bibitem{MSct}
 A. Morgan and A. Smith, \emph{The Cassels--Tate pairing for
 finite Galois modules},
@@ -20942,6 +21298,9 @@ T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
 \bibitem{ShuCM}
 J. Shu, \emph{Selmer ranks in twists of CM abelian varieties},
 \href{https://arxiv.org/abs/2504.21274v2}{arXiv:2504.21274v2}.
+\bibitem{PariRanks}
+The PARI Group, \emph{PARI/GP}, version 2.15.4,
+\href{https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank}{\texttt{ellrank}, technical explanation}.
 \bibitem{PoonenStoll}
 B. Poonen and M. Stoll,
 \href{https://arxiv.org/abs/math/9911267}{\emph{The Cassels--Tate pairing on polarized abelian varieties}},
@@ -20975,6 +21334,9 @@ References use \href{https://arxiv.org/pdf/2001.01814}{arXiv:2001.01814v1}.
 \bibitem{NTindex}
 N. Taylor, \emph{The index of \(\mathbb T^{\rm an}_2\) inside
 \(\mathbb T_2\)}, \href{https://arxiv.org/abs/2103.00649v1}{arXiv:2103.00649v1}.
+\bibitem{TongTwist}
+M. Tong, \emph{Universal relations among Cassels--Tate pairings of simultaneous quadratic twists},
+\href{https://hexagonmath.org/pdf/2612.04853v1}{Hexagon 2612.04853v1} (2026).
 \bibitem{TWweak}
 P. Tsaknias and G. Wiese, \emph{Topics on modular Galois representations
 modulo prime powers}, in Algorithmic and Experimental Methods in Algebra,

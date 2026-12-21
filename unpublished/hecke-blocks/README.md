@@ -22,29 +22,29 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Every Betti number at 212651](hecke-blocks.pdf#page=169) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
 - [Theorem D](hecke-blocks.pdf#page=185) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for every nonempty set of \(t\) inert primes in the families of Theorems 3.2, 4.1 and 5.2.
 - [Opposite root numbers](hecke-blocks.pdf#page=184) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=188) on the q-new order. At [5603](hecke-blocks.pdf#page=189) the two global degrees are 108 and 87.
-- [Two independent congruence depths](hecke-blocks.pdf#page=215) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
+- [Two independent congruence depths](hecke-blocks.pdf#page=219) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
 - [The Manin index](hecke-blocks.pdf#page=190) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=195) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
 - [Graphs from ranks](hecke-blocks.pdf#page=198) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=201) uses 73, 79, 239 and 743.
 - [Successive prime choices](hecke-blocks.pdf#page=201) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=203) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=206) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=206) have rank zero and two independent classes each.
-- [Finite parity at a split raise](hecke-blocks.pdf#page=208) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=211) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
-- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=212) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=212) a separate sign calculation gives an example of dimension 106.
-- [How large is a typical block?](hecke-blocks.pdf#page=235) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
-- [Appendix F](hecke-blocks.pdf#page=239) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Theorem E](hecke-blocks.pdf#page=208) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=210) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=211) has three independent tests of lifting to 4-Selmer.
+- [Finite parity at a split raise](hecke-blocks.pdf#page=212) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=215) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
+- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=216) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=217) a separate sign calculation gives an example of dimension 106.
+- [How large is a typical block?](hecke-blocks.pdf#page=240) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=244) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `95b75c581` on `main`. The checks are internal.
+This revision starts from `f792ca160` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
-The Betti calculation now divides the entire numerator by the base
-series. For §§8.7–8.11 we checked Le Hung–Li's use of the dyadic
-hypothesis and the all-prime Selmer group in Kato. Smith already
-supplies elliptic rank-zero twists with large binary Sha. The example
-at 15947 illustrates the obstruction to alternation on a coefficient
-lattice.
+Theorem E treats a finite list with fixed marked two-torsion. Review
+the cancellation for squares of cocycles and the commutators over the
+common field. The pairing table uses 111 internal PARI descents. It
+tests four-cycle specialisations, leaving the general proof and the
+restricted conductor asymptotic to be checked on paper.
 
 ### Where to challenge the argument
 
@@ -193,6 +193,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 8.13 | [Two independent congruence depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) | [Four eigenlines](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) and [the old order](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.12 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.11 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
+| 8.10.1–2 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.10 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.9 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.8 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
@@ -262,6 +263,7 @@ python3 replay/check_manin_431.py --symbols --semistable
 python3 replay/check_selmer_line.py
 python3 replay/check_selmer_line.py --parity
 python3 replay/check_selmer_line.py --sha
+python3 replay/check_selmer_line.py --pairings
 python3 replay/check_selmer_line.py --transitions
 python3 replay/check_selmer_line.py --graph 0101,1010,0101,1010
 python3 replay/check_431_signs.py --new  # same sign counts via msnew, allow 16 GiB

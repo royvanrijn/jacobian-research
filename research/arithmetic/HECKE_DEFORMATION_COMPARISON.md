@@ -805,7 +805,7 @@ At either \(\ell=2,3\) the individual coefficient degree is at least
 each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
-[Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
+[Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=219)
 also determines how long the new line descends to level 431.
 This part applies to **every** unequal pair, including exceptional
 position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)

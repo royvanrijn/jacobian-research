@@ -5,6 +5,7 @@ Run with Python 3 and gp (tested with PARI 2.15). No curve database or
 rank input. The cycle tests both local components for all 16 subsets.
 Use --parity for four split raises (PARI/GP 2.15.4, 5G stack).
 Use --sha for the two central values, with integer and rational bounds.
+Use --pairings for the three planes at 431 twisted by common primes and products.
 The output ranks use the local and global proof in the paper.
 Matrices of (tau-1)/2 mod 2 have columns indexed by the nonzero points
 P_i, in even-sum coordinates. Column i is the Kummer class of P_i
@@ -478,9 +479,63 @@ def realize(rows, bound):
     return dict(primes=primes, adjacency=matrix, classes_in_power_basis=classes)
 
 
+# Column order is (73,239), (79,743), then the whole cycle.
+PAIRING_PRIMES = [19417, 2393, 15193, 7673, 3593, 8849, 36833, 63097]
+PAIRINGS = r"""
+E=ellinit([1,-1,1,-9,-8]);
+require(ellglobalred(E)[1]==431 && E.disc==-431, "base curve");
+require(polisirreducible(elldivpol(E,2)), "rational 2-torsion");
+Q=[73,79,239,743]; P=concat([431],Q);
+D=[Q[1]*Q[3],Q[2]*Q[4],prod(i=1,#Q,Q[i])];
+D=apply(d->if(d%4==1,d,-d),D);
+require(D==[-17447,58697,-1024086559],"twist signs");
+readbits(m)={
+  my(bits=vector(3));
+  for(i=1,3,
+    my(A=elltwist(E,m*D[i]),r=ellrank(A));
+    require(ellglobalred(A)[1]==431*(m*D[i])^2,"conductor");
+    require(r[2]+r[3]==2 && (r[3]==0 || r[3]==2),"Selmer plane");
+    bits[i]=r[3]/2);
+  print([m,bits])
+};
+checkprime(p)={
+  require(isprime(p) && p%8==1, "prime and dyadic conditions");
+  require(prod(i=1,#P,kronecker(p,P[i])==1), "old primes");
+  require(polisirreducible(Mod(1,p)*(x^3-x-8)), "three-cycle");
+  readbits(p)
+};
+setrand(1);
+readbits(1);
+for(i=1,#L,checkprime(L[i]))
+for(i=1,#L,for(j=1,i-1,readbits(L[i]*L[j])))
+"""
+
+
+def check_pairings():
+    graph = realize(["0101", "1010", "0101", "1010"], 743)
+    if graph["primes"] != [73, 79, 239, 743]:
+        raise ArithmeticError("four-cycle vertices changed")
+    primes = PAIRING_PRIMES
+    script = COMMON + "L=" + json.dumps(primes) + ";\n" + PAIRINGS
+    rows = list(map(json.loads, gp(script, "512M").splitlines()))
+    values = {m: 4*a+2*b+c for m, (a, b, c) in rows}
+    if len(values) != 37 or len(rows) != 37:
+        raise ArithmeticError("incomplete pairing data")
+    for i, p in enumerate(primes):
+        if values[p] != i:
+            raise ArithmeticError(f"unexpected pattern at {p}: {values[p]:03b}")
+        for q in primes[:i]:
+            if values[p*q] != values[p] ^ values[q] ^ values[1]:
+                raise ArithmeticError(f"pairing changes fail to add at {p} times {q}")
+    print("base and prime twists:", [(p, f"{values[p]:03b}") for p in [1]+primes])
+    print("28 two-prime products, all pairing changes additive")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--pairings", action="store_true",
+                      help="test all eight joint pairing patterns and their products")
     mode.add_argument("--parity", action="store_true",
                       help="compare dyadic lines, signs and winding symbols at 431q")
     mode.add_argument("--sha", action="store_true",
@@ -491,6 +546,8 @@ def main():
     parser.add_argument("--limit", type=int, default=1_000_000,
                         help="largest prime to try in graph mode")
     args = parser.parse_args()
+    if args.pairings:
+        return check_pairings()
     if args.parity:
         return check_parity()
     if args.sha:
