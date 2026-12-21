@@ -2691,6 +2691,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribing the single-prime groups on a graph | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Selmer matrices in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Actual ranks and the two lines | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| A socle line from the ordinary unit | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Six quadrics at an odd prime | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Two weight-three blocks | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

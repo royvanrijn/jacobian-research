@@ -2976,17 +2976,17 @@ without a local irreducibility assumption.
 \phantomsection
 \begin{lemma*}[Integral comparison from the special fibre]\label{lem:integral}
 Let \(R\to T\) be a surjection of complete Noetherian local
-rings of residue characteristic two with \(T\) free of
-\(2\)-torsion and \(A=T/2\) of finite length. It is an
+rings of residue characteristic \(p\) with \(T\) free of
+\(p\)-torsion and \(A=T/p\) of finite length. It is an
 isomorphism if every sufficiently deep radical quotient of
-\(R/2\) has length at most that of \(A\).
+\(R/p\) has length at most that of \(A\).
 \end{lemma*}
 
 \begin{proof}
 Those quotients surject onto \(A\), so equality and completeness
-give \(R/2\simeq A\). The kernel \(I\) of \(R\to T\) therefore
-satisfies \(I\subseteq2R\). Since multiplication by \(2\) on
-\(T\) is injective, \(I=I\cap2R=2I\). Now apply Nakayama.
+give \(R/p\simeq A\). The kernel \(I\) of \(R\to T\) therefore
+satisfies \(I\subseteq pR\). Since multiplication by \(p\) on
+\(T\) is injective, \(I=I\cap pR=pI\). Now apply Nakayama.
 \end{proof}
 
 \section{Which linear constraints can reciprocity certify?}\label{sec:tests}
@@ -14807,6 +14807,7 @@ The trace is unchanged and the two factors in the ordered
 identity are multiples of \(e\). This direction always exists on
 the deformation side. We give a setting where detecting this one
 direction on the Hecke side suffices for the integral comparison.
+For the odd-prime analogue see \href{hecke-companion.pdf#appendix.P7}{Companion P7}.
 
 Let \(k\) be finite of characteristic two and \(\cO=W(k)\).
 Take an absolutely irreducible representation
@@ -20342,7 +20343,7 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip Roy van Rijn
 \end{center}
 \noindent This companion uses the statements and notation of the
-\href{hecke-blocks.pdf}{monograph}. References outside P1--P6
+\href{hecke-blocks.pdf}{monograph}. References outside P1--P7
 go to that volume. The proof of the chain comparisons begins
 below. Section~\ref{sec:primea5} asks which directions remain at
 prime level. P2 (p.~\pageref{sup:raised}) works out the higher
@@ -20351,6 +20352,7 @@ treats the derived action. P4 (p.~\pageref{sup:manin})
 computes the Manin contribution from a dyadic line. P5
 (p.~\pageref{sup:semisha}) treats rank zero at squarefree levels.
 P6 (p.~\pageref{sup:conductors}) counts levels by conductor.
+P7 (p.~\pageref{sup:oddmark}) tests the ordinary unit in weight three.
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
 \renewcommand{\theHchapter}{P\arabic{chapter}}
@@ -23515,6 +23517,361 @@ Corollary~\ref{cor:actualranks} bounds the error outside a
 negligible set. In particular a selection with \(d_Q=e\)
 on a density-one set would have the displayed distribution.
 No such selection is assumed or constructed here.
+
+\chapter{The ordinary unit in odd characteristic}\label{sup:oddmark}
+
+At \(431\) the ordinary unit supplies a fourth dimension invisible
+in the good traces. What happens at \(3\)? In weight two and level
+prime to an odd \(p\), the determinant on inertia is the nontrivial
+modulo \(p\) cyclotomic character. An ordinary quotient character
+\(\psi\) is then already determined by traces. Choose inertia
+\(\sigma\) with determinant \(d\not\equiv1\bmod p\). For a
+Frobenius lift \(\phi\),
+\[
+ \psi(\phi)=
+ \frac{d\Tr\rho(\phi)-\Tr\rho(\sigma\phi)}{d-1}.
+\]
+This follows by subtracting the two ordinary trace identities,
+even over a ring with nilpotents. Also each involution splits
+integrally by the projectors \((1\pm W)/2\).
+
+The first weight at least two with trivial residual determinant
+on inertia is \(p\). Here changing the ordinary unit on a constant
+scalar local representation over the dual numbers preserves the
+equations. Does the new tangent lift to a socle element of the
+actual Hecke ring? That requires information about multiplication.
+
+\paragraph{The setting.}
+Let \(p\) be odd and \(N>3\) a prime congruent to \(3\bmod4\),
+with \(p\nmid N(N-1)\). Work in weight \(p\) with primitive
+quadratic character \(\chi=\chi_{-N}\). Take an ordinary eigenblock
+with absolutely irreducible residual representation \(\bar\rho\)
+of conductor \(N\), inertia \(1\oplus\chi\) at \(N\), and
+\(\bar\rho|_{G_{\Q_p}}\) unramified scalar, of arithmetic Frobenius
+value \(\lambda I\). Work over the Witt vectors \(\cO\) of a
+finite field \(k\) of definition, choosing the indicated residue
+map. Write
+\[
+  \mathcal T=\text{full integral block},\qquad A=\mathcal T/p,\qquad
+  C=k[T_\ell:\ell\nmid Np]\subset A .
+\]
+Let \(V\) consist of classes in
+\(H^1(G_{\Q,\{p,N,\infty\}},\operatorname{ad}^0\bar\rho)\)
+restricting to zero in cohomology on inertia at \(N\).
+At \(p\) choose inertia and Frobenius lifts \(\tau,\phi\) of the local reciprocity
+classes of \(1+p,p\), with uniformisers giving arithmetic
+Frobenius. Define
+\[
+    H(v)=v(\tau),\qquad M(v)=\lambda v(\phi)
+        \qquad (v\in V).
+\]
+These evaluations are unambiguous since the local adjoint action
+is trivial. In particular the inertia test uses just one matrix.
+
+\begin{theorem}[A socle line from the ordinary unit]\label{th:oddmark}
+Suppose \(\dim_k V\le2\) and \(H\) is injective. Then
+\[
+ \dim_k V=\operatorname{edim} C=2,\qquad
+ A=C\oplus kz,\qquad z\m_A=0,\quad z\in T_p+C.
+\]
+The two socle dimensions are \(2\) for \(C\) and \(3\) for \(A\).
+The multiplicity on \(J_1(Np)\) is two.
+
+If \(\det H\) has distinct linear factors, over their splitting
+field \(k'\) there are \(a,b\ge2\) with
+\[
+  A\otimes_k k'\simeq
+   k'[X,Y,z]/(XY,X^a,Y^b,Xz,Yz,z^2).
+\]
+If \(\bar\rho\simeq\bar\rho\otimes\chi\) and the self-twist
+interchanges the two null lines of \(\det H\), then \(a=b\).
+\end{theorem}
+
+\begin{proof}
+\emph{Where the lower bound enters.}
+Wiese \cite[Corollary 4.4]{Wmult} and Kilford--Wiese
+\cite[Theorem 1.3 and Corollary 2.5]{KW} give multiplicity
+\(m>1\) and \(\dim_k\soc A=2m-1\ge3\).
+For \(p=3\) induction from \(\Q(\sqrt{-3})\) is impossible:
+inertia at \(3\) would exchange the inducing lines.
+The prime-to-\(p\) diamond group permits projection to the given
+character. See also Calegari--Geraghty \cite[Theorem 4.8]{CG}
+for multiplicity two. We will use the lower bound to locate an
+element inside the socle.
+
+\emph{Two local matrices.}
+On each characteristic-zero eigenform the representation has
+determinant \(\delta=\chi\epsilon_p^{p-1}\), with \(\epsilon_p\)
+cyclotomic. All forms are new at \(N\) by primitivity. At \(N\)
+the conductor and determinant give inertia \(1\oplus\chi\)
+and \(U_N\) is Frobenius on the invariant line, by
+\cite[\S0.7, Theorem A]{Carayol} with arithmetic Frobenius
+on the dual of the geometric convention. Indeed the conductor
+exponent is one, with ramified determinant, so there is one
+invariant and no wild conductor or monodromy. At \(p\) the
+ordinary quotient \(\psi\) has value \(\alpha\) equal to the
+unit root of \(X^2-T_pX+p^{p-1}\chi(p)\), by
+\cite[Fact 2.7(2)]{CS} applied to the ordinary stabilisation.
+
+Chebotarev and \hyperref[lem:fourmat]{four-matrix trace descent}
+give a representation over the closed good trace order.
+Here the matrix argument works over any residue characteristic.
+The operator \(U_N\) belongs to this order by taking the trace
+of Frobenius times \((I+\rho(\sigma_N))/2\), for
+\(\chi(\sigma_N)=-1\) on inertia. Thus \(A=C[\alpha]\), with
+\(\alpha=T_p\) in the special fibre. Indeed Hensel lifting the
+simple unit root stays inside the order, and
+\(T_p=\alpha+p^{p-1}\chi(p)/\alpha\). On the integral block,
+writing \(\psi\) for the unramified character of value \(\alpha\),
+we have for all \(g,h\in G_{\Q_p}\)
+\[
+ \Tr\rho(g)=\psi(g)+\delta(g)\psi(g)^{-1},\qquad
+ (\rho(g)-\delta(g)\psi(g)^{-1}I)(\rho(h)-\psi(h)I)=0 .
+ \tag{1}
+\]
+Indeed the right factor maps into the line killed by the left
+one on every eigenform, and the order embeds in their product.
+
+Reduce the representation to \(C\). Put
+\[
+ H_0=\rho(\tau)-I,\qquad M_0=\rho(\phi)-\tfrac12\Tr\rho(\phi)I,
+ \qquad Z=\alpha-\tfrac12\Tr\rho(\phi).
+\]
+The matrices are traceless with entries in \(\m_C\). By (1)
+and Cayley--Hamilton,
+\[
+ \det H_0=0,\qquad Z^2+\det M_0=0,\qquad (M_0+ZI)H_0=0 .
+ \tag{2}
+\]
+A tangent of \(C\) injects into \(V\). Indeed the determinant is
+fixed, the tame action factors through a group of order two,
+and a strictly trivial deformation changes no good trace.
+Since \(H\) is injective the entries of \(H_0\) generate
+\(\m_C\) by Nakayama. Thus \(Z\m_C\subset\m_C^2\) and
+\(Z^2\in\m_C^2\), giving \(\dim_k A/C\le1\).
+
+\emph{Why a tangent can be chosen in the socle.}
+If \(C\) has at most one generator its socle has dimension one.
+With two generators, \(\det H_0=0\) supplies a nonzero quadratic
+relation to lowest order. Indeed the determinant on traceless
+matrices is a nondegenerate ternary quadratic form, so cannot
+vanish identically on a plane. Choose a linear parameter \(t\)
+so that this quadratic stays nonzero modulo \(t\). There is such
+a direction even over \(\F_3\). Then \(C/tC\) has length at most
+two and
+\[
+ \dim_k\soc C\le\dim_k C[t]=\dim_k C/tC\le2 .
+\]
+Now \(\soc A\cap C\subseteq\soc C\), whereas \(\dim_k\soc A\ge3\).
+All bounds must be equalities. In particular a socle element
+projects to the class of \(T_p\) modulo \(C\). This proves the
+splitting, and the tangent of \(C\) is all of \(V\).
+The ambiguity in \(z\) is precisely \(\soc C\).
+
+\emph{Two termination orders.}
+Over \(k'\) start with coordinates in which the initial
+relation is \(XY\). If \(XY\in\m_C^n\) for \(n\ge3\), write
+it \(Xf+Yg\) with \(f,g\in\m_C^{n-1}\). Replacing \(X,Y\)
+by \(X-g,Y-f\) raises the order. Thus we can arrange \(XY=0\)
+exactly. Write \(a,b\) for the first vanishing powers.
+Any dependence among the remaining positive powers equates
+nonzero multiples of the two terminal powers, by multiplying
+first by \(X\) and then separately by \(Y\). In that event
+the socle would be one-dimensional. This proves the presentation.
+
+For a self-twist, scalar Frobenius forces \(\chi(p)=1\).
+Complex conjugation permutes the characteristic-zero forms,
+sending \(a_\ell\) to \(\chi(\ell)a_\ell\) for \(\ell\nmid N\)
+by the Petersson adjoint formula. Thus it preserves the residual
+system and fixes \(T_p\). This permutation of factors fixes scalars
+and preserves the full integral order, generated by \(T_p\)
+and good traces. It acts on the image \(C\) of good traces in \(A\).
+By trace descent the tangent action is conjugation by the
+intertwiner on \(H(V)\). If it exchanges the null lines,
+it exchanges the coordinate axes to first order. The shorter
+generator cannot acquire a linear term in the longer one,
+as seen by taking its first vanishing power. Thus \(a=b\).
+\end{proof}
+
+\paragraph{When the equations already give integral equality.}
+Use strict lifts with determinant \(\delta\), unramified outside
+\(Np\), inertia at \(N\) factoring through \(\chi|_{I_N}\),
+and impose (1) with a variable unramified mark
+\(\alpha\equiv\lambda\) at \(p\). Denote the representing ring
+by \(\mathcal R\). As in Section~\ref{sec:deform}, adjoin the
+unit parameter to the unrestricted deformation ring
+\cite[Theorem 2.3]{DL} and quotient by the closed relations.
+These are the entire local conditions. In particular we impose
+no choice of a line over nonreduced rings.
+
+\begin{corollary}[Six quadrics at an odd prime]\label{cor:oddquadrics}
+Under Theorem~\ref{th:oddmark}, form the following six quadratic
+forms on \(V\oplus k\), with last coordinate \(s\).
+\[
+      \det H,\qquad s^2+\det M,\qquad
+                   \text{the four entries of }(M+sI)H.
+\]
+If they span all quadrics, then \(\mathcal R\simeq\mathcal T\),
+free of rank four over \(\cO\), and \(A=k\oplus\m_A\) with
+\(\dim_k\m_A=3\) and \(\m_A^2=0\). Here \(T_p-\lambda\)
+itself supplies the extra socle generator.
+\end{corollary}
+
+\begin{proof}
+The trace order and the unit generate \(\mathcal T\), so (1)
+gives a surjection. A tangent of \(\mathcal R/p\) is exactly
+\((v,s)\). Indeed the trace of the scalar residual restriction
+has no first variation at fixed determinant, and both factors
+of the ordered product vanish residually. At \(N\), restriction
+of a class to zero in cohomology is exactly constancy on inertia
+up to a strict change of basis. In the universal special fibre
+the linear terms of \(H_0,M_0,Z\) are therefore \(H,M,s\).
+Equation (2) kills the entire second graded piece, hence the
+radical square by Nakayama. This gives length four upstairs.
+Theorem~\ref{th:oddmark} gives at least four downstairs.
+Apply the \hyperref[lem:integral]{integral comparison lemma}.
+\end{proof}
+
+Wiese's doubling \cite[Corollary 2.6]{Wone} detects the
+ordinary tangent on a quotient from weight one. The local
+doubling ideal is computed in \cite[Lemma 3.22]{CG}.
+The additional steps here put a lift of the tangent in the
+socle of the full block and test the six relations in the
+universal ring. No free action of a group of signs enters.
+
+\begin{proposition}[Two weight-three blocks]\label{prop:oddlevels}
+Take \(p=3,\ k=\F_9,\ N=1031\) or \(8699\). Induce an
+unramified class character of order five of \(\Q(\sqrt{-N})\).
+The residual representation is trivial at \(3\).
+For both levels there is a presentation
+\[
+           A\simeq k[X,Y,z]/(XY,X^r,Y^r,Xz,Yz,z^2)
+                 \qquad(r\ge2).
+\]
+At \(1031\) we have \(r=2,\ z=T_3-1\) and integral
+\(\mathcal R\simeq\mathcal T\) for the problem above.
+At \(8699\) the quadratic test has rank four. If \(r\ge3\)
+there, then \((T_3-1)^2\ne0\), so the trace correction
+in Theorem~\ref{th:oddmark} is necessary.
+\end{proposition}
+
+\begin{proof}
+\emph{The fields.}
+Put \(K=\Q(\sqrt{-N})\). Use the degree-ten field \(E\) and
+its quintic subfield \(F\) given in each row by the following
+polynomials in the indicated order.
+\[
+\begin{array}{c|l}
+1031& X^{10}+19X^8-79X^7+334X^6-217X^5+654X^4-307X^3+369X^2-126X+81\\
+    & X^5-14X^3-33X^2-14X-3\\
+8699& X^{10}+4X^8+928X^6+10547X^4+143852X^2+139184\\
+    & X^5+7X^3-42X^2+19X-12
+\end{array}
+\]
+In each case \(E\) contains \(K,F\), has ten automorphisms
+forming \(D_5\) of order ten, discriminant \((-N)^5\) and
+ten primes over \(3\). The certified class numbers of \(K,F\)
+are \(35,1\). Thus \(E/K\) is the unique unramified cyclic
+quintic extension. The \(3\)-class group of \(E\) is zero.
+Indeed the invariants under the rotation group and under
+each reflection vanish by norm and extension of ideals
+(the subgroup orders are units at \(3\)). Each reflection
+would therefore act by minus one, making every rotation trivial.
+
+Write \(a,b\) for a rotation generator and a reflection. For
+\(u^2+u-1=0\) take the residual matrices
+\[
+      R=\begin{pmatrix}0&-1\\1&u\end{pmatrix},\qquad
+      S=\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+These realise the two induced systems up to coefficient Frobenius.
+The two distinct eigenlines of \(R\) are exchanged by \(S\).
+The tame reflection at \(N\) gives conductor \(N\) and determinant
+\(\chi\). By \cite[Theorem 1]{Wdi} the odd dihedral system
+occurs in Katz weight one. Its Hasse multiple and Frobenius
+translate in weight three give the repeated root \(1\) at \(3\)
+by \cite[(2.4) and Proposition 2.2]{Wone}. The two translates are independent by their first coefficients.
+Classical comparison and the diamond projector therefore give
+an ordinary block with this residual system.
+
+\emph{Reading two matrices without modular forms.}
+Since \(3\nmid10\), inflation--restriction identifies \(V\)
+with equivariant homomorphisms from the elementary abelian
+\(3\)-quotient over \(E\) unramified outside \(3\) to traceless
+matrices. Indeed the tame restriction condition kills inertia
+over \(E\) at \(N\), and the quotient inertia of order two has
+zero first cohomology. Fix a prime \(\mathfrak p\) above \(3\).
+By class field theory \cite[Chapter V]{MilneCFT} and vanishing
+of the \(3\)-class group, the source is generated by the local
+units modulo cubes, subject to the global unit relations. Each
+factor is one-dimensional since \(E_{g\mathfrak p}=\Q_3\).
+For a local unit put
+\[
+        l_g(t)= (t^2-1)/6 \bmod g\mathfrak p ,
+\]
+using the residue field \(\F_3\). This is additive on products
+and sends \(4\) to \(1\). With \(H\) the value at \(4\) in
+the first factor, the values in the others are \(gH g^{-1}\),
+where \(g\) acts by the displayed matrices. Hence evaluation
+at \(H\) is injective.
+
+Choose four units whose rows \((l_g(t))_g\) have rank four
+over \(\F_3\), exhausting the image by the unit theorem.
+For each impose \(\sum_g l_g(t)gH g^{-1}=0\).
+Choose \((\beta)=\mathfrak p^7\). The principal idele of
+\(\beta\) gives
+\[
+          M=-7^{-1}\sum_g l_g(\beta/3^{7[g=1]})gH g^{-1}.
+\]
+Changing the generator adds a unit relation. The required
+element and units are verified by their ideals. Only the two
+smaller class numbers require certification.
+
+For reproducibility, one choice gives the following columns
+in the coordinates \((11,12,21)\) of a traceless matrix.
+The first matrix is common to both levels.
+\[
+ H=\begin{pmatrix}2u+2&2\\1&0\\0&1\end{pmatrix},\qquad
+ M_{1031}=\begin{pmatrix}1&2u+1\\u&u+1\\2&1\end{pmatrix},
+ \qquad M_{8699}=\begin{pmatrix}1&u+1\\2u+2&2u+1\\u&u+1\end{pmatrix}.
+\]
+Evaluating the six forms of Corollary~\ref{cor:oddquadrics}
+on the coordinate vectors and their
+three pairwise sums gives ranks six and four. The inertia
+determinant has discriminant \(u+2\), a nonzero square.
+Conjugation by \(R-R^{-1}\) implements the self-twist. On
+the inertia plane it preserves the determinant and has
+determinant \(-1\), hence exchanges the two null lines
+(an isometry preserving both is diagonal with reciprocal
+entries). Apply Theorem~\ref{th:oddmark} and
+Corollary~\ref{cor:oddquadrics}.
+
+\emph{Which correction?}
+At \(8699\) take the tangent vectors \((1,1),(1,u+2)\)
+on the two null lines of the displayed \(H\). Normalise
+\(X,Y\) to be dual to them modulo \(\m_C^2\).
+Write \(z=T_3-1-g\) with \(g\in\m_C\).
+For \(r\ge3\), \(X^2,Y^2\) are independent modulo \(\m_A^3\)
+by the presentation. Since \(\Tr\rho(\phi)-2\in\m_C^2\)
+by the determinant, \(Z\equiv z+g\bmod\m_A^2\).
+Thus the coefficients \(t_i\) of \(X,Y\) in \(g\) satisfy
+\((M_i+t_i I)H_i=0\), by taking the coefficients of
+\(X^2,Y^2\) in (2) and using \(zH_0=0\). Here \(M_i,H_i\)
+are the two matrices evaluated at the indicated tangent.
+Each \(H_i\ne0\), so the answer is unique. Substitution gives
+\[
+             g\equiv uX+(2u+1)Y\pmod{\m_C^2}.
+\]
+In particular \((T_3-1)^2=g^2\ne0\). For \(r=3\) this linear
+correction alone suffices since \(\m_C^2\subseteq\soc A\).
+\end{proof}
+
+Kilford and Wiese \cite[Appendix B, characteristic three]{KW}
+already list dimensions four and six over the residue field.
+The calculation here uses neither as an input. Their second
+dimension would give \(r=3\). At \(8699\) our argument proves
+the shape and the socle splitting, leaving the depth and the
+integral comparison open by this method.
 
 \fi
 

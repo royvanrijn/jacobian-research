@@ -17,7 +17,7 @@ give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
 contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2),
-the derived Hecke action (P3), the Manin index calculation (P4), primary groups at squarefree levels (P5) and the conductor law (P6). Keep both PDFs in one directory for cross-links.
+the derived Hecke action (P3), the Manin index calculation (P4), primary groups at squarefree levels (P5), the conductor law (P6) and the ordinary unit in odd characteristic (P7). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
 - [Theorem A](hecke-blocks.pdf#page=45) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
@@ -51,10 +51,11 @@ The book closes with the level index in Appendix E.
 - [Semistable quotients with even Manin index](hecke-blocks.pdf#page=220) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=219) a separate sign calculation gives an example of dimension 106.
 - [The connected lattice](hecke-companion.pdf#page=23) gives the local Manin contribution in ordinary blocks. At multiplicity two with irreducible residual representation it equals the colength of the coefficient order in the endomorphism order. [Two rational lines](hecke-companion.pdf#page=25) contribute at most one. [Local examples](hecke-companion.pdf#page=27) have unbounded multiplier quotient. Global realisation remains open.
 - [Companion P3](hecke-companion.pdf#page=18) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [The ordinary unit in odd characteristic](hecke-companion.pdf#page=37) supplies a socle direction in weight \(p\) under an injectivity test on inertia. At 1031 six quadratic relations give the full integral comparison in weight three. At 8699 the same socle argument works, while the depth still needs an additional input.
 
 ## Revision and review
 
-This revision starts from `6c6672832` on `main`. The checks are internal.
+This revision starts from `d3cae6c6e` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -114,6 +115,7 @@ written proofs.
   images at 5603. At 39221 the simultaneous new image has type three.
   At 17671 the image new at 41 has type nine. These image identifications
   use Theorem C and the one-prime lemma.
+- For P7 check the tame projector and the ordinary quotient at odd primes, the trace socle argument and the orientation of local reciprocity. The dimensions in Kilford–Wiese are comparisons only.
 - For Chapters 16–19 check the ramified coefficient lattices, the quadratic
   correction to the Selmer matrix and the refinement test for nonunits.
   For the conductor average in P6, check the two-prime cancellation,
@@ -237,6 +239,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 15 | [Signs after removing oldforms](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#newforms-with-opposite-root-numbers) | [Local lines and global degrees at 5603, sign ranks at 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
 | 16 | [Selmer ranks with scalar restriction at two](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-with-scalar-restriction-at-two) | [Local lines and cubic descent](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 17 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
+| 14, companion P7 | [The ordinary unit at odd primes](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-ordinary-unit-at-odd-primes) | [Two inertia planes and six quadratic relations](../../research/arithmetic/hecke-slice-profiles/replay/check_odd_mark.py) |
 | 17, companion P6 | [Selmer ranks in conductor order](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-in-conductor-order) | Written proof with separate estimates for one prime and two primes |
 | 17 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
@@ -276,6 +279,7 @@ From the repository root, the following commands reproduce the companion checks.
 ```sh
 cd research/arithmetic/hecke-slice-profiles
 python3 replay/check_sign_freeness.py
+python3 replay/check_odd_mark.py
 sage -python replay/check_hecke_betti.py
 sage -python replay/check_a5_integral.py
 sage -python replay/check_a5_integral.py --symbols
