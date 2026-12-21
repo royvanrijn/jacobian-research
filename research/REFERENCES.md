@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2468 cited resources; 792 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2469 cited resources; 792 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -295,6 +295,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [*On Ritt's polynomial decomposition theorems*, Section 2](https://arxiv.org/abs/0807.3578) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [*On the Jacobian conjecture and the configurations of roots*](https://doi.org/10.1515/crll.1983.340.140) | paper | citation_only | not retained; citation/application boundary recorded | 8 uses; DIX-POLYNOMIAL-WEYL-BERNSTEIN-FIFTY-SIX-PLANAR-SYSTEMS, DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-FIVE, DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-NINE, DIX-POLYNOMIAL-WEYL-BERNSTEIN-THROUGH-FIFTY-THREE, DIX-POLYNOMIAL-WEYL-CONDITIONAL-THROUGH-FIFTY-ONE-FROM-F7, EXT-JC2-DEGREE-100, JAC-PLANE-COMMON-PARTIAL-DEGREE-FOURTEEN-RESIDUAL, JAC-PLANE-COMMON-PARTIAL-DEGREE-SEVENTEEN, SRC-JC2-MOH-PLANE-DEGREE-100 |
 | [*Topics in Galois Theory*, Section 4.4, Theorem 4.4.5](https://indico.math.cnrs.fr/event/11410/attachments/4760/7351/SerreTopicsGaloisTheory.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
+| [18.782 Introduction to Arithmetic Geometry, Lecture 10](https://math.mit.edu/classes/18.782/2023sp/LectureNotes10.pdf) | lecture_notes | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-MS-QUARTIC-DEPTH |
 | [2026 paper, Section3.1](https://arxiv.org/html/2601.23110) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [2026 revised correspondence paper, Appendix A](https://arxiv.org/html/2508.18433v2#A1) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [254A, Notes 2: Complex-analytic multiplicative number theory](https://terrytao.wordpress.com/2014/12/09/254a-notes-2-complex-analytic-multiplicative-number-theory/) | lecture_notes | source_read | [arithmetic/sources/tao-254a-notes2-2014.html](arithmetic/sources/tao-254a-notes2-2014.html) :: Exact retained primary HTML; selected classical zero-free/Siegel/local derivative statements | 3 uses; ARITH-SPARSE-CLASSICAL-MODERATE-HEIGHT-PRIME-ESTIMATE, EXT-CLASSICAL-DIRICHLET-REGION-SIEGEL-LOCAL-FORMULAS |

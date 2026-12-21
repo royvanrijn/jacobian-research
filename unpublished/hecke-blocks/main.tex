@@ -306,7 +306,7 @@ still lifts once. The trace difference testing ordinarity is
 the last nonzero power of the parameter on that longer ring.
 At prime level its order can be read from a
 \hyperref[cor:worddepth]{word for Frobenius}. In pattern \(117\) a
-\hyperref[cor:quarticdepth]{single residue} decides whether \(r=4\).
+\hyperref[cor:quarticdepth]{single Hilbert symbol} decides whether \(r=4\).
 
 At an integral eigenpoint take the stable lattice, unique
 up to scaling. Let \(t_\lambda\) be the largest \(j\) for which
@@ -598,8 +598,6 @@ coefficients. The rings \(R_Q\) index changes of level.
 \item[At \(2\).] \(H\) is the inertia difference. In the
 one-parameter proofs \(w\) is its upper right entry, \(\ell\)
 the lower left entry of adjusted Frobenius after the shear.
-The norm certificate in Section~\ref{sec:depthreadings} uses a
-unit \(\omega_*\).
 \item[Orders of classes.] \(D\) denotes a discriminant and
 \(m=|c|\) the order of the dyadic class. In
 Chapter~\ref{sec:reconstruct}, \(n\) is the order of \(\psi\).
@@ -5045,19 +5043,9 @@ give the following depths and lengths.
  \eta\bmod8&r&\dim A& N\ \text{with the indicated depth}\\ \hline
  135&2&4&431\\
  557&3&6&2351\\
- 117&\ge4&\ge8&5791,59471\ (r=4),\quad10487\ (r=5)
+ 117&\ge4&\ge8&10487\ (r=5)
  \end{array}
 \]
-For \(117\) the following test suffices for \(r=4\).
-Section~\ref{sec:flatsearch} later gives an equivalence without
-a relative norm solution.
-There is a unit \(\omega_*\) in \(K(\sqrt{D\eta})\) of relative
-norm \(-\eta\) such that at the embedding \(\eta\equiv7\bmod8\)
-the number
-\[
-          \operatorname{Tr}_{K(\sqrt{D\eta})/K}(\omega_*)+2\sqrt{-\eta}
-\]
-has even valuation and odd part \(3\) or \(5\bmod8\).
 \end{corollary*}
 
 \begin{proof}
@@ -5072,7 +5060,7 @@ Since the shear is the identity to order zero, it preserves
 the first nonscalar coefficient. If this has nonzero lower
 entry in degree \(i\), then \(r=i+1\).
 
-\paragraph{Two norm equations.}
+\paragraph{The slope on \(G_K\).}
 For \(g\in G_K\) the residual matrix
 is \(I+s_g E\), where \(s=\chi_D\). Here \(\chi_a\) denotes
 the additive Kummer character of \(a\) over \(K\). Write
@@ -5106,14 +5094,7 @@ As \(a_g^2=1+x^2d_g+O(x^4)\) and
 \]
 Here \(\partial z(g,h)=z(gh)+z(g)+z(h)\).
 In degree three the term from \(Z_h^2\) uses \(c_h^2=c_h\)
-and has no cubic coefficient. The first cup product has the
-explicit norm solution
-\[
- \operatorname{Nm}_{K(\sqrt D)/K}(\eta\eta_2)=-\eta ,
-\]
-where \(\eta_2\) is either other conjugate. For the second
-we will use a unit of norm \(-\eta\) from \(K(\sqrt{D\eta})\).
-The global cup products alone do not specify the local readings.
+and has no cubic coefficient.
 
 The character \(\theta=Z_2+d\) is in the span of
 \(\chi_{-1},\chi_\eta\). At the simple prime over \(N\) this
@@ -5146,41 +5127,6 @@ residual lines, because conjugation at its first possible
 degree uses only the residual matrices. It is scalar.
 Nonscalarity over \(C/uC\) forces \(r\ge4\).
 
-\paragraph{Reading the cubic coefficient in pattern \(117\).}
-Write \(A_*=D\eta,\ B_*=-\eta\) and take a unit \(\omega_*\) as
-in the statement. In an algebraic closure define a bit \(b(g)\) by
-\[
- g\sqrt{\omega_*}=(-1)^{b(g)}
-  (\sqrt {B_*})^{\chi_{A_*}(g)}
-  (\sqrt{\omega_*})^{(-1)^{\chi_{A_*}(g)}} .
-\]
-Composition gives \(\partial b=\chi_{B_*}\smile\chi_{A_*}\).
-Adding the pointwise product \(\chi_{A_*}\chi_{B_*}\) gives
-a cochain \(\beta\) with \(\partial\beta=\partial Z_3\).
-
-At each dyadic place one of \(A_*,B_*\) is square. Thus both
-cochains are locally characters. For \(Z_3\) the unit argument
-applies again. At the two places where \(A_*\) splits, \(\beta\)
-is the character of a component of the unit \(\omega_*\).
-At the exceptional place \(B_*\) splits, and the action on
-\(\sqrt{\omega_*}+\sqrt{B_*}/\sqrt{\omega_*}\) identifies \(\beta\) with the
-character of \(q+2\sqrt{B_*}\), \(q=\operatorname{Tr}(\omega_*)\).
-The product of the two sign choices is \(A_*\) times a square.
-Since \(A_*\equiv7\bmod8\) here, both valuation parity and
-the bit against \(2\) are independent of this choice.
-
-The character \(Z_3+\beta\) has even valuations at the dyadic
-places by the hypothesis on this last reading. It is unramified
-at odd primes away from \(N\) and also at the ramified prime
-over \(N\), where \(A_*\) has valuation two, \(B_*,\omega_*\) are
-units and level inertia squares to one. The possible odd
-valuation at the simple prime is removed by \(D\), locally
-square at 2. Thus the difference is in the span of the characters
-of \(D,-1,\eta\), all zero on \(\sigma\).
-Consequently \(Z_3(\sigma)=\beta(\sigma)\), independently of
-the admissible solution. A unit part \(3\) or \(5\bmod8\)
-gives one. The lower entry in degree three gives \(r=4\).
-
 \paragraph{Four field inputs.}
 At \(431\), \(y^3-y-8=0\) gives a field of discriminant
 \(-431\) and class number one. The fundamental unit
@@ -5197,19 +5143,8 @@ Section~\ref{sec:units} take
  \eta_{2351}=355y^2-483y-1657,\qquad
  \eta_{5791}=3y^2-y-39 .
 \]
-At 5791 a certificate is \(\omega_*=(q+(t/N)\sqrt{A_*})/2\), with
-\[
-\begin{aligned}
- q&=3127387867501y^2+760778295641y-34446251444344,\\
- t&=-28726707576545y^2+18734951322471y+400385744540770 .
-\end{aligned}
-\]
-Indeed \(q^2-A_*(t/N)^2=4B_*\), so the integral trace and
-unit norm make \(\omega_*\) a unit. At \(y\equiv174\bmod512\)
-the two readings (valuation, odd part modulo eight) are
-\((2,5),(8,3)\). At 2351 the pattern is \(557\), so no
-second solution is needed. The script
-\texttt{check\_prime\_depth.py} checks these field inputs.
+The patterns are \(557\) and \(117\), respectively
+(\texttt{check\_prime\_depth.py}).
 At 3 the indicated units are nonsquares at the primes of
 degrees three and two respectively, so the shifted \(T_3\)
 is a complement by the row rule. The same test applies at \(59471\).
@@ -5219,11 +5154,10 @@ discriminant \(-59471\) and class number one. A fundamental unit is
 \[
  \eta=-6681116846821y^2+1349389099077587y-3758271130585003 .
 \]
-Its pattern is \(117\). At \(y\equiv146\bmod512\) the two
-readings are \((2,5),(6,3)\), so \(r=4\).
-The prime \(3\) is inert and \(\eta\) is nonsquare there.
-The exact norm witness is in \texttt{check\_59471\_field.py}.
-Appendix~\ref{sec:59471} records the prediction and its check.
+Its pattern is \(117\). The prime \(3\) is inert and \(\eta\)
+is nonsquare there (\texttt{check\_59471\_field.py}).
+The \hyperref[cor:quarticdepth]{Hilbert symbol test} below decides
+the depth at both \(5791\) and \(59471\).
 
 \paragraph{A fourth reading at \(10487\).}
 Take \(K\) defined by \(y^3-y^2+2y-40\) and its normal
@@ -5270,7 +5204,14 @@ The fourth coefficient of its difference from \(Z_h\) is
 \]
 This proves the claim using only coefficients through degree two.
 
-For each cup use the norm cochain \(\beta\) defined above.
+For a cup \(\chi_a\smile\chi_b\) choose \(\omega\) of norm \(b\)
+from \(\Omega(\sqrt a)\). Define \(e(g)\) by
+\[
+ g\sqrt\omega=(-1)^{e(g)}(\sqrt b)^{\chi_a(g)}
+                         (\sqrt\omega)^{(-1)^{\chi_a(g)}} .
+\]
+Composition gives \(\partial e=\chi_b\smile\chi_a\), so
+\(\beta=e+\chi_a\chi_b\) has coboundary \(\chi_a\smile\chi_b\).
 For the cubic use \(\omega_3=\sqrt{\eta_1}\), of norm \(-\eta_1\).
 For the quartic use an integral unit
 \(\omega_4=A+B\sqrt{\eta_3}\) of norm \(\eta_2\).
@@ -5284,8 +5225,9 @@ first root cover both possible orderings of the last two roots.
 
 The cochains are locally characters at 2 since one input
 of each cup splits there. Use the component of \(\omega_i\) when
-the first input splits and the trace plus or minus twice
-the square root of the norm otherwise. Correct each cochain
+the first input splits. If \(b\) splits, the action on
+\(\sqrt\omega+\sqrt b/\sqrt\omega\) gives the character of
+\(\operatorname{Tr}(\omega)+2\sqrt b\), using a nonzero choice. Correct each cochain
 by adding the character of a 2-unit. For the cubic use a
 generator of the exceptional dyadic prime of \(K\). For the
 quartic use a generator of the 27th power of the prime
@@ -6296,6 +6238,7 @@ Choose local lifts \(\tau,\sigma\) of the reciprocity images of
 order-three lift \(v\) of a three-cycle and set
 \(\tau_i=v^i\tau v^{-i}\) for \(i=0,1,2\).
 
+\Needspace{8\baselineskip}\phantomsection
 \begin{corollary*}[A finite formula for prime depth]\label{cor:worddepth}
 Under Theorem~\ref{th:primenormal}, write \(\sigma\) in
 \(\mathrm{Gal}(E_b/\Omega)\) as any word \(W\) in the \(\tau_i\).
@@ -6349,14 +6292,19 @@ These are sums of binary Magnus coefficients of a Frobenius word
 (compare \cite[\S2]{Kuramoto} for triple symbols over real quadratic
 fields). The first two higher coefficients admit smaller fields.
 
+\Needspace{8\baselineskip}\phantomsection
 \begin{corollary*}[The first two decisions for \(117\)]\label{cor:quarticdepth}
-At the place \(\mathfrak p\) of \(K\) where \(\eta=\eta_0\equiv7\bmod8\)
-write \(\mathfrak p^a=(\pi)\) with \(a\) odd (possible by odd class number). Then
+Assume Theorem~\ref{th:primenormal} and pattern \(117\).
+At the unique place \(\mathfrak p\) with \(\eta=\eta_0\equiv7\bmod8\),
+write \(\mathfrak p^a=(\pi)\) with \(a\) odd, for instance \(a=h(K)\).
+In \(K_{\mathfrak p}=\Q_2\) put \(\alpha=(\pi/2^a)\sqrt{-\eta}\). Then
 \[
  r=4\quad\Longleftrightarrow\quad
- (\pi/2^a)\sqrt{-\eta}\equiv3\text{ or }5\pmod8 .
+ (\alpha,2)_2=-1\quad\Longleftrightarrow\quad\alpha\equiv\pm3\pmod8 .
 \]
-Otherwise \(r=5\) exactly when \(\sigma\) has nontrivial image in
+This test is independent of \(a,\pi\), the sign of the square root
+and the choice of norm \(-1\) fundamental unit.
+If \((\alpha,2)_2=+1\), then \(r=5\) exactly when \(\sigma\) has nontrivial image in
 a dihedral quotient of order eight of \(\mathrm{Gal}(E_4/\Omega)\)
 with reflection coordinates \(\chi_{\eta_1},\chi_{\eta_2}\) for the
 other two conjugates. These are coordinates on the abelianisation
@@ -6365,6 +6313,14 @@ and the answer is independent of it.
 \end{corollary*}
 
 \begin{proof}
+For an odd unit \(v\), \((v,2)_2=(-1)^{(v^2-1)/8}\).
+All global units are of the form \(\pm\eta^j\), hence read trivially
+against \(2\) in pattern \(117\). This handles the sign of the root,
+multiplying \(\pi\) by a unit and replacing \(\eta\) by its inverse.
+For another choice \((a',\pi')\), the ratio
+\((\pi/2^a)^{a'}/(\pi'/2^{a'})^a\) is a global unit.
+Both exponents are odd, so the two symbols agree.
+
 Choose the place over \(\mathfrak p\). Index the conjugates so that \(\chi_{\eta_i}(\tau_j)=[i=j]\).
 Each letter occurs an even number of times in the word of \(\sigma\), by the unit
 bits against \(2\). Write \(p_{ij}=p_{ji}\) for the parity of
@@ -6380,14 +6336,20 @@ which flip \(i\) alone or both first radicals are involutions with
 nontrivial commutator. This gives a dihedral group of order eight
 with reflection coordinates \(\chi_\eta,\chi_{-\eta}\).
 Away from \(2\) all radicands are units. At the two other embeddings
-\(\eta\) is square. At \(\mathfrak p\), use \(\sqrt\eta=i\sqrt{-\eta}\)
-and \((1+i)^2=2i\). The local field is generated by \(i\) and a
-square root of the displayed unit. Thus the extension lies in \(E_4\).
+\(\eta\) is square. At \(\mathfrak p\) choose \(\sqrt\eta=i\sqrt{-\eta}\).
+Then
+\[
+ \pi\sqrt\eta=\big((1+i)2^{(a-1)/2}\big)^2\alpha .
+\]
+The local field is generated by \(i\) and \(\sqrt\alpha\), both
+square roots of units. Thus the extension lies in \(E_4\).
 The coordinates count zeros and nonzeros respectively, since
 \(-\eta\sim\eta_1\eta_2\) modulo squares. Commuting the reflections
 gives central bit \(p_{10}+p_{20}\), as central changes of the
-letters cancel in pairs. Since \(\sigma\) fixes \(i\), this is the
-unit bit against \(2\), as required for every such choice.
+letters cancel in pairs. Since \(\sigma\) fixes \(i\), the central
+bit records its action on \(\sqrt\alpha\). By local reciprocity
+\((-1)^{a_3}=(\alpha,2)_2\), giving the first assertion by the
+\hyperref[cor:worddepth]{word formula}.
 
 For any relator in \(\mathrm{Gal}(E_4/\Omega)\) all counts are even
 and the same dihedral field gives \(p_{10}+p_{20}=0\). Rotating by \(v\) makes
@@ -6408,6 +6370,33 @@ By \hyperref[lem:wordparity]{trace parity} the even word trace
 coefficients. Their difference \(\Tr(HM)\) thus has fifth
 coefficient \(p_{12}\). Now apply the \hyperref[cor:worddepth]{word formula}.
 \end{proof}
+
+\Needspace{14\baselineskip}
+\paragraph{Checking the first decision.}\label{par:quarticreplay}
+Take \(a=h(K)\) and read the two local units modulo eight up to
+sign. The last column gives half the stored block length. These
+are all twelve \(117\) cases in the \hyperref[par:primesample]{prime sample}.
+\begingroup\small
+\[
+\begin{array}{r|rrr|rr@{\qquad}r|rrr|rr}
+ N&a&\pi/2^a&\sqrt{-\eta}&(\alpha,2)_2&r&
+ N&a&\pi/2^a&\sqrt{-\eta}&(\alpha,2)_2&r\\ \hline
+ 5791 & 5 & 1 & 3 & -1 & 4 & 23279 & 1 & 1 & 3 & -1 & 4\\
+ 9439 & 1 & 1 & 3 & -1 & 4 & 25031 & 1 & 3 & 1 & -1 & 4\\
+ 10487 & 1 & 3 & 3 & +1 & 5 & 28031 & 3 & 1 & 3 & -1 & 4\\
+ 10567 & 1 & 1 & 1 & +1 & 6 & 28759 & 3 & 3 & 1 & -1 & 4\\
+ 10799 & 1 & 1 & 1 & +1 & 7 & 30223 & 1 & 1 & 3 & -1 & 4\\
+ 13487 & 1 & 3 & 1 & -1 & 4 & 38959 & 1 & 3 & 3 & +1 & 5\\
+\end{array}
+\]
+\endgroup
+The script \texttt{check\_prime\_sample.py} computes the symbols
+from the cubic polynomials before reading the decoded tables.
+Exactly the eight rows with symbol \(-1\) have \(r=4\). At \(10487\)
+both factors contribute \(-1\), so their product gives \(r\ge5\).
+The fourth reading in Section~\ref{sec:depthreadings} gives equality.
+Outside the sample, \(59471\) gives the same two residues as \(5791\),
+recovering the \hyperref[sec:59471]{recorded prediction} \(r=4\).
 
 \paragraph{Two last successful lifts.}\label{par:lastlifts}
 At \(431\) take \(x=T_3+1\). With the unit residues ordered
@@ -9434,7 +9423,8 @@ and determine the least field that governs one product.
 
 Return to prime level, where length determines the unmarked
 algebra. Fix \emph{the same two operators} \(X=T_{79}-1\),
-\(Y=T_{163}-1\) at two of the length-eight levels. We will prove
+\(Y=T_{163}-1\) at the two \hyperref[par:quarticreplay]{depth-four examples}
+\(5791,59471\). We will prove
 \[
 \begin{array}{c|c|c}
  N & Y\bmod\m^2 & XY\\ \hline
@@ -11401,7 +11391,8 @@ Theorem~\ref{th:primenormal}. Columns give half-length \(r\).
 \]
 All 77 have the predicted Hilbert function
 \((1,3,\underbrace{2,\ldots,2}_{r-2})\)
-(\texttt{check\_prime\_sample.py}). These are sample counts.
+(\texttt{check\_prime\_sample.py}). For the last row see the
+\hyperref[par:quarticreplay]{individual Hilbert symbols} in Chapter~5.
 
 \paragraph{The deficit at \(3471\).}
 The field calculation explains the deficit of six. For
@@ -12247,7 +12238,8 @@ Let \(d\) be a product of any \(r-1\) distinct primes in
 \]
 reading the bit on the right as an integer. Exactly half the
 forms in the block attain this exponent. The
-\hyperref[cor:primereadings]{prime-level readings} give the following tests.
+\hyperref[cor:primereadings]{prime-level readings} and the
+\hyperref[cor:quarticdepth]{Hilbert symbol at \(5791\)} give the following tests.
 \[
  \begin{array}{c|c|c|r}
  N&r&\text{primes in }\mathcal V&\text{index }d\\\hline
@@ -19434,7 +19426,7 @@ predicted in Corollary~\ref{cor:dihedral}.
 \section{The prediction at 59471}\label{sec:59471}
 
 On 20 December 2026, before computing the symbols, we recorded
-the prediction from Section~\ref{sec:depthreadings} at revision
+the prediction by a relative norm calculation at revision
 \texttt{1287312c9a6e30be872df05912f0b4a95e8240c6}.
 With \(x=T_3+1,\ u=1+W_N\) it gives length eight and
 independent \(x^3,ux^2\). The check
@@ -20137,7 +20129,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
 40289 & norm over \(\Q(\sqrt5)\) & units, comparison & \texttt{hilbert\_40289} & S\\
  & same system & divided products & \texttt{hilbert\_defect} & S\\
-59471 & \(x^3-x^2+26x-88\) & norm, depth & \texttt{59471\_field} & S\\
+59471 & \(x^3-x^2+26x-88\) & Hilbert symbol & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\

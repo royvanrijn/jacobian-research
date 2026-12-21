@@ -2,16 +2,19 @@
 """Compare already decoded prime tables with the stored field inventory.
 
 Only compare individual fields at levels with a unique row on both sides.
-No class group computation, new level or modular-symbol input.
+Recompute the pattern-117 Hilbert symbols with PARI/GP before reading
+any tables. No new level or modular-symbol computation.
 """
+import sys
 from collections import Counter, defaultdict
 from math import isqrt, prod
-import sys
 from pathlib import Path
+
+from check_prime_depth import quartic_symbol
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT))
-from check_slice_profiles import load, structure  # noqa: E402
+from check_slice_profiles import load, structure
 
 
 def prime(n):
@@ -38,6 +41,16 @@ def main():
         if prime(n) and row["disc"] == -n:
             assert n % 8 == 7 and row["cubic"]["certified"]
             fields[n].append(row)
+    symbols = {}
+    for n, rows in sorted(fields.items()):
+        if len(rows) != 1:
+            continue
+        field = rows[0]
+        a = prod(field["cubic"]["class_group"])
+        if a % 2 and pattern(field) == "117":
+            symbols[n] = quartic_symbol(n, field["polynomial"])
+            assert symbols[n][0] == a, n
+    assert len(symbols) == 12
     for row in load("decoded_gf2_lexdesc.json"):
         n = row["Level"]
         if prime(n):
@@ -48,6 +61,12 @@ def main():
     assert sum(map(len, tables.values())) == 140
     assert [n for n in fields if len(fields[n]) != 1 or len(tables[n]) != 1] == [28279]
     assert len(fields[28279]) == len(tables[28279]) == 4
+    print("N  h(K)  pi/2^a  sqrt(-eta)  Hilbert  measured r   (units mod 8 up to sign)")
+    for n, row in symbols.items():
+        r = tables[n][0]["n"] // 2
+        print(n, *row, r)
+        assert (row[-1] == -1) == (r == 4), (n, row, r)
+    print("PASS 12 pattern-117 Hilbert symbols against stored depths")
     counts = Counter()
     for n, rows in fields.items():
         if n == 28279 or prod(rows[0]["cubic"]["class_group"]) % 2 == 0:

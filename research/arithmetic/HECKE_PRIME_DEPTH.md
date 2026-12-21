@@ -58,15 +58,10 @@ The second and third cochain equations are
  \partial Z_2=\chi_D\smile\chi_{-\eta},\qquad
  \partial Z_3=\chi_{D\eta}\smile\chi_{-\eta}.
 \]
-The first norm has the solution \(\eta\eta_2\), using another conjugate.
 Correcting \(Z_2\) by the first diagonal coefficient gives a global
 unit character. This forces \(r=3\) for 557 and \(r\ge4\)
-for 117. For 117 a sufficient condition for \(r=4\) is a unit
-of norm \(-\eta\) from \(K(\sqrt{D\eta})\) whose trace plus
-\(2\sqrt{-\eta}\) at the exceptional dyadic embedding has even
-valuation and odd part 3 or 5 modulo eight. The cochain difference
-is a character in the span of \(D,-1,\eta\), hence invisible on that
-Frobenius. The test is independent of the admissible solution.
+for 117. For 117 the [Hilbert symbol](#two-small-fields-for-pattern-117)
+decides equality.
 
 **Integral comparison at all depths.** For the fixed determinant
 finite flat ordinary problem of [§3.4](../../unpublished/hecke-blocks/main.tex)
@@ -351,25 +346,26 @@ dyadic trace identity.
 **Corollary (The first two decisions for 117).**
 At the exceptional prime \(\mathfrak p\), where \(\eta\equiv7\bmod8\),
 choose \(\mathfrak p^a=(\pi)\) with \(a\) odd. For example take
-\(a=h(K)\). The complete first decision is
+\(a=h(K)\). Set \(\alpha=(\pi/2^a)\sqrt{-\eta}\) at this prime. Then
 \[
  r=4 \quad\Longleftrightarrow\quad
- \frac{\pi}{2^a}\sqrt{-\eta}\equiv\pm3\pmod8 .
+ (\alpha,2)_2=-1 \quad\Longleftrightarrow\quad \alpha\equiv\pm3\pmod8 .
 \]
-If the residue is \(\pm1\), take a dihedral quotient of order eight of
+If the symbol is \(+1\), take a dihedral quotient of order eight of
 \(\operatorname{Gal}(E_4/\Omega)\) with reflection coordinates
 \(\chi_{\eta_1},\chi_{\eta_2}\) for the other two conjugates. Then
 \(r=5\) for nontrivial central Frobenius and \(r\ge6\) for trivial
 Frobenius.
 
-Here are details on the choices in the
-[proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=75).
-The local square root modulo eight can be obtained from \(-\eta\)
-modulo sixteen, up to sign. Two choices of \(\pi\) differ by a unit
-times a square, also when the odd powers differ, since the class of
-\(\mathfrak p\) has odd order. After normalising the valuations, the
-unit contributes only a sign modulo eight. Replacing \(\eta\) by its
-inverse also preserves the test.
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=74)
+uses the [dyadic symbol formula, Theorem 10.9](https://math.mit.edu/classes/18.782/2023sp/LectureNotes10.pdf).
+For odd units \(v\), \((v,2)_2=(-1)^{(v^2-1)/8}\).
+All global units are \(\pm\eta^j\) and pair trivially with 2. Hence
+changing the sign of the root, replacing \(\eta\) by its inverse
+or multiplying \(\pi\) by a unit preserves the test. For a second
+odd principal power \(\mathfrak p^{a'}=(\pi')\), the ratio
+\(\pi^{a'}/(\pi')^a\) is a global unit and both exponents are odd.
+One needs only \(-\eta\bmod16\) to find its square root modulo eight up to sign.
 
 For words with even counts write \(p_{ij}=p_{ji}\) for the parity of
 the subsequences \(ij\) for \(i\ne j\). In the fixed dihedral field
@@ -489,11 +485,11 @@ fresh prediction concerns the multiplication test within this project. This test
 by a positive field certificate, not a random draw.
 
 For \(K=\mathbb Q[y]/(y^3-y^2+26y-88)\) the class number is one.
-The [field-only checker](hecke-slice-profiles/replay/check_59471_field.py)
-contains the exact unit, trace and relative norm witness. At the
-exceptional root \(146\bmod512\) the two (valuation, odd residue)
-pairs are \((2,5),(6,3)\). Hence the cubic obstruction gives
-\(r=4,\ f=0\). The good traces at 3, 5 and 7 all have residue one.
+The original prediction at revision `1287312c9` used a relative norm.
+The current [field-only checker](hecke-slice-profiles/replay/check_59471_field.py)
+recovers it by the Hilbert symbol. At the exceptional root \(146\bmod512\)
+the two unit factors have residues \(1,3\) modulo eight up to sign.
+Thus \(r=4\) and the top relation has \(f=0\). The good traces at 3, 5 and 7 all have residue one.
 The unit is nonsquare at 3, square at 5 and nonsquare at 7.
 
 With \(u=U_N+1=1+W_N,\ x=T_3+1\), predict
@@ -625,9 +621,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   class has order 7 in a group of order 21. The script certifies
   the cubic, unit, tame and trace rows there. For 2351 and 5791
   it certifies the fields, alternative polynomials, fundamental
-  units, residues, the row of \(T_3\) and the explicit norm identity at
-  5791. The two sign choices give (valuation, odd residue) equal to
-  \((2,5),(8,3)\). It reads no modular forms. The proof gives lengths
+  units, residues and the row of \(T_3\). At 5791 it also computes the
+  Hilbert symbol with \(a=5\). It reads no modular forms. The proof gives lengths
   6 and 8 at 2351 and 5791 and \(f=0\) in each case.
 * The [table comparison](hecke-slice-profiles/replay/check_prime_sample.py)
   uses only the [decoded tables](hecke-slice-profiles/data/decoded_gf2_lexdesc.json)
@@ -636,6 +631,14 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   matches by level with negative discriminant and odd cubic class number,
   the 35 cases of 135 have length four and the 30 of 557 have length six.
   The 12 of 117 have half-lengths 4, 5, 6, 7 with counts 8, 2, 1, 1.
+  Before reading the tables, PARI/GP certifies the class numbers and
+  fundamental units from these twelve polynomials, principalises the
+  exceptional prime to the power \(h(K)\) and checks the symbol for
+  both signs of the root and a unit multiple of the generator.
+  The [twelve individual comparisons](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=75)
+  give \(-1\) at all eight depth-four levels and \(+1\) at 10487, 10567,
+  10799 and 38959. This retrospective check tests only the first
+  decision. It does not compute the order-eight quotient.
   All 77 have full Hilbert function \((1,3,2,\ldots,2)\) with
   \(r-2\) twos. This checks the predicted dimensions from the second
   power onward since \(\mathfrak m_A^j=\mathfrak m_C^j A\) for

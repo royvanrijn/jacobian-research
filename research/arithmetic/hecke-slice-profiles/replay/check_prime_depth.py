@@ -1,11 +1,57 @@
 #!/usr/bin/env python3
 """Field-only inputs for the prime-depth theorem. No Hecke or table inputs.
 
-Run with Python 3 and PARI/GP 2.15. The solution of the relative norm
-equation is supplied explicitly. Only its verification uses the computer.
+Run with Python 3 and PARI/GP 2.15.
 """
 import json
+import re
 import subprocess
+
+
+def quartic_symbol(n, polynomial):
+    """Return h(K), the two units up to sign mod 8, and their product symbol.
+
+    Inputs are just the level and a defining polynomial from the field inventory.
+    Use the whole odd class number for a. No data from a Hecke table enter.
+    """
+    if type(n) is not int or not re.fullmatch(r"[0-9x^* +\-]+", polynomial):
+        raise ValueError((n, polynomial))
+    gp = r"""
+{
+N=LEVEL; P=POLYNOMIAL;
+if(!isprime(N)||N%8!=7||poldegree(P)!=3||!polisirreducible(P),error("input"));
+K=bnfinit(P,1); a=K.no;
+if(K.disc!=-N||a%2!=1||!bnfcertify(K),error("cubic data"));
+u=K.fu[1]; if(nfeltnorm(K,u)==1,u=-u);
+if(nfeltnorm(K,u)!=-1,error("unit"));
+r=polrootspadic(P,2,100);
+if(#r!=3,error("places"));
+Z=vector(3,j,subst(lift(u),x,r[j]));
+if(vecmin(vector(3,j,padicprec(Z[j],2)))<4,error("unit precision"));
+if(vecsort(vector(3,j,lift(Z[j])%8))!=[1,1,7],error("pattern"));
+j=select(k->lift(Z[k])%8==7,[1,2,3])[1];
+pr=select(v->idealval(K,u+1,v)>=3,idealprimedec(K,2));
+if(#pr!=1,error("exceptional prime"));
+idealA=idealpow(K,pr[1],a);
+gen=nfbasistoalg(K,bnfisprincipal(K,idealA,1)[2]);
+if(idealhnf(K,gen)!=idealA,error("principal ideal"));
+U=subst(lift(gen),x,r[j])/2^a; V=sqrt(-Z[j]);
+if(min(padicprec(U,2),padicprec(V,2))<3||valuation(U,2)!=0,error("precision"));
+if((lift(V)^2+lift(Z[j]))%16,error("square root"));
+m=lift(U)%8; w=lift(V)%8; s=hilbert(m*w,2,2);
+if(s!=hilbert(-m*w,2,2)||s!=hilbert(m*w*lift(Z[j]),2,2),error("choices"));
+if(s!=(-1)^(((m*w)^2-1)/8),error("Hilbert symbol"));
+print([a,min(m,8-m),min(w,8-w),s]);
+}
+"""
+    job = subprocess.run(
+        ["gp", "-fqs", "128M"],
+        input=gp.replace("LEVEL", str(n)).replace("POLYNOMIAL", polynomial),
+        text=True, check=True, capture_output=True,
+    )
+    if job.stderr:
+        raise ValueError((n, job.stderr))
+    return json.loads(job.stdout)
 
 
 GP = r"""
@@ -51,19 +97,7 @@ for(i=1,2,
   if(nfmodpr(K,uu,v)^((N-1)/2)!=1,error("ramified reading"));
   v=select(t->t.f>1,idealprimedec(K,3))[1];
   if(v.f!=[3,2][i]||nfmodpr(K,uu,v)^((3^v.f-1)/2)!=-1,error("trace reading"));
-  print([N,K.no,pattern,v.f]);
-  if(i==2,
-    A=-N*uu; B=-uu;
-    q=Mod(3127387867501*y^2+760778295641*y-34446251444344,P);
-    t=Mod(-28726707576545*y^2+18734951322471*y+400385744540770,P);
-    if(q^2-A*(t/N)^2!=4*B,error("norm"));
-    j=select(k->lift(Z[k])%8==7,[1,2,3])[1];
-    Q=subst(lift(q),y,r[j]); d=sqrt(-Z[j]);
-    bits=vector(2,k,my(a=Q+(-1)^k*2*d,v=valuation(a,2));
-      if(padicprec(a,2)<v+3,error("dyadic precision"));
-      [v,lift(a/2^v)%8]);
-    if(vecsort(bits)!=[[2,5],[8,3]],error("dyadic norm reading"));
-    print([lift(r[j])%512,vecsort(bits)])))
+  print([N,K.no,pattern,v.f]))
 }
 """
 
@@ -78,11 +112,13 @@ def main():
     if first != [20, 21, 7, 1, [1, 3, 5]]:
         raise ValueError(first)
     print("PASS first split prime 431 (smaller primes, h(-431), ord(2), h(K), unit)", first)
-    if results != [[2351, 1, [5, 5, 7], 3], [5791, 5, [1, 1, 7], 2],
-                   [174, [[2, 5], [8, 3]]]]:
+    if results != [[2351, 1, [5, 5, 7], 3], [5791, 5, [1, 1, 7], 2]]:
         raise ValueError(results)
-    print("PASS prime fields, units, level and T3 readings", results[:2])
-    print("PASS 5791 norm identity, exceptional root and both dyadic bits", results[2])
+    print("PASS prime fields, units, level and T3 readings", results)
+    row = quartic_symbol(5791, "x^3-x^2-6*x+32")
+    if row[0] != 5 or row[-1] != -1:
+        raise ValueError(row)
+    print("PASS 5791 depth four", row)
 
 
 if __name__ == "__main__":
