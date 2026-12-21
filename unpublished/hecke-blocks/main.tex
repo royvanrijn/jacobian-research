@@ -518,6 +518,9 @@ rank zero with just \(h\) further twisting primes. On the four-cycle
 one common twist gives \((\Z/8)^2\) on both opposite pairs and the
 full cycle with relative frequency \(1/512\) even among admissible
 products of exactly three primes, ordered by conductor.
+Finite labels on individual primes determine the first pairing.
+Already on two-prime products they cannot determine the second,
+even when the first is zero (\hyperref[cor:primelabels]{p.~\pageref{cor:primelabels}}).
 
 \paragraph{A final return to the lattice.}
 The degree-\(24\) quotient at \(431\) already occurs in
@@ -18316,7 +18319,7 @@ finite rule by Chebotarev on primes and \cite[Theorem 6]{BScoeff}
 on products, separating divisibility at the finitely many reference
 primes. Label indicators expand in multiplicative weights, so
 Theorem H kills every remaining Fourier character on products.
-The individual second form on prime twists remains open here.
+
 
 
 \section{The eight outcomes on the four-cycle}
@@ -18358,6 +18361,40 @@ simultaneously with frequency \(2^{-\sum_i b_i}\), even with exactly
 \(\max_i b_i\) extra primes. Thus two suffice for exponent four
 at frequency \(1/64\), three for eight at \(1/512\). This works for
 all nonedges. Prime \(19417\) tests only the first zeros.
+
+\phantomsection
+\begin{corollary*}[The limits of prime labels]\label{cor:primelabels}
+On one curve of Theorem G write \(B_j(m)\) for its \(j\)-th
+form. Take distinct admissible primes
+\(p_0,\ldots,p_t\), \(t\ge1\), with the same first form.
+Fix \(B_1(r)\) as the admissible prime \(r\) varies.
+On the common radical \(F\) of the first forms at \(p_i r\),
+the differences \(B_2(p_i r)+B_2(p_0 r)\), \(1\le i\le t\),
+are independent uniform alternating forms in prime density.
+If \(\dim F\ge2\), any finite Galois extension of \(\Q\)
+governing this tuple by Frobenius at \(r\) ramifies at every
+\(p_i\) and has degree divisible by \(2^{t\binom{\dim F}2}\).
+\end{corollary*}
+
+\begin{proof}
+Apply \((*)\) of \hyperref[th:secondpair]{Theorem H} to the
+restrictions from \(\Q(\sqrt{p_0p_i})\). Inertia at \(p_i\),
+\(i>0\), swaps only the \(i\)-th pair. Its double commutator
+translates just that form, leaving the first forms fixed.
+P14.a proves the assertions and the extension below.
+\end{proof}
+
+The first coordinate \(\epsilon\) of the table has
+\(\epsilon(1)=\epsilon(19417)=\epsilon(2393)=0\).
+For \(\epsilon(r)=0\) the two products disagree on lifting to
+\(8\)-Selmer half the time. Any finite labelling identifies two
+primes with first bit zero. For infinitely many larger \(r\)
+their products with \(r\) have identical labels and opposite answers.
+
+On products of \(j\ge2\) primes where this plane survives to
+step \(j\), every binary prediction from finite labels on all
+proper subproducts has accuracy \(1/2+o(1)\) in conductor order.
+The second pairing on single prime twists remains open here.
 
 \chapter{Finite Selmer parity and the depth of inertia}\label{ch:19}\label{sec:finiteparity}
 
@@ -21408,7 +21445,7 @@ The author also used Claude (Anthropic) through Claude Code.
 \noindent P1--P11 follow the numbering of Appendix~D. P4 also proves
 Theorems~\ref{th:maninfour} and~\ref{th:manin1319}, P10 Theorem~\ref{th:univbetti}.
 P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}, P13 Theorem~\ref{th:unified}.
-P14 completes Theorem H.
+P14 covers Theorem H and prime labels.
 
 \smallskip
 \noindent\small
@@ -21425,7 +21462,7 @@ P14 completes Theorem H.
 \noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
 \noindent\hyperref[sup:cohomology]{P12\enspace Integral cohomology and multiplicity}\dotfill\pageref{sup:cohomology}\par
 \noindent\hyperref[sup:unified]{P13\enspace Class groups and embedding dimension}\dotfill\pageref{sup:unified}\par
-\noindent\hyperref[sup:fixedcount]{P14\enspace Theorem H with a fixed number of primes}\dotfill\pageref{sup:fixedcount}\par
+\noindent\hyperref[sup:fixedcount]{P14\enspace Theorem H and the limits of prime labels}\dotfill\pageref{sup:fixedcount}\par
 \medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
@@ -28636,7 +28673,7 @@ at \(1,b\) are \(e_1,b e_1\). Thus the test gives
 although each nontrivial cyclic subgroup of \(U\) alone has zero second cohomology.
 \end{proof}
 
-\chapter{Theorem H with a fixed number of primes}\label{sup:fixedcount}
+\chapter{Theorem H and the limits of prime labels}\label{sup:fixedcount}
 
 Fix \(s\ge1\). In the notation of Theorem G write
 \(\Lambda=\Gal(A_\Sigma/K_2)\) for the group of local square
@@ -28755,16 +28792,25 @@ Fix \(0<\epsilon<1\). Give the \(s-1\) small primes disjoint
 intervals \([P,(1+\epsilon)P)\) in \([\log Y,Z]\) with fixed
 labels, excluding \(D\). Each has size tending uniformly to
 infinity by the prime number theorem for the fixed label fields.
-Use the independent large-prime range above. On this box prove
-\((**)\) in normalised averages by induction on \(j\), with
-multiplicative weights bounded by one for \(j\ge2\).
-At step one freeze all small primes and use the uniform estimate.
-For \(j>1\) use the squared-average inequality in Theorem H.
-Indeed \(g(pn)=g(p)g(n)\) by disjointness. Cauchy--Schwarz
-removes \(g(n)\) before expanding in the first variable, so
-the correlations needed at the next step are unweighted.
+Use the independent large-prime range above. Freeze \(s-j\)
+small primes and order the remaining variables as
+\(\mathbf p=(p_1,\ldots,p_j)\) with \(\ell\) last.
+In the normalised character sums for \((**)\) allow weights
+\[
+            \prod_{i=1}^j w_i(\mathbf p_{\widehat i}),
+              \qquad |w_i|\le1 ,
+\]
+where the hat omits a coordinate. This includes multiplicative
+weights for \(j\ge2\). At \(j=1\) the weight is constant.
+Use the uniform large-prime estimate in this case.
+
+For \(j>1\) apply Cauchy--Schwarz in the last \(j-1\) variables,
+removing \(w_1\) before expanding the square in the first.
 The diagonal costs the reciprocal of the first interval's prime
-count. For distinct \(p,q\) in it, their labels agree. Add them
+count. For a cross term \(p,q\) the remaining weights are
+\(w_i(p,\cdot)\overline{w_i(q,\cdot)}\) for \(i>1\).
+Each still omits coordinate \(i\), exactly the induction hypothesis
+at \(j-1\). The labels of \(p,q\) agree. Add them
 to \(D\) as a pair and include the two twists and their Weil
 restriction as in \((*)\). The partition by earlier forms and
 the orthogonal lift test are unchanged by \((**)\) on the
@@ -28799,6 +28845,88 @@ sum over \(|\Lambda|^{s-1}\) label assignments with the last
 forced (one assignment for individual admissibility), and
 divide by \((s-1)!\). This gives the stated count and completes
 the fixed-prime proof.
+
+\section{What prime labels cannot recover}\label{sup:primelabels}
+
+\paragraph{Several comparisons with a common prime.}
+Write \(B_j(m)\) for the \(j\)-th form on the twist of \(E\).
+For \(r\) outside the fixed list, Theorem G gives
+\(B_1(p_i r)=B_1(p_i)+B_1(r)+B_1(1)\).
+Each choice of \(B_1(r)\) has positive prime density and fixes
+the common radical \(F\).
+For \(K_i=\Q(\sqrt{p_0p_i})\) put
+\(A_i=\operatorname{Res}_{K_i/\Q}(E^{(p_0)})_{K_i}\)
+and write \(\pi_i\) for coordinate sum. The two-Selmer spaces
+\(T_i\) of \(A_i^{(r)}\) stay fixed by the local vanishing in
+Theorem H. By \((*)\), \(F\subseteq\pi_i T_i\).
+The \(i\)-th difference is the orthogonal reduction of the
+first form \(C_i(r)\) on \(T_i\). Adding \(\pi_i^*\beta\)
+to \(C_i(r)\) preserves the orthogonal lifts and adds
+\(\beta|_F\) to that difference.
+
+Use the joint field of the first forms on \(E,A_1,\ldots,A_t\)
+from the large-prime calculation, with the local quadratic
+labels at all the \(p_i\). The fields \(K_i\) share \(p_0\),
+so we check the inertia argument. For \(i>0\) take inertia
+\(g_i\) at \(p_i\) swapping just the two \(i\)-th coordinates.
+It acts trivially on \(V\). Choose \(h,h'\) fixing \(V\) and
+all the \(K_i\). Their evaluations on the span of the coordinate
+sums and \(S=\operatorname{Sel}_2(E)\) are arbitrary, as in
+Theorem G, since adjoining quadratic fields imposes no relation
+on the evaluation module. For a cocycle \(a\), the evaluation
+\(a([g_i,h])=(g_i-1)a(h)\) is zero on the other modules and
+on \(V\), and equals the constant pair with entry
+\((\pi_i a)(h)\) on the \(i\)-th module. Thus \(z_i=[[g_i,h],h']\)
+fixes all cocycles and quadratic labels. By the primitive
+calculation in Theorem H it fixes \(B_1(r)\) and all the other
+\(C_k(r)\), adding to \(C_i(r)\) the pullback of
+\[
+ (x,y)\longmapsto
+       e(x(h),y(h'))+e(x(h'),y(h)).
+\]
+These forms span all alternating forms on \(F\) by extending
+linear functionals from \(F\). Products of these translations
+therefore act transitively on the difference tuples. They
+preserve the conditioning and are bijections on group elements.
+Chebotarev counts these elements with equal weight since each
+event is a union of classes. This proves conditional uniformity.
+
+\paragraph{The price of a governing field.}
+Let \(M/\Q\) be finite Galois and suppose the Frobenius class
+of \(r\) in \(M\) determines the tuple on this conditioning.
+Work in the compositum with the joint field. As \(h,h'\) vary, the subgroup
+generated by the \(z_i\) maps onto the additive space of
+translations by its action on the tuples. An element acting trivially on \(M\) must give
+zero translation, since otherwise multiplying an allowed
+Frobenius by it and applying Chebotarev would contradict
+determination. Thus the translation quotient factors through
+a subgroup of \(\Gal(M/\Q)\), proving the degree bound.
+If \(M\) were unramified at \(p_i\), every corresponding \(g_i\)
+would act trivially on it. For \(\dim F\ge2\) this contradicts
+the nonzero translations. Changing the reference index is an
+invertible change of difference coordinates, giving the same
+conclusion at \(p_0\). Thus the differences have a finite governing field for each
+fixed list. Its ramification must change as the list grows.
+
+\paragraph{Labels of proper subproducts.}
+More generally fix \(s\ge j\ge2\) and any history of positive
+relative density in Theorem H on products of \(s\) primes.
+Order the primes increasingly. Give every subtuple of at most
+\(j-1\) primes an arbitrary label in a fixed finite set. Even
+given these labels and the history, every binary predictor of
+a step-\(j\) entry of nonzero total wedge has success frequency
+\(1/2+o(1)\) in conductor order. Indeed expand its sign by the
+finitely many label patterns. On each box the order is fixed.
+Every indicator involves at most \(j-1\) active variables,
+so assign it to one omitted coordinate in the weight above.
+The signed average vanishes asymptotically for each pattern,
+uniformly even for labels depending on the cutoff. Divide by
+the positive history frequency. In particular at \(s=j\) even
+all proper subproducts together, with bounded information per
+subproduct, cannot decide the next lift on a surviving plane.
+Here the earlier forms must all vanish on that plane when it
+is the whole initial space. This event has frequency \(2^{1-j}\).
+The next radical is the plane or zero, giving the two answers.
 
 \fi
 

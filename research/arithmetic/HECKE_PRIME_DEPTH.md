@@ -2446,6 +2446,85 @@ are uniform subject to these sums on products. The individual
 prime-twist law, general dependencies beyond graph curves or two
 curves, and higher zero-sum laws remain open here.
 
+## The limits of prime labels
+
+**Corollary (The limits of prime labels).**
+Take one curve \(E\) of [Theorem G](#simultaneous-casselstate-pairings)
+and distinct admissible primes \(p_0,\ldots,p_t\), \(t\ge1\),
+with equal first form. Among further admissible primes \(r\)
+fix \(B_1(r)\). The common first form at \(p_i r\) is
+\(B_1(p_0)+B_1(r)+B_1(1)\). Write \(F\) for its radical.
+The \(t\) differences
+
+\[
+ D_i(r)=B_2(p_i r)+B_2(p_0 r),\qquad 1\le i\le t,
+\]
+
+are jointly uniform on \(\operatorname{Alt}(F)^t\) in relative
+prime density. If \(\dim F\ge2\), every finite Galois extension
+of \(\mathbb Q\) governing these differences by Frobenius at \(r\)
+ramifies at all \(p_i\), and its degree is divisible by
+\(2^{t\binom{\dim F}2}\).
+
+On the first four-cycle plane the untwisted bit and the bits at
+19417 and 2393 are zero. Among admissible \(r\) with first bit
+zero on this plane the two products give different images from
+8-Selmer with relative density \(1/2\). The radical is the plane
+for a zero second bit and zero for a one. This statement concerns
+their difference. It assigns no frequency to either row alone.
+
+**Why no finite labelling works.** Take any finite set of labels
+and any function from primes to that set. Infinitely many primes
+give first bit zero, so two distinct such primes share a label.
+For infinitely many larger \(r\) of first bit zero their two
+products have identical ordered labels but opposite lift decisions.
+The argument allows any finite exclusions. A governing field for
+the second pairing on twists by a single prime remains open here.
+
+**Proof.** The [book](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=204)
+and [P14.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=85)
+use the [orthogonal comparison](#marked-higher-pairings-in-conductor-order)
+at step two. For each \(i>0\) restrict scalars from
+\(\mathbb Q(\sqrt{p_0p_i})\) on the twist by \(p_0\).
+The resulting first form on further twisting by \(r\) determines
+\(D_i\) by orthogonal lifts. Translating that form by an alternating
+form pulled back by coordinate sum adds its restriction to \(F\).
+The lift condition is unchanged.
+
+The fields share \(p_0\). Inertia \(g_i\) at \(p_i\), \(i>0\),
+swaps the \(i\)-th pair alone. For \(h,h'\) fixing all these
+quadratic fields and the residual field, the commutator
+\([[g_i,h],h']\) fixes all cocycles, quadratic labels and old
+first forms. Its primitive change on the selected pair is the
+pullback of \(e(x(h),y(h'))+e(x(h'),y(h))\). The evaluations
+span all required alternating translations by Theorem G. Thus
+Chebotarev gives equal frequencies on the conditioning. In the
+compositum with a proposed governing field, the translation group
+is a quotient of a subgroup of its Galois group. Otherwise an
+element fixing the field could change the answer. Inertia must
+survive at \(p_i\) for every \(i>0\), and switching the reference
+index also forces ramification at \(p_0\).
+
+**Higher steps.** Fix \(s\ge j\ge2\) and a positive-density history
+as in Theorem H on products of \(s\) primes in conductor order.
+Even given arbitrary fixed finite labels on every subtuple of at
+most \(j-1\) primes in increasing order, every binary prediction of
+a step-\(j\) test of nonzero total wedge succeeds with frequency
+\(1/2+o(1)\). In the [fixed-count proof](#a-fixed-number-of-twisting-primes)
+freeze \(s-j\) small primes. Each label indicator omits an active
+coordinate. Group them into weights \(w_i\) omitting coordinate
+\(i\). Cauchy–Schwarz removes the first weight. For each distinct
+first pair \(p,q\), the remaining products
+\(w_i(p,\cdot)\overline{w_i(q,\cdot)}\) still omit coordinate \(i\).
+At step one the weight is constant. Expand the predictor by the
+bounded number of label patterns and divide by the positive
+history frequency. This also allows the assignments and decision
+rule to vary with the cutoff for fixed alphabet sizes.
+
+In particular for \(s=j\) on a plane the first \(j-1\) forms
+vanish with frequency \(2^{1-j}\). On that event even labels on
+all proper subproducts give no limiting advantage for the next bit.
+
 ## Prescribed flags in the primary group
 
 **Corollary (Prescribed flags in the primary group).**

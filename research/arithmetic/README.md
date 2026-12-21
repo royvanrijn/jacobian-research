@@ -2674,6 +2674,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous Cassels–Tate pairings | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Graph kernels at rank zero | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Marked higher pairings in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The limits of prime labels | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prescribed flags in the primary group | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prime depth from a dyadic Frobenius word | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two small fields distinguish prime depths four and five | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
