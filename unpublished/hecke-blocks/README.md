@@ -30,6 +30,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 | P7 | The ordinary unit in odd characteristic | [232](hecke-blocks.pdf#page=232) | [45](hecke-companion.pdf#page=45) |
 | P8 | Two chains at Hilbert prime level | [232](hecke-blocks.pdf#page=232) | [49](hecke-companion.pdf#page=49) |
 | P9 | Minimal dihedral comparison | [233](hecke-blocks.pdf#page=233) | [54](hecke-companion.pdf#page=54) |
+| P10 | Minimal lifting at two | [234](hecke-blocks.pdf#page=234) | [59](hecke-companion.pdf#page=59) |
 
 - [Theorem A](hecke-blocks.pdf#page=43) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
 - [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=57) include order five at depths two and three.
@@ -47,7 +48,8 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [Resolutions](hecke-blocks.pdf#page=162) give \(\beta_i=3^i\) throughout Theorem B.1. The elementary, prime and 212651 cases give the same series after normalising by embedding dimension.
 - [Theorem D](hecke-blocks.pdf#page=163) determines the lattice for all original and added signs in the odd-order dihedral setting of §2.5. For \(t\ge0\) inert raises the joint congruence quotient has exponent exactly \(2^{\omega(N)+t}\).
 - [Theorem E](hecke-blocks.pdf#page=171) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=172) computes the last trace derivative by reciprocity.
-- [Prime level with icosahedral image](hecke-blocks.pdf#page=227) ties the deformation tangent to the relative class rank of two fields of degrees 15 and 5. All seventeen examples have embedding dimension three after fixing the sign. [The norm and trace tests](hecke-blocks.pdf#page=227) separate the available unramified classes from those realised on forms. Growth of either space remains open.
+- [P10.1](hecke-blocks.pdf#page=234) gives an integral comparison without patching if three socle classes survive. It works with either residual image and requires Galois relations. [P10.2](hecke-companion.pdf#page=61) removes the test for nonsolvable images under the stated minimal ordinary hypotheses. It uses results proved by patching.
+- [Prime level with icosahedral image](hecke-blocks.pdf#page=227) now gives an exact embedding dimension using P10.2. All seventeen fields give multiplicity two and four generators before fixing the sign. Growth of the relative class ranks in degrees fifteen and five remains open.
 - [Every Betti number at 212651](hecke-blocks.pdf#page=174) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
 - [Opposite root numbers](hecke-blocks.pdf#page=177) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=178) on the q-new order. At [5603](hecke-blocks.pdf#page=178) the two global degrees are 108 and 87.
 - [Two independent congruence depths](hecke-blocks.pdf#page=179) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
@@ -70,7 +72,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 
 ## Revision and review
 
-This revision starts from `f0560cad2` on `main`. The checks are internal.
+This revision starts from `ec2aa0054` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -137,6 +139,7 @@ written proofs.
   Identifying the annihilator generators with inertia requires the proof.
 - For P3.3 check the integral coefficient maps, the eigenlattice before reduction and the distinction between local Bocksteins and direct degree-two labels.
 - For P3.4 check the real local condition, the map through the one allowed inertia character, and the derived dual in the Bockstein calculation. Check the two degree-one cokernel functionals and the strict trace-zero count. The action uses the classical quotient on the globally fixed determinant factor.
+- For P10 check that the framed matrix presentation captures all finite flat lifts, the precision claim for the Koszul comparison, and the change from fixed signs in Khare–Wintenberger to a variable unit and all signs. Check the adjoint Selmer condition on dual numbers separately. The second proof depends on patching through its sources.
 - For P9 check descent of Fricke cohomology one genus variable at a time and the use of the genus norm in the negative integral sign image. The four symbol bounds are separate from the proof of integral equality.
 - For P8 check localisation of the stabiliser pairing, the two end relations after rescaling, and regularity at every intermediate cut. Evaluate the remaining local bit separately at 21529 and 27809. The curve-point defects do not supply this input.
 - For P7 check the tame projector and the ordinary quotient at odd primes, the trace socle argument and the orientation of local reciprocity. The dimensions in Kilford–Wiese are comparisons only.
@@ -218,6 +221,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 4 | [Integral deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) | Written proof |
 | 4 | [Integral order and defect](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Divided multiplication](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py) |
 | 4 | [Integral Hilbert comparison and prediction](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-hilbert-comparison-at-norm-40289) | [Field and quaternion calculations at norm 40289](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_40289.py) |
+| 4, D (P10) | [Minimal lifting at two](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#minimal-lifting-at-two) | [Local basis and three classes](hecke-companion.pdf#page=59) · [Nonsolvable images](hecke-companion.pdf#page=61) |
 | 4, D (P9) | [Minimal dihedral comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#minimal-dihedral-comparison-at-arbitrary-odd-order) | [Four reflection fields and symbol bounds](../../research/arithmetic/hecke-slice-profiles/replay/check_minimal_dihedral.py) |
 | 4, D (P8) | [Two chains at Hilbert prime level](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-chains-at-hilbert-prime-level) | [Unit pencils, definite modules and integral products](../../research/arithmetic/hecke-slice-profiles/replay/check_hilbert_primes.py) |
 | 4 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |

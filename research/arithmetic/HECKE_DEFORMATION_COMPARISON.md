@@ -501,6 +501,102 @@ Run from the root with Python 3.12 and PARI/GP 2.15.4.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py
 ~~~
 
+## Minimal lifting at two
+
+Assume odd squarefree \(N>4\), absolute irreducibility over the
+finite trace field \(k\) of characteristic two, determinant one
+residually, trivial restriction at two, transvection inertia at
+every prime of \(N\), prime-to-two conductor \(N\) and occurrence
+in ordinary weight two at \(\Gamma_0(N)\). For the strict problem
+over \(W=W(k)\) use cyclotomic determinant, ramification confined
+to \(2N\infty\), trace two on level inertia, finite flatness and
+the two ordinary equations with variable unramified quotient
+unit \(\alpha\). Write \(A=\mathcal T/2\) for the full block.
+
+**Theorem (Three socle classes without patching).**
+Adjoin power series variables to the framed dyadic ring modulo two
+to get \(C\twoheadrightarrow\mathcal R/2\twoheadrightarrow A\).
+Take \(d=\dim C\) equations \(f_i\) in the first kernel.
+The Koszul augmentation gives
+\[
+ \operatorname{Ext}^d_C(k,C)\longrightarrow C/(f)\longrightarrow A.
+\]
+If its rank is three then \(\mathcal R=\mathcal T\), the type is
+three and the minimal number of relations of \(A\) is \(e(A)+3\).
+For \(\mathfrak m_A^n=0\) the test only needs the equations modulo
+\(\mathfrak m_C^{n+1}\). The input includes genuine Galois relations.
+It requires no prior finiteness of the global ring, patching theorem
+or bound on the tangent dimension.
+
+[Statement P10.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=59).
+For \(\tau,F\) over the reciprocity arguments \(-1,2\), put
+\(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
+The traces are \(-2,\alpha^{-1}-\alpha\). The six minors of
+\([H\ J]\) present the dyadic ring with the mark. The test on
+order-four subquotients proves generation. Conjugating two upper
+triangular matrices with common image line of slope \(s\) gives
+leading parameters \(t,u,vs^2,us^2+v\) where \(t=\alpha-1\).
+Over their rational function field the four elements \(1,us,us^2,vs\)
+are independent by the degree-four equation for \(s\).
+The integral basis makes the matrix ring a domain
+of absolute dimension five. The crystalline closure has this same
+dimension by [Khare–Wintenberger II, Proposition 3.6](https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=24).
+Thus the presentation works even on Artinian rings. The mark is
+finite over the closure, recovered after inverting two by
+\(2\alpha=\operatorname{Tr}((\rho(\tau)+I)\rho(F))\).
+
+The type comes from the radical-square-zero reduction of length
+four. Perturbing \(f\) by \(\mathfrak m_C\ker(C\to A)\)
+preserves the displayed map by functoriality of the Koszul complex.
+One can therefore test on a parameter tuple. Its three classes
+span the socle, which meets every nonzero ideal. Nakayama gives
+the assertion for the original equations. The example at 431 uses
+the [elementary case](HECKE_GENUS_AND_SLICES.md) and its dyadic rows.
+
+**Theorem (Minimal comparison for nonsolvable image).**
+For nonsolvable residual image, including \(A_5\), the same
+integral comparison, type and relation count hold without testing
+the equations. At prime \(N\equiv3\bmod4\) the residual multiplicity
+is two. In the [icosahedral class-rank setting](#prime-level-growth-for-a-fixed-icosahedral-image)
+of P1.5–P1.8 this gives \(b=a\), \(e(A)=a+4\) and
+\(e(A/(U_N-1))=a+3\). All seventeen systems have multiplicity two,
+four generators and seven relations. The class-rank growth
+problem at prime level remains open.
+
+[Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=61).
+This route uses theorems proved by patching.
+
+* With one global frame, full local base at the \(s=\omega(N)+2\)
+  places and fixed determinant, relative variables minus relations
+  are at least \(3(1-s)-\eta\), by restriction on cocycles and
+  second cohomology. Here
+  \(\eta=\dim H^0(\mathbb Q,\operatorname{ad}\bar\rho/kI)\).
+  The framed local conditions have total relative dimension \(3s\)
+  and type three. Removing the frame costs three equations.
+  For nonsolvable image \(\eta=0\). For dihedral image the diagonal
+  matrix unit gives \(\eta=1\), allowing one extra equation.
+* [Khare–Wintenberger II, Theorem 10.1](https://www.math.ucla.edu/~shekhar/papers/proofs.pdf#page=90)
+  gives finiteness with the tame signs fixed on the unmarked
+  closures for nonsolvable image. Adjoin the integral unit and
+  restore the square-zero shifts modulo two. The global relations
+  and two are parameters, hence regular. This proves flatness.
+  Compare [Snowden, Proposition 5.1.1](https://arxiv.org/pdf/1111.3654#page=19).
+  His matrix calculations in §3 assume characteristic different from two.
+* [Tung, Theorem A](https://arxiv.org/pdf/1908.06174v3#page=2)
+  supplies pointwise modularity. On dual numbers the two ordered
+  equations produce a line over the coefficient algebra. The
+  specialised unit has square different from one by the Weil bound.
+  The Hom from the quotient to the line then has \(H^1=H^1_f\)
+  by [Bloch–Kato, Corollary 3.8.4](https://virtualmath1.stanford.edu/~conrad/BSDseminar/refs/BKTamagawa.pdf#page=23).
+  Level inertia is constant up to conjugacy.
+  [Newton–Thorne, Theorem B(1)](https://arxiv.org/pdf/1912.11265#page=2)
+  kills the resulting adjoint Selmer class. This excludes generic
+  nilpotents. Flatness now kills the integral kernel.
+  [Wiese, Corollary 4.2](https://arxiv.org/pdf/math/0612318#page=9)
+  converts type to multiplicity at the indicated primes.
+
 ## Minimal dihedral comparison at arbitrary odd order
 
 **Theorem (Minimal dihedral comparison).**
@@ -1960,7 +2056,7 @@ by \(Y\) would give \(u=Yc\) in \(A\). Sign freeness would imply
 \((0:Y)=ucA\), a cyclic module. It cannot equal the three-dimensional
 socle as its length would require. The seventeen systems of Corollary
 14.5 all have \(e(B)=3\). Fourteen have \(e(A)=4\) by this test.
-At 209939, 322403 and 961643 the test does not determine \(M\).
+At 209939, 322403 and 961643 the column test alone is inconclusive. The [minimal comparison](#minimal-lifting-at-two) gives equality at all seventeen levels.
 
 **Proposition (A linear test for all the unramified directions).**
 For \(\lambda\) in the indicated eigenspace of class characters of
@@ -1997,13 +2093,11 @@ cotangent space of \(A\),
                    \dim\langle[T_{q_0}]\rangle .
 \]
 
-There are two distinct open steps for this route. Produce prime
-conductors with unbounded \(d\), and show enough of the resulting
-directions occur on forms. A uniform bound on \(a-b\) would suffice
-for the second. The [cubic quotient](HECKE_COTANGENT_DIRECTIONS.md#the-cubic-class-group-inside-the-prime-level-tangent-space)
-achieves the analogous realisation by octahedral forms. The proof
-here gives no unconditional unboundedness and no example of
-multiplicity above two.
+The [minimal integral comparison](#minimal-lifting-at-two)
+now gives \(b=a\) for this family. Thus unbounded relative class rank
+would suffice for unbounded Hecke embedding dimension. It remains
+to produce the fields. The [cubic quotient](HECKE_COTANGENT_DIRECTIONS.md#the-cubic-class-group-inside-the-prime-level-tangent-space)
+realises class directions by a different argument.
 
 ## Testing more than one direction at prime level
 
