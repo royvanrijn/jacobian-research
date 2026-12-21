@@ -2670,6 +2670,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two independent congruence depths | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Simultaneous Cassels–Tate pairings | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Graph kernels at rank zero | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The second pairing in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Graph kernels through exponent four | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

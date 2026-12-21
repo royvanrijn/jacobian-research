@@ -1274,6 +1274,116 @@ Zero bits give a lift, leaving the Mordell–Weil contribution open.
 Every auxiliary prime enters the conductor squared, so the construction
 does not give a semistable family.
 
+## The second pairing in conductor order
+
+**Theorem (The second pairing in conductor order).**
+Use the family of [simultaneous pairings](#simultaneous-casselstate-pairings).
+Condition on any attainable first tuple. Write \(R_i\) for the
+prescribed radicals, \(s_i=\dim S_i\), \(a_i=\dim R_i\). On each
+\(R_i\) take the alternating form
+\[
+ Q_i(m)(x,y)=\langle \widetilde x,y\rangle_{\rm CT}
+   =2\langle\widetilde x,\widetilde y\rangle_{\rm CT}
+\]
+on the images of 4-Selmer lifts. Its radical of dimension \(c_i\)
+is precisely the image from 8-Selmer. The latter group is
+\((\mathbb Z/8)^{c_i}\oplus(\mathbb Z/4)^{a_i-c_i}
+\oplus(\mathbb Z/2)^{s_i-a_i}\).
+If \(c_i=0\) the rank vanishes and this is the full 2-primary Sha.
+
+For any \(t_i\in\bigwedge^2R_i\) of nonzero sum in
+\(\bigwedge^2U\), the sign \((-1)^{\sum Q_i(m)(t_i)}\) has
+mean tending to zero even after weighting by any multiplicative
+function bounded by one, uniformly in that function. The mean is
+over the conditioned squarefree products in maximum conductor order.
+Thus entries on independent wedges are jointly uniform. In
+particular on a single curve the second form is uniform on the
+given radical.
+
+[Theorem F](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=207)
+as Theorem E. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
+and [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
+For \(D_j=\operatorname{Sel}_{2^j}\), the pairing on
+\(2^{j-1}D_j\) has radical \(2^jD_{j+1}\) because changing the
+lift adds exactly the functionals vanishing on the former space.
+Smith's Theorem 4.18 counts rank sequences on suitable grids.
+Here the marked forms on a common thin twist family are retained.
+
+1. Choose distinct admissible primes \(p,q\) with zero first change.
+   For a fixed curve \(E\) put \(A=\operatorname{Res}_{\mathbb Q(\sqrt{pq})/\mathbb Q}E^{(p)}\)
+   with base change understood. Its two-torsion \(W\) has factors
+   \(V,V\), with diagonal inclusion and sum projection. The
+   sum-and-difference isogeny from the product of the two twists
+   has polarised multiplier two. For matched lifts \(T,T'\) of
+   one residual cocycle \(x\) on twists \(pn_0,qn_0\), this gives
+   \(X_x=(x+u,u)\) in \(W\), \(u=T'-T\). The identity
+   \(du=\chi_{pq}\cup x\) works unchanged for every \(n\) in the
+   first fibre coprime to \(pq\). At the fixed bad places the
+   twists are trivial. At good three-cycle primes the entire
+   local \(H^1(V)\) and thus \(H^1(W)\) vanish. Consequently
+   \(Q(pn)+Q(qn)\) on these inputs is the first pairing on
+   \(A^{(n)}\) on the same \(X\)'s.
+2. At \(p,q\) the character of \(n\) need not be trivial.
+   In [Morgan, equations (3.5)–(3.6)](https://doi.org/10.1112/plms.70066)
+   lift \(X_x=dP_v\) by the local coboundary of \(1\otimes P_v\).
+   The extra terms are linear in the two unramified character bits.
+   This justifies applying the Frobenius calculation elsewhere.
+3. For inertia \(g\) swapping the coordinates at \(p\), and
+   \(h,h'\) fixing \(V,\sqrt{pq}\), the value on \([g,h]\)
+   is diagonal with entry \(x(h)\). Thus \([[g,h],h']\)
+   changes the primitive by evaluation against the original
+   wedge, fixing the old field and every quadratic character.
+   The nonzero sum ensures a flip. Chebotarev and
+   [Bellaïche–Soundararajan, Theorem 6](https://arxiv.org/pdf/1508.02095#page=6)
+   give mean zero for the two-prime correlation.
+4. For a finite set \(P\) of the available primes, the count
+   of its divisors of \(m\) has limiting mean
+   \(L=\sum_{p\in P}1/(p+1)\) and variance at most \(L\).
+   Open this weight and apply Cauchy–Schwarz in \(n=m/p\).
+   Each off-diagonal uses the fixed cutoff \(Y/\max(p,q)\).
+   The diagonal and the variance cost at most \(2/\sqrt L\)
+   in the normalised limsup. Then let \(L\) grow. This is a
+   relative version of the [Kátai argument](https://arxiv.org/abs/1705.07322).
+   The unrestricted \(o(Y)\) criterion alone would be insufficient.
+
+## Graph kernels through exponent four
+
+**Corollary (Graph kernels through exponent four).**
+At 431 let \(S\) be a vertex kernel of even dimension \(s\)
+and \(R\subseteq S\) a marked subspace of even dimension \(a\).
+Write \(P_{2j}=\prod_{k=1}^j(1-2^{1-2k})\). The relative frequency
+of rank zero with \(\mathrm{Sha}[2]=S\), \(2\mathrm{Sha}[2^\infty]=R\)
+and full 2-primary group
+\((\mathbb Z/2)^{s-a}\oplus(\mathbb Z/4)^a\) is
+\[
+              2^{\binom{s-a}2-\binom s2}P_{s-a}P_a .
+\]
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
+uses the [first count](#graph-kernels-at-rank-zero) for radical
+exactly \(R\) and then requires the second form on it to be perfect.
+The exponent uses the dimension of \(S/R\), since that is where the
+first perfect form lives.
+Isolated vertices allow all such \(s,a\) at fixed residual representation.
+On the three planes of the four-cycle the probability of a given
+assignment of elementary or exponent-four pairs is \(2^{-3-j}\)
+when \(j\) are assigned exponent four. In particular all three
+groups are \((\mathbb Z/4)^2\) with relative frequency \(1/64\).
+
+This is a distribution on restricted squarefree products, with
+no assertion about the second pairing on prime twists alone,
+linear combinations with zero total wedge, or semistable levels.
+The PARI test above sees the first pairing only. At 19417 it
+does not determine the second one.
+
+Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --lifting`
+for the finite algebra. It enumerates alternating forms through
+even dimension six, keeping each actual radical, and restricts forms
+to the three planes in dimension four. It also checks the isogeny on
+all matched pairs of geometric four-torsion points under all
+invertible actions with a relative sign. These checks do not compute
+the second pairing on any elliptic curve.
+
 ## Finite Selmer parity and the depth of inertia
 
 **Theorem (Finite parity at a split raise).**
@@ -1285,7 +1395,7 @@ the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
 and let \(d\le e\) be maximal with inertia at \(q\) trivial
 modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
 quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
-divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
 gives the following table.
 
 | Newform root number | Finite Selmer dimension | Corank | \(X\) |
@@ -1343,7 +1453,7 @@ This is the step that measures length over ramified coefficient rings.
 ### Four split sign spaces
 
 **Proposition (Four split sign spaces).**
-For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215),
+For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=218),
 every negative line equals the global line and has finite rank one.
 All positive lines have nonzero central value. Entries count embeddings
 over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
@@ -1392,7 +1502,7 @@ exactly one to \(v_2 I(g)\). There are infinitely many such primes,
 beginning with the seed 71. The quotients are semistable, absolutely
 simple and pairwise geometrically nonisogenous.
 
-[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=216)
+[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=219)
 uses the two-projector comparison above in a new setting. On the full
 block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
@@ -1425,7 +1535,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=217)
+[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=220)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

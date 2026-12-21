@@ -78,9 +78,9 @@ opposite root numbers and completions \(\Q_2\) have simultaneously
 unbounded \(a_2\)-degrees. Their congruence depths with one
 elliptic curve vary independently on a prime set of density \(1/16\).
 
-Above \(431\) two-prime Selmer ranks encode every finite graph.
-One common prime twist realises all pair kernels as \(2\)-primary
-Tate--Shafarevich groups of rank-zero curves. For raised newforms
+Above \(431\) Selmer ranks encode every graph. On restricted
+twists in conductor order we give the joint law of independent
+tests for lifting to \(4\)- and \(8\)-Selmer. For raised newforms
 the rank-zero twist bound of five extra primes uses
 preprints of Hamdar--Leung and Hua. Infinitely many squarefree levels \(8623q\)
 give absolutely simple optimal quotients with even Manin index,
@@ -513,7 +513,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{Wiles defect, Manin index and Selmer ranks}
 \route{th:signlattice}{Theorem D}{Integral sign lattices and congruences after raising}
-\route{th:jointpair}{Theorem E}{Graphs, simultaneous pairings and rank-zero twists}
+\route{th:jointpair}{Theorems E, F}{Graphs and lifting to four and eight on twists}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -657,12 +657,13 @@ the lower endpoint has an explicit limiting distribution
 one more good prime costs at most two strict dimensions.
 This turns a nonvanishing theorem with bounded twist support
 into a lower bound on \(\Sha[\lambda]\) at rank zero
-(Theorem~\ref{th:sharaise}). For elliptic curves with a common
-\(S_3\) module, \hyperref[th:jointpair]{Theorem E} counts the
-possible changes of their Cassels--Tate pairings under one
-twist. The overlaps of their exterior squares give exactly the
-relations. For the \hyperref[par:cyclepair]{four-cycle}, a single
-prime controls three independent tests of lifting to \(4\)-Selmer.
+(Theorem~\ref{th:sharaise}). On restricted twists of curves
+with common \(S_3\) two-torsion, \hyperref[th:jointpair]{Theorem E}
+counts lifts to \(4\)-Selmer and \hyperref[th:secondpair]{Theorem F}
+reduces the next test to a first pairing on a Weil restriction.
+For the \hyperref[par:cyclepair]{three planes of the four-cycle}
+all three \(2\)-primary groups at rank zero are \((\Z/4)^2\)
+with relative frequency \(1/64\) in conductor order.
 
 For one split raise above \(431\)
 we compute both the finite Selmer dimension and its difference
@@ -17466,6 +17467,43 @@ pulled back to \(S_i\), identifying \(\tfrac12\Z/\Z\) with
 \(\F_2\). It is alternating since the origin gives a rational
 theta divisor.
 
+\paragraph{One lifting rule.}\label{par:liftrule}
+For any one of these curves or its twists write
+\(D_j=\operatorname{Sel}_{2^j}\), \(D_0=0\) and
+\(F_j=2^{j-1}D_j\subset D_1\) for \(j\ge1\).
+We identify \(D_j\) with the subgroup killed by \(2^j\) in
+each later group. Indeed there is no rational two-torsion, so
+the torsion inclusions induce injections on \(H^1\), and a
+preimage satisfies the Kummer conditions because its local
+classes on the curve are unchanged. Exactness for the torsion
+sequence then gives the identification.
+
+Use the higher pairing of Smith
+\cite[Definition 4.11, (4.6)]{SmithSha}. On \(F_j\), for lifts
+\(x_j,y_j\in D_j\), it is
+\[
+  \langle x_j,y\rangle_{\rm CT}
+     =2^{j-1}\langle x_j,y_j\rangle_{\rm CT}
+     \quad\text{on the images in }\Sha .
+\]
+It is alternating and has radical \(F_{j+1}\). Indeed by
+Morgan--Smith \cite[Theorem 1.3 and Example 1.4]{MSct} the
+pairing of \(D_{j-1}\) with \(D_1\) has right kernel \(F_j\).
+This gives independence of the lift and says that changing it
+adds any functional on \(D_1\) vanishing on \(F_j\). Hence if
+\(x_j\) pairs trivially with \(F_j\) it can be adjusted to pair
+trivially with \(D_1\), precisely the condition to lift to
+\(D_{j+1}\) by the same theorem. This includes \(j=1\), with
+no adjustment.
+
+Thus \(\dim F_i\) counts the cyclic factors of \(D_j\) of
+order at least \(2^i\) for \(1\le i\le j\).
+If \(F_j=0\), rational points modulo two vanish since they lift,
+and \(\Sha\) contains no class of order \(2^j\) since such a
+class would give a nonzero element of \(F_j\). The rank is zero
+and \(D_j=\Sha[2^\infty]\) by Kummer.
+
+\paragraph{The twist family.}
 Take \(\Sigma\) to consist of \(2,\infty\) and the bad primes
 of all the curves. Let \(\mathcal U\) be the primes outside
 \(\Sigma\) acting as three-cycles on \(V\). Call a positive
@@ -17617,19 +17655,8 @@ by the tame conductor formula. Thus the maximum conductor is
 \(m^2\max_i N(E_i)\), as required.
 
 \emph{What lifts.}
-By Morgan--Smith \cite[Theorem 1.3 and Example 1.4]{MSct}
-the radical is the image of \(4\)-Selmer. Since there is no
-rational two-torsion, the map from \(2\)-Selmer into \(4\)-Selmer
-is injective and identifies it with the kernel of reduction,
-by the Kummer sequences. Indeed a class from \(H^1(\Q,V)\)
-mapping into \(4\)-Selmer already dies in every local \(H^1\)
-of the curve. Reduction followed by inclusion is multiplication
-by two, giving the stated elementary divisors.
-If the radical vanishes, rational points modulo two vanish
-since they lift. The rank is zero and \(S_i=\Sha[2]\).
-Any point of order four in \(\Sha\) would give a nonzero double
-lifting to \(4\)-Selmer, so the entire \(2\)-primary group is
-killed by two.
+Apply the \hyperref[par:liftrule]{lifting rule} with \(j=2\).
+Here \(F_1=S_i\) and \(F_2\) is the radical of the first pairing.
 \end{proof}
 
 \subsubsection{Graph kernels in the Tate--Shafarevich group}\label{sec:graphsha}
@@ -17776,6 +17803,285 @@ also finds \(b(pq)=b(p)+b(q)+b(1)\) for the pattern \(b\),
 as predicted by the variation formula. This uses no analytic
 rank assertion. The auxiliary prime enters the conductor squared,
 so the construction leaves the semistable question open.
+
+\subsubsection{Which classes lift to eight?}\label{sec:secondpair}
+
+Return to the list of curves in \hyperref[th:jointpair]{Theorem E}.
+Fix one attainable tuple of first pairings \(B_i^*\) and let
+\(\mathcal M\) consist of the admissible \(m\) giving this tuple.
+Write \(R_i=\operatorname{rad}B_i^*\). We know exactly which
+classes lift to \(4\)-Selmer on this family. On \(R_i\) there is
+a second alternating pairing
+\[
+ Q_i(m)(x,y)=
+ \langle\widetilde x,y\rangle_{\rm CT}
+   =2\langle\widetilde x,\widetilde y\rangle_{\rm CT}
+       \quad\text{in }\tfrac12\Z/\Z=\F_2 ,
+\]
+where the tildes are \(4\)-Selmer lifts on \(E_i^{(m)}\) and
+the pairings are taken on the images in \(\Sha\).
+The factor two is important. It lets us compare \(Q_i(pn)\)
+and \(Q_i(qn)\) by a \emph{first} pairing on a surface.
+The two primes will stay fixed while we average over \(n\).
+
+Smith \cite[Definition 4.17 and Theorems 4.18 and 8.12]{SmithSha}
+gives higher rank transitions on suitable grids of twists and
+studies sums of pairings on grids. Here we retain the marked
+forms on several spaces, in the thin family supported on
+three-cycle primes. We use only the first variation formula
+of Morgan and a two-prime averaging argument.
+
+\Needspace{20\baselineskip}\phantomsection
+\renewcommand{\mainletter}{F}
+\begin{theorem*}[The second pairing in conductor order]\label{th:secondpair}
+The radical of \(Q_i(m)\) is the image of \(8\)-Selmer in \(S_i\).
+For \(a_i=\dim R_i\), \(c_i=\dim\operatorname{rad} Q_i(m)\),
+\[
+ \operatorname{Sel}_8(E_i^{(m)}/\Q)
+ \simeq(\Z/8)^{c_i}\oplus(\Z/4)^{a_i-c_i}
+                  \oplus(\Z/2)^{s_i-a_i}.
+\]
+If \(c_i=0\) the rank is zero and this is the full \(2\)-primary
+Tate--Shafarevich group.
+
+For \(t_i\in\bigwedge^2 R_i\) with \(\sum_i t_i\ne0\) in
+\(\bigwedge^2 U\), put \(f(m)=(-1)^{\sum_i Q_i(m)(t_i)}\).
+Writing \(N(Y)=\#\{m\in\mathcal M:m\le Y\}\), we have
+\[
+ \sup_{|g|\le1,\ g\ {\rm multiplicative}}
+ \left|\sum_{\substack{m\in\mathcal M\\m\le Y}}g(m) f(m)\right|
+                  =o(N(Y)).
+\]
+Consequently any collection of entries with independent wedges
+is jointly uniform in maximum conductor order on \(\mathcal M\).
+In particular on one curve the second pairing is a uniform
+alternating form on the prescribed radical.
+\end{theorem*}
+
+\begin{proof}
+The \hyperref[par:liftrule]{lifting rule} with \(j=3\)
+gives the algebraic assertions, with \(F_2=R_i\)
+and \(F_3=\operatorname{rad} Q_i(m)\) on curve \(i\).
+It remains to show cancellation.
+
+\emph{Two fixed primes.}
+Use distinct admissible primes \(p,q\) with zero change in
+every first pairing. These primes have positive density by
+\hyperref[th:jointpair]{Theorem E}. For \(n\in\mathcal M\)
+prime to \(pq\), both \(pn\) and \(qn\) belong to \(\mathcal M\).
+We will show
+\[
+ \sum_{\substack{n\in\mathcal M,\ n\le Y\\(n,pq)=1}}
+                     f(pn) f(qn)=o(N(Y)).
+ \tag{*}
+\]
+Work on one curve \(E\). Put \(K=\Q(\sqrt{pq})\) and
+\(A=\operatorname{Res}_{K/\Q} E^{(p)}_K\) with the product
+principal polarisation. Over \(K\) the map
+\[
+ \phi:E^{(p)}\times E^{(q)}\longrightarrow A,\qquad
+                  (P,Q)\longmapsto(P+Q,P-Q)
+\]
+uses the twist identification. It descends since conjugation
+interchanges the outputs and changes the relative sign of \(Q\).
+Its polarised adjoint satisfies \(\phi^\dagger\phi=[2]\).
+The module \(W=A[2]\) consists of two copies of \(V\) with
+the extra swap given by the binary character \(\chi\) of \(K\).
+Its pairing is \(e\oplus e\), and summation of coordinates gives
+\[
+                   0\longrightarrow V\xrightarrow{\rm diag} W
+                       \longrightarrow V\longrightarrow0 .
+\]
+
+\emph{The same class works for every \(n\).}
+Represent each required \(x\in R\) by the cocycle fixed in
+\hyperref[th:jointpair]{Theorem E}. Choose one \(n_0\in\mathcal M\)
+prime to \(pq\), available even among primes. On the twists
+by \(pn_0,qn_0\) choose \(4\)-Selmer cocycles \(T,T'\) reducing
+to exactly \(x\), adjusting by coboundaries. In common geometric
+coordinates \(u=T'-T\) takes values in \(V\), and
+\[
+     du=\chi\cup x,\qquad X_x=\phi(T,T')=(x+u,u)\in Z^1(\Q,W).
+\]
+Indeed the two actions on four-torsion differ by the sign
+\((-1)^\chi\) and \(2T=x\). The image in \(H^1(\Q,A^{(n_0)})\)
+is locally trivial, so \(X_x\) is a \(2\)-Selmer cocycle there.
+
+At every good three-cycle prime outside \(\Sigma\) the full
+\(H^1(\Q_\ell,V)\) vanishes, hence so does \(H^1(\Q_\ell,W)\),
+even at \(p,q\). The same vanishing holds for twisted
+four-torsion by its two successive factors \(V\).
+Thus \(X_x\) is unramified outside \(\Sigma\cup\{p,q\}\),
+including at the factors of \(n_0\), where \(W\) is unramified.
+It belongs to \(2\)-Selmer on \(A\) and on every \(A^{(n)}\)
+under consideration by local triviality of the twists at
+\(\Sigma\) and good reduction elsewhere away from these primes.
+
+For any such \(n\) take a lift \(T_n\) on the \(pn\)-twist.
+Then \(T_n+u\) is a cocycle on the \(qn\)-twist by the same
+differential identity. It is Selmer at \(\Sigma\) because
+\(u\) there is the difference of the original local Kummer
+lifts and all twisting characters there are trivial. Elsewhere
+use the preceding vanishing at \(pq n\), and the unramified
+condition at all remaining primes. The image under \(\phi^{(n)}\)
+is still \(X_x\). Functoriality of Cassels--Tate and
+\(\phi^\dagger\phi=[2]\) now give
+\[
+          Q(pn)(x,y)+Q(qn)(x,y)=B_{A^{(n)}}(X_x,X_y),
+\]
+where the right side is the first pairing. Indeed pairing the
+images on \(\Sha\) pairs one input with twice the other on
+the product. This is also the naturality in
+\cite[Theorem 1.3(ii) and Example 1.4]{MSct}.
+
+\emph{The two extra local terms.}
+Use the primitive and Frobenius formula of
+\hyperref[th:jointpair]{Theorem E} for \(W,X_x,X_y\), allowing
+ramification at \(p,q\). At every \(\ell\mid n\) the operator
+\(\operatorname{Frob}_\ell-1\) on \(W\) is invertible by the
+two factors \(V\). At \(p,q\) the character \(\chi_n\) of
+the twist by \(n\) may be unramified nontrivial, so the stated
+hypotheses of Morgan's Proposition 3.3 need an adjustment.
+Here is the entire extra contribution. At \(v=p,q\), write
+\(X_x=dP_v\) locally, possible by the vanishing just proved.
+In \cite[(3.5)--(3.6), proof of Proposition 3.3]{MorganTwist}
+use the local coboundary \(d(1\otimes P_v)\) lifting \(X_x\)
+in the induced module for \(\chi_n\). It has zero Kummer class.
+As at the ramified places in that proof, the local term is
+\[
+  \operatorname{inv}_v\big(\chi_n\cup
+       (P_v\cup X_y+\gamma_{X_x X_y})\big).
+\]
+The inner expression is a fixed local character, since its
+differential is zero. This term depends linearly on the
+unramified bit \(\chi_n(\operatorname{Frob}_v)\). In particular
+it is additive in the prime factors of \(n\) and uses only
+their quadratic residues at \(v\). All other places are covered
+by the original local calculation.
+
+\emph{An independent bit.}
+It follows that \(f(pn)f(qn)\) is a constant sign times a
+product of Frobenian signs at the primes of \(n\). We show
+that this extra bit takes both values above every old prime
+label of \hyperref[th:jointpair]{Theorem E}. Expand each \(t_i\)
+in pairs \(x,y\) on its own curve, and use the same residual
+cocycles on all curves. Take \(g\) in inertia at \(p\) swapping
+the two coordinates. It fixes the entire first governing field
+since \(p\notin\Sigma\). For \(h,h'\) fixing both \(\Q(V)\)
+and \(K\), put \(b=[g,h]\). All these actions on \(W\) commute.
+The cocycle identity and the sum of the coordinates give
+\[
+       X_x(b)=(g-1)X_x(h)=(x(h),x(h)).
+\]
+In particular \(b\) acts trivially on \(W\). The commutator
+\([b,h']\) fixes all \(X\)-cocycles in the sense that they
+vanish on it. It also fixes the first governing field and
+every quadratic character. The primitive formula in
+\hyperref[th:jointpair]{Theorem E} therefore changes a reading
+on \(X_x,X_y\) under multiplication by \([b,h']\) by exactly
+\[
+       e(x(h),y(h'))+e(x(h'),y(h)).
+\]
+Here the diagonal pairs against the sum of coordinates. In
+particular all choices of the cochains \(u\) have disappeared.
+The evaluations of \(h,h'\) still fill \(\operatorname{Hom}(U,V)\)
+independently, since adjoining \(K\) cannot remove any of that
+module. Some such evaluations pair nontrivially with
+\(\sum_i t_i\), as in the first commutator argument.
+Hence the extra bit flips with all old labels and the two
+residue tests fixed.
+
+Chebotarev gives both values above every old label away from
+\(p,q\). Applying \cite[Theorem 6]{BScoeff} to the enlarged
+label gives equal main terms also on squarefree products with
+the old label prescribed. This proves \((*)\).
+
+\emph{Averaging with the conductor cutoff.}
+We give the short adaptation of K\'atai's orthogonality argument
+(cf. \cite[Theorem 1.2]{KataiCrit}) since here even the whole
+family has density zero among the integers. Fix a finite set
+\(P\) of the primes with zero first change and put
+\[
+ \omega_P(m)=\sum_{p\in P}{\bf1}_{p\mid m},\qquad
+                  L_P=\sum_{p\in P}\frac1{p+1}.
+\]
+In \(\mathcal M\) the divisibility indicators for fixed \(P\)
+are asymptotically independent with means \(1/(p+1)\).
+Indeed removing these factors leaves the prescribed label
+unchanged, and the weights for a subset of product \(d\) are
+proportional to \(1/d\) by the count of
+\hyperref[th:jointpair]{Theorem E} with \(P\) excluded.
+The limiting variance is at most \(L_P\).
+
+In the sum weighted by \(\omega_P\), write \(m=pn\).
+Cauchy--Schwarz in \(n\) bounds its absolute square by
+\[
+ N(Y)\sum_{\substack{n\in\mathcal M\\n\le Y}}
+ \left|\sum_{\substack{p\in P,\ p\nmid n\\pn\le Y}}
+                          g(p)f(pn)\right|^2 .
+\]
+The diagonal inside the outer sum contributes
+at most \((L_P+o(1))N(Y)\). Each off-diagonal term is
+\(o(N(Y))\) by \((*)\) with cutoff \(Y/\max(p,q)\).
+Replacing \(\omega_P\) by \(L_P\) costs at most
+\((\sqrt{L_P}+o(1))N(Y)\) in the original weighted sum by
+the variance bound. The normalised limsup in the theorem is
+therefore at most \(2/\sqrt{L_P}\), uniformly in \(g\).
+Let \(P\) grow only now. Its available primes have positive
+density, so \(L_P\) is unbounded. Fourier inversion gives
+joint uniformity, and the maximum conductor is a fixed
+multiple of \(m^2\).
+\end{proof}
+
+The distinction between the two pairings is visible even on a
+plane. After a constant sign, a first entry is a product of
+local signs. No such product predicts a second entry with a
+limiting advantage over \(1/2\), even with freely chosen signs
+at the primes. Conditioning further on any fixed finite abelian
+product of prime labels of positive relative frequency leaves
+the uniform law unchanged, by character orthogonality. We make
+no assertion here for individual prime twists at the second step
+or for sums of wedges that vanish.
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{corollary*}[Graph kernels through exponent four]\label{cor:graphfour}
+Use the \hyperref[cor:graphsha]{graph construction at \(431\)}.
+Write \(S\) for the resulting vertex kernel of dimension \(s\)
+and fix \(R\subseteq S\) of dimension \(a\), with \(s,a\) even.
+Put \(P_{2j}=\prod_{k=1}^j(1-2^{1-2k})\). Among admissible
+products in conductor order the proportion giving rank zero and
+\[
+  \Sha[2^\infty]\simeq(\Z/2)^{s-a}\oplus(\Z/4)^a,\qquad
+                   2\Sha[2^\infty]=R\subseteq\Sha[2]=S
+\]
+is \(2^{\binom{s-a}2-\binom s2}P_{s-a}P_a\).
+In particular all groups of this form occur with the fixed
+residual representation at \(431\).
+\end{corollary*}
+
+\begin{proof}
+The first pairing must have radical exactly \(R\), since the
+classes lifting to four at rank zero are \(2\Sha[4]\).
+The \hyperref[cor:graphsha]{first count} is the number of perfect
+forms on \(S/R\), of dimension \(s-a\), divided by the number
+of all alternating forms on \(S\). On each such first pairing the second must be perfect,
+of conditional probability \(P_a\) by
+\hyperref[th:secondpair]{Theorem F}. Conversely these conditions
+suffice by the same theorem. Take isolated vertices to realise
+any \(s\), keeping their classes marked.
+\end{proof}
+
+For the \hyperref[par:cyclepair]{three planes of the four-cycle},
+each plane can now be assigned either \((\Z/2)^2\) or
+\((\Z/4)^2\) as its full \(2\)-primary group at rank zero.
+A single common twist gives any fixed assignment with relative
+proportion \(2^{-3-j}\) if \(j\) planes are assigned exponent
+four. Indeed the first tuple is prescribed, then exactly \(j\)
+independent second bits must be one. In particular all three
+groups are \((\Z/4)^2\) with proportion \(1/64\).
+The same argument applies to all nonedges of any fixed graph.
+The prime \(19417\) in the table certifies only the three zeros
+of the first pairing. Its second pairings are not needed for this count.
 
 \subsection{Finite Selmer parity and the depth of inertia}\label{sec:finiteparity}
 
@@ -21283,6 +21589,10 @@ M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.h
 \bibitem{MorganTwist}
 A. Morgan, \href{https://doi.org/10.1112/plms.70066}{\emph{Hasse principle for Kummer varieties in the case of generic \(2\)-torsion}},
 Proc. Lond. Math. Soc. (3) 131 (2025), e70066.
+\bibitem{KataiCrit}
+V. Bergelson, J. Ku\l aga-Przymus, M. Lema\'nczyk and F. K. Richter,
+\emph{A generalization of K\'atai's orthogonality criterion with applications},
+\href{https://arxiv.org/abs/1705.07322}{arXiv:1705.07322}.
 \bibitem{MSct}
 A. Morgan and A. Smith, \emph{The Cassels--Tate pairing for
 finite Galois modules},

@@ -6,6 +6,7 @@ rank input. The cycle tests both local components for all 16 subsets.
 Use --parity for four split raises (PARI/GP 2.15.4, 5G stack).
 Use --sha for the two central values, with integer and rational bounds.
 Use --pairings for the three planes at 431 twisted by common primes and products.
+Use --lifting for the finite algebra of the second pairing, without PARI.
 The output ranks use the local and global proof in the paper.
 Matrices of (tau-1)/2 mod 2 have columns indexed by the nonzero points
 P_i, in even-sum coordinates. Column i is the Kummer class of P_i
@@ -531,9 +532,83 @@ def check_pairings():
     print("28 two-prime products, all pairing changes additive")
 
 
+def check_lifting():
+    """Finite algebra only. The arithmetic distribution requires the proof."""
+    from collections import Counter
+    from fractions import Fraction
+    from itertools import combinations, product
+    from math import comb, prod
+
+    def matrices(s):
+        pairs = list(combinations(range(s), 2))
+        for mask in range(1 << len(pairs)):
+            rows = [0] * s
+            for j, (u, v) in enumerate(pairs):
+                if mask >> j & 1:
+                    rows[u] |= 1 << v
+                    rows[v] |= 1 << u
+            yield rows
+
+    def radical(rows):
+        return tuple(v for v in range(1 << len(rows))
+                     if all((v & r).bit_count() % 2 == 0 for r in rows))
+
+    def perfect(s):
+        return prod(1 - Fraction(2, 4**j) for j in range(1, s//2 + 1))
+
+    # Count by the actual subspace, without identifying isomorphic radicals.
+    counts = {s: Counter(map(radical, matrices(s))) for s in range(0, 7, 2)}
+    for s, freq in counts.items():
+        for space, count in freq.items():
+            a = len(space).bit_length() - 1
+            if a % 2 or 1 << a != len(space):
+                raise ArithmeticError("unexpected radical dimension")
+            observed = Fraction(count * counts[a][(0,)], 1 << (comb(s, 2) + comb(a, 2)))
+            scale = Fraction(1, 1 << (comb(s, 2) - comb(s-a, 2)))
+            expected = scale * perfect(s-a) * perfect(a)
+            if observed != expected:
+                raise ArithmeticError((s, space, observed, expected))
+        print(f"dimension {s}: {len(freq)} marked radicals checked")
+
+    # Restrict every alternating form in dimension four to the cycle planes.
+    def bit(rows, x, y):
+        return sum((r & y).bit_count() for j, r in enumerate(rows) if x >> j & 1) % 2
+
+    planes = [(1, 4), (2, 8), (1 ^ 4, 2 ^ 8)]
+    patterns = Counter(tuple(bit(M, x, y) for x, y in planes) for M in matrices(4))
+    if len(patterns) != 8 or set(patterns.values()) != {8}:
+        raise ArithmeticError(patterns)
+    print("cycle: each triple occurs on 8 of 64 alternating forms")
+
+    # In geometric coordinates W has two copies of V with a relative swap.
+    def phi(P, Q):
+        return tuple(tuple(((a + sign*b) % 4)//2 for a, b in zip(P, Q))
+                     for sign in (1, -1))
+
+    def act(M, x, modulus):
+        return tuple((a*x[0] + b*x[1]) % modulus for a, b in (M[:2], M[2:]))
+
+    actions = [M for M in product(range(4), repeat=4)
+               if (M[0]*M[3] - M[1]*M[2]) % 2]
+    for P in product(range(4), repeat=2):
+        for u in product(range(2), repeat=2):
+            Q = tuple((a + 2*b) % 4 for a, b in zip(P, u))
+            X = phi(P, Q)
+            if X != (tuple((a + b) % 2 for a, b in zip(P, u)), u):
+                raise ArithmeticError((P, Q, X))
+            for M in actions:
+                for sign in (1, -1):
+                    image = phi(act(M, P, 4), act(M, tuple(sign*b for b in Q), 4))
+                    if image != tuple(act(M, v, 2) for v in X)[::sign]:
+                        raise ArithmeticError((P, Q, M, sign))
+    print(f"isogeny: 64 matched pairs, {2*len(actions)} actions per pair")
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--lifting", action="store_true",
+                      help="check the radical counts and isogeny on finite modules")
     mode.add_argument("--pairings", action="store_true",
                       help="test all eight joint pairing patterns and their products")
     mode.add_argument("--parity", action="store_true",
@@ -546,6 +621,8 @@ def main():
     parser.add_argument("--limit", type=int, default=1_000_000,
                         help="largest prime to try in graph mode")
     args = parser.parse_args()
+    if args.lifting:
+        return check_lifting()
     if args.pairings:
         return check_pairings()
     if args.parity:
