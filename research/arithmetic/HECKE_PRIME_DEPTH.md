@@ -669,7 +669,7 @@ lattice over \(\mathbb Z_2\) is the pullback of a Néron differential
 exactly when \(a_2(h)\equiv a_1(h)\pmod2\). This test applies to the
 form **after projection to that local block**.
 
-The [proof of Theorem 8.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
+The [proof of Theorem 8.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=185)
 uses [Česnavičius, Proposition 3.15, (3.16.2), (5.7.1) and Proposition 5.8](https://arxiv.org/pdf/1703.02951v3).
 For the order \(T\) and its étale cohomology lattice \(H\), let
 \(c_e\) measure the length lost by splitting the lattice at the
@@ -696,7 +696,7 @@ normalisation. The Lie lattice on the quotient enlarges this order
 by the single generator \((T_2-1)/2\).
 
 Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py`
-with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=186)
+with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=188)
 uses the first 72 operators on the lower space. It checks the
 projector denominators and both the quadratic and full coefficient
 orders at 2. It takes neither
@@ -749,7 +749,7 @@ step, every subset of size \(t\) gives the pair starting at
 \(t+\dim_{\mathbb F_2}\operatorname{Cl}(K)[2]\), with \(K\) a cubic
 subfield of \(\mathbb Q(V)\).
 
-The [proof of Theorem 8.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=188)
+The [proof of Theorem 8.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=190)
 reverses [Le Hung–Li, Assumption 2.1(4)](https://arxiv.org/pdf/1501.01344#page=4).
 At 2 use the two conditions \(U=[5]V\) and \(U^+=[5]V+[-1]V\).
 Away from 2 impose the unramified conditions and the split toric
@@ -776,7 +776,7 @@ in the smaller group and use Lemma 7.1(2) on all three binary lines.
 Lower only after the growth steps. Prescribing a single rank at
 infinitely many levels still requires control of the last indicator.
 
-The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=189)
+The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=191)
 use [the field and torsion checker](hecke-slice-profiles/replay/check_selmer_line.py).
 From the repository root run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py`

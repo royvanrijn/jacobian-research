@@ -612,6 +612,73 @@ dimension directly for levels 431, 5603 and 15947. Stack multiplication
 by all the shifted generators on one basis of the full algebra. The
 nullity is three at each level, with lengths 4, 16 and 24 respectively.
 
+### The integral sign lattice
+
+**Theorem D (The integral sign lattice).**
+Take the dihedral system of §2.4. Thus \(-N\) is odd squarefree,
+\(N>4\), \(N\equiv7\bmod8\), and the inducing class character of
+\(\mathbf Q(\sqrt{-N})\) has odd order greater than one and is trivial
+above two. Let \(k\) be its residual trace field,
+\(\mathcal O=W(k)\), and let \(d\) be twice the 2-part of the
+quadratic class number. For \(t\) distinct odd inert primes \(Q\)
+put \(H=\langle W_q:q\in Q\rangle\) and
+\(G=\langle W_N\rangle\times H\). At composite base level the
+original signs enter through their product.
+
+Let \(L\) be the integral image new at all the added primes
+or the corresponding integral cusp-form lattice, of rank \(D_Q\).
+Put \(a=D_Q/2^{t+1}-d/2\) and \(\epsilon=(-1)^{t+1}\).
+As a sign module
+\[
+ L\simeq\mathcal O[G]^a\oplus\mathcal O[H]_\epsilon^d ,
+\]
+where \(W_N\) acts by \(\epsilon\) on the last summands.
+In \(L/\sum_\chi L^\chi\) the multiplicity of
+\(\mathcal O/2^i\mathcal O\) for \(1\le i\le t+1\) is
+\(a\binom{t+1}i+d\binom ti\). Imposing a sign character by
+quotient gives \(\mathcal O^{a+d}\) at \(\chi(W_N)=\epsilon\)
+and \(\mathcal O^a\oplus k^d\) otherwise.
+
+The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=180)
+has three inputs.
+
+1. At the base, Hurwitz and Lemma 2.6 give positive Fricke rank
+   \((g+1-f)/2\) for genus \(g\) and \(f\) reduced geometric
+   fixed points modulo two. Theorem 2.7 gives this same rank
+   for \(1+W_N\) modulo two. Equality passes to the good
+   summand since reduction can only lower each rank.
+   Its \(d\) unpaired classes therefore lift on the negative sign.
+2. At every nonempty raise, inertness makes \(W_N\) fixed-point
+   free. Each stabiliser is a graph over a subgroup of \(H\).
+   Theorem 2.1 gives freeness on that graph. For the full
+   localised cusp summand \(V\), tensor the principal-parts
+   sequence for logarithmic differentials with \(V^\vee\).
+   It is exact since the cusp set is nonempty. The rational
+   differentials are free by normal basis, and the principal
+   parts are now induced from free stabiliser modules. Thus
+   \(\operatorname{End}(V)\) is a projective summand, the identity
+   is a norm, and \(V\) is free for \(G\). Compare
+   [Köck, Corollary 2.3](https://arxiv.org/pdf/math/0207124v2#page=9)
+   for the entire logarithmic space with the ramification locus
+   in the pole set.
+3. At each cut, dualise the exact sequence of Theorem B. With
+   \(T_0\) the lower operator at \(q\), correct \(U_q^2-1\)
+   on its old image by the inverse of
+   \(\left(\begin{smallmatrix}-1&T_0\\0&-1\end{smallmatrix}\right)\).
+   In the two translate coordinates the resulting matrix has
+   diagonal \(q+1\) and off-diagonal \(T_0\). It commutes with the
+   swap, and the change is integral. This gives a surjection
+   onto the lower lattice tensored with the regular added sign.
+   While an added prime remains unrestricted the kernel is free.
+   On the last cut a free cover of an exceptional summand has
+   kernel the same summand with the original sign reversed.
+
+The inclusion of the sum of eigensublattices on each regular
+factor has matrix a tensor power of the sign matrix with Smith
+entries \(1,2\). This gives the elementary divisors. Evaluation
+at a character gives the fixed-sign quotients. The splitting is
+as a module and does not specify the Hecke multiplication.
+
 ### Newforms with opposite root numbers
 
 **Corollary (Newforms with opposite root numbers).**
@@ -628,19 +695,22 @@ Thus the \(j=2\) set, of natural density \(1/8\) among all primes,
 gives pairs of congruent weight-two newforms of opposite root
 numbers with coefficient field completions \(\mathbf Q_2\).
 
-The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=179)
-uses the good projector, which retains both old translates.
-At every nonempty sublevel inertness removes the fixed points of
-\(W_p\). For each other nonidentity involution a separate auxiliary
-prime gives trace zero by Theorem 2.1. The full dimensions are
-equal. Each lower new line contributes once for every extension
-of its signs. Inclusion–exclusion leaves precisely the base
-imbalance from Theorem 8.3, with alternating sign. At one eligible
-prime the full dimension per pattern is \(j+2\), and the old
-contributions are \(1,1,3,3\). Integrally the fixed-sign quotient
-has \(j+1\) generators as a module over \(\mathbf Z_2\). It is
-free for \(W_p=+1\) and has two cyclic torsion summands for
-\(W_p=-1\).
+The [calculation in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
+uses Theorem D with \(d=2\) by genus theory. For one eligible
+prime the new rank is \(4(j+2)-8=4j\). There are \(j-1\)
+regular summands and two copies of the regular added sign with
+\(W_p=+1\). At either added sign, imposing \(W_p=-1\) thus
+gives exactly two torsion summands of order two. The quotient
+by the sum of the four sign lattices is \(C_2^{2j}\oplus C_4^{j-1}\).
+
+For any \(t>0\) eligible primes over the same base of Theorem 7.9,
+the congruence group has exponent \(2^{t+1}\). The added old
+operators have one common nonzero reduction in the square-zero
+radical at the base. Killing it leaves dimension three. The common
+quotient of Theorem B forces \(D_Q\ge3\cdot2^t\), hence \(a>0\).
+Each sign projector has exact denominator \(2^{t+1}\) on a
+regular summand. This need not measure the congruence of any
+particular pair of eigenforms.
 
 The density measures the specified sufficient condition.
 [Le Hung–Li, Assumption 2.1(4) and Theorem 2.9](https://arxiv.org/pdf/1501.01344#page=4)
@@ -653,7 +723,7 @@ at two and three. Here the count is within one residual block.
 **Corollary (Two global degrees).**
 At 5603 the two lines in this block with \(W_{431}=-1\) have global
 coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
-The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=184)
 uses the irreducible characteristic polynomials of \(T_2\) on
 the rational sign pieces. Every conjugate has the same signs.
 
@@ -691,7 +761,7 @@ have root numbers \(-\sigma\). Both have
 In the integral image at fixed \(U_q=\sigma\) the lengths are
 three and one, so the defect stays two.
 
-The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=181)
+The [proof in §8.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
 uses a common quotient of the old and new orders. Write
 \(u=1+U_p,\ v=1+U_q,\ t=1+T_2\). On the old side imposing
 \(U_q^2=1\) modulo two kills exactly the base variable \(T_q^{(0)}\).
@@ -728,30 +798,59 @@ It already fails that scalar test modulo two. The positive
 defect computed here uses the integral sign images at two.
 The symbol checks above verify the sign ranks at particular levels.
 
-As a check at \(5603\), use the [relative-symbol routines](hecke-slice-profiles/replay/check_squarefree_431.py)
-from their directory in Python 3 with assertions enabled. Cut out the joint primary part
-at \(3,5\), form the saturated algebra as in the sign calculation,
-then quotient the algebra by \(v^2\). The check tests the Hilbert
-function \((1,4,3)\) of the new special fibre and the survival of
-\(uv\). The integral lengths use the argument above.
+### Checking the sign products on relative symbols
+
+For \(Q=\{13\},\{37\},\{7,13\}\) over 431 put
+\(u=1+U_{431}\), \(v=\prod_{q\in Q}(1+U_q)\) modulo two.
+Theorem D predicts ranks \(2^t a,\,2a+2,\,a\) for \(u,v,uv\).
+The last operator detects every regular summand. The row at 39221 uses
+only inertness and the new rank from the two-prime calculation.
+
+| Level | New rank | Rank of \(u\) | Rank of \(v\) | Rank of \(uv\) | Congruence group from the lattice |
+|---|---:|---:|---:|---:|---|
+| 5603 | 8 | 2 | 4 | 1 | \(C_2^4\oplus C_4\) |
+| 15947 | 16 | 6 | 8 | 3 | \(C_2^8\oplus C_4^3\) |
+| 39221 | 16 | 4 | 4 | 1 | \(C_2^7\oplus C_4^5\oplus C_8\) |
+
+Use Python 3 with assertions enabled in the directory of the
+[relative-symbol routines](hecke-slice-profiles/replay/check_squarefree_431.py).
+Cut at 3 and 5, build the full algebra to half the selected
+homology dimension as in §7, and use Theorem B to quotient by
+the added \(U_q^2-1\). These checks work modulo two. The integral
+Smith groups and the Wiles lengths use the proofs above.
 
 ```python
 from check_squarefree_431 import Composite, shift, restrict, primary, mul, profile, flat, rank
 
-M = Composite(431, 13)
-B = [1 << i for i in range(len(M.free))]
-for l in (3, 5):
-    B = mul(B, primary(restrict(shift(M.hecke(l)), B)))
-assert len(B) == 32
-ops = [restrict(M.hecke(l), B) for l in (3, 5, 7, 2, 11, 431, 13)]
-ops = [shift(a) if i != 2 else a for i, a in enumerate(ops)]  # T_7 has residue zero
-u, v = ops[-2:]
-powers = []
-profile(ops, len(B), powers=powers)
-I = [flat(mul(mul(v, v), a)) for a in powers[0]]
-dims = [rank(I + list(map(flat, layer))) - rank(I) for layer in powers]
-assert dims[:4] == [8, 7, 3, 0]
-assert rank(I + [flat(mul(u, v))]) == rank(I) + 1
+for Q, size in [((13,), 32), ((37,), 48), ((7, 13), 128)]:
+    M = Composite(431, *Q)
+    B = [1 << i for i in range(len(M.free))]
+    for l in (3, 5):
+        B = mul(B, primary(restrict(shift(M.hecke(l)), B)))
+    assert len(B) == size
+    ops = {}
+    for l in dict.fromkeys((3, 5, 2, 7, *Q, 431)):
+        a = restrict(M.hecke(l), B)
+        ops[l] = a if l == 7 and 7 not in Q else shift(a)
+    if len(Q) == 1:
+        ops[11] = shift(restrict(M.hecke(11), B))
+    powers = []
+    profile(list(ops.values()), size, powers=powers)
+    def image(a):
+        return [flat(mul(a, x)) for x in powers[0]]
+    I = [y for q in Q for y in image(mul(ops[q], ops[q]))]
+    def rk(a):
+        return rank(I + image(a)) - rank(I)
+    v = [1 << i for i in range(size)]
+    for q in Q:
+        v = mul(v, ops[q])
+    u = ops[431]
+    dims = [rank(I + list(map(flat, layer))) - rank(I) for layer in powers]
+    checks = {5603: (8, 2, 4, 1), 15947: (16, 6, 8, 3), 39221: (16, 4, 4, 1)}
+    assert (dims[0], rk(u), rk(v), rk(mul(u, v))) == checks[M.N]
+    if M.N == 5603:
+        assert dims[:4] == [8, 7, 3, 0]
+    print(M.N, "passed")
 ```
 
 ### A reciprocity test through degree six

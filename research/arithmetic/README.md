@@ -2650,6 +2650,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Selmer ranks with scalar restriction at two | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Size and radical layers of cubic blocks | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Wiles defect on the two new lines | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The integral sign lattice after inert raises | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

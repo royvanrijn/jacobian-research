@@ -72,7 +72,9 @@ Hecke shifts distinguish the two kernel actions at a set of
 primes of density \(4/17\).
 
 For absolutely irreducible systems we prove weak level raising
-at odd level without multiplicity one. At level \(431q\), primes
+at odd level without multiplicity one. In the dihedral family
+we determine the integral lattice for the original Fricke sign
+and all added signs after raising at inert primes. At level \(431q\), primes
 \(q\) of density \(1/8\) give congruent newforms with opposite
 root numbers and coefficient field completions \(\Q_2\).
 At level \(431q^2\), primes of density \(1/6\) give quadratic
@@ -173,7 +175,10 @@ and the full multiplicity stays two. Given \(a\ge1\), we can
 choose the primes so that each new sign image surjects onto the
 base order modulo \(2^a\), giving length at least \(2r\cdot4^t\)
 (\hyperref[th:branches]{Theorem B} and its
-\hyperref[cor:allsigns]{corollary}). At \(431q\), two of the
+\hyperref[cor:allsigns]{corollary}). \hyperref[th:signlattice]{Theorem D}
+determines the integral sign lattice. Every added prime reverses
+the original sign on its two exceptional summands.
+At \(431q\), two of the
 four new sign spaces are lines for a set of \(q\) of density
 \(1/8\). The corresponding coefficient fields each have a
 degree-one place above \(2\). Both lines have Wiles defect two
@@ -505,7 +510,8 @@ Argument & Page & Calculation to look for\\
 \route{th:icosagrowth}{Theorem C}{Unbounded cotangent dimension at fixed \(A_5\) image}
 \route{sec:whole}{The least field}{Mixed inertia products and two later probe changes}
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
-\route{sec:flatdepth}{Lifting and type}{Wiles defect, newforms, Manin index and Selmer ranks}
+\route{sec:flatdepth}{Lifting and type}{Wiles defect, Manin index and Selmer ranks}
+\route{th:signlattice}{Theorem D}{Integral sign lattices and congruences after raising}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -15091,13 +15097,210 @@ In particular the depth and any invariant of the cubic field alone,
 including a fixed unit regulator, cannot determine the defect of an
 eigenpoint.
 
-\subsection{Pairs of newforms over the 2-adic field}\label{sec:localpairs}
+\subsection{The integral sign lattice and pairs of newforms}\label{sec:localpairs}
 
-Raising the level balances the full space. Removing the old forms
-reverses the prime-level imbalance. We count inside one residual
-system, with one copy per embedding into \(\overline{\Q}_2\).
+Counting sign spaces loses the index of their sum in the integral
+lattice. Already at \(5603\) this quotient has an element of order
+four. We compute it by following the lattice through each new
+condition. Each step reverses the original Fricke sign on the
+summands responsible for the imbalance.
 
-\phantomsection
+Use the odd-order dihedral system of Section~\ref{sec:negative}
+at level \(N\), with \(\cO=W(k)\). Put
+\(d=2|P|\), where \(P=\operatorname{Cl}(\Q(\sqrt{-N}))[2^\infty]\).
+Adjoin a set \(Q\) of \(t\) distinct odd primes inert in
+\(\Q(\sqrt{-N})\). Write
+\[
+ w=W_N,\qquad H=\langle W_q:q\in Q\rangle,\qquad
+ G=\langle w\rangle\times H .
+\]
+Thus at composite \(N\) we retain the original signs through their
+product. Let \(E_Q\) be the integral Hecke image new at all the
+added primes in this block, of \(\cO\)-rank \(D_Q\).
+Write \(\cO[H]_\epsilon\) for the regular \(H\)-module on which
+\(w\) acts by \(\epsilon\). The formula concerns the sign action.
+It does not specify multiplication in the order.
+
+\Needspace{17\baselineskip}\phantomsection
+\renewcommand{\mainletter}{D}
+\begin{theorem*}[The integral sign lattice]\label{th:signlattice}
+Let \(L\) be \(E_Q\) or the corresponding lattice of newforms
+with integral expansions. Put
+\(\epsilon_t=(-1)^{t+1}\) and \(a=(D_Q-2^td)/2^{t+1}\).
+As \(\cO[G]\)-modules,
+\[
+              L\simeq \cO[G]^a\oplus\cO[H]_{\epsilon_t}^{\,d}.
+\]
+For \(L^\chi=\{x:gx=\chi(g)x\ \text{for all }g\in G\}\),
+\[
+ \frac{L}{\sum_{\chi} L^\chi}\ \simeq\
+ \bigoplus_{i=1}^{t+1}(\cO/2^i\cO)^{\,a\binom{t+1}{i}+d\binom{t}{i}} .
+\]
+Imposing the signs integrally gives
+\[
+ \frac{L}{\sum_{g\in G}(g-\chi(g))L}\simeq
+ \begin{cases}
+     \cO^{a+d}&\chi(w)=\epsilon_t,\\
+     \cO^a\oplus k^d&\chi(w)=-\epsilon_t .
+ \end{cases}
+\]
+\end{theorem*}
+
+\begin{proof}
+\emph{The two signs at the base.}
+On the entire cusp lattice at \(N\) the rank of the positive sign
+is the rank of \(1+w\) modulo two. Indeed put \(g=g(X_0(N))\)
+and \(f=|D_f|\) in Lemma~\ref{lem:frickefixed}. The \(2f\)
+geometric fixed points in characteristic zero give quotient
+genus \((g+1-f)/2\) by Hurwitz. Theorem~\ref{th:frickequot}
+gives the same number as the rank modulo two, since the Fricke
+quotient has dimension \(f-1\). Reduction cannot increase rank,
+so equality holds on each direct summand cut out by a commuting
+integral projector.
+
+Apply this to our base cusp lattice \(M\), and put \(u=1+w\)
+on \(\bar M=M/2M\). Thus \(\ker u\) is the reduction of \(M^-\)
+by saturation and equality of dimensions. Lift a basis of
+\(\bar M/\ker u\) to \(M\), and a basis of \(\ker u/u\bar M\)
+to \(M^-\). The first lifts and their \(w\)-translates, together
+with the second lifts, form a basis modulo two and hence integrally.
+Theorem~\ref{th:frickequot} gives \(d\) second lifts.
+This proves the formula for \(t=0\).
+
+\emph{Freeness before imposing newness.}
+At every nonempty added level the full localised cusp lattice
+is free over \(\cO[G]\). Use the good projector including \(T_2\).
+The original conductor forces newness at \(N\). At each added
+prime the residual Frobenius is a reflection, so the two old
+roots and both new signs reduce to one. Thus this projector
+retains exactly the full block and commutes with \(G\).
+
+We give the geometric argument since freeness for individual
+involutions would not suffice. Work over an algebraic closure of
+\(k\), on the upper modular curve \(X\). The involution \(w\)
+has no fixed points. It moves the cusps, and a fixed noncusp
+would give, as in Lemma~\ref{lem:frickefixed}, an endomorphism
+squaring to \(-N\) preserving a line on \(q\)-torsion for each
+\(q\in Q\). Even one such line contradicts inertness.
+Thus each point stabiliser \(J\) projects injectively to \(H\).
+The reduced cusp summand \(V\) is free on restriction to \(J\).
+Indeed \(J\) is a graph over a subgroup of \(H\). Extend its
+map to \(\langle w\rangle\) to all of \(H\), say
+\(W_q\mapsto w^{b_q}\). Choose a large auxiliary \(l\equiv3\bmod4\)
+with Frobenius a generating rotation and \((q/l)=(-1)^{b_q}\).
+Chebotarev permits these choices since the only quadratic
+subfield of the dihedral extension is \(\Q(\sqrt{-N})\),
+disjoint from the compositum generated by \(i\) and the
+\(\sqrt q\). Then \((N/l)=-1\), so the entire graph satisfies
+Theorem~\ref{th:criterion}.
+
+To pass from the stabilisers to \(G\), let
+\(\mathcal F=\Omega_X^1(\text{cusps})\).
+The summand \(V\) splits off \(H^0(X,\mathcal F)\) equivariantly:
+as in Section~\ref{sec:down}, a good \(T_s-(s+1)\) with nonzero
+residual trace kills cusp residues and is invertible on \(V\).
+Compose with the projector and the inverse on \(V\).
+We need projectivity only of this summand. Compare
+K\"ock \cite[Corollary 2.3]{Koeck} for the whole logarithmic
+space when the pole set contains the ramification locus.
+
+The cusps are nonempty, so duality gives \(H^1(X,\mathcal F)=0\).
+Principal parts give an exact sequence
+\[
+ 0\longrightarrow H^0(X,\mathcal F)\longrightarrow
+ \mathcal F_\eta\longrightarrow
+ \bigoplus_{x\ {\rm closed}}\mathcal F_\eta/\mathcal F_x
+ \longrightarrow0
+\]
+with \(\eta\) the generic point. Tensor over the ground field
+with \(V^\vee\), using the diagonal action. The middle term
+is free by the normal basis theorem applied to rational functions
+and a differential pulled back from \(X/G\). The action is
+faithful already on cusps. Each orbit in the last term is now
+induced from a free stabiliser module, since tensoring a free
+group module with any representation preserves freeness.
+The sequence therefore splits. In particular
+\(\operatorname{End}(V)\) is projective. Its invariant identity
+is a group norm, say \(\sum_g gAg^{-1}=1\).
+Then \(v\mapsto\sum_g g\otimes A(g^{-1}v)\) splits the action map
+from the free module with \(G\) acting on the first factor.
+This proves freeness over the local group algebra. It descends
+to \(k\) by counting coinvariants and lifts integrally by Nakayama.
+
+\emph{Removing an old pair integrally.}
+Write \(M(Q,J)\) for the cusp lattice with newness imposed at
+\(J\subseteq Q\), intersecting the rational subspace with the
+integral lattice. For \(q\in Q\setminus J\) we claim a
+\(G\)-equivariant exact sequence
+\[
+ 0\to M(Q,J\cup\{q\})\to M(Q,J)\to
+    \cO[\langle W_q\rangle]\otimes_\cO M(Q\setminus\{q\},J)\to0 .
+ \tag{*}
+\]
+By coefficient duality these lattices are dual to the corresponding
+integral images. All added primes are transvection primes.
+Dualise the exact sequence in the proof of
+\hyperref[th:branches]{Theorem B} with injection given by
+\(\delta_q=U_q^2-1\). Thus \(\delta_q\) maps the middle lattice
+onto the whole old lattice with the indicated kernel.
+
+Here one must account for \(W_q\), which need not commute with
+\(U_q\). The old lattice is the pair of translates
+\(f(z)+qg(qz)\) of the lower lattice. Indeed on the old algebra
+basis \(1,U_q\) over the lower image, the coefficient pairing
+reads \(f,T_0f+qg\) with \(T_0=T_q^{(0)}\), an invertible change.
+The involution \(W_q\) swaps the translates. At lower level \(M\)
+one may use
+\[
+ \begin{pmatrix}qa&b\\Mq&q\end{pmatrix}
+ =\begin{pmatrix}a&b\\M&q\end{pmatrix}
+   \begin{pmatrix}q&0\\0&1\end{pmatrix},\qquad qa-Mb=1 .
+\]
+Earlier involutions act diagonally since both a representative at
+level \(Mq\) and its conjugate by \(\operatorname{diag}(q,1)\)
+represent the earlier involution at \(M\).
+On the pair we have
+\[
+ U_q=\begin{pmatrix}T_0&q\\-1&0\end{pmatrix},\qquad
+ \delta_q=C\begin{pmatrix}q+1&T_0\\T_0&q+1\end{pmatrix},
+ \qquad C=\begin{pmatrix}-1&T_0\\0&-1\end{pmatrix}.
+\]
+Use \(C^{-1}\delta_q\) for the last arrow of \((*)\).
+The symmetric matrix commutes with the swap, and the map
+vanishes on the rational new part. This proves equivariance
+on the rational space and hence on the lattice. Since \(C\)
+is integral and invertible the map is still onto.
+
+\emph{One sign reversal per prime.}
+If any added prime remains unrestricted, \(M(Q,J)\) is free
+over \(\cO[G]\). Induct on the number of cuts in \((*)\).
+The middle and right terms are free by induction, so the left
+is projective and hence free. For the last cut the middle term
+is still free. By induction on \(t\) the right term is free
+plus \(d\) copies of \(\cO[H]_{\epsilon_{t-1}}\).
+Over the local ring \(\cO[G]\) a surjection from a free module
+is a minimal free cover plus redundant generators mapping to
+zero. Indeed lift the minimal generators, extend to a basis
+modulo the maximal ideal and then subtract their combinations
+from the remaining lifts. The cover of each exceptional copy
+is evaluation at \(w=\epsilon_{t-1}\), with kernel
+\((w-\epsilon_{t-1})\cO[H]\simeq\cO[H]_{-\epsilon_{t-1}}\).
+This proves the lattice formula by ranks. Duality gives the
+same formula for the order since all level primes are now new
+and the displayed summands are self-dual.
+
+\emph{Indices and torsion.}
+On a regular module the inclusion of the sum of sign lattices
+has matrix a tensor power of
+\(\left(\begin{smallmatrix}1&1\\1&-1\end{smallmatrix}\right)\),
+with elementary divisors \(1,2\) in one factor. Tensor the
+integral basis changes to get the binomial multiplicities.
+In a sign quotient each regular summand gives one copy of
+\(\cO\), and an exceptional summand gives \(\cO\) or
+\(\cO/2\cO\) according to its \(w\)-sign.
+\end{proof}
+
+\Needspace{16\baselineskip}\phantomsection
 \begin{corollary*}[Newforms with opposite root numbers]\label{cor:localpairs}
 For \(p,q,j\) as in Theorem~\ref{th:raised431}, including \(j=2\)
 for the unequal pair, the dimensions on the newspace at \(pq\) are
@@ -15122,65 +15325,52 @@ the added signs, the dimension with \(W_p=\epsilon\) is
 \[
                   D_Q/2^{t+1}+(-1)^{t+1}\epsilon .
 \]
+If every added prime is eligible for the same base in
+Theorem~\ref{th:raised431}, the quotient by the sum of the
+integral sign lattices has exponent \(2^{t+1}\).
+Every joint sign projector has exact denominator \(2^{t+1}\)
+in the new order.
 \end{corollary*}
 
 \begin{proof}
-\emph{Balance before removing old forms.}
-For \(J\subseteq Q\) use the good projector, including \(T_2\),
-at \(N_J=p\prod_{q\in J}q\). Residual ramification forces
-\(p\)-newness. At each added prime, new roots reduce to one and
-the old polynomial reduces to \((X+1)^2\) since Frobenius is a
-transposition. Thus the projector retains exactly the desired
-block, including both old translates. It commutes with every
-\(W_d\), even though \(U_q\) need not commute with \(W_q\).
-
-Suppose \(J\ne\varnothing\). Every nonidentity \(W_d\) has trace
-zero here. For \(d=p\) use the fixed-point argument of
-Theorem~\ref{th:raised431}. Forgetting all but one added prime
-already excludes fixed points by inertness. The same descent
-of logarithmic differentials and projection away from cusp
-residues gives freeness modulo two. In particular the reduction
-of \(1+W_p\) has half rank. Both \(1+W_p\) and \(1-W_p\) have
-at least that rank in characteristic zero and their ranks sum
-to the dimension, so the two signs are balanced.
-
-For \(d\ne 1,p\), use Theorem~\ref{th:criterion} for
-\(\langle W_d\rangle\) alone. Choose a large auxiliary \(l\)
-with Frobenius a three-cycle in the Galois closure and
-\(l\equiv3\bmod4\). Then \(\lambda(T_l)=1\) and \((p/l)=-1\).
-We can prescribe the symbols \((q/l)\) so that \((d/l)=1\),
-since \(d\) contains an added prime. Indeed the multiquadratic
-field generated by \(i\) and the \(\sqrt q\) is disjoint from
-the Galois closure, whose only quadratic subfield is
-\(\Q(\sqrt{-p})\). Chebotarev gives such \(l\), with
-\((-d/l)=-1\). Character orthogonality now gives equal full
-dimensions for all \(2^{|J|+1}\) patterns.
-
-\emph{Subtraction one pattern at a time.}
-Fix all signs and restrict them at each sublevel. Write \(F_J,B_J\)
-for the full and new dimensions with these signs. A new line
-at a lower level contributes once to every extension of its
-signs. Indeed on adding \(q\) to level \(M\), \(W_q\) exchanges
-\(f(z)\) and \(qf(qz)\). A representative is
+At prime level \(d=2\) by genus theory. For each fixed pattern
+of added signs, \hyperref[th:signlattice]{Theorem D} contributes
+\(a\) to each original sign and two more to \(\epsilon_t\).
+For a single eligible prime the full rank is \(4(j+2)\)
+by Theorem~\ref{th:raised431}. Subtracting the two translates
+of the rank-four base gives \(D_Q=4j\) and \(a=j-1\).
+Thus the integral statement behind the table is
 \[
- \begin{pmatrix}qa&b\\Mq&q\end{pmatrix}
- =\begin{pmatrix}a&b\\M&q\end{pmatrix}
-   \begin{pmatrix}q&0\\0&1\end{pmatrix},\qquad qa-Mb=1 .
+ E_{\{q\}}\simeq\Z_2[G]^{j-1}\oplus\Z_2[\langle W_q\rangle]_+^{\,2},
+ \qquad
+ E_{\{q\}}\Big/\sum_\chi E_{\{q\}}^\chi
+       \simeq C_2^{\,2j}\oplus C_4^{\,j-1}.
 \]
-An earlier \(W_d\), \(d\mid M\), acts with its original sign
-on both translates. A representative at level \(Mq\) is still
-one at \(M\), as is its conjugate by \(\operatorname{diag}(q,1)\).
-The oldform decomposition and inclusion--exclusion now give
+At either \(W_q\)-sign, fixing \(W_p=-1\) gives
+\(\Z_2^{j-1}\oplus\F_2^2\) before removing torsion.
+For the last row below use the rank at both new primes in
+Section~\ref{sec:transvection}.
 \[
- F_J=\sum_{I\subseteq J} B_I,\qquad
- B_Q=\sum_{J\subseteq Q}(-1)^{t-|J|}F_J .
+\begin{array}{c|c|c|c|c}
+  \text{level}& Q&D_Q&a&E_Q/\sum_\chi E_Q^\chi\\ \hline
+ 5603&\{13\}&8&1&C_2^4\oplus C_4\\
+ 15947&\{37\}&16&3&C_2^8\oplus C_4^3\\
+ 39221&\{7,13\}&16&1&C_2^7\oplus C_4^5\oplus C_8
+\end{array}
 \]
-By Theorem~\ref{th:wiles} the only term that depends on a
-sign is \(F_\varnothing=r-\epsilon\). Its contribution in
-\(B_Q\) varies as \((-1)^{t+1}\epsilon\). The average of \(B_Q\)
-is \(D_Q/2^{t+1}\). For a single eligible prime the full dimension
-per pattern is \(4(j+2)/4=j+2\) and the base
-has \(r=2\) by the \(3,1,5\) pattern. Subtracting \(1,3\) gives the table.
+
+\emph{Maximal denominators.}
+For eligible primes the old operators \(T_q^{(0)}\) all reduce
+to the same nonzero radical element in the rank-four base
+with square-zero radical modulo two. Killing that element leaves
+dimension three. The \hyperref[cor:allsigns]{common quotient corollary}
+gives \(D_Q\ge3\cdot2^t\), hence \(a>0\).
+On one regular summand the numerator
+\(\sum_{g\in G}\chi(g)g\) acts nontrivially modulo two, giving
+the asserted denominator. The largest elementary divisor in
+\hyperref[th:signlattice]{Theorem D} gives the exponent.
+This concerns joint sign lattices, without asserting a
+congruence of this depth between two individual eigenforms.
 
 \emph{The two lines over \(\Q_2\).}
 By Theorems~\ref{th:raised431} and~\ref{th:fulltype} the case
@@ -15201,23 +15391,6 @@ spaces might also contain lines over \(\Q_2\).
 Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe added signs
 under hypotheses including nontrivial restriction at \(2\)
 for odd conductor. Here the restriction is trivial.
-
-\paragraph{Fixing the signs integrally.}
-For one eligible prime let \(T\) be the full integral block.
-For \(\epsilon,\nu\in\{\pm1\}\) consider
-\(T/(U_p+\epsilon,U_q+\nu)\).
-Its special fibre has dimension \(j+1\) by
-Theorem~\ref{th:raised431}. Since \(U_q^2=1\) in the quotient,
-the \hyperref[lem:newquot]{integral new quotient lemma} puts it
-on the new space. After inverting two its rank is \(j+\epsilon\)
-by the table, since \(U_p=-W_p\) and \(U_q=-W_q\) there.
-The integral sign image is torsion-free, and the map to it becomes
-an isomorphism after inverting two. Its kernel is therefore the
-torsion subgroup. For \(\epsilon=+1\) this subgroup vanishes.
-For \(\epsilon=-1\) it has exactly two nonzero cyclic summands
-by the structure theorem over \(\Z_2\).
-Thus the two lines at \(j=2\) cannot be read off by simply fixing
-the signs modulo two.
 
 \Needspace{15\baselineskip}\phantomsection
 \begin{corollary*}[Wiles defect on the two new lines]\label{cor:raiseddefect}
@@ -15296,21 +15469,15 @@ Now \((U_q-\sigma)^2=-2\sigma(U_q-\sigma)\) and
 \(2K=(1-U_p)K\subset J^2\). Thus \(2J\subset J^2\).
 The augmentation splits off \(\Z_2\), so \(J\cap2E=2J\).
 Reduction therefore identifies \(J/J^2\) with the cotangent
-space of \(\bar E\), giving length four. This also settles the
-torsion above. In \(E/(U_p-1,U_q-\sigma)\) the image of \(J\)
-is the image of \(K\), killed by \(u\), now equal to two. Both
-cyclic summands thus have order two.
+space of \(\bar E\), giving length four.
 
 \emph{Fixing only the added sign.}
-The ideal \(u\bar E\) has basis \(u,uv\), since \(uE\) has
-rank two and the two reductions are independent. In \(\bar E/(v)\)
-only \(u\) survives of this basis, by the old quotient above.
-Hence \(\dim_k\bar E/(v)=1+3=4\).
-Nakayama over \(R\) gives a surjection \(R^4\to E\), an
-isomorphism by equality of \(\Z_2\)-ranks. Thus \(E_\sigma\)
-is torsion-free and equals the sign image. Its projector \(u/2\)
-has exact denominator two. The cotangent module is still killed
-by two, and fixing \(U_q\) removes the one direction \(v\).
+By \hyperref[th:signlattice]{Theorem D}, \(E\) is free over
+\(R\), so \(E_\sigma\) is the torsion-free sign image.
+Its projector \(u/2\) has exact denominator two since \(u\)
+survives modulo \((2,v)\) in the old quotient above.
+The cotangent module is still killed by two, and fixing
+\(U_q\) removes the one direction \(v\).
 Both defects follow since the ramification index is one.
 \end{proof}
 

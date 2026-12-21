@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6908 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6909 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1136,7 +1136,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Galois cohomology](https://link.springer.com/book/10.1007/978-3-642-59141-9) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [Galois groups of low dimensional abelian varieties over finite fields](https://arxiv.org/html/2412.03358v2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-DEGREE-ONE-SINGLE-FAILURE-FROBENIUS-WEYL |
 | [Galois groups of polynomials over a fixed number field: determinant methods in general boxes, resolvents, and quantitative counting](https://arxiv.org/html/2610.35030v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-POSITIVE-COMPLETE-PRODUCT-IMAGE-ALL-PRIME-POWER-DEPTHS |
-| [Galois Structure of Zariski Cohomology for Weakly Ramified Covers of Curves](https://arxiv.org/abs/math/0207124v2) | paper | source_read | [arithmetic/sources/koeck-weak-ramification.pdf](arithmetic/sources/koeck-weak-ramification.pdf) :: Corollary 4.8 | 2 uses; ARITH-HECKE-MS-FRICKE-QUOTIENT |
+| [Galois Structure of Zariski Cohomology for Weakly Ramified Covers of Curves](https://arxiv.org/abs/math/0207124v2) | paper | source_read | [arithmetic/sources/koeck-weak-ramification.pdf](arithmetic/sources/koeck-weak-ramification.pdf) :: Corollary 4.8 | 4 uses; ARITH-HECKE-INTEGRAL-SIGN-LATTICE, ARITH-HECKE-MS-FRICKE-QUOTIENT, ARITH-HECKE-MS-INTEGRAL-SIGN-LATTICE |
 | [Galois Theory of Linear Differential Equations](https://doi.org/10.1007/978-3-642-55750-7) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [GAP source: symmetric and alternating group methods](https://github.com/gap-system/gap/blob/v4.15.1/lib/gpprmsya.gi) | reference | source_read | [arithmetic/sources/gap-4.15.1-gpprmsya.gi](arithmetic/sources/gap-4.15.1-gpprmsya.gi) :: ANMAXPRIMS table starts line 2125; MaximalSubgroupsSymmAlt starts line 2196; degree<=999 primitive-maximal table selection lines 2440-2446 | 1 uses; EXT-A10-MAXIMAL-SUBGROUP-CLASSIFICATION |
 | [Gaps between hexagonal and square lattices](https://doi.org/10.1017/S0004972726101191) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-MIXED-SQUARE-HEXAGONAL-PAIRS |
