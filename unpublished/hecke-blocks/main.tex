@@ -20277,7 +20277,7 @@ proved lengths.
 \normalsize
 \chapter{Statements with supplementary proofs}\label{app:chainsummary}
 \begingroup\small
-\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\abovedisplayskip}{5pt plus 2pt minus 2pt}
 \setlength{\belowdisplayskip}{\abovedisplayskip}
 The numbers below locate the proofs in \emph{Proofs for Appendix D}.
 Each group uses its own notation. The test in P1.1 and the examples
@@ -20570,6 +20570,30 @@ For \(D\) dual to \(z\) in Theorem~\ref{th:centralderived},
 The dual bar complex recovers the Bockstein of Theorem~\ref{th:deriveddefect}.
 Degree one does not freely generate over \(\pi_*(R_{\rm loc}\otimes_W^{\mathbf L} k)\).
 Fixing determinant before gluing still gives \(\pi_1\ne0\).
+\end{theorem}
+
+\begin{theorem}[The real contribution]\label{th:realderived}
+Use the minimal problem of P10.1 with residual complex conjugation
+a transvection and finite classical special fibre. Take the pointed
+cyclotomic determinant fibre globally and at the finite places
+\emph{before} gluing, with the slice of P3.4 and no further
+condition at infinity. For this \(R_*\) put \(T=\pi_0 R_*\).
+Then \(T\) is finite free over \(W\) and
+\[
+ R_*\simeq T\widehat\otimes_W^{\mathbf L}
+ (W\otimes^{\mathbf L}_Y W),\qquad \pi_1 R_*\simeq T/2T,\qquad \pi_2 R_*=0,
+\]
+where \(Y\) represents pointed derived characters of the real
+Galois group at the trivial character. Truncating the real
+fixed-determinant input gives \(T\). In P3.4 one has
+\(\pi_1 R_{\rm glob}\simeq T^2\oplus T/2T\) before fixing
+the two finite Frobenius paths.
+
+When \(T\) is the Hecke order, as in B.1 and P10.2 under these
+hypotheses, let \(H^+\) be the plus lattice for complex conjugation
+\(c\) on localised compact curve homology. Degree one acts faithfully
+from degree zero to one on \(T\otimes^{\mathbf L}_{T[c]}H^+\)
+via reduction modulo two, with \(c=1\) on \(T\).
 \end{theorem}
 
 \proofgroup{4}{The connected lattice and the Manin index}
@@ -21128,7 +21152,6 @@ ramification confined to \(2N\infty\), inertia trace two at the
 level, finite flatness and both ordinary identities with variable
 unit at two. Put \(A=\mathcal T/2\).
 
-\clearpage
 \begin{theorem}[Three socle classes without patching]\label{th:threeclasses}
 The framed dyadic ring is given by the \(2\times2\) minors of
 \([H\ J]\), where \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\),
@@ -21174,8 +21197,9 @@ Test the three classes by coefficient duality. At \(431\) all three
 occur in degree one. In \ref{th:minimalns} duality counts relations
 and finiteness makes them parameters. The seventeen systems of
 Corollary~\ref{cor:seventeen} have four generators, seven minimal
-relations and multiplicity two. For dihedral image the count permits
-one extra relation. See \ref{th:mindih} for a different argument.
+relations and multiplicity two. For dihedral image the unrestricted count allows
+one extra relation. With a real transvection P3.5 explains how
+the tame signs remove it. Finiteness is still needed.
 
 \paragraph{A modularity lifting consequence.}
 Under either theorem, let a lift to the integers of a finite
@@ -23152,9 +23176,8 @@ dual Selmer class. The coherent weight-one operation of
 Harris and Venkatesh \cite[\S\S2.4, 3.1--3.2]{HarVen}
 uses the Shimura class and assumes coefficient prime at
 least five. Patching complexes as in \cite[\S\S2.2, 6.3--6.5]{KhTh}
-also involves different information. Comparing such an action
-after removing the central contribution with derived deformations
-at two remains open.
+also involves different information. P3.f uses instead complex conjugation on the effective curve
+and a derived intersection of its sign lattices.
 
 \section{The defect as an index in degree three}\label{sec:deriveddefect}
 
@@ -23752,27 +23775,286 @@ The discrete conditions have constant determinant. Since taking
 fibres commutes with pullbacks we get \(R_{\rm glob}\to R_*\)
 with \(\pi_0R_*=T\).
 
-Count directly with
-\(M_0=\ker(\Tr:M\to k)\). Although there is no equivariant
-splitting by scalar matrices, trace is onto on cochains. Hence
-the framed determinant fibres use reduced cochains with \(M_0\).
-It has dimension three and its real invariants still have
-dimension two, since both generators of the centraliser of a
-transvection have trace zero. Thus \(d\) for the framed global
-problem is \(3-(2-3)=4\). The slice still removes three
-directions, since conjugation by the full change-of-basis group
-preserves determinant. The unrestricted finite framed values
-become \(6,3\) and the two discrete conditions are unchanged.
-There is no real target now. The same exact sequence gives
-\[
- b(R_*)\ \ge\ 3-(1+1+3)+(6+3)=7> b(T).
-\]
-In particular \(\operatorname{Hom}^{\rm cont}_T(\pi_1 R_*,k)\ne0\).
+For the strict count use \(M_0=\ker(\Tr:M\to k)\):
+trace is onto on cochains. Its dimension is three and
+the real invariant dimension is two. Thus the framed global
+value of \(d\) is \(3-(2-3)=4\), reduced to one by the slice.
+The framed local values are \(6,3\) and there is no real
+target. Hence \(b(R_*)\ge3-(1+1+3)+(6+3)=7>b(T)\),
+giving nonzero first homotopy by the same argument.
 \end{proof}
 
 The action truncates \(R_{\rm glob}\). These bounds depend on
 the derived local conditions. Effective homology, concentrated
 in degree one, cannot detect these classes by raising degree.
+
+\section{Fixing the determinant before gluing}
+
+Complex conjugation \(c\) and the central matrix \(-I\) give
+different groups of order two. The central shift disappears
+on the effective modular curve. We will see the real contribution
+by imposing the same conjugation sign twice. First we must
+show that the finite places leave no further derived factor.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:realderived}
+\begin{proof}[\textbf{\ref{th:realderived}\quad The real contribution}]
+Work over \(W=W(k)\) with the pointed functors and derived
+completed products of P3.4. Use all primes dividing \(N\) in
+the tame condition, with their quotient signs variable. Let
+\(D\) denote the discrete framed ring at two. We use only the
+local calculation in the proof of \ref{th:threeclasses}: \(D\)
+is Cohen--Macaulay, finite free over a power series ring in
+four variables over \(W\). We do not assume its global rank test.
+
+\emph{The real local ring.}
+Write \(C_\infty=\langle c\rangle\) and let \(Y\) represent
+pointed characters of \(C_\infty\) lifting the trivial one.
+Set
+\[
+ Z=W\otimes^{\mathbf L}_Y W,\qquad
+ Z_0=W\otimes^{\mathbf L}_{W[C_\infty]} W .
+\]
+Both augmentations use the trivial character. The unrestricted
+framed real ring is smooth of relative dimension two, even
+as a derived ring. Indeed a lift \(C\) of the transvection with
+\(C^2=1\) is determined by the two entries of \(Cv\), for a
+fixed \(v\) with \((Cv,v)\) a basis. In that basis \(C\)
+interchanges the vectors. On the full adjoint all positive
+group cohomology vanishes by regularity, so the classical
+parametrisation gives a tangent equivalence. The determinant
+ratio is identically one on this discrete ring. Its derived
+fibre is therefore the two-variable smooth ring times \(Z\).
+In particular real restriction gives a map \(Z\to R_*\).
+Since \(\pi_0Y=W[C_\infty]\), we have \(\pi_0Z=W\) and a
+comparison \(Z\to Z_0\).
+
+\emph{The relative tangent calculation.}
+Work relative to \(D\widehat\otimes_W^{\mathbf L} Z\).
+Fixing the \(Z\)-coordinate replaces the real framed determinant
+fibre by its smooth part as an input to the pullback. The
+dyadic input is now fixed too. With \(s\) tame primes and
+\(M=\operatorname{ad}^0\bar\rho\), the map whose fibre gives
+this tangent has the following values of \(d=\dim t^0-\dim t^1\):
+\[
+\begin{array}{c|rrr}
+ &\text{global slice}&\text{tame conditions}&\text{smooth real input}\\ \hline
+ \text{source}&1&3s&2\\[1mm]
+ &\text{full at two}&\text{full at tame primes}&\text{full real fibre}\\ \hline
+ \text{target}&6&3s&1
+\end{array}
+\]
+Here the full targets retain fixed determinant. Indeed the real invariants
+of \(M\) have dimension two and \(H^i(C_\infty,M)\) has
+dimension one for \(i>0\). The framed real tangent has dimension
+two. The remaining counts are those of P3.4, using the
+Euler characteristics with \(M\) and subtracting the three
+global framing directions. More explicitly the framed global
+value is \(3-(2-3)=4\) before slicing. Each tame input has
+four variables and one relation. In tangent degrees at least two
+restriction is an isomorphism: only group cohomology at infinity
+remains \cite[I, Theorems 4.10 and 5.1]{MilneADT}. The tame
+hypersurfaces have no tangent in those degrees.
+
+\emph{Why restriction is onto in tangent degree one.}
+By Poitou--Tate \cite[I, Theorem 4.10]{MilneADT}, the dual of
+the cokernel of global restriction in group degree two,
+including the real place, is
+\[
+ H^0(\Q,M^\vee(1))=(\operatorname{End}(k^2)/kI)^{G_\Q}.
+\]
+Here we use the trace pairing and the trivial residual cyclotomic
+character. For such a class represented by \(A\), write
+\(gAg^{-1}-A=d_g I\), using the residual action. The additive
+character \(d\) detects the class by absolute irreducibility.
+If it vanishes on all tame inertia, it is unramified at every
+finite prime, since the residual action at two is trivial.
+There is no nontrivial such character of \(\Q\), by the
+discriminant bound. Thus it suffices to obtain the functionals
+\(d_{\tau_p}\) from the tame conditions.
+
+At \(p\mid N\) use the basis of \ref{lem:tamemark} in which
+\(\tau_p=1+E\), \(E=e_{12}\). The class of \(A\) pairs
+with \(E\) by \(\Tr(AE)=A_{21}=d_{\tau_p}\).
+Over \(k[t]/t^2\) take the tame lift with \(U_p=1+t\), fixed
+inertia and fixed upper Frobenius entry. Lift its matrices
+to \(k[t]/t^3\) with Frobenius diagonal \(U_p^{-1},U_p\).
+For \(F\) this Frobenius, the relation error is
+\[
+ F(1+E)F^{-1}(1+E)^{-p}=1+t^2E .
+\]
+This computes the image of the obstruction \(U_p^2-1\) of the
+tame hypersurface in unrestricted fixed-determinant \(H^2\),
+by naturality for the indicated small extension. More explicitly,
+push the square-zero kernel out by the invariant functional
+\(\Tr(A\,\cdot)\). It becomes central. Changing either lift
+changes the evaluated error by zero, since the exponent sums
+are \(0,1-p\). A split extension has zero error. Thus if
+\(d_{\tau_p}\ne0\) the pushed-out class is nonzero in
+\(H^2(\Q_p,k)\), hence detected by the local invariant.
+The calculation uses the tame quotient, since wild inertia
+has odd order on every finite quotient and is killed here.
+Consequently no nonzero dual class annihilates all tame images.
+This is where allowing the signs to vary is essential.
+
+\emph{Cutting by a regular sequence.}
+The relative tangent is now concentrated in degrees zero and
+one, of dimensions \(g,g+4\), by the table. Adjoin \(g\)
+variables to \(D\) to give \(B=D[[x_1,\ldots,x_g]]\), mapping
+them to lifts of a basis of the relative cotangent space.
+Then \(B\widehat\otimes_W^{\mathbf L} Z\to R_*\) is surjective
+on \(\pi_0\) by complete Nakayama. Its relative tangent has
+just \(g+4\) dimensions in degree one.
+
+We detail the passage from this count to an equivalence.
+By relative Hurewicz and the cell construction
+\cite[Definition 3.7, Proposition 4.3(ii), \S4.2]{GalVen},
+choose relative paths dual to a basis of that tangent.
+Each gives an equation in the source together with a nullhomotopy
+in \(R_*\). Attaching the corresponding one-cells gives a map to
+\(R_*\) inducing an isomorphism on relative tangents, hence
+an equivalence by the tangent test. The attaching elements may
+all be taken in \(B\): the source has \(\pi_0=B\), so use paths
+to these representatives and concatenate with the chosen
+nullhomotopies. Thus the result is the derived zero locus over
+\(B\) of \(g+4\) elements, tensored with \(Z\).
+
+Those elements together with two form a system of parameters
+of \(B\), by finiteness of \(T/2T\). They are a regular sequence.
+The zero locus over \(B\) is therefore discrete by the Koszul
+resolution, with ring \(T\) finite free over \(W\). Equivalently
+one can compare the derived cut with the discrete quotient on
+relative cotangents, using the regular conormal basis and
+the continuity in P3.4. We have proved, over \(Z\),
+\[
+             R_*\simeq T\widehat\otimes_W^{\mathbf L} Z .
+\]
+The splitting uses choices. After replacing the real fibre by
+its truncation we base change by \(Z\to W\), leaving \(T\).
+
+\emph{The first homotopy group.}
+The map \(Z\to Z_0\) induces an isomorphism on tangents
+in degrees one and two. Indeed these are the tangents in
+degrees zero and one of \(Y\) and its truncation, by looping.
+For \(Y\) both dimensions are one by cyclic cohomology.
+For its truncation they are one by the equation \(u^2+2u=0\),
+and truncation induces an injection in degree one
+\cite[(7.11)]{GalVen}. Both loop tangents start in degree one.
+It follows that the relative tangent vanishes through degree
+three: in degree three use also \(t^3Z_0=0\) since
+\(W[C_\infty]\) is a hypersurface. The same relative tangent
+calculation holds after tensoring with \(T\), by base change.
+As the map is an isomorphism on \(\pi_0\), relative Hurewicz
+applied successively in degrees one to three gives isomorphisms
+on \(\pi_1,\pi_2\).
+Here continuous residue-field duals detect vanishing of the
+profinite relative modules: a nonzero finite quotient has a
+simple quotient. The ordinary bar for \(Z_0\), computed
+modulo successive powers of two as in P3.4, gives
+\(\pi_2 R_*=0\) since \(H_2(C_\infty,W)=0\), and
+\[
+ T\otimes_W\pi_1 Z\xrightarrow{\ \sim\ }\pi_1 R_*
+     \simeq T\otimes_W H_1(C_\infty,W)=T/2T .
+\]
+The first arrow is multiplication after real restriction,
+independent of the choice of splitting. The comparison with
+\(Z_0\) is limited: the tangent of \(Z\) continues in every
+positive degree, that of \(Z_0\) stops at two.
+
+\emph{Restoring the finite Frobenius choices in P3.4.}
+There \(U=W[[s_2,s_N]]\) represents the two unramified
+characters, with \(s_v\) the Frobenius value minus one. Put
+\(L=W\otimes_U^{\mathbf L}W\). The determinant map
+\(\mathcal X\to R_{\rm loc}\) factors through
+\(\mathcal X_*=\mathcal X\otimes_U^{\mathbf L}W\) by the
+constant local determinants. Associativity gives
+\[
+ R_{\rm glob}\simeq R_{\rm loc}\otimes_{\mathcal X_*}^{\mathbf L} L,
+ \qquad R_*\simeq R_{\rm glob}\otimes_L^{\mathbf L}W ,
+\]
+since \(\mathcal X_*\otimes_{\mathcal X}^{\mathbf L}W=L\).
+The second map preserves the dyadic input and the real
+determinant path. Indeed the compatible global trivialisation
+restricts to that very path at infinity. Thus the tangent of
+\(R_{\rm glob}\) relative to \(D\otimes Z\otimes L\) is the
+one just calculated for \(R_*\) relative to \(D\otimes Z\),
+by base change. Since \(\pi_0 L=W\), the same cell argument
+gives \(R_{\rm glob}\simeq T\otimes Z\otimes L\) over
+\(Z\otimes L\). All products here are derived and completed.
+The Koszul complex for \(s_2,s_N\) gives two free generators
+in degree one. P3.4 adds one further \(T/2T\) for \(R_{\rm loc}\).
+
+\emph{An automorphic complex.}
+Assume the classical comparison with the full Hecke order.
+Take \(H=H_1(X_0(N)(\mathbb C),W)_{\mathfrak m}\) and
+let \(c\) act by complex conjugation. The order generated
+on \(H\) by \(T,c\) is \(E=T[C_\infty]\). Indeed the
+matrix-unit argument in P4.c identifies the Tate lattice with
+two copies of a multiplicity module, using absolute residual
+irreducibility. By comparison the same holds on \(H\).
+In a suitable basis \(c\) interchanges the copies, since
+it does so residually and \(c^2=1\). The module is faithful
+over \(T\), also modulo two by the faithfulness argument in
+Section~20.1. Indeed an integral Hecke operator killing
+the full two-torsion factors through multiplication by two
+and therefore acts by a multiple of two on the free rank-one
+Lie lattice. One extends by zero on the other Hecke factors
+and uses the same argument modulo two. Thus \(H^+=\ker(c-1)\) is a copy of this module
+and \(H^+/2H^+\) is faithful over \(T/2T\).
+
+Impose the plus sign again on this lattice. The algebra and
+module of the resulting derived intersection are
+\[
+ T\otimes_E^{\mathbf L}T\simeq T\otimes_W^{\mathbf L}Z_0,
+ \qquad \mathcal C^+=T\otimes_E^{\mathbf L}H^+ .
+\]
+The splitting and \(Z\to Z_0\) give an action through this
+algebra. Explicitly the normalised group bar for \(\mathcal C^+\)
+has a copy of \(H^+\) in each degree, with differential zero
+in odd degrees and two in positive even degrees. Shuffle with
+the one-chain \([c]\) sends a vector to the same vector one
+degree higher in even degrees and to zero in odd degrees,
+since the insertion signs alternate. Hence \(a\bmod2T\)
+acts from degree zero to one by \(v\mapsto av\bmod2H^+\).
+This detects the whole module. A single sign cut on the
+original \(H\) has no higher Tor, since \(H\) is induced
+from the trivial subgroup. The second cut is part of the
+construction.
+\end{proof}
+
+At an eigenpoint \(\lambda:T\to\cO\) of ramification index
+\(e\) the length of \(\pi_1R_*\otimes_{T,\lambda}\cO\) is \(e\).
+Thus its normalised length is always one, even when the Wiles
+defect varies. The operation uses the real involution on an
+already signed lattice. A comparison on a complex without this
+second sign condition, or with a global action of derived Hecke
+correspondences in all degrees, does not follow.
+
+\paragraph{Four named operations at \(431\).}
+Work over \(\F_2\). Follow the operators
+\(1,\ a=T_2-1,\ b=T_3-1,\ d=T_{13}\) by the shift just constructed.
+They give a basis of the image of first homotopy. The ranks
+on the four-dimensional plus space are
+\[
+\begin{array}{c|rrrrrrrr}
+       &1&a&b&a+b&d&a+d&b+d&a+b+d\\ \hline
+ \text{rank}&4&2&2&2&2&1&1&1 .
+\end{array}
+\]
+Here is a short check independent of the higher tangent calculation.
+As in Section~20.1 take the full integral relative symbols, with
+path evaluations of rank \(73\) modulo two. Take
+\(K=\ker(T_5-1)^8\) on their reduction. The boundary has \(T_5=6\)
+and the cubic is inert at five. The computed dimension eight
+therefore exhausts the desired block by Theorem~B.1 and rational
+multiplicity two. The image of \(1+c\) on \(K\) has dimension
+four. It computes the reduction of the plus lattice because
+\(c\) exchanges the two copies. Passing to the dual gives the
+same ranks and relations: for an exchanged pair the norm
+identifies coinvariants with invariants. On a basis matrix \(J\)
+of this image the four matrices \(J,aJ,bJ,dJ\) are independent
+as vectors. All products of two of \(a,b,d\) kill \(J\).
+The script \texttt{check\_real\_sign\_431.py} checks these
+statements and the seven ranks by binary elimination.
 
 \chapter{The Manin index and the connected lattice}\label{sup:manin}
 
@@ -27320,8 +27602,9 @@ the assertion about growth.
 For odd-order dihedral induction, in a rotation basis the
 diagonal matrix unit modulo scalars is invariant. Rotations
 force every invariant to be diagonal, so \(\eta=1\). The
-count allows one extra equation, and Theorem 10.1 of
-\cite{KhWII} also requires nonsolvable image. The test in
+unrestricted count allows one extra equation. For a real
+transvection P3.f removes it by varying the tame signs.
+Theorem 10.1 of \cite{KhWII} still requires nonsolvable image. The test in
 \ref{th:threeclasses} uses neither that count nor finiteness.
 The sign and chain arguments of Chapters~4--6 and \ref{th:mindih}
 give other ways of proving integral equality in this case.

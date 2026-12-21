@@ -2705,6 +2705,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two weight-three blocks | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A derived Hecke index for the Wiles defect | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The determinant and the central involution | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Real restriction and the signed lattice | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Four real sign operations at 431 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Three correspondences at 2351 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Depth and quaternionic multiplicity | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The Hilbert comparison by minors | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
@@ -2714,7 +2716,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Minimal dihedral comparison | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four minimal levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
-**Computed obligations:** 230 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 230 unresolved; 88 resolved within their exact scope.
 
 
 Scope limits:
@@ -3073,7 +3075,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER
 - **mathematical / open:** [Does the mod 2 Hecke factor at squarefree level N carry, for every d | N, a derivation acting on T_p as multiplication by [chi_d(p) = -1]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL
 - **mathematical / open:** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH
-- **mathematical / open:** [Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.4, and what is its exact structure?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED
+- **mathematical / open:** [Can the strict real contribution in P3.5 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 

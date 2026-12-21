@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74)
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=77)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=76)
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=79)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -1106,9 +1106,141 @@ congruences. [Cai, Theorem 3.32](https://arxiv.org/pdf/2108.13135v1)
 allows congruences at an odd prime. [Feng, §6](https://arxiv.org/pdf/1912.04413v3)
 provides the comparison with the local coaction under other
 hypotheses. At a repeated root only the character label and the
-ordinary trace enter P3.4. Detecting the surviving first homotopy of \(R_*\) on an automorphic complex remains open. Effective group homology is
-concentrated in degree one here, so it cannot detect that homotopy
-by a degree-raising operation.
+ordinary trace enter P3.4.
+
+### The real contribution after fixing the determinant
+
+**Theorem (Real restriction and the signed lattice).**
+Take the minimal problem of P10.1 over \(W=W(k)\). Thus \(N>4\)
+is odd squarefree and the absolutely irreducible modular residual
+system of conductor \(N\) away from two is trivial at two, with
+transvection inertia at the level. Use weight two and trivial
+character, the full discrete framed refined ring at two with its
+variable ordinary unit and the discrete tame rings with variable
+signs. Assume that complex conjugation is a transvection and
+that the classical deformation ring modulo two is finite. Use
+the transverse slice and the pointed determinant fibre \(R_*\)
+before gluing. Put \(T=\pi_0 R_*\), \(C_\infty=\langle c\rangle\)
+the real Galois group and \(Y\) its pointed derived character ring
+at the trivial character. Then \(T\) is finite free over \(W\) and
+\[
+ R_*\simeq T\widehat\otimes_W^{\mathbf L}
+       (W\otimes_Y^{\mathbf L}W),\qquad
+ \pi_1 R_*\simeq T/2T,\qquad \pi_2 R_*=0 .
+\]
+Truncating the real fixed-determinant input gives \(T\) alone.
+In particular the first homotopy identification applies at every
+prime depth in B.1 and to P10.2 when complex conjugation is a
+transvection. It does not assert finiteness for general dihedral
+systems or identify \(R_{\rm glob}\) with \(R_*\).
+
+**Proof.** See [P3.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=228)
+and [P3.f](../../unpublished/hecke-blocks/hecke-companion.pdf#page=28).
+The framed real lift before fixing determinant is smooth since
+\((cv,v)\) is a basis and the full adjoint is regular in two copies.
+Its determinant ratio is constant. This gives the factor
+\(Z=W\otimes_Y^{\mathbf L}W\) in the real fibre. Relative to \(Z\)
+and the framed ring at two, the global tangent has Euler difference
+\(-4\). To get a presentation one needs surjectivity in tangent
+degree one.
+
+By [Poitou–Tate, Milne I.4.10](https://www.jmilne.org/math/Books/ADTnot.pdf#page=65),
+the only possible cokernel is dual to invariant matrices \(A\)
+modulo scalars. The character \(gAg^{-1}-A=d_g I\) detects the class
+and is detected on the tame inertia generators. With inertia
+\(1+E_{12}\), the sign \(U_p=1+t\) over \(k[t]/t^2\) has tame relation
+error \(1+t^2E_{12}\) on lifting to \(k[t]/t^3\) with determinant
+fixed. Pairing with \(A\) reads \(A_{21}=d_{\tau_p}\). Thus the
+variable tame signs remove this cokernel. All higher restriction
+maps are isomorphisms by the real term of the same duality theorem.
+
+After adjoining \(g\) relative variables the only relative tangent
+is in degree one, of dimension \(g+4\). The cell construction of
+[Galatius–Venkatesh, Proposition 4.3 and §4.2](https://arxiv.org/pdf/1608.07236v3#page=39)
+attaches that many relations. They can be taken over the discrete
+dyadic base with variables since \(\pi_0 Z=W\). Finiteness and
+the dimension-four relative Cohen–Macaulay calculation of P10.1
+make these equations regular. The splitting uses choices.
+Multiplication from real restriction identifies first homotopy
+canonically. Indeed \(Y\to W[C_\infty]\) agrees on tangents
+through degree one. On the loop rings the relative tangent vanishes
+through degree three, so the first two homotopy groups agree with
+those of the ordinary bar. The higher tangents differ.
+
+**The two finite Frobenius paths.** In the setting of P3.4 this
+also determines the earlier first homotopy groups:
+\[
+ \pi_1 R_{\rm glob}\simeq T^2\oplus T/2T,\qquad
+ \pi_1 R_{\rm loc}\simeq T^2\oplus(T/2T)^2 .
+\]
+Indeed let \(U=W[[s_2,s_N]]\) represent the two local unramified
+characters and set \(L=W\otimes_U^{\mathbf L}W\). The fixed local
+determinants give a factorisation through
+\(\mathcal X_*=\mathcal X\otimes_U^{\mathbf L}W\). By associativity
+\(R_{\rm glob}=R_{\rm loc}\otimes_{\mathcal X_*}^{\mathbf L}L\)
+and \(R_*=R_{\rm glob}\otimes_L^{\mathbf L}W\).
+This base change preserves the dyadic coordinates and real determinant
+path. Applying the same relative cell argument over the dyadic
+ring times \(Z\otimes L\) gives \(R_{\rm glob}\simeq T\otimes Z\otimes L\),
+with all products derived and completed. The two free generators
+come from the Koszul complex of the Frobenius coordinates.
+The extra torsion summand in \(R_{\rm loc}\) comes from the centre.
+
+
+**Where the action lives.** When the classical Hecke comparison
+holds, take the localised compact modular curve homology \(H\).
+Use the algebra \(E=T[c]\) of Hecke operators and complex conjugation
+on \(H\). Here \(c\) exchanges two copies of a faithful module,
+also faithful modulo two, and \(E=T[C_\infty]\). Put \(H^+=H^{c=1}\).
+The derived intersection \(T\otimes_E^{\mathbf L}H^+\), with the
+plus character on \(T\), detects all of \(\pi_1 R_*\):
+\[
+ H_0=H^+,\qquad H_1=H^+/2H^+,\qquad
+ a\bmod2T:v\longmapsto av\bmod2H^+ .
+\]
+In the group bar this is shuffle with \([c]\) followed by \(a\).
+It is the alternating sum of insertions, the identity in even
+degrees and zero in odd ones before applying \(a\). At 431 this
+gives four independent binary operations after reduction. At
+depth \(r\) there are \(2r\) over the residue field. At an
+eigenpoint over a DVR of ramification index \(e\), the ordinary
+specialisation of \(\pi_1\) has length \(e\), so its normalised
+length is constant even when the Wiles defect varies.
+
+**Proposition (Four real sign operations at 431).**
+Use \(\mathbb F_2\)
+and follow \(1,a=T_2-1,b=T_3-1,d=T_{13}\) by the bar shift.
+These form a basis for the degree-one image. On the four-dimensional
+reduced plus space the seven nonzero radical coefficients have ranks
+
+| Operator | \(a\) | \(b\) | \(a+b\) | \(d\) | \(a+d\) | \(b+d\) | \(a+b+d\) |
+|---|---:|---:|---:|---:|---:|---:|---:|
+| Rank | 2 | 2 | 2 | 2 | 1 | 1 | 1 |
+
+The [checker](hecke-slice-profiles/replay/check_real_sign_431.py)
+runs with Python 3 and PARI/GP 2.15.4. On integral relative symbols
+the path evaluations have rank 73 modulo two. The primary kernel
+of \((T_5-1)^8\) has dimension eight. This isolates the block by
+inertness at five, boundary eigenvalue six and Theorem B.1.
+The image of \(1+c\) has dimension four and computes the reduced
+plus lattice by the exchanged basis. Duality preserves the ranks
+via the norm from coinvariants to invariants. On this space the
+four operators are linearly independent and the nine radical
+products vanish. This checks the coefficient calculation in
+[P3.f](../../unpublished/hecke-blocks/hecke-companion.pdf#page=30).
+The derived comparison is a written argument.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_real_sign_431.py
+~~~
+
+**Open comparison.** The plus sign is imposed twice. A single
+sign cut on \(H\) has no higher Tor, and ordinary effective group
+homology is concentrated in degree one. Is there a comparison
+with operators from a geometric automorphic complex without
+repeating the sign cut, compatible with the higher real tangent
+classes? The sign construction does not give that comparison.
+
 
 ## Why the special fibre cannot determine the Wiles defect
 
@@ -1668,7 +1800,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=45).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=48).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -1789,7 +1921,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
@@ -2407,7 +2539,7 @@ model \(A_f\). Assume \(b_Q=0\). On the positive root number sign
 
 Here \(e_\lambda=v_{\pi_\lambda}(2)\). The connected and global
 lines agree exactly when \(d_Q<e_\lambda\).
-[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35)
+[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=38)
 combines the preceding finite parity argument with simultaneous oldness.
 Corank parity and the bound of one give a finite cyclic primary group.
 Modulo \(\pi^{d_Q}\) the base sign and the eligible old trace kill the
@@ -2435,7 +2567,7 @@ five plus the common bit of five. Put \(a=v_2(q+1-a_q(E))\).
 | \(i=2,\nu=1\) | \(j-2\) | one or two |
 | \(i=2,\nu=0\) | at most \(j-3\), equality for \(a=2\) | at most \(j-3\) |
 
-[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36)
+[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=39)
 uses the characteristic polynomial \(P\) of the inertia generator \(c\)
 on the positive sign order. The integral sign quotient is saturated here.
 Killing inertia imposes the old quadratic on the original sign quotient,
@@ -2468,7 +2600,7 @@ outside these conclusions.
 At 7327 and 20257 the positive split sign has a single contributing
 local orbit with primary group \((\mathbb Z/2)^2\) and \(\mathbb Z/2\),
 respectively. Every line in each selected space has nonzero central value.
-[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37)
+[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=40)
 use PARI/GP 2.15.4 with a 6 GB stack. Run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --semistable`.
 At 7327 the first two shifts leave ten dimensions. Adding \(T_{19}-5\)
@@ -2526,8 +2658,8 @@ The level is the radical of the conductor. The abelian variety has
 conductor \((431q)^{\dim A_f}\) by
 [Darmon–Diamond–Taylor, Theorem 1.52](https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf#page=47).
 
-**Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
-and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=38).
+**Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
+and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=41).
 Use \(\eta=6y-13\), with residues of \(x\) in unit order \(315\).
 In the normal closure \(\Omega\), take the conjugates in unit order
 \(531\) at one dyadic place and put \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\).
@@ -2686,7 +2818,7 @@ saturated orbit lattice is defined by
 There are no conditions on the other components.
 
 See [Theorem 20.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
-and [P4.g](../../unpublished/hecke-blocks/hecke-companion.pdf#page=33).
+and [P4.g](../../unpublished/hecke-blocks/hecke-companion.pdf#page=36).
 [Česnavičius, Proposition 5.8 and Theorems 5.10 and 5.19](https://arxiv.org/pdf/1703.02951v3)
 gives the comparison, the examples at 431 and 2089 with valuation one,
 and saturation at odd primes for squarefree level.
@@ -2791,7 +2923,7 @@ enters. The test needs the marked torsion map. There is no assertion
 that a list of Atkin–Lehner eigenvalues determines the index.
 
 [Theorem 20.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
-and [its proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=28)
+and [its proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=31)
 use the following reduction. In any short exact sequence of abelian
 varieties over \(\mathbb Q_2\) with semistable middle term, Raynaud
 already tests smoothness by the multiplicative parts in
@@ -2817,7 +2949,7 @@ The same length is the dimension of the image of the connecting
 map for \(Y[4](-1)\) on \(U^{I_2}\) intersected with the kernel of
 \(H^1(I_2,U)\to H^1(I_2,V)\). Indeed the connecting map has kernel
 \(D(Y)\) and is functorial. Evaluate the cocycles on generators
-of the joint finite inertia image as on [p. 29](../../unpublished/hecke-blocks/hecke-companion.pdf#page=29).
+of the joint finite inertia image as on [p. 29](../../unpublished/hecke-blocks/hecke-companion.pdf#page=32).
 This uses four-torsion only on \(Y\). The rank-one image at the
 binary block of 431 follows from the earlier local-degree and
 projector calculation. It has not been recomputed from its division field.
@@ -2889,7 +3021,7 @@ After principal projection to \(P\) we may also use \(X=P-e\).
 The local differential quotient itself is killed by two.
 For new support \(i(X)\le\dim_{\mathbb F_2}O_X/(2,T_2^2-1)\).
 
-[P4.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=228)
+[P4.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=229)
 uses the ordinary filtration as in [Wiese, Theorem 2.1(a)](https://arxiv.org/pdf/math/0612318).
 Over the completed maximal unramified extension the multiplicative
 Tate lattice and Lie lattice have the same Hecke matrices. Descend
