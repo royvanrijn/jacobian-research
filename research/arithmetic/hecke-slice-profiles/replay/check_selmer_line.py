@@ -608,6 +608,8 @@ def check_lifting():
                 raise ArithmeticError("unexpected radical dimension")
             observed = Fraction(count * counts[a][(0,)], 1 << (comb(s, 2) + comb(a, 2)))
             scale = Fraction(1, 1 << (comb(s, 2) - comb(s-a, 2)))
+            if Fraction(count, 1 << comb(s, 2)) != scale * perfect(s-a):
+                raise ArithmeticError(("one flag step", s, space, count))
             expected = scale * perfect(s-a) * perfect(a)
             if observed != expected:
                 raise ArithmeticError((s, space, observed, expected))
@@ -646,12 +648,110 @@ def check_lifting():
                         raise ArithmeticError((P, Q, M, sign))
     print(f"isogeny: 64 matched pairs, {2*len(actions)} actions per pair")
 
+    # Reduce on the orthogonal complement of ker(pi), including singular forms.
+    # pi retains the two low bits. Pulling back the nonzero plane form
+    # changes precisely the first off-diagonal entries.
+    def lifts(M):
+        return [tuple(v for v in range(x, 16, 4)
+                      if not (bit(M, v, 4) or bit(M, v, 8))) for x in range(4)]
+
+    sizes = Counter()
+    for M in matrices(4):
+        shifted = [M[0] ^ 2, M[1] ^ 1, *M[2:]]
+        choices = lifts(M)
+        if lifts(shifted) != choices:
+            raise ArithmeticError(("orthogonality", M))
+        sizes[sum(bool(c) for c in choices)] += 1
+        for x, y in product(range(4), repeat=2):
+            if not (choices[x] and choices[y]):
+                continue
+            pairs = list(product(choices[x], choices[y]))
+            values = {bit(M, v, w) for v, w in pairs}
+            changed = {bit(shifted, v, w) for v, w in pairs}
+            delta = bit([2, 1], x, y)
+            if len(values) != 1 or changed != {v ^ delta for v in values}:
+                raise ArithmeticError(("orthogonal reduction", M, x, y))
+    if set(sizes) != {1, 2, 4}:
+        raise ArithmeticError(sizes)
+    print("orthogonal projection: 64 forms, image sizes", dict(sorted(sizes.items())))
+
+    # Product of the inertia differences on each permutation module.
+    # Linearity reduces the test to the geometric basis.
+    for d in range(6):
+        full = (1 << d) - 1
+        for subset in range(1 << d):
+            indices = [i for i in range(1 << d) if i & subset == i]
+            for i in indices:
+                terms = {i}
+                for j in range(d):
+                    flip = (1 << j) & subset
+                    terms = terms ^ {v ^ flip for v in terms}
+                expected = set(indices) if subset == full else set()
+                if terms != expected:
+                    raise ArithmeticError(("inertia", d, subset, i))
+    print("inertia differences: all subsets and basis vectors through five pairs")
+
+    # A symmetric test whose edge entries have even row sums must be
+    # spanned by squares of indicators of induced even subgraphs.
+    def binary_rank(rows):
+        pivots = {}
+        for v in rows:
+            while v:
+                i = v.bit_length()
+                if i not in pivots:
+                    pivots[i] = v
+                    break
+                v ^= pivots[i]
+        return len(pivots)
+
+    graphs = extensions = 0
+    for s in range(1, 6):
+        coords = [(v, w) for v in range(s) for w in range(v, s)]
+        for adj in matrices(s):
+            graphs += 1
+            equations = [0] * s
+            for i, (v, w) in enumerate(coords):
+                if adj[v] >> w & 1:
+                    equations[v] |= 1 << i
+                    equations[w] |= 1 << i
+            squares = []
+            for z in range(1, 1 << s):
+                support = [v for v in range(s) if z >> v & 1]
+                if any((adj[v] & z).bit_count() % 2 for v in support):
+                    continue
+                square = sum(1 << i for i, (v, w) in enumerate(coords)
+                             if z >> v & z >> w & 1)
+                if any((row & square).bit_count() % 2 for row in equations):
+                    raise ArithmeticError(("edge constraint", adj, z))
+                squares.append(square)
+                # Attach columns e_i + e_last and verify the actual kernel.
+                t = len(support)
+                augmented = [sum(1 << j for j, w in enumerate(support)
+                                 if adj[v] >> w & 1) for v in support]
+                for i in range(t - 1):
+                    augmented[i] |= 1 << (t + i)
+                    augmented[-1] |= 1 << (t + i)
+                augmented.extend((1 << i) | (1 << (t - 1)) for i in range(t - 1))
+                if (binary_rank(augmented) != 2*t-2
+                        or any((row & ((1 << t)-1)).bit_count() % 2 for row in augmented)):
+                    raise ArithmeticError(("auxiliary line", adj, z))
+                extensions += 1
+            if binary_rank(squares) + binary_rank(equations) != len(coords):
+                raise ArithmeticError(("symmetric span", adj))
+    print(f"zero wedges: {graphs} labelled graphs and {extensions} auxiliary lines")
+
+    # Three independent uniform forms in succession on the surviving planes.
+    mass = prod(Fraction(patterns[(b, b, b)], 64) for b in (0, 0, 1))
+    if mass != Fraction(1, 512):
+        raise ArithmeticError(mass)
+    print("cycle: conditional count for three exponent-eight pairs", mass)
+
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
     mode.add_argument("--lifting", action="store_true",
-                      help="check the radical counts and isogeny on finite modules")
+                      help="check marked radicals, isogeny, orthogonal reduction, inertia and graph gluing")
     mode.add_argument("--pairings", action="store_true",
                       help="test all eight joint pairing patterns and their products")
     mode.add_argument("--parity", action="store_true",

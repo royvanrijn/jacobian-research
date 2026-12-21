@@ -2045,115 +2045,189 @@ Zero bits give a lift, leaving the Mordell–Weil contribution open.
 Every auxiliary prime enters the conductor squared, so the construction
 does not give a semistable family.
 
-## The second pairing in conductor order
+## Marked higher pairings in conductor order
 
-**Theorem (The second pairing in conductor order).**
+**Theorem (Marked higher pairings in conductor order).**
 Use the family of [simultaneous pairings](#simultaneous-casselstate-pairings).
-Condition on any attainable first tuple. Write \(R_i\) for the
-prescribed radicals, \(s_i=\dim S_i\), \(a_i=\dim R_i\). On each
-\(R_i\) take the alternating form
+For the twist of curve \(i\) by the admissible product \(m\), put
+\(D_{i,j}=\operatorname{Sel}_{2^j}\) and \(F_{i,j}=2^{j-1}D_{i,j}\subseteq S_i\).
+The \(j\)-th alternating pairing on \(F_{i,j}\) is
 \[
- Q_i(m)(x,y)=\langle \widetilde x,y\rangle_{\rm CT}
-   =2\langle\widetilde x,\widetilde y\rangle_{\rm CT}
+ B_{i,j}(x,y)=2^{j-1}\langle x_j,y_j\rangle_{\rm CT}
 \]
-on the images of 4-Selmer lifts. Its radical of dimension \(c_i\)
-is precisely the image from 8-Selmer. The latter group is
-\((\mathbb Z/8)^{c_i}\oplus(\mathbb Z/4)^{a_i-c_i}
-\oplus(\mathbb Z/2)^{s_i-a_i}\).
-If \(c_i=0\) the rank vanishes and this is the full 2-primary Sha.
-
-For any \(t_i\in\bigwedge^2R_i\) of nonzero sum in
-\(\bigwedge^2U\), the sign \((-1)^{\sum Q_i(m)(t_i)}\) has
-mean tending to zero even after weighting by any multiplicative
-function bounded by one, uniformly in that function. The mean is
-over the conditioned squarefree products in maximum conductor order.
-Thus entries on independent wedges are jointly uniform. In
-particular on a single curve the second form is uniform on the
-given radical.
+on the images of lifts to \(D_{i,j}\). Its radical is \(F_{i,j+1}\).
+Fix \(j\ge2\) and prescribe all earlier pairings. Their radicals
+determine the current spaces. For \(t_i\in\bigwedge^2 F_{i,j}\)
+whose sum is nonzero in \(\bigwedge^2 U\), the sign
+\((-1)^{\sum_i B_{i,j}(t_i)}\), extended by zero off the prescribed
+event, sums to \(o(N(Y))\) uniformly against multiplicative weights
+bounded by one. Here \(N(Y)\) counts **all** admissible products up
+to \(Y\), equivalent to a maximum conductor cutoff.
+Thus on any history of positive relative density, entries on
+independent wedges are jointly uniform. In particular on one curve
+the next form is uniform alternating at every fixed step.
 
 [Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
-uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
-as Theorem E. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
+uses the [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
+of Theorem G. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
 and [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
-For \(D_j=\operatorname{Sel}_{2^j}\), the pairing on
-\(2^{j-1}D_j\) has radical \(2^jD_{j+1}\) because changing the
-lift adds exactly the functionals vanishing on the former space.
-Smith's Theorem 4.18 counts rank sequences on suitable grids.
-Here the marked forms on a common thin twist family are retained.
+[Smith I, Theorems 1.5, 4.18 and 8.12](https://arxiv.org/pdf/2207.05674#page=4)
+and [Smith II, Theorem 2.14 and Example 3.3](https://arxiv.org/pdf/2207.05143v2#page=12)
+give the unrestricted rank-sequence comparison and grid methods.
+Here the marked subspaces are retained under one common twist.
+All moving primes are three-cycles, so none supplies the active
+identity action of Smith I, Definition 4.19.
 
-1. Choose distinct admissible primes \(p,q\) with zero first change.
-   For a fixed curve \(E\) put \(A=\operatorname{Res}_{\mathbb Q(\sqrt{pq})/\mathbb Q}E^{(p)}\)
-   with base change understood. Its two-torsion \(W\) has factors
-   \(V,V\), with diagonal inclusion and sum projection. The
-   sum-and-difference isogeny from the product of the two twists
-   has polarised multiplier two. For matched lifts \(T,T'\) of
-   one residual cocycle \(x\) on twists \(pn_0,qn_0\), this gives
-   \(X_x=(x+u,u)\) in \(W\), \(u=T'-T\). The identity
-   \(du=\chi_{pq}\cup x\) works unchanged for every \(n\) in the
-   first fibre coprime to \(pq\). At the fixed bad places the
-   twists are trivial. At good three-cycle primes the entire
-   local \(H^1(V)\) and thus \(H^1(W)\) vanish. Consequently
-   \(Q(pn)+Q(qn)\) on these inputs is the first pairing on
-   \(A^{(n)}\) on the same \(X\)'s.
-2. At \(p,q\) the character of \(n\) need not be trivial.
-   In [Morgan, equations (3.5)–(3.6)](https://doi.org/10.1112/plms.70066)
-   lift \(X_x=dP_v\) by the local coboundary of \(1\otimes P_v\).
-   The extra terms are linear in the two unramified character bits.
-   This justifies applying the Frobenius calculation elsewhere.
-3. For inertia \(g\) swapping the coordinates at \(p\), and
-   \(h,h'\) fixing \(V,\sqrt{pq}\), the value on \([g,h]\)
-   is diagonal with entry \(x(h)\). Thus \([[g,h],h']\)
-   changes the primitive by evaluation against the original
-   wedge, fixing the old field and every quadratic character.
-   The nonzero sum ensures a flip. Chebotarev and
-   [Bellaïche–Soundararajan, Theorem 6](https://arxiv.org/pdf/1508.02095#page=6)
-   give mean zero for the two-prime correlation.
-4. For a finite set \(P\) of the available primes, the count
-   of its divisors of \(m\) has limiting mean
-   \(L=\sum_{p\in P}1/(p+1)\) and variance at most \(L\).
-   Open this weight and apply Cauchy–Schwarz in \(n=m/p\).
-   Each off-diagonal uses the fixed cutoff \(Y/\max(p,q)\).
-   The diagonal and the variance cost at most \(2/\sqrt L\)
-   in the normalised limsup. Then let \(L\) grow. This is a
-   relative version of the [Kátai argument](https://arxiv.org/abs/1705.07322).
-   The unrestricted \(o(Y)\) criterion alone would be insufficient.
+1. For distinct individually admissible primes \(p,q\), take
+   \(A=\operatorname{Res}_{\mathbb Q(\sqrt{pq})/\mathbb Q}(B^{(p)})_{\mathbb Q(\sqrt{pq})}\)
+   and the sum-and-difference isogeny \(\phi\) from
+   \(B^{(p)}\times B^{(q)}\). Its adjoint satisfies
+   \(\phi^\dagger\phi=[2]\) and acts on two-torsion as \((\pi,\pi)\)
+   with \(\pi\) the coordinate sum. Suppress a common further twist.
+   On the intersection of the two \(F_j\)'s the sum of the \(j\)-th
+   forms is the \((j-1)\)-st form \(C\) of \(A\) evaluated on lifts
+   orthogonal to \(\ker\pi\) in \(F_{A,j-1}\). Indeed for matched
+   \(2^j\)-lifts \(u\) of \(x\), \(\phi u\) is killed by \(2^{j-1}\).
+   Then \(X=2^{j-2}\phi u\) projects to \(x\) and
+   \(C(X,k)=\langle u,\phi^\dagger k\rangle_{\rm CT}=0\) on the kernel.
+   Naturality gives the sum, independent of the orthogonal lifts.
+   Adding \(\pi^*\beta\) leaves the lift condition unchanged and
+   adds \(\beta(x,y)\) to the answer.
+2. Allow any fixed list of disjoint prime pairs and restrictions
+   from the composita attached to arbitrary subsets of the list.
+   The two-torsion is \(V\) tensored with a regular permutation
+   module. Its factors are copies of \(V\), so there is no rational
+   two-torsion and local \(H^1\) vanishes at all three-cycle primes,
+   including the finitely many comparison primes. The sum of the
+   origin divisors descends. At the comparison places the moving
+   twist may be unramified nontrivial. In
+   [Morgan, equations (3.5)–(3.6)](https://doi.org/10.1112/plms.70066)
+   lift \(a=dP_v\) by the coboundary of \(1\otimes P_v\).
+   The extra term pairs the unramified twist with the fixed
+   character \(P_v\cup b+\gamma_{ab}\).
+3. At each step prove translation invariance by one alternating
+   form pulled back under the coordinate sums on precisely those
+   factors using every pair. At step one take a residual evaluation
+   \(h\) fixing the quadratic fields. Commute successively with
+   inertia at one prime of each pair. The product of the inertia
+   differences kills every proper subset and gives the group norm
+   on the full set. A last commutator with an independent evaluation
+   gives the wedge flip of Theorem G, fixing all quadratic labels.
+   Chebotarev and [Bellaïche–Soundararajan, Theorem 6](https://arxiv.org/pdf/1508.02095#page=6)
+   give the unweighted translation law.
+4. For a character nontrivial under these translations, correlate
+   its values at \(pn,qn\) using a **new** pair. Include both twists
+   and their restriction of scalars. Partition by their earlier
+   forms through \(j-2\). The two original history indicators at
+   step \(j-1\) omit the new pair. Orthogonal reduction expresses
+   the sign product using the remaining forms at step \(j-1\).
+   A full translation preserves both indicators and all lift
+   conditions, and reverses the sign for a suitable choice of
+   \(\beta\). Induction gives cancellation on every part, without
+   dividing by its density.
+5. On a finite set of individually admissible primes the number
+   of divisors of the moving product has limiting mean
+   \(L=\sum 1/(p+1)\) and variance at most \(L\). Open the weight
+   and apply Cauchy–Schwarz in \(n=m/p\). Each off-diagonal uses
+   the fixed cutoff \(Y/\max(p,q)\). The diagonal and the variance
+   cost at most \(2/\sqrt L\) in the normalised limsup. Then let
+   \(L\) grow. This is a relative [Kátai argument](https://arxiv.org/abs/1705.07322).
 
-## Graph kernels through exponent four
+### Cancelling wedges
 
-**Corollary (Graph kernels through exponent four).**
-At 431 let \(S\) be a vertex kernel of even dimension \(s\)
-and \(R\subseteq S\) a marked subspace of even dimension \(a\).
-Write \(P_{2j}=\prod_{k=1}^j(1-2^{1-2k})\). The relative frequency
-of rank zero with \(\mathrm{Sha}[2]=S\), \(2\mathrm{Sha}[2^\infty]=R\)
-and full 2-primary group
-\((\mathbb Z/2)^{s-a}\oplus(\mathbb Z/4)^a\) is
+Fix the first tuple. For **two curves**, any cancelling combination
+of second entries is a sum on the common radical. Quotient the
+product by diagonal two-torsion and apply orthogonal reduction at
+\(j=2\). This gives a first pairing on the glued surface.
+
+For **any list of graph curves at 431** repeat copies to write
+the test as a sum on pairs \(x_i,y_i\) in the corresponding first
+radicals. The matrix \(M=\sum_i x_i y_i^{\rm tr}\) in vertex
+coordinates is symmetric. At every vertex \(v\) the entries on
+incident edges sum to zero since \(x_i,y_i\) are in the same induced
+kernel. Thus \(M\) is spanned by \(zz^{\rm tr}\) for indicators of
+induced even subgraphs. Split cycles along chords to match the edge
+entries, then use nonedge pairs and singletons.
+
+For each such \(z\) use the graph extension property to attach
+\(s-1\) independent vertices to its support of size \(s\) with
+columns a basis of \(z^\perp\). The new rows force the first
+coordinates into the line of \(z\), then the original rows force
+the added coordinates to zero. This curve has the one-dimensional
+Selmer group spanned by \(z\) even after the common twist. The extra
+vertices are transvection primes, where the further twist is
+unramified and the ramified Kummer line stays the unique transverse
+isotropic line. Its first form vanishes by alternation.
+
+Append the pairs \((z,z)\) to kill \(M\), then append pairs
+\((x_i,0),(0,y_i)\) to cancel the two self-products. All appended
+tests vanish. After padding to even length, the rows lie in a
+self-dual binary code \(L\) for the dot product. Indeed first
+adjoin the all-ones vector, then complete in its perpendicular
+modulo that vector. Quotient the product by \(L\otimes V\).
+This is a maximal isotropic subgroup. Twice the polarisation
+descends to a principal one and both tuples die on cohomology.
+Orthogonal reduction therefore computes the test from the first
+pairing on this abelian variety. Symmetry suffices.
+
+Partition by the finitely many local square classes at extra
+vertices. Choose a reference product in each nonempty part. The
+ratio character is trivial at those places. At primes dividing
+the reference product the glued two-torsion has vanishing local
+\(H^1\) since all its factors are \(V\). The coboundary calculation
+works there for ramified characters too. Thus fixed prime labels
+and finitely many local square classes suffice. On primes apply
+Chebotarev. On products separate the finitely many reference
+primes, then apply the same squarefree count. Label indicators
+expand in multiplicative weights, so all other second entries
+are uniform subject to these sums on products. The individual
+prime-twist law, general dependencies beyond graph curves or two
+curves, and higher zero-sum laws remain open here.
+
+## Prescribed flags in the primary group
+
+**Corollary (Prescribed flags in the primary group).**
+For the curve \([1,-1,1,-9,-8]\) at 431 start with the twist for
+any vertex kernel \(S\). Fix
+\(S=R_1\supseteq\cdots\supseteq R_{h+1}=0\), \(s_j=\dim R_j\),
+\(s_j-s_{j+1}=2a_j\). Write \(P_{2a}=\prod_{k=1}^a(1-2^{1-2k})\).
+The relative frequency in the restricted product family of rank
+zero with
 \[
-              2^{\binom{s-a}2-\binom s2}P_{s-a}P_a .
+ \mathrm{Sha}[2^\infty]\simeq\bigoplus_j(\mathbb Z/2^j)^{2a_j},
+ \qquad 2^{j-1}\mathrm{Sha}[2^j]=R_j\subseteq S
 \]
+is \(\prod_j 2^{\binom{2a_j}2-\binom{s_j}2} P_{2a_j}\).
 The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
-uses the [first count](#graph-kernels-at-rank-zero) for radical
-exactly \(R\) and then requires the second form on it to be perfect.
-The exponent uses the dimension of \(S/R\), since that is where the
-first perfect form lives.
-Isolated vertices allow all such \(s,a\) at fixed residual representation.
-On the three planes of the four-cycle the probability of a given
-assignment of elementary or exponent-four pairs is \(2^{-3-j}\)
-when \(j\) are assigned exponent four. In particular all three
-groups are \((\mathbb Z/4)^2\) with relative frequency \(1/64\).
+applies the [first count](#graph-kernels-at-rank-zero) to
+\(R_j/R_{j+1}\) at every step. Equal subspaces require a zero form.
+No nonzero rational class survives the final step. Every remaining
+order-two class pairs nontrivially at its last step, so the full
+pairing is perfect alternating. Isolated vertices give any desired
+list at fixed residual representation. The third pairing in
+particular gives the image from 16-Selmer.
 
-This is a distribution on restricted squarefree products, with
-no assertion about the second pairing on prime twists alone,
-linear combinations with zero total wedge, or semistable levels.
-The PARI test above sees the first pairing only. At 19417 it
-does not determine the second one.
+When the exterior squares inject jointly into the common exterior
+square, the frequencies multiply for one common twist. The opposite
+pairs and full four-cycle give \((\mathbb Z/2^{b_i})^2\) for any
+positive \(b_i\) with proportion \(2^{-\sum_i b_i}\). This gives
+\(1/64\) at exponent four and \(1/512\) at exponent eight.
+Prime 19417 checks only the first three zeros. The auxiliary
+primes enter squared, leaving the semistable problem open.
 
 Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --lifting`
-for the finite algebra. It enumerates alternating forms through
-even dimension six, keeping each actual radical, and restricts forms
-to the three planes in dimension four. It also checks the isogeny on
-all matched pairs of geometric four-torsion points under all
-invertible actions with a relative sign. These checks do not compute
-the second pairing on any elliptic curve.
+for the finite algebra. It counts actual radicals through even dimension
+six, restricts forms to the cycle planes, and checks the isogeny on
+all matched pairs of geometric four-torsion under all invertible
+actions with relative sign. In dimension four it tests orthogonal
+reduction on all 64 alternating forms, including the 30 where the
+projection of the orthogonal complement is proper. It tests inertia
+differences through five pairs. For all 1,099 labelled graphs on one
+through five vertices the same command compares the rank of the
+indicator squares with the dimension cut out by the edge constraints,
+then checks the 14,068 auxiliary line constructions.
+These internal checks compute no
+higher pairing on a curve and establish no arithmetic density.
 
 ## Finite Selmer parity and the depth of inertia
 

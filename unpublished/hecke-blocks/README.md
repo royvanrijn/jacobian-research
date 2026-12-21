@@ -67,7 +67,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [Twisting the two lines at 5603](hecke-blocks.pdf#page=192) gives simultaneous rank zero on a set of density at least \(1/28\). [P11.1](hecke-blocks.pdf#page=234) applies Smith’s module theorem at a degree-one place above two. Almost all twists have coefficient rank at most one. A positive proportion have rank zero with any one prescribed doubled finite primary group. Positive density of coefficient rank one remains open here.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=193) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=195) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=196) have rank zero and two independent classes each.
 - [Theorem G](hecke-blocks.pdf#page=197) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=199) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=204) has three independent tests of lifting to 4-Selmer.
-- [Theorem H](hecke-blocks.pdf#page=201) counts the next lifts on the prescribed radical. The [exponent-four corollary](hecke-blocks.pdf#page=203) gives relative frequency 1/64 for three simultaneous rank-zero groups of type (4,4) at two, in the restricted family of squarefree twists.
+- [Theorem H](hecke-blocks.pdf#page=201) and the [flag formula](hecke-blocks.pdf#page=203) prescribe the full 2-primary group at rank zero and which vertex classes lift at every step. Among the admissible products a common twist gives three groups of type (8,8) on the four-cycle with relative proportion 1/512.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=205) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=208) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
 - [Simultaneous rank zero](hecke-blocks.pdf#page=229) at squarefree levels uses the minimum inertia depth and a vanishing strict group. At [one added prime](hecke-blocks.pdf#page=230) a set of density 3/64 gives one nonzero local primary group of order two. A disjoint set of density 1/32 gives at least two binary classes on one orbit. [The graph construction](hecke-blocks.pdf#page=230) allows each vertex to carry any of three ranges of primary dimension while retaining the prescribed strict dimensions. Joint prescription of pairings as in G and H remains open.
 - [On a single local orbit](hecke-blocks.pdf#page=230) the primary Tate–Shafarevich group has binary dimension five at level 918461 and at least six at levels 3640657 and 16774951. The [proof](hecke-companion.pdf#page=37) uses three reciprocity tests and a scalar calculation over the fixed sextic field. Only the exact upper bound at 918461 uses modular symbols. Unboundedness remains open.
@@ -80,24 +80,32 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 
 ## Revision and review
 
-This revision starts from `ec2aa0054` on `main`. The checks are internal.
+This revision starts from `6f79f9fdd` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
 Theorems G and H share one lifting rule. The 111 internal PARI
 descents check the four-cycle table through the first pairing.
-The lifting option checks finite radical counts and the isogeny on
-four-torsion. The second pairing and the count by conductor are
-written proofs.
+The lifting option counts marked radicals, checks the isogeny on
+four-torsion, tests orthogonal reduction on 64 forms and evaluates
+the inertia differences through five pairs. It also checks
+the graph gluing argument on all labelled graphs through five vertices.
+The higher pairings
+on curves and their conductor distribution use written proofs.
 
 ### Where to challenge the argument
 
-- **Does the same class work on every twist?** Check the multiplier
-  two under the Weil restriction isogeny, the local coboundary lifts
-  at both comparison primes, then the triple commutator with all
-  first data fixed. The two primes stay fixed until after the count.
-  Neither prime-twist equidistribution at the second step nor a law for
-  arbitrary squarefree level raising follows from this argument.
+- **Does the comparison preserve the marking?** In Theorem H check
+  the adjoint and the ambiguity in the orthogonal lifts. At each
+  reduction the previous forms on the two twists omit the latest
+  quadratic factor. Check that the translation fixes these forms
+  and reverses the chosen sign on the restriction of scalars.
+  Audit Morgan's local terms at all excluded primes and take each
+  conductor limit before enlarging the prime set. For zero wedges
+  check the self-dual code on the enlarged list of graph curves,
+  then the local conditions at the added vertices and at the
+  reference primes. Only the cancelling sums have a prime-twist
+  rule. Semistable prescription remains open here.
 - **Which lattice?** Sections 19.1 and 19.2 now use one projection
   argument. Check the direction of the quotient inequality in
   Česnavičius, Proposition 3.15, then the dual lattice after projection.
@@ -293,7 +301,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 17, D (P6.3) | [Parity at smaller inertia depth](../../research/arithmetic/HECKE_PRIME_DEPTH.md#a-parity-frequency-from-dyadic-readings) | [Field rows, projectors and finite counts](../../research/arithmetic/hecke-slice-profiles/replay/check_parity_frequency.py) |
 | 17 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 18 | [Simultaneous pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings) and [graph kernels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero) | [Pairings on the four-cycle](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
-| 18 | [The second pairing](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-second-pairing-in-conductor-order) and [exponent four](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-through-exponent-four) | Written proof by two fixed primes |
+| 18 | [Higher pairings](../../research/arithmetic/HECKE_PRIME_DEPTH.md#marked-higher-pairings-in-conductor-order) and [prescribed flags](../../research/arithmetic/HECKE_PRIME_DEPTH.md#prescribed-flags-in-the-primary-group) | Induction using orthogonal lifts and a new pair of primes at each step |
 | 17, D (P11) | [Twist ranks at a degree-one place](../../research/arithmetic/HECKE_PRIME_DEPTH.md#quadratic-twists-at-a-degree-one-place) | [Smith’s module conditions, joint signs and the rank-one boundary](hecke-companion.pdf#page=68) |
 | 18 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 19 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
