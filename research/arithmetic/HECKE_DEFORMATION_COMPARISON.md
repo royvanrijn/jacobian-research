@@ -185,7 +185,7 @@ the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
 \(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
 of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
 \(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
-The [proof in §5.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=77)
+The [proof in §5.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=78)
 locates the length-one index on the larger sign and uses the resulting
 basis for both the differentials and the supported eigenlines.
 The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
@@ -625,7 +625,7 @@ ideal. Over the splitting field the quotient is
   \qquad L=\mathcal D/(c+c^{-1}),\quad Y=T_2 .
 \]
 Here \(Y\) acts by \(c\) on the square-zero summand.
-The [proof in §8.1.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=114)
+The [proof in §8.1.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=115)
 uses both the class representation and scalar descent. In the trace
 kernel choose an off-diagonal inertia entry \(j\) independent of the
 diagonal entry \(h\) modulo the trace radical times the kernel. Then
@@ -681,7 +681,7 @@ In \(L/\sum_\chi L^\chi\) the multiplicity of
 quotient gives \(\mathcal O^{a+d}\) at \(\chi(W_N)=\epsilon\)
 and \(\mathcal O^a\oplus k^d\) otherwise.
 
-The [proof in Chapter 13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=167)
+The [proof in Chapter 13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=168)
 has three inputs.
 
 1. At the base, Hurwitz and Lemma 2.8 give positive Fricke rank
@@ -731,7 +731,7 @@ Thus the \(j=2\) set, of natural density \(1/8\) among all primes,
 gives pairs of congruent weight-two newforms of opposite root
 numbers with coefficient field completions \(\mathbf Q_2\).
 
-The [calculation in Chapter 15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=181)
+The [calculation in Chapter 15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
 uses Theorem D with \(d=2\) by genus theory. For one eligible
 prime the new rank is \(4(j+2)-8=4j\). There are \(j-1\)
 regular summands and two copies of the regular added sign with
@@ -761,7 +761,7 @@ at two and three. Here the count is within one residual block.
 **Corollary (Two global degrees).**
 At 5603 the two lines in this block with \(W_{431}=-1\) have global
 coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
-The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=184)
 uses the irreducible characteristic polynomials of \(T_2\) on
 the rational sign pieces. Every conjugate has the same signs.
 
@@ -805,7 +805,7 @@ At either \(\ell=2,3\) the individual coefficient degree is at least
 each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
-[Theorem 15.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=184)
+[Theorem 15.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=185)
 also determines how long the new line descends to level 431.
 This part applies to **every** unequal pair, including exceptional
 position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)
@@ -897,7 +897,7 @@ have root numbers \(-\sigma\). Both have
 In the integral image at fixed \(U_q=\sigma\) the lengths are
 three and one, so the defect stays two.
 
-The [proof in Chapter 15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
+The [proof in Chapter 15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=183)
 uses a common quotient of the old and new orders. Write
 \(u=1+U_p,\ v=1+U_q,\ t=1+T_2\). On the old side imposing
 \(U_q^2=1\) modulo two kills exactly the base variable \(T_q^{(0)}\).
@@ -1520,7 +1520,7 @@ distinct unions of supports at dyadic reciprocity of \(-1,2\).
 One may impose the vanishing orbit sum under the cubic group
 over the quintic before testing.
 
-[Theorem 14.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=179)
+[Theorem 14.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=180)
 uses Tate's projective lift with prescribed inertia as in Bhargava
 and Ghate, Theorem 3.1 and Proposition 3.3, and Khare and
 Wintenberger, Theorem 10.1(ii) and §10.2. The odd Artin
@@ -1546,7 +1546,7 @@ class number and unit-index argument of companion P1. Each support has
 size twelve, with intersection nine or twelve. The two double-root
 residues determine the ramified completion. The default field test
 is separate from the optional homology calculation at 169019.
-[Corollary 14.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=180)
+[Corollary 14.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=181)
 uses the seventeen specified inputs without an exhaustiveness claim.
 
 ## Testing more than one direction at prime level
@@ -1806,7 +1806,7 @@ the new subspace. Thus the new image is \(T/(\delta)\). No comparison
 or ordinarity hypothesis is needed. The common quotient tests weak
 eigenforms even at scalar Frobenius at 2 or at \(q\).
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=146)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=147)
 combines [Ribet, §2, equation (3), Propositions 1–2 and Theorem 2](sources/ribet-raising-levels.pdf)
 with [Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12).
 The old companion matrix \(L\) gives \(L^2-I\) equal to the degeneracy
@@ -1840,7 +1840,7 @@ new conditions. All have the type of \(B\). The full ideal on the
 upper Jacobian has the original multiplicity. These are assertions
 about Hecke algebras before comparison with deformation rings.
 
-The steps to audit in [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=147) are the following.
+The steps to audit in [Theorem C](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=148) are the following.
 
 1. [Ribet, Theorem 3.12](https://math.berkeley.edu/~ribet/Articles/invent_100.pdf#page=20)
    annihilates the component group for \(J_0(Nq)\) by every good
@@ -1874,7 +1874,7 @@ Multiplying by the product of the unnormalised sign sums and reading
 the coefficient at the identity proves descent. With nontrivial
 residual complex conjugation, the Frobenius class of complex
 conjugation modulo \(2^aB\) works for \(C=B/2^aB\), for each fixed
-\(a\ge1\). See the [proof and examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=149).
+\(a\ge1\). See the [proof and examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150).
 The prime set may depend on \(a\). This uses the Chebotarev
 argument of [Tsaknias–Wiese, Corollary 7](https://arxiv.org/pdf/1612.05017#page=8)
 on the entire base order.
@@ -1908,7 +1908,7 @@ is asserted to agree to this precision.
 The common quotient already gives one regular summand. Lift a
 generator and a retraction modulo two, extending the coefficient
 at the identity equivariantly by translation. Their composite is
-invertible. The [full proof in §13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=164)
+invertible. The [full proof in §13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=165)
 gives the multiplicity of this summand.
 
 1. Choose an auxiliary prime congruent to three modulo four at which
@@ -1948,7 +1948,7 @@ The full and simultaneous new rings have identical series since
 the new equations are squares modulo two. The normalised expression
 also persists on imposing added signs at primes required to be new.
 
-In the [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=165)
+In the [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=166)
 use [Avramov–Henriques–Şega, §3.1 and Theorem 6.1](https://arxiv.org/pdf/1010.2143v4#page=14).
 For a quasi-complete-intersection quotient, the residue-field series
 times \((1-z)^e/(1-z^2)^{\mathrm{depth}}\) is unchanged. At each
@@ -1966,7 +1966,7 @@ has no such general annihilator assertion.
 **Corollary (The series at every prime depth).**
 For the prime blocks
 of Theorem B.1, \(\beta_i^A(k)=3^i\) at every depth \(r\ge2\).
-The [resolution in §13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=166)
+The [resolution in §13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=167)
 uses \(A=S\ltimes M\) with \(S=k[x]/x^r\) and
 \(M=S/(x^{r-1})\oplus k\). Resolving the two cyclic summands over
 \(S\) gives \(P_M^S=2P_k^S=2/(1-z)\). Each suspended factor in
@@ -2026,7 +2026,7 @@ claim of higher multiplicity at the full ideal.
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [Theorem 11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=150)
+problem of [Theorem 11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=151)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated
@@ -2057,7 +2057,7 @@ the nonscalar count.
 | 631 | 5 | 2 | at least 40 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
-The proof in [Theorem 14.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=174)
+The proof in [Theorem 14.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=175)
 uses the split exact sequence over the old sign to retain
 \(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
 give a representation whose first variation is in degree two
@@ -2089,7 +2089,7 @@ Fix either embedding of the \(A_5\) system at \(p=212651\) over
 transvection primes starting with \(631,3319\). For any finite
 subset \(Q\), write \(t=|Q|\), let \(A_Q\) be the full special
 fibre at \(p\prod_{q\in Q}q\), and set \(B_Q=A_Q/(U_p-1)\).
-The [proof of Theorem E](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
+The [proof of Theorem E](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=177)
 gives
 \[
  e(A_Q)=4+2t,\qquad e(B_Q)=3+2t,\qquad
@@ -2126,7 +2126,7 @@ One can simultaneously match the trace derivatives at \(l\)
 of any fixed finite list of such adjoint cocycles unramified
 outside \(S\cup\{l\}\) with inertia proportional to \(\bar F_l-I\).
 
-The [two-prime proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
+The [two-prime proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=177)
 uses a Frobenius lift at \(l\) in the compositum with a ray
 field of \(E\). Omit one degree-one prime \(L\) over \(l\) from
 the modulus. A matching degree-one prime \(P\) over \(q\)
@@ -2180,7 +2180,7 @@ There are \(e+3\) minimal relations over a power series ring in
 \(e\) variables. Both the full and simultaneous new fibres have
 \(\beta_i=\sum_{h=0}^i3^{i-h}\binom{2t+h}{h}\).
 
-The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=179)
+The [calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=180)
 starts with the square-zero radical of dimension three after
 fixing the original sign at the base. This gives \(1/(1-3z)\).
 Apply the preceding normalisation, using the original sign as
@@ -2986,7 +2986,7 @@ nonzero linear combination of added shifts. With a product of
 \(s\) distinct shifts, the first change in the product is in
 degree \(s+2\), with the same least field.
 
-[Theorem 8.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=124)
+[Theorem 8.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=125)
 bounds the space \(W\) of linear transposition traces by the \(t\)
 inertia parameters. Lift the Kummer cocycles simultaneously over
 the polynomial ring in the \(c_i\) truncated after degree two.
@@ -3048,7 +3048,7 @@ over \(\Omega\), while
 \((U_{37}+1)(T_\ell-T_3)\) has exact radical order \(d\).
 The multiplier stays linear.
 
-[Corollary 8.8](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=127)
+[Corollary 8.8](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=128)
 uses the moving rows \(000,001,010\). They force the inertia
 parameter at 9421 into the radical square. In the old quotient
 assign it weight two using the new mark relation at 12653.

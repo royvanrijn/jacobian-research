@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2460 cited resources; 783 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2461 cited resources; 784 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 6930 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 6933 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1868,6 +1868,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On three-manifolds with bounded geometry](https://web.math.ucsb.edu/~cooper/40.pdf) | paper | source_read | [meridional-rank/representations/sources/boileau-cooper-bounded-geometry-2004.pdf](meridional-rank/representations/sources/boileau-cooper-bounded-geometry-2004.pdf) :: p45 graph convention; pp50-51 restricted finite-bad-slope and hyperbolic-core arguments | 3 uses; EXT-BC-ONE-BOUNDARY-NONGRAPH-FILLING |
 | [On three-sheeted polynomial mappings of C²](https://www.math.univ-toulouse.fr/~orevkov/jc86.pdf) | paper | source_read | [jacobian/monodromy-theory/sources/orevkov-three-sheet-author-1987.pdf](jacobian/monodromy-theory/sources/orevkov-three-sheet-author-1987.pdf) :: Lemmas 2.1(a)–(c), 3.1, 4.2 and Corollary 4.3, PDF pages 2, 4, 7; [jacobian/monodromy-theory/sources/orevkov-three-sheet-author-1987.pdf](jacobian/monodromy-theory/sources/orevkov-three-sheet-author-1987.pdf) :: §5, Lemma 5.2 and relative minimality of the constant chains, author PDF pages 8–9 | 4 uses; EXT-OREVKOV-LOCAL-MULTIPLICITY-EQUALS-INDEX, EXT-OREVKOV-PLANE-DICRITICAL-MULTIPLICITIES, EXT-OREVKOV-PLANE-GENERIC-DEGREES-TWO-THREE, HESSIAN-ALL-UNRAMIFIED-OMITTED-PRIMES-SMOOTH, JAC-KELLER-SMOOTH-BRANCH-LOCAL-MODEL, JAC-PLANE-DISJOINT-BLOCK-MERIDIANS, JAC-PLANE-HALF-SUPPORT-TRANSPOSITION-PROFILES, JAC-PLANE-REFINED-DICRITICAL-BUDGET, JAC-PLANE-SOLE-BRANCH-SUPPORT-BOUND, JC2-GENERIC-DEGREE-THROUGH-FOUR |
 | [On torsion of superelliptic Jacobians](https://arxiv.org/pdf/1911.05431) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-SMALL-DICKSON-TRACE-JACOBIAN-EXACT-RATIONAL-TORSION |
+| [On Triple Quadratic Residue Symbols in Real Quadratic Fields](https://arxiv.org/abs/2509.00667v2) | paper | source_read | not retained; citation/application boundary recorded | 2 uses;  |
 | [On two invariants of divisorial valuations at infinity](https://people.math.binghamton.edu/borisov/documents/papers/divisorialvaluations.pdf) | paper | source_read | [hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf](hessian/hc4-triangular-graphs/sources/borisov-divisorial-valuations-2013.pdf) :: Printed12-15, Theorem4.3 complete proof; supporting conventions and recurrences printed3-6,9-12 | 3 uses; EXT-BORISOV-MINIMAL-LABEL-ONE, EXT-BORISOV-MINIMAL-LABEL-TWO, HESSIAN-COMMON-SOURCE-PENCIL, HESSIAN-INDIVIDUAL-BOUNDARY-COORDINATES, HESSIAN-RAMIFIED-FOLD-COMMON-POLES |
 | [On unramified Galois extensions of quadratic number fields](https://ir.library.osaka-u.ac.jp/repo/ouka/all/10165/) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-EVEN-NORM-CURVE-EXACT-TWO-MOVING-PRIME-CLASS-LATTICE, ARITH-SMALL-DICKSON-TRACE-GENUINE-PRIME-IDEAL-EXACT-ORDER |
 | [On Wagner's k-Tree Algorithm Over Integers](https://arxiv.org/abs/2410.06856) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; CERT-FACT-ERDOS404-MATCHED-TRANSLATIONS-19, CERT-FACT-ERDOS404-PRIME257-UNIFORM-SEVENTEEN |

@@ -1367,7 +1367,7 @@ is \(4/17\). Conditional on each occurring nonzero residual trace
 it is \(1/2\). The least governing Galois field is
 \(\Omega(\sqrt{-11})\) of degree 68 over \(\mathbf Q\).
 
-The [cyclic proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=142)
+The [cyclic proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=143)
 works under Theorem 6.2 with \(P=\langle c\rangle\). If the class
 at a split prime has projection \(c^e\), its shifted trace is
 \((e\bmod2)\bar a_\ell X\) modulo \((X^2,J)\). Thus \(D_\ell\)
@@ -1416,7 +1416,7 @@ to the natural density among all primes is
              \frac{n-1+\#\{u\in B:u^2=z\}}{2n|B|}.
 \]
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=143)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=144)
 uses the section into \(C/J^2\), where all lifts of the same
 class have equal squares. On \(J\) the square acts by
 \(a^2(u-1)+a^{-2}(u^{-1}-1)\), a unit times \(v-1\).
@@ -1429,7 +1429,7 @@ when \(r_*=0\), has trivial translation stabiliser. For trivial
 \(B\) the entire square action is zero.
 
 **Corollary (A norm bit from a density).**
-For the [matched pair in §7.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=109)
+For the [matched pair in §7.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=110)
 the rank-eight density equals \(\alpha/12\). The [norm calculation](hecke-slice-profiles/replay/check_two_factors.py)
 gives \(r_*=8,0\) at 165783 and 67802599 respectively. Thus
 \(B=C_2^2,C_2\) in that order. With inducing order three, the

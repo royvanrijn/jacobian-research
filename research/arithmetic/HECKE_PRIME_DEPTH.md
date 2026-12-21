@@ -1,9 +1,11 @@
-# The prime-level lifting test
+# Prime-level depth from the cubic field
 
 Here \(K\) is cubic of discriminant \(-N\), \(N\) prime, with odd class
 number and complete splitting at 2. Use the norm \(-1\) fundamental
 unit \(\eta\) and the notation \(u=1+U_N,\ r=\dim C/uC\) of
 [Theorem B.1](../../unpublished/hecke-blocks/main.tex).
+
+For the general field formula see [the Frobenius word](#prime-depth-from-a-frobenius-word). The [two small fields](#two-small-fields-for-pattern-117) determine whether pattern 117 has depth four, five or at least six. The [tail model](#a-model-for-the-tail) separates the compact group law from the arithmetic heuristic.
 
 ## Test fixed before the stored-table comparison
 
@@ -288,6 +290,155 @@ with the first nonzero lower entry test. This is a termination
 proof. Shorter norm tests beyond the fourth reading and a
 distribution law inside the last density bin remain open.
 
+## Prime depth from a Frobenius word
+
+**Corollary (A finite formula for prime depth).**
+In the prime family above take the normal closure \(\Omega\) of
+\(K\). For \(b\ge2\) take \(\lceil\log_2 b\rceil\) successive
+maximal elementary abelian \(2\)-extensions unramified outside
+the dyadic places. Retain the largest intermediate field \(E_b\)
+over \(\Omega\) whose dyadic completions lie in the field of
+square roots of units over \(\mathbb Q_2^{\rm nr}\). At a dyadic
+place take local lifts \(\tau,\sigma\) of the reciprocity images of
+\(-1,2\). Choose \(v\) of order three lifting a residual three-cycle
+and write \(\sigma\) as any word \(W\) in
+\(\tau_i=v^i\tau v^{-i}\) for \(i=0,1,2\) over \(\Omega\).
+Let \(a_d\) be the parity of subsequences of length \(d\) with
+nonzero first and last indices and distinct neighbours. Then
+\[
+  \min(r,b+1)=\min\left(b+1,1+\min\{d\ge1:a_d=1\}\right),
+  \qquad \min\varnothing=\infty .
+\]
+
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=75)
+uses the prime row of the flat contact theorem and the three-involution
+calculation. Odd class number of \(\Omega\) follows as in trace parity,
+also in pattern 135 because each of \(-1,\eta,-\eta\) is nontrivial
+modulo four at some embedding. Quadratic characters come from units.
+The three conjugate units have pairing matrix a permutation on the
+three inertia elements. This proves generation by the Frattini test.
+
+To impose the local condition inside the finite tower, base change the
+dyadic completion by an unramified extension whose degree is a multiple
+of the order of its Frobenius lift. The remaining image is inertia.
+Keep its elementary abelian quotient detected by Kummer characters of
+units and divide the global group by the normal closure of the discarded
+local kernels at all dyadic primes. Further unramified base change
+preserves valuation parity. The binary finite flat test ensures that
+the relaxed representation reduced modulo \(t^{\min(b,r)}\) factors
+through this quotient over \(\Omega\). Indeed the congruence filtration
+at exponents \(1,2,4,\ldots\) has elementary abelian steps by multiplication
+of matrices. The extra initial inertia factor supplies the one degree
+of precision lost by truncation. For \(H=\rho(\tau)-I,\ V=\rho(v)\)
+in the full flat lift and \(y=\operatorname{Tr}(HV)\) we have
+\(HV^{\pm1}H=yH\), so the coefficient sum evaluated in \(y\)
+is the ordinary trace defect through degree \(\min(b,r)\).
+
+Equivalently the formula is the order of
+\(X(\prod_{i\in W}(I+Xn_i))_{21}\), in word order, truncated at
+\(b+1\), where \(n_0=e_{12}, n_1=e_{21}, n_2=I+n_0+n_1\).
+This gives a short polynomial calculation once the word is known.
+Taking \(b=\lfloor(N+1)/24\rfloor\) suffices by the dimension of
+the whole prime cusp space. The ambient number fields can be large.
+No claim about efficiency or canonical coefficients after the first
+nonzero one is needed. The use of Magnus coefficients of Frobenius
+has a precedent in [Kuramoto, §2](https://arxiv.org/pdf/2509.00667v2#page=7).
+His real quadratic triple-symbol hypotheses do not supply this
+dyadic trace identity.
+
+## Two small fields for pattern 117
+
+**Corollary (The first two decisions for 117).**
+At the exceptional prime \(\mathfrak p\), where \(\eta\equiv7\bmod8\),
+choose \(\mathfrak p^a=(\pi)\) with \(a\) odd. For example take
+\(a=h(K)\). The complete first decision is
+\[
+ r=4 \quad\Longleftrightarrow\quad
+ \frac{\pi}{2^a}\sqrt{-\eta}\equiv\pm3\pmod8 .
+\]
+If the residue is \(\pm1\), take a dihedral quotient of order eight of
+\(\operatorname{Gal}(E_4/\Omega)\) with reflection coordinates
+\(\chi_{\eta_1},\chi_{\eta_2}\) for the other two conjugates. Then
+\(r=5\) for nontrivial central Frobenius and \(r\ge6\) for trivial
+Frobenius.
+
+Here are details on the choices in the
+[proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=76).
+The local square root modulo eight can be obtained from \(-\eta\)
+modulo sixteen, up to sign. Two choices of \(\pi\) differ by a unit
+times a square, also when the odd powers differ, since the class of
+\(\mathfrak p\) has odd order. After normalising the valuations, the
+unit contributes only a sign modulo eight. Replacing \(\eta\) by its
+inverse also preserves the test.
+
+For words with even counts write \(p_{ij}=p_{ji}\) for the parity of
+the subsequences \(ij\) for \(i\ne j\). In the fixed dihedral field
+\(\Omega(i,\sqrt\eta,\sqrt{\pi\sqrt\eta})\), \(i^2=-1\), the central
+value is \(p_{10}+p_{20}=a_3\). Locally at the exceptional place,
+put \(t_0=\sqrt{-\eta}\). The identity
+\[
+   \pi i t_0=\big((1+i)2^{(a-1)/2}\big)^2(\pi/2^a)t_0
+\]
+identifies the character after adjoining \(i\), which \(\sigma\)
+fixes. This proves the first test by the symbol against \(2\).
+
+For every relation in the group at \(b=4\), the same central identity
+and its rotations give \(p_{01}=p_{02}=p_{12}\). To see why all vanish,
+expand the flat matrices modulo \(t^3\). The three individual
+second coefficients cancel by even counts. Equal-letter pairs give
+zero and the opposite orders of each unequal pair contribute
+\(p_{ij}(n_i n_j+n_j n_i)=p_{ij}I\). Thus the sum of three equal bits
+is zero. Sending \(\tau_1,\tau_2\) to generating reflections and
+\(\tau_0\) to the identity now respects every relation, proving existence.
+Any two lifts of these reflection coordinates differ by a central
+character, trivial on \(\sigma\) by its even counts. The even and odd
+trace spaces give \(a_4=p_{12}\) when \(a_3=0\). One may take a word
+at \(b=5\) to evaluate the trace. Its projection to \(E_4\) already
+determines the answer.
+
+## A model for the tail
+
+**Lemma (Depth of a random word).**
+With the matrices above, take Haar probability on the closure of
+even words over \(\mathbb F_2[[X]]\). Then \(R=1+\operatorname{ord}_X g_{21}\)
+satisfies \(\Pr(R\ge k)=2^{2-k}\) for \(k\ge2\).
+
+The [index calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=146)
+gives an element of each lower-entry order. The subgroups defined
+by divisibility by \(X^j\) need only be normal in their immediate
+predecessors. Hence one gets the tail by successive index two,
+without independence of arbitrary word coefficients. In particular
+the zero lower entry has measure zero. Arithmetic words represent
+finite Frobenius images and need not lift canonically to this compact
+group. Only the stopping events have been shown to be well defined.
+
+Count one eligible cubic field per isomorphism class with \(N\le X\).
+This differs from counting each prime once when there are several
+eligible systems. Write \(M_s(X)\) for counts of the three patterns,
+and \(M_{\ge k}(X)\) for depth counts. The first two equalities
+\(M_{\ge3}=M_{557}+M_{117}\) and \(M_{\ge4}=M_{117}\) are exact.
+The heuristic, assuming \(M_{117}(X)\) grows unboundedly, is
+\[
+  M_{\ge4+a}(X)/M_{117}(X)\longrightarrow 2^{-a}
+  \quad\text{for each fixed integer } a\ge0 .
+\]
+This only models Frobenius on the nested stopping events after
+conditioning on the unit data. It requires no prediction for the
+three initial pattern frequencies. A direct first test is to count
+the two residue classes up to sign in the first decision above.
+
+The 77 retained matches described under [replay and limits](#replay-and-limits)
+give 35, 30 and 12 in patterns 135, 557 and 117. The unrestricted Haar
+model would split the latter 42 equally. Within 117 the observed
+survival counts through depths 4, 5, 6, 7 are 12, 4, 2, 1, against
+12, 6, 3, 1.5. These are descriptive counts from the existing table.
+In particular the rows for 10487 and 13487 have the same quadratic
+class group \(C_{81}\), trivial cubic class group and pattern 117,
+but tabulated lengths 10 and 8. This compares the two stored files
+by level. It does not evaluate the new field tests on those rows.
+The distribution in conductor order and unboundedness of prime
+depth remain open.
+
 ## The fourth reading at 10487
 
 The level was selected retrospectively from the 117 sample because
@@ -407,7 +558,7 @@ ones coprime to \(2N\). Then for both counts
   \frac{W_\star(f,X)(\log X)^{2/3}}{X(\log\log X)^{r-1}}
   =\frac{B_\star a_d(f)}{4^{r-1}(r-1)!}.
 \]
-The constants are positive. See the [proof and absolutely convergent products](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=140).
+The constants are positive. See the [proof and absolutely convergent products](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=141).
 In particular \(B_{\rm sf}\) contains the cube root of
 \(h(k_0)/(2h(K)R_K)\), where \(R_K\) is the absolute logarithm of
 the absolute real value of the fundamental unit. Exactly half the
@@ -431,7 +582,7 @@ An arbitrary presentation parameter can give a different socle line
 when \(r\) is even.
 
 For nonzero \(f\) the exponent on all indices is exactly the largest
-\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=141)
+\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=142)
 accounts for the sign and for the one form supported on even
 indices. On the squarefree restriction this form has empty support.
 The analytic input is [Bellaïche and Soundararajan, Definition 2 and Theorems 6–7](https://msp.org/ant/2015/9-8/ant-v9-n8-p03-s.pdf#page=8).
@@ -529,7 +680,7 @@ There is no assertion of infinitely many prime conductors here.
 
 ## Wiles defect at every prime depth
 
-[Theorem B.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=78)
+[Theorem B.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=79)
 uses the hypotheses at the top of this note. With \(v_2(2)=1\),
 the full refined order has
 \[
@@ -670,7 +821,7 @@ lattice over \(\mathbb Z_2\) is the pullback of a Néron differential
 exactly when \(a_2(h)\equiv a_1(h)\pmod2\). This test applies to the
 form **after projection to that local block**.
 
-The [proof of Theorem 20.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
+The [proof of Theorem 20.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
 uses [Česnavičius, Proposition 3.15, (3.16.2), (5.7.1) and Proposition 5.8](https://arxiv.org/pdf/1703.02951v3).
 For the order \(T\) and its étale cohomology lattice \(H\), let
 \(c_e\) measure the length lost by splitting the lattice at the
@@ -703,7 +854,7 @@ normalisation. The Lie lattice on the quotient enlarges this order
 by the single generator \((T_2-1)/2\).
 
 Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py`
-with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=223)
+with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=224)
 uses the first 72 operators on the lower space. It checks the
 projector denominators and both the quadratic and full coefficient
 orders at 2. It takes neither
@@ -756,7 +907,7 @@ step, every subset of size \(t\) gives the pair starting at
 \(t+\dim_{\mathbb F_2}\operatorname{Cl}(K)[2]\), with \(K\) a cubic
 subfield of \(\mathbb Q(V)\).
 
-The [proof of Theorem F](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=189)
+The [proof of Theorem F](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=190)
 reverses [Le Hung–Li, Assumption 2.1(4)](https://arxiv.org/pdf/1501.01344#page=4).
 Their Remark 2.5 isolates the uses of that hypothesis. Here Theorem C
 raises the level. At odd primes of the original conductor the toric
@@ -790,7 +941,7 @@ All three dimensions decrease by one and the maximising line
 is unchanged. Prescribing a single rank still requires control
 of the connected line.
 
-The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=190)
+The [examples](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=191)
 use [the field and torsion checker](hecke-slice-profiles/replay/check_selmer_line.py).
 From the repository root run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py`
@@ -855,7 +1006,7 @@ Each new column, including its diagonal and the new vector entry, is
 uniform over all binary possibilities in relative natural density among
 fresh transvection primes.
 
-The [matrix proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=193)
+The [matrix proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=194)
 works even after an earlier prime contributes a nonzero diagonal.
 
 1. Choose the evaluations at \(R\) dual to a basis \(a_p\) of the base
@@ -896,7 +1047,7 @@ condition. Each previous vertex contributes one free edge bit.
 Use the [same PARI checker](hecke-slice-profiles/replay/check_selmer_line.py)
 and command as for the local lines. For \(y^3-y-8=0,\ u=13-6y\)
 and \(q=73,79,239,743\) in that order, the
-[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
+[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=196)
 uses \(z_q=q w_q u^{e_q}\) with
 \[
   w=(9-4y,\ 2y+3,\ 2y^2+2y-13,\ 4y+7),\qquad e=(0,1,0,0).
@@ -962,7 +1113,7 @@ of the uniform line law with
 \]
 The mean strict group size is \(3/2+(2^{b_0}-3/2)2^{-t}\).
 
-[Theorem 17.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
+[Theorem 17.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=196)
 uses the [matrix lemma](#how-to-choose-the-next-prime). For the three fixed
 dyadic lines the ranks are nullities of \(M,\ M+vv^t\) and \(M\) bordered
 by \(v\) with diagonal zero. Each gets a uniform symmetric border.
@@ -1037,7 +1188,7 @@ This gives the lower bound \(n\) with all chosen primes still at
 exponent one. The twist can depend on the form. Nonvanishing
 at the original squarefree level remains a separate problem.
 
-[Theorem 18.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
+[Theorem 18.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=199)
 keeps the following explicit subspace. Impose zero localisation on
 \(S^-(Q)\) at each prime of \(d\), at a cost of at most the dimension
 of the Frobenius coinvariants, at most two per prime. Take \(d\) to be
@@ -1068,7 +1219,7 @@ For all sufficiently large \(X\) some negative fundamental discriminant
 in this class with \(X\le |d|\le2X\) has at most five prime factors and
 gives nonzero central value.
 
-The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
+The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=199)
 uses [Hamdar–Leung, Lemma 2.1](https://arxiv.org/pdf/2609.26786v1#page=4)
 with \(r=0\) and \(u=h^2\), and adapts
 [Hua, §4](https://arxiv.org/pdf/2611.17848v1#page=4). Both are preprints.
@@ -1099,7 +1250,7 @@ analytic and algebraic rank zero. The classes in \(S^-(Q)\) vanishing
 locally at all primes of \(d'\) inject into the binary Sha of the twist,
 giving \(\dim_{\mathbb F_2}\mathrm{Sha}[2]\ge n\).
 
-[Corollary 18.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
+[Corollary 18.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
 uses [Mazur–Rubin, Lemmas 2.10 and 2.11](https://arxiv.org/pdf/0904.3709#page=7)
 and [Klagsbrun–Mazur–Rubin, Lemmas 5.2 and 5.4](https://arxiv.org/pdf/1111.2321#page=12).
 The ramified twist line is transverse to the old unramified line
@@ -1133,7 +1284,7 @@ The following two curves have rank zero and
 | \([1,-142,1,-263892,-41639165]\) | \(431\cdot1327\cdot2963\) | \((6.69719,6.69720)\) |
 | \(E^{(-79\cdot113)}\) | \(431\cdot79^2\cdot113^2\) | \((0.90187,0.90188)\) |
 
-[Proposition 18.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
+[Proposition 18.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
 uses \(y^3-y-8=0\). For the first curve a division root is
 \((567y^2+1165y)/8\), giving connected index 3. For the second,
 \(-8927\equiv1\bmod8\) leaves index 2 unchanged. Each pair has
@@ -1185,7 +1336,7 @@ asymptotic to a positive constant times \(X^{1/2}/(\log X)^{2/3}\).
 These are restricted twist populations. They do not give the distribution
 for unrestricted squarefree level raising.
 
-[Theorem G](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
+[Theorem G](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
 uses [Morgan, Lemma 2.8 and Proposition 3.3](https://doi.org/10.1112/plms.70066).
 His Theorem 5.8 prescribes one pairing. Here the spaces can overlap.
 [Tong, Theorems 1.1 and 1.2](https://hexagonmath.org/pdf/2612.04853v1)
@@ -1232,7 +1383,7 @@ graph occur simultaneously for one common prime twist. To embed the
 kernels of all induced subgraphs at once one may add a disjoint set
 of \(\dim K_S\) isolated vertices for each subset.
 
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=204)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=205)
 uses the local part of the elliptic twist calculation above.
 The connected line remains fixed because the twist at two is
 unramified and inversion acts trivially on the finite flat two-torsion.
@@ -1255,7 +1406,7 @@ kernel is precisely the subspace lifting to 4-Selmer.
 
 On [the four-cycle](#the-cycle-at-431) the two opposite pairs and
 the full cycle have independent exterior squares. The
-[example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=209)
+[example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210)
 gives relative proportion \(1/8\) for each triple. For a direct check run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --pairings`
 from the repository root with PARI/GP 2.15.4.
@@ -1300,8 +1451,8 @@ Thus entries on independent wedges are jointly uniform. In
 particular on a single curve the second form is uniform on the
 given radical.
 
-[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=206)
-uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=202)
+[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=207)
+uses the same [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
 as Theorem E. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
 and [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
 For \(D_j=\operatorname{Sel}_{2^j}\), the pairing on
@@ -1359,7 +1510,7 @@ and full 2-primary group
 \[
               2^{\binom{s-a}2-\binom s2}P_{s-a}P_a .
 \]
-The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=209)
 uses the [first count](#graph-kernels-at-rank-zero) for radical
 exactly \(R\) and then requires the second form on it to be perfect.
 The exponent uses the dimension of \(S/R\), since that is where the
@@ -1395,7 +1546,7 @@ the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
 and let \(d\le e\) be maximal with inertia at \(q\) trivial
 modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
 quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
-divisible subgroup, [Theorem 19.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210)
+divisible subgroup, [Theorem 19.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
 gives the following table.
 
 | Newform root number | Finite Selmer dimension | Corank | \(X\) |
@@ -1453,7 +1604,7 @@ This is the step that measures length over ramified coefficient rings.
 ### Four split sign spaces
 
 **Proposition (Four split sign spaces).**
-For the split raises in [Proposition 19.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=213),
+For the split raises in [Proposition 19.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214),
 every negative line equals the global line and has finite rank one.
 All positive lines have nonzero central value. Entries count embeddings
 over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
@@ -1502,7 +1653,7 @@ exactly one to \(v_2 I(g)\). There are infinitely many such primes,
 beginning with the seed 71. The quotients are semistable, absolutely
 simple and pairwise geometrically nonisogenous.
 
-[Theorem 20.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=219)
+[Theorem 20.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=220)
 uses the two-projector comparison above in a new setting. On the full
 block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
@@ -1535,7 +1686,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 20.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=218)
+[Proposition 20.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=219)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

@@ -304,6 +304,9 @@ Why does the flat column go one step further? Forget the
 ordinary unit and keep finite flatness. The representation
 still lifts once. The trace difference testing ordinarity is
 the last nonzero power of the parameter on that longer ring.
+At prime level its order can be read from a
+\hyperref[cor:worddepth]{word for Frobenius}. In pattern \(117\) a
+\hyperref[cor:quarticdepth]{single residue} decides whether \(r=4\).
 
 At an integral eigenpoint take the stable lattice, unique
 up to scaling. Let \(t_\lambda\) be the largest \(j\) for which
@@ -5121,6 +5124,8 @@ give the following depths and lengths.
  \end{array}
 \]
 For \(117\) the following test suffices for \(r=4\).
+Section~\ref{sec:flatsearch} later gives an equivalence without
+a relative norm solution.
 There is a unit \(\omega_*\) in \(K(\sqrt{D\eta})\) of relative
 norm \(-\eta\) such that at the embedding \(\eta\equiv7\bmod8\)
 the number
@@ -5412,8 +5417,7 @@ homology dimension as in Appendix~\ref{app:symbols}.
 We test \(u(T_2+1)^2\) since \(T_2\Tr F=(T_2+1)^2\).
 The measured depths force both lower readings to vanish.
 The final column checks the trace argument independently.
-Section~\ref{sec:flatsearch} gives a terminating field
-calculation for these depths.
+Section~\ref{sec:flatsearch} reads the depth from one Frobenius word.
 
 The two equal Jordan blocks in the examples are on
 plus symbols. In the regular algebra the sizes are
@@ -6340,45 +6344,149 @@ using only field data.
 \end{corollary*}
 
 \begin{proof}
-Start with the relaxed Galois problem defining \(R_{\rm fl}\),
-without knowing \(h\). Use \(X=c\) at the repeated root.
-At prime level one can take
-\(X=\Tr((\rho(\tau)-I)\rho(\gamma))\) for any \(\gamma\)
-lifting a three-cycle. The inertia coefficient is \(e_{12}\)
-and \(\Tr(e_{12}\bar\rho(\gamma))=1\).
-Thus the parameter is intrinsic to the chosen Galois data.
-
-Apply Proposition~\ref{prop:relations} in one variable.
-Equivalently, test \(D_n\) successively with \(X=t\).
-For each \(n\), start at the residual splitting field and
-adjoin all quadratic extensions unramified outside the allowed
-places, iterating \(n-1\) times. Each step is finite by Kummer
-theory, the unit theorem and finiteness of the class group.
-Every candidate factors through this tower since the successive
-congruence kernels are elementary abelian. Enumerate the lifts
-of the finite quotient and test determinant, tame equations
-and marks, using the \hyperref[lem:flattest]{finite flat test}
-on inertia at \(2\). Its unit test uses local reciprocity
-over a finite unramified extension. Theorem~\ref{th:flatdepth}
-now guarantees that the first failure occurs at \(n=L+1\).
-The two formulas follow from Theorems~\ref{th:primenormal}
-and~\ref{th:raised431}.
-
-For the earlier stopping rule, every \(n\le h\) admits a
-unique strict class with \(X=t\) by representability.
-A continuation to \(D_{n+1}\) exists. Its value for the
-product agrees with that for any tentative matrix lifts. By the
-\hyperref[par:nexttrace]{next-coefficient test} this gives
-\([t^n]\delta\), zero for \(n<h\) and one for \(n=h\).
-It is also the first nonzero lower entry test in the
-sheared basis, since \(H_\tau\) is strictly upper triangular
-through \(D_h\) and \(w=t+O(t^2)\).
+Use Proposition~\ref{prop:relations} with \(X=t\). At the repeated
+root take \(X=c\). At prime level pair \(H_\tau\) by trace with a
+lift of a three-cycle. Its linear coefficient is one. At precision
+\(n\), iterate \(n-1\) times the compositum of quadratic extensions
+unramified outside the allowed places, starting at the residual
+field. Each step is finite by Kummer theory. All candidates factor
+through this tower by the elementary abelian congruence quotients.
+Enumerate them with the tame equations and the
+\hyperref[lem:flattest]{finite flat test}. By Theorem~\ref{th:flatdepth}
+each \(n\le h\) has a unique normalised strict class and a continuation.
+Both factors in the product are in \((t)\), so arbitrary continuations
+of the matrices give the same coefficient \([t^n]\delta\).
+The theorem gives the stopping order and both lengths.
 \end{proof}
 
-The remaining computational question is how to evaluate
-these successive trace coefficients cheaply. In particular
-a short norm test beyond the fourth coefficient would give
-a field check of the depths measured at \(10567,10799\).
+\paragraph{Reading the depth from one Frobenius word.}
+At prime level we can dispense with the search over representations.
+Let \(\Omega\) be the normal closure of \(K\). For \(b\ge2\) take
+\(\lceil\log_2 b\rceil\) successive composita of all quadratic
+extensions unramified away from \(2\), starting at \(\Omega\).
+Keep the largest subextension over \(\Omega\) whose dyadic completions
+lie in \(\Q_2^{\rm nr}(\sqrt{u}:u\in\mathcal O_{\Q_2^{\rm nr}}^\times)\)
+at every place above \(2\).
+This condition is closed under compositum and conjugacy. Call the
+resulting field \(E_b\).
+
+Choose local lifts \(\tau,\sigma\) of the reciprocity images of
+\(-1,2\) at one dyadic place. In \(\mathrm{Gal}(E_b/\Q)\) take an
+order-three lift \(v\) of a three-cycle and set
+\(\tau_i=v^i\tau v^{-i}\) for \(i=0,1,2\).
+
+\begin{corollary*}[A finite formula for prime depth]\label{cor:worddepth}
+Under Theorem~\ref{th:primenormal}, write \(\sigma\) in
+\(\mathrm{Gal}(E_b/\Omega)\) as any word \(W\) in the \(\tau_i\).
+Let \(a_d\) count modulo two the length-\(d\) subsequences of its
+indices that start and end off \(0\) and have consecutive selected
+indices distinct. Then, with the empty minimum interpreted as infinity,
+\[
+ \min(r,b+1)=\min\bigl(b+1,\ 1+\min\{d\ge1:a_d=1\}\bigr).
+\]
+In particular \(b=\lfloor(N+1)/24\rfloor\) suffices for equality
+with \(r\). Two quadratic layers already distinguish \(r=4\)
+from \(r>4\) in pattern \(117\).
+\end{corollary*}
+
+\begin{proof}
+The odd class number argument in the
+\hyperref[lem:wordparity]{trace parity lemma} applies also to \(135\).
+Every quadratic character over \(\Omega\) here has even valuations
+everywhere, hence comes from a unit. The unit space has dimension
+three. The conjugates of \(\eta\) pair with the \(\tau_i\) by a
+permutation matrix, since exactly one residue is \(3\bmod4\).
+Their square roots already occur in the first layer. Thus the
+\(\tau_i\) generate the finite \(2\)-group, by testing index-two
+subgroups. They are involutions by the local condition.
+
+Take the flat representation of Theorem~\ref{th:flatdepth} over
+\(D_{r+1}\) and put \(s=\min(r,b)\). Over \(\Omega\) its reduction
+modulo \(t^s\) factors through \(E_b\). Indeed residual and lifted
+inertia at \(N\) both have order two, and the
+\hyperref[lem:flattest]{finite flat test} gives the local condition
+at \(2\). The filtration \(1+t^{2^j}M_2\) has elementary abelian
+successive quotients, giving the asserted number of layers.
+
+Lift \(v\) with order three to the compositum with the full
+representation field by powering a lift through the \(2\)-kernel.
+Write \(V=\rho(v),\ H=\rho(\tau)-I,\ y=\Tr(HV)=t+O(t^2)\).
+As in trace parity, \(H^2=0,\ HV^{\pm1}H=yH\) and
+\(\Tr(HV^{-1})=y\). Expand the word after left multiplication by \(H\).
+Equal neighbouring indices, including the initial and closing \(0\),
+give zero. Each remaining term of length \(d\) contracts to
+\(y^{d+1}\). Since \(H\in(t)\), precision \(s\) for the word gives
+\[
+ \sum_{d\ge1}a_d y^{d+1}\equiv\Tr(H\rho(\sigma))=t^r
+                 \pmod {t^{s+1}} .
+\]
+This proves independence up to the first nonzero coefficient. Finally
+\(2r\le\dim S_2(\Gamma_0(N))\le(N+1)/12\).
+\end{proof}
+
+These are sums of binary Magnus coefficients of a Frobenius word
+(compare \cite[\S2]{Kuramoto} for triple symbols over real quadratic
+fields). The first two higher coefficients admit smaller fields.
+
+\begin{corollary*}[The first two decisions for \(117\)]\label{cor:quarticdepth}
+At the place \(\mathfrak p\) of \(K\) where \(\eta=\eta_0\equiv7\bmod8\)
+write \(\mathfrak p^a=(\pi)\) with \(a\) odd (possible by odd class number). Then
+\[
+ r=4\quad\Longleftrightarrow\quad
+ (\pi/2^a)\sqrt{-\eta}\equiv3\text{ or }5\pmod8 .
+\]
+Otherwise \(r=5\) exactly when \(\sigma\) has nontrivial image in
+a dihedral quotient of order eight of \(\mathrm{Gal}(E_4/\Omega)\)
+with reflection coordinates \(\chi_{\eta_1},\chi_{\eta_2}\) for the
+other two conjugates. These are coordinates on the abelianisation
+in a basis given by generating reflections. Such a quotient exists
+and the answer is independent of it.
+\end{corollary*}
+
+\begin{proof}
+Choose the place over \(\mathfrak p\). Index the conjugates so that \(\chi_{\eta_i}(\tau_j)=[i=j]\).
+Each letter occurs an even number of times in the word of \(\sigma\), by the unit
+bits against \(2\). Write \(p_{ij}=p_{ji}\) for the parity of
+subsequences \(ij\), \(i\ne j\). Thus \(a_1=a_2=0\). Counting triples by their middle
+letter gives \(a_3=p_{10}+p_{20}\). A middle zero contributes the
+number of preceding nonzero letters modulo two, and middle letters
+one and two together contribute \(p_{21}+p_{12}=0\).
+
+Put \(i=\sqrt{-1}\). In \(\Omega(i,\sqrt\eta,\sqrt{\pi\sqrt\eta})\)
+the first two radicals are independent. Changing the sign of
+\(\sqrt\eta\) multiplies the last radical by \(\pm i\). The lifts
+which flip \(i\) alone or both first radicals are involutions with
+nontrivial commutator. This gives a dihedral group of order eight
+with reflection coordinates \(\chi_\eta,\chi_{-\eta}\).
+Away from \(2\) all radicands are units. At the two other embeddings
+\(\eta\) is square. At \(\mathfrak p\), use \(\sqrt\eta=i\sqrt{-\eta}\)
+and \((1+i)^2=2i\). The local field is generated by \(i\) and a
+square root of the displayed unit. Thus the extension lies in \(E_4\).
+The coordinates count zeros and nonzeros respectively, since
+\(-\eta\sim\eta_1\eta_2\) modulo squares. Commuting the reflections
+gives central bit \(p_{10}+p_{20}\), as central changes of the
+letters cancel in pairs. Since \(\sigma\) fixes \(i\), this is the
+unit bit against \(2\), as required for every such choice.
+
+For any relator in \(\mathrm{Gal}(E_4/\Omega)\) all counts are even
+and the same dihedral field gives \(p_{10}+p_{20}=0\). Rotating by \(v\) makes
+all three \(p_{ij}\) equal. Their sum is zero since the quadratic
+matrix coefficient of the relator is \(\sum_{i<j}p_{ij}I\), by
+\(n_i n_j+n_j n_i=I\) for the distinct linear terms of the three
+involutions. Here the representation modulo \(t^4\) factors through
+\(E_4\) over \(\Omega\). Thus
+\(\tau_1,\tau_2\) may map to the two generating reflections and
+\(\tau_0\) to the identity. The central reading is \(p_{12}\), unchanged by
+central twists. For \(r\ge5\) take a word for \(\sigma\) in
+\(E_5\), which projects to one in \(E_4\).
+Its matrix \(M\) has quadratic term \(I\sum p_{ij}\) and no linear
+term. Since \(a_3=0\) the sum is \(p_{12}\).
+By \hyperref[lem:wordparity]{trace parity} the even word trace
+\(\Tr M=\det(M-I)\) has fifth coefficient zero and fourth coefficient
+\(p_{12}\) in \(y\), and \(\Tr((I+H)M)\) has equal fourth and fifth
+coefficients. Their difference \(\Tr(HM)\) thus has fifth
+coefficient \(p_{12}\). Now apply the \hyperref[cor:worddepth]{word formula}.
+\end{proof}
 
 \paragraph{Two last successful lifts.}\label{par:lastlifts}
 At \(431\) take \(x=T_3+1\). With the unit residues ordered
@@ -6737,32 +6845,26 @@ have entries in this ideal. Hence
 since \(\lambda(w)\) is zero or two. This also proves independence
 of the parameter and invariance under coefficient conjugation.
 
-It remains to check the strict inclusion in the
-\hyperref[lem:signorder]{cyclic trace order lemma}. The two
-class forms on \(W_N=-1\) in Step~2 of the prime-level
-proof have scalar odd traces on their reductions while
-\(T_2\) interchanges them. In particular \(T_2\) lies outside
-the trace image on \(w=0\). The construction of the two forms
-only uses \(P=1\), so applies also at \(r=2\).
-Newness gives generic \'etaleness. The lemma now gives the
-sign ranks, divided generator and both equalities for the defect.
+For the strict inclusion in the \hyperref[lem:signorder]{cyclic
+trace order lemma}, take the two class forms on \(W_N=-1\)
+in Step~2 of the prime proof. They need only \(P=1\), even at
+\(r=2\). Odd traces act by scalars on their reductions but \(T_2\)
+interchanges them, so \(T_2\) lies outside the trace image at
+\(w=0\). Newness gives generic \'etaleness. The lemma gives the
+sign ranks, divided generator and both defect formulas.
 \end{proof}
 
-\Needspace{17\baselineskip}
+\Needspace{14\baselineskip}
 \paragraph{Two defects at \(2351\).}\label{par:wilesexample}
-Already at \(r=3\) the defect varies within a single Fricke sign.
-Use the field of the \hyperref[cor:primereadings]{prime-level readings}
-at \(2351\).
-Take \(x=T_3-1\). The cubic is irreducible modulo three and the
-fundamental unit is a nonsquare at the prime above three.
-Its level row is zero and its \(T_3\) row is one, so this is a
-trace parameter (Section~\ref{sec:selmer}).
-On the rational cuspidal modular symbols of complex-conjugation
-sign \(+1\), compute the characteristic polynomial of \(x\)
-on each Fricke sign using the pairing of Appendix~\ref{sec:realcheck}.
-Here are the coefficients in increasing order modulo \(64\),
-through the first odd coefficient, and the positive root
-valuations normalised by \(v_2(2)=1\).
+At \(r=3\) the defect already varies within one sign. In the
+\hyperref[cor:primereadings]{field at \(2351\)} the cubic is
+irreducible modulo three and the unit is nonsquare there. Its
+level and \(T_3\) rows are zero and one, so \(x=T_3-1\) is a
+parameter (Section~\ref{sec:selmer}). On rational plus cuspidal
+symbols use Appendix~\ref{sec:realcheck} for each Fricke sign.
+We list the characteristic coefficients of \(x\) modulo \(64\)
+from the constant through the first odd term, and the positive
+root valuations with \(v_2(2)=1\).
 \[
 \begin{array}{c|c|c|c|c}
  W_N&\dim&\text{coefficients}&v_2(b)&\delta_\lambda\\ \hline
@@ -6770,28 +6872,20 @@ valuations normalised by \(v_2(2)=1\).
  +1&67&22,40,7&1/2,1/2&1,1
 \end{array}
 \]
-The first constant term is exactly zero. The Newton polygons give
-six roots reducing to zero, counted with multiplicity. The block
-already accounts for six by Theorem~\ref{th:primenormal}, so
-no other residual system enters. The calculation is reproducible
-with \texttt{check\_wiles\_2351.py}. A second calculation from
-the integral basis above gives
+The first constant term vanishes exactly. The Newton polygons
+give six roots reducing to zero, all accounted for by Theorem~\ref{th:primenormal}.
+As a second check, \texttt{check\_wiles\_2351.py} gives
 \((\ell\Phi_E/e,\ell\Psi_E/e)=(3,1)\) on the two linear factors
-and \((7/2,5/2)\) on both quadratic factors.
-Here is how to check these lengths without linearising \((*)\).
-Subtract the value at \(\lambda\) from each nonconstant basis
-element to obtain a basis of \(J\). Products give \(J^2\).
-The six values of \(x\) are distinct, checked by the discriminant
-of the product of the two lifted sign factors. Hence multiplication
-\(m\) by \(x-b\) has kernel \(\operatorname{Ann}_E J\), so
-\(\Psi_E\simeq m(E)/m(J)\). The checker takes maximal minors in
-the same lattice \(J\) for both images.
-In particular the depth and any invariant of the cubic field alone,
-including a fixed unit regulator, cannot determine the defect of an
-eigenpoint.
+and \((7/2,5/2)\) on both quadratic factors. Subtract the value
+at \(\lambda\) from each nonconstant basis element to obtain a
+basis of \(J\). Products give \(J^2\). The discriminant of the
+product of the lifted sign factors shows that the six \(x\)-values
+are distinct. Thus multiplication \(m\) by \(x-b\) has kernel
+\(\operatorname{Ann}_E J\) and \(\Psi_E\simeq m(E)/m(J)\).
+The checker takes maximal minors in \(J\) for both images.
+Even with depth, field and regulator fixed, the defect varies.
 
-\Needspace{4\baselineskip}\phantomsection\shortpath{For the Selmer application continue at \hyperref[part:III]{Part III}.
-For reconstruction with several class directions continue on the next page.}\label{route:end5}
+\par\phantomsection\shortpath{For the Selmer application go to \hyperref[part:III]{Part III}. For several class directions continue to Part II.}\label{route:end5}
 
 \partlead{II}{Beyond prime level: class groups and their limits}
 
@@ -11370,7 +11464,7 @@ squarefree-level file and nine of the 140 from the prime-level
 file. The last entry is level 3471. Its length is 16 and the
 largest Gorenstein quotient has length eight.
 
-\paragraph{The prime sample.}
+\paragraph{The prime sample.}\label{par:primesample}
 Kedlaya and Medvedovsky \cite[Table 2]{KM} aggregate systems
 at each level. The following counts instead use the 77 unique
 matches by level with the Kilford--Wiese prime file, under
@@ -12620,18 +12714,72 @@ the modulus. Such \(a\) exist by Chebotarev since the normal
 closure has unique quadratic field \(\Q(\sqrt D)\ne\Q(i)\).
 This proves all the counts.
 
-\paragraph{What the densities measure.}
-For eligible raises the conditional proportions at
-\(h=2,\ h=3,\ h\ge4\) are \(1/2,1/4,1/4\).
-The ray count gives these proportions independently of the higher readings.
-These are the first two stopping decisions for \(\delta\).
-An independent fair bit at each subsequent decision would give
-\(\Pr(h\ge4+a\mid h\ge4)=2^{-a}\).
-Does this hold among eligible raises for fixed \(p\), or among
-prime-level systems of pattern \(117\) ordered by conductor?
-The ray count gives neither tail law. Even unboundedness at
-prime level remains open here. Individual coefficients after
-the first nonzero term can depend on the parameter.
+\paragraph{A model for prime depth.}\label{par:wordmodel}
+The ray count gives \(1/2,1/4,1/4\) for the three bins at an
+eligible raise. At prime level the field itself varies. To model the
+\hyperref[cor:worddepth]{word formula}, put
+\(n_0=e_{12},\ n_1=e_{21},\ n_2=I+n_0+n_1,\ S_i=I+Xn_i\).
+Take the closure \(\Gamma\) of even words in the \(S_i\) over
+\(\F_2[[X]]\). Write \(c(g)=g_{21}\).
+As in the word calculation,
+\(Xc(W)=\Tr(Xn_0 W)=\sum a_d X^{d+1}\). The three letter parities,
+recoverable modulo \(X^2\) since the \(n_i\) are independent,
+are the readings against \(2\) of the conjugate units, with the
+residue \(3\bmod4\) first. The sum vanishes since the units multiply to \(-1\). They are \(110\) or \(101\) for \(135\),
+\(011\) for \(557\) and \(000\) for \(117\).
+
+\begin{lemma*}[Depth of a random word]\label{lem:wordlaw}
+For Haar probability on \(\Gamma\), \(R=1+\operatorname{ord}_X c(g)\)
+satisfies \(\Pr(R\ge k)=2^{2-k}\) for \(k\ge2\).
+\end{lemma*}
+\begin{proof}
+On the subgroup \(c\in(X^m)\) the degree \(m\) bit is additive.
+Its kernel is the next subgroup, by \(g\equiv I\bmod X\).
+We exhibit every order \(m\). For odd \(m\) construct
+\(g_m=I+X^m(I+n_0)+O(X^{m+1})\) and rotate the letters for a nonzero
+lower entry. Rotation is conjugation by a constant three-cycle.
+Start with \(S_1S_2\) and \((S_0S_1)^2(S_0S_2)^2\) for \(1,3\),
+using \((S_iS_j)^2=I+X^2S_iS_j\) for \(i\ne j\).
+For \(m\ge3\),
+\[
+ [g_m,S_1]=I+X^{m+1}I+X^{m+2}(n_1+\lambda I)+O(X^{m+3}).
+\]
+Indeed multiply \(g_m S_1-S_1 g_m\) by \(g_m^{-1} S_1\).
+The leading bracket is \(I\). The next coefficient of \(g_m\) is traceless by determinant
+one, so its additive bracket with \(n_1\) is scalar. Multiply by
+the cyclic rotation of this commutator to obtain \(g_{m+2}\).
+The leading commutator term holds also for \(m=1\).
+
+For order \(2d\) start with \(g_d\) for odd \(d\) and
+\([g_{d-1},S_1]\) otherwise. Its degree \(d\) term is upper
+triangular and invertible. Cancel the odd bits of \(c\) between
+\(d\) and \(2d\) in order by rotations of \(g_j\).
+Still \(V=\Tr g=\det(g-I)\) has order \(2d\).
+By the \hyperref[lem:wordparity]{word trace identity},
+\(V,U\in\F_2[X^2]\) where \(Xc=V+\Tr(S_0g)=V+(1+X)U\).
+The cancelled odd bits give \(U\equiv V\bmod X^{2d+2}\), and the even part of \(c\)
+is \(U\). This gives order \(2d\), hence every index is two.
+\end{proof}
+
+The first two bits of \(c\) are the sum and product of the last
+two parities. Thus \(R\ge4\) selects \(000\). In the
+\hyperref[par:primesample]{77 matches}, \(30\) of \(42\) survivors
+stop at three, against half under Haar. Even the two rows at
+\(10487,13487\) have the same class groups (trivial cubic,
+cyclic quadratic of order \(81\)) and pattern \(117\), yet depths
+\(5,4\). We model only the subsequent stopping events.
+Counting eligible cubic fields once in order of \(N\), let
+\(\pi_s\) denote the limiting pattern frequencies if they exist.
+Our heuristic is
+\[
+ \Pr(r\ge3)=1-\pi_{135},\qquad
+ \Pr(r\ge4+a)=\pi_{117}\,2^{-a}\quad(a\ge0).
+\]
+Only the factor \(2^{-a}\) for \(a>0\) is conjectural given the
+frequencies. At \(a=0,1,2,3\) the conditional counts are
+\(12,4,2,1\), against \(12,6,3,1.5\). The sample is small.
+Equidistribution of these stopping events and unboundedness of
+prime depth remain open, as does the tail at fixed base under raising.
 
 \partlead{III}{Changing level}
 
@@ -22011,6 +22159,9 @@ Z. Klagsbrun, B. Mazur and K. Rubin,
 B. K\"ock, \emph{Galois structure of Zariski cohomology for weakly
 ramified covers of curves},
 \href{https://arxiv.org/abs/math/0207124v2}{arXiv:math/0207124v2}.
+\bibitem{Kuramoto}
+A. Kuramoto, \href{https://arxiv.org/abs/2509.00667v2}{\emph{On triple
+quadratic residue symbols in real quadratic fields}}, arXiv:2509.00667v2.
 \bibitem{KLOSTstats}
 P. Koymans, R. J. Lemke Oliver, E. Sofos and F. Thorne,
 \emph{Asymptotics for \(6\)-torsion and \(D_6\)-extensions},

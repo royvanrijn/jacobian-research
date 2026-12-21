@@ -2672,6 +2672,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Graph kernels at rank zero | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The second pairing in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Graph kernels through exponent four | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Prime depth from a dyadic Frobenius word | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two small fields distinguish prime depths four and five | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Haar distribution of the lower-entry order of an even word | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

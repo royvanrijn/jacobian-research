@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=137)
+The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=138)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -215,7 +215,7 @@ unit parts \(1\bmod4\). Take the binary matrix of these characters
 on degree-two primes over good primes of type \((1,2)\). The
 maximum rank over finite lists of values and primes is exactly \(h\).
 
-The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
+The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=98)
 first shows that the different is square in the class group by
 comparing the isotropy of \(\operatorname{Tr}(\alpha y^2)\) and
 \(\operatorname{Tr}(y^2)\) away from \(N\) and then at \(N\).
@@ -240,7 +240,7 @@ we have \(h\ge13\), \(e(A)\ge14\) and \(\dim A\ge28\).
 The independent operators are \(T_2-1\) and \(T_\ell\) for
 \(\ell=5,29,53,59,61,67,71,73,79,89,101,103,113\).
 
-The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
+The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=98)
 uses seventeen square norms from the abscissae in
 [Rubinstein's Mestre tables](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre).
 The [integer checker](hecke-slice-profiles/replay/check_prime_fourteen.py)
