@@ -386,8 +386,8 @@ three and both full rings have the form
        k[X,Y,z]/(XY,X^r,Y^r,Xz,Yz,z^2).
 \]
 At 1031 the six quadrics span, giving \(r=2,\ z=T_3-1\) and the
-integral comparison. At 8699 they have rank four. If \(r\ge3\) at
-8699 then \((T_3-1)^2\ne0\), so a correction really is required.
+integral comparison. At 8699 they have rank four. A separate plus-symbol
+calculation gives \(r=3\) and \((T_3-1)^2\ne0\), so a correction is required.
 
 [P7.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=232)
 gives the input polynomials and the two linear maps. The split-at-three
@@ -411,12 +411,12 @@ The unit equations remove dependence on the generator. The involution
 given by the rotation matrix minus its inverse swaps the null lines.
 At 8699 use \(X,Y\) dual to \((1,1),(1,u+2)\) in the displayed
 inertia coordinates in P7.3. Write \(z=T_3-1-g\), \(g\in\mathfrak m_C\).
-For \(r\ge3\) comparison of the independent \(X^2,Y^2\) terms in
+At depth three comparison of the independent \(X^2,Y^2\) terms in
 the ordered identity forces \((M_i+t_i I)H_i=0\) at each tangent,
 since the trace of Frobenius is two modulo the radical square and
 \(z\) kills inertia differences. The unique solutions give
 \(g\equiv uX+(2u+1)Y\bmod\mathfrak m_C^2\). Thus
-\((T_3-1)^2=g^2\ne0\). If \(r=3\) the radical square is in the
+\((T_3-1)^2=g^2\ne0\). The radical square is in the
 socle, so subtracting just the displayed linear combination works.
 
 Run the [field checker](hecke-slice-profiles/replay/check_odd_mark.py)
@@ -431,9 +431,26 @@ It verifies the class numbers of the two smaller fields using
 and tests the two matrix ranks over the residue field. It needs no
 class number computation as proof for the degree-ten field.
 [Kilford–Wiese, Appendix B](https://arxiv.org/pdf/math/0612317)
-list dimensions four and six. Taking the second dimension as input
-would give \(r=3\) at 8699. No Hecke table was replayed here.
-The depth and integral comparison at 8699 remain open by this test.
+list dimensions four and six. To recover the second depth separately run
+
+~~~sh
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_odd_mark.py --symbols
+~~~
+
+The [plus-symbol calculation](../../unpublished/hecke-blocks/hecke-companion.pdf#page=57)
+uses Lemma 3.1, Proposition 3.2(iii), (b), Theorem 3.3(c) and
+Corollary 3.4 of Kilford–Wiese. The integral weight-three
+symbols for the quadratic character have no 3-torsion since
+\(8699\equiv2\bmod3\). Relative plus symbols over \(\mathbb F_3\)
+give successive generalised kernel dimensions \(1450,44,14,12\)
+at \(T_2,T_3-1,T_5^2+T_5-1\). On the last space the ranks of
+the first three powers of \(T_3-1\) are \(8,4,0\).
+The cuspidal local summand for the two coefficient conjugates
+has dimension \(4r\) by characteristic-zero multiplicity one.
+At \(r=2\) the square would vanish on it, leaving at most
+four complementary dimensions, too few for a nilpotent square
+of rank four. This proves \(r=3\), independently of the published
+dimension. The integral comparison at 8699 remains open.
 
 ## Integral comparison at 7223
 
@@ -626,7 +643,8 @@ type is three and residual multiplicity is two. Over the group
 algebra of \(P\) the trace factor has relations
 \(u_0^2=u_0x^{r-1}=0,\ x^r=u_0 f(x)\), with \(f\) of order
 at least two modulo \(x^{r-1}\). The full factor adjoins one
-socle generator. The cubic prime theorem also removes \(f\).
+socle generator. For nonsplit rotations over \(k\), including
+inducing orders three and five, \(f=0\).
 
 [Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
 Reciprocity bounds the plane readings by an isotropic line.
@@ -637,10 +655,24 @@ by freeness upstairs. Nilpotence forces \(v\) to act as zero.
 This gives the length after removing all genus shifts. In the
 integral negative Fricke image the genus norm times the ordinary
 unit still distinguishes the two class copies. Thus the last
-lower coefficient survives, and the two rows of the ordered
-equation stop both chains in every sufficiently deep quotient
-of the universal special fibre. The proof does not use a
-numerical Hecke length or a condition on the unit residues.
+lower coefficient survives. In a rotation eigenbasis, normalise
+the upper left entry of the matrix relative to the residual
+representation to one. The first even error in the off-diagonal
+entries is a plane cocycle, killed by the inertia normalisation
+and the isotropic bound. For nonsplit rotations the two leading
+off-diagonal inertia entries are conjugate up to scale and nonzero.
+The trace identity then removes the correction by parity.
+[The proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=66)
+leaves the case of split rotations open.
+
+The [four Galois equations](../../unpublished/hecke-blocks/hecke-companion.pdf#page=67)
+prescribe the other inertia entry, both off-diagonal Frobenius
+entries and its first diagonal entry in the sheared frame.
+Together with the squares of the genus shifts they give parameters
+passing the P10.1 rank test. To avoid importing extra relations
+from the target, reduce the minors only modulo the radical times
+the presentation kernel before applying Nakayama. This argument
+uses neither patched inputs nor a numerical Hecke length.
 
 ### Four minimal levels
 
@@ -2882,7 +2914,7 @@ the nonscalar count.
 | Added prime | Marked dimension | Nonscalar dimension | Full length over \(k\) |
 |---:|---:|---:|---:|
 | 107 | 4 | 1 | 32 |
-| 631 | 5 | 2 | at least 40 |
+| 631 | 5 | 2 | at least 48 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
 The proof in [Theorem 14.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=169)
@@ -2906,7 +2938,15 @@ give zero in both tests. The base symbol check is the one above.
 No raised symbols enter. For review check the old lattice saturation
 and the passage from a missing tangent to the quadratic mark quotient.
 The remaining length at 631 is twice \(16+\dim_k B/(c)\) for
-\((U_q+1)^2=bc\). The dimension of this last quotient is open.
+\((U_q+1)^2=bc\). Its quotient term has dimension at least eight.
+If the linear part of \(c\) omits \(v=U_q+1\), the four products
+of \(v\) with the other generators lose at most one class in degree
+two. Otherwise \(\bar c\) replaces \(v\) in the old quotient.
+Write \(c^2=ba\). The quotient by \(b^2,c\) has length eight
+or seven according as \(\bar a\) vanishes or survives modulo
+\(\bar c\). In the latter case \(b^2\) survives modulo \(c\).
+See the [length proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=171).
+The exact length remains open.
 
 ## Unbounded cotangent dimension at fixed icosahedral image
 

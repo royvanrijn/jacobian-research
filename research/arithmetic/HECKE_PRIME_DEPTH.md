@@ -1862,6 +1862,30 @@ At 373 the residues 535 put the level in the fourth row. At 17 the
 residues 171 put it in the last row, where P5.3 gives \(n=6,m=4\).
 The numbers 17 and 373 are the primes added to 431.
 
+**Combining single raises.** In the graph construction of P5.4
+take the normalised triples \(113,117,553,557\) with invertible
+\(M=I+\Gamma[Q]\). Put \(x_0=M^{-1}\mathbf1\),
+\(h=|Q|\bmod2\). Let \(R,S\) be the sums weighted by \(x_0\)
+of the first Frobenius bit and of its difference from the third.
+Then \(L=\langle P_1+hP_2\rangle\),
+\(g_0=hP_2+SP_3\), \(g=g_0+P_2\).
+For \(h=S=0\) the determinant gives \(n=m=3\), with no contributing
+orbit. This occurs at \(431\cdot37\cdot47\), where the two triples
+are \(113,557\), the matrix is the identity and the two single raises
+contribute two and one binary dimensions.
+
+Otherwise the reduction of \(D(2Y)/8\) has degree two and \(m=3\).
+Two full-depth geometric points use two units of this sum, so
+the remaining points form a single orbit with residue degree and
+depth one. The group is \((\mathbb Z/2)^{n-3}\) with \(n=4\) if
+\(R=1\) and \(n\ge5\) otherwise. Choose an infinite edgeless set
+with the first two residues \(11\), then take an infinite subset with
+constant third residue. Every nonempty finite subset gives rank zero
+on the positive sign with all added \(U_q=1\). Even subsets have
+no contribution and odd subsets have at least two binary dimensions
+in one orbit. The [calculation in P6.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=53)
+uses the determinant before imposing the selection test.
+
 Adjoining the fixed ray field in P6.1 preserves the independent
 inertia of earlier edges. The same uniform Chebotarev estimate
 of Thorner and Zaman applies. Except on a set of vanishing mass,
@@ -1893,7 +1917,8 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_parity_frequency.p
 ~~~
 
 It checks the field rows for \(Q=\{7,43\}\) and \(\{7,43,47\}\),
-the scalar inputs at 17 and 373, the projector identities through four
+the scalar inputs at 17 and 373, the joint system at 37 and 47,
+7,444 graph and local bit choices through four vertices, projector identities through four
 primes and all 64 pairs of full readings for the two-prime matrix.
 The trace comparison, slope argument and distributional estimates
 are written proofs. There is no independent eigenpoint replay here.
@@ -2633,7 +2658,7 @@ For instance 37 and 47 give two and one binary dimensions with
 no edge. Evaluate \(-37(-7y^2+11y+9)(13-6y)\) at the simple root
 \(17\bmod47\) to get \(18=21^2\bmod47\). Thus the positive split
 choice at \(431\cdot37\cdot47=749509\) also gives rank zero.
-The group at this joint level depends on the minimum inertia depth.
+In fact every group on this sign vanishes by P6.3.
 
 ### Depth and primary groups on one orbit
 

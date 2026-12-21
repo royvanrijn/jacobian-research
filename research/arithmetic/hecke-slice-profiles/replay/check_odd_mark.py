@@ -1,9 +1,10 @@
-"""Field-only check of the characteristic-three inertia planes in P7.
+"""Check of the characteristic-three inertia planes in P7.
 
 Run with Python 3 and PARI/GP. The printed columns are N, h(K), h(F),
 local unit rank, dimension of the inertia plane and quadratic rank.
 Only the quadratic and quintic class groups require certification.
-No Hecke table, modular symbols or prescribed dimension of a block is used.
+The default uses no modular forms. Use sage -python with --symbols for
+a separate check of the depth at 8699 on three Hecke operators.
 """
 
 import subprocess
@@ -109,5 +110,50 @@ def main():
     print(job.stdout, end="")
 
 
+def symbols_8699():
+    """Separate replay on relative plus symbols. Requires SageMath."""
+    from sage.all import DirichletGroup, GF, ModularSymbols, PolynomialRing
+
+    k = GF(3)
+    chi = DirichletGroup(8699, k)([k(-1)])
+    assert chi(-1) == chi(2) == -1 and chi(3) == 1
+    x = PolynomialRing(GF(5), "x").gen()
+    assert (x**5 + 7*x**3 - 42*x**2 + 19*x - 12).is_irreducible()
+    space = ModularSymbols(chi, 3, sign=1, base_ring=k)
+
+    def restrict(matrix, basis):
+        images = basis * matrix
+        result = basis.solve_left(images)
+        assert result * basis == images
+        return result
+
+    dims = [space.dimension()]
+    basis = None
+    for p in (2, 3, 5):
+        T = space.hecke_matrix(p)
+        if basis is not None:
+            T = restrict(T, basis)
+        power = {2: lambda: T, 3: lambda: T - 1, 5: lambda: T*T + T - 1}[p]()
+        while True:
+            Z = power.left_kernel_matrix()
+            # Row conventions. Stop when image and kernel are complementary.
+            if power.stack(Z).rank() == power.nrows():
+                break
+            power = power * power
+        basis = Z if basis is None else Z * basis
+        dims.append(basis.nrows())
+    Y = restrict(space.hecke_matrix(3), basis) - 1
+    ranks = [(Y**i).rank() for i in (1, 2, 3)]
+    assert dims == [1450, 44, 14, 12] and ranks == [8, 4, 0]
+    print("8699 plus symbol cuts", dims, "ranks of powers of T3-1", ranks)
+
+
 if __name__ == "__main__":
+    import argparse
+
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("--symbols", action="store_true", help="also check 8699 with Sage")
+    args = parser.parse_args()
     main()
+    if args.symbols:
+        symbols_8699()

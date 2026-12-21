@@ -37,7 +37,7 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 | P13 | Class groups and embedding dimension | [176](hecke-blocks.pdf#page=176) | [81](hecke-companion.pdf#page=81) |
 
 - [Theorem A](hecke-blocks.pdf#page=43) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. [Four examples](hecke-companion.pdf#page=67) include order five at depths two and three.
+- [Minimal dihedral comparison](hecke-blocks.pdf#page=233) treats arbitrary odd inducing order when the quadratic 2-class group is elementary and the unramified adjoint plane has no classes. At prime level only the second test remains. The [parity argument](hecke-companion.pdf#page=66) removes the correction for nonsplit rotations. Four equations and the squares of the genus shifts pass the three-class test of P10.1. [Four examples](hecke-companion.pdf#page=68) include order five at depths two and three.
 - [The Hilbert prime family](hecke-blocks.pdf#page=232) has a two-chain presentation under the stated unit and automorphic tests. The quaternionic eigenspace has dimension three. [Five examples](hecke-companion.pdf#page=62) give depths two, four and six. All five give integral comparisons. At 21529 and 27809 a [test modulo four](hecke-companion.pdf#page=61) proves both determinant bits are one. [P8.3](hecke-blocks.pdf#page=233) gives the common defect formula for a regular cut of the ordinary matrix ring, distinguishing agreement with the mark from triviality.
 - [Theorem B at prime level](hecke-blocks.pdf#page=56) and [a repeated root](hecke-blocks.pdf#page=62) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [The contact calculation](hecke-blocks.pdf#page=68) explains the lengths. The defect also needs the integral eigenpoint.
 - [A Frobenius word](hecke-blocks.pdf#page=70) determines prime depth. For pattern 117 a [Hilbert symbol](hecke-blocks.pdf#page=71) detects depth four and an order-eight quotient detects five. [All twelve stored comparisons](hecke-blocks.pdf#page=72) agree with the first decision. [The tail model](hecke-blocks.pdf#page=140) proves a law for random words and proposes a conditional heuristic for cubic fields.
@@ -78,13 +78,17 @@ To check the arguments in Appendix D, open [Proofs for Appendix D](hecke-compani
 - [The connected lattice](hecke-blocks.pdf#page=229) gives the local Manin contribution in ordinary blocks. At multiplicity two with irreducible residual representation it equals the colength of the coefficient order in the endomorphism order. [Two rational lines](hecke-blocks.pdf#page=229) contribute at most one. [Local examples](hecke-blocks.pdf#page=229) have unbounded multiplier quotient. Global realisation remains open.
 - [Theorem P3.1](hecke-blocks.pdf#page=227) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. On the saturated prime-level eigenlattice the [index in degree three](hecke-blocks.pdf#page=228) is the Wiles defect times the ramification index. Passing to the effective group removes the shift. [P3.4](hecke-blocks.pdf#page=228) identifies this shift with the dual of the determinant factor in a derived Galois deformation ring. Its [proof](hecke-companion.pdf#page=23) explains why the action cannot descend to the globally fixed determinant ring.
 - [P3.5](hecke-blocks.pdf#page=228) fixes the determinant before gluing. For the stated minimal problem with real transvection and finite classical special fibre, real restriction gives \(\pi_1 R_*=T/2T\) and \(\pi_2 R_*=0\). Before the two finite Frobenius paths are fixed, \(\pi_1 R_{\rm glob}=T^2\oplus T/2T\) in P3.4. The [proof](hecke-companion.pdf#page=28) constructs a faithful action in degree one by imposing the plus sign of complex conjugation twice. A single cut has no higher Tor.
-- [The ordinary unit in odd characteristic](hecke-blocks.pdf#page=232) supplies a socle direction in weight \(p\) under an injectivity test on inertia. At 1031 six quadratic relations give the full integral comparison in weight three. At 8699 the same socle argument works, while the depth still needs an additional input.
+- [The ordinary unit in odd characteristic](hecke-blocks.pdf#page=232) supplies a socle direction in weight \(p\) under an injectivity test on inertia. At 1031 six quadratic relations give the full integral comparison in weight three. At 8699 a [three-operator check](hecke-companion.pdf#page=57) gives depth three and a necessary trace correction. Integral comparison there remains open.
 
 ## Revision and review
 
-This revision starts from `f60e6809e` on `main`. The checks are internal.
+This revision starts from `eef8901a6` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
+
+At \(212651\cdot631\) the [length bound](hecke-blocks.pdf#page=171)
+is now 48. Audit both cases for the linear part of the complementary
+factor. The exact length is open.
 
 At 1319 the internal PARI/GP calculation recovered splitting lengths
 33 on the order and 70 on cohomology. The two primary ranks are 2 and
@@ -94,7 +98,12 @@ Three larger residue degrees were checked for the one-line obstruction.
 
 For P6.3 the field checker recovered residues 171 and 535 at
 17 and 373 and enumerated the 64 pairs of full matrix readings.
-The determinant and density arguments are written proofs. The
+At [749509](hecke-companion.pdf#page=53) the readings give no
+primary contribution on the positive sign with both added units one.
+For an infinite choice of primes the contribution alternates between
+zero on even nonempty subsets and at least two binary dimensions on a
+single orbit on odd subsets. The checker verifies the joint matrix
+and 7,444 binary configurations. The determinant and density arguments are written proofs. The
 frequency in the last row of the comparison remains open.
 
 Theorems G and H share one lifting rule. The 111 internal PARI
@@ -173,7 +182,7 @@ on curves and their conductor distribution use written proofs.
 - For P12 check saturation on cohomology, the degeneracy basis at the old cut and the distinction between the Shimura quotient and the boundary. The compact estimate is a lower bound. It counts only the Shimura classes.
 - For P11 check the Kummer conditions after projection to one place, parity for characters ramified at two, and the local signs at primes dividing both conductor and discriminant. Corank one leaves a divisible primary group possible.
 - For P10 check that the framed matrix presentation captures all finite flat lifts, the precision claim for the Koszul comparison, and the change from fixed signs in Khare–Wintenberger to a variable unit and all signs. Check the adjoint Selmer condition on dual numbers separately. The second proof depends on patching through its sources.
-- For P9 check descent of Fricke cohomology one genus variable at a time and the use of the genus norm in the negative integral sign image. The four symbol bounds are separate from the proof of integral equality.
+- For P9 check descent of Fricke cohomology one genus variable at a time and the use of the genus norm in the negative integral sign image. Check the even coefficient cocycle in a rotation basis and the Nakayama step for the dyadic minors. The four symbol bounds are separate from the proof of integral equality.
 - For P8 check localisation of the stabiliser pairing, the two end relations after rescaling, and regularity at every intermediate cut. Check the divided relation in the curve augmentation ideal, its transport from Hecke coordinates, the inertia half-traces and the Newton polygons. P8.3 needs the stated number of equations. The mark difference must be controlled to use triviality depth.
 - For P7 check the tame projector and the ordinary quotient at odd primes, the trace socle argument and the orientation of local reciprocity. The dimensions in Kilford–Wiese are comparisons only.
 - For Chapters 16–19 check the ramified coefficient lattices, the quadratic

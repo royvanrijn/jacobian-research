@@ -15198,19 +15198,12 @@ from \(\Q(i)\). No calculation at an upper level is required.
 
 \subsection{Which prime adds a direction?}
 
-At \(212651\) we add \(107\) or \(631\). Both changes
-preserve multiplicity two. Of these, only \(631\) adds a nonscalar
-direction to the marked tangent space.
-
-Use \(p=212651\), \(k=\F_4\) and the representation of
-Corollary~\ref{cor:icosa}. Its local restriction at 2 is trivial.
-Let \(A_q=\mathcal T_{pq}/2\) for the raise just described,
-\(u=U_p+1\), \(B=A_q/uA_q\), \(v=U_q+1\).
-Use \(b\) from Theorem~\ref{th:transvection} in these rings.
-For tangents of \(B\) keep both unit marks variable, at 2 and
-at \(q\). As at prime level, quotient by tangents whose underlying
-representation is a scalar twist up to strict equivalence, including
-all pure changes of marks. Write \(V_{\rm pr}(q)\) for the result.
+Fix the system of Corollary~\ref{cor:icosa} at \(p=212651\)
+over \(k=\F_4\). For \(q=107,631\), let \(A_q=\mathcal T_{pq}/2\),
+\(B=A_q/(U_p+1)\), \(v=U_q+1\), and take \(b\) from
+Theorem~\ref{th:transvection}. Keep both marks at \(2,q\)
+variable. Write \(V_{\rm pr}(q)\) for tangents of \(B\) modulo
+scalar twists up to strict equivalence, including pure marks.
 
 \Needspace{12\baselineskip}
 \begin{theorem}[Two directions at \(212651\cdot631\)]\label{th:tworaise}
@@ -15222,7 +15215,7 @@ fixing \(U_p=1\).
  q&\dim_k\m_B/\m_B^2&\dim_k V_{\rm pr}(q)&
           \text{inertia in }B&\dim_k A_q\\ \hline
  107&4&1&(b)=(v^2),\ b^2=0&32\\
- 631&5&2&b\notin\m_B^2,\ b^2\ne0&\ge40
+ 631&5&2&b\notin\m_B^2,\ b^2\ne0&\ge48
 \end{array}
 \]
 At \(631\) the classes of \(Y=T_5+T_5^4\) and \(b\) are
@@ -15238,18 +15231,13 @@ and Theorem~\ref{th:transvection} applies. The
 \hyperref[cor:addedsigns]{added-sign proof} gives freeness
 for \(W_p=-U_p\) even before imposing newness at \(q\).
 
-\emph{The two possible trace readings.}
-We need the derivative of \(\Tr F\) on two kinds of
-determinant-one first-order representations, retaining the
-conditions at \(p,2\). For this calculation alone leave off
-the marked trace equation at \(q\). On a tame generator
-allow either trivial inertia or
-\[
-            1+e\lambda(\bar F-I),\qquad e^2=0,\quad\lambda\ne0 .
-\]
-Write the lift as \((1+eZ)\bar\rho\). As in the proof of the
-tangent bound in Section~\ref{sec:icosa}, use the quadratic
-character \(\Tr_{k/\F_2}Z_{21}\) on \(G_E\). At the three
+\emph{The trace test.}
+Temporarily forget the marked trace at \(q\), keeping the
+determinant and conditions at \(p,2\). For
+\(\rho=(1+eZ)\bar\rho,\ e^2=0\) allow inertia
+\(1+e\lambda(\bar F-I)\), including \(\lambda=0\).
+Use the binary character \(\Tr_{k/\F_2}Z_{21}\) on \(G_E\)
+of Section~\ref{sec:icosa}. At the three
 degree-one places conjugate \(\bar F\) to
 \(\left(\begin{smallmatrix}1&s\\0&1\end{smallmatrix}\right)\).
 The inertia reading is zero. The trace derivative is \(sZ_{21}(F)\).
@@ -15259,23 +15247,16 @@ diagonal conjugation scales \(s\) by all nonzero squares.
 Thus the three Frobenius bits have weight zero exactly when
 the trace derivative vanishes, and otherwise weight two.
 
-In the ramified case the binary inertia readings at the six
-degree-two places have weight four. Indeed on all fifteen
-conjugates the nonzero inertia column gives eight ones by
-the linear-form count of Section~\ref{sec:icosa}. The three
-fixed rows give zero and the remaining readings agree on each
-pair, since inertia commutes with Frobenius in this lift at
-\(q\). Away from \(q\) all valuations are even as before.
-
-Here is the finite test in \texttt{check\_a5\_transvection.py}.
-The odd class number and the nine unit generators modulo squares
-are certified as in Corollary~\ref{cor:icosa}. The six moving
-primes are principal, checked by ideal equality. Thus we need
-only the units in the unramified case, and in the ramified
-case their products with four of the six generators. At the
-ten split primes in the first row retain binary residue vectors
-of weight zero or eight. The counts in the last two rows start
-from \(\binom64\,2^9=7680\).
+For \(\lambda\ne0\) the six moving inertia bits have weight four:
+the linear-form count gives eight ones on fifteen rows, equal
+in pairs by commutation at \(q\), with zero fixed rows.
+Away from \(q\) all valuations are even.
+Use the nine unit generators and odd class number of
+Corollary~\ref{cor:icosa}. The checker
+\texttt{check\_a5\_transvection.py} verifies the six moving
+primes are principal. Multiply the \(2^9\) unit classes by each
+four-generator product and retain weight zero or eight at each
+split prime. The successive counts from \(7680\) are
 \[
 \begin{array}{c|rrrrrrrrrr}
  &491&773&1433&1487&2251&2309&2393&2441&4957&5051\\ \hline
@@ -15283,10 +15264,9 @@ from \(\binom64\,2^9=7680\).
 631&1500&561&234&114&51&39&24&21&18&12
 \end{array}
 \]
-The four surviving unit classes give zero at all three fixed
-places for both \(q\)'s. The twelve ramified candidates have
-weight two there at \(107\) and zero at \(631\).
-We use only necessity of these tests.
+The four survivors using units alone give fixed weight zero.
+The twelve ramified survivors give weight two at \(107\)
+and zero at \(631\). We need only necessity.
 
 \emph{The two alternatives in the ring.}
 Write \(B_0=\mathcal T_p/(2,u)\). Its radical has dimension
@@ -15367,25 +15347,45 @@ this subspace by the identification with \(D_*\).
 
 Finally \(\operatorname{Ann}_B(b^2)=(c)\). Indeed \(b^2c=0\),
 and \(b^2a=0\) gives \(ba=bcd\) for some \(d\), hence
-\(a-cd\in(bc)\). Hence \(\dim_k(b^2)=\dim_k B/(c)\)
-is at least \(\dim_k D_*/(\bar c)\ge4\), since every radical
-element of \(D_*\) squares to zero. Doubling by sign freeness
-gives the table. The exact length at \(631\) remains open.
+\(a-cd\in(bc)\). Thus \(\dim(b^2)=\dim B/(c)\). We show this is at least eight.
+
+First suppose the linear part of \(c\) has no \(v\)-term.
+Put \(X=\langle x,y,t,b\rangle\), taking the old lifts as above.
+In degree two \(vX\) has dimension four even modulo products in
+\(X\). Indeed projection detects the first three products. The
+six dyadic quadrics above express every old pair as a combination
+of \(bX\), since the pure \(v\)-direction changes no dyadic entry
+or mark. Modulo \(b^2\), multiplication by \(b\) identifies the
+first radical layer of \(D_*\) with its image in degree two
+by the cubic containment above. Thus \(bv\) is independent too.
+Cutting by \(c\) kills at most one of these four classes:
+in degree two the new relations are multiples of its linear
+part, or just its quadratic part if the linear part vanishes.
+This leaves at least \(1+4+3=8\) dimensions.
+
+Otherwise write bars for reduction to \(D_*\).
+Then \(\operatorname{Ann}(\bar c)=(\bar c)\) and
+\(D_*/(\bar c)\simeq B_0\) by changing \(v\) to \(\bar c\).
+Write \(c^2=ba\), with \(a\) radical since \(b\) is primitive.
+In \(B/(b^2,c)\) the image of \(b\) generates a copy of
+\(B_0/(\bar a)\): if \(bz=cs\bmod b^2\), then \(s=cd+be\),
+so \(\bar z=\bar a\bar d+\bar c\bar e\), and conversely.
+This gives eight dimensions unless \(\bar a\ne0\) in \(B_0\),
+when it gives seven. In that case \(b^2\notin(c)\).
+Indeed \(b^2=cs\) similarly gives \(b=ad+ce\bmod(v^2)\).
+Independence of \(\bar a,\bar c\) in the cotangent space of
+\(D_*\) forces \(d,e\) radical, contradicting primitivity of \(b\).
+Doubling \(16+\dim B/(c)\) by sign freeness gives the bound.
+The exact length at \(631\) remains open.
 \end{proof}
 
 \subsection{Unbounded cotangent dimension at fixed icosahedral image}
 \label{sec:icosagrowth}
 
-Adjoining repeated old roots already gives arbitrarily many
-changes of marks. We ask how many directions remain when we
-forget the marks and divide out scalar twists. We will gain one
-such direction per prime, even on the simultaneous new quotient.
-
-Keep \(p=212651,\ k=\F_4\) and either system of
-Corollary~\ref{cor:icosa}. For a finite set \(Q\) of added
-transvection primes write \(A_Q\) for the full block modulo
-two at \(p\prod_{q\in Q}q\), and \(B_Q=A_Q/(U_p-1)\).
-Write \(e(D)=\dim_k\m_D/\m_D^2\). Define \(V_{\rm pr}(Q)\)
+Keep \(p=212651\) and either system over \(\F_4\). For transvection
+primes \(Q\) write \(A_Q\) for the full block modulo two at
+\(p\prod_{q\in Q}q\), \(B_Q=A_Q/(U_p-1)\) and
+\(e(D)=\dim_k\m_D/\m_D^2\). Define \(V_{\rm pr}(Q)\)
 on \(B_Q\) as for one prime.
 
 \Needspace{14\baselineskip}\phantomsection
@@ -20944,6 +20944,12 @@ with probabilities tending to \(1/2,1/4,1/4\).
 In dimension four \(d_Q/e=1/2,2/3,3/4,1\) with limiting weights
 \(4,2,1,1\) out of eight, giving failure rate \(7/8\).
 Both laws also hold for successive selection with growing prime count.
+
+On the same positive sign at \(431\cdot37\cdot47\) all primary
+groups vanish. More generally one can choose infinitely many
+primes so that every nonempty finite subset gives rank zero,
+with no contributing orbit for even cardinality and a unique
+one of binary dimension at least two for odd cardinality.
 \end{theorem}
 
 \proofgroup{7}{The ordinary unit in odd characteristic}
@@ -21009,9 +21015,9 @@ For both levels there is a presentation
 \]
 At \(1031\) we have \(r=2,\ z=T_3-1\) and integral
 \(\mathcal R\simeq\mathcal T\) for the problem above.
-At \(8699\) the quadratic test has rank four. If \(r\ge3\)
-there, then \((T_3-1)^2\ne0\), so the trace correction
-in Theorem~\ref{th:oddmark} is necessary.
+At \(8699\) the quadratic test has rank four, \(r=3\) and
+\((T_3-1)^2\ne0\). The trace correction in
+Theorem~\ref{th:oddmark} is necessary.
 \end{proposition}
 
 \proofgroup{8}{Two chains at Hilbert prime level}
@@ -21151,10 +21157,11 @@ More precisely, there is a simultaneous splitting
  \end{gathered}
 \]
 Here \(u_0\) is the image of \(u\) on killing the chosen genus
-shifts. No assertion that \(u=1\otimes u_0\) is needed.
+shifts. If the rotations are nonsplit over \(k\), then \(f=0\).
 \end{theorem}
 
-At prime level \(P=1\). For cubics there, B.1 also gives \(f=0\).
+This includes \(n=3,5\) in the nonsplit case. The proof gives
+parameters passing the three-class test of P10.1.
 
 \proofgroup{10}{Minimal lifting at two}
 
@@ -25020,7 +25027,8 @@ For example \(37,47\) give two and one binary dimensions and no edge.
 Indeed \(a_{37}=-37(-7y^2+11y+9)(13-6y)\) adds the old class to
 the split class to give dyadic vector \(P_2\). At the simple root
 \(y=17\bmod47\) this gives \(18=21^2\bmod47\), so the evaluation
-vanishes. Thus rank zero holds also on the indicated sign at \(749509\).
+vanishes. On this sign at \(749509\) all primary groups vanish
+by the calculation in P6.3.
 
 \section{Depth and primary groups on one orbit}
 
@@ -26071,6 +26079,41 @@ fraction of the last row with \(m<n\) at cutoff \(X\).
 The count does not establish convergence of this fraction.
 \end{proof}
 
+\paragraph{Combining the single raises.}
+Use the graph construction of Corollary~\ref{cor:semigraph}
+with normalised residues \(113,117,553,557\) and invertible
+\(M=I+\Gamma[Q]\). Thus \(v=\delta=\mathbf1\) and \(b=0\).
+Write \(a_q'\) for the common first two Frobenius bits of
+\(x_q\), and \(b_q'\) for their difference from the third.
+Put \(x_0=M^{-1}\mathbf1\),
+\(R=\sum x_0(q)a_q'\), \(S=\sum x_0(q)b_q'\) and
+\(h=|Q|\bmod2\). Then \(\mathbf1^t x_0=h\), so
+\(s_1=(x_0,1)\). Substituting in (D) and the scalar calculation gives
+\[
+ L=\langle P_1+hP_2\rangle,\quad
+ g_0=hP_2+SP_3,\quad g=g_0+P_2,\quad
+ G=(1+h)(n_1+n_3)+RI+Sn_3 .
+\]
+If \(h=S=0\) then \(g\notin L\), hence \(m=n=3\).
+All primary groups vanish by Theorem~\ref{th:semimulti}.
+In particular the generators \(-7y_K^2+11y_K+9,\ y_K^2+3y_K-11\)
+at \(37,47\) read \(113,557\), so \(M=I\) and \(S=1+1=0\)
+(the checker \texttt{check\_parity\_frequency.py} also checks the edge).
+The two single raises contribute two and one dimensions, respectively.
+
+Otherwise \(g\in L,\ g_0\notin L\) and \(\kappa=R\).
+Thus \(m=3\), with \(n=4\) if \(R=1\) and \(n\ge5\) otherwise.
+The reduction of \(D(2Y)/8\) has degree two, giving exactly two
+full-depth geometric points. The remaining \(n-2\) points
+contribute just one to \(\sum f_\lambda d_Q\). Since each term
+is a positive integer there is one orbit, with residue degree
+and depth one and ramification index \(n-2\). Its group is
+\((\Z/2)^{n-3}\) by Theorem~\ref{th:semimulti}.
+Choose an edgeless countable graph with pair \(11\) at every
+vertex by P5.4. Pass to an infinite subset with constant third
+residue. Then \(R=0\) always and \(S=0\) for even cardinality,
+which proves the assertion.
+
 \paragraph{Bounds without the field test.}
 Keep the positive sign and minimise \(d_Q/e\) at every nonempty
 level. Let \(A,B\) be the masses at \(d_Q<e\) failing and
@@ -26397,12 +26440,41 @@ determinant \(-1\), hence exchanges the two null lines
 entries). Apply Theorem~\ref{th:oddmark} and
 Corollary~\ref{cor:oddquadrics}.
 
+\emph{Depth at \(8699\).}
+Kilford and Wiese \cite[Appendix B]{KW} list dimensions four
+and six. We recover the latter from three operators. Take
+relative plus symbols of weight three with quadratic character
+over \(\F_3\). Successive generalised kernels give
+\[
+ 1450\xrightarrow{T_2}44\xrightarrow{T_3-1}14
+              \xrightarrow{T_5^2+T_5-1}12 .
+\]
+These cuts contain the desired system. At two we have a
+reflection, at three the identity, and at five a generating
+rotation since the quintic is irreducible modulo five.
+On the last space the ranks of the first three powers of
+\(T_3-1\) are \(8,4,0\)
+(\texttt{check\_odd\_mark.py --symbols}).
+
+Indeed \(8699\equiv2\bmod3\), so the integral symbols are
+torsion free at three and reduce to these symbols
+\cite[Lemma 3.1 and Proposition 3.2(iii), (b)]{KW}.
+Taking plus commutes with reduction. The local summand for
+the two coefficient conjugates is cuspidal by residual
+irreducibility. By \cite[Theorem 3.3(c) and Corollary 3.4]{KW}
+and multiplicity one, its dimension over \(\F_3\)
+is \(2\dim_k A=4r\). The complementary summand in the cut
+has dimension at most four. If \(r=2\), the square of \(T_3-1\)
+kills the local summand. On the complement a nilpotent square
+has rank less than four, a contradiction. Hence \(r=3\)
+and the entire cut belongs to this system.
+
 \emph{Which correction?}
 At \(8699\) take the tangent vectors \((1,1),(1,u+2)\)
 on the two null lines of the displayed \(H\). Normalise
 \(X,Y\) to be dual to them modulo \(\m_C^2\).
 Write \(z=T_3-1-g\) with \(g\in\m_C\).
-For \(r\ge3\), \(X^2,Y^2\) are independent modulo \(\m_A^3\)
+Since \(r=3\), \(X^2,Y^2\) are independent modulo \(\m_A^3\)
 by the presentation. Since \(\Tr\rho(\phi)-2\in\m_C^2\)
 by the determinant, \(Z\equiv z+g\bmod\m_A^2\).
 Thus the coefficients \(t_i\) of \(X,Y\) in \(g\) satisfy
@@ -26417,12 +26489,8 @@ In particular \((T_3-1)^2=g^2\ne0\). For \(r=3\) this linear
 correction alone suffices since \(\m_C^2\subseteq\soc A\).
 \end{proof}
 
-Kilford and Wiese \cite[Appendix B, characteristic three]{KW}
-already list dimensions four and six over the residue field.
-The calculation here uses neither as an input. Their second
-dimension would give \(r=3\). At \(8699\) our argument proves
-the shape and the socle splitting, leaving the depth and the
-integral comparison open by this method.
+The symbol calculation determines the depth. The comparison
+of integral rings at \(8699\) remains open.
 
 \chapter{Two chains at Hilbert prime level}\label{sup:hilbertprimes}
 
@@ -27179,14 +27247,60 @@ trace \(c+c^{-1}=0\). Since \(J\) is an ideal even in \(A\),
 the right side reduces into the trace image. This contradicts
 \(\alpha\bmod2=T_2\). Thus \(L\) is a unit times \(w^{r-1}\).
 
-\emph{Stopping both chains upstairs.}
-Let \(S\) now be any finite quotient of \(\mathcal R/2\)
-after killing the \(y_i\), mapping onto \(B\).
-The trace ring \(C_S\) has embedding dimension two by the
-same upper bound and its surjection onto \(B_{\rm tr}\).
-The inertia entries generate its radical. Since \(HF=\alpha H\)
-and \(\alpha\) satisfies a monic quadratic over the traces,
-\(\dim S\le\dim C_S+1\).
+\emph{When the correction vanishes.}
+In \(B_{\rm tr}/u_0=k[w]/w^r\) we claim
+\(\Tr F\in(w^{r-1})\) when the rotations are nonsplit.
+Extend scalars to split them. Lift a generating rotation to one
+of order \(n\) in the image by powering, and diagonalise it.
+Its eigenvalues are constant by odd order. In this basis write
+\(H=\left(\begin{smallmatrix}a_0&b_0\\c_0&a_0\end{smallmatrix}\right)\).
+The inertia tangent is nonzero on the plane. Its two off-diagonal
+components are exchanged, up to scale, by coefficient conjugation
+since the residual eigenlines are exchanged. Both are therefore
+nonzero. As \(a_0^2=b_0c_0\), \(a_0\) has order one if \(r\ge3\).
+For \(r=2\) the claim is immediate.
+
+Use \(t=b_0/(1+a_0)\) as parameter. For each global \(g\)
+divide \(\rho(g)\bar\rho(g)^{-1}\) by its upper left entry.
+In the resulting matrix the diagonal entries are even series
+in \(t\), and the off-diagonal entries odd. Here is the induction.
+The second diagonal entry is the inverse square of the dividing
+unit plus the product of the off-diagonal entries. This proves
+each odd-degree assertion given the preceding degrees. At an
+even degree \(i>0\), the two off-diagonal coefficients form a
+cocycle in \(V\). Indeed in multiplying the normalised matrices
+the second is first conjugated by the residual monomial matrix.
+All lower terms respect parity, including division by the new
+upper left entry, so the first possible errors add under the
+residual action.
+
+This cocycle factors through the image of the lift. As for the
+tangent, reflection inertia and real conjugation give zero local
+classes. At two the residual action is trivial, hence its restriction
+is additive. Over an unramified extension reducing the local image
+to inertia, its binary components are sums of inertia entries,
+since inertia differences multiply to zero. The finite flat test
+therefore gives unit classes, also downstairs by valuation parity.
+The plane bound above applies after scalar extension. The cocycle
+is proportional in cohomology to the linear one, but its upper
+component on \(\tau\) vanishes by the choice of \(t\), while the
+linear one is one. The resulting coboundary vanishes on the
+chosen rotation, which has no fixed vector on \(V\). Thus the
+cocycle itself vanishes, completing the induction.
+
+Now divide \(\Tr(HF)=0\) by \((1+a_0)F_{11}\).
+The two cross terms are even. The remaining term is
+\[
+           \frac{a_0}{1+a_0}\,\frac{\Tr F}{F_{11}} .
+\]
+The second factor is even and the odd part of the first has
+order one. Hence \(\Tr F\in(t^{r-1})\), as claimed.
+
+\emph{Four equations in the Galois kernel.}
+Take \(S=(\mathcal R/2)/(y_i)\), with its map to \(B\).
+Use closed trace rings, or take limits of their images in
+the radical quotients. The same tangent bound and the map
+to \(B_{\rm tr}\) give \(e(C_S)=2\).
 
 Write \(u\) also for the total shift in \(S\).
 Twist by \(1+u\xi\) as in Lemma~\ref{lem:signtrace}, obtaining
@@ -27205,37 +27319,73 @@ classes at two. The tame readings remove the whole scalar
 kernel, so \(e(C')\le1\). Reduction to \(B_{\rm tr}/u_0\)
 gives equality.
 
-Choose the same sheared form over \(C'\), with \(w\) the
-upper inertia entry. This is possible since its image in
-\(B_{\rm tr}/u_0\) can be taken primitive. Use primes for
-the two matrices \(H',F'\), retaining their entry notation.
-Now \(w\kappa=0\), and \(s\in(w^2)\) since \(F'\equiv I\bmod w\)
-has determinant one. The preceding calculation on reduction
-gives \(L=w^{r-1}\) times a unit in the one-generator ring
-\(C'\). For \(\beta=(1+u\xi(\sigma))\alpha\) and
-\(\vartheta=a+\beta\) the original ordered identity becomes
+Choose the sheared form over \(C'\) as above, with parameter
+\(w=H'_{12}\). Write \(H',F'\) for the twisted matrices,
+retaining \(a,b,\ell,\kappa,s,L\). As \(w\kappa=0\) in
+\(S\), reduction to \(B_{\rm tr}/u_0\) gives
+\(\kappa\in(w^{r-1})\) and \(L=w^{r-1}\theta\) with
+\(\theta\) a unit. Also \(s\in(w^2)\) by the determinant.
+Choose power series representatives in \(w\).
+The lift of Frobenius with reciprocity argument two has
+\(\xi(\sigma)=0\), so \(F=F'\) and \(H=(1+u)(H'+uI)\).
+
+Lift this frame to the universal special fibre. By the tangent
+calculation the framed dyadic ring modulo two with the \(d\)
+variables \(y_i\) adjoined surjects onto it. Use coordinates
 \[
- 0=(H'+uI)(F'-\beta I)=
+ h=H_{11}/(1+H_{11}),\quad w=H_{12}/(1+H_{11}),\quad v=J_{11},
+ \qquad J=F-\alpha I .
+\]
+Here \(h=u\) in \(S\). Take the \(d\) relations \(y_i^2\) and
+the following four modulo the shifts:
+\[
+ H_{21}/(1+H_{11})=\kappa(w),\qquad J_{12}=wb(w),\quad
+ J_{21}=\ell(w),\quad v=a(w)+\alpha .
+\]
+They hold in \(S\), so after subtracting multiples of the
+\(y_i\) they lift to the Galois kernel.
+
+\emph{Why these equations suffice.}
+After setting the shifts to zero and eliminating, only the
+minors of \([H\ J]\) remain in \(\Lambda=k[[h,w,v]]\).
+Let \(I=\ker(\Lambda\to B)\), \(\mathfrak t=(h,w,v)\).
+To prove the minors generate \(I\) it suffices to work
+modulo the minors and \(\mathfrak t I\), by Nakayama.
+This precaution matters since \(h^2=0\) has yet to be proved
+in this quotient. Here \(\alpha+\alpha^{-1}\) can be replaced
+by \(s\) in products with the radical since they agree in \(B\).
+The minors give \(h^2=w\kappa,\ v(v+s)=wb\ell\) and
+\[
  \begin{pmatrix}
- u\vartheta+w\ell&uwb+w(\vartheta+s)\\
- \kappa\vartheta+u\ell&\kappa wb+u(\vartheta+s)
- \end{pmatrix}.
+ hv+w\ell&hwb+w(v+s)\\
+ \kappa v+h\ell&\kappa wb+h(v+s)
+ \end{pmatrix}=0 .
 \]
-Multiply the upper right entry by any quotient \(\kappa/w\)
-and add the lower left. Since \(\kappa s=0\), this gives
-\(uL=0\). Adding the diagonal entries gives \(wL=us\).
-Consequently
+Multiply the upper right by \(\kappa/w\) and add the lower left.
+As \(w\kappa\in I\) and \(s\in(w^2)\), this gives \(hL=0\).
+Adding the diagonal entries gives \(wL=hs\). Thus
 \[
-         uw^{r-1}=0,\qquad w^r=u f(w),\qquad f\in(w^2).
+        hw^{r-1}=0,\qquad w^r=h f(w),\qquad f=s/\theta .
 \]
-Thus \(\dim C_S\le2r-1\) and \(\dim S\le2r\). Equality
-on \(B\) gives the claimed presentation with \(x=w\).
-Restoring the \(d\) square-zero shifts costs at most a factor
-\(2^d\), by filtering by each principal ideal. This bounds
-every sufficiently deep radical quotient of the universal
-special fibre by \(\dim A\). The
-\hyperref[lem:integral]{integral comparison lemma} finishes
-the proof.
+For nonsplit rotations the preceding parity argument gives
+\(s\in(w^{r-1})\) on reduction modulo \(w^r\), so \(hf=0\).
+Write \(\kappa=cL\) in \(k[[w]]\). Then \(h^2=hcs\).
+In \(B\), \(h^2=0\) and \(hB_{\rm tr}\) is cyclic over
+\(k[[w]]\) of length \(r-1\), generated by \(h\).
+Hence \(cs\in(w^{r-1})\), so \(h^2=0\) already here.
+The remaining equations eliminate \(hv,wv,v^2\) in favour of
+\(h,w\), using \(s\in(w^2)\). The dimension is at most \(2r\),
+attained on \(B\).
+
+Restoring the square-zero shifts costs at most \(2^d\), by
+filtering by each principal ideal. The resulting bound is
+\(\dim A\), proving equality throughout and the presentation
+with \(x=w\). In particular these \(d+4\) equations form a
+system of parameters in the Cohen--Macaulay source of
+Theorem~\ref{th:threeclasses}. Its parameter quotient is \(A\)
+itself, so the Koszul map identifies all three socle classes.
+The \hyperref[lem:integral]{integral comparison lemma}
+gives the integral assertion.
 \end{proof}
 
 \paragraph{Scope.}

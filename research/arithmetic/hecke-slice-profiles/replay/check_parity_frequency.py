@@ -44,6 +44,21 @@ FIELDS = r"""
     require(vector(3,j,((B[j]^2-1)/8)%2)==vector(3,j,i-1),"scalar Frobenius");
     print([q,B,i-1]))
 }
+{
+  my(Q=[37,47],T=apply(vertex,Q),W=[-7*y^2+11*y+9,y^2+3*y-11]);
+  my(R=select(r->r.e==2,idealprimedec(K,431))[1],A=vector(2),M,v);
+  for(i=1,2,
+    my(q=Q[i],x=W[i],z=nfeltnorm(K,x));
+    require(isprime(q)&&kronecker(-431,q)==-1&&abs(z)==q,"transvection");
+    require(nfmodpr(K,x,R)^215==1&&dy(x)==[[1,1,3],[5,5,7]][i],"normalisation");
+    A[i]=x*z*u;
+    require(bits(A[i])==line(2),"inertia");
+    require(vector(3,j,((dy(A[i])[j]^2-1)/8)%2)==line(1),"Frobenius"));
+  M=matrix(2,2,i,j,localbit(T[i],A[j],i==j));
+  v=vector(2,i,localbit(T[i],u,0));
+  require(M==matid(2)&&v==[1,1]&&state(T)==[0,1],"joint matrix and line");
+  print([Q,apply(dy,W),state(T)])
+}
 """
 
 
@@ -161,6 +176,37 @@ def scalar_counts():
     return counts
 
 
+def joint():
+    """Check the graph formula over every invertible matrix through four vertices."""
+    count = 0
+    for t in range(1, 5):
+        ones = (1 << t) - 1
+        for rows in matrices(t):
+            delta, ker, aff = systems(rows, ones)
+            if delta != ones or len(ker) != 2:
+                continue
+            base, = [xy for xy, _ in aff if xy < 1 << t]
+            direction, = [xy for xy, line in ker if line]
+            h = t % 2
+            line = 1 ^ (h << 1)
+            need(ker == [(0, 0), (base | (1 << t), line)], "relaxed line")
+            for cols in product((0, 4, 3, 7), repeat=t):
+                # n1+n3 is the unit column, with mask 5.
+                G0 = reading(base, cols) ^ (5 * h)
+                G = G0 ^ 5
+                g, g0 = [reading(v, (1, 2, 3)) for v in (G, G0)]
+                R = reading(base, tuple(v & 1 for v in cols))
+                S = reading(base, tuple((v & 1) ^ (v >> 2) for v in cols))
+                need(g0 == (2*h ^ 3*S) and g == (g0 ^ 2), "projected values")
+                if not (h or S):
+                    need(g not in (0, line), "full depth")
+                else:
+                    need(g in (0, line) and g0 not in (0, line), "two full points")
+                    need(G == (7*R ^ (1 << (line-1) if g else 0)), "scalar")
+                count += 1
+    return count
+
+
 def checks():
     # The two observed matrix pairs have independent x-projections on
     # the enlarged solution space. Enumerate all choices of the new columns.
@@ -191,6 +237,7 @@ if __name__ == "__main__":
     print("Added primes, strict dimension and line index")
     print(gp(COMMON + LOCAL_TESTS + FIELDS))
     print("Matrix and vector pairs checked:", projectors())
+    print("Graph and local bit choices checked:", joint())
     counts = checks()
     print("Accepted at b=0, full and smaller depth:", counts[0, False], counts[0, True], "of 16")
     print("Accepted at b=1, smaller depth:", counts[1, True], "of 64")
