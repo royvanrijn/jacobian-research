@@ -421,7 +421,7 @@ When \(j=2\), the bottom row consists of two lines over
 residual system and defect two on the new order. At \(431\cdot13\)
 the global coefficient fields have degrees \(108\) and \(87\).
 Their local degree one persists along a family in which both
-global degrees tend to infinity.
+global degrees tend to infinity. For the ranks of their quadratic twists see \booklink{th:twistlaw}{P11.1}.
 
 \paragraph{Theorem E. Two more generators per prime.}
 At \(212651\) fix an icosahedral system. For any \(t\) primes
@@ -573,7 +573,7 @@ E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
 \end{tabular*}
 \shortpath{\routes}
 \paragraph{Where to find the proofs.}
-Appendix~\ref{app:chainsummary} states results P1--P10. Their proofs and
+Appendix~\ref{app:chainsummary} states results P1--P11. Their proofs and
 calculations are collected under the same numbers in the separate
 volume \emph{Proofs for Appendix D}. All page numbers here refer to this book.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
@@ -17167,6 +17167,37 @@ by class number one and the valuation parities. Take the kernel
 of the odd local tests, then read the image and kernel of the
 dyadic bits on it. This count uses no transition probabilities.
 
+\section{Twisting a fixed pair instead of raising the level}
+There is a second way to vary the Selmer group. Keep both newforms
+of Chapter~15 at \(5603\) and give them the \emph{same} quadratic
+twist. They have dimensions \(108\) and \(87\), but each has a
+place at which its Tate module has rank two over \(\Z_2\).
+It is this single factor that enters Smith's distribution theorem
+\cite[Theorem 2.14]{SmithII}.
+
+Order fundamental discriminants of both signs by absolute value.
+Write \(s_{108},s_{87}\) for the two Selmer coranks at these places.
+Theorem~\ref{th:twistlaw} gives
+\[
+\begin{array}{c|cccc}
+(s_{108},s_{87}) &(0,0)&(0,1)&(1,0)&(1,1)\\ \hline
+\text{density}&1/28&13/28&13/28&1/28 .
+\end{array}
+\]
+The two signs are opposite until the twist ramifies at \(13\).
+There the local sign forgets which Steinberg line we started with.
+In particular both Mordell--Weil groups are finite on a set of
+density at least \(1/28\). For almost all twists the only possible
+rational ranks of the first variety are \(0,108\), and of the
+second \(0,87\). A corank of one still leaves room for a divisible
+Tate--Shafarevich class.
+
+Even with both ranks zero we can prescribe the primary group
+\(B\oplus B\) at either one of these places with positive density,
+for any finite abelian \(2\)-group \(B\).
+The next chapter asks for different control. It bounds the number
+of new ramified primes, or keeps track of particular global classes.
+
 \chapter{Rank-zero twists and Tate--Shafarevich groups}\label{ch:18}\label{sec:sha}
 
 The first argument gives full finiteness for a twist
@@ -20069,8 +20100,9 @@ The remaining groups treat
 \hyperref[group:p6]{conductor order},
 \hyperref[group:p7]{odd characteristic},
 \hyperref[group:p8]{Hilbert forms},
-\hyperref[group:p9]{dihedral comparisons} and
-\hyperref[group:p10]{minimal lifting}.
+\hyperref[group:p9]{dihedral comparisons},
+\hyperref[group:p10]{minimal lifting} and
+\hyperref[group:p11]{quadratic twists}.
 
 \proofgroup{1}{One more trace and the prime-level tangent}
 Use the prime-level problem of Section~\ref{sec:icosa} with
@@ -20886,7 +20918,6 @@ Theorem~\ref{th:primenormal} also removes the correction \(f\).
 The comparison here uses neither trace parity for three
 involutions nor a prescribed pattern of unit residues.
 
-\clearpage
 \proofgroup{10}{Minimal lifting at two}
 
 Let \(N>4\) be odd and squarefree. Take an absolutely irreducible
@@ -20900,6 +20931,7 @@ ramification confined to \(2N\infty\), inertia trace two at the
 level, finite flatness and both ordinary identities with variable
 unit at two. Put \(A=\mathcal T/2\).
 
+\clearpage
 \begin{theorem}[Three socle classes without patching]\label{th:threeclasses}
 The framed dyadic ring is given by the \(2\times2\) minors of
 \([H\ J]\), where \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\),
@@ -20940,20 +20972,13 @@ unbounded embedding dimension is equivalent to unbounded
 relative class rank.
 \end{theorem}
 
-\paragraph{How the two tests differ.}
-In \ref{th:threeclasses} the input is a list of Galois relations.
-The three outputs can be tested by coefficient duality.
-The proof gives a converse for a parameter presentation.
-At \(431\) all three outputs already occur in degree one.
-
-In \ref{th:minimalns} the relation count comes from global
-duality. Finiteness forces those relations to be parameters.
-In particular the seventeen systems of Corollary~\ref{cor:seventeen}
-have four generators, seven minimal relations and multiplicity two.
-The comparison leaves their lengths to be determined individually.
-For dihedral image the same count permits one further relation.
-Theorem~\ref{th:mindih} proves equality in its range by a different
-argument.
+\paragraph{Two routes to equality.}
+Test the three classes by coefficient duality. At \(431\) all three
+occur in degree one. In \ref{th:minimalns} duality counts relations
+and finiteness makes them parameters. The seventeen systems of
+Corollary~\ref{cor:seventeen} have four generators, seven minimal
+relations and multiplicity two. For dihedral image the count permits
+one extra relation. See \ref{th:mindih} for a different argument.
 
 \paragraph{A modularity lifting consequence.}
 Under either theorem, let a lift to the integers of a finite
@@ -20968,6 +20993,33 @@ the unramified base and using the chosen residual embedding.
 The integral conclusion also covers lifts to rings with
 nilpotents, where a characteristic-zero point theorem gives
 no such identification.
+
+\proofgroup{11}{Quadratic twists of a fixed newform}
+\begin{theorem}[Ranks at a degree-one place]\label{th:twistlaw}
+Let \(f\) be a weight-two newform of odd squarefree
+level \(M\), trivial character and coefficient field \(L\).
+Assume \(L_\lambda=\Q_2\), ordinarity at \(\lambda\) and residual image
+\({\rm GL}_2(\F_2)\). Order all fundamental discriminants \(d\) of
+either sign by \(|d|\). Write \(s_d\) for the \(\lambda^\infty\)-Selmer
+corank of \(A_f^{(d)}\) and \(r_d\) for its rational rank divided by
+\([L:\Q]\). On a set of density one,
+\[
+ r_d\le s_d=(1-w(f\otimes\chi_d))/2 .
+\]
+Each corank has density \(1/2\) and the mean of \(s_d\) tends to \(1/2\).
+For each finite abelian \(2\)-group \(B\), a positive proportion satisfy
+\[
+           r_d=s_d=0,\qquad
+           \Sha(A_f^{(d)}/\Q)[\lambda^\infty]\simeq B\oplus B .
+\]
+Use the full integer action as in Chapter~16. The corank formula holds
+simultaneously for any fixed finite list. For the two lines of
+Theorem~\ref{th:pairdegrees} the ordered coranks \((0,0),(0,1),(1,0),(1,1)\)
+have respective densities
+\[
+                     \frac{1}{2(q+1)}(1,q,q,1).
+\]
+\end{theorem}
 
 \endgroup
 
@@ -21138,6 +21190,7 @@ to Chapters 1--20 and Appendices A--E are to the book.
 \noindent\hyperref[sup:hilbertprimes]{P8\enspace Two chains at Hilbert prime level}\dotfill\pageref{sup:hilbertprimes}\par
 \noindent\hyperref[sup:mindih]{P9\enspace Minimal dihedral comparison}\dotfill\pageref{sup:mindih}\par
 \noindent\hyperref[sup:minimal]{P10\enspace Minimal lifting at two}\dotfill\pageref{sup:minimal}\par
+\noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
 \medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
@@ -26559,6 +26612,263 @@ The sign and chain arguments of Chapters~4--6 and \ref{th:mindih}
 give other ways of proving integral equality in this case.
 The general dihedral comparison remains open here.
 
+\chapter{Quadratic twists of a fixed newform}\label{sup:twistlaw}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:twistlaw}
+\begin{proof}[\textbf{\ref{th:twistlaw}\quad Ranks at a degree-one place}]
+The distribution input is Smith's theorem for Galois modules
+\cite[Case 2.13 and Theorem 2.14]{SmithII}. Its elliptic
+specialisation would be insufficient. We check the module at one
+place of \(L\), identify the parity on each local family, then
+count the local families. The joint assertion needs no independence
+of Selmer groups.
+
+\emph{Which rank is measured?}
+Take an isogenous model \(A\) with the full integer action as in
+Chapter~16. Put \(T=T_\lambda A,\ V=T[1/2],\ D=V/T\). Thus \(T\)
+has rank two over \(\Z_2\), with cyclotomic determinant. Write
+\(S_d=\operatorname{Sel}_{\lambda^\infty}(A^{(d)}/\Q)\) and
+\(\Sha_d=\Sha(A^{(d)}/\Q)[\lambda^\infty]\). The rational
+Mordell--Weil space is an \(L\)-vector space of dimension \(r_d\).
+Projecting the Kummer sequence by the integral idempotent of
+\(\cO_L\otimes\Z_2\) gives
+\[
+ 0\longrightarrow(\Q_2/\Z_2)^{r_d}
+       \longrightarrow S_d\longrightarrow\Sha_d\longrightarrow0 .
+\]
+In particular \(s_d=r_d+\operatorname{corank}_{\Z_2}\Sha_d\).
+Ranks are isogeny invariant. We specify the lattice for statements
+about finite groups.
+
+\emph{Local conditions and alternating structure.}
+Use the quadratic twistable module \(D\) with \(\omega=-2\).
+At the places over \(2M\infty\) use the projected local Kummer
+condition for each local quadratic character. These subgroups are
+divisible. At the other places projection preserves the automatic
+conditions of \cite[Definition 4.3 and Example 4.4]{SmithSha},
+including when the twist ramifies. Indeed both the maps from
+rational cohomology and restriction to inertia commute with direct
+sums. Enlarge the initial set if needed by
+\cite[Proposition 3.12]{SmithSha}, using the field cut out by
+\(D[2]\).
+
+The determinant gives a perfect alternating pairing into
+\(\Z_2(1)\) on \(T\), unchanged by quadratic twisting. On the
+rational representation the local Kummer subspace is the finite
+subspace and is its own annihilator by local duality
+\cite[12.1.4(ii) and 12.5.6.2]{NekParity}. The determinant
+identifies the representation with its Tate dual, taking finite
+subspaces to finite subspaces. At infinity rational cohomology
+vanishes. Passing to the images in torsion cohomology gives exactly
+the dual local conditions in \cite[Definitions 4.10 and 4.12]{SmithSha}.
+Here Definition 4.12 in the second arXiv version is the alternating
+structure referred to in Case 2.13 of \cite{SmithII}.
+On \(D[2^i]=T/2^iT\) the induced pairing is the determinant modulo
+\(2^i\), hence alternating at every step. This argument requires
+no principal polarisation of \(A\).
+
+There is also no obstruction from a quadratic refinement. On
+\(D[2]\) give zero the value \(+1\) and each nonzero vector the
+value \(-1\). Two distinct nonzero vectors have determinant one,
+so this refines the pairing and is invariant under the entire
+image for every twist. By \cite[Theorem 1.7 and Remark 1.8]{MSct}
+the pairing on \(S_d/(S_d)_{\rm div}\) is alternating. Thus the
+finite quotient is a sum of equal pairs of cyclic groups. Indeed
+an element of largest order pairs primitively with an element
+of that order, splitting off a perfect plane. In particular
+\(\dim_{\F_2} S_d[2]\equiv s_d\bmod2\).
+
+\emph{No exceptional submodule.}
+Write \(U=D[2]\). It is simple, so the only submodules used
+in the Tamagawa ratios are \(0,U\). Both ratios are one since
+multiplication by two identifies \(D/U\) with \(D\).
+Thus all twists are favoured and there is no proper nonzero
+cofavoured submodule. The only equivariant automorphism of \(U\)
+is the identity. Finally a universal class in the sense of
+\cite[Definition 2.10]{SmithII} restricts trivially to the
+procyclic subgroup generated by each element of \(G_\Q\),
+since \(\mu_2\subset\Q\). On the kernel of the residual action
+its cocycle is a homomorphism, hence zero. But
+\(H^1(S_3,U)=0\) by restriction to the normal subgroup of
+order three, which has odd order and fixes no vector other than
+zero. This verifies the universal-class condition on every local
+family. In particular \(U^{G_\Q}=0\), so the finite-level ranks
+in Smith's notation are exactly
+\[
+               n_i(d)=\dim_{\F_2} 2^{i-1}S_d[2^i],\qquad i\ge1.
+\]
+Indeed \(D^{(d)}\) has no rational invariants, so the preimage
+definition identifies the finite-level group with \(S_d[2^i]\).
+The eventual value is \(s_d\).
+
+\emph{The distribution in each family.}
+Fix the local characters at \(2M\infty\), or at any larger
+fixed finite set. In each nonempty family the height of
+\cite[Definition 2.2]{SmithII} is \(|d|\) divided by a fixed
+integer, since the omitted local conductor exponents are fixed.
+The parity character in (2.4) there is the sign of the permutation
+of the three nonzero vectors of \(U\). Thus we are in the
+parity-invariant case. For the common parity \(b\in\{0,1\}\)
+use Nekov\'a\v r \cite[(12.1.4.2), 12.2.2 and Theorem 12.2.3(1)]{NekParity}:
+\[
+                 (-1)^{n_1(d)}=(-1)^{s_d}=w(f\otimes\chi_d).
+\]
+Here the starting newform \(f\) is ordinary at \(2\), all base
+fields are \(\Q\), and the twisting character in 12.2.2 is
+\(\chi_d\). Ordinarity is imposed on \(f\) even when \(\chi_d\)
+ramifies at two.
+
+By \cite[Theorem 2.14]{SmithII} the entire sequence converges
+in total variation to the alternating-matrix chain. Its initial
+law is the limiting nullity of a uniform alternating binary
+matrix of size \(2a+b\) as \(a\to\infty\). From \(n\) the
+next state is the nullity for size \(n\). Each \(n\equiv b\bmod2\)
+has positive initial mass. For example, counting the radical
+and a symplectic form on its quotient gives this mass as
+\[
+  \frac{2^{-n(n-1)/2}\prod_{i\ge1}(1-2^{1-2i})}
+       {\prod_{i=1}^{n}(1-2^{-i})}.
+\]
+Every allowed decrease has positive probability by taking
+symplectic planes and a zero block. From any state greater than
+one the chance of staying there is strictly less than one.
+The chain therefore reaches \(b\) almost surely. Total variation
+allows us to take the event on the entire sequence that its
+eventual value is \(b\). The moment bound
+\cite[Theorem 2.6]{SmithII} with exponent one bounds the
+mean of \(2^{n_1(d)}\), since all ratios are one. This remains
+a bound on each fixed positive-density local family. Thus
+\(s_d\le n_1(d)\) is uniformly integrable there.
+
+When \(b=0\), write \(B=\bigoplus_j\Z/2^{a_j}\).
+The finite path \(n_i=2\#\{j:a_j\ge i\}\) down to zero has
+positive mass. It gives \(S_d\simeq B\oplus B\), so Kummer gives
+the claimed rank and primary group. For example the conditional
+probability of \(B=(\Z/2)^m\) is
+\[
+       2^{-m(2m-1)}
+       \frac{\prod_{i\ge1}(1-2^{1-2i})}
+            {\prod_{i=1}^m(1-2^{-2i})}.
+\]
+Here the probability of dropping from \(2m\) to zero is
+\(\prod_{i=1}^m(1-2^{1-2i})\).
+
+\emph{Counting the signs.}
+In unitary normalisation the individual root number is
+\[
+  w(f\otimes\chi_d)=-\operatorname{sgn}(d)
+       \prod_{\ell\mid M,\ \ell\nmid d}W_\ell(f)\chi_d(\ell).
+\]
+Indeed an unramified twist of Steinberg multiplies its sign by
+\(\chi_d(\ell)\). At a finite prime ramified in the twist both
+characters of the Weil representation become ramified. The
+monodromy correction disappears and the two unramified factors
+cancel by the central character. The remaining product is the
+square of a normalised quadratic Gauss sum, equal to
+\(\chi_{d,\ell}(-1)\). This holds also at two, where the original
+representation is unramified. Compare \cite[Theorems 3.2 and 4.2]{PacTw}.
+Their product over the ramified primes is \(\operatorname{sgn}(d)\).
+The archimedean weight-two factor stays \(-1\).
+
+Write \(d=m\) for signed squarefree \(m\equiv1\bmod4\) and
+\(d=4m\) otherwise. At each odd \(\ell\mid M\), the probabilities
+of \(\chi_d(\ell)=0,+1,-1\) are
+\[
+                  \frac{1}{\ell+1},\quad
+                  \frac{\ell}{2(\ell+1)},\quad
+                  \frac{\ell}{2(\ell+1)} .
+\]
+They are independent across the primes and independent of the
+sign of \(d\). Indeed modulo \(\ell^2\) there are \(\ell-1\)
+nonzero multiples of \(\ell\) and \(\ell(\ell-1)\) units,
+half of either symbol. Combine these counts with any admissible
+dyadic residue by the Chinese remainder theorem. Sieving out
+squares at primes above a cutoff \(Y\) changes the count up to
+\(X\) by \(O(X\sum_{n>Y}n^{-2})\). The two half-lines have
+equal density in every fixed residue class. This proves both
+the asserted balance and positivity of the local families used
+above. There are finitely many of them, so the mean tends to
+\(1/2\) as well.
+
+\emph{Two signs on one twist.}
+Intersecting finitely many density-one sets costs zero density.
+In Theorem~\ref{th:pairdegrees} the signs at \(431\) coincide
+and the signs at \(q\) differ. Thus the twisted signs disagree
+exactly when \(q\nmid d\), an event of probability \(q/(q+1)\).
+Within either case the common factor from \(\operatorname{sgn}(d)\)
+is fair. This proves the joint law. For the
+\hyperref[cor:localsigns]{two global degrees at \(5603\)} put
+\(q=13\) to obtain the table in Chapter~17. On the joint positive-sign set
+of density \(1/(2(q+1))\), prescribe \(B\oplus B\) on either
+one of the two lines. Its conditional probability is the same
+positive path mass in every fixed local family there. The other
+line has corank zero outside a set of density zero even after
+this restriction. Both varieties therefore have rank zero with
+this prescription on a set of positive density. We have used
+no joint law of their finite groups.
+
+For finitely many distinct such \(q\), conditional on avoiding them all, the
+choices of which line has corank zero are independent fair bits. Given the common sign at infinity and the data at \(431\), the
+symbols at these \(q\) are independent. In particular any one
+choice of a line per prime gives simultaneous rank zero on at
+least a fraction \(2^{-t}\) of these twists for \(t\) primes.
+The degree bounds of Theorem~\ref{th:pairdegrees} allow both
+dimensions in each pair to be arbitrarily large. This is a
+fixed-list assertion, without uniformity in the levels.
+\end{proof}
+
+\paragraph{The remaining rank-one problem.}
+On the negative sign, up to a set of density zero,
+\[
+ r_d=1\quad\Longleftrightarrow\quad
+                 \Sha_d\text{ is finite}.
+\]
+In fact the two possibilities in the Kummer formula are
+\((r_d,\operatorname{corank}\Sha_d)=(1,0),(0,1)\).
+Even \(n_1(d)=1\) allows the second. The elliptic converse in
+\cite[Theorem 1.1]{GoldfeldSha} is stated for an elliptic curve.
+A rank-two completion does not give such a curve. This is the
+point at which a further argument is needed for a positive
+density of coefficient rank one.
+
+\paragraph{Two details of the distribution input.}
+We record the conventions and the estimate needed in the alternating
+case of \cite{SmithII}, version 2. The
+\href{https://elvia-atlas.org/atlas/cases/math2025-0036.html}{ELVIA
+note on Smith II} flags both displays. Here are direct checks.
+
+Use the random-matrix definition in \cite[Definition 4.17]{SmithSha}.
+For nullity \(j\) in size \(n\), with \(n-j=2a\ge0\), the probability is
+\[
+  2^{-j(j-1)/2}\prod_{i=1}^{j}\frac{1-2^{-n+j-i}}{1-2^{-i}}
+                         \prod_{i=1}^{a}(1-2^{1-2i}).
+\]
+Indeed choose a \(j\)-plane as radical, then one of
+\(|{\rm GL}_{2a}(\F_2)|/|{\rm Sp}_{2a}(\F_2)|\) forms on the quotient,
+and divide by \(2^{\binom n2}\). In particular \(P(2\mid2)=1/2\).
+The numerator printed in Case 2.13 gives \(7/8\) here.
+Its fixed-\(j\) limit is unaffected.
+
+For the use of Proposition 10.5 on p.~61, let \(F(z)=\sum a_i z^i\)
+be the difference of the two rank generating functions,
+\(B=\sum|a_i|2^{mi}\), and \(|F(\pm2^j)|\le\epsilon\) for \(0\le j<m\).
+We need only
+\[
+                \sup_i |a_i|\ll B\,2^{-m(m+1)}+m\epsilon .
+\]
+Indeed put \(P(z)=\prod_{j<m}(1-z^2/4^j)\) with \(j\ge0\).
+On \(|w|=2^m\) we have \(|P(w)|\gg2^{m(m+1)}\), while
+\(|P(z)|\ll1\) on \(|z|=3/2\). At each root \(u\),
+\(|uP'(u)|\gg1\), by the positive product \(\prod_{j\ge1}(1-4^{-j})\).
+Integrate \(F(w)P(z)/(P(w)(w-z))\) on the outer circle.
+The residues other than \(F(z)\) are each \(O(\epsilon)\).
+Cauchy's bound on the inner circle proves the estimate.
+By Propositions 10.3 and 10.4 the common parity gives the signed
+tests and \(B\ll 2^{m(m+1)/2}\). Taking
+\(m=\lfloor(\log\log H)^{1/8-\eta}\rfloor\) with the moment error
+\(\epsilon=\exp(-(\log\log H)^{1/4-\eta})\) gives the required
+saving with \(3\eta\) in place of \(\eta\), for arbitrarily small
+\(\eta>0\). No extra factor \(2^{-im}\) is needed.
+
 \fi
 
 \clearpage\phantomsection\ifnotes\label{notes:bib}\else\label{book:bib}\fi
@@ -26911,6 +27221,9 @@ J. Shu, \emph{Selmer ranks in twists of CM abelian varieties},
 \bibitem{PariRanks}
 The PARI Group, \emph{PARI/GP}, version 2.15.4,
 \href{https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ellrank}{\texttt{ellrank}, technical explanation}.
+\bibitem{PacTw}
+A. Pacetti, \emph{On the change of root numbers under twisting and applications},
+\href{https://arxiv.org/abs/1010.3781}{arXiv:1010.3781}.
 \bibitem{PoonenStoll}
 B. Poonen and M. Stoll,
 \href{https://arxiv.org/abs/math/9911267}{\emph{The Cassels--Tate pairing on polarized abelian varieties}},
@@ -26919,6 +27232,9 @@ Ann. of Math. (2) 150 (1999), 1109--1149.
 A. Smith, \emph{The distribution of \(\ell^\infty\)-Selmer
 groups in degree \(\ell\) twist families I},
 \href{https://arxiv.org/abs/2207.05674}{arXiv:2207.05674}.
+\bibitem{SmithII}
+A. Smith, \emph{The distribution of \(\ell^\infty\)-Selmer groups in degree \(\ell\) twist families II},
+\href{https://arxiv.org/abs/2207.05143v2}{arXiv:2207.05143v2}.
 \bibitem{Stacks}
 The Stacks Project Authors, \emph{The Stacks Project},
 \href{https://stacks.math.columbia.edu/tag/00M0}{Tag 00M0},

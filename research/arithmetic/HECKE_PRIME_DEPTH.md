@@ -1615,6 +1615,82 @@ the projector identities through four primes and the finite counts.
 The trace comparison, determinant bound and distributional estimates
 are written proofs. There is no independent eigenpoint replay here.
 
+## Quadratic twists at a degree-one place
+
+**Theorem (Ranks at a degree-one place).**
+Let \(f\) be a weight-two newform of odd squarefree level \(M\)
+and trivial character with coefficient field \(L\). Suppose
+\(L_\lambda=\mathbb Q_2\), \(f\) ordinary at \(\lambda\), and
+residual image \(\mathrm{GL}_2(\mathbb F_2)\). Use the model with
+full integer action. For fundamental discriminants \(d\) of both
+signs in absolute-value order put
+\[
+ r_d=\frac{\operatorname{rank}_{\mathbb Z}A_f^{(d)}(\mathbb Q)}{[L:\mathbb Q]},
+ \qquad s_d=\operatorname{corank}_{\mathbb Z_2}
+ \operatorname{Sel}_{\lambda^\infty}(A_f^{(d)}/\mathbb Q).
+\]
+On a set of density one,
+\(r_d\le s_d=(1-w(f\otimes\chi_d))/2\).
+The coranks zero and one have density one half each, and the mean
+corank tends to one half. For any finite abelian 2-group \(B\),
+the conditions \(r_d=s_d=0\) and
+\(\Sha(A_f^{(d)}/\mathbb Q)[\lambda^\infty]\simeq B\oplus B\)
+hold together on a set of positive density.
+
+[Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
+The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
+on Galois modules. Here is why the large dimension of the variety
+does not introduce extra terms.
+
+* Take the idempotent summand \(D=A_f[\lambda^\infty]\) and the
+  projected local Kummer conditions. The determinant on the rank-two
+  Tate lattice identifies the dual conditions and is perfect and
+  alternating at every power. See
+  [Smith I, Definitions 4.10 and 4.12](https://arxiv.org/pdf/2207.05674#page=29).
+  The quadratic refinement negative on the three nonzero vectors
+  is invariant. Thus [Morgan–Smith, Theorem 1.7 and Remark 1.8](https://arxiv.org/pdf/2103.08530v3#page=8)
+  gives alternation on the finite quotient.
+* The simple module \(U=D[2]\) has trivial equivariant automorphism
+  group. Both Tamagawa ratios are one, since \(D/U\simeq D\).
+  A universal class vanishes on the kernel of the residual action by
+  procyclic restriction. Then \(H^1(S_3,U)=0\) by the normal subgroup
+  of order three. The parity character is the sign on \(S_3\).
+* After fixing local characters at \(2M\infty\), Smith's height is
+  proportional to \(|d|\). The alternating nullity chain almost surely
+  reaches zero or one in the chosen parity, and total variation controls
+  this event. The first size moment bounds the tails. In
+  [Nekovář, Theorem 12.2.3(1)](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=430)
+  take the original ordinary \(f\), twist by \(\chi_d\), and use base
+  degree one. This includes twists ramified at two. Each finite path
+  to zero specifying \(B\oplus B\) has positive mass. Kummer identifies
+  the resulting primary group and forces rank zero.
+* By the local sign calculation in [Pacetti, Theorems 3.2 and 4.2](https://arxiv.org/abs/1010.3781),
+  the sign is \(-\operatorname{sgn}(d)\prod_{\ell\mid M,\ell\nmid d}
+  W_\ell(f)\chi_d(\ell)\). Squarefree residue counts make the
+  archimedean sign fair and independent of the odd local symbols.
+  For any fixed finite list the corank formula holds simultaneously.
+
+On the two [raised lines](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=179)
+at \(431q\) with \(j=2\), the joint coranks \((0,0),(0,1),(1,0),(1,1)\)
+have densities \((1,q,q,1)/(2(q+1))\).
+The signs agree exactly for \(q\mid d\). On the joint positive sign
+one may prescribe \(B\oplus B\) on either one line while retaining
+rank zero on both on a set of positive density. For \(q=13\) this gives
+[the pair of dimensions 108 and 87](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=192).
+Both dimensions can grow in the family, with no uniformity in the
+twist estimate as \(q\) varies.
+
+**Rank-one boundary.** On the negative sign outside a density-zero
+set, coefficient rank one is equivalent to finiteness of the
+\(\lambda\)-primary Tate–Shafarevich group. Corank one also allows
+rank zero and one divisible copy of \(\mathbb Q_2/\mathbb Z_2\).
+The [elliptic converse](sources/openai-goldfeld-two-converse-2026-10-07.pdf#page=1)
+does not supply a result for these factors. Positive density of
+coefficient rank one remains open here, as does a corresponding
+argument for an icosahedral residual image. The primary result
+neither bounds the number of twist primes nor proves full finiteness.
+
 ## Rank zero after bounded extra ramification
 
 **Theorem (Rank zero after bounded extra ramification).**

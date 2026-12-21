@@ -2660,6 +2660,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A symmetric matrix with one extra row | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The strict dimension and the global line | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Five auxiliary primes | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Ranks at a degree-one place | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Rank zero after bounded extra ramification | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | An elliptic family at 431 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two central values | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
@@ -2707,7 +2708,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Minimal dihedral comparison | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Four minimal levels | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
-**Computed obligations:** 229 unresolved; 87 resolved within their exact scope.
+**Computed obligations:** 230 unresolved; 87 resolved within their exact scope.
 
 
 Scope limits:
@@ -3068,5 +3069,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH
 - **mathematical / open:** [Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.4, and what is its exact structure?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
+- **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.
