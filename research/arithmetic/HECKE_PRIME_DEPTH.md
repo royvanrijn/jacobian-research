@@ -865,9 +865,7 @@ Here are the steps that involve integral coefficients.
   \(\pi^{t_\lambda}L_\lambda\). This gives the kernel of the cup
   map to the quotient. The length formula follows from B.2.
 
-The effective quotient loses the shift. A comparison with derived
-deformation rings remains open. [Galatius–Venkatesh, §13.1(7) and Theorem 15.2](https://arxiv.org/pdf/1608.07236v3)
-assume a large prime and no congruences at the chosen point.
+The effective quotient loses the shift.
 
 ### Three correspondences at 2351
 
@@ -903,6 +901,116 @@ two ramified quadratic factors. At 163 all valuations are one.
 Thus 13 and 47 recover both defects whereas 163 misses the smaller
 one. The calculation checks the ordinary coefficients. Transfer
 and the Bockstein are identified in the proof.
+
+### The determinant in the derived comparison
+
+**Theorem (The determinant and the central involution).**
+In the prime-level setting of the derived index, put \(k=\mathbb F_4\),
+\(W=W(k)\), \(T=\mathcal T\otimes W\). Work with the simplicial
+deformation functors of [Galatius and Venkatesh, §§4–5, 7–8](https://arxiv.org/pdf/1608.07236v3).
+Keep a transverse slice for the three framing directions. Impose
+the discrete framed refined rings at \(2,N\) by homotopy pullback
+and trivialise the determinant ratio to the cyclotomic character
+at infinity. Call this ring \(R_{\rm loc}\). For \(R_{\rm glob}\)
+also trivialise the global ratio compatibly as an even character
+unramified at every finite place. Then
+\[
+ \pi_0 R_{\rm loc}=\pi_0 R_{\rm glob}=T,\qquad
+ R_{\rm loc}\simeq R_{\rm glob}\widehat\otimes_W^{\mathbf L}
+               (W\otimes_{W[\Delta]}^{\mathbf L}W),\qquad \Delta=\{\pm I\}.
+\]
+The determinant and degree zero give a split injection
+\(T\otimes H_*(\Delta,W)\to\pi_*R_{\rm loc}\), also after
+derived reduction. In characteristic two write \(P_i\) for
+the resulting divided powers on localised modular group homology
+and \(D\) for the transpose of the normalised degree-one Hecke
+shift. They satisfy
+\[
+             P_0=1,\qquad DP_i+P_iD=P_{i-1}\quad(i\ge1).
+\]
+The action cannot factor through \(R_{\rm glob}\).
+
+**Proof.** [P3.4](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=228)
+and its [full argument](../../unpublished/hecke-blocks/hecke-companion.pdf#page=23)
+give the framed functors, excision, the base change and both actions.
+
+* For \(q\nmid2N\) let \(I_q\) be the two-primary quotient of
+  \(\mathbb F_q^\times\). The derived character ring allowing
+  ramification only at \(q\) and fixing evenness is discrete,
+  \(W[I_q/\Delta]\). The first-cohomology restriction on the
+  Kummer classes \(-1,2,q\) has rank three or two according as
+  \(q\equiv3\) or \(1\bmod4\). Restriction in degree two to two
+  and infinity is bijective, and above it only the real place
+  remains. See [Milne, I.4.10 and II.2.9](https://www.jmilne.org/math/Books/ADTnot.pdf).
+  This gives the expected tangent dimensions for the complete
+  intersection test in Galatius–Venkatesh, Lemma 7.5. For the
+  continuity step in their Lemma 7.3 use [Morrow, Theorems 2.3
+  and 4.4(i)](https://arxiv.org/pdf/1404.4179v2).
+* Imposing unramifiedness gives the bar construction of the
+  stabiliser \(\Delta\) of the identity coset. To see it survives
+  in rank two, choose \(r\equiv3\bmod4\) with order-three
+  Frobenius. Allow only the first eigencharacter to ramify.
+  Its inertia map factors through \(W[I_r/\Delta]=W\) by
+  determinant. Pullback to the unramified problem gives the
+  displayed splitting over the character ring.
+* In the bar basis dual to \(z^i\), multiplication has binomial
+  coefficients and \(D\) lowers the index by one. Pascal's
+  identity gives the relations. Globally fixing the determinant
+  kills the class acting by \(P_1\), whereas \(DP_1+P_1D=1\).
+  The integral dual is the cochain complex of \(\Delta\).
+  Its degree-two class comes from \(\operatorname{Ext}^1_W(W/2,W)\).
+  The local character Bockstein restricts to that generator,
+  recovering the central shift of P3.3 with the ordinary trace
+  coefficient, including at a repeated root.
+
+**First homotopy after fixing the determinant.** Write \(b(R)\)
+for tangent cohomology dimension in degree one, and \(d(R)\)
+for tangent dimension minus \(b(R)\). In the pullback for
+\(R_{\rm loc}\) the sum of the three input values of \(d\) is at
+most \(3+1+3=7\). The framed local targets contribute \(8+4+0=12\).
+These counts use [Milne, I.2.8 and I.5.1](https://www.jmilne.org/math/Books/ADTnot.pdf)
+and the three-dimensional slice. At two the two trace-zero
+matrices and the mark give seven tangent coordinates. The two
+determinants and the four entries of the ordered mixed product
+give six independent quadratic relations.
+
+There are at least two cokernel dimensions on tangent degree one.
+Complex conjugation acts on the full adjoint as two regular
+copies, killing the real restriction in group degree two. Global
+reciprocity then kills the sum of the two finite invariants after
+trace. The finite condition maps have fixed determinant. Thus
+\[
+ b(R_{\rm loc})\ge3-7+12+2=10,\qquad
+ b(R_{\rm glob})\ge9,\qquad b(T)=6 .
+\]
+The bar accounts for one. The last equality counts the minimal
+relations of the flat order using its special fibre. Relative
+Hurewicz (Galatius–Venkatesh, Proposition 4.3(ii)) injects the
+excess \(t^1R/t^1T\) into the continuous \(T\)-linear dual of
+\(\pi_1R\) with values in \(k\). Hence there are at least three
+independent functionals for \(R_{\rm glob}\), and four for
+\(R_{\rm loc}\). Freeness with generators in degree one is
+impossible since \(P_1\) already surjects from degree one to two.
+
+For the stricter \(R_*\) take the fibre over the cyclotomic
+determinant **before** gluing the two finite conditions, with
+no further real condition. Trace-zero cochains replace the full
+adjoint and the count gives \(b(R_*)\ge3-(1+1+3)+(6+3)=7\).
+Thus \(\pi_1R_*\ne0\) even after requiring compatibility at the
+two finite Frobenius values. These bounds depend on the specified
+discrete framed local rings.
+
+**Scope.** This compares the determinant contribution in all
+degrees. The projection used for the action truncates the other
+factor. The degree-one identity has the form of Galatius–Venkatesh
+(15.1). Their Theorem 15.2 uses a large prime and excludes
+congruences. [Cai, Theorem 3.32](https://arxiv.org/pdf/2108.13135v1)
+allows congruences at an odd prime. [Feng, §6](https://arxiv.org/pdf/1912.04413v3)
+provides the comparison with the local coaction under other
+hypotheses. At a repeated root only the character label and the
+ordinary trace enter P3.4. Detecting the surviving first homotopy of \(R_*\) on an automorphic complex remains open. Effective group homology is
+concentrated in degree one here, so it cannot detect that homotopy
+by a degree-raising operation.
 
 ## Why the special fibre cannot determine the Wiles defect
 
@@ -1462,7 +1570,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=41).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -1998,7 +2106,7 @@ model \(A_f\). Assume \(b_Q=0\). On the positive root number sign
 
 Here \(e_\lambda=v_{\pi_\lambda}(2)\). The connected and global
 lines agree exactly when \(d_Q<e_\lambda\).
-[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=28)
+[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=32)
 combines the preceding finite parity argument with simultaneous oldness.
 Corank parity and the bound of one give a finite cyclic primary group.
 Modulo \(\pi^{d_Q}\) the base sign and the eligible old trace kill the
@@ -2026,7 +2134,7 @@ five plus the common bit of five. Put \(a=v_2(q+1-a_q(E))\).
 | \(i=2,\nu=1\) | \(j-2\) | one or two |
 | \(i=2,\nu=0\) | at most \(j-3\), equality for \(a=2\) | at most \(j-3\) |
 
-[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=29)
+[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=33)
 uses the characteristic polynomial \(P\) of the inertia generator \(c\)
 on the positive sign order. The integral sign quotient is saturated here.
 Killing inertia imposes the old quadratic on the original sign quotient,
@@ -2059,7 +2167,7 @@ outside these conclusions.
 At 7327 and 20257 the positive split sign has a single contributing
 local orbit with primary group \((\mathbb Z/2)^2\) and \(\mathbb Z/2\),
 respectively. Every line in each selected space has nonzero central value.
-[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=30)
+[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=34)
 use PARI/GP 2.15.4 with a 6 GB stack. Run
 `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --semistable`.
 At 7327 the first two shifts leave ten dimensions. Adding \(T_{19}-5\)
@@ -2111,7 +2219,7 @@ This is a lower bound. Neither the degree of the orbit nor the
 order of the primary component has been determined exactly.
 
 **Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
-and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=31).
+and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=35).
 Write \(x\) for the normalised generator, of residues \(11e'\)
 in unit order \(315\). In the normal closure \(\Omega\), take
 the conjugates in unit order \(531\) at one dyadic place and set
@@ -2267,7 +2375,7 @@ difference above. Set \(J=O_Xw_1+O_Xw_2\). Then \(2(J:J)\subset O_X\)
 and \(i(X)\ge\ell((J:J)/O_X)\), with equality at residual multiplicity
 \(M\le2\). Here and below lengths are over \(\mathbb Z_2\).
 
-In [P4.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=228)
+In [P4.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=229)
 the four matrix units identify \(V=L^2\). The rank of \(L/\mathfrak m L\)
 and the socle dimension of \(L/2L\) are both \(M\), by duality.
 The inclusion \(C\to V\) with dual quotient forces the socle

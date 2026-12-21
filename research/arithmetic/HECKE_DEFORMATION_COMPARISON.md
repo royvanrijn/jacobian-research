@@ -532,7 +532,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=50).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=54).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1483,7 +1483,7 @@ generators for the ideal.
 
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=48)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=52)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.

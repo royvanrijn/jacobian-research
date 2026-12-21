@@ -20328,6 +20328,26 @@ test, the nonzero image first occurs at \(j=s\) among Bocksteins
 of degree-one labels at \(q\) with coefficients \(\cO/2^j\).
 \end{theorem}
 
+\begin{theorem}[The determinant and the central involution]\label{th:detbar}
+In Theorem~\ref{th:primenormal} take \(W=W(k)\), \(k=\F_4\).
+On a transverse framed slice impose the discrete rings of
+Section~\ref{sec:deform} at \(2,N\) and odd determinant at infinity
+by derived pullback. Call the ring \(R_{\rm loc}\).
+Trivialise the determinant ratio to the cyclotomic character
+globally, compatibly with unramifiedness and evenness, for \(R_{\rm glob}\).
+Both have \(\pi_0=\mathcal T\otimes W\), and
+\[
+ R_{\rm loc}\simeq R_{\rm glob}\widehat\otimes_W^{\mathbf L}
+       (W\otimes^{\mathbf L}_{W[\Delta]}W).
+\]
+On localised \(k\)-homology the last factor acts by divided powers \(P_i\).
+For \(D\) dual to \(z\) in Theorem~\ref{th:centralderived},
+\(DP_i+P_iD=P_{i-1}\) for \(i\ge1\), \(P_0=1\).
+The dual bar complex recovers the Bockstein of Theorem~\ref{th:deriveddefect}.
+Degree one does not freely generate over \(\pi_*(R_{\rm loc}\otimes_W^{\mathbf L} k)\).
+Fixing determinant before gluing still gives \(\pi_1\ne0\).
+\end{theorem}
+
 \proofgroup{4}{The connected lattice and the Manin index}
 Use the full local order \(T\) of Chapter~\ref{ch:20} at odd level
 with trivial character, residue field \(k\) of characteristic two
@@ -22983,10 +23003,443 @@ coefficient precisions in degree one are unbounded as \(q\)
 varies, by the density assertion. This concerns labels local
 at \(q\). The index uses ordinary traces and a central degree
 shift, which disappears on the effective quotient.
-The comparison of Galatius and Venkatesh
-\cite[\S13.1(7), Theorem 15.2]{GalVen} assumes, among other
-conditions, a prime larger than the Weyl group order and the
-absence of congruences at the chosen point.
+
+\section{The determinant and the central involution}\label{sec:detbar}
+
+The degree shift has a Galois counterpart even at a congruent
+point. We need to distinguish two ways of fixing the determinant. An even character of \(\Q\) unramified at every
+finite place is trivial. The derived problem with these local
+conditions still remembers the relation at infinity. We compute
+it first, then show that its classes survive in the two-dimensional
+problem. Only the latter step needs an auxiliary regular prime.
+
+Galatius and Venkatesh compare a degree-raising action on homology
+with a degree-lowering one \cite[(15.1), Theorem 15.2]{GalVen}.
+Their exterior algebra description uses the restrictions in
+\S13.1, including the absence of congruences. Cai allows
+congruences in \cite[Theorem 3.32]{CaiD}, still at an odd prime.
+We use the deformation functors and the local pullback of
+\cite[\S\S4--5, 7--8]{GalVen}. For the operation on the local
+factor compare Feng's coaction \cite[\S6, Theorem 6.3]{FengSH}.
+None of these global comparison theorems is invoked.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:detbar}
+\begin{proof}[\textbf{\ref{th:detbar}\quad The determinant and the central involution}]
+\emph{The two problems.}
+Use simplicial Artinian local \(W\)-algebras with residue field
+\(k=\F_4\). Tensor products of deformation rings below are derived
+and completed at the residual point. Use continuous pointed maps
+from the classifying space of the indicated Galois group into
+\(B{\rm GL}_d\) of the coefficient algebra, in the homotopy fibre
+of reduction at the residual representation. Thus frames are kept
+and all intersections of conditions are homotopy pullbacks.
+A classical local ring as a condition means the functor of
+\emph{derived} maps out of that discrete ring.
+
+Start with \(G_{\Q,S}\), \(S=\{2,N,\infty\}\). At the two finite
+places use the discrete framed quotient rings with the conditions
+of Section~\ref{sec:deform}, including the unit at two. The
+intersection-of-ideals argument there works in a local frame.
+At infinity require the determinant divided by the cyclotomic
+character to be the trivial pointed character, including a path
+to it. To remove the three framing parameters choose three matrix
+entries of group elements whose differentials along conjugation
+are independent, and fix them at lifts of their residual values.
+They exist since the simultaneous centraliser is scalar. On
+ordinary rings this is a slice by successive lifting through
+square-zero kernels, with uniqueness modulo scalars. Keep the
+same slice under all changes of level.
+
+Write \(\mathcal X\) for the pointed rank-one problem at the
+trivial character, unramified at the finite places of \(S\)
+and trivial at infinity. At finite places this uses the full
+unramified character functor, with Frobenius free. The local
+determinant equations supply its required paths for the ratio.
+Thus there is a ring map \(\mathcal X\to R_{\rm loc}\), and
+\(R_{\rm glob}=R_{\rm loc}\otimes_{\mathcal X}^{\mathbf L} W\).
+This definition uses one compatible trivialisation. Imposing
+another independent equation at each finite place could introduce
+extra loops. On ordinary rings the global ratio is already trivial
+by class field theory, so Theorem~\ref{th:primenormal} identifies
+both degree-zero rings with \(T=\mathcal T\otimes W\).
+For this scalar extension one can fix the slice over \(\Z_2\).
+A normalised lift and its mark over an Artin \(W\)-algebra
+are defined over the subring generated by their entries over
+\(\Z_2\), with residue field \(\F_2\). Flatness descends to
+this submodule and is preserved on extending coefficients by the
+same subquotient argument. This proves the base change assertion.
+
+\emph{Deformation tools at two.}
+We specify the ingredients to which the prime restrictions do
+not apply. The framed tangent complex is the reduced continuous
+cochain complex with adjoint coefficients shifted by one. In
+tangent degree zero one gets cocycles, in degree \(i>0\) one gets
+\(H^{i+1}\). This follows by evaluating the pointed mapping
+space on \(k\oplus k[n]\), whose linear kernel before delooping
+is \({\rm Lie}({\rm GL}_d)\otimes k[n]\), as in
+\cite[\S5, Lemma 5.10]{GalVen}. These functors preserve homotopy
+pullbacks along small extensions. Their tangent complexes have
+no negative cohomology and the same holds for the pullbacks used
+here. We use pro-representability and detection of equivalences
+on tangent complexes \cite[Lemmas 3.11, 4.28--4.30, Theorem 4.33]{GalVen}.
+For tangents in degrees zero and one of dimensions \(a,b\), a
+classical power series ring in \(a\) variables over \(W\) cut by
+a regular sequence of \(b\) minimal relations suffices for
+discreteness when there are no other tangent degrees
+\cite[Lemma 7.5]{GalVen}. Indeed truncation gives an isomorphism
+on tangent degree zero and an injection from the classical
+obstruction space in degree one, hence an isomorphism by dimension.
+We use this test only for characters. For the passage from
+a Noetherian ring to its Artinian quotients in
+\cite[Lemma 7.3]{GalVen}, apply \cite[Theorems 2.3 and 4.4(i)]{MorrowAQ}
+to the maximal ideal with coefficients \(k\) and exterior
+degree one. The relative Andr\'e--Quillen homology groups are
+pro-zero. Dualising over \(k\) gives the vanishing in the direct
+limit needed in that lemma.
+
+Allowing an extra prime \(q\nmid2N\) and pulling back to
+unramified local representations recovers the original derived
+problem. On tangents this is the excision square of
+\cite[\S8.2]{GalVen}. Explicitly, on \(\operatorname{Spec}\Z[1/(2N)]\)
+use the complement of \(q\) and its henselian neighbourhood,
+with intersection the punctured neighbourhood. The finite
+adjoint sheaf extends over \(q\). Galois cochains compute
+\'etale cochains by \cite[II, Proposition 2.9]{MilneADT}
+since two is invertible. The local terms are the unramified and
+full local cochains. Passing to pointed cochains subtracts a
+constant square. This also applies to characters and commutes
+with the other local conditions.
+
+\emph{An even character with one allowed prime.}
+Put \(I_q=(\F_q^\times)_{(2)}\), the maximal two-power quotient,
+and identify \(\Delta\) with the subgroup generated by \(-1\)
+in \(I_q\). For local lifts of the trivial character
+at \(q\) the derived ring is the discrete
+\(W[[f]][I_q]\), with \(1+f\) the value on a Frobenius lift.
+Indeed local reciprocity gives this classical presentation.
+The tangent dimensions are \(2,1\) by local duality and the
+\(2\)-cohomological dimension of \(G_{\Q_q}\). The single relation
+is \((1+X)^{|I_q|}-1\). The unramified ring is \(W[[f]]\).
+
+Let \(\mathcal X_q\) allow ramification at \(q\) in \(\mathcal X\).
+We claim it is the discrete \(W[I_q/\Delta]\). The classical
+claim follows by cyclotomic reciprocity, with complex conjugation
+corresponding to \(-1\). By excision we may omit \(N\) from \(S\)
+for this calculation. The map on first cohomology in the
+local conditions is
+\[
+ \langle -1,2,q\rangle_k\longrightarrow
+ H^1(\Q_2,k)/H^1_{\rm ur}(\Q_2,k)\ \oplus\ H^1(\mathbb R,k).
+\]
+These are Kummer classes. At two the first two are a basis
+modulo the unramified class \(5\), and \(q\) has the class of
+\(1\) or \(-1\) there. At infinity only \(-1\) is nontrivial.
+The map has rank three for \(q\equiv3\bmod4\) and two otherwise.
+
+In degree two the restriction to \(2,\infty\) is an isomorphism.
+Indeed the everywhere locally trivial group in degree one for
+the restricted set is zero by the valuations at \(2,q\) and the
+real sign. Thus the global degree-two classes inject into the
+three local groups with image the tuples of invariant sum zero.
+The component at \(q\) is determined by the other two. In higher
+degrees restriction to the real place is an isomorphism.
+Here we used all three parts of \cite[I, Theorem 4.10]{MilneADT},
+with the binary trivial module self-dual up to Tate twist, then
+extended scalars.
+Consequently the tangent dimensions in degrees zero and one
+are \(0,0\) or \(1,1\), with no others. The claimed classical
+ring is respectively smooth of relative dimension zero or a
+one-relation complete intersection of the required size.
+
+Now impose unramifiedness at \(q\). Frobenius cancels from the
+pullback. The local inertia map is the quotient on group rings,
+up to inverting the reciprocity convention. We obtain
+\[
+ \mathcal X\simeq W[I_q/\Delta]\otimes^{\mathbf L}_{W[I_q]} W
+       \simeq W\otimes^{\mathbf L}_{W[\Delta]} W .
+\]
+The second equality is induction from \(\Delta\), since \(W[I_q]\)
+is free over \(W[\Delta]\). This is the simplicial group algebra
+of \(B\Delta\). The local bar coaction comes from
+\(B\Delta\to B I_q\) by the inclusion. Indeed the action
+groupoid of \(I_q\) on \(I_q/\Delta\) is equivalent by the identity
+coset to the one-object groupoid of its stabiliser. Forgetting
+the coset is precisely this inclusion. In the two-sided bar
+complex the coaction splits a string of group elements in two.
+
+\emph{Survival in rank two.}
+Choose a good \(r\equiv3\bmod4\) with residual Frobenius of
+order three. Such primes exist by disjointness from \(\Q(i)\)
+as in Theorem~\ref{th:centralderived}. Over \(k\) the eigenvalues
+are distinct. In an ordered eigenbasis the framed local problem
+is a pair of character problems and two free change-of-basis
+coordinates. Here is a derived check. Conjugate the two
+characters by matrices with diagonal entries one
+and off-diagonal entries in the maximal ideal. In the two
+off-diagonal adjoint lines inertia acts trivially and Frobenius
+acts by a ratio different from one. Inertia cohomology has
+degrees zero and one, the latter twisted by \(r^{-1}=1\) in
+\(k\). Thus both lines have zero full local cohomology, and also
+zero unramified cohomology. Their pointed complexes contribute
+just the two coboundary directions supplied by conjugation.
+This proves the assertion by the tangent test, compatibly with
+the unramified restriction. No averaging by the Weyl group occurs.
+
+Let \(B\) allow \(r\) globally with only the first eigencharacter
+allowed to ramify there, retaining all other conditions of
+\(R_{\rm loc}\). Its tame coordinate is the inertia of the
+determinant ratio, as the second character comes with an
+unramified lift. Consequently
+\[
+ \begin{gathered}
+ W[I_r]\longrightarrow\mathcal X_r\longrightarrow B,\qquad
+ \mathcal X_r\simeq W,\\
+ R_{\rm loc}\simeq B\otimes^{\mathbf L}_{W[I_r]}W
+ \simeq B\otimes^{\mathbf L}_{\mathcal X_r}\mathcal X
+ \simeq B\otimes^{\mathbf L}_W\mathcal X .
+ \end{gathered}
+\]
+The first equivalence uses excision and the character coordinates.
+The middle one, by associativity, identifies the map from
+\(\mathcal X\) with the actual determinant map, including the
+path on inertia. Augmenting it gives \(B\simeq R_{\rm glob}\).
+We need no discreteness of \(B\). Truncating only \(B\) now gives
+a map to \(T\otimes_W^{\mathbf L}\mathcal X\).
+In particular the map by multiplication
+\[
+ T\otimes_W H_*(\Delta,W)\longrightarrow\pi_*R_{\rm loc}
+\]
+is split injective, since \(T\) is free over \(W\). The same
+argument works after derived reduction to \(k\). Here one can work modulo successive powers of
+two and with Postnikov truncations. The normalised bar chains
+are finite free in each degree and the inverse systems of
+homology of these finite reductions are Mittag--Leffler.
+The projection can use \(r\) and an ordering. The displayed subalgebra uses
+only the determinant and degree zero.
+
+\emph{The two actions.}
+The mod-two bar homology has basis \(\gamma_i\) dual to \(z^i\),
+with \(\gamma_0=1\). These bases agree for all choices of prime in
+the character calculation. Indeed that calculation is defined
+over \(\Z_2\), with just one nonzero class in each degree after
+reduction to \(\F_2\), and commutes with unramified scalar
+extension by the same tangent test. Since \(z\) is primitive
+for group multiplication,
+\[
+                 \gamma_i \gamma_j=\binom{i+j}{i}\gamma_{i+j}.
+\]
+On \(H_{1+*}(\Gamma,k)_\chi\) use the ordinary action in degree
+zero and the central multiplication
+\(\Delta\times\Gamma\to\Gamma\) for the action of \(\gamma_i\).
+The ordinary action factors through \(T/2\). The
+effective group has no even stabilisers. At the two cusps
+\(T_r=r+1\), so the boundary vanishes on localisation.
+Integral compact curve cohomology in degree one reduces onto
+the mod-two space since degree two is torsion-free. In degree
+one over the fraction field we have the two newform copies of
+Theorem~\ref{th:deriveddefect}. The central action commutes
+with the ordinary correspondences by pullback and transfer.
+Thus the projection just constructed gives an action of the
+graded homotopy ring after reduction.
+
+Explicitly the splitting by the quadratic character at \(N\)
+identifies the homology with \(V^\vee\otimes_k H_*(\Delta,k)\)
+starting in degree one. The coordinate in Theorem~\ref{th:centralderived}
+is the coefficient in this splitting, since effective
+cohomology above degree one vanishes. Hence \(P_i\) multiplies
+by \(\gamma_i\), and the transpose \(D\) of the normalised degree-one
+operator sends \(\gamma_j\) to \(\gamma_{j-1}\), with \(\gamma_{-1}=0\).
+Pascal's identity gives
+\[
+ DP_i+P_iD=P_{i-1},\qquad DP_1+P_1D=1 .
+\]
+With \(P_0=1\) these identities determine the raising operators
+uniquely. Induct on \(i\), then on the input degree. The
+difference of two values is killed by \(D\) in a degree above
+one, where \(D\) is injective.
+The second equality is the relation (15.1) of \cite{GalVen} in degree one.
+Higher divided powers matter since \(P_1^2=0\) while \(D^2\ne0\).
+
+One can also check the label without first normalising it.
+On the character factor a local cohomology label acts by cap
+product after restriction to \(\Delta\), by the bar coaction
+above. At a regular split Frobenius in the residual coefficient
+field, the rank-two local inertia algebra has two factors.
+On their group rings determinant sends \([a]\) to \([(a,a)]\),
+since one multiplies the two character values. By functoriality
+of the bar construction the local coaction on the determinant
+classes therefore uses the diagonal \(-I\). Either entry label
+restricts to the same class. This agrees with the label in
+Theorem~\ref{th:centralderived} after multiplying by the ordinary
+correspondence. For repeated residual eigenvalues we compare
+only the rank-one label and the ordinary coefficient. We make
+no torus decomposition there.
+
+\emph{Integral coefficients.}
+Use the derived \(W\)-linear dual of the bar chains, then
+extend to the coefficient integers (enlarged unramifiedly
+if necessary). This gives \(C^*(\Delta,\cO)\). In particular
+the degree-two class is an \(\operatorname{Ext}^1\) from
+\(H_1(\Delta,\cO)=\cO/2\), invisible to the ordinary linear
+dual of homology. The bar diagonal gives the cup product.
+Under the splitting by the character at \(N\), the class
+pulled back from this factor is the unique degree-two class
+restricting to \(1\) on the centre. The character of \(I_q\) modulo \(2^s\)
+sends \(-1\) to \(2^{s-1}\) up to an odd multiple. Its
+Bockstein restricts to \(1\) in \(H^2(\Delta,\cO)=\cO/2\)
+by the cyclic resolution. Thus dual cup product on this factor
+with coefficient \(\lambda(T_q)\) gives exactly \(D_q\)
+on the saturated eigenlattice by Theorem~\ref{th:deriveddefect}.
+This last comparison, including the index, uses no regularity
+of Frobenius at \(q\).
+
+Finally the map to \(R_{\rm glob}\) kills \(\gamma_1\) by augmentation.
+Any action factoring through it would violate the displayed
+relation on the nonzero localised homology. This proves the
+claimed obstruction to descent.
+
+\emph{What remains after fixing the determinant.}
+We give a lower bound for the specified derived problem.
+For any of the tangent complexes write \(a,b\) for the dimensions
+in degrees zero and one and \(d=a-b\), ignoring all higher
+degrees. For a discrete ring \(b\) counts minimal relations over
+\(W\) in a minimal power series presentation. Indeed the
+cotangent sequence identifies its dual with the relation ideal
+modulo the ambient maximal ideal times that ideal, as all
+relative linear terms vanish. This computation in degree one
+requires no regular sequence.
+
+For the pullback defining \(R_{\rm loc}\), let \(U\) be the sum
+of the sliced unrestricted global tangent complex and the
+two finite local condition complexes. Let \(V'\) be the sum
+of the unrestricted framed local complexes at \(2,N\) and
+the pointed character complex at infinity. Then
+\[
+\begin{array}{c|rrr}
+ &\text{global slice}&\text{condition at }2&\text{condition at }N\\ \hline
+ d\text{ in }U&3&\le1&3\\[1mm]
+ &\text{real character}&\text{full at }2&\text{full at }N\\ \hline
+ d\text{ in }V'&0&8&4
+\end{array}
+\]
+To see the unrestricted entries put \(M=\operatorname{ad}\bar\rho\),
+of dimension four. Complex conjugation is a transvection since
+the discriminant is negative. Its centraliser has dimension
+two. The global Euler characteristic
+\(h^0-h^1+h^2=2-4=-2\) gives \(h^1-h^2=3\) since
+\(h^0=1\). The slice removes just the three coboundaries.
+For framed finite local tangents add \(4-h^0\) to \(h^1\).
+The local Euler characteristics are \(-4,0\) respectively
+\cite[I, Theorems 2.8 and 5.1]{MilneADT}. The real character
+has one class in each of degrees one and two of group cohomology.
+At \(N\) the \hyperref[lem:tamemark]{tame mark calculation}
+uses two parameters for the first basis vector \(P_N y\)
+with \(y\) fixed, a free Frobenius upper entry and \(U_N\)
+subject just to \(U_N^2=1\). Conversely these matrices satisfy
+the tame relation. Thus \(a=4,b=1\).
+
+At two the residual representation is trivial. By the
+\hyperref[lem:flattest]{finite flat test} the two unit classes
+give arbitrary trace-zero matrices at inertia \(\tau\) and
+Frobenius \(\sigma\), and the mark is free to first order.
+Indeed the trace identities linearise to trace zero, and
+the ordered products have no linear part. Thus \(a=7\).
+For \(H=\rho(\tau)-1,\ J=\rho(\sigma)-\alpha I\),
+the two matrices of linear terms and \(\alpha-1\) are
+independent coordinates, with the matrices of the form
+\[
+       H_1=\begin{pmatrix}a_1&b_1\\c_1&a_1\end{pmatrix},
+ \qquad J_1=\begin{pmatrix}a_2&b_2\\c_2&a_2\end{pmatrix}.
+\]
+The ordered equations modulo two in degree two give
+\(\det H_1,\det J_1\) and all four entries of \(H_1J_1\).
+The two Frobenius factors have the same linear part because
+\(\alpha^{-1}\equiv\alpha\) to first order. These six quadrics
+are independent, as seen from the two diagonal squares and
+the mixed monomials \(b_1c_2,a_1b_2,c_1a_2,c_1b_2\).
+They force \(b\ge6\) even if some integral relations have
+constant terms divisible by two. Reduction maps the integral
+relation ideal onto the special-fibre relation ideal.
+
+There are at least two independent functionals on the cokernel
+of \(H^1U\to H^1V'\). The real component itself vanishes on
+the image, since \(M\) is free over \(k[C_2]\) at the real
+place. Indeed the standard module is regular there, and tensoring
+a regular representation with its dual gives two regular copies.
+For the other functional take the sum of the two finite local
+invariants after trace, the differential of determinant.
+Both finite conditions have fixed determinant, and global
+reciprocity kills this sum on global classes since their real
+component vanishes \cite[I, Theorem 4.10(b)]{MilneADT}.
+It is nonzero on the full dyadic term since \(M\) is trivial
+there and trace is onto.
+
+The tangent of the pullback is the fibre of \(U\to V'\).
+Taking dimensions through the cokernel in degree one gives, with \(a(R_{\rm loc})=3\),
+\[
+ b(R_{\rm loc})=3-d(U)+d(V')
+       +\dim\operatorname{coker}(H^1U\to H^1V')
+       \ \ge\ 3-7+12+2=10.
+\]
+The determinant bar contributes exactly one to \(b\), since
+its tangent is the loop of the tangent of \(W[\Delta]\).
+Hence \(b(R_{\rm glob})\ge9\). On the other hand \(b(T)=6\):
+the prime presentation has six minimal monomial relations,
+and flatness over \(W\) identifies the reduction of a minimal
+relation ideal with the ideal in characteristic two.
+
+Apply relative Hurewicz \cite[Proposition 4.3(ii), (7.11)]{GalVen}
+to \(R_{\rm glob}\to T=\pi_0 R_{\rm glob}\). Relative homotopy
+vanishes through degree one and in degree two is
+\(\pi_1 R_{\rm glob}\). Thus the relative tangent sequence gives
+\[
+  0\longrightarrow t^1 T\longrightarrow t^1 R_{\rm glob}
+    \longrightarrow
+     \operatorname{Hom}^{\rm cont}_T(\pi_1 R_{\rm glob},k),
+\]
+where \(t^1\) denotes tangent cohomology in degree one.
+This proves the bound of three. For \(R_{\rm loc}\) the bound
+is four. It persists on reduction to \(k\) by the exact sequence
+for multiplication by two, since \(T\) is flat. A homology
+module freely generated over this reduced graded ring in degree
+one would therefore have at least four times as many generators
+over \(T/2\) in degree two as in degree one. But \(P_1\)
+already takes degree one onto degree two, \(T/2\)-linearly.
+This excludes such freeness.
+
+\emph{Fixing the determinant from the outset.}
+For \(R_*\) take the fibre of pointed determinant over the
+cyclotomic character globally and at \(2,N\) before imposing
+the discrete local rings. Keep the slice, with no further real
+condition. Even the two Frobenius trivialisations must now agree.
+Equivalently replace \(\mathcal X\) in the definition of
+\(R_{\rm glob}\) by the character problem \(\mathcal X_*\)
+with the whole local ratio trivialised at \(2,N,\infty\).
+The discrete conditions have constant determinant. Since taking
+fibres commutes with pullbacks we get \(R_{\rm glob}\to R_*\)
+with \(\pi_0R_*=T\).
+
+Count directly with
+\(M_0=\ker(\Tr:M\to k)\). Although there is no equivariant
+splitting by scalar matrices, trace is onto on cochains. Hence
+the framed determinant fibres use reduced cochains with \(M_0\).
+It has dimension three and its real invariants still have
+dimension two, since both generators of the centraliser of a
+transvection have trace zero. Thus \(d\) for the framed global
+problem is \(3-(2-3)=4\). The slice still removes three
+directions, since conjugation by the full change-of-basis group
+preserves determinant. The unrestricted finite framed values
+become \(6,3\) and the two discrete conditions are unchanged.
+There is no real target now. The same exact sequence gives
+\[
+ b(R_*)\ \ge\ 3-(1+1+3)+(6+3)=7> b(T).
+\]
+In particular \(\operatorname{Hom}^{\rm cont}_T(\pi_1 R_*,k)\ne0\).
+\end{proof}
+
+The action truncates \(R_{\rm glob}\). These bounds depend on
+the derived local conditions. Effective homology, concentrated
+in degree one, cannot detect these classes by raising degree.
 
 \chapter{How much can congruent lines contribute?}\label{sup:manin}
 
@@ -26040,6 +26493,16 @@ S. B. Iyengar, C. B. Khare and J. Manning,
 \bibitem{GalVen}
 S. Galatius and A. Venkatesh, \emph{Derived Galois deformation rings},
 \href{https://arxiv.org/abs/1608.07236v3}{arXiv:1608.07236v3}.
+\bibitem{CaiD}
+Y. Cai, \emph{Derived deformation rings allowing congruences},
+\href{https://arxiv.org/abs/2108.13135v1}{arXiv:2108.13135v1}.
+\bibitem{FengSH}
+T. Feng, \emph{The spectral Hecke algebra},
+\href{https://arxiv.org/abs/1912.04413v3}{arXiv:1912.04413v3}.
+\bibitem{MorrowAQ}
+M. Morrow, \emph{Pro unitality and pro excision in algebraic
+\(K\)-theory and cyclic homology},
+\href{https://arxiv.org/abs/1404.4179v2}{arXiv:1404.4179v2}.
 \bibitem{FIMRspin}
 J. Friedlander, H. Iwaniec, B. Mazur and K. Rubin,
 \href{https://arxiv.org/abs/1110.6331}{\emph{The spin of prime ideals}},
