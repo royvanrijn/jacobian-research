@@ -2721,6 +2721,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A finite precision test with torsion | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 | The dual generator obstruction | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 | Exponent four on a squarefree elliptic factor above 431 | Internal result | proved | [Source](HECKE_SQUAREFREE_FOUR.md) |
+| A sextic formula for the prime icosahedral tangent | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_FIVE.md) |
+| A prime icosahedral block of embedding dimension five | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_FIVE.md) |
 
 **Computed obligations:** 231 unresolved; 88 resolved within their exact scope.
 

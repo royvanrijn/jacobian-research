@@ -578,8 +578,9 @@ the equations. At prime \(N\equiv3\bmod4\) the residual multiplicity
 is two. In the [icosahedral class-rank setting](#prime-level-growth-for-a-fixed-icosahedral-image)
 of P1.5–P1.8 this gives \(b=a\), \(e(A)=a+4\) and
 \(e(A/(U_N-1))=a+3\). All seventeen systems have multiplicity two,
-four generators and seven relations. The class-rank growth
-problem at prime level remains open.
+four generators and seven relations. The [sextic calculation](HECKE_ICOSAHEDRAL_FIVE.md)
+gives five generators and eight relations at 1628697788147,
+again with multiplicity two. Unboundedness at prime level remains open.
 
 [Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
 [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71).
@@ -2226,7 +2227,9 @@ equivalences without having to assume that comparison in the cubic case.
   \(m_V=\rho_K\), and Theorem 5.1 gives \(m_V+1\le e(A)\le m_V+3\).
 - In [P1.5](#prime-level-growth-for-a-fixed-icosahedral-image),
   \(a=m_V\), \(e(A)=m_V+4\), and \(m_V\le d\le 2m_V+1\).
-  Thus the two relative ranks already bound the relevant multiplicity.
+  The [six-letter permutation module](HECKE_ICOSAHEDRAL_FIVE.md#an-exact-test-in-degree-six)
+  gives the exact value \(m_V=\lfloor\rho_M/2\rfloor\) from the ordinary
+  2-class rank of the sextic field fixed by a Sylow 5-normalizer.
 - For every nonsolvable image in P10.2 at prime conductor,
   \(3\le e(A)-m_V\le5\). In each of these families unboundedness
   on either side is equivalent to unboundedness on the other.

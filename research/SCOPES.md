@@ -100405,6 +100405,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof and exact PARI/GP checks. A locally soluble intersection of quadrics cannot be halved in Sha by a Hilbert reciprocity obstruction. The Kummer sequence and Cassels pairing force the group. No analytic order formula, infinitude or higher exponent is assumed.
 
+### ARITH-HECKE-ICOSAHEDRAL-SEXTIC
+
+[A sextic formula for the prime icosahedral tangent](arithmetic/HECKE_ICOSAHEDRAL_FIVE.md)
+
+**Exact scope:** For the A5 prime family of Theorem 14.4, the ordinary 2-class rank of the sextic fixed by a Sylow 5-normalizer gives m_V by taking the floor of half that rank. The full Hecke embedding dimension is 4+m_V and the fixed-sign dimension is 3+m_V.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Two short exact sequences of permutation modules bound twice the binary-column Selmer dimension over F4 between consecutive integers. The Hecke conclusion uses the minimal nonsolvable comparison.
+
+### ARITH-HECKE-ICOSAHEDRAL-FIVE
+
+[A prime icosahedral block of embedding dimension five](arithmetic/HECKE_ICOSAHEDRAL_FIVE.md)
+
+**Exact scope:** At the prime 1628697788147 the six-letter field has ordinary 2-class rank two or three, giving m_V=1. The weight-two block at either coefficient embedding has five generators, eight minimal relations, type three and multiplicity two. Fixing the tame sign leaves four generators. No least-prime or unboundedness claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath with PARI/GP. Two verified ideal squares give the lower bound. Integral unit saturation and an unconditional one-sided explicit formula give class number below sixteen. The Hecke assertion uses the comparison theorem, without an independent modular-symbol computation.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
