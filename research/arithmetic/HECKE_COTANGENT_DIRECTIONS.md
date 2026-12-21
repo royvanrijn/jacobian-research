@@ -1,6 +1,6 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See the [paper, §5 and Appendix E](../../unpublished/hecke-blocks/hecke-blocks.pdf)
+See the [paper, Chapters 5, 7 and 10](../../unpublished/hecke-blocks/hecke-blocks.pdf)
 and [complete proofs](../../unpublished/hecke-blocks/main.tex).
 The results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem E.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=243)
+The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=137)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -215,7 +215,7 @@ unit parts \(1\bmod4\). Take the binary matrix of these characters
 on degree-two primes over good primes of type \((1,2)\). The
 maximum rank over finite lists of values and primes is exactly \(h\).
 
-The trace argument in [§5.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=67)
+The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
 first shows that the different is square in the class group by
 comparing the isotropy of \(\operatorname{Tr}(\alpha y^2)\) and
 \(\operatorname{Tr}(y^2)\) away from \(N\) and then at \(N\).
@@ -240,7 +240,7 @@ we have \(h\ge13\), \(e(A)\ge14\) and \(\dim A\ge28\).
 The independent operators are \(T_2-1\) and \(T_\ell\) for
 \(\ell=5,29,53,59,61,67,71,73,79,89,101,103,113\).
 
-The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=68)
+The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=97)
 uses seventeen square norms from the abscissae in
 [Rubinstein's Mestre tables](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre).
 The [integer checker](hecke-slice-profiles/replay/check_prime_fourteen.py)
@@ -317,7 +317,7 @@ Theorem 5.1 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
 with \(V^2=0,\ \dim V=h\). Here \(P=1\), so the trace radical
 \(J\) maps onto \(V\). For any preimage \(x\) of \(0\ne v\in V\),
 \(T_2x\) maps to \(v+tv\) outside the image \(k\oplus V\)
-of \(C\). Thus the hypothesis of Theorem 2.9 fails. These
+of \(C\). Thus the hypothesis of Theorem 2.11 fails. These
 observations leave the actual rank of realised inertia open.
 
 ## Field checks
@@ -354,8 +354,8 @@ On basis points \(T_2\) is the squaring permutation and the
 Atkin–Lehner operators permute the markings. No action by all
 bad-prime Hecke operators on the old space is asserted.
 
-[Theorem 2.7](../../unpublished/hecke-blocks/main.tex) uses
-Lemma 2.6 independently of scalar descent in Theorem 2.9.
+[Theorem 2.9](../../unpublished/hecke-blocks/main.tex) uses
+Lemma 2.8 independently of scalar descent in Theorem 2.11.
 Logarithmic differentials at the fixed points are free for Fricke
 by Hurwitz and Riemann–Roch. Compare [Köck, Corollary 4.8](sources/koeck-weak-ramification.pdf).
 The connecting map sends a sum-zero residue vector to the norm
@@ -369,7 +369,7 @@ The odd trace support consists only of class-character inductions
 and possibly the zero-trace system. An absolutely irreducible
 non-dihedral system therefore has zero defect, including after
 refining by \(T_2\). For the nontrivial odd-order unramified
-character \(\psi\) trivial above 2 of §2.4, localisation selects
+character \(\psi\) trivial above 2 of §2.5, localisation selects
 \(\psi,\psi^{-1}\), giving two regular copies of the 2-class
 algebra after scalar extension. Hence on this full block
 \(\dim A=2|P|+2\dim uA\) over the trace field of one system.
@@ -405,7 +405,7 @@ both forms and modular symbols, and saturates the sign spaces
 separately in coefficients through 19. The combined Smith factors
 are seven units and three twos. This accounts for the three
 conjugate systems over \(\mathbb F_2\). See the example after
-[Corollary 2.8](../../unpublished/hecke-blocks/main.tex) for the
+[Corollary 2.10](../../unpublished/hecke-blocks/main.tex) for the
 argument from the integral lattice to the order.
 
 ## A prime-level normal form
@@ -434,7 +434,7 @@ full factors. Theorem 4.2 of the preprint states four and cites
 Proposition 14, which constructs two forms. In this subfamily the
 bound four follows from the normal form itself.
 
-By §2.4 the shallow ideal has a single full system above it, with
+By §2.5 the shallow ideal has a single full system above it, with
 residual \(T_2=U_N=1\) and residue field \(\mathbb F_2\).
 Under coefficient duality the space killed by \(\mathfrak a^j\)
 is dual after scalar extension to \(A/\mathfrak m_C^j A\).
@@ -453,7 +453,7 @@ Both \(uC\) and \(C/uC\) are cyclic over \(\mathbb F_2[x]\).
 Their socle bound and the lower type bound force a socle lift of
 \(T_2-1\) modulo \(C\). Hence \(uA=uC\) and the Fricke quotient
 gives \(\dim uC=r-1\). See [§5.2](../../unpublished/hecke-blocks/main.tex).
-The auxiliary sign of Proposition 7.7 specialises back to the
+The auxiliary sign of Theorem 12.8 specialises back to the
 original sign and supplies no further power relation.
 
 The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
@@ -462,10 +462,10 @@ with equality if the relative norm certificate has even valuation
 and nonzero Frobenius bit. At 10487 the [fourth reading](HECKE_PRIME_DEPTH.md#the-fourth-reading-at-10487)
 gives \(r=5\). The integral minus-sign image and
 [word parity](HECKE_PRIME_DEPTH.md#arithmetic-conclusions) supply the two
-Frobenius readings on \(C/uC\). Lemma 3.7 then gives both top relations
+Frobenius readings on \(C/uC\). Lemma 3.5 then gives both top relations
 in every sufficiently deep quotient of the universal special fibre.
 The [stopping rule](HECKE_PRIME_DEPTH.md#one-field-calculation-for-both-depths)
-uses the relaxed Galois ring of Theorem 8.1.
+uses the relaxed Galois ring of Theorem 5.4.
 
 At 2351, 5791 and 59471 the exponents are 3, 4 and 4 for
 \(x=T_3-\bar T_3\). The [two known controls](HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351)
@@ -507,7 +507,7 @@ Then
 \]
 The class quotient realises every genus character. Subtracting
 their simple valuation bits leaves classes unramified at every
-finite prime and split at the real place. Proposition 5.3 gives
+finite prime and split at the real place. Proposition 9.1 gives
 the direct sum and the dyadic norm argument. Full realisation
 of the cubic class characters is open in this generality.
 
@@ -516,7 +516,7 @@ be the span of the ramified prime ideals of the cubic in
 \(V=\operatorname{Cl}(K)/2\). Then \(V_{\rm ram}^\perp\subset U_K\)
 and the free quadratic class quotient of Theorem 5.1 holds with
 \(V/V_{\rm ram}\) in place of \(V\). For the proof see
-[Proposition 5.3](../../unpublished/hecke-blocks/main.tex).
+[Proposition 9.1](../../unpublished/hecke-blocks/main.tex).
 In the octahedral extension for a nonzero character \(\lambda\),
 the local decomposition group at \(p\mid N\) is cyclic or Klein four
 according as \(\lambda([\mathfrak r_p])=0\) or \(1\), where
@@ -535,7 +535,7 @@ At \(13823\) the minimum complex conductor is \(13823^2\).
 
 At \(13823=23\cdot601\) the stored block gives \(e(D_1)=2\),
 attaining the bound with \(d=h=1\).
-[Proposition 5.3](../../unpublished/hecke-blocks/main.tex) gives
+[Proposition 9.1](../../unpublished/hecke-blocks/main.tex) gives
 \[
     D_1=\mathbb F_2[y,b]/(y^2b,b^2+y^4),
     \qquad y=T_7+1,\quad b=T_5 .
