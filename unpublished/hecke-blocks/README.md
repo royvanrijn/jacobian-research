@@ -17,11 +17,24 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [One added prime](hecke-blocks.pdf#page=119) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=154) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=157) retains a whole quotient on each sign.
 - [Theorem C](hecke-blocks.pdf#page=161) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=162) computes the last trace derivative by reciprocity.
 - [Opposite root numbers](hecke-blocks.pdf#page=179) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=181) the two global degrees are 108 and 87.
-- [Appendix F](hecke-blocks.pdf#page=198) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [The Manin index](hecke-blocks.pdf#page=182) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
+- [Appendix F](hecke-blocks.pdf#page=203) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `0e52c7985` on `main`. Section 5.2.2
+This revision starts from `9f2c25a25` on `main`. Section 8.6
+compares the integral Hecke order and the Jacobian lattice.
+The level-431 replay gives projector denominator exponents 1 and 3,
+a quadratic order of discriminant valuation 7 and normalisation
+index four at 2 for the full coefficient order. The two steps needing
+expert review are freeness over the twist group ring via the
+étale and de Rham quotient comparison, and the simultaneous
+projection of the two elliptic lines. The proof uses Theorem 7.2.
+As a separate internal check, full modular symbols give cohomology
+exponents (1,1,3,3) at 431 and (2,2,4,4) at 3879. They do not
+directly compute the Néron lattice.
+
+The earlier calculation in Section 5.2.2
 uses the prime-level normal form to count odd coefficients. At
 431, 2351, 5791 and 10487 the field checks give the squarefree
 indices 13, 377, 663 and 214555. The asymptotic is proved using
@@ -139,6 +152,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.13 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
+| 8.6 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.4 | [Signs after removing oldforms](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#newforms-with-opposite-root-numbers) | [Local lines and global degrees at 5603, sign ranks at 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
 | 8 | [Full type and multiplicity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#full-type-and-multiplicity) · [Raised socle](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-full-socle-at-a-repeated-root) | [Two prime-level boundaries](../../research/arithmetic/hecke-slice-profiles/replay/check_prime_boundaries.py) |
 | 7.7 | [Squarefree old quotient and repeated roots](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-each-prime-once) | [431, 5603 and 15947](../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py) |
@@ -194,6 +208,7 @@ sage -python replay/check_deep_symbols.py
 sage -python replay/check_354871_symbols.py
 python3 replay/check_squarefree_431.py
 python3 replay/check_431_signs.py
+python3 replay/check_manin_431.py --symbols
 python3 replay/check_431_signs.py --new  # same sign counts via msnew, allow 16 GiB
 python3 replay/check_431_raises_field.py
 sage -python replay/check_431_raises_symbols.py

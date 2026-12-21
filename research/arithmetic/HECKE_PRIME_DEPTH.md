@@ -656,6 +656,81 @@ The congruence length is therefore \(\max(s,b)\) and the defect is
 \(1+\min(s,b)\). It varies even with \(r\) fixed, by varying \(s,b\).
 This rules out a numerical deduction from the displayed mod 2 relations alone.
 
+## The Manin index at 431 and its quadratic twists
+
+**Theorem (A missing differential in every twist).**
+Let \(f\) belong to the orbit of degree 24 at 431. Twist by the
+product of the Legendre characters at any finite set \(Q\) of primes
+\(q\ne431\) congruent to 3 modulo 4 and inert in the cubic field of
+\(y^3-y-8\). The optimal newform quotient at
+\(431\prod_{q\in Q}q^2\) has dimension 24 and \(v_2 I(f_Q)=1\).
+On the binary cubic block, a form \(h\) in its saturated orbit
+lattice over \(\mathbb Z_2\) is the pullback of a Néron differential
+exactly when \(a_2(h)\equiv a_1(h)\pmod2\). This test applies to the
+form **after projection to that local block**.
+
+The [proof of Theorem 8.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=182)
+uses [Česnavičius, Proposition 3.15, (3.16.2), (5.7.1) and Proposition 5.8](https://arxiv.org/pdf/1703.02951v3).
+For the order \(T\) and its étale cohomology lattice \(H\), let
+\(c_e\) measure the length lost by splitting the lattice at the
+rational orbit projector \(e\). The index contribution is
+\(c_e(H)/2-c_e(T)\). The comparison of quotient lengths gives
+freeness of \(H\) over the integral ring of the twist group.
+The sign projection then adds \(2|Q|\) to both terms.
+
+| Local valuation | 431 | 3879 | General |
+|---|---:|---:|---:|
+| Congruence number | 3 | 5 | \(3+2\lvert Q\rvert\) |
+| Modular degree | 4 | 6 | \(4+2\lvert Q\rvert\) |
+| Manin index | 1 | 1 | 1 |
+
+The reusable criterion compares the two rational projectors
+complementary to the orbit on that sign. Their minimally integral
+multiples have independent reductions. On cohomology their images
+are disjoint simple modules by self-adjointness, faithfulness and
+absolute irreducibility. The index contribution equals the colength
+of simultaneous projection of the order onto the two lines.
+At 431, the first doubled projector is already integral, so this
+colength is one. The local coefficient order has index four in its
+normalisation. The Lie lattice on the quotient enlarges this order
+by the single generator \((T_2-1)/2\).
+
+Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py`
+with PARI/GP. The [default calculation](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=185)
+uses the first 72 operators on the lower space. It checks the
+projector denominators and both the quadratic and full coefficient
+orders at 2. It takes neither
+the global valuations 10 and 11 of Česnavičius, Theorem 5.10, nor
+any raised-level Manin index as an input. Joyce's quotient at 431
+is the product of two elliptic curves, as explained by
+[Agashe, Ribet and Stein, §3.4](https://wstein.org/papers/ars-manin/agashe-ribet-stein-the_manin_constant.pdf#page=9).
+
+With `--symbols` the same script separately computes the local
+cohomology quotient at 431 and 3879 on full modular symbols.
+The exponents of its elementary divisors are \((1,1,3,3)\)
+and \((2,2,4,4)\), in agreement with the general prediction
+\((t+1,t+1,t+3,t+3)\) for \(t=|Q|\). This is an internal check on
+the étale side of the comparison. It does not measure a Néron
+lattice directly.
+
+To exclude every other contribution, compare the **coefficient
+orders of the orbits**. The first 72 operators projected to the
+degree-24 factor have determinant valuation \(-9\) in the power
+basis of \(T_3\). A 2-maximal basis gives \(-11\). The quadratic
+factor alone accounts for this index four. Twisting preserves the
+whole coefficient order at 2. Simultaneous Chebotarev approximation
+for all conjugates of the lower form recovers the omitted \(a_q\)
+as limits of good traces. The other local factors stay discrete
+valuation rings, so Česnavičius, Theorem 5.15, applies at all of them.
+
+The admissible primes include 3 and have density \(1/6\).
+The global index at 431 is two, and the global
+2-part at 3879 is two. We make no prediction here for the odd
+part at the added primes. The family has unbounded level in one
+geometric isogeny class. A nonempty twist introduces nonsemistable
+reduction. Infinitely many semistable counterexamples remain a
+separate problem.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from

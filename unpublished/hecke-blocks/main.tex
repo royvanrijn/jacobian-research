@@ -71,17 +71,15 @@ quadratic products have dimensions five and four. Squared
 Hecke shifts distinguish the two kernel actions at a set of
 primes of density \(4/17\).
 
-Weak level raising at odd level needs no multiplicity-one
-hypothesis for absolutely irreducible systems. For ordinary
-squarefree systems unramified at \(2\), transvection primes
-preserve multiplicity and realise all added signs. For a set
-of primes \(q\) of density \(1/8\), level \(431q\) gives
-newforms congruent modulo \(2\) with opposite root numbers
-and coefficient field completions \(\Q_2\).
-For a fixed icosahedral system of conductor \(212651\), we
-construct squarefree raises by \(t\) primes with new embedding
-dimension \(4+2t\), of which \(1+t\) directions remain after
-removing scalar twists and marks.
+For absolutely irreducible systems we prove weak level raising
+at odd level without multiplicity one. At level \(431q\), primes
+\(q\) of density \(1/8\) give congruent newforms with opposite
+root numbers and coefficient field completions \(\Q_2\).
+At level \(431q^2\), primes of density \(1/6\) give quadratic
+twists of a simple \(24\)-dimensional quotient with Manin
+index of \(2\)-adic valuation one. For one icosahedral system, squarefree raises by \(t\)
+primes have new embedding dimension \(4+2t\), with \(1+t\)
+directions after removing scalar twists and marks.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -399,12 +397,10 @@ we may change any even coefficients consistent with modularity.
 The obstruction is supported on the doubled supersingular divisor.
 Fricke symmetry makes it vanish (Theorem~\ref{th:frickecancel}).
 
-\paragraph{What the second calculation checks.}
+\paragraph{Independent checks.}
 Modular symbols give both Hilbert functions at \(354871\)
-without the field calculation (Section~\ref{sec:orbits}).
-They check the quadratic dimensions, leaving the action on
-the marked ideal \(J\) to the arithmetic proof.
-A separate calculation at \(17831\) recovers length \(16\)
+(Section~\ref{sec:orbits}). The action on \(J\) uses the field
+calculation. At \(17831\) the replay recovers length \(16\)
 over \(\F_8\) and separates \(Y^5,Y^3B\)
 (Proposition~\ref{prop:pencil}).
 
@@ -437,10 +433,12 @@ kills this line and the mark adds another. Before fixing marks
 the lengths are \(2h\) and \(4(h+2)\)
 (Theorem~\ref{th:flatdepth}).
 
-At a prime-level eigenpoint \(\lambda\), Theorem~\ref{th:wiles}
-gives defect \(2\min\{1,v_2(\lambda(x))\}\), where \(v_2(2)=1\)
-and \(x\) lifts the trace parameter. Both one and two occur
-on the same Fricke sign at \(2351\).
+Theorem~\ref{th:wiles} gives defect \(2\min\{1,v_2(\lambda(x))\}\)
+at a prime-level eigenpoint, with \(v_2(2)=1\) and \(x\) a trace
+parameter. Both one and two occur on one sign at \(2351\).
+At \(431\), two elliptic projectors detect a missing N\'eron
+differential on a quotient of dimension \(24\) and its quadratic
+twists (Section~\ref{sec:manintwists}).
 
 \newpage
 \subsection{Length, signs and a guide to the proofs}\label{sec:chart}
@@ -506,7 +504,7 @@ Argument & Page & Calculation to look for\\
 \route{th:icosagrowth}{Theorem C}{Unbounded cotangent dimension at fixed \(A_5\) image}
 \route{sec:whole}{The least field}{Mixed inertia products and two later probe changes}
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
-\route{sec:flatdepth}{Lifting and type}{Multiplicity, Wiles defect and newforms over \(\Q_2\)}
+\route{sec:flatdepth}{Lifting and type}{Multiplicity, Wiles defect, newforms and the Manin index}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -15306,6 +15304,383 @@ still has dimension two. As a separate check, PARI gives
 on the characteristic-zero space.
 \end{proof}
 
+\Needspace{12\baselineskip}
+\subsection{The Manin index at 431 and its quadratic twists}\label{sec:manintwists}
+
+The two rational newforms at \(431\) detect a missing differential
+on a third factor. This is the simple quotient of dimension \(24\)
+in \v{C}esnavi\v{c}ius \cite[Theorem 5.10]{CesManin}.
+Joyce's example concerns the product of the two elliptic curves
+\cite[\S3.4]{ARSManin}. We compute the discrepancy on the simple
+quotient locally, then show that it survives twisting. The key is
+to compare the same projectors on the order and on cohomology.
+The Wiles defect concerns a single eigenpoint and does not by
+itself make this comparison.
+
+For a newform \(g\) of odd level \(M\) and trivial character,
+write \(\pi_g:J_0(M)\to A_g\) for the optimal quotient and
+\(e\) for the projector onto its full rational orbit. Its Manin
+index \(I(g)\) is the index of the pulled-back invariant
+differentials of the N\'eron model in the lattice of forms in
+this orbit space with integral Fourier coefficients at infinity
+\cite[Conjecture 5.2]{CesManin}.
+
+\begin{theorem}[A missing differential in every twist]\label{th:manintwists}
+Let \(f\) be in the unique degree-\(24\) orbit at \(431\).
+Take any finite set \(Q\) of primes \(q\ne431\) with
+\(q\equiv3\bmod4\) inert in the cubic field of \(y^3-y-8\).
+Put
+\[
+ t=|Q|,\qquad M=431\prod_{q\in Q}q^2,\qquad
+ f_Q=f\otimes\prod_{q\in Q}(\,\cdot\,/q).
+\]
+Then \(A_{f_Q}\) has dimension \(24\) and \(v_2 I(f_Q)=1\).
+In the binary block transported from the cubic system at \(431\),
+the local congruence number and modular degree have respective
+\(2\)-adic valuations \(3+2t\) and \(4+2t\). On this summand of
+the integral orbit lattice over \(\Z_2\), the pullback consists
+exactly of the forms \(h\) satisfying
+\[
+                         a_2(h)\equiv a_1(h)\pmod2 .
+\]
+All other summands at \(2\) are saturated. The eligible primes
+have density \(1/6\).
+In particular \(I(f)=2\) and \(v_2 I(f_{\{3\}})=1\)
+at level \(3879\).
+\end{theorem}
+
+\paragraph{The two lattices.}
+Use the Albanese action as in \cite[\S2.1]{CesManin}.
+Let \(T\) be a completed local factor at \(2\) of the full
+Hecke order and \(H\) the corresponding summand of
+\(H^1_{\rm et}(J_0(M)_{\overline\Q},\Z_2)\).
+For a rational idempotent \(a\) and lattice \(L\) put
+\(L^0=L\otimes\Q_2\) and
+\[
+ c_a(L)=\ell_{\Z_2}\frac{aL}{L\cap aL^0}
+       =\ell_{\Z_2}\frac{L}{(L\cap aL^0)+(L\cap(1-a)L^0)} .
+\]
+The second expression follows by projection and gives symmetry
+in \(a,1-a\). By \cite[Definition 5.6, (5.7.1) and Proposition
+5.8]{CesManin} the contribution of this summand to \(v_2 I(g)\) is
+\[
+ i_T(g)=\tfrac12 c_e(H)-c_e(T)
+       =\ell_{\Z_2}\operatorname{coker}
+       \big((\operatorname{Lie}J)_T\longrightarrow
+                   (\operatorname{Lie} A_g)_T\big)\ge0,
+\]
+where Lie algebras refer to N\'eron models. Indeed the first two
+terms are the valuations of the local modular degree and
+congruence number. Dualising the Lie map in Smith bases gives
+the same length for the index in the saturated differential
+space, which is the Fourier lattice by \cite[Lemma 5.4]{CesManin}.
+Only good reduction at \(2\) is needed here.
+
+\paragraph{A criterion using two rational lines.}
+Suppose \(T=B[G]\), with \(B\) a local \(\Z_2\)-order of
+residue field \(\F_2\) and \'etale generic fibre,
+\(G=(C_2)^t\). The case \(t=0\) is included. Let \(P\) be the
+idempotent of any sign character \(\nu\) of \(G\). Suppose
+\[
+ e=P e_0,\qquad e_0=1-e_1-e_2\ne0,
+ \qquad e_i B^0\simeq\Q_2\quad(i=1,2),
+\]
+where \(e_1,e_2\) are distinct primitive idempotents of \(B^0\).
+On both \(Pe_i H^0\) assume the residual Galois representation
+is the same absolutely irreducible binary representation of
+dimension two. Set
+\[
+ b_i=\min\{b\ge0:2^be_i\in B\},\quad
+ \tau_i=2^{b_i}e_i,\quad
+ d=\ell_{\Z_2}(\Z_2^2/\pi_{12} B),
+\]
+with \(\pi_{12}\) simultaneous projection onto the two lines.
+We claim that if the \(\tau_i\) are independent modulo \(2B\), then
+\[
+ \boxed{\quad i_T(g)=d.\quad}
+\]
+Locality gives \(d\ge1\) and \(b_i\ge1\). If \(b_1=1\), the
+diagonal and \((2,0)\) give \(d=1\). Independence is then
+automatic. Both reductions are nonzero by minimality, and equality
+would put \(e_1+2^{b_2-1}e_2\) in \(B\), with residues one on the
+first line and zero on \(e_0\), impossible in a local order.
+
+\emph{The integral action.}
+First \(H/2H\) is faithful over \(T/2T\). Take an element
+in the kernel, set its other block components to zero and lift modulo \(2\) to an
+integral Hecke endomorphism. It kills \(J_0(M)[2]\) by duality,
+so factors through multiplication by \(2\) over \(\Q\). Extending
+to N\'eron models, it acts by a multiple of \(2\) on the Lie
+algebra. This module is free of rank one locally over the order
+by \cite[Proposition 2.2(i)]{CesManin}, proving the assertion.
+Also \(H\) has a perfect pairing making \(T\) self-adjoint,
+by the Weil pairing modified by Fricke in the proof of
+\cite[Corollary 3.16]{CesManin}. Localisation is orthogonal.
+
+Next \(H\) is free over \(\Lambda=\Z_2[G]\). Write
+\(b=\operatorname{rank}_{\Z_2}B\). The de Rham lattice on this
+block is \(T^\vee\oplus T\), with \(\vee\) denoting integral
+linear dual \cite[(3.16.2)]{CesManin}. It is therefore free of
+rank \(2b\) over \(\Lambda\) by the group basis. Apply
+\cite[Proposition 3.15]{CesManin} over \(\Q_2\) to the inverse
+image in the global order of the ideal
+\((2,s-1:s\in G)\) on this block and the unit ideal elsewhere.
+The comparison of quotient lengths gives
+\[
+ \dim_{\F_2} H/(2,s-1:s\in G)H\le 2b.
+\]
+Rationally each Hecke constituent occurs twice in cohomology,
+by Hodge decomposition and the perfect coefficient pairing
+between forms and the order. Thus \(H\) has rank \(2b|G|\)
+over \(\Z_2\). Nakayama over the local ring \(\Lambda\) gives
+a surjection from \(\Lambda^{2b}\), hence an isomorphism by ranks.
+
+\emph{Projecting to one sign.}
+Put \(D=PH\). In the regular lattice
+\(2^tP=\sum_{s\in G}\nu(s)s\) generates the integral sign line.
+Consequently
+\[
+ H\cap P H^0=2^tD,\qquad T\cap P T^0=2^t PT,\qquad PT\simeq B .
+\]
+The dual of \(D\) for the restricted pairing is \(H\cap PH^0\)
+by self-adjointness of \(P\). Multiplying the pairing by \(2^t\)
+makes it perfect on \(D\). Moreover \(D/2D\) is faithful over
+\(B/2B\). Indeed if \(aD\subset 2D\) for \(a\in B\), then
+\(a2^tP\) sends \(H\) into \(2H\), so belongs to \(2T\).
+Its identity coefficient is \(a\). We have
+\[
+ \begin{aligned}
+ c_e(H)&=c_{e_0}(D)+t\dim_{\Q_2} e_0 D^0,\\
+ c_e(T)&=c_{e_0}(B)+t\dim_{\Q_2} e_0 B^0.
+ \end{aligned}
+\]
+For example \(H\cap e H^0=2^t(D\cap e_0D^0)\). The added terms
+cancel in the index. This avoids identifying \(D\) with any
+lower-level cohomology lattice.
+
+\emph{Comparing the projections.}
+In \(B\) the two independent reductions imply that the span of
+the \(\tau_i\) is saturated. It is the entire intersection with
+the two rational lines. By symmetry of \(c\),
+\[
+ c_{e_0}(B)=b_1+b_2-d .
+\]
+On \(D/2D\) each \(\tau_i\) has nonzero image by faithfulness.
+It factors through \(e_iD/2e_iD\), so its image is simple of
+dimension two. If the images met nontrivially they would
+coincide. Their kernels would then agree too, being orthogonal
+complements by self-adjointness. The two induced isomorphisms
+from the common quotient to the common image would agree by
+absolute irreducibility over \(\F_2\). This contradicts
+independence and faithfulness.
+
+Thus the sum \(2^{b_1}e_1D\oplus2^{b_2}e_2D\) has rank four
+even after mapping into \(D/2D\). It is saturated in \(D\).
+Also the two kernels have intersection of codimension four,
+the orthogonal complement of the sum of the images. Hence
+\(D\to e_1D\oplus e_2D\) is onto modulo \(2\) and therefore
+onto integrally. It follows that
+\[
+ c_{e_0}(D)=2(b_1+b_2).
+\]
+Thus the two projections together are surjective on cohomology,
+whereas on the order their image has colength \(d\).
+This proves the criterion.
+
+\begin{proof}[Proof of Theorem~\ref{th:manintwists}]
+\emph{The lower order.}
+In the full space at \(431\), \(T_3\) has simple spectrum with
+irreducible factor degrees \(1,1,3,3,4,24\). All roots are
+\(2\)-adic units. The root \(1\) modulo \(2\) has multiplicity
+four, two from the last factor and one from each rational
+line. The cubic system has trace one at \(3\) by inertness.
+Its block \(B\) has rank four by Theorem~\ref{th:primenormal}
+and Corollary~\ref{cor:primereadings}, exhausting this primary
+part. Write \(e_1,e_2\) for the rational lines. The integral
+data are
+\[
+\begin{array}{c|rrr}
+       &T_3& U_{431}&b_i\\ \hline
+ e_1&1&-1&1\\
+ e_2&3& 1&3
+\end{array}
+\]
+In particular \(2e_1=1-U_{431}\) also follows from the rank-one
+positive Fricke sign of Theorem~\ref{th:wiles}. The defect there
+is two. The criterion needs only \(b_1=1\) for the index.
+
+\emph{Twisting.}
+The good primes in the statement have nonzero residual trace,
+as a three-cycle has trace one. By Theorem~\ref{th:transport}
+the block with all \(U_q=0\) is \(B[G]\). The branch with
+\(\nu(\delta_q)=-1\) for every \(q\) consists of the full
+twists, primitive of level \(M\) by the conductor calculation
+there. Twisting commutes with coefficient conjugation and is
+injective on lower eigenforms by untwisting away from \(Q\)
+and multiplicity one. Thus the orbit still has size \(24\)
+and its local projector is \(Pe_0\). The two rational lines
+give the twisted elliptic systems, with the same absolutely
+irreducible residual representation. Indeed the twists reduce
+to one, and the good traces identify the semisimplifications
+on any stable lattice. The dual convention makes no difference
+at \(2\) for these determinant-one residual systems.
+Since \(e_0 B^0\) has dimension two, the formulas above give
+\(c_e(T)=3+2t\) and \(c_e(H)=8+4t\).
+
+Putting the projections together gives a more precise check.
+At the base, the quotient measuring \(c_{e_0}(D)\) has
+elementary divisor exponents \(1,1,3,3\) by the simultaneous
+surjection. For \(B\) the image consists of the pairs equal
+modulo \(2\), and quotienting by \((2,0),(0,8)\) gives a
+cyclic group of order eight. On the projected lattices of
+ranks four and two, twisting multiplies the intersection
+lattices by \(2^t\). Thus the exponents measuring \(c_e(H)\)
+and \(c_e(T)\), allowing zero exponents, are respectively
+\[
+             (t+1,t+1,t+3,t+3),\qquad (t,t+3).
+\]
+
+\emph{The actual differential.}
+Let \(O=eT\), the local coefficient order with identity \(e\),
+and write \(\alpha\) for the lower \(T_3\) projected to this
+factor. Under sign evaluation the finite calculation below gives
+\[
+ O=\Z_2[\alpha],\qquad O/2O=\F_2[\alpha]/((\alpha-1)^2),
+ \qquad T_2\equiv\alpha\pmod{2O}.
+\]
+The possible sign on \(T_2\) disappears here, even when \(3\in Q\).
+Identify the Lie lattice of the Jacobian with \(T\) via the
+coefficient pairing \(t,h\mapsto a_1(th)\), using
+\cite[Lemma 5.4]{CesManin}. Its image in the rational quotient
+then identifies with \(O\). The target Lie lattice contains
+\(O\) with index two. Its image in
+\(\tfrac12O/O\simeq O/2O\) must be the unique \(O\)-stable line,
+generated by the class of \(T_2-1\) under this identification.
+The target lattice is therefore \(O+\Z_2(T_2-1)/2\).
+Testing a functional on that extra generator requires
+\((a_2(h)-a_1(h))/2\in\Z_2\), as claimed.
+
+\emph{Why there is no second contribution.}
+Distinguish the coefficient order of the single orbit from the
+whole Hecke block. Write \(\cO_f\) for the order generated by
+the coefficients of \(f\). The index of \(\cO_f\otimes\Z_2\)
+in its normalisation is four. The local factor \(O\) already
+accounts for this entire index. We verify both indices below
+(compare \cite[Remark 5.14]{CesManin}). Every other local
+factor of the coefficient order at \(2\) is therefore a DVR.
+
+In the common coefficient field we have, for every twist here,
+\[
+                 \cO_{f_Q}\otimes\Z_2=\cO_f\otimes\Z_2 .
+\]
+Indeed the left side contains the coefficients of \(f\) away
+from \(Q\), since the twisting factors there are signs.
+For \(q\in Q\), approximate a Frobenius at \(q\) simultaneously
+in the \(2\)-adic representations of all conjugates of \(f\).
+They are unramified at \(q\). In their joint finite reductions
+modulo \(2^j\), Chebotarev gives primes outside \(2M\) with the
+same Frobenius conjugacy class. Their traces tend to \(a_q(f)\)
+in the product over all embeddings above \(2\). The left side
+is closed there by compactness, so contains \(a_q(f)\) too.
+These prime coefficients generate by the Hecke relations.
+The reverse inclusion follows from the twist formula.
+Consequently \cite[Theorem 5.15]{CesManin} gives zero contribution
+at every other maximal ideal, without assumptions on \(T_q\)
+on the other blocks.
+For \(Q=\varnothing\) all odd parts vanish too by
+\cite[Theorem 5.19]{CesManin}, since \(431\) is squarefree.
+
+The normal closure of the cubic has quadratic subfield
+\(\Q(\sqrt{-431})\), hence is disjoint from \(\Q(i)\).
+Chebotarev gives density \((2/6)(1/2)=1/6\), and \(3\) is
+eligible since the cubic has no root modulo \(3\).
+For comparison, the global valuations \(10,11\) at \(431\)
+in \cite[proof of Theorem 5.10]{CesManin} include the other
+blocks. Neither value enters our computation.
+\end{proof}
+
+\paragraph{Finite inputs at \(431\).}\label{par:manincert}
+The default run of \texttt{check\_manin\_431.py} uses the lower
+space. Here are details for reproducing the integral tests.
+The operators \(T_1,\ldots,T_{72}\) span the order over \(\Z_2\).
+Indeed their duals are Fourier coefficients. A nonzero
+differential on the smooth reduction of the genus-\(36\) curve
+cannot have order at least \(72\) at infinity, since its divisor
+has degree \(70\). Use \cite[Lemma 5.4]{CesManin}, base change
+for differentials and Nakayama.
+
+In the rational PARI basis the column \(v=(1,\ldots,36)^{\rm tr}\)
+is cyclic for \(T_3\), verified by the power matrix. Hence
+\(S\mapsto Sv\) is injective on its commutant. Take a column
+Hermite basis of the \(72\) images after clearing a common
+denominator. For \(p\) the characteristic polynomial and
+\(a=1,3\), evaluate \(p_a(X)=p(X)/(X-a)\). The coordinates of
+\(p_a(T_3)v/p_a(a)\) in the unscaled lattice give the two
+denominator exponents.
+
+For the full coefficient order, express the \(72\) operators
+as polynomials in \(T_3\) using the same cyclic vector. Reduce
+them modulo the irreducible degree-\(24\) factor. The column
+lattice of the remainders in the power basis has determinant
+valuation \(-9\). A \(2\)-maximal basis computed by
+\texttt{nfbasis} at \(2\) has determinant valuation \(-11\)
+in the same coordinates. Thus the index at \(2\) is \(2^2\).
+
+Finally the degree-\(24\) factor has a unique monic quadratic
+Hensel factor reducing to \((X-1)^2\). Modulo \(256\) it is
+\(X^2+34X+129\), checked by division. Its discriminant has
+valuation seven. Express \(8T_n\), \(1\le n\le72\), in the power
+basis of \(T_3\) by the same cyclic vector. All coefficients
+are \(2\)-integral, all remainders modulo the quadratic vanish
+modulo \(8\), and the remainder for \(8T_2\) is \(8X\) modulo
+\(16\). This proves the claimed description of \(O\). Its index
+in its normalisation is four, since the quadratic field is
+generated by a square root of twice a unit and has discriminant
+valuation three. The Lie lattice above moves exactly one step
+towards that normalisation.
+
+\Needspace{26\baselineskip}
+\paragraph{A check on integral modular symbols.}
+The option \texttt{--symbols} computes the four exponents on
+cohomology separately. Use the full relative symbols in weight
+two, of ranks \(73,865\) at \(431,3879\). The path evaluations
+of the PARI basis are integral of full rank modulo \(2\) on
+the generators, hence give the integral lattice at \(2\).
+There are no elliptic stabilisers in the effective group at
+either level. For a cusp of denominator \(d\), the numerator
+is read modulo \(\gcd(d,M/d)\), which divides \(3\). On cusp
+divisors the \(T_5\) correspondence sends the numerator to
+\(5\) times itself once and to \(5^{-1}\) times itself five
+times (or the transpose action). These agree, so the boundary
+action vanishes modulo \(2\). Thus the \(T_5=1\) primary
+part modulo \(2\) computes compact-curve cohomology. Use
+integral comparison with \'etale cohomology.
+
+At the upper level take the kernel of \(U_3\) first. It has
+rank \(576\) and the same nullity modulo \(2\) even for \(U_3^2\).
+On the retained spaces the kernel and image of \((T_5-1)^2\)
+split modulo \(2\), with kernel ranks \(8,16\).
+These ranks are exhausted by the lower binary block and,
+upstairs, its depleted and twisted copies. Lift the kernel
+one digit at a time, correcting its basis in the image where
+\((T_5-1)^2\) is invertible. The script checks \(T_5\)-stability
+at the final precision.
+
+Let \(p\) be the lower characteristic polynomial of \(T_5\)
+on cusp forms. The polynomials \(p(X)\) and \(p(-X)\) are
+coprime and squarefree. Project onto the degree-\(24\) factor
+of \(p(X)\) downstairs and of \(p(-X)\) upstairs, using both
+polynomials upstairs since \((5/3)=-1\). Clearing the projector
+polynomial at \(2\) takes \(2^a\) with \(a=8,12\) respectively.
+The image of \(2^ae\) modulo \(2^aH\) is isomorphic to
+\(eH/(H\cap eH^0)\) by scaling. Its Smith exponents are
+\((1,1,3,3)\) and \((2,2,4,4)\), as predicted.
+
+For nonempty \(Q\) the ramified quadratic inertia at each new
+prime precludes semistability. These are infinitely many
+distinct levels, all from one geometric isogeny class. The
+argument leaves open an infinite family at squarefree levels.
+
 \appendix
 
 \clearpage
@@ -17068,6 +17443,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 67 & \(A_5\), Cor.~\ref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
 127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
 431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
+    & degree-\(24\) orbit & integral projectors & \texttt{manin\_431} & S\\
     & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
     & \(13,37\) & new sign dimensions & \texttt{431\_signs} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
@@ -17202,6 +17578,10 @@ Ramanujan J. \textbf{40} (2016), 1--44.
 J. Bella\"iche and K. Soundararajan,
 \href{https://doi.org/10.2140/ant.2015.9.1825}{\emph{The number of nonzero coefficients of modular forms (mod \(p\))}},
 Algebra Number Theory \textbf{9} (2015), 1825--1856.
+\bibitem{ARSManin}
+A. Agashe, K. A. Ribet and W. A. Stein,
+\href{https://doi.org/10.4310/PAMQ.2006.v2.n2.a11}{\emph{The Manin constant}},
+Pure Appl. Math. Q. \textbf{2} (2006), 617--636.
 \bibitem{BG}
 M. Bhargava and E. Ghate, \href{https://mathweb.tifr.res.in/~eghate/exotic.pdf}{\emph{On the average number of
 octahedral newforms of prime level}},
@@ -17232,6 +17612,9 @@ weight one are unramified},
 H. Carayol, \href{https://doi.org/10.24033/asens.1512}{\emph{Sur les
 repr\'esentations \(\ell\)-adiques associ\'ees aux formes modulaires
 de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
+\bibitem{CesManin}
+K. \v{C}esnavi\v{c}ius, \emph{The Manin constant in the semistable case},
+\href{https://arxiv.org/abs/1703.02951v3}{arXiv:1703.02951v3}.
 \bibitem{CMM}
 S. Charlton, L. Mauth and A. Medvedovsky,
 \href{https://doi.org/10.1007/s40687-025-00507-9}{\emph{On the parity of coefficients of eta powers}},
