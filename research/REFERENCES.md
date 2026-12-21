@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2455 cited resources; 776 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2455 cited resources; 777 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1831,7 +1831,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the practical solution of the Thue equation](https://doi.org/10.1016/0022-314X(89)90014-0) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-BALANCED-WIDTH-TWO-THUE-EXCLUSION |
 | [On The Proof of The Unique Games Conjecture](https://eccc.weizmann.ac.il/report/2026/353/) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS |
 | [On the Propeller Conjecture](https://arxiv.org/abs/2610.32158) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-MANY-SAMPLE-TRIPOD-TRANSITION |
-| [On the quantitative variation of congruence ideals and integral periods of modular forms](https://arxiv.org/abs/1905.02926) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-FREY-SIGNED-NEW-DEGREE-DIVISIBILITY, ARITH-ABC-FREY-TAME-OLD-TRACE-ANNIHILATOR |
+| [On the quantitative variation of congruence ideals and integral periods of modular forms](https://arxiv.org/abs/1905.02926) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-ABC-FREY-SIGNED-NEW-DEGREE-DIVISIBILITY, ARITH-ABC-FREY-TAME-OLD-TRACE-ANNIHILATOR, ARITH-HECKE-MS-PAIR-DEGREES |
 | [On the quaternary forms x^2+y^2+z^2+5t^2, x^2+y^2+5z^2+5t^2 and x^2+5y^2+5z^2+5t^2](https://people.math.carleton.ca/~aalaca/pubs/aa2007-7.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-D20-EFFECTIVE-UNIT5 |
 | [On the Ramification of Hecke Algebras at Eisenstein Primes](https://arxiv.org/abs/math/0311368v1) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-ADJOINT-RELATIONS, ARITH-HECKE-MS-ADJOINT-RELATIONS, ARITH-HECKE-MS-FLIP-TOWER, ARITH-HECKE-MS-PRIME-NORMAL-FORM |
 | [On the rank of a tropical matrix](https://arxiv.org/abs/math/0312114) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-TERMINAL-FIFTEEN-TROPICAL-MINORS |

@@ -675,9 +675,15 @@ uses [Česnavičius, Proposition 3.15, (3.16.2), (5.7.1) and Proposition 5.8](ht
 For the order \(T\) and its étale cohomology lattice \(H\), let
 \(c_e\) measure the length lost by splitting the lattice at the
 rational orbit projector \(e\). The index contribution is
-\(c_e(H)/2-c_e(T)\). The comparison of quotient lengths gives
-freeness of \(H\) over the integral ring of the twist group.
-The sign projection then adds \(2|Q|\) to both terms.
+\(c_e(H)/2-c_e(T)\). For a projector \(P\) containing \(e\) it suffices to
+check \(T\cap PT^0=aT\) in the rational order. The quotient
+comparison at \((2,a)\) forces \(a\) to attain its rational rank
+on \(H/2H\), so \(H\cap PH^0=aH\). On projection, the determinant
+corrections cancel by rational multiplicity two. The pairing on
+\(PH\) modified by \(a\) is perfect, and the projected action is
+faithful modulo two. For twists \(a=2^{|Q|}P\) gives freeness
+over the integral group ring by testing its socle modulo two.
+Sign projection adds \(2|Q|\) to both terms.
 
 | Local valuation | 431 | 3879 | General |
 |---|---:|---:|---:|
@@ -1189,6 +1195,12 @@ uses odd primes and matching residual ordinary quotients.
 [Li, Remark 3.4](https://www.math.columbia.edu/~chaoli/raising.pdf#page=6)
 gives an earlier odd-dimensional example over the rationals at level 65.
 The comparison here computes the correction from inertia for split raises.
+The two completed division cubics at 431 have derivatives at the
+chosen roots whose ratio is \(((y^2+5y+8)/8)^2\). Their common
+square class gives \(4\mid\#E(\mathbf F_q)\) exactly for exceptional
+position two. Reciprocity with the normalised generator reduces
+this to its third dyadic residue modulo four. This also supplies
+the first bit for [both congruence depths](HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines).
 
 For the positive sign the Selmer group is finite cyclic over the local
 integers. Use the determinant pairing with a generator of the trace dual.
@@ -1255,10 +1267,8 @@ block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
 this part equals the image of \(b_q(1+\sigma U_q)\). For the order,
 combine the old kernel in Theorem B with freeness for the added sign.
-For cohomology, Česnavičius, Proposition 3.15 bounds the quotient
-modulo two from above using the de Rham lattice. This forces the
-rational image rank also modulo two. The two determinant corrections
-then cancel. The rank-one \(U_p=1\) sign has denominator two, so
+The [shared projection argument](#the-manin-index-at-431-and-its-quadratic-twists)
+gives the cohomology assertion and cancels the determinant corrections. The rank-one \(U_p=1\) sign has denominator two, so
 removing that line and one rational elliptic line leaves a discrepancy
 of one if the remaining pair belongs to one rational orbit.
 
@@ -1284,7 +1294,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
+[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

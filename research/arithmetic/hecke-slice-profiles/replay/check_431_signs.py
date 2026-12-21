@@ -7,7 +7,7 @@ polynomial cannot have a root ±1 on cusp forms. T3 - 1 excludes the rational
 cusp boundary and the selected residual system has conductor 431. See the
 separate projector identification in check_squarefree_431.py.
 
-With --depths, check the old curve and read T2 and T3 modulo 256 on both
+With --depths, check the old curve and read T2, T3 and T19 modulo 256 on both
 raised lines at 5603 and 13361. Run this separately from the sign counts.
 With --new, start instead on PARI's whole cuspidal newspace, without using
 U_q. This slower cross-check needs considerably more memory at 15947.
@@ -69,6 +69,11 @@ a=Mod((3*y^2+7*y)/8,K.pol); H=charpoly(a);
 require(H==x^3-3*x^2/4-17*x/2-31/4,"division polynomial");
 D0=subst(deriv(H),x,a); r=select(t->t.e==2,idealprimedec(K,431))[1];
 require(nfeltnorm(K,D0)==431/16&&idealval(K,D0,r)==1,"derivative norm");
+a0=Mod((y^2-1)/4,K.pol); d0=3*a0^2+a0/2;
+require(charpoly(a0)==x^3+x^2/4-1 && nfeltnorm(K,d0)==431/16,"other division root");
+require(D0==d0*((y^2+5*y+8)/8)^2,"shared derivative class");
+require(#idealprimedec(K,3)==1 && #idealprimedec(K,19)==1,"inert probes");
+require(kronecker(3,31)==-1 && kronecker(19,31)==1,"probe symbols");
 rs=polrootspadic(K.pol,2,64);
 roots=vector(3,i,select(t->lift(t)%32==[24,13,27][i],rs)[1]);
 at(z,i)=subst(lift(z),y,roots[i]);
@@ -97,13 +102,14 @@ checkline(M,L,n,s)={
   require(J*D==matid(#a),"inverse");
   my(R=vecextract(C,l,b)*J);
   require(R*vecextract(C,a,[1..#C])==vecextract(C,l,[1..#C]),"quotient");
-  my(A=vector(2));
-  for(ell=2,3,
+  my(probes=[2,3,19],A=vector(#probes));
+  for(i=1,#probes,
+    my(ell=probes[i]);
     my(Y=mshecke(M,ell,L));
     require(denominator(Y)%2,"denominator");Y=Mod(1,B)*Y~;
     my(F=vecextract(Y,l,l)-R*vecextract(Y,a,l));
     require(vecextract(Y,l,a)-R*vecextract(Y,a,a)==-F*R,"action");
-    A[ell-1]=lift(F[1,1]));
+    A[i]=lift(F[1,1]));
   my(q=n/431,h=valuation(s*(q+1)-ellap(E,q),2));
   require(h>=2 && h<8 && valuation(A[1]+1,2)==h && valuation(A[2]-3,2)==h,"depth");
   print([n,s,h,A]);
@@ -128,12 +134,12 @@ def check_depths():
         raise RuntimeError(proc.stderr)
     rows = [json.loads(line) for line in proc.stdout.splitlines()]
     expected = [
-        [5603, 1, 4, [15, 211]], [5603, -1, 2, [59, 7]],
-        [13361, 1, 2, [203, 119]], [13361, -1, 2, [139, 119]],
+        [5603, 1, 4, [15, 211, 183]], [5603, -1, 2, [59, 7, 211]],
+        [13361, 1, 2, [203, 119, 163]], [13361, -1, 2, [139, 119, 227]],
     ]
     if rows != expected:
         raise ArithmeticError(rows)
-    print("level Uq depth [a2,a3] modulo 256")
+    print("level Uq depth [a2,a3,a19] modulo 256")
     for row in rows:
         print(*row)
 

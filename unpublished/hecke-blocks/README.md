@@ -22,139 +22,78 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Every Betti number at 212651](hecke-blocks.pdf#page=169) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
 - [Theorem D](hecke-blocks.pdf#page=185) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for every nonempty set of \(t\) inert primes in the families of Theorems 3.2, 4.1 and 5.2.
 - [Opposite root numbers](hecke-blocks.pdf#page=184) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=188) on the q-new order. At [5603](hecke-blocks.pdf#page=189) the two global degrees are 108 and 87.
-- [Two independent congruence depths](hecke-blocks.pdf#page=214) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\).
+- [Two independent congruence depths](hecke-blocks.pdf#page=214) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
 - [The Manin index](hecke-blocks.pdf#page=190) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=195) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
 - [Graphs from ranks](hecke-blocks.pdf#page=197) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=200) uses 73, 79, 239 and 743.
 - [Successive prime choices](hecke-blocks.pdf#page=201) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=203) retains a specified subspace of strict classes in the Tate–Shafarevich group. The [elliptic version](hecke-blocks.pdf#page=205) uses published nonvanishing. Two [explicit examples](hecke-blocks.pdf#page=206) have rank zero and two independent classes each.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=207) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=210) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign but finite Selmer dimension one.
-- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=211) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=212) a separate sign calculation gives an example of dimension 106.
+- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=211) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=211) a separate sign calculation gives an example of dimension 106.
 - [How large is a typical block?](hecke-blocks.pdf#page=234) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
 - [Appendix F](hecke-blocks.pdf#page=238) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `673049664` on `main`. In §8.13 check
-the torsion contribution before projection to the two new lines,
-the integral reading of the second coefficient and the joint count
-after the ray classes are fixed. The degree estimate concerns these
-two lines. Single orbits for both entire sign spaces remain open.
+This revision starts from `9e5bada61` on `main`. The checks are internal.
+No blind reading, external review or formal verification of this edition
+has occurred.
 
-In §8.12 check
-the saturation of the image on cohomology, the two dyadic matrices
-after division by two and the passage from one quadratic local factor
-to a rational orbit. The local index contribution is exactly one.
-Unbounded valuations of the global index remain open.
+### Where to challenge the argument
 
-In §8.11 review
-the integral trace order before reduction and the extension of the
-Morgan–Smith obstruction test from units to all scalar multiples.
-The finite Selmer correction at 15947 leaves ordinary corank parity
-intact. The comparison is for eligible single split raises above 431.
+- **Which lattice?** Sections 8.6 and 8.12 now use one projection
+  argument. Check the direction of the quotient inequality in
+  Česnavičius, Proposition 3.15, then the dual lattice after projection.
+  The twist projector has a scalar denominator. The new sign projector
+  uses the inertia generator. Modular symbols give exponents (1,1,3,3)
+  at 431 and (2,2,4,4) at 3879. They do not measure the Néron lattice
+  directly. For the squarefree construction also check that the two
+  surviving embeddings belong to one rational orbit.
+- **Which precision?** In §8.13 retain both torsion summands before
+  evaluation. Check the half-integral valuation on the quadratic
+  embeddings when the elliptic depth is two. At 13361 both signs
+  agree with a weak old system at 2 and 3 modulo 64. At 19 their
+  coefficient is 35 and the old value is 3. The tests use separate
+  lower-order and raised-symbol calculations. The law for the two
+  depths uses a joint Chebotarev argument after fixing ray classes.
+  A single orbit on each entire sign space remains open.
+- **Where is the lower bound used?** Check that weight lowering in
+  Theorem 2.9 supplies the coefficient algebra needed for Theorem 4.1.
+  In Theorem B check the fixed-character sequence on the Tate lattice
+  and the order of the scalar and transvection cuts. In Theorem C
+  check the Frobenius lift in a possibly ramified compositum, the
+  three local defects and the cancellation of inertia at 631.
 
-Section 8.10
-uses the Hamdar–Leung first moment and adapts Hua's five-prime
-sieve to the raised newforms. Check the uniform square-argument
-estimate and the old local conditions at the primes of the original
-conductor. Corollary 8.10 gives an elliptic argument with the published
-twenty-prime input of Hua–Huang. Two central values are enclosed by
-integer bounds. The example using 79 and 113 is a twist of conductor
-`431·79²·113²`. At `431·79·113` the strict calculation alone is verified.
+### Scope of the other checks
 
-The matrix of §§8.8–8.9 still needs review at the auxiliary primes
-and in the reciprocity correction to the diagonal. Its transition
-law uses iterated prime averages. The conductor-ordered distribution
-and the connected lines for general sets of raised primes remain open here.
-
-The proof in
-§5.2.1 now serves both the Fourier calculation and the lower bound
-for simultaneous signs. Check the action of the ordinary mark on
-the scalar quotient and the independence of the rotation characters.
-The polygon checker tests four inert primes in the field at 354871.
-It does not compute new Hecke operators. Section 7 uses a single
-integral matrix calculation for tame transvections. The new
-resolution argument in §7.13 applies before changing level.
-The finite resolution checks cover degrees through four at 212651
-and on the full and new images at 5603.
-
-Theorem D keeps the original Fricke sign and all added signs.
-At composite level the individual original signs remain outside
-the statement. The symbol checks at 5603, 15947 and 39221 measure
-product ranks modulo two. The integral elementary divisors follow
-from the proof.
-
-Section 8.4
-computes the Wiles defect on the two raised lines. The key checks
-are that the mixed sign product survives on a regular
-summand and that the integral cotangent module is killed by
-two. Keeping both signs gives lengths 4 and 2. Fixing only the
-added sign gives 3 and 1. The proof applies throughout the
-unequal-pair case of Theorem 7.9.
-
-Theorem E.3
-counts cubic fields up to isomorphism and hence distinct residual
-blocks. The two points to check are the uniform estimate for divisors
-near the square root and the transfer from quartic counts to the
-sign-weighted radical layers. The rank and length statistics are
-written proofs. The second probability measure uses the guaranteed
-dimension. The distribution of the actual length after removing
-the free signs remains open. No blind or external review has been
-performed for this edition.
-
-Section 8.7
-separates the local Kummer condition from the global line.
-The cases at 431, 503 and 20623 use actual curves, with
-connected lines checked by reduction and by inertia on halves.
-The ranks follow by the written descent. For review, check the
-integral recovery of the connected line at ramified coefficient
-primes and the use of the original quadratic form in the diagonal
-test of Section 8.8. Forcing a chosen connected line on a classical form
-at the raised level remains open.
-
-Section 8.6
-compares the integral Hecke order and the Jacobian lattice.
-The level-431 replay gives projector denominator exponents 1 and 3,
-a quadratic order of discriminant valuation 7 and normalisation
-index four at 2 for the full coefficient order. The two steps needing
-expert review are freeness over the twist group ring via the
-étale and de Rham quotient comparison, and the simultaneous
-projection of the two elliptic lines. The proof uses Theorem 7.2.
-As a separate internal check, full modular symbols give cohomology
-exponents (1,1,3,3) at 431 and (2,2,4,4) at 3879. They do not
-directly compute the Néron lattice.
-
-The earlier calculation in Section 5.2.2
-uses the prime-level normal form to count odd coefficients. At
-431, 2351, 5791 and 10487 the field checks give the squarefree
-indices 13, 377, 663 and 214555. The asymptotic is proved using
-Bellaïche and Soundararajan, Theorem 7. The part to audit is
-the identification of the ideal of nonunit prime operators and
-the separation of the sign and dyadic factors at lower exponents.
-No blind reading of this edition, external review or formal
-verification has occurred.
-
-Earlier checks at 354871 covered all 952 elements of the class
-field group for both orbits inside the cyclic presentation.
-The two-factor replay checked field inputs at 165783 and 67802599.
-Earlier sign calculations over 431 gave 3, 3, 1, 1 at 5603 and
-5, 5, 3, 3 at 15947. The two routes share a residual projector.
-Earlier checks of Theorem C covered the base symbols at 212651,
-both directions at 631 and 3319 and the excluded prime 3853.
-Earlier internal checks at 431, 5603, 15947, 17671 and 39221
-confirmed three-dimensional full socles. At 39221 the image new
-at both added primes also has type three. At 17671 the image new
-at 41 has type nine. These image identifications use Theorem B
-and the one-prime lemma. Previous checks also covered the 7223
-symbols, the independent cubic readings, arithmetic at 354871,
-the level-67 theta identities, the seventeen icosahedral field tests
-and the plus symbols at 17831.
-
-Three points for a referee deserve particular attention.
-
-1. Does the weight-lowering argument in Theorem 2.9 supply the entire coefficient algebra used in Theorem 4.1?
-2. In Theorem C, check the use of a Frobenius lift in a possibly ramified compositum, the three local defects at each prime and the cancellation of inertia at 631.
-3. Check the passage from inertia on the Tate lattice to the ordinary fixed-character sequence, then the order of the scalar and transvection cuts in Theorem B.
+- The calculation over 354871 covers all 952 elements of the class
+  field group for each orbit in the cyclic presentation. The polygon
+  test uses four inert primes. The separate symbol calculation verifies
+  Hilbert functions. It does not identify the marked kernel.
+- In §5.2 the rotation characters and the ordinary mark determine
+  the ideal of nonunit prime operators. The squarefree coefficient
+  checks use indices 13, 377, 663 and 214555. Review the separation
+  of the sign and dyadic factors at lower exponents.
+- Sign counts at 5603 and 15947 use two spaces with the same residual
+  projector. The sign-product checks are modulo two. The integral
+  elementary divisors in Theorem D and the cotangent lengths in §8.4
+  require the proofs. Theorem D keeps the original Fricke sign as one
+  operator, even for composite base level.
+- The resolution checks through degree four cover 212651 and both
+  images at 5603. At 39221 the simultaneous new image has type three.
+  At 17671 the image new at 41 has type nine. These image identifications
+  use Theorem B and the one-prime lemma.
+- For §§8.7–8.11 check the ramified coefficient lattices, the quadratic
+  correction to the Selmer matrix and the refinement test for nonunits.
+  The transition law uses iterated prime averages. The finite Selmer
+  correction at 15947 leaves corank parity intact. The rank-zero sieve
+  needs uniformity at square arguments and preservation of old local
+  conditions. The certificate for 79 and 113 concerns a twist of conductor
+  `431·79²·113²`. At `431·79·113` only the strict classes are verified.
+- In Theorem E.3 check the uniform divisor estimate near the square
+  root and the transfer from quartic counts to radical layers. The
+  second measure weights by the guaranteed dimension. The distribution
+  of the remaining length is open.
 
 ### Predictions and controls
 
@@ -244,7 +183,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.13 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
-| 8.13 | [Two independent congruence depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) | [Field data and four eigenlines](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) |
+| 8.13 | [Two independent congruence depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) | [Four eigenlines](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) and [the old order](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.12 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 8.11 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.10 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |

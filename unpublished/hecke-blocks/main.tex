@@ -171,20 +171,21 @@ bounds modulo two also prove the integral comparison
 since the Hecke block is \(2\)-torsion-free.
 
 \paragraph{Changing the level without recomputing the block.}
-Add \(t\) distinct odd primes inert in \(\Q(\sqrt{-N})\) to the
-prime level above. Every added sign pattern occurs on newforms
-and the full multiplicity stays two. Given \(a\ge1\), we can
-choose the primes so that each new sign image surjects onto the
-base order modulo \(2^a\), giving length at least \(2r\cdot4^t\)
-(\hyperref[th:branches]{Theorem B} and its
-\hyperref[cor:allsigns]{corollary}). \hyperref[th:signlattice]{Theorem D}
-determines the integral sign lattice. Including the original
+Add \(t>0\) distinct odd primes inert in \(\Q(\sqrt{-N})\).
+All added signs occur on newforms and multiplicity stays two.
+For any \(a\ge1\) we can choose the primes so each new sign
+image surjects onto the base order modulo \(2^a\), giving
+length at least \(2r\cdot4^t\) (\hyperref[th:branches]{Theorem B}
+and its \hyperref[cor:allsigns]{corollary}). Including the original
 sign gives simultaneous congruence exponent \(2^{t+1}\) for
-\emph{every} such set with \(t>0\).
-At \(431q\) two lines over \(\Q_2\) of opposite root numbers
+every such set (\hyperref[th:signlattice]{Theorem D}).
+
+At \(431q\) two lines over \(\Q_2\) with opposite root numbers
 have defect two on the new order (Section~\ref{sec:localpairs}).
-For any integer \(B\ge1\) a set of primes of density \(2^{-4B}\)
-gives both \(a_2\)-degrees greater than \(B\) (Theorem~\ref{th:pairdegrees}).
+For integers \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both
+\(a_2\)-degrees greater than \(B\). A quadratic symbol detects
+the change of trace one digit beyond the last unramified
+reduction (Theorem~\ref{th:pairdegrees}).
 
 For the \(A_5\) system at \(212651\), each prime chosen in
 \hyperref[th:icosagrowth]{Theorem C} adds a root and a ramified
@@ -11182,7 +11183,6 @@ both fifth bits in these tests. The resulting orders give the
 claimed lengths by \(4(\operatorname{ord}_c\ell+3)\).
 For a different field this test may leave several possibilities.
 In particular it gives no bound on the depth in the family.
-bits remains open.
 
 \paragraph{Two norm tests with opposite answers.}
 Take \(a=3\) except in the final row, where \(a=59\).
@@ -16055,87 +16055,76 @@ the same length for the index in the saturated differential
 space, which is the Fourier lattice by \cite[Lemma 5.4]{CesManin}.
 Only good reduction at \(2\) is needed here.
 
-\paragraph{A criterion using two rational lines.}
-Suppose \(T=B[G]\), with \(B\) a local \(\Z_2\)-order of
-residue field \(\F_2\) and \'etale generic fibre,
-\(G=(C_2)^t\). The case \(t=0\) is included. Let \(P\) be the
-idempotent of any sign character \(\nu\) of \(G\). Suppose
+\paragraph{Projecting both lattices.}\label{par:maninprojection}
+We isolate the step common to twisting and raising the level.
+Let \(P\in T^0\) be an idempotent supported on newforms.
+Suppose the ideal supported on \(P\) is principal,
 \[
- e=P e_0,\qquad e_0=1-e_1-e_2\ne0,
- \qquad e_i B^0\simeq\Q_2\quad(i=1,2),
+                 T\cap PT^0=aT .
 \]
-where \(e_1,e_2\) are distinct primitive idempotents of \(B^0\).
-On both \(Pe_i H^0\) assume the residual Galois representation
-is the same absolutely irreducible binary representation of
-dimension two. Set
+Thus \(a\) is invertible on \(PT^0\). Put \(B=PT,\ D=PH\).
+For \(eP=e\) the discrepancy can be computed after projection,
+\[
+ \boxed{\quad i_T(g)=\tfrac12 c_e(D)-c_e(B).\quad}
+\]
+Moreover \(D\) admits a perfect pairing making \(B\) self-adjoint,
+and \(D/2D\) is faithful over \(B/2B\).
+
+To see why the order alone suffices to check saturation, put
+\(b=\dim_{\Q_2}PT^0\). Multiplication by \(a\) has rank \(b\)
+on \(T/2T\), hence rank \(2b\) on the reduction of the de Rham
+lattice \(T^\vee\oplus T\), by transposition
+\cite[(3.16.2)]{CesManin}. Apply \cite[Proposition 3.15]{CesManin}
+to the preimage in the global order of \((2,a)\) on this block
+and the unit ideal elsewhere. It bounds the \'etale quotient
+length from above. Thus \(a\) has rank at least \(2b\) on
+\(H/2H\). This is its rational rank. On \(P\) each new
+eigenline contributes twice by Hodge decomposition and the
+coefficient pairing. No condition on the old eigenvalues is needed.
+Hence \(aH=H\cap PH^0\).
+
+For \(L=T,H\) we now have \(L\cap eL^0=a(PL\cap eL^0)\),
+by inverting \(a\) on \(P\). Consequently
+\[
+ c_e(L)=c_e(PL)+v_2\det(a\mid eL^0).
+\]
+The determinant terms cancel by the same multiplicity two.
+For the perfect Weil pairing modified by Fricke, \(T\) acts
+self-adjointly and the blocks are orthogonal
+\cite[proof of Corollary 3.16]{CesManin}. The dual of \(D\)
+in \(PH^0\) is \(H\cap PH^0=aD\). Thus
+\(\langle ax,y\rangle\) is perfect on \(D\), with the same
+self-adjointness and Galois equivariance up to twist.
+
+Finally \(H/2H\) is faithful over \(T/2T\). Extend a kernel
+element by zero on the other blocks and lift modulo two to
+an integral Hecke endomorphism. It kills \(J_0(M)[2]\) by
+duality, so factors through multiplication by two over \(\Q\).
+Extending to N\'eron models, it acts by a multiple of two
+on the Lie algebra, locally free of rank one over the order
+by \cite[Proposition 2.2(i)]{CesManin}. This proves faithfulness.
+If \(x\in B\) sends \(D\) into \(2D\), then \(axH\subseteq2H\).
+Thus \(ax\in2T\cap PT^0=2aT\), giving \(x\in2B\).
+
+\paragraph{A criterion using two rational lines.}
+Assume \(B\) has residue field \(\F_2\) and identify its unit
+with \(P\). Suppose \(e\) restricts to \(e_0=1-e_1-e_2\ne0\)
+in \(B^0\), where the \(e_i\) are distinct primitive idempotents
+with \(e_iB^0=\Q_2\). Assume \(e_iD^0\) carry the same absolutely
+irreducible two-dimensional binary residual representation. Set
 \[
  b_i=\min\{b\ge0:2^be_i\in B\},\quad
  \tau_i=2^{b_i}e_i,\quad
  d=\ell_{\Z_2}(\Z_2^2/\pi_{12} B),
 \]
-with \(\pi_{12}\) simultaneous projection onto the two lines.
-We claim that if the \(\tau_i\) are independent modulo \(2B\), then
-\[
- \boxed{\quad i_T(g)=d.\quad}
-\]
-Locality gives \(d\ge1\) and \(b_i\ge1\). If \(b_1=1\), the
-diagonal and \((2,0)\) give \(d=1\). Independence is then
+with \(\pi_{12}\) projection to these lines. If the \(\tau_i\)
+are independent modulo \(2B\), then \(i_T(g)=d\).
+
+In both applications \(b_1=1\). This gives \(d=1\) by locality
+and the presence of the diagonal and \((2,0)\). Independence is
 automatic. Both reductions are nonzero by minimality, and equality
 would put \(e_1+2^{b_2-1}e_2\) in \(B\), with residues one on the
 first line and zero on \(e_0\), impossible in a local order.
-
-\emph{The integral action.}
-First \(H/2H\) is faithful over \(T/2T\). Take an element
-in the kernel, set its other block components to zero and lift modulo \(2\) to an
-integral Hecke endomorphism. It kills \(J_0(M)[2]\) by duality,
-so factors through multiplication by \(2\) over \(\Q\). Extending
-to N\'eron models, it acts by a multiple of \(2\) on the Lie
-algebra. This module is free of rank one locally over the order
-by \cite[Proposition 2.2(i)]{CesManin}, proving the assertion.
-Also \(H\) has a perfect pairing making \(T\) self-adjoint,
-by the Weil pairing modified by Fricke in the proof of
-\cite[Corollary 3.16]{CesManin}. Localisation is orthogonal.
-
-Next \(H\) is free over \(\Lambda=\Z_2[G]\). Write
-\(b=\operatorname{rank}_{\Z_2}B\). The de Rham lattice on this
-block is \(T^\vee\oplus T\), with \(\vee\) denoting integral
-linear dual \cite[(3.16.2)]{CesManin}. It is therefore free of
-rank \(2b\) over \(\Lambda\) by the group basis. Apply
-\cite[Proposition 3.15]{CesManin} over \(\Q_2\) to the inverse
-image in the global order of the ideal
-\((2,s-1:s\in G)\) on this block and the unit ideal elsewhere.
-The comparison of quotient lengths gives
-\[
- \dim_{\F_2} H/(2,s-1:s\in G)H\le 2b.
-\]
-Rationally each Hecke constituent occurs twice in cohomology,
-by Hodge decomposition and the perfect coefficient pairing
-between forms and the order. Thus \(H\) has rank \(2b|G|\)
-over \(\Z_2\). Nakayama over the local ring \(\Lambda\) gives
-a surjection from \(\Lambda^{2b}\), hence an isomorphism by ranks.
-
-\emph{Projecting to one sign.}
-Put \(D=PH\). In the regular lattice
-\(2^tP=\sum_{s\in G}\nu(s)s\) generates the integral sign line.
-Consequently
-\[
- H\cap P H^0=2^tD,\qquad T\cap P T^0=2^t PT,\qquad PT\simeq B .
-\]
-The dual of \(D\) for the restricted pairing is \(H\cap PH^0\)
-by self-adjointness of \(P\). Multiplying the pairing by \(2^t\)
-makes it perfect on \(D\). Moreover \(D/2D\) is faithful over
-\(B/2B\). Indeed if \(aD\subset 2D\) for \(a\in B\), then
-\(a2^tP\) sends \(H\) into \(2H\), so belongs to \(2T\).
-Its identity coefficient is \(a\). We have
-\[
- \begin{aligned}
- c_e(H)&=c_{e_0}(D)+t\dim_{\Q_2} e_0 D^0,\\
- c_e(T)&=c_{e_0}(B)+t\dim_{\Q_2} e_0 B^0.
- \end{aligned}
-\]
-For example \(H\cap e H^0=2^t(D\cap e_0D^0)\). The added terms
-cancel in the index. This avoids identifying \(D\) with any
-lower-level cohomology lattice.
 
 \emph{Comparing the projections.}
 In \(B\) the two independent reductions imply that the span of
@@ -16197,8 +16186,19 @@ twists, primitive of level \(M\) by the conductor calculation
 there. Twisting commutes with coefficient conjugation and is
 injective on lower eigenforms by untwisting away from \(Q\)
 and multiplicity one. Thus the orbit still has size \(24\)
-and its local projector is \(Pe_0\). The two rational lines
-give the twisted elliptic systems, with the same absolutely
+and its local projector is \(Pe_0\), where \(P\) is the
+\(\nu\)-idempotent. In the group basis the integral sign line
+is generated by \(a=2^tP=\sum_{s\in G}\nu(s)s\). Thus
+\(T\cap PT^0=aT\) and \(PT\simeq B\), as required by the
+\hyperref[par:maninprojection]{projection argument}.
+In fact \(H\) is free over \(\Z_2[G]\). Modulo two, \(a\) spans
+the socle of the group ring. Lift a basis of \(a(H/2H)\) to
+\(2\operatorname{rank} B\) vectors in \(H\) mapping to it under
+\(a\). The resulting free-module map is injective modulo two
+on the socle, hence everywhere since any nonzero kernel meets
+the socle. Equal ranks give the assertion.
+
+The two rational lines give the twisted elliptic systems, with the same absolutely
 irreducible residual representation. Indeed the twists reduce
 to one, and the good traces identify the semisimplifications
 on any stable lattice. The dual convention makes no difference
@@ -16356,9 +16356,9 @@ The image of \(2^ae\) modulo \(2^aH\) is isomorphic to
 \((1,1,3,3)\) and \((2,2,4,4)\), as predicted.
 
 For nonempty \(Q\) the ramified quadratic inertia at each new
-prime precludes semistability. These are infinitely many
-distinct levels, all from one geometric isogeny class. The
-argument leaves open an infinite family at squarefree levels.
+prime precludes semistability. All the twists belong to one geometric isogeny class.
+Section~\ref{sec:semimanin} uses a different projector to obtain
+infinitely many such classes at squarefree levels.
 
 \subsection{Selmer ranks with scalar restriction at two}\label{sec:selmerline}
 
@@ -17019,8 +17019,8 @@ Adding these bounds proves joint convergence.
 \end{proof}
 
 \paragraph{Which rank has this law?}
-The limiting percentages for \(b_Q=0,1,2,3,4\) are
-\(62.9134,31.4567,5.2428,0.3745,0.0125\).
+For \(b_Q\) from zero to four the limiting percentages
+are \(62.9134,31.4567,5.2428,0.3745,0.0125\), respectively.
 For a fixed binary line \(L\) the limiting mass of \(h_L=j\)
 is \((2\pi_j+\pi_{j-1})/3\), with \(\pi_{-1}=0\).
 The first law describes the lower endpoint of the two possible ranks for
@@ -17478,28 +17478,44 @@ one by eligibility, so it misses the split line. Subtracting
 \(Z\) to remove ramification now gives \(S^+(\{q\})=\langle
 Z\rangle\), \(b_{\{q\}}=0\) and \(D_{\{q\}}=\langle P_i\rangle\).
 
-Write \(H_0=(\rho_E(\tau)-I)/2\bmod2\). The division-root
-calculation of Section~\ref{sec:selmerline} gives
-\(H_0 P_1=P_1,\ H_0 P_2=0\). Put
+\phantomsection\label{par:both431}\emph{One divisibility test for both curves.}
+For either curve \(E_j\) at \(431\), in the order of
+Section~\ref{sec:selmerline}, we claim
 \[
- \mu=(q+1-a_q(E))/2\bmod 2 .
+        4\mid\#E_j(\F_q)\quad\Longleftrightarrow\quad i=2 .
 \]
-Then \(\mu=[i=3]\). Indeed \(E(\F_q)\) has a unique nonzero
-point of order two. It is divisible by two exactly when
-\(F'(a)\) is square at the rational root of the completed
-cubic. The two other differences are conjugate over the
-quadratic residue extension, and their product is \(F'(a)\).
-Equivalently this follows by evaluating the duplication
-characters above in the fixed coordinate, which detects
-Frobenius coinvariants. Thus \(\mu=\mathcal Q_q(t_q)\).
-Apply quadratic reciprocity to \(Z\) as in the proof of the
-\hyperref[lem:selmermatrix]{matrix lemma}. Only \(q,2\)
-contribute, and at \(2\) the unramified component drops out.
-The same translation matrix gives
-\(\mathcal Q_2([-1]P_i)=(-1,F'(a_i))_2\) in additive notation.
-By the division-root formula this is coordinate \(i\) of
-\(H_0P_i\), proving the claim. In particular
-\(H_0+\mu n_1\) is the projector onto \(P_1\) along \(P_i\).
+Complete the square to get \(Y^2=F_j(X)\). With the division
+roots \(a_0=(y^2-1)/4,\ a_1=(3y^2+7y)/8\), set \(D_j=F'_j(a_j)\).
+Direct substitution gives
+\[
+ F_0=X^3+X^2/4-1,\qquad
+ F_1=X^3-3X^2/4-17X/2-31/4,\qquad
+ D_1=D_0\big((y^2+5y+8)/8\big)^2 .
+\]
+Both derivatives have norm \(431/16\). At the degree-one prime
+over \(q\), each curve has just one nonzero rational two-torsion
+point. In coordinates centred at its root write the equation
+as \(Y^2=s(s^2+As+D_j)\). Duplication shows that a half must
+have \(s^2=D_j\). Conversely, if \(D_j\) is square, one of
+\(A\pm2\sqrt{D_j}\) is square since their product is the
+nonsquare discriminant of the quadratic factor. That choice
+gives a half. This proves the divisibility test reduces to the
+common square class of the derivatives.
+
+The only odd prime dividing \(D_1\) is the ramified prime
+over \(431\), where \(x\) is square. The real value of \(D_1\)
+is positive. Its dyadic valuations are \(0,-4,0\) and its odd
+parts are \(1,1,7\bmod8\). Thus in reciprocity for \((D_1,x)\)
+the symbol at the simple prime over \(q\) equals the symbol
+at the third dyadic place. It is trivial precisely for
+\(x_3\equiv1\bmod4\), proving the claim.
+
+On \(E=E_0\) put \(H_0=(\rho_E(\tau)-I)/2\bmod2\).
+The division-root calculation of Section~\ref{sec:selmerline}
+gives \(H_0P_1=P_1,\ H_0P_2=0\). With
+\(\mu=(q+1-a_q(E))/2\bmod2=[i=3]\), the operator
+\(H_0+\mu n_1\) is therefore the projector onto \(P_1\)
+along \(P_i\).
 
 \emph{Comparing with the old lattice.}
 Take the integral trace order \(C\) on the old representation
@@ -17800,50 +17816,18 @@ newform orbit has projector \(e\) restricting on this block to
 the rank-two complement in \(P\) of the first line and a second
 \(\Q_2\)-line in the rank-three part. We claim \(i_T(g)=1\).
 
-The point is that \(P\) need not have scalar denominator on the
-two lattices in the sense used for twists. Instead take
-\[
-        a=b_q(1+\sigma U_q),\qquad
-        L\cap PL^0=aL\quad(L=T,H),
-\]
-where \(b_q\) generates the inertia ideal. To prove the equality
-for \(T\), use \hyperref[th:branches]{Theorem B}. The saturated
-ideal \(b_qT\) is the kernel of restriction to the oldspace and
-is isomorphic, by multiplication by \(b_q\), to the new order.
-On the latter, free over \(\Z_2[C_2(q)]\) by the
-\hyperref[cor:addedsigns]{added sign corollary}, the image of
-\(1+\sigma U_q\) is the whole integral eigenspace.
-
-For \(H\) use \cite[Proposition 3.15]{CesManin} with the inverse
-image of \((2,a)\) in the global order, taking the unit ideal on
-the other blocks. The de Rham lattice is \(T^\vee\oplus T\)
-as in Section~\ref{sec:manintwists}. Its rank for \(a\) modulo
-two is twice \(\dim_{\Q_2}B^0\) by the equality just proved for
-\(T\) and transposition. The comparison bounds the \'etale
-\emph{quotient} length from above. Hence the rank of \(a\) on
-\(H/2H\) is at least this large. This is its rational rank, so
-\(aH\) is saturated as well.
-
-On \(D\) the pairing \((x,y)\mapsto\langle ax,y\rangle\) is
-perfect since the original dual lattice of \(D\) in \(PH^0\)
-is \(H\cap PH^0=aD\). It keeps the Galois equivariance up to
-twist and the self-adjoint action. If \(x\in B\) sends \(D\)
-into \(2D\), then \(axH\subseteq2H\), so faithfulness modulo
-two on the full block gives \(ax\in2T\cap PT^0=2aT\).
-Thus \(x\in2B\) since \(a\) is invertible on \(P\) rationally.
-Finally \(L\cap eL^0=a(PL\cap eL^0)\) for either lattice, so
-\[
- c_e(L)=c_e(PL)+v_2\det(a\mid eL^0).
-\]
-The determinant terms cancel in \(\tfrac12 c_e(H)-c_e(T)\)
-by rational multiplicity two. We can now use the comparison
-of the two projections in Section~\ref{sec:manintwists} on
-\(B,D\). For the first line \(2e_1=1+U_p\) in \(B\), with
-\(1\) denoting \(P\). Locality excludes \(e_1\in B\). Thus
-\(b_1=1\), the two reductions are independent and \(d=1\).
-This proves the claim. It is essential here to remove exactly
-two local lines from \(P\) and to identify the remainder with
-the restriction of a \emph{rational} orbit.
+By the \hyperref[par:maninprojection]{projection argument} we
+need only check \(T\cap PT^0=b_q(1+\sigma U_q)T\).
+Indeed \hyperref[th:branches]{Theorem B} identifies the kernel
+of restriction to the oldspace with \(b_qT\), isomorphic by
+multiplication by \(b_q\) to the new order. On that order,
+free over \(\Z_2[C_2(q)]\) by the
+\hyperref[cor:addedsigns]{added sign corollary}, \(1+\sigma U_q\)
+maps onto the integral \(\sigma\)-eigenspace. This proves the
+required equality. In \(B\) the first line has
+\(2e_1=1+U_p\), so the two-line criterion gives the claim.
+It remains essential to identify the complementary pair with
+the restriction of a single rational orbit.
 
 \Needspace{10\baselineskip}
 \begin{proposition}[A quotient of dimension 106]\label{prop:manin5603}
@@ -18046,52 +18030,71 @@ block. Unboundedness of \(v_2 I(g)\) remains open here.
 
 \subsection{Large coefficient fields on two prescribed lines}\label{sec:pairdegrees}
 
-At \(5603\) the two lines in Section~\ref{sec:localpairs} have
-global degrees \(108\) and \(87\). We can make both degrees large
-by making both forms close to one elliptic curve. The difficulty
-is that a congruence with an elliptic curve allows equality at any
-given Fourier coefficient. We prove that the coefficients at two
-and three each detect the exact depth of the congruence.
+The two lines at \(5603\) in Section~\ref{sec:localpairs} have
+global degrees \(108\) and \(87\). To force both degrees to grow
+we use congruences with one elliptic curve and find two coefficients
+that detect the exact precision. Three questions give different
+answers. How long does the line agree with the elliptic curve?
+How long is it unramified at the added prime? How far can a weak
+eigensystem common to both levels lift if we let the line move?
 
 Let \(E=[1,-1,1,-9,-8]\) be the conductor-\(431\) curve with
 \(U_{431}=1\) and \(a_2=-1,\ a_3=3\). Take
 \(K=\Q(y)\), \(y^3-y-8=0\), ordering the dyadic roots by
-\(24,13,27\bmod32\). Let \(\mathcal Q\) consist of the odd
-primes inert in \(\Q(\sqrt{-431})\) for which the normalised
-generator in Theorem~\ref{th:raised431} has residues
-\[
-                  (1,*,5)\quad\text{or}\quad (5,*,1),
-                  \qquad *\in\{3,7\}.
-\]
-Thus \(i=2,\ j=2\) in that theorem. For \(\sigma=\pm1\),
-write \(f_\sigma\) for the new line in the block of \(E[2]\)
-at level \(431q\) with \(U_{431}=1,\ U_q=\sigma\).
+\(24,13,27\bmod32\). Take the eligible primes \(q\) in the
+unequal-pair row of Theorem~\ref{th:raised431}. Thus \(j=2\).
+Write \(\mathcal Q\) for the half with exceptional position
+\(i=2\), that is, normalised residues \((1,*,5)\) or \((5,*,1)\)
+with \(*=3,7\). For \(\sigma=\pm1\), let \(f_\sigma\) be the new
+line above \(E[2]\) at level \(431q\) with \(U_{431}=1,\ U_q=\sigma\).
 At its specified place above two put
 \[
- \Delta_\sigma=\sigma(q+1)-a_q(E),\qquad
-                   d_\sigma=v_2(\Delta_\sigma).
+ \Delta_\sigma=\sigma(q+1)-a_q(E),\qquad d_\sigma=v_2(\Delta_\sigma),
+ \qquad t_\sigma=\max\{n:\rho_{f_\sigma}\bmod 2^n
+                       \text{ is unramified at }q\}.
 \]
+We use the Tamagawa exponent convention of Kim and Ota
+\cite[Definition 2.12]{KimOta}. Their congruence-ideal comparison
+in Theorem 1.1 assumes \(2\le k\le p-1\), excluding coefficient
+prime two. Here we compute with the integral common quotient
+of \hyperref[th:branches]{Theorem B}, including its torsion.
 
 \begin{theorem}[Two independent congruence depths]\label{th:pairdegrees}
-For \(q\in\mathcal Q\) the two newforms have root numbers
+For every eligible \(q\) with \(j=2\) the two newforms have root numbers
 \(-\sigma\) and coefficient field completions \(\Q_2\).
-They satisfy
+Put \(d=d_\sigma,\ t=t_\sigma\). Then
+\[
+ t=\begin{cases}
+ 1 & i=3\quad(d=1),\\
+ 5 & i=2,\ d=2,\\
+ d+2 & i=2,\ d>2 .
+ \end{cases}
+\]
+For \(i=2\) one always has \(d\ge2\). The classical congruence is
 \[
  \begin{aligned}
- a_n(f_\sigma)&\equiv a_n(E)\pmod{2^{d_\sigma}}
-                                             &&(q\nmid n),\\
- v_2(a_2(f_\sigma)+1)&=v_2(a_3(f_\sigma)-3)=d_\sigma
-                                             &&(d_\sigma\ge2).
+ a_n(f_\sigma)&\equiv a_n(E)\pmod{2^d} &&(q\nmid n),\\
+ v_2(a_2(f_\sigma)+1)&=v_2(a_3(f_\sigma)-3)=d &&(i=2).
  \end{aligned}
 \]
+With both signs fixed the common old and new quotient is
+\[
+       (\Z/2^{t+1})[\epsilon]/(2\epsilon,\epsilon^2).
+\]
+There are two maps to \(\Z/2^{t+1}\). Both reduce to
+\(f_\sigma\) modulo \(2^t\), and exactly one preserves its
+\(T_2\) at the extra digit. At any prime \(\ell\equiv3\bmod4\) inert
+in \(K\), their \(T_\ell\) differs from \(a_\ell(f_\sigma)\)
+by \(2^t\) exactly when \((\ell/q)=1\).
+
 The set \(\mathcal Q\) has natural density \(1/16\). Within it
 \(d_+-2,d_--2\) are independent with mass \(2^{-k-1}\) at \(k\ge0\).
-Equivalently, for \(s,t\ge2\) the density among all primes is
+For \(a,b\ge2\) the density among all primes is
 \[
          \operatorname{dens}\{q\in\mathcal Q:
-                d_+\ge s,\ d_-\ge t\}=2^{-s-t}.
+                d_+\ge a,\ d_-\ge b\}=2^{-a-b}.
 \]
-For \(\ell=2,3\) each form satisfies
+On \(\mathcal Q\), for \(\ell=2,3\) each form satisfies
 \[
  [\Q(a_\ell(f_\sigma)):\Q]\ \ge\
     \frac{d_\sigma}{\log_2(|a_\ell(E)|+2\sqrt\ell)} .
@@ -18123,26 +18126,11 @@ unequal pairs. The exceptional entry and the real sign of the
 generator \(z\) are independent free bits. Taking the norm shows
 that \(q\bmod8\) is uniform on the four odd classes in \(\mathcal Q\).
 
-We claim \(4\mid\#E(\F_q)\). Complete the square on \(E\) and
-write
-\[
- F(X)=X^3-\tfrac34X^2-\tfrac{17}2 X-\tfrac{31}4,\qquad
- a=(3y^2+7y)/8,\qquad D=F'(a).
-\]
-Here \(F(a)=0\), \(\operatorname{Nm}D=431/16\), and at the three
-dyadic places \(D\) has valuations \(0,-4,0\) and odd parts
-\(1,1,7\bmod8\). Its only odd prime divisor is the ramified
-prime over \(431\), where \(z\) is square. The real value of
-\(D\) is positive. Reciprocity for \((D,z)\) now gives a square
-\(D\) at the degree-one prime over \(q\), since the only possible
-dyadic contribution is at the third place and \(z_3\equiv1\bmod4\).
-The unique nonzero rational two-torsion point is therefore divisible
-by two. Indeed the differences from its root to the other two
-are conjugate in \(\F_{q^2}\), with product \(D\). The duplication
-criterion of Section~\ref{sec:selmerline} tests their square
-class there, equivalently that of their norm in \(\F_q\).
-This gives \(d_\sigma\ge2\) for both signs. The Hasse bound
-makes both depths finite.
+By the \hyperref[par:both431]{common divisibility test},
+\(4\mid\#E(\F_q)\) precisely for \(i=2\).
+Since \(\Delta_+-\Delta_-=2(q+1)\), the two depths are
+both one for \(i=3\) and both at least two for \(i=2\).
+The Hasse bound makes them finite.
 
 \emph{The common quotient measures the precision on a line.}
 Fix \(\sigma\), abbreviating \(d=d_\sigma,\ \Delta=\Delta_\sigma\).
@@ -18160,8 +18148,10 @@ where the augmentation \(\lambda\) is evaluation on \(f_\sigma\).
 Indeed the integral sign module gives the two torsion summands,
 and \(J\) injects modulo two where the radical squares to zero.
 
-Write \(b\in R\) for the image of the inertia generator at \(q\)
-in \hyperref[th:branches]{Theorem B}. Taking the common quotient
+For \(b\in R\) take the inertia coefficient of
+Theorem~\ref{th:raised431}, using a unit pivot as in
+Section~\ref{sec:semimanin}. It generates the inertia ideal at
+\(q\) in \hyperref[th:branches]{Theorem B}. Taking the common quotient
 of the old and new orders, then fixing the signs, gives
 \[
  R/(b)= S/(T_q^{(0)}-\sigma(q+1)).
@@ -18172,8 +18162,10 @@ impose \(U_q^2=1\) and use the old quadratic at \(U_q=\sigma\).
 On the new side impose unramifiedness by killing \(b\).
 All operators away from \(q\), including \(T_2\), agree in this
 quotient. Since \(b\) lies in the maximal ideal and \(\lambda(b)\ne0\)
-by newness, \(bR=\Z_2 b\) meets \(J\) trivially. The left length
-in \((*)\) is therefore \(v_2(\lambda(b))+2\).
+by newness, \(bR=\Z_2 b\) meets \(J\) trivially.
+By Theorem B we have \(t=v_2(\lambda(b))\), since the entries
+of the inertia differences generate \((b)\). Thus the left
+length in \((*)\) is \(t+2\).
 
 To compute the right length put \(x=T_3-3\) and
 \(X=T_q^{(0)}-a_q(E)\) in \(S\). Both generate the same trace
@@ -18188,20 +18180,57 @@ augmentation at \(E\) and the nonzero tangent.
 
 On the two remaining embeddings of \(S\), the quadratic factor
 in the \hyperref[par:manincert]{calculation at \(431\)} becomes
-\(x^2+40x+240\bmod256\) after translation by three. Hence
-\(v_2(x)=v_2(X)=2\) on each. On the elliptic embedding \(X=0\).
-Taking the determinant of multiplication by \(X-\Delta\) gives
+\(x^2+40x+240\bmod256\) after translation by three. Thus
+\(v_2(x)=2\). To handle possible cancellation write \(x=4z\).
+The monic polynomial for \(z\) reduces to
+\(z^2+10z+15\bmod16\). Translating by one gives even linear
+coefficient and constant term \(2\bmod4\), so
+\(v_2(z-1)=1/2\). Since \(u(x)\equiv1\bmod2\), the same
+holds for \(X/4-1\). On either embedding we get
 \[
- \ell_{\Z_2} S/(X-\Delta)\ge d+4,\qquad
-       v_2(\lambda(b))\ge d+2 ,
+ v_2(X-\Delta)=
+ \begin{cases}
+  1&d=1,\\
+  5/2&d=2,\\
+  2&d>2.
+ \end{cases}
 \]
-with equality in both for \(d>2\). The determinant is nonzero
-by the Weil bound at \(q\). In particular \(\lambda\bmod 2^{d+2}\)
-factors through the old order in \((*)\). This accounts for the
-two torsion summands before passing to the characteristic-zero line.
+On \(E\) the valuation is \(d\). The determinant on the right
+of \((*)\) therefore gives \(t+2=d+2v_2(X-\Delta)\), using
+either quadratic embedding in the last term. This gives
+the stated values of \(t\).
+
+\emph{One more digit.}
+Write \(b=\lambda(b)+j_0\) in \(R\). The class \(j_0\) is
+nonzero. Indeed \(S/2S\) has square-zero radical of dimension
+two and \(X\) is nonzero in it. Thus the right side of \((*)\)
+has dimension two modulo two, forcing \(b\ne0\bmod2R\).
+Complete \(j_0\) to a basis \(j_0,\epsilon\) of \(J\).
+Eliminating \(j_0=-\lambda(b)\) gives the displayed common
+quotient, since \(2j_0=0\) and \(t\ge1\). Its characteristic
+is exactly \(2^{t+1}\).
+
+Each map from that quotient to \(\Z/2^{t+1}\) sends
+\(\epsilon\) to zero or \(2^t\). It agrees with \(\lambda\) modulo \(2^t\) since
+\(J\) maps to elements killed by two. Subtracting \(\lambda\)
+and dividing by \(2^t\) gives a derivation into the residue
+field by the product rule, taking value one on \(b\). In the fixed-sign special fibre \(b=c\)
+in the coordinates of Theorem~\ref{th:raised431}.
+The other tangent only moves the ordinary unit. Thus exactly
+one of the two maps agrees with \(\lambda\) at \(T_2\), since
+\(T_2=\alpha+2/\alpha\) has unit derivative. Both see the same
+change at odd good traces. At an inert \(\ell\) the row for
+\(c\) reads the norm of the normalised generator, of square
+class \(-q^*\), by the tangent calculation there
+(\(q^*=(-1)^{(q-1)/2}q\)).
+For \(\ell\equiv3\bmod4\) the symbol is
+\((-q^*/\ell)=-(\ell/q)\), proving the test.
 
 \emph{Two individual coefficients.}
-Under this map \(X\) goes to \(\Delta\), so the image of \(x\)
+For \(i=3\) the congruence is just residual agreement.
+Now restrict to \(q\in\mathcal Q\). We have \(t\ge d+2\).
+The line itself therefore factors through \((*)\) modulo
+\(2^{d+2}\). Under this map \(X\) goes to \(\Delta\), so \(x\)
 has exact valuation \(d\). By Theorem~\ref{th:wiles}, \(S\)
 has basis \(1,x,y'\) with \(2y'=x(x+2)\), since the other
 sign has \(T_3=1\). Thus \(y'\equiv x\bmod2^{d+1}\) in the target.
@@ -18215,6 +18244,15 @@ Write \(T_2+1=A x+B y'\) in \(S\). In the quadratic image
 \(T_2\equiv T_3\bmod 2O\). Since \(x\ne0\bmod 2O\), we have
 \(A+B\) odd. Thus \(T_2+1\) also has exact valuation \(d\)
 on the raised line.
+
+In fact no classical level-\(431\) eigenform agrees away from
+\(q\) to precision \(2^{d+1}\), meaning valuation at least
+\(d+1\) with \(v_2(2)=1\). Such a form would be in the same
+block by the residual traces and would have \(U_{431}=1\).
+We just excluded \(E\). On either other embedding the difference
+at three has valuation two if \(d>2\) and \(5/2\) if \(d=2\),
+by the calculation of \(v_2(z-1)\) and rationality of the new
+coefficient over \(\Q_2\).
 
 \emph{Joint distribution.}
 We must count the higher trace and determinant digits while keeping
@@ -18271,6 +18309,10 @@ Hence
 are independent uniform \(2\)-adic integers in this sense.
 The pair \((V,V+U)\) is again uniform, and the two depths
 are \(2+v_2(V),\,2+v_2(V+U)\). This proves the density formula.
+In particular, conditional on \(\mathcal Q\), the two Tamagawa
+exponents are independent, each equal to five with probability
+\(3/4\) and at least \(k\) with probability \(2^{4-k}\) for
+\(k\ge6\).
 
 \emph{Global degrees.}
 The algebraic integer \(a_\ell(f_\sigma)-a_\ell(E)\) is nonzero
@@ -18279,26 +18321,44 @@ Thus its absolute norm from \(\Q(a_\ell(f_\sigma))\) is divisible
 by \(2^{d_\sigma}\). Every conjugate
 has absolute value at most \(|a_\ell(E)|+2\sqrt\ell\)
 by \cite[Th\'eor\`eme 8.2]{DelWeil}. Taking logarithms proves
-the bound. Take \(s=t=2B\) and use \(1+2\sqrt2<4\).
+the bound. Take \(a=b=2B\) and use \(1+2\sqrt2<4\).
 \end{proof}
 
-Unequal depths also give the exact congruence exponent
-\(\min(d_+,d_-)\) between the two classical forms away from \(q\),
-detected already at two. At \(q\) the signs themselves differ.
-For instance \texttt{check\_431\_signs.py --depths} gives
+\paragraph{The extra digit at \(431\cdot31\).}
+The signed symbol calculation gives
 \[
-\begin{array}{c|c|r|rr}
- q& U_q & d_\sigma &a_2\bmod256&a_3\bmod256\\ \hline
- 13&+1&4&15&211\\
- 13&-1&2&59&7\\
- 31&+1&2&203&119\\
- 31&-1&2&139&119
+\begin{array}{c|c|cc|rrr}
+ q& U_q & d &t & a_2 &a_3 &a_{19}\\ \hline
+ 13&+1&4&6&15&211&183\\
+ 13&-1&2&5&59&7&211\\
+ 31&+1&2&5&203&119&163\\
+ 31&-1&2&5&139&119&227
 \end{array}
 \]
-The calculation uses the dual of the two sign cuts on relative
-symbols as in Section~\ref{sec:finiteparity}. It divides out the
-images of high powers of \(T_3-1,T_5-1\) and checks the actions
-on the resulting free line modulo \(256\).
+The three coefficients are modulo \(256\), computed on the dual
+of the sign cuts as in Section~\ref{sec:finiteparity} by removing
+the images of high powers of \(T_3-1,T_5-1\). The columns \(d,t\)
+come from the theorem.
+
+For \(q=31\), both lines give \((11,55,35)\bmod64\).
+The primes \(3,19\) are inert in \(K\), with symbols
+\((3/31)=-1,\ (19/31)=1\). Thus the weak lift matching \(T_2,T_3\) must give \(3\)
+at \(T_{19}\).
+One can check this directly. In \(S/64S\), reducing the operators
+from the \hyperref[par:manincert]{base calculation} in the
+basis \(1,x,y'\) gives
+\[
+ \begin{pmatrix}T_2\\T_{19}\\T_{31}\end{pmatrix}=
+ \begin{pmatrix}63&16&21\\7&47&52\\4&55&36\end{pmatrix}
+ \begin{pmatrix}1\\x\\y'\end{pmatrix}.
+\]
+The \(T_2,T_3\) readings force \(x=52,\ y'=28\). These values
+respect the three basis products and give \(T_{31}=32\) for
+either sign, but \(T_{19}=3\). Thus the first two readings
+alone would overstate the precision of level lowering.
+The check uses the quadratic factor lifted modulo \(2^{20}\)
+before division, with denominators dividing eight in the
+operator calculation and four in the products.
 
 \appendix
 
@@ -20686,6 +20746,10 @@ C. Hsu, P. Wake and C. Wang-Erickson,
 \emph{Explicit non-Gorenstein \(R=T\) via rank bounds II.
 Computational aspects},
 \href{https://arxiv.org/abs/2209.00556v2}{arXiv:2209.00556v2}.
+\bibitem{KimOta}
+C.-H. Kim and K. Ota, \emph{On the quantitative variation of
+congruence ideals and integral periods of modular forms},
+\href{https://arxiv.org/abs/1905.02926v4}{arXiv:1905.02926v4}.
 \bibitem{KatoSha}
 K. Kato, \href{https://www.numdam.org/item/AST_2004__295__117_0/}{\emph{\(p\)-adic Hodge theory and values of zeta functions of modular forms}},
 Ast\'erisque 295 (2004), 117--290.

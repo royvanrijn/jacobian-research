@@ -2,7 +2,8 @@
 """Finite Hecke-order inputs for the Manin index argument (PARI/GP).
 
 Compute in the full operator span on weight two. No modular degrees,
-congruence numbers or Jacobian lattices are inputs. With --symbols also
+congruence numbers or Jacobian lattices are inputs. Check the weak map on
+the U431=1 order modulo 64 for the 431*31 example. With --symbols also
 compute the local cohomological congruence groups at 431 and 3879.
 With --semistable check the seed at 8623 and the newspace at 5603.
 """
@@ -36,6 +37,25 @@ remainders = vector(72,n,Polrev(E[,n])%h);
 for(n=1,72,if(Mod(remainders[n],8)!=0,error("coefficient order")));
 if(Mod(remainders[2]-8*x,16)!=0,error("T2 generator"));
 print("quadratic: discriminant valuation 7, T2 = T3 mod 2 in the order");
+\\ Restrict to the elliptic line at T3=3 and the quadratic factor.
+\\ The lifted factor is checked by exact division modulo 2^20 before
+\\ allowing denominators 8 in the Hecke polynomials and 4 in the products.
+hh=lift(factorpadic(R,2,20)[1,1]);
+if(poldegree(hh)!=2 || Mod(R%hh,2^20)!=0 || Mod(hh-h,256)!=0,error("lift"));
+rel=(x-3)*hh; X=x-3; Y=X*(X+2)/2;
+coords(f)={
+  my(a=subst(f%rel,x,x+3),b=polcoef(a,2),v=[polcoef(a,0),polcoef(a,1)-2*b,2*b]);
+  if(denominator(v)%2==0,error("basis"));
+  return(Mod(v,64));
+};
+{
+ops=matconcat(vector(3,i,coords(Polrev(E[,[2,19,31][i]]/8))~))~;
+if(lift(ops)!=[63,16,21;7,47,52;4,55,36],error("old traces"));
+u=Mod(55-3,64); v=(11-ops[1,1]-u*ops[1,2])/ops[1,3]; w0=[1,u,v]~;
+if(u^2!=coords(X^2)*w0 || u*v!=coords(X*Y)*w0 || v^2!=coords(Y^2)*w0,error("products"));
+if(lift(ops*w0)!=[11,3,32]~,error("weak map"));
+print("old T2,T3,T19,T31 mod 64: 11 55 3 32");
+}
 B = mathnf(D*A,1); C = B[1]; U = B[2][,37..72];
 if(D*A*U!=C || denominator(C^-1*D*A)!=1,error("lattice"));
 L = vector(72,n,C^-1*H[n]*C);
@@ -62,6 +82,7 @@ quit
 
 EXPECTED = """T3: simple, degrees 1 1 3 3 4 24, unit, binary ranks 4 and 2
 quadratic: discriminant valuation 7, T2 = T3 mod 2 in the order
+old T2,T3,T19,T31 mod 64: 11 55 3 32
 [1, -1, 1]
 [3, 1, 3]
 order and normalisation [-9, -11]"""

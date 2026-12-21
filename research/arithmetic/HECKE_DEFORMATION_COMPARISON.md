@@ -806,21 +806,50 @@ each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
 [Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
-compares the old and new orders after fixing the two signs.
-Write \(S\) for the base order at \(U_{431}=1\), and \(R\)
-for the new quotient before removing torsion. For the inertia
-generator \(b\) and the eigenline \(\lambda\), Theorem B gives
-\(R/(b)=S/(T_q^{(0)}-\sigma(q+1))\). The left length is
-\(v_2(\lambda(b))+2\) because the two torsion summands have
-square-zero product. On the right, the elliptic factor contributes
-\(d_\sigma\) and each quadratic embedding contributes at least two.
-Here \(T_q^{(0)}-a_q(E)\) is a unit multiple of \(x=T_3-3\) and
-the quadratic polynomial of \(x\) is \(x^2+40x+240\bmod256\).
-Thus the eigenline factors through the old order modulo
-\(2^{d_\sigma+2}\). In the sign basis \(1,x,x(x+2)/2\) both
-nonconstant terms have the same image modulo \(2^{d_\sigma+1}\).
-The [integral input at 431](HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists)
-then detects the same valuation with \(T_2+1\).
+also determines how long the new line descends to level 431.
+This part applies to **every** unequal pair, including exceptional
+position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)
+is the largest \(n\) for which the line is unramified at \(q\)
+modulo \(2^n\). This is [Kim–Ota, Definition 2.12](https://arxiv.org/pdf/1905.02926v4#page=6).
+Their Theorem 1.1 assumes \(2\le k\le p-1\).
+
+| Exceptional position | Elliptic depth \(d\) | Unramified depth \(t\) | Last common weak lift |
+|---|---:|---:|---:|
+| 3 | 1 | 1 | 2 |
+| 2 | 2 | 5 | 6 |
+| 2 | \(d>2\) | \(d+2\) | \(d+3\) |
+
+Write \(S\) for the base order at \(U_{431}=1\) and \(R\)
+for the signed new quotient before removing torsion. For the
+inertia generator \(b\) and evaluation \(\lambda\), Theorem B gives
+\(t=v_2(\lambda(b))\) and \(R/(b)=S/(T_q^{(0)}-\sigma(q+1))\).
+The left length is \(t+2\). On the right the elliptic embedding
+contributes \(d\). On each other embedding \(X=T_q^{(0)}-a_q(E)\)
+is a unit multiple of \(x=T_3-3\) in the trace order. The polynomial
+of \(x\) is \(x^2+40x+240\bmod256\). After dividing the root by
+four and translating by one the polynomial is Eisenstein at two.
+Thus \(v_2(X/4-1)=1/2\), giving exactly \(5/2\) per embedding
+when \(d=2\). For \(d=1\) or \(d>2\) each contributes \(\min(d,2)\).
+In the selected half the two exponents are independent, with mass
+\(3/4\) at five and tail \(2^{4-k}\) for \(k\ge6\).
+
+The two binary torsion summands of \(R\) have zero product. The
+inertia generator has nonzero torsion component since the old side
+modulo two has dimension two. Eliminating that component gives
+\[
+ R/(b)=(\mathbf Z/2^{t+1})[\epsilon]/(2\epsilon,\epsilon^2).
+\]
+The two maps to \(\mathbf Z/2^{t+1}\) both lift the line through
+one further digit as a weak system. Their difference from the line
+at that digit reads the inertia tangent. Exactly one keeps \(T_2\).
+At a cubic-inert prime \(\ell\equiv3\bmod4\) the trace changes
+by \(2^t\) precisely for \((\ell/q)=1\), by the norm row in
+Theorem 7.9. For \(i=2\) no individual classical level-431 form
+agrees away from \(q\) to valuation at least \(d+1\), normalising
+\(v_2(2)=1\). In the sign basis \(1,x,x(x+2)/2\) the two nonconstant
+terms have the same image modulo \(2^{d+1}\) on the line. The
+[integral input at 431](HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists)
+then detects the exact elliptic depth at \(T_2\) as well as \(T_3\).
 
 The division derivative of \(E\) has dyadic valuations \(0,-4,0\)
 and odd parts \(1,1,7\). Reciprocity gives \(4\mid\#E(\mathbf F_q)\).
@@ -835,8 +864,12 @@ precision and adding the first coordinate to the second.
 Run [check_431_signs.py](hecke-slice-profiles/replay/check_431_signs.py)
 with `--depths` for the elliptic, field and modular-symbol inputs.
 For \(q=13,31\) it gives depths \((4,2),(2,2)\) in \(U_q=+1,-1\)
-order. The lower quadratic order is checked by
-[check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py).
+order. The lower calculation in
+[check_manin_431.py](hecke-slice-profiles/replay/check_manin_431.py)
+lifts the base quadratic factor to precision \(2^{20}\) and checks
+all three products for the weak map \((x,x(x+2)/2)=(52,28)\bmod64\).
+At 13361 both signs give \((a_2,a_3,a_{19})=(11,55,35)\bmod64\).
+The weak map gives \((11,55,3)\), detecting the extra digit at 19.
 These tests do not establish the density law.
 
 The norm bound adapts [Dieulefait–Jiménez Urroz–Ribet, §§2 and 4](https://doi.org/10.1007/s40993-015-0003-9)
