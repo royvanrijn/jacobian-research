@@ -1143,6 +1143,95 @@ rounding on a binary grid for all 164664 and 741316 terms respectively.
 The proof of finiteness and the passage to Sha are separate from
 the finite calculations.
 
+## Finite Selmer parity and the depth of inertia
+
+**Theorem (Finite parity at a split raise).**
+Take the residual representation of \([1,0,0,0,-1]\) at 431.
+At \(431q\) take a newform in the block with \(U_q=1\), full
+coefficient-ring model and local integers \(\mathcal O\) at \(\lambda\).
+Here \(q\) is a transvection prime with \(6y-13\) nonsquare at
+the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
+and let \(d\le e\) be maximal with inertia at \(q\) trivial
+modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
+quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
+divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=207)
+gives the following table.
+
+| Newform root number | Finite Selmer dimension | Corank | \(X\) |
+|---|---:|---:|---|
+| \(-1\) | 1 | 1 | 0 |
+| \(+1,\ d=e\) | 0 | 0 | 0 |
+| \(+1,\ d<e\) | 1 | 0 | \(\mathcal O/\pi^{e-d}\) |
+
+In the last two rows \(X\) is the entire primary group. The unequal
+residues 1 and 5 force \(d=e\) since the first Frobenius matrix would
+otherwise move the connected line. This gives both finite ranks at a set
+of added primes of density \(1/8\). There is no Mordell–Weil rank assertion
+on the negative sign.
+
+The normalized generator \(x\) has exceptional index \(i\). The
+class \(x\operatorname{Nm}(x)\) gives the global line \(P_i\).
+The old dyadic projector, corrected by the trace at \(q\), has image
+\(P_1\) and kernel \(P_i\). Compare the integral trace order with its
+old augmentation before dividing the dyadic inertia matrix. For
+\(d<e\) the leading matrix is proportional to \(n_i\). For \(d=e\)
+the divided matrix in basis \(P_1,P_i\) has rows \((1+h,0),(\beta,h)\),
+where \(h=(1+U_{431})/2\) and \(\beta\) is the divided inertia entry
+at \(q\). These calculations decide the connected line independently
+of any parity theorem.
+
+[Nekovář, Theorem 12.2.3(1)](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=430)
+already proves ordinary corank parity at two over the rationals. Use
+[12.1.4(ii)](https://www.numdam.org/item/AST_2006__310__R1_0.pdf#page=423)
+for the abelian interpretation and 12.5.6.2 for rational local duality.
+[Garai–Jha–Shekhar, Theorem 1.4](https://arxiv.org/pdf/2611.08316#page=4)
+uses odd primes and matching residual ordinary quotients.
+[Li, Remark 3.4](https://www.math.columbia.edu/~chaoli/raising.pdf#page=6)
+gives an earlier odd-dimensional example over the rationals at level 65.
+The comparison here computes the correction from inertia for split raises.
+
+For the positive sign the Selmer group is finite cyclic over the local
+integers. Use the determinant pairing with a generator of the trace dual.
+[Morgan–Smith, Definition 1.6 and Theorem 1.7](https://arxiv.org/pdf/2103.08530v3#page=7)
+and [Proposition 4.11](https://arxiv.org/pdf/2103.08530v3#page=24)
+identify the obstruction to an invariant quadratic refinement.
+To detect an annihilator \(a\), test all multiples \(at\) of the
+pairing. The obstruction is additive after identifying all duals by
+the original pairing. This extends the test from units to nonunits.
+A binary quadratic refinement works once \(ac=0\bmod2\), for the
+inertia entry \(c\) at \(q\). One step earlier the Frobenius and
+inertia transvections require incompatible values on the fixed line.
+This is the step that measures length over ramified coefficient rings.
+
+### Four split sign spaces
+
+**Proposition (Four split sign spaces).**
+For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210),
+every negative line equals the global line and has finite rank one.
+All positive lines have nonzero central value. Entries count embeddings
+over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
+its roots.
+
+| \(q\) | Global | Positive connected lines | Positive finite ranks | Winding determinant valuation |
+|---:|---|---|---|---:|
+| 13 | \(P_2\) | \(P_1,P_3,P_3\) | 0,0,0 | 11 |
+| 31 | \(P_2\) | \(P_1,P_1,P_1\) | 0,0,0 | 9 |
+| 43 | \(P_3\) | \(b^3+b^2+1\) | 0,0,0 | 8 |
+| 37 | \(P_3\) | \(b^2+b+1\) and three \(P_3\) | 0,0,1,1,1 | 12 |
+
+Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --parity`
+with PARI/GP 2.15.4 and room for a 5 GB stack. The exact sign cuts
+precede the joint primary quotient on dual modular symbols modulo
+\(2^{24}\). The probes are 3, 19, 11 and 3. On the positive space
+at 15947 the polynomial of \(T_3-1\) has coefficients
+\(1,62,128,110,172,104\) modulo 256. Three roots have valuation
+\(1/3\), forcing one totally ramified cubic orbit. It has \(e=3,d=1\)
+and primary group \(\mathcal O/\pi^2\), of order four but with a
+one-dimensional kernel of \(\pi\). Winding independence and
+[Kato, Corollary 14.3](https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120)
+give finiteness of the full Tate–Shafarevich group. This discrepancy
+concerns finite Selmer dimensions only.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from

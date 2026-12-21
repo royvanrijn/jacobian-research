@@ -3,6 +3,7 @@
 
 Run with Python 3 and gp (tested with PARI 2.15). No curve database or
 rank input. The cycle tests both local components for all 16 subsets.
+Use --parity for four split raises (PARI/GP 2.15.4, 5G stack).
 Use --sha for the two central values, with integer and rational bounds.
 The output ranks use the local and global proof in the paper.
 Matrices of (tau-1)/2 mod 2 have columns indexed by the nonzero points
@@ -329,8 +330,132 @@ def check_borders(rows=(), v=0):
     return total
 
 
-def gp(script):
-    run = subprocess.run(["gp", "-fq", "-s", "256M"], input=script, text=True,
+# The signs are cut over Q. Work on the dual modulo 2^24, so the
+# winding functional is a column. Quotient by the images of two high
+# powers. The resulting quotient has one coordinate per local degree.
+PARITY = r"""
+E=ellinit([1,0,0,0,-1]);
+a=(y^2-1)/4;
+require(ellap(E,431)==-1 && ellap(E,3)==1 && ellap(E,5)==1,"old traces");
+aa=vector(3,i,subst(a,y,roots[i]));
+M0=matrix(3,3,j,i,if(i==j,0,signbit(aa[i]-aa[j])));
+for(i=1,3,M0[i,i]=sum(j=1,3,M0[j,i])%2);
+require(M0==[0,0,0;1,0,1;1,0,1],"old dyadic projector");
+
+globalrow(q,ell,z)={
+  my(P=idealprimedec(K,q),R=select(p->p.e==2,idealprimedec(K,431))[1],
+     norm=nfeltnorm(K,z),Z=norm*z,eta=6*y-13,t=dy(z),i);
+  require(isprime(q)&&#P==2&&P[1].f==1&&P[2].f==2,"reflection");
+  require(nfmodpr(K,eta,P[2])^((q^2-1)/2)==-1,"eligibility");
+  require(abs(norm)==q&&idealval(K,z,P[1])==1&&nfmodpr(K,z,R)^215==1,"generator");
+  require(t[1]%4==1&&vecsum(bits(z))==1,"normalisation");
+  i=select(j->t[j]%4==3,[2,3])[1];
+  require(bits(Z)==line(i)&&nfeltnorm(K,Z)==q^4,"global line");
+  require(idealval(K,Z,P[1])==2&&idealval(K,Z,P[2])==1,"support");
+  require(nfmodpr(K,Z/q,P[2])^((q^2-1)/2)==1,"split condition");
+  require(isprime(ell)&&ell%4==3&&kronecker(ell,q)==1&&ellap(E,ell)%2,"probe");
+  print([q,t,i,(q+1-ellap(E,q))/2%2,ell,ellap(E,ell)]);
+}
+
+parcut(M,L,n,i,ell)={
+  my(d=#L,B=2^24,T=mshecke(M,3,L)-1,V=mshecke(M,5,L)-1);
+  require(denominator(T)%2 && denominator(V)%2,"unstable");
+  T=Mod(1,B)*T~; V=Mod(1,B)*V~;
+  require(T*V==V*T,"commutation");
+  my(C=concat(T^(24*d),V^(24*d)),rc=matindexrank(Mod(lift(C),2)),
+    a=rc[1],b=rc[2],m=d-#a,l=setminus([1..d],Vec(a)),D=vecextract(C,a,b));
+  my(J=Mod(lift(Mod(lift(D),2)^-1),B));
+  for(z=1,5,J=J*(2-D*J));
+  require(J*D==matid(#a),"inverse");
+  my(R=vecextract(C,l,b)*J);
+  require(R*vecextract(C,a,[1..#C])==vecextract(C,l,[1..#C]),"quotient");
+  my(Y=mshecke(M,ell,L)-ellap(E,ell));
+  require(denominator(Y)%2,"trace denominator");Y=Mod(1,B)*Y~;
+  require(Y*T==T*Y && Y*V==V*Y,"probe commutation");
+  my(F=vecextract(Y,l,l)-R*vecextract(Y,a,l),detval=-1);
+  if(i==1,
+    my(W=mseval(M,L,[0,oo])~,Z=vecextract(W,l)-R*vecextract(W,a),
+       H=matconcat(vector(m,j,lift(F^(j-1)*Z))));
+    detval=min(24,valuation(matdet(H),2)));
+  print([n,i,d,m,lift(Mod(1,256)*Vec(charpoly(lift(F)))),detval]);
+}
+
+parsigns(q,ell)={
+  my(n=431*q,M=msinit(n,2,1),P=msatkinlehner(M,431),Q=msatkinlehner(M,q),
+     U=mshecke(M,q));
+  forstep(i=1,-1,-2,
+    my(L=matrixqz(matker(matconcat([P-i;Q+1;U-1])),2));
+    require(matrank(Mod(1,2)*L)==#L,"sign basis");
+    parcut(M,L,n,i,ell));
+}
+globalrow(13,3,y^2+y-7)
+globalrow(31,19,-5*y^2+3*y+17)
+globalrow(43,11,7*y^2+y-35)
+globalrow(37,3,-7*y^2+11*y+9)
+parsigns(13,3)
+parsigns(31,19)
+parsigns(43,11)
+parsigns(37,3)
+"""
+
+
+PARITY_EXPECTED = [
+    [13, [1, 7, 5], 2, 0, 3, 1],
+    [31, [1, 3, 5], 2, 0, 19, 5],
+    [43, [5, 1, 7], 3, 1, 11, -5],
+    [37, [1, 1, 3], 3, 1, 3, 1],
+    [5603, 1, 130, 3, [1, 236, 124, 128], 11],
+    [5603, -1, 87, 1, [1, 46], -1],
+    [13361, 1, 307, 3, [1, 188, 152, 208], 9],
+    [13361, -1, 236, 1, [1, 98], -1],
+    [18533, 1, 401, 3, [1, 28, 196, 8], 8],
+    [18533, -1, 357, 1, [1, 110], -1],
+    [15947, 1, 352, 5, [1, 62, 128, 110, 172, 104], 12],
+    [15947, -1, 297, 3, [1, 144, 8, 22], -1],
+]
+
+
+def check_parity():
+    rows = list(map(json.loads, gp(COMMON + PARITY, "5G").splitlines()))
+    if rows != PARITY_EXPECTED:
+        raise SystemExit(f"field or modular-symbol data changed: {rows}")
+    print("q, x mod 8, connected target i, mu, probe, old trace")
+    for row in rows[:4]:
+        print(*row)
+    print("level, W431, ambient, primary, shift polynomial mod 256, winding valuation (-1 omitted)")
+    for row in rows[4:]:
+        print(*row)
+    # Substitute 2*X for the trace shift and divide out the content.
+    # A root with valuation <1 contributes only a constant to the
+    # reduction. On the positive sign, beta is the reduced root + mu.
+    for field, row in zip(rows[:4], rows[4::2]):
+        q, _, _, mu, _, _ = field
+        coeff = [c << j for j, c in enumerate(reversed(row[4]))]
+        content = min(c & -c for c in coeff if c)
+        if content >= 256:
+            raise ArithmeticError("insufficient precision")
+        bits = 0
+        for j, c in enumerate(coeff):
+            if (c // content) % 2:
+                for k in range(j+1):
+                    if (not mu and j == k) or (mu and j & k == k):
+                        bits ^= 1 << k
+        if bits != {13: 0b1010, 31: 0b1000, 43: 0b1101, 37: 0b111}[q]:
+            raise ArithmeticError("unexpected polynomial for the finite slopes")
+        print(q, "positive sign: d < e on", row[3]+1-bits.bit_length(),
+              "lines, remaining beta polynomial", bin(bits))
+    # For q=37 exactly three roots of each sign have valuation 1/3.
+    # In ascending degree the two minimal weights of 3*v2(a_i)+i
+    # come from i=0,3 on the minus sign and i=2,5 on the plus sign.
+    for row, face in zip(rows[-2:], [[2, 5], [0, 3]]):
+        weights = [3*((a & -a).bit_length()-1 if a else 8) + i
+                   for i, a in enumerate(reversed(row[4]))]
+        if [i for i, t in enumerate(weights) if t == min(weights)] != face:
+            raise ArithmeticError("cubic face")
+
+
+def gp(script, stack="256M"):
+    run = subprocess.run(["gp", "-fq", "-s", stack], input=script, text=True,
                          capture_output=True, check=True)
     if run.stderr:
         raise SystemExit(run.stderr)
@@ -356,6 +481,8 @@ def realize(rows, bound):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--parity", action="store_true",
+                      help="compare dyadic lines, signs and winding symbols at 431q")
     mode.add_argument("--sha", action="store_true",
                       help="certify two Selmer dimensions and two nonzero central values")
     mode.add_argument("--transitions", action="store_true",
@@ -364,6 +491,8 @@ def main():
     parser.add_argument("--limit", type=int, default=1_000_000,
                         help="largest prime to try in graph mode")
     args = parser.parse_args()
+    if args.parity:
+        return check_parity()
     if args.sha:
         rows = list(map(json.loads, gp(COMMON + SHA).splitlines()))
         if rows != SHA_EXPECTED:

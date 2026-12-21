@@ -27,12 +27,19 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Graphs from ranks](hecke-blocks.pdf#page=197) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=200) uses 73, 79, 239 and 743.
 - [Successive prime choices](hecke-blocks.pdf#page=201) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
 - [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=203) retains a specified subspace of strict classes in the Tate–Shafarevich group. The [elliptic version](hecke-blocks.pdf#page=205) uses published nonvanishing. Two [explicit examples](hecke-blocks.pdf#page=206) have rank zero and two independent classes each.
-- [How large is a typical block?](hecke-blocks.pdf#page=223) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
-- [Appendix F](hecke-blocks.pdf#page=227) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Finite parity at a split raise](hecke-blocks.pdf#page=207) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=210) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign but finite Selmer dimension one.
+- [How large is a typical block?](hecke-blocks.pdf#page=228) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=232) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `c2760baee` on `main`. Section 8.10
+This revision starts from `d414c24b4` on `main`. In §8.11 review
+the integral trace order before reduction and the extension of the
+Morgan–Smith obstruction test from units to all scalar multiples.
+The finite Selmer correction at 15947 leaves ordinary corank parity
+intact. The comparison is for eligible single split raises above 431.
+
+Section 8.10
 uses the Hamdar–Leung first moment and adapts Hua's five-prime
 sieve to the raised newforms. Check the uniform square-argument
 estimate and the old local conditions at the primes of the original
@@ -44,7 +51,7 @@ integer bounds. The example using 79 and 113 is a twist of conductor
 The matrix of §§8.8–8.9 still needs review at the auxiliary primes
 and in the reciprocity correction to the diagonal. Its transition
 law uses iterated prime averages. The conductor-ordered distribution
-and the connected lines of individual raised forms remain open here.
+and the connected lines for general sets of raised primes remain open here.
 
 The proof in
 §5.2.1 now serves both the Fourier calculation and the lower bound
@@ -223,6 +230,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 7.13 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 5.1, 7.12.1 | [Multiplicity, cubic obstruction and integral comparison at 3407 and 83591](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407) | [Field tests](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_parity.py) · [Products and four chains](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_chains.py) |
 | 8.3 | [The sign orders and Wiles defect](../../research/arithmetic/HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth) | [Two defects at 2351](../../research/arithmetic/hecke-slice-profiles/replay/check_wiles_2351.py) |
+| 8.11 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.10 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.9 | [Successive primes](../../research/arithmetic/HECKE_PRIME_DEPTH.md#selmer-ranks-under-successive-prime-selection) | [Binary borders and prime counts at 431](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 8.8 | [Graphs from ranks](../../research/arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks) | [Cycle, all subsets and diagonal at 7](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
@@ -289,6 +297,7 @@ python3 replay/check_squarefree_431.py
 python3 replay/check_431_signs.py
 python3 replay/check_manin_431.py --symbols
 python3 replay/check_selmer_line.py
+python3 replay/check_selmer_line.py --parity
 python3 replay/check_selmer_line.py --sha
 python3 replay/check_selmer_line.py --transitions
 python3 replay/check_selmer_line.py --graph 0101,1010,0101,1010
