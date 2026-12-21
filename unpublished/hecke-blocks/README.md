@@ -22,22 +22,29 @@ the upper and lower bounds meet, the comparison holds integrally.
 - [Every Betti number at 212651](hecke-blocks.pdf#page=169) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
 - [Theorem D](hecke-blocks.pdf#page=185) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for every nonempty set of \(t\) inert primes in the families of Theorems 3.2, 4.1 and 5.2.
 - [Opposite root numbers](hecke-blocks.pdf#page=184) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=188) on the q-new order. At [5603](hecke-blocks.pdf#page=189) the two global degrees are 108 and 87.
-- [Two independent congruence depths](hecke-blocks.pdf#page=214) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
+- [Two independent congruence depths](hecke-blocks.pdf#page=215) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
 - [The Manin index](hecke-blocks.pdf#page=190) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Selmer ranks at scalar restriction](hecke-blocks.pdf#page=195) are unbounded under split level raising. A trace test modulo 4 recovers the connected line that selects between two consecutive ranks.
-- [Graphs from ranks](hecke-blocks.pdf#page=197) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=200) uses 73, 79, 239 and 743.
+- [Graphs from ranks](hecke-blocks.pdf#page=198) realises any finite graph above 431. Two-prime ranks 0–1 give an edge and 2–3 a nonedge. The [four-cycle](hecke-blocks.pdf#page=201) uses 73, 79, 239 and 743.
 - [Successive prime choices](hecke-blocks.pdf#page=201) give a joint law for the strict Selmer dimension and the global line. The mean strict group size tends to 3/2. The connected line of a particular eigenform is a separate input.
-- [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=203) retains a specified subspace of strict classes in the Tate–Shafarevich group. The [elliptic version](hecke-blocks.pdf#page=205) uses published nonvanishing. Two [explicit examples](hecke-blocks.pdf#page=206) have rank zero and two independent classes each.
-- [Finite parity at a split raise](hecke-blocks.pdf#page=207) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=210) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign but finite Selmer dimension one.
-- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=211) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=211) a separate sign calculation gives an example of dimension 106.
-- [How large is a typical block?](hecke-blocks.pdf#page=234) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
-- [Appendix F](hecke-blocks.pdf#page=238) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Rank zero after bounded extra ramification](hecke-blocks.pdf#page=203) retains a specified subspace of strict classes in the Tate–Shafarevich group. The five-prime bound uses preprints by Hamdar–Leung and Hua. The [elliptic version](hecke-blocks.pdf#page=206) prescribes the initial primes and uses published nonvanishing with at most twenty additional primes. Two [explicit examples](hecke-blocks.pdf#page=206) have rank zero and two independent classes each.
+- [Finite parity at a split raise](hecke-blocks.pdf#page=208) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=211) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
+- [Semistable quotients with even Manin index](hecke-blocks.pdf#page=212) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=212) a separate sign calculation gives an example of dimension 106.
+- [How large is a typical block?](hecke-blocks.pdf#page=235) Uniform sampling centres the embedding dimension at log log X. Giving each block weight proportional to the guaranteed dimension doubles the centre. The sum of those guarantees has an explicit leading constant.
+- [Appendix F](hecke-blocks.pdf#page=239) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `9e5bada61` on `main`. The checks are internal.
+This revision starts from `95b75c581` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
+
+The Betti calculation now divides the entire numerator by the base
+series. For §§8.7–8.11 we checked Le Hung–Li's use of the dyadic
+hypothesis and the all-prime Selmer group in Kato. Smith already
+supplies elliptic rank-zero twists with large binary Sha. The example
+at 15947 illustrates the obstruction to alternation on a coefficient
+lattice.
 
 ### Where to challenge the argument
 

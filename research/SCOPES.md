@@ -99381,7 +99381,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The line formula is Theorem 8.6. The growth step follows from the edgeless case of Theorem 8.7. Disjoint edges and lowering give every pair infinitely often. The four curves check local lines, leaving the choice on an arbitrary raised form open.
+**Verification limits:** The line formula is Theorem 8.6. The growth step follows from the edgeless case of Theorem 8.7. Disjoint edges and lowering give every pair infinitely often. The four curves check local lines, leaving the choice on an arbitrary raised form open. Remark 2.5 of Le Hung–Li isolates the dyadic assumption. The proof checks the odd-prime Kummer images separately.
 
 ### ARITH-HECKE-BLOCK-STATISTICS
 
@@ -99493,7 +99493,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The proof constructs the trivial extension resolution and uses the change of level result. The separate symbol checks at 212651 and 5603 only reach homological degree four.
+**Verification limits:** The trivial extension resolution proves the identity in all degrees. The finite control checks the first five steps on the monomial presentations of depths 2 through 5. The separate symbol checks at 212651 and 5603 reach degree four.
 
 ### ARITH-HECKE-SELMER-GRAPHS
 
@@ -99563,13 +99563,13 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written proof using the five-prime analytic lemma. The explicit injection uses zero localisation at the extra twist primes. The theorem does not force rank zero at the original squarefree level.
+**Verification limits:** Written proof using the Hamdar–Leung first moment and an adaptation of Hua’s sieve, both from preprints. The explicit injection uses zero localisation at the extra twist primes. The theorem does not force rank zero at the original squarefree level.
 
 ### ARITH-HECKE-SHA-ELLIPTIC
 
 [An elliptic family at 431](arithmetic/HECKE_PRIME_DEPTH.md)
 
-**Exact scope:** Quadratic twists of the curve [1,-1,1,-9,-8] with fixed irreducible binary representation have unbounded binary Sha dimension at analytic and algebraic rank zero. Choose n+40 edgeless vertices, then at most twenty further primes. Infinitely many twists for each n.
+**Exact scope:** For any edgeless set of n+40 vertices above 431 with signed product D congruent to 1 modulo 4, infinitely many fundamental discriminants congruent to 1 modulo 8·431D² with at most twenty prime factors give twists of [1,-1,1,-9,-8] by D times that discriminant of analytic and algebraic rank zero. The strict classes vanishing locally at the further primes inject into Sha[2], giving binary dimension at least n.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -99577,7 +99577,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Separate proof by the published Hua–Huang central value theorem and Kato. No use of the five-prime preprint input or BSD formula.
+**Verification limits:** The argument preserving strict classes uses the published Hua–Huang central value theorem and Kato. Smith already implies unbounded binary Sha dimension at Mordell–Weil rank zero for this curve. No use of the five-prime preprints or a BSD formula.
 
 ### ARITH-HECKE-SHA-PAIRS
 
@@ -99619,7 +99619,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal exact PARI/GP 2.15.4 modular symbols and field calculations. The projection uses the sign dimensions as an exhaustion test. Only the winding argument of the preceding twist theorem is reused. No analytic sieve or BSD assumption is needed.
+**Verification limits:** Internal exact PARI/GP 2.15.4 modular symbols and field calculations. The projection uses the sign dimensions as an exhaustion test. Only the winding argument of the preceding twist theorem is reused. No analytic sieve or BSD assumption is needed. At 15947 the cyclic module of length two exhibits the obstruction to alternation under unit rescaling.
 
 ### ARITH-HECKE-SEMISTABLE-MANIN
 
@@ -101996,7 +101996,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-RAMIFICATION-4481 | claim | proved / complete | For the refined problem of Theorem 3.3 at 4481 and its relaxation at 7 the integral comparison identifies the two rings with the full blocks at 4481 and 219569, residual U7=0 at the latter. The upper Hilbert function is (1,5,7,3). The four new quadratic products are vt, va, vb, vc and T3 changes by vb modulo 2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:change4481 |
 | ARITH-HECKE-MS-SCALAR-CONTROL | claim | proved / complete | For prime-level cubics and an eligible added prime q, the integral cusp module is the lower lattice tensored with the group ring of the inertia sign. Augmentation recovers the base lattice. If (N/q)=-1, the old level involution also acts freely. The auxiliary diamond is trivial. On the fixed determinant trace-zero tangent conditions with transported ordinary refinement the map from the old dual Selmer group to the dual of the ramified tangent line is zero. At 37087 and 11 a nonzero unit class survives. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:scalarcontrol |
 | ARITH-HECKE-MS-SIGN-TRACE | claim | proved / complete | Under the split negative prime-discriminant cubic hypotheses and odd cubic class number, the trace algebra of any Artinian quotient of the universal refined special fibre is generated by the twisted traces and the square-zero tame sign shift. The twisted trace algebra has embedding dimension at most one. Equality of the twisted embedding dimension to one follows when the original trace embedding dimension is two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:signtrace |
-| ARITH-HECKE-MS-SHA-ELLIPTIC | claim | proved / complete | Quadratic twists of the curve [1,-1,1,-9,-8] with fixed irreducible binary representation have unbounded binary Sha dimension at analytic and algebraic rank zero. Choose n+40 edgeless vertices, then at most twenty further primes. Infinitely many twists for each n. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:shaell |
+| ARITH-HECKE-MS-SHA-ELLIPTIC | claim | proved / complete | For any edgeless set of n+40 vertices above 431 with signed product D congruent to 1 modulo 4, infinitely many fundamental discriminants congruent to 1 modulo 8·431D² with at most twenty prime factors give twists of [1,-1,1,-9,-8] by D times that discriminant of analytic and algebraic rank zero. The strict classes vanishing locally at the further primes inject into Sha[2], giving binary dimension at least n. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:shaell |
 | ARITH-HECKE-MS-SHA-PAIRS | claim | proved / complete | The squarefree elliptic curve [1,-142,1,-263892,-41639165] at 431 times 1327 times 2963 and the twist of [1,-1,1,-9,-8] by -8927 at 431 times 79 squared times 113 squared each have Sha[2] of dimension two with the given cubic bases and rank zero. Their central values lie in (6.69719,6.69720) and (0.90187,0.90188). At 3847537 only the strict classes are certified. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:shacert |
 | ARITH-HECKE-MS-SHA-RAISE | claim | proved / complete | For every split-sign form in Theorem 8.6 at squarefree M, infinitely many coprime negative fundamental twists d supported on at most five primes have level M d squared, the same residual system and split signs at the selected primes, nonzero central value, rank zero, finite Sha and lambda-torsion dimension at least the strict dimension minus twice the number of twist primes. Edgeless sets of size n+10 above 431 suffice for dimension at least n. The twist may depend on the form. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:sharaise |
 | ARITH-HURWITZ-RESIDUAL-POSITIVE-MINIMUM-CUTS | claim | proved / partial | For N>=15, every minimizing factor at a positive global orbit minimum of a full-cycle polynomial DT tuple has equal terminal sizes s>1 with odd middle size ell dividing s, or terminal sizes (1,t) with middle size ell=2t and even t. These necessary conditions require no full alternating monodromy assumption and do not exclude all positive minima. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Corollary 16. The remaining positive-minimum cuts |

@@ -78,10 +78,10 @@ opposite root numbers and completions \(\Q_2\) have simultaneously
 unbounded \(a_2\)-degrees. Their congruence depths with one
 elliptic curve vary independently on a prime set of density \(1/16\).
 
-Above \(431\) all finite graphs occur in Selmer ranks, with edges
-read at two-prime levels. Twisting at up to five further primes
-gives rank zero with arbitrarily large residual torsion in the
-Tate--Shafarevich group. Infinitely many squarefree levels \(8623q\)
+Above \(431\) two-prime Selmer ranks encode every finite graph.
+Using preprints by Hamdar--Leung and Hua, we obtain rank zero
+and unbounded \(\dim_k\Sha[\lambda]\) by twisting at up to five
+further primes. Infinitely many squarefree levels \(8623q\)
 give absolutely simple optimal quotients with even Manin index,
 pairwise nonisogenous over \(\overline\Q\).
 \end{abstract}
@@ -13632,12 +13632,12 @@ has \(e+3\) relations.
 At prime level write the presentation as the trivial extension
 \[
     A=S\ltimes M,\qquad S=k[x]/x^r,\qquad
-    M=(S/x^{r-1}S)u\oplus kz .
+    M=(S/x^{r-1}S)u\oplus k .
 \]
-This gives a short explanation for the cancellation of \(r\).
-We use the trivial extension formula of Gulliksen, recalled
+Here the last summand is the pure unit direction. We reserve
+\(z\) for the series variable. We use Gulliksen's formula, recalled
 here with its resolution argument. Compare the graded version
-in Avramov \cite[A.5]{AvCodepth}.
+in Avramov \cite[(A.5.1)]{AvCodepth}.
 
 Take minimal free \(S\)-resolutions \(F\) of \(M\) and \(G\)
 of \(k\). Over \(A\) use the sum of
@@ -13650,12 +13650,14 @@ since \(M^2=0\), and the cross terms cancel by the augmentation
 and characteristic two. Splitting \(A=S\oplus M\) leaves \(G\)
 and the cones of \(F\to M\) tensored with each remaining tail.
 These cones are acyclic since the tails are bounded below and
-free in each degree. The resolution is minimal, so
+free in each degree. Each \(S/(x^a)\), \(0<a<r\), has a
+rank-one resolution alternating \(x^a,x^{r-a}\). Hence
+\(P_k^S=(1-z)^{-1}\) and \(P_M^S=2P_k^S\). Counting the
+suspended factors in the minimal resolution gives
 \[
-      1/P_k^A=1/P_k^S-zP_M^S=(1-z)-2z .
+ P_k^A=P_k^S\sum_{i\ge0}(zP_M^S)^i,\qquad
+ \frac{1}{P_k^A}=\frac{1-zP_M^S}{P_k^S}=(1-z)-2z=1-3z .
 \]
-Indeed each \(S/(x^a)\), \(0<a<r\), has a rank-one resolution
-alternating \(x^a,x^{r-a}\).
 
 In the elementary case killing the free sign factors leaves
 a square-zero radical of dimension three. The same holds at
@@ -16428,9 +16430,10 @@ over \(\Z_2\) has multiplicative and \'etale terms
 \(\mu_2\otimes k\) and the constant group \(k\).
 Indeed the ordinary \(\lambda\)-divisible group has rank one
 over \(\cO\) on each side on Tate modules, and the residual
-unramified characters are trivial
-\cite[proof of Lemma 6.6(4)]{LHL}.
-Here the generic sequence splits but the residual action singles out no line. A lift of a
+unramified characters are trivial. We use only the ordinary
+filtration in \cite[proof of Lemma 6.6(4)]{LHL}.
+Here the generic sequence splits and the residual action singles
+out no line. We split this particular model directly. A lift of a
 basis of its quotient extends to a section by properness.
 Taking its \(k\)-multiples splits the sequence over \(\Z_2\).
 
@@ -16471,12 +16474,31 @@ realizes the individual traces at good primes in this finite
 quotient. The ordinary unit alone need not determine \(W_A\).
 
 \emph{The global line.}
-Away from \(2\) the specified binary conditions are self-dual
-for the Tate pairing and extend to the Kummer conditions of
-\(A\) by \cite[Lemma 6.6(1--3)]{LHL}. The proof there uses
-the minimal conductor, complex conjugation acting by a
-transvection, and split toric reduction at the added primes.
-None requires uniqueness of the model at \(2\).
+Le Hung and Li \cite[Remark 2.5]{LHL} use Assumption 2.1(4)
+only for the condition at \(2\) and for level raising. We have
+treated \(2\) above and used \hyperref[th:branches]{Theorem B}
+to raise the level. Here is why the proof of their Lemma 6.6(1--3)
+still identifies our conditions, after extension to \(k\), with
+the Kummer images elsewhere.
+
+At \(v\mid N\), the torus in the special fibre supplies the
+entire one-dimensional space of inertia invariants in
+\(A[\lambda]\), by minimality of the conductor. Thus the
+component group has no \(\lambda\)-torsion. This also holds at
+good primes, so the odd-prime condition outside \(Q\) is
+unramified \cite[Lemmas 3, 4 and 6]{GPdiv}. At infinity complex
+conjugation \(c\) is a transvection, so \(V^c=(1+c)V\).
+At \(q\in Q\), split toric uniformisation gives a torus with
+\(\lambda\)-torsion \(V_k^{\operatorname{Frob}_q}\) and a trivial
+Galois action on the period lattice. The latter has zero
+\(H^1\), so local points lift to the torus. Hilbert 90 now
+identifies the Kummer image with the stated image from the
+fixed line. It is a line since \(\operatorname{Frob}_q-1\)
+maps onto the fixed line, killing just the unramified class
+under inclusion. Both the unramified conditions and this
+isotropic line are self-dual by local duality and the local
+Euler characteristic formula.
+
 At \(2\), \(U^\perp=U^+\) since the unramified quadratic
 character kills units and detects \(2\). Applying the Selmer
 size formula \cite[Theorem 2.18]{DDT} in both orders to these
@@ -17114,6 +17136,7 @@ unweighted central values in the first moment.
 An elliptic variant using only the earlier nonvanishing theorem
 of Hua and Huang follows below.
 
+\Needspace{10\baselineskip}
 \phantomsection
 \begin{lemma*}[Five auxiliary primes]\label{lem:shasieve}
 Let \(f\) be a primitive weight-two form of level \(M\) and
@@ -17220,10 +17243,21 @@ on a generator. By equivariance and the Mellin integral, the path has
 nonzero projection exactly when the central value is nonzero. The Hecke
 operators on the relative space are rational, so the conjugate
 projections vanish together. This gives \(L(A^{(d)},1)\ne0\).
-Kato \cite[Corollary 14.3]{KatoSha} with trivial extension and
-character gives finiteness of the rational points and of the
-Tate--Shafarevich group. The result applies up to isogeny since
-the twist is attached to the twisted newform.
+
+The twisted newform gives a surjection from \(J_1(Md^2)\)
+through \(J_0(Md^2)\) onto \(B=A^{(d)}\), composing with a
+\(\Q\)-isogeny if necessary. Take the trivial extension and
+character in Kato \cite[Corollary 14.3(1--2)]{KatoSha}.
+Both \(B(\Q)\) and the usual Selmer group are finite. The
+latter is the sum over \emph{all} primes by his \S14.1, so
+the Kummer sequence
+\[
+  0\longrightarrow B(\Q)\otimes\Q/\Z
+   \longrightarrow\operatorname{Sel}(\Q,B)
+   \longrightarrow\Sha(B/\Q)\longrightarrow0
+\]
+gives finiteness also at \(2\). Kato credits Kolyvagin and
+Logachev for this \(J_0\) case over \(\Q\) (p.~236).
 
 \emph{Which classes survive?}
 View \(S^-(Q)\otimes k\) in the common residual cohomology.
@@ -17261,29 +17295,32 @@ representation cannot create it. The bounded loss applies to
 \emph{each} split-sign form at the chosen squarefree level.
 It gives no nonvanishing assertion at \(M\) itself.
 
-For elliptic curves, unbounded \(2\)-rank of the Tate--Shafarevich
-group at Mordell--Weil rank zero already follows from Smith
-\cite[Assumption 1.1(1) and Theorem 1.5]{SmithSha}. Take any
-even initial rank and next rank zero in his alternating-matrix
-law. The corresponding \(2^\infty\)-Selmer corank is zero.
-The dyadic converse of \cite[Theorem 1.1]{GoldfeldSha} also
-gives analytic rank zero in that setting. We give a separate
-argument to retain the selected local classes and control
-the additional support.
+For the elliptic curve \(E=[1,-1,1,-9,-8]\) at \(431\), Smith's
+distribution already gives rank-zero twists with arbitrarily large
+\(\Sha[2]\) \cite[Assumption 1.1(1), Definition 1.4 and Theorem 1.5]{SmithSha}.
+Indeed \(E(\Q)[2]=0\), and the same holds for every twist.
+For each \(m\), the transition from \(2m\) to zero has positive
+mass since a nonsingular alternating matrix of size \(2m\) exists.
+Thus the \(2^\infty\)-Selmer corank is zero on this event, giving
+Mordell--Weil rank zero and \(\dim_{\F_2}\Sha[2]=2m\) by Kummer.
+Analytic rank zero also follows using the separate converse
+\cite[Theorem 1.1]{GoldfeldSha}. We give a direct argument
+that prescribes the initial primes and retains specified classes.
 
-\Needspace{10\baselineskip}
+\Needspace{12\baselineskip}
 \begin{corollary}[An elliptic family at \(431\)]\label{cor:shaell}
-Let \(E=[1,-1,1,-9,-8]\). For each \(n\) there are infinitely
-many quadratic twists of \(E\) of analytic and algebraic rank
-zero with \(\dim_{\F_2}\Sha[2]\ge n\). One may first choose
-\(n+40\) edgeless vertices, then use at most twenty more prime
-factors. This version uses the published
-almost-prime theorem of Hua and Huang.
+Let \(E=[1,-1,1,-9,-8]\). For \(n\ge1\), take any edgeless set
+\(Q\) of \(n+40\) vertices and its signed product \(D\equiv1\bmod4\).
+There are infinitely many fundamental discriminants
+\(d'\equiv1\pmod{8\cdot431D^2}\)
+with at most twenty prime factors for which \(E^{(Dd')}\) has
+analytic and algebraic rank zero. The classes in \(S^-(Q)\)
+vanishing locally at every prime of \(d'\) inject into
+\(\Sha(E^{(Dd')}/\Q)[2]\), giving dimension at least \(n\).
 \end{corollary}
 
 \begin{proof}
-Let \(D\) be the signed product of the vertices, with
-\(D\equiv1\bmod4\). We show that all strict classes are
+We show that all strict classes are
 Selmer classes of \(E^{(D)}\). At a vertex \(q\) the split
 line \(t_q\) has \(\mathcal Q_q(t_q)=0\) by the
 \hyperref[lem:selmermatrix]{matrix lemma}. The Kummer line of
@@ -17299,18 +17336,19 @@ unramified and has good ordinary reduction, so its Kummer
 condition contains \(U\). This proves the assertion. If
 \(D\equiv1\bmod8\), even the connected line is unchanged.
 
-Apply Hua and Huang \cite[Theorem 1.1]{HHtwist} to the fixed
+Apply the published theorem of Hua and Huang \cite[Theorem 1.1]{HHtwist} to the fixed
 curve \(E^{(D)}\) of conductor \(431D^2\). Choose the next
 discriminant to be one modulo \(8\cdot431D^2\), with sign
 chosen to give root number \(+1\). Their result gives
 infinitely many such twists with nonzero central value and at
-most twenty prime factors. Imposing zero at those primes loses
-at most forty dimensions as above. Kato's corollary finishes
-the proof. Only the central-value theorem of Hua and Huang
-is used, independently of their application assuming BSD.
+most twenty prime factors. As in the preceding proof, Kato gives
+rank zero, and imposing zero at the new primes costs at most
+forty of the \(n+40\) strict dimensions. Only the central-value
+theorem of Hua and Huang is used, independently of their
+application assuming BSD.
 \end{proof}
 
-\clearpage
+\Needspace{21\baselineskip}
 \paragraph{Explicit classes at two pairs of primes.}
 For a numerical example it is possible to dispense with
 the sieve. We give one squarefree level and one twist, with
@@ -17419,6 +17457,12 @@ The relative result of Garai, Jha and Shekhar
 \cite[Theorem 1.4]{GJSpar} assumes odd \(p\) and matching
 residual ordinary quotients. The question here is what
 happens to \emph{finite} Selmer parity at \(2\).
+
+At \(2\), even a principal polarisation need not give an alternating
+Cassels--Tate pairing. Poonen and Stoll
+\cite[Theorem 5 and Corollary 7]{PoonenStoll} describe the obstruction.
+For our coefficient lattices we use the Tate-module version of
+Morgan and Smith \cite[Definition 1.6 and Theorem 1.7]{MSct}.
 Li \cite[Remark 3.4]{LiParity} already gives a modular
 surface at level \(65\) with odd \(\lambda\)-torsion dimension
 in \(\Sha\) over \(\Q\). His Theorem 3.3 concerns quadratic
@@ -17766,8 +17810,8 @@ the winding columns \(Y^j\{0,\infty\}\), \(0\le j<m'\),
 have determinant with the valuation displayed, less than
 \(24\). Thus every eigenprojection is nonzero. The Mellin
 integral as in Section~\ref{sec:sha} gives nonvanishing,
-and Kato \cite[Corollary 14.3]{KatoSha} gives finiteness
-of the full Tate--Shafarevich group.
+and the same application of Kato's Corollary 14.3 gives
+finiteness of the full Tate--Shafarevich group.
 
 For the first three rows substitute \(2X\) in the monic
 polynomial, divide by eight and reduce modulo two. This
@@ -17779,9 +17823,21 @@ The same substitution and division gives \(X^2+X+1\),
 unchanged by translation by one. The other three roots
 force a single cubic orbit since the ramification index
 is divisible by three. Thus \(e=3,d=1\) there. Apply the
-theorem. The finite correction has additive order four,
-but its \(\lambda\)-torsion has dimension one.
+theorem to obtain \(X_\lambda\simeq\cO/\pi^2\).
 \end{proof}
+
+\paragraph{The pairing at \(15947\).}
+Here the length is two and the \(\lambda\)-kernel has dimension
+one. To see the obstruction above explicitly, take a generator
+\(g\) of \(X_\lambda\). Since \(e=3\) and \(k=\F_2\), the pair
+\(g,\pi g\) is a binary basis. Balance gives
+\(B(\pi g,\pi g)=B(g,\pi^2g)=0\), so perfection forces
+\(B(g,\pi g)\ne0\). Thus the diagonals at \(g\) for \(B\) and
+its unit rescaling \(B(-,(1+\pi){-})\) differ. Both diagonals
+are additive with values killed by two and vanish on \(\pi g\).
+Exactly one of the two pairings is therefore nonalternating. This calculation
+concerns the two self-dualities on the coefficient lattice
+and makes no assumption on a principal polarisation of \(A\).
 
 \subsection{Semistable quotients with even Manin index}\label{sec:semimanin}
 
@@ -20707,6 +20763,10 @@ SGA 7 I, Expos\'e IX,
 \bibitem{Ghitza}
 A. Ghitza, \emph{Siegel modular forms (mod \(p\)) and algebraic
 modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
+\bibitem{GPdiv}
+B. H. Gross and J. A. Parson,
+\href{https://people.math.harvard.edu/~gross/preprints/divis5.pdf}{\emph{On the local divisibility of Heegner points}},
+in \emph{Number Theory, Analysis and Geometry}, Springer (2012), 215--241.
 \bibitem{GLrank}
 J. Gillibert and A. Levin, \emph{Elliptic surfaces over
 \(\mathbb P^1\) and large class groups of number fields},
@@ -20882,6 +20942,10 @@ T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
 \bibitem{ShuCM}
 J. Shu, \emph{Selmer ranks in twists of CM abelian varieties},
 \href{https://arxiv.org/abs/2504.21274v2}{arXiv:2504.21274v2}.
+\bibitem{PoonenStoll}
+B. Poonen and M. Stoll,
+\href{https://arxiv.org/abs/math/9911267}{\emph{The Cassels--Tate pairing on polarized abelian varieties}},
+Ann. of Math. (2) 150 (1999), 1109--1149.
 \bibitem{SmithSha}
 A. Smith, \emph{The distribution of \(\ell^\infty\)-Selmer
 groups in degree \(\ell\) twist families I},

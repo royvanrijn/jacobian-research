@@ -805,7 +805,7 @@ At either \(\ell=2,3\) the individual coefficient degree is at least
 each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
-[Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=214)
+[Theorem 8.16](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=215)
 also determines how long the new line descends to level 431.
 This part applies to **every** unequal pair, including exceptional
 position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)
@@ -1969,11 +1969,23 @@ of Theorem 5.2, \(\beta_i^A(k)=3^i\) at every depth \(r\ge2\).
 The [resolution in §7.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=161)
 uses \(A=S\ltimes M\) with \(S=k[x]/x^r\) and
 \(M=S/(x^{r-1})\oplus k\). Resolving the two cyclic summands over
-\(S\) gives two rank-one periodic resolutions. In the tensor
-resolution for the trivial extension this yields
-\(1/P_k^A=1/P_k^S-zP_M^S=1-3z\).
+\(S\) gives \(P_M^S=2P_k^S=2/(1-z)\). Each suspended factor in
+the tensor resolution contributes \(zP_M^S\), so summing over the
+number of factors gives
+\[
+ P_k^A=\frac{P_k^S}{1-zP_M^S},\qquad
+ \frac{1}{P_k^A}=\frac{1-zP_M^S}{P_k^S}=(1-z)-2z=1-3z.
+\]
 The proof gives the local resolution directly. Compare the graded
-trivial extension formula in [Avramov, Appendix A.5](https://arxiv.org/pdf/1105.3991v2#page=21).
+trivial extension formula in [Avramov, (A.5.1)](https://arxiv.org/pdf/1105.3991v2#page=21).
+
+As a check on the reciprocal formula, the
+[resolution checker](hecke-slice-profiles/replay/check_hecke_betti.py)
+builds the monomial tables of Theorem 5.2 for depths 2 through 5.
+At each depth the first six free ranks are \(1,3,9,27,81,243\).
+They satisfy \(\beta_i=1+2\sum_{j<i}\beta_j\), obtained by clearing
+the denominator above. This tests the presentations directly.
+The separate symbol checks are described [below](#residue-field-resolutions-at-212651).
 
 For this base, the elementary family and the base 212651 the
 normalised series is the same. In the mixed images of the

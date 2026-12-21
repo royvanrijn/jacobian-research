@@ -758,6 +758,13 @@ subfield of \(\mathbb Q(V)\).
 
 The [proof of Theorem 8.6](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
 reverses [Le Hung–Li, Assumption 2.1(4)](https://arxiv.org/pdf/1501.01344#page=4).
+Their Remark 2.5 isolates the uses of that hypothesis. Here Theorem B
+raises the level. At odd primes of the original conductor the toric
+line exhausts inertia invariants, so the component group contributes
+no \(\lambda\)-torsion by
+[Gross–Parson, Lemmas 3, 4 and 6](https://people.math.harvard.edu/~gross/preprints/divis5.pdf).
+At the added primes split uniformisation and Hilbert 90 give the fixed
+line condition as in the proof of Le Hung–Li, Lemma 6.6(3).
 At 2 use the two conditions \(U=[5]V\) and \(U^+=[5]V+[-1]V\).
 Away from 2 impose the unramified conditions and the split toric
 lines at the added primes. Write \(b_Q\) for the dimension with \(U\).
@@ -889,7 +896,7 @@ condition. Each previous vertex contributes one free edge bit.
 Use the [same PARI checker](hecke-slice-profiles/replay/check_selmer_line.py)
 and command as for the local lines. For \(y^3-y-8=0,\ u=13-6y\)
 and \(q=73,79,239,743\) in that order, the
-[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
+[worked example](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
 uses \(z_q=q w_q u^{e_q}\) with
 \[
   w=(9-4y,\ 2y+3,\ 2y^2+2y-13,\ 4y+7),\qquad e=(0,1,0,0).
@@ -1043,7 +1050,10 @@ they inject into the twisted Selmer group.
 Nonvanishing for the twisted newform gives it for its coefficient
 conjugates by rationality of the winding path and multiplicity one on
 plus homology. Apply [Kato, Corollary 14.3](https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120)
-over the trivial extension to the corresponding modular quotient.
+over the trivial extension to the twist, a quotient of \(J_1(Md^2)\)
+via \(J_0(Md^2)\) and an isogeny. By §14.1 the finite Selmer group
+includes every prime. Its quotient Sha is therefore finite including
+at 2. Kato credits Kolyvagin–Logachev for this case on p. 236.
 Irreducibility excludes rational \(\lambda\)-torsion. Thus Kummer theory
 identifies the Selmer group with the \(\lambda\)-torsion of Sha.
 No BSD leading-coefficient formula is used.
@@ -1058,7 +1068,7 @@ For all sufficiently large \(X\) some negative fundamental discriminant
 in this class with \(X\le |d|\le2X\) has at most five prime factors and
 gives nonzero central value.
 
-The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
+The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=204)
 uses [Hamdar–Leung, Lemma 2.1](https://arxiv.org/pdf/2609.26786v1#page=4)
 with \(r=0\) and \(u=h^2\), and adapts
 [Hua, §4](https://arxiv.org/pdf/2611.17848v1#page=4). Both are preprints.
@@ -1081,12 +1091,15 @@ threshold to \((D/p)^{1/2}\). The integral of the penalty is less than
 ### Elliptic route and comparison
 
 **Corollary (An elliptic family at 431).**
-For \(E=[1,-1,1,-9,-8]\) choose \(n+40\) edgeless vertices
-and form their signed product \(D\equiv1\bmod4\). Infinitely many
-further twists of \(E^{(D)}\) by at most twenty primes have analytic
-and algebraic rank zero and \(\dim_{\mathbb F_2}\mathrm{Sha}[2]\ge n\).
+For \(E=[1,-1,1,-9,-8]\) and \(n\ge1\) take any edgeless set \(Q\)
+of \(n+40\) vertices with signed product \(D\equiv1\bmod4\).
+Infinitely many fundamental discriminants \(d'\equiv1\pmod{8\cdot431D^2}\)
+with at most twenty prime factors give twists \(E^{(Dd')}\) of
+analytic and algebraic rank zero. The classes in \(S^-(Q)\) vanishing
+locally at all primes of \(d'\) inject into the binary Sha of the twist,
+giving \(\dim_{\mathbb F_2}\mathrm{Sha}[2]\ge n\).
 
-[Corollary 8.10](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=205)
+[Corollary 8.10](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=206)
 uses [Mazur–Rubin, Lemmas 2.10 and 2.11](https://arxiv.org/pdf/0904.3709#page=7)
 and [Klagsbrun–Mazur–Rubin, Lemmas 5.2 and 5.4](https://arxiv.org/pdf/1111.2321#page=12).
 The ramified twist line is transverse to the old unramified line
@@ -1100,8 +1113,10 @@ giving root number one. The loss is at most forty dimensions. This
 argument avoids both analytic preprints used for the five-prime bound.
 
 [Smith, Theorem 1.5](https://arxiv.org/pdf/2207.05674#page=4) already
-gives unbounded elliptic 2-rank of Sha at Mordell–Weil rank zero by
-taking large even initial rank and next rank zero. See also the
+applies to this curve since \(E(\mathbb Q)[2]=0\). For each \(m\)
+the ranks \(r_2=2m,\ r_4=0\) have positive joint mass, so the
+Mordell–Weil rank is zero and the binary Sha dimension is \(2m\).
+For analytic rank zero see also the
 [dyadic converse, Theorem 1.1](sources/openai-goldfeld-two-converse-2026-10-07.pdf#page=1).
 The contribution here is control of the selected primes and the
 surviving subspace. The raised family varies even up to quadratic twist
@@ -1160,7 +1175,7 @@ the degree-two prime in \(y^3-y-8=0\). Put \(e=v_\pi(2)\)
 and let \(d\le e\) be maximal with inertia at \(q\) trivial
 modulo \(\pi^d\). The strict dimension is zero. With \(X\) the
 quotient of the \(\lambda\)-primary Tate–Shafarevich group by its
-divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=207)
+divisible subgroup, [Theorem 8.12](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=208)
 gives the following table.
 
 | Newform root number | Finite Selmer dimension | Corank | \(X\) |
@@ -1218,7 +1233,7 @@ This is the step that measures length over ramified coefficient rings.
 ### Four split sign spaces
 
 **Proposition (Four split sign spaces).**
-For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=210),
+For the split raises in [Proposition 8.13](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211),
 every negative line equals the global line and has finite rank one.
 All positive lines have nonzero central value. Entries count embeddings
 over \(\mathbb Q_2\). A polynomial lists the lines \(P_1+bP_i\) over
@@ -1241,8 +1256,14 @@ at 15947 the polynomial of \(T_3-1\) has coefficients
 and primary group \(\mathcal O/\pi^2\), of order four but with a
 one-dimensional kernel of \(\pi\). Winding independence and
 [Kato, Corollary 14.3](https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120)
-give finiteness of the full Tate–Shafarevich group. This discrepancy
-concerns finite Selmer dimensions only.
+give finiteness of the full Tate–Shafarevich group as in §8.10.
+This concerns finite Selmer parity only. For a generator \(g\), balance
+and perfection force \(B(g,\pi g)\ne0\) since \(B(\pi g,\pi g)=0\).
+Exactly one of \(B\) and its rescaling by \(1+\pi\) is nonalternating.
+This illustrates the Tate-module refinement of Morgan–Smith. The
+classical obstruction of
+[Poonen–Stoll, Theorem 5 and Corollary 7](https://arxiv.org/abs/math/9911267)
+can occur even with a principal polarisation.
 
 ## Semistable quotients with even Manin index
 
@@ -1261,7 +1282,7 @@ exactly one to \(v_2 I(g)\). There are infinitely many such primes,
 beginning with the seed 71. The quotients are semistable, absolutely
 simple and pairwise geometrically nonisogenous.
 
-[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
+[Theorem 8.14](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
 uses the two-projector comparison above in a new setting. On the full
 block take \(P\) projecting to the new part with a specified \(U_q\).
 On both the Hecke lattice and the étale lattice the intersection with
@@ -1294,7 +1315,7 @@ of the other blocks at two undetermined.
 **Proposition (A quotient of dimension 106).**
 At \(5603=431\cdot13\) the degree-106 newform orbit with
 \(W_{431}=W_{13}=1\) has even Manin index.
-[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=211)
+[Proposition 8.15](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=212)
 uses the same projector, with the orbit condition verified by
 \(T_3\) on the positive sign pair. The two simple factors have
 degrees 1 and 106 and binary primary ranks 1 and 2.

@@ -2,6 +2,7 @@
 
 Run sage -python check_hecke_betti.py. Use actual relative symbols at 212651
 and 5603. For the new image at 5603 use the integral new quotient lemma.
+Test the prime normal forms at depths 2 to 5 directly from the presentation.
 No Poincare-series identity enters the construction of the free covers.
 """
 from sage.all import GF, identity_matrix
@@ -118,9 +119,26 @@ def betti(table, f, steps):
     return ranks
 
 
+def check_prime_depth(r):
+    """Check the trivial extension series on the model in Theorem 5.2."""
+    # Monomials in x, u, z. A product outside this list is zero.
+    basis = ([(i, 0, 0) for i in range(r)]
+             + [(i, 1, 0) for i in range(r - 1)] + [(0, 0, 1)])
+    bit = {m: 1 << i for i, m in enumerate(basis)}
+    table = [[bit.get((a+i, b+j, c+k), 0) for i, j, k in basis]
+             for a, b, c in basis]
+    ranks = betti(table, 1, 5)
+    # P_A = P_S + z P_M P_A with P_S = 1/(1-z), P_M = 2 P_S.
+    for i, rank in enumerate(ranks):
+        assert rank == 1 + 2 * sum(ranks[:i]) == 3**i
+    print("prime model depth", r, "Betti", ranks, flush=True)
+
+
 if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
+    for r in range(2, 6):
+        check_prime_depth(r)
     full, delta = raised()
     base = icosahedral()
     for name, basis, ideal, f in [
