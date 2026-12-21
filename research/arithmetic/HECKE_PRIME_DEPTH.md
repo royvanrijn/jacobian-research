@@ -2272,12 +2272,16 @@ whose sum is nonzero in \(\bigwedge^2 U\), the sign
 \((-1)^{\sum_i B_{i,j}(t_i)}\), extended by zero off the prescribed
 event, sums to \(o(N(Y))\) uniformly against multiplicative weights
 bounded by one. Here \(N(Y)\) counts **all** admissible products up
-to \(Y\), equivalent to a maximum conductor cutoff.
+to \(Y\), equivalent to a maximum conductor cutoff. The estimate
+also holds if both the count and the sum use exactly \(s\) primes
+for any fixed \(s\ge j\), including the subfamily with every
+prime individually admissible. For these counts the unweighted
+first forms have the law of Theorem G for every fixed \(s\ge1\).
 Thus on any history of positive relative density, entries on
 independent wedges are jointly uniform. In particular on one curve
 the next form is uniform alternating at every fixed step.
 
-[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=201)
+[Theorem H](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=200)
 uses the [lifting rule](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
 of Theorem G. See [Smith, Definition 4.11](https://arxiv.org/pdf/2207.05674#page=29)
 and [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
@@ -2342,6 +2346,54 @@ identity action of Smith I, Definition 4.19.
    the fixed cutoff \(Y/\max(p,q)\). The diagonal and the variance
    cost at most \(2/\sqrt L\) in the normalised limsup. Then let
    \(L\) grow. This is a relative [Kátai argument](https://arxiv.org/abs/1705.07322).
+
+### A fixed number of twisting primes
+
+The [proof in P14](../../unpublished/hecke-blocks/hecke-companion.pdf#page=83)
+uses one small prime to reduce each pairing order and one large
+prime to vary the final first form. Write \(\Lambda=\operatorname{Gal}(A_\Sigma/K_2)\)
+for the local square labels of Theorem G and put
+\(\alpha=1/(3|\Lambda|)\), the prime density of each label.
+For \(\omega(m)=s\ge1\) fixed, the number of admissible \(m\le Y\) is
+
+\[
+ N_s(Y)\sim |\Lambda|^{s-1}\alpha^s
+ \frac{Y(\log\log Y)^{s-1}}{(s-1)!\log Y}.
+\]
+
+Omit \(|\Lambda|^{s-1}\) if each prime must have trivial label.
+In either case \(Y=\sqrt{X/\max_i N(E_i)}\) for maximum conductor \(X\).
+
+- **Existence.** Take disjoint prime intervals of individual
+  admissibility. Squaring the average after Cauchy–Schwarz in
+  the remaining variables costs \(1/R\) on the diagonal for
+  \(R\) first choices. Every cross term is a sum of lower-step
+  tests by the comparison above. Taking upper limits from the
+  last interval to the first needs just ordinary Chebotarev.
+- **Uniformity.** Fix the label in each interval. Two choices
+  for the same variable give a pair with square product at the
+  old places. Local cohomology vanishes at all excluded three-cycle
+  primes even on the enlarged list. This bounds the number of
+  histories via the filtration by copies of \(V\). For the final
+  prime compare with a reference prime of the same label, using
+  the local coboundary calculation also at that reference prime.
+  The resulting fields have bounded degree and log discriminant
+  \(O(1+\log Z)\) for small primes at most \(Z=Y^{1/\log\log Y}\).
+- **Exceptional term.** The sign-reversing commutator
+  \(z=[b_d,h']\) is central in the field of the cocycles and
+  primitives. Use [Thorner–Zaman, Theorems 1.4 and 3.1](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=6)
+  with the same abelian subgroup for \(g,zg\). A zero close enough
+  to matter is simple. In the factorisation for \(\langle b_d,z\rangle\)
+  the unique vanishing character is invariant under \(h'\), hence
+  trivial on \(z\). The zeta function of the fixed field of \(z\)
+  vanishes there too. Refactoring over the fixed field of
+  \(\langle g,z\rangle\) shows the exceptional terms agree.
+- **Summation.** Up to negligible harmonic mass the smaller primes
+  occupy distinct geometric intervals between \(\log Y\) and \(Z\).
+  The large-prime cutoff is \(Y\) divided by their product.
+  Freezing it on each box costs a relative error tending to zero
+  with the interval width. The final label is forced, and the
+  smaller primes are unordered.
 
 ### Cancelling wedges
 
@@ -2408,6 +2460,13 @@ zero with
  \qquad 2^{j-1}\mathrm{Sha}[2^j]=R_j\subseteq S
 \]
 is \(\prod_j 2^{\binom{2a_j}2-\binom{s_j}2} P_{2a_j}\).
+For each fixed \(s\ge h\ge1\) this same proportion holds among
+products of exactly \(s\) additional primes in conductor order,
+also when each is individually admissible. Thus \(h\) primes suffice
+after fixing the original graph, even avoiding any fixed finite set.
+On a plane the proportions for \((\mathbb Z/4)^2,(\mathbb Z/8)^2,(\mathbb Z/16)^2\)
+with exactly two, three and four primes are \(1/4,1/8,1/16\).
+
 The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
 applies the [first count](#graph-kernels-at-rank-zero) to
 \(R_j/R_{j+1}\) at every step. Equal subspaces require a zero form.
@@ -2420,8 +2479,9 @@ particular gives the image from 16-Selmer.
 When the exterior squares inject jointly into the common exterior
 square, the frequencies multiply for one common twist. The opposite
 pairs and full four-cycle give \((\mathbb Z/2^{b_i})^2\) for any
-positive \(b_i\) with proportion \(2^{-\sum_i b_i}\). This gives
-\(1/64\) at exponent four and \(1/512\) at exponent eight.
+positive \(b_i\) with proportion \(2^{-\sum_i b_i}\), even with
+exactly \(\max_i b_i\) common primes. This gives \(1/64\) with two
+at exponent four and \(1/512\) with three at exponent eight.
 Prime 19417 checks only the first three zeros. The auxiliary
 primes enter squared, leaving the semistable problem open.
 

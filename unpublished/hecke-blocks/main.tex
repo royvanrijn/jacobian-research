@@ -112,9 +112,9 @@ determines the depth \(r\). The block is
 \(\F_2[u,x,z]/(u^2,ux^{r-1},x^r,uz,xz,z^2)\), of length \(2r\). We compute
 Wiles defects and prove simultaneous level raising without
 multiplicity one. Above \(431\), Selmer ranks encode every finite
-graph. Higher Cassels--Tate pairings realise every finite symplectic
-\(2\)-group as the full \(2\)-primary Tate--Shafarevich group at rank
-zero, with prescribed lifting subspaces. At squarefree level a four-torsion test gives
+graph. For any finite symplectic group of exponent \(2^h>1\),
+\(h\) further twisting primes suffice to realise it as the full
+\(2\)-primary Tate--Shafarevich group at rank zero with prescribed lifting subspaces. At squarefree level a four-torsion test gives
 the Manin index. It equals four on the degree-\(69\) quotient at
 \(1319\) and is even for infinitely many semistable, absolutely simple optimal quotients.
 \end{abstract}
@@ -512,13 +512,12 @@ The rank is zero and the marked space gives the entire
 \(2\)-primary group.
 
 \paragraph{Theorem H. Prescribing the lifting filtration.}
-Choose an even-dimensional graph kernel. In the restricted family
-of squarefree twisting parameters one can prescribe exactly which
-classes lift to \(4,8,16,\ldots\) at every fixed depth. Each
-inclusion must have even codimension. Ending at zero gives rank
-zero and prescribes the full \(2\)-primary group.
-On the four-cycle, a common twist gives \((\Z/8)^2\) on both
-opposite pairs and the full cycle with relative frequency \(1/512\).
+Fix a graph kernel and prescribe which classes lift at each of
+\(h\) steps. Every flag of even drops ending at zero occurs at
+rank zero with just \(h\) further twisting primes. On the four-cycle
+one common twist gives \((\Z/8)^2\) on both opposite pairs and the
+full cycle with relative frequency \(1/512\) even among admissible
+products of exactly three primes, ordered by conductor.
 
 \paragraph{A final return to the lattice.}
 The degree-\(24\) quotient at \(431\) already occurs in
@@ -581,7 +580,7 @@ E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
 \paragraph{Where to find the proofs.}
 The companion gives proofs P1--P11 for Appendix~\ref{app:chainsummary}.
 For Theorem~\ref{th:univbetti} see P10.c, for cohomology see P12,
-and for Theorem~\ref{th:unified} see P13.
+for Theorem~\ref{th:unified} see P13 and for the prime count in Theorem H see P14.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
 \noindent{\Large\bfseries Notation and dimensions\par}
 \paragraph{Localisation.}
@@ -17931,16 +17930,10 @@ rank zero with elementary \(2\)-primary group forces radical
 zero by the Kummer sequences. Adding an isolated vertex adds
 one independent coordinate, proving the odd case.
 
-The same count gives the distribution of the lifting space.
-For a fixed subspace \(W\) in an \(s\)-dimensional Selmer space,
-the probability that \emph{exactly} \(W\) lifts is zero in odd
-codimension. In codimension \(2j\) it is
-\[
-  2^{\binom{2j}{2}-\binom{s}{2}}\prod_{i=1}^{j}(1-2^{1-2i}),
-\]
-since such forms are precisely the pullbacks of perfect alternating
-forms on the quotient. This counts marked subspaces, before summing
-over equal dimensions.
+A fixed subspace of an \(s\)-space is the exact lifting space
+only in even codimension \(2j\). Its probability is
+\(2^{\binom{2j}{2}-\binom{s}{2}}\prod_{i=1}^{j}(1-2^{1-2i})\)
+by pulling back perfect forms on the quotient.
 
 \emph{One prime for a list.}
 An edge has zero kernel. Each nonedge \(\{i,j\}\) has kernel
@@ -17967,38 +17960,22 @@ prime therefore works for every subset, and its original
 kernel is exactly the subgroup unramified at its added vertices.
 \end{proof}
 
-There is also a direct \(4\)-Selmer interpretation on one curve.
-Start with isolated vertices, so the full \(2\)-Selmer space has
-the vertex basis. Prescribe any simple graph's adjacency matrix
-as the final pairing. Exactly the vectors in its kernel lift to
-\(4\)-Selmer. This graph can be chosen independently of the
-first graph. For three isolated vertices one sees the dependence across
-spaces too. The change on any pair equals the restriction of
-the change on the triple, so the four spaces give three free
-bits in total. A lift alone does not distinguish a rational
-point from a class in \(2\Sha[4]\).
+At isolated vertices any adjacency matrix can be the pairing.
+Its kernel lifts to \(4\)-Selmer. On three vertices the changes
+on the three pairs are the restrictions of the change on the triple.
 
 \section{Prescribing every marked radical}\label{sec:secondpair}
 
-Return to the list of curves in \hyperref[th:jointpair]{Theorem G}.
-Write \(B_{i,j}(m)\) for the \(j\)-th pairing of the
-\hyperref[par:liftrule]{lifting rule} on \(F_{i,j}(m)\subset S_i\).
-In particular \(F_{i,1}=S_i\) and \(F_{i,j+1}=\operatorname{rad}B_{i,j}\).
-Knowing the forms through step \(j-1\) fixes the spaces at step \(j\).
-We want to prescribe the forms on these very spaces, down to the
-last nonzero subspace.
-
+For the curves of \hyperref[th:jointpair]{Theorem G} let \(B_{i,j}(m)\)
+be the \hyperref[par:liftrule]{lifting pairing} on \(F_{i,j}(m)\),
+so \(F_{i,1}=S_i\) and \(F_{i,j+1}=\operatorname{rad}B_{i,j}\).
 Smith \cite[Theorems 1.5, 4.18 and 8.12]{SmithSha},
-\cite[Theorem 2.14 and Example 3.3]{SmithII} gives the distribution
-of rank sequences for the unrestricted \(S_3\) twist problem and
-studies sums of pairings on grids. Here every moving prime acts
-as a three-cycle. None gives an active index of
-\cite[Definition 4.19]{SmithSha}. Our comparison trades one step
-of the filtration for a Weil restriction. Its two new coordinates
-are interchanged by inertia. This action will let us vary a
-higher pairing while preserving the previous ones.
+\cite[Theorem 2.14 and Example 3.3]{SmithII} treats rank sequences
+for unrestricted \(S_3\) twists. Our three-cycles cannot supply
+the active indices of \cite[Definition 4.19]{SmithSha}.
+Instead a Weil restriction lowers the step by one.
 
-\Needspace{16\baselineskip}\phantomsection
+\Needspace{11\baselineskip}\phantomsection
 \renewcommand{\mainletter}{H}
 \begin{theorem*}[Marked higher pairings in conductor order]\label{th:secondpair}
 Fix \(j\ge2\) and prescribe all earlier pairings on all the
@@ -18011,11 +17988,14 @@ event. If \(\sum_i t_i\ne0\) in \(\bigwedge^2 U\), then
                             g(m) f(m)\right|=o(N(Y)),
 \]
 where \(N(Y)\) counts all admissible products up to \(Y\).
+The estimate still holds on restricting \emph{both} sum and count
+to exactly \(s\) prime factors for any fixed \(s\ge j\), even if
+each prime is required to be individually admissible. In these
+counts the first forms have the law of Theorem G for every \(s\ge1\).
 Thus on every earlier event of positive relative density, entries
 with independent wedges are jointly uniform in maximum conductor
-order. On one curve the next form is uniform alternating at
-every fixed step. The forms on a list are jointly independent
-and uniform if \(\bigoplus_i\bigwedge^2 S_i\to\bigwedge^2 U\)
+order. At each such step the next form on one curve is uniform
+alternating. The forms on a list are jointly independent and uniform if \(\bigoplus_i\bigwedge^2 S_i\to\bigwedge^2 U\)
 is injective.
 \end{theorem*}
 \homeproof{14}{\hyperref[sec:chart]{Contents}}
@@ -18208,7 +18188,22 @@ claim with cutoff \(Y/\max(p,q)\). Replacing \(\omega_P\) by
 \(L_P\) costs at most \((\sqrt{L_P}+o(1))N(Y)\) by the variance.
 The normalised limsup is therefore at most \(2/\sqrt{L_P}\).
 Let \(P\) grow now, using positive prime density. This proves
-the induction and the theorem by Fourier inversion.
+the induction for unrestricted products.
+
+\emph{One new prime per step.}
+Choose one individually admissible prime from each of \(s\ge j\)
+disjoint doubling intervals. With \(R\) choices in the first,
+Cauchy--Schwarz in the remaining product \(n\) gives for \(j>1\)
+\[
+ |\mathbb E_m g(m)f(m)|^2\le R^{-1}
+ +R^{-2}\sum_{p\ne q}|\mathbb E_n f(pn)f(qn)|.
+\]
+Each cross term reduces to step \(j-1\) on \(s-1\) intervals.
+At step one use unweighted Chebotarev in the last interval.
+Taking successive limsups from last to first kills every cross term
+and then the diagonal. This proves existence by Fourier inversion.
+P14 makes the last estimate uniform in the moving pairs and
+sums the boxes in conductor order with either label condition.
 \end{proof}
 \Needspace{14\baselineskip}\phantomsection
 \begin{corollary*}[Prescribed flags in the primary group]\label{cor:graphfour}
@@ -18229,9 +18224,11 @@ is
 \[
              \prod_{j=1}^h 2^{\binom{2a_j}2-\binom{s_j}2}P_{2a_j}.
 \]
-Thus every such group occurs with the same marked residual
-representation. For several vertex kernels with independent
-exterior squares, the proportions multiply for a common twist.
+The same proportion holds with exactly \(s\ge h\ge1\) additional
+twisting primes for each fixed \(s\), also with individual admissibility.
+For several vertex kernels with independent exterior squares,
+the proportions multiply for a common twist using the largest height.
+The bound counts primes beyond the fixed graph. We claim no minimality.
 \end{corollary*}
 
 \begin{proof}
@@ -18250,9 +18247,11 @@ order gives the symplectic decomposition.
 Use \(2\sum a_j\) isolated vertices for existence.
 \end{proof}
 
-For instance, the third pairing picks out \(R_4\), the classes lifting to
-\(16\)-Selmer. This group has \(s_4\) cyclic factors of order \(16\)
-and \(s_j-s_{j+1}\) of order \(2^j\) for \(1\le j<4\).
+On a plane ask for \(h-1\) zero forms and then a perfect form.
+With exactly \(2,3,4\) new primes respectively, the proportions
+for \((\Z/4)^2,(\Z/8)^2,(\Z/16)^2\) are \(1/4,1/8,1/16\).
+Every fixed finite list of
+auxiliary primes may be avoided.
 
 \paragraph{When the total wedge vanishes.}
 Fix the first forms. For any two marked curves, or any finite
@@ -18322,8 +18321,7 @@ The individual second form on prime twists remains open here.
 
 \section{The eight outcomes on the four-cycle}
 
-\Needspace{20\baselineskip}
-\paragraph{Three independent tests on the four-cycle.}\label{par:cyclepair}
+\label{par:cyclepair}
 In the \hyperref[par:selmercycle]{cycle above}, order the vertices
 as \(73,79,239,743\). The opposite pairs and the full cycle give
 the three independent wedges
@@ -18344,24 +18342,22 @@ have rank zero with the prescribed planes as their entire
  \ell&19417&2393&15193&7673&3593&8849&36833&63097
 \end{array}
 \]
-For a separate check, twist \(E\) by \(\ell\) times each of
-\(-17447,58697,-1024086559\). The option \texttt{-{}-pairings}
-of \texttt{check\_selmer\_line.py} checks admissibility and
-uses PARI/GP 2.15.4 \texttt{ellrank} \cite{PariRanks}.
-Its third entry is \(\dim_{\F_2}(\Sha[2]/2\Sha[4])\), twice the
-indicated bit for each of the 24 curves. The original pattern
-is \(011\). On all 28 products of two listed primes the checker
-also finds \(b(pq)=b(p)+b(q)+b(1)\) for the pattern \(b\),
-as predicted by the variation formula. This uses no analytic
-rank assertion. The twist costs a squared prime. For rank zero at
-squarefree level see Theorem~\ref{th:semimulti}.
+For each listed prime \(\ell\), the three curves are the twists
+of \(E\) by \(-17447\ell\), \(58697\ell\) and \(-1024086559\ell\).
+Run \texttt{check\_selmer\_line.py} with \texttt{-{}-pairings}
+to check admissibility and read twice each bit from the
+third entry \(\dim_{\F_2}(\Sha[2]/2\Sha[4])\) of PARI/GP 2.15.4
+\texttt{ellrank} \cite{PariRanks}. All 28 products satisfy
+\(b(pq)=b(p)+b(q)+b(1)\) with \(b(1)=011\). The extra primes
+enter squared. For squarefree level see Theorem~\ref{th:semimulti}.
 
 On the \hyperref[par:cyclepair]{three planes} ask for \(b_i-1\)
 zeros then a one on plane \(i\), with \(b_i\ge1\). Independence
 on every surviving subset gives rank zero and \((\Z/2^{b_i})^2\)
-simultaneously with frequency \(2^{-\sum_i b_i}\) on products,
-hence \(1/64\) at exponent four and \(1/512\) at eight. This also
-works for all nonedges. Prime \(19417\) tests only the first zeros.
+simultaneously with frequency \(2^{-\sum_i b_i}\), even with exactly
+\(\max_i b_i\) extra primes. Thus two suffice for exponent four
+at frequency \(1/64\), three for eight at \(1/512\). This works for
+all nonedges. Prime \(19417\) tests only the first zeros.
 
 \chapter{Finite Selmer parity and the depth of inertia}\label{ch:19}\label{sec:finiteparity}
 
@@ -21412,6 +21408,7 @@ The author also used Claude (Anthropic) through Claude Code.
 \noindent P1--P11 follow the numbering of Appendix~D. P4 also proves
 Theorems~\ref{th:maninfour} and~\ref{th:manin1319}, P10 Theorem~\ref{th:univbetti}.
 P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}, P13 Theorem~\ref{th:unified}.
+P14 completes Theorem H.
 
 \smallskip
 \noindent\small
@@ -21428,6 +21425,7 @@ P12 proves Theorems~\ref{th:cohraise} and~\ref{th:coheis}, P13 Theorem~\ref{th:u
 \noindent\hyperref[sup:twistlaw]{P11\enspace Quadratic twists of a fixed newform}\dotfill\pageref{sup:twistlaw}\par
 \noindent\hyperref[sup:cohomology]{P12\enspace Integral cohomology and multiplicity}\dotfill\pageref{sup:cohomology}\par
 \noindent\hyperref[sup:unified]{P13\enspace Class groups and embedding dimension}\dotfill\pageref{sup:unified}\par
+\noindent\hyperref[sup:fixedcount]{P14\enspace Theorem H with a fixed number of primes}\dotfill\pageref{sup:fixedcount}\par
 \medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
@@ -28637,6 +28635,170 @@ at \(1,b\) are \(e_1,b e_1\). Thus the test gives
 \((b^2+b^{-1})e_1\ne0\). One pair detects the entire correction,
 although each nontrivial cyclic subgroup of \(U\) alone has zero second cohomology.
 \end{proof}
+
+\chapter{Theorem H with a fixed number of primes}\label{sup:fixedcount}
+
+Fix \(s\ge1\). In the notation of Theorem G write
+\(\Lambda=\Gal(A_\Sigma/K_2)\) for the group of local square
+labels on \(\mathcal U\). Each label has prime density
+\(\alpha=1/(3|\Lambda|)\). With the product label trivial the
+number of admissible \(m\le Y\) with \(\omega(m)=s\) is
+\[
+ N_s(Y)\sim |\Lambda|^{s-1}\alpha^s
+       \frac{Y}{\log Y}\frac{(\log\log Y)^{s-1}}{(s-1)!}.
+\]
+For individually admissible factors omit \(|\Lambda|^{s-1}\).
+We prove the translation assertion \((**)\) of Theorem H at
+step \(j\le s\) with errors \(o(N_s(Y))\) for either count.
+This includes the unweighted first step of Theorem G. The same
+asymptotics hold after excluding any fixed finite set of primes.
+For maximum conductor \(X\) take \(Y=(X/\max_i N(E_i))^{1/2}\).
+
+\paragraph{The moving lists.}
+Use the lists of restrictions of scalars and the notation
+\(D,d,J,W_J,\pi_J\) of Theorem H. Allow the two primes of
+each pair to have any \emph{equal} labels, so their product
+is square at \(\Sigma\). Fix the label of each remaining variable,
+without requiring their sum to be zero. Their product now has a
+fixed local square class at \(\Sigma\). Hence for each variety
+on the list its two-Selmer space is constant as the variables
+move. At \(\Sigma\) compare two choices by their locally square
+ratio. At the varying primes and at \(D\) use the vanishing
+of local \(H^1\) for \(W_J\), and elsewhere unramified conditions.
+
+All bounds below are uniform for bounded list size and bounded
+\(|D|\), with the original curves and \(s\) fixed. Indeed
+\(H^1(G_{\Q,\Sigma\cup D},V)=H^1(G_{\Q,\Sigma},V)\) by the
+same local vanishing and trivial inertia on \(V\) at \(D\).
+Here \(G_{\Q,T}\) allows ramification only at \(T\).
+The augmentation filtration thus bounds
+\(\dim H^1(G_{\Q,\Sigma\cup D},W_J)\) uniformly by exactness.
+So the numbers of histories, forms and Fourier characters at
+the finitely many steps are bounded independently of the primes.
+
+\paragraph{One large prime.}
+Put \(Z=Y^{1/\log\log Y}\). Suppose all primes in \(D\) are
+at most \(Z\), and let \(\sqrt Y<\ell\le x\), \(Y^{3/4}\le x\le Y\).
+Fix its label. For any first-form character nontrivial under
+\((**)\) we claim a signed sum \(o(x/\log x)\), uniformly.
+Any further small factors already fixed can be included in \(D\)
+and in the twists of the list.
+
+Compare the twist by \(\ell\) to the twist by a reference prime
+\(r\) of the same label outside \(D\), chosen from a sufficiently
+large fixed finite set for each label. The character of \(r\ell\)
+is trivial at \(\Sigma\). At \(v\in D\cup\{r\}\) use the
+coboundary lift of Theorem H in \cite[(3.5)--(3.6)]{MorganTwist}.
+For \(a=dP_v\) the extra invariant pairs this character with
+\(P_v\cup b+\gamma_{ab}\), a fixed local character.
+This works also at \(r\) where the twist is ramified, since
+the lift is a coboundary and the only varying input is the
+square class of the unit \(\ell\). These terms require just
+quadratic labels. At \(\ell\) the primitive formula applies
+since Frobenius minus one is invertible on every graded piece.
+
+Thus, including the constant from the reference twist, the
+sign is a class function of Frobenius at \(\ell\).
+It factors through a Galois field \(L/\Q\)
+cut out by the actions on the \(W_J\), the quadratic labels,
+the input cocycles and their primitives. As in Theorem G remove
+unwanted odd inertia of the primitives by quadratic characters.
+The degree is bounded since the actions, labels and cocycles
+take boundedly many values and each primitive on their joint
+kernel is a binary character invariant under conjugation.
+The field is unramified outside \(\Sigma\cup D\cup\{r\}\), so
+\(\log|\operatorname{disc}L|\ll 1+\log Z\) by tameness at
+large primes and bounded local discriminants at the others.
+
+The commutator \(z=[b_d,h']\) in the first-form proof of
+Theorem H can be chosen to reverse this sign. Inertia still
+interchanges just its own pair and the evaluation argument uses
+only quadratic fields alongside the residual field. The element
+\(z\) fixes all actions, labels and cocycles. Thus \(z\) is
+central by the conjugation invariance just proved. Multiplication
+by \(z\) pairs the allowed conjugacy classes with equal sizes.
+
+\Needspace{6\baselineskip}
+\paragraph{Why an exceptional zero does not bias the sign.}
+For a pair represented by \(g,zg\) use the \emph{same} abelian
+subgroup \(B=\langle g,z\rangle\) in Thorner--Zaman
+\cite[Theorem 1.4]{TZuniform}. For \(K=L^B\), \(n_K=[K:\Q]\),
+their parameter \(|\operatorname{disc} K|\,Q_B n_K^{n_K}\),
+with \(Q_B\) the maximum conductor norm, is at most
+\(|\operatorname{disc} L|\,[L:\Q]^{[L:\Q]}\) by conductor--discriminant.
+Its logarithm is \(o(\log x)\) uniformly. Both class estimates
+therefore have error \(o(x/\log x)\). The main terms agree.
+The only possible difference is the factor \(\chi(g)\) versus
+\(\chi(zg)\) on a term involving \(\operatorname{Li}(x^\beta)\)
+for a real character of \(B\). We may discard
+\(1-\beta\ge c/(1+\log|\operatorname{disc} L|)\) for fixed
+\(c>0\), since that term is already \(o(x/\log x)\).
+
+For \(c\) sufficiently small the remaining zero of \(\zeta_L\)
+is simple by \cite[Theorem 3.1]{TZuniform} and bounded degree.
+In the factorisation over the fixed field of \emph{any} abelian
+subgroup exactly one character vanishes there, since all factors
+are holomorphic at \(\beta<1\). Take
+\(B'=\langle b_d,z\rangle\). Conjugation by \(h'\) normalises
+\(B'\) and sends \(b_d\) to \(z^{-1}b_d\). It preserves the
+Hecke \(L\)-functions up to permuting characters, so the unique
+vanishing character is trivial on \(z\). The product of the
+factors trivial on \(z\) is \(\zeta_{L^{\langle z\rangle}}\).
+This zeta function therefore vanishes at \(\beta\). Factoring
+it now over \(K\) shows \(\chi(z)=1\) for the exceptional
+character of \(B\) as well. The two secondary terms therefore agree. This proves
+cancellation, and
+discarding primes up to \(\sqrt Y\) costs \(o(x/\log x)\).
+
+\paragraph{One small prime for each reduction.}
+Fix \(0<\epsilon<1\). Give the \(s-1\) small primes disjoint
+intervals \([P,(1+\epsilon)P)\) in \([\log Y,Z]\) with fixed
+labels, excluding \(D\). Each has size tending uniformly to
+infinity by the prime number theorem for the fixed label fields.
+Use the independent large-prime range above. On this box prove
+\((**)\) in normalised averages by induction on \(j\), with
+multiplicative weights bounded by one for \(j\ge2\).
+At step one freeze all small primes and use the uniform estimate.
+For \(j>1\) use the squared-average inequality in Theorem H.
+Indeed \(g(pn)=g(p)g(n)\) by disjointness. Cauchy--Schwarz
+removes \(g(n)\) before expanding in the first variable, so
+the correlations needed at the next step are unweighted.
+The diagonal costs the reciprocal of the first interval's prime
+count. For distinct \(p,q\) in it, their labels agree. Add them
+to \(D\) as a pair and include the two twists and their Weil
+restriction as in \((*)\). The partition by earlier forms and
+the orthogonal lift test are unchanged by \((**)\) on the
+enlarged list. The product of signs reverses under one such
+translation, so its Fourier expansion uses only nontrivial
+characters of these translations. The bounded number of terms
+and uniform induction at \(j-1\) give \(o(1)\) for each cross
+average. This proves the box assertion.
+
+\paragraph{Returning to conductor order.}
+Discard \(m\le\sqrt Y\). The largest prime is now at least
+\(Y^{1/(2s)}\). For the product \(a\) of the others there
+are \(O_s(Y/(a\log Y))\) choices. By Mertens the harmonic
+mass of primes up to \(Y\) outside \([\log Y,Z]\) is
+\(O(\log\log\log Y)\), hence negligible compared to
+\(\log\log Y\). Partition that range geometrically as above.
+The final incomplete interval and repetitions of an interval
+also give negligible totals, since each interval has bounded
+harmonic mass. These bounds apply to absolute values of weights.
+For the remaining prefixes \(Y/a\ge Y^{3/4}\) eventually, and
+largest primes below \(\sqrt Y\) cost at most \(\sqrt Y Z^{s-1}\).
+On each box freeze the cutoff \(Y/a\) at its minimum. By the
+prime number theorem the loss is at most
+\((O_s(\epsilon)+o(1))Y/(a\log Y)\) per prefix. Sum the
+uniform box estimates and then send \(\epsilon\) to zero.
+
+For \(s=1\) there is no prefix and the argument uses only
+the last prime. For the unsigned count each small label contributes harmonic
+mass \(\sim\alpha\log\log Y\) and the last label contributes
+\(\sim\alpha Y/(a\log Y)\) choices. Order the small primes,
+sum over \(|\Lambda|^{s-1}\) label assignments with the last
+forced (one assignment for individual admissibility), and
+divide by \((s-1)!\). This gives the stated count and completes
+the fixed-prime proof.
 
 \fi
 
