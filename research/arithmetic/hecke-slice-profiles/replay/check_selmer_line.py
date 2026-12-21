@@ -4,6 +4,7 @@
 Run with Python 3 and gp (tested with PARI 2.15). No curve database or
 rank input. The cycle tests both local components for all 16 subsets.
 Use --parity for four split raises (PARI/GP 2.15.4, 5G stack).
+Use --semistable for the positive signs at 7327 and 20257 (6G stack).
 Use --sha for the two central values, with integer and rational bounds.
 Use --pairings for the three planes at 431 twisted by common primes and products.
 Use --lifting for the finite algebra of the second pairing, without PARI.
@@ -335,7 +336,7 @@ def check_borders(rows=(), v=0):
 # The signs are cut over Q. Work on the dual modulo 2^24, so the
 # winding functional is a column. Quotient by the images of two high
 # powers. The resulting quotient has one coordinate per local degree.
-PARITY = r"""
+SIGN_METHODS = r"""
 E=ellinit([1,0,0,0,-1]);
 a=(y^2-1)/4;
 require(ellap(E,431)==-1 && ellap(E,3)==1 && ellap(E,5)==1,"old traces");
@@ -359,21 +360,23 @@ globalrow(q,ell,z)={
   print([q,t,i,(q+1-ellap(E,q))/2%2,ell,ellap(E,ell)]);
 }
 
-parcut(M,L,n,i,ell)={
+parcut(M,L,n,i,ell,extra)={
   my(d=#L,B=2^24,T=mshecke(M,3,L)-1,V=mshecke(M,5,L)-1);
   require(denominator(T)%2 && denominator(V)%2,"unstable");
   T=Mod(1,B)*T~; V=Mod(1,B)*V~;
   require(T*V==V*T,"commutation");
-  my(C=concat(T^(24*d),V^(24*d)),rc=matindexrank(Mod(lift(C),2)),
+  my(Y=mshecke(M,ell,L)-ellap(E,ell));
+  require(denominator(Y)%2,"trace denominator");Y=Mod(1,B)*Y~;
+  require(Y*T==T*Y && Y*V==V*Y,"probe commutation");
+  my(C=concat(T^(24*d),V^(24*d)));
+  if(extra,require(d-matrank(Mod(lift(C),2))==10,"rank before the extra cut");C=concat(C,Y^(24*d)));
+  my(rc=matindexrank(Mod(lift(C),2)),
     a=rc[1],b=rc[2],m=d-#a,l=setminus([1..d],Vec(a)),D=vecextract(C,a,b));
   my(J=Mod(lift(Mod(lift(D),2)^-1),B));
   for(z=1,5,J=J*(2-D*J));
   require(J*D==matid(#a),"inverse");
   my(R=vecextract(C,l,b)*J);
   require(R*vecextract(C,a,[1..#C])==vecextract(C,l,[1..#C]),"quotient");
-  my(Y=mshecke(M,ell,L)-ellap(E,ell));
-  require(denominator(Y)%2,"trace denominator");Y=Mod(1,B)*Y~;
-  require(Y*T==T*Y && Y*V==V*Y,"probe commutation");
   my(F=vecextract(Y,l,l)-R*vecextract(Y,a,l),detval=-1);
   if(i==1,
     my(W=mseval(M,L,[0,oo])~,Z=vecextract(W,l)-R*vecextract(W,a),
@@ -382,14 +385,17 @@ parcut(M,L,n,i,ell)={
   print([n,i,d,m,lift(Mod(1,256)*Vec(charpoly(lift(F)))),detval]);
 }
 
-parsigns(q,ell)={
+parsigns(q,ell,{positive=0},{extra=0})={
   my(n=431*q,M=msinit(n,2,1),P=msatkinlehner(M,431),Q=msatkinlehner(M,q),
      U=mshecke(M,q));
-  forstep(i=1,-1,-2,
+  forstep(i=1,if(positive,1,-1),-2,
     my(L=matrixqz(matker(matconcat([P-i;Q+1;U-1])),2));
     require(matrank(Mod(1,2)*L)==#L,"sign basis");
-    parcut(M,L,n,i,ell));
+    parcut(M,L,n,i,ell,extra));
 }
+"""
+
+PARITY = SIGN_METHODS + r"""
 globalrow(13,3,y^2+y-7)
 globalrow(31,19,-5*y^2+3*y+17)
 globalrow(43,11,7*y^2+y-35)
@@ -454,6 +460,43 @@ def check_parity():
                    for i, a in enumerate(reversed(row[4]))]
         if [i for i, t in enumerate(weights) if t == min(weights)] != face:
             raise ArithmeticError("cubic face")
+
+
+SEMISTABLE = SIGN_METHODS + r"""
+for(j=1,3, {
+  Dold=3*aa[j]^2+aa[j]/2;
+  uold=Dold/2^valuation(Dold,2);
+  require(padicprec(uold,2)>=3 && lift(uold)%8==[1,1,7][j],"old derivative")
+})
+globalrow(17,19,19*y^2-y-87)
+globalrow(47,3,y^2+3*y-11)
+require(valuation(18-ellap(E,17),2)==2,"old depth");
+parsigns(17,19,1,1)
+parsigns(47,3,1)
+"""
+
+
+def check_semistable():
+    rows = list(map(json.loads, gp(COMMON + SEMISTABLE, "6G").splitlines()))
+    if rows != [
+        [17, [1, 7, 1], 2, 0, 19, 5],
+        [47, [5, 5, 7], 3, 1, 3, 1],
+        [7327, 1, 164, 6, [1, 64, 246, 102, 128, 32, 16], 15],
+        [20257, 1, 437, 4, [1, 148, 222, 204, 168], 10],
+    ]:
+        raise ArithmeticError(f"squarefree sign data changed: {rows}")
+    # Low valuations of the trace shift are the inertia valuations.
+    # A single face of horizontal length h and height one accounts for
+    # every root of valuation < 1. The other roots have valuation >= 1.
+    for field, row, h in zip(rows[:2], rows[2:], (3, 2)):
+        level, _, _, n, coeff, winding = row
+        val = [(a & -a).bit_length()-1 if a else 8 for a in reversed(coeff)]
+        weight = [h*v+i for i, v in enumerate(val)]
+        face = [i for i, z in enumerate(weight) if z == min(weight)]
+        if face != [n-h, n] or any(v+i < n-h+1 for i, v in enumerate(val)):
+            raise ArithmeticError("unexpected Newton polygon")
+        print(level, "residues", field[1], "small slopes", h, "x 1/"+str(h),
+              "binary primary dimension", h-1, "winding valuation", winding)
 
 
 def gp(script, stack="256M"):
@@ -613,6 +656,8 @@ def main():
                       help="test all eight joint pairing patterns and their products")
     mode.add_argument("--parity", action="store_true",
                       help="compare dyadic lines, signs and winding symbols at 431q")
+    mode.add_argument("--semistable", action="store_true",
+                      help="test the two squarefree primary groups in companion P5")
     mode.add_argument("--sha", action="store_true",
                       help="certify two Selmer dimensions and two nonzero central values")
     mode.add_argument("--transitions", action="store_true",
@@ -627,6 +672,8 @@ def main():
         return check_pairings()
     if args.parity:
         return check_parity()
+    if args.semistable:
+        return check_semistable()
     if args.sha:
         rows = list(map(json.loads, gp(COMMON + SHA).splitlines()))
         if rows != SHA_EXPECTED:

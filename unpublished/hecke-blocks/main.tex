@@ -18242,8 +18242,8 @@ indicated bit for each of the 24 curves. The original pattern
 is \(011\). On all 28 products of two listed primes the checker
 also finds \(b(pq)=b(p)+b(q)+b(1)\) for the pattern \(b\),
 as predicted by the variation formula. This uses no analytic
-rank assertion. The auxiliary prime enters the conductor squared,
-so the construction leaves the semistable question open.
+rank assertion. The twist costs a squared prime. For rank zero at
+squarefree level see \href{hecke-companion.pdf#appendix.P5}{P5 of the companion}.
 
 For the \hyperref[par:cyclepair]{three planes of the four-cycle},
 each plane can now be assigned either \((\Z/2)^2\) or
@@ -18626,18 +18626,16 @@ is divisible by three. Thus \(e=3,d=1\) there. Apply the
 theorem to obtain \(X_\lambda\simeq\cO/\pi^2\).
 \end{proof}
 
-\paragraph{The pairing at \(15947\).}
-Here the length is two and the \(\lambda\)-kernel has dimension
-one. To see the obstruction above explicitly, take a generator
-\(g\) of \(X_\lambda\). Since \(e=3\) and \(k=\F_2\), the pair
-\(g,\pi g\) is a binary basis. Balance gives
-\(B(\pi g,\pi g)=B(g,\pi^2g)=0\), so perfection forces
-\(B(g,\pi g)\ne0\). Thus the diagonals at \(g\) for \(B\) and
-its unit rescaling \(B(-,(1+\pi){-})\) differ. Both diagonals
-are additive with values killed by two and vanish on \(\pi g\).
-Exactly one of the two pairings is therefore nonalternating. This calculation
-concerns the two self-dualities on the coefficient lattice
-and makes no assumption on a principal polarisation of \(A\).
+\paragraph{From \(15947\) to a family.}
+Here \(g,\pi g\) for any generator \(g\) of \(X_\lambda\) form a binary
+basis. Balance gives \(B(\pi g,\pi g)=0\), so perfection gives
+\(B(g,\pi g)\ne0\). The additive diagonals of \(B\) and its rescaling
+by \(1+\pi\) agree at \(\pi g\) and differ at \(g\). Exactly one
+is nonzero, without assuming a principal polarisation.
+\href{hecke-companion.pdf#theorem.P5.2}{Theorem P5.2 in the companion}
+gives a set of primes \(q\) of density \(1/32\) with
+\(X_\lambda\simeq(\Z/2)^{j-2}\), \(j\ge4\), on one totally ramified
+orbit at \(431q\). No twist is needed.
 
 \chapter{Optimal newform quotients with even Manin index}\label{ch:20}
 
@@ -20343,13 +20341,14 @@ The author also used Claude (Anthropic) through Claude Code.
 \medskip Roy van Rijn
 \end{center}
 \noindent This companion uses the statements and notation of the
-\href{hecke-blocks.pdf}{monograph}. References outside P1--P4
+\href{hecke-blocks.pdf}{monograph}. References outside P1--P5
 go to that volume. The proof of the chain comparisons begins
 below. Section~\ref{sec:primea5} asks which directions remain at
 prime level. P2 (p.~\pageref{sup:raised}) works out the higher
 readings of the repeated root. P3 (p.~\pageref{app:boundary})
 treats the derived action. P4 (p.~\pageref{sup:manin})
-computes the Manin contribution from a dyadic line.
+computes the Manin contribution from a dyadic line. P5
+(p.~\pageref{sup:semisha}) treats rank zero at squarefree levels.
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
 \renewcommand{\theHchapter}{P\arabic{chapter}}
@@ -22715,6 +22714,378 @@ coefficients on a newform would leave the full coefficient order,
 the connected line in a common integral basis and the orbit
 projection to check. Unboundedness requires simultaneous
 realisation with unbounded rank.
+
+\chapter{Rank zero and primary groups at squarefree level}\label{sup:semisha}
+
+At \(431\cdot37\) a cubic completion of a coefficient field supplies
+two binary classes in \(\Sha\). We can predict the field degree and
+the number of classes together. The key is to count the inertia
+depths on a whole sign space before trying to separate its lines.
+
+The auxiliary primes of \hyperref[th:jointpair]{Theorem G} and
+\hyperref[th:secondpair]{Theorem H} act as three-cycles. Their
+residual trace is one, so Theorem~\ref{th:once} gives only old
+forms at squarefree raises there. Even at another good odd prime,
+ramified quadratic twisting acts by \(-I\) on four-torsion at
+some inertia element, whereas Steinberg inertia fixes a primitive
+vector. We change the primes and use the connected line instead.
+
+\paragraph{Several primes at once.}
+Take a nonempty finite set \(Q\) of transvection primes for
+\(E=[1,0,0,0,-1]\) of conductor \(431\). Work at squarefree
+level \(431\prod_{q\in Q}q\), always new with \(U_q=1\) for
+\(q\in Q\), above \(E[2]\). Use the model with full coefficient
+ring as in Chapter~\ref{ch:16}. At a place \(\lambda\) over two
+write \(\cO,\pi,e\) for the local integers, uniformiser and
+ramification index, and \(T=T_\lambda A_f\). Put
+\[
+ d_Q=\max\{0\le a\le e:\ I_q\text{ acts trivially on }T/\pi^aT
+                  \text{ for every }q\in Q\}.
+\]
+This is the minimum of the individual truncated inertia depths.
+
+\begin{theorem}[Simultaneous rank zero at squarefree levels]\label{th:semimulti}
+Suppose \(b_Q=0\) in \hyperref[th:selmerline]{Theorem F}
+and \(Q\) contains an eligible prime of Theorem~\ref{th:raised431}.
+For every form on the positive root number sign
+\(W_{431}=(-1)^{|Q|+1}\) we have
+\[
+  \operatorname{rank} A_f(\Q)=0,\qquad
+  \Sha(A_f/\Q)[\lambda^\infty]\simeq\cO/\pi^{e-d_Q}.
+\]
+Such forms exist. The connected line equals the global line
+exactly when \(d_Q<e\).
+\end{theorem}
+
+\begin{proof}
+Both original signs occur by the \hyperref[cor:localpairs]{newform sign count}.
+The root number is \(-W_{431}\prod_{q\in Q}W_q\), with \(W_q=-1\).
+Theorem~\ref{th:selmerline} bounds the finite Selmer dimension by one.
+On the positive sign, the corank parity formula at the start of
+Chapter~\ref{ch:19} forces corank zero. Thus \(A_f(\Q)\) is finite
+and the entire primary group \(X_\lambda\) is finite cyclic over
+\(\cO\), possibly zero.
+
+We verify the two inputs to the quadratic refinement argument
+of Theorem~\ref{th:finiteparity}. First, modulo \(\pi^{d_Q}\)
+the representation is the binary one extended to this ring.
+Indeed \hyperref[th:branches]{Theorem C} makes the system old
+at all added primes simultaneously. The old quadratic at an
+eligible \(q_0\in Q\) forces \(T_{q_0}^{(0)}=q_0+1=0\) there.
+At \(431\) the sign reduces to one. In the base special fibre
+the good trace radical is spanned by \(1+U_{431},T_{q_0}^{(0)}\)
+by the base computation in Theorem~\ref{th:raised431}. Both
+vanish. The remaining ordinary mark does not affect the traces.
+Absolute irreducibility and the \hyperref[lem:fourmat]{four-matrix lemma}
+give the asserted basis.
+
+Second, if \(d_Q<e\), choose a prime attaining the minimum.
+Over \(\cO/2\) its Frobenius and tame inertia have simultaneous
+matrices \(I+e_{12}, I+c e_{12}\), with \(v_\pi(c)=d_Q\).
+Indeed the first difference squares to zero and is residually
+nonzero. Both differences map into the same Steinberg line
+and kill it modulo two. No other prime enters this test.
+
+For clarity, let \(L\) generate the integral dual of \(\cO\)
+over \(\cO\). The refinement criterion in the proof of
+Theorem~\ref{th:finiteparity} uses only cyclicity, corank zero
+and the determinant pairing with the rational Kummer conditions.
+These apply unchanged at several primes. The binary invariant
+quadratic \(v^2+vw+w^2\) modulo \(\pi^{d_Q}\) gives invariant
+refinements for every scalar multiple of \(\pi^{e-d_Q}\).
+Thus \(\pi^{e-d_Q}X_\lambda=0\). For \(d_Q<e\), the two matrices
+above would force
+\(\bar L(\pi^{e-d_Q-1}(c+c^2)t^2)=0\) for all \(t\in\cO/2\)
+at the preceding power. This fails on the socle, proving equality
+of lengths. The line assertion follows from Theorem~\ref{th:selmerline}.
+Under the other hypotheses, exponent four in this component
+therefore requires \(b_Q>0\).
+\end{proof}
+
+Corollary~\ref{cor:semigraph} below gives an infinite sequence
+satisfying the hypotheses on every nonempty finite subset.
+
+\paragraph{One prime and a positive-density conclusion.}
+
+Return to a single eligible prime \(q\). Keep \(U_q=1\)
+and \(U_{431}=-1\). Count once per \(\Q_2\)-orbit, with local
+integers \(\cO_\lambda\), uniformiser \(\pi_\lambda\), ramification
+index \(e_\lambda\) and residue degree \(f_\lambda\). Write
+\[
+ X_\lambda=\Sha(A_f/\Q)[\lambda^\infty],\qquad
+ s(q)=\sum_\lambda\dim_{\F_2}X_\lambda .
+\]
+These groups are finite and killed by two by
+Theorem~\ref{th:finiteparity}. Other residual blocks at two are
+outside the sum. In \(K=\Q(y)\), \(y^3-y-8=0\), use the embeddings
+\(y\equiv24,13,27\bmod32\). Take the normalised generator \(x\)
+of the degree-one prime over \(q\) from Theorem~\ref{th:raised431}
+and delete its unique entry \(3\bmod4\).
+
+\begin{theorem}[Primary groups at squarefree raises]\label{th:semisha}
+All these varieties are semistable, absolutely simple and of
+Mordell--Weil rank zero. Distinct \(q\) give geometrically
+nonisogenous varieties.
+Suppose the two retained residues of \(x\) agree. Let \(i\) be
+the deleted position, and put \(\nu=\gamma_i(x)+\gamma_k(x)\)
+for either \(k\ne i\), with \(\gamma\) the bit of \(5\) modulo eight.
+Write \(\dim_{\F_2} A=4(j+2)\) for the full raised block.
+Then
+\[
+\begin{array}{c|c|c}
+  & s(q)&\#\{\lambda:X_\lambda\ne0\}\\ \hline
+ i=3 & j-2 &1\\
+ i=2,\ \nu=1 & j-2 &1\text{ or }2\\
+ i=2,\ \nu=0 &\le j-3&\le j-3
+\end{array}
+\]
+In the last row equality \(s(q)=j-3\) holds if
+\(v_2(q+1-a_q(E))=2\). In the first row the unique contributing orbit is totally ramified
+of degree \(j-1\), and
+\[
+ X_\lambda\simeq\cO_\lambda/\pi_\lambda^{j-2}
+            \simeq(\Z/2)^{j-2}\quad\text{as additive groups}.
+\]
+In particular a set of primes of natural density \(3/64\) gives
+exactly one nonzero group, of order two. A disjoint set of
+density \(1/32\) gives at least two independent binary classes
+on a single orbit.
+\end{theorem}
+
+\begin{proof}
+Apply the last paragraph of the proof of Theorem~\ref{th:semimanin}
+to squarefree level \(431q\). Inertia is unipotent and nontrivial
+at each level prime. Every geometric endomorphism is defined over
+\(\Q\), and the bad primes distinguish different \(q\). These
+properties persist under isogeny. The root number is positive.
+Theorem~\ref{th:finiteparity} gives rank zero and computes
+\(X_\lambda\) from inertia. We determine how much inertia can vanish.
+
+\emph{The cost of killing inertia.}
+Use \(c\) from the proof of Theorem~\ref{th:finiteparity},
+generating the inertia ideal at \(q\), and write \(R\) for the
+integral new order on these signs. By
+\hyperref[th:signlattice]{Theorem D} at one prime the indicated
+sign quotient is torsion-free, of rank \(j+1\) by the
+\hyperref[cor:localpairs]{sign count}. At the base let \(B\)
+be the integral block and \(S=B/(1+U_{431})\).
+The same theorem with no added primes gives
+\(S\simeq\Z_2\oplus\F_2^2\) as a module. Its free quotient is
+evaluation at \(E\) by the \hyperref[par:signcut]{base sign calculation}.
+The torsion injects into \(S/2S\) as its radical, whose square
+is zero by the base calculation in Theorem~\ref{th:raised431}.
+Thus the maximal ideal kills the torsion.
+
+Put \(\Delta=q+1-a_q(E)\) and \(a=v_2(\Delta)\).
+By \hyperref[th:branches]{Theorem C}, imposing oldness and
+the two signs in either order gives
+\[
+ R/cR=S/(q+1-T_q^{(0)}).
+\]
+Indeed the new equation \(U_q^2=1\) is automatic at \(U_q=1\),
+and the old quadratic specialises to the displayed relation.
+The element on the right kills the torsion and projects to
+\(\Delta\ne0\). Its ideal therefore meets the torsion trivially.
+For the characteristic polynomial \(P(X)\) of \(c\) on \(R\),
+\[
+             v_2(P(0))=\ell_{\Z_2}(R/cR)=a+2.             \tag{1}
+\]
+Omitting the torsion would change (1) by two.
+
+\emph{A determinant with exactly this constant term.}
+In the proof of Theorem~\ref{th:finiteparity} the joint trace
+order of \(E\) and the split new points has maximal ideal
+\((2,u,s,c)\), with \(u=U_{431}+1\) and \(s=\Tr F_q-a_q(E)\).
+Write the matrices \(H=\rho(\tau)-I,\ M=\rho(\sigma)-I\)
+at two as power series over \(\Z_2\) in \(u,s,c\), using
+reciprocity at \(-1,2\), respectively. Their constant matrices
+are \(H_E,M_E\) by the old augmentation. Substitute
+\((0,\Delta,X)\), the new sign values with \(c\) left variable.
+In a basis lifting \(P_1,P_i\) take the first column \(v=H e_1\)
+and form
+\[
+                     D(X)=\det(v,Mv).
+\]
+At every new point \(H\) maps into the connected line, which
+\(M\) preserves. Hence \(D(c)=0\). Moreover \(c\) separates the
+geometric points on these signs. Equal values give equal good
+traces by the same generators and hence the same normalised
+newform by multiplicity one. The sign space is new at both primes, so \(P\) has simple roots.
+All reduce to zero, so division by the distinguished polynomial
+\(P\) gives \(D=P\,U\) in \(\Z_2[[X]]\), since the remainder
+vanishes on all \(j+1\) roots.
+
+Write \(n_kP_k=0,\ n_kP_l=P_k\) for \(l\ne k\).
+The first-order rows used in Theorem~\ref{th:finiteparity} give
+\[
+ H=H_E+\Delta n_1+X n_i,\qquad
+ M=M_E+\Delta(n_1+n_3)+XG,\quad G=\sum_k\gamma_k(x)n_k
+ \quad\bmod (2,X)^2 .
+\]
+Lift the binary matrices entrywise. Choose the series using these
+linear terms and an error in \((2,u,s,c)^2\) with zero constant
+term, as evaluation at \(E\) sets all three variables to zero.
+Thus at \(X=0\) the errors are multiples of \(2\Delta\).
+
+The matrix \(M_E/2\) is scalar modulo two. Indeed the
+\hyperref[par:both431]{division derivatives} at the three roots
+have odd parts \(1,1,7\bmod8\). All pair trivially with \(2\) by the dyadic Hilbert symbol.
+A half of \(P_k\) has abscissa differing from its root by the
+square root of this derivative. Thus \(\sigma\) sends each half
+to itself or its negative, so \(M_E/2\) preserves all three lines.
+
+Now \(v_E=H_Ee_1\) satisfies \(v_E/2\equiv e_1\bmod2\), and
+\(M_Ev_E\) is on its line. Since \(n_1e_1=0\bmod2\), we have
+\(v(0)-v_E\in2\Delta\Z_2^2\). Expanding the determinant gives
+\[
+ \frac{D(0)}{4\Delta}\equiv
+      \det(e_1,(n_1+n_3)e_1)=1\pmod2 .
+\]
+Indeed replacing \(v_E\) costs a multiple of \(8\Delta\)
+since \(M(0)\) is even. By (1), \(U\) is a unit.
+
+\emph{Counting the valuations.}
+Set \(\mu=\Delta/2\bmod2=[i=3]\) by the
+\hyperref[par:both431]{divisibility test}. At \(X=2Y\), modulo two,
+\(v/2=(1,Y)^t\) and, up to a scalar,
+\(M/2=\mu(n_1+n_3)+Y\nu n_i\). Consequently
+\[
+ \frac{P(2Y)}8\equiv\frac{D(2Y)}8\equiv
+ \begin{cases}
+  1+\nu Y+Y^2 & i=3,\\
+  \nu Y & i=2
+ \end{cases}\pmod2 .                                      \tag{2}
+\]
+The determinant supplies divisibility by eight coefficientwise,
+and \(U(2Y)\equiv1\). For \(i=3\) the off-diagonal entries of
+\(n_1+n_3\) are both one. For \(i=2\) its coefficient vanishes.
+
+Let \(m\) be the minimum coefficient valuation of \(P(2Y)\).
+Factoring into \(2Y-\alpha\) over a splitting field gives
+\[
+ m=\sum_{\alpha}\min(1,v_2(\alpha))
+   =\sum_\lambda f_\lambda d_\lambda,\qquad
+ s(q)=j+1-m .
+\]
+Indeed coefficient minima add by reduction after scaling, and
+\(d_\lambda=\min(e_\lambda,v_{\pi_\lambda}(c))\).
+The last equality is Theorem~\ref{th:finiteparity}.
+In \(2^{-m}P(2Y)\bmod2\) the degree counts roots of valuation
+at least one and the order at zero counts those strictly above
+one, both with multiplicity.
+
+For \(i=3\), (2) gives \(m=3\) and two roots of valuation one.
+The other \(j-1\) roots have total valuation one by (1).
+Each local orbit contributes the positive integer
+\(f_\lambda v_{\pi_\lambda}(c)\), so they form a single orbit,
+with \(f_\lambda=d_\lambda=1\). For \(i=2,\nu=1\) there is one
+root above one and none at one. Thus the remaining roots have
+total valuation two after truncation, allowing at most two
+contributing orbits. In the last row \(m\ge4\), with equality if \(a=2\)
+by the constant term (1).
+
+Finally the \hyperref[par:raycounts]{ray count} makes \(i\)
+uniform on \(2,3\) and the three \(\gamma\)-bits independent
+and uniform given eligibility, of density \(1/4\). The pair
+\(5,5\) gives \(j=3\). Three quarters of this row give exactly
+one binary dimension, the rest zero. The pair \(1,1\) gives
+\(j\ge4\), and half this row has \(i=3\). This gives
+\(3/64\) and \(1/32\), respectively.
+\end{proof}
+
+\paragraph{Which lifts survive?}
+For \(i=3\) put \(h=j-2\) on the contributing orbit.
+By Kummer and rank zero, \(\lambda^a\)-Selmer maps onto
+\(\pi_\lambda^{a-1} X_\lambda[\pi_\lambda^a]\) in \(\lambda\)-Selmer,
+nonzero exactly for \(1\le a\le h\). For a generator \(g\),
+balance and perfection give \(B(g,\pi_\lambda^{h-1}g)\ne0\).
+Yet \(2X_\lambda=0\), so this component receives zero from
+\(4\)-Selmer in \(2\)-Selmer. Joint higher pairings remain open.
+
+
+\begin{proposition}[Two squarefree sign checks]\label{prop:semicheck}
+At \(431\cdot17\) and \(431\cdot47\) the positive split signs
+each have one contributing local orbit. Their primary groups
+are \((\Z/2)^2\) and \(\Z/2\), respectively.
+Every newform in these two sign blocks has nonzero central value.
+\end{proposition}
+
+\begin{proof}
+The normalised generators in \(y^3-y-8=0\) are
+\(19y^2-y-87\) and \(y^2+3y-11\), with residues \(171,557\).
+At \(17\) we have \(i=2,\nu=0,\ a=2\) and \(j=5\) by P2.
+At \(47\) we have \(i=3,\ j=3\). Thus
+Theorem~\ref{th:semisha} gives totals two and one.
+
+Use the positive cut of Proposition~\ref{prop:paritycheck}.
+For \(Y=T_\ell-a_\ell(E)\) the checker gives the nonleading
+coefficients of its characteristic polynomial modulo \(256\)
+in descending order and the winding determinant valuation.
+\[
+\begin{array}{c|c|c|c|c|c}
+ q&\ell&a_\ell(E)&\text{ranks}&\text{coefficients}& v_2\\\hline
+ 17&19&5&164\to10\to6&64,246,102,128,32,16&15\\
+ 47&3&1&437\to4&148,222,204,168&10
+\end{array}
+\]
+At \(17\) the first two probes \(T_3,T_5\) leave ten dimensions.
+Include \(Y\) in the same primary cut to reach the required six.
+Both final ranks are \(j+1\). The slopes for roots of valuation
+below one give three roots of valuation \(1/3\) and two of
+valuation \(1/2\), respectively. These valuations agree with
+those of \(c\) by the probe formula of Theorem~\ref{th:finiteparity}.
+Each set is one orbit by ramification. The winding determinants
+are nonzero modulo \(2^{24}\), so the Mellin argument of
+Proposition~\ref{prop:paritycheck} applies to every line.
+Run \texttt{check\_selmer\_line.py -{}-semistable} to reproduce the cuts.
+\end{proof}
+
+\begin{corollary}[Prescribing the single-prime groups on a graph]\label{cor:semigraph}
+Fix a finite or countable simple graph. At each vertex prescribe
+the total binary primary dimension on its single raise to be zero,
+one or at least two. There are distinct eligible primes realising
+all prescriptions, with
+\[
+             b_S=\operatorname{nullity}_{\F_2}(I+\Gamma[S])
+\]
+for every finite vertex set \(S\), where \(\Gamma\) is the adjacency
+matrix. Every nonempty set with invertible \(I+\Gamma[S]\) satisfies
+Theorem~\ref{th:semimulti}. In particular an edgeless graph allows
+all single-prime choices while retaining rank zero on the specified
+signs for every nonempty finite subset.
+\end{corollary}
+
+\begin{proof}
+Require \(i=3\) and pair \(15,55,11\), respectively.
+Apply Theorem~\ref{th:finiteparity} for \(15\) and
+Theorem~\ref{th:semisha} otherwise. In the
+\hyperref[lem:selmermatrix]{matrix lemma} take \(d=P_1,c=P_2\).
+There is no auxiliary corner since the cubic class number is one.
+Eligibility gives \(v_q=1\) by evaluation of \(13-6y\) at the
+quadratic prime. The singleton global line is \(P_3=c+d\)
+by Theorem~\ref{th:finiteparity}, so \(M_{qq}=1\).
+
+Take the normal closure \(F\) of the
+\hyperref[par:raycounts]{ray field}, including \(\Q(V)\).
+It is unramified outside \(2,431\) at finite places.
+The \(n\) earlier classes \(a_p\) restrict to a homomorphism
+\(G_F\to V^n\). Inertia at each earlier \(p\) has nonzero image
+in just its own coordinate, by the \(t_p\)-term and unramifiedness
+of \(F\) there. The image is \(S_3\)-stable, so contains that
+whole copy of \(V\) and hence all of \(V^n\). Lifting a reflection
+over any allowed Frobenius in \(F\) therefore translates the
+\(n\) coinvariant evaluations independently. These evaluations are
+conjugacy invariant. Chebotarev gives density \(2^{-n}\) times
+\(1/16,1/32,1/32\), respectively, for each required column.
+Choose successively. On every subset \(M=I+\Gamma[S]\), and
+\(Mx=0\) gives \(\mathbf1^t x=x^tMx=0\), as required.
+\end{proof}
+
+For example \(37,47\) give two and one binary dimensions and no edge.
+Indeed \(a_{37}=-37(-7y^2+11y+9)(13-6y)\) adds the old class to
+the split class to give dyadic vector \(P_2\). At the simple root
+\(y=17\bmod47\) this gives \(18=21^2\bmod47\), so the evaluation
+vanishes. Thus rank zero holds also on the indicated sign at \(749509\).
 
 \fi
 

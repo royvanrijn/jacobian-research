@@ -2685,6 +2685,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The cost of joint projection | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Quadratic coefficient orders | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Local data with growing multiplier quotient | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Simultaneous rank zero at squarefree levels | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Primary groups at squarefree raises | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two squarefree sign checks | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Prescribing the single-prime groups on a graph | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

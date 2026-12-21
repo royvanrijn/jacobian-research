@@ -1636,6 +1636,126 @@ classical obstruction of
 [Poonen–Stoll, Theorem 5 and Corollary 7](https://arxiv.org/abs/math/9911267)
 can occur even with a principal polarisation.
 
+## Rank zero at squarefree levels
+
+The auxiliary primes of the [two pairing constructions](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
+are three-cycles. Their residual trace one rules out a squarefree new
+raise at those primes. Even at another good odd prime, quadratic twist
+inertia contains \(-I\) on four-torsion, whereas Steinberg inertia
+fixes a primitive vector. Use split transvection raises instead.
+
+**Theorem (Simultaneous rank zero at squarefree levels).**
+Take the residual system of \(E=[1,0,0,0,-1]\) at 431. Add a nonempty
+finite set \(Q\) of transvection primes, including one eligible prime,
+and impose newness and \(U_q=1\) at each. Use the full coefficient-ring
+model \(A_f\). Assume \(b_Q=0\). On the positive root number sign
+\(W_{431}=(-1)^{|Q|+1}\) every such variety has rank zero and
+
+\[
+ \Sha(A_f/\mathbb Q)[\lambda^\infty]=X_\lambda
+   \simeq\mathcal O_\lambda/\pi_\lambda^{e_\lambda-d_Q},\qquad
+ d_Q=\max\{0\le a\le e_\lambda:I_q\text{ trivial on }
+ T_\lambda A_f/\pi_\lambda^a\text{ for all }q\in Q\}.
+\]
+
+Here \(e_\lambda=v_{\pi_\lambda}(2)\). The connected and global
+lines agree exactly when \(d_Q<e_\lambda\).
+[The proof in P5.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=28)
+combines the preceding finite parity argument with simultaneous oldness.
+Corank parity and the bound of one give a finite cyclic primary group.
+Modulo \(\pi^{d_Q}\) the base sign and the eligible old trace kill the
+good trace radical. Binary matrices then give invariant refinements for
+all multiples of \(\pi^{e-d_Q}\). A prime attaining the minimum rules out
+the preceding power by the socle test when \(d_Q<e\).
+
+All these primary
+groups are killed by two, so the ordinary image from 4-Selmer in
+2-Selmer vanishes at this place. Exponent four here would require
+positive strict dimension if the other hypotheses are retained.
+
+**Theorem (Primary groups at squarefree raises).**
+At \(431q\) take one eligible prime and the positive split sign.
+Let \(s(q)=\sum_\lambda\dim_{\mathbb F_2} X_\lambda\), once per
+local orbit in this residual sign block. The varieties are semistable,
+absolutely simple and geometrically nonisogenous for distinct \(q\).
+Let \(4(j+2)\) be the full length. If the two retained residues agree,
+write \(i\) for the exceptional position and \(\nu\) for its bit of
+five plus the common bit of five. Put \(a=v_2(q+1-a_q(E))\).
+
+| Input | \(s(q)\) | Contributing local orbits |
+|---|---:|---:|
+| \(i=3\) | \(j-2\) | one totally ramified of degree \(j-1\) |
+| \(i=2,\nu=1\) | \(j-2\) | one or two |
+| \(i=2,\nu=0\) | at most \(j-3\), equality for \(a=2\) | at most \(j-3\) |
+
+[The proof in P5.2](../../unpublished/hecke-blocks/hecke-companion.pdf#page=29)
+uses the characteristic polynomial \(P\) of the inertia generator \(c\)
+on the positive sign order. The integral sign quotient is saturated here.
+Killing inertia imposes the old quadratic on the original sign quotient,
+whose two torsion dimensions contribute to \(v_2(P(0))=a+2\).
+Use the old point and all split new points in one trace order. On the
+positive signs substitute \(U_{431}+1=0\), \(\operatorname{Tr}F_q-a_q(E)
+=q+1-a_q(E)\), \(c=X\). If \(v\) is the first column of the dyadic
+inertia difference and \(M\) the dyadic Frobenius difference,
+\(\det(v,Mv)\) is divisible by \(P\) by ordinary stability and
+separation of the newforms by \(c\). Its constant term also has
+valuation \(a+2\), so the ratio is a unit. The degree-three terms give
+
+\[
+  P(2Y)/8\bmod 2=[i=3](1+Y^2)+\nu Y.
+\]
+
+The minimum coefficient valuation of \(P(2Y)\) is \(j+1-s(q)\).
+For \(i=3\), two roots have valuation one and the \(j-1\) others
+have total valuation one. They form a single orbit with primary group
+\((\mathbb Z/2)^{j-2}\). The class lifts through \(\lambda^{j-2}\)
+and no further in the uniformiser filtration. The ray conditions
+\(55\) with \(i=3\) or \((i,\nu)=(2,1)\) give a set of density \(3/64\)
+with a single nonzero group of order two. The conditions \(11,i=3\)
+give a disjoint set of density \(1/32\) with at least two binary classes
+on one orbit. These densities concern primes \(q\). Other places over
+two, joint prescription as in Theorems G and H and unbounded depth are
+outside these conclusions.
+
+**Proposition (Two squarefree sign checks).**
+At 7327 and 20257 the positive split sign has a single contributing
+local orbit with primary group \((\mathbb Z/2)^2\) and \(\mathbb Z/2\),
+respectively. Every line in each selected space has nonzero central value.
+[The exact cuts in P5.3](../../unpublished/hecke-blocks/hecke-companion.pdf#page=31)
+use PARI/GP 2.15.4 with a 6 GB stack. Run
+`python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --semistable`.
+At 7327 the first two shifts leave ten dimensions. Adding \(T_{19}-5\)
+leaves the required six using the full length 28 in P2. At 20257 the
+first two shifts already leave four. The small slopes are three copies
+of \(1/3\) and two of \(1/2\), respectively. Winding determinants have
+valuations 15 and 10 at precision 24. These internal calculations test
+two levels and are separate from the density proof.
+
+**Corollary (Prescribing the single-prime groups on a graph).**
+For any finite or countable simple graph choose at each vertex
+zero, one or at least two binary dimensions in the positive split
+block at that single raise. [P5.4](../../unpublished/hecke-blocks/hecke-companion.pdf#page=31)
+realises all choices with distinct eligible primes and
+\(b_S=\operatorname{nullity}_{\mathbb F_2}(I+\Gamma[S])\)
+on every finite subset. Take index three and pairs 15, 55, 11,
+respectively. Use \(d=P_1,c=P_2\). The vector and diagonal bits are one. Over the normal
+closure of the ray field the earlier ramified classes still cut out
+the full product of copies of \(V\). Inertia at each earlier prime
+hits just its own copy nontrivially. Thus every new column has
+density \(2^{-n}\) times the ray density after \(n\) choices.
+The extra row vanishes on the kernel by \(x^t Mx=\sum x_i\).
+In particular on an edgeless graph the positive sign gives
+rank zero at all nonempty finite products in the sense of P5.1. The primary groups on the
+single raises can be prescribed in the three stated ranges even
+with this requirement. Higher pairings on the product levels
+remain undetermined.
+
+For instance 37 and 47 give two and one binary dimensions with
+no edge. Evaluate \(-37(-7y^2+11y+9)(13-6y)\) at the simple root
+\(17\bmod47\) to get \(18=21^2\bmod47\). Thus the positive split
+choice at \(431\cdot37\cdot47=749509\) also gives rank zero.
+The group at this joint level depends on the minimum inertia depth.
+
 ## Semistable quotients with even Manin index
 
 **Theorem (Semistable quotients with even Manin index).**

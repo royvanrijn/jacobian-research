@@ -17,7 +17,7 @@ give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
 contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2),
-the derived Hecke action (P3) and the Manin index calculation (P4). Keep both PDFs in one directory for cross-links.
+the derived Hecke action (P3), the Manin index calculation (P4) and primary groups at squarefree levels (P5). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
 - [Theorem A](hecke-blocks.pdf#page=45) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
@@ -45,6 +45,7 @@ The book closes with the level index in Appendix E.
 - [Theorem G](hecke-blocks.pdf#page=203) determines every possible change of the joint Cassels–Tate pairings and counts it among restricted prime and squarefree twists. [At 431](hecke-blocks.pdf#page=205) one prime puts every pair kernel into the 2-primary Sha of a rank-zero curve. The [four-cycle](hecke-blocks.pdf#page=210) has three independent tests of lifting to 4-Selmer.
 - [Theorem H](hecke-blocks.pdf#page=207) counts the next lifts on the prescribed radical. The [exponent-four corollary](hecke-blocks.pdf#page=209) gives relative frequency 1/64 for three simultaneous rank-zero groups of type (4,4) at two, in the restricted family of squarefree twists.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=211) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=214) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
+- [Simultaneous rank zero](hecke-companion.pdf#page=28) at squarefree levels uses the minimum inertia depth and a vanishing strict group. At [one added prime](hecke-companion.pdf#page=29) a set of density 3/64 gives one nonzero local primary group of order two. A disjoint set of density 1/32 gives at least two binary classes on one orbit. [The graph construction](hecke-companion.pdf#page=31) allows each vertex to carry any of three ranges of primary dimension while retaining the prescribed strict dimensions. Joint prescription of pairings as in G and H remains open.
 - [The Manin index](hecke-blocks.pdf#page=215) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Semistable quotients with even Manin index](hecke-blocks.pdf#page=220) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=219) a separate sign calculation gives an example of dimension 106.
 - [The connected lattice](hecke-companion.pdf#page=23) gives the local Manin contribution in ordinary blocks. At multiplicity two with irreducible residual representation it equals the colength of the coefficient order in the endomorphism order. [Two rational lines](hecke-companion.pdf#page=25) contribute at most one. [Local examples](hecke-companion.pdf#page=27) have unbounded multiplier quotient. Global realisation remains open.
@@ -52,7 +53,7 @@ The book closes with the level index in Appendix E.
 
 ## Revision and review
 
-This revision starts from `f8734469a` on `main`. The checks are internal.
+This revision starts from `3d31c28ed` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -239,6 +240,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 18 | [Rank zero and Sha](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification) | [Two pairs and central values](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 19 | [Finite parity](../../research/arithmetic/HECKE_PRIME_DEPTH.md#finite-selmer-parity-and-the-depth-of-inertia) | [Lines, signs and winding symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 20 | [Semistable Manin quotients](../../research/arithmetic/HECKE_PRIME_DEPTH.md#semistable-quotients-with-even-manin-index) | [Cubic, elliptic seed and orbit of degree 106](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
+| 19, companion P5 | [Rank zero at squarefree levels](../../research/arithmetic/HECKE_PRIME_DEPTH.md#rank-zero-at-squarefree-levels) | [Two positive sign spaces at 7327 and 20257](../../research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py) |
 | 20, companion P4 | [The Manin index and the connected lattice](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-and-the-connected-lattice) | Written proofs P4.1–P4.6. The applications use the existing 431 and semistable calculations. |
 | 20 | [The Manin index at 431 and its quadratic twists](../../research/arithmetic/HECKE_PRIME_DEPTH.md#the-manin-index-at-431-and-its-quadratic-twists) | [Integral order and elliptic projectors](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | B, companion P3 | [Symbols, the boundary and the derived action at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-symbol-pencil-at-17831) · [group cohomology](../../research/arithmetic/HECKE_DYADIC_CLASS.md#the-full-derived-hecke-image-on-group-cohomology) | [Plus symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py) |
@@ -293,6 +295,7 @@ python3 replay/check_431_signs.py --depths
 python3 replay/check_manin_431.py --symbols --semistable
 python3 replay/check_selmer_line.py
 python3 replay/check_selmer_line.py --parity
+python3 replay/check_selmer_line.py --semistable
 python3 replay/check_selmer_line.py --sha
 python3 replay/check_selmer_line.py --pairings
 python3 replay/check_selmer_line.py --lifting
