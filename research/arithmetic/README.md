@@ -2710,6 +2710,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Three correspondences at 2351 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Depth and quaternionic multiplicity | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | The Hilbert comparison by minors | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| The defect at one unramified dyadic place | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Five Hilbert prime ideals | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Three socle classes without patching | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Minimal comparison for nonsolvable image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |

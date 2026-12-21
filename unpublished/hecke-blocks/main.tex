@@ -4316,8 +4316,8 @@ gives the exact identity modulo 2
 The sum of these two shifts has matrix rank two on the
 six-dimensional primary space.
 \end{proof}
-Theorem~\ref{th:hilbertchains} gives the family version and
-the dimension three of the quaternionic eigenspace.
+P8.1--P8.3 extend this calculation to two longer blocks and
+explain the factor of four in the defect below.
 
 \paragraph{How many equations does the lifting test detect?}
 For a square-zero radical of dimension \(e\), the image in
@@ -21082,6 +21082,29 @@ For ranks \(222\) the test always passes and \(t_\lambda=e_\lambda\).
 For \(122\) and \(r>2\), after eliminating thirteen independent
 quadrics, a single bit of a local determinant, defined in the proof,
 tests both \(s^r\) and \(as^{r-1}\).
+In particular, at norms \(21529,27809\) the bit is one and
+the integral ranks are \(10,14\). Counting embeddings, the
+defects are \(2\) four times and \(4\) six times at the first,
+\(4/3\) nine times and \(4\) five times at the second.
+\end{theorem}
+
+\begin{theorem}[The defect at one unramified dyadic place]\label{th:localdegree}
+Let \(F_v/\Q_2\) be unramified of degree \(d\), \(n=2d+2\).
+Suppose a finite flat generically \'etale local \(W(k)\)-order
+carries a residually trivial ordinary \(\rho\) at \(v\) with
+cyclotomic determinant, unramified mark \(\psi\) giving the quotient
+on eigenlines and finite flat reductions of the stable lattices.
+Choose \(d\) inertia elements and a Frobenius lift detecting all
+unit Kummer characters. Suppose the order has presentation
+\[
+ W(k)[[\mathbf x]]/(I_2(D),f_1,\ldots,f_b),\quad
+ \#\mathbf x=n-1+b,\qquad
+ D=[\,\rho(g_i)-\psi(g_i)I\,]_{i=1}^{d+1}
+\]
+with lifted entries. At each eigenpoint \(\delta_\lambda=2d\,t^*/e_\lambda\),
+where \(t^*\) measures agreement with \(\psi I\) on the local group.
+If \(\psi(\mathrm{Frob}_v)-1\) belongs to the entry ideal in the
+order, \(t^*=t_\lambda\) measures triviality, as in B.1 and P8.2.
 \end{theorem}
 
 \proofgroup{9}{Minimal dihedral comparison at any odd inducing order}
@@ -21109,11 +21132,8 @@ Section~\ref{sec:deform} for \(\bar\rho\), with cyclotomic
 determinant, ramification confined to \(2N\infty\), trace two
 on level inertia, finite flatness at two and both ordered ordinary
 and trace equations with variable unramified unit \(\alpha\).
-Then the natural map to the full integral weight-two block at
-\(\Gamma_0(N)\) is an isomorphism
-\[
-                         \mathcal R\xrightarrow{\sim}\mathcal T .
-\]
+Then \(\mathcal R\xrightarrow{\sim}\mathcal T\) for the full integral
+weight-two block at \(\Gamma_0(N)\).
 Write \(A=\mathcal T/2\), let \(C\) be its good odd trace algebra,
 \(U(I)=\prod_{p\mid I}U_p\), \(u=1+U(N)\), and put
 \(r=\dim_k C/(1+U_p:p\mid N)\). Then
@@ -21134,10 +21154,7 @@ Here \(u_0\) is the image of \(u\) on killing the chosen genus
 shifts. No assertion that \(u=1\otimes u_0\) is needed.
 \end{theorem}
 
-At prime level \(P=1\) automatically. In the cubic prime case
-Theorem~\ref{th:primenormal} also removes the correction \(f\).
-The comparison here uses neither trace parity for three
-involutions nor a prescribed pattern of unit residues.
+At prime level \(P=1\). For cubics there, B.1 also gives \(f=0\).
 
 \proofgroup{10}{Minimal lifting at two}
 
@@ -21193,27 +21210,21 @@ relative class rank.
 \end{theorem}
 
 \paragraph{Two routes to equality.}
-Test the three classes by coefficient duality. At \(431\) all three
-occur in degree one. In \ref{th:minimalns} duality counts relations
-and finiteness makes them parameters. The seventeen systems of
-Corollary~\ref{cor:seventeen} have four generators, seven minimal
-relations and multiplicity two. For dihedral image the unrestricted count allows
-one extra relation. With a real transvection P3.5 explains how
-the tame signs remove it. Finiteness is still needed.
+At \(431\), coefficient duality detects all three classes in degree
+one. In \ref{th:minimalns} duality counts relations and finiteness
+makes them parameters. The seventeen systems of Corollary~\ref{cor:seventeen}
+have four generators, seven minimal relations and multiplicity two.
+For dihedral image the unrestricted count allows one extra relation.
+With a real transvection P3.5 explains how the tame signs remove it.
+Finiteness is still needed.
 
-\paragraph{A modularity lifting consequence.}
-Under either theorem, let a lift to the integers of a finite
-extension of \(\Q_2\) satisfy these minimal conditions on every
-finite reduction, compatibly with the same unit. The lift comes
-from a weight-two newform of level \(N\) and trivial character,
-with the prescribed ordinary root. Indeed the lift defines a
-point of the universal ring. By the comparison it is a point
-of the full Hecke order, and its good traces identify the
-representation. Coefficient extensions are allowed by extending
-the unramified base and using the chosen residual embedding.
-The integral conclusion also covers lifts to rings with
-nilpotents, where a characteristic-zero point theorem gives
-no such identification.
+\paragraph{Modularity lifting.}
+Under either theorem, a lift to the integers of a finite extension
+of \(\Q_2\) satisfying the conditions compatibly on all finite
+reductions gives a point of the full order after coefficient
+extension. Its traces identify it with a weight-two newform of
+level \(N\), trivial character and prescribed ordinary root.
+The integral comparison also treats lifts to rings with nilpotents.
 
 \proofgroup{11}{Quadratic twists of a fixed newform}
 \begin{theorem}[Ranks at a degree-one place]\label{th:twistlaw}
@@ -21223,10 +21234,8 @@ Assume \(L_\lambda=\Q_2\), ordinarity at \(\lambda\) and residual image
 \({\rm GL}_2(\F_2)\). Order all fundamental discriminants \(d\) of
 either sign by \(|d|\). Write \(s_d\) for the \(\lambda^\infty\)-Selmer
 corank of \(A_f^{(d)}\) and \(r_d\) for its rational rank divided by
-\([L:\Q]\). On a set of density one,
-\[
- r_d\le s_d=(1-w(f\otimes\chi_d))/2 .
-\]
+\([L:\Q]\). On a set of density one
+\(r_d\le s_d=(1-w(f\otimes\chi_d))/2\).
 Each corank has density \(1/2\) and the mean of \(s_d\) tends to \(1/2\).
 For each finite abelian \(2\)-group \(B\), a positive proportion satisfy
 \[
@@ -21236,10 +21245,7 @@ For each finite abelian \(2\)-group \(B\), a positive proportion satisfy
 Use the full integer action as in Chapter~16. The corank formula holds
 simultaneously for any fixed finite list. For the two lines of
 Theorem~\ref{th:pairdegrees} the ordered coranks \((0,0),(0,1),(1,0),(1,1)\)
-have respective densities
-\[
-                     \frac{1}{2(q+1)}(1,q,q,1).
-\]
+have respective densities \((1,q,q,1)/(2(q+1))\).
 \end{theorem}
 
 \endgroup
@@ -21332,6 +21338,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
 40289 & norm over \(\Q(\sqrt5)\) & units, comparison & \texttt{hilbert\_40289} & S\\
  & same system & divided products & \texttt{hilbert\_defect} & S\\
+P8 & five Hilbert primes & ends and defects & \texttt{hilbert\_primes} & S\\
 59471 & \(x^3-x^2+26x-88\) & Hilbert symbol & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
@@ -21359,11 +21366,11 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 \end{center}
 
 \small\paragraph{Reading the index.}
-For the primes \(107,631,3319\) above \(212651\),
-\texttt{a5\_transvection} checks the fields and both cross readings.
-At \(212651,5603\), \texttt{hecke\_betti} constructs the first four
-free covers. At \(17677,97079\) use \texttt{raised\_depth} for norms
-and \texttt{deep\_symbols} for the symbol checks.
+At \(107,631,3319\) above \(212651\), \texttt{a5\_transvection}
+checks fields and cross readings.
+At \(212651,5603\), \texttt{hecke\_betti} gives four free covers.
+At \(17677,97079\) use \texttt{raised\_depth} for norms and
+\texttt{deep\_symbols} for symbols.
 \texttt{raised\_reciprocity} checks the P2 readings at
 \(7327,97079,175547,17677\). Add \texttt{-{}-single-orbit} for P5.5.
 For the predictions at \(7327,175547\) use \texttt{raised\_symbols}.
@@ -21377,12 +21384,11 @@ P records a prediction in \texttt{pilot/prediction\_}\(n\)\texttt{.json}
 with \(n=38519\) for the one-factor script and \(26855\) otherwise.
 
 
-The levels \(3283,35443,1736707\) lie above \(67\) and
-\(219569,195734561\) above \(4481\).
-See also \texttt{check\_ramification\_7.py} and Chapter~\ref{app:slices}.
-For the four-cycle, \texttt{-{}-pairings} checks the first pairings
-and \texttt{-{}-lifting} the radical counts, isogeny and orthogonal
-reduction on finite modules. The distribution in Theorem H uses the written proof.
+For \(3283,35443,1736707\) over \(67\) and \(219569,195734561\)
+over \(4481\), see \texttt{check\_ramification\_7.py} and
+Chapter~\ref{app:slices}. On the four-cycle, \texttt{-{}-pairings}
+checks first pairings, \texttt{-{}-lifting} radical counts, isogeny and
+orthogonal reduction. Theorem H proves the distribution separately.
 
 \paragraph{AI assistance and review.}
 ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
@@ -26428,7 +26434,9 @@ In both blocks only two chains survive beyond degree one.
 We give a field test for the change in the quadratic bound, a
 multiplicity argument valid at every depth with two full chains,
 and a separate test for the integral comparison. It is automatic
-in the first case. In the second it asks for two higher relations.
+in the first case. In the second, dividing two products by two
+lets us read both higher relations. We also explain why the
+coefficient in the defect formula doubles from two to four.
 
 \section{A pencil of unit readings}
 
@@ -26582,7 +26590,80 @@ four, a contradiction. This proves the multiplicity assertion.
 
 \section{Which two relations remain?}
 
-Use the presentation just obtained and write \(A=\Lambda/I\) with
+\paragraph{Why the local degree enters.}
+We prove the defect formula first. The number of columns counts
+two per unit reading, including the unramified reading.
+The distinction between two depths matters when a scalar
+unramified twist is visible on the lattice.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:localdegree}
+\begin{proof}[\textbf{\ref{th:localdegree}\quad The defect at one unramified dyadic place}]
+Take the point over a DVR \(\cO\) with uniformiser \(\pi\).
+Write \(w\) for the minimum entry valuation at the point.
+The unit group modulo squares has dimension \(d+1\) by the
+local unit decomposition (one torsion generator and \(d\)
+free pro-two generators). In particular the evaluations detect
+the ramified character of \(-1\), the cyclotomic character
+modulo four. For some inertia element in the list,
+\(\Tr D_i=\chi(g_i)-1\) has valuation \(e_\lambda\).
+Thus \(w\le e_\lambda\) and the matrix has rank one over
+the fraction field.
+
+In fact \(w=t^*\). Otherwise take the first nonzero coefficient of
+\(\rho\psi^{-1}-I\), of order \(j<w\). Its entries are additive
+characters. Modulo \(\pi^{j+1}\) the lattice is killed by two.
+The binary components of the coefficient factor through the image
+of the lattice together with the unramified character on a separate
+summand. The latter has an \'etale model, so the
+\hyperref[lem:flattest]{finite flat test} makes them unit characters.
+All vanish on our list, a contradiction. Triviality modulo
+\(\pi^i\) implies \(\psi(\mathrm{Frob}_v)-1\in(\pi^i)\), by
+taking an eigenvalue of the Frobenius difference. Consequently
+\[
+ t_\lambda=\min\{w,\nu_\pi(\lambda(\psi(\mathrm{Frob}_v)-1))\}.
+\]
+This proves the assertion about the entry ideal.
+
+Start with the generic \(2\)-by-\(n\) matrix ring
+\(\cO[[X]]/I_2(X)\), Cohen--Macaulay of dimension \(n+2\).
+At a nonzero rank-one point it is regular in the generic fibre.
+Iyengar, Khare and Manning \cite[Proposition 4.2]{IKMprimes}
+give length defect \((n-2)w\). Adjoin the \(\mathbf x\)
+and impose the \(2n\) entries of \(X-D\) and the \(b\) equations.
+They form a regular sequence since the resulting finite flat order
+has dimension one. At the generic section the final local ring is
+a field by \'etaleness. The equations therefore form regular
+parameters there, so all intermediate sections are regular in
+the generic fibre. Each cut adds the same length to cotangent
+torsion and congruences by \cite[Theorem 2.28, Lemma 2.29
+and (2.36)]{IKMprimes}. The same argument with the variables
+minus their values shows that adjoining them preserves the defect.
+Divide by \(e_\lambda\).
+
+\emph{The rational case.}
+For B.1 the real action is a transvection since the cubic has
+negative discriminant, and the comparison gives finiteness.
+The regular sequence in the proof of \ref{th:realderived} has
+\(g+4\) equations over the framed dyadic ring with \(g\)
+variables adjoined. By \ref{th:threeclasses} that ring before
+adjoining variables has eight matrix entries and a mark, six
+minors and two trace equations. Thus \(9+g=3+(g+6)\), as required.
+The inertia entries span the trace cotangent space and their trace
+is \(-2\), as in the proof of \ref{th:wiles}. They generate the
+trace maximal ideal. In particular the entries of \(F-I\) are
+in their ideal, so subtracting \(F-\alpha I\) gives the mark
+difference. This recovers the depth formula. The direct calculation
+in B.2 also determines the integral sign orders.
+
+The same count applies to \ref{th:minimalns} for the marked depth:
+the other local factors are complete intersections and the
+global equations cut by parameters, as proved there. In general
+one must check separately whether the mark is trivial to depth
+\(w\). The formula presupposes the indicated presentation.
+Inertness and ordinarity alone do not supply the global equations.
+\end{proof}
+
+Use the presentation of \ref{th:hilbertchains} and write \(A=\Lambda/I\) with
 \(\Lambda=k[[s,a,z_1,z_2,z_3]]\), maximal ideal \(\mathfrak t\).
 Read the three matrices \(D_i\) on the Galois representation
 over \(A\). Lift their entries arbitrarily into \(\mathfrak t\).
@@ -26649,9 +26730,8 @@ This uses only entries through degree \(r-1\).
 Independence of the lifts follows from the factorisation through
 \(I/\mathfrak t I\). For the fixed three local elements any
 adapted coordinates give the same bit, since it is one exactly
-when the intrinsic minors map is onto. A zero says that these
-minors alone do not generate the ideal. Other deformation
-equations could still complete the comparison.
+when the intrinsic minors map is onto. A zero leaves open whether
+other deformation equations complete the comparison.
 
 \emph{Passing to the integral ring.}
 Lift the five coordinates to \(\mathcal R\). They give a power
@@ -26663,56 +26743,108 @@ maps isomorphically to \(\mathcal T\) modulo two. The target is
 torsion free, so Theorem~\ref{th:master} gives both integral
 isomorphisms.
 
-We explain why the defect survives this substitution.
-Extend coefficients to the eigenpoint DVR \(\cO\). Start with
-the generic two-by-six matrix ring
-\(\cO[[X]]/I_2(X)\), of dimension eight and Cohen--Macaulay
-\cite[\S4]{IKMprimes}. Adjoin our five coordinates and cut by
-the twelve entries of \(X-\widetilde D\). This is a regular
-sequence since the quotient is finite flat of dimension one.
-At the point the matrix has rank one over the fraction field.
-Indeed the first inertia element reads the class of \(-1\)
-nontrivially, so its trace difference is \(\chi(g_1)-1\)
-of valuation \(e_\lambda\). The generic matrix ring is smooth
-there. After inverting two the final local ring is a field by
-generic \'etaleness. Consequently the twelve equations form a
-regular system of parameters at the generic point of the section,
-and each intermediate ring is regular there. Adjoining variables
-does not change the defect (cut back by the variables minus
-their values). Each regular cut adds equal lengths to cotangent
-torsion and congruences by \cite[Theorem 2.28, Lemma 2.29
-and (2.36)]{IKMprimes}. Proposition 4.2 of the same paper gives
-four times the minimum entry valuation of \(D\) before normalisation.
+\emph{Defect and the mark.}
+Apply \ref{th:localdegree} with \(d=2,\ b=0\) and five variables.
+The entry ideal contains two by the inertia trace and spans the
+cotangent space modulo two by the pencil and the three independent
+diagonals. Thus it is the entire maximal ideal, including
+\(\alpha-1\). For \(r=2\) use the curve augmentation with kernel
+\(J\). Then \(J^2\subseteq 2J\), hence \(x^n\in2^{n-1}J\) for
+\(x\in J\). Every eigenvalue of \(x\) has valuation at least
+\(e_\lambda\). This gives \(t_\lambda=e_\lambda\).
 
-Finally the entries of \(D\) generate the maximal ideal of
-\(\mathcal T\). They contain two in their ideal by the inertia
-trace and span modulo two to first order by the pencil and the
-three independent diagonals. The same ideal is generated by the
-entries of all \(\rho(g)-I\) at \(v\) together with \(\alpha-1\).
-At an eigenpoint, if every \(\rho(g)-I\) is divisible by \(\pi^j\),
-so is \(\lambda(\alpha)-1\), an eigenvalue of the Frobenius
-difference. Thus adjoining the marked difference does not
-lower the minimum valuation, which is \(t_\lambda\).
-For \(r=2\) use the curve augmentation with kernel \(J\).
-Then \(J^2\subseteq 2J\), hence \(x^n\in2^{n-1}J\) for \(x\in J\).
-Every eigenvalue of \(x\) has valuation at least \(e_\lambda\).
-Since the maximal ideal is \((2,J)\), equality follows.
+\emph{Reading the bit modulo four.}
+We give a sufficient test for \(122\) that avoids constructing
+the local matrices to high order. Let \(J\) again be the curve
+augmentation ideal. Lift the five coordinates to \(J\). There is
+a linear map
+\[
+ \beta:I/\mathfrak t I\longrightarrow J/(2J+J^2)=\m/\m^2,\qquad
+ f\longmapsto \tfrac12\widetilde f\bmod(2J+J^2),
+\]
+where \(\widetilde f\) is evaluated on these lifts using only
+terms of degree at least two. The result before division belongs
+to \(2J\) by flatness and the augmentation. Changing coefficient
+lifts adds an element of \(2J^2\), and multiplying a relation
+by a variable gives zero after division in the indicated quotient.
+Use fixed coordinate lifts throughout. On degree \(r\) products
+the map only needs the tangent classes of the factors. Indeed
+\(J^r\subseteq2J\), so \(J^{r+1}\subseteq2J^2\), and a change by
+\(2J\) also contributes in \(2J^2\).
+
+Make the normalising row combinations of the three blocks and
+the conjugation integrally, lifting the binary operations.
+At the curve point write \(C_i\) for half the resulting \(i\)-th
+block modulo two, and \(h_i=\Tr C_i\). Put \(y_i=(C_i)_{21}\).
+For \(f=[23]+[14]\), expansion at that point gives
+\[
+                 \beta(f)=y_2s+h_2a+h_1b+y_1z .
+\]
+Indeed the integral sum of minors vanishes. Subtract the constant
+columns \(2C_i\) using their exact halves. The terms linear in
+these constants, after division, give the formula from the six
+displayed columns. The constant minors vanish at the curve point.
+For the remaining products of centred entries, any changes from
+their chosen power series lifts contribute only in \(2J^2\).
+
+Consequently
+\[
+       (h_1,h_2)\ne(0,0),\qquad \beta(as^{r-1})=0
+       \quad\Longrightarrow\quad w_{23}\bmod Y=1 .
+\]
+Indeed \(f\) has no quadratic part and a zero bit would put its
+class on the line of \(as^{r-1}\), contradicting \(\beta(f)\ne0\).
+Only the two displayed tests are needed.
+
+\emph{Applying the tests.}
+Encode the unit columns with weights \(1,2,4\) in the order of
+P8.1. Up to ordering the three primes, the two complementary
+units and their product give
+\[
+\begin{array}{r|ccc}
+ &d&e&de\\ \hline
+21529&(7,3,6)&(0,4,6)&(7,7,0)\\
+27809&(5,4,1)&(0,7,4)&(5,3,5)
+\end{array}
+\]
+In each last triple put the exceptional letter first. Its
+nilpotent matrix becomes \(E_{12}\). The lower left reading
+of the other direction is the sum of the two remaining letters
+in the first triple, hence \(4\) in both cases. This is the
+unramified character. Thus the first two normalised rows, which
+kill the lower left reading, span the two original inertia rows.
+On these rows the half-trace functional is
+\((\chi-1)/2\bmod2\). It is nonzero by the character of \(-1\).
+
+Write \(s_0,a_0\) for the Hecke coordinates specified in
+\S\ref{sec:hilbertexamples} below. The integral multiplication
+there gives
+\[
+              \beta(s_0^r)\ne0,\qquad \beta(a_0s_0^{r-1})=0.
+\]
+To transfer the second test, the square-zero tangent classes
+in degree two are spanned by \(a_0\) and the three extra socle
+classes, since \(s_0^2\ne0\). Thus \(a\) is in this span.
+A product of \(r\ge3\) factors containing a socle lift or two
+copies of \(a_0\) maps to zero under division, since some pair
+multiplies into \(2J\). Expanding \(as^{r-1}\) leaves only the
+tested mixed product. This proves both bits are one. The computation of the divided
+products and the count of eigenpoints follow in P8.c.
 \end{proof}
 
 \section{Five prime ideals}\label{sec:hilbertexamples}
 
 Write \([h,j]=h+jw\). Use \(y^2+xy=x^3+a_2x^2+a_4x+a_6\)
 and take the level generated by its discriminant. The last column
-records which points have a proved defect of four. The first
-three rows also give integral comparisons.
+counts embeddings of defect four. All five comparisons are integral.
 \[
 \begin{array}{r|rrr|c|rr|l}
  {\rm N}\mathfrak p&a_2&a_4&a_6&\text{ranks}&r&\dim A&\delta=4\\ \hline
  40289&[-1,-1]&[1,0]&[-1,1]&222&2&6&\text{all}\\
  99761&[1,-1]&[-1,1]&[-3,2]&222&2&6&\text{all}\\
 127649&[0,0]&[-3,-4]&[-4,-5]&222&2&6&\text{all}\\
- 21529&[0,-1]&[1,1]&[-3,-5]&122&4&10&\text{curve}\\
- 27809&[-1,1]&[1,2]&[0,-1]&122&6&14&\text{curve}
+ 21529&[0,-1]&[1,1]&[-3,-5]&122&4&10&6\\
+ 27809&[-1,1]&[1,2]&[0,-1]&122&6&14&5
 \end{array}
 \]
 In each example one may take \(P=Q=0\). Thus the two longer
@@ -26744,9 +26876,9 @@ span as many independent operators as the final dimension. As
 in the proof in Chapter~4, this forces a single block with faithful
 action. The span of products of at least two shifts has codimension
 six in the algebra. The simultaneous annihilator in the radical
-has dimension five. At the two longer levels put \(s=T_v+1\)
-and \(a=s+T_{(2+w)}\), adding \(s^2\) to \(a\) at \(27809\).
-The checker verifies \(a^2=s^r=as^{r-1}=0\), independence of
+has dimension five. At the two longer levels put \(s_0=T_v+1\)
+and \(a_0=s_0+T_{(2+w)}\), adding \(s_0^2\) to \(a_0\) at \(27809\).
+The checker verifies \(a_0^2=s_0^r=a_0s_0^{r-1}=0\), independence of
 both chains and that adjoining the socle exhausts the radical.
 It also obtains the three eigenvectors by a common kernel calculation.
 
@@ -26777,10 +26909,41 @@ sum minus the third measures the index obtained by adjoining
 the identity to the multiplication lattice. Indeed an integer
 \(b\) belongs to the congruence ideal precisely when some
 \(y\in J\) acts by \(bI\) on \(J\), since then \(b-y\)
-annihilates \(J\). This gives both defects without the minors
-test. At these two levels the bit of
-Theorem~\ref{th:hilbertminors} remains to be evaluated on the
-local representation. The computations give no integral comparison there.
+annihilates \(J\). This checks both curve defects independently
+of the minors argument.
+
+\paragraph{Divided products and all eigenpoints.}
+For the test in P8.b use the shifts by the integral curve
+values to lift \(s_0,a_0\). Both top products are even matrices.
+Divide by two and reduce modulo two. Adjoining the results for
+\(s_0^r,a_0s_0^{r-1}\) separately to the span of radical products
+increases its rank by one and zero respectively at each level.
+This computes \(\beta\) because the reduced action is faithful.
+
+For any eigenpoint the minimum valuation on \((2,J)\) is
+\(\min(e_\lambda,\nu_\pi(\lambda(s_0)))\).
+Indeed the other generators can be taken to lift \(a_0\)
+and three socle classes. Each squares into \(2J\). If one
+attained a minimum \(t<e_\lambda\), we would have
+\(2t\ge e_\lambda+t\). The minimum equals \(t_\lambda\)
+by the entry ideal calculation.
+
+Here are the coefficient valuations of the characteristic
+polynomial of the lifted \(s_0\) on the selected lattice, in
+increasing degree, capped at nine:
+\[
+\begin{array}{r|l}
+21529&9,9,8,8,4,3,2,2,2,3,0\\
+27809&9,7,7,6,5,3,4,3,4,4,3,8,3,3,0 .
+\end{array}
+\]
+By characteristic-zero multiplicity one the roots count
+each embedding once. The sides from the monic end
+with slope greater than \(-1\) have lengths four and nine and
+slopes \(-1/2,-1/3\), respectively. The line of slope \(-1\)
+through either left endpoint has intercept eight, below the cap. Thus the remaining valuations are at least
+one. Multiplication by four after truncation at one gives precisely
+the two distributions of \ref{th:hilbertminors}.
 
 \chapter{Minimal dihedral comparison at arbitrary odd order}\label{sup:mindih}
 

@@ -1,7 +1,8 @@
 """Hilbert prime levels over Q(sqrt(5)), Companion P8. SageMath 10.9 + gp.
 
 Run sage -python check_hilbert_primes.py. Input is five curve equations.
-The deeper two orders are tested on Hilbert forms, not on Galois lifts.
+For the deeper blocks P8.b converts two divided products on Hilbert forms
+and a unit reading into the minors test. The last step is a written proof.
 """
 
 import ast
@@ -82,6 +83,17 @@ def field(p, co):
     ranks = sorted(H.rank() for H in (L, M, L + M))
     assert ranks == ([2, 2, 2] if co[-1] == 2 else [1, 2, 2])
     print(p, "class number", h, "pencil ranks", ranks)
+    if ranks[0] == 1:
+        # Row indices are the three dyadic embeddings. Bit weights 1,2
+        # are inertia and 4 is the unramified coordinate. The simple
+        # column in the rank-one triple singles out the line of E_12.
+        u, v = [[sum(x << i for i, x in enumerate(bits(t))) for t in row] for row in R[2:]]
+        uv = [x ^ y for x, y in zip(u, v)]
+        triples = [u, v, uv]
+        assert all(len(set(row)) == 3 for row in [u, v]) and len(set(uv)) == 2
+        j, l = [i for i in range(3) if uv.count(uv[i]) == 2]
+        assert u[j] ^ u[l] == v[j] ^ v[l] == 4
+        print(p, "unit triples", triples, "lower left unramified")
 
 
 def value(pi, co):
@@ -203,6 +215,41 @@ def lift(D, B, N):
     return S
 
 
+def ends(p, r, X, S, Y):
+    """Test the divided products and the slopes below one on the same lattice."""
+    k = GF(2)
+    s = X[0]  # T_v minus its curve value
+    a = s + X[1]
+    if p == 27809:
+        a += s**2
+    assert s.change_ring(k) == S[0] and a.change_ring(k)**2 == 0
+    radical = matrix(k, [g.list() for g in Y]).row_space()
+    square = matrix(k, [(g * h).list() for g in Y for h in S]).row_space()
+
+    def divided(g):
+        # Even integral matrices determine their halves modulo two.
+        g = g.change_ring(ZZ)
+        assert not g % 2
+        y = vector(k, [x // 2 for x in g.list()])
+        assert y in radical
+        return y not in square
+
+    assert divided(s**r) and not divided(a * s ** (r - 1))
+    # Coefficients in increasing order. The cap 9 is above every
+    # ordinate needed for the sides of slope strictly greater than -1.
+    vals = [min(9, t.valuation(2)) for t in s.change_ring(ZZ).charpoly().list()]
+    assert vals == {
+        21529: [9, 9, 8, 8, 4, 3, 2, 2, 2, 3, 0],
+        27809: [9, 7, 7, 6, 5, 3, 4, 3, 4, 4, 3, 8, 3, 3, 0],
+    }[p]
+    h, d = {21529: (4, 2), 27809: (9, 3)}[p]
+    n = s.nrows()
+    assert vals[n] == 0 and d * vals[n - h] == h
+    assert all(v * d >= n - i for i, v in enumerate(vals))
+    assert all(v >= h // d + n - h - i for i, v in enumerate(vals[:n - h]))
+    print(p, "divided ends nonzero, zero. Capped valuations", vals)
+
+
 def point(p, S, words, N):
     """Compute both integral lengths at the augmentation defined by the curve."""
     R = S[0].base_ring()
@@ -250,4 +297,6 @@ if __name__ == "__main__":
         words, Y = monomials(S)
         shape(p, c[-1], S, Y)
         if c[-1] > 2:
-            point(p, lift(D, B, 9), words, 9)
+            X = lift(D, B, 9)
+            point(p, X, words, 9)
+            ends(p, c[-1], X, S, Y)

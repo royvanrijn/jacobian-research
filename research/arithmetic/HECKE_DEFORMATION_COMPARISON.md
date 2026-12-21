@@ -529,7 +529,7 @@ It requires no prior finiteness of the global ring, patching theorem
 or bound on the tangent dimension.
 
 [Statement P10.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=68).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=69).
 For \(\tau,F\) over the reciprocity arguments \(-1,2\), put
 \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
 The traces are \(-2,\alpha^{-1}-\alpha\). The six minors of
@@ -565,7 +565,7 @@ four generators and seven relations. The class-rank growth
 problem at prime level remains open.
 
 [Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
-[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=70).
+[proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71).
 This route uses theorems proved by patching.
 
 * With one global frame, full local base at the \(s=\omega(N)+2\)
@@ -628,7 +628,7 @@ algebra of \(P\) the trace factor has relations
 at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. The cubic prime theorem also removes \(f\).
 
-[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=63).
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=64).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1577,9 +1577,44 @@ three. The three-column identity makes this one bit decide both
 missing relations. A zero only rules out this particular set of
 generators for the ideal.
 
+**Theorem (The defect at one unramified dyadic place).**
+
+Let \(F_v/\mathbb Q_2\) be unramified of degree \(d\), and let
+\(T\) be a generically étale finite flat local \(W(k)\)-order.
+Assume a residually trivial ordinary representation with cyclotomic
+determinant, finite flat reductions of the eigenlattices and an
+unramified mark \(\psi\) over \(T\) giving the quotient on eigenlines.
+Choose \(d\) inertia elements and a Frobenius lift detecting all unit
+Kummer characters. Write \(D\) for the concatenation of the matrices
+\(\rho(g_i)-\psi(g_i)I\). Suppose, using lifted entries, that
+\[
+  T=W(k)[[\mathbf x]]/(I_2(D), f_1,\ldots,f_b),
+  \qquad \#\mathbf x=2d+1+b .
+\]
+Then at every eigenpoint
+\[
+   \delta_\lambda = 2d\,t^*/e_\lambda,\qquad
+   t_\lambda=\min\{t^*,\nu_\pi(\lambda(\psi(\mathrm{Frob}_v)-1))\}.
+\]
+Here \(t^*\) measures agreement with the marked scalar on the full
+dyadic group and \(t_\lambda\) measures triviality. They agree if
+the mark difference belongs to the entry ideal. This holds for B.1
+by the inertia calculation in B.2 and for P8.2 by cotangent generation.
+
+[Appendix D, P8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=233)
+and [its proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=59)
+apply [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
+Proposition 4.2 with \(2d+2\) columns, and Theorem 2.28 and Lemma 2.29
+to the regular cuts. Finite flatness detects the first difference from
+the mark. For B.1 the regular presentation follows from the parameter
+count of P3.5 and the framed ring of P10.1. B.2 still gives a direct
+proof and the integral order. The parameter count in P10.2 gives the
+marked formula there too. No general Hilbert modular comparison or
+unconditional identification of the two depths is assumed.
+
 ### Five Hilbert prime ideals
 
-[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=61)
+[Companion §P8.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=62)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.
@@ -1588,20 +1623,44 @@ SageMath 10.9 and PARI/GP.
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_primes.py
 ~~~
 
-| Prime norm | Ranks | Depth | Length | Integral comparison | Defect four |
+| Prime norm | Ranks | Depth | Integral rank | Bit | Defects by embedding |
 |---|---|---:|---:|---|---|
-| 40289, 99761, 127649 | 222 | 2 | 6 | Yes | All eigenpoints |
-| 21529 | 122 | 4 | 10 | Open here | Curve point |
-| 27809 | 122 | 6 | 14 | Open here | Curve point |
+| 40289, 99761, 127649 | 222 | 2 | 6 | Automatic | 6 of defect 4 each |
+| 21529 | 122 | 4 | 10 | 1 | 4 of defect 2, 6 of defect 4 |
+| 27809 | 122 | 6 | 14 | 1 | 9 of defect 4/3, 5 of defect 4 |
 
-All five have \(P=Q=0\) in suitable coordinates and quaternionic
-multiplicity three. At 21529 and 27809 the integral check modulo
-512 gives cotangent and congruence lengths \((10,6),(7,3)\).
-The proof uses the rank of the multiplication lattice over the
-fraction field to certify the finite precision. It does not evaluate
-the two higher local bits, one per level, or predict depth from
-the unit ranks alone. The field step uses no Hecke matrices and
-the Hecke step uses the curves directly. These are internal checks.
+The refined integral comparison holds at all five levels. They have
+\(P=Q=0\) in suitable coordinates and quaternionic multiplicity three.
+At the two larger depths the check modulo 512 gives cotangent and
+congruence lengths \((10,6),(7,3)\) at the curve points. The following
+separate test is what proves the comparison.
+
+* At the curve augmentation ideal \(J\), evaluate a lifted relation
+  without constant or linear terms, divide by two and reduce in
+  \(J/(2J+J^2)\). This gives a map on \(I/\mathfrak t I\) for
+  fixed coordinate lifts. On degree \(r\) products it depends only
+  on the tangents since \(J^r\subseteq 2J\).
+* At both levels the rank-one unit triple singles out a letter.
+  The difference on the two other letters for a complementary
+  unit is the unramified reading. Thus the first two normalised
+  rows span inertia. The half-traces at the curve cannot both
+  vanish, by the cyclotomic character modulo four. Consequently
+  the divided class of \([23]+[14]\) is nonzero.
+* In the Hecke coordinates of P8.c the divided \(s_0^r\) survives
+  and \(a_0s_0^{r-1}\) vanishes in the cotangent space. A socle
+  factor or two \(a_0\)'s force the same vanishing in degree \(r\).
+  Thus the whole line of \(as^{r-1}\) in adapted coordinates
+  maps to zero. A zero determinant bit would put \([23]+[14]\)
+  on that line. This proves both bits equal one using only
+  multiplication modulo four after the tangent and shape tests.
+* For the defect counts, the other generators square into \(2J\).
+  The valuations of the shifted dyadic operator below one in units
+  of \(e_\lambda\) are \(1/2\) four times and \(1/3\) nine times,
+  respectively. The checker verifies the supporting lines of the
+  Newton polygons at precision nine.
+
+These are internal calculations on definite forms and the unit
+pencils. Predicting the depths from field data alone remains open.
 
 ## Changing ramification at several primes
 
@@ -2142,7 +2201,7 @@ equivalences without having to assume that comparison in the cubic case.
   Producing fields with unbounded \(m_V\) remains open here.
 
 [Theorem 14.7](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=176)
-and [P13](../../unpublished/hecke-blocks/hecke-companion.pdf#page=80)
+and [P13](../../unpublished/hecke-blocks/hecke-companion.pdf#page=81)
 give the argument. For \(S_0\) impose unramifiedness everywhere and
 splitting at infinity. Relaxing to unit coordinates at two and allowing
 all real classes adds \(1+t\) by local duality and Poitou–Tate. Counting
@@ -2721,7 +2780,7 @@ relations. This includes all seventeen icosahedral prime systems,
 with \(e=4\) at the base. Type three by itself is not the hypothesis.
 
 [Theorem 13.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=162)
-and [P10.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
+and [P10.c](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74)
 use two parameter ideals of the same ring \(C\). In P10.1 the rank
 test forces \(A=C/(f)\) with \(f\) regular. In P10.2 the tame and real
 hypersurfaces are included in the equations and two comes first in

@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=77)
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=78)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=79)
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=80)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -1921,7 +1921,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=74).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=75).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
