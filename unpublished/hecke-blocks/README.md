@@ -9,24 +9,27 @@ the upper and lower bounds meet, the comparison holds integrally.
 ## Reading the draft
 
 - [Two characters at 354871](hecke-blocks.pdf#page=57) give two length-16 algebras. The same product has radical order two in one presentation and three in the other. The field argument identifies the product. The separate symbol computation checks the Hilbert functions.
+- [Which primes detect the multiplication?](hecke-blocks.pdf#page=59) The two ranks differ at primes of density 4/17. The [general law](hecke-blocks.pdf#page=60) gives the least governing field and [recovers a norm bit](hecke-blocks.pdf#page=93) from a rank density.
 - [Theorem A](hecke-blocks.pdf#page=36) compares the marked ring with the order after removing free signs. It requires a surjection, agreement in degree zero and a test for every generator of the graded relations in its own degree. The integral multiplication determines the defect.
-- [Prime level](hecke-blocks.pdf#page=68) and [a repeated root](hecke-blocks.pdf#page=115) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=166) explains this difference and gives the prime-level defect.
-- [Changing level](hecke-blocks.pdf#page=101) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
-- [One added prime](hecke-blocks.pdf#page=114) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=149) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=152) retains a whole quotient on each sign.
-- [Theorem C](hecke-blocks.pdf#page=156) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=157) computes the last trace derivative by reciprocity.
-- [Opposite root numbers](hecke-blocks.pdf#page=174) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=176) the two global degrees are 108 and 87.
-- [Appendix F](hecke-blocks.pdf#page=193) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Prime level](hecke-blocks.pdf#page=70) and [a repeated root](hecke-blocks.pdf#page=117) have the same fixed-mark algebra. Their lengths before fixing the marks differ. [Section 8](hecke-blocks.pdf#page=168) explains this difference and gives the prime-level defect.
+- [Changing level](hecke-blocks.pdf#page=103) includes two comparisons at 67. Corollary 7.3 treats crystalline points. Corollary 7.11 treats the full finite flat ordinary problem with the chosen unit.
+- [One added prime](hecke-blocks.pdf#page=116) gives weak level raising without multiplicity one. [Theorem B](hecke-blocks.pdf#page=151) treats several primes, the integral images and residual multiplicity. [The sign corollary](hecke-blocks.pdf#page=154) retains a whole quotient on each sign.
+- [Theorem C](hecke-blocks.pdf#page=158) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=159) computes the last trace derivative by reciprocity.
+- [Opposite root numbers](hecke-blocks.pdf#page=176) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. At [5603](hecke-blocks.pdf#page=178) the two global degrees are 108 and 87.
+- [Appendix F](hecke-blocks.pdf#page=195) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `65e0ade11` on `main`. Section 8.4
-counts signs after removing the old forms. The two PARI/GP
-calculations give 3, 3, 1, 1 at 5603 and 5, 5, 3, 3 at 15947.
-They share a residual projector, checked with the earlier relative
-symbol calculation. The density is for the sufficient condition
-j = 2. This edition has had no blind reading, external review
-or formal verification.
+This revision starts from `245968865` on `main`. The calculation
+at 354871 checks the square action on all 952 elements of the
+class field group, for both orbits. It uses the cyclic presentation
+and the field certificate. The prime densities and field minimality
+are proved separately. The two-factor replay checks the field inputs
+at 165783 and 67802599. No blind reading of this edition, external
+review or formal verification has occurred.
 
+Earlier sign calculations over 431 gave 3, 3, 1, 1 at 5603 and
+5, 5, 3, 3 at 15947. The two routes share a residual projector.
 Earlier checks of Theorem C covered the base symbols at 212651,
 both directions at 631 and 3319 and the excluded prime 3853.
 Earlier internal checks at 431, 5603, 15947, 17671 and 39221
@@ -135,6 +138,7 @@ The linked supporting proofs retain some references to the starting edition. The
 | 3.5, 6.7 | [Tame markings and the integral order at 7223](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparison-at-7223) | [Primary spaces and products from full homology](../../research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py) |
 | 5, B.2 | [Two prime-level controls](../../research/arithmetic/HECKE_DYADIC_CLASS.md#trivial-dyadic-group-at-5791-and-2351) | [Field and sign-plus symbol checks, also including 6527](../../research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py) |
 | 4 | [Odd order class characters](../../research/arithmetic/HECKE_DYADIC_CLASS.md#odd-order-class-characters) · [the prediction at 17831](../../research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-seven-prediction-at-17831) | [Field inputs for the four dihedral blocks](../../research/arithmetic/hecke-slice-profiles/replay/check_dihedral_fields.py) |
+| 4.5.1, 6.3 | [Prime densities and least fields](../../research/arithmetic/HECKE_DYADIC_CLASS.md#prime-densities-of-squared-traces) | [All 952 Frobenius elements in both orbits](../../research/arithmetic/hecke-slice-profiles/replay/check_354871_ranks.py) |
 | 4.5 | [Arithmetic and symbols at 354871](../../research/arithmetic/HECKE_DYADIC_CLASS.md#two-characters-at-354871) | [Field](../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py) · [symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_354871_symbols.py) |
 | 5.4–5.5, 7.11, 7.14 | [One difference](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-first-difference-with-the-tangent-data-fixed) · [independent commutators](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#independent-commutators-with-the-abelian-readings-fixed) · [the whole product](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-least-field-for-the-whole-product) | [Cubic marks](../../research/arithmetic/hecke-slice-profiles/replay/check_cubic_marks.py) · [independent readings](../../research/arithmetic/hecke-slice-profiles/replay/check_independent_flips.py) |
 | 5.1, 7.15 | [Multiplicity from the splitting field](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#multiplicity-from-the-splitting-field) | [Seventeen quintics](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) |
@@ -207,6 +211,7 @@ python3 replay/check_powers_231519.py
 python3 replay/check_residue_patterns.py
 python3 replay/check_dihedral_fields.py
 python3 replay/check_order17_orbits.py
+python3 replay/check_354871_ranks.py
 python3 replay/check_17831_symbols.py
 python3 replay/check_prime_directions.py
 python3 replay/check_prime_fourteen.py

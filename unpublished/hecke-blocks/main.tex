@@ -65,7 +65,9 @@ a presentation under explicit class group, unit and sign
 hypotheses. At level \(354871\) two characters of the same
 extension give blocks of length sixteen with different
 multiplication even over an algebraic closure. Their spaces of
-quadratic products have dimensions five and four.
+quadratic products have dimensions five and four. Squared
+Hecke shifts distinguish the two kernel actions at a set of
+primes of density \(4/17\).
 
 Weak level raising at odd level needs no multiplicity-one
 hypothesis for absolutely irreducible systems. For ordinary
@@ -345,8 +347,10 @@ In the first orbit \(\lambda=0\). In the second it is nonzero,
 so \(hj\) belongs to \(\m^3\) even though it remains a basis
 element of \(J^2\). For \(Y=T_7/t+1\), multiplication
 by \(Y^2\) from \(J/J^2\) to \(J^2\) has ranks zero and four
-respectively. We will check the quadratic count from the full
-presentation in Theorem~\ref{th:orbit17}.
+respectively. Among all good odd primes \(\ell\), the shifted
+square \((T_\ell-\bar T_\ell)^2\) gives different ranks precisely
+when the residual trace is nonzero and \((\ell/11)=-1\).
+This set has density \(4/17\) (Section~\ref{sec:primeranks}).
 
 \subsection{Proving completeness}\label{sec:how}
 
@@ -480,7 +484,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:geometry}{Sign actions}{Retraction, Fricke quotient and scalar descent}
 \route{th:master}{Theorem A}{Testing relations and computing the Wiles defect}
 \route{sec:reconstruct}{Reconstruction}{From a unit to a presentation}
-\route{sec:orbits}{Character orbits}{The two ranks at \(354871\)}
+\route{sec:orbits}{Character orbits}{Two ranks at \(354871\) and their prime densities}
 \route{sec:prime}{Prime level}{The universal relations and the depth from norms}
 \route{sec:products}{Two directions}{A mixed product equal to a pure power at \(26855\)}
 \route{sec:twists}{Changing level}{Four integral branches above \(67\)}
@@ -4833,6 +4837,182 @@ over \(\F_{16}\). This checks the unmarked distinction.
 The ranks on \(J\) and the position of \(hj\) use the
 arithmetic identification above.
 
+\subsubsection{Which primes detect the multiplication?}\label{sec:primeranks}
+
+How often can a prime take the place of \(7\) in
+Theorem~\ref{th:orbit17}? For \(\ell\nmid 2N\) let
+\(D_\ell=(T_\ell-\bar a_\ell)^2\), with \(\bar a_\ell\) the
+residual trace in the coefficient field. We ask for the rank
+\(R_\ell\) of multiplication by \(D_\ell\) from \(J/J^2\) to \(J^2\).
+This requires both \(D_\ell J\subset J^2\) and \(D_\ell J^2=0\).
+If these conditions fail, write \(R_\ell=\bot\). This last
+possibility arises only outside the cyclic case \(P=\langle c\rangle\).
+
+\phantomsection
+\begin{corollary*}[The rank-four primes at 354871]\label{cor:rank17}
+In the order of Theorem~\ref{th:orbit17}, the first system has
+\(R_\ell=0\) for every good odd prime. In the second,
+\[
+ R_\ell=\begin{cases}
+ 4 & \bar a_\ell\ne0\ \text{and}\ (\ell/11)=-1,\\
+ 0 & \text{otherwise}.
+ \end{cases}
+\]
+The rank-four primes have natural density \(4/17\). They constitute
+half the primes at each fixed nonzero residual trace that occurs.
+The least finite Galois field over \(\Q\) whose Frobenius classes
+determine this rank up to finitely many exceptions is
+\(\Omega(\sqrt{-11})\), of degree \(68\).
+\end{corollary*}
+
+\begin{proof}
+First suppose \(P=\langle c\rangle\) in Theorem~\ref{th:oddorder}.
+Work over the splitting field. If \(\ell\) is inert then
+\(T_\ell\in J\) and \(D_\ell J=0\). Otherwise choose a prime
+above \(\ell\) with character value \(a\) and projected class
+\(c^e\). Modulo \(J\), the operator is \(ac^e+a^{-1}c^{-e}\).
+The coefficient of \(c-1\) is
+\[
+           b_\ell=(e\bmod2)(a+a^{-1})=(e\bmod2)\bar a_\ell .
+\]
+It is unchanged by conjugating the prime. Put \(b_\ell=0\) at
+inert primes. Since the class image of \(X\) has linear term
+\(c-1\), we have \(T_\ell-\bar a_\ell-b_\ell X\in (X^2,J)\).
+Squaring and using \(X^4J=J^3=0\) gives the operator identity
+\[
+             D_\ell|_J=b_\ell^2 X^2|_J .
+\]
+Thus every good odd prime gives a map between the layers. Its rank is
+four exactly when \(\lambda b_\ell\ne0\), by the cyclic
+presentation. The class quotient is enough to find the multiplier
+\(b_\ell^2\), but the unit calculation is needed for \(X^2|_J\).
+
+For \(n>1\) odd, \(a+a^{-1}\ne0\) exactly when \(a\ne1\).
+Over \(k_0\) the character and the parity of \(e\) give the full
+product \(\mu_n\times C_2\) by coprimality. Over \(\Q\) conjugation
+acts by inversion. Chebotarev gives density
+\((n-1)/(4n)\) for \(b_\ell\ne0\), with parity still uniform
+after fixing any nonzero trace. At \(354871\), the two factors
+\(-11,32261\) of the discriminant are coprime fundamental
+discriminants. In their biquadratic compositum each ramified
+inertia group has order two and maps onto inertia in \(k_0\).
+Thus \(k_0(\sqrt{-11})/k_0\) is unramified and realises the
+unique quadratic class quotient. Its bit at split primes is
+given by \((-11/\ell)=(\ell/11)\). This proves the test and the
+density. The \hyperref[cor:ranklaw]{least-field argument below} applies
+with \(B=C_2\), giving degree \(2\cdot17\cdot2=68\).
+\end{proof}
+
+For example, \((419+\sqrt{-354871})/2\) has norm \(2^9\cdot7\cdot37\).
+The odd primes split and the prime ideals occurring above them
+have inverse character values since \(\psi\) kills the dyadic classes.
+Thus \(\bar a_7=\bar a_{37}\ne0\) in each system. The opposite
+Legendre symbols give \((R_7,R_{37})=(0,0)\) and \((4,0)\), respectively.
+
+\paragraph{A coefficient interpretation.}
+Extracting the coefficient of \(c-1\) from the first weight-two
+theta copy in Section~\ref{sec:negative} gives a cusp form with
+prime coefficients \(b_\ell\). The functional descends to \(k\)
+by inversion invariance. Compare Charlton, Mauth and Medvedovsky
+\cite[(4.2) and Theorem 4.6]{CMM} on coefficient densities and
+Bella\"iche's dihedral basis at level one. Here the support is
+the same in both orbits. Yet among all \(952\) class field group
+elements, \texttt{check\_354871\_ranks.py} finds \(0\) and \(224\)
+maps of rank four in the respective cyclic presentations.
+
+\paragraph{Several class factors.}
+We give the general law because a zero map and a square acting
+nontrivially on the first layer give different information.
+Let \(r_*\) be the rank of \(X^2:J/J^2\to J^2\) in
+Theorem~\ref{th:oddorder}. In the group of squares \(P^2\) put
+\[
+ B=\begin{cases}
+ P^2/\langle c^4\rangle & r_*>0,\\
+ P^2/\langle c^2\rangle & r_*=0,
+ \end{cases}
+ \qquad \gamma=\text{image of }c^2\text{ in }B.
+\]
+Thus \(\gamma\) has order two in the first case and is trivial
+in the second. For a split prime write \(a\) for its character
+value and \(g\in P\) for its class component. Put \(u=[g^2]\in B\)
+and \(v=u\) if \(a\ne1\), \(v=u^2\) if \(a=1\).
+
+\phantomsection
+\begin{corollary*}[Squared traces and their least field]\label{cor:ranklaw}
+Under Theorem~\ref{th:oddorder}, inert primes give zero. At split primes
+\[
+ R_\ell=\begin{cases}
+ 0&v=1,\\
+ r_*&v=\gamma\ne1,\\
+ \bot&v\notin\langle\gamma\rangle .
+ \end{cases}
+\]
+For \(z\in\langle\gamma\rangle\) the density among all primes
+of split primes with \(v=z\) is
+\[
+        \frac{n-1+\#\{u\in B:u^2=z\}}{2n|B|}.
+\]
+If \(B\ne1\), let \(E/k_0\) be the class field of the joint
+quotient \((\psi,\mathfrak a\mapsto[\mathfrak a]_P^2\bmod B_0)\),
+where \(B_0=\ker(P^2\to B)\). Then \(E\) is the least finite
+Galois field over \(\Q\) governing \(R_\ell\).
+It already determines the entire endomorphism \(D_\ell|_J\).
+If \(r_*>0\) the single event \(R_\ell=r_*\) requires this
+same field. For \(B=1\) every square acts as zero on \(J\).
+\end{corollary*}
+
+\begin{proof}
+After scalar extension, use the section of \(C/J^2\to k'[P]\)
+from \hyperref[pr:products]{Part IV of the reconstruction proof}.
+It exists because \(Y_i^{n_i}=\beta_i^2\in J^2\). The ring
+\(C/J^2\) acts on \(J\). Any two sections agree on squares
+since their difference takes values in the square-zero ideal
+\(J/J^2\). In this action \(c^2-1\) acts as \(X^2\). Indeed
+the image of \(X\) is \(c-1\) modulo \((c-1)^2\) in \(k'[\langle c\rangle]\),
+so its square is \((c-1)^2\) times a unit congruent to one
+modulo \((c-1)^2\). Since \(X^4J=0\), also \((c-1)^4J=0\),
+giving equality. The square subgroup therefore acts through \(B\).
+
+For split primes the class trace now gives, on all of \(J\),
+\[
+ D_\ell=a^2(u-1)+a^{-2}(u^{-1}-1)
+ =\begin{cases}
+   (u-1)(a^2+a^{-2}u^{-1}) & a\ne1,\\
+   u^{-1}(u^2-1)&a=1 .
+ \end{cases}
+\]
+In each case this is \(v-1\) times a unit, by augmentation.
+On both layers \(B/\langle\gamma\rangle\) acts through its
+inclusion into \(P/\langle c^2\rangle\). Both layers are free
+over the latter group algebra, so \(v-1\) kills them precisely
+when \(v\in\langle\gamma\rangle\). For \(v=\gamma\ne1\) the
+unit preserves the rank of \(X^2\). Inert primes again use \(J^3=0\).
+
+The odd character and the square quotient are independently
+surjective and have coprime orders. Thus \(E/\Q\) has rotation
+subgroup \(\mu_n\times B\) and a reflection acting by inversion. The displayed endomorphism
+is invariant under simultaneous inversion. For \(v=z\) there is
+one choice of \(u\) for each \(a\ne1\) and the indicated square
+roots for \(a=1\). This proves the density by Chebotarev.
+
+For minimality, when \(r_*>0\) take the set of rotations with
+\(v=\gamma\). When \(r_*=0\) and \(B\ne1\) take those with
+\(v\ne1\), the event \(R_\ell=\bot\). Both sets are nonempty
+in their respective cases, so no reflection preserves them by
+translation. At every \(a\ne1\) the fibre is the singleton
+\(\{\gamma\}\) or the complement of \(\{1\}\), respectively.
+Since \(n\ge3\), a stabilising translation carries at least
+one fibre with \(a\ne1\) to a fibre with \(a\ne1\). Its \(B\)-component
+is therefore trivial. The fibre at \(1\) differs from those
+fibres, as seen by testing \(u=\gamma\) in the first case and
+any involution in \(B\) in the second. Thus the translation is
+trivial. If a governing field did not contain \(E\), some element of the compositum
+Galois group fixing that field would induce a nontrivial translation.
+Choose a rotation on which this changes membership. Chebotarev
+applied to a lift and its translate gives the same proposed
+label and opposite answers infinitely often.
+\end{proof}
+
 \subsection{Four blocks from the same calculation}\label{sec:examples}
 
 Changing the character can alter the algebra at a fixed level.
@@ -7624,6 +7804,28 @@ since \(J^3=X^4J=0\). The first matrix is \(Y^2 \mathsf U\) with \(\mathsf U\) i
 and the shifted level operator is primitive in \(M\).
 The second matrix vanishes. This distinguishes the indicated
 dyadic restrictions, without recovering an unmarked global tower.
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{corollary*}[A norm bit from a density]\label{cor:rankbit}
+For the two rows above the density of rank eight is
+\(\alpha/12\). The complete distributions and least field
+degrees for the three outcomes are
+\[
+ \begin{array}{c|ccc|c}
+ N&R_\ell=0&R_\ell=8&R_\ell=\bot&[E:\Q]\\\hline
+ 165783&3/4&1/12&1/6&24\\
+ 67802599&5/6&0&1/6&12
+ \end{array}
+\]
+\end{corollary*}
+\begin{proof}
+Apply the \hyperref[cor:ranklaw]{squared trace law} with
+inducing order three. For \(\alpha=1\) we have \(B=C_2^2\)
+and \(\gamma\ne1\). Two of the \(24\) group elements give
+rank eight and four give no map. For \(\alpha=0\) we have
+\(B=C_2\), \(\gamma=1\), and two of the \(12\) elements give
+no map. All remaining elements give rank zero.
+\end{proof}
 
 \begin{corollary}[Two factors with the same abelian marks]\label{cor:twofactorlimit}
 For general \(P\), even \((P,c,\lambda,b)\) does not suffice.
@@ -16712,6 +16914,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
 354871 & degree 17, App.~\ref{app:certificate} & field, two orbits & \texttt{order17\_orbits} & S\\
  & same system & Hilbert functions & \texttt{354871\_symbols} & S\\
+ & same system & prime rank counts & \texttt{354871\_ranks} & S\\
 433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement} & S\\
 546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
 893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
@@ -16796,6 +16999,10 @@ weight one are unramified},
 H. Carayol, \href{https://doi.org/10.24033/asens.1512}{\emph{Sur les
 repr\'esentations \(\ell\)-adiques associ\'ees aux formes modulaires
 de Hilbert}}, Ann. Sci. \'Ecole Norm. Sup. (4) 19 (1986), 409--468.
+\bibitem{CMM}
+S. Charlton, L. Mauth and A. Medvedovsky,
+\href{https://doi.org/10.1007/s40687-025-00507-9}{\emph{On the parity of coefficients of eta powers}},
+Res. Math. Sci. \textbf{12} (2025), article 56.
 \bibitem{Conrad}
 B. Conrad, \href{https://math.stanford.edu/~conrad/papers/kmpaper.pdf}{\emph{Arithmetic moduli of generalized elliptic curves}},
 J. Inst. Math. Jussieu 6 (2007), 209--278.

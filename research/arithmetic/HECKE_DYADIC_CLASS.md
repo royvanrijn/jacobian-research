@@ -1223,7 +1223,7 @@ multiply the ordinary operator by \(\alpha|_\Delta=a z^i\).
 For \(\Gamma/\Delta\) the localised cohomology is concentrated
 in degree one.
 
-[Theorem F.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=195)
+[Theorem F.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=197)
 uses the following construction.
 
 1. Restrict a smooth injective resolution \(I\) of \(P\) to
@@ -1278,7 +1278,7 @@ The row ranks on \(C,J,J^2,Y^2J\) are \(36,24,12,12\).
 Thus the map to \(J^\vee\) is onto by binary duality and the
 field trace. The checker also verifies \(J+T_2J=J\),
 \(T_3^{28}=1\) and \(T_3 T_3^{27}(1+t^{-2}T_{17}^2)=Y^2\).
-[Corollary F.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=196)
+[Corollary F.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=198)
 identifies the resulting coefficient with the transpose of the
 relation boundary. The checker verifies the module and ordinary
 coefficient. The degree shift is proved by central restriction.
@@ -1350,6 +1350,93 @@ sage -python research/arithmetic/hecke-slice-profiles/replay/check_354871_symbol
 python3 research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py
 .venv/bin/python research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py
 ~~~
+
+## Prime densities of squared traces
+
+For \(\ell\nmid2N\) let \(D_\ell=(T_\ell-\bar a_\ell)^2\) in
+the good trace algebra. Use the rank \(R_\ell\) on
+\(J/J^2\to J^2\) when the multiplier sends \(J\) into \(J^2\)
+and kills \(J^2\). Write \(\bot\) when it fails this test.
+All ranks are for a single residual system over its trace field.
+
+**Corollary (The rank-four primes at 354871).**
+The first orbit in the table above always gives zero. The second
+gives four exactly when \(\bar a_\ell\ne0\) and
+\((\ell/11)=-1\), and zero otherwise. The density of rank four
+is \(4/17\). Conditional on each occurring nonzero residual trace
+it is \(1/2\). The least governing Galois field is
+\(\Omega(\sqrt{-11})\) of degree 68 over \(\mathbf Q\).
+
+The [cyclic proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=59)
+works under Theorem 4.1 with \(P=\langle c\rangle\). If the class
+at a split prime has projection \(c^e\), its shifted trace is
+\((e\bmod2)\bar a_\ell X\) modulo \((X^2,J)\). Thus \(D_\ell\)
+acts on \(J\) by \((e\bmod2)\bar a_\ell^2 X^2\), since
+\(J^3=X^4J=0\). Inert traces lie in \(J\). The coefficient
+of \(c-1\) in the class theta series gives the support test.
+Compare [Charlton, Mauth and Medvedovsky, (4.2) and Theorem 4.6](https://arxiv.org/pdf/2411.17638#page=18)
+on coefficient densities and Bellaïche's dihedral basis at level
+one. The support has density \((n-1)/(4n)\). The unit invariant
+\(\lambda\) determines whether that support produces a nonzero
+action. At 354871 the unramified quadratic class extension is
+\(k_0(\sqrt{-11})\) by the coprime discriminant factorisation.
+
+For example, the norm of \((419+\sqrt{-354871})/2\) is
+\(2^9\cdot7\cdot37\). Both odd primes split. Since the character
+kills the dyadic classes, the corresponding character values
+are inverse. Thus \(7,37\) have the same nonzero residual trace
+in each system. Their ranks are \(0,0\) in the first and \(4,0\)
+in the second by the two Legendre symbols.
+
+The [finite check](hecke-slice-profiles/replay/check_354871_ranks.py)
+builds the matrix on all eight dimensions of \(J\) from the cyclic
+presentation and the unit in the [field certificate](hecke-slice-profiles/replay/check_order17_orbits.py).
+It tests each of the 952 group elements in both character orbits
+and the rotation periods of the support. The second row gives 224
+rank-four and 728 zero maps. This is an enumeration inside the
+proved presentation. The density uses Chebotarev. From the repository
+root with Python 3.12 and PARI/GP 2.15.4 run
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_354871_ranks.py
+~~~
+
+**Corollary (Squared traces and their least field).**
+Under Theorem 4.1 set \(r_*=\operatorname{rank}(X^2:J/J^2\to J^2)\).
+Take \(B=P^2/\langle c^4\rangle\) for \(r_*>0\) and
+\(B=P^2/\langle c^2\rangle\) otherwise. Write \(\gamma\) for the
+image of \(c^2\). Inert primes give zero. For split primes put
+\(u=[g^2]\in B\) for the projected class \(g\in P\), and \(a\)
+for the character value. Set \(v=u\) for \(a\ne1\), \(v=u^2\)
+for \(a=1\). The answer is zero for \(v=1\), \(r_*\) for
+\(v=\gamma\ne1\), and \(\bot\) otherwise. For
+\(z\in\langle\gamma\rangle\) the split contribution at \(v=z\)
+to the natural density among all primes is
+\[
+             \frac{n-1+\#\{u\in B:u^2=z\}}{2n|B|}.
+\]
+
+The [proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=60)
+uses the section into \(C/J^2\), where all lifts of the same
+class have equal squares. On \(J\) the square acts by
+\(a^2(u-1)+a^{-2}(u^{-1}-1)\), a unit times \(v-1\).
+Both layers are free over the group algebra of
+\(P/\langle c^2\rangle\). For nontrivial \(B\), the class field of
+the joint quotient \((\psi,g\mapsto[g^2])\) therefore suffices even
+for the whole endomorphism. It is minimal already for the rank
+including \(\bot\). The positive-rank event, or the \(\bot\) event
+when \(r_*=0\), has trivial translation stabiliser. For trivial
+\(B\) the entire square action is zero.
+
+**Corollary (A norm bit from a density).**
+For the [matched pair in §6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=93)
+the rank-eight density equals \(\alpha/12\). The [norm calculation](hecke-slice-profiles/replay/check_two_factors.py)
+gives \(r_*=8,0\) at 165783 and 67802599 respectively. Thus
+\(B=C_2^2,C_2\) in that order. With inducing order three, the
+law gives two rank-eight elements out of 24 at 165783 and none
+out of 12 at 67802599. The undefined outcome has density \(1/6\)
+at both levels. The least field degrees for all outcomes are 24
+and 12.
 
 ## Geometric classification and its limit
 

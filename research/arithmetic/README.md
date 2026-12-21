@@ -2642,6 +2642,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Unbounded cotangent dimension at fixed icosahedral image | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Newforms with opposite root numbers | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Two global degrees | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Squared traces and their least field | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| The rank-four primes at 354871 | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
+| A norm bit from a density | Internal result | proved | [Source](HECKE_DYADIC_CLASS.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

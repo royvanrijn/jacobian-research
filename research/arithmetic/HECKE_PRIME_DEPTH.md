@@ -468,7 +468,7 @@ There is no assertion of infinitely many prime conductors here.
 
 ## Wiles defect at every prime depth
 
-[Theorem 8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=173)
+[Theorem 8.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=175)
 uses the hypotheses at the top of this note. With \(v_2(2)=1\),
 the full refined order has
 \[
