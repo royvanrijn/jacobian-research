@@ -2675,6 +2675,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prime depth from a dyadic Frobenius word | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two small fields distinguish prime depths four and five | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Haar distribution of the lower-entry order of an even word | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The prime-level tangent and the relative class group | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Multiplicity from the relative class group | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| A linear test for all the unramified directions | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Good primes detect the entire projective tangent | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

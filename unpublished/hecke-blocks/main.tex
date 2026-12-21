@@ -15855,6 +15855,18 @@ gives the comparison by Theorem~\ref{th:icosa}. The symbol
 calculation at \(212651\) gives a separate check there.
 \end{proof}
 
+\paragraph{What remains at prime level.}
+Write \(d\) for half the difference of the \(2\)-class ranks of
+the degree-fifteen field and the quintic. In the setting of
+Theorem~\ref{th:artinmult}, \href{hecke-companion.pdf#theorem.P1.5}{Theorem P1.5}
+gives \(3\le e(A/uA)\le e(A)\le d+4\). All seventeen have
+\(e(A/uA)=3\), and the fourteen with independent columns have
+\(e(A)=4\). For completion \(\Q_p(\sqrt p)\), \(d=0\) alone gives
+multiplicity two. Compare \cite[Remark 4.13]{CG}.
+\href{hecke-companion.pdf#theorem.P1.7}{Proposition P1.7}
+computes the unramified directions from ideal norms.
+Which of them occur on forms?
+
 \chapter{Congruent newforms and coefficient fields}\label{ch:15}
 
 \section{Two lines with opposite root numbers}
@@ -20330,7 +20342,8 @@ The author also used Claude (Anthropic) through Claude Code.
 \noindent This companion uses the statements and notation of the
 \href{hecke-blocks.pdf}{monograph}. References outside P1--P3
 go to that volume. The proof of the chain comparisons begins
-below. P2 (p.~\pageref{sup:raised}) works out the higher
+below. Section~\ref{sec:primea5} asks which directions remain at
+prime level. P2 (p.~\pageref{sup:raised}) works out the higher
 readings of the repeated root. P3 (p.~\pageref{app:boundary})
 treats a separate question about the derived action.
 \appendix
@@ -21068,6 +21081,347 @@ outside \(2p\) with even dyadic valuation. It changes \(u\).
 Thus fixing \(u\) leaves a three-dimensional tangent space
 whose scalar subspace consists just of the pure mark.
 \end{proof}
+
+\section{How many directions survive at prime level?}\label{sec:primea5}
+
+The primes of Theorem E serve two purposes. They give Frobenius
+readings and supply new ramification. We can still prescribe the
+readings at prime level. The directions they can detect now have
+a different source.
+
+Take the fields of Theorem~\ref{th:artinmult}. Thus \(p>5\) is
+prime, \(p\equiv3\bmod4\), and \(\Omega/\Q\) has group
+\(G={\rm SL}_2(k)\), \(k=\F_4\), with nontrivial complex conjugation,
+complete splitting at \(2\) and no finite ramification outside \(p\).
+Decomposition and inertia at \(p\) coincide and have order two.
+Let \(H\) be the upper unitriangular subgroup and \(B_0\) its normaliser.
+Put \(E=\Omega^H,\ K=\Omega^{B_0}\), of degrees \(15,5\).
+For a number field \(L\) write \(\rho_L=\dim_{\F_2}\mathrm{Cl}(L)/2\).
+Use the refined ring \(\mathcal R\) of Section~\ref{sec:icosa},
+with tame sign and ordinary unit both variable, and set
+\(A=\mathcal T/2,\ B=A/uA,\ u=U_p-1\).
+Write \(e\) for embedding dimension and \(V=k^2\) with action
+by the entrywise square of the residual matrices.
+
+\begin{theorem}[The prime-level tangent and the relative class group]\label{th:a5prime}
+Let \(S_0(V)\subset H^1(\Q,V)\) consist of classes unramified
+at every finite prime and trivial at infinity. Put
+\[
+ a=\dim_k S_0(V)-1,\qquad d=(\rho_E-\rho_K)/2 .
+\]
+Then \(a,d\) are nonnegative integers and
+\[
+ a\le d\le 2a+1,\qquad
+ \dim_k V_{\rm pr}=a+1,\qquad
+ e(\mathcal R/2)=a+4,\qquad e(\mathcal R/(2,u))=a+3 .
+\]
+Of the \(a+1\) nonscalar directions, exactly one dimension
+is detected by dyadic inertia. On the Hecke side
+\[
+                 3\le e(B)\le e(A)\le a+4\le d+4 .
+\]
+In particular unbounded relative class rank is equivalent to
+unbounded embedding dimension on the deformation side and is
+necessary on the Hecke side.
+\end{theorem}
+
+\begin{proof}
+\emph{The projective tangent.}
+Write \(S_f(V)\) for the relaxation of \(S_0(V)\) at \(2\)
+to the span of Kummer classes of units in each coordinate.
+The action there is trivial. On trace-zero matrices modulo scalars,
+the upper and lower entries give precisely \(V\). Let \(\kappa\)
+be the class obtained by projecting the matrix coboundary of
+\({\rm diag}(1,0)\). This lies in \(S_0(V)\). Indeed inertia at
+\(p\) and complex conjugation act by transvections, and the
+restriction of \(V\) to either involution is free over its group
+algebra. The class is nonzero, as will also follow from the
+polynomial calculation below.
+
+We claim that the full refined tangent modulo scalar twists and
+pure marks is \(S_f(V)/k\kappa\). For a lift
+\((1+\epsilon Z)\bar\rho\), the determinant gives
+\(Z\in Z^1(\Q,\mathfrak{sl}_2(k))\). At \(p\), put residual
+inertia in upper triangular form. Trace two kills the lower entry
+of \(Z\) on a generator. Thus the projected class is a coboundary
+on inertia, since the transvection difference maps onto the upper
+line. Wild inertia has odd order in finite images. At \(2\) apply
+the finite flat test of Section~\ref{sec:rows}. Strict conjugation
+uses all matrices, so in addition to column coboundaries it removes
+\(k\kappa\). Once the projection is zero as a cocycle, only scalar
+characters and the mark remain.
+
+For surjectivity the obstruction to lifting a \(V\)-cocycle through
+\(\mathfrak{sl}_2(k)\) lies in \(H^2(\Q,k)\) with trivial action.
+At \(2\) lift by a linear section. At \(p\) first subtract a local
+coboundary so the cocycle kills inertia. Its Frobenius value is
+in the fixed line, which lifts to the span of the upper matrix
+unit fixed by the decomposition group. At infinity lift a coboundary and
+elsewhere lift unramified classes by choosing a Frobenius value.
+The obstruction vanishes by Brauer injectivity on binary coordinates
+\cite[VIII, Theorem 4.2]{MilneCFT}. Adjust by a lifted coboundary
+to give the specified projected cocycle. Any excess ramification
+at odd primes other than \(p\) is scalar. Remove it prime by prime
+using multiples of the characters of the corresponding rational
+primes, each ramified at just that odd prime among odd places.
+At \(2\) remove the scalar valuation by the character of \(2\).
+Indeed the two off-diagonal entries are already unit classes
+and the two diagonal characters coincide. The binary
+inertia differences have zero pairwise products and their entries
+are unit characters,
+so the finite flat test applies. Both ordered equations are automatic
+to first order at the trivial dyadic residual representation. At
+\(p\) the trace test is unchanged by scalar characters and recovers
+the tame mark.
+
+The scalar choices are the two characters of \(-1,p\) with
+coefficients in \(k\). Neither a nonzero combination nor a pure
+mark is lost to conjugation. A nonzero scalar coboundary would yield a
+nonzero binary character factoring through the perfect group \(G\).
+The character of \(-1\) changes \(U_p\), by evaluation on a
+Frobenius with trivial residual image. Hence fixing \(U_p\) costs
+one parameter and leaves the projective image unchanged. The
+ordinary mark contributes one free parameter.
+
+\emph{One dyadic dimension.}
+Identify \(V\) with its Cartier dual by the binary trace of the
+determinant pairing. For \(S=\{2,p,\infty\}\), the image of
+\(H^1(G_{\Q,S},V)\) in the sum of the three local \(H^1\)'s is
+its own annihilator by Poitou--Tate \cite[I, Theorem 4.10(b)]{MilneADT}.
+Binary orthogonality here is equivalent to \(k\)-orthogonality
+on \(k\)-subspaces. The order of the module is invertible
+outside \(S\), and \(\mu_2\) is trivial as a Galois module. The real group vanishes. At \(p\) the unramified
+line is isotropic and self-annihilating. Indeed the fixed line
+contributes one unramified dimension and restriction to tame
+inertia adds at most one, since its \(H^1\) is the space of
+coinvariants. Local duality gives self-annihilation.
+At \(2\) the annihilator of the unramified space is the unit
+space, by the Hilbert symbol. Their dimensions over \(k\) are
+two and four.
+
+Thus the local conditions \(L_0,L_f\) satisfy
+\(L_0^\perp=L_f\supset L_0\). If the global image is \(J\),
+then \(((J\cap L_f)+L_0)/L_0\) is its own annihilator in
+\(L_f/L_0\), since \((J\cap L_f)^\perp=J+L_0\).
+It has dimension one and identifies with \(S_f(V)/S_0(V)\).
+This proves the tangent formulas once \(\kappa\ne0\).
+
+\emph{The relative class rank.}
+Use the space \(W\) of functions on \(k^2\setminus\{0\}\)
+homogeneous of degree two under \(k^\times\), with action by
+inverse substitution. Evaluation on five lines gives dimension
+five. This is induced from a nontrivial character of \(B_0/H\).
+For any module below use the same local conditions defining
+\(S_0\). Shapiro \cite[II, Proposition 1.11]{MilneCFT} identifies
+\(S_0(W)\) with one nontrivial eigenspace on
+\(\operatorname{Hom}(\mathrm{Cl}(E),k)\). Indeed induction in
+stages gives the three eigenspaces of the permutation module
+on \(G/H\). Restricting to inertia decomposes it into orbits,
+so local Shapiro tests unramifiedness at every prime above the
+given prime. The real condition selects ordinary class characters
+\cite[Theorems 0.4 and 0.8]{MilneCFT}.
+The invariant summand gives the characters of \(K\), and binary
+Frobenius interchanges the other two. Thus \(\dim S_0(W)=d\).
+
+In coordinates \(x,y\) the filtration is
+\[
+ V=\langle y^2,x^2\rangle\ \subset\
+ \langle y^2,x^2,xy\rangle\ \subset\
+ W=\langle y^2,x^2,xy,x^2y^3,x^3y^2\rangle .
+\]
+The indicated functions are independent by evaluation on
+\((1,t),(0,1)\). The last two successive quotients are \(k\)
+and the natural module \(V'\). For the latter, pair with linear
+forms by summing products over the five lines. Products have degree three, so the sum is independent of
+representatives. The first three functions pair to zero, and the
+last two give the dual basis.
+Thus for \(U=W/V\), the invariants are generated by the image
+of \(xy\). Since \(W^G=0\), its connecting class is nonzero.
+For \(g\) with rows \((r,s),(t,w)\) the difference
+\(g(xy)-xy=rs y^2+tw x^2\) is exactly the projected
+diagonal coboundary. This identifies the class with \(\kappa\).
+
+At the ramified inertia group and at the real place the two
+sequences \(V\to W\to U\) and \(k\to U\to V'\) split as
+sequences of modules. For the first, \(V\) is injective over
+the order-two group algebra, and for the second \(V'\) is free.
+At every other inertia group the action is trivial.
+Consequently whenever a class in the middle comes from the
+left and satisfies the local conditions, its preimage does too.
+Since \(S_0(k)=0\) over \(\Q\), and coefficient squaring
+interchanges \(V,V'\), the cohomology sequences give
+\[
+  \dim\ker(S_0(W)\to S_0(U))=a,\qquad
+  \dim S_0(U)\le\dim S_0(V')=a+1 .
+\]
+This proves both class bounds.
+
+\emph{The automorphic lower bound.}
+By Theorem~\ref{th:artinmult} we have multiplicity \(M\ge2\)
+and a pure ordinary mark on \(B\) by doubling. The Fricke
+criterion of Theorem~\ref{th:criterion} holds by perfectness
+as in Section~\ref{sec:icosa}. Hence \(A\) is free over
+\(k[u]/u^2\) and \(B\) has type \(2M-1\ge3\).
+If \(e(B)\le2\), cut by at most one element of its radical
+to retain only the pure mark tangent. The pure mark changes only the dyadic unit and in particular
+fixes \(U_p\). The resulting algebra has length at most two. Indeed the first variations of
+\(\rho(F)-\alpha I\) and \(\rho(F)-\alpha^{-1}I\) are the
+same scalar generator, so the ordered identity kills its
+square in degree two. Nakayama finishes. But the length of
+a principal cut is the dimension of the annihilator of its
+generator, at least the type. This contradiction proves the
+lower bound. The upper bound follows from the refined
+surjection.
+\end{proof}
+
+\begin{corollary}[Multiplicity from the relative class group]\label{cor:a5small}
+If \(d=0\), then \(e(B)=3\) and \(3\le e(A)\le4\).
+If in addition the completion at \(p\) is \(\Q_p(\sqrt p)\)
+or the unique nonscalar direction has independent dyadic columns,
+then \(M=2\) and \(e(A)=4\). In Corollary~\ref{cor:seventeen}
+this gives \(e(B)=3\) throughout and \(e(A)=4\) at the fourteen
+levels with independent columns.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{th:a5prime} the fixed-sign Hecke tangent fills
+the three-dimensional deformation tangent. For the seventeen
+fields the equality of the \(2\)-parts of the two class numbers
+gives \(d=0\), since extension from \(K\) is split injective on
+\(2\)-parts by the odd degree.
+
+For completion \(\Q_p(\sqrt p)\), cut \(B\) by a linear parameter
+\(Y\) removing the unique nonscalar direction. The remaining
+tangents are the scalar character of \(p\) and the pure mark.
+Indeed the character of \(p\) vanishes on a Frobenius at \(p\)
+trivial in the residual field, and is ramified at \(2\).
+Thus the first variations of \(\rho(\tau)-I,\rho(F)-\alpha I\)
+at \(2\) are scalar matrices whose entries on the diagonal form a
+cotangent basis. Alternatively, if the two columns are
+independent, cut out the remaining scalar character instead.
+The surviving nonscalar tangent and pure mark have first variations
+\(H=yD,\ G=zI+yL\) with \(\Tr(DL)\ne0\), after absorbing a scalar
+part in \(z\). In either case the three ordered products kill the
+radical square by the calculation in Section~\ref{sec:oct}.
+The cut has length three, so \(2M-1\le3\).
+
+Suppose \(e(A)=3\), so \(u\in\m_A^2\). Lift \(Y\) to \(A\).
+The tangent space of \(A/YA\) is then the same as for \(B/YB\),
+and the same calculation kills its radical square. Hence
+\(u=Yb\) for some \(b\in A\). Since \((0:u)=uA\), this gives
+\((0:Y)=ubA\). Indeed \(Yx=0\) implies \(x=uz\), then
+\(Yz=ut\), so \(z-bt\in uA\). The converse follows from
+\(u^2=0\). This cyclic annihilator has dimension three and
+contains the three-dimensional socle, impossible for a cyclic
+module killed by the radical.
+\end{proof}
+
+\paragraph{An exact test on class characters.}
+The integer \(a\) can be computed without solving a deformation
+problem. Take the eigenspace of class characters
+\(\lambda:\mathrm{Cl}(E)\to k\) corresponding to \(W\) in
+Theorem~\ref{th:a5prime}. Explicitly, if \(b_0\in B_0\) takes
+\(e_1\) to \(t e_1\), impose
+\(\lambda(b_0^{-1}C)=t^2\lambda(C)\).
+For an ideal class \(C\) of \(\Omega\), form the function
+\[
+  f_C(g e_1)=\lambda\bigl(N_{\Omega/E}(g^{-1}C)\bigr),
+                  \qquad g\in G .
+\]
+It is well defined since \(H\) fixes \(E\), and belongs to \(W\)
+by the eigenspace condition.
+
+\begin{proposition}[A linear test for all the unramified directions]\label{prop:a5code}
+The space of \(\lambda\) satisfying \(f_C\in\langle x^2,y^2\rangle\)
+for a basis of \(\mathrm{Cl}(\Omega)/2\) has dimension \(a\).
+It identifies with \(S_0(V)/k\kappa\).
+\end{proposition}
+
+\begin{proof}
+By Shapiro, evaluation at \(e_1\) on \(G_E\) gives \(\lambda\).
+Restriction to \(G_\Omega\) corresponds by reciprocity to the
+ideal norm, since a prime of residue degree \(f\) maps to
+the \(f\)-th power of Frobenius at the prime below. The cocycle rule at \(g e_1\) therefore gives exactly
+\(f_C\). The test says that the image in \(S_0(U)\) restricts to
+zero on \(G_\Omega\). We must exclude a nonzero inflated class.
+
+On the basis \(x^3y^2,x^2y^3,xy\) of \(U\), the difference
+\(h_s-I\), \(h_s=I+s e_{12}\), kills the last two vectors
+and sends the first to \(s x^2y^3+s^2xy\).
+Every nonidentity \(h_s\) is conjugate to the image of inertia
+at \(p\). Thus a cocycle on \(G\) giving the inflated class is a
+coboundary on each of these cyclic groups. Its values on \(H\)
+are \(A(s)x^2y^3+B(s)xy\) with \(B(s)=sA(s)\).
+Both functions are additive since the two vectors are fixed.
+Applying additivity to \(B(s+t)\) gives \(sA(t)=tA(s)\).
+Hence \(A(s)=s A(1)\), and a single coboundary works on \(H\).
+Since \([G:H]=15\), corestriction detects vanishing on \(G\).
+The kernel calculation in Theorem~\ref{th:a5prime} proves the assertion.
+\end{proof}
+
+\begin{proposition}[Good primes detect the entire projective tangent]\label{prop:a5detect}
+Every linear functional on \(S_f(V)/k\kappa\) is realised at
+a positive-density set of good primes \(q\) with transvection
+Frobenius by the derivative of the Frobenius trace.
+Let \(b\) be the dimension of the intersection of the projective
+Hecke tangent image in \(S_f(V)/k\kappa\) with \(S_0(V)/k\kappa\).
+Then
+\[
+                    b+1\le e(A)\le b+4,\qquad b\le a .
+\]
+Thus unbounded embedding dimension is equivalent to unbounded
+realised unramified dimension \(b\) in this family.
+\end{proposition}
+
+\begin{proof}
+First, restriction to \(G_\Omega\) is injective modulo \(k\kappa\).
+Indeed an inflated cocycle on \(G\) restricts to \(H\) as
+\(h_s\mapsto (f(s),0)\) by the involution relation, where
+\(h_s=I+s e_{12}\). The additive \(f(s)=cs+ds^2\) is the sum
+of a multiple of \(\kappa\) and a coboundary. Restriction to
+\(H\) detects cohomology by its odd index.
+
+For a basis of \(m=a+1\) classes the combined image on
+\(G_\Omega\) is therefore all of \(V^m\). Indeed its binary
+span is already the image, stable under \(G\). The binary
+group algebra acts on \(V\) through the full matrix algebra
+over \(k\), by subtracting the identity from transvections
+and multiplying matrix units. Any proper submodule would
+therefore give a \(k\)-linear dependence among the restrictions.
+Choose a lift of \(h_1\) and multiply by elements of \(G_\Omega\).
+We can prescribe the \(m\) lower entries simultaneously.
+They are exactly the trace derivatives at \(h_1\) since
+\(\Tr(Zh_1)=Z_{21}\) for traceless \(Z\). These derivatives
+kill scalar twists and the pure mark, and are conjugacy
+invariant. Chebotarev in the finite joint cocycle extension
+\cite[8.30--8.31]{MilneANT} proves the assertion. No ramification at \(q\) was introduced.
+
+At most three scalar and mark dimensions lie in the Hecke
+tangent, including the pure mark. The projective image gains
+at most one dimension over its unramified subspace by
+Theorem~\ref{th:a5prime}. This gives the inequalities.
+\end{proof}
+
+For a concrete rank test choose \(q_0\) for the nonzero inertia
+coordinate and \(q_1,\ldots,q_a\) extending that functional to a
+dual basis. Write \([T_q]\) for the cotangent vector in \(A\)
+(the residual trace is zero). Then
+\[
+ b=\dim_k\langle[T_{q_0}],\ldots,[T_{q_a}]\rangle-
+                  \dim_k\langle[T_{q_0}]\rangle .
+\]
+Indeed the first rank is the dimension of the projective Hecke
+image, the second the rank of inertia on it. The primes are
+chosen in the base problem. No operator at raised level enters.
+
+In Theorem~\ref{th:oct} the octahedral forms realise every
+class character. Here no such realisation of the full space
+of dimension \(a\) has been proved. A uniform bound on the
+codimension \(a-b\) would suffice to reduce growth to \(d\).
+The extra inertia of Theorem E disappears on imposing
+unramifiedness at the auxiliary primes. Neither the growth
+of \(d\) at prime conductors nor unbounded multiplicity follows
+from the ability to prescribe the trace readings.
 
 \chapter{Higher coefficients at a repeated root}\label{sup:raised}
 Use the hypotheses and notation of Theorem~\ref{th:raised431}

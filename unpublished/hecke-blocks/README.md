@@ -16,7 +16,7 @@ to Selmer ranks and the missing differential. The [contents](hecke-blocks.pdf#pa
 give the short route to connected lines and graph kernels.
 
 The main volume contains 20 chapters. The [companion](hecke-companion.pdf)
-retains the additional trace comparisons (P1), higher readings at a repeated root (P2)
+contains the trace comparisons and the prime-level tangent calculation (P1), higher readings at a repeated root (P2)
 and the derived Hecke action (P3). Keep both PDFs in one directory for cross-links.
 The book closes with the level index in Appendix E.
 
@@ -34,6 +34,7 @@ The book closes with the level index in Appendix E.
 - [Resolutions](hecke-blocks.pdf#page=167) give \(\beta_i=3^i\) throughout Theorem B.1. The elementary, prime and 212651 cases give the same series after normalising by embedding dimension.
 - [Theorem D](hecke-blocks.pdf#page=168) determines the integral sign lattice after inert raises. The joint quotient by the sign lattices has a cyclic factor of order \(2^{t+1}\) for every nonempty set of \(t\) inert primes in the families of Theorems 3.2, 4.1 and 5.2.
 - [Theorem E](hecke-blocks.pdf#page=177) keeps the icosahedral system at 212651 fixed. Each added prime gives a mark and an independent ramified tangent. Both survive on the new quotient. The [two-prime argument](hecke-blocks.pdf#page=177) computes the last trace derivative by reciprocity.
+- [Prime level with icosahedral image](hecke-companion.pdf#page=9) ties the deformation tangent to the relative class rank of two fields of degrees 15 and 5. All seventeen examples have embedding dimension three after fixing the sign. [The norm and trace tests](hecke-companion.pdf#page=11) separate the available unramified classes from those realised on forms. Growth of either space remains open.
 - [Every Betti number at 212651](hecke-blocks.pdf#page=180) follows from the same formula. The two rings have \(4+2t\) generators and \(7+2t\) minimal relations.
 - [Opposite root numbers](hecke-blocks.pdf#page=182) occur on a pair of lines over \(\mathbf Q_2\) at level 431q for a set of primes q of density 1/8. Each line has [Wiles defect two](hecke-blocks.pdf#page=183) on the q-new order. At [5603](hecke-blocks.pdf#page=184) the two global degrees are 108 and 87.
 - [Two independent congruence depths](hecke-blocks.pdf#page=185) force both global degrees to grow at once while both completions stay \(\mathbf Q_2\). For each integer \(B\ge1\) a set of primes of density \(2^{-4B}\) gives both \(a_2\)-degrees greater than \(B\). The common quotient lifts one digit beyond the last unramified reduction. A quadratic symbol detects which inert traces change.
@@ -46,11 +47,11 @@ The book closes with the level index in Appendix E.
 - [Finite parity at a split raise](hecke-blocks.pdf#page=211) compares the connected and global lines using inertia depth. At [four levels](hecke-blocks.pdf#page=214) the winding symbols also give rank zero on the positive sign. At 15947 one ramified cubic orbit has positive sign and finite Selmer dimension one. Its primary group has length two.
 - [The Manin index](hecke-blocks.pdf#page=215) has 2-adic valuation one on the dimension-24 quotient at 431 and infinitely many quadratic twists. The affected block has one missing differential, detected by the first two Fourier coefficients.
 - [Semistable quotients with even Manin index](hecke-blocks.pdf#page=220) occur at infinitely many squarefree levels 8623q in distinct geometric isogeny classes. At [5603](hecke-blocks.pdf#page=219) a separate sign calculation gives an example of dimension 106.
-- [Companion P3](hecke-companion.pdf#page=15) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
+- [Companion P3](hecke-companion.pdf#page=18) constructs an action on modular group cochains. The positive degree in its localised cohomology image comes from the central involution. Passing to the effective group removes this shift. The derived deformation comparison remains open.
 
 ## Revision and review
 
-This revision starts from `68a101d48` on `main`. The checks are internal.
+This revision starts from `40f246606` on `main`. The checks are internal.
 No blind reading, external review or formal verification of this edition
 has occurred.
 
@@ -224,6 +225,7 @@ and the level index in Appendix E to match a calculation to its inputs.
 | 13 | [Added signs](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-congruences-for-the-added-signs), [prime depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-series-at-every-prime-depth) and [residue-field series](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#residue-field-resolutions-at-212651) | [First four free covers on symbols](../../research/arithmetic/hecke-slice-profiles/replay/check_hecke_betti.py) |
 | 13 | [Integral sign lattice](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#the-integral-sign-lattice) | [Product ranks at three levels](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#checking-the-sign-products-on-relative-symbols) |
 | 14 | [Integral A5 comparisons and replay](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#integral-comparisons-at-67-and-212651) | [Two degree-15 sieves and the 212651 sign test](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_integral.py) · [ordinary root at 67](../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py) |
+| 14, companion P1 | [Prime-level growth](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#prime-level-growth-for-a-fixed-icosahedral-image) | Written proofs P1.5–P1.8 and the [seventeen fields](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py) of Corollary 14.5 |
 | 14 | [Unbounded cotangent dimension](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#unbounded-cotangent-dimension-at-fixed-icosahedral-image) and [integral comparison at a transvection](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#adding-a-prime-with-transvection-frobenius) | [Single raises and the joint test at 631 and 3319](../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py) |
 | 15 | [Two independent congruence depths](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) | [Four eigenlines](../../research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py) and [the old order](../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py) |
 | 15 | [Wiles defect of the raised lines](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#wiles-defect-on-the-two-new-lines) | Written proof using the integral sign lattice |

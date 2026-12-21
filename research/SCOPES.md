@@ -99761,6 +99761,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written index calculation for a compact matrix group. The trace identity is the formal word calculation alone. No distribution or unboundedness over prime levels is proved.
 
+### ARITH-HECKE-A5-PRIME-TANGENT
+
+[The prime-level tangent and the relative class group](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** Under the hypotheses of the icosahedral multiplicity test, put a equal to the all-unramified, real-trivial column Selmer dimension minus one and d equal to half the difference of ordinary 2-class ranks in degrees fifteen and five. Then a is between (d-1)/2 and d. The refined embedding dimension is a+4, or a+3 with sign fixed. The fixed-sign Hecke dimension of the cotangent space is at least three, and the full one is at most a+4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof P1.5 by lifting projected cocycles, local duality, a filtration of the induced module and a sign cut. No unrestricted comparison with the Hecke tangent is asserted.
+
+### ARITH-HECKE-A5-PRIME-SMALL
+
+[Multiplicity from the relative class group](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** In the prime-level icosahedral setting equality of ordinary 2-class ranks in degrees fifteen and five forces fixed-sign embedding dimension three. With positive ramified completion or independent dyadic columns, multiplicity is two and full embedding dimension four. The fixed-sign conclusion covers the seventeen recorded fields and the full conclusion covers fourteen.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction in P1.6 using the field inputs of Corollary 14.5. The full embedding dimension and multiplicity at the three exceptional levels are not determined here.
+
+### ARITH-HECKE-A5-NORM-TEST
+
+[A linear test for all the unramified directions](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** At the indicated icosahedral prime levels the eigenspace of class characters of the degree-fifteen field passing the square-monomial test on norms of all conjugates of a basis of the splitting field class group modulo two is the unramified projected tangent of dimension a.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** P1.7 proves the norm criterion by restriction and excludes a hidden inflated class. No new class group of a degree-sixty field was computed.
+
+### ARITH-HECKE-A5-PRIME-READINGS
+
+[Good primes detect the entire projective tangent](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** In the same prime-level family any linear functional on the refined projective tangent is a Frobenius trace derivative at a positive-density set of good transvection primes. If b unramified dimensions occur on the Hecke tangent, the full embedding dimension is between b+1 and b+4. The trace rank test computes b without adding ramification.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** P1.8 gives simultaneous prescription in a finite cocycle extension. Neither unbounded relative class rank nor unbounded automorphic realisation nor multiplicity above two is asserted.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -101691,6 +101747,7 @@ Tracked obligations from the catalogue:
 | ACRC-LONG-COVER-TO-COVERED-COUNT-IMPLICATION | claim | proved / partial | Fix delta in(0,1/4]. IF every pair with SOME witness<=4T^2 and NO witness<=T^(5/4-delta) has a chosen actual Q-witness point on one of J NONZERO curves of fixed bidegrees (a,b), D>=1, with every N_G>=T^nu, THEN Klong<=J*T^epsilon*(T+T^(2-nu/D)). If J<=T^kappa and kappa<min(1,nu/D), the long-complement saving is eta=min(1-kappa,nu/D-kappa)>0. This is a proved implication with an unproved antecedent, not a proof of an actual cover. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section 9;equations 24--25 |
 | ARITH-HURWITZ-LEAF-HANDOFF-UNIFORM-ESCAPE | claim | proved / partial | On seven distinctlabels Q^-2((xu)(ab),(uv)(cd))=((uv)(ab),(xv)(cd)); x isleafbefore/after butspreadsto bothfactors at theintermediatestep. The counterfamily hasaliteral lengthr braid bringingA tothelastfactor andhandingx to the oppositeleafcolor, extractingtwolabels; its lowerdeletiongroup becomesS_(2r). No arbitrary-tree extraction isasserted. | [arithmetic/FIXED_LEAF_HURWITZ_OBSTRUCTION.md](arithmetic/FIXED_LEAF_HURWITZ_OBSTRUCTION.md): Proposition4 |
 | ARITH-D5-UNBUFFERED-BOUQUET-QUADRATIC-LOWER | claim | proved / partial | Whatever endpoint wreath leaf is chosen, including the original root, at least 2t-1 disjoint antipodal pairs in the remaining full cycle have nonroot endpoints. These initially separated partners must co-occur in an endpoint factor. The signed word length is at least ceil((2*t-1)*max(0,2*ceil(t/2)-3)/8). Common relabelings are free, with branch-position permutations charged as adjacent moves. | [arithmetic/QUADRATIC_HURWITZ_BOUQUET_DISTANCE.md](arithmetic/QUADRATIC_HURWITZ_BOUQUET_DISTANCE.md): Theorem 1 lower direction, Sections 2 and 3 and equations (3)–(7) |
+| ARITH-HECKE-MS-A5-PRIME-TANGENT | claim | proved / complete | Under the hypotheses of the icosahedral multiplicity test, put a equal to the all-unramified, real-trivial column Selmer dimension minus one and d equal to half the difference of ordinary 2-class ranks in degrees fifteen and five. Then a is between (d-1)/2 and d. The refined embedding dimension is a+4, or a+3 with sign fixed. The fixed-sign Hecke dimension of the cotangent space is at least three, and the full one is at most a+4. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:a5prime |
 | ARITH-HECKE-MS-A5-WEIGHT-ONE | claim | proved / complete | Absolutely irreducible ordinary weight-two system, trivial character, prime level p>3 congruent to 3 mod 4, transvection inertia, completion Qp(sqrt p), trivial restriction at 2. Assume the Fricke criterion and projective tangent dimension at most one with independent dyadic columns in the nonzero case. Realising the pure mark, Katz weight one, multiplicity greater than one and full refined integral comparison are equivalent. They force rank eight and multiplicity two. Otherwise length two or four. The degree-15 test supplies these hypotheses for certain A5 systems. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:icosa |
 | ARITH-HECKE-MS-EVEN-WEIGHT-SIGN-FREENESS | claim | proved / complete | For an occurring good mod 2 system of even weight >=2 and trivial character at odd N>=5, take a subgroup H of exact divisors without nonidentity squares. Require a good prime l>3 congruent to 3 mod 4 with X_1(Nl) of genus >=2, (-d/l)=-1 for 1!=d in H and residual T_l nonzero. At nonsquarefree level in weight two also require an odd good s=1 mod N with residual T_s nonzero. The good cusp summand is free over k[H] with equal sign multiplicities. On an all-new summand with H supported on primes occurring once, the unique full reduced algebra is free by multiplication. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:weights |
 | ARITH-HECKE-MS-GALOIS-SIGN-CRITERION | claim | proved / complete | For an occurring weight-two good system of trivial character and absolutely irreducible determinant-one odd traces of odd squarefree conductor N>=5 unramified at 2, the residual sign criterion holds for all level involutions if the cyclotomic kernel modulo 4N acts absolutely irreducibly. Otherwise the two permuted lines define a quadratic discriminant D0. Use the full group if D0>0 and any subgroup avoiding \|D0\| if D0<0. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:galois |
@@ -101841,6 +101898,8 @@ Tracked obligations from the catalogue:
 | UCT-GIVEN-MULTIPLIER-CAP-FAMILY-COUNT | claim | proved / partial | For balanced N,T, homogeneous primitive degree-d U,V and unit pairs satisfying N\|F, a GIVEN multiplier cap g<=Gmax gives N^epsilon*(Gmax+T^2/N^(1/(2d+1))). This uses the new unit-root cover and existing angular/gcd sum, not old generic CRT or fixed bad-prime cover. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section22;proof of Corollary14 |
 | ACRC-TOTAL-CAPACITY-BOUNDS-COVERED-PAIRS | claim | proved / partial | For an ACTUAL cover with total capacity A, K(S)<<T*sqrt(A). This generic bound follows from R<<A and the optimized pair-to-ratio bound, independently of the actual multiplier-height cap. In particular capacity saving eta gives covered-pair saving eta/2. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section13;Theorem10;equation33 |
 | ARITH-D5-UNBUFFERED-BOUQUET-EXPOSURE-LOWER | claim | proved / partial | For t>=2 the unbuffered bouquet T_t requires at least t-1 ordinary signed moves to any wreath-leaf endpoint, since at least t-1 original lobes must receive outside conjugation. | [arithmetic/UNBOUNDED_HURWITZ_LEAF_NORMALIZATION_DISTANCE.md](arithmetic/UNBOUNDED_HURWITZ_LEAF_NORMALIZATION_DISTANCE.md): Theorem 3 specialized to tuple (2) |
+| ARITH-HECKE-MS-A5-NORM-TEST | claim | proved / complete | At the indicated icosahedral prime levels the eigenspace of class characters of the degree-fifteen field passing the square-monomial test on norms of all conjugates of a basis of the splitting field class group modulo two is the unramified projected tangent of dimension a. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:a5code |
+| ARITH-HECKE-MS-A5-PRIME-READINGS | claim | proved / complete | In the same prime-level family any linear functional on the refined projective tangent is a Frobenius trace derivative at a positive-density set of good transvection primes. If b unramified dimensions occur on the Hecke tangent, the full embedding dimension is between b+1 and b+4. The trace rank test computes b without adding ramification. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:a5detect |
 | ARITH-HECKE-MS-SEVENTEEN | claim | proved / complete | All seventeen specified quintics give multiplicity at least two and fourteen give equality. The support test is inconclusive at 209939, 322403 and 961643. The ten with completion Qp(sqrt(p)) give the full rank-eight refined integral comparison. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:seventeen |
 | ARITH-HECKE-MS-TRACE-CUT | claim | proved / complete | In the refined ordinary prime-level problem of section 7.9 with trivial dyadic restriction and Fricke freeness, finite length d after imposing a trace Y gives an exact rank-d test on the Y-kernel at one power beyond Hecke nilpotence. Given d chains, test each end at its own precision. With completion Qp(sqrt p), two nonscalar directions and independent dyadic columns on a line, one trace combination gives d=4 and multiplicity at most two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:cut |
 | ARITH-HECKE-MS-A5-INTEGRAL | claim | proved / complete | For the specified quintics at 67 and 212651 the finite flat ordinary strict deformation ring with variable unit, fixed cyclotomic determinant and tame trace two equals the full integral Hecke block. Rank two with distinct ordinary roots at 67. Rank eight with trivial residual restriction at 2 and multiplicity two at 212651. Also after the simultaneous square-level changes at eligible primes. The latter base case uses a modular-symbol input. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:icosa |
@@ -101973,6 +102032,7 @@ Tracked obligations from the catalogue:
 | ACRC-BROAD-J-RETAINED-MODULUS-COVER-SAVING-PROPOSITION | claim | proved / partial | For a GIVEN actual cover with J<=T^kappa, bounded D_j<=D and M_j>=T^nu, kappa<min(2,nu/D) gives COVERED-pair saving min(1-kappa/2,(nu/D-kappa)/2). On exact long sets the full consequence additionally min2delta is given by the separate long-transfer proposition. No economy, retention gate or full-N saving is established here. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section15;equation39 |
 | ACRC-EXACT-LONG-CAPACITY-IMPLIES-FULL-PAIR-SAVING-PROPOSITION | claim | proved / partial | A GIVEN capacity saving eta for actual covers of the EXACT minimum-height long complement gives K_long saving eta/2 and full K saving min(eta/2,2delta), using the proved short cutoff and either exact pair partition proof. Both imported and locally proved partition routes are explicit. No arbitrary-long-tuple estimate or actual saving is inferred. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section15;equations37--38;Corollary11 direction4to1 |
 | ACRC-FULL-CAPACITY-SAVING-IMPLIES-FULL-PAIR-SAVING-PROPOSITION | claim | proved / partial | IF actual full-pair covers have total capacity <<T^(2-eta+epsilon), THEN K_full<<T^(2-eta/2+epsilon). Uniform epsilon quantifiers and the eta/2 loss are explicit. No actual capacity estimate is supplied by this conditional theorem. | [arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md](arithmetic/ERDOS_943_RATIONAL_WITNESS_FAMILIES_AND_AUXILIARY_CURVE_CONTENT.md): Section15;Corollary11 direction3to1 |
+| ARITH-HECKE-MS-A5-PRIME-SMALL | claim | proved / complete | In the prime-level icosahedral setting equality of ordinary 2-class ranks in degrees fifteen and five forces fixed-sign embedding dimension three. With positive ramified completion or independent dyadic columns, multiplicity is two and full embedding dimension four. The fixed-sign conclusion covers the seventeen recorded fields and the full conclusion covers fourteen. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:a5small |
 | ARITH-HECKE-MS-A5-READINGS | claim | proved / complete | For the seventeen listed quintics V_pr has dimension at most one. For the indicated A5 system at 169019 it has dimension one. In the sign quotient B the shifted trace Y at 7 has chains of lengths 5,2,2 and B=k[Y,Z,W]/(Y^5,Y^2 Z,Y^2 W,Z^2,ZW,W^2) in the stated coordinates. Comparison is equivalent to Y^5 vanishing modulo Y^6 and the two mixed products Y^2 Z,Y^2 W vanishing modulo Y^3 in the sign-fixed deformation ring modulo 2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:169019 |
 | ARITH-HECKE-MS-TWIST-SQUARE-67 | claim | proved / complete | For either A5 class at 67 with T7 reducing to alpha in F4, the twists at 7 and 23 give the integral full Hecke order at 1736707 with residual U7 = U23 = 0 and the characteristic-zero point quotient under the level-67 conditions. In the lower order B, edge differences must belong to 2B and the alternating sum to 4B. Modulo 2 the ring is F4[u,v,w]/(u^2,v^2,w^2), where u is the diagonal U67 minus one. Under the coordinate sections the four-level difference of T5 equals the diagonal T5 times vw and reduces to vw + alpha uvw. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:square67 |
 | ARITH-HECKE-MS-CLASS-RANK-ONE-TYPE | claim | proved / complete | For a negative prime-discriminant cubic split at two of class rank one, if a Selmer class has independent dyadic columns against -1 and 2 modulo 111, the full block has type three and the residual multiplicity on J0 is two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:dyadictype |
