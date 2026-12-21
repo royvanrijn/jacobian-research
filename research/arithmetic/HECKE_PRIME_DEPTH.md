@@ -1005,6 +1005,144 @@ each set. The fields give the following counts without a transition input.
 The replay checks strict ranks and global lines only. The density and
 convergence assertions use the proof above.
 
+## Rank zero after bounded extra ramification
+
+**Theorem (Rank zero after bounded extra ramification).**
+Use the [line theorem](#selmer-ranks-with-scalar-restriction-at-two)
+at \(M=N\prod_{q\in Q}q\). For each qualifying split-sign newform
+there are infinitely many negative fundamental \(d\) coprime to \(2M\)
+with at most five prime factors for which \(A^{(d)}\) has nonzero
+central value, finite rational points and finite Tate–Shafarevich group.
+The level becomes \(Md^2\), the signs at \(Q\) and residual module
+stay fixed, and
+\[
+  \dim_k \mathrm{Sha}(A^{(d)}/\mathbb Q)[\lambda]
+        \ge b_Q-2\omega(|d|).
+\]
+Above 431 choose any \(n+10\) edgeless vertices, so \(b_Q=n+10\).
+This gives the lower bound \(n\) with all chosen primes still at
+exponent one. The twist can depend on the form. Nonvanishing
+at the original squarefree level remains a separate problem.
+
+[Theorem 8.9](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
+keeps the following explicit subspace. Impose zero localisation on
+\(S^-(Q)\) at each prime of \(d\), at a cost of at most the dimension
+of the Frobenius coinvariants, at most two per prime. Take \(d\) to be
+one modulo 8 and at \(Q\), choosing a symbol at one prime of \(N\) to
+ensure positive functional equation sign. The Kummer condition at
+\(N\) is still unramified by minimality. At all other places the surviving
+classes satisfy the twisted local conditions. After extension of scalars
+they inject into the twisted Selmer group.
+
+Nonvanishing for the twisted newform gives it for its coefficient
+conjugates by rationality of the winding path and multiplicity one on
+plus homology. Apply [Kato, Corollary 14.3](https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120)
+over the trivial extension to the corresponding modular quotient.
+Irreducibility excludes rational \(\lambda\)-torsion. Thus Kummer theory
+identifies the Selmer group with the \(\lambda\)-torsion of Sha.
+No BSD leading-coefficient formula is used.
+
+### The nonvanishing input
+
+**Lemma (Five auxiliary primes).**
+For any primitive weight-two form of trivial character and level \(M\),
+fix a reduced class modulo \(\operatorname{lcm}(8,M)\) equal to one
+modulo 8 and giving positive root number for negative discriminants.
+For all sufficiently large \(X\) some negative fundamental discriminant
+in this class with \(X\le |d|\le2X\) has at most five prime factors and
+gives nonzero central value.
+
+The [sieve proof](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=203)
+uses [Hamdar–Leung, Lemma 2.1](https://arxiv.org/pdf/2609.26786v1#page=4)
+with \(r=0\) and \(u=h^2\), and adapts
+[Hua, §4](https://arxiv.org/pdf/2611.17848v1#page=4). Both are preprints.
+Hua's theorem is stated for elliptic curves. For general newforms we
+supply the weighted sieve calculation with no resonator.
+[Lapid–Rallis, Theorem 1](https://arxiv.org/pdf/math/0402371#page=1)
+gives positivity in the weak sense since the central character is trivial.
+For squarefree \(m\) coprime to \(2M\), sum the first moments with
+coefficients \(\mu(h)\) over \(h\mid m\). This imposes \(m\mid d\).
+The main factor at \(p\mid m\) is \(B_p/(p+1+B_p)\), with
+\(B_p=(1+1/p)^2-\lambda_f(p)^2/p\) in unitary normalisation.
+Errors \(O(X^{1/2+\epsilon}m^{1+3\epsilon})\) sum to \(o(X/\log X)\)
+through \(D=X^{0.249}\). Use [Hua–Huang, Lemma 2.4](https://arxiv.org/pdf/2212.13360v2#page=5)
+at \(z=D^{1/5}\), with logarithmic penalty up to \(y=z^{3.99}\).
+For the upper sieve with parameter below two, reduce its sifting
+threshold to \((D/p)^{1/2}\). The integral of the penalty is less than
+\(6/7\) of the lower main term. Six primes would cost at least
+\(6-\log(2X)/\log y>6/7\), giving the claim.
+
+### Elliptic route and comparison
+
+**Corollary (An elliptic family at 431).**
+For \(E=[1,-1,1,-9,-8]\) choose \(n+40\) edgeless vertices
+and form their signed product \(D\equiv1\bmod4\). Infinitely many
+further twists of \(E^{(D)}\) by at most twenty primes have analytic
+and algebraic rank zero and \(\dim_{\mathbb F_2}\mathrm{Sha}[2]\ge n\).
+
+[Corollary 8.10](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=205)
+uses [Mazur–Rubin, Lemmas 2.10 and 2.11](https://arxiv.org/pdf/0904.3709#page=7)
+and [Klagsbrun–Mazur–Rubin, Lemmas 5.2 and 5.4](https://arxiv.org/pdf/1111.2321#page=12).
+The ramified twist line is transverse to the old unramified line
+and isotropic for the same quadratic form. Each vertex has zero split
+obstruction, so its split toric line is this unique other isotropic line.
+At 431 use the odd discriminant valuation and at two the unramified
+twist still contains the strict condition. Apply the published
+[Hua–Huang, Theorem 1.1](https://arxiv.org/pdf/2212.13360v2#page=2)
+at \(431D^2\) with residue one modulo \(8\cdot431D^2\) and the sign
+giving root number one. The loss is at most forty dimensions. This
+argument avoids both analytic preprints used for the five-prime bound.
+
+[Smith, Theorem 1.5](https://arxiv.org/pdf/2207.05674#page=4) already
+gives unbounded elliptic 2-rank of Sha at Mordell–Weil rank zero by
+taking large even initial rank and next rank zero. See also the
+[dyadic converse, Theorem 1.1](sources/openai-goldfeld-two-converse-2026-10-07.pdf#page=1).
+The contribution here is control of the selected primes and the
+surviving subspace. The raised family varies even up to quadratic twist
+because its places of nonzero Steinberg monodromy vary.
+
+### Two explicit pairs of primes
+
+**Proposition (Two central values).**
+The following two curves have rank zero and
+\(\mathrm{Sha}[2]\simeq(\mathbb Z/2)^2\).
+
+| Curve | Conductor | Certified open interval for \(L(1)\) |
+|---|---:|---:|
+| \([1,-142,1,-263892,-41639165]\) | \(431\cdot1327\cdot2963\) | \((6.69719,6.69720)\) |
+| \(E^{(-79\cdot113)}\) | \(431\cdot79^2\cdot113^2\) | \((0.90187,0.90188)\) |
+
+[Proposition 8.11](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=206)
+uses \(y^3-y-8=0\). For the first curve a division root is
+\((567y^2+1165y)/8\), giving connected index 3. For the second,
+\(-8927\equiv1\bmod8\) leaves index 2 unchanged. Each pair has
+strict dimension two and global index 1. Explicit bases in
+the norm kernel are \(q w_q\) at the two respective primes, with
+\[
+ (w_{1327},w_{2963})=(8y^2+16y+31,-2y^2+6y+7),\quad
+ (w_{79},w_{113})=(-12y^2+8y+39,2y^2-14y+21).
+\]
+The valuations at the degree-two places give independence.
+At \(3847537=431\cdot79\cdot113\) only the strict classes are
+certified, with no central value asserted for that squarefree level.
+
+Run the [checker](hecke-slice-profiles/replay/check_selmer_line.py)
+from the root with Python 3 and PARI/GP 2.15.4.
+
+```sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py --sha
+```
+
+It checks the two singleton states in each pair, the pair states,
+the indicated classes and local signs. For conductor \(C\) and
+\(x=\exp(-2\pi/\sqrt C)\) the positive root number gives the sum
+\(2\sum a_m x^m/m\). The error through \(B=4\lfloor\sqrt C\rfloor\)
+is at most \(4x^{B+1}/(1-x)\). The script encloses the exponential
+using Machin's formula and alternating Taylor bounds, with outward
+rounding on a binary grid for all 164664 and 741316 terms respectively.
+The proof of finiteness and the passage to Sha are separate from
+the finite calculations.
+
 ## Two failures of the prime length equality
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from

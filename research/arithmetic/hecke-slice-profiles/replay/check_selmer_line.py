@@ -3,6 +3,7 @@
 
 Run with Python 3 and gp (tested with PARI 2.15). No curve database or
 rank input. The cycle tests both local components for all 16 subsets.
+Use --sha for the two central values, with integer and rational bounds.
 The output ranks use the local and global proof in the paper.
 Matrices of (tau-1)/2 mod 2 have columns indexed by the nonzero points
 P_i, in even-sum coordinates. Column i is the Kummer class of P_i
@@ -166,7 +167,7 @@ reading(z,P)={
 """
 
 
-TRANSITIONS = r"""
+LOCAL_TESTS = r"""
 /* Each prime contributes a cubic class z, a dyadic vector and two
    places. Neither the rank transition nor the graph law is an input. */
 u=13-6*y;
@@ -195,6 +196,9 @@ state(T)={
   require(#d==1,"line index");
   return([matsize(H)[2]-1,d[1]])
 };
+"""
+
+TRANSITIONS = LOCAL_TESTS + r"""
 {
   my(Q=[[],[73],[73,239],[7],[13],[7,13],[7,73]],n=#Q);
   my(T=vector(n,i,apply(vertex,Q[i])),s=vector(n,i,state(T[i])));
@@ -219,6 +223,65 @@ TRANSITION_COUNTS = [
     [[13], [0, 2], [0, 1174, 1187, 1237, 1193]],
     [[7, 13], [0, 2], [0, 1223, 1186, 1188, 1193]],
     [[7, 73], [1, 1], [2388, 604, 609, 596, 593]],
+]
+
+
+SHA = LOCAL_TESTS + r"""
+/* Q=2^96 integer grid. Enclose Machin's formula and exp(-2 Pi/sqrt(N)).
+   The alternating Taylor series brackets the exponential using degrees 5 and 6. */
+arctaninv(m)={
+ my(s=sum(j=0,31,(-1)^j/((2*j+1)*m^(2*j+1))));
+ [s,s+1/(65*m^65)]
+};
+central(E,N,lo,hi)={
+ my(Q=2^96,B=4*sqrtint(N),p=16*arctaninv(5)-4*Vecrev(arctaninv(239)));
+ my(h=sqrtint(N*Q^2),l=2*Q*p[1]/(h+1),u=2*Q*p[2]/h);
+ my(a=floor(Q*sum(i=0,5,(-u)^i/i!)),b=ceil(Q*sum(i=0,6,(-l)^i/i!)));
+ my(A=Q,C=Q,U=0,W=0,z,c=ellan(E,B));
+ require(0<l&&l<u&&u<1&&0<a&&a<=b&&b<Q,"positive exponential interval");
+ require(ellrootno(E)==1&&ellglobalred(E)[1]==N,"conductor and global sign");
+ for(i=1,B,
+   A=(A*a)\Q; C=(C*b+Q-1)\Q;
+   z=2*c[i];
+   U+=floor(z*if(z>0,A,C)/i); W+=ceil(z*if(z>0,C,A)/i));
+ z=ceil(4*C*b/(Q-b));
+ require(lo*Q<U-z&&W+z<hi*Q,"central interval");
+ print([N,B,floor(10^5*(U-z)/Q),ceil(10^5*(W+z)/Q)])
+};
+pair(Q,W)={
+ my(T=apply(vertex,Q),s=state(T));
+ require(s==[2,1]&&state([T[1]])==[1,1]&&state([T[2]])==[1,1],"two nonadjacent vertices");
+ for(i=1,2,
+   my(t=Q[i]*W[i],P=T[i][2]);
+   require(nfeltnorm(K,W[i])==Q[i]&&idealval(K,t,P[1])==2&&idealval(K,t,P[2])==1,"support");
+   require(bits(t)==[0,0,0],"strict unit");
+   for(j=1,2,require(!localbit(T[j],t,i==j),"split line")));
+ print([Q,s])
+};
+pair([79,113],[-12*y^2+8*y+39,2*y^2-14*y+21])
+pair([1327,2963],[8*y^2+16*y+31,-2*y^2+6*y+7])
+F=ellinit([1,-142,1,-263892,-41639165]);
+M=431*1327*2963;
+require(F.disc==-431*(1327*2963)^2&&vector(3,i,ellap(F,[431,1327,2963][i]))==[1,1,1],"three split multiplicative places");
+r=(567*y^2+1165*y)/8;
+require(subst(elldivpol(F,2),x,Mod(r,K.pol))==0,"residual field");
+require(vector(3,i,valuation(subst(r,y,roots[i]),2))==[0,0,-2],"third connected line");
+central(F,M,669719/100000,669720/100000)
+E=ellinit([1,-1,1,-9,-8]);
+require(ellglobalred(E)[1]==431&&E.disc==-431&&ellap(E,2)==-1,"base curve");
+r=(3*y^2+7*y)/8;
+require(subst(elldivpol(E,2),x,Mod(r,K.pol))==0,"base residual field");
+require(vector(3,i,valuation(subst(r,y,roots[i]),2)<0)==[0,1,0],"base connected line");
+T=elltwist(E,-79*113);
+require((-79*113)%8==1&&isprime(79)&&isprime(113)&&isprime(1327)&&isprime(2963),"prime and twist checks");
+central(T,431*(79*113)^2,90187/100000,90188/100000)
+"""
+
+SHA_EXPECTED = [
+    [[79, 113], [2, 1]],
+    [[1327, 2963], [2, 1]],
+    [1694649331, 164664, 669719, 669720],
+    [34346962799, 741316, 90187, 90188],
 ]
 
 
@@ -293,12 +356,23 @@ def realize(rows, bound):
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     mode = parser.add_mutually_exclusive_group()
+    mode.add_argument("--sha", action="store_true",
+                      help="certify two Selmer dimensions and two nonzero central values")
     mode.add_argument("--transitions", action="store_true",
                       help="count fresh transvection primes below 100000 at level 431")
     mode.add_argument("--graph", help="comma-separated adjacency rows, e.g. 010,101,010")
     parser.add_argument("--limit", type=int, default=1_000_000,
                         help="largest prime to try in graph mode")
     args = parser.parse_args()
+    if args.sha:
+        rows = list(map(json.loads, gp(COMMON + SHA).splitlines()))
+        if rows != SHA_EXPECTED:
+            raise SystemExit(f"Sha checks changed: {rows}")
+        for primes, (b, line) in rows[:2]:
+            print(f"{primes}: strict dimension {b}, global line {line}")
+        for level, terms, lo, hi in rows[2:]:
+            print(f"conductor {level}, {terms} terms: {lo} < 100000 L(1) < {hi}")
+        return
     if args.transitions:
         print("Verified symmetric borders:", check_borders())
         rows = list(map(json.loads, gp(COMMON + TRANSITIONS).splitlines()))

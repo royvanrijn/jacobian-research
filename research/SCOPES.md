@@ -99537,6 +99537,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The transition, convergence rate and limit use a written argument. Internal Python and PARI/GP checks test finite borders and compute strict dimensions and lines for seven prefixes at 431. No independence of moving connected lines is assumed.
 
+### ARITH-HECKE-SHA-SIEVE
+
+[Five auxiliary primes](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** For each fixed primitive trivial-character weight-two newform in any reduced progression modulo lcm(8,M) equal to one modulo eight and giving sign plus for negative fundamental discriminants, every sufficiently large dyadic interval of absolute discriminants contains a nonzero central twist with at most five prime factors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written sieve argument using the uniform estimate of Hamdar and Leung Lemma 2.1 as an external preprint input. The weights follow Hua section 4. No effective threshold asserted.
+
+### ARITH-HECKE-SHA-RAISE
+
+[Rank zero after bounded extra ramification](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** For every split-sign form in Theorem 8.6 at squarefree M, infinitely many coprime negative fundamental twists d supported on at most five primes have level M d squared, the same residual system and split signs at the selected primes, nonzero central value, rank zero, finite Sha and lambda-torsion dimension at least the strict dimension minus twice the number of twist primes. Edgeless sets of size n+10 above 431 suffice for dimension at least n. The twist may depend on the form.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the five-prime analytic lemma. The explicit injection uses zero localisation at the extra twist primes. The theorem does not force rank zero at the original squarefree level.
+
+### ARITH-HECKE-SHA-ELLIPTIC
+
+[An elliptic family at 431](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** Quadratic twists of the curve [1,-1,1,-9,-8] with fixed irreducible binary representation have unbounded binary Sha dimension at analytic and algebraic rank zero. Choose n+40 edgeless vertices, then at most twenty further primes. Infinitely many twists for each n.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Separate proof by the published Hua–Huang central value theorem and Kato. No use of the five-prime preprint input or BSD formula.
+
+### ARITH-HECKE-SHA-PAIRS
+
+[Two central values](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** The squarefree elliptic curve [1,-142,1,-263892,-41639165] at 431 times 1327 times 2963 and the twist of [1,-1,1,-9,-8] by -8927 at 431 times 79 squared times 113 squared each have Sha[2] of dimension two with the given cubic bases and rank zero. Their central values lie in (6.69719,6.69720) and (0.90187,0.90188). At 3847537 only the strict classes are certified.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal rational interval calculation with PARI/GP 2.15.4, 164664 and 741316 Fourier coefficients and explicit tails. The rank and local-global conclusions use the written proof. Independent of almost-prime nonvanishing.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -100668,6 +100724,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-PRIMITIVE-PARITY | claim | proved / complete | Over a number field with 2 split completely, for eta with even finite valuations and dyadic classes 1 or -1, the cup of eta and -eta admits a primitive zero on odd inertia and a unit character at 2 exactly when the half-ideal plus the dyadic primes with class -1 vanishes in Cl(K)/2. No condition at infinity. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:halfideal |
 | ARITH-HECKE-MS-RECIPROCITY-COMPLETENESS | claim | proved / complete | Let E/F be cubic with [F:Q]=t, 2 completely split and each real fibre R times C. For the relative group of square-norm classes with even finite valuations the dyadic image V_loc has dimension t+a-a_S where a is the relative ordinary class group 2-rank difference and a_S the difference after inverting 2. Global tests with even valuations outside 2 give exactly the annihilator of V_loc. On any subspace U the testable functionals are exactly those killing U intersect V_loc. If localisation followed by the t inertia readings is injective on global classes then the square-norm 2-units modulo squares map isomorphically to this annihilator. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:rowspace |
 | ARITH-HECKE-MS-SCALAR-OBSTRUCTIONS | claim | proved / complete | For an odd-degree extension of number fields, finite Sigma containing the ramified, dyadic and infinite places and binary permutation coefficients on embeddings, degree-two classes locally zero off two and scalar at all dyadic places form an extension of the sum-zero space of dyadic invariants of the base by Cl_Sigma(K)/2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:scalarobs |
+| ARITH-HECKE-MS-SHA-SIEVE | claim | proved / complete | For each fixed primitive trivial-character weight-two newform in any reduced progression modulo lcm(8,M) equal to one modulo eight and giving sign plus for negative fundamental discriminants, every sufficiently large dyadic interval of absolute discriminants contains a nonzero central twist with at most five prime factors. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:shasieve |
 | ARITH-HECKE-MS-SPECIAL-FIBRE-CRITERION | claim | proved / complete | For a surjection of complete Noetherian local rings of residue characteristic two with 2-torsion-free target T and T/2 of finite length, matching the length upper bound on all sufficiently deep radical quotients of the source modulo two gives an isomorphism. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:integral |
 | ARITH-HECKE-MS-TAME-MARK | claim | proved / complete | For an odd place of residue size q, a continuous cyclotomic determinant lift over a complete Noetherian local ring with finite residue field of characteristic two and residual transvection inertia has inertia trace two exactly when it satisfies the trace and ordered identities with an unramified mark. The coinvariants are then a free line and the unique mark U has square one, compatibly with base change. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:tamemark |
 | ARITH-HECKE-MS-ONCE | claim | proved / complete | Weight two and trivial character, odd squarefree base N, absolutely irreducible residual system of prime-to-2 conductor N. For a finite set Q away from 2N the old image adjoins independent roots Uq of X^2-Tq X+q to the integral block. This gives the full order when all added residual traces are nonzero, equivalently each framed marked local problem is formally smooth. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:once |
@@ -101869,6 +101926,9 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-RAMIFICATION-4481 | claim | proved / complete | For the refined problem of Theorem 3.3 at 4481 and its relaxation at 7 the integral comparison identifies the two rings with the full blocks at 4481 and 219569, residual U7=0 at the latter. The upper Hilbert function is (1,5,7,3). The four new quadratic products are vt, va, vb, vc and T3 changes by vb modulo 2. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:change4481 |
 | ARITH-HECKE-MS-SCALAR-CONTROL | claim | proved / complete | For prime-level cubics and an eligible added prime q, the integral cusp module is the lower lattice tensored with the group ring of the inertia sign. Augmentation recovers the base lattice. If (N/q)=-1, the old level involution also acts freely. The auxiliary diamond is trivial. On the fixed determinant trace-zero tangent conditions with transported ordinary refinement the map from the old dual Selmer group to the dual of the ramified tangent line is zero. At 37087 and 11 a nonzero unit class survives. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:scalarcontrol |
 | ARITH-HECKE-MS-SIGN-TRACE | claim | proved / complete | Under the split negative prime-discriminant cubic hypotheses and odd cubic class number, the trace algebra of any Artinian quotient of the universal refined special fibre is generated by the twisted traces and the square-zero tame sign shift. The twisted trace algebra has embedding dimension at most one. Equality of the twisted embedding dimension to one follows when the original trace embedding dimension is two. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): lem:signtrace |
+| ARITH-HECKE-MS-SHA-ELLIPTIC | claim | proved / complete | Quadratic twists of the curve [1,-1,1,-9,-8] with fixed irreducible binary representation have unbounded binary Sha dimension at analytic and algebraic rank zero. Choose n+40 edgeless vertices, then at most twenty further primes. Infinitely many twists for each n. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:shaell |
+| ARITH-HECKE-MS-SHA-PAIRS | claim | proved / complete | The squarefree elliptic curve [1,-142,1,-263892,-41639165] at 431 times 1327 times 2963 and the twist of [1,-1,1,-9,-8] by -8927 at 431 times 79 squared times 113 squared each have Sha[2] of dimension two with the given cubic bases and rank zero. Their central values lie in (6.69719,6.69720) and (0.90187,0.90188). At 3847537 only the strict classes are certified. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): prop:shacert |
+| ARITH-HECKE-MS-SHA-RAISE | claim | proved / complete | For every split-sign form in Theorem 8.6 at squarefree M, infinitely many coprime negative fundamental twists d supported on at most five primes have level M d squared, the same residual system and split signs at the selected primes, nonzero central value, rank zero, finite Sha and lambda-torsion dimension at least the strict dimension minus twice the number of twist primes. Edgeless sets of size n+10 above 431 suffice for dimension at least n. The twist may depend on the form. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:sharaise |
 | ARITH-HURWITZ-RESIDUAL-POSITIVE-MINIMUM-CUTS | claim | proved / partial | For N>=15, every minimizing factor at a positive global orbit minimum of a full-cycle polynomial DT tuple has equal terminal sizes s>1 with odd middle size ell dividing s, or terminal sizes (1,t) with middle size ell=2t and even t. These necessary conditions require no full alternating monodromy assumption and do not exclude all positive minima. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Corollary 16. The remaining positive-minimum cuts |
 | CGR-BALANCED-SQUARE-QUOTIENT-SECTOR | claim | proved / partial | In the balanced maximum box R1=R2=K1=T with2T^4<n, the Wtail is O_epsilon(n^epsilon T^4/Y), so W>=T^2 meets theT^2budget and contains the previous alpha^4gamma>=T^3 sector. No actual-cycle existence or exhaustion of the residual is asserted. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section11,final paragraph |
 | CGR-CRITICAL-SQUARE-QUOTIENT-SECTOR | claim | proved / partial | In the coefficient-shaped critical rectangle, K1 R1^2 R2=16n^(131/153)/(kappa1^(19/9)kappa2^(14/9)). Cycles with some W>=n^(53/153)/(kappa1^(19/9)kappa2^(14/9)) meet n^(26/51+epsilon), with swapped exponents on shared-left paths. Coefficient-one membership forces alpha>=n^(53/459)e^(1/6). Small thresholds use the1/R2 boundary, not1. This doesnot proveH/residual or5/17. | [arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md](arithmetic/ERDOS_943_COUPLED_PATH_ROOT_GCD.md): Section11,equations21--23 |

@@ -2659,6 +2659,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Graphs from Selmer ranks | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | A symmetric matrix with one extra row | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The strict dimension and the global line | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Five auxiliary primes | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Rank zero after bounded extra ramification | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| An elliptic family at 431 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Two central values | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 226 unresolved; 87 resolved within their exact scope.
 

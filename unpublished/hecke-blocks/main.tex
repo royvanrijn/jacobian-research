@@ -17,6 +17,10 @@ pdfauthor={Roy van Rijn}]{hyperref}
 \newtheorem*{lemma*}{Lemma}
 \newcommand{\mainletter}{A}
 \newtheorem*{theorem*}{Theorem \mainletter}
+\DeclareFontFamily{U}{wncyr}{}
+\DeclareFontShape{U}{wncyr}{m}{n}{<->wncyr10}{}
+\DeclareSymbolFont{shaLetters}{U}{wncyr}{m}{n}
+\DeclareMathSymbol{\Sha}{\mathord}{shaLetters}{"58}
 \newcommand{\F}{\mathbb F}
 \newcommand{\Q}{\mathbb Q}
 \newcommand{\Z}{\mathbb Z}
@@ -74,8 +78,10 @@ with \(4+2t\) generators and \(7+2t\) relations after \(t\) raises.
 Above \(431\) every finite graph occurs in the Selmer ranks of
 newforms with split signs. At every vertex subset the rank is
 the binary nullity of the induced adjacency matrix or one more.
-Two-prime ranks recover all edges. For successive prime choices
-we give a Markov law for the lower endpoint and the global line.
+Two-prime ranks recover all edges. The lower endpoint and the
+global line follow a Markov law. Twists of the raised forms at
+no more than five further primes gives rank zero with arbitrarily
+large residual torsion in the Tate--Shafarevich group.
 \end{abstract}
 
 \section{How much of a Hecke algebra does the field determine?}\label{sec:intro}
@@ -508,7 +514,7 @@ Argument & Page & Calculation to look for\\
 \route{sec:artinmult}{Multiplicity}{A field test at seventeen icosahedral levels}
 \route{sec:flatdepth}{Lifting and type}{Wiles defect, Manin index and Selmer ranks}
 \route{th:signlattice}{Theorem D}{Integral sign lattices and congruences after raising}
-\route{th:selmergraph}{Selmer ranks}{Graphs from two-prime raises and a Markov law}
+\route{th:selmergraph}{Selmer ranks}{Graphs, a Markov law and rank-zero twists}
 \midrule
 \route{app:certificate}{A. Field inputs}{The common degree-\(17\) field and its embeddings}
 \route{app:symbols}{B. Modular symbols}{The real pair, the prime levels and \(17831\)}
@@ -648,7 +654,11 @@ endpoints at many levels simultaneously. Starting at \(431\),
 one can read any finite graph from the ranks at the levels
 raised by pairs of its vertices. Under iterated prime averages
 the lower endpoint has an explicit limiting distribution
-(Theorem~\ref{th:selmerlaw}).
+(Theorem~\ref{th:selmerlaw}). Imposing zero localisation at
+one more good prime costs at most two strict dimensions.
+This turns a nonvanishing theorem with bounded twist support
+into a lower bound on \(\Sha[\lambda]\) at rank zero
+(Theorem~\ref{th:sharaise}).
 
 \paragraph{Multiplicity and modularity lifting.}
 Wiese's scalar-Frobenius result
@@ -17056,6 +17066,325 @@ by class number one and the valuation parities. Take the kernel
 of the odd local tests, then read the image and kernel of the
 dyadic bits on it. This count uses no transition probabilities.
 
+\subsection{From strict classes to the Tate--Shafarevich group}\label{sec:sha}
+
+A large Selmer group might consist entirely of rational points.
+We first prescribe many classes at a squarefree level, then
+make the Mordell--Weil group finite by twisting. The key is to
+bound the number of primes in the second step independently
+of the first level. Each new twist prime can cost at most two
+dimensions, however large the coefficient field is.
+
+Keep the hypotheses of Theorem~\ref{th:selmerline}, write
+\(M=N\prod_{q\in Q}q\), and write \(A^{(d)}\) for the quadratic
+twist by the fundamental discriminant \(d\). Use classical
+normalisation, with centre \(1\), except in the analytic
+calculation below.
+
+\Needspace{17\baselineskip}
+\begin{theorem}[Rank zero after bounded extra ramification]\label{th:sharaise}
+For every qualifying newform at \(M\) with \(U_q=1\) for
+\(q\in Q\), there are infinitely many negative \(d\) coprime
+to \(2M\), with at most five prime factors, such that
+\[
+ L(A^{(d)},1)\ne0,\qquad
+ \operatorname{rank} A^{(d)}(\Q)=0,\qquad
+ \dim_k\Sha(A^{(d)}/\Q)[\lambda]\ \ge\ b_Q-2\omega(|d|).
+\]
+The entire Tate--Shafarevich group is finite. The newform has
+level \(Md^2\) after twisting, with the same residual
+representation and the same signs at \(Q\). The choice of \(d\)
+may depend on the form.
+
+In particular, above \(431\), for each \(n\ge1\) we may prescribe
+\(n+10\) transvection primes at exponent one with split signs
+and obtain
+\(\dim_k\Sha[\lambda]\ge n\), with at most five further primes
+at exponent two. Here the prescribed primes can be chosen as any
+edgeless set of that size in Theorem~\ref{th:selmergraph}.
+\end{theorem}
+
+We give the analytic input explicitly since nonvanishing with
+unrestricted twist support would not suffice. The five-prime bound
+uses the twisted first moment of Hamdar and Leung
+\cite[Lemma 2.1]{HLmoment} and the weighting argument of Hua
+\cite[\S4]{HuaFive}. Both are preprints. We need only the
+unweighted central values in the first moment.
+An elliptic variant using only the earlier nonvanishing theorem
+of Hua and Huang follows below.
+
+\phantomsection
+\begin{lemma*}[Five auxiliary primes]\label{lem:shasieve}
+Let \(f\) be a primitive weight-two form of level \(M\) and
+trivial character. Fix a reduced class \(a\bmod H\), where
+\(H=\operatorname{lcm}(8,M)\), with \(a\equiv1\bmod8\), such
+that the negative fundamental discriminants \(d\equiv a\bmod H\)
+give root number \(+1\). For all sufficiently large \(X\) there is
+such a \(d\) with \(X\le |d|\le2X\), \(\omega(|d|)\le5\) and
+\(L(f\otimes\chi_d,1)\ne0\).
+\end{lemma*}
+
+\begin{proof}
+Use unitary normalisation in this proof. Take a nonnegative
+smooth weight \(\Phi\) supported inside \((1,2)\) with positive
+integral. On the indicated discriminants set
+\(a_d=L(1/2,f\otimes\chi_d)\Phi(|d|/X)\).
+These weights are nonnegative by Lapid and Rallis
+\cite[Theorem 1]{Lapid}, since the twist has trivial central
+character. For squarefree \(m\) prime to \(H\), insert
+\(\mathbf1_{m\mid d}=\sum_{h\mid m}\mu(h)\chi_d(h^2)\).
+Applying \cite[(2.2)--(2.7)]{HLmoment} with \(r=0,\ u=h^2\)
+gives
+\[
+ \sum_{d:\,m\mid d} a_d = C_f X g(m)+r_m,\qquad
+ |r_m|\ll_{\epsilon,f,\Phi,H} X^{1/2+\epsilon}m^{1+3\epsilon}.
+\]
+Here \(C_f>0\) depends also on the class and weight, \(g\) is
+multiplicative, and, for \(p\nmid H\),
+\[
+ B_p=(1+1/p)^2-\lambda_f(p)^2/p,\qquad
+ g(p)=1-\frac{1+1/p}{1+1/p+B_p/p}
+     =\frac{B_p}{p+1+B_p}.
+\]
+Indeed the squarefree part of \(u\) is one, and summing the
+errors \((Xh^2)^{1/2+\epsilon}\) over the divisors gives the
+bound above. Thus \(0<g(p)<1\) and \(g(p)=1/p+O(p^{-2})\)
+by the Ramanujan bound. With \(D=X^{0.249}\) we have
+\(\sum_{m\le D}|r_m|=o(X/\log X)\) over the allowed \(m\).
+
+Here are details of the sieve step adapted from
+\cite[\S4]{HuaFive}. Put \(z=D^{1/5}\), \(v=3.99\), \(y=z^v\).
+Let \(S\) be the mass with no prime below \(z\), and \(S_p\)
+the part of this mass divisible by \(p\). Put
+\(V(w)=\prod_{\ell<w,\ \ell\nmid H}(1-g(\ell))\).
+The estimate on \(g\) and Mertens' theorem give the dimension-one
+product condition and \(V(w)\sim C/\log w\).
+Use the linear sieve in \cite[Lemma 2.4]{HHtwist}, with lower
+and upper functions \(f_0,F_0\). At levels \(D\) and \(D/p\)
+respectively it gives
+\[
+ \begin{aligned}
+ S &\ge C_f XV(z)(f_0(5)+o(1)),\\
+ \sum_{z\le p<y}(1-\log p/\log y)S_p
+ &\le C_f XV(z)(I(v)+o(1)),\\
+ I(v)&=\int_1^v(1-t/v) F_0(5-t)\frac{dt}{t}.
+ \end{aligned}
+\]
+For the upper bound each remainder \(r_{pm}\) occurs at most
+once since \(m\) has all primes below \(z\). If
+\(s=\log(D/p)/\log z<2\), sift only to \((D/p)^{1/2}\).
+The ratio of the two products is \(2/s+o(1)\), giving
+\(2F_0(2)/s=F_0(s)\). These estimates are uniform since
+\(s\ge5-v>1\). Partial summation over \(p\) gives the integral.
+
+For clarity, with \(C_0=2e^\gamma\) the sieve equations give
+\(F_0(t)=C_0/t\) for \(1<t\le3\), \(F_0(t)\le C_0/3\)
+for \(3\le t\le4\), and \(5f_0(5)\ge C_0\log4\).
+The middle bound follows by integrating
+\((tF_0(t))'=C_0\log(t-2)/(t-1)\le C_0/3\).
+Splitting the integral at two gives
+\[
+ I(v)\le I(4)\le C_0\left(\tfrac8{15}\log2-\tfrac1{12}
+             -\tfrac1{20}\log3\right)<\tfrac67 f_0(5).
+\]
+Thus some sifted \(d\) of positive weight has
+\(\sum_{p\mid d,\,p<y}(1-\log p/\log y)<6/7\).
+Six or more prime factors would give a sum at least
+\(6-\log(2X)/\log y>6/7\) for large \(X\).
+\end{proof}
+
+\begin{proof}[Proof of the rank-zero theorem]
+Choose \(a\) to be one at \(8\) and at every prime of \(Q\).
+At the primes of \(N\) prescribe the quadratic symbols so that
+the sign \(w(f)\chi_d(-M)\) is positive. One prime factor
+of the squarefree \(N>1\) suffices. Apply the
+\hyperref[lem:shasieve]{five-prime lemma}. At each prime of
+\(d\) the unramified two-dimensional representation acquires
+nontrivial tame scalar inertia, of conductor exponent two.
+All other conductor exponents are unchanged. Quadratic twisting
+acts trivially on the residual representation, and the twist
+is locally trivial at \(2\) and \(Q\).
+
+\emph{From nonvanishing to finiteness.}
+Nonvanishing holds for every coefficient conjugate. To see this,
+on the modular curve of the twisted level project the rational
+relative path from \(0\) to \(i\infty\) to the eigensystem of
+the twisted newform. The projection is in absolute homology
+since at good primes \(\ell\) congruent to one modulo the level
+the cusp boundary has eigenvalue \(1+\ell\). The path is fixed
+by complex conjugation. In absolute plus homology this eigenspace
+is one-dimensional by multiplicity one and Eichler--Shimura,
+and integration of the corresponding differential is nonzero
+on a generator. By equivariance and the Mellin integral, the path has
+nonzero projection exactly when the central value is nonzero. The Hecke
+operators on the relative space are rational, so the conjugate
+projections vanish together. This gives \(L(A^{(d)},1)\ne0\).
+Kato \cite[Corollary 14.3]{KatoSha} with trivial extension and
+character gives finiteness of the rational points and of the
+Tate--Shafarevich group. The result applies up to isogeny since
+the twist is attached to the twisted newform.
+
+\emph{Which classes survive?}
+View \(S^-(Q)\otimes k\) in the common residual cohomology.
+It satisfies the twisted Kummer conditions at \(2\) and \(Q\).
+At the primes of \(N\) the conductor remains minimal, so the
+condition remains unramified by the odd-prime argument of
+Theorem~\ref{th:selmerline}. At all remaining good odd primes
+it is unramified as well. At each \(p\mid d\) impose zero
+localisation. The cost is at most
+\[
+ \dim_k H^1_{\rm ur}(\Q_p,V_k)=
+ \dim_k V_k/(\operatorname{Frob}_p-1)V_k\le2 .
+\]
+This leaves a subspace of the twisted Selmer group.
+The map from this Selmer group to \(\Sha[\lambda]\) is an isomorphism.
+Indeed the rational points are finite with no \(\lambda\)-torsion
+by irreducibility, so their \(\lambda\)-completion is zero.
+Equivalently take the \(\lambda\)-part of the Kummer sequence
+for an endomorphism of valuation one there. In particular
+the surviving classes are specified by an injection
+\[
+ \ker\left(S^-(Q)\longrightarrow
+       \bigoplus_{p\mid d} H^1_{\rm ur}(\Q_p,V)\right)\otimes_{\F_2} k
+ \lhook\joinrel\longrightarrow \Sha(A^{(d)}/\Q)[\lambda].
+\]
+Finally choose an edgeless set by Theorem~\ref{th:selmergraph}.
+\hyperref[th:branches]{Theorem B} supplies the forms before twisting.
+\end{proof}
+
+\paragraph{What is specific to raising the level?}
+Varying the squarefree part \(M\) gives systems which cannot all
+be quadratic twists of a single form. At a new prime of \(M\)
+the Steinberg monodromy is nonzero, and twisting an unramified
+representation cannot create it. The bounded loss applies to
+\emph{each} split-sign form at the chosen squarefree level.
+It gives no nonvanishing assertion at \(M\) itself.
+
+For elliptic curves, unbounded \(2\)-rank of the Tate--Shafarevich
+group at Mordell--Weil rank zero already follows from Smith
+\cite[Assumption 1.1(1) and Theorem 1.5]{SmithSha}. Take any
+even initial rank and next rank zero in his alternating-matrix
+law. The corresponding \(2^\infty\)-Selmer corank is zero.
+The dyadic converse of \cite[Theorem 1.1]{GoldfeldSha} also
+gives analytic rank zero in that setting. We give a separate
+argument to retain the selected local classes and control
+the additional support.
+
+\Needspace{10\baselineskip}
+\begin{corollary}[An elliptic family at \(431\)]\label{cor:shaell}
+Let \(E=[1,-1,1,-9,-8]\). For each \(n\) there are infinitely
+many quadratic twists of \(E\) of analytic and algebraic rank
+zero with \(\dim_{\F_2}\Sha[2]\ge n\). One may first choose
+\(n+40\) edgeless vertices, then use at most twenty more prime
+factors. This version uses the published
+almost-prime theorem of Hua and Huang.
+\end{corollary}
+
+\begin{proof}
+Let \(D\) be the signed product of the vertices, with
+\(D\equiv1\bmod4\). We show that all strict classes are
+Selmer classes of \(E^{(D)}\). At a vertex \(q\) the split
+line \(t_q\) has \(\mathcal Q_q(t_q)=0\) by the
+\hyperref[lem:selmermatrix]{matrix lemma}. The Kummer line of
+a ramified quadratic twist is transverse to the unramified
+one \cite[Lemma 2.11]{MRtwists}, and isotropic for the same
+quadratic form \cite[Lemmas 5.2 and 5.4]{KMRsha}. Indeed
+\([-1]\) acts trivially on the \(X\)-line, so twisting
+preserves the Brauer boundary. The only other candidate
+\(t_q+f_q\) has value one. At \(431\) the discriminant valuation
+is odd, so the unramified twist leaves the Kummer condition
+unchanged \cite[Lemma 2.10]{MRtwists}. At \(2\) the twist is
+unramified and has good ordinary reduction, so its Kummer
+condition contains \(U\). This proves the assertion. If
+\(D\equiv1\bmod8\), even the connected line is unchanged.
+
+Apply Hua and Huang \cite[Theorem 1.1]{HHtwist} to the fixed
+curve \(E^{(D)}\) of conductor \(431D^2\). Choose the next
+discriminant to be one modulo \(8\cdot431D^2\), with sign
+chosen to give root number \(+1\). Their result gives
+infinitely many such twists with nonzero central value and at
+most twenty prime factors. Imposing zero at those primes loses
+at most forty dimensions as above. Kato's corollary finishes
+the proof. Only the central-value theorem of Hua and Huang
+is used, independently of their application assuming BSD.
+\end{proof}
+
+\clearpage
+\paragraph{Explicit classes at two pairs of primes.}
+For a numerical example it is possible to dispense with
+the sieve. We give one squarefree level and one twist, with
+two independent classes specified in the same cubic field.
+
+\begin{proposition}[Two central values]\label{prop:shacert}
+Both curves below have rank
+zero and \(\Sha[2]\simeq(\Z/2)^2\).
+\[
+\begin{array}{c|c|c}
+\text{curve}&\text{conductor}&\text{bounds on } L(1)\\ \hline
+ [1,-142,1,-263892,-41639165]&431\cdot1327\cdot2963
+        &(6.69719,6.69720)\\
+ E^{(-79\cdot113)}&431\cdot79^2\cdot113^2
+        &(0.90187,0.90188)
+\end{array}
+\]
+Identify both residual modules with the even-sum module for
+\(K=\Q(y)\), \(y^3-y-8=0\). Under the Kummer isomorphism
+a basis in each case is given by the two classes \(z_q=q w_q\)
+from the corresponding row.
+\[
+\begin{array}{c|c|c}
+ (p,q)& w_p&w_q\\\hline
+ (1327,2963)&8y^2+16y+31&-2y^2+6y+7\\
+ (79,113)&-12y^2+8y+39&2y^2-14y+21
+\end{array}
+\]
+\end{proposition}
+
+\begin{proof}
+In the notation of the four-cycle, for each pair the two
+singleton states are \((1,\langle P_1\rangle)\) and the pair
+state is \((2,\langle P_1\rangle)\), computed by the cubic
+descent of Section~\ref{sec:selmerlaw}.
+More explicitly \(\operatorname{Norm} w_q=q\), and \(z_q\)
+has valuations two and one above \(q\) in order of residue
+degree. Thus its norm is a square and the two classes are
+independent by the odd valuations. Each is one modulo four at
+all three dyadic places. At the two primes in its row the
+degree-two residue is a square after stripping the uniformiser
+at its own prime. These are precisely the odd split tests in
+the four-cycle calculation. This identifies the strict basis.
+
+For the first curve
+the discriminant is \(-431(1327\cdot2963)^2\) and the three
+multiplicative primes are split. A division root is
+\((567y^2+1165y)/8\) for \(y^3-y-8=0\). Its three valuations
+are \(0,0,-2\), giving connected line \(\langle P_3\rangle\).
+Theorem~\ref{th:selmerline} gives Selmer dimension two.
+For the second curve the preceding twist argument applies with
+\(-79\cdot113\equiv1\bmod8\), so its connected line is still
+\(\langle P_2\rangle\) and the rank is again two.
+At the squarefree level \(431\cdot79\cdot113=3847537\) the
+same two classes give the strict basis. We have no certificate
+of central nonvanishing at that level.
+
+Both root numbers are \(+1\). For conductor \(C\), put
+\(x=\exp(-2\pi/\sqrt C)\) and \(B=4\lfloor\sqrt C\rfloor\).
+Splitting the Mellin integral at \(1/\sqrt C\) gives
+\[
+ \left|L(1)-2\sum_{m=1}^B a_m x^m/m\right|
+ \le 4x^{B+1}/(1-x),
+\]
+since \(|a_m|\le\sqrt m\,\tau(m)\le2m\).
+The \texttt{--sha} option of \texttt{check\_selmer\_line.py}
+uses exact coefficients through \(164664\) and \(741316\),
+respectively. It encloses \(\pi\) by Machin's formula with
+32 and 33 arctangent terms, bounds the exponential by Taylor
+polynomials of degrees five and six, and rounds each power
+and summand outwards on a \(2^{-96}\) grid. The intervals in
+the statement include the tails. Kato and Kummer theory now
+give the result.
+\end{proof}
+
 \appendix
 
 \clearpage
@@ -19136,6 +19465,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
     & degree-\(24\) orbit & integral projectors & \texttt{manin\_431} & S\\
     & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
     & \(73,79,239,743\) & cycle and transitions & \texttt{selmer\_line} & S\\
+    & \(79,113,1327,2963\) & two values and \(\Sha[2]\) & \texttt{selmer\_line} & S\\
     & \(13,37\) & new sign dimensions & \texttt{431\_signs} & S\\
     & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
     & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
@@ -19388,6 +19718,10 @@ modular forms}, \href{https://arxiv.org/abs/math/0306224}{arXiv:math/0306224}.
 J. Gillibert and A. Levin, \emph{Elliptic surfaces over
 \(\mathbb P^1\) and large class groups of number fields},
 \href{https://arxiv.org/abs/1811.08166v2}{arXiv:1811.08166v2}.
+\bibitem{HLmoment}
+M. H. Hamdar and S.-K. Leung, \emph{Extreme values of central
+\(L\)-derivatives and heights of Heegner points},
+\href{https://arxiv.org/abs/2609.26786v1}{arXiv:2609.26786v1} (2026).
 \bibitem{HarVen}
 M. Harris and A. Venkatesh, \emph{Derived Hecke algebra for
 weight one forms},
@@ -19396,6 +19730,15 @@ weight one forms},
 C. Hsu, A. Pozzi and C. Wang-Erickson,
 \emph{Universal modularity conjectures for elliptic modular forms:
 obstructions}, \href{https://arxiv.org/abs/2612.04287v1}{arXiv:2612.04287v1}.
+\bibitem{HuaFive}
+S. Hua, \emph{Extreme central \(L\)-values of almost prime
+quadratic twists of elliptic curves II},
+\href{https://arxiv.org/abs/2611.17848v1}{arXiv:2611.17848v1} (2026).
+\bibitem{HHtwist}
+S. Hua and B. Huang, \emph{Extreme central \(L\)-values of almost
+prime quadratic twists of elliptic curves}, Sci. China Math.
+66 (2023), 2755--2766,
+\href{https://arxiv.org/abs/2212.13360v2}{arXiv:2212.13360v2}.
 \bibitem{HWW1}
 C. Hsu, P. Wake and C. Wang-Erickson,
 \emph{Explicit non-Gorenstein \(R=T\) via rank bounds I.
@@ -19406,6 +19749,9 @@ C. Hsu, P. Wake and C. Wang-Erickson,
 \emph{Explicit non-Gorenstein \(R=T\) via rank bounds II.
 Computational aspects},
 \href{https://arxiv.org/abs/2209.00556v2}{arXiv:2209.00556v2}.
+\bibitem{KatoSha}
+K. Kato, \href{https://www.numdam.org/item/AST_2004__295__117_0/}{\emph{\(p\)-adic Hodge theory and values of zeta functions of modular forms}},
+Ast\'erisque 295 (2004), 117--290.
 \bibitem{KatzST}
 N. M. Katz, \emph{Serre--Tate local moduli}, in
 \emph{Surfaces alg\'ebriques}, Lecture Notes in Mathematics
@@ -19435,6 +19781,11 @@ attached to spaces of modular forms},
 L. J. P. Kilford and G. Wiese, \emph{On the failure of the
 Gorenstein property for Hecke algebras of prime weight},
 \href{https://arxiv.org/abs/math/0612317}{arXiv:math/0612317}.
+\bibitem{KMRsha}
+Z. Klagsbrun, B. Mazur and K. Rubin, \emph{Disparity in Selmer
+ranks of quadratic twists of elliptic curves}, Ann. of Math.
+178 (2013), 287--320,
+\href{https://arxiv.org/abs/1111.2321}{arXiv:1111.2321}.
 \bibitem{KMRmarkov}
 Z. Klagsbrun, B. Mazur and K. Rubin,
 \emph{A Markov model for Selmer ranks in families of twists},
@@ -19447,6 +19798,11 @@ ramified covers of curves},
 P. Koymans, R. J. Lemke Oliver, E. Sofos and F. Thorne,
 \emph{Asymptotics for \(6\)-torsion and \(D_6\)-extensions},
 \href{https://arxiv.org/abs/2512.21920v1}{arXiv:2512.21920v1}.
+\bibitem{Lapid}
+E. Lapid and S. Rallis, \emph{On the nonnegativity of
+\(L(\frac12,\pi)\) for \(\mathrm{SO}_{2n+1}\)}, Ann. of Math.
+157 (2003), 891--917,
+\href{https://arxiv.org/abs/math/0402371}{arXiv:math/0402371}.
 \bibitem{LHL}
 B. V. Le Hung and C. Li, \emph{Level raising mod 2 and arbitrary
 2-Selmer ranks}, \href{https://arxiv.org/abs/1501.01344}{arXiv:1501.01344}.
@@ -19503,12 +19859,18 @@ forms and Petersson inner products},
 \bibitem{RubData}
 M. Rubinstein, \href{https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html\#mestre}{\emph{Elliptic curves by rank}},
 \S4, Mestre rank 17 data, 8 December 2026, line 5474 including header.
+\bibitem{GoldfeldSha}
+OpenAI, \href{https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Goldfelds-analytic-density-conjecture-and-the-2-converse-for-elliptic-curves-October-7-2026}{\emph{Goldfeld's analytic density conjecture and the \(2\)-converse for elliptic curves}}, preprint, 7 October 2026.
 \bibitem{Saito}
 T. Saito, \emph{Hilbert modular forms and \(p\)-adic Hodge theory},
 \href{https://arxiv.org/abs/math/0612077v2}{arXiv:math/0612077v2}.
 \bibitem{ShuCM}
 J. Shu, \emph{Selmer ranks in twists of CM abelian varieties},
 \href{https://arxiv.org/abs/2504.21274v2}{arXiv:2504.21274v2}.
+\bibitem{SmithSha}
+A. Smith, \emph{The distribution of \(\ell^\infty\)-Selmer
+groups in degree \(\ell\) twist families I},
+\href{https://arxiv.org/abs/2207.05674}{arXiv:2207.05674}.
 \bibitem{Stacks}
 The Stacks Project Authors, \emph{The Stacks Project},
 \href{https://stacks.math.columbia.edu/tag/00M0}{Tag 00M0},
