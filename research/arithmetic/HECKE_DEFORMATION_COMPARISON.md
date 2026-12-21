@@ -499,6 +499,73 @@ Run from the root with Python 3.12 and PARI/GP 2.15.4.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py
 ~~~
 
+## Minimal dihedral comparison at arbitrary odd order
+
+**Theorem (Minimal dihedral comparison).**
+
+Let \(N>4\) be squarefree,
+\(N\equiv7\bmod8\). Induce an unramified odd-order character of
+\(k_0=\mathbb Q(\sqrt{-N})\), nontrivial but trivial above two.
+Write \(k\) for the residual trace field, \(\Omega\) for the dihedral
+field and \(V=\operatorname{ad}^0\bar\rho/kI\). Assume
+
+* \(P=\operatorname{Cl}(k_0)[2^\infty]\) has exponent dividing two,
+* \(\operatorname{Hom}_{\mathbb F_2[\operatorname{Gal}(\Omega/\mathbb Q)]}
+  (\operatorname{Cl}(\Omega)/2,V)=0\).
+
+The second condition is equivalent to vanishing of the everywhere
+unramified plane classes, with trivial restriction at infinity.
+Odd class number of a reflection field suffices by Shapiro.
+
+The minimal refined ring over \(W(k)\) is isomorphic to the integral
+weight-two block of trivial character. Use cyclotomic determinant,
+trace two on level inertia, finite flatness and both ordinary
+identities at two, with the unit included as a variable. For the
+good odd trace ring \(C\) in the special fibre \(A\), put
+\(r=\dim_k C/(1+U_p:p\mid N)\). Then
+\(\dim_k A=2r|P|\), \(\dim_k(1+W_N)A=(r-1)|P|\), \(r\ge2\),
+type is three and residual multiplicity is two. Over the group
+algebra of \(P\) the trace factor has relations
+\(u_0^2=u_0x^{r-1}=0,\ x^r=u_0 f(x)\), with \(f\) of order
+at least two modulo \(x^{r-1}\). The full factor adjoins one
+socle generator. The cubic prime theorem also removes \(f\).
+
+[Proof in Companion P9.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=48).
+Reciprocity bounds the plane readings by an isotropic line.
+For descent, write the total shift as \(u'+yv\) over one genus
+variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
+the map from the kernel of \(v\) to its cokernel is invertible
+by freeness upstairs. Nilpotence forces \(v\) to act as zero.
+This gives the length after removing all genus shifts. In the
+integral negative Fricke image the genus norm times the ordinary
+unit still distinguishes the two class copies. Thus the last
+lower coefficient survives, and the two rows of the ordered
+equation stop both chains in every sufficiently deep quotient
+of the universal special fibre. The proof does not use a
+numerical Hecke length or a condition on the unit residues.
+
+### Four minimal levels
+
+For a unit with nonzero projected inertia, the trace of the product
+of its inertia and Frobenius matrices is nonzero precisely at depth
+two. The [PARI/GP check](hecke-slice-profiles/replay/check_minimal_dihedral.py)
+first certifies the fields, polygon order and unit readings. It then
+bounds the depth by the rational plus symbol characteristic polynomial
+at one prime. The symbol column counts binary dimensions, including
+the degree of the residue field.
+
+| Level | Inducing order | Order of P | Unit test | Symbol cut | Depth | Length over k |
+| ---: | ---: | ---: | --- | --- | ---: | ---: |
+| 1319 | 5 | 1 | 2 | 8 at 3 | 2 | 4 |
+| 2039 | 5 | 1 | at least 3 | 12 at 3 | 3 | 6 |
+| 7279 | 5 | 2 | 2 | 16 at 5 | 2 | 8 |
+| 4119 | 3 | 2 | at least 3 | 12 at 5 | 3 | 12 |
+
+These are internal calculations. The cases at 2039 and 4119 use
+the symbol bound to give the exact depth. The comparison itself
+is a written argument. It does not cover an arbitrary dihedral
+induction trivial at two.
+
 ## Adding each prime once
 
 **Theorem (The old quotient and the smooth case).**

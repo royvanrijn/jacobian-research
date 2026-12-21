@@ -100097,6 +100097,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath 10.9 and PARI/GP 2.15.4 calculation. The longer blocks use the definite Hecke computation. Their higher minors and full integral comparisons remain open.
 
+### ARITH-HECKE-MINIMAL-DIHEDRAL
+
+[Minimal dihedral comparison](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** For squarefree N greater than four and congruent to seven modulo eight induce a nontrivial odd order unramified character of the imaginary quadratic field of discriminant -N trivial above two. Suppose the quadratic 2-class group P is elementary and there are no unramified adjoint plane classes trivial at infinity. Then the minimal refined ordinary finite flat ring is the full weight-two integral block. If the good trace length with tame signs fixed is r, the length is 2r times the order of P, type three and multiplicity two. The two trace chains have lengths r and r-1 after removing genus shifts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof P9.1. The proof bounds the full marked ring without numerical Hecke lengths. Odd class number of a reflection field suffices for the plane test. The argument allows a correction polynomial outside the cubic prime theorem.
+
+### ARITH-HECKE-MINIMAL-LEVELS
+
+[Four minimal levels](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** In the family of P9.1 the blocks at 1319, 2039, 7279 and 4119 have respective depths 2, 3, 2 and 3 and dimensions 4, 6, 8 and 12 over their residue fields. The first three have order-five inducing character.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI/GP 2.15.4 calculation of fields and unit bits followed by symbol bounds. At 2039 and 4119 the latter are needed for exact depth. The comparisons are written proofs.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -102528,6 +102556,7 @@ Tracked obligations from the catalogue:
 | ARITH-HECKE-MS-TWO-ORBITS-354871 | claim | proved / complete | The two order-17 orbits at 354871 have length 16 over F16, odd length 12 and type three. For residual T7 polynomials T^4+T+1 and T^4+T^3+T^2+T+1 the ranks of X^2 from the first kernel layer to the second are zero and four. The quadratic Hilbert coefficients are five and four, distinguishing even the geometric algebras. The product hj has radical order two in the first presentation and three in the second, by a functional on the truncated cyclic presentation. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:orbit17 |
 | ARITH-HECKE-MS-SEPARATE-PRIMES | claim | proved / complete | For split-at-2 cubics of negative prime discriminant -N with the projected refinement and trace-zero local tangent conditions, the dual Selmer group is the binary dual of the ordinary cubic class group. For h its dimension, exactly ceil(h/2) completely split good primes congruent to 1 modulo any prescribed power of two suffice and are minimal among split primes under unrestricted relaxation. Retaining full old operators at these primes, a separate eligible scalar prime with (N/q)=-1 gives integral group-ring control, a free sign lattice and augmentation back to the enlarged lower level. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:separateprimes |
 | ARITH-HECKE-MS-7223 | claim | proved / complete | At 7223 for X^3-X^2-2X-32 the ordinary finite-flat refined map is an integral isomorphism. The trace and full lengths are 20 and 24. With Y=T3+1, q=Y^2, u=U31+1 and v=U233+1 the first loss from the sign and ordinary quadrics is in degree four, quv=q^2(u+v) nonzero. The trace kernel J=(u+v,q+v) is T2-stable with J^3=Y^4 J of dimension four, (q+v)^3=q^2 v nonzero and J^4=0. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:smallindex |
+| ARITH-HECKE-MS-MINIMAL-DIHEDRAL | claim | proved / complete | For squarefree N greater than four and congruent to seven modulo eight induce a nontrivial odd order unramified character of the imaginary quadratic field of discriminant -N trivial above two. Suppose the quadratic 2-class group P is elementary and there are no unramified adjoint plane classes trivial at infinity. Then the minimal refined ordinary finite flat ring is the full weight-two integral block. If the good trace length with tame signs fixed is r, the length is 2r times the order of P, type three and multiplicity two. The two trace chains have lengths r and r-1 after removing genus shifts. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:mindih |
 | ARITH-HECKE-MS-PRIME-NORMAL-FORM | claim | proved / complete | Under the split negative prime-discriminant cubic hypotheses with odd cubic class number, the trace radical is T2-stable. For u=1+U_N, r=dim C/uC and any trace complement x, C has relations u^2=u x^(r-1)=x^r=0. A adds one socle generator, has type three and length 2r. The shallow filtration has dimensions 2 min(j,r) over the algebraic closure. The full integral comparison holds for the fixed-determinant finite flat ordinary problem of §3.5 with chosen unit. Fixing U_N=1 in characteristic two, the largest lift length along x is r. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): th:primenormal |
 | ARITH-HECKE-MS-GRAPH-FOUR | claim | proved / complete | For any even-dimensional vertex kernel S at 431 and an even-dimensional marked subspace R of dimensions s,a respectively, the proportion of admissible squarefree twists giving rank zero, Sha[2]=S, double of two-primary Sha equal to R and two-primary group (Z/2)^(s-a) times (Z/4)^a is 2^(binom(s-a,2)-binom(s,2)) P_(s-a) P_a with P_d the perfect alternating probability. The simultaneous four-cycle exponent-four proportion is 1/64 for the two opposite pairs and full cycle. | [../unpublished/hecke-blocks/main.tex](../unpublished/hecke-blocks/main.tex): cor:graphfour |
 | ARITH-HURWITZ-EQUALITY-SINGLETON-REDUCTION | claim | proved / partial | For N>=15, terminal-to-terminal factors are impossible at a minimizing cut: their middle strictly contains the chosen middle and their mass drops by at least two. The equal-terminal family is therefore excluded. Any positive global orbit minimum has only singleton cuts (1,t;2t), even t, N=3t+1 and m=t-1=(N-4)/3 (Theorem 17). Extraction holds for N not congruent to 1 modulo 6. | [arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md](arithmetic/TERMINAL_MASS_HURWITZ_DESCENT.md): Theorem 17. Only the equality singleton family can remain |
