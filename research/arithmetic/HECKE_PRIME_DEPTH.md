@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=70)
+The crucial module input in [P12.a](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=72)
+See [P12.b](../../unpublished/hecke-blocks/hecke-companion.pdf#page=73)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -1668,7 +1668,7 @@ grows. The measure weights levels equally. These are finite Selmer
 dimensions. No distribution of Mordell–Weil ranks is asserted.
 
 **Proof.** See [P6.3](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=231)
-and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=43).
+and its [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=44).
 The first trace derivatives in the common order of \(E\) and the
 positive points give a homogeneous system below \(e\). At full
 depth division by two gives its translate by the diagonal of the
@@ -1736,7 +1736,7 @@ the conditions \(r_d=s_d=0\) and
 hold together on a set of positive density.
 
 [Statement P11.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234)
-and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=67).
+and [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=68).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.
@@ -2376,66 +2376,103 @@ no edge. Evaluate \(-37(-7y^2+11y+9)(13-6y)\) at the simple root
 choice at \(431\cdot37\cdot47=749509\) also gives rank zero.
 The group at this joint level depends on the minimum inertia depth.
 
-### Five binary dimensions on one orbit
+### Depth and primary groups on one orbit
 
-**Theorem (Five binary dimensions on one orbit).**
-In the \(i=3\) case above 431 with retained residues \(11\), the
-three square-class tests below imply \(j\ge7\). They hold for
-\(q=2131\). Thus at the squarefree level \(918461=431\cdot2131\)
-there is a single contributing local orbit on the positive split sign.
-It is totally ramified of degree \(j-1\ge6\). The semistable absolutely
-simple variety has Mordell–Weil rank zero and
+**Theorem (Depth and primary groups on one orbit).**
+In the \(i=3\) branch above 431 with normalised residues \(11e'\),
+\(e'=3,7\), the three tests below give \(j\ge7\). If \(D_0(A)=0\)
+or \(e'=7\), then \(j\ge8\). On the positive split sign there is
+one contributing local orbit. Its coefficient completion is totally
+ramified of degree \(j-1\). Its variety is semistable, absolutely
+simple and of Mordell–Weil rank zero, with
 \[
-  \Sha(A_f/\mathbb Q)[\lambda^\infty]\simeq(\mathbb Z/2)^{j-2},
-                      \qquad j-2\ge5 .
+  \Sha(A_f/\mathbb Q)[\lambda^\infty]\simeq(\mathbb Z/2)^{j-2}.
 \]
-This is a lower bound. Neither the degree of the orbit nor the
-order of the primary component has been determined exactly.
+
+| \(q\) | Newform level | \(x\) for \(y^3-y-8=0\) | \(e'\) | \(D_0(A)\) | \(j\) | Binary dimension |
+|---:|---:|---|---:|---:|---:|---:|
+| 2131 | 918461 | \(21y^2-57y+25\) | 3 | 1 | 7 | 5 |
+| 8447 | 3640657 | \(-9y^2+13y+17\) | 7 | 0 | \(\ge8\) | \(\ge6\) |
+| 38921 | 16774951 | \(3y^2-7y-31\) | 7 | 1 | \(\ge8\) | \(\ge6\) |
+
+The level is the radical of the conductor. The abelian variety has
+conductor \((431q)^{\dim A_f}\) by
+[Darmon–Diamond–Taylor, Theorem 1.52](https://www.math.mcgill.ca/darmon/pub/Articles/Expository/05.DDT/paper.pdf#page=47).
 
 **Tests and proof.** See [P5.5](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=230)
 and the [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=37).
-Write \(x\) for the normalised generator, of residues \(11e'\)
-in unit order \(315\). In the normal closure \(\Omega\), take
-the conjugates in unit order \(531\) at one dyadic place and set
-\(L=\Omega(\sqrt{x_2},\sqrt{x_3})\). Use square classes of \(L\)
-of even valuation off \(2q\), with trivial unit bits at the four
-places over \(q\) where \(x_1\) has odd valuation.
+Use \(\eta=6y-13\), with residues of \(x\) in unit order \(315\).
+In the normal closure \(\Omega\), take the conjugates in unit order
+\(531\) at one dyadic place and put \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\).
+Use classes of \(L\) with even valuation off \(2q\) and square unit
+parts at the four places above \(q\) where \(x_1\) has odd valuation.
 
-* At each of the eight split dyadic places record the bits
-  \(I=[u\equiv3\bmod4]+[e'=3]v\) and \(V=v\bmod2\) for \(2^v u\).
-* At the eight ramified places let \(D\) count odd valuations
-  modulo two and let \(D_0\) restrict the count to the places
-  with \(\eta_1\equiv1\bmod8\).
+At each split dyadic place record \(I=[u\equiv3\bmod4]+[e'=3]v\)
+and \(V=v\bmod2\) for \(2^v u\). At the eight ramified places let
+\(D\) count odd valuations modulo two and let \(D_0\) restrict the
+count to \(\eta_1\equiv1\bmod8\).
 
-The first class has all \(I=1,V=0\) and \(D=0,D_0=1\). The second
-has all \(I=0\) and \(D=1\). The third has all \(I=0\), with
-\(V=1\) at exactly two places in a single fibre exchanged by
-one radical sign. At every ramified place the third class must have
-even valuation and unit part \(1\bmod2\).
+* \(A\) has constant \(I\) across all eight places, \(D=0\) and
+  \(\sum V+D_0=1\).
+* \(B\) has constant \(I\) within each four-place fibre and \(D=1\).
+* \(C\) has \(I=0\) everywhere and \(V=1\) at exactly two places
+  exchanged by changing one radical sign. At every ramified place
+  require even valuation and unit part \(1\bmod2\).
 
-In the notation of P2 the first two reciprocity sums force
-\(l_3=b_3=0\) and \(l_4=a\), where \(a\) is the quadratic scalar of
-adjusted Frobenius. If \(l_4=1\), the extra flat lift in Theorem 5.4
-still gives a fifth slope character. At ramified dyadic places
-it kills \(1+2\mathcal O\) by norm compatibility through the
-unramified quadratic extension. At the two selected split places
-its Frobenius readings differ by \(b_3+a=1\), contradicting the
-third class. Thus \(l_4=a=0\). Returning to the ordinary lift,
-the first class now gives \(l_5=0\). Theorem 5.3 gives \(j\ge7\)
-and P5.1–P5.2 give the assertion about the orbit.
+Write \(l_n,b_n\) for the lower and upper Frobenius coefficients
+in P2 and \(a\) for the quadratic scalar. Put \(\epsilon=D_0(A)\).
+The first two rows give \(l_3=b_3=0\) and \(l_4=\epsilon a\).
+If \(a=1\), use the ordinary lift through degree five when \(l_4=0\)
+and the extra flat lift of Theorem 5.4 when \(l_4=1\).
+The fifth slope character kills \(1+2\mathcal O\) at the ramified
+places by norm compatibility through the unramified quadratic extension.
+The two selected split readings sum to \(b_3+a=1\), contradicting
+reciprocity for \(C\). Hence \(a=l_4=b_4=0\).
 
-For \(y^3-y-8=0\) take \(x=21y^2-57y+25\) and \(\eta=6y-13\).
-Run the [degree-24 checker](hecke-slice-profiles/replay/check_raised_reciprocity.py)
-with Python 3 and PARI/GP.
+**The sixth coefficient.** In degrees five and six the split inertia
+bits sum to one on each fibre and cancel across fibres for \(A\).
+The fifth pairing gives \(l_5=0\). The determinant gives
+\([c^6]\operatorname{Tr}M=a_3=[c^3]M_{11}\). In degree six the split
+Frobenius reading is \(l_6\), and the ramified reading is
+\(b_6+[\eta_1\equiv1\bmod8](l_6+a_3)\). Thus
+\[
+                 l_6=\epsilon a_3.
+\]
+At 8447 this suffices. At 38921 the following extra argument is used.
+
+On \(G_\Omega\) put \(X,Y,Z=\chi_{x_1},\chi_{x_2},\chi_{x_3}\)
+respectively and \(A_i=[c^i]R_{11}\) before the shear. The first
+matrix has diagonal \(Z\), off-diagonals \(X+Z,Y+Z\). The quadratic
+off-diagonals are \(XZ,YZ\). Hence
+\(\partial(A_3+ZA_2+XZ)=Z\smile(X+Y)\). Adding the cubic slope
+conjugated by the interchange of axes one and three gives a character.
+For \(e'=7\) this class has even valuations away from \(q\) and
+reads \(a_3\) on the uniformiser at all six dyadic places.
+Indeed the cubic truncation kills inertia over \(\mathbb Q_2(\sqrt7)\),
+and the Frobenius matrix is scalar through degree three.
+Norm to \(\mathbb Q(\sqrt{-431})\). The reading is \(3a_3=a_3\).
+The class number is 21 and \(q\) is inert, so the norm class is
+generated by \(-1,q\). Both pair trivially with 2. Thus \(a_3=0\).
+
+**Exactness at 918461.** The [symbol checker](hecke-slice-profiles/replay/check_918461_symbols.py)
+takes coinvariants for complex conjugation on the relative binary
+Manin symbols. It finds 230258 edge orbits and 153504 independent
+triangle relations, leaving dimension 76754. The generalised kernel
+of \(T_3+1\) there has dimension 36. Since 3 is inert in the cubic,
+the selected block contributes at least \(4(j+2)\) to this kernel.
+Indeed its two cuspidal copies, including old translates, have twice
+this dimension before coinvariants. Conjugation commutes with the
+projector and differs from the identity by a square-zero operator. Consequently \(j=7\) and \(a_3=1\).
+This upper bound is the only modular-symbol input for these three rows.
+
+Run the [field checker](hecke-slice-profiles/replay/check_raised_reciprocity.py)
+with PARI/GP and the upper bound with Sage 10.9. The former tests each
+candidate class directly and requires no completeness of the list.
 
 ~~~sh
 python3 research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py --single-orbit
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_918461_symbols.py
 ~~~
-
-The checker verifies residues \(113\), radical embeddings, support and
-three products of candidate classes by binary elimination. The units
-are checked individually. No assumption about completeness of that
-list or input from modular symbols is needed.
 
 **What changes in degree seven.** On \(G_L\) the slope law gives
 \(\partial Z_7=(A_2+P_1)\smile Z_3\) when the lift exists to this

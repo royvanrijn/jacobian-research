@@ -2,7 +2,7 @@
 """Check lower Frobenius coefficients using reciprocity in degree 24.
 
 The default checks the four cases in P2. Use --single-orbit for the
-three square classes at 431 * 2131 in P5.5. The latter is a lower bound.
+three square classes at each level in P5.5. Only lower bounds use this input.
 
 Python 3 + PARI/GP. No modular symbols, prior lengths or norm solutions
 are used as inputs. We need necessary relations only: verify the support
@@ -23,6 +23,9 @@ FIELDS = {
     (1607, 11): ("y^3+y^2-18*y-40", "363*y^2-611*y-5083", "71*y^2+403*y+607"),
 }
 
+ORBIT = {2131: (3, 1), 8447: (7, 0), 38921: (7, 1)}  # exceptional residue and D_0 of A
+FIELDS[431, 38921] = ("y^3-y-8", "6*y-13", "3*y^2-7*y-31")
+FIELDS[431, 8447] = ("y^3-y-8", "6*y-13", "-9*y^2+13*y+17")
 FIELDS[431, 2131] = ("y^3-y-8", "6*y-13", "21*y^2-57*y+25")
 
 GP = r"""
@@ -30,6 +33,7 @@ bit(a,t)={my(m=nfmodpr(K,a,t));if(!m,error("nonunit"));m^((t.p^t.f-1)/2)!=1};
 res(a,t)=select(i->idealval(K,a-i,t)>=3,[1,3,5,7])[1];
 K=bnfinit(P,1);u0=Mod(un,P);x0=Mod(z,P);
 {
+if(orbit && qfbclassno(-431)!=21,error("quadratic class number"));
 if(!isprime(p)||p%24!=23||K.disc!=-p||!bnfcertify(K)||K.no!=1,error("cubic"));
 if(nfeltnorm(K,u0)!=-1||abs(bnfisunit(K,u0)[1])!=1,error("unit"));
 if(!isprime(q)||kronecker(-p,q)!=-1||denominator(nfalgtobasis(K,x0))!=1||abs(nfeltnorm(K,x0))!=q,error("generator"));
@@ -37,7 +41,7 @@ r=select(t->t.e==2,idealprimedec(K,p))[1]; l=select(t->t.f==2,idealprimedec(K,q)
 if(!bit(u0,l)||bit(x0,l)||bit(x0,r),error("eligibility"));
 dy=idealprimedec(K,2);if(#dy!=3,error("2"));
 xs=apply(i->res(x0,select(t->res(u0,t)==i,dy)[1]),[3,1,5]);
-orbit=(p==431&&q==2131);exc=2+orbit;
+exc=2+orbit;
 if(xs[1]!=1||xs[5-exc]!=1||!setsearch([3,7],xs[exc]),error("pattern"));
 nu=(xs[exc]==3);
 if(!orbit&&kronecker(if(p==431,19,3),q)!=1,error("test prime"));
@@ -103,7 +107,7 @@ def field(p, q):
     P, u, z = FIELDS[p, q]
     job = subprocess.run(
         ["gp", "-fqs", "512M"],
-        input=f"p={p};q={q};P={P};un={u};z={z};\n" + GP,
+        input=f"orbit={int(p == 431 and q in ORBIT)};p={p};q={q};P={P};un={u};z={z};\n" + GP,
         text=True, capture_output=True, check=True,
     )
     if job.stderr:
@@ -111,10 +115,10 @@ def field(p, q):
     info, ram, *rows = [json.loads(s) for s in job.stdout.splitlines()]
     if sorted(map(tuple, ram)) != list(product((2, 3), BIT, BIT)):
         raise ArithmeticError("ramified places")
-    width = 36 if (p, q) == (431, 2131) else 28
+    width = 36 if p == 431 and q in ORBIT else 28
     if not rows or any(len(row) != width or not set(row) <= set(BIT) for row in rows):
         raise ArithmeticError("bad local row")
-    if width == 36 and info[0] != [1, 1, 3]:
+    if width == 36 and info[0] != [1, 1, ORBIT[q][0]]:
         raise ArithmeticError("wrong dyadic residues")
     print(p, q, "residues and inert primes in test list", info, "rows", len(rows))
     return ram, rows
@@ -225,26 +229,29 @@ def witness(rows, wanted):
     return indices
 
 
-def one_orbit():
+def one_orbit(q):
     """Three products of S-units in P5.5. No assumption on S-class ranks."""
-    ram, rows = field(431, 2131)
+    ram, rows = field(431, q)
     # First 8 columns are split inertia coefficients, next 8 valuations,
     # then 4 q symbols, 8 ramified valuations and 8 ramified unit bits.
-    # B needs only odd total ramified valuation, since A already kills l3.
     def encode(bits):
         return sum(x << i for i, x in enumerate(bits))
 
-    def ab(row):
-        return encode(row[:20] + [
-            sum(row[20:28]) % 2,
-            sum(bit * (1-j) for bit, (_, j, _) in zip(row[20:28], ram)) % 2,
-        ])
+    # For A the split inertia bit is constant across both fibres.
+    # B needs constancy within each fibre only. Both kill the q symbols.
+    def a_row(row):
+        return encode([sum(row[20:28]) % 2,
+                       sum((1-j)*t for t, (_, j, _) in zip(row[20:28], ram)) % 2,
+                       sum(row[8:16]) % 2] + row[16:20]
+                      + [row[i] ^ row[0] for i in range(1, 8)])
 
-    ab_rows = list(map(ab, rows))
-    # Keep every split valuation separately in A. In B only the inertia,
-    # q symbols and parity of the total ramified valuation are prescribed.
-    a = witness(ab_rows, 255 | (1 << 21))
-    b = witness([v & ~((255 << 8) | (1 << 21)) for v in ab_rows], 1 << 20)
+    def b_row(row):
+        return encode([sum(row[20:28]) % 2] + row[16:20]
+                      + [row[i] ^ row[i-i%4] for i in range(8)])
+
+    e, d0 = ORBIT[q]
+    a = witness(list(map(a_row, rows)), (d0 << 1) | ((1-d0) << 2))
+    b = witness(list(map(b_row, rows)), 1)
     # C has exactly two odd split valuations in one fibre. Changing
     # one radical sign interchanges them. Its other 34 bits are zero.
     all_rows = list(map(encode, rows))
@@ -256,7 +263,7 @@ def one_orbit():
                     raise ArithmeticError("missing A or B")
                 print("Class products, one-based PARI indices", {"A": a, "B": b, "C": c})
                 print("C split valuations at", k, k ^ flip, "(zero-based)")
-                print("P5.5 field tests passed at 431 * 2131 = 918461")
+                print(f"At {431*q}: A has D_0={d0}, P5.5 gives j >= {8-(e == 3)*d0}")
                 return
     raise ArithmeticError("missing C")
 
@@ -265,10 +272,11 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--single-orbit", action="store_true")
     if parser.parse_args().single_orbit:
-        one_orbit()
+        for q in ORBIT:
+            one_orbit(q)
         raise SystemExit
     for case in FIELDS:
-        if case == (431, 2131):
+        if case[0] == 431 and case[1] in ORBIT:
             continue
         n = force(*field(*case))
         print("  first nonzero", n, "length", 4*(n+3))

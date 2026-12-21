@@ -2693,7 +2693,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Local data with growing multiplier quotient | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Simultaneous rank zero at squarefree levels | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Primary groups at squarefree raises | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
-| Five binary dimensions on one orbit | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Depth and primary groups on one orbit | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Two squarefree sign checks | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prescribing the single-prime groups on a graph | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Selmer matrices in conductor order | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
