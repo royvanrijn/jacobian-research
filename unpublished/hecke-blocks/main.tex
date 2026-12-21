@@ -72,18 +72,28 @@ page~\pageref{route:graph} for the graph construction.}
 \newcommand{\viewpoint}[2]{\clearpage\phantomsection\label{start:#1}
   \pdfbookmark[1]{#2}{guide.#1}
   \noindent{\large\bfseries #2\par}\medskip}
-\newcommand{\companion}{\href{hecke-companion.pdf}{\emph{Proofs and further calculations}}}
+% The two volumes share numbering through the aux file only.
+% Imported references print their numbers without assuming a PDF filename.
+\newcommand{\proofgroup}[2]{%
+  \Needspace{8\baselineskip}\section*{P#1\quad #2}\label{group:p#1}%
+  \setcounter{theorem}{0}\renewcommand{\thetheorem}{P#1.\arabic{theorem}}%
+  \renewcommand{\theHtheorem}{P#1.\arabic{theorem}}}
 \newif\ifnotes
 \ifnum\pdfstrcmp{\jobname}{hecke-companion}=0 \notestrue\fi
 \ifnotes
   \externaldocument[][nocite]{hecke-blocks}
-  \hypersetup{pdftitle={Reconstructing Hecke Algebras at 2. Proofs and further calculations}}
+  \makeatletter
+  \AtBeginDocument{\def\hyper@linkfile#1#2#3{#1}}
+  \makeatother
+  \hypersetup{pdftitle={Reconstructing Hecke Algebras at 2. Proofs for Appendix D}}
 \fi
 \title{Reconstructing Hecke Algebras at 2\\[6pt]
        \large Local equations, sign actions and arithmetic applications}
 \author{Roy van Rijn}
 \date{}
 \begin{document}
+\setlength{\abovedisplayskip}{8pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{\abovedisplayskip}
 \ifnotes\else
 \phantomsection\pdfbookmark[0]{Reconstructing Hecke Algebras at 2}{title}
 \begin{center}
@@ -553,15 +563,15 @@ IV & \textbf{Arithmetic consequences} & \pageref{part:IV}\\[3pt]
 A & \hyperref[app:certificate]{The field certificate for level 354871} & \pageref{app:certificate}\\
 B & \hyperref[app:symbols]{Modular-symbol checks and integral data} & \pageref{app:symbols}\\
 C & \hyperref[app:231519]{Reciprocity and the full presentation at 231519} & \pageref{app:231519}\\
-D & \hyperref[app:chainsummary]{Comparisons with one more trace} & \pageref{app:chainsummary}\\
+D & \hyperref[app:chainsummary]{Statements with supplementary proofs} & \pageref{app:chainsummary}\\
 E & \hyperref[app:index]{Levels and reproducible inputs} & \pageref{app:index}\\
  & \hyperref[book:bib]{References} & \pageref{book:bib}\\
 \end{tabular*}
 \shortpath{\routes}
-\paragraph{Proof companion.}
-\companion{} uses its own numbering. P1 proves the comparisons
-summarised in Appendix~\ref{app:chainsummary}, P2 gives the higher
-readings at a repeated root and P3 treats the derived Hecke action.
+\paragraph{Where to find the proofs.}
+Appendix~\ref{app:chainsummary} states results P1--P9. Their proofs and
+calculations are collected under the same numbers in the separate
+volume \emph{Proofs for Appendix D}. All page numbers here refer to this book.
 \clearpage\pdfbookmark[0]{Notation and dimensions}{notation}
 \noindent{\Large\bfseries Notation and dimensions\par}
 \paragraph{Localisation.}
@@ -609,7 +619,7 @@ three and \(n=|d|\) measures the second class factor.
 
 Put \(u=1+W_N\), where \(W_N\) is Fricke. Write \(s=\dim uA\)
 and \(M\) for residual multiplicity as in Theorem~\ref{th:free}.
-Each row assumes the hypotheses of its cited result. The first
+Each row assumes its cited hypotheses. P-numbers refer to Appendix~D. The first
 row is the fixed-point count of Theorem~\ref{th:frickequot}.
 It also gives \(s=4\) for both systems at \(354871\). Thus the
 two blocks have the same dimension of congruences between
@@ -624,18 +634,20 @@ Regime & Result & \(\dim A\) & \(\dim uA\) & Type\\
 \midrule
 Odd-order dihedral & \ref{th:frickequot} & \(2|P|+2s\) & \(s\) & \(2M-1\)\\
 Prime, odd class number & \ref{th:primenormal} & \(2r\) & \(r-1\) & 3\\
-Elementary \(P\), \(S_0(V)=0\) & \href{hecke-companion.pdf#appendix.P9}{Companion P9} & \(2r|P|\) & \((r-1)|P|\) & 3\\
+Elementary \(P\), \(S_0(V)=0\) & \ref{th:mindih} & \(2r|P|\) & \((r-1)|P|\) & 3\\
 Cubic, \(m\ge4\) & \ref{th:position} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
 Dihedral, \(m\ge4\) & \ref{th:oddorder} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
 Real pair & \ref{th:real} & 8 & 4 & 3\\
 \(A_5\) at \(212651\) & \ref{cor:icosa} & 8 & 4 & 3\\
-\(A_5\) at \(169019\) & \href{hecke-companion.pdf#theorem.P1.3}{Companion P1.3} & 18 & 9 & 3\\
+\(A_5\) at \(169019\) & \ref{th:169019} & 18 & 9 & 3\\
 Hilbert, norm \(40289\) & \ref{th:hilbertfull} & 6 & 1 & 5\\
-Cubic, \(3407,83591\) & \href{hecke-companion.pdf#theorem.P1.4}{Companion P1.4} & \(16,24\) & \(7,11\) & 3\\
+Cubic, \(3407,83591\) & \ref{th:3407} & \(16,24\) & \(7,11\) & 3\\
 \bottomrule
 \end{tabular}
 \end{center}
-Type means socle dimension. In the Hilbert row the rank is computed on the order.\normalsize
+Type means socle dimension. In the Hilbert row the rank is computed on the order.\linespread{.976}\normalsize
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{\abovedisplayskip}
 
 \chapter{Sign actions and Fricke geometry}\label{ch:2}\label{sec:geometry}
 
@@ -3806,7 +3818,7 @@ These special fibres in the comparison cases are nontrivial local Artin rings wi
 nilpotents, so the refined functor is obstructed. Formal smoothness
 would give a power series special fibre. The argument says nothing
 of this kind about smoothness of the unrestricted framed ring.
-For elementary \(P\), \href{hecke-companion.pdf#appendix.P9}{Companion P9}
+For elementary \(P\), Theorem~\ref{th:mindih}
 extends the comparison to any odd inducing order when the
 unramified adjoint plane has zero Selmer group.
 
@@ -3922,7 +3934,7 @@ field \(k\), proving necessity.
 At \(169019\), the sign quotient has chains of lengths \(5,2,2\).
 At \(3407\) and \(83591\) two nonscalar directions interact.
 The integral ranks are \(18,16,24\), respectively.
-Appendix~\ref{app:chainsummary} specifies the products and
+Theorem~\ref{th:3407} specifies the products and
 the independent inputs. Here we give a different application
 in full, including the integral multiplication.
 
@@ -4292,9 +4304,10 @@ gives the exact identity modulo 2
   1+W_{\mathfrak p}=T_{(2+w)}+(T_{(7)}+1).
 \]
 The sum of these two shifts has matrix rank two on the
-six-dimensional primary space. \href{hecke-companion.pdf#appendix.P8}{Companion P8}
-extends the calculation to a family and proves multiplicity three.
+six-dimensional primary space.
 \end{proof}
+Theorem~\ref{th:hilbertchains} gives the family version and
+the dimension three of the quaternionic eigenspace.
 
 \paragraph{How many equations does the lifting test detect?}
 For a square-zero radical of dimension \(e\), the image in
@@ -5956,10 +5969,9 @@ are the six old classes and \(c,vc\). Multiplication by
 independently, giving the same presentation with \(j=2\).
 \end{proof}
 
-The higher-coefficient tests at \(503\cdot193\) and
-\(1607\cdot11\), including the arithmetic explanation of
-length \(36\) in the latter case, are in \companion{}, P2.
-The determination at \(1607\cdot11\) was retrospective.
+For the higher coefficients at \(503\cdot193\) and \(1607\cdot11\)
+see \hyperref[group:p2]{P2}. The calculation of length \(36\) in
+the second case was retrospective.
 
 \section{Depth as a dyadic contact order}\label{sec:flatdepth}
 In both computations the representation lifts one step further
@@ -6794,7 +6806,7 @@ are distinct. Thus multiplication \(m\) by \(x-b\) has kernel
 \(\operatorname{Ann}_E J\) and \(\Psi_E\simeq m(E)/m(J)\).
 The checker takes maximal minors in \(J\) for both images.
 For a cohomological measurement see
-\href{hecke-companion.pdf#theorem.P3.3}{Companion P3.3}.
+Theorem~\ref{th:deriveddefect}.
 
 \par\phantomsection\shortpath{For the Selmer application go to \hyperref[part:III]{Part III}. For several class directions continue to Part II.}\label{route:end5}
 
@@ -11776,7 +11788,7 @@ discriminants the dimensions are
 \end{array}
 \]
 The failure at \(3407\) is compatible with the integral
-isomorphism of the two-direction comparison in Appendix~\ref{app:chainsummary}. Its ideal obstruction
+isomorphism of the two-direction comparison in Theorem~\ref{th:3407}. Its ideal obstruction
 uses the full class group modulo two. In the
 \hyperref[lem:scalarobs]{scalar obstruction lemma} we instead
 invert the primes above two, which generate this class group.
@@ -11784,7 +11796,7 @@ invert the primes above two, which generate this class group.
 
 \begin{proof}
 The script \texttt{check\_prime\_boundaries.py} certifies the
-fields. In the homology cut of the two-direction comparison in Appendix~\ref{app:chainsummary} the shifts
+fields. In the homology cut of the two-direction comparison in Theorem~\ref{th:3407} the shifts
 at \(3,5,7,11,13,2\) together with \(u\) already generate all
 sixteen dimensions. Omitting the dyadic
 shift gives a subalgebra \(C_*\subset C\) of dimension \(11\)
@@ -14710,7 +14722,7 @@ The trace is unchanged and the two factors in the ordered
 identity are multiples of \(e\). This direction always exists on
 the deformation side. We give a setting where detecting this one
 direction on the Hecke side suffices for the integral comparison.
-For the odd-prime analogue see \href{hecke-companion.pdf#appendix.P7}{Companion P7}.
+For the odd-prime analogue see Theorem~\ref{th:oddmark}.
 
 Let \(k\) be finite of characteristic two and \(\cO=W(k)\).
 Take an absolutely irreducible representation
@@ -15689,9 +15701,12 @@ Now apply \cite[Corollary 4.4]{Wmult} and
 Use the full marked tangent with \(U_p\) allowed to move.
 The lower-entry injection in Section~\ref{sec:icosa} was
 proved on precisely this space modulo scalar twists and the
-pure mark. Its image satisfies the conjugate product condition
-since the three conjugate lower entries sum to zero, as proved
-in the orbit-sum argument of P1 of \companion{}. Thus at most one
+pure mark. Over the degree-fifteen field the lower entry of
+a coboundary is zero, since the residual subgroup is upper
+unitriangular. Diagonal conjugation scales the entry by the
+three elements of \(\F_4^\times\). Their sum is zero, so the three
+conjugate binary characters sum to zero. This is the asserted
+product condition on square classes. Thus at most one
 nonscalar coordinate \(y\) remains,
 and if present its two off-diagonal columns are independent.
 A scalar tangent is a linear combination of the characters of
@@ -15713,8 +15728,8 @@ integral comparison enters this bound.
 \end{proof}
 
 \begin{corollary}[Seventeen prime levels]\label{cor:seventeen}
-For each of the seventeen quintics of
-P1 of \companion{}, both coefficient embeddings
+For each of the seventeen quintics in
+\hyperref[tab:a5fields]{the table below}, both coefficient embeddings
 give multiplicity at least two. At fourteen levels the
 multiplicity is exactly two. At \(209939,322403,961643\)
 the test gives only the lower bound. At the ten primes
@@ -15728,12 +15743,22 @@ the full refined integral comparison holds with rank eight.
 \end{corollary}
 
 \begin{proof}
-The signatures, discriminants and splitting at two are the
-field inputs of P1 of \companion{}. The two ramified
-quadratic factors at \(p\) coincide, since their discriminant
-classes multiply to a square. Thus decomposition equals inertia.
-The equal 2-parts of \(h_E,h_K\) allow the restriction
-to units by the same orbit-sum argument. The two supports
+The field inputs in \texttt{check\_a5\_readings.py} give the
+signatures, discriminants and splitting at two. Each quintic field
+\(K\) has discriminant \(p^2\) and an irreducible degree-fifteen
+resolvent defining \(E\). Thus the group lies in \(A_5\) and has
+order divisible by fifteen, forcing equality. The regulator argument
+of Corollary~\ref{cor:icosa} gives \(v_2(h_E)=v_2(h_K)\).
+The two ramified quadratic factors at \(p\) coincide, since their
+discriminant classes multiply to a square. Thus decomposition equals
+inertia. For a surviving square class \([a]\) write \((a)=I^2\).
+The product condition gives zero orbit sum for \([I]\) in
+\(\mathrm{Cl}(E)[2]\). Extension from the quintic identifies the
+two \(2\)-primary groups, since the norm composite is cubing
+and their orders agree. Hence \([I]\) is fixed, so \([I]=0\)
+and a unit represents \([a]\). At ten split primes per field the
+weight test on units leaves four square classes including zero.
+The two supports
 each have size twelve. Their intersection
 has size nine except at the three displayed exceptions, where
 it has size twelve. Apply Theorem~\ref{th:artinmult}.
@@ -15750,17 +15775,38 @@ gives the comparison by Theorem~\ref{th:icosa}. The symbol
 calculation at \(212651\) gives a separate check there.
 \end{proof}
 
+\Needspace{14\baselineskip}
+\paragraph{The seventeen fields.}\label{tab:a5fields}
+The quintics in Corollary~\ref{cor:seventeen} are
+\(x^5+\sum_{j=0}^4 c_j x^j\). Each tuple starts at the constant
+term, as in \texttt{check\_a5\_readings.py}.
+{\small
+\[
+\begin{array}{r|r@{\quad}r|r}
+ p&(c_0,\ldots,c_4)&p&(c_0,\ldots,c_4)\\\hline
+169019 & -128,376,1,7,-1 & 821971 & -29152,2580,-447,75,-1\\
+200483 & -8312,-4658,-899,-83,-1 & 854083 & 16088,6054,1097,57,-1\\
+209939 & -8192,-416,46,35,-2 & 903527 & 6726,1409,-452,-2,-2\\
+212651 & 6912,-3240,150,67,-2 & 923179 & -61102,17813,624,-214,-2\\
+263083 & 1128,1492,798,95,-2 & 947707 & -15214,8045,-1040,18,-2\\
+322403 & 1616,676,24,-27,-2 & 948659 & 5568,5888,-764,-60,-1\\
+489659 & -46696,-5158,-703,-3,-1 & 961643 & -56272,12580,656,-227,-2\\
+624731 & 33184,12132,201,-45,-1 & 966379 & 21148,-9068,1781,-37,-1\\
+691931 & 12616,-8620,2406,-225,-2 &  & \\
+\end{array}
+\]}
+
 \paragraph{What remains at prime level.}
 Write \(d\) for half the difference of the \(2\)-class ranks of
 the degree-fifteen field and the quintic. In the setting of
-Theorem~\ref{th:artinmult}, \href{hecke-companion.pdf#theorem.P1.5}{Theorem P1.5}
-gives \(3\le e(A/uA)\le e(A)\le d+4\). All seventeen have
-\(e(A/uA)=3\), and the fourteen with independent columns have
-\(e(A)=4\). For completion \(\Q_p(\sqrt p)\), \(d=0\) alone gives
-multiplicity two. Compare \cite[Remark 4.13]{CG}.
-\href{hecke-companion.pdf#theorem.P1.7}{Proposition P1.7}
-computes the unramified directions from ideal norms.
-Which of them occur on forms?
+Theorem~\ref{th:artinmult}, Theorem~\ref{th:a5prime} gives
+\(3\le e(A/uA)\le e(A)\le d+4\). By Corollary~\ref{cor:a5small}
+all seventeen have \(e(A/uA)=3\), and the fourteen with independent
+columns have \(e(A)=4\). For completion \(\Q_p(\sqrt p)\), \(d=0\)
+alone gives multiplicity two. Compare \cite[Remark 4.13]{CG}.
+Proposition~\ref{prop:a5code} computes the unramified directions
+from ideal norms. Which occur on forms? Proposition~\ref{prop:a5detect}
+reduces this to a rank of good traces.
 
 \chapter{Congruent newforms and coefficient fields}\label{ch:15}
 
@@ -17079,7 +17125,7 @@ of limiting mass \(\pi_0\) every such form has rank at most one.
 The fixed-line law describes a prescribed local condition.
 Theorem~\ref{th:selmerline} uses the connected line of the
 actual eigenpoint, which can vary with the level and the form.
-\href{hecke-companion.pdf#appendix.P6}{Companion P6} proves the strict law in conductor order and
+Theorem~\ref{th:conductorlaw} gives the strict law in conductor order. Corollary~\ref{cor:actualranks}
 shows why the two lines cannot be independent on the negative sign at \(431\).
 
 \paragraph{Comparison.}
@@ -18107,7 +18153,7 @@ is \(011\). On all 28 products of two listed primes the checker
 also finds \(b(pq)=b(p)+b(q)+b(1)\) for the pattern \(b\),
 as predicted by the variation formula. This uses no analytic
 rank assertion. The twist costs a squared prime. For rank zero at
-squarefree level see \href{hecke-companion.pdf#appendix.P5}{P5 of the companion}.
+squarefree level see Theorem~\ref{th:semimulti}.
 
 For the \hyperref[par:cyclepair]{three planes of the four-cycle},
 each plane can now be assigned either \((\Z/2)^2\) or
@@ -18496,7 +18542,7 @@ basis. Balance gives \(B(\pi g,\pi g)=0\), so perfection gives
 \(B(g,\pi g)\ne0\). The additive diagonals of \(B\) and its rescaling
 by \(1+\pi\) agree at \(\pi g\) and differ at \(g\). Exactly one
 is nonzero, without assuming a principal polarisation.
-\href{hecke-companion.pdf#theorem.P5.2}{Theorem P5.2 in the companion}
+Theorem~\ref{th:semisha}
 gives a set of primes \(q\) of density \(1/32\) with
 \(X_\lambda\simeq(\Z/2)^{j-2}\), \(j\ge4\), on one totally ramified
 orbit at \(431q\). No twist is needed.
@@ -19081,18 +19127,21 @@ absolute simplicity and also geometric nonisogeny for distinct
 The option \texttt{-{}-semistable} of \texttt{check\_manin\_431.py}
 checks the field, dyadic differences, elliptic seed and the
 separate \(T_3\) calculation on the newspace at \(5603\).
-In an ordinary, absolutely irreducible block of multiplicity
-two, the contribution is the colength of the local coefficient
-order in the endomorphism order of the optimal quotient.
-In this family the latter order is \(W(\F_4)\) at the specified
-block. The proof in \href{hecke-companion.pdf#appendix.P4}{P4
-of the companion} also shows why the two rational lines of this
-construction can contribute at most one, however deep their
-congruence.
+
+\paragraph{What limits this construction?}
+Theorem~\ref{th:maninconnected} measures the missing differentials by
+saturating the projected connected Tate lattice. In an ordinary
+block with absolutely irreducible residual representation and
+multiplicity two, Theorem~\ref{th:maninmult} and
+Corollary~\ref{cor:maninend} identify the contribution with the
+colength of the coefficient order in the endomorphism order.
+Here the latter is \(W(\F_4)\) at the specified block.
+By Proposition~\ref{prop:maninlines} the two rational lines in
+this projection can contribute at most one, however deep their congruence.
 Unboundedness of \(v_2 I(g)\) remains open here.
 
 
-\appendix
+\linespread{1}\normalsize\appendix
 
 \clearpage
 
@@ -19355,7 +19404,7 @@ the action is faithful and the observed \(x^r=0\) holds in the algebra.
 
 The following check starts with modular symbols. It uses neither the
 length in Theorem~\ref{th:oddorder} nor its unit calculation to
-isolate the summand. P3 of \companion{} compares the operation
+isolate the summand. Corollary~\ref{cor:derivedpencil} compares the operation
 on forms with the boundary in Theorem~\ref{th:markedD4}.
 
 \begin{proposition}[The pencil at 17831]\label{prop:pencil}
@@ -19440,6 +19489,7 @@ prediction. The further readings \(z=T_2+1+x^2\),
 
 \normalsize
 \chapter{Reciprocity and the full presentation at 231519}\label{app:231519}
+\small
 
 Keep the notation of Section~\ref{sec:norm}.
 The first norm gives vanishing modulo \(Y^4\). We distinguish
@@ -19770,8 +19820,8 @@ here are homogeneous. Its readings are \(Qe,Qf\).
 
 \emph{One test element.}
 Use the element \(\omega\) found by the two-row search in
-Section~\ref{sec:tests}. We need only the following independently
-checkable data. The fixed power-basis expression in
+Section~\ref{sec:tests}. The following data suffice.
+The power-basis expression recorded in
 \texttt{synthesize\_reciprocity\_231519.py} is integral of
 absolute norm \(2^{29}3^2\), with valuation two at one prime
 over 3 and zero at all other odd primes. At 2 write
@@ -19996,29 +20046,99 @@ Corollary~\ref{th:position} are 192 and 320 and equal the
 proved lengths.
 \end{proof}
 
-\chapter{Comparisons with one more trace}\label{app:chainsummary}
-Keep the sign quotient \(S\to B\) of Theorem A.1.
-When a shifted trace \(Y\) cuts this problem down to a finite
-quotient, the lengths \(h_i\) of the \(Y\)-chains in \(B\)
-give separate precisions for testing the lifts \(b_i\) of their
-initial vectors. Provided these vectors span \(S/YS\), one tests
+\normalsize
+\chapter{Statements with supplementary proofs}\label{app:chainsummary}
+\begingroup\small
+\setlength{\abovedisplayskip}{7pt plus 2pt minus 3pt}
+\setlength{\belowdisplayskip}{\abovedisplayskip}
+The numbers below locate the proofs in \emph{Proofs for Appendix D}.
+Each group uses its own notation. The test in P1.1 and the examples
+P1.2--P1.4 belong to the comparison method of Chapter~4.
+P1.5--P1.8 ask which first-order directions can occur at prime level.
+The remaining groups treat
+\hyperref[group:p2]{repeated roots},
+\hyperref[group:p3]{cohomology},
+\hyperref[group:p4]{the Manin index},
+\hyperref[group:p5]{rank zero},
+\hyperref[group:p6]{conductor order},
+\hyperref[group:p7]{odd characteristic},
+\hyperref[group:p8]{Hilbert forms} and
+\hyperref[group:p9]{minimal dihedral comparisons}.
+
+\proofgroup{1}{One more trace and the prime-level tangent}
+Use the prime-level problem of Section~\ref{sec:icosa} with
+\(\bar\rho|_{G_2}=1\), \(p\equiv3\bmod4\) and the Fricke hypothesis
+of Theorem~\ref{th:criterion}. Put \(u=U_p-1,\ S=\mathcal R/(2,u)\)
+and \(B=A/uA\). Shift good traces by their residual values in both rings.
+Here \(V_{\rm pr}\) is the fixed-sign tangent modulo scalar twists
+and pure changes of mark.
+
+\begin{theorem}[Four readings for two nonscalar directions]\label{th:cut}
+Suppose the completion at \(p\) is \(\Q_p(\sqrt p)\) and
+\(\dim_k V_{\rm pr}=2\). Suppose some line in \(V_{\rm pr}\)
+has independent off-diagonal columns at \(\tau,F\).
+There is a \(k\)-linear combination \(Y\) of shifted traces
+cutting out that line, with
 \[
-                   Y^{h_i}b_i\in Y^{h_i+1}S .
+                     \dim_k S/YS=4 .
 \]
-A computation on the Hecke module finds the lengths. The upper
-bound must still be proved in the marked deformation ring.
-The full proofs and the field inputs for the seventeen quintics
-are in \companion{}, P1.
+The multiplicity on \(J_1(p)\) is at most two.
 
-\paragraph{Three chains.}
-At the \(A_5\) system of level \(169019\) specified in Proposition P1.2 of the
-companion, the chain lengths are \(5,2,2\). The comparison
-is integral of rank eighteen over \(W(\F_4)\), with multiplicity
-two by Theorem P1.3. The longer chain involves a scalar twist to first order.
-The field and Hecke inputs are in \texttt{check\_a5\_readings.py}.
+More generally, without these completion or tangent conditions,
+take any \(Y\) in the radical of \(S\) with \(d=\dim_k S/YS\)
+finite. Choose \(e\ge1\) with \(Y^eB=0\) and put
+\(S'=S/Y^{e+1}S\). The refined integral comparison is an
+isomorphism if and only if the following map has rank \(d\).
+\[
+      \ker(Y:S'\longrightarrow S')\longrightarrow B .
+\]
+Equivalently, find \(d\) elements killed by \(Y\) in \(S'\)
+and \(d\) linear functionals on \(A\) whose evaluation matrix
+on their images multiplied by \(u\) is invertible.
 
-\paragraph{Two nonscalar directions.}
+If the \(Y\)-chains in \(B\) are known, suppose there are
+\(d\) of them, with initial vectors lifted to \(b_i\in S\)
+and lengths \(h_i\). An equivalent test is
+\[
+           Y^{h_i}b_i\in Y^{h_i+1}S\qquad(1\le i\le d).
+\]
+Thus a short chain can be tested at its own precision.
+\end{theorem}
 
+\begin{proposition}[A scalar direction at \(169019\)]\label{prop:169019}
+The space \(V_{\rm pr}\) has dimension at most one for each of the
+seventeen quintics in \hyperref[tab:a5fields]{Chapter~\ref{ch:14}}. For
+\[
+ p=169019,\qquad P=x^5-x^4+7x^3+x^2+376x-128
+\]
+it has dimension one. Put \(a=\bar a_3\in\F_4\),
+\(Y=T_7+1\), \(Z=T_2+1+Y+aY^2\) and
+\(W=T_{11}+1+Y+Y^2\). Then
+\[
+           B\simeq k[Y,Z,W]/(Y^5,Y^2Z,Y^2W,Z^2,ZW,W^2).
+\]
+Use the corresponding traces and \(\alpha\) for \(T_2\) in \(S\).
+The full refined integral comparison at this level is equivalent
+to the following three tests in the deformation ring.
+\[
+      Y^5=0\bmod Y^6S,\qquad
+      Y^2 Z=Y^2 W=0\bmod Y^3S .
+\]
+\end{proposition}
+
+\begin{theorem}[Integral comparison at \(169019\)]\label{th:169019}
+For the system at \(169019\) of Proposition~\ref{prop:169019} the full
+refined integral map \(\mathcal R\to\mathcal T\) is an
+isomorphism of rank eighteen over \(W(\F_4)\).
+The multiplicity is two.
+\end{theorem}
+
+Here the three \(Y\)-chains have lengths \(5,2,2\). The longest
+involves a scalar twist to first order. The next two examples use
+\texttt{check\_cubic\_parity.py} for the ideal obstruction and
+\texttt{check\_cubic\_chains.py} for the independent lower bounds.
+
+\begin{theorem}[Integral comparison with two nonscalar directions]\label{th:3407}
 For the following two cubic systems the full refined comparison
 is an isomorphism. The table gives its rank and the radical order
 of \(XY^2\), with \(Y=X+V\).
@@ -20034,13 +20154,631 @@ In each algebra \(X^3=V^h\ne0\) and \(XY\) has radical order two.
 The \(Y\)-chains have lengths \(h+1,h,3,2\).
 After fixing \(u=0\) the marked tangent has dimension three,
 with two nonscalar directions. Multiplicity on \(J_0(p)\) is two.
+\end{theorem}
 
-Here \(u=U_p+1\). The arithmetic input in
-\texttt{check\_cubic\_parity.py} concerns a primitive with
-specified local parity. The separate lower bounds use
-\texttt{check\_cubic\_chains.py}. The argument that no change
-of primitive removes the obstruction, and the proof that
-the four chains stop upstairs, are in the companion, \S P1.1 and Theorem P1.4.
+\paragraph{The relative class group.}
+Return to the hypotheses of Theorem~\ref{th:artinmult} with
+\(G=\Gal(\Omega/\Q)={\rm SL}_2(k)\), \(k=\F_4\).
+Write \(H\) for the upper unitriangular subgroup, \(B_0=N_G(H)\),
+\(E=\Omega^H,\ K=\Omega^{B_0}\) and \(\rho_L=\dim_{\F_2}\mathrm{Cl}(L)/2\).
+Let \(V=k^2\) with action by entrywise squares. In \(\mathcal R\)
+both the tame sign and ordinary unit vary. Use \(e\) for embedding dimension.
+
+\begin{theorem}[The prime-level tangent and the relative class group]\label{th:a5prime}
+Let \(S_0(V)\subset H^1(\Q,V)\) consist of classes unramified
+at every finite prime and trivial at infinity. Put
+\[
+ a=\dim_k S_0(V)-1,\qquad d=(\rho_E-\rho_K)/2 .
+\]
+Then \(a,d\) are nonnegative integers and
+\[
+ a\le d\le 2a+1,\qquad
+ \dim_k V_{\rm pr}=a+1,\qquad
+ e(\mathcal R/2)=a+4,\qquad e(\mathcal R/(2,u))=a+3 .
+\]
+Of the \(a+1\) nonscalar directions, exactly one dimension
+is detected by dyadic inertia. On the Hecke side
+\[
+                 3\le e(B)\le e(A)\le a+4\le d+4 .
+\]
+In particular unbounded relative class rank is equivalent to
+unbounded embedding dimension on the deformation side and is
+necessary on the Hecke side.
+\end{theorem}
+
+\begin{corollary}[Multiplicity from the relative class group]\label{cor:a5small}
+Write \(M\) for the residual multiplicity. If \(d=0\), then \(e(B)=3\) and \(3\le e(A)\le4\).
+If in addition the completion at \(p\) is \(\Q_p(\sqrt p)\)
+or the unique nonscalar direction has independent dyadic columns,
+then \(M=2\) and \(e(A)=4\). In Corollary~\ref{cor:seventeen}
+this gives \(e(B)=3\) throughout and \(e(A)=4\) at the fourteen
+levels with independent columns.
+\end{corollary}
+
+Let \(S_f(V)\) relax \(S_0(V)\) at two to unit Kummer classes
+in both coordinates. Write \(\kappa\) for the projection of the
+matrix coboundary of \(\operatorname{diag}(1,0)\) to the off-diagonal
+entries. The projective tangent is \(S_f(V)/k\kappa\).
+Take characters \(\lambda:\mathrm{Cl}(E)\to k\) satisfying
+\(\lambda(b^{-1}C)=t^2\lambda(C)\) when \(b\in B_0\) sends \(e_1\) to \(te_1\).
+For \(C\in\mathrm{Cl}(\Omega)\) set
+\(f_C(g e_1)=\lambda(N_{\Omega/E}(g^{-1}C))\).
+Write \(x,y\) for the two coordinates on \(k^2\).
+
+\begin{proposition}[A linear test for all the unramified directions]\label{prop:a5code}
+The space of \(\lambda\) satisfying \(f_C\in\langle x^2,y^2\rangle\)
+for a basis of \(\mathrm{Cl}(\Omega)/2\) has dimension \(a\).
+It identifies with \(S_0(V)/k\kappa\).
+\end{proposition}
+
+\begin{proposition}[Good primes detect the entire projective tangent]\label{prop:a5detect}
+Every linear functional on \(S_f(V)/k\kappa\) is realised at
+a positive-density set of good primes \(q\) with transvection
+Frobenius by the derivative of the Frobenius trace.
+Let \(b\) be the dimension of the intersection of the projective
+Hecke tangent image in \(S_f(V)/k\kappa\) with \(S_0(V)/k\kappa\).
+Then
+\[
+                    b+1\le e(A)\le b+4,\qquad b\le a .
+\]
+Thus unbounded embedding dimension is equivalent to unbounded
+realised unramified dimension \(b\) in this family.
+\end{proposition}
+
+\proofgroup{2}{Higher coefficients at a repeated root}
+In Theorem~\ref{th:raised431} the first nonzero lower coefficients
+for \((p,q)=(431,17),(503,193),(503,349),(1607,11)\) have orders
+\(4,4,5,6\) in \(c\), respectively. The full lengths are \(28,28,32,36\).
+The last calculation was retrospective. P2 gives the dyadic
+reciprocity tests and the separate modular-symbol checks.
+
+\proofgroup{3}{Group cohomology and the Wiles defect}
+Let \(N\) be odd squarefree and \(k\) finite of characteristic two.
+Put \(\Gamma=\Gamma_0(N)\), \(\Delta=\{\pm I\}\),
+\(\bar\Gamma=\Gamma/\Delta\), \(G={\rm GL}_2(\mathbb A_f)\),
+\(P=k[G/K_0(N)]\) and \(\mathcal H^*=\operatorname{Ext}^*_{G,\mathrm{sm}}(P,P)\).
+Use trivial coefficients. Localise at a good system \(\chi\)
+with \(\chi(T_q)\ne0\) for infinitely many \(q\equiv3\bmod4\).
+Write \(V=H^1(\Gamma,k)_\chi\) and \(\mathbb T_\chi\) for the
+degree-zero image on \(V\).
+
+\begin{theorem}[Central restriction on modular group cohomology]\label{th:centralderived}
+The group cochain complex of \(\Gamma\) has a model with a right action of
+a differential graded algebra computing \(\mathcal H^*\).
+On cohomology the \(\chi\)-part is stable and has the description
+\[
+ H^{1+j}(\Gamma,k)_\chi=V z^j\quad(j\ge0),\qquad
+ H^0(\Gamma,k)_\chi=0,\qquad
+ \operatorname{im}\mathcal H^*=\mathbb T_\chi[z],\quad |z|=1.
+\]
+Here \(z\) records the generator of \(H^1(\Delta,k)\)
+taking value one at \(-I\). A double coset labelled by
+\(\alpha\) of degree \(i\) acts by its ordinary operator times
+\(a z^i\), where \(\alpha|_\Delta=a z^i\).
+For \(\bar\Gamma\) the localised cohomology is concentrated
+in degree one, so every operation of positive cohomological
+degree on it is zero.
+\end{theorem}
+
+At \(17831\) use \(t,Y,B,B'\) of Proposition~\ref{prop:pencil}.
+Take odd expansions in the reduced cusp block modulo those of
+the order-seven class forms. Denote the quotient by \(W_0\)
+and the common kernel of \(B,B'\) by \(W_1\). On the \(T_3\) coset
+let \(\theta_3\) be the degree-one label from the lower right entry modulo three.
+
+\begin{corollary}[The degree-one operation at \(17831\)]\label{cor:derivedpencil}
+For each coefficient embedding in the order-seven example, the graded cohomology above has
+a subquotient \(W_0[z]\) starting in degree one. The operator
+\[
+           \mathcal D_3=\theta_3\, T_3^{27}
+                            (1+t^{-2}T_{17}^2)
+\]
+kills \(W_1 z^j\) and induces an isomorphism
+\[
+             (W_0/W_1) z^j \longrightarrow W_1 z^{j+1}
+                   \qquad (j\ge0).
+\]
+Its coefficient is the rank-four boundary of
+the complex \([W_0\xrightarrow{Y^2}W_0]\) filtered by \(W_1\).
+\end{corollary}
+
+\paragraph{An integral index.}
+Under Theorem~\ref{th:primenormal} take \(\lambda,\cO,\pi,e\) as in
+Theorem~\ref{th:wiles} and let \(L_\lambda\subset H^1(\Gamma,\cO)\)
+be the saturated parabolic eigenlattice. Let \(\eta\) be the norm \(-1\)
+fundamental unit. At \(q\nmid 2N\) set \(s=v_2(q-1)\). Label
+the \(T_q\) correspondence by the lower right entry followed by
+\(\F_q^\times\twoheadrightarrow\Z/2^s\hookrightarrow\cO/2^s\).
+Compose its degree-one action on \(L_\lambda\bmod 2^s\) with
+the Bockstein for \(2^s\), obtaining \(D_q:L_\lambda\to H^3(\Gamma,\cO)\).
+Sum the images over all good primes for \(Z_\lambda\), over those
+of residual trace zero for \(Z_\lambda^0\).
+
+\begin{theorem}[A derived Hecke index for the Wiles defect]\label{th:deriveddefect}
+Let \(H_2\) be the closed normal subgroup of \(G_\Q\) generated
+by a decomposition group at two. Give \(L_\lambda\) the Galois
+action by comparison on compact curve cohomology. There are
+identifications of \(\cO\)-modules
+\[
+ Z_\lambda\simeq L_\lambda/2L_\lambda,\qquad
+ Z_\lambda/Z_\lambda^0\simeq (L_\lambda)_{H_2}
+                = L_\lambda/\pi^{t_\lambda}L_\lambda .
+\]
+In particular
+\[
+ \boxed{\quad \ell_\cO(Z_\lambda/Z_\lambda^0)
+       =\ell_\cO\Phi_E-\ell_\cO\Psi_E=e\,\delta_\lambda(E),
+       \qquad E=\mathcal T\otimes_{\Z_2}\cO .\quad}
+\]
+One prime generates \(Z_\lambda^0\) at every point of the block.
+Take any \(q\) of splitting type \((1,2)\) in \(K\) for which
+\(\eta\) is nonsquare at the degree-two
+prime. Then \(D_q(L_\lambda)=Z_\lambda^0\).
+These primes have relative natural density \(1/4\) for each
+fixed \(s\ge1\) among primes with \(v_2(q-1)=s\).
+
+If \(t_\lambda<e\), the indicated unit test is also necessary
+among primes of trace zero modulo two. For a prime passing the
+test, the nonzero image first occurs at \(j=s\) among Bocksteins
+of degree-one labels at \(q\) with coefficients \(\cO/2^j\).
+\end{theorem}
+
+\proofgroup{4}{The connected lattice and the Manin index}
+Use the full local order \(T\) of Chapter~\ref{ch:20} at odd level
+with trivial character, residue field \(k\) of characteristic two
+and ordinary localised \(2\)-divisible group. Let \(V\) be its
+covariant Tate lattice and \(C\) the Tate lattice of its multiplicative
+connected part. The quotient is \'etale. Write \(L^0=L[1/2]\).
+For any idempotent \(X\in T^0\) put
+\[
+ O_X=XT,\quad S_X=XV\cap XC^0,\quad
+ c_X(L)=\ell_{\Z_2}\big(XL/(L\cap XL^0)\big),\quad
+ i(X)=\tfrac12 c_X(V)-c_X(T).
+\]
+For a newform orbit projector \(e\), \(i(e)=i_T(g)\) by the
+\hyperref[par:maninprojection]{lattice comparison in Chapter~20}.
+
+\begin{theorem}[The connected lattice formula]\label{th:maninconnected}
+The lattice \(C\) is free of rank one over \(T\). Choose a generator \(v\) of \(C\). Then
+\[
+ i(X)=\ell_{\Z_2}(S_X/XC)
+     =\dim_{\F_2}\ker\bigl(O_X/2O_X\longrightarrow XV/2XV,\
+                                      t\longmapsto tv\bigr).
+\]
+In fact \(2S_X\subset XC\). If \(X=e\), the local differential
+index group itself is killed by two.
+\end{theorem}
+
+Now assume absolute residual irreducibility. Use the integral
+matrix representation \(\rho:G_\Q\to{\rm GL}_2(T)\) of Theorem C
+and put \(2M=\dim_k(V/2V)[\m_T]\). For \(X\ne0\) supported on newforms
+write \(O=O_X,\ K=O[1/2]\). Choose dyadic inertia \(\tau\) of
+cyclotomic value \(-1\). Take a generator \(w=(w_1,w_2)^t\)
+of the image of \(X(\rho(\tau)-I)\) over the product of fields \(K\).
+Put \(J=Ow_1+Ow_2\) and \((J:J)=\{z\in K:zJ\subseteq J\}\).
+Rescaling \(w\) or changing the integral basis preserves this ring.
+
+\begin{theorem}[The dyadic multiplier ring]\label{th:maninmult}
+One has
+\[
+ 2(J:J)\subset O,\qquad
+ i(X)\ge\ell_{\Z_2}((J:J)/O).
+\]
+If \(M\le2\), equality holds. In this case the same number
+is the binary dimension of the annihilator of \(XV/2XV\) in
+\(O/2O\).
+\end{theorem}
+
+\begin{corollary}[Endomorphisms of the optimal quotient]\label{cor:maninend}
+Let \(X=e\) come from one rational newform orbit. Write
+\(\mathcal E\) for the corresponding completion of
+\(\operatorname{End}_{\Q}(A_g)\) over the coefficient order \(O_g\),
+so \(O=eT\) is the corresponding completion of \(O_g\).
+Then
+\[
+ 2\mathcal E\subset O,\qquad
+ \ell_{\Z_2}(\mathcal E/O)\le i_T(g).
+\]
+For \(M\le2\) one has
+\[
+             \mathcal E=(J:J),\qquad
+             i_T(g)=\ell_{\Z_2}(\mathcal E/O).
+\]
+\end{corollary}
+
+\paragraph{Several rational lines.}
+For \(k=\F_2\) take the principal projection of
+Chapter~\ref{ch:20}, \(B=PT,\ D=PV\), with \(X=P-e=\sum_{i=1}^n e_i\)
+a sum of \(n\ge1\) distinct \(\Q_2\)-lines with the same absolutely
+irreducible residual representation. Let \(R=\Z_2^n,\ F=XT\),
+\(d=\ell_{\Z_2}(R/F)\) and let \(\tau_i\) be the least power
+of two times \(e_i\) belonging to \(B\).
+
+\begin{proposition}[The cost of joint projection]\label{prop:maninlines}
+One has \(i_T(g)\le n-1\). Equality \(i_T(g)=d\) holds exactly
+when \(D\to\bigoplus_i e_iD\) is onto, which requires \(n\le M\).
+In that case \(2R\subset F\) and \(d=n-1\).
+
+If the \(\tau_i\) are independent modulo \(2B\), then
+\[
+ i_T(g)=d-\ell_{\Z_2}\left(\bigoplus_i e_iD\,/\,XD\right).
+\]
+For \(M=2\) under this independence hypothesis there are at most
+three lines. Two give \(d=i_T(g)=1\). Three give \(d=2\) or
+\(3\) and \(i_T(g)=d-2\).
+\end{proposition}
+
+\begin{corollary}[Quadratic coefficient orders]\label{cor:maninbase}
+In Theorem~\ref{th:maninmult} let \(R_0\subset O_X\) be a
+finite flat local \(\Z_2\)-order. Suppose \(K\) has an order
+\(S=R_0\oplus R_0\theta\) containing \(O_X\), and the connected
+line has a generator \(w=(1,a+b\theta)^t\), with \(a,b\in R_0\),
+in an integral basis. Write \(O_X=R_0+I\theta\), where \(I\)
+is an ideal of finite colength in \(R_0\). Then
+\[
+  2b\in I,\qquad
+  i(X)\ge\ell_{\Z_2}\big((I+bR_0)/I\big),
+\]
+with equality for \(M\le2\). In particular if \(I=2R_0\)
+and \(b\) is a unit the lower bound is
+\(\operatorname{rank}_{\Z_2} R_0\).
+\end{corollary}
+
+The next construction is local. It does not realise a modular quotient.
+
+\begin{lemma}[Local data with growing multiplier quotient]\label{lem:maninmodel}
+For \(h=2^{s-2}\), \(s\ge3\), there is a totally real field
+of degree \(2h\) with one place above two, and an order there
+with binary residue field, admitting the following local data.
+The representation at two is ordinary with cyclotomic determinant,
+trivial residual action and finite flat reductions. Its multiplier
+quotient has binary dimension \(h\). The weight-two coefficient
+at two and two unramified traces at \(3,5\) generate the order.
+All three coefficients satisfy the weight-two archimedean bounds.
+\end{lemma}
+
+\proofgroup{5}{Rank zero at squarefree levels}
+Above \(E[2]\) for \(E=[1,0,0,0,-1]\) of conductor \(431\), take
+a nonempty finite set \(Q\) of transvection primes. Use newforms of
+level \(431\prod_{q\in Q}q\) with all \(U_q=1\), in the full
+coefficient model of Chapter~\ref{ch:16}. At \(\lambda\mid2\) write
+\(\cO,\pi,e\) for the local integers, uniformiser and ramification
+index. Let \(d_Q\) be the largest \(a\le e\) for which every \(I_q\),
+\(q\in Q\), acts trivially on \(T_\lambda A_f/\pi^a T_\lambda A_f\).
+
+\begin{theorem}[Simultaneous rank zero at squarefree levels]\label{th:semimulti}
+Suppose \(b_Q=0\) in \hyperref[th:selmerline]{Theorem F}
+and \(Q\) contains an eligible prime of Theorem~\ref{th:raised431}.
+For every form on the positive root number sign
+\(W_{431}=(-1)^{|Q|+1}\) we have
+\[
+  \operatorname{rank} A_f(\Q)=0,\qquad
+  \Sha(A_f/\Q)[\lambda^\infty]\simeq\cO/\pi^{e-d_Q}.
+\]
+Such forms exist. The connected line equals the global line
+exactly when \(d_Q<e\).
+\end{theorem}
+
+\paragraph{One eligible prime.}
+For \(Q=\{q\}\) with \(q\) eligible in Theorem~\ref{th:raised431}
+take \(U_{431}=-1\). Sum \(\dim_{\F_2} X_\lambda\) for
+\(X_\lambda=\Sha(A_f/\Q)[\lambda^\infty]\) once per \(\Q_2\)-orbit
+in this block and call the sum \(s(q)\). The groups are killed by
+two by Theorem~\ref{th:finiteparity}. At \(y^3-y-8=0\) order the
+embeddings by \(y\equiv24,13,27\bmod32\). In the normalised
+generator \(x\) of the degree-one prime in Theorem~\ref{th:raised431}
+delete the unique entry \(3\bmod4\).
+
+\begin{theorem}[Primary groups at squarefree raises]\label{th:semisha}
+All these varieties are semistable, absolutely simple and of
+Mordell--Weil rank zero. Distinct \(q\) give geometrically
+nonisogenous varieties.
+Suppose the two retained residues of \(x\) agree. Let \(i\) be
+the deleted position, and put \(\nu=\gamma_i(x)+\gamma_k(x)\)
+for either \(k\ne i\), with \(\gamma\) the bit of \(5\) modulo eight.
+Write \(\dim_{\F_2} A=4(j+2)\) for the full raised block.
+Then
+\[
+\begin{array}{c|c|c}
+  & s(q)&\#\{\lambda:X_\lambda\ne0\}\\ \hline
+ i=3 & j-2 &1\\
+ i=2,\ \nu=1 & j-2 &1\text{ or }2\\
+ i=2,\ \nu=0 &\le j-3&\le j-3
+\end{array}
+\]
+In the last row equality \(s(q)=j-3\) holds if
+\(v_2(q+1-a_q(E))=2\). In the first row the unique contributing orbit is totally ramified
+of degree \(j-1\), and
+\[
+ X_\lambda\simeq\cO_\lambda/\pi_\lambda^{j-2}
+            \simeq(\Z/2)^{j-2}\quad\text{as additive groups}.
+\]
+In particular a set of primes of natural density \(3/64\) gives
+exactly one nonzero group, of order two. A disjoint set of
+density \(1/32\) gives at least two independent binary classes
+on a single orbit.
+\end{theorem}
+
+\begin{proposition}[Two squarefree sign checks]\label{prop:semicheck}
+At \(431\cdot17\) and \(431\cdot47\) the positive split signs
+each have one contributing local orbit. Their primary groups
+are \((\Z/2)^2\) and \(\Z/2\), respectively.
+Every newform in these two sign blocks has nonzero central value.
+\end{proposition}
+
+\begin{corollary}[Prescribing the single-prime groups on a graph]\label{cor:semigraph}
+Fix a finite or countable simple graph. At each vertex prescribe
+the total binary primary dimension on its single raise to be zero,
+one or at least two. There are distinct eligible primes realising
+all prescriptions, with
+\[
+             b_S=\operatorname{nullity}_{\F_2}(I+\Gamma[S])
+\]
+for every finite vertex set \(S\), where \(\Gamma\) is the adjacency
+matrix. Every nonempty set with invertible \(I+\Gamma[S]\) satisfies
+Theorem~\ref{th:semimulti}. In particular an edgeless graph allows
+all single-prime choices while retaining rank zero on the specified
+signs for every nonempty finite subset.
+\end{corollary}
+
+\proofgroup{6}{Counting levels by conductor}
+Count each level once, irrespective of how many eigenpoints it carries.
+
+\begin{theorem}[Selmer matrices in conductor order]\label{th:conductorlaw}
+Use the family of \hyperref[th:selmerline]{Theorem F}, with fixed
+base \(N\). Choose \(m\le X\) uniformly among squarefree products of
+transvection primes away from \(2N\). Write \(Q=\{q:q\mid m\}\).
+Thus the ordering is by newform conductor \(Nm\). For each binary
+line \(L\) and \(j\ge0\),
+\[
+ \Pr(b_Q=j,D_Q=L)\ \longrightarrow\ \pi_j/3,\qquad
+ \sum_{j\ge0}\pi_j s^j=\prod_{i\ge2}\frac{1+s2^{-i}}{1+2^{-i}} .
+\]
+The joint convergence holds in total variation, and
+\(\mathbb E\,2^{k b_Q}\to\sum_j 2^{kj}\pi_j\) for each fixed
+positive integer \(k\). In particular \(\mathbb E\,2^{b_Q}\to3/2\).
+If instead we require exactly \(t\ge1\) added primes with \(t\)
+fixed, the limit is the \(t\)-step law of Theorem~\ref{th:selmerlaw}
+from the original level.
+\end{theorem}
+
+Above \(431\), omit \(m=1\) and fix a root number. At each level
+choose any point on that sign as in P5, possibly at random.
+Compare lines over \(\overline{\F}_2\). Put
+\(H=\dim_k\operatorname{Sel}_\lambda(A_f/\Q)\), let \(r_\lambda\)
+be the primary Selmer corank, and set
+\(\xi_j(X)=\Pr(b_Q=j,W_A=D_Q)\), \(\xi_{-1}(X)=0\).
+
+\begin{corollary}[Actual ranks and the two lines]\label{cor:actualranks}
+In conductor order, for each fixed \(j\ge0\),
+\[
+         \Pr(H=j)=\pi_j-\xi_j(X)+\xi_{j-1}(X)+o(1).
+\]
+On the negative root number sign, for every binary line \(L\),
+\[
+ \Pr(b_Q=0,\ W_A=D_Q=L,\ H=r_\lambda=1)\longrightarrow \pi_0/3 .
+\]
+In particular the lower limiting probability of agreement
+is at least \(\pi_0=0.62913\ldots\), and
+\[
+  \pi_0\ \le\ \liminf\Pr(H=1)\ \le\ \limsup\Pr(H=1)
+                         \ \le\ \pi_0+\pi_1 .
+\]
+On the positive sign, a set of levels of limiting mass \(\pi_0\)
+has \(b_Q=0\) and every selected form there has Mordell--Weil
+rank zero and \(H=\mathbf1_{\{d_Q<e\}}\).
+
+If \(Q\) contains an eligible prime and \(d_Q=e\) for the
+chosen point, then at \emph{every} strict dimension and for
+either sign
+\[
+             W_A=D_Q\quad\Longleftrightarrow\quad
+                      (-1)^{b_Q}\ne w(f).
+\]
+Already with one added transvection prime, on a set of
+relative density \(3/16\) the positive sign contains points
+of \emph{both} finite Selmer dimensions zero and one.
+
+The same limiting assertions for growing sets hold under successive prime
+selection followed by letting the number of primes grow.
+For arbitrary choices of points, bounds use iterated lower
+and upper limits.
+\end{corollary}
+
+\proofgroup{7}{The ordinary unit in odd characteristic}
+Let \(p\) be odd and \(N>3\) prime, \(N\equiv3\bmod4\),
+\(p\nmid N(N-1)\). Take an ordinary weight-\(p\) block of character
+\(\chi_{-N}=\chi\) with absolutely irreducible residual representation
+of conductor \(N\), inertia \(1\oplus\chi\) at \(N\) and unramified
+scalar Frobenius \(\lambda I\) at \(p\). Over \(\cO=W(k)\) write
+\(A=\mathcal T/p\) for the full reduction, \(C\) for its good trace
+algebra. Let \(V\subset H^1(G_{\Q,\{p,N,\infty\}},\operatorname{ad}^0\bar\rho)\)
+consist of classes trivial on inertia at \(N\). At \(p\) lift the
+reciprocity images of \(1+p,p\) to \(\tau,\phi\), with arithmetic
+Frobenius convention. Set \(H(v)=v(\tau),\ M(v)=\lambda v(\phi)\).
+
+\begin{theorem}[A socle line from the ordinary unit]\label{th:oddmark}
+Suppose \(\dim_k V\le2\) and \(H\) is injective. Then
+\[
+ \dim_k V=\operatorname{edim} C=2,\qquad
+ A=C\oplus kz,\qquad z\m_A=0,\quad z\in T_p+C.
+\]
+The two socle dimensions are \(2\) for \(C\) and \(3\) for \(A\).
+The multiplicity on \(J_1(Np)\) is two.
+
+If \(\det H\) has distinct linear factors, over their splitting
+field \(k'\) there are \(a,b\ge2\) with
+\[
+  A\otimes_k k'\simeq
+   k'[X,Y,z]/(XY,X^a,Y^b,Xz,Yz,z^2).
+\]
+If \(\bar\rho\simeq\bar\rho\otimes\chi\) and the self-twist
+interchanges the two null lines of \(\det H\), then \(a=b\).
+\end{theorem}
+
+Use strict lifts unramified outside \(Np\) of determinant
+\(\delta=\chi\epsilon_p^{p-1}\), with \(\epsilon_p\) cyclotomic and
+level inertia factoring through \(\chi\). At \(p\) take a variable
+unramified \(\psi\) lifting \(\lambda\) on Frobenius. Impose
+\(\Tr\rho=\psi+\delta/\psi\) and
+\((\rho(g)-(\delta/\psi)(g)I)(\rho(h)-\psi(h)I)=0\)
+for all local \(g,h\). Write \(\mathcal R\) for the resulting ring.
+
+\begin{corollary}[Six quadrics at an odd prime]\label{cor:oddquadrics}
+Under Theorem~\ref{th:oddmark}, form the following six quadratic
+forms on \(V\oplus k\), with last coordinate \(s\).
+\[
+      \det H,\qquad s^2+\det M,\qquad
+                   \text{the four entries of }(M+sI)H.
+\]
+If they span all quadrics, then \(\mathcal R\simeq\mathcal T\),
+free of rank four over \(\cO\), and \(A=k\oplus\m_A\) with
+\(\dim_k\m_A=3\) and \(\m_A^2=0\). Here \(T_p-\lambda\)
+itself supplies the extra socle generator.
+\end{corollary}
+
+\begin{proposition}[Two weight-three blocks]\label{prop:oddlevels}
+Take \(p=3,\ k=\F_9,\ N=1031\) or \(8699\). Induce an
+unramified class character of order five of \(\Q(\sqrt{-N})\).
+The residual representation is trivial at \(3\).
+For both levels there is a presentation
+\[
+           A\simeq k[X,Y,z]/(XY,X^r,Y^r,Xz,Yz,z^2)
+                 \qquad(r\ge2).
+\]
+At \(1031\) we have \(r=2,\ z=T_3-1\) and integral
+\(\mathcal R\simeq\mathcal T\) for the problem above.
+At \(8699\) the quadratic test has rank four. If \(r\ge3\)
+there, then \((T_3-1)^2\ne0\), so the trace correction
+in Theorem~\ref{th:oddmark} is necessary.
+\end{proposition}
+
+\proofgroup{8}{Two chains at Hilbert prime level}
+Over \(F=\Q(w),\ w^2=w+1\), let \(E\) have an integral equation
+whose totally negative discriminant generates a prime of odd prime norm.
+Assume good ordinary reduction at \(v=(2)\) and that the cubic field
+\(K/F\) of nonzero points of \(E[2]\) has odd class number and splits
+completely at \(v\). Take \(\mathcal T,\mathcal R\) and the reduced
+definite quaternionic orbit lattice \(M\) of Theorem~\ref{th:hilbertfull}
+for this curve, with variable ordinary unit. Write
+\(k=\F_2,\ A=\mathcal T/2,\ \m=\operatorname{rad} A\).
+
+At the three images of a unit \(d\) at \(v\) take the columns
+\(l_i\in k^3\) of the \(1,w\) coordinates of \((d^3-1)/2\) and
+the bit \(({\rm N}_{F_v/\Q_2}(d)^2-1)/8\), all modulo two.
+Put \(H(d)=[\,l_1+l_3\quad l_2+l_3\,]\).
+Complete \(-1,w\) by \(d,e\) to a basis of units modulo squares.
+Assume \([L\ L']\) has rank three for \(L=H(d),\ L'=H(e)\).
+Use the unordered ranks of \(L,L',L+L'\).
+
+\begin{theorem}[Depth and quaternionic multiplicity]\label{th:hilbertchains}
+Suppose \(A\) has embedding dimension five and acts faithfully on
+\(M\). Put \(r=\min\{j:\m^j=0\}\).
+\begin{enumerate}
+\item For ranks \(222\) one has \(r=2\) and
+\(\mathcal R\simeq\mathcal T\) integrally.
+\item The only other triple is \(122\). In this case
+\(\dim_k\m^j/\m^{j+1}\le2\) for \(j\ge2\).
+For the following conclusions at \(r>2\) assume that
+\(\dim_k\m^{r-1}=2\) and \(\dim_k\soc A\ge5\).
+\end{enumerate}
+In both cases, with these hypotheses, one has
+\[
+ \begin{split}
+ A &\simeq k[s,a,z_1,z_2,z_3]/
+ (s^r,as^{r-1},a^2-P(s)-aQ(s),\,z_i(s,a,z_1,z_2,z_3):1\le i\le3),\\
+ &\hspace{12mm} P\in s^3k[s],\quad Q\in s^2k[s],\qquad
+ \dim_k A=2r+2,\quad \dim_k\soc A=5,\quad \dim_k M[\m]=3 .
+ \end{split}
+\]
+The last dimension counts simultaneous eigenvectors on the specified
+module. No assertion about a Jacobian is needed.
+\end{theorem}
+
+Write \(A=\Lambda/I\) in these variables, with \(\Lambda\) the power
+series ring and \(\mathfrak t\) its maximal ideal. In the marked
+representation over \(A\) concatenate the three matrices
+\(\rho(g_i)-\psi(g_i)I\) for the two inertia lifts and the lift of
+\(2\) in Theorem~\ref{th:hilbertfull}, where \(\psi\) is the
+unramified quotient character. Lift the entries to \(\mathfrak t\).
+Their two-column minors define
+\(\partial:\bigwedge^2 k^6\to I/\mathfrak t I\).
+
+\begin{theorem}[The Hilbert comparison by minors]\label{th:hilbertminors}
+Under the hypotheses of Theorem~\ref{th:hilbertchains}, if
+\(\partial\) is onto, then
+\[
+ \mathcal R\simeq\mathcal T\simeq
+ \Z_2[[s,a,z_1,z_2,z_3]]/I_2(\widetilde D),
+ \qquad
+ \delta_\lambda=\frac{4t_\lambda}{e_\lambda}
+\]
+at every eigenpoint. Here \(\widetilde D\) lifts the integral local
+matrix over \(\mathcal R\), \(e_\lambda=\nu_\pi(2)\), and \(t_\lambda\) is the largest
+\(j\) for which \(\rho_\lambda|_{G_{F_v}}\) is trivial modulo
+\(\pi^j\) on the stable lattice, unique up to scaling.
+For ranks \(222\) the test always passes and \(t_\lambda=e_\lambda\).
+For \(122\) and \(r>2\), after eliminating thirteen independent
+quadrics, a single bit of a local determinant, defined in the proof,
+tests both \(s^r\) and \(as^{r-1}\).
+\end{theorem}
+
+\proofgroup{9}{Minimal dihedral comparison at any odd inducing order}
+
+Use Section~\ref{sec:negative}. Thus \(N>4\) is squarefree,
+\(N\equiv7\bmod8\), and \(\psi\) is an unramified character of
+\(k_0=\Q(\sqrt{-N})\) of odd order \(n>1\), trivial above two.
+Write \(\Omega\) for its field, \(K\) for a reflection field,
+\(k\) for the residual trace field and
+\(\bar\rho=\operatorname{Ind}_{k_0}^{\Q}\bar\psi\).
+In particular \(\bar\rho|_{G_2}=1\). Put
+\[
+ V=\operatorname{ad}^0\bar\rho/kI,\qquad
+ S_0(V)=\{a\in H^1(\Q,V): a|_{I_v}=0\ (v<\infty),
+                                    \ a|_{G_{\mathbf R}}=0\}.
+\]
+After splitting the rotations, \(V\) is the off-diagonal plane.
+The two tests below concern different class groups.
+
+\begin{theorem}[Minimal dihedral comparison]\label{th:mindih}
+Suppose \(P=\operatorname{Cl}(k_0)[2^\infty]\) has exponent
+dividing two and \(S_0(V)=0\). Odd class number of \(K\)
+suffices for the second test. Over \(W(k)\) take the problem of
+Section~\ref{sec:deform} for \(\bar\rho\), with cyclotomic
+determinant, ramification confined to \(2N\infty\), trace two
+on level inertia, finite flatness at two and both ordered ordinary
+and trace equations with variable unramified unit \(\alpha\).
+Then the natural map to the full integral weight-two block at
+\(\Gamma_0(N)\) is an isomorphism
+\[
+                         \mathcal R\xrightarrow{\sim}\mathcal T .
+\]
+Write \(A=\mathcal T/2\), let \(C\) be its good odd trace algebra,
+\(U(I)=\prod_{p\mid I}U_p\), \(u=1+U(N)\), and put
+\(r=\dim_k C/(1+U_p:p\mid N)\). Then
+\[
+  \dim_k A=2r|P|,\qquad \dim_k uA=(r-1)|P|,\qquad
+  t(A)=3,\qquad M=2,\qquad r\ge2 .
+\]
+More precisely, there is a simultaneous splitting
+\[
+ \begin{gathered}
+ (A,C)\simeq k[P]\otimes_k (B,B_{\rm tr}),\qquad
+ B=B_{\rm tr}\oplus kz,\quad z\mathfrak m_B=0,\\
+ B_{\rm tr}=k[u_0,x]/(u_0^2,u_0x^{r-1},x^r-u_0f(x)),
+ \qquad f\in(x^2)\bmod x^{r-1}.
+ \end{gathered}
+\]
+Here \(u_0\) is the image of \(u\) on killing the chosen genus
+shifts. No assertion that \(u=1\otimes u_0\) is needed.
+\end{theorem}
+
+At prime level \(P=1\) automatically. In the cubic prime case
+Theorem~\ref{th:primenormal} also removes the correction \(f\).
+The comparison here uses neither trace parity for three
+involutions nor a prescribed pattern of unit residues.
+
+\endgroup
 
 \chapter{Levels and reproducible inputs}\label{app:index}
 
@@ -20133,7 +20871,7 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
 165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
-169019 & \(A_5\), Appendix~\ref{app:chainsummary} & sieve, three chains & \texttt{a5\_readings} & S\\
+169019 & \(A_5\), Prop.~\ref{prop:169019} & sieve, three chains & \texttt{a5\_readings} & S\\
 212651 & \(A_5\), Cor.~\ref{cor:icosa} & both quintics, signs & \texttt{a5\_integral} & S\\
  & raises at \(107,631\) & inertia and traces & \texttt{a5\_transvection} & S\\
 231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519} & S\\
@@ -20196,25 +20934,31 @@ The author also used Claude (Anthropic) through Claude Code.
 
 \begin{center}
 {\LARGE Reconstructing Hecke Algebras at 2\par}
-\medskip{\large Proofs and further calculations\par}
+\medskip{\large Proofs for Appendix D\par}
 \medskip Roy van Rijn
 \end{center}
-\noindent This companion uses the statements and notation of the
-\href{hecke-blocks.pdf}{monograph}. References outside P1--P9
-go to that volume. The proof of the chain comparisons begins
-below. Section~\ref{sec:primea5} asks which directions remain at
-prime level. P2 (p.~\pageref{sup:raised}) works out the higher
-readings of the repeated root. P3 (p.~\pageref{app:boundary})
-treats the derived action and the Wiles defect. P4 (p.~\pageref{sup:manin})
-computes the Manin contribution from a dyadic line. P5
-(p.~\pageref{sup:semisha}) treats rank zero at squarefree levels.
-P6 (p.~\pageref{sup:conductors}) counts levels by conductor.
-P7 (p.~\pageref{sup:oddmark}) tests the ordinary unit in weight three.
-P8 (p.~\pageref{sup:hilbertprimes}) treats Hilbert prime levels.
-P9 (p.~\pageref{sup:mindih}) proves a minimal dihedral comparison.
+\noindent The numbered statements and their hypotheses are in Appendix~D
+of \emph{Reconstructing Hecke Algebras at 2}. Match the number on
+a statement to the same number here. For instance, P1.5 concerns
+the prime-level tangent and P4.3 the endomorphism order. References
+to Chapters 1--20 and Appendices A--E are to the book.
+
+\smallskip
+\noindent\small
+\hyperref[sec:cut]{P1\enspace Trace comparisons and prime tangents}\dotfill\pageref{sec:cut}\par
+\noindent\hyperref[sup:raised]{P2\enspace Higher coefficients at a repeated root}\dotfill\pageref{sup:raised}\par
+\noindent\hyperref[app:boundary]{P3\enspace Group cohomology and the Wiles defect}\dotfill\pageref{app:boundary}\par
+\noindent\hyperref[sup:manin]{P4\enspace The connected lattice and the Manin index}\dotfill\pageref{sup:manin}\par
+\noindent\hyperref[sup:semisha]{P5\enspace Rank zero at squarefree levels}\dotfill\pageref{sup:semisha}\par
+\noindent\hyperref[sup:conductors]{P6\enspace Counting levels by conductor}\dotfill\pageref{sup:conductors}\par
+\noindent\hyperref[sup:oddmark]{P7\enspace The ordinary unit in odd characteristic}\dotfill\pageref{sup:oddmark}\par
+\noindent\hyperref[sup:hilbertprimes]{P8\enspace Two chains at Hilbert prime level}\dotfill\pageref{sup:hilbertprimes}\par
+\noindent\hyperref[sup:mindih]{P9\enspace Minimal dihedral comparison}\dotfill\pageref{sup:mindih}\par
+\medskip\normalsize
 \appendix
 \renewcommand{\thechapter}{P\arabic{chapter}}
 \renewcommand{\theHchapter}{P\arabic{chapter}}
+\renewcommand{\thesection}{\thechapter.\alph{section}}
 \let\bookclearpage\clearpage\let\clearpage\relax
 \chapter{Testing the integral comparison with one more trace}\label{sec:cut}
 \let\clearpage\bookclearpage
@@ -20236,40 +20980,8 @@ A shifted trace means \(\Tr\rho({\rm Frob}_\ell)-\bar a_\ell\)
 in \(S\) for \(\ell\nmid 2p\). We use the same letter for
 its image \(T_\ell-\bar a_\ell\) in \(B\).
 
-\Needspace{12\baselineskip}
-\begin{theorem}[Four readings for two nonscalar directions]\label{th:cut}
-Suppose the completion at \(p\) is \(\Q_p(\sqrt p)\) and
-\(\dim_k V_{\rm pr}=2\). Suppose some line in \(V_{\rm pr}\)
-has independent off-diagonal columns at \(\tau,F\).
-There is a \(k\)-linear combination \(Y\) of shifted traces
-cutting out that line, with
-\[
-                     \dim_k S/YS=4 .
-\]
-The multiplicity on \(J_1(p)\) is at most two.
-
-More generally, without these completion or tangent conditions,
-take any \(Y\) in the radical of \(S\) with \(d=\dim_k S/YS\)
-finite. Choose \(e\ge1\) with \(Y^eB=0\) and put
-\(S'=S/Y^{e+1}S\). The refined integral comparison is an
-isomorphism if and only if the following map has rank \(d\).
-\[
-      \ker(Y:S'\longrightarrow S')\longrightarrow B .
-\]
-Equivalently, find \(d\) elements killed by \(Y\) in \(S'\)
-and \(d\) linear functionals on \(A\) whose evaluation matrix
-on their images multiplied by \(u\) is invertible.
-
-If the \(Y\)-chains in \(B\) are known, suppose there are
-\(d\) of them, with initial vectors lifted to \(b_i\in S\)
-and lengths \(h_i\). An equivalent test is
-\[
-           Y^{h_i}b_i\in Y^{h_i+1}S\qquad(1\le i\le d).
-\]
-Thus a short chain can be tested at its own precision.
-\end{theorem}
-
-\begin{proof}
+\Needspace{8\baselineskip}\phantomsection\label{pf:th:cut}
+\begin{proof}[\textbf{\ref{th:cut}\quad Four readings for two nonscalar directions}]
 \emph{Choosing the trace.}
 In the first case the scalar and mark subspace has dimension
 two. The argument of Theorem~\ref{th:icosa} leaves at most the
@@ -20328,28 +21040,8 @@ ideals identifies the two 2-primary groups, since the norm
 composite is cubing. All these classes are fixed, so \([I]=0\)
 and a unit represents \([a]\).
 
-\begin{proposition}[A scalar direction at \(169019\)]\label{prop:169019}
-The space \(V_{\rm pr}\) has dimension at most one for each of the
-seventeen quintics in \texttt{check\_a5\_readings.py}. For
-\[
- p=169019,\qquad P=x^5-x^4+7x^3+x^2+376x-128
-\]
-it has dimension one. Put \(a=\bar a_3\in\F_4\),
-\(Y=T_7+1\), \(Z=T_2+1+Y+aY^2\) and
-\(W=T_{11}+1+Y+Y^2\). Then
-\[
-           B\simeq k[Y,Z,W]/(Y^5,Y^2Z,Y^2W,Z^2,ZW,W^2).
-\]
-Use the corresponding traces and \(\alpha\) for \(T_2\) in \(S\).
-The full refined integral comparison at this level is equivalent
-to the following three tests in the deformation ring.
-\[
-      Y^5=0\bmod Y^6S,\qquad
-      Y^2 Z=Y^2 W=0\bmod Y^3S .
-\]
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:169019}
+\begin{proof}[\textbf{\ref{prop:169019}\quad A scalar direction at \(169019\)}]
 \emph{The field bound.}
 For each quintic the discriminant of the field is \(p^2\),
 2 splits completely, and the degree-fifteen resolvent is
@@ -20415,12 +21107,8 @@ Apply the last test of Theorem~\ref{th:cut} to \(1,Z,W\).
 The two short chains only require precision three.
 \end{proof}
 
-\begin{theorem}[Integral comparison at \(169019\)]\label{th:169019}
-For the system of Proposition~\ref{prop:169019} the full
-refined integral map \(\mathcal R\to\mathcal T\) is an
-isomorphism of rank eighteen over \(W(\F_4)\).
-The multiplicity is two.
-\end{theorem}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:169019}
+\noindent\textbf{\ref{th:169019}\quad Integral comparison at \(169019\).}\par\nobreak
 
 The longer chain comes from a scalar twist to first order.
 Removing that twist exposes a matrix of trace one on half the
@@ -20429,7 +21117,7 @@ degree-fifteen field. The readings at 2 determine the relative
 positions of two matrices. A reading at the level prime detects
 the coefficient that stops the long chain.
 
-\begin{proof}
+\begin{proof}[Proof of Theorem~\ref{th:169019}]
 \emph{The one extension to test.}
 Write \(I_0=\ker(S\to B)\) and work in
 \(S_* = S/\m_S I_0\). Its kernel over \(B\) is killed by
@@ -20646,7 +21334,7 @@ Compare McCallum and Sharifi \cite[Theorem 2.4]{McS} for the ideal
 formula in the \(S\)-class group with the dyadic places inverted.
 Here the local restriction at those places contributes the sum.
 
-\phantomsection
+\Needspace{7\baselineskip}\phantomsection
 \begin{lemma*}[Parity of a primitive]\label{lem:halfideal}
 The equation \(\partial z=\chi_\eta\smile\chi_{-\eta}\) on \(G_K\)
 has a binary solution vanishing on odd inertia and giving a unit
@@ -20714,7 +21402,7 @@ on level inertia and strict equivalence, all imposed in
 \(\mathcal R\). Thus \(u,V,X,t\) generate \(\m\) even if some
 directions are absent.
 
-\phantomsection
+\Needspace{7\baselineskip}\phantomsection
 \begin{lemma*}[The graded cubic relation]\label{lem:classcubic}
 Under these field hypotheses the following relations hold in
 \(\operatorname{gr}_{\m}R_2\), and hence in the graded Hecke block:
@@ -20850,24 +21538,8 @@ are bounded by \(1,4,4,3\) and each remaining one by two.
 This gives \(2h+6\) in all. Apply \hyperref[th:master]{Theorem A.1}
 without removing a sign.
 
-\Needspace{10\baselineskip}
-\begin{theorem}[Integral comparison with two nonscalar directions]\label{th:3407}
-For the following two cubic systems the full refined comparison
-is an isomorphism. The table gives its rank and the radical order
-of \(XY^2\), with \(Y=X+V\).
-\[
-\begin{array}{c|c|c|c|c|c|c}
- p&\text{polynomial of }\theta&X&V&h&\text{rank}&
-       \operatorname{ord}(XY^2)\\ \hline
- 3407&Z^3-Z^2+10Z+16&T_5+T_{17}&T_{17}&5&16&5\\
- 83591&Z^3-Z^2-4Z+224&T_{37}&T_7&9&24&7
-\end{array}
-\]
-In each algebra \(X^3=V^h\ne0\) and \(XY\) has radical order two.
-The \(Y\)-chains have lengths \(h+1,h,3,2\).
-After fixing \(u=0\) the marked tangent has dimension three,
-with two nonscalar directions. Multiplicity on \(J_0(p)\) is two.
-\end{theorem}
+\Needspace{8\baselineskip}\phantomsection\label{pf:th:3407}
+\noindent\textbf{\ref{th:3407}\quad Integral comparison with two nonscalar directions.}\par\nobreak
 
 At \(3407\) Kilford and Wiese \cite[Appendix B]{KW} already
 give dimension sixteen, embedding dimension four and Gorenstein
@@ -20878,7 +21550,7 @@ that \(XY^2\) vanishes in degree three. Survival of \(XY\) in
 degree two and the first four Hilbert coefficients were separate
 predictions. Neither the order seven nor the rank was predicted.
 
-\begin{proof}
+\begin{proof}[Proof of Theorem~\ref{th:3407}]
 \emph{Arithmetic inputs.}
 Both fields have discriminant \(-p\), split completely at \(2\)
 and have class group \(C_4\). Take
@@ -20950,10 +21622,8 @@ whose scalar subspace consists just of the pure mark.
 
 \section{How many directions survive at prime level?}\label{sec:primea5}
 
-The primes of Theorem E serve two purposes. They give Frobenius
-readings and supply new ramification. We can still prescribe the
-readings at prime level. The directions they can detect now have
-a different source.
+We prove the bounds in P1.5 by isolating the unramified classes
+in the projected tangent. The single extra dimension is local at two.
 
 Take the fields of Theorem~\ref{th:artinmult}. Thus \(p>5\) is
 prime, \(p\equiv3\bmod4\), and \(\Omega/\Q\) has group
@@ -20969,29 +21639,8 @@ with tame sign and ordinary unit both variable, and set
 Write \(e\) for embedding dimension and \(V=k^2\) with action
 by the entrywise square of the residual matrices.
 
-\begin{theorem}[The prime-level tangent and the relative class group]\label{th:a5prime}
-Let \(S_0(V)\subset H^1(\Q,V)\) consist of classes unramified
-at every finite prime and trivial at infinity. Put
-\[
- a=\dim_k S_0(V)-1,\qquad d=(\rho_E-\rho_K)/2 .
-\]
-Then \(a,d\) are nonnegative integers and
-\[
- a\le d\le 2a+1,\qquad
- \dim_k V_{\rm pr}=a+1,\qquad
- e(\mathcal R/2)=a+4,\qquad e(\mathcal R/(2,u))=a+3 .
-\]
-Of the \(a+1\) nonscalar directions, exactly one dimension
-is detected by dyadic inertia. On the Hecke side
-\[
-                 3\le e(B)\le e(A)\le a+4\le d+4 .
-\]
-In particular unbounded relative class rank is equivalent to
-unbounded embedding dimension on the deformation side and is
-necessary on the Hecke side.
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:a5prime}
+\begin{proof}[\textbf{\ref{th:a5prime}\quad The prime-level tangent and the relative class group}]\leavevmode\par\nobreak
 \emph{The projective tangent.}
 Write \(S_f(V)\) for the relaxation of \(S_0(V)\) at \(2\)
 to the span of Kummer classes of units in each coordinate.
@@ -21140,16 +21789,8 @@ lower bound. The upper bound follows from the refined
 surjection.
 \end{proof}
 
-\begin{corollary}[Multiplicity from the relative class group]\label{cor:a5small}
-If \(d=0\), then \(e(B)=3\) and \(3\le e(A)\le4\).
-If in addition the completion at \(p\) is \(\Q_p(\sqrt p)\)
-or the unique nonscalar direction has independent dyadic columns,
-then \(M=2\) and \(e(A)=4\). In Corollary~\ref{cor:seventeen}
-this gives \(e(B)=3\) throughout and \(e(A)=4\) at the fourteen
-levels with independent columns.
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:a5small}
+\begin{proof}[\textbf{\ref{cor:a5small}\quad Multiplicity from the relative class group}]
 By Theorem~\ref{th:a5prime} the fixed-sign Hecke tangent fills
 the three-dimensional deformation tangent. For the seventeen
 fields the equality of the \(2\)-parts of the two class numbers
@@ -21197,13 +21838,8 @@ For an ideal class \(C\) of \(\Omega\), form the function
 It is well defined since \(H\) fixes \(E\), and belongs to \(W\)
 by the eigenspace condition.
 
-\begin{proposition}[A linear test for all the unramified directions]\label{prop:a5code}
-The space of \(\lambda\) satisfying \(f_C\in\langle x^2,y^2\rangle\)
-for a basis of \(\mathrm{Cl}(\Omega)/2\) has dimension \(a\).
-It identifies with \(S_0(V)/k\kappa\).
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:a5code}
+\begin{proof}[\textbf{\ref{prop:a5code}\quad A linear test for all the unramified directions}]
 By Shapiro, evaluation at \(e_1\) on \(G_E\) gives \(\lambda\).
 Restriction to \(G_\Omega\) corresponds by reciprocity to the
 ideal norm, since a prime of residue degree \(f\) maps to
@@ -21225,21 +21861,8 @@ Since \([G:H]=15\), corestriction detects vanishing on \(G\).
 The kernel calculation in Theorem~\ref{th:a5prime} proves the assertion.
 \end{proof}
 
-\begin{proposition}[Good primes detect the entire projective tangent]\label{prop:a5detect}
-Every linear functional on \(S_f(V)/k\kappa\) is realised at
-a positive-density set of good primes \(q\) with transvection
-Frobenius by the derivative of the Frobenius trace.
-Let \(b\) be the dimension of the intersection of the projective
-Hecke tangent image in \(S_f(V)/k\kappa\) with \(S_0(V)/k\kappa\).
-Then
-\[
-                    b+1\le e(A)\le b+4,\qquad b\le a .
-\]
-Thus unbounded embedding dimension is equivalent to unbounded
-realised unramified dimension \(b\) in this family.
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:a5detect}
+\begin{proof}[\textbf{\ref{prop:a5detect}\quad Good primes detect the entire projective tangent}]
 First, restriction to \(G_\Omega\) is injective modulo \(k\kappa\).
 Indeed an inflated cocycle on \(G\) restricts to \(H\) as
 \(h_s\mapsto (f(s),0)\) by the involution relation, where
@@ -21873,26 +22496,8 @@ image of the degree-zero Hecke algebra on \(V\).
 Here an ordinary double coset operator means its degree-zero
 operator, without any condition on \(T_2\).
 
-\Needspace{12\baselineskip}
-\begin{theorem}[Central restriction on modular group cohomology]\label{th:centralderived}
-The group cochain complex of \(\Gamma\) has a model with a right action of
-a differential graded algebra computing \(\mathcal H^*\).
-On cohomology the \(\chi\)-part is stable and has the description
-\[
- H^{1+j}(\Gamma,k)_\chi=V z^j\quad(j\ge0),\qquad
- H^0(\Gamma,k)_\chi=0,\qquad
- \operatorname{im}\mathcal H^*=\mathbb T_\chi[z],\quad |z|=1.
-\]
-Here \(z\) records the generator of \(H^1(\Delta,k)\)
-taking value one at \(-I\). A double coset labelled by
-\(\alpha\) of degree \(i\) acts by its ordinary operator times
-\(a z^i\), where \(\alpha|_\Delta=a z^i\).
-For \(\bar\Gamma\) the localised cohomology is concentrated
-in degree one, so every operation of positive cohomological
-degree on it is zero.
-\end{theorem}
-
-\begin{proof}
+\Needspace{8\baselineskip}\phantomsection\label{pf:th:centralderived}
+\begin{proof}[\textbf{\ref{th:centralderived}\quad Central restriction on modular group cohomology}]\leavevmode\par\nobreak
 \emph{The complex.}
 Let \(\Lambda={\rm GL}_2^+(\Q)\) be discrete.
 We have \(G/U=\Lambda/\Gamma\). Indeed the local lattices
@@ -22031,23 +22636,8 @@ of the graded images. In particular different such choices of
 \(q\) give the same normalised operator on cohomology.
 \end{proof}
 
-\begin{corollary}[The degree-one operation at \(17831\)]\label{cor:derivedpencil}
-For each coefficient embedding in the order-seven example, the graded cohomology above has
-a subquotient \(W_0[z]\) starting in degree one. The operator
-\[
-           \mathcal D_3=\theta_3\, T_3^{27}
-                            (1+t^{-2}T_{17}^2)
-\]
-kills \(W_1 z^j\) and induces an isomorphism
-\[
-             (W_0/W_1) z^j \longrightarrow W_1 z^{j+1}
-                   \qquad (j\ge0).
-\]
-Its coefficient is the rank-four boundary of
-Section~\ref{sec:forms17831}.
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:derivedpencil}
+\begin{proof}[\textbf{\ref{cor:derivedpencil}\quad The degree-one operation at \(17831\)}]
 The trace at \(3\) is nonzero and the system is unramified at
 \(2\). Write \(V_{\rm bin}\) for the \(48\)-dimensional
 binary plus space cut out in Proposition~\ref{prop:pencil}.
@@ -22171,36 +22761,8 @@ The label is local at \(q\). Put
 Here \(\bar a_q\) is the residual trace. We take images of
 the lattice, without projecting torsion onto a rational eigenpoint.
 
-\begin{theorem}[A derived Hecke index for the Wiles defect]\label{th:deriveddefect}
-Let \(H_2\) be the closed normal subgroup of \(G_\Q\) generated
-by a decomposition group at two. Give \(L_\lambda\) the Galois
-action by comparison on compact curve cohomology. There are
-identifications of \(\cO\)-modules
-\[
- Z_\lambda\simeq L_\lambda/2L_\lambda,\qquad
- Z_\lambda/Z_\lambda^0\simeq (L_\lambda)_{H_2}
-                = L_\lambda/\pi^{t_\lambda}L_\lambda .
-\]
-In particular
-\[
- \boxed{\quad \ell_\cO(Z_\lambda/Z_\lambda^0)
-       =\ell_\cO\Phi_E-\ell_\cO\Psi_E=e\,\delta_\lambda(E),
-       \qquad E=\mathcal T\otimes_{\Z_2}\cO .\quad}
-\]
-One prime generates \(Z_\lambda^0\) at every point of the block.
-Take any \(q\) of splitting type \((1,2)\) in \(K\) for which
-\(\eta\) is nonsquare at the degree-two
-prime. Then \(D_q(L_\lambda)=Z_\lambda^0\).
-These primes have relative natural density \(1/4\) for each
-fixed \(s\ge1\) among primes with \(v_2(q-1)=s\).
-
-If \(t_\lambda<e\), the indicated unit test is also necessary
-among primes of trace zero modulo two. For a prime passing the
-test, the nonzero image first occurs at \(j=s\) among Bocksteins
-of degree-one labels at \(q\) with coefficients \(\cO/2^j\).
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:deriveddefect}
+\begin{proof}[\textbf{\ref{th:deriveddefect}\quad A derived Hecke index for the Wiles defect}]
 \emph{The integral target.}
 Since \(N\equiv7\bmod8\), the lower right quadratic character
 at \(N\) splits off \(\Delta=\{\pm I\}\). The quotient by
@@ -22349,12 +22911,9 @@ absence of congruences at the chosen point.
 
 \chapter{How much can congruent lines contribute?}\label{sup:manin}
 
-The two rational lines at \(431\) account for one missing
-differential. Could a deeper congruence between those lines give
-two? We show that this cannot happen in an ordinary block.
-The relevant quotient is killed by two. Its dimension can be
-computed from the coefficient order and a single dyadic line
-when the residual multiplicity is two.
+First we project the connected Tate lattice and measure the
+loss of saturation. We then read this loss from the endomorphism
+order and bound it in terms of the number of rational lines.
 
 \section{Saturation of the connected part}
 
@@ -22387,18 +22946,8 @@ Here \(X\) may be a sum of local projectors. For the projector
 \(e\) of a single rational newform orbit, \(i(e)=i_T(g)\)
 by \cite[(5.7.1) and Proposition 5.8]{CesManin}.
 
-\begin{theorem}[The connected lattice formula]\label{th:maninconnected}
-Choose a \(T\)-generator \(v\) of \(C\). Then
-\[
- i(X)=\ell_{\Z_2}(S_X/XC)
-     =\dim_{\F_2}\ker\bigl(O_X/2O_X\longrightarrow XV/2XV,\
-                                      t\longmapsto tv\bigr).
-\]
-In fact \(2S_X\subset XC\). If \(X=e\), the local differential
-index group itself is killed by two.
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninconnected}
+\begin{proof}[\textbf{\ref{th:maninconnected}\quad The connected lattice formula}]
 First \(C\) is free of rank one over \(T\). Over the completed
 maximal unramified extension the multiplicative part is a product
 of copies of \(\mu_{2^\infty}\), by trivialising its \'etale
@@ -22499,18 +23048,8 @@ on different factors. Form the fractional \(O\)-module
 Rescaling on each factor or changing basis over \(O\) leaves
 this ring unchanged.
 
-\begin{theorem}[The dyadic multiplier ring]\label{th:maninmult}
-One has
-\[
- 2(J:J)\subset O,\qquad
- i(X)\ge\ell_{\Z_2}((J:J)/O).
-\]
-If \(M\le2\), equality holds. In this case the same number
-is the binary dimension of the annihilator of \(XV/2XV\) in
-\(O/2O\).
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninmult}
+\begin{proof}[\textbf{\ref{th:maninmult}\quad The dyadic multiplier ring}]
 The lattice \(XL\) has generic rank one over \(K\) by
 newform multiplicity one. Embed it as a lattice \(L_X\) in
 \(K\). The two coordinates of \(Xv\) generate the connected
@@ -22537,24 +23076,8 @@ Thus \(J=L_X\), giving equality. Killing \(Xv\)
 modulo two is now equivalent to killing both copies of \(L_X/2L_X\).
 \end{proof}
 
-\begin{corollary}[Endomorphisms of the optimal quotient]\label{cor:maninend}
-Let \(X=e\) come from one rational newform orbit. Write
-\(\mathcal E\) for the corresponding completion of
-\(\operatorname{End}_{\Q}(A_g)\) over the coefficient order \(O_g\),
-so \(O=eT\) is the corresponding completion of \(O_g\).
-Then
-\[
- 2\mathcal E\subset O,\qquad
- \ell_{\Z_2}(\mathcal E/O)\le i_T(g).
-\]
-For \(M\le2\) one has
-\[
-             \mathcal E=(J:J),\qquad
-             i_T(g)=\ell_{\Z_2}(\mathcal E/O).
-\]
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:maninend}
+\begin{proof}[\textbf{\ref{cor:maninend}\quad Endomorphisms of the optimal quotient}]
 We verify the integral identification
 \(\mathcal E=(L_e:L_e)\).
 Every rationally defined endomorphism commutes with the
@@ -22614,21 +23137,8 @@ Assume the same absolutely irreducible residual representation
 on all these lines. For each \(i\) let \(\tau_i\) be the least
 power of two times \(e_i\) belonging to \(B\).
 
-\begin{proposition}[The cost of joint projection]\label{prop:maninlines}
-One has \(i_T(g)\le n-1\). Equality \(i_T(g)=d\) holds exactly
-when \(D\to\bigoplus_i e_iD\) is onto, which requires \(n\le M\).
-In that case \(2R\subset F\) and \(d=n-1\).
-
-If the \(\tau_i\) are independent modulo \(2B\), then
-\[
- i_T(g)=d-\ell_{\Z_2}\left(\bigoplus_i e_iD\,/\,XD\right).
-\]
-For \(M=2\) under this independence hypothesis there are at most
-three lines. Two give \(d=i_T(g)=1\). Three give \(d=2\) or
-\(3\) and \(i_T(g)=d-2\).
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:maninlines}
+\begin{proof}[\textbf{\ref{prop:maninlines}\quad The cost of joint projection}]
 The vector \(e_iv\) is primitive in \(e_iV\). In fact
 \(PC\subset D\) is saturated, since multiplication by the
 generator of the supported ideal identifies this inclusion with
@@ -22681,23 +23191,8 @@ Nonnegativity forces it to be two.
 
 \section{Two branches over a larger base}
 
-\begin{corollary}[Quadratic coefficient orders]\label{cor:maninbase}
-In Theorem~\ref{th:maninmult} let \(R_0\subset O_X\) be a
-finite flat local \(\Z_2\)-order. Suppose \(K\) has an order
-\(S=R_0\oplus R_0\theta\) containing \(O_X\), and the connected
-line has a generator \(w=(1,a+b\theta)^t\), with \(a,b\in R_0\),
-in an integral basis. Write \(O_X=R_0+I\theta\), where \(I\)
-is an ideal of finite colength in \(R_0\). Then
-\[
-  2b\in I,\qquad
-  i(X)\ge\ell_{\Z_2}\big((I+bR_0)/I\big),
-\]
-with equality for \(M\le2\). In particular if \(I=2R_0\)
-and \(b\) is a unit the lower bound is
-\(\operatorname{rank}_{\Z_2} R_0\).
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:maninbase}
+\begin{proof}[\textbf{\ref{cor:maninbase}\quad Quadratic coefficient orders}]
 Subtracting the constant coefficient gives the indicated
 description of \(O_X\). The module \(J\) contains \(1\) and
 is \(R_0+(I+bR_0)\theta\). It is a ring by the quadratic
@@ -22729,18 +23224,8 @@ In the case \(I=2R_0\) with \(b\) a unit,
 this condition and generate the whole order by traces at a
 fixed number of places.
 
-\begin{lemma}[Local data with growing multiplier quotient]\label{lem:maninmodel}
-For \(h=2^{s-2}\), \(s\ge3\), there is a totally real field
-of degree \(2h\) with one place above two, and an order there
-with binary residue field, admitting the following local data.
-The representation at two is ordinary with cyclotomic determinant,
-trivial residual action and finite flat reductions. Its multiplier
-quotient has binary dimension \(h\). The weight-two coefficient
-at two and two unramified traces at \(3,5\) generate the order.
-All three coefficients satisfy the weight-two archimedean bounds.
-\end{lemma}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:lem:maninmodel}
+\begin{proof}[\textbf{\ref{lem:maninmodel}\quad Local data with growing multiplier quotient}]
 Take a primitive \(2^s\)-th root \(\zeta\) and put
 \[
  u=\zeta+\zeta^{-1},\qquad \theta=(1+\sqrt5)/2,\qquad
@@ -22820,20 +23305,8 @@ ramification index, and \(T=T_\lambda A_f\). Put
 \]
 This is the minimum of the individual truncated inertia depths.
 
-\begin{theorem}[Simultaneous rank zero at squarefree levels]\label{th:semimulti}
-Suppose \(b_Q=0\) in \hyperref[th:selmerline]{Theorem F}
-and \(Q\) contains an eligible prime of Theorem~\ref{th:raised431}.
-For every form on the positive root number sign
-\(W_{431}=(-1)^{|Q|+1}\) we have
-\[
-  \operatorname{rank} A_f(\Q)=0,\qquad
-  \Sha(A_f/\Q)[\lambda^\infty]\simeq\cO/\pi^{e-d_Q}.
-\]
-Such forms exist. The connected line equals the global line
-exactly when \(d_Q<e\).
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:semimulti}
+\begin{proof}[\textbf{\ref{th:semimulti}\quad Simultaneous rank zero at squarefree levels}]
 Both original signs occur by the \hyperref[cor:localpairs]{newform sign count}.
 The root number is \(-W_{431}\prod_{q\in Q}W_q\), with \(W_q=-1\).
 Theorem~\ref{th:selmerline} bounds the finite Selmer dimension by one.
@@ -22898,37 +23371,8 @@ outside the sum. In \(K=\Q(y)\), \(y^3-y-8=0\), use the embeddings
 of the degree-one prime over \(q\) from Theorem~\ref{th:raised431}
 and delete its unique entry \(3\bmod4\).
 
-\begin{theorem}[Primary groups at squarefree raises]\label{th:semisha}
-All these varieties are semistable, absolutely simple and of
-Mordell--Weil rank zero. Distinct \(q\) give geometrically
-nonisogenous varieties.
-Suppose the two retained residues of \(x\) agree. Let \(i\) be
-the deleted position, and put \(\nu=\gamma_i(x)+\gamma_k(x)\)
-for either \(k\ne i\), with \(\gamma\) the bit of \(5\) modulo eight.
-Write \(\dim_{\F_2} A=4(j+2)\) for the full raised block.
-Then
-\[
-\begin{array}{c|c|c}
-  & s(q)&\#\{\lambda:X_\lambda\ne0\}\\ \hline
- i=3 & j-2 &1\\
- i=2,\ \nu=1 & j-2 &1\text{ or }2\\
- i=2,\ \nu=0 &\le j-3&\le j-3
-\end{array}
-\]
-In the last row equality \(s(q)=j-3\) holds if
-\(v_2(q+1-a_q(E))=2\). In the first row the unique contributing orbit is totally ramified
-of degree \(j-1\), and
-\[
- X_\lambda\simeq\cO_\lambda/\pi_\lambda^{j-2}
-            \simeq(\Z/2)^{j-2}\quad\text{as additive groups}.
-\]
-In particular a set of primes of natural density \(3/64\) gives
-exactly one nonzero group, of order two. A disjoint set of
-density \(1/32\) gives at least two independent binary classes
-on a single orbit.
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:semisha}
+\begin{proof}[\textbf{\ref{th:semisha}\quad Primary groups at squarefree raises}]
 Apply the last paragraph of the proof of Theorem~\ref{th:semimanin}
 to squarefree level \(431q\). Inertia is unipotent and nontrivial
 at each level prime. Every geometric endomorphism is defined over
@@ -23079,14 +23523,8 @@ Yet \(2X_\lambda=0\), so this component receives zero from
 \(4\)-Selmer in \(2\)-Selmer. Joint higher pairings remain open.
 
 
-\begin{proposition}[Two squarefree sign checks]\label{prop:semicheck}
-At \(431\cdot17\) and \(431\cdot47\) the positive split signs
-each have one contributing local orbit. Their primary groups
-are \((\Z/2)^2\) and \(\Z/2\), respectively.
-Every newform in these two sign blocks has nonzero central value.
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:semicheck}
+\begin{proof}[\textbf{\ref{prop:semicheck}\quad Two squarefree sign checks}]
 The normalised generators in \(y^3-y-8=0\) are
 \(19y^2-y-87\) and \(y^2+3y-11\), with residues \(171,557\).
 At \(17\) we have \(i=2,\nu=0,\ a=2\) and \(j=5\) by P2.
@@ -23116,22 +23554,8 @@ Proposition~\ref{prop:paritycheck} applies to every line.
 Run \texttt{check\_selmer\_line.py -{}-semistable} to reproduce the cuts.
 \end{proof}
 
-\begin{corollary}[Prescribing the single-prime groups on a graph]\label{cor:semigraph}
-Fix a finite or countable simple graph. At each vertex prescribe
-the total binary primary dimension on its single raise to be zero,
-one or at least two. There are distinct eligible primes realising
-all prescriptions, with
-\[
-             b_S=\operatorname{nullity}_{\F_2}(I+\Gamma[S])
-\]
-for every finite vertex set \(S\), where \(\Gamma\) is the adjacency
-matrix. Every nonempty set with invertible \(I+\Gamma[S]\) satisfies
-Theorem~\ref{th:semimulti}. In particular an edgeless graph allows
-all single-prime choices while retaining rank zero on the specified
-signs for every nonempty finite subset.
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:semigraph}
+\begin{proof}[\textbf{\ref{cor:semigraph}\quad Prescribing the single-prime groups on a graph}]
 Require \(i=3\) and pair \(15,55,11\), respectively.
 Apply Theorem~\ref{th:finiteparity} for \(15\) and
 Theorem~\ref{th:semisha} otherwise. In the
@@ -23171,25 +23595,8 @@ We leave a short initial part of the Selmer matrix untouched and
 prove that the last columns act like independent symmetric borders.
 This also gives a test of the proposed independence of the two lines.
 
-\begin{theorem}[Selmer matrices in conductor order]\label{th:conductorlaw}
-Use the family of \hyperref[th:selmerline]{Theorem F}, with fixed
-base \(N\). Choose \(m\le X\) uniformly among squarefree products of
-transvection primes away from \(2N\). Write \(Q=\{q:q\mid m\}\).
-Thus the ordering is by newform conductor \(Nm\). For each binary
-line \(L\) and \(j\ge0\),
-\[
- \Pr(b_Q=j,D_Q=L)\ \longrightarrow\ \pi_j/3,\qquad
- \sum_{j\ge0}\pi_j s^j=\prod_{i\ge2}\frac{1+s2^{-i}}{1+2^{-i}} .
-\]
-The joint convergence holds in total variation, and
-\(\mathbb E\,2^{k b_Q}\to\sum_j 2^{kj}\pi_j\) for each fixed
-positive integer \(k\). In particular \(\mathbb E\,2^{b_Q}\to3/2\).
-If instead we require exactly \(t\ge1\) added primes with \(t\)
-fixed, the limit is the \(t\)-step law of Theorem~\ref{th:selmerlaw}
-from the original level.
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:conductorlaw}
+\begin{proof}[\textbf{\ref{th:conductorlaw}\quad Selmer matrices in conductor order}]
 Use the \hyperref[lem:selmermatrix]{matrix lemma}. Choose its
 auxiliary set \(R\) once and first count only \(m\) prime to \(R\).
 Write \(b=b_\varnothing\).
@@ -23432,43 +23839,8 @@ extension to \(\overline{\F}_2\), and put
 This sampling gives each level equal weight. Counting each
 eigenpoint once would weight the levels differently.
 
-\begin{corollary}[Actual ranks and the two lines]\label{cor:actualranks}
-In conductor order, for each fixed \(j\ge0\),
-\[
-         \Pr(H=j)=\pi_j-\xi_j(X)+\xi_{j-1}(X)+o(1).
-\]
-On the negative root number sign, for every binary line \(L\),
-\[
- \Pr(b_Q=0,\ W_A=D_Q=L,\ H=r_\lambda=1)\longrightarrow \pi_0/3 .
-\]
-In particular the lower limiting probability of agreement
-is at least \(\pi_0=0.62913\ldots\), and
-\[
-  \pi_0\ \le\ \liminf\Pr(H=1)\ \le\ \limsup\Pr(H=1)
-                         \ \le\ \pi_0+\pi_1 .
-\]
-On the positive sign, a set of levels of limiting mass \(\pi_0\)
-has \(b_Q=0\) and every selected form there has Mordell--Weil
-rank zero and \(H=\mathbf1_{\{d_Q<e\}}\).
-
-If \(Q\) contains an eligible prime and \(d_Q=e\) for the
-chosen point, then at \emph{every} strict dimension and for
-either sign
-\[
-             W_A=D_Q\quad\Longleftrightarrow\quad
-                      (-1)^{b_Q}\ne w(f).
-\]
-Already with one added transvection prime, on a set of
-relative density \(3/16\) the positive sign contains points
-of \emph{both} finite Selmer dimensions zero and one.
-
-The same limiting assertions for growing sets hold under successive prime
-selection followed by letting the number of primes grow.
-For arbitrary choices of points, bounds use iterated lower
-and upper limits.
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:actualranks}
+\begin{proof}[\textbf{\ref{cor:actualranks}\quad Actual ranks and the two lines}]
 Both signs exist by the \hyperref[cor:localpairs]{newform sign count}.
 The formula for \(H\) in Theorem~\ref{th:selmerline} gives the
 first identity by partitioning according to \(b_Q\). By the
@@ -23640,26 +24012,8 @@ Frobenius. Define
 These evaluations are unambiguous since the local adjoint action
 is trivial. In particular the inertia test uses just one matrix.
 
-\begin{theorem}[A socle line from the ordinary unit]\label{th:oddmark}
-Suppose \(\dim_k V\le2\) and \(H\) is injective. Then
-\[
- \dim_k V=\operatorname{edim} C=2,\qquad
- A=C\oplus kz,\qquad z\m_A=0,\quad z\in T_p+C.
-\]
-The two socle dimensions are \(2\) for \(C\) and \(3\) for \(A\).
-The multiplicity on \(J_1(Np)\) is two.
-
-If \(\det H\) has distinct linear factors, over their splitting
-field \(k'\) there are \(a,b\ge2\) with
-\[
-  A\otimes_k k'\simeq
-   k'[X,Y,z]/(XY,X^a,Y^b,Xz,Yz,z^2).
-\]
-If \(\bar\rho\simeq\bar\rho\otimes\chi\) and the self-twist
-interchanges the two null lines of \(\det H\), then \(a=b\).
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:oddmark}
+\begin{proof}[\textbf{\ref{th:oddmark}\quad A socle line from the ordinary unit}]
 \emph{Where the lower bound enters.}
 Wiese \cite[Corollary 4.4]{Wmult} and Kilford--Wiese
 \cite[Theorem 1.3 and Corollary 2.5]{KW} give multiplicity
@@ -23776,20 +24130,8 @@ unit parameter to the unrestricted deformation ring
 These are the entire local conditions. In particular we impose
 no choice of a line over nonreduced rings.
 
-\begin{corollary}[Six quadrics at an odd prime]\label{cor:oddquadrics}
-Under Theorem~\ref{th:oddmark}, form the following six quadratic
-forms on \(V\oplus k\), with last coordinate \(s\).
-\[
-      \det H,\qquad s^2+\det M,\qquad
-                   \text{the four entries of }(M+sI)H.
-\]
-If they span all quadrics, then \(\mathcal R\simeq\mathcal T\),
-free of rank four over \(\cO\), and \(A=k\oplus\m_A\) with
-\(\dim_k\m_A=3\) and \(\m_A^2=0\). Here \(T_p-\lambda\)
-itself supplies the extra socle generator.
-\end{corollary}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:oddquadrics}
+\begin{proof}[\textbf{\ref{cor:oddquadrics}\quad Six quadrics at an odd prime}]
 The trace order and the unit generate \(\mathcal T\), so (1)
 gives a surjection. A tangent of \(\mathcal R/p\) is exactly
 \((v,s)\). Indeed the trace of the scalar residual restriction
@@ -23811,23 +24153,8 @@ The additional steps here put a lift of the tangent in the
 socle of the full block and test the six relations in the
 universal ring. No free action of a group of signs enters.
 
-\begin{proposition}[Two weight-three blocks]\label{prop:oddlevels}
-Take \(p=3,\ k=\F_9,\ N=1031\) or \(8699\). Induce an
-unramified class character of order five of \(\Q(\sqrt{-N})\).
-The residual representation is trivial at \(3\).
-For both levels there is a presentation
-\[
-           A\simeq k[X,Y,z]/(XY,X^r,Y^r,Xz,Yz,z^2)
-                 \qquad(r\ge2).
-\]
-At \(1031\) we have \(r=2,\ z=T_3-1\) and integral
-\(\mathcal R\simeq\mathcal T\) for the problem above.
-At \(8699\) the quadratic test has rank four. If \(r\ge3\)
-there, then \((T_3-1)^2\ne0\), so the trace correction
-in Theorem~\ref{th:oddmark} is necessary.
-\end{proposition}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:oddlevels}
+\begin{proof}[\textbf{\ref{prop:oddlevels}\quad Two weight-three blocks}]
 \emph{The fields.}
 Put \(K=\Q(\sqrt{-N})\). Use the degree-ten field \(E\) and
 its quintic subfield \(F\) given in each row by the following
@@ -23989,31 +24316,8 @@ Changing the ordering of the primes acts by a common invertible
 column operation. In particular no generator of a relative unit
 group is distinguished.
 
-\begin{theorem}[Depth and quaternionic multiplicity]\label{th:hilbertchains}
-Suppose \(A\) has embedding dimension five and acts faithfully on
-\(M\). Put \(r=\min\{j:\m^j=0\}\).
-\begin{enumerate}
-\item For ranks \(222\) one has \(r=2\) and
-\(\mathcal R\simeq\mathcal T\) integrally.
-\item The only other triple is \(122\). In this case
-\(\dim_k\m^j/\m^{j+1}\le2\) for \(j\ge2\).
-For the following conclusions at \(r>2\) assume that
-\(\dim_k\m^{r-1}=2\) and \(\dim_k\soc A\ge5\).
-\end{enumerate}
-In both cases, with these hypotheses, one has
-\[
- \begin{split}
- A &\simeq k[s,a,z_1,z_2,z_3]/
- (s^r,as^{r-1},a^2-P(s)-aQ(s),\,z_i(s,a,z_1,z_2,z_3):1\le i\le3),\\
- &\hspace{12mm} P\in s^3k[s],\quad Q\in s^2k[s],\qquad
- \dim_k A=2r+2,\quad \dim_k\soc A=5,\quad \dim_k M[\m]=3 .
- \end{split}
-\]
-The last dimension counts simultaneous eigenvectors on the specified
-module. No assertion about a Jacobian is needed.
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:hilbertchains}
+\begin{proof}[\textbf{\ref{th:hilbertchains}\quad Depth and quaternionic multiplicity}]
 \emph{The local bound.}
 The integral surjection and tangent calculation of
 Theorem~\ref{th:hilbertfull} apply here. Indeed the discriminant
@@ -24143,26 +24447,8 @@ Taking minors gives a map
 This test uses the local representation with the mark. Merely knowing
 the abstract multiplication table need not supply these matrices.
 
-\begin{theorem}[The Hilbert comparison by minors]\label{th:hilbertminors}
-Under the hypotheses of Theorem~\ref{th:hilbertchains}, if
-\(\partial\) is onto, then
-\[
- \mathcal R\simeq\mathcal T\simeq
- \Z_2[[s,a,z_1,z_2,z_3]]/I_2(\widetilde D),
- \qquad
- \delta_\lambda=\frac{4t_\lambda}{e_\lambda}
-\]
-at every eigenpoint. Here \(\widetilde D\) lifts the integral local
-matrix over \(\mathcal R\), \(e_\lambda=\nu_\pi(2)\), and \(t_\lambda\) is the largest
-\(j\) for which \(\rho_\lambda|_{G_{F_v}}\) is trivial modulo
-\(\pi^j\) on the stable lattice, unique up to scaling.
-For ranks \(222\) the test always passes and \(t_\lambda=e_\lambda\).
-For \(122\) and \(r>2\), after eliminating thirteen independent
-quadrics, a single bit of a local determinant, defined in the proof,
-tests both \(s^r\) and \(as^{r-1}\).
-\end{theorem}
-
-\begin{proof}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:hilbertminors}
+\begin{proof}[\textbf{\ref{th:hilbertminors}\quad The Hilbert comparison by minors}]
 Changing a lifted entry by an element of \(I\) changes each minor
 by an element of \(\mathfrak t I\). Residual basis changes act by
 invertible operations. The two sides of \(\partial\) have dimension
@@ -24373,45 +24659,10 @@ In particular \(\bar\rho|_{G_2}=1\). Put
 After splitting the rotations, \(V\) is the off-diagonal plane.
 The two tests below concern different class groups.
 
-\begin{theorem}[Minimal dihedral comparison]\label{th:mindih}
-Suppose \(P=\operatorname{Cl}(k_0)[2^\infty]\) has exponent
-dividing two and \(S_0(V)=0\). Odd class number of \(K\)
-suffices for the second test. Over \(W(k)\) take the problem of
-Section~\ref{sec:deform} for \(\bar\rho\), with cyclotomic
-determinant, ramification confined to \(2N\infty\), trace two
-on level inertia, finite flatness at two and both ordered ordinary
-and trace equations with variable unramified unit \(\alpha\).
-Then the natural map to the full integral weight-two block at
-\(\Gamma_0(N)\) is an isomorphism
-\[
-                         \mathcal R\xrightarrow{\sim}\mathcal T .
-\]
-Write \(A=\mathcal T/2\), let \(C\) be its good odd trace algebra,
-\(U(I)=\prod_{p\mid I}U_p\), \(u=1+U(N)\), and put
-\(r=\dim_k C/(1+U_p:p\mid N)\). Then
-\[
-  \dim_k A=2r|P|,\qquad \dim_k uA=(r-1)|P|,\qquad
-  t(A)=3,\qquad M=2,\qquad r\ge2 .
-\]
-More precisely, there is a simultaneous splitting
-\[
- \begin{gathered}
- (A,C)\simeq k[P]\otimes_k (B,B_{\rm tr}),\qquad
- B=B_{\rm tr}\oplus kz,\quad z\mathfrak m_B=0,\\
- B_{\rm tr}=k[u_0,x]/(u_0^2,u_0x^{r-1},x^r-u_0f(x)),
- \qquad f\in(x^2)\bmod x^{r-1}.
- \end{gathered}
-\]
-Here \(u_0\) is the image of \(u\) on killing the chosen genus
-shifts. No assertion that \(u=1\otimes u_0\) is needed.
-\end{theorem}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:mindih}
+\noindent\textbf{\ref{th:mindih}\quad Minimal dihedral comparison.}\par\nobreak
 
-At prime level \(P=1\) automatically. In the cubic prime case
-Theorem~\ref{th:primenormal} also removes the correction \(f\).
-The comparison here uses neither trace parity for three
-involutions nor a prescribed pattern of unit residues.
-
-\begin{proof}
+\begin{proof}[Proof of Theorem~\ref{th:mindih}]
 \emph{The two tangent bounds.}
 The rotation subgroup has odd order and acts on \(V\)
 with characters \(\bar\psi^{\pm2}\), neither trivial. Thus
