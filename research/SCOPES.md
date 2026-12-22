@@ -101077,6 +101077,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using the three independent wedges. The first triples and additivity on the stored 28 products were replayed with PARI/GP 2.15.4. No inference of the limiting law from those examples.
 
+### ARITH-HECKE-FILTERED-SQUARES
+
+[Detecting the cubic square](arithmetic/HECKE_FILTERED_SQUARES.md)
+
+**Exact scope:** Under the length-twelve cubic comparison, good traces miss the socle line TV^2. Adding the ordinary shift detects it precisely on transpositions with nonzero class bit and prescribed unit bit. Density 1/8, least governing Galois field of degree 96 and independence at distinct eligible prime levels. The least joint witness at 4799, 5591 and 6967 is 4877.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. The block and density argument use arithmetic. The Manin cuts test both shifted and unshifted squares, including the shared witness.
+
+### ARITH-HECKE-FILTERED-POWERS
+
+[Successive power tests](arithmetic/HECKE_FILTERED_SQUARES.md)
+
+**Exact scope:** For local binary Artin algebras the first power obstruction on lifts of a prescribed leading class lands in the graded layer modulo initial powers of allowed changes. For an individual Frobenius trace, precision floor(n/q)+1 suffices through degree n for the q-th power, q a power of two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal additive Frobenius argument. The finite-field recipe presupposes a Galois trace to that precision.
+
+### ARITH-HECKE-HIGHER-SQUARES
+
+[Squares in degrees five, seven and nine](arithmetic/HECKE_FILTERED_SQUARES.md)
+
+**Exact scope:** For 3407 and 83591 the square of V^j times the ordinary-adjusted trace shift jumps from order 2j+2 to 2j+3 on exactly the odd transposition class bit. Here j is positive and 2j+3 at most 5 and 9 respectively. Density 1/4 and least S4 field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Depends on the higher multiplication tables. Checked the named jumps with the shift V.
+
+### ARITH-HECKE-OCTAHEDRAL-FOURTH
+
+[A fourth power at 83591](arithmetic/HECKE_FILTERED_SQUARES.md)
+
+**Exact scope:** At 83591 the square of the good shift has hidden nonzero square precisely for inert primes 3 mod 4 with the same linear octahedral trace as 3. Density 1/12 and least governing field of degree 96. The shifts at 3 and 31 have the same tangent and different fourth powers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Uses the paired weight-one quotient for the second coefficient and the homology calculation to calibrate the central sign at 3.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

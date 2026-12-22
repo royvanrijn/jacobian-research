@@ -144675,6 +144675,86 @@
           "scope": "On the same ordered primes, the other two first bits are independent fair vertex colours in the limit. Each additional plane is available across its colour cut. Conditional on the colours all available second tests on the three planes and all unordered Legendre bits are asymptotically independent and fair.",
           "proof_type": "written",
           "verification_note": "Internal proof using the three independent wedges. The first triples and additivity on the stored 28 products were replayed with PARI/GP 2.15.4. No inference of the limiting law from those examples."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+          "artifact_hash": "sha256:44b4fde939d027faaa0d78ac364fb3c3126689a3fc3c5f9d0255183fb9784f5b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+            "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+            "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py"
+          ],
+          "id": "ARITH-HECKE-FILTERED-SQUARES",
+          "title": "Detecting the cubic square",
+          "scope": "Under the length-twelve cubic comparison, good traces miss the socle line TV^2. Adding the ordinary shift detects it precisely on transpositions with nonzero class bit and prescribed unit bit. Density 1/8, least governing Galois field of degree 96 and independence at distinct eligible prime levels. The least joint witness at 4799, 5591 and 6967 is 4877.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. The block and density argument use arithmetic. The Manin cuts test both shifted and unshifted squares, including the shared witness."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FILTERED-POWERS",
+          "title": "Successive power tests",
+          "scope": "For local binary Artin algebras the first power obstruction on lifts of a prescribed leading class lands in the graded layer modulo initial powers of allowed changes. For an individual Frobenius trace, precision floor(n/q)+1 suffices through degree n for the q-th power, q a power of two.",
+          "proof_type": "written",
+          "verification_note": "Internal additive Frobenius argument. The finite-field recipe presupposes a Galois trace to that precision."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+          "artifact_hash": "sha256:44b4fde939d027faaa0d78ac364fb3c3126689a3fc3c5f9d0255183fb9784f5b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+            "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+            "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py"
+          ],
+          "id": "ARITH-HECKE-HIGHER-SQUARES",
+          "title": "Squares in degrees five, seven and nine",
+          "scope": "For 3407 and 83591 the square of V^j times the ordinary-adjusted trace shift jumps from order 2j+2 to 2j+3 on exactly the odd transposition class bit. Here j is positive and 2j+3 at most 5 and 9 respectively. Density 1/4 and least S4 field.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Depends on the higher multiplication tables. Checked the named jumps with the shift V."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+          "artifact_hash": "sha256:44b4fde939d027faaa0d78ac364fb3c3126689a3fc3c5f9d0255183fb9784f5b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+            "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+            "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py"
+          ],
+          "id": "ARITH-HECKE-OCTAHEDRAL-FOURTH",
+          "title": "A fourth power at 83591",
+          "scope": "At 83591 the square of the good shift has hidden nonzero square precisely for inert primes 3 mod 4 with the same linear octahedral trace as 3. Density 1/12 and least governing field of degree 96. The shifts at 3 and 31 have the same tangent and different fourth powers.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Uses the paired weight-one quotient for the second coefficient and the homology calculation to calibrate the central sign at 3."
         }
       ],
       "open_questions": [
@@ -461845,6 +461925,34 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-FILTERED-SQUARES",
+        "title": "Filtered Hecke squares on eight prime-level blocks",
+        "scope": "Recompute fields, first and shared witnesses, sign permutation counts and the six Manin cuts. Compare both square formulas through 37, also at 4877 on the three initial levels with --shared. Check named jumps at 3407 and 83591 and the fourth powers at 3 and 31. No density is inferred from sampling.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+            "sha256": "44b4fde939d027faaa0d78ac364fb3c3126689a3fc3c5f9d0255183fb9784f5b",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+            "sha256": "6e72410267e1d1fada711389b2c05c5072767049b053311e016b4b24e82fc73a",
+            "locator": "CASES, fields, homogeneous and filtered"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py",
+            "sha256": "ca5ec7b1cabc318c9928ae0c7b2cf2bd1ebed00ee4fd7815840f79621674f115",
+            "locator": "Manin symbols and binary matrix operations"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -720061,6 +720169,85 @@
           "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
           "locator": "Corollary (The coloured four-cycle law)."
         }
+      },
+      {
+        "id": "RULE-HECKE-FILTERED-SQUARES",
+        "premises": [
+          "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+          "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+          "SRC-HECKE-FILTERED-SQUARES",
+          "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+          "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FILTERED-SQUARES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
+          "locator": "Theorem (Detecting the cubic square)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FILTERED-POWERS",
+        "premises": [
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-FILTERED-POWERS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
+          "locator": "Proposition (Successive power tests)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-HIGHER-SQUARES",
+        "premises": [
+          "ARITH-HECKE-FILTERED-POWERS",
+          "SRC-HECKE-FILTERED-SQUARES",
+          "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+          "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-CUBIC-PARITY",
+          "SRC-HECKE-CUBIC-CHAINS",
+          "ARITH-HECKE-INTEGRAL-83591",
+          "ARITH-HECKE-INTEGRAL-3407"
+        ],
+        "conclusion": "ARITH-HECKE-HIGHER-SQUARES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
+          "locator": "Corollary (Squares in degrees five, seven and nine)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-OCTAHEDRAL-FOURTH",
+        "premises": [
+          "ARITH-HECKE-FILTERED-POWERS",
+          "SRC-HECKE-FILTERED-SQUARES",
+          "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+          "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-CUBIC-PARITY",
+          "SRC-HECKE-CUBIC-CHAINS",
+          "ARITH-HECKE-INTEGRAL-83591"
+        ],
+        "conclusion": "ARITH-HECKE-OCTAHEDRAL-FOURTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
+          "locator": "Theorem (A fourth power at 83591)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -830979,6 +831166,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-354871-RANK-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+              "locator": "The field, the count and minimality",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FILTERED-SQUARES"
               ]
             }
           ],
@@ -1158601,6 +1158796,88 @@
           "gaps": [],
           "explanation": "On the first opposite pair verify a non-torsion point on the base, good reduction orders 1 and 13, and the original first-pairing data. On formal vertex and edge bits check the derivative, third differences and triangle ranks through six vertices. No two-prime second descent or statistical sampling.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py",
+          "sha256": "44b4fde939d027faaa0d78ac364fb3c3126689a3fc3c5f9d0255183fb9784f5b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-FILTERED-SQUARES",
+            "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+            "SRC-HECKE-CUBIC-CHAINS"
+          ],
+          "gaps": [],
+          "explanation": "Recompute fields, first and shared witnesses, sign permutation counts and the six Manin cuts. Compare both square formulas through 37, also at 4877 on the three initial levels with --shared. Check named jumps at 3407 and 83591 and the fourth powers at 3 and 31. No density is inferred from sampling.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_FILTERED_SQUARES.md",
+          "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-FILTERED-SQUARES",
+            "ARITH-HECKE-FILTERED-POWERS",
+            "ARITH-HECKE-HIGHER-SQUARES",
+            "ARITH-HECKE-OCTAHEDRAL-FOURTH"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+            "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+            "SRC-HECKE-FILTERED-SQUARES",
+            "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+            "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-CUBIC-PARITY",
+            "SRC-HECKE-CUBIC-CHAINS",
+            "ARITH-HECKE-INTEGRAL-83591",
+            "ARITH-HECKE-INTEGRAL-3407"
+          ],
+          "gaps": [],
+          "explanation": "The arithmetic of square corrections in length twelve, the precision needed for higher powers and the first octahedral sign test.",
+          "statements": [
+            {
+              "locator": "Theorem (Detecting the cubic square).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem (Detecting the cubic square).",
+              "nodes": [
+                "ARITH-HECKE-FILTERED-SQUARES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Successive power tests).",
+              "kind": "proposition",
+              "line": 181,
+              "title": "Proposition (Successive power tests).",
+              "nodes": [
+                "ARITH-HECKE-FILTERED-POWERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Squares in degrees five, seven and nine).",
+              "kind": "corollary",
+              "line": 222,
+              "title": "Corollary (Squares in degrees five, seven and nine).",
+              "nodes": [
+                "ARITH-HECKE-HIGHER-SQUARES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A fourth power at 83591).",
+              "kind": "theorem",
+              "line": 255,
+              "title": "Theorem (A fourth power at 83591).",
+              "nodes": [
+                "ARITH-HECKE-OCTAHEDRAL-FOURTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

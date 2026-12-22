@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7027 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7031 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1845,7 +1845,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the number of square-full integers between successive squares](https://doi.org/10.1112/S0025579300010056) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses; ARITH-ERDOS942-COPRIME-OCCUPANCY-DENSITY, ARITH-ERDOS942-MOVING-MOMENTS |
 | [On the Orders of Primitive Groups](https://renyi.hu/~maroti/primitive.pdf) | paper | source_read | [arithmetic/sources/maroti-primitive-orders-2002.pdf](arithmetic/sources/maroti-primitive-orders-2002.pdf) :: Corollary1.2, printedpage3; CFSG use stated printedpage2; proof architecture Theorem1.1 and Section3, printedpages8--9 | 2 uses; EXT-MAROTI-PRIMITIVE-ORDER-BOUND |
 | [On the p-adic valuations of values of Legendre polynomials](https://arxiv.org/pdf/2505.08935v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-DELANNOY-DIGITS, CM-RM-DELANNOY-EVEN-RUNS, CM-RM-DELANNOY-TWO-DIGITS |
-| [On the parity of coefficients of eta powers](https://doi.org/10.1007/s40687-025-00507-9) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-354871-RANK-COUNT, ARITH-HECKE-MS-354871-RANK-COUNT |
+| [On the parity of coefficients of eta powers](https://doi.org/10.1007/s40687-025-00507-9) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-HECKE-354871-RANK-COUNT, ARITH-HECKE-FILTERED-SQUARES, ARITH-HECKE-MS-354871-RANK-COUNT |
 | [On the Picard number of K3 surfaces over number fields](https://arxiv.org/pdf/1111.4117) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-SS-RATIONAL-ADJOINT-ORDER, CM-SS-RATIONAL-CM-FROBENIUS-TEST, EXT-CM-SS-K3-HODGE |
 | [On the polynomial moment problem](https://www.math.bgu.ac.il/~pakovich/Publications/opmp.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACTORIAL-CYCLIC-RAMIFIED-COMMON-FACTOR-FAMILIES, FACTORIAL-POLYNOMIAL-OBSERVABLE-COMMON-FACTOR-DESCENT, FACTORIAL-RAMIFIED-POLYNOMIAL-PULLBACK-MOMENT-CLOSURE, FACTORIAL-RAMIFIED-PULLBACK-DEGREE-OBSTRUCTION, HOPF-ODD-CUBIC-LOW-DEGREE-CLASSIFICATION, HOPF-ODD-CUBIC-RATIONAL-CENTER |
 | [On the practical solution of the Thue equation](https://doi.org/10.1016/0022-314X(89)90014-0) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-BALANCED-WIDTH-TWO-THUE-EXCLUSION |

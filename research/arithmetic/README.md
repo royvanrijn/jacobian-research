@@ -2769,6 +2769,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The graph of second pairings | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 | Quadratic law for the second bit | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 | The coloured four-cycle law | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| Detecting the cubic square | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
+| Successive power tests | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
+| Squares in degrees five, seven and nine | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
+| A fourth power at 83591 | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
