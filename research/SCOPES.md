@@ -40247,7 +40247,7 @@ Tracked obligations from the catalogue:
 | EXT-STACKS-031T-NORMAL-INTERSECTION | claim | proved / partial | A Noetherian normal domain equals the intersection of its height-one localizations in its fraction field. It supplies extension across omitted codimension-two sets; it does not prove a regular source coordinate exists. | [hessian/hc4-triangular-graphs/sources/stacks-031T-normal-domain-intersection.html](hessian/hc4-triangular-graphs/sources/stacks-031T-normal-domain-intersection.html): Lemma10.157.6(2), statement and proof |
 | EXT-STACKS-03DW-QC-COHOMOLOGY | claim | proved / partial | For a scheme and quasi-coherent module, ordinary cohomology agrees with sheaf cohomology in the fppf topology. Applied only after establishing a genuine Ga torsor. | [hessian/hc4-triangular-graphs/sources/stacks-03DW-quasicoherent-fppf-comparison.html](hessian/hc4-triangular-graphs/sources/stacks-03DW-quasicoherent-fppf-comparison.html): Proposition35.9.3, statement and displayed proof |
 | EXT-STACKS-03GT-ZARISKI-MAIN | claim | proved / partial | For an affine finite-type morphism, its quasi-finite locus embeds openly in the relative normalization. In the actual full Keller field, normalization inside normal R equals the full normalization in L. | [hessian/hc4-triangular-graphs/sources/stacks-03GT-zariski-main.html](hessian/hc4-triangular-graphs/sources/stacks-03GT-zariski-main.html): Theorem29.57.1, statement and proof |
-| EXT-STACKS-0C1B-RIEMANN-HURWITZ | claim | proved / partial | For a finite nonconstant morphism of smooth complete complex curves, 2gX-2=deg(f)(2gY-2)+sum(e_x-1). In particular a curve finitely dominated by P1 has genus zero. | [hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html](hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html): Section53.12, characteristic-zero formula and Lemma53.12.2 with displayed proof |
+| EXT-STACKS-0C1B-RIEMANN-HURWITZ | claim | proved / partial | For a finite nonconstant morphism of smooth complete complex curves, 2gX-2=deg(f)(2gY-2)+sum(e_x-1). In particular a curve finitely dominated by P1 has genus zero. | [hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html](hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html): Section53.12, characteristic-zero formula and Lemma53.12.2 with displayed proof; [arithmetic/HECKE_ICOSAHEDRAL_SIX.md](arithmetic/HECKE_ICOSAHEDRAL_SIX.md): Proposition (One geometric direction in this pencil). |
 | EXT-STACKS-FREE-FINITE-QUOTIENT-ETALE-DESCENT | claim | proved / partial | A free finite locally free group action on an affine scheme has a scheme torsor quotient; for the constant group mu_r over C this is finite etale. If a surjective etale source and its structure map to Y are etale, the quotient structure map is etale (the finite-type applications meet local finite presentation). Applied to entire canonical etale completions of actual plane Keller maps. | [hessian/hc4-triangular-graphs/sources/stacks-07S7-finite-free-quotient.html](hessian/hc4-triangular-graphs/sources/stacks-07S7-finite-free-quotient.html): Lemma66.14.2, free finite locally free quotient and torsor; displayed statement and proof; [hessian/hc4-triangular-graphs/sources/stacks-02K6-etale-surjective-source.html](hessian/hc4-triangular-graphs/sources/stacks-02K6-etale-surjective-source.html): Lemma29.37.20, surjective-etale source descent with locally finite presentation; displayed statement and proof; [hessian/hc4-triangular-graphs/sources/stacks-02KM-etale-descent.html](hessian/hc4-triangular-graphs/sources/stacks-02KM-etale-descent.html): Lemma35.14.4, surjective-etale source descent; displayed statement and proof |
 | GAP-HC4-DEGREE-TRANSFER-FORMALIZATION | gap | open / partial | Formalize the two degree-bounded directions over C, with HCTANG2 an explicit hypothesis of the planar-to-Hessian direction. Verify degree preservation, the one-degree shift and the polynomial inverse in the cotangent form. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 1 |
 | GAP-HC4-GIRAUDIN-QUINTIC-REPRODUCTION | gap | open / partial | Replay the five verifiers and the separate ternary-top verifier, then audit coverage of all complex unary, binary and ternary coefficient strata, including exceptional normal-form branches. | [BREAKTHROUGH_TARGET_ASSESSMENT.md](BREAKTHROUGH_TARGET_ASSESSMENT.md): Four-variable Hessian conjecture and planar degree bounds, HC4 research priorities, priority 2 |
@@ -100643,6 +100643,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof. Check the content of the translated norm polynomial, reciprocity at the degree-one prime, and the two local Kummer images at the node.
 
+### ARITH-HECKE-ICOSAHEDRAL-SIX
+
+[At least six generators with multiplicity two](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** At 1884598182272715599, four everywhere unramified quadratic characters certify ordinary sextic 2-rank at least four. Both embeddings give full Hecke embedding dimension at least six, fixed-sign dimension at least five, at least nine relations, type three and multiplicity two. No upper bound or infinite family is claimed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. PARI/GP 2.15.4 checks the field and the lower bound without computing a class group. Hecke consequences use the existing comparison.
+
+### ARITH-HECKE-ICOSAHEDRAL-CHARACTER
+
+[A canonical ordinary character](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** In the eligible A5 sextic family the normalizer sign multiplied by the character of discriminant -p is everywhere unramified, real-trivial and nonzero. One further independent ordinary character suffices for at least five generators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Local restrictions of the two characters and absence of a quadratic subfield.
+
+### ARITH-HECKE-ICOSAHEDRAL-PENCIL
+
+[A prime-value family of eligible fields](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** Every prime value of the specified integral binary sextic P on the stated progression through (103,185) gives an eligible A5 splitting field. The line polynomial is irreducible with no fixed divisor. No infinitude or second class follows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. PARI/GP 2.15.4 checks the polynomial and rescaling identities. Eligibility uses the written local trace-form argument.
+
+### ARITH-HECKE-ICOSAHEDRAL-PENCIL-LIMIT
+
+[One geometric direction in this pencil](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** For the displayed degree-six cover the rational functions with even divisor modulo constants and squares give exactly one binary dimension. At any eligible specialization rational constants cannot add another everywhere unramified direction. This bound only concerns those fixed functions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. PARI/GP 2.15.4 checks the branch data and point counts. The good model and specialization steps are written proofs.
+
+### ARITH-HECKE-ICOSAHEDRAL-EMBEDDING
+
+[A split embedding problem for each threshold](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** For an eligible fixed quotient and h positive, embedding dimension at least 4+h is equivalent to realizing the split extension by h natural twisted columns, unramified at finite primes outside p with inertia still of order two at p. The new prime gives h=2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses P13 transgression, class field theory, the simple binary column and the prime comparison.
+
+### ARITH-HECKE-ICOSAHEDRAL-TUPLES
+
+[A sharp bound for lifting tuples of involutions](arithmetic/HECKE_ICOSAHEDRAL_SIX.md)
+
+**Exact scope:** For every generating product-one tuple of b involutions in A5, the maximum number of twisted columns in a generating involution lift with product one is b minus five. Base tuples exist for every b at least five. This is a geometric group constraint, without a rational descent claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Counts solutions of the product equation modulo all finite-group cocycles and proves the row criterion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -101060,7 +101144,7 @@ Tracked obligations from the catalogue:
 | EXT-ARITH-PGL2-ALGEBRAIC-CLOSURE-FINITE-SUBGROUP-CONJUGACY | claim | proved / partial | In PGL2 over a separably closed field, isomorphic finite subgroups of order prime to the characteristic are conjugate. Applied in characteristic zero to A4. | [arithmetic/sources/beauville-finite-pgl2-subgroups.pdf](arithmetic/sources/beauville-finite-pgl2-subgroups.pdf): Introduction and Proposition 4.1 |
 | EXT-ARITH-POONEN-SCHAEFER-EVEN-DEGREE-DESCENT | claim | proved / partial | For a squarefree even-degree hyperelliptic model over a field of characteristic not two, Section 5 gives a homomorphism on Pic into L^*/(L^*2 k^*); doubles and rational infinities are killed. A rational point identifies Pic^0 with J(k). Used at F_17 as a necessary condition for halving, without injectivity of the fake map. | [arithmetic/sources/poonen-schaefer-explicit-descent.pdf](arithmetic/sources/poonen-schaefer-explicit-descent.pdf): Section 5, Proposition 5.1 and (8), printed pp. 8–9 |
 | EXT-ARITH-PROJECTIVE-DIMENSION-ONE-SUBSPACE-THEOREM | claim | proved / partial | Equation (1.1) for n=1 gives finiteness under a gain over the exponent two for the product of two independent normalized linear forms per fixed place of a number field. Section 1.4 normalizes absolute values and the absolute logarithmic height. | [arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf](arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf): Equation (1.1) for n=1 and §1.4, normalized absolute values and logarithmic height |
-| EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS | claim | proved / partial | For classes over a number field the quadratic Hilbert symbols have product one. The local pairing is bilinear and pairing a unit with a class at odd residue characteristic evaluates its residue character to the valuation power. | [arithmetic/sources/milne-cft403.pdf](arithmetic/sources/milne-cft403.pdf): III §4, Theorem 4.4 and Remark 4.8, V Example 5.4, local norm criterion and global product formula; [arithmetic/HECKE_SQUAREFREE_EIGHT.md](arithmetic/HECKE_SQUAREFREE_EIGHT.md): Proposition (Transporting the Selmer space at squarefree level). |
+| EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS | claim | proved / partial | For classes over a number field the quadratic Hilbert symbols have product one. The local pairing is bilinear and pairing a unit with a class at odd residue characteristic evaluates its residue character to the valuation power. | [arithmetic/sources/milne-cft403.pdf](arithmetic/sources/milne-cft403.pdf): III §4, Theorem 4.4 and Remark 4.8, V Example 5.4, local norm criterion and global product formula; [arithmetic/HECKE_SQUAREFREE_EIGHT.md](arithmetic/HECKE_SQUAREFREE_EIGHT.md): Proposition (Transporting the Selmer space at squarefree level).; [arithmetic/HECKE_ICOSAHEDRAL_SIX.md](arithmetic/HECKE_ICOSAHEDRAL_SIX.md): Proposition (A prime-value family of eligible fields). |
 | EXT-ARITH-RUBIN-SILVERBERG-MESTRE-TWO-ABSCISSA-FORMULA | claim | proved / partial | For short y²=x³+ax+b with ab≠0 and nonzero discriminant, the two abscissas in the Mestre construction of Rubin–Silverberg Theorem 3.7 give two independent rational points on the corresponding degree-fourteen twist. | [arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf](arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf): Rubin–Silverberg Theorem 3.7, printed p. 563 |
 | EXT-ARITH-RUBIN-SILVERBERG-ORDER-TWO-SEXTIC-TWIST | claim | proved / partial | For y²=x³+ax²+bx with ab≠0 and a²≠4b, the two-section model of Rubin–Silverberg Corollary 3.3 gives a degree-six quadratic twist of generic rank two. | [arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf](arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf): Rubin–Silverberg Corollary 3.3, printed p. 562 |
 | EXT-ARITH-SCHLICKEWEI-FIXED-PLACES-SUBSPACE-THEOREM | claim | proved / partial | Theorem 4.1 for integer vectors, independent forms at each fixed place and a power saving in the product of real and local form values. The two-variable application uses two independent real forms and one form at each finite place. | [arithmetic/sources/schlickewei-special-linear-forms-1976.pdf](arithmetic/sources/schlickewei-special-linear-forms-1976.pdf): Theorem 4.1, n=2 and one form per finite place |
@@ -101286,6 +101370,7 @@ Tracked obligations from the catalogue:
 | EXT-SPLITTING-MATTHIESEN-MOVING-TARGET | claim | proved / partial | Exact arXiv1606.04482v4 Theorem2.1: fixed multiplicative functions in F, at least two ambient variables and pairwise independent nonconstant linear parts; B0=0 permits intercepts O(N), uniformly in those intercepts. It gives epsilon+o(1) error against a polylog W-model. Remark2.2 removes epsilon when the main term is a closed auxiliary-independent expression. This input alone is not the final Euler asymptotic, and Theorems2.4/3.5 have a different sublinear-intercept restriction. | [arithmetic/sources/matthiesen-1606.04482v4.pdf](arithmetic/sources/matthiesen-1606.04482v4.pdf): Definition1.1p4; Theorem2.1pp6-7, B0=0; Remark2.2p7 |
 | EXT-SPLITTING-RICHERT-FUNDAMENTAL-LEMMA | claim | proved / partial | Richert Lectures on Sieve Methods (1976), Theorem11.7 printedpp138-142: upper and lower sieve weights at fixed sieve dimension, with asymptotically matching main term when logD/logz tends to infinity. The manuscript checks the two-root affine sequence, exact CRT errors and uniform decrease of dimension at target-root mergers. | [arithmetic/sources/richert-sieve-methods-1976.pdf](arithmetic/sources/richert-sieve-methods-1976.pdf): Theorems11.5-11.8, especially11.7, printedpp138-142 |
 | EXT-SPLITTING-WEIL-ESTERMANN-KLOOSTERMAN | claim | proved / partial | The ordinary Weil-Estermann bound \|K_1(u,v;m)\|<=tau(m)m^(1/2)(u,v,m)^(1/2), as printed and applied on p44 of Heath-Brown, Acta Arith47(1986),29-56. No d3 progression asymptotic or growing-modulus divisor conjecture is imported. The manuscript supplies its fixed-period two-factor box completion. | [arithmetic/sources/heath-brown-d3-progressions-1986.pdf](arithmetic/sources/heath-brown-d3-progressions-1986.pdf): Printedp44 Weil-Estermann Kloosterman bound; Lemma6 is the padded divisor-box consequence |
+| EXT-STACKS-0C1B-RIEMANN-HURWITZ | claim | proved / partial | For a finite nonconstant morphism of smooth complete complex curves, 2gX-2=deg(f)(2gY-2)+sum(e_x-1). In particular a curve finitely dominated by P1 has genus zero. | [hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html](hessian/hc4-triangular-graphs/sources/stacks-0C1B-riemann-hurwitz.html): Section53.12, characteristic-zero formula and Lemma53.12.2 with displayed proof; [arithmetic/HECKE_ICOSAHEDRAL_SIX.md](arithmetic/HECKE_ICOSAHEDRAL_SIX.md): Proposition (One geometric direction in this pencil). |
 | EXT-TWO-ISOGENY-DESCENT-RANK-INTERFACE | claim | proved / partial | For nonsingular y^2=x^3+a x^2+b x over Q, a,b integral and b(a^2-4b)!=0, the isogenous coefficients are -2a,a^2-4b and 2^(r+2) is the product of the two squareclass-image sizes. Images are represented by signed squarefree divisors and the stated primitive quartic solutions. Applied to (a,b)=(-3,3),(6,-3). | [arithmetic/sources/dujella-number-theory-2021-section15-5.pdf](arithmetic/sources/dujella-number-theory-2021-section15-5.pdf): Dujella Number Theory (2021), section15.5 printedpp507-509, equations15.29-15.31 and rank formula |
 | EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT | claim | proved / partial | Every finite everywhere-unramified abelian extension L/K is a quotient of the ordinary ideal class group by the canonical prime-ideal-to-Frobenius Artin map. Empty ramification support gives modulus1 in reciprocity. The map is surjective; conjugation compatibility of Frobenius permits the equivariance proved in EWC1. Infinite places are included in unramifiedness. | [arithmetic/sources/milne-cft403.pdf](arithmetic/sources/milne-cft403.pdf): Milne CFT4.03 Theorem0.4 and Hilbertclassfield paragraph printedp4/PDF13; Theorem0.8 printedp9/PDF18 |
 | EXT-VANDOORN-POWERFUL-SQRT-STEP-PROGRESSIONS | claim | proved / partial | Infinitely many three-term squareful progressions N,N+d,N+2d with d=2 sqrt(N)+1, constructed by a Pell equation. Consecutiveness in the increasing sequence of powerful numbers remains conjectural in that source. | [arithmetic/sources/abc-vandoorn-powerful-ap-2605.06697v1.pdf](arithmetic/sources/abc-vandoorn-powerful-ap-2605.06697v1.pdf): Theorem 1 and its Pellian construction |

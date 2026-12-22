@@ -3,7 +3,9 @@
 At the prime \(p=1\,628\,697\,788\,147\) the two coefficient embeddings
 of an icosahedral system give embedding dimension **five**. The first
 seventeen examples in [the prime-level calculation](HECKE_DEFORMATION_COMPARISON.md#prime-level-growth-for-a-fixed-icosahedral-image)
-give four. There is no assertion of least conductor.
+give four. The [four-character certificate](HECKE_ICOSAHEDRAL_SIX.md)
+gives at least six at \(1884598182272715599\) with the same multiplicity.
+There is no assertion of least conductor.
 
 The simplification is to use the six Sylow 5-subgroups of \(A_5\).
 Their permutation representation has the natural binary representation

@@ -2738,6 +2738,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Oriented halving with persistent labels | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
 | Exponent eight on a squarefree elliptic factor above 431 | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
 | Keeping the elliptic two-Selmer space at arbitrarily many squarefree raises | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
+| At least six generators with multiplicity two | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| A canonical ordinary character | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| A prime-value family of eligible fields | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| One geometric direction in this pencil | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| A split embedding problem for each threshold | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| A sharp bound for lifting tuples of involutions | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
 
 **Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
 

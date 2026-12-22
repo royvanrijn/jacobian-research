@@ -580,7 +580,10 @@ of P1.5–P1.8 this gives \(b=a\), \(e(A)=a+4\) and
 \(e(A/(U_N-1))=a+3\). All seventeen systems have multiplicity two,
 four generators and seven relations. The [sextic calculation](HECKE_ICOSAHEDRAL_FIVE.md)
 gives five generators and eight relations at 1628697788147,
-again with multiplicity two. Unboundedness at prime level remains open.
+again with multiplicity two. At \(1884598182272715599\),
+[four unramified characters](HECKE_ICOSAHEDRAL_SIX.md) force at least
+six generators and nine relations, still with multiplicity two.
+Unboundedness at prime level remains open.
 
 [Statement P10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=234) and
 [proof](../../unpublished/hecke-blocks/hecke-companion.pdf#page=71).
