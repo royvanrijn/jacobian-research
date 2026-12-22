@@ -1,6 +1,6 @@
 # Hecke Algebras and Arithmetic at 2
 
-Computations for the four volumes by Roy van Rijn. This is a draft package.
+Computations for the five volumes by Roy van Rijn. This is a draft package.
 The exact research revision and source directory are in SOURCE.txt.
 The README and command index accompany that snapshot. No DOI has been assigned.
 
@@ -43,7 +43,7 @@ more. The archive includes code, input data and a reference index.
 
 For the three lattices in Volume II, use the integral transfer and component checks before the directed isogeny calculation. The last uses NumPy, Sage on PATH and a C++ compiler. Its optional directory argument must designate an empty directory.
 
-In Volume IV the growing graph and equal-four tests check finite combinatorics and module calculations. They do not sample the infinite families. The individual prime law and the saving of one prime use the stated short character sum hypothesis.
+In Volume IV the graph, pairing and cube tests check finite configurations, moment identities and sample counts. The individual prime law and the saving of one prime use the stated short character sum hypothesis. In Volume V the equal-four, multiplicity and paired-prime tests cover finite modules and graphs. Prime selection and the infinite towers require the arguments in the text.
 
 ## Scope of the checks
 

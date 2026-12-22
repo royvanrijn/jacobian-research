@@ -1,0 +1,33 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2. Volume V. Tate–Shafarevich Groups and the Limits of Reconstruction",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-23",
+  "number": "V",
+  "short_title": "Tate–Shafarevich Groups and the Limits of Reconstruction",
+  "question": "How much arithmetic can remain hidden from every rational component?",
+  "summary": "Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational two-Selmer group is zero.",
+  "source": "main.tex",
+  "pdf": "volume-v.pdf",
+  "build": "python3 ../build.py --article V",
+  "abstract": "For a fixed elliptic curve over \\(\\Q\\), rational character\ntwists of rank zero with two-primary Tate--Shafarevich group\n\\((\\Z/4)^2\\) can give exponent \\(4n\\) over a totally real\nmultiquadratic field of degree \\(n=2^r\\). This is sharp.\nEven the groups, pairings, restrictions and traces over all\nproper subfields can leave the exponent undetermined. For fixed\nblocks of admissible primes we give the conditional group law\nin degrees four and eight.\nWe construct one genus-one curve of period and index two whose\nleast obstructing Brauer order is \\(4n\\) over every finite\nsubfield of an infinite tower. In a separate tower all rational\ncharacter twists of the original curve have trivial two-Selmer\ngroup, yet the exponent over each finite subfield equals its degree.\nThe proofs use successive Cassels--Tate pairings and integral\nrestriction and trace.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the three auxiliary faces and the simultaneous compatibility of traces, pairings and restrictions on all proper fields.",
+    "Check the passage from divisibility to full Brauer torsion, and the two tower inductions including non-coordinate subfields.",
+    "Audit the signed descent, quadratic pairing formula and the extra bit in the octic elementary divisors.",
+    "Audit conditional fairness on the exceptional octic stratum, the two relaxed primes and the order of limits in the fluctuation theorem.",
+    "Audit the contraction formula and the ramification minima, including the distinction between transposition and split primes.",
+    "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
+  ],
+  "dependencies": "Volume III supplies the squarefree level results. Volume IV supplies the marked pairings, cube reciprocity and the two relaxed primes."
+}

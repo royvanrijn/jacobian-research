@@ -1,0 +1,500 @@
+\documentclass[11pt,a4paper]{article}
+\input{signs.tex}
+\input{references.tex}
+\renewcommand{\HyperDestNameFilter}[1]{General.#1}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. General introduction}}
+\title{General introduction}
+\subtitle{An investigation into integral structure, arithmetic reconstruction and its limits}
+\runningtitle{General introduction}
+\author{Roy van Rijn}
+\date{}
+\newcommand{\leaf}[2]{\clearpage\phantomsection
+  \pdfbookmark[1]{#2}{route\thepage}
+  \begin{center}{\marcellus{8.35}\caps[120]{#1}\par}\vspace{8pt}
+  {\classicface\large\scshape #2\par}\vspace{6pt}
+  \rule{26pt}{.4pt}\end{center}\smallskip\noindent}
+\begin{document}
+\maketitle
+\noindent
+At every odd prime of good reduction the two curves
+\[
+  \begin{aligned}
+ E_0\colon\quad &y^2+xy=x^3-1,\\
+ E_1\colon\quad &y^2+xy+y=x^3-x^2-9x-8
+  \end{aligned}
+\]
+have point counts of the same parity. Both have conductor \(431\).
+We can say more. There is a Galois-equivariant identification of
+their points of order two. On each curve exactly one of the three
+nonzero points reduces to the identity at two. Does the identification
+match those two points?
+
+There is some reason to expect agreement. The traces at two are
+both \(-1\). All three points on either curve are defined over
+\(\Q_2\). Even the entire local action on the points of order two
+therefore agrees. Yet the answer is no.
+
+This difference can be read in three places. In the first volume
+we find the missing information in an integral Hecke algebra.
+In the second we add two points inside a modular Jacobian and
+test a differential. In the third we compare the two local lines
+with a global one. Only the first curve admits a nonzero class
+in its two-Selmer group.
+
+The last two volumes take up a question suggested by the second
+curve. When a class fails to exist over the rationals, what else
+does that rule out? We first vary the twist, keeping track of
+which classes lift together. Then we let several quadratic
+extensions act at once. We end with \(E_1\) itself, in a tower
+where every rational character twist has trivial two-Selmer group.
+
+\begin{quotation}\itshape
+How much arithmetic information survives when we decompose an
+integral object into its rational components?
+\end{quotation}
+\noindent
+This introduction gives examples and routes through the proofs.
+Roman numerals refer to volumes. The three papers of Volume I
+are I.1, I.2 and I.3. The sections headed P contain supplementary
+arguments.
+
+\leaf{I.1}{Reconstructing a multiplication table}
+Let \(\mathcal T\) be the completed integral Hecke order on the
+block of the two curves, and set \(A=\mathcal T/2\mathcal T\).
+There are four geometric eigenforms in the block. The two
+remaining ones are conjugate over \(\Q_2\). Reduction of each
+system of eigenvalues gives the same system. The simultaneous
+reduction has dimension four. We want its multiplication.
+
+\paragraph{How to obtain a lower bound.}
+For a sign operator \(W\) put \(u=1+W\) in the reduction.
+Then \(u^2=0\). There is a difference between knowing that
+relation and knowing how many independent vectors lie in the
+image of \(u\). The action of the involution on the modular
+curve supplies the latter information. It can force products
+to survive even when they are invisible at all the eigenpoints.
+
+\paragraph{How to obtain an upper bound.}
+Keep the sign and the unramified ordinary unit in the local
+Galois problem. The equations for the matrices restrict the
+products of their entries. In the comparison theorem the two
+bounds meet by testing the last possible classes of a finite
+local algebra. Every nonzero ideal in such an algebra meets
+the socle, the subspace killed by the maximal ideal. Hence a
+surjection injective on the socle is an isomorphism.
+
+\paragraph{The prime formula.}
+Take the ordinary weight-two block of the binary \(S_3\) system
+of a cubic field of negative prime discriminant \(-N\), with odd
+class number and complete splitting at two. Measure the marked
+depth \(r\) with \(U_N=1\), as in Theorem~\xref{th:primenormal}.
+On restoring the sign the answer is
+\[
+  A\simeq \F_2[u,x,z]/(u^2,ux^{r-1},x^r,uz,xz,z^2).
+\]
+Here \(x\) is a good-trace parameter and \(z\) accounts for
+the ordinary unit beyond the trace algebra. The basis contains
+\(r\) powers starting with \(1\), then \(r-1\) multiples of \(u\),
+then \(z\). Three endpoints span the socle.
+\[
+ \begin{array}{c|ccc}
+ N&431&2351&5791\\ \hline
+ r&2&3&4\\
+ \dim A&4&6&8
+ \end{array}
+\]
+At \(431\) all products in the radical vanish. The ordinary unit
+is still needed to account for its third direction.
+
+\leaf{I.2 and I.3}{How far do the data determine the answer?}
+The first change of level already raises a question about the
+order of operations. We can select the forms new at an added
+prime, or we can reduce the integral lattice. A form from the
+old level and a newform can have the same residual system.
+A rational projector separating them can have a denominator
+divisible by two.
+
+Paper I.2 describes the simultaneous old and new equations and
+compares their integral quotients. The calculation of saturation
+in Section~\xref{sec:saturation} is what lets us impose the
+conditions at several primes. The sign calculation survives the
+passage to the new lines under the hypotheses of that paper.
+The scalar-prime situation used for the geometry below has its
+own local calculation. A single formula for all added primes
+would miss that distinction.
+
+\paragraph{Keeping the field fixed.}
+At \(354871=11\cdot32261\) the class group of the imaginary
+quadratic field is cyclic of order \(476\). Its characters of
+order \(17\) have a common kernel. Squaring has two orbits on
+these characters. Thus the splitting field alone does not say
+which orbit we used.
+
+Theorem~\xref{th:orbit17} distinguishes the two answers by
+multiplication. Write \(t\) for the residual value of \(T_7\).
+The dimensions below are over \(\F_{16}\).
+\begin{center}
+\begin{tabular}{@{}lccc@{}}
+\toprule
+Polynomial of \(t\)&Length&Socle dimension&
+ \(\dim\m^2/\m^3\)\\\midrule
+\(T^4+T+1\)&16&3&5\\
+\(T^4+T^3+T^2+T+1\)&16&3&4\\\bottomrule
+\end{tabular}
+\end{center}
+The last column counts products modulo terms of degree at least
+three. The two algebras cannot be isomorphic. Even adding length
+and type to the splitting field would have left the question open.
+
+The examples point in two directions. One can seek finer arithmetic
+data, such as a distinguished place in a class group. One can also
+ask what sort of test could distinguish two proposed answers.
+The latter question leads beyond the original modular curve.
+
+\leaf{I.3}{A discrepancy invisible at every valuation precision}
+Restrict the residual representation at \(431\) to the imaginary
+quadratic fields of discriminants \(-7\) and \(-31\). There are
+now two ordinary units to mark. The classical deformation problem
+has an upper bound on the number of relations in a minimal
+presentation. The integral Hecke calculation exceeds that bound.
+
+\begin{center}\small
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Discriminant&\(-7\)&\(-31\)\\\midrule
+Modulus&256&128\\
+Relative embedding dimension&7&6\\
+Maximum relations on the Galois side&15&14\\
+Relations in the selected Hecke algebra&16&15\\\bottomrule
+\end{tabular}
+\end{center}
+This obstruction is unconditional for the specified complexes
+and marked problems. The count takes place in the integral image.
+At \(-31\) an action on cohomology with binary coefficients would
+see only fourteen of the eighteen dimensions of the reduction.
+See Theorem~\xref{th:persist431}.
+
+\paragraph{A separate hypothesis.}
+Suppose there is a representation over the full derived Hecke
+image with the prescribed traces, signs and ordinary units.
+This gives a surjection of marked rings. Its construction is
+an open step. The assertions about this map in the remainder
+of this page require that hypothesis for the field in question.
+
+At \(-31\) the map first fails to be injective modulo \(64\).
+Nevertheless, for the integer ring \(\mathcal O\) of any finite
+extension of \(\Q_2\), with uniformiser \(\pi\), the map induces
+a bijection on points with values in \(\mathcal O/\pi^h\) for
+every \(h\). Increasing the ramification does not help. Such tests
+see the integral closure of the defining ideal in the ambient
+power series ring (Theorem~\xref{th:bianchi-valuation-test}).
+
+A finite local ring with several tangent directions can do better.
+At \(-31\) a detector of composition length \(32\) exists and
+none of smaller length does (Theorem~\xref{th:bianchi-minimum-detector}).
+At \(-7\) an obstructed lift selects the cyclic alternative.
+Again all the truncated valuation tests agree.
+
+This example concerns how we test an integral algebra. The final
+volume concerns a different question about character components.
+The analogy will be useful. No Bianchi hypothesis enters that argument.
+
+\leaf{II}{Three lattices on the same rational constituents}
+At \(431\) send the two points labelled \(P_3\) into the modular
+Jacobian by the dual maps of the optimal quotients. The sum of
+the two images detects a missing differential. The computation
+in II, Chapter 1 and P4 uses the action on halves of the points.
+It puts the distinction between the connected lines into the
+geometry of a quotient.
+
+Now add \(41\) and \(61\) and impose newness at both primes.
+We can compare the optimal quotient \(O\), the embedded dual
+\(D\) and a Shimura Jacobian \(H\) of discriminant \(41\cdot61\).
+The rational constituents agree on the selected block. Even the
+local order, of rank \(288\), is common to the three objects.
+The multiplicity of the residual representation in the torsion
+killed by the maximal ideal is quite different.
+\[
+ \begin{array}{c|ccc}
+ &D&H&O\\\hline
+ \text{multiplicity}&2&8&18
+ \end{array}
+\]
+On the quotient the two raises give \(2,6,18\) in succession.
+On the embedded dual the multiplicity remains two. The comparison
+between them passes through a polarisation. Its kernel on this
+block has binary dimension \(192\) and length \(622\).
+
+\paragraph{How far apart are the lattices?}
+A rational Hecke-equivariant isogeny gives one way to measure
+the discrepancy. Minimise the contribution of the chosen maximal
+ideal to the two-adic valuation of the degree. Direction matters.
+Theorem~\xref{th:minima} gives
+\[
+            O\longrightarrow H:\quad302,\qquad
+            H\longrightarrow O:\quad798 .
+\]
+These are local contributions. The degree of a global isogeny
+also has contributions from the other maximal ideals.
+
+For the proof, follow the embedded dual in
+Section~\xref{sec:polarisation}, the transfer of lattices in
+Section~\xref{sec:jl-transfer} and the component groups in
+Section~\xref{sec:components}. The numerical minimisation comes
+last. A comparison of rational endomorphism algebras alone would
+not determine even the smaller of the two numbers.
+
+\leaf{III}{One local line and one global line}
+Return to the common module \(E_0[2]\simeq E_1[2]\). Write
+\(W_i\) for the connected line of the \(i\)-th curve. At \(431\)
+the strict Selmer dimension is zero. What remains of the descent
+is a test against one global line \(D\).
+\[
+ W_0=\langle P_1\rangle,\qquad W_1=\langle P_2\rangle,\qquad
+ D=\langle P_1\rangle.
+\]
+Indeed a unit of the cubic field has residues \(5,7,3\) modulo
+eight. The two entries congruent to three modulo four give the
+vector \((0,1,1)\) of \(P_1\). Theorem~\xref{th:selmerline} yields
+\[
+   \dim_{\F_2}\Sel_2(E_i/\Q)=\mathbf1_{\{D=W_i\}} .
+\]
+This is the promised distinction between the curves. It explains
+a difference of Selmer dimensions without first finding a rational
+point on either curve.
+
+\paragraph{What can be recovered in the opposite direction?}
+A congruence identifies torsion modules up to a certain precision.
+At a place where the Kummer conditions match, that identification
+also carries the local Selmer condition. Volume III asks how much
+of the congruence can be reconstructed when we retain statistics
+of the two Selmer groups on common twists.
+
+The information retained matters. Knowing an order, knowing
+the position of a subgroup in a common space and knowing the
+images of chosen generators constitute three different experiments.
+Section~\xref{sec:inverse-selmer} specifies the observations in each
+reconstruction statement. It also gives examples in which a loss
+of the markings makes a product invisible.
+
+\paragraph{Seeing a class on the other factor.}
+At \(13361=431\cdot31\), rational points and congruences yield
+a different measurement of the same precision. On the specified
+positive-density stratum a generator on one factor gives a visible
+class of exact order \(32\) on the other. The construction works
+in both directions. The order assertion and the passage to the
+primitive modular Jacobian are separate steps. See
+Theorems~\xref{th:visibleorder} and~\xref{th:visjac}.
+
+\leaf{III}{Ranks and the information in a distribution}
+At \(5603=431\cdot13\) the coefficient fields of the two
+factors have degrees \(108\) and \(87\). These degrees explain
+the sizes of the jumps in the rational ranks. Four twists
+exhibit all four pairs in the limiting law.
+\begin{center}
+\begin{tabular}{@{}rccc@{}}
+\toprule
+Twist&First rank&Second rank&Limiting mass of the pair\\\midrule
+\(-91\)&0&0&\(1/28\)\\
+\(1\)&0&87&\(13/28\)\\
+\(5\)&108&0&\(13/28\)\\
+\(13\)&108&87&\(1/28\)\\\bottomrule
+\end{tabular}
+\end{center}
+The twists in the first column are individual examples
+(Proposition~\xref{th:fivetwists}). The last column comes from
+the joint law in order of absolute discriminant. It cannot be
+estimated from those four examples.
+
+The arithmetic and analytic conclusions use imported results.
+Theorem~\xref{th:individualrank} uses the finiteness preprint
+cited there to pass from corank to rank. It applies the split
+ordinary converse of Sweeting after pairing twists of complementary
+rank. The hypotheses on the ordinary prime enter at this step.
+
+\paragraph{Why the average needs another theorem.}
+Exceptional twists of high analytic order could have density
+zero and still change a second moment. The uniform tail in
+Theorem~\xref{th:ranktail} allows the moment calculation.
+In the limiting table the two normalised orders have means
+\(1/2\) and joint mean \(1/28\). Their correlation is
+\[
+                \frac{1/28-1/4}{1/4}=-\frac67 .
+\]
+With the conductor of the twisted newform as height the answer
+is instead \((1-\sqrt{13})/(1+\sqrt{13})\).
+
+The last chapter keeps the Selmer data marked and studies
+logarithms of \(L\)-values. A shift to the right of the centre
+gives independent Gaussian limits under the stated conditions.
+The central result is a transfer from individual laws
+(Theorem~\xref{th:logtransfer}). The missing individual lower
+tails remain a genuine analytic question.
+
+\leaf{IV}{Growing families of twists}
+Write \(A=E_1^{(-17447)}\). On the admissible twists of \(A\)
+two fixed classes span a plane. Lifting them from \(2\)-Selmer
+to \(4\)-Selmer is tested by a single alternating bit \(B_1\).
+If the plane survives, there is a second bit \(B_2\), and then,
+on further survival, a third bit \(B_3\).
+
+Choose a squarefree product of \(k\) distinct admissible primes.
+Each vector of \(\F_2^k\) specifies a subproduct. We can now ask
+for the largest linear space of vectors on which the entire plane
+lifts to \(16\)-Selmer at every vertex. The directions are allowed
+to share primes. In this formulation we must understand both the
+individual tests and their dependence across vertices.
+
+On the first kernel the second test is quadratic. On a space
+where it vanishes the third is cubic. Theorem~\xref{th:overlap-reciprocity}
+proves the degree bounds even when multiplying directions
+cancels ramified primes. At the heart of the argument are two
+auxiliary primes at which one relaxes the local conditions.
+Their matrix reads successive bits wherever they are defined.
+
+\paragraph{The threshold.}
+Use the two prime populations of Section~\xref{sec:sixteen}.
+Sample uniformly with product at most \(X\) and \(k\to\infty\),
+\(k\le C\log\log X\) for fixed \(C>0\). The typical dimension
+\(n\) after the first bit is \(k\) with zero first colours and
+\(k-1\) with both colours allowed. Put
+\[
+ d=\left\lfloor\frac{\sqrt{24n+49}-9}{2}\right\rfloor,\qquad
+ \mu=\prod_{i\ge1}(1-2^{-i})^{-1}.
+\]
+Theorem~\xref{th:sixteen-threshold} gives maximum \(d\) with
+probability tending to one if \(d^2+9d+8<6n\). At equality
+the number of successful \(d\)-spaces tends to a Poisson variable
+of mean \(\mu\). With limiting probability \(e^{-\mu}\) there
+is no such space, and the maximum drops by one.
+
+This sharp transition uses mixed estimates for arithmetic tests.
+Merely replacing the pairings by random independent polynomials
+would not prove it.
+
+\leaf{IV and V}{Counting vertices and changing the field}
+A different statistic counts individual vertices rather than
+linear spaces. In the preceding family let \(M\) count the
+vertices passing the first two tests, and \(Z_8\) those with
+rank zero and exact two-primary group \((\Z/8)^2\).
+A vertex counted by \(M\) contributes to \(Z_8\) precisely when
+the third bit is one. The origin survives indefinitely and never
+contributes.
+
+Theorem~\xref{th:eight-count} conditions on the first colours,
+coarse size ranges and the full quadratic table. On histories of
+total probability tending to one, the conditional distribution of
+\[
+                         \frac{2Z_8-M}{\sqrt M}
+\]
+approaches the standard normal law. The fraction \(Z_8/2^k\)
+tends to \(1/4\) for zero first colours and \(1/8\) for both
+colours. Removing the conditioning introduces a discrete shift
+of the same order as the Gaussian fluctuation.
+
+\paragraph{Fixing every rational group instead.}
+Set \(T=A^{(19417)}\) and write \(X(B/K)=\Sha(B/K)[2^\infty]\).
+Take a totally real multiquadratic field \(F\) of degree \(n=2^r\),
+\(r\ge1\). Require that for every character, including the trivial
+one, \(T^\chi\) have rational rank zero and
+\(X(T^\chi/\Q)\simeq(\Z/4)^2\). The signed traces give
+\[
+                       \exp X(T/F)\mid 4n .
+\]
+Theorem~\xref{th:maxsha} attains \(4n\) in infinitely many
+fields of each degree. Theorem~\xref{th:sha-multiplicity} counts
+the cyclic factors reaching it by a contraction on the span of
+the rational Selmer planes. A construction with \(2n\) such
+factors makes the planes independent.
+
+The choices of primes are essential. In the restricted family
+of three-cycle primes the biquadratic maximum is eight. Allowing
+transposition primes raises it to sixteen. The distribution
+in Section~\xref{sec:fieldlaw} keeps its own prime population
+and conditions on the complete rational lifting histories.
+
+\leaf{V}{The last three questions}
+\paragraph{Would all proper subfields suffice?}
+In degree eight there are seven quadratic fields and seven quartic
+fields. One can match the groups \(X(T/K)\) on every proper
+subfield, compatibly with actions, pairings, restrictions and
+traces, and still obtain either of the following answers upstairs:
+\[
+       (\Z/4)^{16},\qquad
+       (\Z/2)^2\oplus(\Z/4)^{12}\oplus(\Z/8)^2 .
+\]
+The orders agree. The exponents differ. The auxiliary pairing of
+Lemma~\xref{lem:auxpair} distinguishes the two possibilities.
+Theorem~\xref{th:properfields} constructs pairs in every degree
+\(2^r\) for \(r\ge2\).
+
+\paragraph{Can one equation require obstructions of increasing order?}
+Consider the genus-one curve
+\[
+ w^2=19417(192u^4-16000u^3v+149865u^2v^2+
+                         1957801uv^3+4557257v^4).
+\]
+In one infinite totally real multiquadratic extension, its period
+and index stay two over every finite subfield. The least order of a
+Brauer class obstructing a rational point over that subfield is
+four times its degree (Theorem~\xref{th:brauertower}).
+
+\paragraph{What if every rational group vanishes?}
+For this question return to \(E_1\), before either twist.
+In a different infinite totally real multiquadratic extension,
+for every finite subfield \(F\) all the rational character
+twists have trivial two-Selmer group. Yet
+\[
+               \exp X(E_1/F)=[F:\Q].
+\]
+Theorem~\xref{th:pathtower} proves this for all finite subfields,
+including those that are not stages of the chosen tower.
+The two towers answer different questions. Neither construction
+uses a limiting law from the preceding volume.
+
+\medskip\noindent
+The next page gives the proof routes through the collection.
+\leaf{Reading routes}{Where the arguments meet}
+The dependencies are one-way. The three papers of Volume I can
+be read in order. Volume II uses I.1 and I.2. Volume III uses
+the Hecke calculations and the local geometric comparison.
+Volume IV starts from the arithmetic graphs of III. Volume V
+uses particular inputs from I, III and IV. A common example
+need not carry the logical weight of a proof.
+
+\paragraph{For the reconstruction method.}
+Start with I.1, Sections 1, 4 and 5. Read the sign calculation
+in Section 2 for the lower bound and Section 3 for the local
+equations. Follow the old and new quotients in I.2. For the first
+failure of determination by a splitting field, turn to
+Theorem~\xref{th:orbit17}. For the limits of valuation tests read
+I.3, Appendices E--H, keeping the marked representation hypothesis
+in view.
+
+\paragraph{For the two curves.}
+Read Section~\xref{intro:line}, II, Chapter 1 and P4, then
+Theorem~\xref{th:selmerline}. This short route ends with
+Selmer dimensions one and zero. To follow the second curve
+further, turn to V, Chapter 11. Its proof uses the trace
+calculation of V, Chapter 6 and the inverse matrices in
+Theorem~\xref{th:pathinverse}.
+
+\paragraph{For the statistical results.}
+Begin with III's graph construction, then IV, Chapters 1--6
+and P14. For the sharp linear threshold add Chapters 7, 10--14.
+Chapter 15 counts exact groups. The individual prime problem in
+Chapters 8 and 9 has a short character sum hypothesis. The
+threshold and the exact eight count do not require it.
+
+\paragraph{For the limits of reconstruction.}
+Start with the opening example of V. Read IV, Chapters 4--6 for
+the common plane and the relaxed matrix. Return to V, Chapters
+4--8 for the integral action, the trace bound and the auxiliary
+test. Chapters 9--11 then move from two fields with matching
+proper diagrams, through one fixed torsor, to the original curve.
+
+\medskip\noindent
+The computational index follows this introduction. Each entry
+identifies a finite input or test. The proofs of the uniform
+estimates and the infinite constructions are in the chapters.
+\end{document}

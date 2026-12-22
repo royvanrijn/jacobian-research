@@ -6,7 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Hecke Algebras and Arithmetic at 2](hecke-algebras-and-arithmetic-at-2/) | four volumes in preparation |
+| [Hecke Algebras and Arithmetic at 2](hecke-algebras-and-arithmetic-at-2/) | five volumes in preparation |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | ready for author review and Hexagon upload |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |

@@ -1,0 +1,238 @@
+\section{Poisson laws at the critical dimension}\label{sec:critical}
+
+It remains to pass from the joint estimate in
+Proposition~\ref{prop:sixteen-joint} to the count of successful
+spaces in Theorem~\ref{th:sixteen-threshold}. We keep the notation
+and the two prime populations of Section~\ref{sec:sixteen}.
+The first dependence among candidate spaces is the obstruction
+to using the count for a direct sum.
+
+\subsection{Counting dependencies}
+
+We give details of the critical window, since a two-space estimate
+alone does not imply a Poisson limit. Use \(d=\theta(n)+O(1)\)
+in what follows. Write
+\[
+             \nu=\genfrac{[}{]}{0pt}{}{n}{d}_2\,2^{-g(d)} .
+\]
+For \(m\ge1\) fixed let \(I_m\) count ordered tuples of \(m\)
+successful spaces in direct sum. Set \(I_0=1\). Work throughout
+under the sample conditional on \(\mathcal G\).
+
+First, the losses in (4) disappear on averaging over the orientations
+of any fixed list under \({\rm GL}_n(\mathbb F_2)\). The span is
+uniform of dimension \(D_0\le(m+1)d\), with ranks unchanged.
+The chance of \(b\ge t\) is at most
+\[
+          2^{-t(n-D_0-O_C(\log k))}\,O(1),\qquad 1\le t\le D_0.
+                                                               \tag{6}
+\]
+Indeed there are \(2^{O_C(\log k)}\) candidate short words
+including arbitrary small coordinates. Count independent lists of
+\(t\) of them and multiply by the probability of containing a
+fixed \(t\)-space, at most \(\mu 2^{-t(n-D_0)}\).
+For \(b\ge1\) the loss exponent in (4) is \(o(nb)\) uniformly.
+Thus the total exceptional contribution is negligible relative
+to \(2^{-r_2-r_3}\). This averaging is purely over the subspaces,
+not a symmetry imposed on the arithmetic. For each size and
+colour stratum we may count the same list of subspaces in its
+own coordinates. Summing uses \(\sum\Pr(S_0)\le1\) for the
+exceptional term and \(\sum\Pr(\mathcal G\cap S_0)=1-o(1)\) for
+the main term. All additive errors remain negligible after
+\(2^{O_m(k^2)}\) choices.
+
+Independent uniform \(d\)-spaces are in direct sum with probability
+\(1-o(1)\) by a union bound for intersection with the preceding
+span. On such lists the ranks add, since a polynomial on one
+summand extends by projection, vanishing on all others. Consequently
+\[
+                     \mathbb E I_m=(1+o(1))\nu^m.              \tag{7}
+\]
+
+\subsubsection{The first dependent space}
+
+Fix \(m\) spaces \(W_i\) in direct sum \(U_0\) and add a distinct
+\(d\)-space \(W\). Put
+\[
+      a=\dim(W\cap U_0),\quad a_i=\dim(W\cap W_i),\quad
+      t=a-\sum a_i .
+\]
+The loss in \(r_2+r_3\) from \((m+1)g(d)\) is at most
+\[
+                          2t+\sum_i g(a_i).                   \tag{8}
+\]
+For degree one the loss is \(a\). On the graded piece of degree
+\(s\ge2\) the dual restriction maps are exterior inclusions.
+The intersection of \(\bigwedge^s W\) with
+\(\bigoplus_i\bigwedge^s W_i\) is exactly
+\(\bigoplus_i\bigwedge^s(W\cap W_i)\). To check this contract a
+tensor by any linear functional killing \(W\). The components of
+the result lie in independent summands because \(s-1\ge1\).
+Each component therefore vanishes separately. In a basis extending
+\(W\), vanishing of every such contraction says that the tensor
+belongs to \(\bigwedge^s W\). Apply this to each component, then
+use a basis adapted to the two spaces. Summing the graded ranks
+gives a lower bound for the actual rank by lifting independent
+vectors degree by degree. This proves (8). Equality can fail,
+since higher monomials can impose linear conditions after restriction.
+
+For a uniform \(W\), the probability of this intersection pattern
+is at most a constant depending on \(m\) times
+\[
+  2^{\sum_i a_i(d-a_i)-(\sum_i a_i)(n-d)
+                            -t(n-(m+1)d)}.                    \tag{9}
+\]
+Choose the indicated intersections in each summand. In the quotient
+by their sum choose \(t\) more dimensions in the image of \(U_0\),
+in at most \(\mu 2^{tmd}\) ways. The resulting \(a\)-space must
+lie in \(W\), costing at most \(\mu 2^{-a(n-d)}\).
+
+Suppose now \(d\le\theta(n)\). Write
+\(\Delta=n-d-g(d)/d\ge0\). Multiplying (9) by two to the power
+(8), each \(a_i\) contributes exponent
+\[
+       -a_i\left(\Delta+\frac{(d-a_i)(d+a_i-3)}6\right).
+\]
+Since \(W\) is distinct, \(a_i\le d-1\), and every positive
+\(a_i\) thus saves \(\Omega(d^2)\). Positive \(t\) saves
+\(\Omega(n)\) as well. There are only polynomially many patterns.
+Average over orientations as in (6) within each pattern. Hence
+\[
+       \mathbb E\big[(N_d-m) I_m-I_{m+1}\big]=o(\nu^{m+1}).
+                                                               \tag{10}
+\]
+The random variable on the left counts precisely the first
+dependent extensions and is nonnegative.
+
+\subsubsection{Finishing the proof}
+
+Above \(\theta\), \(\nu\to0\) since
+\(n-d-g(d)/d\) is an integral multiple of \(1/6\).
+Apply (7) for \(m=1\) at the first integer strictly above.
+Success is hereditary. At the last integer strictly below,
+\(\nu\to\infty\), and (7), (10) at \(m=1\) give
+\(\mathbb E[N_d(N_d-1)]\sim\nu^2\). Thus a space exists with
+high probability.
+
+At equality \(\nu\to\mu\). For \(0\le s\le1\) put
+\(G_m(s)=\mathbb E[I_m s^{N_d-m}]\), setting terms with
+\(N_d<m\) to zero. Then \(G_m(1)\to\mu^m\) and
+\[
+             0\le G'_m(s)-G_{m+1}(s)\le o(1)
+\]
+uniformly for fixed \(m\), by (10), with equality of the two
+functions for \(m=0\). Integrate back from one, iterating \(r\)
+times. The error after the terms of order \(0,\ldots,r-1\)
+has limit superior at most \(\mu^r(1-s)^r/r!\) by (7).
+Letting \(r\to\infty\) gives \(G_0(s)\to e^{\mu(s-1)}\).
+Tightness follows from (7), and uniqueness of power series gives
+convergence of point masses, hence total variation. With \(N_d\)
+bounded, any failure of directness gives a first dependent
+extension of bounded size. Use (10) and then tightness.
+Removing the common conditioning costs \(o(1)\) on these events.
+We do not infer convergence of unconditioned moments from that step.
+
+For variable \(k\) use the
+\hyperref[sec:extremes]{typical product count}
+to restrict to \(k\sim\delta L_X\) in probability with \(\delta=1/384\)
+or \(1/192\), respectively. The estimates are uniform along every
+sequence in this range.
+
+\subsubsection{When only the conductor is bounded}
+
+For completeness the prime count in the last assertion has
+\((k-m_X)/\sqrt{m_X}\Rightarrow Z_0\). Here is a proof using
+only the same product estimates. Bias a product \(m\le X\) by
+\(\log m/\log X\), costing \(o(1)\) in total variation by the
+lower count \(\gg X e^{m_X}/\log X\) and discarding \(m<X^{1-\epsilon}\)
+for each fixed \(\epsilon>0\). Distinguish a prime with weights
+\(\log q\) and call the remaining product \(D\). Relative to
+independent inclusion of each eligible \(p\le X\) with probability
+\(1/(p+1)\), the law of \(D\) has weight proportional to
+\[
+             W(D)=\frac{D}{X}
+               \sum_{\substack{q\le X/D\\q\nmid D}}\log q ,
+\]
+where the sum uses eligible primes. The reference mass of \(D\)
+is proportional to \(1/D\). Thus \(W\) is bounded and has mean
+bounded below by the lower count and
+\(\prod_{p\le X}(1+1/p)\asymp e^{m_X}\) on these primes.
+For \(v=\log D/\log X\le1-\epsilon\) the weight is uniformly
+\(\delta+o(1)\) by the fixed-field prime theorem, since the
+omitted log sum is at most \(\log D\). For \(v>1\) it vanishes.
+The independent probability of \(|v-1|\le\epsilon\) for
+\(0<\epsilon<1/2\) is \(O(\epsilon+1/\log X)\). Weight the
+indicator by \(2v\), single out one prime and sum
+\((\log p)/p\) over an interval of log length \(2\epsilon\log X\)
+after fixing the remaining product. In summing first over that
+product one may drop the exclusion of \(p\) since all terms are
+nonnegative.
+
+Put \(Y=X^{1/(\log\log X)^2}\). The expected contribution to
+\(v\) from \(p\le Y\) is \(O((\log\log X)^{-2})\). By the boundary
+estimate and Markov's inequality, \(W(D)\) differs in mean absolute
+value by \(o(1)\) from \(\delta\) times the indicator that the
+product of the primes above \(Y\) is at most \(X\). This last
+weight is independent of the smaller primes. The expected number
+above \(Y\) is \(O(1+\log\log\log X)\), also after bounded
+reweighting with mean bounded below. Below \(Y\) the sum of
+independent indicators has mean and variance
+\(m_X+O(1+\log\log\log X)\). Its centred normalised characteristic
+function tends to \(e^{-t^2/2}\) by Taylor expansion of the
+logarithms, with total cubic error \(O_t(m_X^{-1/2})\).
+Adding the larger primes and the distinguished prime changes the
+normalised count by \(o_{\Pr}(1)\). This proves the claimed limit.
+
+Consequently \(\theta(n)-(\sqrt{6m_X}-9/2)\) tends to a centred
+normal of variance \(3/2\) by Taylor expansion, even allowing the
+pivot. Its distribution functions converge uniformly by continuity.
+In a fixed bounded window about the moving centre, the finitely
+many integer atoms therefore have total mass \(o(1)\) and the
+probabilities of the unit intervals converge uniformly to the
+corresponding Gaussian probabilities. Tightness controls the
+rest. This proves both the disappearance of exact ties and the
+rounded law in total variation. \(\square\)
+
+\subsection{Finite controls and scope}
+
+The checker (\texttt{check\_exact\_sixteen.py})
+uses only Python 3. Its Python 3.12.3 run checked 32 fibre deletions,
+including the obstruction when a prescribed difference cannot fit
+inside the fibre. With two fixed disjoint three-spaces in seven
+dimensions it checked all 11,811 choices of a third three-space.
+The graded loss bound was strict in 21,406 of the 23,622 single-degree
+tests. It also checked 27,120 dual tests annihilating the tail
+triples on three-spaces in six dimensions.
+
+For scale, the table is a second, purely combinatorial control.
+In the model of independent uniform zero-constant quadratic and cubic
+polynomials, the mean is exactly \(\nu\) and the relative second
+factorial moment is
+\[
+ \frac{\mathbb E[N_d(N_d-1)]}{\nu^2}
+ =\frac{\sum_{a=0}^{d-1}\genfrac{[}{]}{0pt}{}{d}{a}_2\genfrac{[}{]}{0pt}{}{n-d}{d-a}_2
+                 2^{(d-a)^2+g(a)}}{\genfrac{[}{]}{0pt}{}{n}{d}_2}.
+\]
+Indeed the two restrictions agree on the intersection and are
+otherwise free by an adapted basis. Choose the intersection and
+the image in the quotient, then a graph into the first space
+modulo the intersection. The checker uses integer counts and
+rational division before rounding.
+
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cccc@{}}\toprule
+\(n\)  &  \(d\)  &  Mean  &  Relative second factorial moment\\\midrule
+10  &  4  &  3.203391  &  2.313432\\
+13  &  5  &  3.342975  &  1.596915\\
+20  &  7  &  3.435348  &  1.049628\\
+24  &  8  &  3.449185  &  1.011835\\
+33  &  10  &  3.459366  &  1.000366\\
+38  &  11  &  3.461056  &  1.000046\\
+\bottomrule\end{tabular}\end{center}
+
+In particular the first two critical sizes have substantial
+overlap effects even in this control. The table gives no finite
+conductor predictions. The arithmetic result uses the written
+mixed comparison and the orientation count. It neither samples
+individual prime twists nor requires an individual prime spin law.

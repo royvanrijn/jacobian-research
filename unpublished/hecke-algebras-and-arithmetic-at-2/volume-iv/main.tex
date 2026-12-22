@@ -2,83 +2,65 @@
 \input{../signs.tex}
 \input{../references.tex}
 \renewcommand{\HyperDestNameFilter}[1]{IV.#1}
-\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. Volume IV. Higher Reciprocity and Tate--Shafarevich Groups}}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. Volume IV. Randomness and Extremes in Arithmetic Families}}
 \title{Volume IV}
-\subtitle{Higher Reciprocity and Tate--Shafarevich Groups}
-\runningtitle{IV. Higher Reciprocity and Tate--Shafarevich Groups}
+\subtitle{Randomness and Extremes in Arithmetic Families}
+\runningtitle{IV. Randomness and Extremes in Arithmetic Families}
 \author{Roy van Rijn}
 \date{}
 \begin{document}
 \maketitle
+\newcommand{\division}[2]{%
+ \par\Needspace{10\baselineskip}\bigskip
+ \phantomsection\addcontentsline{toc}{section}{\protect\textsc{Part #1. #2}}%
+ \begin{center}\marcellus{10.5}\caps[80]{Part #1. #2}\end{center}}
 \begin{abstract}
-For a fixed elliptic curve over \(\Q\), rational character
-twists of rank zero with two-primary Tate--Shafarevich group
-\((\Z/4)^2\) can give exponent \(4n\) over a totally real
-multiquadratic field of degree \(n=2^r\). This is sharp.
-Even the groups, pairings, restrictions and traces over all
-proper subfields can leave the exponent undetermined. For fixed
-blocks of admissible primes we give the conditional group law
-in degrees four and eight.
-We construct one genus-one curve of period and index two whose
-least obstructing Brauer order is \(4n\) over every finite
-subfield of an infinite tower. In a separate tower all rational
-character twists of the original curve have trivial two-Selmer
-group, yet the exponent over each finite subfield equals its degree.
-The proofs use successive Cassels--Tate pairings and integral
-restriction and trace.
+A fixed plane of two-Selmer classes can lift at every vertex of
+a large space of twists. For the twist by \(-17447\) of a curve
+of conductor \(431\), we determine the largest dimension for
+lifting to \(16\)-Selmer in two families ordered by prime product.
+The threshold in dimension \(n\) after the first test is
+\(d^2+9d+8=6n\). At equality the number of successful
+\(d\)-spaces has a Poisson limit. We also count twists of rank
+zero with two-primary group \((\Z/8)^2\). The fluctuation
+combines a discrete shift and an independent Gaussian.
+The proofs use simultaneous Cassels--Tate pairings and higher
+reciprocity for directions with overlapping supports.
 \end{abstract}
 \begingroup\small\tableofcontents\endgroup
 
 \begin{readingguide}
-Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use.
+Volume III supplies the graph construction and the local conditions. The first six chapters develop the pairing tests used throughout this volume.
 A prefix I.\(j\) indicates paper \(j\) of Volume I. Other Roman
 prefixes indicate volumes. The P numbers identify supplementary proofs.
 \end{readingguide}
 
 \input{introduction.tex}
 
+\division{I}{Higher arithmetic information}
 \input{kernels.tex}
-
 \input{pairings.tex}
-
 \input{prescription.tex}
-
 \input{prime-pairings.tex}
-
 \input{shared-planes.tex}
-
 \input{cubes.tex}
+\input{relaxed.tex}
+\input{overlap.tex}
 
+\division{II}{Arithmetic randomness}
 \input{growing.tex}
-
 \input{spin.tex}
-
 \input{saving.tex}
+\input{hidden.tex}
+\input{origin.tex}
 
-\input{squarefree.tex}
-
-\input{exponent-four.tex}
-
-\input{exponent-eight.tex}
-
-\input{lifting.tex}
-
-\input{multiquadratic.tex}
-
-\input{equal-four.tex}
-
-\input{actions.tex}
-
-\input{subfields.tex}
-
-\input{distribution.tex}
-
-\input{brauer.tex}
-
-\input{paths.tex}
+\division{III}{Extremal laws and fluctuations}
+\input{extremes.tex}
+\input{sixteen.tex}
+\input{critical.tex}
+\input{counting.tex}
 
 \supplements
-
 \input{P14.tex}
 
 \paragraph{AI assistance and review.}

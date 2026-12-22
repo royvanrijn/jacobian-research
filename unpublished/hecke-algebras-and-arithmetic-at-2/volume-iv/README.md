@@ -1,12 +1,10 @@
-# Hecke Algebras and Arithmetic at 2. Volume IV. Higher Reciprocity and Tate–Shafarevich Groups
+# Hecke Algebras and Arithmetic at 2. Volume IV. Randomness and Extremes in Arithmetic Families
 
 [Read Volume IV](volume-iv.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
 
-Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational two-Selmer group is zero.
+Two twisting primes agree at the first pairing. At the second, the same plane survives for one and disappears for the other. How often can an entire subspace survive? Chapters 1–6 construct the pairings, Chapters 7–11 study how their labels vary and Chapters 12–15 count the surviving subspaces and exact groups.
 
-For the exponent theorem, read Chapters 1–3, 5 and 10–12. For the two fields in the introduction, follow 19417 from Chapter 4 through Chapters 11 and 13. Chapter 14 counts the possible groups for fixed blocks of primes. Chapter 15 doubles the torsor at 19417. Chapter 16 returns to the untwisted curve of conductor 431. For individual prime twists, read Chapters 4, 7 and 8. The latter distribution uses a short character sum hypothesis. The exponent theorem does not require that estimate.
-
-Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use.
+For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14. Chapter 15 studies exact groups of type (8,8). The individual prime law and the one-prime saving in Chapters 8–9 use a short character sum hypothesis. Volume III supplies the graph construction. Chapter 5 proves the general calculation with two relaxed primes before overlapping supports are introduced.
 
 ## Contents
 
@@ -14,23 +12,20 @@ Volume III supplies the graph construction, the squarefree level results and the
 - [1. Arithmetic graphs and Selmer kernels](kernels.tex)
 - [2. Simultaneous Cassels–Tate pairings](pairings.tex)
 - [3. Prescribing higher primary groups](prescription.tex)
-- [4. Second pairings and random graphs](prime-pairings.tex)
+- [4. Second pairings and shared Selmer planes](prime-pairings.tex)
   - [Higher pairings on shared Selmer planes](shared-planes.tex)
 - [5. Higher reciprocity on cubes](cubes.tex)
-- [6. Growing graphs and extremal laws](growing.tex)
-- [7. Prime twists and octic spins](spin.tex)
-- [8. Saving a twisting prime](saving.tex)
-- [9. Exact Tate–Shafarevich groups at squarefree conductor](squarefree.tex)
-  - [Exponent four at squarefree level above 431](exponent-four.tex)
-  - [An elliptic primary group of exponent eight](exponent-eight.tex)
-  - [Lifting at squarefree conductor](lifting.tex)
-- [10. Integral arithmetic over multiquadratic fields](multiquadratic.tex)
-- [11. Unbounded exponent with fixed rational groups](equal-four.tex)
-- [12. Sharp exponent bounds and Galois actions](actions.tex)
-- [13. What all proper subfields miss](subfields.tex)
-- [14. The distribution of exponents with fixed rational groups](distribution.tex)
-- [15. One genus-one curve in a tower of fields](brauer.tex)
-- [16. Maximal exponent with trivial rational Selmer groups](paths.tex)
+  - [Reading two relaxed primes at arbitrary precision](relaxed.tex)
+- [6. Reciprocity with overlapping prime supports](overlap.tex)
+- [7. Growing Selmer graphs](growing.tex)
+- [8. Prime twists and octic spins](spin.tex)
+- [9. Saving a twisting prime](saving.tex)
+- [10. Hidden arithmetic in randomly labelled graphs](hidden.tex)
+- [11. Changing the origin of a Selmer pairing](origin.tex)
+- [12. The largest surviving Selmer subspaces](extremes.tex)
+- [13. The exact 16-Selmer threshold](sixteen.tex)
+- [14. Poisson laws at the critical dimension](critical.tex)
+- [15. Counting exact primary groups in a cube](counting.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
 ## Proof sources
@@ -42,16 +37,13 @@ Volume III supplies the graph construction, the squarefree level results and the
 - [Selmer graphs and surviving cubes in growing dimension](../../../research/arithmetic/HECKE_GROWING_PAIRINGS.md)
 - [The individual second pairing as a spin](../../../research/arithmetic/HECKE_PRIME_SPIN.md)
 - [Saving a twisting prime in higher descent](../../../research/arithmetic/HECKE_PRIME_SHORTER.md)
-- [Exponent four at squarefree level above 431](../../../research/arithmetic/HECKE_SQUAREFREE_FOUR.md)
-- [A squarefree elliptic curve with two independent classes of order eight](../../../research/arithmetic/HECKE_SQUAREFREE_EIGHT.md)
-- [Testing the exponent after a squarefree raise of the 431 curves](../../../research/arithmetic/HECKE_SQUAREFREE_LIFTING.md)
-- [Unbounded exponent with every rational group fixed at four](../../../research/arithmetic/HECKE_EQUAL_FOUR.md)
-- [The largest exponent over a totally real multiquadratic field](../../../research/arithmetic/HECKE_SHA_EXPONENT.md)
+- [Overlapping prime supports](../../../research/arithmetic/HECKE_OVERLAPPING_CUBES.md)
+- [Hidden arithmetic in shuffled graphs](../../../research/arithmetic/HECKE_SHUFFLED_GRAPH.md)
+- [Changing the origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md)
+- [The threshold and the critical law](../../../research/arithmetic/HECKE_EXACT_SIXTEEN.md)
+- [Exact groups of type (8,8)](../../../research/arithmetic/HECKE_EIGHT_COUNT.md)
 
-- [Two full fields above the same proper-subfield diagram](../../../research/arithmetic/HECKE_PROPER_SUBFIELDS.md)
-- [Conditional distributions and the sharp exponent](../../../research/arithmetic/HECKE_EQUAL_FOUR_LAW.md)
-- [One genus-one curve and two towers](../../../research/arithmetic/HECKE_BRAUER_TOWER.md)
-- [Paired primes and elementary divisors in degree eight](../../../research/arithmetic/HECKE_PAIRED_PATHS.md)
+The [two marked primes](../../../research/arithmetic/HECKE_TWO_MARKS.md) extend Chapter 15 beyond this manuscript snapshot.
 
 ## Computations
 
@@ -59,12 +51,10 @@ Volume III supplies the graph construction, the squarefree level results and the
 
 ## Review
 
-The proper-subfield check evaluates formal modules in ranks two through five. The Brauer calculation verifies the quartic and all 31 nonempty products through degree 32. The paired-prime calculation verifies four sextic readings, both graph families through six pairs and the finite doubling calculation on 2825 subspaces. The distribution calculation tests Smith forms and tensor identities on finite inputs. The prime selections, the order of limits in the exponent law and the infinite tower arguments require mathematical review.
-
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
 - [ ] **21. Verify the simultaneous first pairing and the count for a specified flag.**
-  In [Theorem G](pairings.tex), check the square primitives, shared exterior relations and minimality relative to the marked field. Derive the count for a specified flag in [Theorem H and its corollary](prescription.tex). Check independence of the exterior squares in the simultaneous prescription and the restriction to admissible products in the density. The twisting primes enter the conductor with exponent two. Compare the [squarefree examples](squarefree.tex) and [lifting results](lifting.tex) with the hypotheses of the prescription. General semistable prescription remains open.
+  In [Theorem G](pairings.tex), check the square primitives, shared exterior relations and minimality relative to the marked field. Derive the count for a specified flag in [Theorem H and its corollary](prescription.tex). Check independence of the exterior squares in the simultaneous prescription and the restriction to admissible products in the density. The twisting primes enter the conductor with exponent two. Compare the [squarefree examples](../volume-v/squarefree.tex) and [lifting results](../volume-v/lifting.tex) with the hypotheses of the prescription. General semistable prescription remains open.
 - [ ] **20. Audit the higher pairing comparison, gluing and uniformity in conductor order.**
   - In [Theorem H](prescription.tex), check the adjoint, ambiguity of the orthogonal lift and Morgan's local coboundary terms at every excluded prime. Verify that earlier forms on both twists omit the latest quadratic factor. Translation of the enlarged tuple must preserve these forms and reverse the selected sign on the restriction of scalars. Take each conductor limit before enlarging the prime set.
   - For zero wedges verify the self-dual code on the enlarged list of graph curves, the auxiliary lines, the local conditions at added vertices and the change to a fixed reference twist, including conditions at reference primes.
@@ -76,4 +66,6 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 The 111 internal descents test the four-cycle table through the first pairing. Check separately the marked radicals, the isogeny on four-torsion, orthogonal reduction on 64 forms, inertia differences through five pairs and graph gluing through five vertices. The higher pairings on curves and their conductor distribution need a proof review beyond these finite checks.
 
-Review [uniformity in growing dimensions](growing.tex), the short-sum hypotheses and the [integral action](actions.tex) separately.
+Review [uniformity in growing dimensions](growing.tex), the short-sum hypotheses and the transition from finite graphs to arithmetic densities separately.
+
+The new finite checks cover the overlap calculation, shuffled labels, quadratic tables, small threshold examples and the exact count (2,592 surviving small columns out of 10,368). Review the growth range, factorial moments, the order of the prime and dimension limits and the discrete and Gaussian terms in Chapter 15 separately.

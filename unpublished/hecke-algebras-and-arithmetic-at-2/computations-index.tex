@@ -226,6 +226,13 @@ For both discriminants in~\xref{th:persist431} run
 \texttt{bianchi\_31} with \texttt{-{}-both}. Use
 \texttt{bianchi\_marks} for~\xref{th:marktrace} and~\xref{th:fibre31}.
 
+\begingroup\raggedright
+\paragraph{I.3. Testing the missing relation.}
+Run \texttt{check\_bianchi\_points.py} on the two Smith tables.
+It checks the obstruction at \(-7\) and the finite reductions for
+Theorem~\xref{th:bianchi-minimum-detector}. It does not construct
+a marked global representation.
+
 \paragraph{II. Sign bounds and polarisation.}
 Use \texttt{manin\_sign\_bound} for the two finite ranges
 in~\xref{th:signsurvey}. For the local kernels at
@@ -237,6 +244,7 @@ Use \texttt{integral\_jl}, \texttt{jl\_components} and
 \texttt{jl\_minima} for the packet and the directed degrees
 (\xref{th:jlpacket}, \xref{th:minima}).
 
+\clearpage
 \paragraph{III and IV. Local lines and higher pairings.}
 For~\xref{th:twoscalar} use \texttt{scalar\_selmer}.
 The infinitude assertion in~\xref{th:fixedsigngaps} is separate.
@@ -257,12 +265,23 @@ For~\xref{th:depthten} use \texttt{raised\_reciprocity}
 with \texttt{-{}-through-six} and \texttt{raised\_brandt}
 with argument \(30253\).
 
-\paragraph{IV. From twists to field extensions.}
 Use \texttt{pairing\_cubes} and \texttt{growing\_pairings} for
 the finite tests in~\xref{th:uniformcube} and~\xref{th:largest}.
 The routines \texttt{prime\_spin} and \texttt{prime\_shorter}
 check finite inputs. The individual prime law in~\xref{th:spinsums}
-uses a short-sum hypothesis. Use \texttt{squarefree\_lifting}
+uses a short-sum hypothesis.
+
+\paragraph{IV. Overlapping supports and fluctuations.}
+Three tests concern the passage from a single pairing to a family.
+Use \texttt{overlapping\_cubes} for the character sum,
+\texttt{shuffled\_graph} for the likelihood identity and
+\texttt{selmer\_origin} for binary quadratic tables.
+For Theorems~\xref{th:sixteen-threshold} and~\xref{th:eight-count}
+use \texttt{check\_exact\_sixteen.py} and \texttt{check\_eight\_count.py}.
+The estimates for averages over primes are separate arguments.
+
+\paragraph{V. From twists to field extensions.}
+Use \texttt{squarefree\_lifting}
 for~\xref{th:liftbit} and \texttt{equal\_four} for the examples
 in~\xref{th:equalfour} and~\xref{th:bifield}.
 
@@ -276,4 +295,11 @@ quartic and the first two radicands \(721,14017\).
 For~\xref{prop:pathoctic}, \texttt{paired\_paths} distinguishes
 the two sextic square classes over \(\Q(\sqrt{329})\) and checks
 the matrix identities on up to six pairs.
+
+\paragraph{V. The last layer.}
+Use \texttt{check\_sha\_multiplicity.py} with \texttt{--exhaust}
+for the small graph minima of Theorem~\xref{th:sha-budget-tables}.
+The finite search concerns binary graphs. The realisation of those
+graphs by primes uses the pairing arguments.
+\par\endgroup
 \end{document}

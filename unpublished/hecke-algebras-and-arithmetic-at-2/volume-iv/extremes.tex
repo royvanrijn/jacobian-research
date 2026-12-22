@@ -1,0 +1,619 @@
+\section{The largest surviving Selmer subspaces}\label{sec:extremes}
+
+We now compare three choices of directions. With a fixed partition the
+tests are indexed by subsets of the blocks. Choosing disjoint supports
+after seeing the pairings gives more candidates. Allowing overlaps
+changes the counting problem again. In the first two cases we use
+the populations, scales and estimates of Section~\ref{sec:growing}.
+For arbitrary linear subspaces the integral description in
+Section~\ref{sec:overlap} replaces the partition.
+\subsection{The extremal laws in conductor order}
+
+\begin{theorem}[Largest surviving cubes]\label{th:largest} Take \(k\to\infty\),
+\(k\le CL\). The following equivalents hold in probability.
+The first row uses \(\mathcal P\), and the rest work for either
+population. Here \(j\ge2\) is fixed. Sizes are numbers of
+directions, so a cube of dimension \(r\) has \(2^r\) twists.
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}p{.56\linewidth}c@{}}
+\toprule
+Allowed selection & Maximum, to first order\\
+\midrule
+Primes with every two-prime bit zero & \(2\log_2 k\)\\
+Surviving through \(j\), choose from a prescribed partition of fixed size \(s\ge j\) & \((j!\log_2 k)^{1/(j-1)}\)\\
+Surviving through \(j\), choose arbitrary disjoint blocks of size at most fixed \(s\ge j\) & \((s\,j!\log_2 k)^{1/(j-1)}\)\\
+Surviving through \(j\), arbitrary disjoint nonempty blocks & \(\big((j-1)!\, k\log_2 k\big)^{1/j}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+In the last row the leading constant is attained using equal block
+sizes, allowing unused primes. Disjoint supports are essential to
+the question answered by that row. We discuss unrestricted linear
+subspaces separately below.
+\end{theorem}
+
+\subsubsection{Independent sets and a prescribed partition}
+
+In a uniform labelled graph on \(n_0\) vertices the chance a specified
+\(r\)-set is independent is \(2^{-\binom r2}\).
+Two such events intersecting in \(a\) vertices have probability
+ratio \(2^{\binom a2}\) relative to independence. For
+\(r>(2+\epsilon)\log_2 n_0\) the first moment tends to zero.
+For \(r=\lfloor(2-\epsilon)\log_2 n_0\rfloor\) the excess
+second moment divided by the squared first moment is at most
+\[
+           \sum_{a=1}^r (r^2/n_0)^a 2^{a(r-1)/2}=o(1).
+\]
+Use the union bound on \(a\) prescribed common vertices. This is
+the elementary first-order clique argument applied to the
+complement. The tail theorem transfers it, since \(h=o(\log k)\)
+deleted vertices affect the answer by at most \(h\).
+
+For cubes put
+\[
+ g(r)=\sum_{t=t_0}^j\sum_{d=1}^t\binom rd
+      =r^j/j!+O_j(r^{j-1}).
+\]
+A specified surviving \(r\)-set of blocks costs \(g(r)\) bits.
+For two \(r\)-sets with \(a\) common blocks the cost is exactly
+\(2g(r)-g(a)\) in the model. The same second moment argument
+works with \(g(a)\le a g(r)/r\), since \(g(a)/a\) is increasing.
+Use \(r\) a fixed factor below or above the indicated threshold.
+
+To transfer moments at this scale delete only blocks meeting
+the first \(O_{C,j}(\log\log(k+3))\) positions. Require later
+primes to have log at least \(U=(1+\log k)^{10}\), a
+probability \(1-o(1)\) event by (GR4). In its conditional population
+the absolute errors from (GR8) for one or two cubes are
+\(O_j(k^{O_j(1)}e^{-c_j\sqrt U})\), negligible even relative to
+\(2^{-2g(r)}\). Indeed process the union of the two collections of
+tested subsets in decreasing size, counting a shared test once.
+The deleted count is \(o(r)\) for every fixed \(j\). This proves
+the second row, without assuming that (GR7) holds on this longer tail.
+
+\subsubsection{Allowing the blocks to move}
+
+For blocks of size at most \(s\) there are at most
+\((O_s(k^s))^r\) choices. For the upper bound keep just the top
+test on each \(j\)-subset, together with the lower-history
+requirements. These tests cost at least \(\binom rj\) bits up to
+the additive errors of (GR8), using one active prime per block.
+In detail, in the survival event replace each top zero indicator
+by half its availability plus half the sign. Availability on
+this subset follows from lower-degree requirements on proper
+subsets. No requirement involving the other \(j\)-sets contains
+all the active primes. After the replacements bound the remaining
+probability by one. This works even for singleton blocks, for
+which an isolated higher bit need not have a known law.
+The preceding short deletion and first moment prove the upper
+bound in the third row.
+
+For the lower bound choose \(r\) disjoint labelled blocks of
+size \(s\) uniformly from the remaining \(n_0\sim k\) positions.
+For a second choice let \(a\) be the number of its blocks lying
+entirely in the union of the first choice. Retain all first
+requirements. In the second choice process every face involving
+a block with a private prime, in decreasing size. Use this prime
+as one active coordinate, and meet every other block of the
+face. Each factor from the first choice omits that prime, so
+(GR8) applies. All proper-face requirements needed to drop the
+availability remain. Drop the \(g(a)\) remaining tests on the
+second side at the end of this stage, and process the first
+choice. The joint probability is at most
+\(2^{-2g(r)+g(a)}\) plus the same negligible error.
+The probability of at least \(a\) wholly contained blocks is
+at most \(\binom ra(sr/n_0)^{sa}\). Thus the second moment
+ratio exceeds one by at most
+\[
+       o(1)+\sum_{a=1}^r
+       \big[r(sr/n_0)^s\,2^{g(r)/r}\big]^a .
+\]
+This tends to zero a fixed factor below the third threshold.
+
+\subsubsection{Arbitrary disjoint directions}
+
+Now take \(U=k^{2j+4}\) and drop \(O_{C,j}(\log k)\) positions
+as in (GR7). Write \(n_0\sim k\) for the remaining size, and use
+the conditional population satisfying the size cutoff. All errors
+from polynomially many applications of (GR8) are negligible even
+after multiplication by \(\exp(O_j(k\log k))\). In (GR8) the active
+positions may be chosen at will. Inactive primes stay in the
+common multiplier, so the use of (GR8) here is uniform even when
+block size tends to infinity.
+
+There are at most \((r+1)^{n_0}\) systems of \(r\) labelled
+blocks. The upper argument with \(\binom rj\) bits gives the
+threshold
+\[
+         r_*=\big((j-1)!\, n_0\log_2 n_0\big)^{1/j}
+\]
+since \(\log r_*\sim(\log n_0)/j\). Test just
+\(r=\lceil(1+\epsilon)r_*\rceil\), as a larger cube contains
+one of that size. Restoring the dropped primes adds at most
+their number to the maximum, by disjointness.
+
+For the lower bound take \(r=\lfloor(1-\epsilon)r_*\rfloor\)
+and a fixed \(\eta>0\) with \((1-\epsilon)^j<1-\eta\).
+Use \(r\) equal blocks of size \(s=\lfloor(1-\eta)n_0/r\rfloor\).
+Two independently chosen labelled systems give a bipartite
+multigraph, one vertex per block on either side. Each shared
+prime gives an edge. A vertex with an unused prime on the other
+side has degree below \(s\). Call a component closed if all its
+degrees are \(s\). A closed component has equally many vertices
+on both sides and equal prime unions. Write \(a\) for the total
+number of vertices on \emph{one} side of the closed components
+and \(c\) for their number.
+
+The required probability estimate, relative to \(2^{-2g(r)}\),
+is at most \(1+o(1)\) if \(a=0\). Otherwise it is at most
+\[
+            2^{\binom{c+j-1}{j}+O_j(a^{j-1})}+o(1).           \tag{GR9}
+\]
+Bounding the loss by \(g(a)\) alone would be too expensive
+when one large component is closed.
+
+\begin{itemize}
+\item Remove a vertex of degree below \(s\) by processing all its
+  remaining faces in decreasing size on that side. A private
+  prime relative to the remaining opposite side exists. Include
+  it among the active primes exactly as above. Once those tests
+  are removed, delete the vertex and its edges. This removes
+  every nonclosed component, since a neighbour of a deleted
+  vertex loses an edge. All these tests pay their full cost.
+\item For the remaining tests of size \(j\), form a new bipartite
+  graph on the two lists of \(j\)-subsets. Join two subsets
+  if they can be matched by shared primes. In each component
+  drop the test at one root for an upper bound. Traverse a
+  spanning tree outwards. For the current test choose the \(j\)
+  matching primes to its already removed parent. No remaining
+  test on the opposite side sees them all, since their endpoints
+  are exactly that parent. No other test on the same side sees
+  them all either. Apply (GR8) to obtain the factor \(1/2\).
+  The lower tests are still present for availability. Finally
+  drop all remaining smaller tests at cost \(O_j(a^{j-1})\)
+  bits on the two sides together.
+\item Each closed component has a perfect matching by regularity
+  and Hall's condition. Identify the two sides by these
+  matchings. On \(j\)-subsets one may move a single occupied
+  position across a contracted edge to an empty position, keeping
+  every other match fixed. Both orientations are available by
+  traversing the subset graph in either direction. On a connected
+  graph these moves connect any configurations with equal counts.
+  Indeed edge transpositions generate all permutations, and
+  transpositions of two equal occupancy bits can be skipped.
+  Thus the subset graph has at most \(\binom{c+j-1}j\) components,
+  by distributing \(j\) tokens over \(c\) components. This proves
+  (GR9), including the vacuous case \(a<j\).
+
+\end{itemize}
+We finish the second moment estimate explicitly. For closed
+component sizes \(a_1+\cdots+a_c=a\), specifying the two sets of
+labels in each part costs at most \(r^{O(a)}\) choices including
+compositions. Conditional on the first system the probability of
+the required union equalities is
+\[
+                 \frac{(n_0-sa)!\prod_i(sa_i)!}{n_0!}.
+\]
+By the log factorial estimate, the negative binary logarithm is
+at least
+\[
+ s\big[a\log_2(1/(1-\eta))+(c-1)\log_2 r\big]
+                       -O((c+1)\log n_0).
+\]
+Indeed discard the nonnegative complementary entropy term and
+use \(\sum_i a_i\log_2(r/a_i)\ge(c-1)\log_2 r\), minimised
+at \(a-c+1,1,\ldots,1\) for fixed \(a,c\). Now
+\(r^{j-2}=o(s)\), so the lower-degree cost in (GR9) and the label
+costs are \(o(sa)\) uniformly. Also for some fixed \(\gamma>0\)
+\[
+ \binom{c+j-1}j
+ \le (c-1)r^{j-1}/j!+O_j(a^{j-1})
+ \le (1-\gamma)(c-1)s\log_2 r+O_j(a^{j-1}).
+\]
+The last inequality is the choice of \(\eta\). The total
+contribution with \(a>0\) is therefore bounded by a sum of
+\(2^{-\Omega_\eta(sa)}\) over \(1\le c\le a\le r\), hence
+is \(o(1)\). A single configuration passes with probability
+\((1+o(1))2^{-g(r)}\). Applying the second moment to the fraction
+passing proves the last row.
+
+\subsection{Typical conductors and the meaning of a cube}
+
+In the unrestricted squarefree population supported on the chosen
+prime set, \(k/L\to\delta\) in probability. Sum (GR2) in the
+central range to get a lower bound of order
+\(X e^M/\log X\). The log-weight upper bound outside
+\(|k-M|\le\epsilon M\) is smaller by the Poisson tail estimate
+with mean \(M+O(1)\), and products \(\le\sqrt X\) count just
+once. Thus all the extremal equivalents apply with \(k\) replaced
+by \(\delta L\). The graph on \(\mathcal P\) fails full labelled
+total variation convergence even when compared to the uniform
+graph with the same random size. Use the same forced prefix on
+the central range. For \(\mathcal U_0\) one may instead retain only
+the \(\mathcal P\) vertices for the graph. Their number is
+\((1/384+o_{\Pr}(1))L\), by the same upper bound with the two
+prime colours summed separately, giving two Poisson tails.
+Condition on the product \(d\) of the other colour. The retained
+product has cutoff \(X/d\) and its usual conditional law at its
+size. With high probability \(\log\log(X/d)\sim L\). Indeed
+retained products \(\le Y=\exp((\log X)^{1-\epsilon})\)
+contribute at most
+\(O(X(\log X)^{1/384-1}(\log Y)^{1/384})\) by counting the
+other colour and summing the retained reciprocal Euler product.
+This is negligible. Hence the same graph conclusions apply.
+
+The \hyperref[th:pairlaw]{quadratic law}
+gives two further distinctions in the \(\mathcal P\) population.
+
+\begin{itemize}
+\item On an independent set every \emph{even} subproduct survives the
+  second test. For every subproduct to survive, the individual
+  \(t_i\)'s there must also vanish. On the tail, if the number
+  \(m\) of zero labels tends to infinity in probability, the
+  largest such prime-coordinate set has size
+  \((2+o_{\Pr}(1))\log_2 m\), by the joint tail theorem. This
+  does not predict \(m\).
+\item If arbitrary independent square classes are allowed to share
+  primes, the largest linear subspace surviving the second
+  test has dimension \(k/2+O_{\Pr}(1+\log\log(k+3))\).
+  In fact the polar matrix of the quadratic law has off-diagonal
+  entries \(e_{ij}+t_i+t_j\). Its tail is asymptotically uniform
+  alternating even given the labels, in averaged total variation.
+  A uniform alternating matrix in size \(n\) kills each nonzero
+  vector with probability \(2^{1-n}\), so its expected kernel
+  size is below three. The full nullity is at most the tail
+  nullity plus \(h\). For polar rank \(2a\) the maximum isotropic
+  dimension is \(k-a\) by symplectic reduction. The quadratic
+  function restricts to a linear function there, so one further
+  equation suffices. This argument concerns height two only.
+
+\end{itemize}
+These are asymptotic statements in maximum conductor, with no
+individual-prime equidistribution assumption. They do not determine
+higher lifting on arbitrary overlapping square classes or the
+untrimmed conditional law on exponentially rare full histories.
+
+\subsection{Context and checks}
+
+\href{https://arxiv.org/pdf/1702.02325\#page=59}{Smith, Theorem 6.4}
+controls residue symbols on prime boxes subject to size and
+separation hypotheses, with a permutation average. Here we retain
+increasing labels, and treat the moving second pairing and the
+residue symbols together. The classical comparison for the first
+extremal row is the clique problem in the complement, discussed
+by \href{https://combinatorica.hu/~p\_erdos/1976-05.pdf\#page=1}{Bollobás and Erdős}.
+Only the elementary leading estimate is used and proved above.
+
+Run the finite checker \texttt{check\_\allowbreak{}growing\_\allowbreak{}pairings.py}
+with Python 3. It enumerates all 32,768 graphs on six vertices,
+checking the triangle fibres and the independence histogram. It
+also fixes one partition up to relabelling and runs all 945, 2,800
+and 15,400 second partitions for \((r,s,n_0)=(4,2,9),(3,3,10),
+(4,3,12)\). It counts components using actual matchings and tests
+the loss bound by binary ranks for independent homogeneous forms
+at heights two, or two and three. These are finite checks of the
+combinatorics. They neither compute new arithmetic pairings nor
+certify the analytic estimates.
+
+\subsection{Allowing arbitrary intersections}\label{sec:linear}
+We now use the full space of prime squareclasses and the filtration
+from Section~\ref{sec:overlap}. Every point on a successful subspace
+must pass all the tests through the specified height.
+
+\subsection{A deterministic extension bound}
+
+\begin{proposition}[Every choice of primes]\label{prop:cube-extension}
+Fix \(j\ge2\). Any \(d\)-space in \(K\) passing through \(j\) extends by one dimension if
+\[
+  \dim K-d>\sum_{i=0}^{j-1}(2^{j-i}-1)\binom di .
+                                                               \tag{2}
+\]
+For fixed height this gives
+\(M_j\ge ((j-1)!\,k)^{1/(j-1)}-O_j(1)\) when \(j\ge3\),
+and \(M_2\ge k/2-O(1)\).
+\end{proposition}
+
+\paragraph{Proof.}
+Let \(v_1,\ldots,v_d\) be a basis and vary \(x\) in a complement.
+For \(I\subseteq[d]\) let \(\Delta_I\) denote the product of its
+differences. The new coset passes exactly when every
+\(\Delta_I a(x)\) vanishes modulo \(2^{j+1}\), by integer Boolean
+inversion. This holds at zero. Subtract the value there. For
+\(i=|I|\ge j\) the resulting difference already has \(j+1\)
+factors of two. For \(i<j\) the condition is
+\[
+  \sum_{g:\,g(v_l)=1\ (l\in I)} c_g\,g(x)=0\pmod {2^{j-i}},
+\]
+with binary values lifted to integers. Choose nonnegative
+representatives for the coefficients. For this sum \(s\) and
+\(m=j-i\), the zero indicator is
+\([Z^{2^m-1}](1+Z)^{2^m-1+s}\bmod2\), by binary factorisation
+of the power. Its Boolean degree is at most \(2^m-1\), since each
+factor \((1+Z)^{c_g g(x)}\) equals
+\(1+g(x)((1+Z)^{c_g}-1)\) over the binary field. Under (2) the
+product of the indicators has degree below the dimension of the
+complement. Its sum there is even by summing monomials. Zero
+contributes one, so another solution exists. The leading term of
+the cost for \(j\ge3\) is \(d^{j-1}/(j-1)!\). \(\square\)
+
+This parallels the extension argument for ordinary polynomials in
+\href{https://drops.dagstuhl.de/storage/00lipics/lipics-vol040-approx-random2015/LIPIcs.APPROX-RANDOM.2015.680/LIPIcs.APPROX-RANDOM.2015.680.pdf\#page=2}{Cohen--Tal, Theorems 1 and 19}.
+Here extension must handle the carries in (1). Applying an ordinary
+constant-subspace bound successively on smaller spaces would lose
+the desired power of \(k\).
+
+\subsection{The arithmetic law}
+
+\begin{theorem}[Largest linear Selmer cubes]\label{th:maximal-linear-cubes}
+Fix \(j\ge3\) and \(C>0\). Sample \(p_1<\cdots<p_k\) uniformly
+with product at most \(X\) from either \(\mathcal P\) or
+\(\mathcal U_0\), with \(k\to\infty\), \(k\le C\log\log X\).
+With probability tending to one,
+\[
+ (j!k)^{1/(j-1)}-O_{C,j}(1)
+ \ \le M_j\le\
+ (j!k)^{1/(j-1)}+O_{C,j}(\log k).                              \tag{3}
+\]
+At height two \(M_2=k/2+O_{\Pr,C}(\log k)\) in either population.
+For a uniform squarefree product up to \(X\) on the same prime set,
+the leading equivalents hold with \(k\) replaced by
+\(\delta\log\log X\), respectively \(\delta=1/384,1/192\).
+The ordering is by the ambient product, equivalently by the
+conductor of the twist by that product.
+\end{theorem}
+
+In particular the 16-Selmer maximum has leading constant \(\sqrt6\).
+The disjoint-support maximum at the same height is only
+\((2k\log_2 k)^{1/3}(1+o_{\Pr}(1))\) by the
+\hyperref[sec:extremes]{disjoint extremal law}.
+
+\subsubsection{The arithmetic input}
+
+Take \(t_0=2\) on \(\mathcal P\) and \(1\) on \(\mathcal U_0\).
+Drop the first \(h=\lceil H_{C,j}\log(k+1)\rceil\) positions and
+put \(n=k-h\). Condition on \(\log p_{h+1}\ge k^{2j+4}\). By
+\hyperref[sec:growing]{(4) in the product count}
+this has probability \(1-o(1)\) for \(H_{C,j}\) large. Write
+\(\mathbb E\) for expectation in this conditional population. In
+the tail space \(\mathbb F_2^n\) write
+\(f_t(x)={\bf1}_{F_t(x)=S}(-1)^{B_t(x)}\), zero where undefined.
+The only cancellation input is
+\[
+ \left|\mathbb E f_t(x)\prod_{i\in J}w_i\right|
+ \le \epsilon_k=\exp(-c_{C,j} k^{j+2}),                        \tag{4}
+\]
+for \(t_0\le t\le j\), \(J\) any \(t\) distinct positions in the
+support of \(x\), and \(|w_i|\le1\) independent of the \emph{value}
+of prime \(i\) when the other primes are fixed. Indeed take the
+entire support as one block in
+\hyperref[sec:growing]{the uniform face estimate (8)}
+and those positions as the active primes. The size cut is an
+individual interval. Absorb polynomial factors and the conditioning
+denominator into the exponential. Any number of factors each
+missing some active position can be grouped into these \(t\)
+weights. This applies to tests at other twists whose supports
+overlap almost completely with that of \(x\).
+
+\subsubsection{Upper bound with no genericity restriction}
+
+For any \(d\)-space choose a basis with private pivot positions
+by row reduction. For each \(j\)-subset of rows take their sum
+\(x\). Its \(j\) pivots are not all used by any other such sum.
+Passing everywhere implies every one of these tests is defined
+and zero. Bound its indicator by \((1+f_j(x))/2\), including at
+undefined inputs. On expanding the product, every nonconstant
+term costs (4) by choosing one of its tests. The probability is
+at most \(2^{-\binom dj}+\epsilon_k\). There are at most \(2^{dn}\)
+spaces. For \(d=\lceil(j!n)^{1/(j-1)}\rceil+j+1\),
+\(\binom dj/d\ge(d-j+1)^{j-1}/j!\), proving the tail upper
+bound. Intersecting with the tail costs at most \(h\) dimensions.
+
+\subsubsection{How to isolate one evaluation}
+
+Write \(\mathcal B_t(W)\) for the space of degree at most \(t\)
+Boolean functions on \(W\) vanishing at zero. Its dimension in
+\(d\) variables is \(m_t(d)=\sum_{i=1}^t\binom di\).
+For a list of one or two linear tail spaces \(W_i\) take the \emph{direct sum}
+of these function spaces, even if the domains intersect.
+For \(J\) of size \(t\) write \(P_J(x)=\prod_{a\in J}x_a\)
+in ambient prime coordinates. Suppose each set of at most \(j\)
+coordinates restricts independently to each \(W_i\). Let \(r_t\)
+be the rank of the vectors
+\[
+              (P_J|_{W_i})_i,\qquad |J|=t .
+\]
+
+\begin{lemma}[Distribution on restrictions]\label{lem:cube-restrictions}
+Fix \(t_0\le t\le j\). Let \(E_{t-1}\) denote full passage of every listed space through
+\(t-1\). On this event the tuple of \(B_t\)'s belongs to the direct
+sum above. For any linear functional \(\lambda\) on that sum which
+does not kill all the indicated vectors,
+\[
+ \left|\mathbb E\,{\bf1}_{E_{t-1}}(-1)^{\lambda((B_t|_{W_i})_i)}
+       \right|\le\epsilon_k.                                  \tag{5}
+\]
+Consequently \(\Pr(E_t)\le 2^{-r_t}\Pr(E_{t-1})+\epsilon_k\).
+When the vectors span the whole sum, the bound is an equality
+up to additive error at most \(\epsilon_k\), also for any specified
+tuple of polynomials in place of zero.
+\end{lemma}
+
+\paragraph{Proof.}
+Choose \(J\) on whose vector \(\lambda\) takes value one. On each
+space make the \(t\) selected coordinates the first \(t\) variables.
+A degree at most \(t\) polynomial supported on their all-ones
+fibre is a constant multiple of their product. Indeed it is the
+product times a function of the remaining variables, and degrees
+add. In degree less than \(t\) it must be zero.
+
+It follows first that \(E_{t-1}\) can be tested using only points
+outside those fibres. Induct on earlier heights. The lower tests
+there give full earlier survival everywhere by this same vanishing
+argument, so reciprocity applies before each new test. For the
+height \(t\) character, on each summand subtract one evaluation on
+the fibre if its functional takes value one on \(P_J\). What remains
+annihilates the kernel of restriction to the outside points, hence
+is a linear combination of evaluations there. Exactly \emph{one} fibre
+evaluation was used, because there are at most two summands and
+the sum of the bits is one. All other evaluations and all earlier
+conditions omit a selected prime. Extend individual outside signs by
+one where undefined and include the outside survival indicators.
+For the one inside evaluation use \(f_t\). Now (4) gives (5).
+Fourier inversion leaves at most a fraction \(2^{-r_t}\) of
+characters without this saving. Only the trivial character remains
+when the rank is full. \(\square\)
+
+The single-space version gives a conditional coefficient law on
+sufficiently spread out overlapping directions. The two-space
+version controls dependencies without a joint random-polynomial
+assumption on the whole prime cube.
+
+\subsubsection{Counting the tests lost by a pair}
+
+Call a \(d\)-space good if the independence condition above holds
+and every nonzero vector has Hamming weight greater than
+\(2d(j-1)\). For \(d\asymp n^{1/(j-1)}\), \(j\ge3\), almost
+every \(d\)-space is good. Take a \(d\) by \(n\) matrix with
+independent fair entries. Failure of coordinate independence
+costs \(O_j(n^j2^{-d})\) by summing small column relations. A
+nonempty row sum of weight at most \(2d(j-1)\) costs in total
+at most \(2^{d-n} n^{O_j(d)}\), including failure of row rank.
+Conditioning on goodness gives a uniform good space.
+
+On a single good space the \(P_J\) span \(\mathcal B_t\). Indeed
+even after deleting fewer than \(t\) coordinates the remaining
+coordinate forms span the dual, since there is no nonzero vector
+supported on the deletions. Write any monomial of positive degree
+at most \(t\) as a product of \(t\) linear forms, repeating a
+factor by idempotence. Expand one factor at a time in coordinates,
+excluding all already used in that term. This gives the claim.
+It only requires minimum weight at least \(t\).
+
+For two good spaces \(W,W'\), put \(U=W+W'\) and let \(Z\)
+be the span in \(U\) of words of weight less than \(j\). Put
+\[
+ b=\dim Z,\qquad a=2d-\dim U+b .
+\]
+Then \(a\) is the intersection dimension of the images of the
+two spaces in \(U/Z\). Indeed \(Z\) lives on at most
+\(b(j-1)\le2d(j-1)\) positions by choosing a basis of short words.
+Thus both spaces inject, and \(0\le a\le d\). Furthermore
+\[
+                    r_t\ \ge\ 2m_t(d)-m_t(a).                 \tag{6}
+\]
+To see this, every linear form on \(U/Z\) pulled back to \(U\)
+is in the span of coordinates outside *any* deletion of fewer
+than \(t\) positions. The annihilator of those coordinates is
+contained in \(Z\). Repeat the factor expansion, now for polynomials
+on \(U/Z\). The restrictions of such polynomials give all pairs
+agreeing on the intersection. Extend a basis of the intersection
+separately on the two sides and use the union as a basis of the
+sum. Add the two coordinate polynomials and subtract their common
+part. This proves (6).
+
+For independent uniform good spaces and \(1\le l\le d\),
+\[
+ \Pr(a\ge l)\ \le\ 2\big(2^{2d-n}\textstyle\sum_{i<j}
+                                \binom ni\big)^l .             \tag{7}
+\]
+Stack the two independent random matrices before conditioning.
+The span of row combinations whose images have weight less than
+\(j\) has dimension \(a\) in the coefficient space of dimension
+\(2d\). It includes the full kernel. Choose \(l\) independent
+combinations in at most \(2^{2dl}\) ways. Their images are
+independent uniform words. The conditioning probability exceeds
+one half for large \(n\). This estimate handles pairs with zero
+intersection but almost coincident directions.
+
+\subsubsection{Closing the lower bound}
+
+Write \(g(d)=\sum_{t=t_0}^j m_t(d)\).
+For a single good space (5) gives passage probability
+\(2^{-g(d)}+O_j(\epsilon_k)\), uniformly. At any height \(t\)
+conditioned on previous passage on this space its coefficient
+vector is therefore uniform up to total variation
+\(O_j(2^{g(d)}\epsilon_k)\). These statements are for the
+size-conditioned sample. We do not divide the discarded
+\(o(1)\) probability by a rare survival probability.
+
+For a pair, (5) and (6) give the upper bound
+\(2^{-2g(d)+g(a)}+O_j(\epsilon_k)\). Average the passing indicator
+over all good spaces to get \(Y\). Using (7),
+\[
+ \frac{\mathbb E Y^2}{(\mathbb E Y)^2}
+ \le 1+o(1)+O_j(1)
+     \sum_{l=1}^d 2^{-l(n-2d-O_j(\log n))+g(l)} .              \tag{8}
+\]
+All additive errors are negligible even after multiplication
+by \(2^{2g(d)}\). Now \(g(l)/l\) is nondecreasing, since
+\(\binom li/l=\binom{l-1}{i-1}/i\). Take
+\(d=\lfloor(j!n)^{1/(j-1)}\rfloor-D_j\). As
+\[
+ g(d)/d=d^{j-1}/j!+O_j(d^{j-2}),
+\]
+a sufficiently large fixed \(D_j\) leaves
+\(n-2d-O_j(\log n)-g(d)/d\ge d^{j-2}\) for large \(n\).
+The sum tends to zero. Hence \(\Pr(Y>0)\to1\).
+Since \(n=k-O_{C,j}(\log k)\), replacing \(n\) by \(k\) in
+the centre changes it by \(o(1)\). Removing the size conditioning
+costs \(o(1)\) on this existence event. This proves (3).
+
+\subsubsection{Heights one and two}
+
+The first maximum is exactly \(\dim K\). For height two we give
+the argument also when first colours are unrestricted. On the
+tail fix a first-colour pattern \(b\). If it is nonzero choose
+one pivot \(p\) with \(b_p=1\). A basis of its kernel is
+\(w_i=e_i+b_i e_p\) for \(i\ne p\). For the zero pattern simply
+take all \(e_i\). Polarise the quadratic \(B_2\) there. Each
+off-diagonal entry is
+\[
+             B_2(w_i+w_l)+B_2(w_i)+B_2(w_l).
+\]
+In any nontrivial Fourier test of the entries choose one requested
+pair \(i,l\). Only its first term sees both primes, and on the
+colour event it is available. The pattern indicator factors over
+single positions. Apply (4) with these two active indices, using
+the same extension convention as in (5). Summing over at most
+\(2^{O(k^2)}\) patterns, characters and outputs, the joint law is
+within \(o(1)\) in total variation of the actual first colours
+followed by a uniform alternating matrix in the corresponding
+dimension. No claim about the linear part is used.
+
+In dimension \(m\) a uniform alternating matrix kills a fixed
+nonzero vector with probability \(2^{1-m}\) by basis change.
+Thus its expected kernel size is below three. At polar rank
+\(2s\) the maximum isotropic dimension is \(m-s\), by splitting
+off symplectic pairs. There the quadratic is linear and costs
+at most one dimension. This gives \(n/2+O_{\Pr}(1)\) on the tail.
+Restore at most \(h\) dimensions. For \(\mathcal P\) the
+\hyperref[sec:extremes]{earlier quadratic estimate}
+has the smaller error \(O_{\Pr}(1+\log\log(k+3))\). The \hyperref[sec:origin]{pivot calculation} gives exact limiting fluctuations in both populations.
+
+Finally the \hyperref[sec:extremes]{typical product count}
+gives \(k/\log\log X\to\delta\) in probability. The estimates
+above are uniform in the central range, giving the asserted
+squarefree equivalents. \(\square\)
+
+\subsection{Scope and finite checks}
+
+The proof counts arbitrary linear subspaces of the ambient prime
+space. It does not assert uniform coefficients on every prescribed
+sparse space. Even a single coordinate at height two would require
+the individual prime law. The calculation of \(\sqrt6\) uses the
+leading cost \(d^3/6\) against \(d k\) choices in binary logarithms.
+The pair estimate is what makes that balance attainable. The height
+is fixed throughout.
+
+Run the finite checker (\texttt{check\_overlapping\_cubes.py})
+with Python 3. It tests the weighted differences and coset indicators,
+the cost of deleting one fibre from an evaluation matrix, and the
+rank loss for two spaces including short relations. With Python 3.12.3
+and seed 431 the run checked 16,384 coset decisions at heights two
+through five, 65 fibre ranks and 1,073 pair ranks including 641
+cases with a nonzero short-word span. These are checks of
+the algebra only. The arithmetic estimate and the limit arguments
+use the written proofs.

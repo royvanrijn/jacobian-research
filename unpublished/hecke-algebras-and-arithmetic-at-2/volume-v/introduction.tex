@@ -1,0 +1,116 @@
+\section*{Introduction}\label{intro:higher}
+\paragraph{Can seven quartic subfields detect an element of order eight?}
+Start with the curve \(E=[1,-1,1,-9,-8]\) of conductor \(431\).
+Put \(A=E^{(-17447)}\), \(T=A^{(19417)}\) and
+\(X(B/K)=\Sha(B/K)[2^\infty]\). At \(19417\) two independent
+classes lift once and fail at the next step. This gives
+\(X(T/\Q)=(\Z/4)^2\) (Theorem~\xref{th:primebits}).
+
+Adjoin three independent square roots. The resulting field has
+seven quadratic and seven quartic subfields. Suppose that over
+\emph{each} proper subfield \(K\) of degree \(m\) we find
+\[
+                       X(T/K)\simeq(\Z/4)^{2m}.
+\]
+Suppose we are also given the actions, pairings, restrictions and
+traces between all these fields. Can we tell whether an element
+of order eight appears over the full field?
+
+Theorem~\ref{th:properfields} gives two possible answers with
+identical data. In one field the group is \((\Z/4)^{16}\).
+In the other it is
+\[
+                (\Z/2)^2\oplus(\Z/4)^{12}\oplus(\Z/8)^2 .
+\]
+The two groups even have the same order. A fourth Cassels--Tate
+pairing on auxiliary twists detects the difference. The theorem
+constructs such pairs in every degree \(2^r\) with \(r\ge2\).
+
+\paragraph{How often do the two answers occur?}
+Choose three disjoint labelled blocks of \(s\ge2\) admissible
+primes, using their products as radicands. Fix \(s\), order by
+the product of all \(3s\) primes and impose the same rational
+lifting history at every character, so each rational primary
+group is \((\Z/4)^2\). The two group types just displayed
+each have limiting probability \(1/32\). Two other types account
+for the remaining mass (Theorem~\ref{th:octiclaw}).
+This is a distribution on prime tuples. It imposes no conditions
+on the proper subfields. Section~\ref{sec:fieldlaw} also treats
+the largest possible exponent in this family as the number of
+blocks grows, taking the prime limit first.
+
+\paragraph{How large can the exponent become?}
+Fix \(n=2^r\) with \(r\ge1\). Suppose every character twist
+\(T^\chi\) of a totally real multiquadratic field \(F\) of degree
+\(n\) has rank zero and \(X(T^\chi/\Q)\simeq(\Z/4)^2\).
+How large can an element of \(X(T/F)\) be? Theorem~\ref{th:maxsha}
+gives the sharp answer
+\[
+               \boxed{\max_F\exp X(T/F)=4n.}
+\]
+Infinitely many fields attain it. Already for \(n=4\) we obtain
+\((\Z/16)^8\). The choice of primes matters. If we use only
+the admissible three-cycle primes of Section~\xref{sec:cubes},
+the maximum in degree four is eight (Theorem~\ref{th:equalfour}).
+Transposition primes move the initial Selmer planes. Three-cycle
+primes let us vary their higher pairings.
+
+\paragraph{A route through the argument.}
+Sections~\ref{sec:exact}--\ref{sec:lifting} work over the rationals
+at squarefree conductor. For change of field, begin with
+Section~\ref{sec:multiquadratic}. The signed traces give a bound
+on the exponent. The last nonzero layer then counts the cyclic
+factors attaining it (Section~\ref{sec:multiplicity}).
+The auxiliary pairing test of Lemma~\ref{lem:auxpair}
+serves both the distribution in Section~\ref{sec:fieldlaw} and the construction of
+the two fields in Section~\ref{sec:properfields}. The last two
+chapters fix the curve and vary the ground field. None of the
+tower statements uses a conjectural estimate for individual primes.
+
+\paragraph{An elliptic curve with exponent eight.}
+At conductor \(431\cdot3643\cdot98299\), a choice of product sign
+allows a further halving. On the resulting cover the norm of
+a section certifies the next obstruction. For the curve of
+Theorem~\ref{th:eight} this gives
+\[
+     \operatorname{rank} A(\Q)=0,\qquad
+     \Sha(A/\Q)[2^\infty]\simeq(\Z/8)^2.
+\]
+Proposition~\ref{th:raisedtransport} transports the old Selmer space
+through infinitely many raises under its local conditions. It does
+not assert the same exponent at all of those levels.
+
+\subsection*{One curve over larger fields}
+The intersection of quadrics at \(19417\) gives a class of order
+four. Double it and take the corresponding genus-one curve \(C\).
+Over the first three fields of Theorem~\ref{th:brauertower} we get
+\[
+\begin{array}{l|ccc}
+ &\Q & \Q(\sqrt{721}) & \Q(\sqrt{721},\sqrt{14017})\\ \hline
+ \text{period of }C &2&2&2\\
+ \text{index of }C &2&2&2\\
+ \text{least obstructing Brauer order}&4&8&16
+\end{array}
+\]
+The curve has points over every completion. The last row measures
+the least order of a Brauer class that rules out a global point.
+It is \(4[F:\Q]\) over every finite subfield of a single infinite
+totally real multiquadratic extension. Corollary~\ref{cor:brauerfour}
+obtains the same growth in a second tower with all the rational
+primary groups fixed at \((\Z/4)^2\).
+
+\paragraph{Back to the untwisted curve.}
+We began with \(E\), for which the rational two-Selmer group is
+zero. Can the exponent grow even if the two-Selmer group of
+\emph{every} rational character twist is zero? In the tower of
+Theorem~\ref{th:pathtower}, every finite subfield \(F\) satisfies
+\[
+       \operatorname{rank}E(F)=0,\qquad
+       \exp X(E/F)=[F:\Q].
+\]
+Section~\ref{sec:pairedpaths} starts with the radicands
+\(1919569,329\). Adjoining \(\sqrt{6930809}\) or
+\(\sqrt{7616641}\) gives the same exponent eight and different
+elementary divisors. These explicit fields illustrate a second
+question, distinct from the opening example. Once we know the
+largest order, how much of the rest of the group can we recover?

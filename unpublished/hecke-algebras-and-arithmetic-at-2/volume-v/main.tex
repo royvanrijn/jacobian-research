@@ -1,0 +1,72 @@
+\documentclass[11pt,a4paper]{article}
+\input{../signs.tex}
+\input{../references.tex}
+\renewcommand{\HyperDestNameFilter}[1]{V.#1}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. Volume V. Tate--Shafarevich Groups and the Limits of Reconstruction}}
+\title{Volume V}
+\subtitle{Tate--Shafarevich Groups and the Limits of Reconstruction}
+\runningtitle{V. Tate--Shafarevich Groups and the Limits of Reconstruction}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\newcommand{\division}[2]{%
+ \par\Needspace{10\baselineskip}\bigskip
+ \phantomsection\addcontentsline{toc}{section}{\protect\textsc{Part #1. #2}}%
+ \begin{center}\marcellus{10.5}\caps[80]{Part #1. #2}\end{center}}
+\begin{abstract}
+For a fixed elliptic curve over \(\Q\), rational character
+twists of rank zero with two-primary Tate--Shafarevich group
+\((\Z/4)^2\) can give exponent \(4n\) over a totally real
+multiquadratic field of degree \(n=2^r\). This is sharp.
+Even the groups, pairings, restrictions and traces over all
+proper subfields can leave the exponent undetermined. For fixed
+blocks of admissible primes we give the conditional group law
+in degrees four and eight.
+We construct one genus-one curve of period and index two whose
+least obstructing Brauer order is \(4n\) over every finite
+subfield of an infinite tower. In a separate tower all rational
+character twists of the original curve have trivial two-Selmer
+group, yet the exponent over each finite subfield equals its degree.
+The proofs use successive Cassels--Tate pairings and integral
+restriction and trace.
+\end{abstract}
+\begingroup\small\tableofcontents\endgroup
+
+\begin{readingguide}
+Volume III supplies the squarefree level results. Volume IV supplies the marked pairings, cube reciprocity and the two relaxed primes.
+A prefix I.\(j\) indicates paper \(j\) of Volume I. Other Roman
+prefixes indicate volumes. The P numbers identify supplementary proofs.
+\end{readingguide}
+
+\input{introduction.tex}
+
+\division{I}{Constructing exact groups}
+\input{squarefree.tex}
+\input{exponent-four.tex}
+\input{exponent-eight.tex}
+\input{lifting.tex}
+
+\division{II}{Arithmetic over multiquadratic fields}
+\input{multiquadratic.tex}
+\input{equal-four.tex}
+\input{actions.tex}
+\input{auxiliary.tex}
+\input{multiplicity.tex}
+\input{distribution-start.tex}
+\input{distribution.tex}
+
+\division{III}{The limits of reconstruction}
+\input{subfields.tex}
+\input{brauer.tex}
+\input{paths.tex}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+The author also used Claude (Anthropic) through Claude Code.
+
+\clearpage
+\input{bibliography.tex}
+\input{epilogue.tex}
+\end{document}

@@ -1,0 +1,116 @@
+\clearpage
+\phantomsection
+\addcontentsline{toc}{section}{Epilogue. Returning to 431}
+\begin{center}
+{\marcellus{8.35}\caps[132]{Epilogue}\par}\vspace{10pt}
+{\marcellus{14.55}\caps[88]{Returning to 431}\par}
+\vspace{7pt}\rule{26pt}{.4pt}
+\end{center}
+\medskip
+\noindent
+We began with two elliptic curves of conductor \(431\) and a question
+about the parity of their point counts.
+\[
+ \begin{aligned}
+ E_0\colon\quad &y^2+xy=x^3-1,\\
+ E_1\colon\quad &y^2+xy+y=x^3-x^2-9x-8.
+ \end{aligned}
+\]
+At every odd prime of good reduction the two counts have the same
+parity. We identified the two Galois modules of points of order two.
+Under that identification, does the same nonzero point on each curve
+reduce to the identity at two?
+
+The answer was no. In the notation of the first volume the points
+are \(P_1\) and \(P_2\). The difference is visible in the integral
+Hecke algebra. We can now ask the question in a form that applies
+throughout the collection.
+
+\begin{quotation}\itshape
+How much arithmetic information survives when we decompose an
+integral object into its rational components?
+\end{quotation}
+
+\noindent
+\textsc{I. Reconstruction.}
+Reduce the four systems of eigenvalues at \(431\) separately and
+one residual system remains. Reduce the order they generate together
+and a four-dimensional algebra remains. Even the good odd traces
+account for only three dimensions. The ordinary unit supplies the
+fourth. The calculation explains how two points can have the same
+residual data and different integral neighbourhoods.
+
+\medskip\noindent
+\textsc{II. Geometry.}
+At \(431\cdot41\cdot61\) the same rational constituents occur in
+an embedded dual, a Shimura Jacobian and an optimal quotient.
+The multiplicities of the residual representation in their
+torsion killed by the maximal ideal are respectively \(2,8,18\). An isogeny identifies
+the rational Tate modules. Its effect on the lattices is part of
+what we need to know.
+
+\medskip\noindent
+\textsc{III. Rational points.}
+The global line at \(431\) is \(\langle P_1\rangle\). It meets the
+local condition on \(E_0\) and misses the one on \(E_1\).
+Thus the two Selmer dimensions are one and zero
+(Theorem~\xref{th:selmerline}). The second curve will be the one
+we keep.
+
+\clearpage
+\noindent
+\textsc{IV. Families.}
+A related question arises even before we change the ground field.
+On a cube of twists, how much do the individual tests tell us
+about their joint behaviour? On a surviving four-dimensional cube
+the third pairing bits sum to zero. A test at one vertex can be
+forced by the other fifteen. This is a reciprocity law on the
+family, with a precise survival hypothesis
+(Theorem~\xref{th:overlap-reciprocity}).
+
+\medskip\noindent
+\textsc{V. Change of field.}
+For a multiquadratic field \(F\) of degree \(n\), write
+\(G=\Gal(F/\Q)\). The character projectors have a denominator.
+Clearing it gives the integral identity
+\[
+  \sum_{\chi\in G^\vee} N_\chi=n\cdot 1,\qquad
+  N_\chi=\sum_{\sigma\in G}\chi(\sigma)\sigma .
+\]
+On a Tate--Shafarevich class, \(N_\chi\) takes the signed trace
+to the rational twist and then restricts back. If the rational
+two-primary groups all vanish, every summand acts by zero.
+Consequently \(n\) kills the group over \(F\). Dividing by \(n\)
+would lose the very information we are seeking.
+
+\medskip
+The five calculations share a question. Their proofs have different
+inputs. The vanishing on the original curve is already visible in
+the line calculation. The construction in Section~\ref{sec:pairedpaths}
+uses pairs of primes and the inverse matrices of their Selmer
+conditions. The signed traces give the upper bound. The surviving
+entry of the inverse-matrix sum proves sharpness, even for subfields
+obtained by taking products of the chosen square roots. The proof
+requires neither a statistical limit nor a comparison over a Bianchi
+Hecke algebra.
+
+\paragraph{The return to \(431\).}
+By Theorem~\ref{th:pathtower}, there is a single infinite totally
+real multiquadratic extension \(F_\infty/\Q\) such that for every
+finite subfield \(F\), writing \(G=\Gal(F/\Q)\), we have
+\[
+ \boxed{\begin{aligned}
+ \Sel_2(E_1^\chi/\Q)&=0 &&(\chi\in G^\vee),\\
+ \operatorname{rank} E_1(F)&=0,\\
+ \exp\bigl(\Sha(E_1/F)[2^\infty]\bigr)&=[F:\Q].
+ \end{aligned}}
+\]
+The trivial character is included. The two-Selmer group of \(E_1\)
+over \(\Q\) vanishes, as does that of every rational twist in the
+tower. A nonzero two-primary Tate--Shafarevich group would contribute
+an element of order two.
+
+\medskip
+\noindent
+The two-primary groups of the rational twists all vanish.
+Over the fields of the tower the exponent grows without bound.

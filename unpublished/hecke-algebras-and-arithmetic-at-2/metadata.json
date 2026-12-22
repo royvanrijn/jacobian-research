@@ -7,22 +7,23 @@
   "status": "draft",
   "published": false,
   "catalogued_on": "2026-12-22",
-  "summary": "Four volumes on Hecke algebras, modular quotients, Selmer groups and higher reciprocity at two.",
+  "summary": "An investigation into integral structure, arithmetic reconstruction and its limits.",
   "source": "build.py",
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "e9812c4ffc8d76eaf26526a5031bd91edd43aae4",
+  "mathematical_snapshot": "645bae1b87d4299183d9f4dfce55102d75e93c92",
   "papers": [
     "01-method",
     "02-level-raising",
     "03-products",
     "volume-ii",
     "volume-iii",
-    "volume-iv"
+    "volume-iv",
+    "volume-v"
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "Six standalone texts and a computational index. Label checks enforce the order of the three papers in Volume I and the volumes that follow."
+    "compilation": "Seven standalone texts, the general introduction and the computational index. Label and proof checks enforce the order of the three papers in Volume I and the volumes that follow."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
@@ -59,10 +60,18 @@
     },
     {
       "number": "IV",
-      "title": "Higher Reciprocity and Tate–Shafarevich Groups",
+      "title": "Randomness and Extremes in Arithmetic Families",
       "pdf": "volume-iv/volume-iv.pdf",
       "sources": [
         "volume-iv"
+      ]
+    },
+    {
+      "number": "V",
+      "title": "Tate–Shafarevich Groups and the Limits of Reconstruction",
+      "pdf": "volume-v/volume-v.pdf",
+      "sources": [
+        "volume-v"
       ]
     }
   ],
@@ -74,7 +83,7 @@
       "I.3",
       "II"
     ],
-    "possible_extension": "I.3, Appendices E–G, Bianchi comparison only. Inclusion remains undecided.",
+    "possible_extension": "I.3, Appendix H, treats the two Bianchi tests. Its assertions about the comparison map require a marked representation over the full image.",
     "policy": "Correct and review the existing results. Keep additional research in the notes and graph for a later edition."
   }
 }

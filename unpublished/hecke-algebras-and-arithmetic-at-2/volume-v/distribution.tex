@@ -1,77 +1,3 @@
-\section{The distribution of exponents with fixed rational groups}\label{sec:fieldlaw}
-
-Put \(E=[1,-1,1,-9,-8]\), \(T=E^{(-17447\cdot19417)}\).
-Use the family of Section~\ref{sec:equal-four} with \(r\)
-labelled disjoint blocks of \emph{any fixed size \(s\ge2\)}. Order the
-\(rs\) distinct primes by product at most \(Y\), with any fixed
-partition of the increasing positions or all labelled partitions.
-Use the admissible primes of Section~\ref{sec:cubes}
-\(\mathcal U_0\) excluding 19417. Thus each prime is one modulo eight,
-a nonzero square at \(431,73,79,239,743\), with \(X^3-X-8\)
-irreducible. Write \(u_i\) for the block products, \(F\) for the
-field of their square roots and \(X=\Sha(T/F)[2^\infty]\).
-
-Let \(\mathcal C\) require the \emph{complete marked rational lifting
-history} at every vertex of this cube. The common binary plane
-survives the first pairing, the second is nonzero and the next
-space is zero. This includes the origin. On a plane these are
-exactly the histories with rational rank zero and rational primary
-group \(C_4^2\), where \(C_m=\Z/m\). The
-calculation at \(19417\) in Theorem~\ref{th:primebits}
-gives the origin. This conditioning does not include Selmer lifts
-chosen as actual cocycles, auxiliary twists or proper subfield
-modules.
-
-Write \(G=\operatorname{Gal}(F/\Q)\), \(\Lambda=\Z_2[G]\),
-\(g_i\) for the sign change of just root \(i\), \(t_i=1-g_i\)
-and \(t_I=\prod_{i\in I}t_i\). On \(\mathcal C\) the
-integral relation of Proposition~\ref{th:equivariant}
-gives \(X=(\Lambda/(f))^2\), with augmentation normalised to four.
-For \(f=\sum f_I t_I\) put \(p_{ij}=f_{ij}/2\bmod2\),
-\(q_{ijk}=f_{ijk}\bmod2\). These bits do not depend on the generator.
-
-\begin{theorem}[Conditional pair and triple law]\label{th:pairtriplelaw}
-Put \(m=r+\binom r2\), \(M=\binom r2+\binom r3\).
-For every fixed \(r,s\) as above and every word \(v\),
-\[
- \Pr_Y(\mathcal C)\longrightarrow 2^{-r-m},\qquad
- \Pr_Y((p,q)=v\mid\mathcal C)\longrightarrow 2^{-M}.             \tag{F1}
-\]
-If all primes are individually required to have zero first change,
-omit the first factor \(2^{-r}\). The conditional law is unchanged.
-\end{theorem}
-
-At degree four the two biquadratic groups of Section~\ref{sec:equal-four}
-therefore have probability \(1/2\) each. At degree eight all sixteen
-words have probability \(1/16\). There is one further test for
-the exponent.
-
-\begin{theorem}[Octic law]\label{th:octiclaw}
-For \(r=3\), when \(p=q=0\) the bit
-\(h=f_{123}/2\bmod2\) is intrinsic and conditionally fair in the
-limit. The following are the full limiting elementary-divisor
-distributions on \(\mathcal C\).
-
-\begin{center}\small
-\begin{tabular}{@{}cclc@{}}\toprule
-Degree & Condition & \(X\) & Probability\\\midrule
-4 & \(p=0\) & \(C_4^8\) & \(1/2\)\\
-4 & \(p=1\) & \(C_2^2\oplus C_4^4\oplus C_8^2\) & \(1/2\)\\
-8 & \(q=1\) & \(C_4^{12}\oplus C_{16}^2\) & \(1/2\)\\
-8 & \(q=0,\ p\ne0\) & \(C_2^4\oplus C_4^8\oplus C_8^4\) & \(7/16\)\\
-8 & \(q=p=0,\ h=1\) & \(C_2^2\oplus C_4^{12}\oplus C_8^2\) & \(1/32\)\\
-8 & \(q=p=0,\ h=0\) & \(C_4^{16}\) & \(1/32\)\\
-\bottomrule\end{tabular}\end{center}
-\end{theorem}
-
-We now refine the existence result of Section~\ref{sec:equal-four}.
-The positive lower proportion there becomes an exact law
-for fixed block size. A finite matrix suffices even if an auxiliary
-rational twist has positive rank. Also we can choose auxiliary
-directions \emph{after} matching the lower data. Partitioning by the
-choice will cost no density. This second point is essential even
-at degree four.
-
 \subsection{A finite matrix at all the characters}
 
 \begin{lemma}[Two relaxed primes]\label{lem:relaxedmatrix}
@@ -92,96 +18,10 @@ No finiteness hypothesis on the other faces is used.
 \end{lemma}
 
 \begin{proof}
-Choose two good test primes splitting completely in the enlarged
-multiquadratic field. Require Frobenius on \(T[64]\) conjugate to
-the unipotent matrix with upper entry one and require the two
-unramified residual evaluations to be coordinates on the common
-Selmer plane. Here are details of compatibility. The discriminant at 431 has valuation one and the reduction
-is multiplicative. Over an unramified extension its nonsingular
-special fibre is a split torus. Its points of order 64 lift
-to points of the same order over an unramified extension by
-smooth lifting and unique division by 64 in the formal group.
-Inertia therefore fixes a primitive vector and has determinant
-one by the Weil pairing. It acts nontrivially modulo two, since
-the quadratic sign field has discriminant \(-431\). Thus an
-inertia element has unit upper entry, which can be scaled to
-one. It fixes the multiquadratic field. The two
-vertex classes of Section~\ref{intro:cycle}
-are ramified separately at 73 and 239. On the Tate module
-inertia at either of these acts by scalars, since the original
-curve has good reduction there. A commutator with an element
-acting by a three-cycle on \(V=T[2]\) thus fixes \(T[64]\) and
-the multiquadratic field. On the two cocycles its evaluation is
-zero on the other coordinate and \(1-\sigma\) times the nonzero
-inertia value on this one, for a three-cycle \(\sigma\).
-Conjugates span the full binary plane in that coordinate.
-Multiplying the element at 431 by such elements prescribes both
-evaluations in \(V/(\mathrm{Frob}-1)V\). Apply Chebotarev to the
-joint finite field. All the indicated requirements are invariant
-under conjugacy.
-
-At either prime and any \(m\le6\), local \(H^1(T[2^m])\) is free
-of rank two over \(\Z/2^m\). The unramified line is the
-Frobenius cokernel and the inertia quotient the kernel of
-\(\mathrm{Frob}-\ell\), where \(\ell\equiv1\bmod64\) is the
-prime. Both are free lines by the chosen matrix. The first is
-the Kummer condition. Take a generator and a complementary
-generator dual to it for local Tate duality, transporting these
-choices to the split places and the twists. They can be used
-compatibly at all precisions by taking Frobenius and tame inertia
-values in the unramified module. The local form from the Weil
-pairing is symmetric and the unramified line is isotropic.
-
-Relax the Kummer conditions at these primes, keeping the others,
-over the enlarged field. Projection onto the \emph{unramified
-coordinates} is an isomorphism. First check injectivity modulo
-two. Over the rationals the two original Selmer classes already
-span the unramified coordinates. By reciprocity they force both
-complementary coordinates of any relaxed class to vanish.
-Thus the relaxed space there is the original plane. Upstairs
-a nonzero kernel would have a nonzero invariant, since \(G\)
-is a two-group. This descends to a rational relaxed class by
-inflation--restriction. Indeed there are no global invariants
-on \(V\), the original places split, all added three-cycle
-places have zero local cohomology and elsewhere the unramified
-test descends on inertia. This contradicts rational injectivity.
-
-At precision \(2^m\) a nonzero kernel would contain an element
-of order two. Such an element comes from the binary relaxed
-space by the Kummer sequences and absence of global two-torsion.
-At the relaxed places inclusion multiplies the coordinates by
-\(2^{m-1}\), proving injectivity. Finally the image of relaxed
-localisation is its own orthogonal complement in the sum of
-the test planes. Indeed prescribe a tuple there and use
-finite Poitou--Tate duality \cite[(3.7)]{MSct}
-with zero conditions there and self-dual Kummer conditions
-elsewhere. The dual Selmer group is precisely the relaxed space.
-This gives the required order, proving surjectivity.
-
-At precision 64 the complementary coordinates are consequently
-a two by two matrix \(L\) on the unramified coordinates over the
-group ring. It reduces at all lower precisions. Its signed
-specialisation is exactly the rational matrix for that character.
-Indeed the rational relaxed space has the same graph description
-by the preceding argument. Restrict its classes, using the twist
-isomorphism. Their split coordinates are signed diagonal vectors.
-The group ring acts on these by evaluation, and the coordinate
-at the identity recovers the original vector. This argument
-does not divide by the group order.
-
-Write \(L_\chi\) for a rational matrix. Its kernel at precision
-\(2^j\) is \(2^j\)-Selmer. Full survival to height \(j\) gives
-two lifts with independent reductions, so \(2^j\mid L_\chi\).
-The kernel of \(L_\chi/2^j\bmod2\) is exactly the next surviving
-space. By alternation and the lifting rule in Section~\ref{sec:cubes}
-this matrix is either zero or invertible. Moreover its diagonal
-is zero. Orthogonality of the local graph gives
-\[
- L_\chi+L_\chi^t+L_\chi^t C L_\chi=0\pmod {64}
-\]
-for the form \(C\) on the complementary generators. The diagonal
-implies the assertion since \(2j\ge j+2\) and \(j+2\le6\).
-Hence either off-diagonal entry reads exactly the bit in the lemma.
+Use Lemma~\xref{lem:commonmatrix} with \(h=6\) and
+\(T=E^{(-17447\cdot19417)}\). This gives the first assertion
+with \(a=L_{12}\). To identify the ideal of this entry we need
+the integral description from Section~\ref{sec:equal-four}.
 
 On an equal-four face, the same restriction argument identifies
 the projected matrix with that of the smaller field. Its kernel
@@ -212,7 +52,7 @@ in any binary basis, including directions sharing prime factors.
 
 \begin{proof}[Proof of Theorem~\ref{th:pairtriplelaw}]
 We spell out the two estimates from the existing argument that
-we use. In the one-subset estimate in Section~\ref{sec:cubes}
+we use. In the one-subset estimate in Section~\xref{sec:cubes}
 take a set \(I\) of moving blocks and \(|I|\le j\le s|I|\).
 The sign of the sum of the \(j\)-th bits on \emph{an odd list}
 of fixed admissible translates twisted by \(u_I\), extended by
@@ -224,7 +64,7 @@ which uses the simultaneous translation in Theorem H. For
 \(j=4\) the same proof takes four active primes. We also use
 the first-pairing change on a fixed restriction of scalars as a
 sum of finite prime labels. This is the
-coboundary version in Section~\ref{sec:cubes}
+coboundary version in Section~\xref{sec:cubes}
 of Morgan \cite[Proposition 3.3]{MorganTwist}
 at old three-cycle primes. The primes in the fixed translates
 are excluded from the moving blocks, a cost \(o(1)\) in product
@@ -251,7 +91,7 @@ On \(\mathcal C\), the mixed polar terms between \(H\) and
 the moving directions are individual-block data. In fact for
 each fixed \(x\) the height-two difference at \(x\) is a first
 form on the restriction of scalars from \(\Q(\sqrt x)\)
-by the quadratic comparison (CU2) of Section~\ref{sec:cubes}.
+by the quadratic comparison (CU2) of Section~\xref{sec:cubes}.
 Its change is a sum of individual prime labels. We may partition
 by these labels before averaging. There are finitely many cells
 for fixed \(H,r,s\).
@@ -392,7 +232,7 @@ Fix a possible \(C_0\) and a basis. For every two basis vectors
 \(v,w\), take the restriction of scalars of \(T^{x_*}\) from
 the biquadratic field of these directions. The original square
 survives through three. By twice applying
-the difference identity of Theorem~\ref{th:cubediff},
+the difference identity of Theorem~\xref{th:cubediff},
 the first form on this restriction, pulled back to a pair of
 lifts of a basis under coordinate sum, reads
 \(\partial_{vw}B_3\) on the square. Its \emph{change} on twisting
@@ -405,7 +245,7 @@ first changes are sums of single-prime labels even off the
 survival event.
 
 For clarity, the following verifies the independence assertion
-using the nested commutator calculation in \hyperref[th:secondpair]{Theorem~H}.
+using the nested commutator calculation in Theorem~H (\xref{th:secondpair}).
 Take the joint finite field of the first changes, including
 the original plane and the one-direction restrictions for the
 mixed labels. Inertia at the distinct fixed primes spans the
@@ -438,7 +278,7 @@ trivially on the module. It can be made one. Thus this
 permutation of the Frobenius elements flips exactly the selected
 entry, keeping all the lower labels. The coboundary corrections
 at the old places are quadratic labels too. This is the
-prime translation argument of Section~\ref{sup:fixedcount}
+prime translation argument of Section~\xref{sup:fixedcount}
 at two restriction indices. Chebotarev and the fixed-label product
 count give joint uniformity. This works for each cell of the
 finite partition by the lower labels defining \(C_0\), which
@@ -807,7 +647,7 @@ need not be inferred just from the success of one smaller face.
 The program \texttt{check\_equal\_four\_law.py} checks the two tables, inverse denominators at small
 jumps and the exterior identities in the proof. The random tensors test the algebra. No arithmetic fields are sampled.
 The probability statements use the weighted estimates from
-Sections~\ref{sec:cubes} and~\ref{sec:equal-four}. Neither the finite tests nor positivity in the original
+Sections~\xref{sec:cubes} and~\ref{sec:equal-four}. Neither the finite tests nor positivity in the original
 construction prove conditional uniformity by themselves.
 
 The order of limits matters. No error uniform in \(r\) is supplied

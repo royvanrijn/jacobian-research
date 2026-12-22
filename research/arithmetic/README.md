@@ -2874,6 +2874,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Maximal primary exponent with vanishing rational Selmer groups | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
 | Elementary divisors from the two signed restrictions | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
 | Octic fields with the same graph and different elementary divisors | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
+| Two split primes read the lifting bits on the common plane | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md) |
 | Two test primes read auxiliary pairings without a finiteness assumption | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | Conditional law of the pair and triple coefficients | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | The octic lifting bit and the elementary-divisor distribution | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |

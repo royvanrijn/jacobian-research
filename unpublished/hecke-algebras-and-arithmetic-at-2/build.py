@@ -1,4 +1,4 @@
-"""Build four volumes, the constituent papers of Volume I and a combined reading copy."""
+"""Build five volumes, the constituent papers of Volume I and a combined reading copy."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
@@ -18,6 +18,8 @@ ARTICLES = [(ROOT / d, json.loads((ROOT / d / "metadata.json").read_text()))
 
 INDEX = {"source": "computations-index.tex", "pdf": "computations-index.pdf",
          "number": "", "short_title": "Computational index"}
+OPENING = {"source": "introduction.tex", "pdf": "introduction.pdf",
+           "number": "", "short_title": "General introduction"}
 PAPERS = [m["number"] for _, m in ARTICLES]
 
 
@@ -121,7 +123,7 @@ def check_chapters(status, chapters):
 
 def check_order():
     """Check labels, citations and transitive proof dependencies against the research graph."""
-    if PAPERS != ["I.1", "I.2", "I.3", "II", "III", "IV"]:
+    if PAPERS != ["I.1", "I.2", "I.3", "II", "III", "IV", "V"]:
         raise ValueError("Unexpected order of the Hecke manuscripts")
     labels = {}
     groups = {}
@@ -149,7 +151,7 @@ def check_order():
     for number, source in zip(PAPERS, texts):
         targets = {labels[k] for k in re.findall(r"\\xref\{([^}]+)\}", source)}
         targets.update("I." + n for n in re.findall(r"\b[Pp]aper[ ~]+([1-3])\b", source) if "I." + n != number)
-        targets.update(n for n in re.findall(r"\bVolume[ ~]+(II|III|IV)\b", source)
+        targets.update(n for n in re.findall(r"\bVolume[ ~]+(II|III|IV|V)\b", source)
                        if n != number)
         targets.update(groups[k] for k in re.findall(r"\bP(\d+)\b", source)
                        if k in groups and number != groups[k])
@@ -208,7 +210,8 @@ def labels(out):
         for f in folder.glob("*.tex"):
             needed.update(re.findall(r"\\xref\{([^}]+)\}", f.read_text()))
     lines = ["% Cross-references between papers."]
-    needed.update(re.findall(r"\\xref\{([^}]+)\}", (ROOT / INDEX["source"]).read_text()))
+    for extra in (OPENING, INDEX):
+        needed.update(re.findall(r"\\xref\{([^}]+)\}", (ROOT / extra["source"]).read_text()))
     for key in sorted(needed):
         values = table.get(key, [])
         if len(values) != 1 or values[0].endswith("."):
@@ -228,6 +231,14 @@ def index(items, docs, folder, first):
         rows.append(r"\entry{%s}{%s}{%d}{%s}" % (
             meta["number"], meta["short_title"].replace("–", "--"), page+1, meta.get("question", "")))
         page += len(doc.pages)
+    if not first:
+        # Keep the conclusion in the final volume and link to it from the series.
+        last = docs[-1]
+        closing, = [item for item in last.outline
+                    if not isinstance(item, list) and item.title.startswith("Epilogue.")]
+        target = pages[-1] + last.get_destination_page_number(closing)
+        pages.append(target)
+        rows.append(r"\entry{}{%s}{%d}{}" % (closing.title, target+1))
 
     source = r"""\documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
@@ -292,15 +303,20 @@ Paper 3 asks which products can be read from fields and which
 relations survive an integral comparison.
 \end{quotation}"""
     else:
-        scope = "In four volumes"
-        route = r"""{\centering\cmface\large\scshape From the local algebra to rational points\par}
+        scope = "In five volumes"
+        source = source.replace(r"\vspace{15pt}" + "\n  " + r"{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}",
+                                r"\vspace{8pt}{\small\itshape " + SERIES["summary"].rstrip(".") +
+                                r"\par}\vspace{13pt}" + "\n  " +
+                                r"{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}")
+        source = source.replace(r"\vspace{16pt}", r"\vspace{11pt}")
+        source = source.replace(r"\hfill\enspace #3\par", r"\hfill\enspace #3\par\smallskip")
+        route = r"""{\centering\cmface\large\scshape Two curves at 431\par}
 \begin{quotation}
 \noindent
-Start with the two elliptic curves at \(431\) in Volume~I.
-Volume~II, Chapter~1 reads their connected lines on four-torsion.
-Volume~III, Chapter~1 uses those lines to explain the two Selmer
-dimensions. The four-cycle at the beginning of Volume~IV leads
-to the sharp exponent theorem in Chapter~12.
+The two curves have the same point counts modulo two at good odd
+primes. Do the same points of order two reduce to the identity?
+The opening calculation follows both curves. The epilogue returns
+to the second, over every finite subfield of a single tower.
 \end{quotation}"""
     source = source.replace("% TITLE SIZE", "17.4" if first else "16.2")
     source = source.replace("% SCOPE", scope).replace("% ROUTE", route)
@@ -320,7 +336,7 @@ to the sharp exponent theorem in Chapter~12.
     for page, row in zip(pages, coords, strict=True):
         # pdfTeX reports scaled points measured from the lower left.
         x, y = (int(sp) / 65536 * 72 / 72.27 for sp in row.split())
-        depth = 4 if page == pages[-1] else 20
+        depth = 20 if len(links) < len(items) and items[len(links)][1].get("question") else 3
         links.append((page, (x, y-depth, width-x, y+11)))
     return cover.pages[0], links
 
@@ -335,14 +351,15 @@ def bind(items, files, out, *, first=False):
     title = SERIES["title"] + (". Volume I. " + SERIES["volumes"][0]["title"] if first else "")
     writer.add_metadata({"/Title": title, "/Author": SERIES["author"]["name"]})
     writer.add_page(cover)
-    for (_, meta), doc, (page, rect) in zip(items, docs, links, strict=True):
+    for (_, meta), doc in zip(items, docs, strict=True):
         print(meta["number"], len(doc.pages), "pages  ", meta["short_title"])
         writer.append(doc, outline_item=(meta["number"] + ". " if meta["number"] else "")
                       + meta["short_title"])
+    for page, rect in links:
         writer.add_annotation(0, Link(rect=rect, target_page_index=page))
     writer.write(out)
     check = PdfReader(out)
-    assert len(check.pages[0]["/Annots"]) == len(items)
+    assert len(check.pages[0]["/Annots"]) == len(links)
     assert len(check.pages) == 1 + sum(len(doc.pages) for doc in docs)
     destinations = check.named_destinations
     for doc, (page, _) in zip(docs, links):
@@ -379,7 +396,7 @@ def export_sources(out):
     """Make each article a single compilable file with only the labels it cites."""
     source_zip = out / "sources.zip"
     with zipfile.ZipFile(source_zip, "w") as archive:
-        for folder, meta in ARTICLES + [(ROOT, INDEX)]:
+        for folder, meta in ARTICLES + [(ROOT, OPENING), (ROOT, INDEX)]:
             source = standalone(folder, meta)
             name = Path(meta["pdf"]).with_suffix(".tex").name
             item = zipfile.ZipInfo(name, (2026, 12, 22, 0, 0, 0))
@@ -434,13 +451,24 @@ def main():
             if refs.read_text() != labels(out):
                 raise ValueError("Cross-paper numbers changed. Run build.py --refresh-refs.")
             idx = article(ROOT, INDEX, out)
+            intro = article(ROOT, OPENING, out)
             series = out / SERIES["pdf"]
             first = out / SERIES["volumes"][0]["pdf"]
             bind(ARTICLES[:3], files[:3], first, first=True)
-            opening = {"number": "I", "short_title": SERIES["volumes"][0]["title"],
-                       "question": "How do signs and Galois equations determine a local algebra?"}
-            entries = [(ROOT, opening), *ARTICLES[3:], (ROOT, INDEX)]
-            bind(entries, [first, *files[3:], idx], series)
+            questions = [
+                "How can arithmetic information reconstruct a Hecke algebra?",
+                "How does integral structure manifest itself geometrically?",
+                "What can we recover about rational points and ranks?",
+                "What laws govern arithmetic configurations as they grow?",
+                "How much arithmetic can remain hidden from every rational component?",
+            ]
+            entries = [(ROOT, OPENING), (ROOT, INDEX)]
+            for vol, question in zip(SERIES["volumes"], questions, strict=True):
+                entries.append((ROOT, {"number": vol["number"], "short_title": vol["title"],
+                                       "question": question}))
+            bind(entries, [intro, idx, first, *files[3:]], series)
+            if not same_article(ROOT / OPENING["pdf"], intro):
+                intro.replace(ROOT / OPENING["pdf"])
             first.replace(ROOT / first.name)
             export_sources(out)
             if not same_article(ROOT / INDEX["pdf"], idx):

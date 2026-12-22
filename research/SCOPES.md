@@ -102559,6 +102559,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** An unramified bit from a sextic square class distinguishes the lower signed intersections. The checker verifies the examples by exact local tests. Written proof and internal finite checks. No independent review or formal verification.
 
+### ARITH-HECKE-CUBE-RELAXED-READING
+
+[Two split primes read the lifting bits on the common plane](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/relaxed.tex)
+
+**Exact scope:** For the admissible 431 plane, with base A or its twist by 19417 and first pairing zero on the character cube, a relaxed Selmer matrix modulo 2^h reads B_j on surviving characters for 2 <= j <= h-2. This does not identify a generator for the integral action.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof uses duality and signed specialisation at two split primes. The equal-four identification is a separate application. Internal written proof only.
+
 ### ARITH-HECKE-CUBE-RELAXED-MATRIX
 
 [Two test primes read auxiliary pairings without a finiteness assumption](arithmetic/HECKE_EQUAL_FOUR_LAW.md)

@@ -1,20 +1,20 @@
 {
-  "title": "Hecke Algebras and Arithmetic at 2. Volume IV. Higher Reciprocity and Tate–Shafarevich Groups",
+  "title": "Hecke Algebras and Arithmetic at 2. Volume IV. Randomness and Extremes in Arithmetic Families",
   "author": {
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
   "status": "draft",
   "published": false,
-  "catalogued_on": "2026-12-22",
+  "catalogued_on": "2026-12-23",
   "number": "IV",
-  "short_title": "Higher Reciprocity and Tate–Shafarevich Groups",
-  "question": "How large can the exponent become if every rational group is fixed?",
-  "summary": "Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational two-Selmer group is zero.",
+  "short_title": "Randomness and Extremes in Arithmetic Families",
+  "question": "What laws govern arithmetic configurations as they grow?",
+  "summary": "On a cube of twists of a fixed 431 curve, the largest spaces lifting to 16-Selmer have a sharp dimension threshold. At equality their number has a Poisson limit.",
   "source": "main.tex",
   "pdf": "volume-iv.pdf",
   "build": "python3 ../build.py --article IV",
-  "abstract": "For a fixed elliptic curve over \\(\\Q\\), rational character\ntwists of rank zero with two-primary Tate--Shafarevich group\n\\((\\Z/4)^2\\) can give exponent \\(4n\\) over a totally real\nmultiquadratic field of degree \\(n=2^r\\). This is sharp.\nEven the groups, pairings, restrictions and traces over all\nproper subfields can leave the exponent undetermined. For fixed\nblocks of admissible primes we give the conditional group law\nin degrees four and eight.\nWe construct one genus-one curve of period and index two whose\nleast obstructing Brauer order is \\(4n\\) over every finite\nsubfield of an infinite tower. In a separate tower all rational\ncharacter twists of the original curve have trivial two-Selmer\ngroup, yet the exponent over each finite subfield equals its degree.\nThe proofs use successive Cassels--Tate pairings and integral\nrestriction and trace.",
+  "abstract": "A fixed plane of two-Selmer classes can lift at every vertex of\na large space of twists. For the twist by \\(-17447\\) of a curve\nof conductor \\(431\\), we determine the largest dimension for\nlifting to \\(16\\)-Selmer in two families ordered by prime product.\nThe threshold in dimension \\(n\\) after the first test is\n\\(d^2+9d+8=6n\\). At equality the number of successful\n\\(d\\)-spaces has a Poisson limit. We also count twists of rank\nzero with two-primary group \\((\\Z/8)^2\\). The fluctuation\ncombines a discrete shift and an independent Gaussian.\nThe proofs use simultaneous Cassels--Tate pairings and higher\nreciprocity for directions with overlapping supports.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
@@ -22,14 +22,11 @@
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Review the simultaneous pairing argument, uniformity in growing dimensions, the conditional short sums and the integral action.",
     "Review 21. Verify the simultaneous first pairing and the count for a specified flag. See README.md#review.",
     "Review 20. Audit the higher pairing comparison, gluing and uniformity in conductor order. See README.md#review.",
-    "Check the three auxiliary faces and the simultaneous compatibility of traces, pairings and restrictions on all proper fields.",
-    "Check the passage from divisibility to full Brauer torsion, and the two tower inductions including non-coordinate subfields.",
-    "Audit the signed descent, quadratic pairing formula and the extra bit in the octic elementary divisors.",
-    "Audit conditional fairness on the exceptional octic stratum, the two relaxed primes and the order of limits in the fluctuation theorem.",
+    "Check the mixed differences, the critical factorial moments and the passage to the conditional limit in the exact eight count.",
+    "Verify the uniformity and short-sum hypotheses in the individual prime and shuffled graph laws.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
-  "dependencies": "Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use."
+  "dependencies": "Volume III supplies the graph construction and the local conditions. The first six chapters develop the pairing tests used throughout this volume."
 }

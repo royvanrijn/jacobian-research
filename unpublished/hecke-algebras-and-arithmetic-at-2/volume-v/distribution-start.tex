@@ -1,0 +1,73 @@
+\section{The distribution of exponents with fixed rational groups}\label{sec:fieldlaw}
+
+Put \(E=[1,-1,1,-9,-8]\), \(T=E^{(-17447\cdot19417)}\).
+Use the family of Section~\ref{sec:equal-four} with \(r\)
+labelled disjoint blocks of \emph{any fixed size \(s\ge2\)}. Order the
+\(rs\) distinct primes by product at most \(Y\), with any fixed
+partition of the increasing positions or all labelled partitions.
+Use the admissible primes of Section~\xref{sec:cubes}
+\(\mathcal U_0\) excluding 19417. Thus each prime is one modulo eight,
+a nonzero square at \(431,73,79,239,743\), with \(X^3-X-8\)
+irreducible. Write \(u_i\) for the block products, \(F\) for the
+field of their square roots and \(X=\Sha(T/F)[2^\infty]\).
+
+Let \(\mathcal C\) require the \emph{complete marked rational lifting
+history} at every vertex of this cube. The common binary plane
+survives the first pairing, the second is nonzero and the next
+space is zero. This includes the origin. On a plane these are
+exactly the histories with rational rank zero and rational primary
+group \(C_4^2\), where \(C_m=\Z/m\). The
+calculation at \(19417\) in Theorem~\xref{th:primebits}
+gives the origin. This conditioning does not include Selmer lifts
+chosen as actual cocycles, auxiliary twists or proper subfield
+modules.
+
+Write \(G=\operatorname{Gal}(F/\Q)\), \(\Lambda=\Z_2[G]\),
+\(g_i\) for the sign change of just root \(i\), \(t_i=1-g_i\)
+and \(t_I=\prod_{i\in I}t_i\). On \(\mathcal C\) the
+integral relation of Proposition~\ref{th:equivariant}
+gives \(X=(\Lambda/(f))^2\), with augmentation normalised to four.
+For \(f=\sum f_I t_I\) put \(p_{ij}=f_{ij}/2\bmod2\),
+\(q_{ijk}=f_{ijk}\bmod2\). These bits do not depend on the generator.
+
+\begin{theorem}[Conditional pair and triple law]\label{th:pairtriplelaw}
+Put \(m=r+\binom r2\), \(M=\binom r2+\binom r3\).
+For every fixed \(r,s\) as above and every word \(v\),
+\[
+ \Pr_Y(\mathcal C)\longrightarrow 2^{-r-m},\qquad
+ \Pr_Y((p,q)=v\mid\mathcal C)\longrightarrow 2^{-M}.             \tag{F1}
+\]
+If all primes are individually required to have zero first change,
+omit the first factor \(2^{-r}\). The conditional law is unchanged.
+\end{theorem}
+
+At degree four the two biquadratic groups of Section~\ref{sec:equal-four}
+therefore have probability \(1/2\) each. At degree eight all sixteen
+words have probability \(1/16\). There is one further test for
+the exponent.
+
+\begin{theorem}[Octic law]\label{th:octiclaw}
+For \(r=3\), when \(p=q=0\) the bit
+\(h=f_{123}/2\bmod2\) is intrinsic and conditionally fair in the
+limit. The following are the full limiting elementary-divisor
+distributions on \(\mathcal C\).
+
+\begin{center}\small
+\begin{tabular}{@{}cclc@{}}\toprule
+Degree & Condition & \(X\) & Probability\\\midrule
+4 & \(p=0\) & \(C_4^8\) & \(1/2\)\\
+4 & \(p=1\) & \(C_2^2\oplus C_4^4\oplus C_8^2\) & \(1/2\)\\
+8 & \(q=1\) & \(C_4^{12}\oplus C_{16}^2\) & \(1/2\)\\
+8 & \(q=0,\ p\ne0\) & \(C_2^4\oplus C_4^8\oplus C_8^4\) & \(7/16\)\\
+8 & \(q=p=0,\ h=1\) & \(C_2^2\oplus C_4^{12}\oplus C_8^2\) & \(1/32\)\\
+8 & \(q=p=0,\ h=0\) & \(C_4^{16}\) & \(1/32\)\\
+\bottomrule\end{tabular}\end{center}
+\end{theorem}
+
+We now refine the existence result of Section~\ref{sec:equal-four}.
+The positive lower proportion there becomes an exact law
+for fixed block size. A finite matrix suffices even if an auxiliary
+rational twist has positive rank. Also we can choose auxiliary
+directions \emph{after} matching the lower data. Partitioning by the
+choice will cost no density. This second point is essential even
+at degree four.

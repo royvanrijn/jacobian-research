@@ -28,8 +28,9 @@ The [download](../computations.zip) includes the data, a script index and replay
 - [check_bianchi_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
 - [check_bianchi_coefficients.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
 - [check_bianchi_marks.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
+- [check_bianchi_points.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py)
 
-The [subsequent Bianchi argument](../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) selects the cyclic alternative of Appendix G at discriminant \(-7\) and distinguishes reduction of the ring map from testing it on valuation rings at \(-31\). This extension lies outside the present proofs. It retains the hypothesis of a representation over the full image.
+[Appendix H](bianchi-points.tex) uses the [marked points argument](../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) to select the cyclic alternative of Appendix G at discriminant \(-7\) and to distinguish reduction of the ring map from testing it on valuation rings at \(-31\). The conclusions for the comparison map require a global marked representation over the full image.
 
 ## Review
 
@@ -67,3 +68,5 @@ At 354871 the two polynomial rows refer to dimensions over the residue field of 
 - The internal replay of [command 115](../replay-commands.txt) from the supplied archive reproduced the relation counts in [Appendix F](bianchi-relations.tex). At discriminant \(-31\) it gave 15 relations modulo \(2^7\). At \(-7\) it gave 16 modulo \(2^8\). The selected operators agreed on the quotients of lengths 17 and 24, respectively, and the marked special fibre at \(-31\) had dimension 18. The nonprincipal cusp incidences and stabilisers still need a separate reading. In [Appendix G](bianchi-marks.tex) check the passage from the finite calculations to the integral two-mark quotient. The replay does not establish the existence of a representation over the full image.
 
 Build from this directory with `python3 ../build.py --article I.3` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+
+- [Appendix H](bianchi-points.tex) has its own check. The internal Sage run of command 120 reproduced the tame correction and weighted identity at \(-7\), affine dimension 24 and the witness of image length 32 at \(-31\), and the free order of rank four. Review the passage from the finite obstruction to the cyclic alternative, the minimality argument and the hypotheses on the global representation separately. The calculation does not establish existence of that representation.

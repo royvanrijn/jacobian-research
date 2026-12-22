@@ -67,6 +67,8 @@ class HeckeOrderTests(unittest.TestCase):
             ("MS-NEW-SIGN-COUNT", "MS-INERT-TRACE-IDEAL", "I.2 -> I.3"),
             ("MS-MANIN-QUADRATIC", "MS-SELMER-LINE", "II -> III"),
             ("TWIST-LOG-HISTORIES", "JOINT-PAIRINGS", "III -> IV"),
+            ("OVERLAP-RECIPROCITY", "CUBE-RELAXED-MATRIX", "IV -> V"),
+            ("SIXTEEN-THRESHOLD", "SHA-PATH-TOWER", "IV -> V"),
         ):
             with self.subTest(conclusion=conclusion), redirect_stdout(StringIO()):
                 rule = rules["ARITH-HECKE-" + conclusion]

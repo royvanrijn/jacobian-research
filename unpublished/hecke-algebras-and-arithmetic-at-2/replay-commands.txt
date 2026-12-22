@@ -117,3 +117,10 @@ python3 replay/check_proper_subfields.py
 python3 replay/check_brauer_tower.py
 python3 replay/check_paired_paths.py
 python3 replay/check_equal_four_law.py
+sage -python replay/check_bianchi_points.py
+python3 replay/check_sha_multiplicity.py --exhaust
+python3 replay/check_overlapping_cubes.py
+python3 replay/check_shuffled_graph.py
+python3 replay/check_selmer_origin.py
+python3 replay/check_exact_sixteen.py
+python3 replay/check_eight_count.py
