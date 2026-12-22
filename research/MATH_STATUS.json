@@ -145928,6 +145928,108 @@
           "scope": "Each central sign has relative prime-ideal density one half on the specified narrow ray class and compatible fixed abelian refinements over the cubic field. No density or infinitude of a prescribed joint sign or stopping order on the binary values is deduced.",
           "proof_type": "written",
           "verification_note": "Written argument by the two central lifts in a dihedral extension. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+          "title": "One central evaluation of the second Cassels–Tate bit",
+          "scope": "For the first 431 opposite plane and individually admissible primes with zero first form, a four-dimensional binary module gives a single central evaluation (3) after a fixed fourth-root correction.",
+          "proof_type": "written",
+          "verification_note": "Written cochain comparison (1)–(4) using the split local conditions and the point at the origin. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "title": "An octic spin for an individual prime twist",
+          "scope": "On finitely many marked strata the second bit is a fixed Frobenius correction times two quadratic residues of a generator of a prime ratio in a fixed degree-eight field, at one linear and one cubic prime above the same rational prime.",
+          "proof_type": "written",
+          "verification_note": "Written proof using permutation-module Kummer classes. No numerical construction of the octic fields is asserted. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-SPIN-LAW",
+          "title": "Conditional fair second bits on each fixed Frobenius stratum",
+          "scope": "Under the short real character sum conjecture (C), each second bit has density one half on the first-zero primes even after any fixed positive-density Frobenius restriction. This excludes a governing field up to density zero and gives density 1/768 among all primes for admissible rank-zero twists with exact primary group (Z/4)^2.",
+          "proof_type": "written",
+          "verification_note": "Internal directed-relation sieve proof. The nonnormal case and asymmetric-edge square sieve need review. The linear estimate depends on (C), with no implication from prime products. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-THETA-RATIO",
+          "title": "A ternary coefficient for the 431 prime-twist central ratios",
+          "scope": "For cycle-admissible primes the ratio of period-normalised central values to the twist at 19417 is (C_r/120)^2. Among 223 primes through 500000 the first bit vanishes at 123. Of those, 116 have nonzero coefficient, rank zero and finite primary group containing (Z/4)^2. The class number of Q(sqrt(-r)) alone misses the second bit.",
+          "proof_type": "written",
+          "verification_note": "Sage, PARI and C++ replay of the finite table and reduced forms. The analytic implication uses the written orientation and normalisation argument and Kato. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
+          "title": "Vanishing coefficients and indefinite survival at 431",
+          "scope": "The seven zero coefficients in the table through 500000 imply survival at all stages by the accepted all-prime low-corank converse for elliptic curves over Q. No rank in these cases follows from survival alone.",
+          "proof_type": "written",
+          "verification_note": "Uses the existing external preprint acceptance at corank zero. The full imported proof was not reaudited. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-THETA-FILTRATION",
+          "title": "Conditional higher filtration from one fixed theta coefficient",
+          "scope": "Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.",
+          "proof_type": "written",
+          "verification_note": "The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review."
         }
       ],
       "open_questions": [
@@ -146872,6 +146974,12 @@
           "kind": "mathematical",
           "question": "Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?",
           "source": "arithmetic/HECKE_PRIME_DEPTH.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
+          "kind": "mathematical",
+          "question": "Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.",
+          "source": "arithmetic/HECKE_PRIME_SPIN.md"
         }
       ],
       "scope_notes": [
@@ -147394,7 +147502,9 @@
         "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
         "GAP-ARITH-HECKE-TWIST-RANK-ONE",
         "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
-        "GAP-ARITH-HECKE-MANIN-EIGHT"
+        "GAP-ARITH-HECKE-MANIN-EIGHT",
+        "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+        "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -462792,6 +462902,102 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-PRIME-THETA",
+        "title": "Individual prime twist coefficient table",
+        "scope": "Reconstructs the definite line of the 431 curve on 37 classes and counts ternary vectors, first pairings and selected reduced forms. Exact range of 223 primes through 500000. No higher pairing inferred by computation alone.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+            "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+            "locator": "Complete checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+            "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+            "locator": "Exact enumeration"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "BASE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "gp"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+            "locator": "lattices, hom and ideals"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-PRIME-WALDSPURGER",
+        "title": "Definite period at inert prime level for a trivial class character",
+        "scope": "Cai–Shu–Tian Theorem 1.2 for fundamental negative discriminant prime to 431, inert at 431, c=1 and trivial class character. The factor of two from the two orientations is proved in the application.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cai-shu-tian-explicit-waldspurger.pdf",
+            "sha256": "3eef3f34a03d21575bdb352acfaa0bef2fbe3701068a65798cb89a6ae84333e7",
+            "locator": "Theorem 1.2, pp. 2526–2527"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+        "title": "Short real Dirichlet character sums in the individual spin argument",
+        "scope": "For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "literature",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "alternative_method",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_SPIN.md",
+            "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+            "locator": "A conditional distribution theorem, assumption (C)"
+          }
+        ],
+        "next_action": "It suffices for the absolute distribution to replace this input for the progressions from the directed differences in (7). The bilinear estimate (8) and the exceptional-set estimates do not require (C)."
+      },
+      {
+        "id": "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
+        "title": "Individual higher Selmer pairings on the 431 prime twists",
+        "scope": "Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_SPIN.md",
+            "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+            "locator": "The octic residue formula, linear sums (7) and the conditional higher filtration"
+          }
+        ],
+        "next_action": "Obtain cancellation on average over the complement coordinates in (7) or otherwise overcome the individual character sums. For later steps a fixed coefficient valuation law would still need both a distribution and a justified comparison."
       }
     ],
     "implications": [
@@ -721748,6 +721954,119 @@
           "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
           "locator": "Theorem (The ambient ray class and the binary restriction)."
         }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-CENTRAL-LIFT",
+        "premises": [
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Lemma (One central evaluation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-OCTIC-SPIN",
+        "premises": [
+          "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-SQUAREFREE-BRAUER"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-OCTIC-SPIN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Theorem (Octic residue formula)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-SPIN-LAW",
+        "premises": [
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-SPIN-LAW",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Theorem (Individual second bits under short character sums)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-PRIME-THETA-RATIO",
+        "premises": [
+          "EXT-HECKE-PRIME-WALDSPURGER",
+          "EXT-HECKE-SHA-KATO",
+          "EXT-HECKE-431-BRANDT",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-PRIME-THETA"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-THETA-RATIO",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Theorem (Central ratios and the finite prime calculation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-ZERO-COEFFICIENT",
+        "premises": [
+          "ARITH-HECKE-PRIME-THETA-RATIO",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Corollary (Vanishing and indefinite survival)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-THETA-FILTRATION",
+        "premises": [
+          "ARITH-HECKE-PRIME-THETA-RATIO",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "ARITH-HECKE-PRIME-PAIRING"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-THETA-FILTRATION",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "locator": "Corollary (Conditional higher filtration from one coefficient)."
+        },
+        "assumptions": [
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -754235,6 +754554,16 @@
                 "ARITH-HECKE-SQUAREFREE-STOPPING",
                 "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Four-coordinate lift and the relation on embeddings, Brauer injection, reciprocity and cyclic Artin symbols",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+                "ARITH-HECKE-PRIME-OCTIC-SPIN",
+                "ARITH-HECKE-PRIME-SPIN-LAW"
+              ]
             }
           ],
           "verification": "source_read",
@@ -757210,6 +757539,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Linear sums, split primes in the square sieve",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-SPIN-LAW"
               ]
             }
           ],
@@ -808817,6 +809154,15 @@
                 "ARITH-HECKE-DYADIC-CHARACTER-POINT",
                 "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Central ratios and the finite prime calculation, Theorem 1.2 pp. 2526–2527",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PRIME-WALDSPURGER",
+                "ARITH-HECKE-PRIME-THETA-RATIO"
+              ]
             }
           ]
         },
@@ -812312,6 +812658,14 @@
                 "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-FINITE-SHA",
                 "VERIFY-ARITH-MORDELL-ALL-PRIME-CONVERSE-PROOF-CHAIN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Vanishing and indefinite survival, Theorem 1.1 at p=2 corank zero",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -812346,6 +812700,15 @@
                 "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
                 "VERIFY-ARITH-MORDELL-LOW-CORANK-EXACT-BSD-PROOF-CHAIN",
                 "ARITH-MORDELL-POSITIVE-DENSITY-RANK-ONE-AND-EXACT-BSD"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Reading every stage, Theorem 1.1 at p=2 corank zero, only valuation of leading term",
+              "role": "application_unverified",
+              "nodes": [
+                "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD",
+                "ARITH-HECKE-PRIME-THETA-FILTRATION"
               ]
             }
           ],
@@ -831866,6 +832229,14 @@
               "nodes": [
                 "EXT-HECKE-431-BRANDT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Replaying the table, definite right ideals and Hecke action",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-THETA-RATIO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -833544,6 +833915,14 @@
                 "ARITH-HECKE-DYADIC-CHARACTER-POINT",
                 "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Central ratios and the finite prime calculation, Corollary 14.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-THETA-RATIO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -834077,6 +834456,14 @@
                 "EXT-HECKE-SQUAREFREE-COCHAINS",
                 "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
                 "ARITH-HECKE-SQUAREFREE-STOPPING"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "One central evaluation, Definition 3.2 and Theorem 1.3",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PRIME-CENTRAL-LIFT"
               ]
             }
           ],
@@ -834723,7 +835110,8 @@
             "arxiv": "1110.6331"
           },
           "urls": [
-            "https://arxiv.org/abs/1110.6331"
+            "https://arxiv.org/abs/1110.6331",
+            "https://www.math.uci.edu/~krubin/preprints/spin.pdf"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -834745,6 +835133,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-CONDUCTOR-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Conditional distribution theorem and bilinear sums, comparison with §7",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PRIME-SPIN-LAW"
               ]
             }
           ]
@@ -836471,6 +836867,35 @@
               "nodes": [
                 "EXT-HECKE-JL-CHARACTER-GROUPS",
                 "ARITH-HECKE-JL-MULTIPLICITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-KOYMANS-MILOVIC-JOINT",
+          "title": "Joint distribution of spins",
+          "citation": "Peter Koymans and Djordjo Milovic, arXiv:1809.09597v1, Theorem 1 and §2.5.",
+          "identifiers": {
+            "arxiv": "1809.09597"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1809.09597",
+            "https://arxiv.org/pdf/1809.09597#page=2",
+            "https://arxiv.org/pdf/1809.09597#page=7"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 1 requires a Galois field with the inverse exclusions. The proof here adapts the method and assumes their separate Conjecture Cn, without invoking Theorem 1.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "Conditional distribution theorem, comparison with Theorem 1 and statement of Conjecture Cn in §2.5",
+              "role": "context",
+              "nodes": [
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+                "ARITH-HECKE-PRIME-SPIN-LAW"
               ]
             }
           ]
@@ -1161339,6 +1161764,130 @@
               "title": "Theorem (The ambient ray class and the binary restriction).",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_prime_spin.py",
+          "sha256": "1821b4b399de8b2dbbff70c130b5feb24e6b7e86f184c19ab12ce93ad06f56b5",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PRIME-THETA"
+          ],
+          "gaps": [],
+          "explanation": "Reconstructs the definite line of the 431 curve on 37 classes and counts ternary vectors, first pairings and selected reduced forms. Exact range of 223 primes through 500000. No higher pairing inferred by computation alone.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/prime_spin_theta.cpp",
+          "sha256": "7bf84778a137daa3ba1980d6957a662853075051501e6e814a0068ea89ceaafe",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PRIME-THETA"
+          ],
+          "gaps": [],
+          "explanation": "Reconstructs the definite line of the 431 curve on 37 classes and counts ternary vectors, first pairings and selected reduced forms. Exact range of 223 primes through 500000. No higher pairing inferred by computation alone.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+            "ARITH-HECKE-PRIME-OCTIC-SPIN",
+            "ARITH-HECKE-PRIME-SPIN-LAW",
+            "ARITH-HECKE-PRIME-THETA-RATIO",
+            "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
+            "ARITH-HECKE-PRIME-THETA-FILTRATION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "EXT-HECKE-PRIME-WALDSPURGER",
+            "EXT-HECKE-SHA-KATO",
+            "EXT-HECKE-431-BRANDT",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GRAPH-SHA",
+            "SRC-HECKE-PRIME-THETA",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+          ],
+          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration.",
+          "statements": [
+            {
+              "locator": "Lemma (One central evaluation).",
+              "kind": "lemma",
+              "line": 85,
+              "title": "Lemma (One central evaluation).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-CENTRAL-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Octic residue formula).",
+              "kind": "theorem",
+              "line": 187,
+              "title": "Theorem (Octic residue formula).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-OCTIC-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Individual second bits under short character sums).",
+              "kind": "theorem",
+              "line": 244,
+              "title": "Theorem (Individual second bits under short character sums).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-SPIN-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Central ratios and the finite prime calculation).",
+              "kind": "theorem",
+              "line": 575,
+              "title": "Theorem (Central ratios and the finite prime calculation).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-THETA-RATIO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Vanishing and indefinite survival).",
+              "kind": "corollary",
+              "line": 703,
+              "title": "Corollary (Vanishing and indefinite survival).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional higher filtration from one coefficient).",
+              "kind": "corollary",
+              "line": 725,
+              "title": "Corollary (Conditional higher filtration from one coefficient).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-THETA-FILTRATION"
               ],
               "mapping_kind": "exact-statement"
             }

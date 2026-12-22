@@ -4205,7 +4205,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7010,6 +7010,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The first lifting bit after a squarefree raise of the 431 curves](arithmetic/HECKE_SQUAREFREE_LIFTING.md) | proved | proved | In the two specified binary cubic progressions the first pairing on the old plane is a quadratic symbol at the moving linear prime in a fixed dihedral extension over the cubic field. Both outcomes occur at each reduction sign above each seed. The box of radius 100 gives 293 exact rank-zero binary pairs and 302 nonsplit survivors. In the nonsplit case a nonzero bit gives rank zero and exact binary group of order four. |
 | [Detecting successive squarefree lifts at one fixed prime](arithmetic/HECKE_SQUAREFREE_LIFTING.md) | proved | proved | For nonsplit raises in the two progressions every surviving lift has four lifts relaxed at one old split prime. A single projected Frobenius bit there detects each obstruction. First failure at h is equivalent to rank zero and exact primary group (Z/2^h)^2. One can also test failure before correction at two split primes and at two. The residual correction system has fixed rank six or five. No higher lift distribution is assumed. |
 | [The central sign on the ambient ray class](arithmetic/HECKE_SQUAREFREE_LIFTING.md) | proved | proved | Each central sign has relative prime-ideal density one half on the specified narrow ray class and compatible fixed abelian refinements over the cubic field. No density or infinitude of a prescribed joint sign or stopping order on the binary values is deduced. |
+| [One central evaluation of the second Cassels–Tate bit](arithmetic/HECKE_PRIME_SPIN.md) | proved | proved | For the first 431 opposite plane and individually admissible primes with zero first form, a four-dimensional binary module gives a single central evaluation (3) after a fixed fourth-root correction. |
+| [An octic spin for an individual prime twist](arithmetic/HECKE_PRIME_SPIN.md) | proved | proved | On finitely many marked strata the second bit is a fixed Frobenius correction times two quadratic residues of a generator of a prime ratio in a fixed degree-eight field, at one linear and one cubic prime above the same rational prime. |
+| [Conditional fair second bits on each fixed Frobenius stratum](arithmetic/HECKE_PRIME_SPIN.md) | proved | conditional | Under the short real character sum conjecture (C), each second bit has density one half on the first-zero primes even after any fixed positive-density Frobenius restriction. This excludes a governing field up to density zero and gives density 1/768 among all primes for admissible rank-zero twists with exact primary group (Z/4)^2. |
+| [A ternary coefficient for the 431 prime-twist central ratios](arithmetic/HECKE_PRIME_SPIN.md) | proved | proved | For cycle-admissible primes the ratio of period-normalised central values to the twist at 19417 is (C_r/120)^2. Among 223 primes through 500000 the first bit vanishes at 123. Of those, 116 have nonzero coefficient, rank zero and finite primary group containing (Z/4)^2. The class number of Q(sqrt(-r)) alone misses the second bit. |
+| [Vanishing coefficients and indefinite survival at 431](arithmetic/HECKE_PRIME_SPIN.md) | proved | proved | The seven zero coefficients in the table through 500000 imply survival at all stages by the accepted all-prime low-corank converse for elliptic curves over Q. No rank in these cases follows from survival alone. |
+| [Conditional higher filtration from one fixed theta coefficient](arithmetic/HECKE_PRIME_SPIN.md) | proved | conditional | Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497. |
 
 Tracked obligations (computed states):
 
@@ -7170,6 +7176,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 - **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
+- **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 
 ## Formal verification
 

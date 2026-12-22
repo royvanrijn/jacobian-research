@@ -2809,8 +2809,14 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The first lifting bit after a squarefree raise of the 431 curves | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
 | Detecting successive squarefree lifts at one fixed prime | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
 | The central sign on the ambient ray class | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
+| One central evaluation of the second Cassels–Tate bit | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| An octic spin for an individual prime twist | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Conditional fair second bits on each fixed Frobenius stratum | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
+| A ternary coefficient for the 431 prime-twist central ratios | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Vanishing coefficients and indefinite survival at 431 | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Conditional higher filtration from one fixed theta coefficient | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
 
-**Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3173,5 +3179,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 - **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
+- **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

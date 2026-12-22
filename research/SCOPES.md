@@ -62001,7 +62001,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 231 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 233 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -101637,6 +101637,94 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written argument by the two central lifts in a dihedral extension. No independent review.
 
+### ARITH-HECKE-PRIME-CENTRAL-LIFT
+
+[One central evaluation of the second Cassels–Tate bit](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** For the first 431 opposite plane and individually admissible primes with zero first form, a four-dimensional binary module gives a single central evaluation (3) after a fixed fourth-root correction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written cochain comparison (1)–(4) using the split local conditions and the point at the origin. No independent review.
+
+### ARITH-HECKE-PRIME-OCTIC-SPIN
+
+[An octic spin for an individual prime twist](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** On finitely many marked strata the second bit is a fixed Frobenius correction times two quadratic residues of a generator of a prime ratio in a fixed degree-eight field, at one linear and one cubic prime above the same rational prime.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using permutation-module Kummer classes. No numerical construction of the octic fields is asserted. No independent review.
+
+### ARITH-HECKE-PRIME-SPIN-LAW
+
+[Conditional fair second bits on each fixed Frobenius stratum](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Under the short real character sum conjecture (C), each second bit has density one half on the first-zero primes even after any fixed positive-density Frobenius restriction. This excludes a governing field up to density zero and gives density 1/768 among all primes for admissible rank-zero twists with exact primary group (Z/4)^2.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Internal directed-relation sieve proof. The nonnormal case and asymmetric-edge square sieve need review. The linear estimate depends on (C), with no implication from prime products. No independent review.
+
+### ARITH-HECKE-PRIME-THETA-RATIO
+
+[A ternary coefficient for the 431 prime-twist central ratios](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** For cycle-admissible primes the ratio of period-normalised central values to the twist at 19417 is (C_r/120)^2. Among 223 primes through 500000 the first bit vanishes at 123. Of those, 116 have nonzero coefficient, rank zero and finite primary group containing (Z/4)^2. The class number of Q(sqrt(-r)) alone misses the second bit.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Sage, PARI and C++ replay of the finite table and reduced forms. The analytic implication uses the written orientation and normalisation argument and Kato. No independent review.
+
+### ARITH-HECKE-PRIME-ZERO-COEFFICIENT
+
+[Vanishing coefficients and indefinite survival at 431](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** The seven zero coefficients in the table through 500000 imply survival at all stages by the accepted all-prime low-corank converse for elliptic curves over Q. No rank in these cases follows from survival alone.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the existing external preprint acceptance at corank zero. The full imported proof was not reaudited. No independent review.
+
+### ARITH-HECKE-PRIME-THETA-FILTRATION
+
+[Conditional higher filtration from one fixed theta coefficient](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+
+**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
+
+**Verification limits:** The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -104823,6 +104911,8 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE** (mathematical; open): At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
+- **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
+- **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
 
 Tracked obligations from the catalogue:
 
@@ -104983,6 +105073,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE — mathematical; open.** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
+- **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 
 ## Formal verification
 
