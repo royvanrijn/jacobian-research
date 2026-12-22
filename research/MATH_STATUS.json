@@ -145232,6 +145232,99 @@
               "locator": "th:fixedsigngaps"
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_31.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BIANCHI-RELATION-TEST",
+          "title": "Theorem (Relation obstruction).",
+          "scope": "In the two split dyadic one-excess setting a minimal integral presentation has at most e+7 equations and reduction at most e+8. A subimage injecting on reduction and reaching the dimension bound rules out comparison if its Koszul count exceeds the threshold.",
+          "proof_type": "written",
+          "verification_note": "Internal algebraic deduction with the split local and global hypotheses."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_31.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BIANCHI-CLASS-TANGENT",
+          "title": "Proposition (Varying the base).",
+          "scope": "For the restriction of 431 to an imaginary quadratic base of odd class number split at 2 and 431, the relative tangent dimension is six plus the relative cubic field class group 2-rank. For finite special fibre this gives the relation thresholds.",
+          "proof_type": "written",
+          "verification_note": "Internal Shapiro and valuation count for the two marked level primes."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+          "artifact_hash": "sha256:0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_31.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-FIELD-31",
+          "title": "Proposition (Six tangent directions).",
+          "scope": "At 431 over Q(sqrt(-31)) the marked tangent dimension is six and the special fibre has length 17 or 18. At 18 its integral kernel of two needs at most five generators.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal field certificate, graded computation and proof. Exact Galois length left open."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+          "artifact_hash": "sha256:0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_31.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-COMPLEX-31",
+          "title": "Proposition (The effective 431 complex at discriminant minus 31).",
+          "scope": "At the effective level (431) over Q(sqrt(-31)) the free ranks are four, with H2 torsion exponents 1,2,4,6 of multiplicities 6,2,2,2. The selected image has length 58 modulo 128, relative embedding dimension six and integral kernel of two requiring five generators.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal integral computation. Audit the nonprincipal cusp incidences, fixed sheets and the unequal column orders. The subimage includes the two ordinary marks and the tame signs."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+          "artifact_hash": "sha256:0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_31.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-PERSISTENCE",
+          "title": "Theorem (Persistence at the split level).",
+          "scope": "The minimal marked integral comparison at 431 fails over discriminants -7 and -31. At precisions 256 and 128 the selected images require 16 and 15 relations against bounds 15 and 14. The division test covers every commuting intermediate image.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proofs and checks. No assertion of generation of the full image or a map to a proper quotient."
         }
       ],
       "open_questions": [
@@ -461723,6 +461816,47 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-31",
+        "title": "Cusp classes and two integral relation counts",
+        "scope": "PARI certificates, dyadic sections, Ford cells and relative symbols at discriminant -31, integral actions and commutator division, with a second relation count using the -7 solver.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+            "locator": "PLUQ wrapper and operators"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-BIANCHI-ODD-CLASS",
+        "title": "Odd class number principal component and cyclic base change",
+        "scope": "Complex Bianchi cusp cohomology in weight two with trivial central character on the principal component for odd class number. Quadratic base change split at 431 and unramified local parameters at 31.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_BIANCHI_31.md",
+            "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+            "locator": "The integral calculation with three cusp classes, Projection and action"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -720090,6 +720224,94 @@
           "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "locator": "Theorem (Unbounded Selmer gaps with fixed signs)."
         }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-RELATION-TEST",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-EXCESS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-RELATION-TEST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "locator": "Theorem (Relation obstruction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-CLASS-TANGENT",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-RELATION-TEST",
+          "ARITH-HECKE-BIANCHI-EXCESS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MS-TAME-MARK"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-CLASS-TANGENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "locator": "Proposition (Varying the base)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-FIELD-31",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-CLASS-TANGENT",
+          "ARITH-HECKE-BIANCHI-EXCESS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
+          "SRC-HECKE-BIANCHI-31"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-FIELD-31",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "locator": "Proposition (Six tangent directions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-COMPLEX-31",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-PRECISION",
+          "ARITH-HECKE-BIANCHI-COMPLEX-431",
+          "EXT-HECKE-BIANCHI-ODD-CLASS",
+          "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
+          "SRC-HECKE-BIANCHI-31",
+          "SRC-HECKE-BIANCHI-431-SYMBOLS"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-COMPLEX-31",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "locator": "Proposition (The effective 431 complex at discriminant minus 31)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-PERSISTENCE",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-RELATION-TEST",
+          "ARITH-HECKE-BIANCHI-FIELD-31",
+          "ARITH-HECKE-BIANCHI-COMPLEX-31",
+          "SRC-HECKE-BIANCHI-31",
+          "ARITH-HECKE-BIANCHI-FINITE-431",
+          "ARITH-HECKE-BIANCHI-COMPLEX-431"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-PERSISTENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "locator": "Theorem (Persistence at the split level)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -833995,6 +834217,15 @@
                 "EXT-HECKE-BIANCHI-431-INPUTS",
                 "ARITH-HECKE-BIANCHI-COMPLEX-431"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_BIANCHI_31.md",
+              "locator": "Projection and action",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-ODD-CLASS",
+                "ARITH-HECKE-BIANCHI-COMPLEX-31"
+              ]
             }
           ]
         },
@@ -834198,6 +834429,57 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-PAIRING-GRAPH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-ODD-CLASS",
+          "title": "Bianchi Modular Forms over Imaginary Quadratic Fields with arbitrary class group",
+          "citation": "J. Cremona, K. Thalagoda and D. Yasaki, arXiv:2502.00141v2, sections 2 and 3.",
+          "identifiers": {
+            "arxiv": "2502.00141"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2502.00141#page=6"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read sections 2 and 3 on complex cohomology, principal operators and the odd class number case. No torsion computation is imported.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_31.md",
+              "locator": "The integral calculation with three cusp classes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-ODD-CLASS",
+                "ARITH-HECKE-BIANCHI-COMPLEX-31"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-GEODATA",
+          "title": "geodata_31.dat",
+          "citation": "J. Cremona, bianchi-progs, code/geodata/geodata_31.dat, revision 437ebc5526c2df3b0b0e1d8a7ee48d0bd550396b.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/JohnCremona/bianchi-progs/blob/437ebc5526c2df3b0b0e1d8a7ee48d0bd550396b/code/geodata/geodata_31.dat"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "dataset",
+          "title_status": "source_title",
+          "verification_basis": "Inspected discriminant 31 cusp and cell data as a guide to centre selection. The new checker proves the cell inequalities and tests ridge cycles directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_31.md",
+              "locator": "A presentation that retains even stabilisers",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-COMPLEX-31"
               ]
             }
           ]
@@ -1158162,6 +1158444,97 @@
           "gaps": [],
           "explanation": "Portable commands for the computation archive.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+          "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-31",
+            "SRC-HECKE-BIANCHI-431-SYMBOLS"
+          ],
+          "gaps": [],
+          "explanation": "PARI certificates, dyadic sections, Ford cells and relative symbols at discriminant -31, integral actions and commutator division, with a second relation count using the -7 solver.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_31.md",
+          "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-RELATION-TEST",
+            "ARITH-HECKE-BIANCHI-CLASS-TANGENT",
+            "ARITH-HECKE-BIANCHI-FIELD-31",
+            "ARITH-HECKE-BIANCHI-COMPLEX-31",
+            "ARITH-HECKE-BIANCHI-PERSISTENCE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-EXCESS",
+            "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+            "ARITH-HECKE-MS-TAME-MARK",
+            "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
+            "SRC-HECKE-BIANCHI-31",
+            "ARITH-HECKE-BIANCHI-PRECISION",
+            "ARITH-HECKE-BIANCHI-COMPLEX-431",
+            "EXT-HECKE-BIANCHI-ODD-CLASS",
+            "SRC-HECKE-BIANCHI-431-SYMBOLS",
+            "ARITH-HECKE-BIANCHI-FINITE-431"
+          ],
+          "gaps": [],
+          "explanation": "Integral relation obstruction across two imaginary quadratic bases at the same rational level, with the nonprincipal dyadic operators.",
+          "statements": [
+            {
+              "locator": "Theorem (Relation obstruction).",
+              "kind": "theorem",
+              "line": 40,
+              "title": "Theorem (Relation obstruction).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-RELATION-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Varying the base).",
+              "kind": "proposition",
+              "line": 87,
+              "title": "Proposition (Varying the base).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-CLASS-TANGENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Six tangent directions).",
+              "kind": "proposition",
+              "line": 123,
+              "title": "Proposition (Six tangent directions).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-FIELD-31"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The effective 431 complex at discriminant minus 31).",
+              "kind": "proposition",
+              "line": 223,
+              "title": "Proposition (The effective 431 complex at discriminant minus 31).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-COMPLEX-31"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Persistence at the split level).",
+              "kind": "theorem",
+              "line": 510,
+              "title": "Theorem (Persistence at the split level).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-PERSISTENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

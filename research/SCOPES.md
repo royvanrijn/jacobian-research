@@ -101189,6 +101189,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. Chebotarev prescribes mutual maps only. A binary tree handles the unspecified self maps. This concerns residual Selmer dimensions, with no assertion on Mordell-Weil ranks.
 
+### ARITH-HECKE-BIANCHI-RELATION-TEST
+
+[Theorem (Relation obstruction).](arithmetic/HECKE_BIANCHI_31.md)
+
+**Exact scope:** In the two split dyadic one-excess setting a minimal integral presentation has at most e+7 equations and reduction at most e+8. A subimage injecting on reduction and reaching the dimension bound rules out comparison if its Koszul count exceeds the threshold.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal algebraic deduction with the split local and global hypotheses.
+
+### ARITH-HECKE-BIANCHI-CLASS-TANGENT
+
+[Proposition (Varying the base).](arithmetic/HECKE_BIANCHI_31.md)
+
+**Exact scope:** For the restriction of 431 to an imaginary quadratic base of odd class number split at 2 and 431, the relative tangent dimension is six plus the relative cubic field class group 2-rank. For finite special fibre this gives the relation thresholds.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Shapiro and valuation count for the two marked level primes.
+
+### ARITH-HECKE-BIANCHI-FIELD-31
+
+[Proposition (Six tangent directions).](arithmetic/HECKE_BIANCHI_31.md)
+
+**Exact scope:** At 431 over Q(sqrt(-31)) the marked tangent dimension is six and the special fibre has length 17 or 18. At 18 its integral kernel of two needs at most five generators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal field certificate, graded computation and proof. Exact Galois length left open.
+
+### ARITH-HECKE-BIANCHI-COMPLEX-31
+
+[Proposition (The effective 431 complex at discriminant minus 31).](arithmetic/HECKE_BIANCHI_31.md)
+
+**Exact scope:** At the effective level (431) over Q(sqrt(-31)) the free ranks are four, with H2 torsion exponents 1,2,4,6 of multiplicities 6,2,2,2. The selected image has length 58 modulo 128, relative embedding dimension six and integral kernel of two requiring five generators.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integral computation. Audit the nonprincipal cusp incidences, fixed sheets and the unequal column orders. The subimage includes the two ordinary marks and the tame signs.
+
+### ARITH-HECKE-BIANCHI-PERSISTENCE
+
+[Theorem (Persistence at the split level).](arithmetic/HECKE_BIANCHI_31.md)
+
+**Exact scope:** The minimal marked integral comparison at 431 fails over discriminants -7 and -31. At precisions 256 and 128 the selected images require 16 and 15 relations against bounds 15 and 14. The division test covers every commuting intermediate image.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proofs and checks. No assertion of generation of the full image or a map to a proper quotient.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

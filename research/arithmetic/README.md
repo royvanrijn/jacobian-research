@@ -2777,6 +2777,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lifting isolated directions | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
 | The first two scalar primes | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
 | Unbounded Selmer gaps with fixed signs | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
+| Theorem (Relation obstruction). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
+| Proposition (Varying the base). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
+| Proposition (Six tangent directions). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
+| Proposition (The effective 431 complex at discriminant minus 31). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
+| Theorem (Persistence at the split level). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
