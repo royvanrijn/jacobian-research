@@ -101803,6 +101803,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Even characters use disjoint pairs, with a distinguished inertia action. No marginal third law on the original curve follows. Replayed the anchor certificates and formal count only. No independent review.
 
+### ARITH-HECKE-JL-MINIMA
+
+[Six directed Jacquet–Langlands minima on the 431 packet](arithmetic/HECKE_JL_MINIMA.md)
+
+**Exact scope:** Minimum local degree valuations at discriminant 2501 among rational Hecke isogenies. Optimal to Shimura and Shimura to embedded give 302, their reverse directions 798, optimal to embedded 544 and embedded to optimal 578. The optimal to Shimura direction has nonisomorphic minimum kernels. No scalar similitudes at these minima. Other maximal ideals excluded.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed from both definite sets. Computed four determinant minima, their integral dual maps and a second minimum kernel with different elementary divisors. Rational realisation uses simultaneous approximation and division of morphisms. No independent review.
+
+### ARITH-HECKE-JL-GROWTH
+
+[Branch valuation formula and growth of minimum isogeny degrees](arithmetic/HECKE_JL_MINIMA.md)
+
+**Exact scope:** For even s split scalar primes in integral transfer, minimisation to t binary digits relative to each branch gives a relative error at most 1/t. At 431 the sign cuts force valuation growth at least of order 4^s/s between optimal and Shimura and 6^s/s involving the embedded dual. No matching estimate solely in s.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written determinant and lattice proof, with a bound on the cost of simultaneous lifts over finite residue fields. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

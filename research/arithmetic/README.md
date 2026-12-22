@@ -2820,6 +2820,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact primary groups with h minus one twisting primes | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
 | The last bit escapes bounded labels on all proper subproducts | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
 | Third pairings modulo simultaneous reversal | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
+| Six directed Jacquet–Langlands minima on the 431 packet | Internal result | proved | [Source](HECKE_JL_MINIMA.md) |
+| Branch valuation formula and growth of minimum isogeny degrees | Internal result | proved | [Source](HECKE_JL_MINIMA.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

@@ -146115,6 +146115,40 @@
           "scope": "Under (C), for n distinct fixed multipliers equal to one or first-zero admissible primes and one moving first-zero prime, second bits are independent and third bits on survivors are conditionally uniform modulo constant one. Both third outcomes occur together with relative density 1-2(3/4)^n+2^(-n), including 1/8 for 15193 and 331217.",
           "proof_type": "written",
           "verification_note": "Even characters use disjoint pairs, with a distinguished inertia action. No marginal third law on the original curve follows. Replayed the anchor certificates and formal count only. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_JL_MINIMA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-MINIMA",
+          "title": "Six directed Jacquet–Langlands minima on the 431 packet",
+          "scope": "Minimum local degree valuations at discriminant 2501 among rational Hecke isogenies. Optimal to Shimura and Shimura to embedded give 302, their reverse directions 798, optimal to embedded 544 and embedded to optimal 578. The optimal to Shimura direction has nonisomorphic minimum kernels. No scalar similitudes at these minima. Other maximal ideals excluded.",
+          "proof_type": "written",
+          "verification_note": "Replayed from both definite sets. Computed four determinant minima, their integral dual maps and a second minimum kernel with different elementary divisors. Rational realisation uses simultaneous approximation and division of morphisms. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_JL_MINIMA.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-GROWTH",
+          "title": "Branch valuation formula and growth of minimum isogeny degrees",
+          "scope": "For even s split scalar primes in integral transfer, minimisation to t binary digits relative to each branch gives a relative error at most 1/t. At 431 the sign cuts force valuation growth at least of order 4^s/s between optimal and Shimura and 6^s/s involving the embedded dual. No matching estimate solely in s.",
+          "proof_type": "written",
+          "verification_note": "Written determinant and lattice proof, with a bound on the cost of simultaneous lifts over finite residue fields. No independent review."
         }
       ],
       "open_questions": [
@@ -463106,6 +463140,59 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-JL-MINIMA",
+        "title": "Determinant minima on the two definite modules at discriminant 2501",
+        "scope": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_jl_minima.py",
+            "sha256": "373f3ae10afab760f9cc56c0cb68070f7f62faa423d1a9cecbef9bc144e96030",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/jl_prepare.py",
+            "sha256": "7e92aba76426d098a0b8c6ce6db8bdc2f0d328512c802181bba7ef61ecb3dfeb",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/jl_mul.cpp",
+            "sha256": "b8fa2a3b063825ba31ca2935a3ddc82ea5fa70dca8fd402b3200c8fd57b24f66",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/jl_definite.cpp",
+            "sha256": "51a3cf471eb3dd946d4925878d7d9af2a3e80dc3593960e5465618af54b5392e",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/jl_lift.cpp",
+            "sha256": "7651057a4de029e6c9bd32b12e4235360a727e9fecc11e88aeba557701cb30b6",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_integral_jl.py",
+            "sha256": "c1f0a414b5d15cca268a1342e16e03e9c82118391bb1f36c9ab6c8c029e44958",
+            "locator": "classes and shells"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/integral_jl.cpp",
+            "sha256": "19f4c4c84ff55ca461465b0fbda4fe2e63c69da5648e7cf0371c5f9268b8896d",
+            "locator": "T3+1 inverse images specialised to both sizes"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+            "locator": "O, ideals and hom"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -722287,6 +722374,47 @@
         "assumptions": [
           "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
         ]
+      },
+      {
+        "id": "RULE-HECKE-JL-MINIMA",
+        "premises": [
+          "ARITH-HECKE-JL-MULTIPLICITY",
+          "ARITH-HECKE-JL-EXPONENTS",
+          "ARITH-HECKE-JL-COMPONENTS",
+          "ARITH-HECKE-JL-2501",
+          "ARITH-HECKE-JL-GROWTH",
+          "EXT-HECKE-JL-CHARACTER-GROUPS",
+          "EXT-HECKE-431-BRANDT",
+          "SRC-HECKE-JL-MINIMA"
+        ],
+        "conclusion": "ARITH-HECKE-JL-MINIMA",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_JL_MINIMA.md",
+          "sha256": "ca9866fa68f693b79477ca2cd3c92be61a4e1c908e17d194c33b2cff1672904e",
+          "locator": "Theorem (Minimum degrees on the 431 packet)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-JL-GROWTH",
+        "premises": [
+          "ARITH-HECKE-JL-MULTIPLICITY",
+          "ARITH-HECKE-JL-EXPONENTS",
+          "ARITH-HECKE-JL-COMPONENTS",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+          "EXT-HECKE-JL-CHARACTER-GROUPS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-JL-GROWTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_JL_MINIMA.md",
+          "sha256": "ca9866fa68f693b79477ca2cd3c92be61a4e1c908e17d194c33b2cff1672904e",
+          "locator": "Theorem (Valuation formula and growth)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -760856,6 +760984,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-JL-2501"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_JL_MINIMA.md",
+              "locator": "Two integral inputs, mass formula Theorem 25.1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-JL-MINIMA"
               ]
             }
           ],
@@ -806478,6 +806614,14 @@
                 "ARITH-HECKE-JL-COMPONENTS",
                 "ARITH-HECKE-JL-2501"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_JL_MINIMA.md",
+              "locator": "Two integral inputs via the definite character groups",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-JL-MINIMA"
+              ]
             }
           ]
         },
@@ -809829,6 +809973,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-JL-EXPONENTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_JL_MINIMA.md",
+              "locator": "Rational realisation via the rational correspondence of §2",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-JL-MINIMA",
+                "ARITH-HECKE-JL-GROWTH"
               ]
             }
           ]
@@ -837150,6 +837303,32 @@
               "nodes": [
                 "ARITH-HECKE-SHORTER-LIFTS",
                 "ARITH-HECKE-THIRD-REVERSAL"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-NEBE-IDEALISER",
+          "title": "On the radical idealizer chain of symmetric orders",
+          "citation": "Gabriele Nebe, arXiv:math/0310191, §2.",
+          "identifiers": {
+            "arxiv": "math/0310191"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0310191"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Section 2 describes the radical idealizer process. The commutative stopping criterion is proved directly in the note, without assuming a symmetric order.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_JL_MINIMA.md",
+              "locator": "Excluding smaller determinants, radical idealiser chain",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-JL-MINIMA"
               ]
             }
           ]
@@ -1162245,6 +1162424,112 @@
               "title": "Theorem (Third pairings modulo simultaneous reversal).",
               "nodes": [
                 "ARITH-HECKE-THIRD-REVERSAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_jl_minima.py",
+          "sha256": "373f3ae10afab760f9cc56c0cb68070f7f62faa423d1a9cecbef9bc144e96030",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-MINIMA"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/jl_prepare.py",
+          "sha256": "7e92aba76426d098a0b8c6ce6db8bdc2f0d328512c802181bba7ef61ecb3dfeb",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-MINIMA",
+            "SRC-HECKE-JL-2501"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/jl_mul.cpp",
+          "sha256": "b8fa2a3b063825ba31ca2935a3ddc82ea5fa70dca8fd402b3200c8fd57b24f66",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-MINIMA"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/jl_definite.cpp",
+          "sha256": "51a3cf471eb3dd946d4925878d7d9af2a3e80dc3593960e5465618af54b5392e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-MINIMA"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/jl_lift.cpp",
+          "sha256": "7651057a4de029e6c9bd32b12e4235360a727e9fecc11e88aeba557701cb30b6",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-MINIMA"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild both definite lattices, lift to 30 bits, compute the Hom lattices, normalise the common order, exclude lower determinant valuations and test seven kernel presentations at 17 bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_JL_MINIMA.md",
+          "sha256": "ca9866fa68f693b79477ca2cd3c92be61a4e1c908e17d194c33b2cff1672904e",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-JL-MINIMA",
+            "ARITH-HECKE-JL-GROWTH"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-JL-MULTIPLICITY",
+            "ARITH-HECKE-JL-EXPONENTS",
+            "ARITH-HECKE-JL-COMPONENTS",
+            "ARITH-HECKE-JL-2501",
+            "EXT-HECKE-JL-CHARACTER-GROUPS",
+            "EXT-HECKE-431-BRANDT",
+            "SRC-HECKE-JL-MINIMA",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [],
+          "explanation": "Minimum degrees on the binary packet, nonunique minimal kernels, rational realisation and growth with the number of scalar primes.",
+          "statements": [
+            {
+              "locator": "Theorem (Minimum degrees on the 431 packet).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Minimum degrees on the 431 packet).",
+              "nodes": [
+                "ARITH-HECKE-JL-MINIMA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Valuation formula and growth).",
+              "kind": "theorem",
+              "line": 158,
+              "title": "Theorem (Valuation formula and growth).",
+              "nodes": [
+                "ARITH-HECKE-JL-GROWTH"
               ],
               "mapping_kind": "exact-statement"
             }
