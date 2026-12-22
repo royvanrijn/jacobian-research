@@ -145325,6 +145325,161 @@
           "scope": "The minimal marked integral comparison at 431 fails over discriminants -7 and -31. At precisions 256 and 128 the selected images require 16 and 15 relations against bounds 15 and 14. The division test covers every commuting intermediate image.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal proofs and checks. No assertion of generation of the full image or a map to a proper quotient."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+          "title": "Lemma (Projected Kummer conditions).",
+          "scope": "With full integer action and degree-one completion Q2 the projected Kummer complex is its own exact orthogonal condition for the determinant at every finite precision.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+          "title": "Proposition (One-place conductor correction).",
+          "scope": "For bounded corank in genus and ring data, equation (1) counts the change in lengths of finite Selmer quotients for the chosen place, with bounded total error.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+          "title": "Lemma (Division in the projected derivative).",
+          "scope": "The derivative division, descent multiplier and local singular coordinate formula hold in the flat scalar extension of the point module at the chosen place.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+          "title": "Proposition (A nonzero character point).",
+          "scope": "For the specified Heegner data a simple product supplies the free coefficient line and projected corank one over K. The proof tests a second derivative against conjugated tame inertia.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION",
+          "title": "Theorem (Dyadic converse under the three estimates).",
+          "scope": "Conditional implication only. Assuming the stated uniform genus and relevant determinant estimates, projected corank zero or one equals the individual analytic order and coefficient rank and gives finite primary Sha. The accompanying extension of the interpolation arguments remains a proposal.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. The analytic implication assumes the specified transfer estimates. No independent review or numerical assertion."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-SWITCH-INDEX",
+          "title": "Lemma (Integral switch by lattice indices).",
+          "scope": "Under the stated strict, relaxed and complementary plane duality hypotheses the determinant valuation is unchanged by a switch with equal local contents, even for imprimitive classes.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+          "title": "Lemma (Weighted derivative coordinates).",
+          "scope": "For inert derivative primes the previous weighted coordinates persist at common finite precision by splitting in the lower ring class field, before any sign evaluation.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. No independent review of the transfer argument."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DYADIC-JOINT-SIGNS",
+          "title": "Corollary (A joint sign transform).",
+          "scope": "Joint sign moments and affine support of the coranks for any fixed list satisfying P11.1. Under the dyadic converse the same formula gives the analytic orders and coefficient ranks. The masses for 5603 are (1,13,13,1)/28.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. The analytic implication assumes the specified transfer estimates. No independent review or numerical assertion."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_dyadic_5603.py",
+          "artifact_hash": "sha256:4c2d099bb7f91e7fc8a1fae44d2767b36506ee8f942db107ba6ed898ae2ae003",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_dyadic_5603.py"
+          ],
+          "id": "ARITH-HECKE-DYADIC-TWISTS-5603",
+          "title": "Proposition (Five individual twists).",
+          "scope": "In degree order 108,87 the analytic orders and coefficient ranks at discriminants 1,5,13,8,-91 are (0,1),(1,0),(1,1),(1,0),(0,0). The common companion -79 gives the derivative comparison over the full orbits. No converse or density input.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal PARI and real ball calculation. The passage to all embeddings and rank is a written argument. No independent review."
         }
       ],
       "open_questions": [
@@ -460393,9 +460548,14 @@
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
             "sha256": "4d305a8ca5be61375bda36cc54974be5ff0cda339ba20ac21c2c3dcd535f4ede",
             "locator": "Rank-one boundary"
+          },
+          {
+            "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+            "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+            "locator": "Proof boundaries and references"
           }
         ],
-        "next_action": "On the density-one corank formula of P11.1 exclude a divisible lambda-primary Tate–Shafarevich summand for a positive proportion of the negative-sign twists. The elliptic converse requires a separate extension."
+        "next_action": "Audit the projected proof of the three interpolation estimates in HECKE_DYADIC_CONVERSE.md, especially the height-one test on successively switched cochain diagrams, primitive Kato line comparison and stabilisation of the odd symbol. The new one-place and switch calculations plus the conditional reduction specify the analytic consequence for the 5603 pair."
       },
       {
         "id": "EXT-HECKE-RAYNAUD-SEMISTABLE-DEFECT",
@@ -461857,6 +462017,96 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+        "title": "Height of a newform component of a CM character sum",
+        "scope": "Cai–Shu–Tian Theorem 1.1, first equality on J0(N), with all level primes split and ring conductor coprime to discriminant and level. The elliptic specialisation is not used.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cai-shu-tian-explicit-waldspurger.pdf",
+            "sha256": "3eef3f34a03d21575bdb352acfaa0bef2fbe3701068a65798cb89a6ae84333e7",
+            "locator": "Theorem 1.1, pp. 2524–2525"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-BINARY-TRANSFER-INPUTS",
+        "title": "Irreducible symbol arguments, cube transfer and diagram algebra",
+        "scope": "OpenAI preprint of 7 October 2026, arguments in sections 4–5, 8–11 and finite diagram and local calculations of section 13. The inputs are the coefficient and matrix arguments with the stated recurrence and valuations, transfer through a bounded clearing factor and the finite-level construction. No GL2-type converse or projected uniform estimate is imported.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/openai-goldfeld-two-converse-2026-10-07.pdf",
+            "sha256": "c417858c9fe566daacb7738741dc66e211eea148b3da587eb5ee68eaad208d64",
+            "locator": "Propositions 4.1–4.2, Theorem 5.10(ii–iii), Lemmas 8.1 and 9.2–9.4, Proposition 9.5, Lemmas 10.1 and 11.1–11.6, §§13.2–13.7"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-DUALITY",
+        "title": "Finite local duality and exact orthogonal Selmer conditions",
+        "scope": "Nekovář 5.2.4, 5.7, 6.2.5–6 and Theorem 6.3.4 on the finite duality and global cones, using the imaginary base for exact integral duality and bounded real corrections for truncations over Q.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+            "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+            "locator": "One place at every precision, Extending a finite sequence of switches"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-FIXED-ZETA",
+        "title": "Fixed weight-two zeta elements and rational divisibility",
+        "scope": "Kato 6.6, 8.9–12, 9.7, 12.4, 12.5(3), 12.8.2 for fixed weight-two newform, r and r-prime both one. The rational divisibility away from two is separate from existence of a uniform lattice.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+            "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+            "locator": "Cyclotomic comparison"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-DYADIC-5603",
+        "title": "Central value and derivative tests at 5603",
+        "scope": "PARI exact new trace averages and quadratic twist modular symbols at 5603, Arb enclosures and Deligne tails for central values and derivatives.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_dyadic_5603.py",
+            "sha256": "4c2d099bb7f91e7fc8a1fae44d2767b36506ee8f942db107ba6ed898ae2ae003",
+            "locator": "Entire checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -720312,6 +720562,158 @@
           "sha256": "6dbd65f4c1bf8548e2a699a5d3fa9ef34e2b4c48dceab6c995abd6e904cc9cd6",
           "locator": "Theorem (Persistence at the split level)."
         }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-PROJECTED-KUMMER",
+        "premises": [
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-HECKE-TWIST-MODULE"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Lemma (Projected Kummer conditions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+        "premises": [
+          "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+          "EXT-HECKE-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Proposition (One-place conductor correction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-DERIVATIVE-DIVISION",
+        "premises": [
+          "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+          "EXT-HECKE-BINARY-TRANSFER-INPUTS",
+          "EXT-HECKE-FIXED-ZETA"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Lemma (Division in the projected derivative)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-CHARACTER-POINT",
+        "premises": [
+          "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+          "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+          "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+          "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+          "EXT-HECKE-SHA-KATO"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Proposition (A nonzero character point)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-CONVERSE-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+          "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+          "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+          "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+          "ARITH-HECKE-DYADIC-SWITCH-INDEX",
+          "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+          "EXT-HECKE-BINARY-TRANSFER-INPUTS",
+          "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+          "EXT-HECKE-FIXED-ZETA",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Theorem (Dyadic converse under the three estimates)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-SWITCH-INDEX",
+        "premises": [
+          "EXT-HECKE-KUMMER-DUALITY"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-SWITCH-INDEX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Lemma (Integral switch by lattice indices)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+        "premises": [
+          "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+          "EXT-HECKE-BINARY-TRANSFER-INPUTS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Lemma (Weighted derivative coordinates)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-JOINT-SIGNS",
+        "premises": [
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION",
+          "ARITH-HECKE-JOINT-PRIMARY-5603"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-JOINT-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Corollary (A joint sign transform)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DYADIC-TWISTS-5603",
+        "premises": [
+          "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+          "SRC-HECKE-DYADIC-5603",
+          "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+          "EXT-HECKE-SHA-KATO",
+          "ARITH-HECKE-MS-431-SIGN-DEGREES",
+          "SRC-HECKE-431-SIGN-SYMBOLS",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS"
+        ],
+        "conclusion": "ARITH-HECKE-DYADIC-TWISTS-5603",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "locator": "Proposition (Five individual twists)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -807272,6 +807674,16 @@
               "nodes": [
                 "ARITH-ABC-FREY-TORIC-GLOBAL-PERIODS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+              "locator": "Heights and indices",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+                "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+                "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
+              ]
             }
           ]
         },
@@ -811077,6 +811489,17 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-TWIST-RANK-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+              "locator": "A precise reduction of the converse and Checking the interpolation estimates",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BINARY-TRANSFER-INPUTS",
+                "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION",
+                "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+                "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE"
               ]
             }
           ],
@@ -831818,7 +832241,10 @@
           "identifiers": {},
           "urls": [
             "https://www.numdam.org/item/AST_2004__295__117_0/",
-            "https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120"
+            "https://smf.emath.fr/system/files/filepdf/AST_2004__295__117_2.pdf#page=120",
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf",
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=108",
+            "https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=120"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -831877,6 +832303,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-SHA-KATO"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+              "locator": "Cyclotomic comparison, Image and local division, The forward implication needed here",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FIXED-ZETA",
+                "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+                "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
               ]
             }
           ],
@@ -832130,6 +832566,17 @@
               "nodes": [
                 "ARITH-HECKE-MS-TWIST-RANK-LAW",
                 "EXT-HECKE-NEKOVAR-TWIST-PARITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+              "locator": "One place at every precision, Extending a finite sequence of switches, Proof boundaries and references",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-DUALITY",
+                "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+                "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+                "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
               ]
             }
           ],
@@ -1158535,6 +1158982,145 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/HECKE_DYADIC_CONVERSE.md",
+          "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+            "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION",
+            "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION",
+            "ARITH-HECKE-DYADIC-CHARACTER-POINT",
+            "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION",
+            "ARITH-HECKE-DYADIC-SWITCH-INDEX",
+            "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE",
+            "ARITH-HECKE-DYADIC-JOINT-SIGNS",
+            "ARITH-HECKE-DYADIC-TWISTS-5603"
+          ],
+          "dependencies": [
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-HECKE-TWIST-MODULE",
+            "EXT-HECKE-BINARY-TRANSFER-INPUTS",
+            "EXT-HECKE-FIXED-ZETA",
+            "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+            "EXT-HECKE-SHA-KATO",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "ARITH-HECKE-JOINT-PRIMARY-5603",
+            "SRC-HECKE-DYADIC-5603",
+            "ARITH-HECKE-MS-431-SIGN-DEGREES",
+            "SRC-HECKE-431-SIGN-SYMBOLS",
+            "EXT-HECKE-TWIST-LOCAL-SIGNS"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-TWIST-RANK-ONE"
+          ],
+          "explanation": "Projected Kummer and derivative calculations, one-place length comparison, determinant switch and conditional low-corank reduction. The transfer proof proposal remains to be audited. Joint sign moments are unconditional on the Selmer side within P11.1.",
+          "statements": [
+            {
+              "locator": "Lemma (Projected Kummer conditions).",
+              "kind": "lemma",
+              "line": 87,
+              "title": "Lemma (Projected Kummer conditions).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-PROJECTED-KUMMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One-place conductor correction).",
+              "kind": "proposition",
+              "line": 149,
+              "title": "Proposition (One-place conductor correction).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Division in the projected derivative).",
+              "kind": "lemma",
+              "line": 301,
+              "title": "Lemma (Division in the projected derivative).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A nonzero character point).",
+              "kind": "proposition",
+              "line": 403,
+              "title": "Proposition (A nonzero character point).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CHARACTER-POINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Dyadic converse under the three estimates).",
+              "kind": "theorem",
+              "line": 542,
+              "title": "Theorem (Dyadic converse under the three estimates).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-CONVERSE-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Integral switch by lattice indices).",
+              "kind": "lemma",
+              "line": 882,
+              "title": "Lemma (Integral switch by lattice indices).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-SWITCH-INDEX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Weighted derivative coordinates).",
+              "kind": "lemma",
+              "line": 1022,
+              "title": "Lemma (Weighted derivative coordinates).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A joint sign transform).",
+              "kind": "corollary",
+              "line": 1176,
+              "title": "Corollary (A joint sign transform).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-JOINT-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Five individual twists).",
+              "kind": "proposition",
+              "line": 1232,
+              "title": "Proposition (Five individual twists).",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-TWISTS-5603"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_dyadic_5603.py",
+          "sha256": "4c2d099bb7f91e7fc8a1fae44d2767b36506ee8f942db107ba6ed898ae2ae003",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-DYADIC-5603"
+          ],
+          "gaps": [],
+          "explanation": "PARI exact new trace averages and quadratic twist modular symbols at 5603, Arb enclosures and Deligne tails for central values and derivatives.",
+          "statements": []
         }
       ]
     },

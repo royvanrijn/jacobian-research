@@ -2782,6 +2782,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Proposition (Six tangent directions). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
 | Proposition (The effective 431 complex at discriminant minus 31). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
 | Theorem (Persistence at the split level). | Internal result | proved | [Source](HECKE_BIANCHI_31.md) |
+| Lemma (Projected Kummer conditions). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Proposition (One-place conductor correction). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Lemma (Division in the projected derivative). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Proposition (A nonzero character point). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Theorem (Dyadic converse under the three estimates). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Lemma (Integral switch by lattice indices). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Lemma (Weighted derivative coordinates). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Corollary (A joint sign transform). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Proposition (Five individual twists). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

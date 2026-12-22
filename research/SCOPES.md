@@ -101259,6 +101259,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proofs and checks. No assertion of generation of the full image or a map to a proper quotient.
 
+### ARITH-HECKE-DYADIC-PROJECTED-KUMMER
+
+[Lemma (Projected Kummer conditions).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** With full integer action and degree-one completion Q2 the projected Kummer complex is its own exact orthogonal condition for the determinant at every finite precision.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-CONDUCTOR-CORRECTION
+
+[Proposition (One-place conductor correction).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** For bounded corank in genus and ring data, equation (1) counts the change in lengths of finite Selmer quotients for the chosen place, with bounded total error.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-DERIVATIVE-DIVISION
+
+[Lemma (Division in the projected derivative).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** The derivative division, descent multiplier and local singular coordinate formula hold in the flat scalar extension of the point module at the chosen place.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-CHARACTER-POINT
+
+[Proposition (A nonzero character point).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** For the specified Heegner data a simple product supplies the free coefficient line and projected corank one over K. The proof tests a second derivative against conjugated tame inertia.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-CONVERSE-REDUCTION
+
+[Theorem (Dyadic converse under the three estimates).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** Conditional implication only. Assuming the stated uniform genus and relevant determinant estimates, projected corank zero or one equals the individual analytic order and coefficient rank and gives finite primary Sha. The accompanying extension of the interpolation arguments remains a proposal.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. The analytic implication assumes the specified transfer estimates. No independent review or numerical assertion.
+
+### ARITH-HECKE-DYADIC-SWITCH-INDEX
+
+[Lemma (Integral switch by lattice indices).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** Under the stated strict, relaxed and complementary plane duality hypotheses the determinant valuation is unchanged by a switch with equal local contents, even for imprimitive classes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-WEIGHTED-DERIVATIVE
+
+[Lemma (Weighted derivative coordinates).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** For inert derivative primes the previous weighted coordinates persist at common finite precision by splitting in the lower ring class field, before any sign evaluation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No independent review of the transfer argument.
+
+### ARITH-HECKE-DYADIC-JOINT-SIGNS
+
+[Corollary (A joint sign transform).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** Joint sign moments and affine support of the coranks for any fixed list satisfying P11.1. Under the dyadic converse the same formula gives the analytic orders and coefficient ranks. The masses for 5603 are (1,13,13,1)/28.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. The analytic implication assumes the specified transfer estimates. No independent review or numerical assertion.
+
+### ARITH-HECKE-DYADIC-TWISTS-5603
+
+[Proposition (Five individual twists).](arithmetic/HECKE_DYADIC_CONVERSE.md)
+
+**Exact scope:** In degree order 108,87 the analytic orders and coefficient ranks at discriminants 1,5,13,8,-91 are (0,1),(1,0),(1,1),(1,0),(0,0). The common companion -79 gives the derivative comparison over the full orbits. No converse or density input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal PARI and real ball calculation. The passage to all embeddings and rank is a written argument. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
