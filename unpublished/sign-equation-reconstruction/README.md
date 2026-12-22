@@ -16,10 +16,10 @@ The first paper proves the method. Each subsequent paper cites only earlier pape
 
 | Paper | Question | Pages | Uses |
 |---|---|---:|---|
-| [I. Hecke algebras at 2](01-method/reconstruction.pdf) · [Source](01-method/) | When do the signs and local equations determine the integral order? | 90 | None |
+| [I. Hecke algebras at 2](01-method/reconstruction.pdf) · [Source](01-method/) | When do the signs and local equations determine the integral order? | 89 | None |
 | [II. Integral level raising](02-level-raising/level-raising.pdf) · [Source](02-level-raising/) | Which old and new equations compose, and how can the number of generators grow at fixed multiplicity? | 95 | I |
 | [III. What determines a Hecke product?](03-products/products.pdf) · [Source](03-products/) | What do class groups, units and governing fields determine about multiplication? | 82 | I, II |
-| [IV. Selmer graphs and lifting to higher powers of two](04-selmer/selmer.pdf) · [Source](04-selmer/) | Which marked classes survive a common twist? | 62 | I, II, III |
+| [IV. Selmer graphs and lifting to higher powers of two](04-selmer/selmer.pdf) · [Source](04-selmer/) | Which marked classes survive a common twist? | 61 | I, II, III |
 | [V. The Manin index from four-torsion](05-manin/manin.pdf) · [Source](05-manin/) | Which integral Fourier expansions are pullbacks of differentials? | 19 | I, II, IV |
 
 To work on one paper in isolation, extract its single TeX file from [sources.zip](sources.zip). Each file includes its own definitions, bibliography and the numbers of any earlier results cited. It compiles with three passes of pdfLaTeX. The editable sources in the paper directories are split by section. Make revisions there and regenerate the archive.
@@ -40,7 +40,7 @@ Each opening replaces the corresponding part of the original overview. The appen
 
 ## Build and update
 
-Run the following commands in this directory. The complete build uses pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. The collection was built with Python 3.12, pypdf 7.1.0 and ReportLab 5.1.3. The article-only build needs Python and TeX.
+Run the following commands in this directory. The complete build uses pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. The collection was built with Python 3.12 and pypdf 7.1.0. The article-only build needs Python and TeX. The papers share the typography in [signs.tex](signs.tex). The build typesets the collection cover in pdfLaTeX and links its contents to the papers and computational index.
 
 ~~~sh
 python3 build.py --changes

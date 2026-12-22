@@ -35,15 +35,66 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \widowpenalty=5000
 \clubpenalty=5000
 \setlength{\headheight}{15pt}
-\pagestyle{plain}
+% A journal title page and running heads, with the folio at the outer edge.
+\newcommand{\subtitle}[1]{\def\papersubtitle{#1}}
+\newcommand{\runningtitle}[1]{\def\papermark{#1}}
+\makeatletter
+\def\ps@papers{%
+  \def\@oddhead{\normalfont\footnotesize
+    \ifodd\c@page
+      \hfil\textls[65]{\MakeUppercase{\papermark}}\hfil\llap{\thepage}%
+    \else
+      \rlap{\thepage}\hfil\textls[90]{\MakeUppercase{\@author}}\hfil
+    \fi}%
+  \let\@evenhead\@oddhead
+  \let\@oddfoot\@empty\let\@evenfoot\@empty}
+\pagestyle{papers}
+\renewcommand{\maketitle}{%
+  \thispagestyle{plain}%
+  \vspace*{1.1\baselineskip}%
+  {\centering
+   \Large\bfseries\textls[45]{\MakeUppercase{\@title}}\par
+   \vspace{5pt}%
+   \normalfont\normalsize\scshape\textls[40]{\papersubtitle}\par
+   \vspace{15pt}%
+   \normalfont\small\textls[100]{\MakeUppercase{\@author}}\par}%
+  \vspace{17pt}}
+\renewenvironment{abstract}
+  {\small\list{}{\leftmargin=2.6em\rightmargin=\leftmargin
+     \topsep=0pt\partopsep=0pt\parsep=0pt}%
+   \item\relax\textsc{Abstract.}\enspace\ignorespaces}
+  {\endlist}
 
+% Small capitals distinguish the section divisions from numbered results.
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{1}
-\usepackage{etoolbox}
-\makeatletter
-\patchcmd{\l@section}{1.5em}{2.8em}{}{\errmessage{Could not set contents width}}
-\patchcmd{\l@section}{1.0em}{.7em}{}{}
+\renewcommand{\@seccntformat}[1]{\csname the#1\endcsname.\enspace}
+\renewcommand{\section}{\@startsection{section}{1}{\z@}%
+  {-3.4ex plus -1ex minus -.2ex}{1.35ex plus .2ex}%
+  {\centering\normalfont\large\scshape}}
+\renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
+  {-2.7ex plus -.6ex minus -.2ex}{1ex plus .2ex}%
+  {\normalfont\normalsize\bfseries}}
+\renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
+  {-2.2ex plus -.5ex minus -.2ex}{.8ex plus .2ex}%
+  {\normalfont\normalsize\itshape}}
+\renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
+  {1.8ex plus .4ex minus .2ex}{-.65em}%
+  {\normalfont\normalsize\itshape}}
+\renewcommand{\l@section}[2]{%
+  \begingroup
+  \def\numberline##1{\makebox[0pt][r]{\makebox[2.8em][l]{##1}}}%
+  \@dottedtocline{1}{2.8em}{0pt}{#1}{#2}%
+  \endgroup}
+\renewcommand{\tableofcontents}{%
+  \par\addvspace{15pt}%
+  {\centering\normalfont\scshape Contents\par}%
+  \nobreak\vspace{8pt}%
+  \noindent\hspace*{2.6em}\begin{minipage}{\dimexpr\linewidth-5.2em\relax}
+    \small\setlength{\parskip}{1.4pt}\@starttoc{toc}%
+  \end{minipage}\par\medskip}
 \makeatother
+\usepackage{etoolbox}
 \newcommand{\Sel}{\operatorname{Sel}}
 \newcommand{\tr}{\operatorname{tr}}
 \newcommand{\shae}{\Sha[2^\infty]}

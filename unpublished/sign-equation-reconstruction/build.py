@@ -1,7 +1,6 @@
 """Build the individual papers and their linked reading copy."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
-import io
 import json
 import os
 from pathlib import Path
@@ -111,55 +110,87 @@ def labels(out):
     return "\n".join(lines) + "\n"
 
 
-def index(docs):
-    from reportlab.lib.pagesizes import A4
-    from reportlab.pdfgen.canvas import Canvas
+def index(docs, folder):
+    """Typeset the collection in the articles' fonts, recording the row positions."""
+    from pypdf import PdfReader
 
-    cover = io.BytesIO()
-    c = Canvas(cover, pagesize=A4, invariant=1)
-    w, h = A4
-
-    def line(x, y, msg, font="Times-Roman", size=12, center=False):
-        c.setFont(font, size)
-        width = c.stringWidth(msg, font, size)
-        if center:
-            x = (w-width)/2
-        if x + width > w - 52:
-            raise ValueError(msg)
-        c.drawString(x, y, msg)
-
-    line(0, h-117, "Sign\u2013Equation Reconstruction", size=25, center=True)
-    line(0, h-150, "Roy van Rijn", size=15, center=True)
-    line(0, h-198, "Five papers on Hecke algebras and arithmetic", "Times-Italic", 14, True)
-    line(71, h-257, "Contents", "Times-Bold", 17)
-    line(w-108, h-257, "Page", "Times-Italic", 11)
+    pages, rows = [], []
     page = 1
-    links = []
-    for i, ((_, meta), doc) in enumerate(zip(ARTICLES, docs)):
-        y = h - 300 - 68*i
-        line(71, y, meta["number"], "Times-Bold", 13)
-        line(108, y, meta["short_title"], "Times-Bold", 13)
-        line(108, y-18, meta["question"], "Times-Italic", 11.5)
-        c.setFont("Times-Roman", 12)
-        c.drawRightString(w-80, y, str(page+1))
-        links.append((page, (68, y-26, w-68, y+14)))
+    for (_, meta), doc in zip(ARTICLES + [(ROOT, INDEX)], docs, strict=True):
+        pages.append(page)
+        rows.append(r"\entry{%s}{%s}{%d}{%s}" % (
+            meta["number"], meta["short_title"], page+1, meta.get("question", "")))
         page += len(doc.pages)
-    line(71, 221, "Computational index", "Times-Bold", 13)
-    c.setFont("Times-Roman", 12)
-    c.drawRightString(w-80, 221, str(page+1))
-    links.append((page, (68, 214, w-68, 235)))
-    line(71, 177, "The example at 431", "Times-Bold", 13)
-    for i, msg in enumerate([
-        "Begin with the two elliptic curves in the introduction to I. For the integral",
-        "comparison read I, Sections 4 and 5. For the two Selmer groups turn to IV,",
-        "Section 2. Paper V returns to the same level to locate a missing differential."
-    ]):
-        line(71, 157-15*i, msg, size=11.8)
-    line(0, 68, "The page numbers above refer to this collection. Each paper retains its own pagination.",
-         "Times-Italic", 10.5, True)
-    c.showPage()
-    c.save()
-    return cover, links
+
+    source = r"""\documentclass[a4paper,11pt]{article}
+\usepackage[T1]{fontenc}
+\usepackage[margin=30mm]{geometry}
+\usepackage{amsmath,microtype}
+\pagestyle{empty}
+\setlength{\parindent}{0pt}
+\newwrite\positions
+\immediate\openout\positions=contents.pos
+\newcommand{\entry}[4]{%
+  \noindent\pdfsavepos
+  \write\positions{\the\pdflastxpos\space\the\pdflastypos}%
+  \makebox[2.5em][l]{#1}\textsc{#2}\enspace\dotfill\enspace #3\par
+  \if\relax\detokenize{#4}\relax\else
+    \vspace{2pt}{\small\itshape\noindent\hspace*{2.72em}#4\par}%
+    \vspace{14pt}%
+  \fi}
+\begin{document}
+\vspace*{16pt}
+{\centering
+  \LARGE\bfseries\textls[48]{SIGN--EQUATION RECONSTRUCTION}\par
+  \vspace{6pt}
+  \normalfont\large\scshape\textls[36]{Five papers on Hecke algebras and arithmetic}\par
+  \vspace{20pt}
+  \normalfont\small\textls[100]{ROY VAN RIJN}\par}
+\vspace{31pt}
+{\centering\large\scshape Contents\par}
+\vspace{13pt}
+% ENTRIES
+\vspace{25pt}
+{\centering\rule{4em}{.35pt}\par}
+\vspace{15pt}
+{\centering\large\scshape The example at 431\par}
+\[
+  \begin{aligned}
+    E_0 \colon\quad &y^2+xy=x^3-1,\\
+    E_1 \colon\quad &y^2+xy+y=x^3-x^2-9x-8.
+  \end{aligned}
+\]
+\begin{quotation}
+\noindent
+Begin with the two elliptic curves in the introduction to Paper~I.
+For the integral comparison read \S\S\,4--5 of the same paper.
+Paper~IV, \S\,2 explains the two Selmer groups.
+Paper~V, \S\,2 returns to the same level to locate a missing differential.
+\end{quotation}
+\vfill
+{\centering\footnotesize\itshape
+Page numbers here refer to the collection. Each paper retains its own pagination.\par}
+\end{document}
+"""
+    (folder / "contents.tex").write_text(source.replace("% ENTRIES", "\n".join(rows)))
+    run = subprocess.run(
+        ["pdflatex", "-halt-on-error", "-interaction=nonstopmode", "contents.tex"],
+        env=dict(os.environ, SOURCE_DATE_EPOCH="1797897600", FORCE_SOURCE_DATE="1"),
+        cwd=folder, stdout=subprocess.PIPE, stderr=subprocess.STDOUT)
+    if run.returncode or b"Overfull" in run.stdout or b"Warning:" in run.stdout:
+        raise RuntimeError(run.stdout[-2300:].decode(errors="replace"))
+    cover = PdfReader(folder / "contents.pdf")
+    if len(cover.pages) != 1:
+        raise ValueError("The collection contents must fit on one page.")
+    width = float(cover.pages[0].mediabox.width)
+    coords = (folder / "contents.pos").read_text().splitlines()
+    links = []
+    for page, row in zip(pages, coords, strict=True):
+        # pdfTeX reports scaled points measured from the lower left.
+        x, y = (int(sp) / 65536 * 72 / 72.27 for sp in row.split())
+        depth = 4 if page == pages[-1] else 20
+        links.append((page, (x, y-depth, width-x, y+11)))
+    return cover.pages[0], links
 
 
 def bind(files, out):
@@ -167,10 +198,10 @@ def bind(files, out):
     from pypdf.annotations import Link
 
     docs = [PdfReader(path) for path in files]
-    cover, links = index(docs)
+    cover, links = index(docs, out.parent)
     writer = PdfWriter()
     writer.add_metadata({"/Title": SERIES["title"], "/Author": SERIES["author"]["name"]})
-    writer.add_page(PdfReader(cover).pages[0])
+    writer.add_page(cover)
     for (_, meta), doc, (page, rect) in zip(ARTICLES + [(ROOT, INDEX)], docs, links):
         print(meta["number"], len(doc.pages), "pages  ", meta["short_title"])
         writer.append(doc, outline_item=(meta["number"] + ". " if meta["number"] else "")

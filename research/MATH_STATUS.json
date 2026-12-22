@@ -456697,7 +456697,7 @@
           },
           {
             "path": "../unpublished/sign-equation-reconstruction/04-selmer/graphs.tex",
-            "sha256": "b29bdcd7e68238b9d8e92ea2452253c58e95a1d20a6e88db89f14fa620840b14",
+            "sha256": "1e1ad404a19459138ecffbc445ed31c7d434a4de455158dc18f51514d1c66e1d",
             "locator": "th:selmergraph"
           }
         ]
@@ -456770,7 +456770,7 @@
           },
           {
             "path": "../unpublished/sign-equation-reconstruction/04-selmer/graphs.tex",
-            "sha256": "b29bdcd7e68238b9d8e92ea2452253c58e95a1d20a6e88db89f14fa620840b14",
+            "sha256": "1e1ad404a19459138ecffbc445ed31c7d434a4de455158dc18f51514d1c66e1d",
             "locator": "lem:selmermatrix"
           }
         ]
@@ -456792,7 +456792,7 @@
           },
           {
             "path": "../unpublished/sign-equation-reconstruction/04-selmer/graphs.tex",
-            "sha256": "b29bdcd7e68238b9d8e92ea2452253c58e95a1d20a6e88db89f14fa620840b14",
+            "sha256": "1e1ad404a19459138ecffbc445ed31c7d434a4de455158dc18f51514d1c66e1d",
             "locator": "th:selmerlaw"
           }
         ]
@@ -1152370,7 +1152370,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/01-method/main.tex",
-          "sha256": "0493a095a85010115f8b14ea196f836f553f13280da4e6a1632a8a41b5136280",
+          "sha256": "35a58ca2a7faeedf43ea98369e3295ace335245008e1e5493f20f5b1e4d22432",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-RECONSTRUCTION-DEFECT"
@@ -1152594,7 +1152594,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/01-method/reconstruction.pdf",
-          "sha256": "d59b7872b549000352ac0ae39bc3704e64ef5f99241da4c26968ef62f5dfbb91",
+          "sha256": "8f9f808aaa661db6c59a6b13a6c7be304a8505036df21a46a57004e0f22c25cf",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1153130,7 +1153130,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/02-level-raising/level-raising.pdf",
-          "sha256": "5a6345c4f0d9f5e1fdf43ead2bed4cc505b20c95e8cb07cd83346dfc8d9bad00",
+          "sha256": "e18fdcbf18e65a866509b47eb500d71c50bd4c4ce31a33870684bcd129a14077",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1153140,7 +1153140,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/02-level-raising/main.tex",
-          "sha256": "2e1c6ed7cc75431b0149d56156a5ade215026664df8395b1ae445942ffbe804c",
+          "sha256": "22d1323d5987b04c448b651ad22b809e1374bdf1c2bd6005b85ceb2df047121d",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-BRANCHES"
@@ -1153858,7 +1153858,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/03-products/main.tex",
-          "sha256": "fafe4b358a3c03cc7e1df6153ca8c8c3a1dc298affd01b5fb41617a5ef9a0514",
+          "sha256": "e65ea6c16e5ad1a718dcb9898bfd6564e532b1ff6dfccea5991123dcd2a3a492",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-ODD-ORDER-RECONSTRUCTION"
@@ -1153914,7 +1153914,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/03-products/products.pdf",
-          "sha256": "0a8b83ee1ecfd350f6ba2133fc95ffcf06a687b02d0d1e8ed77a9153ac66f6d0",
+          "sha256": "e17b2779ac7f771ea7b592e28b47b1fbe2ca11f219466fc777669990fabdcec3",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154307,7 +1154307,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/04-selmer/graphs.tex",
-          "sha256": "b29bdcd7e68238b9d8e92ea2452253c58e95a1d20a6e88db89f14fa620840b14",
+          "sha256": "1e1ad404a19459138ecffbc445ed31c7d434a4de455158dc18f51514d1c66e1d",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SELMER-GRAPHS",
@@ -1154367,7 +1154367,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/04-selmer/main.tex",
-          "sha256": "c2b267c81e2bb61fda2960320d49c244573f546357ae3048405e6dbf125e93ca",
+          "sha256": "4d1668f77c811b9e929c3792d327101863845d123ed1c0e434bada2d369116c4",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SELMER-LINE"
@@ -1154534,7 +1154534,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/04-selmer/selmer.pdf",
-          "sha256": "b0054b2d76f6d461fd204a9db07a8e6180ad37ace383b253aabe2c195ceda407",
+          "sha256": "8243490521ab5f314a3d35ef9fc1ffd1af0f36054eb3232964151de6597c60fb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154656,7 +1154656,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/05-manin/main.tex",
-          "sha256": "bb4063e81a8b2c73e4523c9b6e579b9ac1fbea65386e2b170ab1c4b1795f0048",
+          "sha256": "088713d6635eb1a00c778957d8fb6c5d289d97aeb265fdfaf30c3f6e5cca8a0f",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-MANIN-FOUR"
@@ -1154668,7 +1154668,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/05-manin/manin.pdf",
-          "sha256": "20cc2aa90f004ba0c0c1a7ace00ed79ce2b2dffa3c35847cc861a4682c6ba86b",
+          "sha256": "8b1ac34e23eb97b32bba68042f5a893b508f3c3454597da01f4ea26c8fb1dd4d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154755,7 +1154755,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/README.md",
-          "sha256": "892ed65ca93e4312f173c15b8af49ea5ebd1cee2f552d7ff3f06afd914fb6881",
+          "sha256": "7cae9f3904db0ca8f927500d32a2f728cb4becb35f4c6fd7a52512ed6a40acae",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154765,7 +1154765,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/build.py",
-          "sha256": "f8f387c2bed4f228963994fcc0a9b35dcf1683db6ec74dd5de8edc9e0f501ae2",
+          "sha256": "73c3e181731315f3e13be4d265f9180c9db3176f9b42531ef5850ca661123775",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154785,7 +1154785,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/computations-index.pdf",
-          "sha256": "0a57bdb39d75aaaea32692d05131c3242b4b6ec972de49054c802f48ef15b245",
+          "sha256": "612c2b2cbd4bfddf0d98fd0031d675d32f61cefd2589b92054d39452914d6c7a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154795,7 +1154795,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/computations-index.tex",
-          "sha256": "6f9c9d1f0e02ceef1b1ae1a79075e8f869b564b5468831fc4a7251e2130f1e6c",
+          "sha256": "64e3dc5d4f437771ac9e8e5936cba329643ebb8fedb9744392559a4dd68fd477",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1154833,7 +1154833,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/computations.zip",
-          "sha256": "e0b357d3464ef444faccbf8113ec47eb7a616b34de27ee3ff2b36f99c9e77725",
+          "sha256": "eac98fe7d37bcc88f72533ef46ab4db5f518f2cc0e9c4cb8bfb7ac33dd2d8ffd",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154863,7 +1154863,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/sign-equation-reconstruction.pdf",
-          "sha256": "d0974b315d98a9a671d4a3ee03c37acca21094040feea671cf194bc476432922",
+          "sha256": "728e6ecc3dcaf76a04a8f13a8147041959442be850be4cb1453dc1cad62534ca",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154873,7 +1154873,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/signs.tex",
-          "sha256": "01deb78bc68b966ef9b8fc9d0e6614431abd343e43f904d9c51dff9f30a48e75",
+          "sha256": "600324a3bdc8a97360b5882edb7c170d2e95f91e33dba879d62143b301a50ccb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1154883,7 +1154883,7 @@
         },
         {
           "path": "../unpublished/sign-equation-reconstruction/sources.zip",
-          "sha256": "c6bcfc6a48ce8b460d2a5adc20d2c13f51002c12b175d9572cbff1cd3018b8a7",
+          "sha256": "4910334490321ad8c774fe13931b7ac92c09eb7c834acb2cef48d2f00df6670f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
