@@ -11,7 +11,7 @@
   "source": "build.py",
   "pdf": "sign-equation-reconstruction.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "6c28fcaefaea2593423d9f3f0f1da54275c344eb",
+  "mathematical_snapshot": "6b2f1ee3dc64212bad0c15f9780fb4676ec8ba79",
   "papers": [
     "01-method",
     "02-level-raising",
