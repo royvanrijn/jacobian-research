@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20252 claim/source nodes, 16507 implication rules and 150 documented equivalence components. conditional: 177; falsified: 46; open: 713; proved: 19316.
+The graph contains 20263 claim/source nodes, 16513 implication rules and 150 documented equivalence components. conditional: 177; falsified: 46; open: 713; proved: 19327.
 
 The complete endpoint inventory contains 879 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11699,6 +11699,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-JOINT-TWIST-MOMENTS](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-ELLIPTIC-TWIST-ORDER-MOMENTS](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-CUBE-INTEGRAL-ACTION](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-CUBE-AUXILIARY-FACES](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-CUBE-EQUAL-FOUR](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SHA-EXPONENT-MAXIMUM](arithmetic/HECKE_SHA_EXPONENT.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SHA-PENTAGONS](arithmetic/HECKE_SHA_EXPONENT.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SHA-SIGNED-DESCENT](arithmetic/HECKE_SHA_EXPONENT.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12560,7 +12566,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6846 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6857 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

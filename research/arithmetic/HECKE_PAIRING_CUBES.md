@@ -27,6 +27,15 @@ Already over \(\mathbb Q(\sqrt{69765281})\) it gives a
 [concrete pair of order-eight classes](#an-explicit-quadratic-field-and-a-fixed-curve)
 by combining two rational descents.
 
+One can instead fix \(T=A^{(19417)}\) and require *every* rational
+character group to be \((\mathbb Z/4)^2\), with rank zero. For
+[admissible directions](HECKE_EQUAL_FOUR.md) the group over the
+field is the square of a cyclic group-ring module and its exponent
+is unbounded. At degree four the maximum is eight. Allowing
+[transposition primes](HECKE_SHA_EXPONENT.md) moves the rational
+Selmer planes and raises the maximum to \(4[F:\mathbb Q]\) in
+every degree, including sixteen at degree four.
+
 ## The family and the meaning of probability
 
 Use the notation of [Second pairings](HECKE_PRIME_PAIRING.md).
@@ -557,7 +566,9 @@ are finite, \(a_\varnothing\ge r\), and \(a_I<a_J\) whenever
        (\mathbb Z/2^{\,a_I+2|I|-r})^2 .}                       \tag{9}
 \]
 An exponent of zero contributes nothing. This gives an isomorphism
-of abelian groups. It does not specify the integral \(G\)-action.
+of abelian groups. The [equivariant pairing](HECKE_EQUAL_FOUR.md#one-relation-determines-the-integral-action)
+also gives the action by a single relation. Its proof works
+unchanged with \(A^{(u_0)}\) in place of \(T\).
 
 **Proof.**
 Let \(R=\operatorname{Res}_{F/\mathbb Q} B_F\).

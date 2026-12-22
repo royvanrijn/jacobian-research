@@ -2834,6 +2834,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | All fixed joint moments of analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
 | Weighting the joint twist law by the largest newform conductor | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
 | Every fixed positive analytic moment of elliptic twists | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
+| A single relation for the integral action on the primary group | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
+| Three auxiliary faces prescribe all pair and triple bits | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
+| Sharp unbounded exponent with a common two-Selmer plane | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
+| The sharp multiquadratic exponent with all rational groups fixed | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
+| An integral biquadratic action at exponent sixteen | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
+| Local permutation modules in signed descent | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
