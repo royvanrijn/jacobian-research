@@ -509,26 +509,28 @@ The general dihedral comparison remains open here.
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:univbetti}
 \begin{proof}[\textbf{\ref{th:univbetti}\quad Three resolutions at minimal level}]
 \emph{Two parameter quotients.}
-In \ref{th:threeclasses} the rank test gives \(A=C/(f)\)
-with \(f\) a regular sequence of length \(d=\dim C\).
-In \ref{th:minimalns} put the tame and real hypersurface
-equations among the global equations as above. The sequence
-consisting of two followed by those \(d\) equations is regular.
-Reducing first by two therefore gives the same description.
-Here \(C\) is the dyadic ring modulo two with formal variables
-adjoined, and \(A\) is the actual Hecke special fibre by the
-integral comparison in each case.
-
-Kill the extra variables instead, together with
-\(t,H_{12},J_{21},H_{21}-J_{12}\). These \(d\) elements are
-regular by the free basis in \ref{th:threeclasses}. They give
-\[
-                  E=k[a,b,c]/(a,b,c)^2 .
-\]
-Thus \(\mathcal P(A)=\mathcal P(C)=\mathcal P(E)\) by
-\cite[Theorem 6.1]{AHS} with the normalisation of Section~\ref{ch:13}.
-This uses the actual embedding dimensions, even for equations
-with independent linear parts. Over \(E\) the first kernel of
+Write \(C\) for the framed dyadic ring modulo two with the
+auxiliary formal variables, and put \(d=\dim C\). We compare
+two quotients by regular sequences of length \(d\).
+\begin{itemize}
+\item For \(A\), use the global equations. In \ref{th:threeclasses}
+the rank test makes them a system of parameters in the
+Cohen--Macaulay ring \(C\). In \ref{th:minimalns} include the
+tame and real hypersurface equations as above. Together with
+two these form a regular sequence, so reducing first by two
+again leaves a regular sequence in \(C\). Both comparisons
+identify the quotient with the Hecke special fibre.
+\item For the second quotient, kill the auxiliary variables and
+\(t,H_{12},J_{21},H_{21}-J_{12}\). By the free basis in
+Theorem~\ref{th:threeclasses}, \(C\) is free over the power
+series ring in these parameters. The minors
+then give \(E=k[a,b,c]/(a,b,c)^2\).
+\end{itemize}
+Consequently \(\mathcal P(A)=\mathcal P(C)=\mathcal P(E)\) by
+\cite[Theorem 6.1]{AHS}. The normalisation in Section~\ref{ch:13}
+uses the actual embedding dimensions, so equations with a
+linear term cause no exception.
+Over \(E\) the first kernel of
 \(E\to k\) is \(k^3\), so \(P_k^E=1/(1-3z)\). Both endpoints
 have depth zero, giving the first formula. The change of level
 formula in Section~\ref{ch:13} gives it for every indicated \(R\).
@@ -564,12 +566,22 @@ odd squarefree level and residual unramifiedness at two. It gives
 \[
                         0\to A\to V\to A^\vee\to0 .
 \]
-The matrix units there make \(V\) a sum of two isomorphic
-\(A\)-modules. Its minimal generator count is therefore even.
-It lies between three and four by the sequence, hence equals
-four. By the modified pairing this gives full multiplicity
-two. Also \(k\otimes_A A\to k\otimes_A V\) is injective. The Tor sequence gives the same positive Betti
-numbers for \(V\) and \(A^\vee\). Reducing by two preserves
+The top of \(A^\vee\) is dual to the socle of \(A\), of
+dimension three. Tensoring the sequence with \(k\) gives
+\[
+ k\longrightarrow V/\mathfrak m_A V\longrightarrow k^3\longrightarrow0 .
+\]
+The middle dimension is three or four. The matrix units make
+\(V\) a sum of two isomorphic \(A\)-modules, so it is four.
+The modified pairing now gives residual multiplicity two.
+
+In particular the first arrow is injective. This is the step
+needed in degree one of the Tor sequence. In higher degrees
+freeness of \(A\) suffices. Thus
+\(\operatorname{Tor}_i^A(k,V)\simeq\operatorname{Tor}_i^A(k,A^\vee)\)
+for \(i>0\), and the series for \(V\) differs from that for
+\(A^\vee\) only in the constant term.
+Reducing by two preserves
 the Betti numbers of the integral lattice since two is regular
 on the order and on the lattice. Now apply Theorem~\ref{th:cohraise}
 to the mixed projections. No assertion about a further sign

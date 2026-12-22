@@ -158,16 +158,26 @@ In the prime-level \(A_5\) case of the
 \(T\) throughout on a fixed original sign.
 \end{corollary*}
 \begin{proof}
-First impose old and new conditions, postponing the signs.
-At an unrestricted prime write \(R\) for the current ring,
-\(E=R/(\delta)\), \(D=R/(b)\). The two sequences of the
-\hyperref[lem:exactcuts]{exact-pair lemma} split over the
-group ring of the signs to be fixed elsewhere since their right
-terms \(D,E\) are free there by the
-\hyperref[cor:addedsigns]{added-sign corollary} and its proof.
-Thus both sequences stay exact on fixing those signs. The
-quotients are the integral images, and \(E\) remains free
-for its own sign.
+Fix a prime \(q\) and impose the chosen rows away from \(q\),
+initially omitting the sign in each signed new row. Write \(R\)
+for this image, \(D=R/(b_q)\), \(E=R/(\delta_q)\). By the
+\hyperref[lem:exactcuts]{exact-pair lemma} we have
+\[
+ 0\to D\xrightarrow{\delta_q}R\to E\to0,\qquad
+ 0\to E\xrightarrow{b_q}R\to D\to0 .
+\]
+Let \(H\) be the group of signs still to be fixed away from \(q\),
+including the original sign if prescribed. Both sequences are
+\(\cO[H]\)-linear. Both \(D\) and \(E\) are free over this
+ring by the \hyperref[cor:addedsigns]{added-sign corollary}:
+the new conditions give freeness and each old root adds a free
+quadratic basis. In fact \(E\) is free for \(H\times\langle W_q\rangle\).
+
+Thus both sequences split over \(\cO[H]\). Tensoring with the
+chosen character preserves both injections, even at two. Keep
+the letters \(R,D,E\) for the resulting integral images and
+drop the subscript \(q\) from \(b,\delta\). In particular
+\(E\) is still free for its own sign.
 
 Now in \(R\) put \(x=U_q-\sigma,\ y=U_q+\sigma\).
 Since \(xy=\delta\), an element killed by \(x\) lies in
@@ -175,11 +185,14 @@ Since \(xy=\delta\), an element killed by \(x\) lies in
 \((y),(x)\) by freeness. Thus
 \((0:x)=byR\) and \((0:by)=xR\), the latter by pulling
 \((x)\) back from \(E\). Also \(R/(x)=E/(x)\).
-This proves all rows after any subset of the others. Apply
-the product formula of the \hyperref[lem:exactcuts]{lemma}.
-The annihilator consists of exactly the elements supported
-on \(P\), since each equation vanishes on the selected part
-and is invertible on its rational complement at that prime.
+This proves exactness for every row after any subset of the
+others. Multiplication by the partners, one at a time, identifies
+the final quotient with the joint annihilator by the
+\hyperref[lem:exactcuts]{same lemma}, also modulo two.
+Rationally an old root cannot equal \(\pm1\), by the Weil bound.
+Thus the joint annihilator over the fraction field is precisely
+the chosen summand. Intersecting with \(T\) gives the asserted
+integral support since \(T\) is torsion-free.
 \end{proof}
 
 \paragraph{What the periodic complexes preserve.}
@@ -279,8 +292,9 @@ level formula}, including its allowed added signs, put
  P_k^R(z)=\frac{1}{(1-3z)(1-z)^{e-3}},\qquad
  P_{R^\vee}^R(z)=\frac{3-z}{1-3z}.
 \]
-Thus \(R\) has \(e+3\) minimal defining relations. The full residual
-multiplicity is two. For the lattices of Theorem~\ref{th:cohraise}
+Thus \(R\) has \(e+3\) minimal defining relations. The residual
+multiplicity at the full Hecke ideal is two at the base and after
+the transvection raises. For the lattices of Theorem~\ref{th:cohraise}
 before fixing signs,
 \(P_{H'}^{T'}(z)=4+8z/(1-3z)\).
 \end{theorem}

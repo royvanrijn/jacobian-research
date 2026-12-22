@@ -1,11 +1,8 @@
 \section{Introduction}\label{intro:I}
-\paragraph{The same point counts modulo two.}
-Two elliptic curves of conductor \(431\) give the same answer to the following
-experiment. Choose any odd prime of good reduction, count the points on the
-curve over the residue field and retain only the parity of that count. No
-choice of prime will tell the curves apart.
-
-Here are the curves.
+\paragraph{The parity of point counts.}
+The following elliptic curves have conductor \(431\).
+At every odd prime of good reduction their point counts have
+the same parity.
 \[
  \begin{aligned}
  E_0 \colon\quad &y^2+xy=x^3-1,\\
@@ -84,8 +81,7 @@ Gorenstein property in this example.
 Retain the local choices when writing down the Galois equations.
 Use the equations to bound the possible products, then test the last
 surviving terms on modular forms with the help of the sign action.
-The two tests have different jobs. The first rules out an algebra
-that is too large. The second rules out a further quotient.
+When the two bounds agree, no further relation can hold.
 
 \subsection{What the sign counts}\label{intro:sign}
 For an involution \(W\) acting on a finite-dimensional vector space \(V\)
@@ -94,10 +90,10 @@ in characteristic two, put \(u=1+W\). The identity \(u^2=0\) gives
 \[
   \dim V=2\dim uV+\dim(\ker u/uV).
 \]
-The term on the right after the plus sign counts the one-dimensional
-Jordan blocks. It vanishes when the sign action is free. In a Hecke
-block it can also be measured by the fixed points of the involution
-on the modular curve.
+Each two-dimensional Jordan block contributes one to \(\dim uV\).
+The quotient \(\ker u/uV\) counts the one-dimensional blocks.
+In our application the fixed points of the involution on the modular
+curve determine this correction.
 
 \paragraph{The correction at prime level.}
 Take a cubic field of negative prime discriminant \(-N\) with odd class
@@ -236,12 +232,13 @@ The existence of a finite flat continuation without this mark uses
 Theorem~\ref{th:flatdepth}.
 
 \paragraph{What the integral point remembers.}
-The length \(2r\) describes all four dimensions at \(431\), but a
-different depth belongs to each characteristic-zero eigenpoint.
-Write \(e=v_\pi(2)\) in its coefficient ring and let \(t_\lambda\) be
+The depth \(r\) belongs to the whole block. At a characteristic-zero
+eigenpoint \(\lambda\) we can also measure how long the local
+representation stays trivial. Write \(e=v_\pi(2)\) in the coefficient
+ring and let \(t_\lambda\) be
 the largest integer for which the stable lattice has trivial local
 Galois action at two modulo \(\pi^{t_\lambda}\). In this prime-level
-family Theorem B.2 identifies the normalised Wiles defect with
+family Theorem~\ref{th:wiles} identifies the normalised Wiles defect with
 \(2t_\lambda/e\). It is two throughout the block at \(431\).
 At \(2351\) two values occur within one block.
 

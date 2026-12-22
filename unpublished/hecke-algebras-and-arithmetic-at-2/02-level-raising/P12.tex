@@ -52,10 +52,14 @@ Indeed their sum on Jacobians is injective on the selected
 two-primary torsion by the Shimura kernel calculation in the
 integral new quotient lemma of Section~\ref{ch:11}. Thus the
 Tate map is injective modulo two, and its rational image is the
-old space. In the matrix \(L\) of that lemma the first vector
-and its \(U_q\)-translate form a basis. Consequently
+old space. In the degeneracy basis the first vector and its \(U_q\)-translate
+are the columns of
+\(\left(\begin{smallmatrix}1&T_q^{(0)}\\0&-1\end{smallmatrix}\right)\).
+The determinant is a unit. Thus, writing \(\iota_1\) for the first
+degeneracy map, the isomorphism is
 \[
-                     V/bV\simeq V_0\otimes_{B_0}D .
+ V_0\otimes_{B_0}D\xrightarrow{\ \sim\ }\delta V\simeq V/bV,
+ \qquad v\otimes f(U_q)\longmapsto f(U_q)\iota_1(v).
 \]
 The remaining inertia ideals pull back from \(B_0\) under this
 free quadratic extension, as in Theorem C. Thus each remaining
@@ -79,10 +83,12 @@ gives \(H_\varnothing\otimes_B D_{\rm old}\), where the all-old
 order is free local over \(B\). Minimal resolutions extend along
 this map too. In particular every projection needs \(h\)
 generators. It also remains self-dual over \(\cO\) as a Hecke
-module. Indeed at each cut by \(x\) on a self-dual lattice \(L\),
-the dual of \(L/xL\) identifies with \(L[x]=yL\simeq L/xL\)
-by the partner \(y\). Reducing this perfect pairing gives the
-socle assertion.
+module. For a cut by \(x\) with partner \(y\), the dual of \(L/xL\)
+is the orthogonal complement of \(xL\) in the self-dual
+lattice \(L\). This is \(L[x]=yL\), and multiplication by
+\(y\) has kernel \(xL\). The induced perfect pairing is
+\((\bar v,\bar w)\mapsto\langle yv,w\rangle\).
+Reduction gives the socle assertion.
 
 On killing the base maximal ideal in \(D_{\rm old}\) each quadratic
 becomes \((U_q-1)^2=0\), giving \(R\). Every \(b_q\) and every
@@ -91,8 +97,10 @@ The same base change on the module gives \(R^h\).
 The image of two vectors has dimension at most \(2\dim_k R\)
 there. Equality on this quotient is attained by choosing two basis
 vectors of \(R^h\) and lifting them to \(H'\).
-Since the cokernel on \(R\) is a quotient of the cokernel modulo
-two, the index bound follows.
+The cokernel modulo two surjects onto this cokernel over \(R\).
+This gives a lower bound upstairs. Equality there would also
+require the image modulo two to contain the kernel of passage
+to \(R^h\).
 \end{proof}
 
 \paragraph{The two base levels.}

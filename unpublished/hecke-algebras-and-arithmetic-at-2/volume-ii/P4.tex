@@ -230,7 +230,7 @@ residual irreducibility condition enters.
 Take generators \(\Sigma\) of the joint finite inertia image
 on \(Y[4],J^\vee[2],\mu_4\). Set \(U=Y[2]\subset V=J^\vee[2]\).
 For a basis of \(U^{I_2}\) choose arbitrary halves in \(Y[4]\).
-Let \(W\subset U^\Sigma\) be the span of the resulting columns
+Let \(W\subset\prod_{\sigma\in\Sigma} U\) be the span of the resulting columns
 of cocycle values, and for \(L=U,V\) put
 \(R_L=\{((\sigma-1)x)_{\sigma\in\Sigma}:x\in L\}\).
 Then the answer is
@@ -243,12 +243,9 @@ Adding elements of \(R_U\) to the columns changes nothing.
 Thus we need the actual inclusion \(U\subset V\), but never a
 four-division field of the whole Jacobian.
 
-On an ordinary block of odd level the multiplicative part is the
-whole connected part. With the notation of P4.1 the map on these
-points is \(C/2C\to S_e/2S_e\). Thus the finite test and the
-projector calculation measure the same defect. For instance, in
-the binary block at \(431\) the degree-\(24\) orbit has local degree
-two and loses one dimension. The map there has rank one.
+For the binary block at \(431\) we can instead use the kernel
+in the original sequence. We identify a point explicitly
+\hyperref[par:half431]{below}.
 
 \paragraph{Why go to four?}
 Even the isomorphism class of the exact sequence on geometric
@@ -282,8 +279,7 @@ This example concerns semistable varieties over \(\Q_2\) alone.
 
 \subsection{Saturation of the connected part}
 
-Use the full local order \(T\) of Section~\ref{ch:20} at odd
-level and trivial character, with residue field \(k\) of characteristic two.
+Return to the notation at the start of this supplement.
 Assume the localised \(2\)-divisible group is ordinary, with
 multiplicative connected part and \'etale quotient. This is
 the ordinary filtration used in Section~\xref{sec:local}
@@ -295,19 +291,10 @@ diamonds act trivially on the image and the good operators
 including \(T_2\) commute with pullback. This argument applies under the absolute irreducibility
 hypothesis of that theorem.
 
-Write \(V\) for the corresponding covariant Tate lattice of
-\(J_0\), \(C\subset V\) for the connected Tate lattice and
-\(L^0=L[1/2]\). Use the Fricke-modified Weil pairing as in
+Use the Fricke-modified Weil pairing as in
 \hyperref[par:maninprojection]{the projection argument of Section~\ref{ch:20}}.
 This identifies \(V\) with the cohomology lattice there up to
-twist, with self-adjoint Hecke action. For an idempotent
-\(X\in T^0\) put
-\[
- O_X=XT,\qquad
- S_X=XV\cap XC^0,\qquad
- i(X)=\tfrac12 c_X(V)-c_X(T).
-\]
-Here \(X\) may be a sum of local projectors. For the projector
+twist, with self-adjoint Hecke action. For the projector
 \(e\) of a single rational newform orbit, \(i(e)=i_T(g)\)
 by \cite[(5.7.1) and Proposition 5.8]{CesManin}.
 
@@ -344,8 +331,10 @@ Consequently
 Subtract \(2c_X(C)=2c_X(T)\). Now \(\tau-1\) for the chosen
 inertia element carries \(V\) into \(C\) and acts on \(C\)
 by \(-2\). Applying it to \(S_X\) proves the inclusion.
-Multiplication by two identifies the quotient with the
-displayed kernel.
+Explicitly, write \(2s=tv\) with \(t\in O_X\). Sending \(s\)
+to \(t\bmod 2O_X\) identifies \(S_X/XC\) with the displayed
+kernel. Indeed \(tv\in 2XV\) is precisely the condition that
+\(tv/2\) belong to \(S_X\).
 
 For the last assertion the optimal map is onto on Tate modules
 by connectedness of its kernel. Thus its target lattice on this
@@ -363,6 +352,63 @@ principal projection of Section~\ref{ch:20} and \(eP=e\),
 then \(i(e)=i(P-e)\). Indeed the determinant corrections cancel
 for both idempotents and the two indices on \(PT,PV\) are
 symmetric. This allows either side of a sign space to be used.
+
+\paragraph{A point with a half in the Jacobian.}\label{par:half431}
+Take the optimal quotient of \(J=J_0(431)\) for the degree-\(24\)
+orbit, with kernel \(B\). Work on the ordinary binary block throughout.
+Write \(\pi_j:J\to E_j\) for the two optimal elliptic quotients
+and \(\iota_j\) for their dual inclusions under the principal
+polarisations. We use the labels \(P_i^{(j)}\) of
+Section~\ref{sec:connected}. They transfer to the optimal curves
+by odd-degree isogenies. Indeed a rational isogeny of even degree
+must kill the whole irreducible two-torsion, so we may divide it
+by multiplication by two until its degree is odd.
+
+We claim that the missing dimension is represented by
+\[
+             b=\iota_0 P_3^{(0)}+\iota_1 P_3^{(1)} .
+\]
+Here is a test that uses neither a congruence number nor a modular
+degree. Put \(L=D(J)=C/2C\). In the eight-dimensional block
+\(J[2]\), \(L\) is its own orthogonal complement for the Weil
+pairing. Indeed the connected lattice above is saturated and
+isotropic of rank four. The usual pairing suffices at this prime
+level. The good operators
+are self-adjoint and \(U_{431}=-W_{431}\) is self-adjoint too.
+
+Both maps \(\pi_j:L\to D(E_j)\) are onto. This follows from
+the local calculation in the four-torsion criterion and the
+surjectivity on Lie algebras for elliptic optimal quotients
+\cite[Lemma 2.10 and proof of Theorem 2.11]{CesManin}.
+Each target is a line over the common residue field \(\F_2\).
+Since \(L\) is free of rank one over \(T/2T\), both kernels
+are \(\mathfrak m_T L\). Write the Weil pairings additively.
+For \(P\in E_j[2]\) and \(x\in L\), duality gives
+\[
+             \langle\iota_j P,x\rangle_J
+                        =\langle P,\pi_j x\rangle_{E_j}.
+\]
+As a functional of \(x\), this vanishes precisely for \(P\in D(E_j)\).
+For \(P=P_3^{(j)}\) it is the unique nonzero binary functional
+on \(L/\mathfrak m_T L\). The two functionals cancel, so
+\(b\in L^\perp=L\).
+
+Both elliptic images lie in \(B\) since their newforms
+belong to other orbits. Their two-torsion images meet trivially.
+Otherwise irreducibility would identify them. The
+unique Galois identification preserves the root labels, whereas
+intersection with \(L\) selects \(P_1^{(0)}\) on one and
+\(P_2^{(1)}\) on the other. The two images therefore exhaust
+\(B[2]\), of dimension four on this block. Addition from the
+elliptic factors is then an isomorphism on the corresponding
+Tate lattices by reduction modulo two. Hence \(D(B)\) is the
+sum of the two elliptic lines. The pairing calculation gives
+\[
+             B[2]\cap D(J)=D(B)\oplus\F_2 b .
+\]
+Thus \(b\) has a cyclotomic half in \(J\) and none in \(B\).
+The map from \(D(J)\) to the two-dimensional \(D(A_g)\)
+has rank one.
 
 \paragraph{A restriction on the dyadic coefficient.}
 For \(X\) supported on newforms there is a second annihilator.
@@ -431,12 +477,13 @@ It remains to show that the two entries of \(v\) generate
 \(\dim_k V/\mathfrak m_T V=2M\). From \(V/C=C^\vee(1)\)
 we deduce
 \(\dim_k\soc(T/2T)\ge2M-1\) by reduction modulo
-\(\mathfrak m_T\) and duality. If the entries
+\(\mathfrak m_T\) and duality. If the two entries of \(v\)
 span only \(r<M\) dimensions in \(L/\mathfrak m_TL\),
 a basis change puts all but \(r\) entries in \(\mathfrak m_TL\).
 The injection \(T/2T\to V/2V\) given by \(v\) would send its
-socle into \(r\) copies of \((L/2L)[\mathfrak m_T]\). This
-would give \(2M-1\le rM\), impossible for \(M=1,2\).
+socle into \(r\) copies of \((L/2L)[\mathfrak m_T]\). Each copy has dimension \(M\), so
+\(2M-1\le rM\). For \(M=1\) this would give \(1\le0\),
+and for \(M=2\) it would give \(3\le2\).
 Thus \(J=L_X\), giving equality. Killing \(Xv\)
 modulo two is now equivalent to killing both copies of \(L_X/2L_X\).
 \end{proof}
@@ -461,10 +508,11 @@ The resulting operator kills \(A_g[2^b]\) since the full
 Tate lattice is the product of the projected lattices.
 An integral representative modulo \(2^b\) thus factors through
 multiplication by \(2^b\) over \(\Q\). Dividing recovers the
-scalar in the completed endomorphism ring. The same divisibility
-argument gives faithfulness after completion, since the
-endomorphism group has finite rank by its action on integral
-homology. This proves the identification. Now use
+scalar in the completed endomorphism ring. Indeed if \(z\)
+is the scalar and \(a\in O_g\) represents \(2^b z\), then
+\(a/2^b\) is an endomorphism and \(z-a/2^b\) belongs to
+\(O_g\otimes\Z_2\). Faithfulness after completion follows from
+the action on integral homology and flatness of \(\Z_2\). This proves the identification. Now use
 \((L_e:L_e)\subseteq(L_e:J)\) and Theorem~\ref{th:maninmult}.
 \end{proof}
 
@@ -730,10 +778,11 @@ connected saturation in this calculation are
 Modulo eight, \(R\) is divisible by
 \((X^2+5X+3)(X^2+3X+5)\) with quotient prime to \(\phi\)
 modulo two. Over \(W\) each root of either quadratic lifts to
-a root of \(R\) congruent modulo four by Hensel's lemma.
-Indeed the other quadratic has value of valuation one there,
-so \(R'\) has valuation one. The two roots over the same
-residue differ by twice a unit. Hence the local algebra is
+a root of \(R\) congruent modulo four. To see the precision,
+the quadratics differ by \(2(X-1)\) up to sign and neither root
+reduces to \(1\). Thus at each approximate root \(a\),
+\(v_2(R'(a))=1\) and \(v_2(R(a))\ge3\), so Hensel's lemma applies. The roots over the same residue
+therefore differ by twice a unit. Hence the local algebra is
 a product of two unramified quadratic fields. By Nakayama
 \(O=\Z_2[T_3]\) on this summand. Matching the residue embeddings,
 it contains the diagonal \(W\) by lifting a primitive cube
@@ -759,10 +808,14 @@ denominator of \(E\) at two is \(16\). Evaluate \(16E(T_3)\)
 modulo \(32\) on both lattices. All entries are divisible by
 eight, giving \(Z=2e\bmod4\) after division. The primary rank
 on its binary image is the nullity of \(\phi(T_3)^8\) there.
-For the projected order reduce modulo two the vectors \(u\)
-with \(Zu=0\bmod4\). Indeed a class maps to zero in \(eT/2eT\)
-exactly when it admits such a lift, since \(eu\in2T\) implies
-\(eu\in2eT\). The resulting kernel has dimension \(41\).
-Taking the primary part of the quotient gives the four operator
-ranks above.
+To compute the projected order we need \(Z\) modulo \emph{four}.
+A class \(\bar u\in T/2T\) maps to zero in \(eT/2eT\) precisely
+when some lift \(u+2v\) has \(Z(u+2v)=0\bmod4\). Indeed
+\(eu\in2eT\) allows a lift killed by \(e\), and conversely
+\(e(u+2v)\in 2T\) implies \(eu\in2eT\).
+Thus for each \(\bar u\in\ker\bar Z\) test whether
+\(Zu/2\bmod2\) belongs to \(\operatorname{im}\bar Z\).
+Changing the lift adds an element of this image.
+The resulting kernel has dimension \(41=110-69\).
+Taking the primary part of the quotient gives the four ranks above.
 \end{proof}

@@ -1,20 +1,19 @@
 \section{Introduction}\label{intro:III}
 \label{sec:intro}
 \paragraph{Two characters of the same field.}
-Fix the level \(354871=11\cdot32261\).
-The class group of \(\Q(\sqrt{-354871})\) is cyclic of order 476.
-Its characters of order 17 have the same kernel. The characters
-themselves distinguish two systems when one identifies inverse
-characters and conjugates under coefficient Frobenius. Indeed
-\(2^4\equiv-1\bmod17\) and \(2\) has order eight. The sixteen
-nontrivial characters of the quotient of order 17 split into two
-orbits of eight.
+At level \(354871=11\cdot32261\), two residual systems cut out the
+same field. Their Hecke algebras have the same length and the same
+socle dimension. Can we distinguish them by multiplying two elements?
 
-For each induced system write \(A\) for the corresponding full local
-Hecke algebra reduced modulo two, and \(\m\) for its maximal ideal.
-All three dimensions below are over the residue field \(\F_{16}\).
-With \(t\) the residue of \(T_7\),
-Theorem~\ref{th:orbit17} gives the following data.
+The class group of \(\Q(\sqrt{-354871})\) is cyclic of order \(476\).
+Its sixteen characters of order \(17\) have a common kernel.
+Coefficient Frobenius acts by squaring. Since \(2\) has order eight
+modulo \(17\) and \(2^4\equiv-1\bmod17\), the two Frobenius orbits
+already account for inversion.
+
+Let \(A\) be the full local Hecke algebra modulo two,
+\(\m\) its maximal ideal and \(t=T_7\bmod\m\).
+Theorem~\ref{th:orbit17} gives these dimensions over \(\F_{16}\).
 \begin{center}
 \begin{tabular*}{.99\linewidth}{@{\extracolsep{\fill}}lccc@{}}
 \toprule
@@ -25,17 +24,18 @@ Theorem~\ref{th:orbit17} gives the following data.
 \bottomrule
 \end{tabular*}
 \end{center}
-The last column counts independent quadratic products up to cubic
-terms. Since a local algebra isomorphism respects each power of the
-maximal ideal, the two algebras stay distinct over the algebraic
-closure. Their common field supplies the same unit. The inducing
-character chooses which linear combination of its local values
-enters the multiplication calculation.
+The last column answers the question. Modulo cubic terms, products
+of elements of \(\m\) span five dimensions in the first block and
+four in the second. These dimensions persist under scalar extension,
+so even over the algebraic closure the blocks are nonisomorphic.
+In the calculation we hold the reflection field, its unit and the
+ordering of its embeddings fixed. Changing the character changes
+the combination of local values that enters the product.
 
 \subsection{When every layer agrees}\label{intro:pencil}
-At \(4481\) and \(11321\) even the last test fails to separate the
-two algebras. Both have Hilbert function \((1,4,3)\), so in each case
-\(\m^3=0\). Set \(V=\m/\m^2\) and \(W=\m^2\). Multiplication induces
+At \(4481\) and \(11321\) all the dimensions agree. Both algebras
+have Hilbert function \((1,4,3)\), with \(\m^3=0\). We must examine
+the multiplication map itself. Set \(V=\m/\m^2\) and \(W=\m^2\). Multiplication induces
 a symmetric bilinear map \(\mu:V\times V\to W\).
 For a functional \(l\in W^\vee\), the scalar form \(l\mu\) has a
 \(4\times4\) matrix. Consider its determinant as a quartic in \(l\).
@@ -44,8 +44,8 @@ For a functional \(l\in W^\vee\), the scalar form \(l\mu\) has a
 If the basis of \(V\) changes by \(P\), the scalar matrix \(M\)
 becomes \(P^{\rm tr}MP\). Its determinant changes by the nonzero
 factor \(\det(P)^2\). A basis change on \(W\) amounts to a linear
-substitution in \(l\). Thus the number of geometric lines supporting
-the determinant locus in the projective plane is intrinsic.
+substitution in \(l\). Thus the number of distinct line components of the quartic
+over the algebraic closure is intrinsic.
 
 The arithmetic multiplication tables of Theorem~\xref{th:real} give the following
 two quartics, with \(l=(x,y,z)\).

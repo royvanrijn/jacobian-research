@@ -120,19 +120,29 @@ Euler characteristic formula.
 \end{proof}
 
 \subsection{Reading the line on halves}
-Let \(P_i\) be the point above the \(i\)-th division root.
-Identify it with the even-sum vector zero at position \(i\).
-Write \(\tau\) for the element read by reciprocity at \(-1\)
-on the first congruence quotient, and \(H=\rho(\tau)-1\).
-At \(431\) take the curves \([1,0,0,0,-1]\) and
-\([1,-1,1,-9,-8]\). In \(y^3-y-8=0\) the respective division
-roots are \((y^2-1)/4,(3y^2+7y)/8\).
+At \(431\) write \(E_0,E_1\) for the curves
+\([1,0,0,0,-1]\) and \([1,-1,1,-9,-8]\), respectively.
+For \(y^3-y-8=0\) the corresponding division roots are
+\((y^2-1)/4\) and \((3y^2+7y)/8\).
 Order the embeddings by \(y\equiv24,13,27\bmod32\).
+On either curve let \(P_i\) be the point above the \(i\)-th root.
+Identify it with the even-sum vector zero at position \(i\).
 
 The unique nonzero point reducing to the origin has
 \(x\)-valuation \(-2\). The division roots above give the
 indices \(1,2\), respectively.
-For both curves one can also read the line on \(4\)-torsion.
+We can read the same lines on halves. Let \(\tau\) lift the
+reciprocity image of \(-1\) on the first congruence quotient.
+For \(P\in E_j[2]\) put
+\[
+ h_j(P)=(\tau-1)B,\qquad 2B=P .
+\]
+This is independent of the half since inertia fixes \(E_j[2]\).
+It is the reduction of \((\rho_j(\tau)-1)/2\) on the Tate module.
+Its image is connected since the \'etale quotient is unramified.
+On the connected line it is the identity since \(\tau\) acts
+cyclotomically there and \((-1-1)/2=-1\).
+
 After completing the square write \(Y^2=\prod_i(X-a_i)\).
 For \(2B=P_i\), the \(j\)-th coordinate of \((\tau-1)B\)
 for \(j\ne i\) is the quadratic character of \(a_i-a_j\)
@@ -147,9 +157,14 @@ under all translations by the two-torsion would make \(X-a_j\)
 a square on the elliptic curve, contrary to its divisor.
 Thus the character reads precisely the coordinate with
 kernel \(\langle P_j\rangle\). It is one in additive notation
-when the odd part of the difference is \(3\bmod4\). Filling the missing coordinate
-by the even-sum rule gives the images of \(H/2\bmod2\),
-with connected indices \(1,2\) in the order above.
+when the odd part of the difference is \(3\bmod4\). Fill the diagonal by the even-sum rule.
+The columns, in the order \(P_1,P_2,P_3\), are
+\[
+ h_0=(P_1,0,P_1),\qquad h_1=(0,P_2,P_2).
+\]
+In particular \(P_3\) lies on neither connected line. We will
+use both copies of this point in \hyperref[par:half431]{the test
+at \(431\)}.
 
 \subsection{Geometric simplicity at squarefree level}
 The next lemma lets us distinguish the simple factors before

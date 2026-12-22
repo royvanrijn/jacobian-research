@@ -59,8 +59,9 @@ the map to \(B^\vee\) is the optimal plus quotient under the
 principal polarisation. Indeed \(w\) is self-adjoint and the dual
 surjection has connected kernel. It is onto on Lie algebras by
 the norm argument for \(Y\to Y/w\).
-\href{https://arxiv.org/pdf/1703.02951v3\#page=14}{Česnavičius, Corollary 3.12}
-therefore gives the same conclusion for \(J_Y\to J_Y/B\).
+The two Lie cokernels have equal length by
+\cite[Corollary 3.12]{CesManin}. Thus \(J_Y\to J_Y/B\) is also
+onto on Lie algebras.
 The composite from \(J\) has exactly the desired rational sign
 space and factors through its optimal quotient \(P\). This proves
 smoothness for \(J\to P\). The use of the dual sequence avoids
@@ -70,10 +71,11 @@ Write \(0\to K\to P\to A_g\to0\) for the resulting optimal
 sequence. The kernel is connected because the original map from
 \(J\) has connected kernel. Good Hecke operators act on this sequence
 since they commute with the involutions and preserve the rational
-orbit decomposition. The Lie loss for \(P\to A_g\) is the entire
-loss for \(J\to A_g\). By the
-\hyperref[th:maninfour]{four-torsion criterion}
-applied to this sequence, its length equals the dimension of
+orbit decomposition. Since \(\operatorname{Lie}J\to\operatorname{Lie}P\) is onto,
+\(P\to A_g\) accounts for the entire Lie loss. Apply the local
+argument in the proof of the
+\hyperref[th:maninfour]{four-torsion criterion} to this sequence.
+The loss is the dimension of
 \[
              U=(D(P)\cap K[2])/D(K).
 \]
@@ -82,18 +84,19 @@ Here \(D\) is multiplicative two-torsion. The inclusion into the
 of the intersection lying in the connected part of \(K[2]\) is
 inertia-fixed. Over a finite unramified extension it defines a
 generic map from \(\mu_2\) into that connected group. By full
-faithfulness on connected groups
-\href{https://www.numdam.org/item/CM\_1996\_\_103\_3\_269\_0.pdf\#page=12}{Raynaud in Abbes--Ullmo, Appendix A}
+faithfulness on connected groups \cite[Appendix A, p.~280]{AUManin}
 it belongs to \(D(K)\).
 
 On étale two-torsion \(T_2\) acts by arithmetic Frobenius \(F\).
 On \(D(P)\) it acts by \(F^{-1}\), by Cartier duality applied to
 the étale quotient of the dual, since \(\mu_2\) has trivial Galois
-action on geometric points. These are the two reductions of the
-\href{https://wstein.org/edu/Fall2003/252/references/darmon-diamond-taylor/Darmon-Diamond-Taylor-Fermats\_Last\_Theorem.pdf\#page=37}{Eichler--Shimura relation, Darmon--Diamond--Taylor, Theorem 1.29}.
+action on geometric points. Both actions follow from the
+Eichler--Shimura relation \cite[Theorem 1.29]{DDT}.
 The relation descends to these factors on the special fibre by
 isogeny and torsion-freeness of homomorphisms. On the étale part
-Verschiebung is twice inverse Frobenius. Thus \((T_2-1)^2 U=0\).
+Verschiebung is twice inverse Frobenius. On \(U\) both descriptions
+apply, so \(F=T_2=F^{-1}\). In characteristic two this gives
+\((T_2-1)^2 U=0\).
 
 Finally the étale and multiplicative Tate lattices of \(K\)
 each have characteristic polynomial for \(T_2\) dividing that
@@ -126,12 +129,13 @@ old component is. The principal-ideal hypothesis must be checked
 for this refinement.
 
 At prime level unbounded valuation would require unbounded total
-degree in the *other* orbits of the same sign as well as in the
-chosen orbit. In particular, if eventually at most one orbit per
-sign has degree at least seven, as asked in
-\href{https://kimballmartin.github.io/papers/mfbyrat.pdf\#page=15}{Cowan--Martin, Question 4.4},
-unbounded valuation at prime level would force unbounded numbers of
-small orbits in one sign. This is a conditional implication. At
+degree both in the chosen orbit and in the remaining orbits of
+its sign. Cowan and Martin
+\href{https://kimballmartin.github.io/papers/mfbyrat.pdf\#page=15}{(Question 4.4)}
+ask whether any prime above \(4751\) has two orbits of degree at
+least seven in one sign. If the answer is no, unbounded valuation
+would require unboundedly many orbits of degree at most six in
+a single sign. At
 composite level old contributions must be retained unless separately
 removed. The growing multiplier models above supply no such global
 companions.
@@ -188,8 +192,8 @@ in the polynomial test. Of these levels 68 survive. In the exact
 calculation on their 303 new orbits of degree at least three, the
 only positive valuation is one on the degree-19 orbit at 943.
 The two additional checks at 799 and 1727 target individual
-orbits. In particular 799 did not pass the sieve for *three*
-dimensions and can still supply one.
+orbits. The sieve excludes a loss of three dimensions at 799.
+The degree-17 quotient there loses one.
 
 Here is how the checker \texttt{check\_\allowbreak{}manin\_\allowbreak{}sign\_\allowbreak{}bound.py}
 certifies those assertions. Use a combination \(U\) of prime
@@ -207,7 +211,7 @@ polynomial projector \(e\) on the full cuspidal space.
   The full set of \(T_nw\) through \(\lfloor\prod_{p\mid N}(p+1)/6\rfloor\) has
   rank the genus. At a bad prime use powers of the bad operator
   in the recurrence. The map from the order is therefore injective over
-  \(\mathbb Q\). By \href{https://wstein.org/books/modform/modform/newforms.html}{Stein, Theorem 9.23}
+  \(\mathbb Q\). By \cite[Theorem 9.23]{Stein}
   the column lattice is the regular order after a common scaling.
   Take its Hermite basis without enlarging this lattice.
 \item For cohomology use \emph{both} complex-conjugation signs together
@@ -245,7 +249,7 @@ python3 replay/check_manin_sign_bound.py --jobs 4
 \end{verbatim}
 
 Python 3 and PARI/GP 2.15.4 suffice. The second stage alone is
-available with the flag --exact-only. The checker prints the two
+available with the flag \texttt{-{}-exact-only}. The checker prints the two
 lengths for each orbit it tests. Its checksum on the 303 triples of
 degree and lengths also includes their levels.
 

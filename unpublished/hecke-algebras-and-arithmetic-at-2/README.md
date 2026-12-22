@@ -8,8 +8,8 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i.pdf) | 337 | How do sign actions and local Galois equations determine a Hecke algebra? |
-| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 43 | How does one rational packet give three different multiplicities? |
+| [I. Reconstruction and Structure](volume-i.pdf) | 336 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 44 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 95 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 103 | How large can the exponent become if every rational group is fixed? |
 
@@ -29,7 +29,7 @@ Three distinctions matter when reading the first paper.
 - The [integral order at norm 40289](01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](02-level-raising/ramification.tex) preserves it.
 - The [length-twelve proof](01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](02-level-raising/P1.tex) has different dyadic hypotheses.
 
-1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 97 pages
+1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 96 pages
 2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 119 pages
 3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 120 pages
 
@@ -64,7 +64,7 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
-For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
+For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. The second pass repeated lines 4, 23–24, 26–28 and 82, including the resolutions, the mixed cuts and the two Manin index examples. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
 
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The six checklists below contain 34 checks for those entries. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 
