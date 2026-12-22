@@ -100545,6 +100545,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal construction by Chebotarev and a local coboundary computation at two transvection primes. No explicit second edge or higher-pairing computation is required.
 
+### ARITH-HECKE-JOINT-PRIMARY-5603
+
+[Joint primary law at 5603](arithmetic/HECKE_JOINT_PRIMARY.md)
+
+**Exact scope:** Order all signed fundamental discriminants by absolute value. For the degree-108 and degree-87 lines with full integer action at the specified binary places, the rank-zero finite primary pairs have mass 1/28. On that stratum both groups have the same binary generator count drawn from the even alternating nullity limit. From there their sequences of layer dimensions follow independent alternating transitions. Every pair of doubled groups with equal generator counts has positive mass. No assertion about full Sha or rational ranks on negative signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit especially the common local condition on ramified twists, the marked parameter count and the simultaneous version of the higher grid test (7). Only the eigenvalue inputs were replayed for 5603. No independent proof review or numerical distribution check.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

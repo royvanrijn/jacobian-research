@@ -1989,6 +1989,14 @@ rank zero on both on a set of positive density. For \(q=13\) this gives
 Both dimensions can grow in the family, with no uniformity in the
 twist estimate as \(q\) varies.
 
+At 5603 the [joint primary law](HECKE_JOINT_PRIMARY.md#the-distribution)
+has one common initial dimension and two independent alternating
+chains from there. With both ranks zero and both indicated primary
+groups finite, one can prescribe \(B_i\oplus B_i\) simultaneously
+with positive density exactly when the two \(B_i\) have the same
+number of generators. The congruence modulo four forces that
+restriction. The first difference modulo eight separates the chains.
+
 **Rank-one boundary.** On the negative sign outside a density-zero
 set, coefficient rank one is equivalent to finiteness of the
 \(\lambda\)-primary Tate–Shafarevich group. Corank one also allows

@@ -2731,6 +2731,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A shared plane through the third pairing | Internal result | proved | [Source](HECKE_SHARED_PLANES.md) |
 | Independence from step three for four common Selmer planes | Internal result | proved | [Source](HECKE_SHARED_PLANES.md) |
 | Two different second-pairing laws on the same induced graph | Internal result | proved | [Source](HECKE_SHARED_PLANES.md) |
+| Joint primary law at 5603 | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
 
 **Computed obligations:** 231 unresolved; 88 resolved within their exact scope.
 
