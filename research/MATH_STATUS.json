@@ -1165853,7 +1165853,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/reconstruction.pdf",
-          "sha256": "3bb1e41e8e8147606f33459d91ac35f4d69fa21bab1909b4875bc47917bfbc26",
+          "sha256": "df8a1a6614d743026d44e6585a8acae332cd256d1b48422c83f20de82cfb0012",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166718,7 +1166718,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/level-raising.pdf",
-          "sha256": "27eab1d4d066bc6b63a97e19c95cb191852d3c60083433048051b14054acf31f",
+          "sha256": "6fda2bc3fcbdca19c039bf07e9238c13721376ba1e4ce6823d282cf723f09b63",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168732,7 +1168732,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "aab9d9088471790bcb3b308a9295896acbf9fae1eb4a1760da8ea2f18e086ea6",
+          "sha256": "bd3417243ccd8409b5e9b7ca5227eddd3610ee5b152dff9f1f5c42b04497d2f8",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168782,7 +1168782,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "521d953db5cbb4c627a31d4098f303e71318aea4f06ae60cbe5584406392c120",
+          "sha256": "be5eebedb33810a1246ec545765e73303c42a95c78ff278cde607fe2c795480e",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168792,7 +1168792,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i.pdf",
-          "sha256": "60f039d73a43893bc97984c0b7d99c40775858a4f88a68dd7461373c91d16241",
+          "sha256": "a0b991969112b0e40bb28ed847f855dd5241d389ee8fac4066f276e131171097",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
