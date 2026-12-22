@@ -431,7 +431,7 @@ off symplectic pairs. There the quadratic is linear and costs
 at most one dimension. This gives \(n/2+O_{\Pr}(1)\) on the tail.
 Restore at most \(h\) dimensions. For \(\mathcal P\) the
 [earlier quadratic estimate](HECKE_GROWING_PAIRINGS.md#typical-conductors-and-the-meaning-of-a-cube)
-has the smaller error \(O_{\Pr}(1+\log\log(k+3))\).
+has the smaller error \(O_{\Pr}(1+\log\log(k+3))\). The [pivot calculation](HECKE_SELMER_ORIGIN.md#removing-the-first-bit-restriction) gives exact limiting fluctuations in both populations.
 
 Finally the [typical product count](HECKE_GROWING_PAIRINGS.md#typical-conductors-and-the-meaning-of-a-cube)
 gives \(k/\log\log X\to\delta\) in probability. The estimates

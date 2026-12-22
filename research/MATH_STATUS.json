@@ -146846,7 +146846,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+              "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
               "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
             },
             {
@@ -146875,7 +146875,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+              "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
               "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
             },
             {
@@ -146904,7 +146904,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+              "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
               "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
             },
             {
@@ -146933,7 +146933,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+              "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
               "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
             },
             {
@@ -148017,7 +148017,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
               "locator": "Theorem (Overlap reciprocity)."
             }
           ]
@@ -148041,7 +148041,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
               "locator": "Proposition (Every choice of primes)."
             }
           ]
@@ -148065,7 +148065,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
               "locator": "Lemma (Distribution on restrictions)."
             }
           ]
@@ -148089,7 +148089,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
               "locator": "Theorem (Largest linear Selmer cubes)."
             }
           ]
@@ -148391,7 +148391,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
               "locator": "Theorem (Optimal hidden-row test)."
             }
           ]
@@ -148415,7 +148415,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
               "locator": "Corollary (Two different extreme-value laws)."
             }
           ]
@@ -148439,7 +148439,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
               "locator": "Proposition (Small bias and switching)."
             }
           ]
@@ -148463,7 +148463,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
               "locator": "Theorem (Conditional convergence for the actual graph)."
             }
           ]
@@ -148490,8 +148490,186 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
               "locator": "Proposition (Triple test for a synthetic switch)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "artifact_hash": "sha256:c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py"
+          ],
+          "id": "ARITH-HECKE-SELMER-MARKED-FACE",
+          "title": "The second Selmer pairing on a face containing a marked prime",
+          "scope": "In the 431 opposite-plane first-zero population for k+1 prime factors up to product X, k growing up to any fixed multiple of log log X, require a uniformly chosen factor in every subproduct. Given that prime in averaged total variation the polynomial in random order has independent fair nonconstant coefficients up to o(1).",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written joint row replacement, cutoff and random injection proof. The checker verifies the finite face algebra only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Theorem (One marked prime in conductor order)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SELMER-POLAR-LAW",
+          "title": "Unconditional law of the original polar graph",
+          "scope": "For the same 431 population in random prime order with k growing up to any fixed multiple of log log X, the polar matrix of the second bit is asymptotically uniform alternating in total variation, even jointly with unordered identities below the stated cutoff. The individual unshifted edges remain a separate question.",
+          "proof_type": "written",
+          "verification_note": "The polar characters are all fixed-multiplier differences, including odd products. Uses a fresh completion column before hiding the leaders. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Theorem (The original polar matrix)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+          "title": "How many exceptional twisting primes can remain?",
+          "scope": "For the 431 sample excluding an eligible mark up to exp(D(log k)^2), k growing up to a fixed multiple of log log X, at fixed positive total variation tolerance at most O(k) marks fail the full translated law. For k at most (log log X)/20 just the translated pair graph has O(k/log k) exceptions. No particular fixed mark is guaranteed.",
+          "proof_type": "written",
+          "verification_note": "Written simultaneous Bessel bound with core weights and separate completion-prime analysis. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Theorem (Exceptional arithmetic translations)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "artifact_hash": "sha256:c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py"
+          ],
+          "id": "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "title": "Uniform second pairing after a sparse change of squareclass basis",
+          "scope": "For the original 431 sample and k growing up to any constant multiple of log log X, independent basis changes on randomly grouped blocks of size about (1+eta) log base two k give a uniform zero-constant quadratic table in total variation. For k at most (log log X)/20 the robust threshold in order is 2^l = k l. The lower control prescribes zero singleton values.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Constrained orbit second moment, averaging rank one before releasing the internal block changes. Finite signed identities checked in dimension three. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "artifact_hash": "sha256:c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py"
+          ],
+          "id": "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "title": "Exact fluctuations of the largest subspace surviving to 8-Selmer",
+          "scope": "In the original 431 sample with overlapping prime supports allowed and k growing up to a fixed multiple of log log X, polar nullity has the alternating limit law. Given nullity r the limiting rule adds a Bernoulli of parameter 2^(-r-1) to (k+r)/2-1, in joint total variation.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written basis-invariance and finite refinement count with enumeration through dimension five. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Corollary (Fluctuations of the maximum)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "artifact_hash": "sha256:c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py"
+          ],
+          "id": "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "title": "The full first-colour kernel via a common prime",
+          "scope": "For the unrestricted first colours at 431 with k growing up to any fixed multiple of log log X, in the shared-pivot basis of the first kernel the polar law is asymptotically uniform alternating. The marked affine law, sparse basis law and maximum fluctuation law extend in dimension k-1.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written local comparison including overlapping ramification, a private inertia for each core direction and a larger cutoff. Finite pivot identities checked only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Theorem (All first colours)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "artifact_hash": "sha256:c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py"
+          ],
+          "id": "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+          "title": "The number of exact (4,4) groups in a sampled Selmer cube",
+          "scope": "In either 431 prime population in the stated growing conductor range the imbalance of the exact rank-zero (4,4) count on the first kernel, scaled by the square root of the kernel size, has a joint total variation law. At nullity r the limiting rule gives zero with probability 1-2^(-r) and either sign of 2^(r/2) with probability 2^(-r-1) each.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written quadratic sign sum, with a direct sign and maximum check on all forms through dimension five. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "locator": "Corollary (Imbalance across the whole cube)."
             }
           ]
         }
@@ -465694,7 +465872,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-            "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+            "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
             "locator": "The saving in a box, faithful character quotients"
           }
         ],
@@ -466289,11 +466467,29 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-            "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+            "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
             "locator": "What information is missing?"
           }
         ],
         "next_action": "Estimate logarithmically weighted spin on fixed fields twisted by the small quadratic ray characters. Even correlation bounds and the law of differences alone do not control singleton or odd row sums."
+      },
+      {
+        "id": "SRC-HECKE-SELMER-ORIGIN",
+        "title": "Binary forms, marked faces and constrained changes of basis",
+        "scope": "For all forms in dimensions 0 to 5 the joint nullity and maximum agree with the finite count. All 4-dimensional translated faces have equal fibres. In dimension 3 the signed second moment holds for all 128 label and constraint choices. The sign counts through dimension five and the 80 five-variable pivot choices are exact finite checks.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+            "sha256": "c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -725889,7 +726085,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+          "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
           "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
         }
       },
@@ -725907,7 +726103,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+          "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
           "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
         }
       },
@@ -725929,7 +726125,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+          "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
           "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
         }
       },
@@ -725946,7 +726142,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+          "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
           "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
         }
       },
@@ -726647,7 +726843,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
           "locator": "Theorem (Overlap reciprocity)."
         }
       },
@@ -726662,7 +726858,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
           "locator": "Proposition (Every choice of primes)."
         }
       },
@@ -726679,7 +726875,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
           "locator": "Lemma (Distribution on restrictions)."
         }
       },
@@ -726698,7 +726894,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
           "locator": "Theorem (Largest linear Selmer cubes)."
         }
       },
@@ -726895,7 +727091,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "locator": "Theorem (Optimal hidden-row test)."
         }
       },
@@ -726910,7 +727106,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "locator": "Corollary (Two different extreme-value laws)."
         }
       },
@@ -726926,7 +727122,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "locator": "Proposition (Small bias and switching)."
         }
       },
@@ -726945,7 +727141,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "locator": "Theorem (Conditional convergence for the actual graph)."
         },
         "assumptions": [
@@ -726965,8 +727161,135 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "locator": "Proposition (Triple test for a synthetic switch)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-MARKED-FACE",
+        "premises": [
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-GRAPH-THRESHOLDS",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-MARKED-FACE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Theorem (One marked prime in conductor order)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-POLAR-LAW",
+        "premises": [
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-GRAPH-THRESHOLDS",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-POLAR-LAW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Theorem (The original polar matrix)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-EXCEPTIONAL-MARKS",
+        "premises": [
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SELMER-MARKED-FACE",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GRAPH-THRESHOLDS"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Theorem (Exceptional arithmetic translations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-SPARSE-BASIS",
+        "premises": [
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-SPARSE-BASIS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-CUBE-FLUCTUATIONS",
+        "premises": [
+          "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Corollary (Fluctuations of the maximum)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-PIVOT-LAW",
+        "premises": [
+          "ARITH-HECKE-SELMER-MARKED-FACE",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-PRIME-LABELS",
+          "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-PIVOT-LAW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Theorem (All first colours)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SELMER-CUBE-IMBALANCE",
+        "premises": [
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "ARITH-HECKE-GRAPH-SHA",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "locator": "Corollary (Imbalance across the whole cube)."
         }
       }
     ],
@@ -838974,7 +839297,8 @@
           },
           "urls": [
             "https://arxiv.org/abs/1211.0504",
-            "https://arxiv.org/pdf/1211.0504#page=13"
+            "https://arxiv.org/pdf/1211.0504#page=13",
+            "https://arxiv.org/pdf/1211.0504#page=18"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -839002,10 +839326,18 @@
               "nodes": [
                 "ARITH-HECKE-MS-SELMER-LAW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "locator": "The exact size of a largest surviving subspace, equations (24) and (27) of Section 5 for alternating matrices",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected Section 4, equation (20) and Theorem 4.1 on uniform symmetric matrices. Comparison for the fixed-line limit only.",
+          "verification_basis": "Inspected Section 4, equation (20) and Theorem 4.1 on uniform symmetric matrices. Comparison for the fixed-line limit only. Section 5, equations (24) and (27), and the statements of Theorems 5.1 and 5.5 checked for the zero-diagonal comparison. The count used here is proved directly.",
           "local_sources": []
         },
         {
@@ -1164087,7 +1164419,7 @@
         },
         {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
+          "sha256": "8e00d985d9e69d9732978778a0ee2aa99a7d70080e7b819f59a163a30f3f3254",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-GROWING-GRAPH",
@@ -1172075,7 +1172407,7 @@
         },
         {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-OVERLAP-RECIPROCITY",
@@ -1172345,7 +1172677,7 @@
         },
         {
           "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
-          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SHUFFLED-TEST",
@@ -1172418,6 +1172750,120 @@
               "title": "Proposition (Triple test for a synthetic switch).",
               "nodes": [
                 "ARITH-HECKE-SHUFFLED-TRIPLE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_origin.py",
+          "sha256": "c92111ff17fd2263ef9fea26d00188e2b7cda3c6d1f98d3ff3afc1dace139bcc",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SELMER-ORIGIN"
+          ],
+          "gaps": [],
+          "explanation": "For all forms in dimensions 0 to 5 the joint nullity and maximum agree with the finite count. All 4-dimensional translated faces have equal fibres. In dimension 3 the signed second moment holds for all 128 label and constraint choices. The sign counts through dimension five and the 80 five-variable pivot choices are exact finite checks.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SELMER-MARKED-FACE",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+            "ARITH-HECKE-SELMER-SPARSE-BASIS",
+            "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+            "ARITH-HECKE-SELMER-PIVOT-LAW",
+            "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-GRAPH-THRESHOLDS",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "SRC-HECKE-SELMER-ORIGIN",
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-PRIME-LABELS",
+            "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+            "ARITH-HECKE-GRAPH-SHA"
+          ],
+          "gaps": [],
+          "explanation": "The whole second pairing on the translated face of a marked prime, the original polar matrix, sparse changes of basis and maximum dimensions of surviving squareclass spaces.",
+          "statements": [
+            {
+              "locator": "Theorem (One marked prime in conductor order).",
+              "kind": "theorem",
+              "line": 74,
+              "title": "Theorem (One marked prime in conductor order).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-MARKED-FACE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The original polar matrix).",
+              "kind": "theorem",
+              "line": 93,
+              "title": "Theorem (The original polar matrix).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-POLAR-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exceptional arithmetic translations).",
+              "kind": "theorem",
+              "line": 275,
+              "title": "Theorem (Exceptional arithmetic translations).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform quadratic table in sparse coordinates).",
+              "kind": "theorem",
+              "line": 408,
+              "title": "Theorem (Uniform quadratic table in sparse coordinates).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-SPARSE-BASIS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Fluctuations of the maximum).",
+              "kind": "corollary",
+              "line": 545,
+              "title": "Corollary (Fluctuations of the maximum).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (All first colours).",
+              "kind": "theorem",
+              "line": 619,
+              "title": "Theorem (All first colours).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-PIVOT-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Imbalance across the whole cube).",
+              "kind": "corollary",
+              "line": 750,
+              "title": "Corollary (Imbalance across the whole cube).",
+              "nodes": [
+                "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
               ],
               "mapping_kind": "exact-statement"
             }

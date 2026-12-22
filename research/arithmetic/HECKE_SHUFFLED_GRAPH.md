@@ -18,7 +18,7 @@ an observable test which attains the full total variation distance up to
   itself we obtain convergence under the short character sum hypothesis
   (C) of the [prime spin calculation](HECKE_PRIME_SPIN.md#a-conditional-distribution-theorem).
   The proof keeps the spin field fixed as the set of small primes grows.
-  The unconditional yes-or-no question for the actual graph remains open.
+  The unconditional yes-or-no question for the actual graph remains open. See [changing the origin](HECKE_SELMER_ORIGIN.md) for unconditional laws of the polar matrix and the subproducts containing a marked prime.
 
 The comparison in [Elimelech and Huleihel, Theorem 1](https://arxiv.org/pdf/2503.19069#page=9)
 plants a fixed subgraph by changing independent edge probabilities in

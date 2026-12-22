@@ -811,7 +811,7 @@ gives two further distinctions in the \(\mathcal P\) population.
   nullity plus \(h\). For polar rank \(2a\) the maximum isotropic
   dimension is \(k-a\) by symplectic reduction. The quadratic
   function restricts to a linear function there, so one further
-  equation suffices. This argument concerns height two only.
+  equation suffices. The [exact fluctuations](HECKE_SELMER_ORIGIN.md#the-exact-size-of-a-largest-surviving-subspace) follow from a change of basis at height two.
 
 These are asymptotic statements in maximum conductor, with no
 individual-prime equidistribution assumption. For arbitrary overlapping

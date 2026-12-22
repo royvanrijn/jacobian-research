@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20353 claim/source nodes, 16573 implication rules and 150 documented equivalence components. conditional: 178; falsified: 46; open: 715; proved: 19414.
+The graph contains 20361 claim/source nodes, 16580 implication rules and 150 documented equivalence components. conditional: 178; falsified: 46; open: 715; proved: 19422.
 
 The complete endpoint inventory contains 881 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11764,6 +11764,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHUFFLED-SWITCHES](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SHUFFLED-SPIN](arithmetic/HECKE_SHUFFLED_GRAPH.md) | conditional | partial | HYP-ARITH-HECKE-SHORT-REAL-SUMS (open) |
 | [ARITH-HECKE-SHUFFLED-TRIPLE](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-MARKED-FACE](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-POLAR-LAW](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-SPARSE-BASIS](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-PIVOT-LAW](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-SELMER-CUBE-IMBALANCE](arithmetic/HECKE_SELMER_ORIGIN.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -12627,7 +12634,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6947 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6955 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -2899,6 +2899,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Convergence after a random permutation and fair switches | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
 | Conditional convergence of the permuted arithmetic graph | Internal result | conditional | [Source](HECKE_SHUFFLED_GRAPH.md) |
 | A synthetic hidden triple with the ordinary degree and correlation laws | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
+| The second Selmer pairing on a face containing a marked prime | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Unconditional law of the original polar graph | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| How many exceptional twisting primes can remain? | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Uniform second pairing after a sparse change of squareclass basis | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Exact fluctuations of the largest subspace surviving to 8-Selmer | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| The full first-colour kernel via a common prime | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| The number of exact (4,4) groups in a sampled Selmer cube | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

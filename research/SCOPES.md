@@ -102911,6 +102911,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written parity reduction. Finite likelihood and rank checks do not prove the asymptotics. No independent review or formal verification.
 
+### ARITH-HECKE-SELMER-MARKED-FACE
+
+[The second Selmer pairing on a face containing a marked prime](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** In the 431 opposite-plane first-zero population for k+1 prime factors up to product X, k growing up to any fixed multiple of log log X, require a uniformly chosen factor in every subproduct. Given that prime in averaged total variation the polynomial in random order has independent fair nonconstant coefficients up to o(1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written joint row replacement, cutoff and random injection proof. The checker verifies the finite face algebra only. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-POLAR-LAW
+
+[Unconditional law of the original polar graph](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** For the same 431 population in random prime order with k growing up to any fixed multiple of log log X, the polar matrix of the second bit is asymptotically uniform alternating in total variation, even jointly with unordered identities below the stated cutoff. The individual unshifted edges remain a separate question.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The polar characters are all fixed-multiplier differences, including odd products. Uses a fresh completion column before hiding the leaders. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS
+
+[How many exceptional twisting primes can remain?](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** For the 431 sample excluding an eligible mark up to exp(D(log k)^2), k growing up to a fixed multiple of log log X, at fixed positive total variation tolerance at most O(k) marks fail the full translated law. For k at most (log log X)/20 just the translated pair graph has O(k/log k) exceptions. No particular fixed mark is guaranteed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written simultaneous Bessel bound with core weights and separate completion-prime analysis. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-SPARSE-BASIS
+
+[Uniform second pairing after a sparse change of squareclass basis](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** For the original 431 sample and k growing up to any constant multiple of log log X, independent basis changes on randomly grouped blocks of size about (1+eta) log base two k give a uniform zero-constant quadratic table in total variation. For k at most (log log X)/20 the robust threshold in order is 2^l = k l. The lower control prescribes zero singleton values.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Constrained orbit second moment, averaging rank one before releasing the internal block changes. Finite signed identities checked in dimension three. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS
+
+[Exact fluctuations of the largest subspace surviving to 8-Selmer](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** In the original 431 sample with overlapping prime supports allowed and k growing up to a fixed multiple of log log X, polar nullity has the alternating limit law. Given nullity r the limiting rule adds a Bernoulli of parameter 2^(-r-1) to (k+r)/2-1, in joint total variation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written basis-invariance and finite refinement count with enumeration through dimension five. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-PIVOT-LAW
+
+[The full first-colour kernel via a common prime](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** For the unrestricted first colours at 431 with k growing up to any fixed multiple of log log X, in the shared-pivot basis of the first kernel the polar law is asymptotically uniform alternating. The marked affine law, sparse basis law and maximum fluctuation law extend in dimension k-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written local comparison including overlapping ramification, a private inertia for each core direction and a larger cutoff. Finite pivot identities checked only. No independent review or formal verification.
+
+### ARITH-HECKE-SELMER-CUBE-IMBALANCE
+
+[The number of exact (4,4) groups in a sampled Selmer cube](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** In either 431 prime population in the stated growing conductor range the imbalance of the exact rank-zero (4,4) count on the first kernel, scaled by the square root of the kernel size, has a joint total variation law. At nullity r the limiting rule gives zero with probability 1-2^(-r) and either sign of 2^(r/2) with probability 2^(-r-1) each.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written quadratic sign sum, with a direct sign and maximum check on all forms through dimension five. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
