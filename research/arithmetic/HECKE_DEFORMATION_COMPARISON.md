@@ -1019,9 +1019,9 @@ are impossible.
   since the unique nonzero ordinary quadratic character detects
   the order-two class. This is the step that would fail for a
   cyclic class group of order divisible by four.
-* For the \(X^3\) reading use the fourth-root primitive in the
-  [parity calculation](#two-nonscalar-directions-at-3407).
-  Explicitly let \(w^4=\eta,\ l^2=-\eta\). Read the sign of
+* For the \(X^3\) reading construct the primitive directly
+  for both rows. We need only the valuations after unramified
+  extension. Let \(w^4=\eta,\ l^2=-\eta\). Read the sign of
   \(g(w)\) relative to \(w\) or \(l/w\) according as \(g\)
   fixes \(w^2\) or not. Add the pointwise product
   \(\chi_\eta\chi_{-\eta}\) to put the cup in the stated order.

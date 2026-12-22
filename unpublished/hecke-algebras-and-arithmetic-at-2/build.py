@@ -21,8 +21,98 @@ INDEX = {"source": "computations-index.tex", "pdf": "computations-index.pdf",
 PAPERS = [m["number"] for _, m in ARTICLES]
 
 
+def check_proof_order(status):
+    """Trace all registered proofs and evidence, including intermediate nodes in the notes."""
+    from collections import defaultdict, deque
+
+    graph = status["graph"]
+    nodes = {node["id"]: node for node in graph["nodes"]}
+    for topic in status["topics"]:
+        nodes.update((node["id"], node) for node in topic["results"])
+
+    prefix = "../unpublished/" + ROOT.name + "/"
+    folders = {d.name: i for i, (d, _) in enumerate(ARTICLES)}
+    roots = [dict() for _ in ARTICLES]
+    locations = defaultdict(set)
+    edges = defaultdict(set)
+
+    def index(path):
+        if not path.startswith(prefix):
+            return None
+        return folders.get(path[len(prefix):].split("/")[0])
+
+    def record(key, path, *, start=False):
+        i = index(path)
+        if i is not None:
+            locations[key].add(path)
+            if start:
+                roots[i].setdefault(key, path)
+
+    # A note can aggregate several conclusions. The exact declaration is
+    # what the paper must prove, even if its own proof lives in a supplement.
+    for doc in graph["coverage"]["documents"]:
+        path = doc["path"]
+        i = index(path)
+        if i is None:
+            continue
+        for statement in doc["statements"]:
+            for key in statement["nodes"]:
+                record(key, path, start=True)
+        if doc["role"] == "manuscript":
+            for key in doc["claims"] + doc["dependencies"]:
+                roots[i].setdefault(key, path)
+
+    for key, node in nodes.items():
+        # Check evidence even for imported results. Later applications
+        # belong in the citation inventory, not among their prerequisites.
+        for source in node.get("sources", []):
+            record(key, source["path"], start=node.get("kind") != "source")
+        if node.get("canonical_source"):
+            record(key, node["canonical_source"], start=True)
+
+    def rule_edges(rule):
+        key = rule["conclusion"]
+        edges[key].update(rule["premises"])
+        record(key, rule.get("proof", {}).get("path", ""), start=True)
+
+    for rule in graph["implications"]:
+        rule_edges(rule)
+    for group in graph["equivalences"]:
+        for direction in group["directions"]:
+            rule_edges(direction)
+    for link in graph["proof_links"]["links"]:
+        record(link["conclusion"], link["source_path"], start=True)
+        record(link["dependency"], link["dependency_path"])
+        edges[link["conclusion"]].add(link["dependency"])
+
+    for i, starts in enumerate(roots):
+        if not starts:
+            raise ValueError(f"No recorded mathematical sources for {PAPERS[i]}")
+        # Follow every route, not just one successful derivation. A shared
+        # premise or an equivalence cycle only needs visiting once per unit.
+        queue = deque((key,) for key in starts)
+        seen = set(starts)
+        while queue:
+            chain = queue.popleft()
+            key = chain[-1]
+            if key not in nodes:
+                raise ValueError(f"Unknown proof input {key}")
+            for path in sorted(locations[key]):
+                if index(path) > i:
+                    raise ValueError(
+                        f"Forward proof dependency {PAPERS[i]} -> {PAPERS[index(path)]}: "
+                        f"{starts[chain[0]][len(prefix):]} -> {' -> '.join(chain)} "
+                        f"-> {path[len(prefix):]}")
+            for dependency in sorted(edges[key] - seen):
+                seen.add(dependency)
+                queue.append(chain + (dependency,))
+        print(f"{PAPERS[i]} checked {len(seen)} proof and evidence nodes")
+
+
 def check_order():
-    """Check for duplicate labels and references to later papers or volumes."""
+    """Check labels, citations and transitive proof dependencies against the research graph."""
+    if PAPERS != ["I.1", "I.2", "I.3", "II", "III", "IV"]:
+        raise ValueError("Unexpected order of the Hecke manuscripts")
     labels = {}
     groups = {}
     texts = []
@@ -54,6 +144,7 @@ def check_order():
         if not targets.issubset(PAPERS[:PAPERS.index(number)]):
             raise ValueError(f"Forward or self-reference in Paper {number} to {targets}")
         print(number, "uses", ", ".join(p for p in PAPERS if p in targets) or "no other paper")
+    check_proof_order(json.loads((REPO / "research/MATH_STATUS.json").read_bytes()))
 
 
 def changes():

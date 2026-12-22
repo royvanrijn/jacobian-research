@@ -15,7 +15,13 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 
 ## Where the proofs live
 
-Volume I contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III or IV identifies a volume. The numbers P1–P14 identify supplementary proofs. The build rejects forward citations between texts. Each result has one proof location in the series.
+Volume I contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III or IV identifies a volume. The numbers P1–P14 identify supplementary proofs. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
+
+Three distinctions matter when reading the first paper.
+
+- The type-three calculation and multiplicity two at prime level use the [socle and sign formula](01-method/prime-level.tex). [Theorem C](02-level-raising/old-and-new.tex) gives persistence at raised levels.
+- The [integral order at norm 40289](01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](02-level-raising/ramification.tex) preserves it.
+- The [length-twelve proof](01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](02-level-raising/P1.tex) has different dyadic hypotheses.
 
 1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 97 pages
 2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 118 pages
@@ -44,7 +50,7 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
-The first command reports changes to the notes and computation inputs, including untracked files. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III or IV. Each exported TeX file compiles independently with three pdfLaTeX passes.
+The first command reports changes to the notes and computation inputs, including untracked files. The order check reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III or IV. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
