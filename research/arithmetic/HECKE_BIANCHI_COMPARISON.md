@@ -125,7 +125,7 @@ cell argument of P3.4. This uses their formal machinery only.
 The underlying module is the Koszul complex \(K_B(f)\), with
 \(K_i\) in cohomological degree \(-i\).
 
-By the local part of [Paper II, Theorem P10.1](../../unpublished/sign-equation-reconstruction/02-level-raising/P10.tex),
+By the local part of [Paper II, Theorem P10.1](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex),
 \(B\) is finite free of rank sixteen over
 \(P=W[[t_1,\ldots,t_d]]\), with parameter fibre
 \[
@@ -177,7 +177,7 @@ is onto since the quadratic extension ramifies at seven. Thus two
 base lifts strictly conjugate after restriction were already strictly
 conjugate before it. This gives injection on tangent spaces, hence
 surjection of the complete local rings. The comparison and rank
-four on the right are [Paper I, Theorem B.1 at 431](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex).
+four on the right are [Paper I, Theorem B.1 at 431](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex).
 The base computation gives three tangent directions. Over \(F\) one
 can vary just the second dyadic mark over the dual numbers, holding
 the underlying residual representation fixed. Indeed the new unit

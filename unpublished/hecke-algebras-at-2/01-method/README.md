@@ -1,0 +1,49 @@
+# Hecke Algebras at 2. I. Reconstruction from Sign Actions and Local Galois Equations
+
+[Paper I](reconstruction.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
+
+The integral comparison at 431 leads to a prime-level normal form. Paired weight-one forms also give a length-twelve block with even class number.
+
+## Reading guide
+
+The sign and Galois arguments lead to Theorem A. Section 3 gives the real cubic examples. The prime normal form and the defect are in Section 5. Appendices A and B provide the integral calculation at 431 and the modular-symbol certificates. Section 6 treats the missing tame equation and the paired forms giving the length-twelve comparison.
+
+I is independent of the other articles. The supplementary sections cover P2 and P7. See the [guide to the proofs](../README.md#where-the-proofs-live).
+
+Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
+
+## Computations
+
+The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
+
+- [check_prime_depth.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py)
+- [check_sign_freeness.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py)
+- [check_opening_operators.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py)
+- [check_manin_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py)
+- [check_minimal_cubic_twelve.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py)
+
+### Rebuilding the two real cubic examples
+
+From the [profile directory](../../../research/arithmetic/hecke-slice-profiles/) or a fresh extraction of the computations, regenerate the actions at 4481 and 11321 in a temporary directory. The comparisons test the stored tables byte for byte.
+
+~~~sh
+work=$(mktemp -d)
+mkdir -p "$work/replay"
+cp replay/{hecke_vectors.gp,hecke_lattice.gp,ms_tables.py,run_replay.sh} "$work/replay/"
+cp check_slice_profiles.py "$work/"
+for spec in "4481 3" "11321 12"; do
+  read -r level parts <<< "$spec"
+  bash "$work/replay/run_replay.sh" "$level" "$parts" "$work/stage_$level" 1
+  for file in "hecke_mod2_$level.json.gz" "ms_replay_$level.json"; do
+    cmp "$work/data/replay/$file" "data/replay/$file"
+  done
+done
+~~~
+
+## Review
+
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. Check the integral comparison without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant. See the [series review record](../README.md#review).
+
+Check the signed and unsigned lifts separately. For P2, distinguish the lower-entry test on the selected fields from the general lifting argument. For P7, verify the inertia test and the correction at 8699. The integral comparison at 8699 remains open.
+
+Build from this directory with `python3 ../build.py --article I` or compile `reconstruction.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

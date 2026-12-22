@@ -1,0 +1,30 @@
+{
+  "title": "Hecke Algebras at 2. III. What Determines a Hecke Product?",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "III",
+  "short_title": "What Determines a Hecke Product?",
+  "question": "How much multiplication can a splitting field distinguish?",
+  "summary": "Class groups and local readings control some products. At 431 one excess integral relation obstructs the minimal marked comparison over the imaginary quadratic fields of discriminants −7 and −31.",
+  "source": "main.tex",
+  "pdf": "products.pdf",
+  "build": "python3 ../build.py --article III",
+  "abstract": "A splitting field and the dimensions of the radical layers can\neach miss information about multiplication in a weight-two\nHecke algebra modulo two. We distinguish two characters at\n\\(354871\\) and two algebras with equal Hilbert functions at\n\\(4481,11321\\). Above \\(431\\), the least field for a cubic product\nhas relative degree \\(2^{t(t+1)/2}\\) over the prescribed first\nreadings. At \\(4799\\) an ordinary mark detects a cubic square\nmissed by good odd traces. We also determine a loss in the real\naction. Over \\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the selected\nintegral Hecke image at \\(431\\) needs one more relation than\nthe minimal marked Galois problem allows.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the two relation counts, nonprincipal cusp incidences and stabilisers in Appendix F.",
+    "Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "III uses the real cubic examples and local equations of I and the transvection theorem and cohomology of II."
+}

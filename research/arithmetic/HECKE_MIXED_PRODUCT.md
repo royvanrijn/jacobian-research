@@ -275,7 +275,7 @@ Twisting makes the inertia differences span
 \((1+\epsilon)e_1+\epsilon e_2\). Hence \(e_1=\epsilon e_2\)
 on coinvariants and \(\partial U_{41}=\beta\).
 
-In the row notation of [Paper I, §3.1](../../unpublished/sign-equation-reconstruction/01-method/local-equations.tex),
+In the row notation of [Paper I, §3.1](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex),
 the upper right entry is \(v_1+v_3\) with the simple place first.
 The two evaluations of the unit representatives
 \((-1,\eta,5,-655,131)\) are \(00000\) and \(01000\).
@@ -429,7 +429,7 @@ Use the same relations with \(X\) replacing \(w\), together with
 Here \(X\) is an odd trace coordinate. The extra generator gives
 \(T_2=(1+Z)/(1+X)\). This is a retrospective reconstruction.
 
-*Proof.* The detailed argument is [Theorem III.3.2](../../unpublished/sign-equation-reconstruction/03-products/units.tex).
+*Proof.* The detailed argument is [Theorem III.3.2](../../unpublished/hecke-algebras-at-2/03-products/units.tex).
 We give the arithmetic calculation and the lift here. Write
 \(M=J/J^2\). The quotient \(C/J^2\to C/J\) has a section using
 \(w,z\) since \(w^{16},z^4\in J^2\). Thus \(C/(w^2,J^2)=L\oplus M\)

@@ -90,7 +90,7 @@ congruent to \(3\bmod4\).
 | Inert, \(1\bmod4\) | \(0\) | \(0\) | \(1/6\) |
 | Inert, \(3\bmod4\) | \(U+X\) | \(X^2\) | \(1/6\) |
 
-Indeed the [trace row calculation](../../unpublished/sign-equation-reconstruction/01-method/local-equations.tex)
+Indeed the [trace row calculation](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex)
 identifies the three bits with evaluation on \(-1,a,\eta\).
 Conjugation permutes the three nonzero square-zero binary matrices.
 Pairing the cocycle with residual Frobenius by trace sums the
@@ -231,7 +231,7 @@ has order \(2j+2\). The density of the jump is \(1/4\) and its
 least governing field is the single \(S_4\)-extension coming from
 the unramified class character.
 
-In these [multiplication tables](../../unpublished/sign-equation-reconstruction/02-level-raising/P1.tex)
+In these [multiplication tables](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex)
 the classes \(V^i,tV^{i-1}\) are independent in degree \(i\)
 for \(1\le i\le h\). Indeed the displayed basis, sorted by
 total degree, respects the radical filtration since the relations

@@ -41,7 +41,7 @@ odd squarefree level with coefficient completion \(\mathbb Q_2\),
 cyclotomic determinant and stable rank-two lattices over \(\mathbb Z_2\).
 The common residual module
 \(U\) has full image \({\rm GL}_2(\mathbb F_2)=S_3\). Use the projected
-point conditions of [P11.1](../../unpublished/sign-equation-reconstruction/04-selmer/P11.tex)
+point conditions of [P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
 on the full integer models. Allow also fixed quadratic twists of
 these systems. For a fixed twist count a further variable twist
 of the original system with the fixed character included. Everywhere
@@ -681,7 +681,7 @@ twist by \(\prod q_i^{v_i}\). The first differences are the
 corresponding quadratic characters times the identity in additive
 notation, independent on a basis by restriction to \(G_K\). Distinct
 points always have depth one. All parities agree for **every**
-variable twist by the [root sign formula](../../unpublished/sign-equation-reconstruction/04-selmer/P11.tex)
+variable twist by the [root sign formula](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
 at the original level. Indeed the fixed character is positive and
 trivial at 431, even when the variable twist is itself ramified at
 some \(q_i\). Thus the theorem applies on every fixed local family
@@ -1180,7 +1180,7 @@ belong to which added prime to reconstruct the lattice.
 There is also a finite-dimensional probability test. Use (L) with
 positive discriminant and trivial twist at 431 and two. The common
 root number is positive by the
-[sign formula](../../unpublished/sign-equation-reconstruction/04-selmer/P11.tex),
+[sign formula](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex),
 since \(W_{431}=-1\) and every added prime ramifies in the
 twist. Conditional on the initial space being a plane surviving
 everywhere through \(F_D\), put

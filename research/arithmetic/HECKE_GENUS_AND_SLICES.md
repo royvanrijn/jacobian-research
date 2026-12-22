@@ -474,7 +474,7 @@ positive nonsquare at the level of global units and is \(1\bmod4\)
 at every dyadic place. Its quadratic extension is unramified at
 all finite places and split at the real place. Class field theory
 forces even cubic class number. The [exact field examples](hecke-slice-profiles/replay/check_residue_patterns.py)
-and [Paper I, §3.3](../../unpublished/sign-equation-reconstruction/01-method/local-equations.tex)
+and [Paper I, §3.3](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex)
 give all five patterns with trivial \(P\). The three examples
 2631, 3095, 12599 have cubic class number one and a generator
 in \(C_{16}\), with residues \(135,557,117\) respectively.

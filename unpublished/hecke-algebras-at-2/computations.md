@@ -1,0 +1,64 @@
+# The Arithmetic of Hecke Algebras at 2
+
+Computations for the five papers by Roy van Rijn. This is a draft package.
+The exact research revision and source directory are in SOURCE.txt.
+The README and command index accompany that snapshot. No DOI has been assigned.
+
+## Quick start
+
+Extract the archive into a fresh directory, enter the folder containing
+this README and run the following commands in a Linux shell. The first
+checks file integrity. The next two use Python 3 and PARI/GP.
+
+~~~sh
+sha256sum -c SHA256SUMS
+python3 replay/check_selmer_line.py
+python3 replay/check_squarefree_four.py
+~~~
+
+For a calculation on the stored algebras at 4481 and 11321 with Python
+alone, run the following command.
+
+~~~sh
+python3 replay/check_opening_operators.py
+~~~
+
+Use COMMANDS.md in the extracted archive to choose further checks. The standalone
+[computational index](computations-index.pdf) maps levels to scripts and stored inputs. Run commands from
+this directory. Keep an untouched copy if regenerating data. Some scripts
+write tables or compile local helper programs. Allow separate scratch
+directories for the shell drivers.
+
+## Environment
+
+The recorded research environment includes Python 3.12, PARI/GP 2.15.4
+and SageMath 10.9. Sage commands use its Python interpreter. Some checks
+also require Singular, NumPy, python-flint, Pillow, or a C++17 compiler with
+OpenMP. The
+Brandt routines use Sage's M4RI. Individual scripts document extra options
+and resource needs. The five-twist check uses python-flint 0.9.0. The full symbol calculations can require 16 GiB or
+more. The archive includes code, input data and a reference index.
+
+## Scope of the checks
+
+Field tests supply finite inputs to proofs. Symbol calculations construct
+Hecke actions. Stored-table checks verify algebraic properties of the
+specified tables. The logical implications are in the papers.
+
+The Kilford–Wiese data include parsed records and 153 decoded multiplication
+tables. The profile survey covers 142 tables of length at most 26. The
+original source archive is absent. Independent confirmation of the original
+encoding and modular origin of every table remains open. See Paper III for
+the exact qualifications and references.
+
+The table decoder has two portable path changes. From this directory,
+the following commands reproduce all 153 tables and compare the result
+with the copy in data/. The default limit of 4000 skips three records.
+
+~~~sh
+python3 src/decode2.py lexdesc 6000
+cmp decoded_gf2_lexdesc.json data/decoded_gf2_lexdesc.json
+~~~
+
+The other programs and input files are taken directly from the recorded revision.
+The checksums cover every file except SHA256SUMS itself.

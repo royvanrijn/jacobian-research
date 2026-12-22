@@ -1,0 +1,30 @@
+{
+  "title": "Hecke Algebras at 2. IV. Selmer Groups, Congruences and Higher Pairings",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "IV",
+  "short_title": "Selmer Groups, Congruences and Higher Pairings",
+  "question": "Which congruences can be recovered from Selmer groups?",
+  "summary": "Residual Selmer dimensions can differ arbitrarily with all signs and the connected line fixed. Joint Selmer sizes recover pairwise congruence depths. At level 5603 five twists realise four rational rank pairs.",
+  "source": "main.tex",
+  "pdf": "selmer.pdf",
+  "build": "python3 ../build.py --article IV",
+  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. We construct such pairs using\nscalar level raising. We also obtain a graph law for second pairings\non two-prime twists, a joint primary law modulo divisible subgroups\nat \\(5603\\), and the first separation of marked images at \\(13361\\).\nConversely, joint Selmer sizes in the degree-one setting recover\npairwise congruence depths and, within clusters agreeing modulo\nfour, the leading affine relations. At \\(5603\\) five twists realise\nfour rational rank pairs. We give a conditional density formula\nunder three interpolation estimates.\nAn elliptic curve of squarefree conductor \\(154\\,342\\,503\\,767\\)\nhas rank zero and two-primary Tate--Shafarevich group \\((\\Z/8)^2\\).",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the joint moment and support arguments in Section 10. Audit the three interpolation estimates in Appendix C before any claim of unconditional rank densities.",
+    "Audit the isolated lifts and local Kummer conditions, the counting hypotheses, the use of preprints and the rank-zero implications. Check the two halving certificates separately.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "IV uses the two local lines of I, the raised quotients of II and class calculations of III."
+}

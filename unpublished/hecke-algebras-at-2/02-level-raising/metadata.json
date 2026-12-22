@@ -1,0 +1,29 @@
+{
+  "title": "Hecke Algebras at 2. II. Integral Level Raising and Multiplicity",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "II",
+  "short_title": "Integral Level Raising and Multiplicity",
+  "question": "How does a scalar prime change the simultaneous new quotient?",
+  "summary": "Mixed old and new quotients have a type formula at scalar primes. A sextic class group certifies at least six generators at one prime level with multiplicity two.",
+  "source": "main.tex",
+  "pdf": "level-raising.pdf",
+  "build": "python3 ../build.py --article II",
+  "abstract": "We impose simultaneous old and new conditions in integral Hecke\norders at two. Under a parameter hypothesis at the base, the\ntype of a mixed quotient is \\(3^{1+s}\\), where \\(s\\) counts scalar\nprimes at which newness is imposed. For a fixed icosahedral\nrepresentation, selected transvection raises give \\(4+2t\\)\ngenerators and multiplicity two. At a single prime, four\nunramified characters of a sextic field certify at least six\ngenerators with multiplicity two. We also give local obstructions\nand a norm test for the class group descent correction.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Audit saturation for mixed quotients, the four independent characters in the sextic example and the image hypotheses in the descent tests.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "II uses the comparison, real cubics, ray counts and integral input of I."
+}

@@ -242,7 +242,7 @@ at squarefree level the good operators act by \(l+1\) on the
 cusps and some good residual trace is nonzero. Denote the
 remaining homology by \(V\). It is the reduction of the localised
 compact homology and is faithful over \(A\), by the odd-level
-saturation argument of [P3.d](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex).
+saturation argument of [P3.d](../../unpublished/hecke-algebras-at-2/02-level-raising/P3.tex).
 In detail a Hecke endomorphism killing two-torsion factors through
 multiplication by two. Saturation at the odd level, then projection
 to the block, gives faithfulness after reduction.
@@ -425,7 +425,7 @@ translation algebra on the full block. We do not infer saturation
 of a projected new homology lattice from this operation.
 
 To check the derived assertion, repeat the relative tangent
-calculation of [P3.d](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex)
+calculation of [P3.d](../../unpublished/hecke-algebras-at-2/02-level-raising/P3.tex)
 over the completed product of the framed dyadic ring, the
 added discrete framed local inputs and \(Z\). In particular
 one does **not** count a singular new ring as a hypersurface.

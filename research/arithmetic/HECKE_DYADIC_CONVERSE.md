@@ -16,8 +16,8 @@ a common quadratic twist, in this order, are
 [Five certified twists](#all-four-pairs-at-level-5603) realise all
 four rows without the converse. The assertions about density allow
 an exceptional set of density zero. The
-[degree calculation](../../unpublished/sign-equation-reconstruction/02-level-raising/newforms.tex)
-and [P11.1](../../unpublished/sign-equation-reconstruction/04-selmer/P11.tex)
+[degree calculation](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
+and [P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
 already give the table for *Selmer coranks* after dividing the two
 columns of ranks by 108 and 87. The difficulty is at corank one.
 A divisible summand of the primary Tate–Shafarevich group could

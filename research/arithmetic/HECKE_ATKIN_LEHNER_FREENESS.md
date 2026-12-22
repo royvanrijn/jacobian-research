@@ -54,7 +54,7 @@ by torsion freeness. By newness all \(U_p=-W_p\) reduce to eigenvalue
 argument below give algebra freeness and the two identities. An
 absolutely irreducible residual representation ramified at all level
 primes ensures newness by the conductor argument. The
-[Paper I, Theorem 2.1](../../unpublished/sign-equation-reconstruction/01-method/fricke.tex) also
+[Paper I, Theorem 2.1](../../unpublished/hecke-algebras-at-2/01-method/fricke.tex) also
 gives a sufficient test for the full group if restriction to the
 cyclotomic kernel modulo \(4N\) remains absolutely irreducible.
 The cubic application uses the separate diamond calculation with
