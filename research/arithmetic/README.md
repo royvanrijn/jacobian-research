@@ -2735,6 +2735,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Type under scalar level raising | Internal result | proved | [Source](HECKE_SCALAR_RAISES.md) |
 | Real homotopy and the two actions | Internal result | proved | [Source](HECKE_REAL_BAR.md) |
 | Real restriction after adding trace-zero primes | Internal result | proved | [Source](HECKE_REAL_BAR.md) |
+| Oriented halving with persistent labels | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
+| Exponent eight on a squarefree elliptic factor above 431 | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
+| Keeping the elliptic two-Selmer space at arbitrarily many squarefree raises | Internal result | proved | [Source](HECKE_SQUAREFREE_EIGHT.md) |
 
 **Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
 

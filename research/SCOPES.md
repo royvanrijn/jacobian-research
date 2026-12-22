@@ -100601,6 +100601,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal argument. Check the relative tangent dimensions and the use of original tame inertia after fixing the added local inputs. No claim for derived local inputs.
 
+### ARITH-HECKE-ORIENTED-HALVING
+
+[Oriented halving with persistent labels](arithmetic/HECKE_SQUAREFREE_EIGHT.md)
+
+**Exact scope:** For a locally soluble genus-one torsor over Q and a rational class of positive even degree, a global rescaling of its four double sections and a single product sign admitting all local projective roots are necessary and sufficient for divisibility by two in Sha. On the half, the common pullback of the four half classes has twice the original degree and the same Galois set of labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Check the product orientation, pullback on degree zero and Galois descent of the four sum coordinates. This is a divisibility test on an existing torsor.
+
+### ARITH-HECKE-SQUAREFREE-EIGHT
+
+[Exponent eight on a squarefree elliptic factor above 431](arithmetic/HECKE_SQUAREFREE_EIGHT.md)
+
+**Exact scope:** The curve [1,-360,1,301928,-386838623] of conductor 431 times 3643 times 98299 has the residual two-torsion of 431, strict dimension one, matching lines, rank zero and full two-primary Tate–Shafarevich group (Z/8)^2. The pencil has at most sixteen oriented choices per stage using the same bad places and quartic field. No infinitude or prescribed arbitrary height is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and SageMath 10.9 with PARI/GP 2.15.4. Check especially the identity of label torsors, the passage from a square norm to even horizontal zeros and the vertical valuations. The Kummer and pairing proof uses no BSD order. The central value is a separate check.
+
+### ARITH-HECKE-SEL-TRANSPORT
+
+[Keeping the elliptic two-Selmer space at arbitrarily many squarefree raises](arithmetic/HECKE_SQUAREFREE_EIGHT.md)
+
+**Exact scope:** From either the squarefree exponent-four or exponent-eight seed, infinitely many one-prime extensions of the conductor have the old two-Selmer space inside the new one under the fixed 431 marking. The increment is one at split multiplicative reduction and zero at nonsplit reduction. This iterates. No distribution of the sign, persistence of rank zero or lifting in Sha is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Check the content of the translated norm polynomial, reciprocity at the degree-one prime, and the two local Kummer images at the node.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -101018,7 +101060,7 @@ Tracked obligations from the catalogue:
 | EXT-ARITH-PGL2-ALGEBRAIC-CLOSURE-FINITE-SUBGROUP-CONJUGACY | claim | proved / partial | In PGL2 over a separably closed field, isomorphic finite subgroups of order prime to the characteristic are conjugate. Applied in characteristic zero to A4. | [arithmetic/sources/beauville-finite-pgl2-subgroups.pdf](arithmetic/sources/beauville-finite-pgl2-subgroups.pdf): Introduction and Proposition 4.1 |
 | EXT-ARITH-POONEN-SCHAEFER-EVEN-DEGREE-DESCENT | claim | proved / partial | For a squarefree even-degree hyperelliptic model over a field of characteristic not two, Section 5 gives a homomorphism on Pic into L^*/(L^*2 k^*); doubles and rational infinities are killed. A rational point identifies Pic^0 with J(k). Used at F_17 as a necessary condition for halving, without injectivity of the fake map. | [arithmetic/sources/poonen-schaefer-explicit-descent.pdf](arithmetic/sources/poonen-schaefer-explicit-descent.pdf): Section 5, Proposition 5.1 and (8), printed pp. 8–9 |
 | EXT-ARITH-PROJECTIVE-DIMENSION-ONE-SUBSPACE-THEOREM | claim | proved / partial | Equation (1.1) for n=1 gives finiteness under a gain over the exponent two for the product of two independent normalized linear forms per fixed place of a number field. Section 1.4 normalizes absolute values and the absolute logarithmic height. | [arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf](arithmetic/sources/evertse-ferretti-projective-subspace-0408381v1.pdf): Equation (1.1) for n=1 and §1.4, normalized absolute values and logarithmic height |
-| EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS | claim | proved / partial | For classes over a number field the quadratic Hilbert symbols have product one. The local pairing is bilinear and pairing a unit with a class at odd residue characteristic evaluates its residue character to the valuation power. | [arithmetic/sources/milne-cft403.pdf](arithmetic/sources/milne-cft403.pdf): III §4, Theorem 4.4 and Remark 4.8, V Example 5.4, local norm criterion and global product formula |
+| EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS | claim | proved / partial | For classes over a number field the quadratic Hilbert symbols have product one. The local pairing is bilinear and pairing a unit with a class at odd residue characteristic evaluates its residue character to the valuation power. | [arithmetic/sources/milne-cft403.pdf](arithmetic/sources/milne-cft403.pdf): III §4, Theorem 4.4 and Remark 4.8, V Example 5.4, local norm criterion and global product formula; [arithmetic/HECKE_SQUAREFREE_EIGHT.md](arithmetic/HECKE_SQUAREFREE_EIGHT.md): Proposition (Transporting the Selmer space at squarefree level). |
 | EXT-ARITH-RUBIN-SILVERBERG-MESTRE-TWO-ABSCISSA-FORMULA | claim | proved / partial | For short y²=x³+ax+b with ab≠0 and nonzero discriminant, the two abscissas in the Mestre construction of Rubin–Silverberg Theorem 3.7 give two independent rational points on the corresponding degree-fourteen twist. | [arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf](arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf): Rubin–Silverberg Theorem 3.7, printed p. 563 |
 | EXT-ARITH-RUBIN-SILVERBERG-ORDER-TWO-SEXTIC-TWIST | claim | proved / partial | For y²=x³+ax²+bx with ab≠0 and a²≠4b, the two-section model of Rubin–Silverberg Corollary 3.3 gives a degree-six quadratic twist of generic rank two. | [arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf](arithmetic/sources/rubin-silverberg-rank-frequencies-quadratic-twists.pdf): Rubin–Silverberg Corollary 3.3, printed p. 562 |
 | EXT-ARITH-SCHLICKEWEI-FIXED-PLACES-SUBSPACE-THEOREM | claim | proved / partial | Theorem 4.1 for integer vectors, independent forms at each fixed place and a power saving in the product of real and local form values. The two-variable application uses two independent real forms and one form at each finite place. | [arithmetic/sources/schlickewei-special-linear-forms-1976.pdf](arithmetic/sources/schlickewei-special-linear-forms-1976.pdf): Theorem 4.1, n=2 and one form per finite place |
@@ -101027,7 +101069,7 @@ Tracked obligations from the catalogue:
 | EXT-ARITH-STEWART-TOP-DISTINCT-POWERFREE-PARTS | claim | proved / partial | For an integral binary form of degree r which is neither a constant times a linear power nor divisible by a nonconstant kth power, the number of distinct kth-power-free parts of size at most X in fixed coordinate congruences is ≫ X^(2/r)/(log X)^2. | [arithmetic/sources/stewart-top-ranks-of-twists.pdf](arithmetic/sources/stewart-top-ranks-of-twists.pdf): Theorem 2, printed p. 954 |
 | EXT-ARITH-STEWART-TOP-SQUAREFREE-BINARY-FORM-DISTINCT-VALUES | claim | proved / partial | For an integral binary form of degree r≥3 and nonzero discriminant with all rational irreducible factors of degree at most six, in fixed numerator-denominator congruences there are ≫ X^(2/r) distinct squarefree integers of size at most X represented after division by the fixed square divisor. The proof counts pairs of positive coordinates. | [arithmetic/sources/stewart-top-ranks-of-twists.pdf](arithmetic/sources/stewart-top-ranks-of-twists.pdf): Theorem 1 with k=2, printed pp. 950–951, and proof in Section 6, printed pp. 951–953 |
 | EXT-ARITH-STOLL-ODD-DEGREE-TWO-DESCENT-SUPPORT | claim | proved / partial | For a separable monic odd-degree equation over Q, the two-descent map injects the rational Jacobian modulo two into the squareclasses of the cubic or higher étale algebra. The two-Selmer group has even valuations outside primes over 2 or square divisors of the polynomial discriminant. The everywhere-even kernel is bounded by units and class group two-torsion. Used for a separable cubic. | [arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf](arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf): Section 4, Corollary 4.7 and Lemma 4.9, printed pp. 253–255 |
-| EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS | claim | proved / partial | For separable monic odd-degree hyperelliptic equations, use the norm-square kernel, evaluation on closed points and at rational roots, local image dimensions, good odd-prime unramified image and the even-valuation exact sequence for units and ideal classes. | [arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf](arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf): Section 4, Lemmas 4.1, 4.3–4.4, 4.8–4.9 and Propositions 4.2, 4.6 |
+| EXT-ARITH-STOLL-ODD-KUMMER-LOCAL-DIMENSIONS | claim | proved / partial | For separable monic odd-degree hyperelliptic equations, use the norm-square kernel, evaluation on closed points and at rational roots, local image dimensions, good odd-prime unramified image and the even-valuation exact sequence for units and ideal classes. | [arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf](arithmetic/sources/stoll-two-descent-hyperelliptic-jacobians.pdf): Section 4, Lemmas 4.1, 4.3–4.4, 4.8–4.9 and Propositions 4.2, 4.6; [arithmetic/HECKE_SQUAREFREE_EIGHT.md](arithmetic/HECKE_SQUAREFREE_EIGHT.md): Proposition (Transporting the Selmer space at squarefree level). |
 | EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES | claim | proved / partial | For every fixed n>=1 and rational eta>0 on (P^1_Q)^n with reduced coordinate boundary {0,1,infinity}, outside one proper closed set, (1-eta) times the sum of logarithmic heights of rational coordinates is at most the sum of log p over distinct primes of boundary contact plus O(1). The Segre bundle is log canonical and ample. Each prime counts once including at crossings. Written theorem used without a local Vojta replay. | [arithmetic/sources/openai-vojta-2026-12-11.pdf](arithmetic/sources/openai-vojta-2026-12-11.pdf): Section 1.1, Theorem A (1.1), and Section 11, conclusion of the proof |
 | EXT-ARITH-VOJTA-A-AND-WEAK-LANG | claim | proved / partial | OpenAI Theorem A for smooth projective varieties with geometric normal crossings, bounded degree and specified height data as in Goel premise (VA), and the weak Lang consequence of Theorem C(i) for general type. Imported from the December 11 preprint. | [arithmetic/sources/openai-vojta-2026-12-11.pdf](arithmetic/sources/openai-vojta-2026-12-11.pdf): Theorem A (1.1), Theorem C(i), and Section 1.4 on CHM |
 | EXT-BCK-UNIFORM-AFFINE-CURVE-BOUND | claim | proved / partial | An irreducible affine curve in A^n_Q of degree d>1 has O_n(d^2 H^(1/d) (log H)^kappa) integer points of height at most H, with an absolute logarithm exponent. | [arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf](arithmetic/sources/binyamini-cluckers-kato-2401.03982v2.pdf): Corollary 8 |

@@ -2741,6 +2741,9 @@ retained, exponent four requires positive strict dimension. At
 has \(b_Q=1\), matching lines and a rational newform of rank zero with
 \(\Sha[2^\infty]\simeq(\mathbb Z/4)^2\). The intersection of two quadrics
 there gives one class. Tangent planes obstruct any further halving.
+At \(Q=\{3643,98299\}\) the same two lines again coincide with
+\(b_Q=1\). An [oriented halving and a second tangent test](HECKE_SQUAREFREE_EIGHT.md)
+give rank zero and \(\Sha[2^\infty]\simeq(\mathbb Z/8)^2\).
 
 **Theorem (Primary groups at squarefree raises).**
 At \(431q\) take one eligible prime and the positive split sign.

@@ -307,5 +307,7 @@ after \(B\) is at most \(4t^{B+1}/(1-t)\) for
 Neither a BSD order nor analytic finiteness is used above.
 
 The obstruction is specific to this curve. Positive strict dimension
-alone does not imply a lift. Infinitely many such levels and higher
-exponents in the squarefree family remain open here.
+alone does not imply a lift. At
+[a second squarefree level](HECKE_SQUAREFREE_EIGHT.md) an oriented
+lift succeeds and the next reciprocity test gives exact exponent
+eight. Infinitude at either exponent remains open here.
