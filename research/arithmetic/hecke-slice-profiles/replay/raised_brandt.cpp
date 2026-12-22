@@ -97,7 +97,7 @@ struct Lattice {
 };
 V orb, rep, aut;
 void generate() {
-  assert(q == 991 || q == 1801 || q == 2131 || q == 8447 || q == 38921);
+  assert(q == 991 || q == 1801 || q == 2131 || q == 8447 || q == 30253 || q == 38921);
   invs.resize(q);
   invs[1] = 1;
   for (int x = 2; x < q; x++) {
@@ -123,6 +123,8 @@ void generate() {
         for (auto &v : row)
           cin >> v;
       assert(cin);
+      if (q == 30253)
+        L.shell(2);
       L.shell(3);
       L.shell(1);
       L.shell(431);
@@ -160,13 +162,13 @@ void generate() {
   }
 }
 
-// All homomorphisms of norm 3 from i to j are enumerated, including
+// All homomorphisms of norm ell from i to j are enumerated, including
 // the full left action of Aut(j). Divide BEFORE reduction modulo 2.
-Rows hecke() {
+Rows hecke(int ell) {
   Rows H(rep.size());
   for (int k = 0; k < n; k++) {
     map<pair<int, int>, int> counts;
-    for (Map A : ops[3][k / (q + 1)])
+    for (Map A : ops[ell][k / (q + 1)])
       counts[{A.j, orb[A(k % (q + 1))]}]++;
     V dst;
     for (auto [key, count] : counts) {
@@ -174,7 +176,7 @@ Rows hecke() {
       assert(count % aut[j] == 0);
       dst.insert(dst.end(), count / aut[j], y);
     }
-    assert(dst.size() == 4);
+    assert(int(dst.size()) == ell + 1);
     sort(dst.begin(), dst.end());
     if (rep[orb[k]] == k)
       H[orb[k]] = dst;
@@ -390,12 +392,44 @@ struct Solver {
     return D;
   }
 };
+// Compute the row masks of D in T_ell X = X D, including a check on
+// every orbit, not just the d pivots. X stores a column basis.
+void restriction(int ell, const Vec &X, int d) {
+  Rows B = hecke(ell);
+  Vec left(d), right(d);
+  for (int i = 0; i < int(X.size()); ++i) {
+    U a = X[i], b = 0;
+    for (int j : B[i])
+      b ^= X[j];
+    while (a) {
+      int j = __builtin_ctzll(a);
+      if (!left.at(j)) {
+        left[j] = a;
+        right[j] = b;
+        break;
+      }
+      a ^= left[j];
+      b ^= right[j];
+    }
+    assert(a || !b);
+  }
+  for (int i = d - 1; i >= 0; --i) {
+    assert(left[i] & bit(i));
+    for (int j = i + 1; j < d; ++j)
+      if (left[i] & bit(j))
+        right[i] ^= right[j];
+  }
+  cout << ell;
+  for (U b : right)
+    cout << " " << b;
+  cout << endl;
+}
 int main(int argc, char **argv) {
   assert(argc == 2);
   q = atoi(argv[1]);
   generate();
   int m = rep.size();
-  Rows M = hecke();
+  Rows M = hecke(3);
   // Reduce and add the identity.
   for (int i = 0; i < m; i++) {
     V v;
@@ -425,4 +459,8 @@ int main(int argc, char **argv) {
     d = e;
   }
   cout << endl;
+  if (q == 30253) {
+    restriction(3, X, d);
+    restriction(2, X, d);
+  }
 }

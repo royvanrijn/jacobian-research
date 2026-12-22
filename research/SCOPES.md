@@ -100811,6 +100811,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written deduction from the minimal comparison and full sign freeness. PARI/GP 2.15.4 checks 1038 levels. The final new-symbol bound at 791 is 82 below the required 96. No inference about untested levels.
 
+### ARITH-HECKE-SINGLE-ORBIT-TEN
+
+[Depth ten at 13039043](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** The eligible prime q=30253 has pattern 113 and exact depth ten, full block length 48. A single contributing orbit on the positive split sign has local degree nine and primary Tate–Shafarevich group (Z/2)^8 on a semistable absolutely simple rank-zero modular abelian variety. The degree-24 field calculation separately forces depth at least eight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using P5.2 and a Sage and M4RI two-operator certificate. The rank test on the two-dimensional kernel excludes every proper nonzero commuting projection. No inference of infinitude. The PARI/GP bound was retrospective and uses only necessary equations.
+
+### ARITH-HECKE-RAISED-SQUARE-WORD
+
+[A product of squares for the next lower entry](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** For i=3 and patterns 113 or 117 the same cubic element gives a dyadic product in the subgroup of squares over every eligible finite set. At 3 <= n < j the central bit of a lifted square word recovers the degree-n lower entry from the pure representation modulo c^n and an elementary abelian extension of its field over the cubic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. The finite flat test removes a local lift of 5. The restriction to a central quotient of the last matrix kernel removes the arbitrary lifts. The Kummer field varies and the test does not supply a density.
+
+### ARITH-HECKE-SLOPE-DEGREES
+
+[Degrees for simultaneous additivity](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** For raw slopes in the P2 parameter above 431 with i=3, the minimal absolute degrees over the specified degree-24 field for additivity through seven and eight are 48 and 96 respectively when the precision exists. The relative degree through n is at least two to the number of odd d >= 3 with 3d <= n. Direct differences of seventh slopes at distinct primes remain nonadditive over fixed extensions unramified there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written commutator proof and cochain comparison. These bounds concern simultaneous additivity of the uncorrected coefficients on a subgroup. They do not bound fields predicting one value or establish unbounded depth.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

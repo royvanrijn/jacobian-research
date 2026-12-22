@@ -3039,17 +3039,363 @@ sage -python research/arithmetic/hecke-slice-profiles/replay/check_918461_symbol
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py
 ~~~
 
-**What changes in degree seven.** On \(G_L\) the slope law gives
-\(\partial Z_7=(A_2+P_1)\smile Z_3\) when the lift exists to this
-precision, with \(A_2=[c^2]R_{11}\), \(P_1=[c]R_{12}\). These are
-characters. The first factor detects the commutator of two distinct
-tangent inertia matrices at \(q\). The second detects two split
-dyadic inertia generators in each fibre. Thus the cochain is nonzero
-although it is a coboundary. Passing to the quadratic extension
-cut out by \(A_2+P_1\) restores additivity. Neither this degree-48
-field nor the degree-24 field stays fixed as \(q\) varies. They ramify
-above \(q\). We have no prime-selection argument forcing the tests
-infinitely often or extending them to unbounded depth.
+### Eight binary classes on one orbit
+
+**Theorem (Depth ten at 13039043).**
+Take \(q=30253\) and \(x=61y^2-33y-215\) in the cubic above.
+The depth is \(j=10\) and the full block has length \(48\).
+On the positive split sign there is one contributing local orbit,
+of totally ramified degree nine, with
+\[
+             \Sha(A_f/\mathbb Q)[\lambda^\infty]
+                    \simeq(\mathbb Z/2)^8 .
+\]
+This is the entire primary component at the indicated place.
+The variety is semistable, absolutely simple and of rank zero by
+[P5.2](#depth-and-primary-groups-on-one-orbit). Its newform level
+is \(431q=13039043\).
+
+The [checker](hecke-slice-profiles/replay/check_raised_brandt.py)
+verifies primality, inertness in the quadratic field, norm \(-q\),
+the two required square tests for \(x\), nonsquareness of \(\eta\)
+at the degree-two prime and residues \(113\) in unit order \(315\).
+In particular \(i=3\).
+
+**Field bound, retrospective.** The short three-class search above
+did not find \(C\) among the tested products. Instead, use the
+[full elimination through degree six](HECKE_DEFORMATION_COMPARISON.md#a-reciprocity-test-through-degree-six).
+As in P5.5 use unit order \(531\) in the normal closure, so \(x_1\)
+is exceptional. The local formula of P2 distinguishing the two
+nonexceptional indices by \([\eta_1\equiv3\bmod8]\) still applies.
+On the reference split fibre \(\eta_2\equiv3\bmod8\), and the
+two remaining unit values \(1,5\) are both \(1\bmod4\). Thus
+the reference labels for the conjugation identity are unchanged.
+
+The [field calculation](hecke-slice-profiles/replay/check_raised_reciprocity.py)
+takes the first 28 local columns of the 36 verified test classes
+over \(L\), allowing all origins of the three split fibres.
+The cubic pairs \((l_3,b_3)\) allowed by these equations are
+\((0,0),(0,1)\). The fourth triples \((l_4,b_4,a)\) are
+\((0,0,0),(0,1,0)\), so in particular the quadratic scalar
+vanishes. Both \(l_5\) values pass the fifth equations until imposing
+\(r_{2,1}+r_{3,0}=l_5+b_3 h\) from P2. This forces \(l_5=0\).
+Keeping the surviving origins and allowing both fourth upper bits,
+the sixth equations give only \(l_6=0\). At each step the preceding
+vanishing ensures existence of the lift being tested. Thus
+**\(j\ge8\) by field arithmetic alone**. This uses only necessary
+equations and requires no completeness assertion on the degree-24
+square classes.
+
+**Exact depth.** Use the same
+[orbit lattice](#depth-and-primary-groups-on-one-orbit) as above.
+The following test identifies the summand even without the field bound.
+
+There are 271875 orbits. Successive kernel dimensions of
+\(N=T_3+1\) are \(5,7,8,9,10,11,12,13,14,15,15\).
+Intersect the stable kernel with \(\ker (T_2+1)^{15}\), obtaining
+a space \(V\) of dimension 12. On \(V\), \(N\) has blocks \(10,2\)
+and \(U=T_2+1\) has rank five and square zero. As before, the
+integral Hecke projector cuts out a nonzero direct summand of
+dimension \(j+2\) in \(V\). It commutes with both operators.
+The [backend](hecke-slice-profiles/replay/raised_brandt.cpp)
+computes both matrices on the first kernel by checking
+\(T_\ell X=XD_\ell\) on every row of a basis matrix \(X\).
+
+The simultaneous commutant on \(V\) has binary dimension 14.
+The checker solves the two linear commutation equations and
+checks on a basis that
+\[
+            \operatorname{tr}(D\mid\ker N)=0
+            \qquad(DN=ND,\ DU=UD).
+\]
+Here the kernel is taken in \(V\). Any proper nonzero commuting
+projector would split this two-dimensional kernel into two
+nonzero parts, since the nilpotent \(N\) has a kernel on each
+nonzero summand. Its trace there would be one. Thus \(j+2=12\).
+In particular, discarding the three singleton blocks by \(T_2\)
+alone would still have left a possible \(10+2\) splitting.
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_raised_reciprocity.py --through-six
+sage -python research/arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py 30253
+~~~
+
+### A common reciprocity relation for all depths
+
+**Proposition (A product of squares for the next lower entry).**
+For either pattern \(113,117\) above 431, suppose \(3\le n<j\).
+Given the pure fixed-mark representation modulo \(c^n\), the
+following finite test returns \([c^n]\ell\). A one means \(j=n+1\)
+and a zero means \(j\ge n+2\). Thus one can start at \(n=3\),
+since \(j\ge4\). The element used for reciprocity is the same at
+every step and every such \(q\). The finite group in which the
+relation is evaluated still depends on the lower representation.
+
+**The fixed relation.** Use the cubic \(K\) with the exceptional
+embedding fixed by the residual upper transvection. Number its
+dyadic places in unit order \(315\), so the third is exceptional.
+Put
+\[
+      a=(y-2)(y^2-3y+2)/2=(-5y^2+9y+4)/2 .
+\]
+It has norm four and is positive at the real place. Its dyadic
+square classes are \((-2,-10,5)\). Indeed the roots in this order
+are \(24,13,27\bmod32\), and the valuations are \(1,1,0\)
+with odd parts \(7,3,5\bmod8\). At the roots \(-12,24\bmod431\)
+the values are \(19=197^2,394=136^2\bmod431\). Thus \(a\)
+is square at both primes of 431.
+
+It is also square at **both** primes over every such \(q\).
+Apply Hilbert reciprocity to \((a,x)\). The dyadic contribution
+vanishes since \(x\) reads \(11e'\) and \(5\) pairs trivially
+with units. Only the degree-one prime of \(q\) can contribute,
+where \(x\) has valuation one. Thus the unit \(a\) is square
+there. Its norm four makes its residue norm at the other prime
+square, which over finite fields gives the assertion.
+
+Take \(\tau,\sigma\) in the dyadic decomposition group over
+\(\mathbb Q\) lifting reciprocity at \(-1,2\), with \(\tau\)
+in inertia. We also need an inertia lift \(\gamma\) of \(5\)
+modulo squares killed by the pure representation through degree
+\(n\). This choice requires no knowledge of the top coefficient.
+Over the unramified extension of degree a power of two at least
+\(n+1\), Frobenius to that power acts trivially since its matrix
+is \(1+O(c)\). Use an inertia lift of the reciprocity image there
+of \(1+4t\) for integral \(t\) with residue trace one. Its norm is
+\(5\bmod8\). Its square root generates the unramified quadratic
+extension by the equation \(z^2+z=t\), so it pairs trivially with
+all units. The [finite flat test](../../unpublished/sign-equation-reconstruction/01-method/local-equations.tex)
+therefore kills its action. The pure representation here is the
+one with both tame marks one, so the scalar untwisting at \(q\)
+has disappeared. The same choice works up to any prescribed
+finite precision. By compactness one can even choose one such
+\(\gamma\) for all these representations at once.
+
+Choose \(t_i\in G_{\mathbb Q}\) transporting the fixed dyadic
+place to the three indicated places of \(K\), and write
+\({}^t h=tht^{-1}\). Put
+\[
+       g= {}^{t_1}(\sigma\tau)\,
+          {}^{t_2}(\sigma\tau\gamma)\,
+          {}^{t_3}\gamma \in G_K .
+\]
+The three factors lie in \(G_K\) by complete splitting.
+Every binary character of \(K\) unramified outside \(2,431,q,\infty\)
+kills \(g\). Indeed its value is the sum of its local pairings
+with \(a\) at two, and all other terms vanish. This remains true
+if any finite set of eligible \(113,117\) primes is allowed at
+once. We use [Milne, Class Field Theory](sources/milne-cft403.pdf),
+III §4, V §5 and VIII §5, for local reciprocity, norm
+compatibility and the Hilbert product formula.
+
+**The finite computation.** Write \(R_{<n}\) for the known
+representation and \(H\) for its image on \(G_K\). This is a
+2-group since the residual image there has order two. Let \(D\)
+be the Galois group over \(K\) obtained by adjoining to the field
+of \(H\) its maximal elementary abelian 2-extension unramified
+outside the indicated places. It is finite by the square-class
+sequence and normal by construction. In \(D\) write
+\[
+                         g=\prod_i h_i^2 .
+\]
+Such a word exists since the quotient by squares is elementary
+abelian and its characters kill \(g\). Only a finite group
+search is needed once the field and the local maps are given.
+
+Lift \(H\) by inverse image in
+\(\mathrm{SL}_2(\mathbb F_2[c]/c^{n+1})\), then divide its kernel
+\(1+c^n\mathfrak{sl}_2\) by the kernel of the functional
+\[
+             \pi\begin{pmatrix}d&b\\s&d\end{pmatrix}=d+b .
+\]
+This gives a central extension \(\widetilde H\) by one bit.
+Indeed conjugation permutes the basis
+\(e_{12}, e_{21}, \mathbf1+e_{12}+e_{21}\), and \(\pi\)
+selects the coefficient of the fixed first vector. In
+\(\widetilde H\) multiply the squares of **arbitrary** lifts of
+the images of \(h_i\), obtaining \(P\).
+
+Choose a determinant-one lift \(F\) of \(R_{<n}(\sigma\tau)\)
+whose sheared lower entry vanishes through degree \(n\).
+The shear is that of the [repeated-root theorem](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex),
+with lower parameter \((R(\tau)-1)_{11}/(R(\tau)-1)_{12}\).
+It is known modulo \(c^{n-1}\), which suffices. Changing its last
+bit changes the lower entry by zero in this precision, since the
+shear adds the parameter times the trace and its square times
+the upper entry, and the trace starts in degree at least two.
+In this frame \(R(\tau)\) is upper unipotent through degree \(n\)
+by the pure inertia calculation \( \kappa=0\bmod c^j\) in
+[P2](../../unpublished/sign-equation-reconstruction/01-method/P2.tex).
+Thus replacing \(\sigma_*=\sigma\tau^\nu\) by \(\sigma\tau\)
+preserves the lower entry. It vanishes below \(n\) by the stopping
+theorem. The remaining bit can be set to zero by adding \(c^ne_{21}\)
+if necessary, preserving determinant. Lift \(R_{<n}(t_i)\) arbitrarily
+to determinant-one matrices \(T_i\). Put
+\[
+       P_0=(T_1 F T_1^{-1})(T_2 F T_2^{-1})
+             \quad\text{in }\widetilde H .
+\]
+The output is the central bit of \(P P_0^{-1}\).
+
+**Why this returns the coefficient.** The actual representation
+through degree \(n\) exists by \(n<j\). Compatible bases may be
+used throughout, or lifted by conjugation from the lower precision.
+Over the field of \(H\) its last kernel is elementary abelian, so
+on \(G_K\) it factors through \(D\). It therefore gives \(P\) on
+\(g\), independently of the square word, since the central kernel
+has exponent two. Its value at \(\sigma\tau\) differs from \(F\)
+by \(1+c^n B\) with \(B\) traceless. The two conjugators affect
+this error only by their residual permutations. Their own last
+bits cancel because \(F\) reduces to the identity. The two
+nonexceptional places select the other two basis coefficients of
+\(B\), whose sum is \(B_{21}\). The third factor contributes
+nothing by the choice of \(\gamma\). Hence the central difference
+is exactly \(B_{21}=[c^n]\ell\). This also proves independence of
+the allowed local choices. Reparametrising \(c\) with linear term
+one preserves the first nonzero coefficient.
+
+The construction decides one coefficient without finding the next
+global lift. It needs the lower lift and may require a large Kummer
+extension. In particular it gives no uniform computational bound
+and no density assertion.
+
+### How much extension makes the slopes additive?
+
+**Proposition (Degrees for simultaneous additivity).**
+Use the P2 parameter before the dyadic shear, \(L\) of degree
+24 as above, and \(Z=R_{21}/R_{11}=\sum Z_i c^i\) on \(G_\Omega\).
+Take \(n<j\). To make every coefficient through degree \(n\)
+a character by restricting to a finite extension of \(L\), the
+least relative degree is two at \(n=7\) and **four** at \(n=8\).
+Thus the second minimum is absolute degree 96. In general any
+such extension has relative degree at least
+\[
+                   2^{\,\#\{d\ge3:\ d\text{ odd},\ 3d\le n\}} .
+\]
+This bound concerns the raw slope on a subgroup. It does not
+bound the degree needed to predict a single Frobenius value or
+to use a corrected cochain.
+
+**The first two failures.** Write \(X,Y,Z'\) for the Kummer
+characters of \(x_1,x_2,x_3\) in order \(531\) of the conjugate
+units, and \(A_i=[c^i]R_{11}, P_1=[c]R_{12}\). On \(G_L\)
+we have \(Y=Z'=0\). Put \(B=R_{12}/R_{11}\). By P2,
+\(Z=O(c^3)\), \(R_{11}=1+O(c^2)\) and
+\(B=cP_1+O(c^3)\) there. In fact the quadratic coefficient
+of \(B\) on \(G_\Omega\) is \(Z'\). Expanding
+\[
+ Z(gh)-Z(g)=R_{11}(g)^{-2}Z(h)/(1+B(g)Z(h))
+\]
+gives the cochain identities on \(G_L\)
+\[
+ \partial Z_7=(A_2+P_1)\smile Z_3,\qquad
+ \partial Z_8=A_2\smile Z_4 .
+\]
+In degree eight the denominator contributes nothing because
+\(Z(h)^2\) has only even powers and \(B\) has no quadratic term.
+The same expansion on \(G_\Omega\), with linear slope \(Y+Z'\)
+and quadratic slope \(Z'\), gives
+\(\partial Z_3=X\smile(Y+Z')\) and
+\(\partial Z_4=Z'\smile Y\).
+
+Take inertia elements \(s_i\) at the three conjugate primes
+above \(q\) in \(\Omega\), with tangent matrices
+\(N_1=e_{12},N_2=e_{21},N_3=\mathbf1+N_1+N_2\) respectively.
+The commutators below are in \(G_L\). Their quadratic matrix
+is the identity. Antisymmetrising the last two cup formulas gives
+\[
+\begin{array}{c|rrrr}
+ &A_2&P_1&Z_3&Z_4\\ \hline
+ [s_1,s_2]&1&0&1&0\\
+ [s_2,s_3]&1&0&0&1
+\end{array}
+\]
+and \(s_1\in G_L\) has \(P_1=1\). A pure cup of two characters
+vanishes as a **cochain** on a subgroup precisely when one
+factor vanishes there. Each choice of a factor in the first
+identity and a factor in the second gives two independent
+characters, by these evaluations. Conversely killing \(A_2,P_1\)
+works for both. This proves the minima, including for nonnormal
+extensions. More generally the same slope identity gives a
+sufficient subgroup in every degree \(n\ge7\), defined inside
+\(G_L\) by
+\[
+     R_{11}\equiv1\bmod c^{\lceil(n-2)/2\rceil},\qquad
+     R_{12}\equiv0\bmod c^{n-5}.
+\]
+It is closed under multiplication by \(R_{21}=O(c^3)\), hence
+is a subgroup by finiteness of the truncated image. Both error
+terms in the slope identity then have order at least \(n+1\).
+
+**A correction over \(L\).** At either of these two orders write
+the displayed coboundary as \(\chi_u\smile\chi_v\) over \(L\).
+Since it is zero in cohomology, \(v\) is a norm from
+\(L(\sqrt u)\) by the quadratic norm criterion. The norm cochain
+\(\beta\) of P2 has the same coboundary, so \(Z_n+\beta\) is a
+character on \(G_L\). Two such corrections differ by a character
+of \(L\), whose local pairings with any one global test class sum
+to zero. This removes the choice from the **total** reciprocity
+relation. It gives no invariance for a single local term, and
+computing the correction can still require the varying norm field.
+
+**Growth with precision.** All matrices below come from the normal
+subgroup generated by inertia at \(q\). In the pure ring the inertia
+matrices \(T_i=R(s_i)\) are involutions by the marked relation at
+\(q\). For each odd \(d\ge3\) with \(3d\le n\) this subgroup
+contains an element \(g_d\) with
+\[
+            R(g_d)=1+c^d(N_1+N_2)+O(c^{d+1}).
+\]
+For \(d=3\) use \([T_1,T_3]=(T_1T_3)^2\).
+The trace of \(T_1T_3\) starts with \(c^2\), by determinant one
+and \(\det(N_1+N_3)=1\). Cayley–Hamilton gives the commutator
+as \(1+c^2\mathbf1+c^3(N_1+N_3+b\mathbf1)+O(c^4)\).
+Multiply by its conjugate interchanging axes one and two. The
+scalar terms cancel and the required coefficient remains.
+
+For the induction let \(U=R(g_d)\), \(T=T_1\). The commutator is
+\[
+          1+(UT-TU)U^{-1}T^{-1}.
+\]
+The term of degree \(d+1\) in \(UT-TU\) is \(\mathbf1\).
+The next is scalar too, since all coefficients involved are
+traceless (use \(\det U=1\), \(d\ge3\) and the form of \(T\))
+and commutators of traceless binary matrices are scalar.
+Multiplication by \(U^{-1}T^{-1}\) adds \(N_1\) in degree \(d+2\).
+Again multiply by the conjugate swapping one and two. This gives
+\(g_{d+2}\). All \(g_d\) lie in \(G_L\) by their zero linear part.
+
+Take ordered products using each \(g_d\) zero or one times.
+The quotient of two different products has the same leading
+matrix as \(g_d\) for the first differing \(d\). Call this
+quotient \(v\). Then \(\operatorname{Tr} R(v)=\det(R(v)-1)\)
+has order \(2d\), so Cayley–Hamilton gives
+\(\operatorname{ord}_c Z(v^2)=3d\). On a subgroup where every
+slope coefficient through \(n\) is additive, every square of a
+subgroup element has zero slope through \(n\). The products
+therefore represent distinct cosets, proving the bound.
+
+**Why the direct comparison between primes fails.** The above
+inertias persist over any fixed auxiliary field unramified at
+\(q\), even after passing to its normal closure. In particular
+on the common subgroup for two distinct raising primes \(q,r\)
+with both depths at least eight, take the pair
+\(([s_2,s_3],[s_1,s_2])\) at \(q\). The coboundary of the
+difference of seventh slopes evaluates to one. The \(r\)-lift
+is unramified at \(q\), so its contribution is zero. This also
+excludes cancellation in any nonempty finite sum by testing
+one prime at a time. At each prime one may adjoin its own
+quadratic correction field, which varies.
+
+There is a second difference from the [Theorem H comparison](../../unpublished/sign-equation-reconstruction/04-selmer/P14.tex).
+There Frobenius minus one is invertible on the residual plane
+at the moving primes. Here the transvection \(F\) gives
+\(\dim V/(F-1)V=1\) on the residual plane \(V\), already a
+nonzero unramified local cohomology group. Thus neither the local
+vanishing nor direct additivity of differences supplies the
+first averaging step. This argument leaves open a method using
+other cochains or a distribution theorem for their evaluations.
+In particular even infinitude at \(j\ge8\) remains open here.
 
 ## Semistable quotients with even Manin index
 

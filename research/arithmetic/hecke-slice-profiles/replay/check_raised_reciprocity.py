@@ -2,7 +2,8 @@
 """Check lower Frobenius coefficients using reciprocity in degree 24.
 
 The default checks the four cases in P2. Use --single-orbit for the
-three square classes at each level in P5.5. Only lower bounds use this input.
+three square classes at each level in P5.5. Use --through-six for q=30253,
+where the full elimination gives a lower bound without those classes.
 
 Python 3 + PARI/GP. No modular symbols, prior lengths or norm solutions
 are used as inputs. We need necessary relations only: verify the support
@@ -27,6 +28,10 @@ ORBIT = {2131: (3, 1), 8447: (7, 0), 38921: (7, 1)}  # exceptional residue and D
 FIELDS[431, 38921] = ("y^3-y-8", "6*y-13", "3*y^2-7*y-31")
 FIELDS[431, 8447] = ("y^3-y-8", "6*y-13", "-9*y^2+13*y+17")
 FIELDS[431, 2131] = ("y^3-y-8", "6*y-13", "21*y^2-57*y+25")
+
+FIELDS[431, 30253] = ("y^3-y-8", "6*y-13", "61*y^2-33*y-215")
+THIRD = {q: e for q, (e, _) in ORBIT.items()}
+THIRD[30253] = 3
 
 GP = r"""
 bit(a,t)={my(m=nfmodpr(K,a,t));if(!m,error("nonunit"));m^((t.p^t.f-1)/2)!=1};
@@ -107,7 +112,7 @@ def field(p, q):
     P, u, z = FIELDS[p, q]
     job = subprocess.run(
         ["gp", "-fqs", "512M"],
-        input=f"orbit={int(p == 431 and q in ORBIT)};p={p};q={q};P={P};un={u};z={z};\n" + GP,
+        input=f"orbit={int(p == 431 and q in THIRD)};p={p};q={q};P={P};un={u};z={z};\n" + GP,
         text=True, capture_output=True, check=True,
     )
     if job.stderr:
@@ -115,10 +120,10 @@ def field(p, q):
     info, ram, *rows = [json.loads(s) for s in job.stdout.splitlines()]
     if sorted(map(tuple, ram)) != list(product((2, 3), BIT, BIT)):
         raise ArithmeticError("ramified places")
-    width = 36 if p == 431 and q in ORBIT else 28
+    width = 36 if p == 431 and q in THIRD else 28
     if not rows or any(len(row) != width or not set(row) <= set(BIT) for row in rows):
         raise ArithmeticError("bad local row")
-    if width == 36 and info[0] != [1, 1, ORBIT[q][0]]:
+    if width == 36 and info[0] != [1, 1, THIRD[q]]:
         raise ArithmeticError("wrong dyadic residues")
     print(p, q, "residues and inert primes in test list", info, "rows", len(rows))
     return ram, rows
@@ -135,7 +140,7 @@ def inertia(n, offsets, constants=(0, 0, 0)):
     return values
 
 
-def force(ram, rows):
+def force(ram, rows, through_six=False):
     # Each integer stores simultaneous evaluations against all test classes.
     cols = [sum(x << i for i, x in enumerate(col)) for col in zip(*rows)]
 
@@ -194,6 +199,12 @@ def force(ram, rows):
     assert all(not l for o, l in five)
     six = {l for o, _ in five for _, b, _ in fourth for l in next_layer(6, o, b, False)}
     print("  degree 6", sorted(six))
+    if through_six:
+        # Only the q=30253 test. The additional conjugation row changes
+        # the answer in degree five, and the degree-six system is nonempty.
+        assert {l for _, l in fifth(False)} == set(BIT)
+        assert six == {0}
+        return None
     assert six == {1}
     return 6
 
@@ -270,13 +281,23 @@ def one_orbit(q):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--single-orbit", action="store_true")
-    if parser.parse_args().single_orbit:
+    modes = parser.add_mutually_exclusive_group()
+    modes.add_argument("--single-orbit", action="store_true")
+    modes.add_argument("--through-six", action="store_true")
+    args = parser.parse_args()
+    if args.through_six:
+        ram, rows = field(431, 30253)
+        # Only P2 columns. The eight extra ramified unit bits are unused.
+        if not __debug__ or force(ram, [row[:28] for row in rows], through_six=True) is not None:
+            raise ArithmeticError("expected vanishing through degree six")
+        print("At 13039043: j >= 8 by field arithmetic")
+        raise SystemExit
+    if args.single_orbit:
         for q in ORBIT:
             one_orbit(q)
         raise SystemExit
     for case in FIELDS:
-        if case[0] == 431 and case[1] in ORBIT:
+        if case[0] == 431 and case[1] in THIRD:
             continue
         n = force(*field(*case))
         print("  first nonzero", n, "length", 4*(n+3))

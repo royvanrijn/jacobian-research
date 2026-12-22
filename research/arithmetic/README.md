@@ -2750,6 +2750,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Testing the Witt class against the lower Selmer coordinate | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
 | From a full image field to a minimal Hecke system | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
 | A size obstruction for the correction | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| Depth ten at 13039043 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| A product of squares for the next lower entry | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Degrees for simultaneous additivity | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
 **Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
 
