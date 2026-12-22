@@ -100559,6 +100559,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Audit especially the common dyadic condition, the signed count with one nonzero localisation at 13, and the simultaneous grid argument (7). Only eigenvalue inputs were replayed for 5603. No independent proof review or numerical sampling of twist frequencies.
 
+### ARITH-HECKE-SCALAR-RAISES
+
+[Type under scalar level raising](arithmetic/HECKE_SCALAR_RAISES.md)
+
+**Exact scope:** In the P10 minimal setting assume the refined base comparison and a parameter presentation over the marked framed dyadic ring modulo two. For any finite set of once-added primes of residual trace zero the full refined comparison holds. All disjoint old and new conditions give integral quotient images. The type is 3^(1+j) where j counts the scalar primes required new. Full type stays three and full multiplicity two. At 431 with 41 and 61 both new the type is 27. Simultaneous new types are unbounded at this fixed residual system.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit especially the common-frame lift of the all-old parameters, the saturated product injection and the perturbation back to genuine Galois equations. Python 3.12.3 checks the parameter pairing and the two separate raises using relative symbols, with PARI/GP 2.15.4 for the base field inputs. The proof of the joint type uses no joint symbol replay.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

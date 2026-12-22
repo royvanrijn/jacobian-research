@@ -2894,6 +2894,14 @@ ideals with inertia uses Theorem C. These checks use the integral new
 quotient result to identify the quotients. The type nine is not a
 claim of higher multiplicity at the full ideal.
 
+With the additional base comparison and parameter presentation of
+P10, [the scalar raising theorem](HECKE_SCALAR_RAISES.md) removes
+the one-scalar restriction, also with transvections present. The full
+type stays three. Requiring newness at \(j\) scalar primes gives type
+\(3^{1+j}\), in particular 27 at \(431\cdot41\cdot61\) for both
+new conditions. The all-old injection detects the full socle
+before imposing those conditions.
+
 ## Adding a prime with transvection Frobenius
 
 **Theorem (Integral comparison at a transvection).**
