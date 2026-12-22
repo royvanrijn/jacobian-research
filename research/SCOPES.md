@@ -103051,6 +103051,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written direct-sum count and first-dependency bound. Numerical moments in the note are finite independent-polynomial controls. No independent review or formal verification.
 
+### ARITH-HECKE-EIGHT-MOMENTS
+
+[Conditional cubic count moments with the quadratic Selmer table fixed](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** For the two 431 populations in the growing product range on regular histories, (4) compares selected third-bit count moments with Gaussian pairing moments through order sqrt(n). The comparison allows additional consistent readings on a subspace of dimension O(sqrt(n)) with minimum tail weight three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written character, augmented column and smoothing proof. Finite tests cover the paired spaces and mixed cancellation control. No independent review or formal verification.
+
+### ARITH-HECKE-EIGHT-COUNT
+
+[Counting rank-zero twists with exact two-primary group (8,8)](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** In one growing 431 cube with k at most a fixed multiple of log log X, let n be the first kernel dimension and M the number passing the second test. The exact (8,8) count has conditional normal fluctuations about M/2 with scale sqrt(M)/2 on regular histories. Centring at 2^(n-2) gives the parity-dependent discrete shift plus Gaussian in (3). No single-prime distribution is inferred.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the lifting radical, quadratic sign sum and conditional moments. The finite controls check the limiting even moments and a count histogram, not uniform arithmetic moments. No independent review or formal verification.
+
+### ARITH-HECKE-EIGHT-CRITICAL
+
+[Joint law of critical 16-Selmer locations and the exact-eight fluctuation](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** At the integral critical dimension d the locations, jointly with the history, are asymptotically Poisson draws from the totally singular d-spaces disjoint from the polar radical. The normalized count about M/2 remains standard normal in the averaged conditional sense (6).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written ordered tuple and first dependent extension argument. The checker only tests underlying finite algebra. No independent review or formal verification.
+
+### ARITH-HECKE-EIGHT-DIGIT
+
+[A second-pairing test for the lowest count bit at every height](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** For the admissible 431 family and j at least two, on every affine slice of the first kernel of dimension 2^(j-1)(h+1)-2 the exact rank-zero (2^j,2^j) count is 2^(h-1) modulo 2^h for nonsingular polar form and zero modulo 2^h otherwise. A nonsingular direction space of dimension 2^j-2 forces an odd count on every coset.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written digit expansion and matching parity argument. Finite checks include all polar tables in dimension six with two lifts each. No independent review or formal verification.
+
+### ARITH-HECKE-EIGHT-TOTALS
+
+[Distinct exact-eight twists and occurrences counted by conductor](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** For the two 431 supports of prime densities delta, the distinct and incidence counts of rank-zero (8,8) twists have leading terms alpha c_1 X(log X)^(delta-1) and alpha c_2 X(log X)^(2delta-1), with alpha one quarter for the first-zero support and one eighth for the two-colour support.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written one-block cancellation and Euler product calculation. Finite tests only concern underlying count algebra. No independent review or formal verification.
+
+### ARITH-HECKE-EIGHT-ODD
+
+[The odd binomial law for exact eight counts on six-spaces](arithmetic/HECKE_EIGHT_COUNT.md)
+
+**Exact scope:** Among nonsingular six-dimensional linear subspaces of the first kernel in one growing 431 sample, the empirical count law converges in probability to Binomial(b,1/2) conditioned odd, separately for 35 or 27 nonzero quadratic zeros.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written dual polynomial dimension and two-space variance argument. All linear shifts of the symplectic control have the asserted restriction ranks. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

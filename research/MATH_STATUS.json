@@ -148516,7 +148516,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Theorem (One marked prime in conductor order)."
             }
           ]
@@ -148540,7 +148540,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Theorem (The original polar matrix)."
             }
           ]
@@ -148564,7 +148564,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Theorem (Exceptional arithmetic translations)."
             }
           ]
@@ -148590,7 +148590,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
             }
           ]
@@ -148616,7 +148616,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Corollary (Fluctuations of the maximum)."
             }
           ]
@@ -148642,7 +148642,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Theorem (All first colours)."
             }
           ]
@@ -148668,7 +148668,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
               "locator": "Corollary (Imbalance across the whole cube)."
             }
           ]
@@ -148748,6 +148748,162 @@
               "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
               "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
               "locator": "Theorem (Exact 16-Selmer threshold)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-MOMENTS",
+          "title": "Conditional cubic count moments with the quadratic Selmer table fixed",
+          "scope": "For the two 431 populations in the growing product range on regular histories, (4) compares selected third-bit count moments with Gaussian pairing moments through order sqrt(n). The comparison allows additional consistent readings on a subspace of dimension O(sqrt(n)) with minimum tail weight three.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written character, augmented column and smoothing proof. Finite tests cover the paired spaces and mixed cancellation control. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Proposition (Counts on selected subsets)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-COUNT",
+          "title": "Counting rank-zero twists with exact two-primary group (8,8)",
+          "scope": "In one growing 431 cube with k at most a fixed multiple of log log X, let n be the first kernel dimension and M the number passing the second test. The exact (8,8) count has conditional normal fluctuations about M/2 with scale sqrt(M)/2 on regular histories. Centring at 2^(n-2) gives the parity-dependent discrete shift plus Gaussian in (3). No single-prime distribution is inferred.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Uses the lifting radical, quadratic sign sum and conditional moments. The finite controls check the limiting even moments and a count histogram, not uniform arithmetic moments. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Theorem (Exact eight count)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-CRITICAL",
+          "title": "Joint law of critical 16-Selmer locations and the exact-eight fluctuation",
+          "scope": "At the integral critical dimension d the locations, jointly with the history, are asymptotically Poisson draws from the totally singular d-spaces disjoint from the polar radical. The normalized count about M/2 remains standard normal in the averaged conditional sense (6).",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written ordered tuple and first dependent extension argument. The checker only tests underlying finite algebra. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Corollary (Critical locations and the exact count)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-DIGIT",
+          "title": "A second-pairing test for the lowest count bit at every height",
+          "scope": "For the admissible 431 family and j at least two, on every affine slice of the first kernel of dimension 2^(j-1)(h+1)-2 the exact rank-zero (2^j,2^j) count is 2^(h-1) modulo 2^h for nonsingular polar form and zero modulo 2^h otherwise. A nonsingular direction space of dimension 2^j-2 forces an odd count on every coset.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written digit expansion and matching parity argument. Finite checks include all polar tables in dimension six with two lifts each. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Theorem (Lowest count bit)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-TOTALS",
+          "title": "Distinct exact-eight twists and occurrences counted by conductor",
+          "scope": "For the two 431 supports of prime densities delta, the distinct and incidence counts of rank-zero (8,8) twists have leading terms alpha c_1 X(log X)^(delta-1) and alpha c_2 X(log X)^(2delta-1), with alpha one quarter for the first-zero support and one eighth for the two-colour support.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written one-block cancellation and Euler product calculation. Finite tests only concern underlying count algebra. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Corollary (Distinct twists and occurrences)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "artifact_hash": "sha256:f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_eight_count.py"
+          ],
+          "id": "ARITH-HECKE-EIGHT-ODD",
+          "title": "The odd binomial law for exact eight counts on six-spaces",
+          "scope": "Among nonsingular six-dimensional linear subspaces of the first kernel in one growing 431 sample, the empirical count law converges in probability to Binomial(b,1/2) conditioned odd, separately for 35 or 27 nonzero quadratic zeros.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written dual polynomial dimension and two-space variance argument. All linear shifts of the symplectic control have the asserted restriction ranks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+              "locator": "Corollary (Odd binomial counts)."
             }
           ]
         }
@@ -466586,6 +466742,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-EIGHT-COUNT",
+        "title": "Pairings of columns and finite exact-eight count controls",
+        "scope": "Enumerates trilinearly orthogonal spaces through length eight, 10,368 mixed columns with disjoint bases and a four-variable cubic control including the carry. Computes the first four even moments of the two limiting coordinates. Checks two lifts of all six-dimensional polar tables and 72 counts on disjoint edges through height seven. Checks both odd-table restriction ranks across all 64 linear shifts. No prime sampling or independent proof of distribution.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+            "sha256": "f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -727277,7 +727451,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Theorem (One marked prime in conductor order)."
         }
       },
@@ -727296,7 +727470,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Theorem (The original polar matrix)."
         }
       },
@@ -727313,7 +727487,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Theorem (Exceptional arithmetic translations)."
         }
       },
@@ -727330,7 +727504,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
         }
       },
@@ -727345,7 +727519,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Corollary (Fluctuations of the maximum)."
         }
       },
@@ -727367,7 +727541,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Theorem (All first colours)."
         }
       },
@@ -727384,7 +727558,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "locator": "Corollary (Imbalance across the whole cube)."
         }
       },
@@ -727442,6 +727616,118 @@
           "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
           "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
           "locator": "Theorem (Exact 16-Selmer threshold)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-MOMENTS",
+        "premises": [
+          "ARITH-HECKE-SIXTEEN-FIBRE",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-MOMENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Proposition (Counts on selected subsets)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-COUNT",
+        "premises": [
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-COUNT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Theorem (Exact eight count)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-CRITICAL",
+        "premises": [
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-SIXTEEN-THRESHOLD",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-CRITICAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Corollary (Critical locations and the exact count)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-DIGIT",
+        "premises": [
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-DIGIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Theorem (Lowest count bit)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-TOTALS",
+        "premises": [
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-TOTALS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Corollary (Distinct twists and occurrences)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-EIGHT-ODD",
+        "premises": [
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-EIGHT-DIGIT",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "SRC-HECKE-EIGHT-COUNT"
+        ],
+        "conclusion": "ARITH-HECKE-EIGHT-ODD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "locator": "Corollary (Odd binomial counts)."
         }
       }
     ],
@@ -839051,10 +839337,18 @@
               "nodes": [
                 "EXT-HECKE-BELLAICHE-SOUNDARARAJAN-COUNT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "locator": "Counting by conductor, comparison with Theorem 6 with trivial group",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-TOTALS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Inspected the odd-prime convention before Theorem 1 and the independent analytic results in §2. Definition 2 includes the factorial. Theorem 6 gives C(U,s) and Theorem 7 allows height zero, finite abelian labels and an arbitrary nonempty set of square-full numbers. The proof here specifies those sets and separately handles primes 2 and N to exponent one. For the conductor count use Theorem 6 with r=1 and a surjective finite abelian label on good three-cycle primes. Theorem 6 with a finite exclusion and a generating label applies for each pair before taking the limit in the set of primes.",
+          "verification_basis": "Inspected the odd-prime convention before Theorem 1 and the independent analytic results in §2. Definition 2 includes the factorial. Theorem 6 gives C(U,s) and Theorem 7 allows height zero, finite abelian labels and an arbitrary nonempty set of square-full numbers. The proof here specifies those sets and separately handles primes 2 and N to exponent one. For the conductor count use Theorem 6 with r=1 and a surjective finite abelian label on good three-cycle primes. Theorem 6 with a finite exclusion and a generating label applies for each pair before taking the limit in the set of primes. Checked p. 6, Theorem 6 for the unweighted squarefree denominator. The exact-eight totals have a direct calculation for both weights.",
           "local_sources": []
         },
         {
@@ -844434,6 +844728,87 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SIXTEEN-THRESHOLD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-DHKL-CUBICS",
+          "title": "How many qubits are needed for quantum computational supremacy?",
+          "citation": "Alexander M. Dalzell, Aram W. Harrow, Dax Enshan Koh and Rolando L. La Placa, How many qubits are needed for quantum computational supremacy? arXiv:1805.05224.",
+          "identifiers": {
+            "arxiv": "1805.05224"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1805.05224",
+            "https://arxiv.org/pdf/1805.05224#page=27"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Checked Appendix C, Theorem 8 and its moment proof for uniform random zero-constant degree-at-most-three forms on a full cube. The paired column argument is adapted and proved with the arithmetic restrictions in the note.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "locator": "Why only paired rows contribute at leading order, comparison to Theorem 8",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-MOMENTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-VERSHYNIN-SMOOTHING",
+          "title": "Two friendly proofs of the Berry-Esseen theorem",
+          "citation": "Roman Vershynin, Two friendly proofs of the Berry-Esseen theorem, arXiv:2602.06234.",
+          "identifiers": {
+            "arxiv": "2602.06234"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2602.06234",
+            "https://arxiv.org/pdf/2602.06234v2#page=6"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Checked Theorem 3.3 for a bounded-density target and the truncated characteristic function integral. The note supplies the special case it uses.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "locator": "From moments to distribution functions, smoothing step as in Theorem 3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-MOMENTS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-CLARK-SCHAUZ-AX-KATZ",
+          "title": "Functional degrees and arithmetic applications II: The Group-Theoretic Prime Ax-Katz Theorem",
+          "citation": "Pete L. Clark and Uwe Schauz, Functional degrees and arithmetic applications II: The Group-Theoretic Prime Ax-Katz Theorem, arXiv:2305.01304.",
+          "identifiers": {
+            "arxiv": "2305.01304"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2305.01304",
+            "https://arxiv.org/pdf/2305.01304#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1(b) on p. 2 recalls the finite-field Ax-Katz bound for a common zero set under the degree-sum hypothesis. The note proves the binary divisibility directly and computes the equality bit.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+              "locator": "A finite count congruence at every height, comparison with Theorem 1.1(b)",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-DIGIT"
               ]
             }
           ]
@@ -1172964,7 +1173339,7 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
+          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SELMER-MARKED-FACE",
@@ -1173129,6 +1173504,109 @@
               "title": "Proposition (Joint restriction estimate).",
               "nodes": [
                 "ARITH-HECKE-SIXTEEN-JOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_eight_count.py",
+          "sha256": "f78317bb76eaede403df12a1c4fa78142696c2cdab32cc425b2c73c38dfccb8e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-EIGHT-COUNT"
+          ],
+          "gaps": [],
+          "explanation": "Enumerates trilinearly orthogonal spaces through length eight, 10,368 mixed columns with disjoint bases and a four-variable cubic control including the carry. Computes the first four even moments of the two limiting coordinates. Checks two lifts of all six-dimensional polar tables and 72 counts on disjoint edges through height seven. Checks both odd-table restriction ranks across all 64 linear shifts. No prime sampling or independent proof of distribution.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_EIGHT_COUNT.md",
+          "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-EIGHT-COUNT",
+            "ARITH-HECKE-EIGHT-MOMENTS",
+            "ARITH-HECKE-EIGHT-CRITICAL",
+            "ARITH-HECKE-EIGHT-DIGIT",
+            "ARITH-HECKE-EIGHT-TOTALS",
+            "ARITH-HECKE-EIGHT-ODD"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SIXTEEN-FIBRE",
+            "ARITH-HECKE-SIXTEEN-JOINT",
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+            "ARITH-HECKE-SELMER-PIVOT-LAW",
+            "SRC-HECKE-EIGHT-COUNT",
+            "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-SIXTEEN-THRESHOLD",
+            "ARITH-HECKE-GROWING-HYPERGRAPH"
+          ],
+          "gaps": [],
+          "explanation": "Rank-zero exact (8,8) counts in one sampled 431 cube. The quadratic shift, conditional normal fluctuation and critical locations are kept separate.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact eight count).",
+              "kind": "theorem",
+              "line": 66,
+              "title": "Theorem (Exact eight count).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Counts on selected subsets).",
+              "kind": "proposition",
+              "line": 128,
+              "title": "Proposition (Counts on selected subsets).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-MOMENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Critical locations and the exact count).",
+              "kind": "corollary",
+              "line": 359,
+              "title": "Corollary (Critical locations and the exact count).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-CRITICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Lowest count bit).",
+              "kind": "theorem",
+              "line": 456,
+              "title": "Theorem (Lowest count bit).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-DIGIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Distinct twists and occurrences).",
+              "kind": "corollary",
+              "line": 573,
+              "title": "Corollary (Distinct twists and occurrences).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-TOTALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Odd binomial counts).",
+              "kind": "corollary",
+              "line": 642,
+              "title": "Corollary (Odd binomial counts).",
+              "nodes": [
+                "ARITH-HECKE-EIGHT-ODD"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -771,7 +771,8 @@ each quotient sign contributes \(2^r\) copies, and the two
 signs have asymptotically equal probability. The positive case
 is precisely the larger maximum in (11). The \(2^d\) twists
 in this experiment belong to a single sampled cube. This
-is not a count of individual prime twists.
+is not a count of individual prime twists. The [exact eight count](HECKE_EIGHT_COUNT.md)
+retains this imbalance and adds a Gaussian fluctuation at the next step.
 
 ## Finite checks and scope
 

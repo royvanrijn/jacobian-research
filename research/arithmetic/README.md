@@ -2909,6 +2909,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Cubic evaluations on a quadratic zero set after deleting a fibre | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
 | A joint restriction estimate for linear 16-Selmer cubes | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
 | The exact linear 16-Selmer threshold and its critical Poisson law | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
+| Conditional cubic count moments with the quadratic Selmer table fixed | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| Counting rank-zero twists with exact two-primary group (8,8) | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| Joint law of critical 16-Selmer locations and the exact-eight fluctuation | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| A second-pairing test for the lowest count bit at every height | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| Distinct exact-eight twists and occurrences counted by conductor | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| The odd binomial law for exact eight counts on six-spaces | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
