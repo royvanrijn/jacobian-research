@@ -2865,8 +2865,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The last coefficient from three auxiliary twists | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
 | Disjoint directions with simultaneous survival | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
 | Failure of reconstruction from all proper subfields | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
+| Prime sums independent of bounded marked Selmer histories | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
+| Approximation at a shrinking real shift | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
+| Upper comparison for values and derivatives | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
+| Marked joint logarithms from individual central laws | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
+| Equivalence with a spacing test under GRH | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
 
-**Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3229,5 +3234,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
+- **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

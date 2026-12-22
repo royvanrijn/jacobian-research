@@ -147521,6 +147521,126 @@
               "locator": "Theorem (Failure of reconstruction from all proper subfields)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-HISTORIES",
+          "title": "Prime sums independent of bounded marked Selmer histories",
+          "scope": "In absolute fundamental discriminant order, for a fixed list in the degree-one twist law with common full binary residual module, the short normalised prime sums have product Gaussian law for distinct forms against any fixed bounded marked history. Includes finite primary prescriptions and rational reductions.",
+          "proof_type": "written",
+          "verification_note": "Use h+1 large three-cycle slots, lower each paired difference, then check all vertices by two disjoint axes of elementary character orthogonality. Written proof only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "locator": "Lemma (Independence of prime sums from finite histories)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-SHIFT",
+          "title": "Approximation at a shrinking real shift",
+          "scope": "For each fixed newform in the degree-one twist law, at shift (log log X)^4/log X the log after adding half log log X and scaling by its square root agrees with the normalised short prime sum in probability.",
+          "proof_type": "written",
+          "verification_note": "Primitive mean square via the analytic inputs in the rank-tail argument. Truncated smooth Euler polynomials compared by complete periods. Written proof only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "locator": "Lemma (Approximation at a shrinking real shift)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-UPPER",
+          "title": "Upper comparison for values and derivatives",
+          "scope": "For each coordinate of the fixed list, the positive part of the central normalised logarithm minus its short prime sum tends to zero in probability, for both signs.",
+          "proof_type": "written",
+          "verification_note": "A twisted first moment with short multiplier. Primitive mean squares treat square divisors, and a split imaginary companion gives derivative positivity. Written proof only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "locator": "Lemma (One-sided comparison at the centre)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-TRANSFER",
+          "title": "Marked joint logarithms from individual central laws",
+          "scope": "For congruent forms in the degree-one setting, including the 108 and 87 at 5603, joint Gaussian limits at the specified real shift and joint upper tails at the centre hold with arbitrary fixed positive-mass sign, primary and rational-line conditions. Standard normal central marginals on the entire population imply the full conditioned product law.",
+          "proof_type": "written",
+          "verification_note": "The central conclusion is an implication only. Weak limits give no unnormalised covariance or moment convergence for logarithms. Written proof only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "locator": "Theorem (Transfer from individual laws to marked joint laws)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-LOG-SPACING",
+          "title": "Equivalence with a spacing test under GRH",
+          "scope": "Assuming GRH for the quadratic twists, on each stated positive-mass family the joint Gaussian central law holds exactly when each coordinate has vanishing probability of a noncentral zero within exp(-epsilon sqrt(log log X))/log X for every epsilon positive.",
+          "proof_type": "written",
+          "verification_note": "Proof of the equivalence only. Neither GRH nor this small-spacing condition is established. Written proof only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -148465,6 +148585,12 @@
           "kind": "mathematical",
           "question": "Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.",
           "source": "arithmetic/HECKE_PRIME_SPIN.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-TWIST-LOG-CENTRE",
+          "kind": "mathematical",
+          "question": "Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.",
+          "source": "arithmetic/HECKE_TWIST_LOGARITHMS.md"
         }
       ],
       "scope_notes": [
@@ -148988,7 +149114,8 @@
         "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "GAP-ARITH-HECKE-MANIN-EIGHT",
         "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
-        "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS"
+        "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
+        "GAP-ARITH-HECKE-TWIST-LOG-CENTRE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -464998,6 +465125,85 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-LOG-BAER-SUM",
+        "title": "Additivity in the local extension",
+        "scope": "For common ends with their local structures the Cassels–Tate pairing is additive in the Baer sum of the extensions. Morgan–Smith, Definition 4.3 and Proposition 4.4.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "locator": "What happens to a pairing under one difference"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-LOG-POSITIVITY",
+        "title": "Positivity for weight two",
+        "scope": "Lapid–Rallis Theorem 1 for trivial central character on GL2 and Cai–Shu–Tian Theorem 1.1 at conductor one with all level primes split. The latter gives a nonnegative derivative for the product with the companion.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "locator": "Why individual central laws suffice"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-LOG-RANKIN",
+        "title": "Rankin–Selberg input for the prime sums",
+        "scope": "Simple pole for contragredient forms and nonvanishing at one for a pair of unitary cuspidal GL2 representations. Symmetric-square continuation for non-CM forms. Ramanujan at good primes in holomorphic weight two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/harcos-thorner-rankin-selberg-2303.16889v6.pdf",
+            "sha256": "65819f03b39a4e7512c9fefe47cca8302a870c1809f583c5d7a9a4a8b5bbe761",
+            "locator": "Page 2, Theorem 1.1 and §2.2"
+          },
+          {
+            "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "locator": "The vertices have independent Gaussian limits"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-TWIST-LOG-CENTRE",
+        "title": "Small nonzero central values and derivatives on the 5603 twists",
+        "scope": "Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "locator": "The remaining analytic question"
+          }
+        ],
+        "next_action": "Control the lower deviation from the short prime sum. Under quadratic-twist GRH this is exactly the single-coordinate noncentral spacing problem (7). Exact ranks do not bound this deviation."
       }
     ],
     "implications": [
@@ -725067,6 +725273,100 @@
           "sha256": "f0dc915f9a16df9071a9b0542c8e337de168fbee9f2bf245063220e3545c691e",
           "locator": "Theorem (Failure of reconstruction from all proper subfields)."
         }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-LOG-HISTORIES",
+        "premises": [
+          "EXT-HECKE-LOG-BAER-SUM",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-LOG-RANKIN",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "ARITH-HECKE-TWIST-RANK-TRANSFER",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-HISTORIES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "locator": "Lemma (Independence of prime sums from finite histories)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-LOG-SHIFT",
+        "premises": [
+          "EXT-HECKE-LOG-RANKIN",
+          "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
+          "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-SHIFT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "locator": "Lemma (Approximation at a shrinking real shift)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-LOG-UPPER",
+        "premises": [
+          "ARITH-HECKE-TWIST-LOG-HISTORIES",
+          "EXT-HECKE-LOG-RANKIN",
+          "EXT-HECKE-LOG-POSITIVITY",
+          "ARITH-HECKE-TWIST-RANK-TRANSFER",
+          "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
+          "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-UPPER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "locator": "Lemma (One-sided comparison at the centre)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-LOG-TRANSFER",
+        "premises": [
+          "ARITH-HECKE-TWIST-LOG-HISTORIES",
+          "ARITH-HECKE-TWIST-LOG-UPPER",
+          "ARITH-HECKE-TWIST-LOG-SHIFT",
+          "ARITH-HECKE-JOINT-PRIMARY-5603",
+          "ARITH-HECKE-RATIONAL-LINES",
+          "ARITH-HECKE-TWIST-RANK-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "locator": "Theorem (Transfer from individual laws to marked joint laws)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-LOG-SPACING",
+        "premises": [
+          "ARITH-HECKE-TWIST-LOG-TRANSFER",
+          "ARITH-HECKE-TWIST-LOG-HISTORIES",
+          "ARITH-HECKE-TWIST-RANK-TRANSFER",
+          "EXT-HECKE-LOG-RANKIN"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-LOG-SPACING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -754672,6 +754972,15 @@
               "nodes": [
                 "ARITH-HECKE-MS-MINIMAL-NONSOLVABLE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (Independence of prime sums from finite histories).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-RANKIN",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -768752,7 +769061,8 @@
           "citation": "Gergely Harcos and Jesse Thorner, arXiv:2303.16889v6,29January2025, Theorem2.1 printedp4 and Theorem1.1 with its Mellin-twist remark; J.Reine Angew.Math.822(2025),179-201.",
           "urls": [
             "https://arxiv.org/abs/2303.16889v6",
-            "https://arxiv.org/pdf/2303.16889v6"
+            "https://arxiv.org/pdf/2303.16889v6",
+            "https://arxiv.org/pdf/2303.16889v6#page=2"
           ],
           "local_sources": [
             {
@@ -768768,6 +769078,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-HARCOS-THORNER-SIEGEL-WALFISZ"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (Independence of prime sums from finite histories).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-RANKIN",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
             }
           ],
@@ -812305,7 +812625,8 @@
           "identifiers": {},
           "urls": [
             "https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf",
-            "https://arxiv.org/abs/1408.1733"
+            "https://arxiv.org/abs/1408.1733",
+            "https://arxiv.org/pdf/1408.1733#page=2"
           ],
           "local_sources": [
             {
@@ -812317,7 +812638,7 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Inspected squarefree level, coprime conductor, definite ramification, pairing, unit factor and the removed Euler factors.",
+          "verification_basis": "Inspected squarefree level, coprime conductor, definite ramification, pairing, unit factor and the removed Euler factors. Also Theorem 1.1 for conductor one, all level primes split and discriminant coprime to the level.",
           "uses": [
             {
               "path": "arithmetic/ABC_FREY_CM_ORBIT_DENOMINATOR.md",
@@ -812353,6 +812674,15 @@
               "nodes": [
                 "EXT-HECKE-PRIME-WALDSPURGER",
                 "ARITH-HECKE-PRIME-THETA-RATIO"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (One-sided comparison at the centre).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-POSITIVITY",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
             }
           ]
@@ -837033,6 +837363,14 @@
               "nodes": [
                 "EXT-HECKE-SHA-MOMENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (One-sided comparison at the centre).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -837075,6 +837413,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-SHA-SIEVE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (One-sided comparison at the centre).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-POSITIVITY",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
             }
           ],
@@ -837695,7 +838042,8 @@
             "https://arxiv.org/pdf/2103.08530v3#page=36",
             "https://arxiv.org/pdf/2103.08530v3",
             "https://arxiv.org/pdf/2103.08530v3#page=11",
-            "https://arxiv.org/pdf/2103.08530v3#page=13"
+            "https://arxiv.org/pdf/2103.08530v3#page=13",
+            "https://arxiv.org/pdf/2103.08530v3#page=21"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -838043,10 +838391,20 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "ARITH-HECKE-CUBE-PROPER-DIAGRAM"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (Independence of prime sums from finite histories).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "EXT-HECKE-LOG-BAER-SUM",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side.",
+          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4.",
           "local_sources": []
         },
         {
@@ -840607,6 +840965,15 @@
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-CUBE-PROPER-DIAGRAM"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (Independence of prime sums from finite histories).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ]
             }
           ]
         },
@@ -841083,6 +841450,16 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (Approximation at a shrinking real shift).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
+                "ARITH-HECKE-TWIST-LOG-SHIFT",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
             }
           ]
         },
@@ -841338,6 +841715,118 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-TRANSPORT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-LOG-RS-MOMENTS",
+          "title": "Moments and distribution of central L-values of quadratic twists of elliptic curves",
+          "citation": "M. Radziwiłł and K. Soundararajan, Moments and distribution of central L-values of quadratic twists of elliptic curves, arXiv:1403.7067.",
+          "identifiers": {
+            "arxiv": "1403.7067"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1403.7067",
+            "https://arxiv.org/pdf/1403.7067",
+            "https://arxiv.org/pdf/1403.7067#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Proposition 1 on the elliptic first moment. The proof here uses a shorter multiplier, ramified parts and both parities.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Lemma (One-sided comparison at the centre).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-LOG-HOUGH",
+          "title": "The distribution of the logarithm in an orthogonal and a symplectic family of L-functions",
+          "citation": "B. Hough, The distribution of the logarithm in an orthogonal and a symplectic family of L-functions, arXiv:1109.1783.",
+          "identifiers": {
+            "arxiv": "1109.1783"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1109.1783",
+            "https://arxiv.org/pdf/1109.1783",
+            "https://arxiv.org/pdf/1109.1783#page=4"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Hypothesis 1.3, comparison with a low-zero assumption in different families.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-LOG-RS-LOWER",
+          "title": "Conditional lower bounds on the distribution of central values in families of L-functions",
+          "citation": "M. Radziwiłł and K. Soundararajan, Conditional lower bounds on the distribution of central values in families of L-functions, arXiv:2308.00169.",
+          "identifiers": {
+            "arxiv": "2308.00169"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2308.00169",
+            "https://arxiv.org/pdf/2308.00169",
+            "https://arxiv.org/pdf/2308.00169#page=3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1, GRH and positive-sign elliptic twists. A lower bound does not give the required marginal convergence.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-LOG-WONG",
+          "title": "On distributions of L-prime-values and orders of Sha groups in families of quadratic twists",
+          "citation": "P.-J. Wong, On distributions of L-prime-values and orders of Sha groups in families of quadratic twists, arXiv:2403.18382.",
+          "identifiers": {
+            "arxiv": "2403.18382"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2403.18382",
+            "https://arxiv.org/pdf/2403.18382",
+            "https://arxiv.org/pdf/2403.18382#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1 gives a GRH bound with factor 1-M/4 for M at most three on the specified joint derivative family.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
               ]
             }
           ]
@@ -1168698,6 +1169187,91 @@
               "title": "Lemma (Disjoint directions with simultaneous survival).",
               "nodes": [
                 "ARITH-HECKE-CUBE-DISJOINT-SURVIVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
+          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-TWIST-LOG-TRANSFER",
+            "ARITH-HECKE-TWIST-LOG-HISTORIES",
+            "ARITH-HECKE-TWIST-LOG-SHIFT",
+            "ARITH-HECKE-TWIST-LOG-UPPER",
+            "ARITH-HECKE-TWIST-LOG-SPACING"
+          ],
+          "dependencies": [
+            "EXT-HECKE-LOG-BAER-SUM",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-LOG-RANKIN",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "ARITH-HECKE-TWIST-RANK-TRANSFER",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
+            "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
+            "EXT-HECKE-LOG-POSITIVITY",
+            "ARITH-HECKE-JOINT-PRIMARY-5603",
+            "ARITH-HECKE-RATIONAL-LINES"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-TWIST-LOG-CENTRE"
+          ],
+          "explanation": "Gaussian fluctuations of shifted values with finite arithmetic conditions, central upper tails and a reduction to individual marginal laws. The full central limit remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Transfer from individual laws to marked joint laws).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem (Transfer from individual laws to marked joint laws).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Independence of prime sums from finite histories).",
+              "kind": "lemma",
+              "line": 122,
+              "title": "Lemma (Independence of prime sums from finite histories).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Approximation at a shrinking real shift).",
+              "kind": "lemma",
+              "line": 380,
+              "title": "Lemma (Approximation at a shrinking real shift).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SHIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (One-sided comparison at the centre).",
+              "kind": "lemma",
+              "line": 461,
+              "title": "Lemma (One-sided comparison at the centre).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "kind": "proposition",
+              "line": 674,
+              "title": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
               ],
               "mapping_kind": "exact-statement"
             }

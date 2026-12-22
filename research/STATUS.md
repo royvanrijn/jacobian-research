@@ -4205,7 +4205,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7066,6 +7066,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [The last coefficient from three auxiliary twists](arithmetic/HECKE_PROPER_SUBFIELDS.md) | proved | proved | At rank r at least two, if three auxiliary faces survive through height r+1 and all first failures are finite there, the original face has failure two throughout. The sum of the three full differences at height r+1 selects the relation ideal. |
 | [Disjoint directions with simultaneous survival](arithmetic/HECKE_PROPER_SUBFIELDS.md) | proved | proved | For three fixed admissible translates surviving through r+1 there is a finite number N(r) such that every N(r) disjoint fresh blocks contain r disjoint unions surviving simultaneously on all three cubes to that height. |
 | [Failure of reconstruction from all proper subfields](arithmetic/HECKE_PROPER_SUBFIELDS.md) | proved | proved | For the fixed curve at 19417 and each r at least two, infinitely many pairs of totally real multiquadratic fields of degree n=2^r give rank zero, all rational character groups (Z/4)^2 and identical proper diagrams with actions, Cassels–Tate pairings, restrictions and traces. Full groups are (Z/4)^(2n) and (Z/2)^2 plus (Z/4)^(2n-4) plus (Z/8)^2. The fields may be linearly disjoint or share an index-two subfield. |
+| [Prime sums independent of bounded marked Selmer histories](arithmetic/HECKE_TWIST_LOGARITHMS.md) | proved | proved | In absolute fundamental discriminant order, for a fixed list in the degree-one twist law with common full binary residual module, the short normalised prime sums have product Gaussian law for distinct forms against any fixed bounded marked history. Includes finite primary prescriptions and rational reductions. |
+| [Approximation at a shrinking real shift](arithmetic/HECKE_TWIST_LOGARITHMS.md) | proved | proved | For each fixed newform in the degree-one twist law, at shift (log log X)^4/log X the log after adding half log log X and scaling by its square root agrees with the normalised short prime sum in probability. |
+| [Upper comparison for values and derivatives](arithmetic/HECKE_TWIST_LOGARITHMS.md) | proved | proved | For each coordinate of the fixed list, the positive part of the central normalised logarithm minus its short prime sum tends to zero in probability, for both signs. |
+| [Marked joint logarithms from individual central laws](arithmetic/HECKE_TWIST_LOGARITHMS.md) | proved | proved | For congruent forms in the degree-one setting, including the 108 and 87 at 5603, joint Gaussian limits at the specified real shift and joint upper tails at the centre hold with arbitrary fixed positive-mass sign, primary and rational-line conditions. Standard normal central marginals on the entire population imply the full conditioned product law. |
+| [Equivalence with a spacing test under GRH](arithmetic/HECKE_TWIST_LOGARITHMS.md) | proved | proved | Assuming GRH for the quadratic twists, on each stated positive-mass family the joint Gaussian central law holds exactly when each coordinate has vanishing probability of a noncentral zero within exp(-epsilon sqrt(log log X))/log X for every epsilon positive. |
 
 Tracked obligations (computed states):
 
@@ -7226,6 +7231,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
+- **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 
 ## Formal verification
 

@@ -62001,7 +62001,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 232 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 233 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -102433,6 +102433,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Aggregate over the finite choice of disjoint unions before balancing the odd joint sign, then remove the tails. The existence proof supplies no numerical final radicands and no conductor density of distinct fields. Internal written proof. No independent review or formal verification.
 
+### ARITH-HECKE-TWIST-LOG-HISTORIES
+
+[Prime sums independent of bounded marked Selmer histories](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** In absolute fundamental discriminant order, for a fixed list in the degree-one twist law with common full binary residual module, the short normalised prime sums have product Gaussian law for distinct forms against any fixed bounded marked history. Includes finite primary prescriptions and rational reductions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use h+1 large three-cycle slots, lower each paired difference, then check all vertices by two disjoint axes of elementary character orthogonality. Written proof only. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-LOG-SHIFT
+
+[Approximation at a shrinking real shift](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** For each fixed newform in the degree-one twist law, at shift (log log X)^4/log X the log after adding half log log X and scaling by its square root agrees with the normalised short prime sum in probability.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Primitive mean square via the analytic inputs in the rank-tail argument. Truncated smooth Euler polynomials compared by complete periods. Written proof only. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-LOG-UPPER
+
+[Upper comparison for values and derivatives](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** For each coordinate of the fixed list, the positive part of the central normalised logarithm minus its short prime sum tends to zero in probability, for both signs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A twisted first moment with short multiplier. Primitive mean squares treat square divisors, and a split imaginary companion gives derivative positivity. Written proof only. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-LOG-TRANSFER
+
+[Marked joint logarithms from individual central laws](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** For congruent forms in the degree-one setting, including the 108 and 87 at 5603, joint Gaussian limits at the specified real shift and joint upper tails at the centre hold with arbitrary fixed positive-mass sign, primary and rational-line conditions. Standard normal central marginals on the entire population imply the full conditioned product law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The central conclusion is an implication only. Weak limits give no unnormalised covariance or moment convergence for logarithms. Written proof only. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-LOG-SPACING
+
+[Equivalence with a spacing test under GRH](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+**Exact scope:** Assuming GRH for the quadratic twists, on each stated positive-mass family the joint Gaussian central law holds exactly when each coordinate has vanishing probability of a noncentral zero within exp(-epsilon sqrt(log log X))/log X for every epsilon positive.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Proof of the equivalence only. Neither GRH nor this small-spacing condition is established. Written proof only. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -105622,6 +105692,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
 - **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
+- **GAP-ARITH-HECKE-TWIST-LOG-CENTRE** (mathematical; open): Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.
 
 Tracked obligations from the catalogue:
 
@@ -105782,6 +105853,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
+- **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
 
 ## Formal verification
 
