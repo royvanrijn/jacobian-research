@@ -146588,6 +146588,102 @@
               "locator": "Proposition (Signed descent with transposition primes)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-GROWING-GRAPH",
+          "title": "Growing second-pairing graphs in conductor order",
+          "scope": "For the fixed opposite plane, k eligible primes of first bit zero, product at most X, L=log log X and k at most C L, the two graphs with the actual vertex labels have total variation error O_C(exp(-v)+k(1+log(2+log(k+1)+v))/L) for 1 <= v <= log L. Beyond O_C(log log k) initial vertices the induced graphs approach independent uniform graphs even with the remaining observations retained.",
+          "proof_type": "written",
+          "verification_note": "Faithful quotients ramify at a duplicated prime. Row replacement with an ordered cutoff. Internal written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+              "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-GRAPH-THRESHOLDS",
+          "title": "The small prime obstruction and switching thresholds",
+          "scope": "Full graph convergence requires k=o(log log X). Modulo switching this is sufficient, as it is for the raw graph if the individual bit is a finite Frobenius label. Uniformly over arbitrary switches the exact condition is k(1+log log(k+3))=o(log log X). The intermediate range for the actual individual bit remains open.",
+          "proof_type": "written",
+          "verification_note": "Forced initial vertices, a synthetic switch and a growing compositum estimate for even rows. Internal written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+              "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "title": "The growing complex of surviving Selmer cubes",
+          "scope": "Fixed height j at least two on disjoint blocks of s >= j admissible primes. In either population the observable face tests have the fair-coin law up to total variation O(k(1+log k)/log log X+exp(-k^(j+1))). At typical size one may trim the first O(log k) prime positions.",
+          "proof_type": "written",
+          "verification_note": "Omitted-coordinate estimate with a common inactive multiplier and fixed height. No untrimmed relative claim for rare histories. Internal written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+              "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES",
+          "title": "Largest simultaneous surviving cubes on disjoint prime supports",
+          "scope": "For k growing up to C log log X and at typical conductor size, the largest independent vertex set has size asymptotic in probability to 2 log_2 k in the first-zero population. At each fixed height j >= 2 the maximum dimension with arbitrary disjoint directions is asymptotic to ((j-1)! k log_2 k)^(1/j) in either population. Separate laws for prescribed and bounded blocks and for overlapping linear subspaces at height two.",
+          "proof_type": "written",
+          "verification_note": "Two-system second moment using the subset matching graph of the closed components. Small overlap checks test the combinatorics only. Internal written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+              "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -387338,7 +387434,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+            "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
             "locator": "The full first-pairing field misses a lift"
           }
         ]
@@ -462365,7 +462461,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+            "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
             "locator": "The local obstruction at 19417"
           }
         ],
@@ -462406,7 +462502,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+            "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
             "locator": "A point and a pencil"
           }
         ],
@@ -463292,7 +463388,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-            "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+            "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
             "locator": "Integral change of field, identification of X"
           }
         ],
@@ -463863,6 +463959,42 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-CUBE-OVERLAPS",
+        "title": "Matched subsets and bit costs in overlapping partitions",
+        "scope": "Exact graph enumeration on six vertices and component counts with binary homogeneous form ranks for paired partitions of nine, ten and twelve positions. Finite tests only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_growing_pairings.py",
+            "sha256": "e873506776673ff51a1db240ebc49f4d70ac1a386d98b7b4aac8c431b8fe55ca",
+            "locator": "graphs and overlaps"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-FAITHFUL-ARTIN",
+        "title": "Exceptional fields for faithful Artin characters",
+        "scope": "Lemke Oliver and Smith, Definition 1.8 and Theorem 1.9 over Q with fixed degree and fixed epsilon. For discriminant at most D, at most O(D^(2 epsilon)) Galois fields fail the prime bound for a faithful irreducible character above the prescribed polylogarithmic cutoff.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+            "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+            "locator": "The saving in a box, faithful character quotients"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -721610,7 +721742,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Theorem (Two individual prime twists)."
         }
       },
@@ -721626,7 +721758,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Proposition (A bound for individual biases across base twists)."
         }
       },
@@ -721643,7 +721775,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Corollary (Equal Frobenius in the first field)."
         }
       },
@@ -722037,7 +722169,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Theorem (The graph of second pairings)."
         }
       },
@@ -722060,7 +722192,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Theorem (Quadratic law for the second bit)."
         }
       },
@@ -722081,7 +722213,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "locator": "Corollary (The coloured four-cycle law)."
         }
       },
@@ -722617,7 +722749,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "locator": "Theorem (Higher reciprocity)."
         }
       },
@@ -722637,7 +722769,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "locator": "Theorem (Uniform coefficients)."
         }
       },
@@ -722654,7 +722786,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "locator": "Corollary (Simultaneous prescription)."
         }
       },
@@ -722672,7 +722804,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "locator": "Theorem (Integral change of field)."
         }
       },
@@ -722691,7 +722823,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "locator": "Corollary (A pair of order-eight classes)."
         }
       },
@@ -723443,6 +723575,80 @@
           "path": "arithmetic/HECKE_SHA_EXPONENT.md",
           "sha256": "59b26d46ff07e4a541772a9cefbde55568ea8bcac72e2dfb368a4219acfda569",
           "locator": "Proposition (Signed descent with transposition primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GROWING-GRAPH",
+        "premises": [
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-GROWING-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+          "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-THRESHOLDS",
+        "premises": [
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "SRC-HECKE-CUBE-OVERLAPS"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-THRESHOLDS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+          "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
+        }
+      },
+      {
+        "id": "RULE-HECKE-GROWING-HYPERGRAPH",
+        "premises": [
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-GROWING-HYPERGRAPH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+          "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MAXIMAL-DISJOINT-CUBES",
+        "premises": [
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "SRC-HECKE-CUBE-OVERLAPS"
+        ],
+        "conclusion": "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+          "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
         }
       }
     ],
@@ -793481,6 +793687,16 @@
               "nodes": [
                 "ARITH-HECKE-CUBE-COEFFICIENTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "locator": "Removing the individual bits and Uniform estimate on a face, Theorems 1.4 and 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-UNIFORM-CHEBOTAREV",
+                "ARITH-HECKE-GRAPH-THRESHOLDS",
+                "ARITH-HECKE-GROWING-HYPERGRAPH"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -838780,6 +838996,86 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHA-SIGNED-DESCENT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-FAITHFUL-ARTIN",
+          "title": "Faithful Artin induction and the Chebotarev density theorem",
+          "citation": "Robert J. Lemke Oliver and Alexander Smith, Faithful Artin induction and the Chebotarev density theorem, arXiv:2405.08383.",
+          "identifiers": {
+            "arxiv": "2405.08383"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2405.08383",
+            "https://arxiv.org/pdf/2405.08383#page=3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Checked Definition 1.8 and Theorem 1.9, the dependence of the lower cutoff on degree and epsilon, and the restriction to faithful characters.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "locator": "The saving in a box and Uniform estimate on a face",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FAITHFUL-ARTIN",
+                "ARITH-HECKE-GROWING-GRAPH",
+                "ARITH-HECKE-GROWING-HYPERGRAPH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-SMITH-SYMBOLS",
+          "title": "2-infinity-Selmer groups, 2-infinity-class groups, and Goldfeld’s conjecture",
+          "citation": "Alexander Smith, arXiv:1702.02325, Theorem 6.4.",
+          "identifiers": {
+            "arxiv": "1702.02325"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1702.02325",
+            "https://arxiv.org/pdf/1702.02325#page=59"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Checked the interval hypotheses and permutation average of Theorem 6.4 for comparison only.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "locator": "Context and checks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GROWING-GRAPH"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-RANDOM-CLIQUES",
+          "title": "Cliques in random graphs",
+          "citation": "Béla Bollobás and Paul Erdős, Cliques in random graphs, Math. Proc. Cambridge Philos. Soc. 80 (1976), 419–427.",
+          "identifiers": {},
+          "urls": [
+            "https://combinatorica.hu/~p_erdos/1976-05.pdf#page=1"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Checked the random graph setup and historical comparison in the opening. The elementary first-order estimate is proved directly.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+              "locator": "Context and checks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES"
               ]
             }
           ]
@@ -1161588,7 +1161884,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "cea04f4615a8cd69012d670a645679781896e7582e8b532438f5cb9fe5e2a97c",
+          "sha256": "fd8f0b5bfe82d6ea7d0de941ef3300197fe2b29ff8887010863b46e93781ffc2",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-PAIRING",
@@ -1161627,7 +1161923,7 @@
             {
               "locator": "Theorem (Two individual prime twists).",
               "kind": "theorem",
-              "line": 26,
+              "line": 31,
               "title": "Theorem (Two individual prime twists).",
               "nodes": [
                 "ARITH-HECKE-PRIME-PAIRING"
@@ -1161637,7 +1161933,7 @@
             {
               "locator": "Corollary (Equal Frobenius in the first field).",
               "kind": "corollary",
-              "line": 206,
+              "line": 211,
               "title": "Corollary (Equal Frobenius in the first field).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SAME-FIELD"
@@ -1161647,7 +1161943,7 @@
             {
               "locator": "Proposition (A bound for individual biases across base twists).",
               "kind": "proposition",
-              "line": 263,
+              "line": 268,
               "title": "Proposition (A bound for individual biases across base twists).",
               "nodes": [
                 "ARITH-HECKE-PRIME-BIAS"
@@ -1161657,7 +1161953,7 @@
             {
               "locator": "Theorem (The graph of second pairings).",
               "kind": "theorem",
-              "line": 345,
+              "line": 350,
               "title": "Theorem (The graph of second pairings).",
               "nodes": [
                 "ARITH-HECKE-PAIRING-GRAPH"
@@ -1161667,7 +1161963,7 @@
             {
               "locator": "Theorem (Quadratic law for the second bit).",
               "kind": "theorem",
-              "line": 542,
+              "line": 547,
               "title": "Theorem (Quadratic law for the second bit).",
               "nodes": [
                 "ARITH-HECKE-PAIRING-SUBPRODUCTS"
@@ -1161677,7 +1161973,7 @@
             {
               "locator": "Corollary (The coloured four-cycle law).",
               "kind": "corollary",
-              "line": 688,
+              "line": 693,
               "title": "Corollary (The coloured four-cycle law).",
               "nodes": [
                 "ARITH-HECKE-PAIRING-COLOURS"
@@ -1163400,7 +1163696,7 @@
         },
         {
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
-          "sha256": "126e66828ca7a651317811672de3334e83486c02d1b01905ca7afd0e1843f0b3",
+          "sha256": "aef7cbf3d1f35e72d70f415ccff55694395774506bff3aa2b6c3dd23ea913b54",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-CUBE-RECIPROCITY",
@@ -1163432,7 +1163728,7 @@
             {
               "locator": "Theorem (Higher reciprocity).",
               "kind": "theorem",
-              "line": 91,
+              "line": 95,
               "title": "Theorem (Higher reciprocity).",
               "nodes": [
                 "ARITH-HECKE-CUBE-RECIPROCITY"
@@ -1163442,7 +1163738,7 @@
             {
               "locator": "Theorem (Uniform coefficients).",
               "kind": "theorem",
-              "line": 211,
+              "line": 215,
               "title": "Theorem (Uniform coefficients).",
               "nodes": [
                 "ARITH-HECKE-CUBE-COEFFICIENTS"
@@ -1163452,7 +1163748,7 @@
             {
               "locator": "Corollary (Simultaneous prescription).",
               "kind": "corollary",
-              "line": 454,
+              "line": 458,
               "title": "Corollary (Simultaneous prescription).",
               "nodes": [
                 "ARITH-HECKE-CUBE-PRIMARY"
@@ -1163462,7 +1163758,7 @@
             {
               "locator": "Theorem (Integral change of field).",
               "kind": "theorem",
-              "line": 551,
+              "line": 555,
               "title": "Theorem (Integral change of field).",
               "nodes": [
                 "ARITH-HECKE-CUBE-FIELD-CHANGE"
@@ -1163472,7 +1163768,7 @@
             {
               "locator": "Corollary (A pair of order-eight classes).",
               "kind": "corollary",
-              "line": 660,
+              "line": 664,
               "title": "Corollary (A pair of order-eight classes).",
               "nodes": [
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
@@ -1164349,6 +1164645,87 @@
               "title": "Proposition (Signed descent with transposition primes).",
               "nodes": [
                 "ARITH-HECKE-SHA-SIGNED-DESCENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_growing_pairings.py",
+          "sha256": "e873506776673ff51a1db240ebc49f4d70ac1a386d98b7b4aac8c431b8fe55ca",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-CUBE-OVERLAPS"
+          ],
+          "gaps": [],
+          "explanation": "Exact graph enumeration on six vertices and component counts with binary homogeneous form ranks for paired partitions of nine, ten and twelve positions. Finite tests only.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
+          "sha256": "875d6b4b8698ce4db23d8acf4901fcb380e10caa2887e7fee19e675c9ee5045a",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-GRAPH-THRESHOLDS",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "SRC-HECKE-CUBE-OVERLAPS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+          ],
+          "gaps": [],
+          "explanation": "Uniform exceptional-field estimates, the labelled tail, overlapping partitions and simultaneous Selmer survival in conductor order.",
+          "statements": [
+            {
+              "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)",
+              "nodes": [
+                "ARITH-HECKE-GROWING-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty",
+              "kind": "theorem",
+              "line": 225,
+              "title": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-THRESHOLDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\).",
+              "kind": "theorem",
+              "line": 416,
+              "title": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\).",
+              "nodes": [
+                "ARITH-HECKE-GROWING-HYPERGRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),",
+              "kind": "theorem",
+              "line": 565,
+              "title": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),",
+              "nodes": [
+                "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES"
               ],
               "mapping_kind": "exact-statement"
             }

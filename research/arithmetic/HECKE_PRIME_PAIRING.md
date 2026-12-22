@@ -6,6 +6,11 @@ The [quadratic law](#reciprocity-on-all-subproducts) then determines
 the bits on all subproducts from this graph and the individual bits.
 The individual prime distribution remains open here.
 
+For a growing number of primes see [Selmer graphs and surviving
+cubes](HECKE_GROWING_PAIRINGS.md). It gives a total variation
+estimate, a small-prime obstruction at typical conductor size and
+the asymptotic maximum number of vertices with no edges.
+
 Put \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and \(A_m=A^{(m)}\).
 The opposite vertices \(73,239\) of the
 [431 cycle](HECKE_PRIME_DEPTH.md#the-cycle-at-431) give the factor

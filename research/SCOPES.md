@@ -102083,6 +102083,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Primary Poitou–Tate argument and a quadratic tower. Full finiteness at other primes is unnecessary. Written proof and finite algebra tests only. No final radicands certified by second pairings, independent review or formal verification.
 
+### ARITH-HECKE-GROWING-GRAPH
+
+[Growing second-pairing graphs in conductor order](arithmetic/HECKE_GROWING_PAIRINGS.md)
+
+**Exact scope:** For the fixed opposite plane, k eligible primes of first bit zero, product at most X, L=log log X and k at most C L, the two graphs with the actual vertex labels have total variation error O_C(exp(-v)+k(1+log(2+log(k+1)+v))/L) for 1 <= v <= log L. Beyond O_C(log log k) initial vertices the induced graphs approach independent uniform graphs even with the remaining observations retained.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Faithful quotients ramify at a duplicated prime. Row replacement with an ordered cutoff. Internal written proof. No independent review or formal verification.
+
+### ARITH-HECKE-GRAPH-THRESHOLDS
+
+[The small prime obstruction and switching thresholds](arithmetic/HECKE_GROWING_PAIRINGS.md)
+
+**Exact scope:** Full graph convergence requires k=o(log log X). Modulo switching this is sufficient, as it is for the raw graph if the individual bit is a finite Frobenius label. Uniformly over arbitrary switches the exact condition is k(1+log log(k+3))=o(log log X). The intermediate range for the actual individual bit remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Forced initial vertices, a synthetic switch and a growing compositum estimate for even rows. Internal written proof. No independent review or formal verification.
+
+### ARITH-HECKE-GROWING-HYPERGRAPH
+
+[The growing complex of surviving Selmer cubes](arithmetic/HECKE_GROWING_PAIRINGS.md)
+
+**Exact scope:** Fixed height j at least two on disjoint blocks of s >= j admissible primes. In either population the observable face tests have the fair-coin law up to total variation O(k(1+log k)/log log X+exp(-k^(j+1))). At typical size one may trim the first O(log k) prime positions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Omitted-coordinate estimate with a common inactive multiplier and fixed height. No untrimmed relative claim for rare histories. Internal written proof. No independent review or formal verification.
+
+### ARITH-HECKE-MAXIMAL-DISJOINT-CUBES
+
+[Largest simultaneous surviving cubes on disjoint prime supports](arithmetic/HECKE_GROWING_PAIRINGS.md)
+
+**Exact scope:** For k growing up to C log log X and at typical conductor size, the largest independent vertex set has size asymptotic in probability to 2 log_2 k in the first-zero population. At each fixed height j >= 2 the maximum dimension with arbitrary disjoint directions is asymptotic to ((j-1)! k log_2 k)^(1/j) in either population. Separate laws for prescribed and bounded blocks and for overlapping linear subspaces at height two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two-system second moment using the subset matching graph of the closed components. Small overlap checks test the combinatorics only. Internal written proof. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

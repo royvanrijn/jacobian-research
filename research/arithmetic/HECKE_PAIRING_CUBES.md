@@ -10,6 +10,10 @@ order. In particular *fourteen* of the fifteen nonempty twists can
 have rank zero and primary group \((\mathbb Z/8)^2\) at once. All
 fifteen cannot.
 
+The [growing-dimension result](HECKE_GROWING_PAIRINGS.md)
+counts the largest surviving cube both for a partition fixed in
+advance and for disjoint blocks chosen after the pairings are known.
+
 Two different principles explain the answer.
 
 * Taking a difference in one direction lowers the pairing height by one.

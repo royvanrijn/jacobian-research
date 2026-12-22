@@ -2840,6 +2840,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The sharp multiquadratic exponent with all rational groups fixed | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
 | An integral biquadratic action at exponent sixteen | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
 | Local permutation modules in signed descent | Internal result | proved | [Source](HECKE_SHA_EXPONENT.md) |
+| Growing second-pairing graphs in conductor order | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
+| The small prime obstruction and switching thresholds | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
+| The growing complex of surviving Selmer cubes | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
+| Largest simultaneous surviving cubes on disjoint prime supports | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
