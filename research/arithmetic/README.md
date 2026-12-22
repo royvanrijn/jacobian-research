@@ -2755,6 +2755,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Degrees for simultaneous additivity | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | The full sign quotient and the Manin index | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Prime levels through 4751 and odd squarefree levels through 1000 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Theorem (A finite upper bound and one remaining equation). | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
+| Theorem (The two-degree calculation at the split level). | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
+| Theorem (Failure of the split marked comparison at 431). | Internal result | proved | [Source](HECKE_BIANCHI_COMPARISON.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
@@ -3117,7 +3120,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
-- **mathematical / open:** [For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
+- **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

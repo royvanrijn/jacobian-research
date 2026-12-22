@@ -1,13 +1,14 @@
 # The split dyadic problem over an imaginary quadratic field
 
-There are three separate issues at two. What does the derived
-deformation ring look like? Which finite computations could certify
-an integral comparison? Could a free module over the derived ring
-give the automorphic complex? For the marked problem below the
-last question has a negative answer under self-duality. This still
-allows an integral comparison with a nonfree module. These are internal
-proofs under the stated hypotheses. The example at the end of the
-Galois calculation gives a base-change quotient, leaving the full comparison open.
+At the restriction of the level-431 system to \(\mathbb Q(\sqrt{-7})\)
+the proposed integral comparison fails for the effective constant
+coefficient complex. The marked equations allow at most 32 dimensions
+modulo two. The selected Hecke action attains this bound and even
+matches the predicted quadratic products. At precision 256 its kernel
+of multiplication by two needs **three generators**. Equality with the
+Galois ring would allow at most two. The calculation below proves
+this obstruction without assuming a marked representation into the
+full derived Hecke image.
 
 Use constant coefficients \(W\). Integral \(H^1\) is torsion-free by
 universal coefficients. The extra mod-two classes in degree one
@@ -161,8 +162,7 @@ resolvent differs from \(F\), retaining \(S_3\) and absolute
 irreducibility. The only odd ramification is simple at \(431\).
 Both \(2\) and \(431\) split in \(F\), and the quadratic Minkowski
 bound \(2\sqrt7/\pi<2\) gives class number one. This checks the
-residual inputs. Finiteness of the marked special fibre and the
-automorphic comparison at this level remain to be shown.
+residual inputs. The marked special fibre is bounded below in the next calculation and bounded above in the following section.
 
 There is an unconditional quotient at this input. Put \(k=\mathbb F_2\)
 and write \(R_F\) for the classical marked ring without assuming
@@ -185,9 +185,119 @@ the underlying residual representation fixed. Indeed the new unit
 The tangent difference of the two marks detects this extra direction
 and kills every restriction. Thus
 \(\dim_k\mathfrak m_{R_F}/(2,\mathfrak m_{R_F}^2)\ge4\).
-If the special fibre is finite, \(\pi_1\mathscr R_F\) therefore
+Since finiteness is proved below, \(\pi_1\mathscr R_F\) therefore
 has rank at least four by the **rank-four quotient**. The tangent
 bound alone would not give this conclusion.
+
+## The marked special fibre at 431
+
+Write \(o=(1+\sqrt{-7})/2\), \(K=F(r)\) with \(r^3-r-8=0\),
+and \(W=\mathbb Z_2\). Use the two variable tame signs and the two
+independent dyadic units throughout. In the rest of the note a
+suffix \([2]\) on a module denotes the kernel of multiplication by
+two, and \(\mu\) counts generators over the indicated local ring.
+
+**Theorem (A finite upper bound and one remaining equation).**
+The marked ring \(R_F\) has relative cotangent dimension seven and
+\(\dim_k R_F/2\le32\). It has a presentation \(S/(f)\) with \(S\)
+finite free over \(W\) of rank at most 32. If the upper bound is attained, then
+\[
+  \mu_{R_F}(R_F[2])\le1,\qquad
+  \mu_{R_F/2^n}((R_F/2^n)[2])\le2\quad(n\ge1).
+\]
+No automorphic length or Galois representation with Hecke coefficients
+is used here.
+
+**Proof.** The trace-zero matrices form the permutation module on
+\(E_{12},E_{21},I+E_{12}+E_{21}\), whose sum is \(I\).
+Apply Shapiro and Kummer theory to the global cocycle. Conjugation
+by a matrix of trace one removes the class of \(-431\) since conjugation
+on an order-three residual matrix interchanges it with its inverse
+exactly on odd permutations, and the two differ by \(I\).
+At each prime above 431 the trace condition on a tame generator
+annuls the sum of the two exchanged coefficients. This sum is the
+Kummer character on the square of that generator at the ramified
+prime of \(K\). Thus valuations are even except at the two simple
+primes over 431. At the dyadic places this uses the finite flat unit
+test on each entry. Conversely the unit characters give all local
+tangents since the six minors in P10.1 have no linear terms.
+The tame trace test suffices because the residual transvection
+gives a basis \(((\rho(\tau)-1)v,v)\) and the tame equation
+recovers the quotient sign. The marks at two are free tangents.
+
+The [field calculation](hecke-slice-profiles/replay/check_bianchi_431_galois.py)
+certifies \(\mathrm{Cl}(K)=C_2\) by PARI's bnfcertify.
+The roots of unity have order two and the unit rank is two.
+The two primes of \(F\) have generators \(\pi=11+10o\) and its
+conjugate, each odd at just one simple prime and even at the
+ramified primes. Modulo \(-431\), take the five Kummer coordinates
+\(a,b,x,y,c\) in order on \(-1,\pi\), the two fundamental units in
+the checker, and a generator of the square of a nonprincipal ideal.
+Independence and spanning follow from valuations and the exact
+sequence from units modulo squares to even-valuation classes to
+the class group killed by two.
+
+Here are the dyadic unit residues modulo eight after removing
+even valuations by powers of four. Order the three coordinates
+by \(2r+1=1,3,7\bmod8\) at each place independently.
+
+| \(2o+1\bmod8\) | \(2r+1\bmod8\) | \(a,b,x,y,c\) |
+|---|---|---|
+| 7 | 1 | 7,1,3,1,1 |
+| 7 | 3 | 7,1,1,5,3 |
+| 7 | 7 | 7,1,5,5,3 |
+| 5 | 1 | 7,7,3,5,1 |
+| 5 | 3 | 7,7,1,3,3 |
+| 5 | 7 | 7,7,5,7,3 |
+
+The bits for reciprocity at \(-1,2\) select residues
+\(\{3,7\},\{3,5\}\), respectively. Subtract the ordinary unit
+from the second matrix at each place and denote its resulting
+diagonal entry by \(z,h\), respectively. The two linearised
+concatenations are
+\[
+ M=\begin{pmatrix}a+c&x+c&z&y+c\\0&a+c&x&z\end{pmatrix},
+\qquad
+ N=\begin{pmatrix}a+b+y+c&x+y+c&h&y+c\\0&a+b+y+c&x+y&h\end{pmatrix}.
+\]
+At 431 choose Frobenius with trivial residual image by adjusting
+by inertia. The tame relation forces the exchanged coefficients
+on it to agree. Their common value gives the quotient diagonal,
+read at the ramified prime of \(K\) by the quadratic residue of
+the unit part. **Remove powers of \(-431\)**, the square of a local
+uniformiser. Dividing by the opposite sign changes a residue bit.
+At \(o=42,390\bmod431\) the readings are \(a+b+y,a\).
+In particular the second sign square gives \(a^2\) in degree two.
+
+In the polynomial ring in these seven variables the twelve minors
+and \(a^2\) give Hilbert function \((1,7,15,9)\) and zero in degree
+four. The checker reduces this ideal over \(k\). The other square
+adds nothing since \((b+y)^2\) is the sum of the first minors.
+The associated graded ring of \(R_F/2\) is a quotient, proving
+finiteness. In particular the earlier excess calculation applies
+and the derived first homotopy has rank at least four.
+
+To see why **one** equation remains, work in \(B\) of that calculation.
+Modulo two it has cotangent dimension \(14+g\) by P10.1.
+Select \(7+g\) independent linear parts among the \(9+g\) cuts,
+by an invertible change. After these cuts the degree-two relations
+from the ambient ring are exactly the span of the twelve minors
+above. Indeed, eliminate the linear variables in the ambient power
+series ring before imposing the minors, which start in degree two.
+The square \(a^2\) is independent of that span by the dimension
+15 in degree two. Lift the actual tame sign equation to this
+intermediate ring. It belongs to the ideal of the last two cuts,
+and some coefficient is a unit since both cuts have zero linear
+part modulo two. Use it as the penultimate cut. This gives
+\(S/2\) of length at most 32. The \(8+g\) cuts together with two
+are a system of parameters in the Cohen–Macaulay ring \(B\), so
+\(S\) is finite free over \(W\). For any ideal \(I\subset S\),
+multiplication by two gives an injection
+\((S/I)[2]\hookrightarrow I/2I\), an isomorphism if \(I\subset2S\).
+If \(\dim_k R_F/2=32\), equality of lengths forces \(f\in2S\).
+Apply the isomorphism to \((f)\) and \((f,2^n)\). The hypothesis
+of equality matters since a submodule of a cyclic module can have
+several generators. \(\square\)
 
 ## The integral action at finite precision
 
@@ -362,13 +472,340 @@ The assignment is injective by perfectness and faithfulness.
 Thus \(9\le b(b+1)/2\), forcing \(b\ge4\). An alternating
 pairing is not assumed.
 
-### The missing arithmetic comparison
+## The automorphic calculation at 431
 
-At the restriction of the 431 system to \(\mathbb Q(\sqrt{-7})\),
-the next test is the localised differential in degrees one and two,
-including the elementary divisors at two and both ordinary marks.
-One needs the full marked Galois representation into the Hecke
-image, finiteness of the special fibre and matching lengths in
-the finite precision test. Even then a comparison with a geometric
-derived action would require constructing a compatible nonfree
-module and its operations. No such arithmetic comparison is claimed.
+Use trivial central character, constant weight-two coefficients and the
+**effective** group \(\Gamma=\Gamma_0((431))\) in
+\(\mathrm{PGL}_2(\mathcal O_F)\). The two dyadic operators are the
+hyperspecial \(T_v\), or equivalently their ordinary units, the unique
+roots congruent to one of \(X^2-T_vX+2\). The inverse formula is
+\(T_v=\alpha_v+2/\alpha_v\). No extra diamond variables or finite-level
+Iwahori torsion at two are included. Take the residual system given by
+restriction, using the spherical operators and the two normalised
+Atkin–Lehner signs at 431. Write \(T\) for the image in \(D(W)\).
+For the calculation use its subalgebra \(T^\circ\) generated by the
+thirteen spherical operators at the following principal primes in the order shown.
+\[
+ 3,\ o,\ 1-o,\ 1+2o,\ 3-2o,\ 5,\ -1+2o,\ -5+2o,\
+ 3+2o,\ -3+4o,\ -1+4o,\ -5+4o,\ 1+4o .
+\]
+This choice makes the obstruction independent of any claim that a
+finite list already generates the full image.
+
+**Theorem (The two-degree calculation at the split level).**
+The localised complex \(C\) has a perfect duality
+\(C\simeq\mathbf R\operatorname{Hom}_W(C,W)[-3]\).
+Its integral cohomology is
+\[
+ H^1=W^4,\qquad
+ H^2=W^4\oplus C_2^{18}\oplus C_4^4\oplus C_8^2
+                 \oplus C_{16}^2\oplus C_{128}^2 ,
+\]
+where \(C_d=W/dW\). All other groups vanish. The spherical and
+sign operators are self-adjoint. The algebra \(T^\circ/2\) has
+Hilbert function \((1,7,15,9)\), and
+\[
+  \mu_{T^\circ}(T^\circ[2])=2,\qquad
+  \mu_{T^\circ/256}((T^\circ/256)[2])=3 .
+\]
+
+**Proof. Boundary and stabilisers.** First localise at the eigenvalue
+one modulo two for \(T_{(3)}\). The cubic is irreducible modulo three
+and three is inert, so the residual trace of the squared three-cycle
+is one. Let \(Y\) be the compact Borel–Serre manifold with boundary
+for the determinant-one subgroup in the effective group. That subgroup is
+torsion-free at this level. A nonidentity finite-order element in
+the projective determinant-one group would have trace \(0,\pm1\)
+on a determinant-one lift. Its characteristic polynomial cannot
+have an eigenline modulo 431 since \(-1,-3\) are nonsquares.
+The quotient acting on \(Y\) is \(G=C_2\), represented by
+\(\operatorname{diag}(-1,1)\). Use homotopy invariants of cellular
+cochains, including boundary cochains. This retains even stabilisers.
+
+The four cusps are labelled by whether each reduction is infinity.
+Indeed upper translations give all finite shifts independently by
+the Chinese remainder theorem. At each cusp the correspondence at
+three has two pieces, of degrees one and nine on one leg and nine
+and one on the other. These are the two translation orbits at
+three, since the width is prime to three. Both return to the same
+cusp. To see the action in cusp coordinates choose an integral
+unimodular frame taking infinity to that cusp. After returning the
+image by a level element, the triangular map has diagonal ratio
+\(3\) or \(1/3\), up to a unit. The return preserves the two
+level flags. On the cohomology of the translation lattice modulo
+two both scalings are identity. The unit quotient is unchanged,
+and the transfer indices are odd. Thus the sum acts by zero on
+the associated graded of the cusp group cohomology
+spectral sequence over \(k\). This kills the boundary after
+localisation, also integrally by finite generation in each degree.
+
+There is a second check for duality. Every nontrivial point
+stabiliser is \(C_2\), represented by a determinant-minus-one
+involution with eigenvalues \(1,-1\). Its axis joins rational
+cusps. Its centraliser fixing the endpoints acts through units
+on both eigenlattices, hence gives just the involution projectively.
+An endpoint interchange would fix a point of the axis and enlarge
+the finite stabiliser. Thus the fixed locus upstairs consists of
+disjoint intervals, with endpoints on the boundary. This also follows
+at a cusp from the fixed points of negation on its translation torus.
+
+For either absolute or relative cellular cochains the Tate complex
+for \(G\) reduces to the fixed intervals. In fact the kernel of
+restriction to the fixed set has a finite filtration by free
+cell orbits, with zero Tate complex. In the pullback and transfer
+at three only fixed sheets survive. One can see this on an
+equivariant subdivision of the covering correspondence, where
+nonfixed lifts above a fixed cell are exchanged in pairs. There
+are exactly two fixed neighbours, the two eigenlines over
+\(\mathbb F_9\). For the stabiliser matrix \(s\) take the projectors
+\(e_\pm=(1\pm s)/2\). The maps \(1+2e_\pm\) are integral of
+determinant three, preserve the level flags, and represent these
+two sheets. They commute with \(s\) and preserve both endpoints.
+Thus on fixed intervals both maps return to the same component
+with degree one, also relative to endpoints. Their sum vanishes
+on Tate cohomology. This argument uses the principal prime
+\((3)\), so clearing the projector denominators introduces no
+other Hecke correspondence.
+
+Consequently after this localisation the norm from homotopy
+coinvariants to homotopy invariants is an equivalence for both
+complexes. More explicitly one may split the \(T_{(3)}\)-primary
+idempotent on the bounded upstairs complexes in the equivariant
+derived category. Their endomorphism modules in degree zero are
+finite over \(W\) by the finite-group spectral sequence. Taking
+Tate commutes with the splitting. Homotopy invariants are bounded
+below and homotopy coinvariants bounded above, hence their common
+value is perfect over \(W\). Equivariant Poincaré–Lefschetz duality
+on \(Y\), followed by duality between coinvariants and invariants,
+gives the claimed duality after boundary elimination. For
+correspondences use the subgroup of the determinant-one group
+cut out by the additional flag, with the same determinant quotient
+on both legs. Equivalently take the equivariant maps up to the
+deck identifications on the two covers. Transfer and restriction
+are adjoint and the norm is natural. The transpose double coset is
+the original one up to a central scalar at spherical primes.
+The two normalisers square to central scalars in the level double
+coset. Thus each mark and each ordinary root is self-adjoint.
+The first localisation kills degree zero since \(T_{(3)}=10\) on
+constants. Duality, torsion-freeness in degree one and the relative
+coefficient sequence leave just degrees one and two.
+
+**Relative symbols.** The
+[automorphic checker](hecke-slice-profiles/replay/check_bianchi_431.py)
+works first with the entire relative group in degree one.
+Put \(S_0=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\),
+\(D=\operatorname{diag}(-1,1)\), and write \(t_b\) for translation.
+Use the [presentation of Kızılaslan–Şengün, §4.1](https://eprints.whiterose.ac.uk/id/eprint/135164/1/kizilaslan_sengun_revised.pdf#page=8)
+and adjoin \(D\), commuting with \(S_0\) projectively and inverting
+translations. By relative Shapiro the coefficient module is functions
+on the cosets, indexed by bottom rows in
+\(\mathbb P^1(\mathbb F_{431})^2\) using \(o=42,390\).
+Normalise a relative cocycle to zero on the stabiliser of infinity
+by subtracting its boundary primitive. The remaining value \(v\)
+on \(S_0\) determines it uniquely. In right row notation put
+\(A=S_0t_1,\ B=S_0t_{1-o},\ L=B S_0t_o\). The relations are
+\[
+ v(sD)=v(s),\quad v(sS_0)=-v(s),\quad
+ \sum_{j=0}^2v(sA^j)=0,\quad
+ v(s)+v(sB)+v(sL)+v(sLB)=0 .
+\]
+In particular a sign conflict imposes \(2v=0\). These equations
+present the relative degree-one functor at **every** precision.
+For a prime generator \(d\) apply the triangular representatives
+\(\operatorname{diag}(d,1)\) and
+\(\left(\begin{smallmatrix}1&b\\0&d\end{smallmatrix}\right)\),
+\(b\bmod d\), to the unimodular edge from infinity to zero.
+Reindex after the coset frame \(g\) by writing \(\alpha g=g'\alpha'\).
+Then \(g'\) has bottom row projectively that of \(g\,\mathrm{adj}(\alpha')\)
+at the level. Subdivide the edge ending at \(b/d\) by Euclidean
+division. The first subdivision matrix is
+\(\left(\begin{smallmatrix}d&-b\\0&1\end{smallmatrix}\right)t_q\)
+on rows, for the first quotient \(q\). Invert the remainder and
+iterate. This is the formula in decom and image. The test on
+the norm of every remainder is exact.
+
+After identifying signed columns and removing repeated equations,
+the matrix has size \(77774\) by \(46658\) and binary nullity 196.
+For clarity, let \(H\) be this matrix and let \(Y_i\) be independent
+modulo two with \(HY_i=0\bmod 2^{s_i}\). At height \(j\) reduce
+the errors \(HY_i/2^{s_i}\) in the binary cokernel using the same
+linear section on the image. Keep the independent errors, in
+increasing order of \(s_i\). A dependent column of height \(j\)
+lifts by adding the corresponding \(2^{j-s_i}Y_i\) and a binary
+correction times \(2^j\). This is Smith elimination by induction.
+The scaled columns \(2^{j-s_i}Y_i\) generate the kernel at precision
+\(j\), and a combination lifts exactly when its error vanishes in
+the cokernel. Retaining earlier independent errors allows every
+choice of lower digits. The checker verifies the original equations
+at each step through 15.
+
+**Localisation and free rank.** For the first four operators project
+onto the generalised eigenvalue one modulo two by characteristic
+polynomials and the Chinese remainder theorem. Lift the product of
+these projectors by raising to 256 at precision eight. Its square
+equals itself. The successive dimensions of the reductions to
+precision one of symbols lifting through \(j=1,\ldots,8\) are
+\[
+                 32,\ 14,\ 10,\ 8,\ 6,\ 6,\ 6,\ 4 .
+\]
+For the lower bound on free rank use cyclic base change of the four
+characteristic-zero points at 431. See the [local base change rules
+of Şengün–Tsaknias, §1](https://arxiv.org/pdf/1310.5385#page=1)
+and the [weight-two cohomological identification in Cremona–Pacetti](https://www.famaf.unc.edu.ar/~apacetti/papers/curves.pdf#page=4).
+At 431 both places are split and the conductor exponent stays one.
+Unramified parameters remain unramified at seven. Neither a self
+twist nor an identification by the quadratic twist of \(F\) is
+possible since that twist introduces ramification at seven.
+Thus the four cuspidal base changes are distinct and all have
+the stated residual system. This exhausts the four liftable classes
+at precision eight. The coefficient sequence now gives exactly the
+displayed elementary divisors. A model over \(W\) consists of four
+free terms in each degree and one differential \(2^j\) from degree
+one to degree two for each cyclic summand of that order.
+
+There is no further local splitting. On the 32-dimensional binary
+space the thirteen residual differences generate a nilpotent ideal
+of fourth power zero. Their common kernel has dimension four.
+The simultaneous commutant has dimension 39 and restricts to
+scalars on that kernel, as checked by solving the commutation
+equations. Any nonzero invariant direct summand meets the kernel,
+so a commuting idempotent is zero or one. Duality and Nakayama
+detect any further Hecke summand in degree one modulo two. The
+rank-four base changes identify the residual system on this
+unique block. The two dyadic operators differ by a map of rank 18
+on that binary space.
+
+**The image and the invisible maps.** For these cohomology groups
+the ambient Ext ideal of the finite precision theorem is
+\[
+  C_2^{72}\oplus C_4^{16}\oplus C_8^8\oplus C_{16}^8\oplus C_{128}^8 .
+\]
+It is essential to retain its off-diagonal action on coefficients.
+Here the map from the derived Hecke image to the integral
+cohomology image is injective for a separate reason. A pure
+Ext endomorphism dualises to a map from the free quotient of
+\(H^2\) into its torsion. In the split model this is the isomorphism
+\[
+ \operatorname{Ext}^1_W(N,M_1)
+ \simeq\operatorname{Hom}_W(M_1^\vee,\operatorname{Ext}^1_W(N,W)).
+\]
+A nonzero such map is visible on the dual cohomology, hence a
+self-adjoint pure Ext element is zero. This applies to every
+polynomial in the commuting self-adjoint operators. It does not
+supply a Hecke-equivariant splitting. Similarly at precision eight
+perfect duality over the self-injective ring \(W/256\) makes the
+action on degree one alone faithful on the simultaneous image.
+
+In the Smith coordinates the checker computes \(X_{ij}\) from
+the image of \(Y_j\) modulo \(m_j=2^{\min(s_j,8)}\), expanding
+in the unscaled \(Y_i\) by inverting a unit minor. One has
+\(m_j\mid m_i X_{ij}\). Thus the action on the actual generators
+\((256/m_j)Y_j\) has entries \(m_iX_{ij}/m_j\bmod m_i\).
+Ordinary matrix products with column reductions give composition
+in unscaled coordinates. To test equality embed each matrix
+additively as \(X\,\mathrm{diag}(256/m_j)\bmod256\).
+Left multiplication in this embedding is ordinary matrix
+multiplication. The checker verifies the inverse maps onto the
+projected summand with the divisibilities in both directions.
+
+The last four projected columns lift through precision 15.
+Their reductions at eight span the reduction of \(H^1(C)\),
+since \(15-8=7\) kills the torsion in the coefficient sequence.
+On these four columns the generated algebra modulo two has
+dimension four. In characteristic zero it acts diagonally on
+the four base changes. The rank is therefore four and the image
+on the free lattice is saturated, by the four independent
+reductions. The adjoints give the same saturation on both free
+quotients together. Thus \(s=7,a=0\) in the finite precision
+theorem and the simultaneous image is exactly \(T^\circ/256\).
+
+Starting at the identity, adjoin products with the thirteen
+operators while the additive span grows, using binary Smith
+pivots in the embedding above. The resulting image has length
+86 and the following cyclic multiplicities.
+
+| exponent \(j\) in \(2^j\) | 1 | 2 | 3 | 4 | 5 | 6 | 7 | 8 |
+|---|---:|---:|---:|---:|---:|---:|---:|---:|
+| multiplicity | 17 | 5 | 2 | 2 | 0 | 1 | 1 | 4 |
+
+The action at precision one has dimension 32, so detects the
+entire reduction of this algebra. The dimensions of successive
+radical powers are \(32,31,24,9,0\). Choose 32 products independent
+at precision one. They generate by Nakayama. For their embedded
+matrices take successive inverse images of divisibility by
+\(2^j\) through \(j=7\) on the coefficient lattice. Divide the
+resulting matrices by 128 and reduce modulo two. Their span
+has dimension 32 and left multiplication by all thirteen residual
+differences gives a span of dimension 29. This gives
+\(32-29=3\) generators for the kernel of two at precision eight.
+Restricting to the kernel on the four free columns removes the
+four order-256 summands' elements of order two, by saturation.
+What remains is exactly \(T^\circ[2]\), since the torsion exponent
+divides 128. Its radical layers have cumulative dimensions
+\(28,26,19,4,0\), giving \(28-26=2\) generators. \(\square\)
+
+### What does match modulo two
+
+There is a check stronger than agreement of Hilbert functions with
+an upper bound. Let each operator denote its residual difference
+in the cotangent space of \(T^\circ/2\). The field calculator reads
+the eleven odd traces in list order as
+\[
+ b,\ a+b+x,\ a+x,\ 0,\ c,\ a+x,\ a+b+x,\ 0,\ 0,\ x,\ x+y .
+\]
+For a three-cycle the derivative of trace is the sum of all three
+coefficients, read on its cube. For a transposition it is the sum
+of the exchanged coefficients, read on its square. These are
+ordinary quadratic residues at the corresponding primes of \(K\).
+The mark at \(1-o\) contributes \(z+x+y+c\), that at \(o\)
+contributes \(h+x+c\). The order matters since \(2o+1\equiv7\)
+at \(1-o\). The operator calculation in traces_and_minors verifies
+these linear dependencies and the twelve minors and tame square
+modulo the radical cube. The resulting seven variables generate,
+and equality of dimensions identifies the **associated graded of
+the selected image modulo two** with the displayed homogeneous
+upper algebra. This test does not construct a global Galois lift.
+
+## The integral obstruction
+
+**Theorem (Failure of the split marked comparison at 431).**
+For the effective complex and local conditions above there is
+no integral isomorphism \(R_F\simeq T\). This holds also for any
+intermediate Hecke image containing \(T^\circ\) on this same
+complex. In particular a derived comparison inducing that
+degree-zero identification is impossible.
+
+**Proof.** Any such image has reduction of dimension at least
+32 by its action on degree one modulo two. An isomorphism would
+force the Galois bound to be attained. The selected operators
+then already span the full reduction, and Nakayama forces the
+image to equal \(T^\circ\). But at precision 256 the kernel of
+two needs three generators, whereas \(S/(f,256)\) permits at most
+two. Equivalently the integral kernels need two and at most one,
+respectively. This contradiction requires no generation conjecture
+for the full image and no assumed map from the deformation ring.
+
+If a surjection \(R_F\to T\) is constructed, the same equalities
+modulo two give \(T=T^\circ\) and \(R_F=S/(f)\) with \(f\in2S\).
+The kernel \(J\) of \(S\to T\) lies in \(2S\) and \(J/2J=T[2]\),
+so it needs exactly two generators. The length test must fail,
+with \(\operatorname{length}(R_F/256)\ge87\) against 86. This
+isolates an extra integral relation even in that case. \(\square\)
+
+Run the two linked checkers from the replay directory with
+Sage 10.9, PARI/GP, g++ and M4RI. No precomputed Hecke table is read.
+
+    sage -python check_bianchi_431_galois.py
+    sage -python check_bianchi_431.py
+    python3 check_bianchi_coefficients.py
+
+These are internal computations and proofs. The most useful
+independent checks are the equivariant fixed-sheet transfer,
+the relative pointed determinant count and a second implementation
+of the unequal-exponent action. The remaining arithmetic question
+is whether the full image carries the specified marked representation
+at all, and whether a compatible nonfree action exists **through
+a proper quotient**. The obstruction does not rule out such an
+action. It concerns this minimal marked problem and effective level,
+without any conclusion about other Bianchi levels or modified
+deformation conditions.

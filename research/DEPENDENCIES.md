@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20134 claim/source nodes, 16426 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 712; proved: 19205.
+The graph contains 20140 claim/source nodes, 16429 implication rules and 150 documented equivalence components. conditional: 171; falsified: 46; open: 712; proved: 19211.
 
 The complete endpoint inventory contains 877 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11620,6 +11620,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SLOPE-DEGREES](arithmetic/HECKE_PRIME_DEPTH.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-MANIN-SIGN-BOUND](arithmetic/HECKE_PRIME_DEPTH.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-MANIN-PRIME-4751](arithmetic/HECKE_PRIME_DEPTH.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-FINITE-431](arithmetic/HECKE_BIANCHI_COMPARISON.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-COMPLEX-431](arithmetic/HECKE_BIANCHI_COMPARISON.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-OBSTRUCTION-431](arithmetic/HECKE_BIANCHI_COMPARISON.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11698,7 +11701,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | mathematical | open | partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT | mathematical | open | partial | Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | mathematical | open | partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES (open) |
-| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically? | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
+| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level. | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
 | GAP-ARITH-HECKE-MANIN-EIGHT | mathematical | open | partial | Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large? | GAP-ARITH-HECKE-MANIN-EIGHT (open) |
 | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING | mathematical | open | partial | Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes? | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING (open) |
 | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH | mathematical | open | partial | Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q. | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH (open) |
@@ -12479,7 +12482,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6728 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6734 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

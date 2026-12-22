@@ -143716,9 +143716,9 @@
           "evidence": [],
           "id": "ARITH-HECKE-BIANCHI-EXCESS",
           "title": "One excess equation over an imaginary quadratic field",
-          "scope": "For the stated split dyadic residual problem over an imaginary quadratic field with tame detection, pointed fixed determinant, discrete marked inputs and finite classical special fibre, the derived ring has one excess equation. Only homotopy degrees zero and one can occur. The latter is free over Witt vectors of rank equal to the generic rank. A torsion quotient is discrete of type nine. At the restriction of the 431 system to Q(sqrt(-7)) a base-change quotient has rank four and the two dyadic marks give a tangent lower bound of four in total. Special-fibre finiteness remains open there.",
+          "scope": "For the stated split dyadic residual problem over an imaginary quadratic field with tame detection, pointed fixed determinant, discrete marked inputs and finite classical special fibre, the derived ring has one excess equation. Only homotopy degrees zero and one can occur. The latter is free over Witt vectors of rank equal to the generic rank. A torsion quotient is discrete of type nine. At the restriction of the 431 system to Q(sqrt(-7)) a base-change quotient has rank four and the two dyadic marks give a tangent lower bound of four in total.",
           "proof_type": "written",
-          "verification_note": "Internal written proof. Audit the fixed determinant slice and relative cells. No finiteness or Hecke comparison at the proposed Bianchi level is claimed."
+          "verification_note": "Internal written proof. Audit the fixed determinant slice and relative cells. The separate 431 calculation supplies the special-fibre bound."
         },
         {
           "checker": null,
@@ -144416,6 +144416,62 @@
           "scope": "The maximum higher-dimensional Manin index for optimal simple weight-two newform quotients of trivial character and prime level at most 4751 is four. The degree-69 orbit at 1319 attains it. The upper bound also holds at all odd squarefree levels through 1000. The degree-17, 19 and 39 quotients at 799, 943 and 1727 respectively have index exactly two.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal PARI/GP 2.15.4 computation. The rational sign sieve precedes the full splitting calculation. A separate dimension test identifies the newspace at composite level. No catalogue or GRH input. Finite ranges only. No even levels."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py",
+          "artifact_hash": "sha256:f7ce193c487de21146a39abce692ec868fa35b277a0a17750ef9218ac23b446f",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-FINITE-431",
+          "title": "Theorem (A finite upper bound and one remaining equation).",
+          "scope": "At the 431 restriction to Q(sqrt(-7)) the marked tangent has dimension seven and the special fibre has length at most 32. The ring is one equation over a finite free algebra of rank at most 32. At equality its 2-torsion is cyclic.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal field certificate and written proof. The divisibility of the last equation by two requires length equality."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+          "artifact_hash": "sha256:ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-COMPLEX-431",
+          "title": "Theorem (The two-degree calculation at the split level).",
+          "scope": "At the effective Gamma0((431)) level over Q(sqrt(-7)) the localised self-dual two-term complex has free ranks four and H2 torsion exponents 1,2,3,4,7 of multiplicities 18,4,2,2,2. The thirteen-operator subimage has length 86 modulo 256 and its kernel of two there needs three generators.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal symbol and field checks. Audit fixed-sheet transfer, duality and the unequal-exponent coordinates. The full image is not assumed to be generated by the list."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BIANCHI-OBSTRUCTION-431",
+          "title": "Theorem (Failure of the split marked comparison at 431).",
+          "scope": "The specified minimal marked deformation ring cannot equal the derived-category Hecke image on the effective (431) complex over Q(sqrt(-7)). A surjection would imply length at least 87 on the source modulo 256 against 86 on the target.",
+          "proof_type": "written",
+          "verification_note": "Internal deduction from the two finite tests under the stated local inputs. This leaves existence of a marked map with a nonzero kernel open."
         }
       ],
       "open_questions": [
@@ -145352,7 +145408,7 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?",
+          "question": "At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.",
           "source": "arithmetic/HECKE_BIANCHI_COMPARISON.md"
         },
         {
@@ -460762,7 +460818,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+            "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
             "locator": "The Galois calculation, relative tangent count"
           }
         ],
@@ -460780,7 +460836,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+            "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
             "locator": "The integral action at finite precision, elementary divisors"
           }
         ],
@@ -460798,7 +460854,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+            "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
             "locator": "Why ordinary graded freeness cannot transfer, successive cones"
           }
         ],
@@ -460806,8 +460862,8 @@
       },
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
-        "title": "A Bianchi comparison at two",
-        "scope": "For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?",
+        "title": "A marked quotient after the Bianchi obstruction",
+        "scope": "At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -460818,11 +460874,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
-            "locator": "The missing arithmetic comparison"
+            "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
+            "locator": "The integral obstruction"
           }
         ],
-        "next_action": "Check the two-degree complex, boundary and marked adjoints. Prove special-fibre finiteness and construct a representation into the full derived-category Hecke image before applying the length test."
+        "next_action": "Audit the fixed-sheet and transfer argument and the precision-eight torsion module. Test for a marked representation with nonzero comparison kernel and a coherent derived action through a quotient."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -461417,6 +461473,60 @@
           }
         ],
         "next_action": "At odd squarefree level require three matching dimensions on both sides of one rational orbit in its full sign space. Check local coefficient orders and then both saturated splitting lengths. Prime levels through 4751 and odd squarefree levels through 1000 are excluded. At even levels replace the good-reduction argument."
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-431-CLASS",
+        "title": "The Kummer coordinates and homogeneous ideal at 431",
+        "scope": "PARI certification of class group and units, tame and dyadic rows, eleven trace readings and Sage reduction of the thirteen quadratics.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py",
+            "sha256": "f7ce193c487de21146a39abce692ec868fa35b277a0a17750ef9218ac23b446f",
+            "locator": "Entire checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-431-SYMBOLS",
+        "title": "The effective relative Bianchi symbols at 431",
+        "scope": "Sage and M4RI linear algebra through precision 15 with spherical correspondences, projection, commutant and unequal-exponent Smith calculations.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+            "locator": "Entire checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-BIANCHI-431-INPUTS",
+        "title": "Bianchi presentation, cyclic base change and cohomology",
+        "scope": "The determinant-one Euclidean group presentation at discriminant -7, quadratic base change of weight-two newforms of prime level split in F with no conductor at seven and the complex cuspidal cohomology identification.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+            "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
+            "locator": "The automorphic calculation at 431, Relative symbols and Localisation and free rank"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -718661,7 +718771,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
           "locator": "Theorem (One excess equation over an imaginary quadratic field)."
         }
       },
@@ -718675,7 +718785,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
           "locator": "Theorem (A finite precision test with torsion)."
         }
       },
@@ -718690,7 +718800,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
           "locator": "Theorem (The dual generator obstruction)."
         }
       },
@@ -719340,6 +719450,55 @@
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
           "sha256": "e5382d31d3db45c78b9fc549882fc98c9b7a0b946ecefa70462b205f8950ad87",
           "locator": "Proposition (Prime levels through 4751 and odd squarefree levels through 1000)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-FINITE-431",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-EXCESS",
+          "SRC-HECKE-BIANCHI-431-CLASS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-FINITE-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
+          "locator": "Theorem (A finite upper bound and one remaining equation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-COMPLEX-431",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-PRECISION",
+          "EXT-HECKE-BIANCHI-431-INPUTS",
+          "SRC-HECKE-BIANCHI-431-SYMBOLS",
+          "SRC-HECKE-BIANCHI-431-CLASS",
+          "ARITH-HECKE-MS-PRIME-NORMAL-FORM"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-COMPLEX-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
+          "locator": "Theorem (The two-degree calculation at the split level)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-OBSTRUCTION-431",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-FINITE-431",
+          "ARITH-HECKE-BIANCHI-COMPLEX-431"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-OBSTRUCTION-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
+          "locator": "Theorem (Failure of the split marked comparison at 431)."
         }
       }
     ],
@@ -833211,6 +833370,83 @@
           "verification": "source_read",
           "verification_basis": "Question 4.4 asks whether two degree-at-least-seven orbits occur in one sign at a prime above 4751. The conditional implication and finite Manin test do not assume the answer.",
           "local_sources": []
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-PRESENTATION",
+          "title": "Torsion homology growth for noncongruence subgroups of Bianchi groups",
+          "citation": "G. Kızılaslan and M. H. Şengün, International Journal of Number Theory 16 (2020), §4.1.",
+          "identifiers": {},
+          "urls": [
+            "https://eprints.whiterose.ac.uk/id/eprint/135164/1/kizilaslan_sengun_revised.pdf#page=8"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the four defining relations for PSL2 at discriminant -7 in §4.1. The determinant quotient and boundary are treated separately.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+              "locator": "The automorphic calculation at 431",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-431-INPUTS",
+                "ARITH-HECKE-BIANCHI-COMPLEX-431"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-CYCLIC",
+          "title": "Dimension Formulae for Spaces of Lifted Bianchi Modular Forms",
+          "citation": "M. H. Şengün and P. Tsaknias, arXiv:1310.5385.",
+          "identifiers": {
+            "arxiv": "1310.5385"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1310.5385#page=1"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read §1 on cyclic base change and restriction of local parameters. At the level prime the extension splits and parameters are unramified at seven.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+              "locator": "The automorphic calculation at 431",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-431-INPUTS",
+                "ARITH-HECKE-BIANCHI-COMPLEX-431"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-COMPLEX",
+          "title": "On Elliptic Curves of prime power conductor over imaginary quadratic fields with class number one",
+          "citation": "J. Cremona and A. Pacetti, §2, p. 4.",
+          "identifiers": {},
+          "urls": [
+            "https://www.famaf.unc.edu.ar/~apacetti/papers/curves.pdf#page=4"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the weight-two GL2 level and complex cohomology comparison. Only the cuspidal contribution to the lower rank bound is used.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
+              "locator": "The automorphic calculation at 431",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-431-INPUTS",
+                "ARITH-HECKE-BIANCHI-COMPLEX-431"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1153525,12 +1153761,15 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "938101b8afb5b30a427dda3f922f8fdbce935f8c3395690b703ed39e5fdc307e",
+          "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-EXCESS",
             "ARITH-HECKE-BIANCHI-PRECISION",
-            "ARITH-HECKE-BIANCHI-DUAL"
+            "ARITH-HECKE-BIANCHI-DUAL",
+            "ARITH-HECKE-BIANCHI-FINITE-431",
+            "ARITH-HECKE-BIANCHI-COMPLEX-431",
+            "ARITH-HECKE-BIANCHI-OBSTRUCTION-431"
           ],
           "dependencies": [
             "SRC-HECKE-BIANCHI-RELATIVE",
@@ -1153543,7 +1153782,10 @@
             "SRC-HECKE-BIANCHI-COEFFICIENTS",
             "ARITH-HECKE-BIANCHI-EXCESS",
             "SRC-HECKE-BIANCHI-KOSZUL-DUAL",
-            "SRC-HECKE-BIANCHI-COEFFICIENT-TEST"
+            "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
+            "SRC-HECKE-BIANCHI-431-CLASS",
+            "EXT-HECKE-BIANCHI-431-INPUTS",
+            "SRC-HECKE-BIANCHI-431-SYMBOLS"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
@@ -1153553,7 +1153795,7 @@
             {
               "locator": "Theorem (One excess equation over an imaginary quadratic field).",
               "kind": "theorem",
-              "line": 70,
+              "line": 71,
               "title": "Theorem (One excess equation over an imaginary quadratic field).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-EXCESS"
@@ -1153563,7 +1153805,7 @@
             {
               "locator": "Theorem (A finite precision test with torsion).",
               "kind": "theorem",
-              "line": 210,
+              "line": 320,
               "title": "Theorem (A finite precision test with torsion).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-PRECISION"
@@ -1153573,10 +1153815,40 @@
             {
               "locator": "Theorem (The dual generator obstruction).",
               "kind": "theorem",
-              "line": 300,
+              "line": 410,
               "title": "Theorem (The dual generator obstruction).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-DUAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A finite upper bound and one remaining equation).",
+              "kind": "theorem",
+              "line": 199,
+              "title": "Theorem (A finite upper bound and one remaining equation).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-FINITE-431"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The two-degree calculation at the split level).",
+              "kind": "theorem",
+              "line": 494,
+              "title": "Theorem (The two-degree calculation at the split level).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-COMPLEX-431"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Failure of the split marked comparison at 431).",
+              "kind": "theorem",
+              "line": 770,
+              "title": "Theorem (Failure of the split marked comparison at 431).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-OBSTRUCTION-431"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1157282,6 +1157554,30 @@
           "gaps": [],
           "statements": [],
           "explanation": "Odd squarefree and prime sign sieve and exact Hecke and absolute symbol splitting lengths on the surviving levels and controls. The --exact-only flag omits sieve coverage."
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py",
+          "sha256": "f7ce193c487de21146a39abce692ec868fa35b277a0a17750ef9218ac23b446f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-431-CLASS"
+          ],
+          "gaps": [],
+          "explanation": "PARI certification of class group and units, tame and dyadic rows, eleven trace readings and Sage reduction of the thirteen quadratics.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+          "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-431-SYMBOLS"
+          ],
+          "gaps": [],
+          "explanation": "Sage and M4RI linear algebra through precision 15 with spherical correspondences, projection, commutant and unequal-exponent Smith calculations.",
+          "statements": []
         }
       ]
     },
