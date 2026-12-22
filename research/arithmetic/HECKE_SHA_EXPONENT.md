@@ -82,7 +82,7 @@ perfectness. For \(x,y\in X\),
 On each rational \((\mathbb Z/4)^2\) take symplectic generators
 with pairing \(1/4\). Pairing their doubles with a trace reads
 its two coefficients modulo two in reversed order, proving the
-identity. Decomposable functionals separate bivectors.
+identity. [Contraction gives the exact multiplicity](HECKE_SHA_MULTIPLICITY.md) and sharp prime budgets.
 
 If the planes form a direct sum, the sum of the \(i_\chi\) is
 injective on elements killed by two, hence injective. The joint

@@ -2888,6 +2888,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A local lift with a global class obstruction over Q(sqrt(-7)) | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
 | The conditional Bianchi kernel is cyclic and invisible at discriminant minus seven | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
 | Shortest Artin test for the conditional Bianchi comparison | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
+| The exact multiplicity at the multiquadratic trace bound | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| A coset of weight-two switches contributes at most one pair | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| One split prime can replace two equally labelled transpositions | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| Two-stage prescription for a shared Selmer line | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| Exactly two transposition primes per character at maximum multiplicity | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| Sharp transposition costs for small degrees and eight doubling families | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

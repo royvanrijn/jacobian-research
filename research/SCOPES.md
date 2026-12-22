@@ -102755,6 +102755,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Additive duality and exact symbolic pivots cover every extension bit and arbitrary finite residue extensions. Internal replay on the stored tables. No independent review or formal verification.
 
+### ARITH-HECKE-SHA-MULTIPLICITY
+
+[The exact multiplicity at the multiquadratic trace bound](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** For the fixed 19417 twist over a totally real multiquadratic extension of degree n with all rational twists rank zero and primary group (Z/4)^2, the number of cyclic factors of order 4n is the binary contraction rank of the exterior sum.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Signed trace and perfectness. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-SWITCH-BOUND
+
+[A coset of weight-two switches contributes at most one pair](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** In the transposition and three-cycle construction with original local conditions fixed, the support code, its parity quotient and the permanent rows give prime lower bounds for every positive last-layer multiplicity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two-probe Pfaffian expansion and dimension counts. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-DOUBLE-SWITCH
+
+[One split prime can replace two equally labelled transpositions](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** For faithful even graph supports with a flag of independent batch wedges, realise all rational groups simultaneously on the fixed 19417 twist. Each disjoint pair of equally labelled vertices can use one good split prime instead.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local quadratic Lagrangians, prescribed evaluations and two-prime lifting for each batch. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-SHARED-LIFT
+
+[Two-stage prescription for a shared Selmer line](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** In the faithful even transposition graph with a common line the first forms can all be cancelled. Independence of the character-labelled wedges in each batch suffices to realise the exact primary group (Z/4)^2 on every twist.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Affine four-lifts and the code quotient translation from the vertex-test proof. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-PRIME-BUDGET
+
+[Exactly two transposition primes per character at maximum multiplicity](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** At degree n with original local conditions fixed, maximum multiplicity 2n costs exactly 2n transpositions when the other primes are three-cycles. Every even multiplicity through 2n occurs. With split primes permitted zero transpositions suffice and the maximum costs n split primes without transpositions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Paired graph recursion, intermediate projection and arithmetic realisation. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-BUDGET-TABLES
+
+[Sharp transposition costs for small degrees and eight doubling families](arithmetic/HECKE_SHA_MULTIPLICITY.md)
+
+**Exact scope:** With original places fixed and no split primes, exact minima at every multiplicity in degrees four, eight and sixteen, and six primes for one pair in degree thirty-two with sharing. For n=16 times 2^j and a=c times 2^j with c from 8 through 15 the least cost of 2a maximal cyclic factors is 2a.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python replay with --exhaust. Graphs and wedge flags, not numerical number fields. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

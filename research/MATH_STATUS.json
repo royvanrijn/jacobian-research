@@ -146759,7 +146759,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-              "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+              "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
               "locator": "Theorem (Maximum over all totally real multiquadratic fields)."
             },
             {
@@ -146788,7 +146788,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-              "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+              "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
               "locator": "Proposition (Eight cyclic factors of order sixteen)."
             },
             {
@@ -146817,7 +146817,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-              "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+              "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
               "locator": "Proposition (Signed descent with transposition primes)."
             },
             {
@@ -148223,6 +148223,152 @@
               "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
               "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
               "locator": "Theorem (Minimum Artin detector at minus thirty-one)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-MULTIPLICITY",
+          "title": "The exact multiplicity at the multiquadratic trace bound",
+          "scope": "For the fixed 19417 twist over a totally real multiquadratic extension of degree n with all rational twists rank zero and primary group (Z/4)^2, the number of cyclic factors of order 4n is the binary contraction rank of the exterior sum.",
+          "proof_type": "written",
+          "verification_note": "Signed trace and perfectness. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Theorem (Multiplicity by contraction)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-SWITCH-BOUND",
+          "title": "A coset of weight-two switches contributes at most one pair",
+          "scope": "In the transposition and three-cycle construction with original local conditions fixed, the support code, its parity quotient and the permanent rows give prime lower bounds for every positive last-layer multiplicity.",
+          "proof_type": "written",
+          "verification_note": "Two-probe Pfaffian expansion and dimension counts. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Proposition (Prime lower bounds)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+          "title": "One split prime can replace two equally labelled transpositions",
+          "scope": "For faithful even graph supports with a flag of independent batch wedges, realise all rational groups simultaneously on the fixed 19417 twist. Each disjoint pair of equally labelled vertices can use one good split prime instead.",
+          "proof_type": "written",
+          "verification_note": "Local quadratic Lagrangians, prescribed evaluations and two-prime lifting for each batch. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Lemma (Realisation with one or two coordinates per prime)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-SHARED-LIFT",
+          "title": "Two-stage prescription for a shared Selmer line",
+          "scope": "In the faithful even transposition graph with a common line the first forms can all be cancelled. Independence of the character-labelled wedges in each batch suffices to realise the exact primary group (Z/4)^2 on every twist.",
+          "proof_type": "written",
+          "verification_note": "Affine four-lifts and the code quotient translation from the vertex-test proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Lemma (Simultaneous lifting with a common line)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PRIME-BUDGET",
+          "title": "Exactly two transposition primes per character at maximum multiplicity",
+          "scope": "At degree n with original local conditions fixed, maximum multiplicity 2n costs exactly 2n transpositions when the other primes are three-cycles. Every even multiplicity through 2n occurs. With split primes permitted zero transpositions suffice and the maximum costs n split primes without transpositions.",
+          "proof_type": "written",
+          "verification_note": "Paired graph recursion, intermediate projection and arithmetic realisation. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Theorem (Optimal maximum and all intermediate multiplicities)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sha_multiplicity.py",
+          "artifact_hash": "sha256:d9849f0c7077b2e102c1fa5eb65f7a953fc70d95d9dee872795cfea83d35311b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sha_multiplicity.py"
+          ],
+          "id": "ARITH-HECKE-SHA-BUDGET-TABLES",
+          "title": "Sharp transposition costs for small degrees and eight doubling families",
+          "scope": "With original places fixed and no split primes, exact minima at every multiplicity in degrees four, eight and sixteen, and six primes for one pair in degree thirty-two with sharing. For n=16 times 2^j and a=c times 2^j with c from 8 through 15 the least cost of 2a maximal cyclic factors is 2a.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal Python replay with --exhaust. Graphs and wedge flags, not numerical number fields. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+              "locator": "Theorem (Exact costs in small degrees and on eight progressions)."
             }
           ]
         }
@@ -465318,7 +465464,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-            "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+            "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
             "locator": "A matrix for switching the Kummer conditions, choice of roots"
           }
         ],
@@ -465336,7 +465482,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-            "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+            "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
             "locator": "A matrix for switching the Kummer conditions, adding one switch"
           }
         ],
@@ -465354,7 +465500,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-            "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+            "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
             "locator": "Signed descent with transposition primes, lifting local classes"
           }
         ],
@@ -465382,7 +465528,7 @@
           },
           {
             "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-            "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+            "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
             "locator": "A numerical pair of pentagons before the last adjustments"
           }
         ],
@@ -465921,6 +466067,60 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-SHA-MULTIPLICITY",
+        "title": "Binary support and lifting certificates for the last doubling",
+        "scope": "Principal kernels, contraction ranks and batch wedge ranks for the prime costs in degrees four, eight and sixteen. Eight pairs of seed graphs, their first doublings and all positive intermediate constructions through degree 64. The optional scan exhausts root rank two through six vertices beyond the roots in degrees four and eight.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_sha_multiplicity.py",
+            "sha256": "d9849f0c7077b2e102c1fa5eb65f7a953fc70d95d9dee872795cfea83d35311b",
+            "locator": "Entire Python checker with --exhaust"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-SPLIT-KUMMER",
+        "title": "Both transverse Kummer planes occur at a good split prime",
+        "scope": "Klagsbrun, Mazur and Rubin, Proposition 5.8, coefficient prime two and good odd place in P2. The two ramified quadratic characters give the two transverse Lagrangians for the common quadratic form.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+            "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+            "locator": "Realising the graphs and the higher pairings, double coordinate"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-SHA-LOCAL-LIFTS",
+        "title": "Local differences of four-torsion lifts compute the first pairing",
+        "scope": "Morgan and Smith, (3.6), Proposition 3.5 and proof. Duality for locally trivial obstructions and the local formula given a global cocycle lift.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+            "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+            "locator": "When all planes share a line, affine lift calculation"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -725464,7 +725664,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-          "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+          "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
           "locator": "Theorem (Maximum over all totally real multiquadratic fields)."
         }
       },
@@ -725481,7 +725681,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-          "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+          "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
           "locator": "Proposition (Eight cyclic factors of order sixteen)."
         }
       },
@@ -725499,7 +725699,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-          "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+          "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
           "locator": "Proposition (Signed descent with transposition primes)."
         }
       },
@@ -726404,6 +726604,110 @@
           "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
           "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
           "locator": "Theorem (Minimum Artin detector at minus thirty-one)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-MULTIPLICITY",
+        "premises": [
+          "ARITH-HECKE-SHA-EXPONENT-MAXIMUM"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-MULTIPLICITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Theorem (Multiplicity by contraction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-SWITCH-BOUND",
+        "premises": [
+          "ARITH-HECKE-SHA-MULTIPLICITY",
+          "ARITH-HECKE-SHA-EXPONENT-MAXIMUM"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-SWITCH-BOUND",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Proposition (Prime lower bounds)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-DOUBLE-SWITCH",
+        "premises": [
+          "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Lemma (Realisation with one or two coordinates per prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-SHARED-LIFT",
+        "premises": [
+          "EXT-HECKE-SHA-LOCAL-LIFTS",
+          "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+          "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+          "ARITH-HECKE-SEL-VERTEX-TEST",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-SHARED-LIFT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Lemma (Simultaneous lifting with a common line)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PRIME-BUDGET",
+        "premises": [
+          "ARITH-HECKE-SHA-SWITCH-BOUND",
+          "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+          "ARITH-HECKE-SHA-MULTIPLICITY",
+          "ARITH-HECKE-CUBE-EQUAL-FOUR"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PRIME-BUDGET",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Theorem (Optimal maximum and all intermediate multiplicities)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-BUDGET-TABLES",
+        "premises": [
+          "ARITH-HECKE-SHA-SWITCH-BOUND",
+          "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+          "ARITH-HECKE-SHA-SHARED-LIFT",
+          "ARITH-HECKE-SHA-PRIME-BUDGET",
+          "SRC-HECKE-SHA-MULTIPLICITY"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-BUDGET-TABLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "locator": "Theorem (Exact costs in small degrees and on eight progressions)."
         }
       }
     ],
@@ -814776,6 +815080,14 @@
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS",
                 "ARITH-HECKE-SHA-PATH-TOWER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "locator": "Realising the graphs and the higher pairings, Lemma 3.5 with residual identity",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -838769,7 +839081,8 @@
             "https://arxiv.org/pdf/1111.2321#page=12",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf",
             "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=9",
-            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=17"
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=17",
+            "https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=16"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -838862,6 +839175,15 @@
                 "EXT-HECKE-ISOTROPIC-SWITCH",
                 "EXT-HECKE-SHA-TWIST-LINES",
                 "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "locator": "Realising the graphs and the higher pairings, Theorem 3.9 and Proposition 5.8",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SPLIT-KUMMER",
+                "EXT-HECKE-ISOTROPIC-SWITCH"
               ]
             }
           ],
@@ -839165,7 +839487,8 @@
             "https://arxiv.org/pdf/2103.08530v3#page=11",
             "https://arxiv.org/pdf/2103.08530v3#page=13",
             "https://arxiv.org/pdf/2103.08530v3#page=21",
-            "https://arxiv.org/pdf/2103.08530v3#page=42"
+            "https://arxiv.org/pdf/2103.08530v3#page=42",
+            "https://arxiv.org/pdf/2103.08530v3#page=14"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -839552,6 +839875,14 @@
               "nodes": [
                 "EXT-HECKE-SHA-LOCAL-GLOBAL",
                 "ARITH-HECKE-OVERLAP-RECIPROCITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+              "locator": "When all planes share a line, (3.6) and proof of Proposition 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-LOCAL-LIFTS"
               ]
             }
           ],
@@ -1163379,7 +1163710,7 @@
         },
         {
           "path": "arithmetic/HECKE_SHA_EXPONENT.md",
-          "sha256": "a6d9516898356ee03d24d82f2ac12a37145b96c3bbf2b211f7e3299ceb10a5e1",
+          "sha256": "004734d45437210cc4e38a4db2e43675ae358287ccba1326f0bc9d277f7e2043",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1171591,6 +1171922,108 @@
               "title": "Theorem (Minimum Artin detector at minus thirty-one).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sha_multiplicity.py",
+          "sha256": "d9849f0c7077b2e102c1fa5eb65f7a953fc70d95d9dee872795cfea83d35311b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SHA-MULTIPLICITY"
+          ],
+          "gaps": [],
+          "explanation": "Principal kernels, contraction ranks and batch wedge ranks for the prime costs in degrees four, eight and sixteen. Eight pairs of seed graphs, their first doublings and all positive intermediate constructions through degree 64. The optional scan exhausts root rank two through six vertices beyond the roots in degrees four and eight.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
+          "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-MULTIPLICITY",
+            "ARITH-HECKE-SHA-SWITCH-BOUND",
+            "ARITH-HECKE-SHA-DOUBLE-SWITCH",
+            "ARITH-HECKE-SHA-SHARED-LIFT",
+            "ARITH-HECKE-SHA-PRIME-BUDGET",
+            "ARITH-HECKE-SHA-BUDGET-TABLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "EXT-HECKE-SHA-LOCAL-LIFTS",
+            "ARITH-HECKE-SEL-VERTEX-TEST",
+            "ARITH-HECKE-CUBE-EQUAL-FOUR",
+            "SRC-HECKE-SHA-MULTIPLICITY"
+          ],
+          "gaps": [],
+          "explanation": "Rank of the last doubling, Pfaffian compression of a binary support code, prime costs and simultaneous lifting for the fixed 19417 twist.",
+          "statements": [
+            {
+              "locator": "Theorem (Multiplicity by contraction).",
+              "kind": "theorem",
+              "line": 28,
+              "title": "Theorem (Multiplicity by contraction).",
+              "nodes": [
+                "ARITH-HECKE-SHA-MULTIPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Prime lower bounds).",
+              "kind": "proposition",
+              "line": 76,
+              "title": "Proposition (Prime lower bounds).",
+              "nodes": [
+                "ARITH-HECKE-SHA-SWITCH-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Realisation with one or two coordinates per prime).",
+              "kind": "lemma",
+              "line": 162,
+              "title": "Lemma (Realisation with one or two coordinates per prime).",
+              "nodes": [
+                "ARITH-HECKE-SHA-DOUBLE-SWITCH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Simultaneous lifting with a common line).",
+              "kind": "lemma",
+              "line": 254,
+              "title": "Lemma (Simultaneous lifting with a common line).",
+              "nodes": [
+                "ARITH-HECKE-SHA-SHARED-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Optimal maximum and all intermediate multiplicities).",
+              "kind": "theorem",
+              "line": 380,
+              "title": "Theorem (Optimal maximum and all intermediate multiplicities).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PRIME-BUDGET"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact costs in small degrees and on eight progressions).",
+              "kind": "theorem",
+              "line": 490,
+              "title": "Theorem (Exact costs in small degrees and on eight progressions).",
+              "nodes": [
+                "ARITH-HECKE-SHA-BUDGET-TABLES"
               ],
               "mapping_kind": "exact-statement"
             }
