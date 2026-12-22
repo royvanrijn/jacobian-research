@@ -2744,6 +2744,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One geometric direction in this pencil | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
 | A split embedding problem for each threshold | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
 | A sharp bound for lifting tuples of involutions | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_SIX.md) |
+| Both second pairings at individual prime twists on the 431 cycle | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| A bound on individual second-pairing biases across fixed twists | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| Conjugate Frobenius in the joint first field, different second lifts | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 
 **Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
 

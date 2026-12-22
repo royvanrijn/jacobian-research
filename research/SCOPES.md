@@ -99759,7 +99759,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. The first pairings at 19417 and 2393 and the untwisted bit were replayed. No individual second pairing was computed. Audit the common-prime commutator and the uniform box argument. Governing a single prime twist remains open here.
+**Verification limits:** Internal written proof. The first pairings at 19417 and 2393 and the untwisted bit were replayed. Separate single-prime certificates are recorded in ARITH-HECKE-PRIME-PAIRING. Audit the common-prime commutator and the uniform box argument. Governing a single prime twist remains open here.
 
 ### ARITH-HECKE-GRAPH-FOUR
 
@@ -100726,6 +100726,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written argument. Counts solutions of the product equation modulo all finite-group cocycles and proves the row criterion.
+
+### ARITH-HECKE-PRIME-PAIRING
+
+[Both second pairings at individual prime twists on the 431 cycle](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** On the first opposite plane of the 431 cycle, the twist of [1,-1,1,-9,-8] by -17447 times 15193 has all lifting forms zero. At multiplier 19417 the first vanishes and the second is nonzero, giving rank zero and full two-primary Sha (Z/4)^2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal calculation using a non-torsion point, the four halves of a pencil and a tangent-plane obstruction. Check the local exhaustion and the passage to the Selmer radical. No density conclusion.
+
+### ARITH-HECKE-PRIME-BIAS
+
+[A bound on individual second-pairing biases across fixed twists](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** For the 431 first plane and its fixed admissible prime twists with first form zero, the weighted sum of squared biases over any fixed finite sublist has limsup at most one. Except for at most one base, both outcomes have upper relative frequency at least 1/8 with one further individually admissible prime. If a fixed field governs the original bit, all shifts by primes unramified in it give independent fair bits on any finite sublist, even given its Frobenius and those quadratic labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument extending the common-prime comparison to reference multiplier one, then using a Gram matrix. The original base is a possible exception. The single-prime distribution and finite governability there remain unresolved.
+
+### ARITH-HECKE-PRIME-SAME-FIELD
+
+[Conjugate Frobenius in the joint first field, different second lifts](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** The individual primes 19417 and 331217 have first triple 000 and conjugate Frobenius in the field of Theorem G for the three planes of the 431 cycle. On the first plane their second bits are one and zero. This excludes a pointwise rule on this field, allowing larger fields and finite exceptions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal comparison of the three first forms and the affine cocycle conjugation. Uses PARI first-stage descent on the other planes and a point for the second prime. No assertion about density.
 
 ### Supporting statements and targets
 

@@ -142949,7 +142949,7 @@
           "title": "The limits of prime labels",
           "scope": "For one curve of Theorem G take t+1 distinct individually admissible primes of equal first form. Conditional on the first form of a further admissible prime r, the t differences of the second forms for products with r against the reference product are independent uniform alternating forms on the common radical F. For dim F >= 2 every finite Galois field governing the differences by Frobenius at r ramifies at all t+1 fixed primes and has degree divisible by 2^(t binom(dim F,2)). No finite labels of individual primes recover the second form on two-prime products on the surviving four-cycle plane. More generally on s >= j >= 2 primes in Theorem H, conditional on a positive-density history, bounded finite labels of all subtuples of size below j predict a nonzero-total-wedge bit at step j with success 1/2+o(1) in conductor order.",
           "proof_type": "written",
-          "verification_note": "Internal written proof. The first pairings at 19417 and 2393 and the untwisted bit were replayed. No individual second pairing was computed. Audit the common-prime commutator and the uniform box argument. Governing a single prime twist remains open here."
+          "verification_note": "Internal written proof. The first pairings at 19417 and 2393 and the untwisted bit were replayed. Separate single-prime certificates are recorded in ARITH-HECKE-PRIME-PAIRING. Audit the common-prime commutator and the uniform box argument. Governing a single prime twist remains open here."
         },
         {
           "checker": null,
@@ -144213,6 +144213,63 @@
           "scope": "For every generating product-one tuple of b involutions in A5, the maximum number of twisted columns in a generating involution lift with product one is b minus five. Base tuples exist for every b at least five. This is a geometric group constraint, without a rational descent claim.",
           "proof_type": "written",
           "verification_note": "Internal written argument. Counts solutions of the product equation modulo all finite-group cocycles and proves the row criterion."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+          "artifact_hash": "sha256:4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-PRIME-PAIRING",
+          "title": "Both second pairings at individual prime twists on the 431 cycle",
+          "scope": "On the first opposite plane of the 431 cycle, the twist of [1,-1,1,-9,-8] by -17447 times 15193 has all lifting forms zero. At multiplier 19417 the first vanishes and the second is nonzero, giving rank zero and full two-primary Sha (Z/4)^2.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal calculation using a non-torsion point, the four halves of a pencil and a tangent-plane obstruction. Check the local exhaustion and the passage to the Selmer radical. No density conclusion."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PRIME-BIAS",
+          "title": "A bound on individual second-pairing biases across fixed twists",
+          "scope": "For the 431 first plane and its fixed admissible prime twists with first form zero, the weighted sum of squared biases over any fixed finite sublist has limsup at most one. Except for at most one base, both outcomes have upper relative frequency at least 1/8 with one further individually admissible prime. If a fixed field governs the original bit, all shifts by primes unramified in it give independent fair bits on any finite sublist, even given its Frobenius and those quadratic labels.",
+          "proof_type": "written",
+          "verification_note": "Internal argument extending the common-prime comparison to reference multiplier one, then using a Gram matrix. The original base is a possible exception. The single-prime distribution and finite governability there remain unresolved."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+          "artifact_hash": "sha256:4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-PRIME-SAME-FIELD",
+          "title": "Conjugate Frobenius in the joint first field, different second lifts",
+          "scope": "The individual primes 19417 and 331217 have first triple 000 and conjugate Frobenius in the field of Theorem G for the three planes of the 431 cycle. On the first plane their second bits are one and zero. This excludes a pointwise rule on this field, allowing larger fields and finite exceptions.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal comparison of the three first forms and the affine cocycle conjugation. Uses PARI first-stage descent on the other planes and a point for the second prime. No assertion about density."
         }
       ],
       "open_questions": [
@@ -384946,6 +385003,11 @@
             "path": "arithmetic/sources/pari-ellrank-rank-bounds.html",
             "sha256": "067e764f29865def109411d26eadf027034cec394c7539aebcac0314fc4007d9",
             "locator": "ellrank, output convention and technical explanation of the rank upper bound"
+          },
+          {
+            "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "locator": "The full first-pairing field misses a lift"
           }
         ]
       },
@@ -452688,7 +452750,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Arithmetic conclusions"
           }
         ]
@@ -452711,7 +452773,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Outcome at 59471"
           },
           {
@@ -452726,7 +452788,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Replay and limits"
           },
           {
@@ -452741,7 +452803,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "A check outside the splitting hypothesis"
           },
           {
@@ -452779,7 +452841,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Prediction at 59471 before constructing any modular symbols"
           },
           {
@@ -452789,7 +452851,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The fourth reading at 10487"
           }
         ]
@@ -453779,7 +453841,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "One further finite flat lift"
           },
           {
@@ -453824,7 +453886,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Full type and multiplicity"
           },
           {
@@ -453880,7 +453942,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Two failures of the prime length equality"
           },
           {
@@ -453925,7 +453987,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Wiles defect at every prime depth"
           },
           {
@@ -453970,7 +454032,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Full type and multiplicity"
           },
           {
@@ -454035,7 +454097,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Arithmetic conclusions"
           }
         ]
@@ -454080,7 +454142,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Arithmetic conclusions"
           },
           {
@@ -454130,12 +454192,12 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Arithmetic conclusions"
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The fourth reading at 10487"
           }
         ]
@@ -454180,7 +454242,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "One field calculation for both depths"
           }
         ]
@@ -454225,7 +454287,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Dyadic contact"
           }
         ]
@@ -454270,7 +454332,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Dyadic contact"
           }
         ]
@@ -454315,7 +454377,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Dyadic contact"
           }
         ]
@@ -454360,7 +454422,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Arithmetic conclusions"
           }
         ]
@@ -454405,7 +454467,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Scalar local obstructions"
           }
         ]
@@ -454705,7 +454767,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Two defects at 2351"
           }
         ]
@@ -456061,7 +456123,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Fourier support from the prime depth"
           }
         ],
@@ -456089,7 +456151,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Fourier support from the prime depth"
           }
         ],
@@ -456180,7 +456242,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The Manin index at 431 and its quadratic twists"
           }
         ],
@@ -456266,7 +456328,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Selmer ranks with scalar restriction at two"
           }
         ],
@@ -456875,7 +456937,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "How to choose the next prime"
           }
         ],
@@ -456898,7 +456960,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "How to choose the next prime"
           }
         ],
@@ -456926,7 +456988,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The cycle at 431"
           }
         ],
@@ -456971,7 +457033,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Selmer ranks under successive prime selection"
           }
         ],
@@ -456999,7 +457061,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Comparison and replay"
           }
         ],
@@ -457066,7 +457128,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The nonvanishing input"
           }
         ],
@@ -457089,7 +457151,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The nonvanishing input"
           }
         ],
@@ -457112,7 +457174,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Elliptic route and comparison"
           }
         ],
@@ -457135,7 +457197,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Rank zero after bounded extra ramification"
           }
         ],
@@ -457158,7 +457220,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Elliptic route and comparison"
           }
         ],
@@ -457181,7 +457243,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The nonvanishing input"
           }
         ],
@@ -457204,7 +457266,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Rank zero after bounded extra ramification"
           }
         ],
@@ -457227,7 +457289,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Elliptic route and comparison"
           }
         ],
@@ -457255,7 +457317,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Two explicit pairs of primes"
           }
         ],
@@ -457366,7 +457428,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Finite Selmer parity and the depth of inertia"
           }
         ],
@@ -457389,7 +457451,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Finite Selmer parity and the depth of inertia"
           }
         ],
@@ -457412,7 +457474,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Finite Selmer parity and the depth of inertia"
           },
           {
@@ -457440,7 +457502,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Finite Selmer parity and the depth of inertia"
           }
         ],
@@ -457468,7 +457530,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Four split sign spaces"
           }
         ],
@@ -457535,7 +457597,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Semistable quotients with even Manin index"
           },
           {
@@ -457563,7 +457625,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Semistable quotients with even Manin index"
           },
           {
@@ -457591,7 +457653,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Semistable quotients with even Manin index"
           },
           {
@@ -457624,7 +457686,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Semistable quotients with even Manin index"
           }
         ],
@@ -457652,7 +457714,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "A quotient of dimension 106"
           }
         ],
@@ -457675,7 +457737,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Semistable quotients with even Manin index"
           }
         ],
@@ -457899,7 +457961,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Finite Selmer parity and the depth of inertia"
           }
         ],
@@ -458022,7 +458084,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Three simultaneous descent tests"
           }
         ],
@@ -458197,7 +458259,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Prescribed flags in the primary group, finite algebra"
           }
         ],
@@ -458607,7 +458669,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Two squarefree sign checks"
           }
         ],
@@ -458718,7 +458780,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Selmer ranks in conductor order"
           },
           {
@@ -458976,7 +459038,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The Wiles defect on group cohomology"
           }
         ],
@@ -459026,7 +459088,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Three correspondences at 2351"
           }
         ],
@@ -459539,7 +459601,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Depth and primary groups on one orbit"
           }
         ],
@@ -459584,7 +459646,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The determinant in the derived comparison, Galatius and Venkatesh"
           },
           {
@@ -459612,7 +459674,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The determinant in the derived comparison, Morrow"
           }
         ],
@@ -459655,7 +459717,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The determinant in the derived comparison"
           }
         ]
@@ -459856,7 +459918,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Quadratic twists at a degree-one place"
           }
         ],
@@ -459879,7 +459941,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Quadratic twists at a degree-one place"
           }
         ],
@@ -459902,7 +459964,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Quadratic twists at a degree-one place"
           }
         ],
@@ -459925,7 +459987,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Quadratic twists at a degree-one place"
           }
         ],
@@ -459967,7 +460029,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Rank-one boundary"
           }
         ],
@@ -459990,7 +460052,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "A four-torsion test for the Manin index"
           }
         ],
@@ -460071,7 +460133,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Integral cohomology and the full ideal"
           }
         ],
@@ -460238,7 +460300,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "Manin index four at prime level"
           }
         ],
@@ -460302,7 +460364,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "The real contribution after fixing the determinant"
           }
         ]
@@ -460415,7 +460477,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-            "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+            "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
             "locator": "A fixed number of twisting primes"
           }
         ],
@@ -460687,6 +460749,11 @@
             "path": "arithmetic/HECKE_SQUAREFREE_EIGHT.md",
             "sha256": "740b7ecfa5015c6510d2db50be492224e6b8c9ad9f73de543958db40fb5675f0",
             "locator": "A reusable halving criterion"
+          },
+          {
+            "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "locator": "The local obstruction at 19417"
           }
         ],
         "evidence_type": "external_theorem"
@@ -460712,7 +460779,7 @@
       {
         "id": "EXT-HECKE-QUARTIC-JACOBIAN",
         "title": "Jacobian of a nonsingular binary quartic",
-        "scope": "For the given invariants I,J over Q the short model has coefficients -27 I and -27 J. The double cover of the pencil has I=c4 and J=2c6.",
+        "scope": "For quartic invariants I,J over Q the short model of the Jacobian has coefficients -27 I and -27 J. Check the scaling for each pencil separately.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -460723,6 +460790,11 @@
             "path": "arithmetic/HECKE_SQUAREFREE_FOUR.md",
             "sha256": "d196ba463c7d2a7607d8fb470e2545c0a6cc00f00b7cdbd5d3d539e5c605853c",
             "locator": "The class and its double"
+          },
+          {
+            "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "locator": "A point and a pencil"
           }
         ],
         "evidence_type": "external_theorem"
@@ -461028,6 +461100,52 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_a5_six.py",
             "sha256": "b72f8e181954570bfbc43282868051bb21568097ee1ab69833ce5df92608e059",
             "locator": "DATA, fields, pentagons, family, reduction and characters"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-PRIME-PAIRING",
+        "title": "A rational point and a pencil at individual primes",
+        "scope": "Check the 431 graph and eligibility, original quartic, the point and reduction orders at 15193. At 19417 check the Jacobian, local points, tangent coefficients and Hilbert symbols including every primitive dyadic residue modulo 16. The symbol is negative exactly at 73.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "BASE, POINT, PENCIL and LOCAL"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, GP, EXPECTED and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-PRIME-SAME-FIELD",
+        "title": "A control with matching first triple",
+        "scope": "At 331217 verify the point and the reduction orders. Check both first triples at 19417 and 331217 by first-stage Cassels pairings.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "CONTROL and first-triple comparison"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, PAIRINGS and gp"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -714399,7 +714517,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "One further finite flat lift"
         }
       },
@@ -714435,7 +714553,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Two failures of the prime length equality"
         }
       },
@@ -714470,7 +714588,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Wiles defect at every prime depth"
         }
       },
@@ -714505,7 +714623,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Full type and multiplicity"
         }
       },
@@ -714838,7 +714956,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Two defects at 2351"
         }
       },
@@ -715764,7 +715882,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (The largest Fourier exponent)."
         }
       },
@@ -715800,7 +715918,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (A missing differential in every twist)."
         }
       },
@@ -715838,7 +715956,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Selmer ranks with scalar restriction at two)."
         }
       },
@@ -716166,7 +716284,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Graphs from Selmer ranks)."
         }
       },
@@ -716198,7 +716316,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Lemma (A symmetric matrix with one extra row)."
         }
       },
@@ -716231,7 +716349,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (The strict dimension and the global line)."
         }
       },
@@ -716261,7 +716379,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Lemma (Five auxiliary primes)."
         }
       },
@@ -716297,7 +716415,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Rank zero after bounded extra ramification)."
         }
       },
@@ -716332,7 +716450,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (An elliptic family at 431)."
         }
       },
@@ -716367,7 +716485,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (Two central values)."
         }
       },
@@ -716408,7 +716526,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Finite parity at a split raise)."
         }
       },
@@ -716440,7 +716558,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (Four split sign spaces)."
         }
       },
@@ -716481,7 +716599,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Semistable quotients with even Manin index)."
         }
       },
@@ -716518,7 +716636,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (A quotient of dimension 106)."
         }
       },
@@ -716594,7 +716712,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Simultaneous Cassels–Tate pairings)."
         }
       },
@@ -716629,7 +716747,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Graph kernels at rank zero)."
         }
       },
@@ -716668,7 +716786,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Marked higher pairings in conductor order)."
         }
       },
@@ -716699,7 +716817,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Prescribed flags in the primary group)."
         }
       },
@@ -716745,7 +716863,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (A finite formula for prime depth)."
         }
       },
@@ -716777,7 +716895,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (The first two decisions for 117)."
         }
       },
@@ -716805,7 +716923,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Lemma (Depth of a random word)."
         }
       },
@@ -716959,7 +717077,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (The connected lattice formula)."
         }
       },
@@ -716989,7 +717107,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (The dyadic multiplier ring)."
         }
       },
@@ -717023,7 +717141,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Endomorphisms of the optimal quotient)."
         }
       },
@@ -717053,7 +717171,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (The cost of joint projection)."
         }
       },
@@ -717084,7 +717202,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Quadratic coefficient orders)."
         }
       },
@@ -717112,7 +717230,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Lemma (Local data with growing multiplier quotient)."
         }
       },
@@ -717150,7 +717268,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Simultaneous rank zero at squarefree levels)."
         }
       },
@@ -717189,7 +717307,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Primary groups at squarefree raises)."
         }
       },
@@ -717224,7 +717342,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (Two squarefree sign checks)."
         }
       },
@@ -717256,7 +717374,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Prescribing the single-prime groups on a graph)."
         }
       },
@@ -717288,7 +717406,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Selmer matrices in conductor order)."
         }
       },
@@ -717326,7 +717444,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (Actual ranks and the two lines)."
         }
       },
@@ -717453,7 +717571,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (A derived Hecke index for the Wiles defect)."
         }
       },
@@ -717471,7 +717589,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Three correspondences at 2351"
         }
       },
@@ -717723,7 +717841,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Finite parity on a family selected by dyadic readings)."
         }
       },
@@ -717763,7 +717881,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Depth and primary groups on one orbit)."
         }
       },
@@ -717801,7 +717919,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (The determinant and the central involution)."
         }
       },
@@ -717915,7 +718033,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Ranks at a degree-one place)."
         }
       },
@@ -717944,7 +718062,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Four-torsion criterion for the Manin index)."
         }
       },
@@ -717978,7 +718096,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Integral cohomology under transvection raises)."
         }
       },
@@ -718007,7 +718125,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (The binary Eisenstein block)."
         }
       },
@@ -718113,7 +718231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Manin index four at 1319)."
         }
       },
@@ -718153,7 +718271,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Real restriction and the signed lattice)."
         }
       },
@@ -718167,7 +718285,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Theorem (Real restriction and the signed lattice)."
         }
       },
@@ -718185,7 +718303,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Proposition (Four real sign operations at 431)."
         }
       },
@@ -718255,7 +718373,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "locator": "Corollary (The limits of prime labels)."
         }
       },
@@ -718755,6 +718873,57 @@
           "path": "arithmetic/HECKE_ICOSAHEDRAL_SIX.md",
           "sha256": "751ffdb01afcee87cf67b60ce5f5a1d59b2fa766d1ca12b5e22865147c12f068",
           "locator": "Proposition (A sharp bound for lifting tuples of involutions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-PAIRING",
+        "premises": [
+          "SRC-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "EXT-HECKE-HALVING-BRAUER",
+          "EXT-HECKE-QUARTIC-JACOBIAN"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-PAIRING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "locator": "Theorem (Two individual prime twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-BIAS",
+        "premises": [
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-PRIME-LABELS",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-BIAS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "locator": "Proposition (A bound for individual biases across base twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PRIME-SAME-FIELD",
+        "premises": [
+          "ARITH-HECKE-PRIME-PAIRING",
+          "SRC-HECKE-PRIME-SAME-FIELD",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-PRIME-SAME-FIELD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "locator": "Corollary (Equal Frobenius in the first field)."
         }
       }
     ],
@@ -751119,6 +751288,14 @@
               "nodes": [
                 "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "The local obstruction at 19417",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-HALVING-BRAUER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -751451,7 +751628,7 @@
             },
             {
               "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-              "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+              "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
               "locator": "One further finite flat lift",
               "role": "mathematical_input",
               "nodes": [
@@ -811285,6 +811462,14 @@
                 "SRC-HECKE-SEL-SHARED-PLANES",
                 "ARITH-HECKE-SEL-THIRD-SUM"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "The full first-pairing field misses a lift",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
             }
           ]
         },
@@ -825483,7 +825668,7 @@
               "nodes": [
                 "EXT-HECKE-JACOBIAN-MULTIPLICITY"
               ],
-              "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6"
+              "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af"
             },
             {
               "path": "../unpublished/hecke-blocks/main.tex",
@@ -826285,7 +826470,7 @@
               "nodes": [
                 "ARITH-HECKE-MS-PRIME-BOUNDARIES"
               ],
-              "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6"
+              "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af"
             },
             {
               "path": "../unpublished/sign-equation-reconstruction/01-method/bibliography.tex",
@@ -826650,7 +826835,7 @@
               "nodes": [
                 "ARITH-HECKE-MS-FULL-TYPE"
               ],
-              "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6"
+              "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af"
             },
             {
               "path": "../unpublished/hecke-blocks/main.tex",
@@ -828946,7 +829131,7 @@
               "nodes": [
                 "ARITH-HECKE-MS-FULL-TYPE"
               ],
-              "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6"
+              "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af"
             },
             {
               "path": "../unpublished/hecke-blocks/main.tex",
@@ -832295,6 +832480,14 @@
               "nodes": [
                 "EXT-HECKE-QUARTIC-JACOBIAN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "A point and a pencil",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-QUARTIC-JACOBIAN"
+              ]
             }
           ]
         },
@@ -832328,6 +832521,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-EIGHT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "The local obstruction at 19417",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PRIME-PAIRING"
               ]
             }
           ]
@@ -867774,7 +867975,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_DEPTH.md",
-          "sha256": "c39dd0e3c2a95fdb9d06234dec364969df34b5c8ebae1175bf79c5488135ede6",
+          "sha256": "c3db2c080845ee1be9ab08feb3b775d41b4af150d1371e0ffd8d4d12b436f7af",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-FOURIER-SUPPORT",
@@ -867890,7 +868091,9 @@
             "ARITH-HECKE-SEL-FOUR-PLANES",
             "ARITH-HECKE-JOINT-PRIMARY-5603",
             "ARITH-HECKE-REAL-BAR",
-            "ARITH-HECKE-SQUAREFREE-EIGHT"
+            "ARITH-HECKE-SQUAREFREE-EIGHT",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-PRIME-SAME-FIELD"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH",
@@ -868153,7 +868356,7 @@
             {
               "locator": "Theorem (Marked higher pairings in conductor order).",
               "kind": "theorem",
-              "line": 2265,
+              "line": 2270,
               "title": "Theorem (Marked higher pairings in conductor order).",
               "nodes": [
                 "ARITH-HECKE-SECOND-PAIRINGS"
@@ -868163,7 +868366,7 @@
             {
               "locator": "Corollary (The limits of prime labels).",
               "kind": "corollary",
-              "line": 2462,
+              "line": 2467,
               "title": "Corollary (The limits of prime labels).",
               "nodes": [
                 "ARITH-HECKE-PRIME-LABELS"
@@ -868173,7 +868376,7 @@
             {
               "locator": "Corollary (Prescribed flags in the primary group).",
               "kind": "corollary",
-              "line": 2541,
+              "line": 2546,
               "title": "Corollary (Prescribed flags in the primary group).",
               "nodes": [
                 "ARITH-HECKE-GRAPH-FOUR"
@@ -868183,7 +868386,7 @@
             {
               "locator": "Theorem (Finite parity at a split raise).",
               "kind": "theorem",
-              "line": 2594,
+              "line": 2599,
               "title": "Theorem (Finite parity at a split raise).",
               "nodes": [
                 "ARITH-HECKE-FINITE-PARITY"
@@ -868193,7 +868396,7 @@
             {
               "locator": "Proposition (Four split sign spaces).",
               "kind": "proposition",
-              "line": 2660,
+              "line": 2665,
               "title": "Proposition (Four split sign spaces).",
               "nodes": [
                 "ARITH-HECKE-PARITY-SIGNS"
@@ -868203,7 +868406,7 @@
             {
               "locator": "Theorem (Simultaneous rank zero at squarefree levels).",
               "kind": "theorem",
-              "line": 2701,
+              "line": 2706,
               "title": "Theorem (Simultaneous rank zero at squarefree levels).",
               "nodes": [
                 "ARITH-HECKE-SEMISTABLE-MULTI"
@@ -868213,7 +868416,7 @@
             {
               "locator": "Theorem (Primary groups at squarefree raises).",
               "kind": "theorem",
-              "line": 2735,
+              "line": 2740,
               "title": "Theorem (Primary groups at squarefree raises).",
               "nodes": [
                 "ARITH-HECKE-SEMISTABLE-SHA"
@@ -868223,7 +868426,7 @@
             {
               "locator": "Proposition (Two squarefree sign checks).",
               "kind": "proposition",
-              "line": 2779,
+              "line": 2784,
               "title": "Proposition (Two squarefree sign checks).",
               "nodes": [
                 "ARITH-HECKE-SEMISTABLE-CHECK"
@@ -868233,7 +868436,7 @@
             {
               "locator": "Corollary (Prescribing the single-prime groups on a graph).",
               "kind": "corollary",
-              "line": 2793,
+              "line": 2798,
               "title": "Corollary (Prescribing the single-prime groups on a graph).",
               "nodes": [
                 "ARITH-HECKE-SEMISTABLE-GRAPH"
@@ -868247,13 +868450,13 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 2820,
+              "line": 2825,
               "title": "Theorem (Depth and primary groups on one orbit)."
             },
             {
               "locator": "Theorem (Semistable quotients with even Manin index).",
               "kind": "theorem",
-              "line": 3038,
+              "line": 3043,
               "title": "Theorem (Semistable quotients with even Manin index).",
               "nodes": [
                 "ARITH-HECKE-SEMISTABLE-MANIN"
@@ -868263,7 +868466,7 @@
             {
               "locator": "Proposition (A quotient of dimension 106).",
               "kind": "proposition",
-              "line": 3083,
+              "line": 3088,
               "title": "Proposition (A quotient of dimension 106).",
               "nodes": [
                 "ARITH-HECKE-MANIN-5603"
@@ -868277,7 +868480,7 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 3096,
+              "line": 3101,
               "title": "Theorem (Manin index four at 1319)."
             },
             {
@@ -868287,13 +868490,13 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 3192,
+              "line": 3197,
               "title": "Theorem (Four-torsion criterion for the Manin index)."
             },
             {
               "locator": "Theorem (The connected lattice formula).",
               "kind": "theorem",
-              "line": 3303,
+              "line": 3308,
               "title": "Theorem (The connected lattice formula).",
               "nodes": [
                 "ARITH-HECKE-MANIN-CONNECTED"
@@ -868303,7 +868506,7 @@
             {
               "locator": "Theorem (The dyadic multiplier ring).",
               "kind": "theorem",
-              "line": 3325,
+              "line": 3330,
               "title": "Theorem (The dyadic multiplier ring).",
               "nodes": [
                 "ARITH-HECKE-MANIN-MULTIPLIER"
@@ -868313,7 +868516,7 @@
             {
               "locator": "Corollary (Endomorphisms of the optimal quotient).",
               "kind": "corollary",
-              "line": 3343,
+              "line": 3348,
               "title": "Corollary (Endomorphisms of the optimal quotient).",
               "nodes": [
                 "ARITH-HECKE-MANIN-ENDOMORPHISMS"
@@ -868323,7 +868526,7 @@
             {
               "locator": "Proposition (The cost of joint projection).",
               "kind": "proposition",
-              "line": 3358,
+              "line": 3363,
               "title": "Proposition (The cost of joint projection).",
               "nodes": [
                 "ARITH-HECKE-MANIN-JOINT"
@@ -868333,7 +868536,7 @@
             {
               "locator": "Corollary (Quadratic coefficient orders).",
               "kind": "corollary",
-              "line": 3378,
+              "line": 3383,
               "title": "Corollary (Quadratic coefficient orders).",
               "nodes": [
                 "ARITH-HECKE-MANIN-QUADRATIC"
@@ -868343,7 +868546,7 @@
             {
               "locator": "Lemma (Local data with growing multiplier quotient).",
               "kind": "lemma",
-              "line": 3390,
+              "line": 3395,
               "title": "Lemma (Local data with growing multiplier quotient).",
               "nodes": [
                 "ARITH-HECKE-MANIN-LOCAL-MODEL"
@@ -1156325,6 +1156528,74 @@
           ],
           "gaps": [],
           "explanation": "Hensel pentagon resolvent, field and character certificates, pencil identities and reduction at 17.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-PRIME-SAME-FIELD",
+            "ARITH-HECKE-PRIME-BIAS"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "EXT-HECKE-HALVING-BRAUER",
+            "EXT-HECKE-QUARTIC-JACOBIAN",
+            "ARITH-HECKE-PRIME-LABELS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-PRIME-SAME-FIELD",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Direct single-prime second Selmer lifting certificates, comparison to a fixed base, and the remaining moving evaluation.",
+          "statements": [
+            {
+              "locator": "Theorem (Two individual prime twists).",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (Two individual prime twists).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-PAIRING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Equal Frobenius in the first field).",
+              "kind": "corollary",
+              "line": 200,
+              "title": "Corollary (Equal Frobenius in the first field).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-SAME-FIELD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A bound for individual biases across base twists).",
+              "kind": "proposition",
+              "line": 257,
+              "title": "Proposition (A bound for individual biases across base twists).",
+              "nodes": [
+                "ARITH-HECKE-PRIME-BIAS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+          "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PRIME-PAIRING",
+            "SRC-HECKE-PRIME-SAME-FIELD"
+          ],
+          "gaps": [],
+          "explanation": "Point, quartic, pencil and exhaustive local tests on the first opposite plane of the 431 cycle.",
           "statements": []
         }
       ]

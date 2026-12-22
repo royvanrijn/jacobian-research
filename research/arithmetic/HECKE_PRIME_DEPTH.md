@@ -2269,7 +2269,12 @@ conductors and Selmer dimensions. In order 000 through 111 the primes are
 All three planes give rank zero and elementary Sha at two at 63097.
 The untwisted triple is 011. For all 28 pairwise products the changes
 from 011 add. These 111 descents are internal checks on the tables.
-Zero bits give a lift, leaving the Mordell–Weil contribution open.
+A zero first bit alone leaves the Mordell–Weil contribution open.
+On the first plane [both second bits occur at individual primes](HECKE_PRIME_PAIRING.md).
+At 15193 a point forces all lifts. At 19417 a tangent-plane obstruction
+gives rank zero and full two-primary Sha of type \((4,4)\).
+At 331217 the [joint first field](HECKE_PRIME_PAIRING.md#the-full-first-pairing-field-misses-a-lift)
+gives the same Frobenius class as at 19417, yet all lifts survive on the first plane.
 Every auxiliary prime enters the conductor squared, so the construction
 does not give a semistable family.
 
