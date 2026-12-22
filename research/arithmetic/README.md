@@ -2906,6 +2906,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact fluctuations of the largest subspace surviving to 8-Selmer | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 | The full first-colour kernel via a common prime | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 | The number of exact (4,4) groups in a sampled Selmer cube | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Cubic evaluations on a quadratic zero set after deleting a fibre | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
+| A joint restriction estimate for linear 16-Selmer cubes | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
+| The exact linear 16-Selmer threshold and its critical Poisson law | Internal result | proved | [Source](HECKE_EXACT_SIXTEEN.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

@@ -13,7 +13,7 @@ Even for adversarial choices there is such a space of dimension at
 least \(\sqrt{2k}-O(1)\). These statements have different proofs.
 An integral polynomial gives the deterministic result. For the larger
 constant we count simultaneous restrictions to two subspaces. No law
-for the second bit of an individual prime is required.
+for the second bit of an individual prime is required. The [exact 16-Selmer threshold](HECKE_EXACT_SIXTEEN.md) resolves the rounding and critical count at height three.
 
 ## The family and the meaning of survival
 

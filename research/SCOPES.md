@@ -103009,6 +103009,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written quadratic sign sum, with a direct sign and maximum check on all forms through dimension five. No independent review or formal verification.
 
+### ARITH-HECKE-SIXTEEN-FIBRE
+
+[Cubic evaluations on a quadratic zero set after deleting a fibre](arithmetic/HECKE_EXACT_SIXTEEN.md)
+
+**Exact scope:** For a binary quadratic of polar rank at least 18, a cubic on its zero set supported on a two- or three-coordinate all-ones fibre is the fibre monomial times a polynomial of degree at most one or zero respectively.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written exterior algebra argument. Finite tests include low-rank controls. No independent review or formal verification.
+
+### ARITH-HECKE-SIXTEEN-JOINT
+
+[A joint restriction estimate for linear 16-Selmer cubes](arithmetic/HECKE_EXACT_SIXTEEN.md)
+
+**Exact scope:** For either 431 prime population in product order with k growing up to any fixed multiple of log log X, a fixed list of spaces of dimension comparable to sqrt(k) has the restriction rank bound (4) on the common regular sample. The main term (5) holds for direct sums without words of tail weight at most two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written quadric, mixed difference and short-word argument. The checker exercises only the finite linear algebra. No independent review or formal verification.
+
+### ARITH-HECKE-SIXTEEN-THRESHOLD
+
+[The exact linear 16-Selmer threshold and its critical Poisson law](arithmetic/HECKE_EXACT_SIXTEEN.md)
+
+**Exact scope:** In either 431 prime population in product order with k growing up to any fixed multiple of log log X, put n=k or k-1 respectively after the first bit. The maximum dimension is the floor of (sqrt(24n+49)-9)/2 with high probability off equality. At an integral root d the successful d-space count tends to Poisson with mean 3.4627466..., and the maximum drops one exactly when that count vanishes up to probability o(1). Without fixing k there is a moving rounded Gaussian law of underlying variance 3/2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written direct-sum count and first-dependency bound. Numerical moments in the note are finite independent-polynomial controls. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

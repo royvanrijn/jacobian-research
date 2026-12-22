@@ -148017,7 +148017,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+              "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
               "locator": "Theorem (Overlap reciprocity)."
             }
           ]
@@ -148041,7 +148041,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+              "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
               "locator": "Proposition (Every choice of primes)."
             }
           ]
@@ -148065,7 +148065,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+              "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
               "locator": "Lemma (Distribution on restrictions)."
             }
           ]
@@ -148089,7 +148089,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-              "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+              "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
               "locator": "Theorem (Largest linear Selmer cubes)."
             }
           ]
@@ -148670,6 +148670,84 @@
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
               "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
               "locator": "Corollary (Imbalance across the whole cube)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+          "artifact_hash": "sha256:6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py"
+          ],
+          "id": "ARITH-HECKE-SIXTEEN-FIBRE",
+          "title": "Cubic evaluations on a quadratic zero set after deleting a fibre",
+          "scope": "For a binary quadratic of polar rank at least 18, a cubic on its zero set supported on a two- or three-coordinate all-ones fibre is the fibre monomial times a polynomial of degree at most one or zero respectively.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written exterior algebra argument. Finite tests include low-rank controls. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+              "locator": "Lemma (Deleting a fibre of the quadric)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+          "artifact_hash": "sha256:6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py"
+          ],
+          "id": "ARITH-HECKE-SIXTEEN-JOINT",
+          "title": "A joint restriction estimate for linear 16-Selmer cubes",
+          "scope": "For either 431 prime population in product order with k growing up to any fixed multiple of log log X, a fixed list of spaces of dimension comparable to sqrt(k) has the restriction rank bound (4) on the common regular sample. The main term (5) holds for direct sums without words of tail weight at most two.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written quadric, mixed difference and short-word argument. The checker exercises only the finite linear algebra. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+              "locator": "Proposition (Joint restriction estimate)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+          "artifact_hash": "sha256:6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py"
+          ],
+          "id": "ARITH-HECKE-SIXTEEN-THRESHOLD",
+          "title": "The exact linear 16-Selmer threshold and its critical Poisson law",
+          "scope": "In either 431 prime population in product order with k growing up to any fixed multiple of log log X, put n=k or k-1 respectively after the first bit. The maximum dimension is the floor of (sqrt(24n+49)-9)/2 with high probability off equality. At an integral root d the successful d-space count tends to Poisson with mean 3.4627466..., and the maximum drops one exactly when that count vanishes up to probability o(1). Without fixing k there is a moving rounded Gaussian law of underlying variance 3/2.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written direct-sum count and first-dependency bound. Numerical moments in the note are finite independent-polynomial controls. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+              "locator": "Theorem (Exact 16-Selmer threshold)."
             }
           ]
         }
@@ -466490,6 +466568,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-EXACT-SIXTEEN",
+        "title": "Binary cubic restrictions and critical model counts",
+        "scope": "Checks 32 fibre deletions, 11,811 third spaces in dimension seven, 27,120 short-word characters and exact first and second factorial moments for eight critical sizes in the independent polynomial control. No prime sampling or verification of limiting arithmetic laws.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+            "sha256": "6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -726843,7 +726939,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+          "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
           "locator": "Theorem (Overlap reciprocity)."
         }
       },
@@ -726858,7 +726954,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+          "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
           "locator": "Proposition (Every choice of primes)."
         }
       },
@@ -726875,7 +726971,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+          "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
           "locator": "Lemma (Distribution on restrictions)."
         }
       },
@@ -726894,7 +726990,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+          "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
           "locator": "Theorem (Largest linear Selmer cubes)."
         }
       },
@@ -727290,6 +727386,62 @@
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
           "sha256": "556dfbc794648192d74861281df8546e9e02971b7b36fecc4be953b12ccf9881",
           "locator": "Corollary (Imbalance across the whole cube)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SIXTEEN-FIBRE",
+        "premises": [
+          "SRC-HECKE-EXACT-SIXTEEN"
+        ],
+        "conclusion": "ARITH-HECKE-SIXTEEN-FIBRE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+          "locator": "Lemma (Deleting a fibre of the quadric)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SIXTEEN-JOINT",
+        "premises": [
+          "ARITH-HECKE-SIXTEEN-FIBRE",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-PRIME-LABELS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "SRC-HECKE-EXACT-SIXTEEN"
+        ],
+        "conclusion": "ARITH-HECKE-SIXTEEN-JOINT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+          "locator": "Proposition (Joint restriction estimate)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SIXTEEN-THRESHOLD",
+        "premises": [
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "SRC-HECKE-EXACT-SIXTEEN"
+        ],
+        "conclusion": "ARITH-HECKE-SIXTEEN-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+          "locator": "Theorem (Exact 16-Selmer threshold)."
         }
       }
     ],
@@ -843737,6 +843889,14 @@
                 "ARITH-HECKE-GROWING-GRAPH",
                 "ARITH-HECKE-GROWING-HYPERGRAPH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "locator": "The mixed difference, Definition 1.8 and Theorem 1.9 for faithful quotients",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-JOINT"
+              ]
             }
           ]
         },
@@ -844180,7 +844340,7 @@
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "citation_only",
-          "verification_basis": "Theorems 1 and 19 on constant subspaces for ordinary polynomials give context. The proof here uses integral character sums with carries and proves its bound directly.",
+          "verification_basis": "Theorems 1 and 19 on constant subspaces for ordinary polynomials give context. The proof here uses integral character sums with carries and proves its bound directly. Checked p. 681 and footnote 2 for the one-space random polynomial count.",
           "local_sources": [],
           "uses": [
             {
@@ -844189,6 +844349,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CUBE-EXTENSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "locator": "The arithmetic statement, comparison with page 681 and footnote 2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-THRESHOLD"
               ]
             }
           ]
@@ -844239,6 +844407,33 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHUFFLED-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-CHEN-GREENHILL",
+          "title": "Threshold functions for substructures in random subsets of finite vector spaces",
+          "citation": "Changhao Chen and Catherine Greenhill, Threshold functions for substructures in random subsets of finite vector spaces, arXiv:1805.03778.",
+          "identifiers": {
+            "arxiv": "1805.03778"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1805.03778",
+            "https://arxiv.org/pdf/1805.03778#page=4"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Theorem 1.1 uses independent inclusion and constant pattern parameters. Context for comparison only, not used to infer the Selmer distribution.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+              "locator": "The arithmetic statement, comparison with Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-THRESHOLD"
               ]
             }
           ]
@@ -1172407,7 +1172602,7 @@
         },
         {
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
-          "sha256": "243a960834177be42e5e9723f383c9b4b6c06302fb2c7734b3ba04cb24b37eef",
+          "sha256": "a2af10b1129cbd95aa4bdc25b54ba0ac1ba7b3bd6e7010595e608fa549f86ba8",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-OVERLAP-RECIPROCITY",
@@ -1172864,6 +1173059,76 @@
               "title": "Corollary (Imbalance across the whole cube).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+          "sha256": "6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-EXACT-SIXTEEN"
+          ],
+          "gaps": [],
+          "explanation": "Checks 32 fibre deletions, 11,811 third spaces in dimension seven, 27,120 short-word characters and exact first and second factorial moments for eight critical sizes in the independent polynomial control. No prime sampling or verification of limiting arithmetic laws.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_EXACT_SIXTEEN.md",
+          "sha256": "9afb21d8e3840568f8cafef048b9ad4a44e560bca2f560e7b360a42ade784bfa",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SIXTEEN-THRESHOLD",
+            "ARITH-HECKE-SIXTEEN-FIBRE",
+            "ARITH-HECKE-SIXTEEN-JOINT"
+          ],
+          "dependencies": [
+            "SRC-HECKE-EXACT-SIXTEEN",
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "ARITH-HECKE-SELMER-PIVOT-LAW",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-PRIME-LABELS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "ARITH-HECKE-MAXIMAL-LINEAR-CUBES"
+          ],
+          "gaps": [],
+          "explanation": "The integer threshold and critical Poisson law for the 431 linear 16-Selmer problem with all small primes retained.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact 16-Selmer threshold).",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem (Exact 16-Selmer threshold).",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Deleting a fibre of the quadric).",
+              "kind": "lemma",
+              "line": 108,
+              "title": "Lemma (Deleting a fibre of the quadric).",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-FIBRE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Joint restriction estimate).",
+              "kind": "proposition",
+              "line": 315,
+              "title": "Proposition (Joint restriction estimate).",
+              "nodes": [
+                "ARITH-HECKE-SIXTEEN-JOINT"
               ],
               "mapping_kind": "exact-statement"
             }
