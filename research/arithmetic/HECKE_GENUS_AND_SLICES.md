@@ -474,13 +474,13 @@ positive nonsquare at the level of global units and is \(1\bmod4\)
 at every dyadic place. Its quadratic extension is unramified at
 all finite places and split at the real place. Class field theory
 forces even cubic class number. The [exact field examples](hecke-slice-profiles/replay/check_residue_patterns.py)
-and [Paper I, §3.3](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex)
+and [Volume I, paper 1, §3.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex)
 give all five patterns with trivial \(P\). The three examples
 2631, 3095, 12599 have cubic class number one and a generator
 in \(C_{16}\), with residues \(135,557,117\) respectively.
 
 For the type-three tensor product \(E_j\otimes B\) the short
-proof of Proposition III.5.2 needs only the space
+proof of Proposition I.3.5.2 needs only the space
 \(E_j\otimes\operatorname{soc}B\). It has dimension \(3\cdot 2^j\)
 and a slice imposes at most \(2^j\) equations there. This gives
 rank at most \(\dim A-2^{j+1}\) after every field extension.

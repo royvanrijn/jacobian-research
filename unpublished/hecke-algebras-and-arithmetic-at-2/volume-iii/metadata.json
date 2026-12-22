@@ -1,0 +1,29 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2. Volume III. Selmer Groups, Congruences and Rational Points",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "III",
+  "short_title": "Selmer Groups, Congruences and Rational Points",
+  "question": "Which congruences and rational lines can Selmer statistics recover?",
+  "summary": "Residual Selmer gaps, inverse congruence laws and the correlation of rational ranks at 5603 link level raising to rational points.",
+  "source": "main.tex",
+  "pdf": "volume-iii.pdf",
+  "build": "python3 ../build.py --article III",
+  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. Conversely, joint Selmer sizes\nrecover congruence depths and, within clusters agreeing modulo four,\nthe leading affine relations in the degree-one setting. Using the\nfiniteness preprint of OpenAI and Sweeting's split ordinary converse,\nwe pass from Selmer corank to coefficient rank and analytic order.\nA tail bound \\(C\\exp(-c\\sqrt R)\\) for central orders at least \\(R\\)\ngives all fixed joint rank moments. At level \\(5603\\) the rank pairs\nof the two factors of dimensions \\(108,87\\) have densities\n\\(1,13,13,1\\) divided by \\(28\\) and limiting correlation \\(-6/7\\)\nin absolute discriminant order.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the moment estimates, degree-one projections, preprint hypotheses and rational-line comparison.",
+    "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
+  ],
+  "dependencies": "Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma."
+}

@@ -1,0 +1,280 @@
+\section{Component groups and polarisations}\label{sec:components}
+
+Take \(S=Q\) and for \(q\in Q\) write \(E^{-q}\) and \(N^{-q}\)
+for the order and Shimura coefficient lattice with that prime \emph{omitted
+from the level}, still new at the other primes. The parity convention
+for \(D_S\) still applies. Let \(\Phi_q\) be the geometric component
+group of \(J_Q\) at \(q\), localised at the specified system and
+completed at two. Put \(K_{\rm mod}\) equal to the local kernel of
+the polarisation from the embedded modular dual to the optimal quotient.
+
+\begin{theorem}[Component groups and the total congruence length]\label{th:jlcomponent}
+There are presentations as \(W\)-modules
+\[
+ \Phi_q\simeq\operatorname{coker}\left(
+   \begin{pmatrix}q+1&T_q\\ T_q&q+1\end{pmatrix}:
+    (N^{-q})^2\longrightarrow (N^{-q})^2\right),
+ \tag{JL7}
+\]
+where \(T_q\) is the good operator at the lower level. Moreover
+\[
+ \operatorname{length}_W K_{\rm mod}
+     =2\sum_{q\in Q}\operatorname{length}_W\Phi_q .
+ \tag{JL8}
+\]
+Here the component groups are those of the \emph{whole localised
+Shimura Jacobian}, and the left side measures the whole simultaneous
+new subspace in the classical Jacobian. Compare the elliptic
+parametrisation formula discussed in \href{https://arxiv.org/abs/1705.09251}{Pastén, \S{}6.2}.
+No individual isogeny or ordering of the transferred primes occurs
+in (JL8).
+\end{theorem}
+
+\paragraph{Proof. The primitive invariant line}
+
+Set \(M=\mathcal L_2\otimes\bigotimes_{r\ne q} C_r\) over \(E\).
+Thus \(N_Q=M\otimes C_q\). Write \(e_1,e_2\) for the classes of the
+standard generators of \(C_q\). In the \(q\)-frame put
+\[
+ \iota:M\longrightarrow (M\otimes C_q)^2,\qquad
+ m\longmapsto(-m\otimes e_2,m\otimes e_1).
+\]
+This injection is saturated. On the separate parameter reduction
+it is the tensor of the identity on the other modules with evaluation
+on both generators of the faithful \(C_q\). The free-cokernel
+argument used for the multiplier order applies before cutting.
+
+Write \(P_q=\left(\begin{smallmatrix}a'&b\\ c&-a'\end{smallmatrix}\right)\).
+The relations \(a'e_1+ce_2=be_1-a'e_2=0\) give \(P_q\iota=0\).
+Applying \(P_q\) to the four generators of \(C_q^2\) gives the
+multiples \(c,-a',-a',-b\) of \((-e_2,e_1)\), in order by copy
+and then generator. Therefore the invariants are exactly \(\iota(M)\)
+by rational rank and saturation, and the tame image is
+\(\iota(I_q M)\). The local representation is entirely Steinberg
+at \(q\), so the invariant lattice is toric. The monodromy cokernel
+sequence \href{https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf}{Kohel, Theorem 4.1}
+and SGA 7 IX, \S{}9.2 give
+\[
+                     \Phi_q\simeq M/I_q M .
+\]
+This uses a generator with unit tame character. Replacing the tame
+image by its saturation here would erase the component group.
+
+Passing through the \emph{old} image at \(q\) and retaining all other
+new conditions gives
+\[
+ E/I_q E
+   = E^{-q}[U]/(U^2-1,\ T_q-(q+1)U).
+ \tag{JL9}
+\]
+Indeed the old image with its two translates first adjoins a root of
+\(U^2-T_q U+q\) by the companion action. Impose \(U^2=1\) and multiply
+by the unit \(U\). All these are ordinary ring quotients of \(T\),
+even when the last one has torsion. The other inertia and dyadic
+matrices on this quotient are obtained by base change from the lower
+level. This follows already over the flat old image by trace descent
+and uniqueness up to change of basis at an absolutely irreducible
+system. The cokernels are invariant under these basis changes.
+Presenting the resulting module using \(1,U\) and interchanging
+rows and signs gives (JL7).
+
+\paragraph{Proof. Filter the saturated intersection}
+
+In the full modular coefficient lattice retain just the part supported
+on the new rational subspace. This intersection equals the image of
+the external product of the \(I_q\)'s with the dyadic module after
+the full cut. Indeed the proof for \(J\) in (JL5) applies with
+\(\mathcal L_2\) in the dyadic slot, so the image is saturated and
+has the required generic support. Project it into the optimal lattice
+\(M_0=\mathcal L_2(E)\). Its image there is \((\prod I_q)M_0\).
+It follows by the two matrix-unit summands that
+\[
+ \operatorname{length}_W K_{\rm mod}
+   =2\operatorname{length}_W\big(M_0/(\prod I_q)M_0\big).
+\]
+
+Order the primes arbitrarily. After the primes in an initial segment
+\(B\) have been used the lattice is \(M_B=(\prod_{r\in B}I_r)M_0\).
+It is the cut of the external product using the canonical modules
+\(I_r\) of the \emph{local} new rings in these slots and regular new
+rings in the other slots. Indeed that product maps onto \(M_B\),
+is \(W\)-free by full depth and is generically an isomorphism by
+nonzero Steinberg inertia. In particular this description commutes
+with the next quotient by \(I_q\). Here one tensors the
+local ideal of entries in \(L_r\) over \(S_r\) via the marked local
+representation, before taking its image in the global ring.
+Changes of frame give
+isomorphic modules by conjugating the pair of matrices and the
+entry ideal. One can first adjoin formal entries for a strict
+change of basis, conjugate over this flat power series extension
+and then specialise the entries. A residual change of basis is
+handled first with a fixed lift.
+
+By (JL9) the quotient \(M_B/I_q M_B\) thus has the same presentation
+as (JL7) with the analogous lower-level lattice using \(I_r\) at
+\(r\in B\) and regular modules elsewhere, always with the dyadic
+factor. It is a full lattice in the same generic rank-one
+\(E^{-q}[1/2]\)-module as \(N^{-q}\). The determinant of the
+displayed operator is independent of this lattice and nonzero by
+the Weil bound. Thus its cokernel length equals the length in (JL7).
+Adding the lengths proves (JL8). This determinant argument gives
+equality of lengths, without identifying all Smith factors of the
+successive quotients or splitting their extensions.
+
+\subsection{Numerical certificate and polarisation}
+
+\begin{proposition}[The packet at discriminant 2501]\label{th:jlpacket}
+The ranks in the
+opening table hold. The coefficient lattice on the Shimura side is
+the localised degree-zero definite divisor lattice of discriminant
+1077931 with the dot product. It is even unimodular of rank 288.
+The Tate polarisation has 288 unit symplectic pairs. Each of the
+four new sign spaces has order rank 72 and Tate rank 144. The
+simultaneous sign congruence groups are
+\(C_2^{144}\oplus C_4^{72}\) on the order and
+\(C_2^{288}\oplus C_4^{144}\) on each of the three Tate lattices.
+\end{proposition}
+
+\subsubsection{The rank calculation}
+
+Run from the extracted archive
+with assertions enabled, Sage 10.9, GCC with M4RI, then Python
+with NumPy.
+
+\begin{verbatim}
+sage -python replay/check_integral_jl.py
+python3 replay/check_scalar_polarisation.py
+\end{verbatim}
+
+The rank checker \texttt{check\_\allowbreak{}integral\_\allowbreak{}jl.py}
+works at \emph{definite discriminant 431 with two flags}. This computes
+the full order and its new quotient. The proof of (JL1) changes the
+lattice. It would be circular to call the quotient of the flag
+calculation the Shimura lattice at 2501.
+
+\begin{itemize}
+\item In the algebra \((-1,-431)\) use the maximal order and right-ideal
+  Hom lattices from the one-flag calculation \texttt{check\_\allowbreak{}raised\_\allowbreak{}brandt.py}.
+  The norm-one test separates 37 ideal classes and their masses sum
+  to \(430/12\) with units taken modulo sign. The two projective
+  lines of sizes 42 and 62 modulo the simultaneous unit actions
+  give 93312 classes. Good operators sum the norm shells modulo
+  target units. At a flag prime follow its isogeny and take every
+  line except the reverse. Functions use the transpose convention.
+\item The binary elimination \texttt{integral\_\allowbreak{}jl.cpp}
+  peels equations with one active column, then factors the remaining
+  square matrix of size 21890 by PLUQ. Repeated inverse images of
+  zero for \(T_3+1\) have dimensions
+  \(192,340,420,480,512,536,552,552\). Each step checks independence
+  and substitution. The Eisenstein line is excluded since \(3+1\)
+  is even. The \(T_5+1\) cut leaves 488. All the remaining named
+  shifts are nilpotent there. Good trace bits away from two are
+  one exactly for irreducible reduction of \(X^3-X-8\).
+\item Evaluating monomials through \(T_{43}\), including \(T_2,U_{41},U_{61}\),
+  on two top generators gives 488 independent operators. To see
+  why this suffices, the selected primary summand lifts by idempotents.
+  Its full integral image has rank at most 488 by characteristic-zero
+  multiplicity one with cyclic old translates. The computed operators
+  therefore span that order modulo two and generate by Nakayama.
+  Commuting nilpotent shifts generate a nilpotent ideal, so this is a
+  single local block. The old translates from 431 identify the system.
+\item The two operators \(U_{41}^2-1,U_{61}^2-1\) have ranks 112 and 104
+  and joint image dimension 200. This is also the rational old
+  dimension \(2\cdot56+2\cdot52-4\cdot4\) by the
+  \hyperref[th:polarisation]{lower-level counts}.
+  Thus the quotient has dimension 288. The checker also finds 288
+  independent operators on its dual, with top 18 and socle two.
+  These last dimensions refer to a \emph{coefficient} module.
+
+\end{itemize}
+For a check on the local types, take the evaluation vectors of the
+independent monomials as columns. Multiplying the columns by every
+shift and solving in this basis recovers the regular action. The
+checker verifies the equalities on all rows, takes the common kernel
+and iterates radical images. In full and simultaneous-new order the
+two Hilbert functions are respectively
+\[
+ (1,11,48,106,126,82,45,38,22,7,2),\qquad
+ (1,11,46,90,81,28,16,15).
+\]
+The common kernels have dimensions 3 and 27. In the new order the
+product of the two sign differences has rank 72, agreeing with (JL6).
+
+\subsubsection{The two pairings}
+
+At 431 formula (JL3) and the transvection basis identify the coefficient
+lattice on the Shimura side with the definite lattice in the even
+step. The monodromy form is the diagonal weight
+\(|\operatorname{Aut}|/2\) by Kohel. All weights are one since 61
+splits in both \(\mathbb Q(i)\) and \(\mathbb Q(\sqrt{-3})\), precluding
+either extra unit field in the definite algebra. The dot product
+on degree-zero divisors is even. For unimodularity, all operators on
+the final packet are self-adjoint for the principal polarisation.
+The good operators are self-adjoint and the new marks are scalar
+signs on their orthogonal constituents. The local summand therefore
+inherits a perfect pairing. In coordinates \((P_a e,e)\) its
+alternating form is the determinant form times a symmetric form on
+\(N_Q\), by rational Galois equivariance and multiplicity one.
+Evaluating on \(((\tau_a-1)v,w)\) gives the monodromy form with
+the tame character normalised to one by SGA 7 IX, \S{}9.2, up to the
+convention for sign. Since \(P_a\) takes the second copy isomorphically
+onto the first, the symmetric form is perfect. This proves the
+polarisation assertion and (JL6) gives the sign groups.
+
+In contrast the map from the embedded modular dual to the optimal
+quotient has local kernel of binary dimension \emph{192}, length \emph{622}
+and exponent \emph{\(2^{16}\)}. Its nonunit elementary divisors, written
+as exponent followed by multiplicity, are
+\[
+ 1:60,\ 2:32,\ 3:56,\ 4:2,\ 5:4,\ 6:18,\ 7:4,\
+ 8:4,\ 9:4,\ 10:4,\ 13:2,\ 16:2 .
+\]
+This is the \hyperref[th:polarisation]{lower-level polarisation computation}
+using \texttt{check\_\allowbreak{}scalar\_\allowbreak{}polarisation.py}.
+In particular \(2^{16}\) is also the denominator in the \emph{full}
+order of the simultaneous-new projector, by faithfulness above.
+It is different from the exponent four for separating signs inside
+the new order. Neither number specifies the degree of an arbitrary
+choice of Jacquet--Langlands isogeny.
+
+\subsubsection{Two more finite checks}
+
+Run the component checker \texttt{check\_\allowbreak{}jl\_\allowbreak{}components.py}
+with Sage from the extracted archive.
+
+\begin{verbatim}
+sage -python replay/check_jl_components.py
+\end{verbatim}
+
+For \(q=41,61\) let \(r\) be the other prime. The odd step identifies
+\(N^{-q}\) with \(X_r(J_0(431r))\), computed on definite discriminant
+\(r\) with one 431 flag. The respective flag sets for \(r=41,61\)
+have 1440 and 2160 elements. The \(T_3+1,T_5+1\) primary cuts give
+\(60,44\) and \(64,48\). These final ranks already equal the
+independently known lower new ranks. The checker uses functions,
+so it sees the dual lattice. Both measured tops and socles for the
+tested shifts are four. Transposition preserves the Smith factors
+in (JL7). The primary lifting and Smith routines \texttt{check\_\allowbreak{}scalar\_\allowbreak{}polarisation.py}
+use 32 bits. All pivots are visible, with largest valuation 12.
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lp{.57\linewidth}cc@{}}
+\toprule
+Prime & Nonunit Smith factors (exponent and multiplicity) & Dimension & Length\\
+\midrule
+41 & 1:16, 2:12, 4:8, 5:5, 6:2, 7:1, 8:1, 9:1, 11:1, 12:1 & 48 & 156\\
+61 & 1:16, 2:10, 3:2, 4:10, 5:3, 6:3, 8:1, 10:1, 11:2 & 48 & 155\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Thus (JL8) gives \(2(156+155)=622\) from quaternionic calculations
+at two smaller discriminants. The modular calculation above uses
+degeneracies on modular symbols. It gives the same length and the
+additional extension data visible in exponent 16.
+
+The verification is internal. The finite computations certify the
+ranks, the component presentations and the modular kernel. The transfer, including compatibility
+at remaining Iwahori places and saturation in (JL4), is a written
+argument and has not been independently refereed.

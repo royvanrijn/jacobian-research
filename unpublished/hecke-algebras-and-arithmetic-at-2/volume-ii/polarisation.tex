@@ -1,0 +1,392 @@
+\section{Optimal quotients and their embedded duals}\label{sec:polarisation}
+At \(431\cdot41\cdot61\) the type on the simultaneous new quotient
+is \(27\). Its optimal multiplicity is \(18\), whereas the multiplicity
+in the embedded dual is two. We explain this asymmetry before
+computing the elementary divisors of the induced polarisation.
+
+\subsection{Multiplicity in the optimal quotient and its dual}
+Use the full marked comparison and parameter presentation at the
+base of Section~\xref{sec:scalar-primes}. In particular \(N\) is odd
+and squarefree, with absolutely irreducible residual representation
+trivial at two and transvection inertia at its conductor primes.
+Write \(Q\) for the added primes with trace zero modulo two and
+\(s(J)\) for the number of scalar primes in \(J\subseteq Q\).
+We use the notation and equations (S1)--(S6) of that section.
+Take \(W=W(k)\) for the residual trace field \(k\).
+
+Write \(M=N\prod_{q\in Q}q\),
+\(T=T_Q\) and \(\mathfrak m\) for its maximal ideal. All lattices are
+localised at this system, over \(W\) at the chosen residue embedding.
+Use covariant Tate modules and the Albanese action, which pulls back
+on differentials to the classical action. A bar denotes reduction
+modulo two. For a Hecke-stable abelian variety \(Y\) we measure
+multiplicity in \(Y[\mathfrak m](\overline{\mathbb Q})\), the common
+eigenspace. The whole generalised eigenspace can be much larger.
+
+Let \(B_J\) be the optimal quotient of \(J_0(M)\) by the sum of the
+old abelian subvarieties at \(q\in J\subseteq Q\). Thus the kernel
+is connected. Write \(\widehat B_J\) for its dual embedded by the
+canonical principal polarisation of the Jacobian. Both signs are
+retained at every new prime. Write \(s=s(J)\).
+
+\begin{theorem}[Multiplicity in simultaneous-new optimal quotients]\label{th:opteigenspace}
+As residual Galois modules,
+\[
+ B_J[\mathfrak m]\simeq\bar\rho^{\oplus\,2\cdot3^s},
+ \qquad
+ \widehat B_J[\mathfrak m]\simeq\bar\rho^{\oplus\,2}.
+ \tag{S7}
+\]
+For \(J\ne\varnothing\) the induced polarisation
+\(\widehat B_J\hookrightarrow J_0(M)\twoheadrightarrow B_J\)
+kills the whole indicated eigenspace of the embedded dual.
+In particular the multiplicities of optimal quotients are unbounded
+at the fixed system of 431 by choosing arbitrarily many completely
+split primes. The ambient Jacobians still have multiplicity two.
+\end{theorem}
+
+The distinction comes from a two-generator module at the dyadic
+place. The type of the ring starts at three, whereas the socle of
+this module starts at two. Each new scalar condition multiplies
+\emph{both} numbers by three. The identity \(t=2m-1\) for the full
+Jacobian uses a self-duality that projection to the quotient loses.
+For comparison, \href{https://arxiv.org/pdf/1902.06878\#page=2}{Manning, Theorem 1.1}
+computes a factor of two per specified scalar place for minimal
+Shimura-curve cohomology under hypotheses including \(\ell>2\).
+Here the lattice is specified by the optimal map from the modular
+Jacobian. Isogeny alone would not fix this lattice.
+
+\subsubsection{The module before imposing newness}
+
+Let \(V\) be the full Tate lattice and \(C_{\rm mult}\) its
+multiplicative sublattice at two. The input from
+\hyperref[th:maninconnected]{the connected lattice calculation}
+is
+\[
+ 0\longrightarrow C_{\rm mult}=Tv
+ \longrightarrow V\longrightarrow
+ \operatorname{Hom}_W(T,W)(S1)\longrightarrow0
+ \tag{S8}
+\]
+as Hecke modules, with \(C_{\rm mult}\) free of rank one. Indeed
+Česnavičius, Proposition 2.2(i) and the proof of Corollary 3.16~\cite{CesManin}
+give Lie freeness at odd level and a perfect pairing with
+self-adjoint Hecke action after modification by Fricke. On the
+ordinary part use \href{https://arxiv.org/pdf/math/0612318}{Wiese, Situation 1.1(II) and Theorem 2.1(a)}
+as in P4.1. His statement concerns \(J_1(M)\). Pullback from
+\(J_0(M)\) has finite kernel since pushforward composed with it
+is multiplication by the degree. It commutes with the good Hecke
+operators, including \(T_2\), and its image has trivial diamond
+action. Absolute irreducibility and ordinarity therefore put
+this image in ordinary summands. This suffices for the slopes
+by isogeny invariance. We take the integral connected--étale
+sequence on \(J_0(M)\) itself, where the connected part is
+multiplicative. Over the completed unramified base the
+multiplicative Tate and Lie lattices have
+the same Hecke matrices. Descend a generator by Nakayama.
+The multiplicative part is saturated, isotropic by the cyclotomic
+action and of half rank, giving (S8). This argument takes place on
+the full block, including all old translates.
+
+By the four-matrix argument, \(V=L\oplus L\) with Galois action
+through the two-by-two representation over \(T\). Indeed the
+matrix-unit identities from the traces hold on each rational
+constituent with all its translates, hence on the lattice. They
+give the decomposition by the diagonal idempotents and identify
+the two summands by the off-diagonal units. In particular
+\(\operatorname{rank}_W L=\operatorname{rank}_W T\).
+For the top of a lattice use its quotient by \(\mathfrak m\).
+The right term in (S8) needs three generators by (S1) and duality.
+The top of \(V\) has even dimension between three and four,
+hence four. By self-duality the socle of \(\bar V\) also has
+dimension four. Thus \(L\) has top and reduced socle of dimension
+two each.
+
+Write \(v=(v_1,v_2)^t\). Its entries generate \(L\). Otherwise
+change basis so that \(v_2\in\mathfrak m L\). The injection
+\(\bar T\hookrightarrow\bar V\) in (S8) would embed the
+three-dimensional ring socle into just one two-dimensional
+module socle. This is the generator argument of P4.2, made
+before projection.
+
+Use the dyadic ring \(D_2\) of Theorem~\xref{th:threeclasses} with the same frame as in
+(S5). Write \(H=\rho(\tau)-1,\ J_2=\rho(F)-\alpha I\) for
+reciprocity arguments \(-1,2\), respectively. Define the module
+\[
+ \mathcal L=(D_2 e_1\oplus D_2 e_2)/
+    (s' e_1-r'e_2:\ (r',s')^t\text{ a column of }[H\ J_2]).
+ \tag{S9}
+\]
+Both adjugates kill \(v\), since \(H,J_2\) act on the
+multiplicative line by their traces \(-2,\alpha^{-1}-\alpha\).
+This gives a surjection \(\mathcal L\otimes_{D_2}T\to L\).
+
+Here is the size and socle calculation for (S9). Take the four
+parameters \(\alpha-1,H_{12},(J_2)_{21},H_{21}-(J_2)_{12}\)
+and reduce also by two. The dyadic ring becomes
+\(D'=k[a,b,c]/(a,b,c)^2\) and the two matrices become
+\[
+          \begin{pmatrix}a&0\\c&a\end{pmatrix},\qquad
+          \begin{pmatrix}b&c\\0&b\end{pmatrix}.
+\]
+Thus \(ae_1=be_2=0,\ ce_1=ae_2,\ ce_2=be_1\).
+The module has basis \(e_1,e_2,ce_1,ce_2\), with just the last
+two spanning the socle. Over the power series ring in the four
+parameters over \(W\), these four elements lift to generators.
+After inverting two, \(H/(-2)\) is a rank-one idempotent and all
+columns lie in its image by the minors. Hence (S9) is locally
+free of rank one there. Since \(D_2\) is free of rank four over
+the parameter ring by Theorem~\xref{th:threeclasses}, the four generators are independent.
+This proves maximal Cohen--Macaulayness, including at the closed point.
+
+\subsubsection{Saturation for all the cuts}
+
+Let \(E=T_{O,J}\) be any mixed image from (S1), including \(T\)
+itself. Write \(\mathcal L_E=\mathcal L\otimes_{D_2} E\).
+Before cutting by the lifted equations of (S5), extend (S9) to
+the product of the dyadic, smooth and indicated local factors.
+It is free over the product of their parameter rings with the
+same rank as the product algebra over that base. Thus the lifted
+equations and two are a regular sequence also on this module,
+since their quotient is finite length. In particular
+\(\mathcal L_E\) is \(W\)-free. Its rank is that of \(E\) by the
+idempotent calculation. For \(E=T\) this proves the surjection
+onto \(L\) is an isomorphism.
+
+In particular for \(K_E=\ker(T\to E)\),
+\[
+ V/K_EV\simeq \mathcal L_E^{\oplus2}.
+ \tag{S10}
+\]
+It is already torsion-free. On inverting two, \(K_E V\) cuts
+away exactly the unwanted constituents by the old and new support
+calculation in (S1). Thus (S10) is the projected lattice with \emph{no
+additional saturation index}. This is the step needed in passing
+from a Hecke order computation to a quotient of a Jacobian.
+For \(O=\varnothing\) the quotient map onto \(B_J\) is surjective
+on Tate modules by connectedness of its kernel, and its rational
+kernel is precisely that unwanted space. Hence its target lattice
+is (S10), with \(K_E=(\delta_q:q\in J)\).
+
+The socle dimension of a maximal Cohen--Macaulay module reduced by
+parameters is independent of the parameter sequence. It is the
+dimension of the top-degree Ext from the residue field, by successive
+regular-element changes of rings. We may therefore compute with the
+separate local parameters. Over \(k\) the socle of the tensor product
+is the tensor product of the socles, by taking the simultaneous
+kernels for each factor in turn. Formula (S9) contributes two, every
+new scalar prime contributes three and every other local factor
+contributes one. Consequently
+\[
+ \dim_k\operatorname{soc}\overline{\mathcal L_E}=2\cdot3^{s(J)},
+ \qquad
+ \dim_k\mathcal L_E/\mathfrak m\mathcal L_E=2 .
+ \tag{S11}
+\]
+The top is unchanged since \(E\) is a nonzero local quotient.
+On the socle of the two copies the matrices of the representation
+reduce to \(\bar\rho\). This proves the first assertion of (S7).
+
+The lattice of the embedded dual is the saturated intersection
+with the same rational subspace. By the perfect pairing it is the
+\(W\)-dual of (S10) with Tate twist. Fricke preserves the local summand. Indeed
+it commutes with the good operators including \(T_2\), and the
+residual system away from the level forces the omitted marks.
+At the conductor primes the system is new, and at each added
+prime the two old roots and either new sign all reduce to one.
+The actual adjoint action is
+intertwined with the full Hecke action by Fricke, which preserves
+the old and new supports. Equivalently, on the full lattice this
+intersection is \(\bigcap_{q\in J}\ker\delta_q\), dual to the
+quotient by \(\sum_{q\in J}\delta_q V\). Saturation permits taking
+this description modulo two by dualising the split sequence of
+\(W\)-modules. Its residual eigenspace is dual to the top of (S10),
+with \(\bar\rho^\vee(1)\simeq\bar\rho\). This proves the second
+assertion.
+
+For any \(q\in J\) multiplication by \(\delta_q\) identifies the
+projected old lattice \(V/I_qV\) with \(\delta_q V\), since it
+does so rationally and the source is torsion-free by (S10).
+This image is saturated by the new case of (S10). Its reduction
+has socle of dimension four by the old case of (S11), so contains
+the entire socle of \(\bar V\). The embedded dual has this same
+eigenspace, and projection to \(B_J\) kills it. This proves the
+polarisation assertion. In particular using the induced polarisation
+to identify the two integral lattices would lose the effect being
+measured.
+
+The same argument extends the resolution calculation of
+Section~\xref{sup:cohomology}
+to these mixed cuts with scalar primes. A minimal free resolution
+of (S9) over \(D_2\) extends to the completed product by flatness
+and stays a resolution after each regular parameter cut above,
+both for \(T\) and for \(E\). All differentials remain minimal.
+Thus \(\operatorname{Tor}_i^T(V,E)=0\) for \(i>0\). Reducing the
+dyadic resolution by two and the four local parameters instead,
+the first syzygy over \(D'\) has dimension four and is killed by
+the radical. Each further syzygy triples. For (S10) the Betti
+series over \(E\) is therefore \(4+8z/(1-3z)\), independent of
+the growing socle.
+
+\subsection{The polarisation on the 431 system}
+
+\begin{proposition}[The three local polarisation kernels]\label{th:polarisation}
+Let \(\lambda_J:\widehat B_J\to B_J\) be the polarisation
+induced by the canonical one on the Jacobian. In each row impose
+newness at all added primes. On the specified 431 summand,
+the results are as follows. The last two columns concern the
+local two-primary kernel, with length over \(\mathbb Z_2\).
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lcccccc@{}}
+\toprule
+Primes & Level & Type & $m(B_J)$ & $m(\widehat B_J)$ & $\dim\ker\lambda_J[2]$ & Length\\
+\midrule
+41 & 17671 & 9 & 6 & 2 & 16 & 42\\
+61 & 26291 & 9 & 6 & 2 & 16 & 54\\
+41 and 61 & 1077931 & 27 & 18 & 2 & 192 & 622\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Here \(m\) denotes residual multiplicity, and the binary kernel dimension is \(\dim_{\mathbb F_2}\ker\lambda_J[2]\)
+on the entire local block. The part killed by the full maximal
+ideal has dimension \emph{four} in every row by (S7). The multiplicities
+\(5,5,14\) obtained from \((3^{1+s}+1)/2\) fail in all three rows.
+
+For the elementary divisors write \(a:b\) for \(b\) copies of
+\(\mathbb Z/2^a\). The three lists in order are
+\[
+\begin{aligned}
+ &1:8,\ 2:4,\ 5:2,\ 8:2,\\
+ &1:8,\ 2:2,\ 4:2,\ 7:2,\ 10:2,\\
+ &1:60,\ 2:32,\ 3:56,\ 4:2,\ 5:4,\ 6:18,\ 7:4,\
+    8:4,\ 9:4,\ 10:4,\ 13:2,\ 16:2 .
+\end{aligned}
+\]
+The two-prime multiplicity follows from (S7). We compute the kernel
+at that level entirely on the lower levels as follows.
+\end{proposition}
+
+\subsubsection{Computing the intersection on smaller lattices}
+
+Use \(V_R\) for the full selected Tate lattice at \(431\prod_{q\in R}q\).
+For \(q\in R\) write
+\[
+ P_q:V_R\longrightarrow V_{R-\{q\}}^{\oplus2}
+\]
+for the ordered pair of pushforwards, forgetting the subgroup and
+quotienting by it. This map is onto. Indeed the dual degeneracy
+pullbacks have only the antidiagonal Shimura kernel, killed on
+localising by \href{https://math.berkeley.edu/~ribet/Articles/dpp.pdf}{Ribet, \S{}2, Propositions 1 and 2}.
+Here \(T_3-4\) is a unit. Thus the pullback is injective modulo
+two and its dual is onto integrally. The Fricke modification of
+the pairing exchanges the two degeneracy maps since
+\(z\mapsto -1/(Mz)\) interchanges forgetting and quotienting
+after lower Fricke. It preserves their joint image on the
+chosen summands. All other marks commute with the pushforwards,
+and the two old roots at \(q\) have the same residual value one.
+On the pushforward pair \(U_q\) acts by
+\[
+ R_q=\begin{pmatrix}T_q&-1\\q&0\end{pmatrix}.
+\]
+This is the transpose of Ribet's pullback formula (S3), also seen
+on the two forms \(f(z),q f(qz)\).
+
+Write \(j_q P_q=\delta_q\), defining \(j_q\) by applying
+\(\delta_q\) to any lift. This is well-defined since \(\ker P_q\)
+is rationally new and the lattice torsion-free. Then
+\(P_qj_q=R_q^2-I\). By (S10), \(j_q\) identifies the lower pair
+with the entire saturated old sublattice.
+
+Stack the \(P_q\) as a column \(P\) and the \(j_q\) as a row \(j\).
+The image of \(j\) is the saturated sum of old lattices by (S10).
+The adjoint of \(P\) has this same image, since each degeneracy
+pullback fills the corresponding old lattice. Thus \(P\) has
+saturated image too. The embedded dual has lattice \(\ker P\),
+and the optimal quotient has lattice \(V_R/j(\bigoplus_q
+V_{R-\{q\}}^{\oplus2})\). The polarisation is inclusion followed
+by projection. Consequently on this block
+\[
+ \ker\lambda_J[2^\infty]\simeq V_R/(\ker P+\operatorname{im}j)
+             \simeq \operatorname{tors}\operatorname{coker}(Pj).
+ \tag{S12}
+\]
+The first identification uses the Tate cokernel of an isogeny.
+For the last use the saturated image of \(P\). The actual
+polarisation uses the canonical identification of the Jacobian
+with its dual. Fricke is used to establish the lattice dualities.
+
+For two primes the diagonal blocks of \(Pj\) are the indicated
+\(R_q^2-I\). Its block from the pair at level \(431q\) to that
+at \(431r\), with \(q\ne r\), is
+\[
+              P_q j_r=(1_2\otimes j_r^0)\,
+                     \mathrm{swap}\,(1_2\otimes P_q^0)
+ \tag{S13}
+\]
+where the superscript \(0\) refers to the maps between a
+single raise and 431. To verify (S13), precompose with the
+surjection \(P_r\). Then \(P_q\delta_r=\delta_r P_q\)
+at the appropriate levels. The two successive pairs of
+pushforwards to 431 commute after swapping their indices.
+
+The source of \(Pj\) has rank \(2(104+112)=432\). Its rational
+rank is 400 since the old spaces intersect in four copies of
+the rank-eight base and the old sum is complementary to the
+joint new space. Thus the cokernel of \(Pj\) has free rank 32. For a single
+prime the matrix has rank 16 and no free part. These ranks
+supply the stopping test for finite precision.
+
+\subsubsection{Exact replay}
+
+Run from the extracted archive with Python 3.12.3, NumPy 1.26.4 and assertions
+enabled. The polarisation checker \texttt{check\_\allowbreak{}scalar\_\allowbreak{}polarisation.py}
+uses signed relative symbols at just 431, 17671 and 26291.
+
+\begin{verbatim}
+python3 replay/check_scalar_polarisation.py
+\end{verbatim}
+
+\begin{itemize}
+\item The bottom-row charts and free edges are those of the binary
+  symbol checks in Section~\xref{sec:scalar-primes}. The factor 431 excludes elliptic stabilisers.
+  Reversing an edge negates the value and each oriented triangle
+  sums to zero. The checker recovers the remaining values by
+  eliminating a tree and tests both relations and the original
+  free paths. Continued fractions evaluate paths from infinity.
+  The two pushforwards act on endpoints by \(z\mapsto z,qz\).
+  The boundary disappears since \(T_3\) acts by four on the
+  squarefree rational cusps. The residual \(T_3\) is one.
+\item Lift the dual primary space for \(T_3-1\), then for \(T_5-1\)
+  at the two raised levels. The ranks are those of the preceding
+  binary computation. At 431 the first cut alone has rank eight,
+  exhausted by the base block. Given an approximate basis \(B\)
+  stable modulo \(2^i\) under \(D\), write \(DB-BH=2^i Z\).
+  Add \(2^i X\) to the basis. Modulo the binary primary space
+  solve \(DX-XH=Z\bmod2\) by columns, with \(H\) strictly
+  upper triangular modulo two and \(D\) invertible on the
+  complement. Stability and a unit basis minor are checked
+  at final precision. Such a summand is the primary one by
+  nilpotence on it and invertibility on the quotient.
+  Transpose the resulting maps for homology.
+\item In the single raises the shifts at \(2,3,5,7,13,17,23,q\)
+  generate the full reduced algebra by the half-dimension
+  saturation test. The common kernels and the quotients by the
+  sums of the images have dimensions respectively \((4,4)\)
+  on the full module, \((4,12)\) on \(\ker\bar\delta_q\),
+  and \((12,4)\) on the quotient by \(\bar\delta_q\).
+  The full common kernel dies on projection. These tests of
+  (S7) use no symbol calculation at \(1077931\).
+\item Compute the two \(P_q^0\) and recover \(j_q^0\) using right
+  inverses. Check both composites, the \(U_q\) matrix and
+  primitivity. Compute the other prime's good trace operator
+  at each lower level for the diagonal blocks of (S13).
+  Eliminate a pivot of least valuation at each step modulo
+  \(2^{32}\). Signed 64-bit matrix operations preserve the
+  low 32 bits. The two-prime matrix has 208 unit pivots and
+  192 nonunit pivots of valuation below 32. This exhausts its
+  rational rank, so the 32 remaining zero entries represent the
+  free part. All positive elementary divisors are determined.
+\end{itemize}

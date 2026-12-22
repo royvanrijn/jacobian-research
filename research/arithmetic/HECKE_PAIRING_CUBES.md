@@ -260,7 +260,7 @@ assigned to the same position. For \(t\ge2\) we may also impose
 \(\mathcal P\) instead of \(\mathcal U_0\) by single-prime
 indicators, each assigned to another position.
 
-We use the box estimate of [P14, One small prime for each reduction](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex)
+We use the box estimate of [P14, One small prime for each reduction](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
 in the proof of [Theorem H](HECKE_PRIME_DEPTH.md#a-fixed-number-of-twisting-primes).
 The multiplicative-weight assertion alone would not suffice.
 Specifically, in a box of disjoint ordered small prime intervals

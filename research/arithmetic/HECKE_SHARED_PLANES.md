@@ -100,7 +100,7 @@ and skew symmetry of Cassels–Tate under principal polarisation.
 On binary values skew symmetry gives symmetry even without a rational
 theta divisor.
 
-As in [the proof of H](../../unpublished/hecke-algebras-at-2/04-selmer/rank-zero.tex),
+As in [the proof of H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex),
 allow disjoint moving comparison pairs of primes \(p_r,q_r\), twists
 by excluded primes and restrictions of scalars from composites indexed
 by subsets \(J\) of those pairs, using \(\sqrt{p_rq_r}\).
@@ -159,7 +159,7 @@ features of H.
   bound of H applies unchanged, using primes trivial at all fixed places
   to preserve the part. For a finite set of these primes with
   \(L=\sum 1/(p+1)\), the normalised limsup is at most \(2/\sqrt L\).
-* For fixed \(s\) use [P14](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex)
+* For fixed \(s\) use [P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
   with the extra labels fixed on each prime before differencing.
   The bounded filtration length bounds all cohomology dimensions
   uniformly since adjoining moving primes does not enlarge the
@@ -550,7 +550,7 @@ as above. Write \(\Sigma_0\) for the old places including two
 and infinity. Let \(C=H^1(G_{\mathbb Q,\Sigma_0},V)\) be the finite
 space of classes unramified outside them. It contains the old
 vertex classes and the class \(a_*\) of the
-[Selmer matrix lemma](../../unpublished/hecke-algebras-at-2/04-selmer/graphs.tex).
+[Selmer matrix lemma](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex).
 Choose \(X,Y\in\operatorname{Sel}_2(A)\) over \(x,y\) by (2)
 using the two zero first forms. The kernel here consists of
 diagonals of classes in \(C\), by exactness and unramifiedness

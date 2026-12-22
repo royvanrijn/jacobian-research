@@ -1,0 +1,146 @@
+\section{Arithmetic graphs and Selmer kernels}\label{sec:arithmetic-graphs}
+
+Start with the binary representation of the curve \(E\) at
+\(431\) above. For the graph used here we need the following
+input from Theorem~\xref{th:selmergraph}. Each eligible vertex
+supplies a cohomology class. On a finite set \(S\) of vertices the
+strict conditions give the kernel of the principal adjacency matrix
+\(\Gamma[S]\) over \(\F_2\). Write \(\nu\) for its nullity.
+The construction by successive prime selection is in
+Section~\xref{ch:17}.
+\subsection{One cycle, three planes}\label{intro:cycle}
+Each prescribed pattern of edges to \(m\) previous vertices occurs
+with relative density \(2^{-m}\) among candidate primes. Choosing
+one vertex at a time therefore realises any finite graph. The same
+induction on a countable enumeration realises any countable graph.
+For the following calculation four vertices suffice.
+
+\begin{center}
+\begin{tikzpicture}
+\foreach \name/\x/\y/\v in {a/0/1.85/73,b/3.2/1.85/79,c/3.2/0/239,d/0/0/743}{
+\node[draw=black,fill=white,thick,circle,minimum size=10mm,inner sep=2pt,font=\bfseries] (\name) at (\x,\y) {\v};}
+\draw[thick,black](a)--(b)--(c)--(d)--(a);
+\node at (7.9,.94) {\(\displaystyle\Gamma=
+  \begin{pmatrix}0&1&0&1\\1&0&1&0\\0&1&0&1\\1&0&1&0\end{pmatrix}\)};
+\end{tikzpicture}
+\end{center}
+For the two opposite pairs the kernels have bases
+\((e_1,e_3)\) and \((e_2,e_4)\). For the cycle the equations are
+\(x_1=x_3\) and \(x_2=x_4\), giving the basis
+\((e_1+e_3,e_2+e_4)\). The three exterior products are independent.
+Indeed only the last has a nonzero \(e_1\wedge e_2\) coefficient,
+and the first two are distinct coordinate vectors.
+
+\paragraph{Changing the arithmetic family.}
+Now take \(E=[1,-1,1,-9,-8]\) in Weierstrass notation. For each
+vertex subset take its signed prime product congruent to one modulo
+four. The argument in Section~\ref{sec:graphsha} identifies the graph kernel with the marked
+\(2\)-Selmer group of the corresponding twist of \(E\). The three
+initial twisting parameters in the picture are
+\[
+             -17447,\qquad 58697,\qquad -1024086559.
+\]
+Take one further common positive squarefree twist \(m\), supported
+away from the bad places on primes acting as three-cycles. Require
+\(m\) to be locally square at two, infinity and all original bad
+primes of the three curves. These conditions preserve the three
+Selmer spaces. Each new prime divides the conductor to the second
+power, unlike the squarefree raises of the previous calculation.
+
+\subsection{Graph kernels in the Tate--Shafarevich group}\label{sec:graphsha}
+
+Return to \(E=[1,-1,1,-9,-8]\) at \(431\).
+For a finite set \(S\) of vertices of Theorem~\xref{th:selmergraph},
+write \(\Delta_S\) for their signed product congruent to one modulo
+four, and \(K_S=\ker\Gamma[S]\), with zero coordinates off \(S\).
+The vertex classes identify these spaces in a common cohomology group.
+
+\Needspace{15\baselineskip}\phantomsection
+\begin{corollary*}[Graph kernels at rank zero]\label{cor:graphsha}
+If \(\dim K_S=2t\), a relative proportion
+\[
+                    \prod_{j=1}^t(1-2^{1-2j})
+\]
+of admissible primes \(\ell\) for \(E^{(\Delta_S)}\) give rank zero
+and an identification by the original vertex classes
+\[
+       K_S \ \simeq\ \Sha(E^{(\Delta_S\ell)}/\Q)[2^\infty].
+\]
+The same proportion holds for the admissible products ordered by
+conductor. For odd nullity one can realise \(K_S\oplus\F_2\)
+by adjoining one isolated vertex, retaining the original classes.
+
+More generally, for any finite graph on these primes, a single
+extra prime can realise the conclusion simultaneously on all
+its two-vertex subsets. For all induced subgraphs at once one
+can embed their kernels in the \(2\)-primary groups of rank-zero
+curves using a common extra prime and a separate set of
+\(\dim K_S\) isolated vertices for each subset \(S\).
+\end{corollary*}
+
+\begin{proof}
+\emph{The whole Selmer space.}
+We use only the local twist argument. At \(q\in S\) the split
+line is isotropic by the singleton test. The ramified twist
+line is transverse to the unramified line
+\cite[Lemma 2.11]{MRtwists} and isotropic for the same quadratic
+form \cite[Lemmas 5.2 and 5.4]{KMRsha}. In the hyperbolic plane
+this forces the split line. At \(431\) the odd discriminant
+valuation preserves the unramified condition under unramified
+twist \cite[Lemma 2.10]{MRtwists}. At two the twist is unramified, so the
+finite flat two-torsion is unchanged: the twisting automorphism
+\([-1]\) acts trivially on that group scheme. In particular
+the connected index stays \(2\), whereas the global line has
+index \(1\) by Theorem~\xref{th:selmergraph}. It follows that
+\[
+ \operatorname{Sel}_2(E^{(\Delta_S)}/\Q)=S^-(S)
+   =\left\{\sum_{q\in S}x_q a_q:x\in K_S\right\},
+\]
+using the singleton classes of the
+matrix lemma~(\xref{ch:17}). These coordinates
+agree for every subset by ramification at each vertex.
+
+For a single space \hyperref[th:jointpair]{Theorem G} makes
+the resulting form uniform among all alternating forms.
+On a \(2t\)-space the first basis vector pairs nontrivially with
+probability \(1-2^{1-2t}\). Given this nonzero row, split off
+a hyperbolic plane. The remaining alternating block is uniform,
+since after fixing the second row it differs from a free block
+by a fixed matrix. Induction gives the product. Conversely
+rank zero with elementary \(2\)-primary group forces radical
+zero by the Kummer sequences. Adding an isolated vertex adds
+one independent coordinate, proving the odd case.
+
+A fixed subspace of an \(s\)-space is the exact lifting space
+only in even codimension \(2j\). Its probability is
+\(2^{\binom{2j}{2}-\binom{s}{2}}\prod_{i=1}^{j}(1-2^{1-2i})\)
+by pulling back perfect forms on the quotient.
+
+\emph{One prime for a list.}
+An edge has zero kernel. Each nonedge \(\{i,j\}\) has kernel
+spanned by the two coordinate vectors, and their wedges are
+independent over the list of nonedges. Thus any pattern of
+perfect and zero pairings on these planes occurs, with relative
+proportion \(2^{-b'}\) for \(b'\) nonedges. In particular one
+can make them all perfect.
+
+For every subset \(S\), add a separate set \(R_S\) of \(\dim K_S\)
+vertices, all isolated in the enlarged graph. Such a finite
+extension exists by Theorem~\xref{th:selmergraph}. Use the curves
+indexed by \(S\cup R_S\) in \hyperref[th:jointpair]{Theorem G}.
+In \(K_S\oplus\F_2^{R_S}\) prescribe the final pairing in chosen
+bases to have the form
+\[
+                     \begin{pmatrix} *& I\\ I&0\end{pmatrix}.
+\]
+Each prescribed entry involves a vertex of \(R_S\). Hence
+their wedges are independent across the list and independent
+of all wedges on the original vertices. Every such matrix is
+nonsingular regardless of the upper left block. One common
+prime therefore works for every subset, and its original
+kernel is exactly the subgroup unramified at its added vertices.
+\end{proof}
+
+At isolated vertices any adjacency matrix can be the pairing.
+Its kernel lifts to \(4\)-Selmer. On three vertices the changes
+on the three pairs are the restrictions of the change on the triple.

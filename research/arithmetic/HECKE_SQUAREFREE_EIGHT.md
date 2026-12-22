@@ -44,7 +44,7 @@ Irreducibility at two makes passage to the optimal curve harmless
 since an isogeny kernel of even order contains the full two-torsion
 and we can remove a multiplication by two.
 
-Use [Paper IV, Theorem F](../../unpublished/hecke-algebras-at-2/04-selmer/connected-lines.tex) with the
+Use [Volume III, Theorem F](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex) with the
 [cubic calculation for the exponent-four example](HECKE_SQUAREFREE_FOUR.md#the-selmer-plane).
 The norm-positive unit and the two ramified columns are
 \[

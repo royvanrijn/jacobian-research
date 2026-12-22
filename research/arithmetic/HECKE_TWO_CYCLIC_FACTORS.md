@@ -1,6 +1,6 @@
 # Reconstruction with two cyclic factors
 
-[Series guide](../../unpublished/hecke-algebras-at-2/README.md) · [Paper III, §§2–4 and Appendix C](../../unpublished/hecke-algebras-at-2/03-products/products.pdf) · [Field checker](hecke-slice-profiles/replay/check_two_factors.py)
+[Series guide](../../unpublished/hecke-algebras-and-arithmetic-at-2/README.md) · [Volume I, paper 3, §§2–4 and Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/products.pdf) · [Field checker](hecke-slice-profiles/replay/check_two_factors.py)
 
 At [26855](HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel)
 the first cyclic parameter squared annihilates the dihedral kernel.
@@ -114,7 +114,7 @@ valuations outside \(2N\) gives a sufficient finite Galois group.
 At the first nonzero \((X,Y)\)-layer of a difference of solutions,
 each binary coordinate gives a residual cocycle. The inertia squares
 and unit condition put its cubic square class in the allowed classes of
-Paper I, §3. Fixing the two inertia entries kills the unit and
+Volume I, paper 1, §3. Fixing the two inertia entries kills the unit and
 sign rows. Only the positive genus divisors remain modulo the
 discriminant, and the two trace readings kill these independently.
 The resulting matrix coboundary is zero since any infinitesimal
@@ -268,7 +268,7 @@ At 165783 take \(w=T_{71}+1,\ Y=T_{31}+1,\ a=U_3+T_{31}^2\),
 and 73 the degrees of \(1+w,1+Y\) are \((1,0),(1,1)\).
 The derivative at 73 and the other trivial local characters give
 \(a=h,\ b=Bj\) modulo \(qM\) by the four genus components, as
-in Paper III, §3.3.1. Hence
+in Volume I, paper 3, §3.3.1. Hence
 \[
  w^2a=qB ab,\qquad w^2b=q(ab+B b^2),\qquad ZJ=0 .
 \]
@@ -290,7 +290,7 @@ calculation give the same answer. After scalar projection the
 normalised local readings in fixed coordinates are independent
 of both norm choices.
 
-*Proof.* See [Theorem III.C.1](../../unpublished/hecke-algebras-at-2/03-products/reciprocity.tex)
+*Proof.* See [Theorem I.3.C.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex)
 for the full argument and the [exact unit inputs and both calculations](hecke-slice-profiles/replay/check_lift_231519.py).
 Put \(S=\mathbb F_2[q]/q^4\) and
 \[
@@ -430,7 +430,7 @@ Subscripts on \(a,l,g\) read coefficients of \(q\). In particular
 *Proof.* Use the [four-vertex identification](#solving-the-relevant-part-of-the-finite-system)
 and injectivity through the definition of the readings, stopping
 before the unit table. The existence of the projected class comes
-from the actual representation in Corollary III.2.2. The proof of the
+from the actual representation in Corollary I.3.2.2. The proof of the
 relative norm formula with the sextic bits \((1,0,1)\) gives
 \((a,l,g)\equiv(q,0,q)\bmod q^2\). Thus
 \[
@@ -453,7 +453,7 @@ vanishes by the zero sum. This handles the fixed pairs as well.
 Wild inertia is trivial. All these conditions also hold after
 multiplying the cocycle by \(q\).
 
-The [argument in Paper III, Appendix C](../../unpublished/hecke-algebras-at-2/03-products/reciprocity.tex) uses the single element constructed in [the search below](#solving-for-the-two-rows-at-231519). The following [separate certificate](hecke-slice-profiles/replay/check_reciprocity_231519.py) gives an alternative test of the same two constraints.
+The [argument in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex) uses the single element constructed in [the search below](#solving-for-the-two-rows-at-231519). The following [separate certificate](hecke-slice-profiles/replay/check_reciprocity_231519.py) gives an alternative test of the same two constraints.
 The test element \(\omega\) was found by pairing short algebraic
 integers with matching valuation parities away from 2 and
 screening the resulting rows on the unknown coefficients.
@@ -631,7 +631,7 @@ system has rank six. In search order starting at zero, for vertices
 of elements, counting the shift as free. A single element works
 in all eight orders. Its PARI/GP 2.15.4 vector is
 \((2,0,0,1,0,0,0,1,1,0,-1,0)\).
-The [worked example in Paper III, Appendix C](../../unpublished/hecke-algebras-at-2/03-products/reciprocity.tex) gives the two restricted rows for the first order of vertices. The checker supplies the exact polynomial in a fixed power basis.
+The [worked example in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex) gives the two restricted rows for the first order of vertices. The checker supplies the exact polynomial in a fixed power basis.
 It is integral of absolute norm \(2^{29}3^2\), with valuation
 two at one prime over 3 and zero at all other odd primes.
 
@@ -647,7 +647,7 @@ The search never solves for any of the six higher readings.
 ## The presentation at 231519
 
 **Theorem (Complete presentation at 231519).**
-Take the coordinates of [Paper III, §4.3](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex),
+Take the coordinates of [Volume I, paper 3, §4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex),
 with \(Y=T_{11}+1,\ q=Y^2\) and vertex zero at 129. Put
 \(K_1=q+q^3,\ L_1=q^2+q^3,\ G_1=q+q^2\).
 Use \(J=(h,j)\). The trace algebra of length 192 on \(X,Y,h,j\)
@@ -675,7 +675,7 @@ variable by \(q+q^2+q^3\). The normalised unit is still \(uv\).
 
 For residual-trivial Frobenius at a level prime \(v\) the scalar
 component of the cocycle is \([v\equiv3\bmod4](h+(1+K_1)j)\).
-The proof in Theorem III.4.4 uses the vanishing of the positive genus
+The proof in Theorem I.3.4.4 uses the vanishing of the positive genus
 characters on the ramified classes. On the projected plane take
 the two differences of the three nonsquare bits of \(uv\)
 at each vertex. The determinant \(x^2+xy+y^2\) of the resulting
@@ -706,7 +706,7 @@ equivalent to \(h^2,X^2h,Zh\) in \(J^2/Y^4J^2\) in the marked bases.
 
 **Proof.** The projection removes classes from \(F_0\).
 The norm to \(K\) is \(b\), and the ambiguity from the parity
-argument in Theorem III.3.3 projects into \(\{0,b\}\). Conjugation
+argument in Theorem I.3.3.3 projects into \(\{0,b\}\). Conjugation
 adds the nonzero class \(b\), giving the nontrivial action on the
 Klein subgroup. The two triples of \(u\) are
 \[
@@ -714,7 +714,7 @@ Klein subgroup. The two triples of \(u\) are
 \]
 Only \(i\) changes. Read the coefficients of \(Y^2j^2\) in
 \(h^2\) and of \(Y^2hj\) in \(X^2h,Zh\). They give respectively
-\(\kappa,\alpha,\alpha+\beta\). Conversely Theorem III.3.3 gives
+\(\kappa,\alpha,\alpha+\beta\). Conversely Theorem I.3.3.3 gives
 all three products from these bits.
 
 With \(P_0=k[X,Y,Z,h,j]\), \(I=(X^2,Y^n,Z,h,j)\),
@@ -739,7 +739,7 @@ multiplication by \(X^2\) on the first layer. Choose \(v=71,11\)
 respectively. Both primes read \(c^{\pm1}\), so
 \((T_v+1)^2(U_r+T_\ell^2)\) is nonzero in the first block and
 zero in the second, since the level shift reads \(h\) and
-\(X^4J=J^3=0\). See [Theorem III.3.4](../../unpublished/hecke-algebras-at-2/03-products/units.tex).
+\(X^4J=J^3=0\). See [Theorem I.3.3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/units.tex).
 This distinguishes dyadic data of a marked extension with possible
 ramification at 2 and infinity. It does not reconstruct the unramified tower.
 
@@ -760,7 +760,7 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_powers_231519.py
 ```
 
 The first and fourth commands verify the field inputs and systematic
-test used in Paper III, Appendix C. The second gives the separate certificate
+test used in Volume I, paper 3, Appendix C. The second gives the separate certificate
 above. The third and fifth use the first command's field inputs to
 check the projected calculation and the two powers respectively.
 

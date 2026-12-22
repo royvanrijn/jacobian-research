@@ -1,0 +1,524 @@
+\setcounter{section}{8}
+\section{Minimal dihedral comparison at any odd inducing order}\label{sup:mindih}\label{group:p9}
+Use Section~\xref{sec:negative}. Thus \(N>4\) is squarefree,
+\(N\equiv7\bmod8\), and \(\psi\) is an unramified character of
+\(k_0=\Q(\sqrt{-N})\) of odd order \(n>1\), trivial above two.
+Write \(\Omega\) for its field, \(K\) for a reflection field,
+\(k\) for the residual trace field and
+\(\bar\rho=\operatorname{Ind}_{k_0}^{\Q}\bar\psi\).
+In particular \(\bar\rho|_{G_2}=1\). Put
+\[
+ V=\operatorname{ad}^0\bar\rho/kI,\qquad
+ S_0(V)=\{a\in H^1(\Q,V): a|_{I_v}=0\ (v<\infty),
+                                    \ a|_{G_{\mathbf R}}=0\}.
+\]
+After splitting the rotations, \(V\) is the off-diagonal plane.
+The two tests below concern different class groups.
+
+\begin{theorem}[Minimal dihedral comparison]\label{th:mindih}
+Suppose \(P=\operatorname{Cl}(k_0)[2^\infty]\) has exponent
+dividing two and \(S_0(V)=0\). Odd class number of \(K\)
+suffices for the second test. Over \(W(k)\) take the problem of
+Section~\xref{sec:deform} for \(\bar\rho\), with cyclotomic
+determinant, ramification confined to \(2N\infty\), trace two
+on level inertia, finite flatness at two and both ordered ordinary
+and trace equations with variable unramified unit \(\alpha\).
+Then \(\mathcal R\xrightarrow{\sim}\mathcal T\) for the full integral
+weight-two block at \(\Gamma_0(N)\).
+Write \(A=\mathcal T/2\), let \(C\) be its good odd trace algebra,
+\(U(I)=\prod_{p\mid I}U_p\), \(u=1+U(N)\), and put
+\(r=\dim_k C/(1+U_p:p\mid N)\). Then
+\[
+  \dim_k A=2r|P|,\qquad \dim_k uA=(r-1)|P|,\qquad
+  t(A)=3,\qquad M=2,\qquad r\ge2 .
+\]
+More precisely, there is a simultaneous splitting
+\[
+ \begin{gathered}
+ (A,C)\simeq k[P]\otimes_k (B,B_{\rm tr}),\qquad
+ B=B_{\rm tr}\oplus kz,\quad z\mathfrak m_B=0,\\
+ B_{\rm tr}=k[u_0,x]/(u_0^2,u_0x^{r-1},x^r-u_0f(x)),
+ \qquad f\in(x^2)\bmod x^{r-1}.
+ \end{gathered}
+\]
+Here \(u_0\) is the image of \(u\) on killing the chosen genus
+shifts. If the rotations are nonsplit over \(k\), then \(f=0\).
+\end{theorem}
+
+This includes \(n=3,5\) in the nonsplit case. The proof gives
+parameters passing the three-class test of P10.1.
+
+\subsection*{Proofs}
+
+A comparison need not wait for a formula for the depth. We will
+count the two trace chains on the Hecke side and use one of them
+to stop both chains in the universal ring. The main difficulty
+at composite level is that the total Fricke operator need not
+belong to the factor left after the other signs are removed.
+
+Use Section~\xref{sec:negative}. Thus \(N>4\) is squarefree,
+\(N\equiv7\bmod8\), and \(\psi\) is an unramified character of
+\(k_0=\Q(\sqrt{-N})\) of odd order \(n>1\), trivial above two.
+Write \(\Omega\) for its field, \(K\) for a reflection field,
+\(k\) for the residual trace field and
+\(\bar\rho=\operatorname{Ind}_{k_0}^{\Q}\bar\psi\).
+In particular \(\bar\rho|_{G_2}=1\). Put
+\[
+ V=\operatorname{ad}^0\bar\rho/kI,\qquad
+ S_0(V)=\{a\in H^1(\Q,V): a|_{I_v}=0\ (v<\infty),
+                                    \ a|_{G_{\mathbf R}}=0\}.
+\]
+After splitting the rotations, \(V\) is the off-diagonal plane.
+The two tests below concern different class groups.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:mindih}
+\noindent\textbf{\ref{th:mindih}\quad Minimal dihedral comparison.}\par\nobreak
+
+\begin{proof}[Proof of Theorem~\ref{th:mindih}]
+\emph{The two tangent bounds.}
+The rotation subgroup has odd order and acts on \(V\)
+with characters \(\bar\psi^{\pm2}\), neither trivial. Thus
+\(H^i(\operatorname{Gal}(\Omega/\Q),V)=0\) for all \(i\).
+Restriction and class field theory identify \(S_0(V)\) with
+\[
+ \operatorname{Hom}_{\F_2[\operatorname{Gal}(\Omega/\Q)]}
+                  (\operatorname{Cl}(\Omega)/2,V).
+\]
+Indeed the only inertia still to check on descending a class
+is generated in the quotient by a reflection. Its \(H^1\)
+on \(V\) vanishes since it exchanges the two Fourier lines.
+The same applies at infinity. Alternatively \(V\) is a direct
+summand of the permutation representation on the embeddings of
+\(K\), by the two Fourier lines in Section~\ref{sec:dihedral}:
+in the rotation basis project the permutation basis to the
+conjugate reflection matrices \(S_i\). The two characters
+occur once and \(n\) is odd, so Fourier inversion splits
+this projection equivariantly.
+Shapiro embeds \(S_0(V)\), after extending scalars if necessary,
+in the unramified quadratic characters of \(K\) split at real
+places. This proves the sufficient test.
+
+The construction in Theorem~\xref{th:comparison} gives the
+surjection over \(W(k)\) for the same reasons.
+Section~\xref{sec:negative} supplies the unique refinement,
+and restriction of scalars in the integral lattice argument
+just takes more copies over \(\Z_2\). In every finite quotient
+\(S\) of \(\mathcal R/2\), including \(A\), the
+trace basis (Lemma~\xref{lem:fourmat}) defines \(\rho\) over
+the trace ring \(C_S\), and \(S=C_S[\alpha]\). The
+tame marks (Lemma~\xref{lem:tamemark}) lie there in \(C_S\)
+and square to one. Use \(\tau,\sigma\) over two lifting local
+reciprocity of \(-1,2\), with \(\sigma\) arithmetic Frobenius,
+and write \(H=\rho(\tau)-I,\ F=\rho(\sigma)\).
+
+Project a trace tangent to \(H^1(\Q,V)\). At an odd level
+prime a lifted inertia generator squares to one in
+characteristic two, so the restriction again factors through
+a reflection and is zero in cohomology. Elsewhere away from
+two the class is unramified, and at infinity it vanishes.
+At two the finite flat test (Lemma~\xref{lem:flattest}) on the
+submodule \(C_S^2\) gives unit characters, generated by
+\(-1,5\) with \(5\) unramified. Evaluation on \(\tau\)
+therefore injects the allowed plane classes into \(V\) by
+\(S_0(V)=0\).
+
+Their image is isotropic. Cup two such classes using the
+invariant alternating form on the plane (the trace of the
+matrix product). All odd local invariants vanish by
+unramifiedness. At two the terms involving \(5\) vanish
+and \((-1,-1)_2=-1\), so the invariant is precisely the
+pairing of the two evaluations, in additive bits. Global
+reciprocity makes it zero, coordinate by coordinate over
+\(\F_2\) \cite[I, Theorem 4.10(b)]{MilneADT}. This bounds
+the plane contribution by one.
+
+The scalar kernel is represented by combinations of
+rational quadratic characters
+unramified outside \(2N\infty\) with even valuation at two,
+modulo the character of \(k_0\). Indeed in a rotation basis
+the extra coboundary from a diagonal matrix unit gives just
+that character. Trace tangents inject into cocycles modulo
+full matrix coboundaries since the traces generate.
+Thus the scalar kernel lies in the span of the \(d=\omega(N)-1\)
+even genus characters and the character \(\xi\) of \(\Q(i)\).
+Only \(\xi\) among these reads one at \(\tau\).
+
+\emph{Removing the genus directions.}
+Choose products \(I_1,\ldots,I_d\) giving a binary basis
+of the level divisors congruent to one modulo four, with
+multiplication modulo squares. They complement \(N\).
+Their ramified classes give a basis of \(P\), since the
+only relation on all ramified classes is their product and
+\(P\) is elementary. Set \(y_i=1+U(I_i)\).
+The class projection maps these shifts to generators of the
+augmentation ideal. Section~\xref{sec:grading} gives
+\[
+ E=k[y_1,\ldots,y_d]/(y_i^2)\simeq k[P],\quad
+ A=E\otimes B,\quad C=E\otimes B_{\rm tr},\quad
+ J=\ker(C\to k[P])=E\otimes\mathfrak n
+\]
+where \(\mathfrak n=\mathfrak m_{B_{\rm tr}}\). Indeed
+the genus grading works over \(k\) by choosing a generating
+rotation in each genus, and the degree-zero trace algebra
+maps to the degree-zero part \(k\) of \(k[P]\).
+Equivalently take \(B,B_{\rm tr}\) by killing the shifts.
+
+The genus twists are detected by the \(y_i\) even on the
+universal trace side. To see the readings also at a ramified
+prime \(p\), represent a genus character by the product of
+prime discriminants omitting \(p\), changing it by \(-N\)
+if necessary. It is then unramified at \(p\) and its value
+on the coinvariant line is its value on the ramified class.
+The change by \(-N\) is a coboundary. Thus the matrix of
+readings is invertible by genus theory. The character \(\xi\)
+kills these shifts and reads one on \(u\).
+
+Consequently a tangent killing \(H\) comes from genus
+characters, and killing the \(y_i\) as well makes it zero.
+The \(y_i\) and the entries of \(H\) generate the trace
+ring by the two tangent bounds. The latter entries vanish
+under the unramified class projection, so they generate
+\(J\) as an ideal of \(C\). In particular \(u\in J\).
+The ordered equation \(HF=T_2H\) gives \(T_2J\subset J\).
+Since \(T_2\) satisfies a monic quadratic and the doubled
+class quotient has basis \(1,Y\) over \(E\), we have
+\(A=C\oplus E T_2\) as vector spaces.
+
+Now \(e(B_{\rm tr})\le2\). If it were at most one, \(B\)
+would be generated by two elements as a module over a truncated
+polynomial ring, so its socle would have dimension at most two.
+But \(t(B)=t(A)=2M-1\ge3\) by Section~\xref{sec:negative}
+and the one-dimensional socle of \(E\).
+Thus the scalar tangent \(\xi\) and one nonscalar tangent
+both occur after killing the shifts. In particular \(u_0\)
+is primitive and \(B_{\rm tr}/u_0=k[x]/x^r\) with \(r\ge2\).
+Both this quotient and \(u_0B_{\rm tr}\) are cyclic over
+\(k[x]\). Their \(x\)-kernels bound \(t(B_{\rm tr})\) by two.
+Since \(B/B_{\rm tr}\) is one-dimensional, equality holds,
+\(t(B)=3\), and there is a socle lift \(z\) of the extra
+class. Hence \(u_0 B=u_0 B_{\rm tr}\).
+
+\emph{The length after descent.}
+Write \(\widehat H(A,u)=\ker(u)/uA\).
+By Theorem~\xref{th:frickequot} this is free of rank two
+over \(E\) via the class projection. We must justify passing
+this calculation through the shifts. Remove one at a time,
+writing \(A=A_0[y]/y^2,\ u=u_0'+yv\). Here \(v\) is
+nilpotent since \(u\in E\otimes\mathfrak n\).
+Put \(H_0=\widehat H(A_0,u_0')\). The sequence for
+\(yA\subset A\), with differential multiplication by \(u\),
+gives
+\[
+ 0\longrightarrow H_0/vH_0\longrightarrow\widehat H(A,u)
+   \longrightarrow H_0[v]\longrightarrow0 .
+\]
+Indeed a lift of a cycle \(a\) has differential \(yva\).
+Multiplication by \(y\) induces the natural map
+\(H_0[v]\to H_0/vH_0\). Since the end terms have equal
+dimension, freeness over \(k[y]/y^2\) makes that map an
+isomorphism. A nilpotent operator with this property is
+zero, as any longer Jordan block would give a kernel
+vector in the image. Reduction modulo \(y\) therefore gives
+\(H_0\), free over the remaining shifts. Iterating gives
+\(\dim\widehat H(B,u_0)=2\). For \(s_0=\dim u_0B\) we get
+\[
+                 r+s_0+1=\dim B=2+2s_0 .
+\]
+This proves the length formulas, including the original
+Fricke rank by Theorem~\xref{th:frickequot}.
+
+\emph{One coefficient that must survive.}
+Work in \(B_{\rm tr}/u_0\subset B/u_0B\).
+Its tangent is nonscalar, hence its inertia coefficient is
+nonscalar by injectivity on the plane. In a suitable basis
+\(w=H_{12}\) is a parameter. A lower shear with entry
+\(H_{11}/w\) gives
+\[
+ H=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
+ F=\begin{pmatrix}a&wb\\ \ell&a+s\end{pmatrix},\qquad
+ w\kappa=0,\qquad wL=0,\quad L=\ell+b\kappa .
+\]
+Here \(H^2=0\) and \(\Tr(HF)=0\) by the local identities.
+The choice of \(b\) does not affect \(L\) since
+\(\kappa\in(w)\). We claim \(L\ne0\) in every such basis.
+
+Project the integral order to its image on \(W_N=-1\)
+and reduce that image modulo two. In this reduction \(u=0\).
+Put \(\Theta=\prod_i(1+U(I_i))\) integrally. Then
+\(\Theta T_2\) still lies outside the reduced trace image.
+Indeed both class copies in Section~\xref{sec:negative}
+have integral lifts with this sign. In \(g\Theta_0\) and
+the square of the inverse coefficient-Frobenius lift, the
+common Fricke factor of the binary theta series squares
+to give sign \(-1\), as in Theorem~\xref{th:frickecancel}.
+Apply the local projector on the saturated integral
+expansion lattice of this sign. Their reductions already
+belong to our summand, so the doubled class action factors
+through the reduced image. There \(\Theta\) acts by the
+nonzero norm element \(\prod y_i\) in \(E\), and
+\((\prod y_i)Y\notin E\).
+
+If \(L=0\), then \(F=aI+bH+s e_{22}\) modulo the shifts
+and \(u\). Lift the basis and the three coefficients from
+the integral trace ring. Put \(P_\tau=\rho(\tau)+I\).
+In the integral sign image we have
+\[
+ \Theta\big(F-\tilde aI-\tilde b(\rho(\tau)-I)
+                  -\tilde s e_{22}\big)=2Q,\qquad
+ \Theta(P_\tau)_{22}=2q .
+\]
+Indeed multiplication by \(\Theta\) kills each shift modulo
+two and the sheared diagonal of \(H\) is zero in the quotient.
+As \(\chi_{\rm cyc}(\tau)=-1\), the integral equations give
+\(\Tr P_\tau=2,\ P_\tau F=\alpha P_\tau\) and
+\(P_\tau(\rho(\tau)-I)=0\). Multiply by \(P_\tau\), take
+traces and cancel two in the torsion-free image to obtain
+\[
+       \Theta\alpha=\Theta\tilde a+\tilde s q+\Tr(P_\tau Q).
+\]
+The entries of \(P_\tau\) and \(\tilde s\) reduce into the
+image of \(J\), the latter because the class Frobenius has
+trace \(c+c^{-1}=0\). Since \(J\) is an ideal even in \(A\),
+the right side reduces into the trace image. This contradicts
+\(\alpha\bmod2=T_2\). Thus \(L\) is a unit times \(w^{r-1}\).
+
+\emph{When the correction vanishes.}
+In \(B_{\rm tr}/u_0=k[w]/w^r\) we claim
+\(\Tr F\in(w^{r-1})\) when the rotations are nonsplit.
+Extend scalars to split them. Lift a generating rotation to one
+of order \(n\) in the image by powering, and diagonalise it.
+Its eigenvalues are constant by odd order. In this basis write
+\(H=\left(\begin{smallmatrix}a_0&b_0\\c_0&a_0\end{smallmatrix}\right)\).
+The inertia tangent is nonzero on the plane. Its two off-diagonal
+components are exchanged, up to scale, by coefficient conjugation
+since the residual eigenlines are exchanged. Both are therefore
+nonzero. As \(a_0^2=b_0c_0\), \(a_0\) has order one if \(r\ge3\).
+For \(r=2\) the claim is immediate.
+
+Use \(t=b_0/(1+a_0)\) as parameter. For each global \(g\)
+divide \(\rho(g)\bar\rho(g)^{-1}\) by its upper left entry.
+In the resulting matrix the diagonal entries are even series
+in \(t\), and the off-diagonal entries odd. Here is the induction.
+The second diagonal entry is the inverse square of the dividing
+unit plus the product of the off-diagonal entries. This proves
+each odd-degree assertion given the preceding degrees. At an
+even degree \(i>0\), the two off-diagonal coefficients form a
+cocycle in \(V\). Indeed in multiplying the normalised matrices
+the second is first conjugated by the residual monomial matrix.
+All lower terms respect parity, including division by the new
+upper left entry, so the first possible errors add under the
+residual action.
+
+This cocycle factors through the image of the lift. As for the
+tangent, reflection inertia and real conjugation give zero local
+classes. At two the residual action is trivial, hence its restriction
+is additive. Over an unramified extension reducing the local image
+to inertia, its binary components are sums of inertia entries,
+since inertia differences multiply to zero. The finite flat test
+therefore gives unit classes, also downstairs by valuation parity.
+The plane bound above applies after scalar extension. The cocycle
+is proportional in cohomology to the linear one, but its upper
+component on \(\tau\) vanishes by the choice of \(t\), while the
+linear one is one. The resulting coboundary vanishes on the
+chosen rotation, which has no fixed vector on \(V\). Thus the
+cocycle itself vanishes, completing the induction.
+
+Now divide \(\Tr(HF)=0\) by \((1+a_0)F_{11}\).
+The two cross terms are even. The remaining term is
+\[
+           \frac{a_0}{1+a_0}\,\frac{\Tr F}{F_{11}} .
+\]
+The second factor is even and the odd part of the first has
+order one. Hence \(\Tr F\in(t^{r-1})\), as claimed.
+
+\emph{Four equations in the Galois kernel.}
+Take \(S=(\mathcal R/2)/(y_i)\), with its map to \(B\).
+Use closed trace rings, or take limits of their images in
+the radical quotients. The same tangent bound and the map
+to \(B_{\rm tr}\) give \(e(C_S)=2\).
+
+Write \(u\) also for the total shift in \(S\).
+Twist by \(1+u\xi\) as in Lemma~\xref{lem:signtrace}, obtaining
+\(\rho'\) with trace ring \(C'\). Then \(C_S=C'[u]\)
+and \(\rho'\) is defined over \(C'\) up to conjugation.
+All its tame marks are one since \(\xi(I_i)=0,\ \xi(N)=1\)
+and \((1+u)^2=1\). The tangent bound still applies.
+Indeed over an unramified extension killing a Frobenius power
+for \((\rho,\xi)\), the inertia image of this pair embeds
+additively by the inertia differences and \(\xi\).
+Every binary character of it is a sum of unit readings by
+the finite flat test (Lemma~\xref{lem:flattest}) before twisting.
+Restriction to this extension detects odd valuation.
+Thus the tangents of the twisted trace ring still give unit
+classes at two. The tame readings remove the whole scalar
+kernel, so \(e(C')\le1\). Reduction to \(B_{\rm tr}/u_0\)
+gives equality.
+
+Choose the sheared form over \(C'\) as above, with parameter
+\(w=H'_{12}\). Write \(H',F'\) for the twisted matrices,
+retaining \(a,b,\ell,\kappa,s,L\). As \(w\kappa=0\) in
+\(S\), reduction to \(B_{\rm tr}/u_0\) gives
+\(\kappa\in(w^{r-1})\) and \(L=w^{r-1}\theta\) with
+\(\theta\) a unit. Also \(s\in(w^2)\) by the determinant.
+Choose power series representatives in \(w\).
+The lift of Frobenius with reciprocity argument two has
+\(\xi(\sigma)=0\), so \(F=F'\) and \(H=(1+u)(H'+uI)\).
+
+Lift this frame to the universal special fibre. By the tangent
+calculation the framed dyadic ring modulo two with the \(d\)
+variables \(y_i\) adjoined surjects onto it. Use coordinates
+\[
+ h=H_{11}/(1+H_{11}),\quad w=H_{12}/(1+H_{11}),\quad v=J_{11},
+ \qquad J=F-\alpha I .
+\]
+Here \(h=u\) in \(S\). Take the \(d\) relations \(y_i^2\) and
+the following four modulo the shifts:
+\[
+ H_{21}/(1+H_{11})=\kappa(w),\qquad J_{12}=wb(w),\quad
+ J_{21}=\ell(w),\quad v=a(w)+\alpha .
+\]
+They hold in \(S\), so after subtracting multiples of the
+\(y_i\) they lift to the Galois kernel.
+
+\emph{Why these equations suffice.}
+After setting the shifts to zero and eliminating, only the
+minors of \([H\ J]\) remain in \(\Lambda=k[[h,w,v]]\).
+Let \(I=\ker(\Lambda\to B)\), \(\mathfrak t=(h,w,v)\).
+To prove the minors generate \(I\) it suffices to work
+modulo the minors and \(\mathfrak t I\), by Nakayama.
+This precaution matters since \(h^2=0\) has yet to be proved
+in this quotient. Here \(\alpha+\alpha^{-1}\) can be replaced
+by \(s\) in products with the radical since they agree in \(B\).
+The minors give \(h^2=w\kappa,\ v(v+s)=wb\ell\) and
+\[
+ \begin{pmatrix}
+ hv+w\ell&hwb+w(v+s)\\
+ \kappa v+h\ell&\kappa wb+h(v+s)
+ \end{pmatrix}=0 .
+\]
+Multiply the upper right by \(\kappa/w\) and add the lower left.
+As \(w\kappa\in I\) and \(s\in(w^2)\), this gives \(hL=0\).
+Adding the diagonal entries gives \(wL=hs\). Thus
+\[
+        hw^{r-1}=0,\qquad w^r=h f(w),\qquad f=s/\theta .
+\]
+For nonsplit rotations the preceding parity argument gives
+\(s\in(w^{r-1})\) on reduction modulo \(w^r\), so \(hf=0\).
+Write \(\kappa=cL\) in \(k[[w]]\). Then \(h^2=hcs\).
+In \(B\), \(h^2=0\) and \(hB_{\rm tr}\) is cyclic over
+\(k[[w]]\) of length \(r-1\), generated by \(h\).
+Hence \(cs\in(w^{r-1})\), so \(h^2=0\) already here.
+The remaining equations eliminate \(hv,wv,v^2\) in favour of
+\(h,w\), using \(s\in(w^2)\). The dimension is at most \(2r\),
+attained on \(B\).
+
+Restoring the square-zero shifts costs at most \(2^d\), by
+filtering by each principal ideal. The resulting bound is
+\(\dim A\), proving equality throughout and the presentation
+with \(x=w\). In particular these \(d+4\) equations form a
+system of parameters in the Cohen--Macaulay source of
+Theorem~\xref{th:threeclasses}. Its parameter quotient is \(A\)
+itself, so the Koszul map identifies all three socle classes.
+The integral comparison lemma (Lemma~\xref{lem:integral})
+gives the integral assertion.
+\end{proof}
+
+\paragraph{Scope.}
+The comparison includes infinitesimal lifts and the ordinary
+unit. The nonsolvable hypothesis of \cite[Theorem 4.1(1)]{KhW}
+and the nonsplitting hypothesis of \cite[Theorem 5.2.1(5)]{Allen5}
+each exclude these systems. Allen's integral comparison
+\cite[\S4, Theorem 4.3]{AllenWatkins} assumes a
+tr\`es ramifi\'ee local image of order two. Here the local
+residual image is trivial. The argument leaves open the case
+where further unramified plane classes survive, or where
+ramified classes fail to generate \(P\).
+
+\subsection{Recognising depth two}\label{sec:mindihdepth}
+After setting all \(U_p=1\), the largest \(a\) for which a
+trace parameter can map to \(t\) in a marked lift over
+\(k[t]/t^a\) is \(r\). Indeed the quotient just proved is
+\(k[x,z]/(x^r,xz,z^2)\). The first decision requires only
+two local evaluations.
+
+In the notation of Section~\ref{sec:unitcoeff} choose a unit
+of \(K\) with \(\mathsf D_\eta\ne0\). Then
+\[
+             r=2\quad\Longleftrightarrow\quad
+                       \Tr(\mathsf D_\eta G)\ne0 .
+\]
+To see this, project its Kummer class by Shapiro and
+\((v_i)\mapsto\sum_i v_i S_i\). It is unramified at odd
+places since it is unramified over \(\Omega\) there and
+the reflection has zero \(H^1\). The same reflection
+argument applies at infinity. At two the evaluations on
+\(\tau,\sigma\) are the two displayed unit readings of
+Section~\ref{sec:unitcoeff}. Thus it spans the plane
+direction by the isotropy argument. Write \(H_1,F_1\) for
+the coefficients of \(w\) in \(H,F\) after killing the
+signs. Scalar changes do not affect \(\Tr(H_1 F_1)\)
+since both matrices have trace zero. Changing the tangent
+generator multiplies it by a nonzero square. In the sheared
+basis this trace is the coefficient of \(w\) in
+\(\ell+b\kappa\), which is nonzero precisely for \(r=2\).
+
+\paragraph{Four minimal levels.}\label{par:mindihcases}
+Write \(\epsilon_i,\gamma_i\) for the two bits of the unit
+at vertex \(i\) of the reflection polygon. The coefficient
+of \(t_h\) in the expansion of the test is
+\(\sum_i\epsilon_i(\gamma_{i+h}+\gamma_{i-h})\) for
+\(1\le h\le(n-1)/2\). The units below have nonconstant
+inertia bits, enough for \(\mathsf D_\eta\ne0\) since
+\(\Phi_3,\Phi_5\) are irreducible modulo two. For order five
+\(t_1,t_2\) are a binary basis. At order three \(t_1=1\).
+\[
+\begin{array}{r|rcr|cc|rr|rr}
+ N&n&|P|&\eta\bmod8&\text{bits}&r\text{ from units}
+       &q&d_q&r&\dim_k A\\ \hline
+ 1319&5&1&71357&01&2&3&8&2&4\\
+ 2039&5&1&57175&00&\ge3&3&12&3&6\\
+ 7279&5&2&11537&01&2&5&16&2&8\\
+ 4119&3&2&575&0&\ge3&5&12&3&12
+\end{array}
+\]
+The reflection polynomials in order are
+\[
+\begin{array}{ll}
+ X^5-X^4+5X^3+X^2-6X-32,&X^5-2X^4-X^3-6X^2+48X-32,\\
+ X^5-X^3-44X^2-4X-96,&X^3-X^2-2X-24 .
+\end{array}
+\]
+The companion checker \texttt{check\_minimal\_dihedral.py}
+certifies class number one in all four fields, complete
+splitting at two, the specified units and polygon edges.
+The Galois groups have order \(2n\), signature of \(K\)
+is \((1,(n-1)/2)\), and field discriminants are
+\((-N)^{(n-1)/2}\). At each ramified prime the orbit
+deficit of a reflection already exhausts the discriminant
+exponent. Rotation inertia would give at least \(n-1\).
+Hence all inertia is generated by reflections, the quadratic
+field is \(k_0\) and \(\Omega/k_0\) is unramified.
+
+For a separate upper bound, \(q\) is inert in \(K\), giving
+a generating rotation. In the reduced characteristic polynomial
+of \(T_q\) on rational plus modular symbols let \(d_q\) be
+the multiplicity of \(X^2+X+1\) for \(n=5\) or \(X+1\)
+for \(n=3\), multiplied by its degree. Rational plus homology
+is free of rank one over the rational cuspidal order
+\cite[proof of Lemma 1.37]{DDT}. Passing to the dual preserves
+the polynomial. The full symbol space can also count boundary
+classes and incidental matches.
+Thus \([k:\F_2]\,2r|P|\le d_q\). The checker uses stable
+kernels of the factor on an integral matrix to read this
+number. The bound fixes the two depths left open by the
+unit test. No
+symbol dimension enters the integral comparison.
+
+As a check of Theorem D (Paper 2) at composite
+base level, the same checker splits the rational symbols
+by both prime involutions before taking the primary part.
+At \(4119\) and \(7279\) the respective dimensions over \(k\)
+in order \(++,+-,-+,--\) are \(2,4,4,2\) and \(1,3,3,1\).
+The second row divides the binary counts by two.
+These dimensions test the sign ranks, leaving the integral
+splitting to the proof.

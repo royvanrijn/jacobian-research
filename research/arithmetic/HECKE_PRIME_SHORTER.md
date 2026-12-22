@@ -349,7 +349,7 @@ weights on the remaining variables still omit their indicated
 positions. It therefore suffices to do the induction with \(s=j-1\).
 
 For \(j>2\) use the orthogonal comparison
-[of Theorem H, equation (*)](../../unpublished/hecke-algebras-at-2/04-selmer/rank-zero.tex).
+[of Theorem H, equation (*)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 Here are the details that allow the shorter average. Give repeats
 value zero and use the independent product measure. This changes
 the normalised average by \(o(1)\) in (8). Apply Cauchy–Schwarz

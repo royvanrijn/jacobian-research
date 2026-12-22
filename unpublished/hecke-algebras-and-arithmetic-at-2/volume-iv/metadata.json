@@ -1,0 +1,29 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2. Volume IV. Higher Reciprocity and Tate–Shafarevich Groups",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "IV",
+  "short_title": "Higher Reciprocity and Tate–Shafarevich Groups",
+  "question": "How large can the exponent become if every rational group is fixed?",
+  "summary": "Higher reciprocity on cubes controls primary groups and sharp exponents over multiquadratic fields.",
+  "source": "main.tex",
+  "pdf": "volume-iv.pdf",
+  "build": "python3 ../build.py --article IV",
+  "abstract": "For a fixed elliptic curve over \\(\\Q\\), suppose that every\ncharacter twist of a totally real multiquadratic field of degree\n\\(n=2^r\\) has rank zero and two-primary Tate--Shafarevich group\n\\((\\Z/4)^2\\). For the curve specified here the largest possible\nexponent over the field is \\(4n\\), attained infinitely often for\nevery \\(r\\ge1\\). We determine a different sharp bound in a family\nof three-cycle primes. The proof compares successive Cassels--Tate\npairings on quadratic twists. Full survival forces a degree bound\non their differences. We count the surviving patterns on cubes,\ntreat growing families of disjoint supports, and give a conditional\nindividual prime law using an octic spin.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Review the simultaneous pairing argument, uniformity in growing dimensions, the conditional short sums and the integral action.",
+    "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
+  ],
+  "dependencies": "Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use."
+}

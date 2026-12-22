@@ -1,0 +1,268 @@
+\documentclass[11pt,a4paper]{article}
+\input{signs.tex}
+\input{references.tex}
+\renewcommand{\HyperDestNameFilter}[1]{index.#1}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. Computational Index}}
+\title{Computational Index}
+\subtitle{Levels and reproducible inputs}
+\runningtitle{Computational Index}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\noindent Roman numerals identify the volume. In Volume I a second
+number specifies the paper. The columns distinguish inputs from
+conclusions. All files belong to the computations archive.
+\paragraph{Length and signs.}
+
+Put \(u=1+W_N\), where \(W_N\) is Fricke. Write \(s=\dim uA\)
+and \(M\) for residual multiplicity as in Theorem~\xref{th:free}.
+Each row assumes its cited hypotheses. The first
+row is the fixed-point count of Theorem~\xref{th:frickequot}.
+It also gives \(s=4\) for both systems at \(354871\). Thus the
+two blocks have the same dimension of congruences between
+opposite Fricke signs (Corollary~\xref{cor:frickesigns}).
+
+\begin{center}
+\small
+\setlength{\tabcolsep}{6pt}
+\begin{tabular}{@{}llccc@{}}
+\toprule
+Regime & Result & \(\dim A\) & \(\dim uA\) & Type\\
+\midrule
+Odd-order dihedral & \xref{th:frickequot} & \(2|P|+2s\) & \(s\) & \(2M-1\)\\
+Prime, odd class number & \xref{th:primenormal} & \(2r\) & \(r-1\) & 3\\
+Elementary \(P\), \(S_0(V)=0\) & \xref{th:mindih} & \(2r|P|\) & \((r-1)|P|\) & 3\\
+Cubic, \(m\ge4\) & \xref{th:position} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
+Dihedral, \(m\ge4\) & \xref{th:oddorder} & \(2|P|+8|P|/m\) & \(4|P|/m\) & 3\\
+Real pair & \xref{th:real} & 8 & 4 & 3\\
+\(A_5\) at \(212651\) & \xref{cor:icosa} & 8 & 4 & 3\\
+\(A_5\) at \(169019\) & \xref{th:169019} & 18 & 9 & 3\\
+Hilbert, norm \(40289\) & \xref{th:hilbertfull} & 6 & 1 & 5\\
+Cubic, \(3407,83591\) & \xref{th:3407} & \(16,24\) & \(7,11\) & 3\\
+\bottomrule
+\end{tabular}
+\end{center}
+Type means socle dimension. In the Hilbert row the rank is computed on the order.\normalsize
+
+\paragraph{Prime icosahedral example.}
+For \(p=1\,628\,697\,788\,147\) use \texttt{check\_a5\_sextic.py}.
+Theorem~\xref{th:sextic} gives the class group formula and
+Theorem~\xref{th:five} applies it. These are field calculations.
+
+\section*{Levels and reproducible inputs}
+
+Scripts are named
+\texttt{check\_}\(s\)\texttt{.py}, with \(s\) the stem in the script column.
+A field test supplies the inputs to a written proof. A symbol test
+constructs an independent Hecke action. A table test reads a stored
+algebra. Rows for level changes name the base system.
+
+\begin{center}
+\fontsize{10}{11.6}\selectfont
+\renewcommand{\arraystretch}{1.09}
+\setlength{\tabcolsep}{1.35pt}
+\begin{tabular}{@{}rlllc@{}}
+\toprule
+Level & Defining polynomial or system & Claim or input & Script stem & Data\\
+\midrule
+23 & \(x^3-x-1\) & field, dimension & \texttt{prime\_boundaries} & S\\
+67 & \(A_5\), Cor.~\xref{cor:67} & signs, square at \(7,23\) & \texttt{sign\_freeness} & S\\
+127 & \(T_3^3+T_3^2+1=0\) residually & opposite signs & \texttt{fricke\_127} & S\\
+431 & \(x^3-x-8\) & first prime, unit & \texttt{prime\_depth} & S\\
+    & degree-\(24\) orbit & integral projectors & \texttt{manin\_431} & S\\
+    & \(13,37,41,7\cdot13\) & products, new types & \texttt{squarefree\_431} & S\\
+    & \(73,79,239,743\) & cycle and transitions & \texttt{selmer\_line} & S\\
+    & \(73,79,239,743\) & pairing and lift tests & \texttt{selmer\_line} & S\\
+    & \(13,31,43,37\) & lines and parity & \texttt{selmer\_line} & S\\
+    & \(79,113,1327,2963\) & two values and \(\Sha[2]\) & \texttt{selmer\_line} & S\\
+    & \(13,31,37\) & signs and depths & \texttt{431\_signs} & S\\
+    & tower and \(12653\) & moving residues & \texttt{independent\_flips} & S\\
+    & \(13,37,181,373\) & rows, norm at \(37\) & \texttt{431\_raises\_field} & S\\
+    & raises at \(181,373\) & symbols, products & \texttt{431\_raises\_symbols} & S\\
+503 & \(x^3-13x-20\) & raise at \(37\) & \texttt{raised\_primes} & S\\
+    & at \(41\), also base \(431\) & Selmer lines & \texttt{selmer\_line} & S\\
+1319 & degree-\(69\) orbit & Manin index \(4\) & \texttt{manin\_1319} & S\\
+1559 & \(x^3+x^2-30x+56\) & raise at \(37\) & \texttt{raised\_primes} & S\\
+1607 & \(x^3+x^2-18x-40\) & norm at \(11\) & \texttt{raised\_primes} & S\\
+1999 & \(x^3-17x-32\) & raise at \(17\) & \texttt{raised\_primes} & S\\
+    & all four raises & symbols, products & \texttt{raised\_symbols} & S\\
+2351 & \(x^3-x^2+6x+16\) & field, depth & \texttt{prime\_depth} & S\\
+2351 & same field & two Wiles defects & \texttt{wiles\_2351} & S\\
+      & same system & symbols, length 6 & \texttt{dyadic\_position} & S\\
+2631 & \(x^3-x^2+14x-8\) & field, \(Y^2J=J^2\) & \texttt{dihedral\_fields} & S\\
+3095 & \(x^3-13x-28\) & unit pattern & \texttt{residue\_patterns} & S\\
+3407 & \(x^3-x^2+10x+16\) & unit pattern & \texttt{residue\_patterns} & S\\
+     & same system & trace image & \texttt{prime\_boundaries} & S\\
+     & same system & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
+3431 & \(x^3-x^2+14x-16\) & ramified bits & \texttt{ramified\_classes} & S\\
+     & same system & four products & \texttt{independent\_flips} & S\\
+3471 & \(x^3-x^2+6x-24\) & tensor factor & \texttt{genus\_splitting} & S\\
+4481 & \(x^3-17x-8\) & symbols, products & \texttt{opening\_operators} & M\\
+5603 & \(431\cdot13\) & orbit of degree \(106\) & \texttt{manin\_431} & S\\
+5791 & \(x^3-x^2-6x+32\) & field, depth & \texttt{prime\_depth} & S\\
+      & same system & symbols, length 8 & \texttt{dyadic\_position} & S\\
+6527 & quintic, Cor.~\xref{cor:dihedral} & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
+7223 & \(x^3-x^2-2x-32\) & presentation, \(J^3\ne0\) & \texttt{7223\_symbols} & S\\
+     & same system & slice rank & \texttt{index\_two\_tables} & T\\
+8623 & \(y^3-5y-36\) & field, seed at \(71\) & \texttt{manin\_431} & S\\
+10487 & \(x^3-x^2+2x-40\) & quartic reading & \texttt{10487\_field} & S\\
+ & four fields in \S\xref{sec:fourier} & odd coefficients & \texttt{fourier\_support} & S\\
+10567 & \(x^3-x^2-14x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
+10799 & \(x^3-x-40\) & depth, correction & \texttt{deep\_symbols} & S\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\clearpage
+\begin{center}
+\fontsize{10}{11.6}\selectfont
+\renewcommand{\arraystretch}{1.09}
+\setlength{\tabcolsep}{1.35pt}
+\begin{tabular}{@{}rlllc@{}}
+\toprule
+Level & Defining polynomial or system & Claim or input & Script stem & Data\\
+\midrule
+11321 & \(x^3-29x-44\) & symbols, products & \texttt{opening\_operators} & M\\
+12599 & \(x^3+23x-8\) & field, \(Y^2J=0\) & \texttt{dihedral\_fields} & S\\
+13823 & \(x^3-x^2+22x+16\) & table, conductor & \texttt{index\_two\_tables} & T\\
+      & same system & ramified bits & \texttt{ramified\_classes} & S\\
+14351 & \(x^3-x^2-20x-92\) & field, length 48 & \texttt{index\_two\_14351} & S\\
+17831 & septic, Cor.~\xref{cor:dihedral} & field, length 16 & \texttt{dihedral\_fields} & S\\
+      & same system & symbols, pencil & \texttt{17831\_symbols} & S\\
+23991 & \(x^3-x^2+28x+96\) & field, length 80 & \texttt{one\_cyclic\_factor} & P\\
+26855 & \(x^3-x^2-30x-80\) & field, level marks & \texttt{field\_26855} & P\\
+      & same system & kernel, theta & \texttt{kernel\_26855}, \texttt{mixed\_26855} & P\\
+36191 & \(x^3+41x-106\) & class characters & \texttt{prime\_directions} & S\\
+37087 & \(x^3-x^2+28x+128\) & auxiliary primes & \texttt{separate\_primes} & S\\
+38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
+40289 & norm over \(\Q(\sqrt5)\) & units, comparison & \texttt{hilbert\_40289} & S\\
+ & same system & divided products & \texttt{hilbert\_defect} & S\\
+P8 & five Hilbert primes & ends and defects & \texttt{hilbert\_primes} & S\\
+59471 & \(x^3-x^2+26x-88\) & Hilbert symbol & \texttt{59471\_field} & S\\
+      & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
+83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
+165783 & \(x^3-x^2-48x-624\) & norm, rank 8 & \texttt{two\_factors} & S\\
+169019 & \(A_5\), Prop.~\xref{prop:169019} & sieve, three chains & \texttt{a5\_readings} & S\\
+212651 & \(A_5\), Cor.~\xref{cor:icosa} & both quintics, signs & \texttt{a5\_integral} & S\\
+ & raises at \(107,631\) & inertia and traces & \texttt{a5\_transvection} & S\\
+231519 & \(x^3-x^2+58x-96\) & lift and powers & \texttt{lift\_231519}, \texttt{powers\_231519} & S\\
+      & same system & test rows & \texttt{reciprocity\_231519} & S\\
+345991 & \(x^3-x^2+46x-208\) & field, length 32 & \texttt{residue\_patterns} & S\\
+354871 & degree 17, App.~\xref{app:certificate} & field, inert tests & \texttt{order17\_orbits} & S\\
+ & same system & Hilbert functions & \texttt{354871\_symbols} & S\\
+ & same system & prime rank counts & \texttt{354871\_ranks} & S\\
+433223 & \(x^3-x^2+14x+248\) & field, length 64 & \texttt{index\_two\_complement} & S\\
+546431 & \(x^3-x^2-22x-280\) & field, length 32 & \texttt{fricke\_546431} & S\\
+893751 & \(x^3-x^2+94x+72\) & field, length 64 & \texttt{dyadic\_position} & S\\
+918461 & \(431\cdot2131\) & \(j=7\) & \texttt{918461\_symbols} & S\\
+3640657 & \(431\cdot8447\) & \(j=9\) & \texttt{raised\_brandt} & S\\
+16774951 & \(431\cdot38921\) & \(j=9\) & \texttt{raised\_brandt} & S\\
+67802599 & \(x^3-x^2+210x-3016\) & norm, zero map & \texttt{two\_factors} & S\\
+24151183615 & \(x^3-17x-59816\) & six level primes & \texttt{prime\_directions} & S\\
+49 digits & Section~\xref{sec:normplane} & \(e(A)\ge14\) & \texttt{prime\_fourteen} & S\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+\small\paragraph{Reading the index.}
+At \(107,631,3319\) above \(212651\), \texttt{a5\_transvection}
+checks fields and cross readings.
+At \(212651,5603\), \texttt{hecke\_betti} gives four free covers.
+At \(17677,97079\) use \texttt{raised\_depth} for norms and
+\texttt{deep\_symbols} for symbols.
+\texttt{raised\_reciprocity} checks the P2 readings at
+\(7327,97079,175547,17677\). Add \texttt{-{}-single-orbit} for P5.5.
+For the predictions at \(7327,175547\) use \texttt{raised\_symbols}.
+The octic classes at \(5791,59471\) and the cubic products there
+and at \(7223\) use \texttt{cubic\_marks}.
+S denotes inputs supplied or constructed by the checker.
+Other letters identify files under \texttt{data/}. For M read
+\texttt{replay/hecke\_mod2\_}\(N\)\texttt{.json.gz}. For T use
+\texttt{named/named\_}\(N\)\texttt{.json} and \texttt{dihedral\_quotient.json}.
+P records a prediction in \texttt{pilot/prediction\_}\(n\)\texttt{.json}
+with \(n=38519\) for the one-factor script and \(26855\) otherwise.
+
+For \(3283,35443,1736707\) over \(67\) and \(219569,195734561\)
+over \(4481\), see \texttt{check\_ramification\_7.py} and
+Section~\xref{app:slices}. On the four-cycle, \texttt{-{}-pairings}
+checks first pairings, \texttt{-{}-lifting} radical counts, isogeny and
+orthogonal reduction. Theorem H of Volume IV proves the distribution
+separately. For the curve of conductor \(4\,908\,176\,711\), use
+\texttt{check\_squarefree\_four.py} with the local certificate in
+Section~\xref{app:four}.
+\normalsize
+
+
+\clearpage
+\section*{From the local equations to arithmetic}
+\noindent
+The names below abbreviate \texttt{replay/check\_}\emph{name}\texttt{.py}.
+The file \texttt{COMMANDS.md} in the archive gives the complete commands,
+including the interpreter, options and any auxiliary programs.
+
+\paragraph{I.1. The length-twelve comparison (\xref{th:twelve}).}
+Use \texttt{minimal\_cubic\_twelve} for the field tests. The
+comparison also requires the paired forms and the conormal
+calculation in Section~\xref{sec:balanced-signs}.
+
+\paragraph{I.2. Local type and generators (\xref{th:scalar}, \xref{th:six}).}
+Use \texttt{scalar\_raises} for the local rings and the single-prime
+checks. For the lower bound of six at \(1884598182272715599\),
+\texttt{a5\_six} tests the characters in the sextic field.
+For the descent problem run \texttt{check\_sl28\_symbols.gp}
+and \texttt{sl28\_descent}. The upper triangular example
+in~\xref{th:borel} has smaller image than the full group.
+
+\paragraph{I.3. Powers and comparison maps.}
+For the shifts in~\xref{th:powers} and~\xref{th:fourth}
+use \texttt{filtered\_squares} with \texttt{-{}-shared},
+\texttt{cubic\_parity} and \texttt{cubic\_chains}.
+For~\xref{th:realbar} use \texttt{real\_sign\_431} and
+\texttt{real\_bar}. The calculation over \(\mathbf Q(\sqrt{-7})\)
+in~\xref{th:obstruction431} uses \texttt{bianchi\_431\_galois},
+\texttt{bianchi\_431} and \texttt{bianchi\_coefficients}.
+For both discriminants in~\xref{th:persist431} run
+\texttt{bianchi\_31} with \texttt{-{}-both}. Use
+\texttt{bianchi\_marks} for~\xref{th:marktrace} and~\xref{th:fibre31}.
+
+\paragraph{II. Sign bounds and polarisation.}
+Use \texttt{manin\_sign\_bound} for the two finite ranges
+in~\xref{th:signsurvey}. For the local kernels at
+\(431\cdot41\cdot61\) in~\xref{th:polarisation},
+use \texttt{scalar\_polarisation}.
+
+\paragraph{II. The Jacquet--Langlands packet.}
+Use \texttt{integral\_jl}, \texttt{jl\_components} and
+\texttt{jl\_minima} for the packet and the directed degrees
+(\xref{th:jlpacket}, \xref{th:minima}).
+
+\paragraph{III and IV. Local lines and higher pairings.}
+For~\xref{th:twoscalar} use \texttt{scalar\_selmer}.
+The infinitude assertion in~\xref{th:fixedsigngaps} is separate.
+The two prime outcomes and the product law
+(\xref{th:primebits}, \xref{th:pairlaw}) use
+\texttt{prime\_pairing} and \texttt{pairing\_graph}.
+Use \texttt{shared\_planes} for~\xref{th:planes} and
+\texttt{selmer\_companionship} with \texttt{-{}-symbols}
+for the separation at \(13361\) in~\xref{th:separation}.
+For the finite examples in~\xref{th:squareframe} and
+\xref{th:fivetwists} use \texttt{selmer\_inverse} and
+\texttt{dyadic\_5603}, respectively. The second check concerns
+five twists. The rank densities use the finiteness theorem cited in Volume III, Chapter 7.
+
+For~\xref{th:eight}, \texttt{squarefree\_eight} checks the
+squarefree conductor \(154342503767\) and the halving data.
+For~\xref{th:depthten} use \texttt{raised\_reciprocity}
+with \texttt{-{}-through-six} and \texttt{raised\_brandt}
+with argument \(30253\).
+
+\paragraph{IV. From twists to field extensions.}
+Use \texttt{pairing\_cubes} and \texttt{growing\_pairings} for
+the finite tests in~\xref{th:uniformcube} and~\xref{th:largest}.
+The routines \texttt{prime\_spin} and \texttt{prime\_shorter}
+check finite inputs. The individual prime law in~\xref{th:spinsums}
+uses a short-sum hypothesis. Use \texttt{squarefree\_lifting}
+for~\xref{th:liftbit} and \texttt{equal\_four} for the examples
+in~\xref{th:equalfour} and~\xref{th:bifield}.
+\end{document}

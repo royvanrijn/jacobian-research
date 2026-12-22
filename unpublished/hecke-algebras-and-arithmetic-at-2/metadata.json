@@ -1,0 +1,69 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "summary": "Four volumes on Hecke algebras, modular quotients, Selmer groups and higher reciprocity at two.",
+  "source": "build.py",
+  "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
+  "build": "python3 build.py",
+  "mathematical_snapshot": "1c88891ed085ccddad08e39a18ea0301a6385e03",
+  "papers": [
+    "01-method",
+    "02-level-raising",
+    "03-products",
+    "volume-ii",
+    "volume-iii",
+    "volume-iv"
+  ],
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "Six standalone texts and a computational index. Label checks enforce the order of the three papers in Volume I and the volumes that follow."
+  },
+  "next_steps": [
+    "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
+    "Recheck proof dependencies and complete a separate blind reading of each paper before release."
+  ],
+  "source_bundle": "sources.zip",
+  "computations": "computations.zip",
+  "volumes": [
+    {
+      "number": "I",
+      "title": "Reconstruction and Structure",
+      "pdf": "volume-i.pdf",
+      "sources": [
+        "01-method",
+        "02-level-raising",
+        "03-products"
+      ]
+    },
+    {
+      "number": "II",
+      "title": "Integral Geometry and Modular Quotients",
+      "pdf": "volume-ii/volume-ii.pdf",
+      "sources": [
+        "volume-ii"
+      ]
+    },
+    {
+      "number": "III",
+      "title": "Selmer Groups, Congruences and Rational Points",
+      "pdf": "volume-iii/volume-iii.pdf",
+      "sources": [
+        "volume-iii"
+      ]
+    },
+    {
+      "number": "IV",
+      "title": "Higher Reciprocity and Tate–Shafarevich Groups",
+      "pdf": "volume-iv/volume-iv.pdf",
+      "sources": [
+        "volume-iv"
+      ]
+    }
+  ]
+}

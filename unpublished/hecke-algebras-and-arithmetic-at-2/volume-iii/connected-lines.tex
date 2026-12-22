@@ -1,0 +1,254 @@
+\section{Local conditions and Selmer dimensions}\label{ch:16}\label{sec:selmerline}
+
+At \(431\) two elliptic curves with the same residual system
+and the same \(a_2=-1\) have \(2\)-Selmer ranks one and zero.
+What distinguishes their local conditions? The connected part
+of the finite flat model singles out a line in the common
+residual space. Three integral trace differences recover it.
+This gives a version of the rank argument of Le Hung and Li
+\cite[Theorem 1.4]{LHL} with one binary choice left over.
+
+\paragraph{What a Selmer class represents.}
+For an elliptic curve over \(\Q\), multiplication by two gives
+a connecting map \(E(\Q)/2E(\Q)\to H^1(\Q,E[2])\).
+A point \(P\) maps to the class of \(g\mapsto gR-R\) for any
+half \(R\) of \(P\). The choice of half changes this cocycle
+by a coboundary. Do the same at every completion. A global
+class belongs to the Selmer group if it comes from a point at
+each completion. The local points need not come from a single
+rational point. The difference is measured by
+\[
+ 0\longrightarrow E(\Q)/2E(\Q)
+ \longrightarrow\operatorname{Sel}_2(E/\Q)
+ \longrightarrow\Sha(E/\Q)[2]\longrightarrow0 .
+\]
+This follows from the global and local Kummer sequences by
+taking the kernel of localisation on \(H^1(\Q,E)\). It needs
+no finiteness assumption on \(\Sha\).
+
+For modular abelian varieties we make the same comparison at
+a prime \(\lambda\) above two. What can be determined from the
+shared residual module alone? We will impose the same conditions
+away from two on all the forms. At two we first impose a smaller
+condition, then a larger one. Only the intervening choice uses
+the integral representation of the particular form.
+
+\paragraph{The family.}
+
+Let the elliptic curve \(E/\Q\) have odd squarefree conductor \(N\) and negative
+discriminant. Suppose \(V=E[2]\) has image \(S_3\), Serre
+conductor \(N\) and trivial restriction at \(2\). Thus \(E\)
+is ordinary at \(2\) and the quadratic subfield of \(\Q(V)\)
+splits there. These are the odd squarefree hypotheses of
+\cite[Assumption 2.1]{LHL} with (4) reversed.
+Take a finite set \(Q\) of transvection primes away from \(2N\).
+Consider weight-two newforms of trivial character and level
+\(N\prod_{q\in Q}q\) in the residual block of \(E\), with
+\(U_q=+1\) at every added prime. Such forms exist by
+Theorem C (Volume I, paper~2), since the conductor forces
+newness also at \(N\).
+
+Use \(A\) here for the associated abelian variety with action
+by the full ring of integers of the Hecke field, as in
+\cite[Definitions 2.11 and 6.3]{LHL}. At the chosen prime
+\(\lambda\mid2\) write \(\cO\) for the completed integers,
+\(\pi\) for a uniformizer, \(k\) for the residue field and
+\(V_k=V\otimes_{\F_2}k\). Fix \(A[\lambda]\simeq V_k\),
+unique up to scalar. Denote by \(W_A\subset V_k\) the generic
+line of the connected part at \(2\).
+
+Define two binary Selmer groups \(S^-(Q)\subset S^+(Q)\)
+for \(V\). Use unramified conditions at odd primes outside \(Q\)
+and at \(q\in Q\) take the image of
+\(H^1(\Q_q,V^{\operatorname{Frob}_q})\) in \(H^1(\Q_q,V)\).
+At infinity the local group is zero. At \(2\) use the respective
+conditions
+\[
+ U=[5]V,\qquad U^+=[5]V+[-1]V
+ \quad\text{in}\quad
+ H^1(\Q_2,V)=(\Q_2^\times/\Q_2^{\times2})\otimes_{\F_2}V .
+\]
+Put \(b_Q=\dim_{\F_2}S^-(Q)\) and let \(D_Q\subset V\) be the
+image of \(S^+(Q)\) under the coefficient of \([-1]\) at \(2\).
+
+Here \([a]\) denotes the square class of \(a\). The three classes
+\([2],[-1],[5]\) form a basis, with \([5]\) giving the unramified
+quadratic extension. Both bounds exclude the valuation coordinate
+\([2]\). Passing from the smaller bound to the larger one frees
+just the coefficient of \([-1]\). In particular there is an exact
+sequence
+\[
+  0\longrightarrow S^-(Q)\longrightarrow S^+(Q)
+   \xrightarrow{\ \operatorname{loc}_{2,[-1]}\ }D_Q\longrightarrow0 .
+\]
+The two lines come from different sources. The global
+group supplies \(D_Q\), which we will show is
+a line. The integral model of \(A\) supplies \(W_A\), which tells
+us which coefficients come from local points.
+
+
+The Kummer image is \([5]V_k+[-1]W_A\) at two.
+At odd places it is the condition just imposed, extended to \(k\).
+The local proof is in Section~\xref{sec:connected}.
+
+\Needspace{14\baselineskip}
+\begingroup\renewcommand{\thetheorem}{F}
+\begin{theorem}[Selmer ranks with scalar restriction at two]\label{th:selmerline}
+The subspace \(D_Q\) is a line. The local Kummer condition
+and the global rank are
+\[
+ \mathcal L_2(A)=[5]V_k+[-1]W_A,\qquad
+ \boxed{\displaystyle
+ \dim_k\operatorname{Sel}_\lambda(A/\Q)
+   =b_Q+\mathbf 1_{\{W_A=D_Q\otimes k\}}.}
+\]
+The integral representation modulo \(2\pi\) determines \(W_A\).
+If \(K\) is a cubic subfield of \(\Q(V)\), then
+\(b_\varnothing=\dim_{\F_2}\operatorname{Cl}(K)[2]\).
+\end{theorem}\endgroup
+
+\begin{proof}
+
+The local Kummer lemma~(\xref{sec:connected}) identifies
+the condition. We must recover \(W_A\) and prove that the
+global choices form one line.
+
+\emph{Recovering the line.}
+Take \(\tau\) in dyadic inertia mapping to \(-1\) by local
+reciprocity and let \(\rho\) act on the covariant
+\(\lambda\)-adic Tate module. The matrix \(H=\rho(\tau)-I\)
+has image in the saturated connected line, and trace \(-2\)
+since inertia acts cyclotomically on that line and trivially
+on the quotient. Thus for \(s=\min_{i,j}v_\pi(H_{ij})\),
+\[
+  1\le s\le v_\pi(2),\qquad
+  W_A=\operatorname{im}(\pi^{-s}H\bmod\pi).
+\]
+Choose \(g_0=1,g_1,g_2,g_3\) whose residual matrices form a
+basis of \(M_2(\F_2)\), possible by absolute irreducibility.
+Read
+\[
+ d_i=\Tr\rho(\tau g_i)-\Tr\rho(g_i),\qquad d_0=-2 .
+\]
+The trace pairing is perfect, so \(s=\min_i v_\pi(d_i)\).
+The equations \(\Tr(X\bar\rho(g_i))=\pi^{-s}d_i\bmod\pi\)
+recover \(X=\pi^{-s}H\bmod\pi\). This uses only three unknown
+differences modulo \(2\pi\), hence reduction modulo \(4\)
+suffices even at ramified coefficient primes. Chebotarev
+realizes the individual traces at good primes in this finite
+quotient. The ordinary unit alone need not determine \(W_A\).
+
+\emph{The global line.}
+
+At \(2\), \(U^\perp=U^+\) since the unramified quadratic
+character kills units and detects \(2\). Applying the Selmer
+size formula \cite[Theorem 2.18]{DDT} in both orders to these
+dual structures and dividing gives
+\[
+  2(\dim S^+(Q)-\dim S^-(Q))=\dim U^+-\dim U=2 .
+\]
+The kernel of the coefficient map is \(S^-(Q)\).
+This proves the line assertion and, by extension of scalars
+and intersection with \(W_A\), the rank formula.
+
+For \(Q=\varnothing\) the smaller group is everywhere
+unramified. Identify \(V\) with the even-sum summand of the
+three-letter permutation module. Shapiro and Kummer theory
+give
+\[
+ H^1(\Q,V)=
+ \ker\big(K^\times/K^{\times2}\xrightarrow{\rm Norm}
+                    \Q^\times/\Q^{\times2}\big).
+\]
+Restriction to inertia in the permutation module tests
+unramifiedness at every place above the prime, by Shapiro on
+each inertia orbit. The real condition is splitting.
+Conversely a class unramified at every finite place and
+split at the real place has positive norm with even valuations.
+Thus the norm condition is automatic here and class field
+theory gives the asserted class rank.
+
+\end{proof}
+
+\paragraph{A jump of two at a transvection prime.}\label{par:selmer503}
+For the displayed \(2351\) curve in \cite[Remark 7.3]{LHL}
+the division polynomial satisfies
+\[
+ 4X^3+X^2-18X-19\equiv4(X+2)(X+4)(X+8)\pmod {11}.
+\]
+Thus Frobenius at \(11\) is the identity. A jump of two there
+is within the order-one bound in their Corollary 7.2.
+Here is a pair where Frobenius really has order two.
+Write curves by their five Weierstrass coefficients. Take
+\[
+ E=[1,0,0,-210,-1189],\qquad A=[1,1,1,20,36].
+\]
+The discriminants are \(-503,-503\cdot41^2\), the conductors
+\(503,503\cdot41\), and \(a_{41}(A)=1\). Both have \(a_2=-1\),
+so even the integral ordinary unit is the same.
+
+In \(K=\Q(y)\), \(y^3-y^2+2y+8=0\), the two division roots are
+\[
+  a_E=(9y^2-22y+16)/4,\qquad
+  a_A=(3y^2+11y-4)/8 .
+\]
+This is the earlier cubic at \(503\) with
+\(x=(y^2-3y+2)/2\). It has discriminant \(-503\) and class
+number one. Thus the residual fields agree, with transposition
+inertia at \(503\). Order the dyadic roots by
+\(y\equiv4,26,3\bmod32\). Denote by \(P_i\) the nonzero
+even-sum vector zero at \(i\), corresponding to the point
+above the \(i\)-th division root. The unique nonzero point
+reducing to the origin has \(x\)-valuation \(-2\). Its index
+is \(3\) for \(E\) and \(2\) for \(A\).
+
+The norm-one fundamental unit \(u=5y^2+y-9\) has residues
+\((3,5,7)\bmod8\), giving \(D_\varnothing=\langle P_2\rangle\).
+At \(41\) the cubic factors as \((y+9)(y^2+31y+10)\)
+with the quadratic irreducible. Put \(w=y^2+5y+5\) of norm
+\(-41\), and \(z=-41w\). The valuations of \(z\) at the
+degree-one and degree-two primes are \(2,1\).
+In the permutation coordinates the fixed line at \(41\)
+is zero at the fixed letter and constant on the other two.
+On square classes its cohomological image therefore has
+trivial first component and second component restricted
+from \(\Q_{41}\). Both \(u,w\) are squares at the degree-two
+prime by the residue test (power \(840\)). Thus \(u,z\)
+satisfy this condition, the first component being trivial
+by the norm. The dyadic residues of \(z\) are \((7,5,3)\bmod8\).
+
+These classes exhaust \(S^+(\{41\})\). Valuations must be even
+outside \(41\), and also at the degree-one prime by the norm.
+Removing \(z\) if needed leaves a unit modulo squares by
+class number one, with its sign fixed by the norm. Both
+classes have the same nonzero coefficient of \([-1]\).
+Consequently
+\[
+\begin{array}{c|c|c|c|c}
+ \text{conductor}& b_Q&D_Q&W&\text{Selmer rank}\\ \hline
+ 503&0&\langle P_2\rangle&\langle P_3\rangle&0\\
+ 503\cdot41&1&\langle P_2\rangle&\langle P_2\rangle&2
+\end{array}
+\]
+Keeping the original line would give rank one upstairs.
+
+\paragraph{The fixed level and the inertia check.}
+At \(431\) take the curves \([1,0,0,0,-1]\) and
+\([1,-1,1,-9,-8]\). In \(y^3-y-8=0\) the respective division
+roots are \((y^2-1)/4,(3y^2+7y)/8\).
+Order the embeddings by \(y\equiv24,13,27\bmod32\).
+The class number is one and \(13-6y\) has residues
+\((5,7,3)\bmod8\), giving \(D_\varnothing=\langle P_1\rangle\).
+The connected indices are \(1,2\), giving the two ranks
+at the start of this section.
+
+
+The four-torsion test of Section~\xref{sec:connected} gives
+connected indices \(3,2\) for the pair at \(503,503\cdot41\)
+and \(1,2\) for the pair at \(431\).
+The two \(431\) curves show that both ranks can occur with
+level and ordinary unit fixed. In Section~\ref{ch:17} we prescribe the lower
+endpoint at many levels without having to predict the
+connected line of any individual newform.
+
+\phantomsection\label{route:lines}

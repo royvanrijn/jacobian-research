@@ -275,7 +275,7 @@ Twisting makes the inertia differences span
 \((1+\epsilon)e_1+\epsilon e_2\). Hence \(e_1=\epsilon e_2\)
 on coinvariants and \(\partial U_{41}=\beta\).
 
-In the row notation of [Paper I, §3.1](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex),
+In the row notation of [Volume I, paper 1, §3.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex),
 the upper right entry is \(v_1+v_3\) with the simple place first.
 The two evaluations of the unit representatives
 \((-1,\eta,5,-655,131)\) are \(00000\) and \(01000\).
@@ -314,7 +314,7 @@ maps isomorphically to the integral full ordinary Hecke factor at
 
 *Proof.* Take any finite quotient \(S\) of \(R/2R\) mapping onto
 \(A\). Use the trace algebra \(C_S\), the unit \(T\) and the
-equations transported in Paper III, §3.2. Put \(J_S=(a,b)\)
+equations transported in Volume I, paper 3, §3.2. Put \(J_S=(a,b)\)
 in \(C_S\). The same row argument and (1) give length at most
 64 for \(C_S/J_S\), attained in the dihedral target. Thus the
 intersection formula and the ordinary calculation through
@@ -327,7 +327,7 @@ For the second use \(J_S=(h,j)\) and
 The monic quadratic equation gives length at most 128 modulo
 \(J_S\). This bounds the length of \(S\) by \(128+16+16=160\).
 Taking all deep quotients and using torsion-freeness of the
-integral Hecke factor as in Theorem III.3.2 proves the comparison.
+integral Hecke factor as in Theorem I.3.3.2 proves the comparison.
 Only the modular lower bound uses the signs. The length
 comparison does not need the derivative at 41. ∎
 
@@ -429,7 +429,7 @@ Use the same relations with \(X\) replacing \(w\), together with
 Here \(X\) is an odd trace coordinate. The extra generator gives
 \(T_2=(1+Z)/(1+X)\). This is a retrospective reconstruction.
 
-*Proof.* The detailed argument is [Theorem III.3.2](../../unpublished/hecke-algebras-at-2/03-products/units.tex).
+*Proof.* The detailed argument is [Theorem I.3.3.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/units.tex).
 We give the arithmetic calculation and the lift here. Write
 \(M=J/J^2\). The quotient \(C/J^2\to C/J\) has a section using
 \(w,z\) since \(w^{16},z^4\in J^2\). Thus \(C/(w^2,J^2)=L\oplus M\)
@@ -442,7 +442,7 @@ no extra copy \(T_2J\) to count.
 
 Use the induced model over the trace quotient after extending scalars
 to \(\mathbb F_4\). Take matrix units from the two eigenprojectors
-of \(R\) and complex conjugation as in Paper III, §3.2.1. They give a constant
+of \(R\) and complex conjugation as in Volume I, paper 3, §3.2.1. They give a constant
 \(R\), the induced basis modulo \(J\) up to a constant change, and
 invariant entries of \(H\) by the genus degrees of the traces.
 Keep the residual basis with the exceptional unit place second.
@@ -466,7 +466,7 @@ unramified quadratic extension to kill the scalar twist. In the
 finite flat representation on \((L\oplus M)^2\) take the subspace
 \(\mathbb F_2 y+M^{\oplus 2}\) for a nonzero constant vector \(y\),
 then divide by a hyperplane in \(M^{\oplus 2}\). The order-four
-argument in Paper I, §3 works over this unramified base and
+argument in Volume I, paper 1, §3 works over this unramified base and
 gives unit classes. The extension preserves valuation parity.
 
 The [field and algebra checker](hecke-slice-profiles/replay/check_kernel_26855.py)

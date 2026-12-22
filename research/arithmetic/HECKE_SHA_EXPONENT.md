@@ -199,8 +199,8 @@ The adjustment is locally square at the indicated places. At the
 two new primes \(H^1(\mathbb Q_p,V)=0\), and everywhere else good
 unramified conditions are unchanged. The planes are in direct sum,
 so their exterior squares are independent. Apply
-[Theorems G and H](../../unpublished/hecke-algebras-at-2/04-selmer/rank-zero.tex)
-with [P14 at exactly two primes](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex).
+[Theorems G and H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+with [P14 at exactly two primes](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 One may include the whole current cube in the list so that all
 graph and earlier adjustment primes are in the bad set, and impose
 conditions only on the indicated sublist. The first forms are
@@ -520,16 +520,16 @@ the coinvariants modulo two.
 
 One can also keep just a pairing matrix. Choose classes in this
 finite kernel pairing dually with a basis of the relaxed invariant
-space, of dimension (d=4(n-1)) for the trees. They generate by
-Nakayama. For generators (z_i) take the alternating matrix
-[
-  C_{ij}=sum_{gin G}langle z_i,gz_jangle g
-        in m^{-1}Lambda/Lambda .
-]
+space, of dimension \(d=4(n-1)\) for the trees. They generate by
+Nakayama. For generators \(z_i\) take the alternating matrix
+\[
+  C_{ij}=\sum_{g\in G}\langle z_i,gz_j\rangle g
+        \in m^{-1}\Lambda/\Lambda .
+\]
 Alternation follows from the trace to each involution's fixed
 field as in the admissible case, without local descent. Then
-(X=Lambda^d/ker C) as a module, where the matrix maps
-(Lambda^d) to ((m^{-1}Lambda/Lambda)^d).
+\(X=\Lambda^d/\ker C\) as a module, where the matrix maps
+\(\Lambda^d\) to \((m^{-1}\Lambda/\Lambda)^d\).
 Indeed the kernel tests pairing against every translate of every
 generator. This gives a presentation from finitely many readings
 at a specified precision. It need not reduce to a single relation.

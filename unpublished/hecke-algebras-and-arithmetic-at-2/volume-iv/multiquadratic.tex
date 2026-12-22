@@ -1,0 +1,231 @@
+\section{Integral arithmetic over multiquadratic fields}\label{sec:multiquadratic}
+
+The character decomposition is only a rational isogeny. Taking the
+direct sum of the groups over \(\mathbb Q\) would generally give
+the wrong elementary divisors. We determine them in a range where
+the exponents increase along the faces.
+
+\begin{theorem}[Integral change of field]\label{th:fieldchange}
+Use \(r+1\) blocks labelled \(0,1,\ldots,r\), with \(r\ge1\).
+Set
+\[
+ B=A^{(u_0)},\qquad F=\mathbb Q(\sqrt{u_1},\ldots,\sqrt{u_r}),
+ \qquad G=\operatorname{Gal}(F/\mathbb Q).
+\]
+Suppose the first failures \(h_{\{0\}\cup I}=a_I\), \(I\subseteq[r]\),
+are finite, \(a_\varnothing\ge r\), and \(a_I<a_J\) whenever
+\(I\subsetneq J\). Then \(B(F)\) has rank zero and
+\[
+ \boxed{\displaystyle
+ \Sha(B/F)[2^\infty]\simeq
+   \bigoplus_{I\subseteq[r]}
+       (\mathbb Z/2^{\,a_I+2|I|-r})^2 .}                       \tag{CU9}
+\]
+An exponent of zero contributes nothing. This gives an isomorphism
+of abelian groups. The \hyperref[th:equivariant]{equivariant pairing}
+also gives the action by a single relation. Its proof works
+unchanged with \(A^{(u_0)}\) in place of \(T\).
+\end{theorem}
+
+\paragraph{Proof.}
+Let \(R=\operatorname{Res}_{F/\mathbb Q} B_F\).
+The character maps give a rational isogeny from the product
+of the \(2^r\) indicated twists to \(R\), with adjoint composite
+\([2^r]\). By (CU6), \(R(\mathbb Q)=B(F)\) has rank zero and
+\(X=\Sha(R/\mathbb Q)[2^\infty]\) is finite. Indeed the kernel of
+the map from \(X\) to the product is killed by \(2^r\) and is
+finite by finite-level descent. Kummer and Shapiro identify
+\(X\) with the group on the left of (CU9). We use
+\href{https://arxiv.org/pdf/2206.13403\#page=13}{Morgan--Smith, Theorem 4.5 and Example 4.6}
+for the Selmer identification and compatibility of the pairings.
+
+\paragraph{Integral character subgroups.}
+For a character \(\chi=\chi_I\) of \(G\), the map from the
+corresponding twist \(B_\chi\) to \(R\) is the diagonal with
+signs \(\chi(g)\) in geometric coordinates. We claim its image
+identifies
+\[
+ \Sha(B_\chi/\mathbb Q)[2^\infty]
+       \simeq X^{G,\chi}=\{x:gx=\chi(g)x\ \text{for all }g\}.
+                                                                    \tag{CU10}
+\]
+Indeed the residual image over \(F\)
+is still \(S_3\), since the only possible common quadratic field
+is imaginary and \(F\) is totally real. Thus \(B(F)[2^\infty]=0\).
+Inflation--restriction identifies global cohomology on the twist
+with the signed invariants over \(F\). Under Shapiro this is the
+signed diagonal, by evaluation in the identity coordinate.
+To descend the local conditions, the original places split
+completely. At every added prime the local \(H^1\) is zero at
+each precision by the filtration by \(V\). At every other place
+the extension is unramified and the good Kummer condition is
+unramified, detected on the unchanged inertia group. This proves
+the Selmer identification and (CU10) by passage to the direct limit.
+
+The pairing on \(X\) is perfect, since \(X\) is finite and \(R\)
+has its product principal polarisation. It is \(G\)-invariant.
+It identifies the signed coinvariants \(X_\chi\) with the dual
+of (CU10). Moreover the norm \(N_G=\sum_{g\in G}g\) maps \(X\)
+onto \(X^G\). For the trivial character the adjoint to the diagonal
+is trace. It is surjective on the primary groups by injectivity
+of (CU10), perfectness and naturality. Its composite with the
+diagonal on the target is \(N_G\). This is the saturation step.
+
+\paragraph{Two relations over the group ring.}
+Put \(\Lambda=\mathbb Z_2[G]\). Since \(\dim X_G/2X_G=2\), choose
+a surjection \(\Lambda^2\to X\) by Nakayama and call its kernel
+\(Y\). It is free over \(\mathbb Z_2\) of rank \(2|G|\).
+The map on invariants is onto by norm surjectivity. Hence
+\(H^1(G,Y)=0\), as a regular lattice has zero first cohomology.
+It follows that \((Y/2Y)^G=Y^G/2Y^G\) has dimension two.
+The binary dual of \(Y/2Y\) has two generators over
+\(\mathbb F_2[G]\) and dimension \(2|G|\), so is free. The
+regular module is self-dual. Lift a free basis and use Nakayama
+and equality of ranks. This proves an exact presentation
+\[
+              0\longrightarrow\Lambda^2
+               \xrightarrow{M}\Lambda^2\longrightarrow X
+               \longrightarrow0 .
+\]
+By right exactness of signed coinvariants and (CU6), (CU10), each
+specialisation is \(M_I=2^{a_I}U_I\) with
+\(U_I\in{\rm GL}_2(\mathbb Z_2)\).
+
+\paragraph{The integral elementary divisors.}
+Index rows and columns of the character table by subsets,
+\(H_{J,I}=(-1)^{|J\cap I|}\), and suppress tensoring scalar
+matrices with \(I_2\). The integral convolution matrix is
+\(2^{-r}H\operatorname{diag}(M_I)H^{\rm tr}\). By inclusion
+and exclusion on rows, a unimodular operation, \(H\) becomes
+\(((-2)^{|J|}\mathbf1_{J\subseteq I})_{J,I}\). Apply the transpose
+operation to the columns of the convolution matrix. Up to signs
+block \((J,K)\) becomes
+\[
+          2^{|J|+|K|-r}\sum_{I\supseteq J\cup K} 2^{a_I}U_I .
+\]
+Put \(b_J=a_J+2|J|-r\). Each diagonal block is \(2^{b_J}\)
+times an invertible matrix by strict increase. Each off-diagonal
+entry has valuation strictly greater than \((b_J+b_K)/2\),
+since \(2a_{J\cup K}>a_J+a_K\) for distinct \(J,K\).
+Pivot on a least \(b_J\). Both eliminations are integral and
+each correction in the remaining \((K,L)\) block has valuation
+strictly greater than
+\((b_K+b_J)/2-b_J+(b_J+b_L)/2=(b_K+b_L)/2\).
+This preserves both assertions, so induction proves (CU9).
+
+\subsubsection{An explicit quadratic field and a fixed curve}
+
+\begin{corollary}[A pair of order-eight classes]\label{th:ordereight}
+Fix \(T=A^{(19417)}\). For every \(p\in\mathcal U_0\) with
+\(B_1(p)=1\) put \(F_p=\mathbb Q(\sqrt{19417p})\). Then
+\[
+       \operatorname{rank}T(F_p)=0,\qquad
+       \Sha(T/F_p)[2^\infty]\simeq(\mathbb Z/8)^2 .
+\]
+These primes have density \(1/384\) among all primes by Theorem G.
+For example \(p=3593\) gives \(F_p=\mathbb Q(\sqrt{69765281})\).
+\end{corollary}
+
+\paragraph{Proof.}
+The \hyperref[sec:secondpair]{first triple}
+at 3593 is \(100\). In general \(C=A^{(p)}\) has first failure
+one by assumption. The \hyperref[th:primebits]{pencil at 19417}
+gives first failure two on \(T\). The twist of \(C\) by
+\(19417p\) is \(T\), so over \(F_p\) the curves are isomorphic.
+The prime \(p\) occurs on both sides of this twisting identity.
+Disjointness was used to count tuples, but is unnecessary for
+(CU10). Indeed all original places split and at \emph{both} ramified
+primes the residual action is unramified with three-cycle
+Frobenius, even though \(C\) has bad reduction at \(p\).
+Over the ramified quadratic local extension the residue degree
+is one, so local vanishing persists there too.
+
+Here is a direct account of the integral step. Both rational
+ranks vanish, so the quadratic isogeny gives rank zero and a
+finite primary group \(X=\Sha(C/F_p)[2^\infty]\). With \(g\)
+the involution, (CU10) gives
+\(X^+=\ker(1-g)\simeq(\mathbb Z/2)^2\) and
+\(X^-=\ker(1+g)\simeq(\mathbb Z/4)^2\).
+The norm \(1+g\) maps onto \(X^+\), so \(|X|=64\). For
+\(x\in X[2]\), \((1-g)x\) lies in \(X^-[2]=2X^-\).
+Choose \(y\in X^-\) with \(2y=(1-g)x\). Then \(x-y\in X^+
+\subset X^-\), hence \(X[2]=X^-[2]\). Finally \(2X\subset X^-\)
+since \(X^+\) is killed by two. Thus \(X\) has two generators
+and exponent at most eight, proving the assertion. This example
+uses only the rational first and second descents and the
+integral descent in (CU10). It is independent of the higher
+distribution estimate.
+
+\subsubsection{A family in every degree \(2^r\)}
+
+Take \(n=r\), the common twist \(u_0=v\) with \(b=r+1\)
+smallest primes, and prescribe \(a_I=r+1+|I|\). Formula (CU7a)
+works for \emph{every} \(s\ge1\), so even \(2r+1\) twisting primes
+in total suffice. The origin costs \(r+1\) bits and each other
+vertex costs \(r+2\). For every \(r\ge1\) the specified profile
+has limiting probability \(2^{-((r+2)2^r-1)}\) and gives
+\[
+ \operatorname{rank}B(F)=0,\qquad
+ \Sha(B/F)[2^\infty]\simeq
+   \bigoplus_{k=0}^r
+       (\mathbb Z/2^{\,1+3k})^{\,2\binom rk}.                  \tag{CU11}
+\]
+For \(r=3\) the four blocks of four primes, with the first block
+occupying the smallest four positions, give a degree-eight field
+and the group
+\[
+       (\mathbb Z/2)^2\oplus(\mathbb Z/16)^6\oplus
+       (\mathbb Z/128)^6\oplus(\mathbb Z/1024)^2 .
+\]
+This sufficient event has probability tending to \(2^{-39}\)
+in the full population, also attainable with just seven primes.
+If instead one imposes full survival to four on the entire
+original cube, (CU7) gives \(2^{-28-20}=2^{-48}\) for that more
+restrictive event with the four full blocks in any fixed positions.
+These are lower bounds on the limiting lower frequency of the group,
+since other profiles could give it too. Both the field and the curve vary.
+Any fixed finite set of primes can be excluded without changing
+the law. Thus infinitely many disjoint choices are possible.
+All these constructions use quadratic twists with squared conductor
+primes over \(\mathbb Q\).
+
+\subsection{Checks and boundaries}
+
+Run the checker \texttt{check\_\allowbreak{}pairing\_\allowbreak{}cubes.py}
+from the extracted archive with Python 3.12.3 and PARI/GP 2.15.4.
+
+\begin{verbatim}
+python3 replay/check_pairing_cubes.py
+\end{verbatim}
+
+It replays the base point using \texttt{check\_\allowbreak{}pairing\_\allowbreak{}graph.py}
+and first-pairing data \texttt{check\_\allowbreak{}selmer\_\allowbreak{}line.py}
+on the cycle, eight primes and their 28 pairs. It runs the
+pencil and local obstruction \texttt{check\_\allowbreak{}prime\_\allowbreak{}pairing.py}
+at 19417 and checks the twists and splitting conditions over the
+explicit quadratic field. The passage from the rational inputs
+to the group over that field uses (CU10). It then tests all
+32,768 origin-zero tables on four directions. For each of six
+choices of the first two differences it checks the affine test
+in the other two directions. Exactly 16,384 tables pass, with
+weight counts \(1,105,1365,5005,6435,3003,455,15\) in order of
+even weight. It checks the Boolean inversion and exponent counts
+through eight directions. Finally it computes the Smith invariants
+of 15 integral matrices in the field-change argument for
+\(1\le r\le5\), including non-scalar specialisations.
+
+The higher tables and matrices in this replay are finite algebra
+tests. No numerical sixteen-curve third descent or sampling of
+the limiting law enters the proof. In particular (CU3) and (CU11)
+are existence results without a named tuple of sixteen primes.
+The estimates do not settle the singleton fifth bit on a block
+of four primes. No sparsity assertion there follows from the
+law for larger subsets.
+
+The sign estimate used here is the three-cycle argument of H and
+P14. \href{https://arxiv.org/pdf/2207.05674v2\#page=33}{Smith I, Definition 4.19}
+uses active positions with identity Frobenius, which these primes
+cannot supply. The restriction comparison and weighted estimate
+are prior inputs from this project. The additional steps are
+full survival in (CU2), the subset elimination (CU4), and the passage
+from the character groups to (CU9).

@@ -1,0 +1,796 @@
+\section{Prime twists and octic spins}\label{sec:spin}
+
+Let \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and \(A_r=A^{(r)}\).
+Use the \hyperref[sec:prime-pairings]{first opposite plane}. The admissible
+primes are \(r\equiv1\bmod8\), nonzero squares at \(431,73,79,239,743\),
+with \(t^3-t-8\) irreducible modulo \(r\). Write \(\mathcal P\) for those
+of first bit zero. This last set has prime density \(1/384\).
+All pairings below are on the marked plane of dimension two.
+
+There are two ways to get rid of a field varying with \(r\).
+
+\begin{itemize}
+\item \emph{Algebraic.} Use two quadratic residues of \emph{one moving element
+  of a fixed octic field}. The numerator and both denominators
+  depend on the same prime. This gives a spin, with a fixed Frobenius
+  correction. Its incidence relation has a directed edge without the
+  reverse edge. Under the short real character sum conjecture below,
+  the bit is fair even after any fixed Frobenius test. This would
+  rule out every finite governing field.
+\item \emph{Analytic.} A fixed ternary theta combination gives an exact
+  ratio of central values. Under the separately specified rank-zero
+  BSD input, its valuation reads every lifting stage. This does not
+  imply a prime distribution for the higher stages.
+
+\end{itemize}
+The spin identity, the bilinear estimate, and the central-value ratio
+do not assume either conjectural input. In particular the conditional
+density argument does not use BSD. The \hyperref[th:bias]{distribution of differences}
+by itself leaves an arbitrary function on individual primes.
+
+\subsection{A four-coordinate lift}
+
+Write \(V=A[2]\), with additive Weil pairing \(e\).
+Use inhomogeneous cochains throughout. Products of two vector
+cochains include the pairing, in the order written. Identify
+\(\mu_2\) with \(\mathbb F_2\), and use additive notation also
+for \(\mu_4\), distinguishing its Galois action from the trivial
+action on \(\mathbb Z/4\). Binary local invariants take values in
+\(\mathbb F_2\) by doubling the numerator of the invariant in
+\(\tfrac12\mathbb Z/\mathbb Z\).
+
+Let \(\Sigma\) consist of infinity, 2, 431 and the four vertices.
+The base has all lifting bits zero by the
+\hyperref[th:primebits]{point at the origin of the cube}.
+Choose four-Selmer cocycles \(x_4,y_4\) lifting a basis \(x,y\)
+of two-Selmer on \(A\). Choose
+\[
+ d\gamma_4=y_4\smile x_4,\qquad \gamma=\gamma_4\bmod2 .
+\]
+This is possible since the local Kummer subgroups are self-annihilating
+and the Brauer group injects into the sum of its local groups.
+One may keep \(\gamma_4\) unramified outside \(\Sigma\).
+At an extra odd prime its inertia restriction is a homomorphism
+into \(\mu_4\) since the right side is unramified. It factors
+through tame inertia and is a multiple of the Kummer cocycle of
+that rational prime there. Subtract these multiples. The lifts,
+the primitive and the torsion action factor as functions through
+one fixed finite Galois group.
+
+For a fixed Frobenius representative at \(r\) choose \(x_4,y_4\)
+zero locally. Indeed \(g-1\) is invertible on four-torsion for that
+three-cycle lift \(g\). Change by coboundaries and change the
+primitive by the corresponding cup products with zero-cochains.
+There are only finitely many such normalisations, all through the
+fixed group. On the local group \(\gamma_4\) is then an unramified
+character since \(r\equiv1\bmod4\). By the
+\hyperref[th:jointpair]{first-pairing formula}
+its reduction on Frobenius is zero exactly on \(\mathcal P\).
+In fact the two normalised residual cocycles vanish locally, so the
+local correction to the primitive is zero. In what follows take
+\(r\in\mathcal P\), and let \(\chi\) be the character of \(r\).
+
+Use the four-dimensional binary module \(D\) with action
+\[
+ g(a,v,c)=(a,gv+a x(g),c+e(y(g),gv)+a\gamma(g)).
+ \tag{OS1}
+\]
+The primitive identity gives the group law. A cocycle
+\((\chi,U,S)\) in this module means
+\[
+ dU=x\smile\chi,\qquad dS=y\smile U+\gamma\smile\chi .
+ \tag{OS2}
+\]
+We require it unramified away from \(\Sigma,r\), with \(U\) locally
+Kummer on \(\Sigma\), and \(S\) unramified at \(r\) in the normalisation
+above. The character is zero at \(\Sigma\).
+
+\begin{lemma}[One central evaluation]\label{th:spineval}
+These data exist, and for every such choice
+\[
+           B_2(r)=\gamma_4(g)/2+S(g)\quad\text{in }\mathbb F_2 .
+ \tag{OS3}
+\]
+In this formula \(g\) denotes a local arithmetic Frobenius also on
+the varying cocycle. Only the first term uses the fixed group.
+\end{lemma}
+
+\paragraph{Proof.} Put \(R=\operatorname{Res}_{\mathbb Q(\sqrt r)/\mathbb Q}A\)
+with the product polarisation after splitting. Record a point of
+\(R[2^i]\) by the sum of its two coordinates and the second coordinate.
+The action on \((a,b)\) is
+\((ga,\chi(g)ga+(-1)^{\chi(g)}gb)\), using the integer lift
+\(0,1\) of \(\chi\). By \hyperref[th:pairlaw]{the sum and diagonal sequence (R)}
+there are two-Selmer lifts \(X=(x,u),Y=(y,v)\) on \(R\).
+The first pairing on \(X,Y\) is \(B_2(r)+B_2(1)=B_2(r)\).
+The proof there applies with the additional product empty, and
+any lifts work because the diagonal lies in the radical.
+Arrange the first coordinates exactly as written by coboundaries.
+
+Pointwise multiplication gives \(U=u+\chi x\), so that
+\(dU=x\smile\chi\). Conversely any such \(U\) with the indicated
+conditions gives a permissible \(X\). At \(r\) local first cohomology
+of \(V\) and of \(R[2]\) vanishes. At the old places the restriction
+splits. Everywhere else the condition is unramified. The right side
+for \(dS\) is a cocycle. Locally it is exact by the Kummer pairing
+at the old places, by the normalisation at \(r\), and by
+unramifiedness elsewhere. Apply Brauer injectivity again and remove
+extra odd inertia by quadratic characters. Adding \(\chi\) if needed
+makes \(S\) unramified at \(r\).
+
+Here are the cochain signs in (OS3). Lift \(X\) as a cochain to
+\(f=(x_4,\widetilde U+\chi x_4)\) on \(R[4]\). Its differential
+is \((0,2b)\) with
+\[
+ 2b=d\widetilde U-x_4\smile\chi
+       +2(\chi x)\smile\chi+2\chi\smile U .
+\]
+This follows by expanding \(\chi(gh)=\chi(g)+\chi(h)-2\chi(g)\chi(h)\).
+Take an arbitrary \(\mu_4\)-lift \(\widetilde S\) of \(S\). A primitive
+for \(y\smile b\) is
+\[
+ \epsilon=
+ \frac{-y_4\smile\widetilde U-\gamma_4\smile\chi+d\widetilde S}{2}
+    + S\smile\chi+y\smile(\chi U+U).
+ \tag{OS4}
+\]
+The numerator reduces to zero by (OS2). For the differential use
+\(d\chi=2\chi\smile\chi\) integrally and, in binary cochains,
+\[
+ d(\chi U+U)=\chi\smile U+U\smile\chi+(\chi x)\smile\chi.
+\]
+These two identities give \(d\epsilon=y\smile b\).
+
+Use \href{https://arxiv.org/pdf/2103.08530v3}{Morgan--Smith, Definition 3.2 and Theorem 1.3}
+with the other argument on the left of the cup. To see the order
+change directly, the homotopy for a two-cocycle \(b\) is
+\(K(g,h)=e(b(g,h),y(gh))\). Its differential interchanges the two
+products by addition. When \(b=dl\) locally, \(K\) differs from
+\(l\smile y+y\smile l\) by the differential of \(e(l(g),y(g))\).
+The diagonal pairs against the sum coordinate, which explains the
+appearance of \(y\) alone.
+
+At every place take a local four-Kummer lift of \(X\) with sum
+\(x_4\). At the split places this uses the ordinary point Kummer
+lifts on each factor. At \(r\) take the coboundary of a diagonal
+lift since \(U\) is a coboundary there. Elsewhere unramified lifts
+with the prescribed sum exist by choosing the value on Frobenius.
+Indeed the projection of \(R[4]\) to its sum and its reduction to
+\(R[2]\) jointly surject onto the fibre product over \(V\).
+The local terms subtract the cup of \(y\) with the diagonal
+difference. Thus in (OS4) one may replace the second coordinate
+of \(f\) by that of the local lift when computing the invariant.
+
+At \(\Sigma\), the numerator with this substitution represents
+zero in \(H^2(\mu_4)\) by Kummer isotropy, so its half represents
+zero in \(H^2(\mu_2)\) by the Brauer injections. The remaining
+term \(y\smile U\) also vanishes in cohomology. At all good
+places away from \(r\) use unramified cochains. At \(r\), \(y_4=0\),
+\(\gamma_4\) is even and \(\widetilde S\) may be taken unramified.
+Only \((\gamma_4/2+S)\smile\chi\) contributes. The invariant of an
+unramified character against a uniformiser is its Frobenius bit.
+This proves (OS3).
+
+\subsection{A spin in degree eight}
+
+Act by (OS1) on the eight points \(\Omega=\{(1,v,c)\}\).
+The action is transitive. Over the residual field the two independent
+cocycles surject jointly onto \(V^2\), by the evaluation argument in
+\hyperref[th:jointpair]{Theorem G}.
+Indeed the normal subgroup of order three in \(S_3\) has no fixed
+vector, so \(H^1(S_3,V)=0\), and \(\operatorname{End}_{S_3}(V)=\mathbb F_2\).
+Commuting two evaluations produces the independent central flip.
+Let \(L\) be the degree-eight field of \(o=(1,0,0)\).
+At a normalised prime the cycles have lengths \(1,1,3,3\),
+with the two fixed points \(o\) and \((1,0,1)\). Mark a place in
+the normal closure realising the chosen Frobenius. Write
+\(\mathfrak r\) for the prime at \(o\) and
+\(\mathfrak r_1,\mathfrak r_3\) for the linear and cubic primes
+corresponding to \(c=1\).
+
+\begin{theorem}[Octic residue formula]\label{th:spinresidue}
+Within each normalisation and each occurring narrow ray class of
+\(\mathfrak r\) modulo the places over \(\Sigma\) (use 8 at two and
+exponent one at the odd primes), choose one marked reference
+\(\mathfrak b\mid b\) in that class. For \(r\ne b\) take
+\[
+       (\alpha)=\mathfrak r/\mathfrak b,\qquad
+       \alpha\equiv1\text{ on the finite modulus},\qquad \alpha\gg0 .
+\]
+There is a fixed finite Frobenius correction \(\eta_b\) on the
+marked primes such that
+\[
+ (-1)^{B_2(r)}
+  =\eta_b(r)
+     \left(\frac{\alpha}{\mathfrak r_1}\right)_L
+     \left(\frac{\alpha}{\mathfrak r_3}\right)_L .             \tag{OS5}
+\]
+The product is independent of the allowed generator. The choices of
+marked prime and reference do not change the corrected expression.
+\end{theorem}
+
+\paragraph{Proof.} Fix a solution \(T_b=(\chi_b,U_b,S_b)\) of (OS2) at the
+reference as in the lemma. Take the Kummer cocycle of \(\alpha\)
+in the permutation module on \(\Omega\), with one square root per
+embedding. Push it by the equivariant map sending each basis
+element to its point in \(D\). Add the result to \(T_b\).
+The first coordinate is \(\chi_r\) since \(N\alpha=r/b\).
+At the old places the added cocycle is a coboundary by the ray
+conditions. Its middle component there is a coboundary plus a
+multiple of \(x\), hence Kummer. At \(b\) the inertia value of the
+added cocycle on a tame generator is \(o\), exactly the inertia of
+\(T_b\) in these coordinates. At \(r\) it too is \(o\), and
+elsewhere outside \(\Sigma\) there is no ramification.
+Here the middle component of \(T_b\) at \(b\) is locally a
+\(V\)-coboundary, with trivial inertia, by the three-cycle action.
+
+At \(r\) the last coordinate of the sum is unramified. Its added
+value on Frobenius sums the Kummer signs over the two orbits
+with \(c=1\). On each orbit this telescopes to the symbol in its
+residue field, including the orbit of length three. Apply (OS3)
+with \(\eta_b(r)=(-1)^{\gamma_4(g)/2+S_b(g)}\). These functions
+factor through fixed finite groups. Formula (OS3) proves all the
+choice assertions. In particular this spin uses other primes above
+the \emph{same} rational prime, even though its construction involves
+a reference.
+
+\subsection{A conditional distribution theorem}
+
+Use the following short-sum assumption, denoted here by (C). For every
+fixed \(k\ge3\), every interval of length at most \(B\), and every
+nonprincipal real Dirichlet character of modulus at most \(B^k\),
+the sum on the interval is \(O_k(B^{1-\delta_k})\) for some
+\(\delta_k>0\), uniformly in the initial point. This is
+\href{https://arxiv.org/pdf/1809.09597\#page=7}{Conjecture \(C_k\) in Koymans--Milovic, \S{}2.5}
+with \(Q=B^k\), decreasing the saving to absorb epsilon.
+We use it only in the linear sums below. A fixed finite list of
+fields requires just one sufficiently large \(k\).
+
+\begin{theorem}[Individual second bits under short character sums]\label{th:spinsums}
+Assume (C). On \(\mathcal P\) both second bits have relative
+natural density \(1/2\), also on every nonempty Frobenius refinement
+of positive density in any fixed finite Galois extension. Thus
+each occurs infinitely often. Among all rational primes the set
+of admissible primes giving rank zero and exact primary group
+\((\mathbb Z/4)^2\) has density \(1/768\). No fixed finite
+extension governs the individual bit even up to a set of relative
+density zero. The other half survives to eight-Selmer.
+No assertion of exact exponent eight follows from survival.
+
+We give the analytic argument because
+\href{https://arxiv.org/pdf/1809.09597\#page=2}{Koymans--Milovic, Theorem 1}
+assumes a Galois field and excludes inverse pairs in the set of
+automorphisms. Here we have a relation on embeddings of a possibly
+nonnormal field. Some edges occur in both directions. The proof
+uses the linear and bilinear sums of
+\href{https://www.math.uci.edu/~krubin/preprints/spin.pdf}{Friedlander--Iwaniec--Mazur--Rubin}.
+A square sieve on the product of the differences will separate the
+asymmetric edges from all reciprocal pairs.
+\end{theorem}
+
+\subsubsection{The relation on embeddings}
+
+\paragraph{Proof.} Take a finite Galois extension \(M/\mathbb Q\) containing
+all the fixed data in (OS5), including normal closures of the ray fields,
+the normalisations, all reference solutions and any prescribed extra
+Frobenius test. Discard its ramified primes and the finitely many
+references. Fix a conjugacy class in the required stratum and choose
+a representative \(g\). Use the normalisation for this element.
+Put \(J=M^{\langle g\rangle}\), of degree \(n\), with distinguished
+embedding \(i_0\). Then \(L\subset J\). Count degree-one primes
+\(\mathfrak p\) of \(J\) with Artin symbol \(g\) for \(M/J\).
+Each rational prime in the conjugacy class has exactly
+\(|C_{\operatorname{Gal}(M/\mathbb Q)}(g)|/|\langle g\rangle|\)
+such primes, by counting cosets. This symbol is a ray condition
+since \(M/J\) is cyclic. The prime below in \(L\) is \(\mathfrak r\)
+and its ray class is fixed by \(g\).
+
+On the \(n\) embeddings introduce the invariant directed relation
+\(\mathcal I\) whose row at \(i_0\) consists of all embeddings
+restricting to points of \(\Omega\) with last coordinate one.
+The row is invariant under \(\langle g\rangle\), so translation
+defines all rows. There are no loops. Crucially
+\(\mathcal I\ne\mathcal I^t\). Over the residual field choose an
+element \(h\) with \(e(y(h),x(h))=1\) and \(\gamma(h)=1\) using
+the central flip. Then \(\gamma(h^{-1})=0\). The edge from \(i_0\)
+to \(hi_0\) has no reverse. This argument survives every enlargement
+of \(M\).
+
+For \(z\in J\) put \(P(z)=\prod_{i_0\to j} z_j\in J\), where \(z_j\)
+is its \(j\)-th conjugate. Partition \(\mathfrak p\) by ordinary
+ideal class and choose a fixed integral inverse representative
+\(\mathfrak c\), prime to the fixed moduli. Write
+\((\pi)=\mathfrak c\mathfrak p\).
+Now \(N_{J/L}\mathfrak c\cdot\mathfrak b\) is principal, with
+generator \(d_0\). We may take
+\(\alpha=u N_{J/L}(\pi)/d_0\) for a unit \(u\) of \(L\).
+The unit needed to impose the ray conditions can be chosen from
+a finite list by the residues and real signs of \(\pi\).
+Taking norms of the residues in (OS5) to \(\mathbb F_r\) gives
+\[
+           w(\pi)\left(\frac{P(\pi)}{\mathfrak p}\right)_J .
+ \tag{OS6}
+\]
+Indeed the conjugates restricting to each chosen point multiply
+to the corresponding conjugate of \(N_{J/L}\pi\).
+The constant product from \(u/d_0\) is in \(J\) since the row is
+stable, so its symbol is a fixed quadratic ray character of
+\(\mathfrak p\). This and the other restrictions give a bounded
+weight \(w\) depending on finite residues and signs of \(\pi\).
+All fixed local characters on \(\mathfrak p=(\pi)/\mathfrak c\)
+can be read this way, allowing fixed valuations at the modulus.
+Off the required ray classes take weight zero.
+
+It remains to show cancellation in (OS6). We prove the estimate for
+any such invariant loopless relation with one asymmetric edge.
+Use a fixed finite set \(S\) of rational primes containing 2,
+the ramified primes and all fixed supports and moduli. Count ideals
+prime to \(S\). Whenever \(\mathfrak c\mathfrak a\) is principal,
+extend (OS6) to \(\mathfrak a\) by averaging over its generators
+\(\pi\) modulo squares of units, using zero off that class.
+The weights may be taken invariant under squares of units by
+averaging over their finite image in the residue and sign data.
+This leaves the required prime values unchanged by (OS5), since
+\(P\) carries squares to squares. Use the symbol zero at common
+factors. Write \(s(\mathfrak a)\) for this bounded sequence.
+
+\subsubsection{Linear sums}
+
+On a dyadic norm interval \([X,2X]\) write \(B=X^{1/n}\).
+We prove, uniformly over subintervals and integral ideals \(\mathfrak d\)
+of norm \(\le B^\kappa\), for sufficiently small fixed \(\kappa>0\),
+\[
+   \sum_{\mathfrak d\mid\mathfrak a}s(\mathfrak a)
+            \ll X B^{-\epsilon_0},\qquad \epsilon_0>2\kappa .
+ \tag{OS7}
+\]
+Constants and positive exponents below may depend on the fixed data.
+Generators can be counted once per unit-square orbit in a box of
+side \(O(B)\) in a fixed integral basis beginning with 1. Along lines
+parallel to 1 the domain consists of boundedly many intervals.
+Here is one justification. Choose the representative of least Euclidean
+length in the Minkowski embedding, breaking ties lexicographically.
+The logarithmic unit lattice for squared units balances all absolute
+values to within constant factors of \(B\). Hence for a minimal
+representative each is \(O(B)\) and, by the norm, also \(\gg B\).
+Inside these bounds only finitely many unit multipliers can compete.
+The comparisons, sign restrictions and norm cut are polynomial
+inequalities of bounded degree on each line.
+
+Write \(\pi=a+\beta\) with the first coordinate removed from
+\(\beta\). Discard \(\beta\)'s with coincident conjugates at cost
+\(O(B^{n-2})\) such lines. Modulo \(\mathfrak a\) replace \(P(\pi)\)
+by
+\[
+ c(\beta)=\prod_{i_0\to j}(\beta_j-\beta_{i_0}),\qquad
+ D(\beta)=N_{J/\mathbb Q}c(\beta)=\prod_{i\to j}(\beta_j-\beta_i).
+\]
+The congruence follows from the polynomial expansion in \(\pi\)
+with integral coefficients in \(J\). By quadratic reciprocity the
+symbol becomes \((\pi/(c(\beta))_{S^c})_J\) up to a factor fixed
+on each line and each of finitely many residue and sign classes.
+In fact \((\pi)_{S^c}=\mathfrak a\) and the missing local Hilbert
+symbols are fixed once the local square classes of \(\pi\) at \(S\)
+are fixed. Common factors give zero on both sides.
+
+Call a prime \(\ell\notin S\) bad for this line if, at a chosen
+place of \(M\) over it, two distinct unordered pairs of conjugates
+collide modulo the place. This is independent of the chosen place.
+Increase \(S\) by fixed primes as necessary. For a good prime
+dividing \(D(\beta)\) just one unordered pair collides. Frobenius
+preserves the pair. If it exchanges the two indices, the common
+residue still lies in \(\mathbb F_\ell\). Thus the local factor
+away from the forbidden residue \(a=-\beta_i\bmod\ell\) is the
+Legendre symbol of \(a+\beta_i\) to the power \(v_\ell(D(\beta))\).
+This follows by taking residue norms, including degree two in
+the exchanged case. At the forbidden residue it is zero.
+An even exponent therefore gives only an exclusion.
+
+Here are two exceptional-set estimates. Write \(m=n-1\).
+In the estimates \(\tau>0\) is small and fixed later.
+
+\begin{enumerate}
+\item Outside \(O(B^{m-\tau/2})\) lines the product of the distinct
+   bad primes is at most \(B^\tau\). Indeed the index form
+   \(F=\prod_{i<j}(\beta_i-\beta_j)/\sqrt{\operatorname{disc}J}\)
+   is an integral polynomial up to sign by the change-of-basis
+   determinant. Its linear factors over \(M\) are pairwise
+   nonproportional on the complement of 1. Choose a primitive
+   integral direction nonzero on each and use it as last coordinate.
+   Bad primes divide both \(F\) and its last derivative. The
+   resultant in the other variables is nonzero and the leading
+   coefficient is a nonzero constant. Thus there are
+   \(O(\ell^{m-2})\) bad residues modulo \(\ell\). For
+   \(B^\tau<\ell\le B\) sum this bound by boxes. For \(\ell>B\)
+   each nonzero resultant value has \(O(1)\) such prime factors
+   and each allows \(O(1)\) last coordinates. Zero resultant
+   values cost \(O(B^{m-1})\) lines by the polynomial zero bound.
+   If all bad primes are small but their product is too large,
+   select a squarefree divisor in \((B^\tau,B^{2\tau}]\).
+   Summing \(O(B^m C^{\omega(d)}/d^2)\) for these divisors proves
+   the estimate for \(2\tau<1\).
+
+\item Outside \(O(B^{m-\epsilon_1})\) lines there is a good prime
+   of \emph{odd} exponent in \(D(\beta)\) not dividing \(N\mathfrak d\).
+   Otherwise, after the first exclusion, \(D(\beta)=d z^2\)
+   for a signed squarefree integer \(|d|\ll B^{\tau+\kappa}\).
+   For fixed \(d\) apply the square sieve using completely split
+   primes in \(M\) in \([B^{1/4},2B^{1/4}]\), omitting divisors
+   of \(d\). There are \(\gg B^{1/4}/\log B\) by Chebotarev.
+   For a nonzero square \(dD(\beta)\) all but \(O(1)\) of the
+   corresponding symbols equal one. Bound the count by summing
+   the square of their sum over the full box and dividing by a
+   constant times the squared number of primes. The diagonal
+   costs \(O(B^{m-1/4}\log B)\). At a split prime the complete
+   character average is \(O(\ell^{-1/2})\). To see this, restore
+   the translation coordinate, making the \(n\) conjugates
+   independent variables over \(\mathbb F_\ell\). Hold all but
+   the endpoints of one asymmetric edge fixed. The remaining
+   sum has kernel \((\frac{x-y}{\ell})\) between two bounded
+   weights. Its operator norm is \(\sqrt\ell\) by quadratic
+   character orthogonality. For two distinct primes the complete
+   averages multiply. Partitioning the box modulo their product
+   costs another \(O(B^{m-1/2})\) per normalised average.
+   This proves the claimed saving for \(\tau+\kappa<1/8\).
+
+\end{enumerate}
+On the remaining lines, restrict \(a\) to progressions modulo
+a fixed integer times the product of bad primes and \(N\mathfrak d\),
+using the least common multiple. This fixes the ideal divisibility
+test \(\pi\in\mathfrak c\mathfrak d\) and the bad local factors,
+which depend only on residues. Absorb the fixed support of
+\(\mathfrak c\) into the fixed integer. By the Chinese remainder
+the good odd-exponent factors away from this modulus form one
+shifted nonprincipal real character with modulus
+\(\le |D(\beta)|\ll B^{n(n-1)}\). Expand the good even-exponent
+exclusions by inclusion-exclusion, at cost \(B^{o(1)}\) terms.
+Each resulting progression still has step coprime to this character
+modulus. Its affine argument becomes a shift after factoring out
+the step. Apply (C) with \(k>n(n-1)+1\) and a constant multiple
+of \(B\). The bound per line is
+\(O(B^{1-\delta_k+\tau+\kappa+o(1)})\).
+Choose \(\tau<\min(1/32,\delta_k/4)\), then \(\kappa\) sufficiently
+small compared with \(\tau\). The exceptional lines have trivial
+bound \(O(B)\) each, proving (OS7).
+
+\subsubsection{Bilinear sums and prime isolation}
+
+For dyadic factors with norms \(M_1\le M_2\), \(M_1M_2\asymp X\)
+and \(M_1\ge B^{\kappa/2}\), we claim unconditionally that
+\[
+ \sum_{\mathfrak a,\mathfrak b}
+   a_{\mathfrak a} b_{\mathfrak b}\,s(\mathfrak a\mathfrak b)
+              \ll X^{1-\epsilon_2}                                      \tag{OS8}
+\]
+for weights bounded by fixed powers of divisor functions and logarithms.
+The extension field denoted by \(M\) remains fixed.
+
+Partition by ordinary ideal classes. Choose generators \(\alpha,\beta\)
+of the two ideals times fixed inverse representatives. Include the
+supports of all these representatives in \(S\) from the start, excluding
+only finitely many target primes. Choose generators of size
+\(O(M_i^{1/n})\) in all coordinates as above. The generators for
+the product in the sum defining \(s\) are
+\(\xi\alpha\beta\) modulo unit squares for finitely many fixed
+\(\xi\), all units away from \(S\). Partition by fixed local data of
+the generators at \(S\), including signs. Multiplicativity separates
+all factors except
+\[
+       (P(\beta)/\mathfrak a)_J\ (P(\alpha)/\mathfrak b)_J .
+\]
+By reciprocity the second factor can be replaced by
+\((P^t(\beta)/\mathfrak a)_J\) up to fixed local signs, where \(P^t\)
+uses the transposed relation. For each orbit of directed pairs,
+work over the fixed field of the stabiliser of a representative
+pair. The two projections give embeddings of \(J\). The norm of
+the second copy of \(\beta\) to the first copy is the product for
+that orbit. The norm identity for residue symbols upstairs,
+quadratic reciprocity there and projection to the other copy give
+the assertion, including simultaneous zeros at common divisors.
+This argument needs no automorphism of \(J\) realising that orbit.
+
+The cross term is therefore a multiplicative function
+\(K_{\mathfrak a}(\beta)\), periodic modulo \(N\mathfrak a\)
+in all coordinates, including its zeros. If a rational prime
+divides \(N\mathfrak a\) exactly once, the corresponding character
+on units is nontrivial. Indeed the unique distinguished index over
+this prime is fixed by Frobenius. The factors in its row and column
+are norms from the other Frobenius orbits, with an odd multiplicity
+on at least one orbit by asymmetry and transitivity. The residue
+algebra is a product of finite fields and the norms are surjective.
+The period assertion can also be seen from these residue algebras
+at arbitrary primes of the ideal, since only reduction modulo each
+rational prime is used.
+
+For detail on the bilinear saving, raise the inner sum over \(\beta\)
+to a fixed power \(k_0>4n\), using Hölder in \(\mathfrak a\).
+The products \(z=\beta_1\cdots\beta_{k_0}\) lie in a box of side
+\(O(H)\) where \(H=M_2^{k_0/n}\), with coefficients \(O(X^{o(1)})\).
+Indeed the factorizations of \((z)\) give this bound by the divisor
+estimate and there is one chosen generator per ideal.
+Cauchy--Schwarz in \(z\), enlarging the unweighted second moment
+to the whole integral box, gives for the original sum \(S'\)
+\[
+ |S'|^{2k_0}\ll X^{o(1)} M_1^{2k_0-2} M_2^{k_0}
+ \sum_{\mathfrak a,\mathfrak a'}
+ \left|\sum_{z\ {\rm in\ box}}
+   K_{\mathfrak a}(z)K_{\mathfrak a'}(z)\right| .
+\]
+If \(N(\mathfrak a\mathfrak a')\) has a prime dividing exactly
+once, the complete average vanishes by the preceding observation.
+Box completion costs \(O(H^n M_1^2/H)\) per pair. Otherwise
+that norm is squarefull. There are \(O(M_1^{1+o(1)})\) such pairs
+by writing squarefull integers as \(u^2v^3\) and bounding ideal
+divisors. Their trivial bound \(O(H^n)\) proves (OS8).
+A product interval cutoff costs only a logarithm. For instance
+insert the truncated Perron integral for each half-integer
+endpoint at real part \(1/\log X\) and height \(X^4\).
+The norm products are integers at distance at least \(1/2\) from
+the endpoint, so the truncation error per term is \(O(X^{-3})\)
+on this dyadic range. The imaginary powers separate.
+
+Finally on ideals let \(1\) be the constant function, \(\mu\)
+the Möbius function and \(\Lambda=\mu*\log N\).
+Split \(\mu,\Lambda\) at \(U=B^{\kappa/2}\), with subscripts
+\(s,l\) for the two pieces. The convolution identity
+\[
+ \Lambda=\Lambda_s+\mu_s*\log N-\mu_s*1*\Lambda_s
+                         +(\mu_l*1)*\Lambda_l
+\]
+follows from \(1*\Lambda=\log N\).
+Use (OS7) and partial summation for the middle terms since the small
+product has norm at most \(B^\kappa\), and (OS8) on dyadic blocks
+of the last term. Dyadic endpoints can shorten these intervals or
+halve the lower bound for \(M_1\), without changing the savings.
+Prime powers and prime ideals of higher residue degree contribute
+\(O(X^{1/2}\log^2 X)\). Removing the logarithm and summing dyadically
+proves cancellation with a power saving for (OS6). Returning through
+the constant fibre count and summing the finitely many Frobenius
+strata proves the theorem. A proposed finite governing field can
+itself be included in \(M\), contradicting balance on each of its
+occurring classes.
+
+For the bare half-density result the construction has a fixed
+finite maximum degree \(n\), so only one fixed instance of (C)
+is needed. Ruling out \emph{all} proposed governing fields by this
+argument uses (C) for arbitrarily large fixed exponents. The
+square sieve and bilinear estimate do not remove the need for
+short sums in (OS7).
+
+\subsection{An independent coefficient test}
+
+Return to \emph{all} admissible primes, before imposing the first bit.
+Let \(n_r=17447r,\ D_r=-n_r\), and use a star for \(r_*=19417\).
+Write \(\Omega_r\) for the integral of the absolute minimal Néron
+differential over \(A_r(\mathbb R)\).
+
+Use the definite quaternion algebra ramified at \(431,\infty\),
+a maximal order and its right ideal classes. Denote the left orders
+by \(O_i\), and put \(w_i=|O_i^\times|/2\). Write \(f_i\) for the
+primitive integral \emph{function} on the ideal classes on the Hecke
+line of \(E\). In divisor notation its coordinates are \(f_i/w_i\).
+Take the sign giving positive value at the class with \(w_i=3\).
+For \(n>0\) put
+\[
+ R_i(n)=\#\{v\in(2O_i+\mathbb Z)\cap B^0:\operatorname{nrd}(v)=n\},
+ \qquad C(n)=\sum_i\frac{f_i}{2w_i}R_i(n),\qquad C_r=C(n_r),
+ \tag{OS9}
+\]
+where \(B^0\) is the trace-zero subspace. This is one fixed
+combination of ternary theta coefficients, equivalently a fixed
+automorphic period sampled at varying quadratic discriminants.
+
+\begin{theorem}[Central ratios and the finite prime calculation]\label{th:theta}
+For any admissible \(r\),
+\[
+ \frac{L(A_r,1)/\Omega_r}{L(A_*,1)/\Omega_*}
+        =\left(\frac{C_r}{120}\right)^2 .                       \tag{OS10}
+\]
+When \(C_r\ne0\) the rank is zero and the whole Tate--Shafarevich
+group is finite. For admissible primes up to 500000 the exact counts are
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lccccccc@{}}
+\toprule
+\(v_2(C_r)\) & 2 & 3 & 4 & 5 & 6 & 7 & infinite\\
+\midrule
+Count & 100 & 62 & 26 & 14 & 11 & 3 & 7\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+The first bit is one exactly in the first column in this range by
+a separate two-descent calculation. Thus 116 of the 123 first-bit
+survivors have certified rank zero and finite primary group containing
+\((\mathbb Z/4)^2\). This last conclusion uses no leading-term formula.
+
+\end{theorem}
+\paragraph{Proof.} Each \(D_r\) is a negative fundamental discriminant, one
+modulo eight, prime to 431, with \((D_r/431)=-1\).
+Apply \href{https://msp.org/ant/2014/8-10/ant-v8-n10-p05-p.pdf}{Cai--Shu--Tian, Theorem 1.2, pp. 2526--2527}
+to the weight-two newform of \(E\) of prime level 431 and trivial
+class character of conductor one over \(\mathbb Q(\sqrt{D_r})\).
+The nonsplit set is exactly \(431,\infty\), with conductor exponent
+one at 431. The shared-prime count is zero, the unit index is one
+and there is no ring conductor factor. Quadratic induction gives
+\(L(E,1)L(A_r,1)\), with the local factors included.
+
+For clarity, the class sum in that formula is \(C_r/2\).
+The trace-zero vectors in (OS9) correspond to embeddings of the
+maximal quadratic order by sending \(\sqrt{D_r}\) to \(v\).
+Indeed \(v=2a-\operatorname{tr}(a)\) and its odd norm forces
+the trace of \(a\) to be odd. Each orbit under conjugation by
+\(O_i^\times\) has size \(w_i\) since the stabiliser consists
+of the quadratic units. There are two packets of embeddings.
+To see the count, fix an embedding and represent the pairs of
+an ideal class and an embedding up to left-order units by
+the double quotient of the finite adelic transporters by the
+rational quadratic multiplicative group on the left and the
+maximal compact order units on the right. This follows by
+conjugacy of rational embeddings. At each split quaternion place
+the allowed local lattices are fractional ideals of the local
+maximal quadratic order, hence a single orbit under the quadratic
+multiplicative group. At 431 the division order is unique and the
+unramified quadratic multiplicative group has even quaternion
+valuation. There are exactly two orbits there. Each packet is
+therefore a copy of the quadratic class group, with local unit
+stabilisers. Precomposing by quadratic conjugation exchanges the
+two packets without changing the ideal class, since the nontrivial
+automorphism of the unramified quadratic extension is implemented
+by an odd-valuation element. The two class sums agree. Thus
+\(\sqrt{n_r}L(E,1)L(A_r,1)\) is a fixed positive multiple of
+\(C_r^2\).
+
+The minimal discriminant is \(-431D_r^6\). The odd fundamental
+twist is integral with this discriminant (use the usual odd
+twist with \(D_r\equiv1\bmod4\)), and every valuation is below
+12. Explicitly one can multiply the three roots of the completed
+cubic by \(D_r\) and subtract \((x+1)^2/4\) again. The discriminant
+is negative, so there is one real component. Comparison with the
+twist by \(-1\) on completed cubics over the reals gives
+\(\sqrt{n_r}\Omega_r\) constant, since the differential scales
+by \(1/\sqrt{n_r}\). The checker gives \(C_*=120\), so neither
+factor at the reference vanishes. This proves (OS10). Apply
+\href{https://smf.emath.fr/system/files/filepdf/AST\_2004\_\_295\_\_117\_2.pdf\#page=120}{Kato, Corollary 14.3}
+as in \hyperref[th:jointpair]{the rank-zero argument}
+to each nonvanishing twist. These elliptic curves are modular
+by quadratic twisting and are isogenous to modular quotients.
+The passage to the primary subgroup uses the finite Selmer group
+including 2. Alternation and the two-dimensional residual Selmer
+space then give two equal cyclic factors, and a zero first bit
+forces both to have order at least four.
+
+There is already a limitation on a class-number test. At \(15193\)
+and \(19417\) the fields \(\mathbb Q(\sqrt{-r})\) both have class
+number 68. The geometric certificates give opposite second bits.
+This excludes a function of that class number valid everywhere.
+
+\subsubsection{Replaying the table}
+
+The checker \texttt{check\_\allowbreak{}prime\_\allowbreak{}spin.py}
+uses the right ideals and Hom lattices at 431 from \texttt{check\_\allowbreak{}raised\_\allowbreak{}brandt.py}.
+The 37 inequivalent classes exhaust the mass \(430/12\).
+Counting norm-\(\ell\) maps and dividing by the source unit
+count gives the action on functions by summing over index
+\(\ell^2\) subideals. The \(-1\)-eigenspace for \(T_2\) has
+dimension two and imposing \(T_3=3\) leaves dimension one.
+These are the coefficients of \(E\), so the Hecke line is
+identified by the existence statement of Cai--Shu--Tian.
+The resulting primitive vector has \(w_i\mid f_i\) for each \(i\).
+
+To count exactly, let \(G\) be a reduced norm Gram matrix with
+top row \(a,b,c\). Put \(l=ax+by+cz\). Completing the first
+square gives
+\[
+    an=l^2+431(Ay^2+2Byz+Cz^2),\qquad AC-B^2=4a .
+\]
+The three minors and the determinant are checked integrally.
+The enumerator \texttt{prime\_\allowbreak{}spin\_\allowbreak{}theta.cpp}
+uses one of the opposite nonzero roots modulo 431, counting
+\(R_i(n)/2\). For each \(l\) it tests the two possible signs of
+\(Cz+By\), the congruence for \(x\), and counts a zero root only
+once. Integer comparisons certify the square roots. The loop
+bounds follow from the two completed squares. It returns
+\(C_{15193}=C_{331217}=0\) and \(C_{19417}=120\), agreeing with
+the \hyperref[th:primebits]{geometric examples}. For the first
+form alone we use the third entry of PARI's ellrank, as in that
+calculation. No numerical evaluation of a central value is used.
+
+\begin{verbatim}
+sage -python replay/check_prime_spin.py --jobs 4 --table
+\end{verbatim}
+
+The checker also counts primitive reduced forms, using
+\(0\le b\le\sqrt{|D|/3}\), \(ac=(b^2-D)/4\) and \(b\le a\le c\),
+counting both signs of \(b\) except at \(b=0,b=a,a=c\).
+This gives the two class numbers above and
+\[
+ h(-17447\cdot27457)=h(-17447\cdot60737)=21864,
+ \qquad (C_{27457},C_{60737})=(0,-8).
+\]
+Here \(h\) is the class number for the displayed discriminant.
+Thus the full twist discriminant class number does not even
+decide central vanishing on the first-zero set. Under the next
+hypothesis it too misses the second bit.
+
+\subsection{Reading every stage under the rank-zero BSD input}
+
+\begin{corollary}[Vanishing and indefinite survival]\label{th:spinrank}
+For every admissible prime the rank of \(A_r\) is two when
+\(C_r=0\) and zero otherwise. In the first case every lift survives
+and the entire two-primary Tate--Shafarevich group is trivial. The
+seven primes through 500000 in the first case are
+\[
+ 2393,\ 15193,\ 27457,\ 251561,\ 331217,\ 413417,\ 418073 .
+\]
+\end{corollary}
+
+\paragraph{Proof.} By (OS10) the central value vanishes exactly for \(C_r=0\).
+Use \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/On-the-Birch-and-Swinnerton-Dyer-Conjecture-for-elliptic-curves-over-Q-December-19-2026/paper.pdf}{OpenAI, rank equality, Theorem 1.1}
+over the rationals. A vanishing central value gives positive rank.
+The residual plane has dimension two with no rational two-torsion.
+By \href{https://github.com/openai/math/blob/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints/Finiteness-of-Tate-Shafarevich-groups-of-abelian-varieties-over-number-fields-December-19-2026/paper.pdf}{finiteness, Theorem 1.1}
+the two-torsion dimension of Sha is even by the perfect alternating
+Cassels--Tate pairing on the elliptic curve. Kummer thus forces rank
+two and zero two-primary group. Rational points lift at every stage.
+For the nonzero coefficients rank zero and finiteness force a finite
+first failure. The seven values follow by taking the zero rows in
+the replay above. The previous
+\href{https://github.com/openai/math/tree/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026}{all-prime Selmer converse, Theorem 1.1}
+also gives survival by contraposition, without deciding its source.
+
+Assume (BSD0) for these twists. When the full two-power Selmer
+corank is zero, the central value is nonzero and the \emph{two-part}
+of the rank-zero leading-term formula holds for the full real
+period and all finite Tamagawa factors. This is the specialisation
+at corank zero of \href{https://github.com/openai/math/tree/3344da59991ed94f9ba711217b29c1d760badfa6/preprints/Exact-Birch-Swinnerton-Dyer-Formula-from-Low-Selmer-Corank-October-7-2026}{Exact Birch--Swinnerton-Dyer Formula from Low Selmer Corank, Theorem 1.1}.
+
+It is a separate hypothesis here. The exact integral comparison
+in that preprint has not been independently audited. Kato's
+finiteness implication alone supplies neither direction of this
+valuation identity.
+
+\begin{corollary}[Conditional higher filtration from one coefficient]\label{th:spinfilter}
+Assume (BSD0), independently of (C). If \(C_r\ne0\), the first
+nonzero bit is at \(h=v_2(C_r)-1\), and the full two-primary
+group is \((\mathbb Z/2^h)^2\). If \(C_r=0\) all bits vanish.
+In particular on \(\mathcal P\) the second bit is one exactly for
+\(C_r\equiv8\bmod16\). The conditional count up to 500000 is
+\(62/123\). At \(11497\) the coefficient is \(-128\), giving
+a conditional pair of order 64.
+\end{corollary}
+
+\paragraph{Proof.} At 431 the reduction is multiplicative of discriminant
+valuation one and the Tamagawa number is one. At \(73,239,r\)
+twisting good reduction by a uniformiser gives type \(I_0^*\).
+The three outer components other than the identity component
+are permuted as the three residual roots, by the cubic step
+of Tate's algorithm. Frobenius is a transposition at 73 and 239
+and a three-cycle at \(r\), giving factors \(2,2,1\).
+At two we have good reduction. There is no rational two-torsion.
+Thus the Tamagawa product is four throughout, the torsion
+denominator is odd, and the rank-zero regulator is one.
+
+Whenever \(C_r\ne0\), finiteness gives the required corank zero
+and the two-primary group is a pair of equal cyclic factors.
+At the reference the \hyperref[th:primebits]{direct obstruction}
+gives order 16 for the whole primary group. Taking valuations in
+(OS10) under (BSD0) gives
+\[
+    v_2|\Sha(A_r)[2^\infty]|=4+2(v_2(C_r)-3)=2(v_2(C_r)-1).
+\]
+Thus the comparison needs no unknown Manin factor or period
+unit. Conversely any finite first failure forces corank zero by
+the Selmer filtration and hence nonvanishing by (BSD0). This
+proves the zero-coefficient assertion without presuming the
+rational rank in the infinite-survival case.
+
+For any finite \(h\) the exact rank-zero pair of exponent \(2^h\)
+therefore corresponds to the single congruence
+\(C_r\equiv 2^{h+1}\bmod 2^{h+2}\). The distribution of these
+congruences beyond \(h=2\) is unresolved here. The counts in the
+table and the half-density for the second bit under (C) cannot
+establish successive independent halvings. In particular a fixed
+half-integral-weight coefficient formula does not by itself give
+a finite Frobenius rule at squarefree indices.

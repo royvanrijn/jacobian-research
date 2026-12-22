@@ -16,8 +16,8 @@ a common quadratic twist, in this order, are
 [Five certified twists](#all-four-pairs-at-level-5603) realise all
 four rows without the converse. The assertions about density allow
 an exceptional set of density zero. The
-[degree calculation](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
-and [P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
+[degree calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
+and [P11.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
 already give the table for *Selmer coranks* after dividing the two
 columns of ranks by 108 and 87. The [rank transfer](HECKE_BSD.md)
 now gives these ranks and analytic orders using finiteness and an

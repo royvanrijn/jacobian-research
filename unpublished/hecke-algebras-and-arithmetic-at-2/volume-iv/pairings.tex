@@ -1,0 +1,269 @@
+\section{Simultaneous Cassels--Tate pairings}\label{sec:jointpair}
+\subsection{Prescribing the surviving classes}\label{intro:flags}
+For one such curve write \(F_j\) for the image of its \(2^j\)-Selmer
+group in its \(2\)-Selmer space \(S\) under multiplication by
+\(2^{j-1}\). The \(j\)-th Cassels--Tate form on \(F_j\) has radical
+\(F_{j+1}\). Thus the first form asks which classes lift to
+\(4\)-Selmer, the second which of those lift to \(8\)-Selmer, and so on.
+
+Fix \(S=R_1\supseteq\cdots\supseteq R_{h+1}=0\) with
+\(s_j=\dim R_j\) and \(s_j-s_{j+1}=2a_j\). Among admissible products
+with exactly \(s\ge h\) additional prime factors for fixed \(s\),
+in conductor order, Theorems G and H give a uniform alternating
+form on each surviving space conditional on its history. The
+proportion realising this flag is
+\[
+ \prod_{j=1}^h
+ \left[2^{\binom{2a_j}{2}-\binom{s_j}{2}}
+ \prod_{i=1}^{a_j}(1-2^{1-2i})\right].
+\]
+Indeed a form with this radical is precisely a perfect alternating
+form on the quotient pulled back to \(R_j\). The fraction of
+nonsingular alternating forms in dimension \(2a\) is the displayed
+inner product, by counting symplectic bases. Dividing by the number
+of forms on \(R_j\) and multiplying the conditional probabilities
+gives the formula.
+
+At the terminal zero no rational class survives. The lifting rule
+therefore gives rank zero and
+\(\shae\simeq\bigoplus_j(\Z/2^j)^{2a_j}\). The original classes
+that lift are exactly the indicated subspaces, additional data
+beyond the isomorphism type.
+
+On a plane an alternating form is one bit. Two zeros
+followed by a one give \((\Z/8)^2\). The three independent exterior
+products on the cycle give nine prescribed bits. Hence one common
+twist with exactly three additional prime factors succeeds with
+relative frequency \(2^{-9}=1/512\).
+
+
+There is a way to retain \emph{every} strict class at \(431\)
+if the goal is algebraic rank zero and the full \(2\)-primary
+group. Instead of making a central value nonzero we prescribe
+which classes lift to \(4\)-Selmer. For the four-cycle of
+Section~\xref{sec:selmergraph}, one common prime will work for
+both opposite pairs and the full cycle. The three tests are
+independent even though the last space uses all four vertices.
+
+Morgan \cite[Theorem 5.8]{MorganTwist} varies the Cassels--Tate
+pairing while fixing one \(2\)-Selmer space. We use his local
+variation formula. The issue for several spaces is that classes
+in different spaces need not have zero cup product. We only take
+primitives for pairs that occur together. For a different
+simultaneous problem see Tong \cite[Theorems 1.1 and 1.2]{TongTwist},
+where the curves have a rational point of order two and the
+marked spaces vary with the twist.
+
+Let \(E_i/\Q\) be a finite nonempty list of elliptic curves with
+a common marked module \(V=E_i[2]\) of image \(S_3\). The markings
+preserve the Weil pairing \(e\), written additively. Inside
+\(H^1(\Q,V)\) put
+\[
+ S_i=\operatorname{Sel}_2(E_i/\Q),\qquad U=\sum_i S_i,\qquad
+ L=\sum_i\bigwedge\nolimits^2 S_i\ \subseteq\ \bigwedge\nolimits^2 U,
+ \qquad h=\dim_{\F_2}L .
+\]
+An alternating form on \(S_i\) is a functional on
+\(\bigwedge^2 S_i\). Write \(B_i\) for the Cassels--Tate pairing
+pulled back to \(S_i\), identifying \(\tfrac12\Z/\Z\) with
+\(\F_2\). It is alternating since the origin gives a rational
+theta divisor.
+
+\paragraph{One lifting rule.}\label{par:liftrule}
+For any one of these curves or its twists write
+\(D_j=\operatorname{Sel}_{2^j}\), \(D_0=0\) and
+\(F_j=2^{j-1}D_j\subset D_1\) for \(j\ge1\).
+We identify \(D_j\) with the subgroup killed by \(2^j\) in
+each later group. Indeed there is no rational two-torsion, so
+the torsion inclusions induce injections on \(H^1\), and a
+preimage satisfies the Kummer conditions because its local
+classes on the curve are unchanged. Exactness for the torsion
+sequence then gives the identification.
+
+Use the higher pairing of Smith
+\cite[Definition 4.11, (4.6)]{SmithSha}. On \(F_j\), for lifts
+\(x_j,y_j\in D_j\), it is
+\[
+  \langle x_j,y\rangle_{\rm CT}
+     =2^{j-1}\langle x_j,y_j\rangle_{\rm CT}
+     \quad\text{on the images in }\Sha .
+\]
+It is alternating and has radical \(F_{j+1}\). Indeed by
+Morgan--Smith \cite[Theorem 1.3 and Example 1.4]{MSct} the
+pairing of \(D_{j-1}\) with \(D_1\) has right kernel \(F_j\).
+This gives independence of the lift and says that changing it
+adds any functional on \(D_1\) vanishing on \(F_j\). Hence if
+\(x_j\) pairs trivially with \(F_j\) it can be adjusted to pair
+trivially with \(D_1\), precisely the condition to lift to
+\(D_{j+1}\) by the same theorem. This includes \(j=1\), with
+no adjustment.
+
+Thus \(\dim F_i\) counts the cyclic factors of \(D_j\) of
+order at least \(2^i\) for \(1\le i\le j\).
+If \(F_j=0\), rational points modulo two vanish since they lift,
+and \(\Sha\) contains no class of order \(2^j\) since such a
+class would give a nonzero element of \(F_j\). The rank is zero
+and \(D_j=\Sha[2^\infty]\) by Kummer.
+
+\paragraph{The twist family.}
+Take \(\Sigma\) to consist of \(2,\infty\) and the bad primes
+of all the curves. Let \(\mathcal U\) be the primes outside
+\(\Sigma\) acting as three-cycles on \(V\). Call a positive
+squarefree \(m\) admissible if all its primes belong to
+\(\mathcal U\) and \(m\) is locally square throughout \(\Sigma\).
+The latter condition is on the product.
+
+Smith studies higher Selmer distributions on suitable grids
+\cite[Theorem 4.18]{SmithSha}, and Morgan prescribes an admissible
+pairing on one fixed space \cite[Theorem 5.8]{MorganTwist}. Here
+one twist must work on several marked spaces at once. The sum
+\(L\) records exactly the compatibility required on their exterior
+squares.
+
+\Needspace{16\baselineskip}\phantomsection
+\renewcommand{\mainletter}{G}
+\begin{theorem*}[Simultaneous Cassels--Tate pairings]\label{th:jointpair}
+For admissible \(m\), the curves \(E_i^{(m)}\) still have
+\(2\)-Selmer spaces \(S_i\) with their original markings.
+Their joint pairings run through exactly
+\[
+       \left(B_i+\xi|_{\wedge^2 S_i}\right)_i,
+                     \qquad \xi\in L^\vee .
+\]
+Each tuple has relative natural density \(2^{-h}\) among
+admissible primes. The same proportion holds among all admissible
+\(m\) ordered by the maximum conductor of the twists. The number
+up to conductor \(X\) is asymptotic to a positive constant times
+\(X^{1/2}/(\log X)^{2/3}\).
+
+Fix the field \(F\) of the action on \(V\), the cocycles in \(U\)
+and all quadratic characters unramified outside \(\Sigma\).
+The least finite Galois extension of \(\Q\) containing \(F\)
+whose Frobenius classes determine the tuples at admissible
+primes has degree \(2^h\) over \(F\).
+
+For a resulting form of radical dimension \(a_i\), precisely
+the radical lifts to \(4\)-Selmer, and for \(s_i=\dim S_i\)
+\[
+ \operatorname{Sel}_4(E_i^{(m)}/\Q)
+ \simeq(\Z/4)^{a_i}\oplus(\Z/2)^{s_i-a_i}.
+\]
+If \(a_i=0\), the twist has rank zero and Kummer identifies
+\(S_i\) with \(\Sha(E_i^{(m)}/\Q)[2^\infty]\).
+\end{theorem*}
+
+\begin{proof}
+\emph{Changes of the pairings.}
+Choose a linear section from \(U\) to cocycles, using the
+same letter for a class and its representative. These cocycles are unramified outside \(\Sigma\) by the good reduction
+condition. For \(a,b\) belonging to one \(S_i\), local isotropy
+and injectivity of Brauer localisation give a continuous cochain
+\(\gamma_{ab}\) with
+\[
+ d\gamma_{ab}(g,g')=e(a(g),g b(g')) .
+\]
+We can choose it unramified outside \(\Sigma\). At \(p\notin\Sigma\) its restriction to inertia is a quadratic character.
+If nonzero, subtract the character of \(\sqrt p\), which has
+the same restriction since \(p\) is odd. This introduces no
+other odd ramification. Only finitely many adjustments are needed.
+
+For \(\sigma\) over a three-cycle put
+\[
+ P_a=(\sigma-1)^{-1}a(\sigma),\qquad
+ \psi_{ab}(\sigma)=\gamma_{ab}(\sigma)+e(P_a,b(\sigma)).
+\]
+Morgan \cite[Lemma 2.8, Remark 3.2 and Proposition 3.3]{MorganTwist}
+gives equality of the Selmer spaces and the class function formula
+\[
+ (B_i^{(m)}+B_i)(a,b)=\sum_{p\mid m}\psi_{ab}(\operatorname{Frob}_p).
+\]
+Here the character is trivial at \(\Sigma\), and at the new
+primes \(V^{\operatorname{Frob}_p}=0\). In fact the full local
+\(H^1\) vanishes there.
+
+\emph{Why every relation in \(L\) persists.}
+Put \(A_\Sigma=\Q(\sqrt{-1},\sqrt2,\sqrt p:\ p\in\Sigma,\ p\text{ odd prime})\).
+This contains every quadratic field unramified outside \(\Sigma\).
+For admissible \(m\) the product of the Frobenius elements in
+\(A_\Sigma\) is trivial by quadratic reciprocity. Thus added
+characters of this field have zero sum.
+
+Suppose \(\sum_j a_j\wedge b_j=0\) for pairs used in the formula.
+The tensor \(\sum_j a_j\otimes b_j\) is a sum of squares
+\(x\otimes x\) in \(U\otimes U\), by polarisation in characteristic
+two. There is a canonical quadratic refinement \(q\) of \(e\)
+on \(V\), equal to one on the three nonzero vectors. It is
+Galois invariant. For a square the primitive is \(g\mapsto q(x(g))\),
+and
+\[
+       e(P_x,x(\sigma))=q((\sigma-1)P_x)=q(x(\sigma)).
+\]
+By bilinearity the sum of the chosen primitives differs from the
+sum of these square primitives by a character of \(A_\Sigma\).
+Consequently the sum of the changes is zero. The same character
+argument removes the choice of each primitive. The changes give a single \(\xi\in L^\vee\).
+
+\emph{Why there are no other relations.}
+Choose pairs \(a_j,b_j\) from individual spaces whose wedges form
+a basis of \(L\). Let \(F\) be cut out by \(A_\Sigma\), the action
+on \(V\), and the cocycles of a basis of \(U\). Over \(\Q(V)\)
+the cocycles alone give all of \(\operatorname{Hom}(U,V)\).
+Indeed \(H^1(S_3,V)=0\) by the normal subgroup of order three.
+The joint image is an \(S_3\)-submodule of a direct sum of simple
+copies of \(V\). A proper one would give a linear dependence by
+\(\operatorname{End}_{S_3}(V)=\F_2\). It has no trivial quotient,
+so adjoining \(A_\Sigma\) does not reduce this image.
+
+Adjoin also the \(h\) primitives to obtain a finite Galois
+extension \(F'/\Q\). More explicitly, on \(G_F\) the primitives
+are characters. For \(u\in G_F\) and \(g\in G_\Q\),
+the coboundary formula gives
+\(\gamma_{ab}(gug^{-1})=\gamma_{ab}(u)\), since \(u\) acts
+trivially on \(V\) and all the cocycles vanish on \(u\).
+Thus \(\Gal(F'/F)\) embeds in \(\F_2^h\). For \(g,g'\) fixing
+\(\Q(V)\), their commutator fixes \(F\) and
+\[
+ \gamma_{ab}([g,g'])=e(a(g),b(g'))+e(a(g'),b(g)).
+\]
+Choose \(g,g'\) with evaluations \(x\mapsto\alpha(x)v\),
+\(x\mapsto\beta(x)w\), where \(\alpha,\beta\in U^\vee\) and
+\(e(v,w)=1\). This gives evaluation by
+\(\alpha\wedge\beta\) on every basis wedge at once. These
+functionals span \(L^\vee\). Hence \([F':F]=2^h\), and above
+each element over a three-cycle the \(h\) readings run once
+through all bit strings. Multiplying by a lift from \(G_F\)
+adds its primitive values and fixes the terms involving \(P_a\).
+
+In particular this is the least governing field \emph{over
+\(F\)} for the joint pairings at admissible primes. If a
+finite Galois extension of \(\Q\) containing \(F\) misses part
+of \(F'\), work in the compositum. Multiply an admissible
+Frobenius lift by an element fixing the proposed field but
+acting nontrivially on \(F'\). This keeps the prescribed data
+and changes a reading. Chebotarev realises both conjugacy classes.
+
+\emph{Counting the twists.}
+Let \(H=\Gal(A_\Sigma/K_2)\), where \(K_2\) is the quadratic
+subfield of \(\Q(V)\). It lies in \(A_\Sigma\) and is the full
+intersection since \(S_3^{\rm ab}=C_2\). On \(\mathcal U\)
+record the Frobenius in \(H\) and the \(h\) basis readings.
+Every value of \(H\times\F_2^h\) has the same prime
+density by the preceding calculation and Chebotarev. The first
+coordinate of the product is trivial exactly for the local
+square conditions, by the tests modulo eight and quadratic
+reciprocity. This proves the prime assertion.
+
+For squarefree products apply Bella\"iche--Soundararajan
+\cite[Theorem 6]{BScoeff} to this surjective Frobenian map
+on the density-\(1/3\) set \(\mathcal U\). With \(m\le Y\)
+each target contributes asymptotically
+\(C_{\mathcal U}Y/(|H|2^h(\log Y)^{2/3})\) for a common
+positive \(C_{\mathcal U}\). At each new odd prime a ramified
+quadratic twist of good reduction has conductor exponent two
+by the tame conductor formula. Thus the maximum conductor is
+\(m^2\max_i N(E_i)\), as required.
+
+\emph{What lifts.}
+Apply the \hyperref[par:liftrule]{lifting rule} with \(j=2\).
+Here \(F_1=S_i\) and \(F_2\) is the radical of the first pairing.
+\end{proof}

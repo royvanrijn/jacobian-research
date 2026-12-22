@@ -1,7 +1,7 @@
 # Residual signs and an integral deformation comparison
 
-For the full arguments see [Paper I, §§2–5](../../unpublished/hecke-algebras-at-2/01-method/reconstruction.pdf), [Paper II](../../unpublished/hecke-algebras-at-2/02-level-raising/level-raising.pdf)
-and [Paper III, §§2–4](../../unpublished/hecke-algebras-at-2/03-products/products.pdf). [Paper I, §3](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex)
+For the full arguments see [Volume I, paper 1, §§2–5](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/reconstruction.pdf), [Volume I, paper 2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/level-raising.pdf)
+and [Volume I, paper 3, §§2–4](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/products.pdf). [Volume I, paper 1, §3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex)
 specifies the lattices, the row computation and every local equation.
 The claims below have internal written proofs. Independent review of
 the new deformation argument remains outstanding.
@@ -92,9 +92,9 @@ the specified refined problem is an **integral isomorphism** at
 [4481 and 11321](HECKE_ATKIN_LEHNER_FREENESS.md), under the
 [elementary hypotheses](HECKE_GENUS_AND_SLICES.md) of Theorem 3.1
 and under the [one higher cyclic factor hypotheses](HECKE_ONE_CYCLIC_FACTOR.md)
-of Corollary III.2.3.
+of Corollary I.3.2.3.
 
-Theorem I.4.1 uses absolute irreducibility for global representability
+Theorem I.1.4.1 uses absolute irreducibility for global representability
 and subquotient closure for the local finite-flat condition.
 The trace ring together with the unit generates every Artinian
 quotient modulo 2. The trace pairing and the embedded flat trace
@@ -126,7 +126,7 @@ bound uses two signs acting on the dihedral kernel.
 
 **Theorem (Reconstruction and Wiles defect).**
 
-[Paper I, Theorem A](../../unpublished/hecke-algebras-at-2/01-method/comparison.tex)
+[Volume I, paper 1, Theorem A](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex)
 starts with a surjection \(R\to T\) of complete Noetherian local
 \(W(k)\)-algebras, with common finite residue field \(k\) of
 characteristic two and \(T\) finite free. One must construct this
@@ -187,7 +187,7 @@ the projections of \(C_0\) and \(T\) on \(w=0\). The ranks on
 \(w=0,2\) are \(r+1,r-1\). With \(q\) the characteristic polynomial
 of \(x\) on the latter sign, \(T=C_0[xq(x)/2]\), and
 \(\delta_\lambda=2\min(1,v_\pi(\lambda(x))/e)\).
-The [proof in Paper I, §5.6](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex)
+The [proof in Volume I, paper 1, §5.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
 locates the length-one index on the larger sign and uses the resulting
 basis for both the differentials and the supported eigenlines.
 The [prime-level proof](HECKE_PRIME_DEPTH.md#wiles-defect-at-every-prime-depth)
@@ -195,7 +195,7 @@ supplies the integral hypotheses and the interpretation at 2.
 
 ## Adjoint classes and the next relation
 
-[Proposition I.3.3](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex) applies
+[Proposition I.1.3.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex) applies
 to pro-represented characteristic-two problems with matrix and mark
 equations and the finite flat condition. Its input includes the
 local restrictions of defining cochains. The adjoint Selmer space
@@ -258,7 +258,7 @@ For this problem the trace condition on each odd level inertia is
 equivalent on Artinian rings to marking the unramified quotient
 eigenvalue and imposing the two ordered identities above at that
 prime. The mark is unique. The proof in
-[Paper I, §3.4](../../unpublished/hecke-algebras-at-2/01-method/local-equations.tex) uses nontrivial
+[Volume I, paper 1, §3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex) uses nontrivial
 residual inertia. For a pro-2 tame generator the difference
 \(P=\rho(\tau)-1\) squares to zero and \((Py,y)\) is a basis for a
 suitable \(y\). Thus the image and kernel are the same free line.
@@ -317,7 +317,7 @@ two on \(J_1(Np)\). If \(\det H\) has two distinct linear factors then,
 over their splitting field, \(C=k'[X,Y]/(XY,X^a,Y^b)\) for \(a,b\ge2\).
 A quadratic self-twist interchanging the null lines forces \(a=b\).
 
-[Paper I, Theorem P7.1](../../unpublished/hecke-algebras-at-2/01-method/P7.tex)
+[Volume I, paper 1, Theorem P7.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P7.tex)
 uses [Wiese, Corollary 4.4](https://arxiv.org/pdf/math/0612318)
 and [Kilford–Wiese, Theorem 1.3 and Corollary 2.5](https://arxiv.org/pdf/math/0612317)
 for the lower bound of three on the socle. At \(p=3\) induction from
@@ -376,7 +376,7 @@ since both factors vanish residually and the fixed determinant kills
 the first trace variation. The quadrics are the initial equations
 already upstairs. The radical square vanishes by Nakayama. The socle
 bound gives equality downstairs and torsion freeness gives integral
-equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-algebras-at-2/01-method/P7.tex).
+equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P7.tex).
 
 **Proposition (Two weight-three blocks).**
 For \(p=3,\ k=\mathbb F_9,\ N=1031,8699\), induce an order-five class
@@ -389,7 +389,7 @@ At 1031 the six quadrics span, giving \(r=2,\ z=T_3-1\) and the
 integral comparison. At 8699 they have rank four. A separate plus-symbol
 calculation gives \(r=3\) and \((T_3-1)^2\ne0\), so a correction is required.
 
-[P7.3](../../unpublished/hecke-algebras-at-2/01-method/P7.tex)
+[P7.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P7.tex)
 gives the input polynomials and the two linear maps. The split-at-three
 dihedral fields \(E\) of degree ten have discriminant \((-N)^5\).
 Their quadratic and quintic subfields have certified class numbers
@@ -437,7 +437,7 @@ list dimensions four and six. To recover the second depth separately run
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_odd_mark.py --symbols
 ~~~
 
-The [plus-symbol calculation in Paper I, P7](../../unpublished/hecke-algebras-at-2/01-method/P7.tex)
+The [plus-symbol calculation in Volume I, paper 1, P7](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P7.tex)
 uses Lemma 3.1, Proposition 3.2(iii), (b), Theorem 3.3(c) and
 Corollary 3.4 of Kilford–Wiese. The integral weight-three
 symbols for the quadratic character have no 3-torsion since
@@ -475,7 +475,7 @@ The first discrepancy is \(Y^2uv=Y^4(u+v)\) moving from radical
 degree four to five. The full refined conditions give equality
 with the Hecke ring, including this product.
 
-**Proof and inputs.** [Theorem III.4.3](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex)
+**Proof and inputs.** [Theorem I.3.4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex)
 uses the [field rows](hecke-slice-profiles/replay/check_index_two_14351.py)
 and a [fresh symbol calculation](hecke-slice-profiles/replay/check_7223_symbols.py).
 The latter uses the binary elimination, restriction and path routines
@@ -545,8 +545,8 @@ For \(\mathfrak m_A^n=0\) the test only needs the equations modulo
 It requires no prior finiteness of the global ring, patching theorem
 or bound on the tangent dimension.
 
-[Paper II, Theorem P10.1](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex) and
-[proof](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex).
+[Volume I, paper 2, Theorem P10.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex) and
+[proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex).
 For \(\tau,F\) over the reciprocity arguments \(-1,2\), put
 \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
 The traces are \(-2,\alpha^{-1}-\alpha\). The six minors of
@@ -585,8 +585,8 @@ again with multiplicity two. At \(1884598182272715599\),
 six generators and nine relations, still with multiplicity two.
 Unboundedness at prime level remains open.
 
-[Paper II, Theorem P10.2](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex) and
-[proof](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex).
+[Volume I, paper 2, Theorem P10.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex) and
+[proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex).
 This route uses theorems proved by patching.
 
 * With one global frame, full local base at the \(s=\omega(N)+2\)
@@ -625,7 +625,7 @@ This route uses theorems proved by patching.
 Here and below the problem is the one at the start of [Minimal lifting
 at two](#minimal-lifting-at-two). All dimensions in the count are over
 the residue field. This gives a classical proof of the cancellation
-in [Paper II, §P3.d](../../unpublished/hecke-algebras-at-2/02-level-raising/P3.tex)
+in [Volume I, paper 2, §P3.d](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex)
 and also treats scalar complex conjugation.
 
 **Theorem (The missing tame equation).**
@@ -643,7 +643,7 @@ of the three classes in \(A\) is part of this count.
 even with the crystalline dimension argument of P10.1 here. Let \(D_0\)
 be its six-minor ring modulo two. The entries of \(H,J\) and
 \(t=\alpha-1\) detect every framed tangent by the binary finite flat
-test in Paper I, §3. Thus \(D_0\) surjects onto the local ring. The four
+test in Volume I, paper 1, §3. Thus \(D_0\) surjects onto the local ring. The four
 parameters \(t,H_{12},J_{21},H_{21}-J_{12}\) reduce it to
 \(k[a,b,c]/(a,b,c)^2\), as is seen by taking the minors. Map to the
 conjugates by a lower unitriangular shear of slope \(s\) of
@@ -786,7 +786,7 @@ such that the \(1+h+L\) elements
 \]
 and their multiples by \(t\) are independent in \(A\). The \(tV_iV_j\)
 are independent even modulo \(\mathfrak m_A^4\).
-For a dyadic Frobenius matrix \(F\) as in Paper I, §3, multiplication
+For a dyadic Frobenius matrix \(F\) as in Volume I, paper 1, §3, multiplication
 by \(F-I\) injects the span of the \(V_iV_j\) into
 \(M_2(\mathfrak n^3)\). In particular
 \[
@@ -864,7 +864,7 @@ binary vectors by testing singletons and pairs. The product of
 the length-six quotients now proves the asserted independence.
 In this product the image of \(uA\) has dimension at most two,
 spanned by the single tuple \(u\) and \(tu\). Thus
-\(\dim A/uA\ge 2(h+L)\). The Fricke quotient formula of Paper I, §2
+\(\dim A/uA\ge 2(h+L)\). The Fricke quotient formula of Volume I, paper 1, §2
 gives \(\dim A=2\dim A/uA-2\), since the imaginary quadratic class
 number is odd by genus theory.
 
@@ -927,7 +927,7 @@ The filtered correction cannot be removed by any coordinate change.
 
 **First, the upper bound in the universal ring.** Write
 \(R_2=\mathcal R/2\), with maximal ideal \(\mathfrak m\).
-Use the row injection of Paper I, §3 on the universal tangent.
+Use the row injection of Volume I, paper 1, §3 on the universal tangent.
 Conjugation permutes the three nonzero square-zero binary matrices,
 so Shapiro gives a Kummer class on \(K\). The extra basis change
 by a diagonal matrix unit removes the discriminant class, hence
@@ -943,7 +943,7 @@ the class of \(a\). Indeed \(a\) is unramified at finite places,
 its signed square norm is positive by the dyadic bits, and its
 half ideal prevents it from being square.
 
-Match places \(1,2,3\) to \(n_3,n_2,n_1\) of Paper I, §3. Put
+Match places \(1,2,3\) to \(n_3,n_2,n_1\) of Volume I, paper 1, §3. Put
 \(E=E_{12},\ G=I+E_{21}\). To first order
 \[
  H=uI+XE,\qquad F-I=VG+\sigma X(I+E).
@@ -1230,7 +1230,7 @@ at least two modulo \(x^{r-1}\). The full factor adjoins one
 socle generator. For nonsplit rotations over \(k\), including
 inducing orders three and five, \(f=0\).
 
-[Proof in Paper III, P9](../../unpublished/hecke-algebras-at-2/03-products/P9.tex).
+[Proof in Volume I, paper 3, P9](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/P9.tex).
 Reciprocity bounds the plane readings by an isotropic line.
 For descent, write the total shift as \(u'+yv\) over one genus
 variable \(y\) with \(y^2=0\). On the Fricke cohomology downstairs
@@ -1246,10 +1246,10 @@ entries is a plane cocycle, killed by the inertia normalisation
 and the isotropic bound. For nonsplit rotations the two leading
 off-diagonal inertia entries are conjugate up to scale and nonzero.
 The trace identity then removes the correction by parity.
-[The proof](../../unpublished/hecke-algebras-at-2/03-products/P9.tex)
+[The proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/P9.tex)
 leaves the case of split rotations open.
 
-The [four Galois equations](../../unpublished/hecke-algebras-at-2/03-products/P9.tex)
+The [four Galois equations](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/P9.tex)
 prescribe the other inertia entry, both off-diagonal Frobenius
 entries and its first diagonal entry in the sheared frame.
 Together with the squares of the genus shifts they give parameters
@@ -1303,7 +1303,7 @@ equivalent to formal smoothness at the chosen roots for the local
 framed marked matrix problems with cyclotomic determinant. It says
 nothing about unobstructedness of the global deformation problem.
 
-See [Theorem I.4.2](../../unpublished/hecke-algebras-at-2/01-method/comparison.tex). The proof
+See [Theorem I.1.4.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex). The proof
 uses the two old translates at each prime, recovery of the old trace
 as \(U_q+q/U_q\), and exclusion of new lines by the trace
 \(\pm(q+1)\). At a repeated root a residual transvection gives
@@ -1468,7 +1468,7 @@ prime \(a=3\bmod4\) inert in \(K\), impose \((a/q)=1\) to test
 
 The length proportions apply with or without the symbol condition
 on \(a\), even after fixing any odd \(q\bmod8\).
-[Theorem I.5.3](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex) gives a
+[Theorem I.1.5.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex) gives a
 relative norm test distinguishing length 24 from at least 28 in the
 last row. The integral comparison at every depth uses
 the refined universal problem with the mark at \(q\), finite flatness
@@ -1536,7 +1536,7 @@ Chebotarev and ray class theory in the proof.
 
 ### The full socle at a repeated root
 
-For [Theorem I.5.5](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex) use the
+For [Theorem I.1.5.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex) use the
 same hypotheses as Theorem 5.3, with \(j=2\) for unequal bits.
 The full integral comparison is non-Gorenstein of type three.
 At 431, varying the eligible prime gives infinitely many such
@@ -1569,7 +1569,7 @@ ideal. Over the splitting field the quotient is
   \qquad L=\mathcal D/(c+c^{-1}),\quad Y=T_2 .
 \]
 Here \(Y\) acts by \(c\) on the square-zero summand.
-The [proof in Paper III, §4.1.2](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex)
+The [proof in Volume I, paper 3, §4.1.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex)
 uses both the class representation and scalar descent. In the trace
 kernel choose an off-diagonal inertia entry \(j\) independent of the
 diagonal entry \(h\) modulo the trace radical times the kernel. Then
@@ -1628,7 +1628,7 @@ exactly \(2^{h+1}\). Imposing a sign character by quotient gives
 \(\mathcal O^{a+d}\) at \(\chi(w)=\epsilon\) and
 \(\mathcal O^a\oplus k^d\) otherwise.
 
-The [proof in Paper II, §4](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
+The [proof in Volume I, paper 2, §4](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
 uses the individual original involutions even at composite level.
 
 1. Before imposing added newness the good summand \(V\) of reduced
@@ -1636,7 +1636,7 @@ uses the individual original involutions even at composite level.
    subgroup missing \(w\) acts freely on \(V\) by the residual
    criterion, using an auxiliary rotation and the prescribed Legendre
    bits. Inertness at any added prime rules out fixed points of \(w\).
-   The [stabiliser test in Paper I, §2.3](../../unpublished/hecke-algebras-at-2/01-method/fricke.tex)
+   The [stabiliser test in Volume I, paper 1, §2.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/fricke.tex)
    then gives freeness on \(G\).
 2. At the base the stabiliser of a Fricke fixed point is exactly
    \(\langle w\rangle\). The other signs act there by the ramified
@@ -1683,7 +1683,7 @@ Thus the \(j=2\) set, of natural density \(1/8\) among all primes,
 gives pairs of congruent weight-two newforms of opposite root
 numbers with coefficient field completions \(\mathbf Q_2\).
 
-The [calculation in Paper II, §6](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
+The [calculation in Volume I, paper 2, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
 uses Theorem D with \(d=2\) by genus theory. For one eligible
 prime the new rank is \(4(j+2)-8=4j\). There are \(j-1\)
 regular summands and two copies of the regular added sign with
@@ -1713,7 +1713,7 @@ at two and three. Here the count is within one residual block.
 **Corollary (Two global degrees).**
 At 5603 the two lines in this block with \(W_{431}=-1\) have global
 coefficient degrees 108 and 87 for \(W_{13}=+1,-1\), respectively.
-The [calculation](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
+The [calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
 uses the irreducible characteristic polynomials of \(T_2\) on
 the rational sign pieces. Every conjugate has the same signs.
 
@@ -1757,7 +1757,7 @@ At either \(\ell=2,3\) the individual coefficient degree is at least
 each integer \(B\ge1\) a set of density \(2^{-4B}\) gives both
 \(a_2\)-degrees greater than \(B\).
 
-[Theorem II.6.1](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
+[Theorem I.2.6.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
 also determines how long the new line descends to level 431.
 This part applies to **every** unequal pair, including exceptional
 position \(i=3\). Put \(d=d_\sigma\). The Tamagawa exponent \(t\)
@@ -1849,7 +1849,7 @@ have root numbers \(-\sigma\). Both have
 In the integral image at fixed \(U_q=\sigma\) the lengths are
 three and one, so the defect stays two.
 
-The [proof in Paper II, §6](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
+The [proof in Volume I, paper 2, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
 uses a common quotient of the old and new orders. Write
 \(u=1+U_p,\ v=1+U_q,\ t=1+T_2\). On the old side imposing
 \(U_q^2=1\) modulo two kills exactly the base variable \(T_q^{(0)}\).
@@ -1897,7 +1897,7 @@ only inertness and the new rank from the two-prime calculation.
 Use Python 3 with assertions enabled in the directory of the
 [relative-symbol routines](hecke-slice-profiles/replay/check_squarefree_431.py).
 Cut at 3 and 5, build the full algebra to half the selected
-homology dimension as in Paper I, Appendix B, and use Theorem C to quotient by
+homology dimension as in Volume I, paper 1, Appendix B, and use Theorem C to quotient by
 the added \(U_q^2-1\). These checks work modulo two. The integral
 Smith groups and the Wiles lengths use the proofs above.
 
@@ -1938,7 +1938,7 @@ for Q, size in [((13,), 32), ((37,), 48), ((7, 13), 128)]:
 ### A reciprocity test through degree six
 
 **Proposition (Higher readings at a repeated root).**
-For the four eligible inputs of Paper I, P2, the first nonzero lower
+For the four eligible inputs of Volume I, paper 1, P2, the first nonzero lower
 coefficient in the normalised parameter occurs as follows.
 
 | \(p,q\) | \(l_3\) | \(l_4\) | \(l_5\) | \(l_6\) | Length | Status of the field calculation |
@@ -1948,7 +1948,7 @@ coefficient in the normalised parameter occurs as follows.
 | 503, 349 | 0 | 0 | 1 | — | 32 | predicted |
 | 1607, 11 | 0 | 0 | 0 | 1 | 36 | retrospective |
 
-[The proof in Paper I, P2](../../unpublished/hecke-algebras-at-2/01-method/P2.tex) uses
+[The proof in Volume I, paper 1, P2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P2.tex) uses
 only the pure lift guaranteed by Theorem 5.3 up to the first
 nonzero reading. It never uses the observed size of a symbol space.
 In \(L=\Omega(\sqrt{x_2},\sqrt{x_3})\) the slope starts in
@@ -2029,7 +2029,7 @@ determinant-one representation unramified at every \(v\mid2\).
 The ring of marks of the fixed representation and the operator
 image on the doubled weight-two forms both equal
 \(B[U_v:v\mid2]/(U_v^2+a_vU_v+1:v\mid2)\).
-The proof at the [doubling argument in Paper I, §4.3](../../unpublished/hecke-algebras-at-2/01-method/comparison.tex)
+The proof at the [doubling argument in Volume I, paper 1, §4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex)
 uses Cayley–Hamilton and the partial Frobenius formulas of
 Dimitrov–Wiese, Proposition 3.6 and Lemma 3.7. For \(s\) dyadic
 places the quotient multiplies length by \(2^s\) and preserves
@@ -2064,7 +2064,7 @@ exponent two and residual U zero at these primes. The comparison
 persists, with one variable satisfying \(v^2+2v=0\) per prime.
 For example \(4-w\) gives rank twelve.
 
-The proof is [Theorem I.4.3](../../unpublished/hecke-algebras-at-2/01-method/comparison.tex) and [Corollary II.3.5](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex).
+The proof is [Theorem I.1.4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex) and [Corollary I.2.3.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex).
 The prediction
 was recorded in this note at commit `93e20f4f648741f1ac8e495b6e7cb59aae855628`
 before computing the Hecke action. The field was selected because its
@@ -2114,7 +2114,7 @@ Run from the root after the field and quaternion checks.
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_hilbert_defect.py
 ```
 
-The [proof](../../unpublished/hecke-algebras-at-2/01-method/comparison.tex)
+The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex)
 identifies a rank-six summand by a unit minor of size 666. The
 checker restricts the integral matrices modulo four and repeats
 with a different cut modulo sixteen. It verifies all 25 products
@@ -2162,7 +2162,7 @@ hypotheses \(A\) has length \(2r+2\), type five and presentation
  \qquad P\in(s^3),\quad Q\in(s^2).
 \]
 The common eigenspace on \(M\) has dimension three. The proof in
-[Paper II, Theorem P8.1](../../unpublished/hecke-algebras-at-2/02-level-raising/P8.tex)
+[Volume I, paper 2, Theorem P8.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P8.tex)
 uses a good prime inert in \(F(i)\) with residual trace one to kill
 the radical of the weighted orbit pairing. This uses the
 [definite correspondence](https://arxiv.org/abs/1010.5727v2)
@@ -2178,7 +2178,7 @@ minimal relations of \(A\), they present the full integral
 is \(4t_\lambda/e_\lambda\), where \(t_\lambda\) measures triviality
 at the dyadic place on the stable lattice. For 222 the test is
 automatic and all defects are four. The proof in
-[Paper II, Theorem P8.2](../../unpublished/hecke-algebras-at-2/02-level-raising/P8.tex)
+[Volume I, paper 2, Theorem P8.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P8.tex)
 uses [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
 Proposition 4.2 on the generic matrix, and Theorem 2.28 and
 Lemma 2.29 on cutting by a regular sequence. Regularity at each
@@ -2217,8 +2217,8 @@ dyadic group and \(t_\lambda\) measures triviality. They agree if
 the mark difference belongs to the entry ideal. This holds for B.1
 by the inertia calculation in B.2 and for P8.2 by cotangent generation.
 
-[Paper II, Theorem P8.3](../../unpublished/hecke-algebras-at-2/02-level-raising/P8.tex)
-and [its proof](../../unpublished/hecke-algebras-at-2/02-level-raising/P8.tex)
+[Volume I, paper 2, Theorem P8.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P8.tex)
+and [its proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P8.tex)
 apply [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
 Proposition 4.2 with \(2d+2\) columns, and Theorem 2.28 and Lemma 2.29
 to the regular cuts. Finite flatness detects the first difference from
@@ -2230,7 +2230,7 @@ unconditional identification of the two depths is assumed.
 
 ### Five Hilbert prime ideals
 
-[Paper II, §P8.c](../../unpublished/hecke-algebras-at-2/02-level-raising/P8.tex)
+[Volume I, paper 2, §P8.c](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P8.tex)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.
@@ -2314,7 +2314,7 @@ representations and local data. Write \(\delta_q=1+v_q\) and
 \]
 with \(H_N=U_N\) and \(H_l=T_l\) at good primes.
 
-The [proof in Paper II, §3.2](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex) treats
+The [proof in Volume I, paper 2, §3.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex) treats
 all primes together, retaining the hypothesis that the original level
 is prime. It uses three facts.
 
@@ -2414,7 +2414,7 @@ The refined comparison at 4481 and its relaxation at 7 give
 the full integral blocks at 4481 and 219569 with the specified
 upper localisation. The cubic is irreducible modulo 7. The
 new special fibre has length 16 and Hilbert function \((1,5,7,3)\).
-For the lower coordinates of Theorem I.3.7 the four new quadratic
+For the lower coordinates of Theorem I.1.3.7 the four new quadratic
 classes are \(vt,va,vb,vc\). In the canonical splitting
 \(T_3^++T_3^0=vb\) modulo 2 since \((3/7)=-1\).
 Here \(a=T_7^0-1\) uses the recovered old trace. The upper
@@ -2424,7 +2424,7 @@ Here \(a=T_7^0-1\) uses the recovered old trace. The upper
 
 **Corollary (An A5 system at 67).**
 
-Fix either residual system of Corollary II.3.1 over \(\mathbb F_4\).
+Fix either residual system of Corollary I.2.3.1 over \(\mathbb F_4\).
 The image is \(A_5\). With cyclotomic determinant, trace two
 on inertia at 67, crystallinity of weights 0 and 1 at 2 and
 ramification allowed only at \(2,67,\infty\), take the image
@@ -2439,7 +2439,7 @@ of the quotient is
 \]
 Thus the upper radical square is generated by \(uv\ne0\).
 
-The five theta series in Paper II, §3.1 give \(T_5\equiv T_7^3\bmod 2\).
+The five theta series in Volume I, paper 2, §3.1 give \(T_5\equiv T_7^3\bmod 2\).
 Thus the Frobenius elements at 5 and 7 have orders three and
 five. They cannot preserve a common line, since the product on
 that line would have order fifteen and its trace would be outside
@@ -2470,8 +2470,8 @@ no half in this order, although its half passes every edge test.
 Modulo 2 the ring is \(k[u,v,w]/(u^2,v^2,w^2)\), with \(u\)
 the **diagonal** \(U_{67}^0-1\), and Hilbert function \((1,3,3,1)\).
 
-In [Paper II, §3.1](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex) the five theta
-series of Corollary II.3.1 through 70 give polynomial identities for
+In [Volume I, paper 2, §3.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex) the five theta
+series of Corollary I.2.3.1 through 70 give polynomial identities for
 \(171T_{23}\) and \(171T_5\) in \(T_7\). The first gives
 \(T_{23}\equiv1\bmod2B\). The second gives
 \(a=T_5^\emptyset=(1+2r,-3)\) on the two lines, with
@@ -2498,7 +2498,7 @@ comparison.
 ### Proof inputs and replay
 
 - [Khare and Wintenberger II](sources/khare-wintenberger-serre-ii.pdf),
-  Corollary II.3.6, gives auxiliary-level module freeness and coinvariants
+  Corollary I.2.3.6, gives auxiliary-level module freeness and coinvariants
   in their Taylor–Wiles setting. Here both the scalar inertia and the
   fixed-character Hecke order at square level are computed directly.
 - [Carayol](sources/carayol-hilbert-galois-1986.pdf), §0.7,
@@ -2522,7 +2522,7 @@ comparison.
   uses Python 3.12 from the repository root. Run
   `python3 research/arithmetic/hecke-slice-profiles/replay/check_ramification_7.py`.
   It verifies the local signs, the elementary norm certificates, the
-  factorisation of the polynomial in Corollary II.3.1 and the predicted
+  factorisation of the polynomial in Corollary I.2.3.1 and the predicted
   layer counts. The lower inputs are from the
   [existing sign and cubic proofs](HECKE_ATKIN_LEHNER_FREENESS.md).
   This script uses no modular forms or multiplication tables.
@@ -2537,7 +2537,7 @@ comparison.
 
 **Corollary (Refined A5 comparisons).**
 
-Use the two quintics in [Paper II, §5.1](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+Use the two quintics in [Volume I, paper 2, §5.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 and either embedding of the trace field. Over the Witt vectors of
 F4 take strict lifts with cyclotomic determinant, inertia trace two at
 the level prime, finite flatness at 2 on the underlying module, the
@@ -2548,7 +2548,7 @@ This extends to simultaneous changes at every finite set of primes
 congruent to 3 modulo 4 with nonzero residual Frobenius trace, added
 to exponent two with residual U zero.
 
-The proof is Theorem II.5.1 and Corollary II.5.2. At 67
+The proof is Theorem I.2.5.1 and Corollary I.2.5.2. At 67
 Frobenius has distinct residual eigenvalues and the order is the
 group ring of the sign. The separate crystalline point argument above
 has different hypotheses. At 212651 the representation at 2 is trivial.
@@ -2591,7 +2591,7 @@ traceless and \({\rm Tr}(DL)\ne0\), or just scalar terms when
 system occurs in Katz weight one at the same level with trivial
 diamonds.
 
-The [proof in Paper I, §5.1](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex)
+The [proof in Volume I, paper 1, §5.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
 uses the ordered dyadic equations to kill the radical square in
 the cut. If \(Y\) represents the cut then
 \(2M-1=\dim\operatorname{soc}A\le\dim\ker Y=\dim A/YA\le4\).
@@ -2612,7 +2612,7 @@ distinct unions of supports at dyadic reciprocity of \(-1,2\).
 One may impose the vanishing orbit sum under the cubic group
 over the quintic before testing.
 
-[Theorem II.5.4](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+[Theorem I.2.5.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 uses Tate's projective lift with prescribed inertia as in Bhargava
 and Ghate, Theorem 3.1 and Proposition 3.3, and Khare and
 Wintenberger, Theorem 10.1(ii) and §10.2. The odd Artin
@@ -2624,21 +2624,21 @@ one nonscalar direction. Removing the remaining scalar character
 costs at most one cut.
 
 **Corollary (Seventeen prime levels).**
-For the seventeen quintics of Corollary II.5.5 the lower bound holds
+For the seventeen quintics of Corollary I.2.5.5 the lower bound holds
 throughout. Fourteen have multiplicity two. At
 \(209939,322403,961643\) the two supports coincide and this
 test gives no upper bound. At \(212651,263083,489659,624731,691931,
 821971,903527,947707,948659,966379\) the completion is
 \(\mathbf Q_p(\sqrt p)\), giving also the full rank-eight
-refined integral comparison by Theorem II.5.1.
+refined integral comparison by Theorem I.2.5.1.
 
 Run [the field checker](hecke-slice-profiles/replay/check_a5_readings.py)
 under SageMath 10.9 with no arguments. It uses the resolvents,
-class number and unit-index argument of Paper II, P1. Each support has
+class number and unit-index argument of Volume I, paper 2, P1. Each support has
 size twelve, with intersection nine or twelve. The two double-root
 residues determine the ramified completion. The default field test
 is separate from the optional homology calculation at 169019.
-[Corollary II.5.5](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+[Corollary I.2.5.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 uses the seventeen specified inputs without an exhaustiveness claim.
 
 ## Prime-level growth for a fixed icosahedral image
@@ -2651,7 +2651,7 @@ keeps the residual representation but changes its allowed ramification.
 Here the Hecke level itself is prime. The residual field varies and the
 image stays \(A_5\).
 
-Use the hypotheses of Theorem II.5.4 above. Put \(k=\mathbb F_4\),
+Use the hypotheses of Theorem I.2.5.4 above. Put \(k=\mathbb F_4\),
 \(G=\mathrm{SL}_2(k)\), \(H\) the upper unitriangular subgroup,
 \(E=\Omega^H\), \(K=\Omega^{N_G(H)}\). These fields have degree
 15 and 5. Let \(V\) be the column representation with matrix entries
@@ -2673,7 +2673,7 @@ There is one dimension of nonscalar inertia at two. Thus the
 relative class rank is unbounded exactly when the refined
 deformation embedding dimension is unbounded in this family.
 
-The [proof of P1.5](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex)
+The [proof of P1.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex)
 has four steps.
 
 1. Project a trace-zero cocycle to its off-diagonal entries.
@@ -2720,7 +2720,7 @@ compatibility is assumed here.
 If \(d=0\) then \(e(B)=3\) and \(3\le e(A)\le4\). If also the
 completion is \(\mathbb Q_p(\sqrt p)\) or the unique projective
 direction has independent dyadic columns, then \(M=2,\ e(A)=4\).
-The [proof of P1.6](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex)
+The [proof of P1.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex)
 uses the three-dimensional fixed-sign tangent. In the first case remove
 the nonscalar direction. The remaining scalar character of \(p\)
 is ramified at two, so together with the mark it kills the radical
@@ -2742,7 +2742,7 @@ whether the function
             \lambda\bigl(N_{\Omega/E}(g^{-1} C)\bigr)
 \]
 lies in the span of \(x^2,y^2\). The solution space has dimension
-\(a\). [P1.7](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex)
+\(a\). [P1.7](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex)
 proves that the quotient class left after the tests cannot be a
 nonzero inflated class. On the upper unitriangular subgroup,
 being a coboundary on each involution forces one common coboundary
@@ -2756,7 +2756,7 @@ Let \(b\) be the dimension of the intersection of the projective
 Hecke tangent image with \(S_0(V)/k\kappa\). Every functional
 on \(S_f(V)/k\kappa\) is a trace reading at a positive-density
 set of good primes with transvection Frobenius. Then
-\(b+1\le e(A)\le b+4\). By [P1.8](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex),
+\(b+1\le e(A)\le b+4\). By [P1.8](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex),
 restriction to \(G_\Omega\) is injective modulo \(k\kappa\).
 Independent restrictions jointly surject onto the product of the
 column modules. Chebotarev prescribes their lower entries at one
@@ -2818,8 +2818,8 @@ equivalences without having to assume that comparison in the cubic case.
   on either side is equivalent to unboundedness on the other.
   Producing fields with unbounded \(m_V\) remains open here.
 
-[Theorem II.5.7](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
-and [P13](../../unpublished/hecke-algebras-at-2/02-level-raising/P13.tex)
+[Theorem I.2.5.7](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
+and [P13](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P13.tex)
 give the argument. For \(S_0\) impose unramifiedness everywhere and
 splitting at infinity. Relaxing to unit coordinates at two and allowing
 all real classes adds \(1+t\) by local duality and Poitou–Tate. Counting
@@ -2889,7 +2889,7 @@ full group with the required splitting at two is open here.
 
 **Theorem (A finite comparison by multiplication chains).**
 
-Keep the ordinary prime-level problem of Paper II, §5.1 with trivial restriction
+Keep the ordinary prime-level problem of Volume I, paper 2, §5.1 with trivial restriction
 at 2 and the residual Fricke criterion. Write \(S=\mathcal R/(2,u)\)
 and \(B=A/uA\). If the completion at \(p\) is \(\mathbb Q_p(\sqrt p)\),
 \(\dim V_{\rm pr}=2\) and some line has independent dyadic columns,
@@ -2903,7 +2903,7 @@ maps with rank \(d\) into \(B\). Equivalently, test the images of
 these elements multiplied by \(u\) against \(d\) linear forms on \(A\).
 This needs a deformation-side calculation as well as a Hecke reading.
 
-The [proof of Theorem P1.1](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex)
+The [proof of Theorem P1.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex)
 uses the dyadic identities after one linear cut. Theorem A with
 \(I=(Y)\) gives the finite test. When \(B\) has \(d\) chains of
 lengths \(h_i\), lift their initial vectors to \(b_i\) in \(S\).
@@ -2939,7 +2939,7 @@ dimension 36, saturating the integral bound, and
 \]
 The three ends \(Y^4,YZ,YW\) multiplied by the sign shift have
 binary rank six including their coefficient multiples. See
-[Proposition P1.2](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex).
+[Proposition P1.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex).
 In \(S\) use the ordinary unit for \(T_2\) and good traces at 7
 and 11. The three tests are
 \(Y^5\in Y^6 S\) and \(Y^2 Z,Y^2 W\in Y^3 S\).
@@ -2948,11 +2948,11 @@ and 11. The three tests are
 
 For this system the full refined comparison holds over the Witt
 vectors of \(\mathbb F_4\), of rank eighteen and multiplicity two.
-The local problem is the one in Paper II, §5.1 with variable ordinary unit,
+The local problem is the one in Volume I, paper 2, §5.1 with variable ordinary unit,
 finite flat underlying module, both dyadic identities and no chosen
 line. The Hecke input is the nine-dimensional quotient above.
 
-[Theorem P1.3](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex) proves the
+[Theorem P1.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex) proves the
 three vanishings in the extension obtained by dividing the kernel
 of \(S\to B\) by its product with the radical. Nakayama then kills
 the kernel. Removing the first scalar twist along the length-five
@@ -2982,8 +2982,8 @@ The second constructs relative symbols at 169019 from scratch.
 
 ## Two nonscalar directions at 3407
 
-[Paper I, §5.1](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex) gives a multiplicity test.
-[Paper II, §P1.a](../../unpublished/hecke-algebras-at-2/02-level-raising/P1.tex) gives the integral comparisons.
+[Volume I, paper 1, §5.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex) gives a multiplicity test.
+[Volume I, paper 2, §P1.a](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P1.tex) gives the integral comparisons.
 Throughout, \(K\) has negative prime discriminant \(-p\), with 2
 split completely. The refined problem retains finite flatness,
 both ordered dyadic equations, the ordinary unit and the tame sign.
@@ -3051,7 +3051,7 @@ At most two chains exceed length three, and at most three exceed
 length two. The named operators need no such correction to state
 the graded result.
 
-The sufficient comparison test in Paper II, §P1.a uses three Hecke products
+The sufficient comparison test in Volume I, paper 2, §P1.a uses three Hecke products
 and the dimension lower bound. Passing to the extension by the
 kernel modulo its radical multiple prevents an extra infinitesimal
 layer. Neither application assumes Fricke freeness.
@@ -3125,7 +3125,7 @@ coordinates without modular forms. The second constructs the relative
 homology actions from scratch using `check_59471_symbols.py` and
 checks the full multiplication, chain bases, radical layers, sign
 and socle. The third retains the alternative norm calculation at
-3407 and the trace image for Proposition III.5.6. The cochain correction
+3407 and the trace image for Proposition I.3.5.6. The cochain correction
 and the integral comparison are written arguments.
 
 ## Simultaneous level raising and multiplicity
@@ -3142,7 +3142,7 @@ the new subspace. Thus the new image is \(T/(\delta)\). No comparison
 or ordinarity hypothesis is needed. The common quotient tests weak
 eigenforms even at scalar Frobenius at 2 or at \(q\).
 
-The [proof in Paper II, §2](../../unpublished/hecke-algebras-at-2/02-level-raising/old-and-new.tex)
+The [proof in Volume I, paper 2, §2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex)
 combines [Ribet, §2, equation (3), Propositions 1–2 and Theorem 2](sources/ribet-raising-levels.pdf)
 with [Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12).
 The old companion matrix \(L\) gives \(L^2-I\) equal to the degeneracy
@@ -3177,7 +3177,7 @@ mixed images all have the base type, and the full ideal on the
 upper Jacobian has the original multiplicity. These are assertions
 about Hecke algebras before comparison with deformation rings.
 
-The steps to audit in [Paper II, Theorem C](../../unpublished/hecke-algebras-at-2/02-level-raising/old-and-new.tex) are the following.
+The steps to audit in [Volume I, paper 2, Theorem C](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex) are the following.
 
 1. [Ribet, Theorem 3.12](https://math.berkeley.edu/~ribet/Articles/invent_100.pdf#page=20)
    annihilates the component group for \(J_0(Nq)\) by every good
@@ -3194,7 +3194,7 @@ The steps to audit in [Paper II, Theorem C](../../unpublished/hecke-algebras-at-
    With \(d\) the old rank, \(\delta_q\) has rank \(d\) on both
    outer terms and the middle \(b_q\)-kernel has dimension \(2d\).
    This forces equality, including on the algebra itself.
-3. Apply the [exact-pair lemma in Paper II, §2.2](../../unpublished/hecke-algebras-at-2/02-level-raising/old-and-new.tex)
+3. Apply the [exact-pair lemma in Volume I, paper 2, §2.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex)
    with \(x_i=b_i,\ y_i=\delta_i\). Exactness after the other
    old conditions follows by free quadratic base change. To impose
    a scalar new condition use the old injection at that prime first.
@@ -3235,7 +3235,7 @@ Multiplying by the product of the unnormalised sign sums and reading
 the coefficient at the identity proves descent. With nontrivial
 residual complex conjugation, the Frobenius class of complex
 conjugation modulo \(2^aB\) works for \(C=B/2^aB\), for each fixed
-\(a\ge1\). See the [proof and examples](../../unpublished/hecke-algebras-at-2/02-level-raising/old-and-new.tex).
+\(a\ge1\). See the [proof and examples](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex).
 The prime set may depend on \(a\). This uses the Chebotarev
 argument of [Tsaknias–Wiese, Corollary 7](https://arxiv.org/pdf/1612.05017#page=8)
 on the entire base order.
@@ -3269,7 +3269,7 @@ is asserted to agree to this precision.
 The common quotient already gives one regular summand. Lift a
 generator and a retraction modulo two, extending the coefficient
 at the identity equivariantly by translation. Their composite is
-invertible. The [full proof in Paper II, §4.1](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
+invertible. The [full proof in Volume I, paper 2, §4.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
 gives the multiplicity of this summand.
 
 1. Choose an auxiliary prime congruent to three modulo four at which
@@ -3298,7 +3298,7 @@ for inert raises, where the base need not be free for that sign.
 
 ### The ideal supported on prescribed signs
 
-At transvection primes the [signed table](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
+At transvection primes the [signed table](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
 uses the freeness just proved. Choose one row per selected prime.
 
 | Condition | Equation \(a_q\) | Partner \(c_q\) |
@@ -3321,7 +3321,7 @@ The product formula identifies the integral image on the chosen
 rational subspace with the supported ideal \((\prod c_q)\) as
 a module. In particular the Manin projection has a single
 generator. Its application to the cohomology lattice requires
-the separate projection argument in Paper V, §2.
+the separate projection argument in Volume II, §2.
 
 ### Betti numbers under change of level
 
@@ -3336,7 +3336,7 @@ The full and simultaneous new rings have identical series since
 the new equations are squares modulo two. The normalised expression
 also persists on imposing added signs at primes required to be new.
 
-In the [proof](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
+In the [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
 use [Avramov–Henriques–Şega, §3.1 and Theorem 6.1](https://arxiv.org/pdf/1010.2143v4#page=14).
 For a quasi-complete-intersection quotient, the residue-field series
 times \((1-z)^e/(1-z^2)^{\mathrm{depth}}\) is unchanged. At each
@@ -3354,7 +3354,7 @@ has no such general annihilator assertion.
 **Corollary (The series at every prime depth).**
 For the prime blocks
 of Theorem B.1, \(\beta_i^A(k)=3^i\) at every depth \(r\ge2\).
-The [resolution in Paper II, §4.1](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
+The [resolution in Volume I, paper 2, §4.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
 uses \(A=S\ltimes M\) with \(S=k[x]/x^r\) and
 \(M=S/(x^{r-1})\oplus k\). Resolving the two cyclic summands over
 \(S\) gives \(P_M^S=2P_k^S=2/(1-z)\). Each suspended factor in
@@ -3402,13 +3402,13 @@ is two. The series for the indicated modules are
  P_{H'}^{T'}(z)=4+\frac{8z}{1-3z}.
 \]
 The third formula concerns the integral projected lattices of
-[Theorem II.2.2](HECKE_PRIME_DEPTH.md#integral-cohomology-and-the-full-ideal)
+[Theorem I.2.2.2](HECKE_PRIME_DEPTH.md#integral-cohomology-and-the-full-ideal)
 before fixing signs. A minimal presentation of \(R\) has \(e+3\)
 relations. This includes all seventeen icosahedral prime systems,
 with \(e=4\) at the base. Type three by itself is not the hypothesis.
 
-[Theorem II.4.1](../../unpublished/hecke-algebras-at-2/02-level-raising/lattices.tex)
-and [P10.c](../../unpublished/hecke-algebras-at-2/02-level-raising/P10.tex)
+[Theorem I.2.4.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/lattices.tex)
+and [P10.c](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex)
 use two parameter ideals of the same ring \(C\). In P10.1 the rank
 test forces \(A=C/(f)\) with \(f\) regular. In P10.2 the tame and real
 hypersurfaces are included in the equations and two comes first in
@@ -3430,7 +3430,7 @@ places cohomology modulo two between \(A\) and its dual. Its number
 of generators lies between three and four and is even by the matrix
 units. The map on tops from \(A\) is therefore injective. Positive
 Betti numbers of cohomology equal those of the dual. Regular reduction
-by two and Theorem II.2.2 give the integral statement.
+by two and Theorem I.2.2.2 give the integral statement.
 
 The [Sage checker](hecke-slice-profiles/replay/check_hecke_betti.py)
 takes the minors of the two rows \((a,x,b,c)\), \((c,a,y,b)\)
@@ -3490,7 +3490,7 @@ before imposing those conditions.
 **Theorem (Integral comparison at a transvection).**
 
 For the odd squarefree, weight-two, trivial-character refined ordinary
-problem of [Theorem II.2.1](../../unpublished/hecke-algebras-at-2/02-level-raising/old-and-new.tex)
+problem of [Theorem I.2.2.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex)
 with absolutely irreducible residual representation, suppose the full
 integral comparison holds at the base. Add a good odd prime \(q\)
 with nonidentity transvection Frobenius once, keeping the repeated
@@ -3511,7 +3511,7 @@ passes to every mixed transvection quotient.
 Keep \(k=\mathbb F_4\), the same residual system, both unit marks
 and the same finite flat problem at 2. At both raised levels the
 full integral comparison follows from the preceding theorem and
-Corollary II.5.2. The tangent calculation is in \(B=A_q/(U_p+1)\)
+Corollary I.2.5.2. The tangent calculation is in \(B=A_q/(U_p+1)\)
 for \(p=212651\). Remove all scalar twists and pure marks to obtain
 the nonscalar count.
 
@@ -3521,7 +3521,7 @@ the nonscalar count.
 | 631 | 5 | 2 | at least 48 |
 
 At \(631\), \(b(T_5+T_5^4)\notin\mathfrak m_B^3+(b^2)\).
-The proof in [Theorem II.5.3](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+The proof in [Theorem I.2.5.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 uses the split exact sequence over the old sign to retain
 \(\operatorname{Ann}_B(b)=((U_q+1)^2)\). A missing tangent would
 give a representation whose first variation is in degree two
@@ -3549,7 +3549,7 @@ two. Otherwise \(\bar c\) replaces \(v\) in the old quotient.
 Write \(c^2=ba\). The quotient by \(b^2,c\) has length eight
 or seven according as \(\bar a\) vanishes or survives modulo
 \(\bar c\). In the latter case \(b^2\) survives modulo \(c\).
-See the [length proof](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex).
+See the [length proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex).
 The exact length remains open.
 
 ## Unbounded cotangent dimension at fixed icosahedral image
@@ -3561,7 +3561,7 @@ Fix either embedding of the \(A_5\) system at \(p=212651\) over
 transvection primes starting with \(631,3319\). For any finite
 subset \(Q\), write \(t=|Q|\), let \(A_Q\) be the full special
 fibre at \(p\prod_{q\in Q}q\), and set \(B_Q=A_Q/(U_p-1)\).
-The [proof of Theorem E in Paper II](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+The [proof of Theorem E in Volume I, paper 2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 gives
 \[
  e(A_Q)=4+2t,\qquad e(B_Q)=3+2t,\qquad
@@ -3598,7 +3598,7 @@ One can simultaneously match the trace derivatives at \(l\)
 of any fixed finite list of such adjoint cocycles unramified
 outside \(S\cup\{l\}\) with inertia proportional to \(\bar F_l-I\).
 
-The [two-prime proof](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+The [two-prime proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 uses a Frobenius lift at \(l\) in the compositum with a ray
 field of \(E\). Omit one degree-one prime \(L\) over \(l\) from
 the modulus. A matching degree-one prime \(P\) over \(q\)
@@ -3635,7 +3635,7 @@ argument at [one transvection](#adding-a-prime-with-transvection-frobenius).
 No upper modular symbols are used. At \(3853\) the degree-fifteen
 field has five residue degrees three, so this prime is excluded.
 The base replay uses the [integral checker](hecke-slice-profiles/replay/check_a5_integral.py)
-with Paper II, §5.1's field and symbol inputs.
+with Volume I, paper 2, §5.1's field and symbol inputs.
 
 ### Residue-field resolutions at 212651
 
@@ -3652,7 +3652,7 @@ There are \(e+3\) minimal relations over a power series ring in
 \(e\) variables. Both the full and simultaneous new fibres have
 \(\beta_i=\sum_{h=0}^i3^{i-h}\binom{2t+h}{h}\).
 
-The [calculation](../../unpublished/hecke-algebras-at-2/02-level-raising/icosahedral.tex)
+The [calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/icosahedral.tex)
 starts with the square-zero radical of dimension three after
 fixing the original sign at the base. This gives \(1/(1-3z)\).
 Apply the preceding normalisation, using the original sign as
@@ -3691,7 +3691,7 @@ group \(A_5\). Start at \(q_0=67,\ q_1=7\). Append distinct primes
  K_d=\mathbb Q(\sqrt{-q_0},\ldots,\sqrt{-q_{d-1}}).
 \]
 Let \(A_r\) be the reduction modulo two of the full weight-two block at
-\(N_r\) of Theorem II.3.2, with residual \(U_q=0\) at each added prime.
+\(N_r\) of Theorem I.2.3.2, with residual \(U_q=0\) at each added prime.
 Write \(\mathfrak m\) for its radical. Use as probes all odd primes
 \(\ell\ne67\) of Frobenius order three in \(\Omega\). They stay good
 at every height. Put
@@ -3730,9 +3730,9 @@ at every height. Put
 
 ### Why the good operators are group elements
 
-By Corollaries II.3.1 and II.5.2 the old reduction is \(k[u]/u^2\),
+By Corollaries I.2.3.1 and I.2.5.2 the old reduction is \(k[u]/u^2\),
 \(u=U_{67}-1\). The tangent calculation at the end of the proof of
-Corollary II.5.2 says that after strict conjugation the only possible
+Corollary I.2.5.2 says that after strict conjugation the only possible
 variation of the representation is a scalar twist by
 \(1+c u\,\epsilon_{67}\), where
 \((-1)^{\epsilon_q(\ell)}=(\ell/q)\). Here \(c\in k\) is nonzero.
@@ -3745,7 +3745,7 @@ the tame sign itself. An element of order three in
 \(\mathrm{SL}_2(k)\) has trace 1. Thus \(T_\ell^0=1+x_0\epsilon_{67}(\ell)\)
 at every probe.
 
-Theorem II.3.2 now gives, with \(x_i=v_{q_i}\) for \(i>0\),
+Theorem I.2.3.2 now gives, with \(x_i=v_{q_i}\) for \(i>0\),
 \[
  A_r=k[x_0,\ldots,x_{d-1}]/(x_0^2,\ldots,x_{d-1}^2),\qquad
  T_\ell=g_{v(\ell)},\quad g_v=\prod_i(1+x_i)^{v_i},\quad
@@ -3877,12 +3877,12 @@ rule. They say nothing about the length of its program.
 
 ### Raw products at a system scalar at 2
 
-At 212651 take the quintic of Corollary II.5.2 and \(d\ge2\) added
+At 212651 take the quintic of Corollary I.2.5.2 and \(d\ge2\) added
 primes congruent to 7 modulo 8, all in a single order-five class
 of its \(A_5\) field. Here \(K_d\) uses the **added primes only**.
 For probes of residual order three the relative shifts
 \(T_\ell(T_\ell^0)^{-1}-1\), using the diagonal section of the old
-block, are exactly \(g_{v(\ell)}-1\) by Theorem II.3.2. The old
+block, are exactly \(g_{v(\ell)}-1\) by Theorem I.2.3.2. The old
 operator is a unit. The twist algebra is a tensor factor whose
 inclusion still injects modulo radical cubes, by the retraction
 reducing the old factor to its residue field. Thus the same proof
@@ -3890,7 +3890,7 @@ applies to relative products, including leastness of \(K_d\).
 
 One can also keep the raw \(T_\ell-1\) on a smaller, fixed set of
 probes. Let \(F\) be the field cut out by the representation over
-the **entire old block modulo two** of Corollary II.5.2. It is finite
+the **entire old block modulo two** of Corollary I.2.5.2. It is finite
 and unramified outside \(2,212651\). Select probes of order three
 in \(\operatorname{Gal}(F/\mathbb Q)\). They exist because the
 kernel of reduction to \(A_5\) is a 2-group by the radical
@@ -3994,7 +3994,7 @@ In particular \(D_{19}^2=0\) but \(D_{19}D_7\) has order three.
 **Proof.** An inert cubic prime has residual three-cycle, so
 splits in the quadratic field. Its class is even by the genus
 character of 233. In the row coordinates \((-1,\eta,233)\) of
-Theorem III.4.3 its row is \((1,1,0)\), that of \(u\). Indeed the
+Theorem I.3.4.3 its row is \((1,1,0)\), that of \(u\). Indeed the
 unit has norm \(-1\), and taking the residue norm computes its
 square bit. The symbol calculation also gives the exact identity
 \[
@@ -4036,7 +4036,7 @@ gives \(D_{19}D_7=u(Z^2+Z^4)\).
 
 **Theorem (Cubic products from an unramified cyclic extension of an octic field).**
 
-Take the hypotheses of [Paper I, Theorem B.1](../../unpublished/hecke-algebras-at-2/01-method/prime-level.tex)
+Take the hypotheses of [Volume I, paper 1, Theorem B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
 with unit pattern \(117\). Thus \(K\) has negative prime
 discriminant \(-N\), odd class number and complete splitting at 2.
 Let \(\Omega\) be its normal closure, \(k_0=\mathbb Q(\sqrt{-N})\),
@@ -4280,10 +4280,10 @@ python3 hecke-slice-profiles/replay/check_cubic_marks.py
 python3 hecke-slice-profiles/replay/check_cubic_marks.py --symbols
 ```
 
-The second mode uses the integral plus-symbol cuts of Paper I, Appendix B
+The second mode uses the integral plus-symbol cuts of Volume I, paper 1, Appendix B
 at 5791, checking the path lattice, dimensions \(17,9,8\) and
 eight independent operators. It uses the relative Manin symbols
-of Paper I, Appendix B at 59471 and Theorem III.4.3 at 7223, with the same
+of Volume I, paper 1, Appendix B at 59471 and Theorem I.3.4.3 at 7223, with the same
 faithfulness arguments. At 59471 both shifts equal \(D_3\) and
 its cube has binary rank four. At 7223 it computes radical powers
 as spans of operators. The computations are internal checks.
@@ -4327,7 +4327,7 @@ equally often in relative natural density. The formula persists on
 fixing a class in any finite Galois enlargement of \(B\) abelian over
 \(\Omega\).
 
-[Theorem III.4.2](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex) uses squares of
+[Theorem I.3.4.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex) uses squares of
 transposition lifts. Recognising a common class requires conjugation
 inside the finite image. At \(3431\), put \(a=T_7,b=T_{23}\).
 The last columns record \(a(T_\ell-T_5), b(T_\ell-T_5)\) modulo
@@ -4365,7 +4365,7 @@ The governing field for the joint readings needs exactly \(2^r\)
 relative degree over the fixed input. This gives a lower bound for
 the entire product.
 
-[Theorem III.4.5](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex) uses three
+[Theorem I.3.4.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex) uses three
 steps. Choose the generators of the simple primes with dyadic readings
 \(1,1,3\) and zero quadratic bits at the earlier degree-two primes.
 Hilbert reciprocity gives the reverse zeroes. Next take the
@@ -4407,9 +4407,9 @@ the single product
            (U_Q+1)(T_\ell-T_3)\pmod{\mathfrak m^4}
 \]
 admits \(t\) independent readings, each word of relative density
-\(2^{-t}\), even after fixing further abelian data as in Theorem III.4.2.
+\(2^{-t}\), even after fixing further abelian data as in Theorem I.3.4.2.
 
-[Corollary III.4.6](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex) keeps
+[Corollary I.3.4.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex) keeps
 all the old translates over each \(H_i\) and takes the joint
 image together with the old residual quotient. The difference
 of two traces with and without inertia at \(q_i\) isolates
@@ -4430,7 +4430,7 @@ coordinates determine the entire product in the quotient. Indeed the
 trace difference in each old projection comes from \(H_i\) and lies in
 the square of the radical, so is a multiple of \(c_i^2\). The least
 relative governing degree for the projected product is \(2^t\) by
-Theorem III.4.2. This gives a lower bound for the product in the full block.
+Theorem I.3.4.2. This gives a lower bound for the product in the full block.
 
 For just \(37,9421\) the level is \(150236687\). Read \(X_0^2w_1\)
 and \(X_1^2w_0\) in the two products with multipliers \(w_1,w_0\).
@@ -4459,7 +4459,7 @@ nonzero linear combination of added shifts. With a product of
 \(s\) distinct shifts, the first change in the product is in
 degree \(s+2\), with the same least field.
 
-[Theorem III.4.7](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex)
+[Theorem I.3.4.7](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex)
 bounds the space \(W\) of linear transposition traces by the \(t\)
 inertia parameters. Lift the Kummer cocycles simultaneously over
 the polynomial ring in the \(c_i\) truncated after degree two.
@@ -4521,7 +4521,7 @@ over \(\Omega\), while
 \((U_{37}+1)(T_\ell-T_3)\) has exact radical order \(d\).
 The multiplier stays linear.
 
-[Corollary III.4.8](../../unpublished/hecke-algebras-at-2/03-products/higher-products.tex)
+[Corollary I.3.4.8](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex)
 uses the moving rows \(000,001,010\). They force the inertia
 parameter at 9421 into the radical square. In the old quotient
 assign it weight two using the new mark relation at 12653.
@@ -4540,7 +4540,7 @@ degree \(d-1\) with one fixed linear multiplier remains open for
 The [operator checker](hecke-slice-profiles/replay/check_opening_operators.py)
 reads the stored [4481](hecke-slice-profiles/data/replay/hecke_mod2_4481.json.gz)
 and [11321](hecke-slice-profiles/data/replay/hecke_mod2_11321.json.gz)
-PARI actions. In the bases of Paper I, §3.11 it verifies every radical product
+PARI actions. In the bases of Volume I, paper 1, §3.11 it verifies every radical product
 and the following six elements.
 
 | Level | \(T_2\) | \(T_3\) | \(T_7\) | \(T_{11}\) | \(T_{17}\) | \(T_{23}\) |
@@ -4548,7 +4548,7 @@ and the following six elements.
 | 4481 | \(1+t\) | \(b\) | \(1+a\) | \(1+a\) | \(c\) | \(0\) |
 | 11321 | \(1+t\) | \(0\) | \(1+p\) | \(q\) | \(1+t^2\) | \(r\) |
 
-[Reproduction instructions](../../unpublished/hecke-algebras-at-2/01-method/README.md#rebuilding-the-two-real-cubic-examples)
+[Reproduction instructions](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/README.md#rebuilding-the-two-real-cubic-examples)
 include regeneration from modular symbols. The two-line locus is at
 4481 and the one-line locus at 11321. This check uses the same PARI
 implementation as the stored data. None of the three results above
@@ -4559,14 +4559,14 @@ uses this numerical check.
 **Proposition (Integral control and the scalar restriction).**
 
 For the prime-level cubic problem and one eligible auxiliary prime
-of Theorem II.3.2, the integral upper cusp lattice is the lower
+of Theorem I.2.3.2, the integral upper cusp lattice is the lower
 lattice tensored with \(\mathbb Z_2[C_2]\) for the inertia sign
 \(\delta_q\). The quotient by \(\delta_q-1\) is the original
 lattice. If \((N/q)=-1\), the actual level involution \(W_N\)
 acts by \(W_N^0\delta_q\) and its integral sign action is free.
 The auxiliary diamond action here is trivial.
 
-The [proof of Proposition II.3.7](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex)
+The [proof of Proposition I.2.3.7](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex)
 uses coefficient duality over the integral order. The quotient
 by the inertia sign specialises by augmentation. Pullback of a
 lower functional gives the norm copy. These maps differ integrally.
@@ -4593,7 +4593,7 @@ would be necessary for a patching theorem.
 **Theorem (Class characters and auxiliary primes).**
 Let the cubic field \(K\) have discriminant
 \(-N<0\), with \(N\) prime and 2 split completely. Use the fixed determinant
-trace-zero tangent spaces of [Paper II, §3.5](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex),
+trace-zero tangent spaces of [Volume I, paper 2, §3.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex),
 projecting off the ordinary refinement and dividing only by trace-zero
 coboundaries. The dual Selmer group is
 \(\operatorname{Hom}(\operatorname{Cl}(K),\mathbb F_2)\).
@@ -4614,12 +4614,12 @@ Any missing copy would force a nonzero class character to die in the
 normal closure, impossible by ramification. This group has no trivial
 quotient, so one can prescribe pairs of independent columns and the
 cyclotomic condition simultaneously by Chebotarev. See
-[Theorem II.3.8](../../unpublished/hecke-algebras-at-2/02-level-raising/ramification.tex) for the local
+[Theorem I.2.3.8](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex) for the local
 models and the full argument.
 
 Keep **all** old operators at these primes at
 \(M=N\prod t^2\). At a separate regular scalar prime \(q\) of
-Theorem II.3.2 with \((N/q)=-1\), the order with residual \(U_q=0\)
+Theorem I.2.3.2 with \((N/q)=-1\), the order with residual \(U_q=0\)
 at \(Mq^2\) is \(\mathcal T_M[C_2]\). Integral cusp lattices are
 free over the level sign, with scalar augmentation giving the
 lattice at \(M\). On each full space of divisor translates the

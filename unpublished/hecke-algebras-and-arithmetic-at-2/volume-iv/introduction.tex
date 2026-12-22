@@ -1,0 +1,57 @@
+\section*{Introduction}\label{intro:higher}
+\paragraph{Rational twists and a change of field.}
+Put \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and
+\(T=A^{(19417)}\). Write \(X(B/K)=\Sha(B/K)[2^\infty]\).
+Fix \(n=2^r\) with \(r\ge1\). Suppose every character twist
+\(T^\chi\) of a totally real multiquadratic field \(F\) of degree
+\(n\) has rank zero and \(X(T^\chi/\Q)\simeq(\Z/4)^2\).
+How large can an element of \(X(T/F)\) be? Theorem~\ref{th:maxsha}
+gives the sharp answer
+\[
+               \boxed{\max_F\exp X(T/F)=4n.}
+\]
+Infinitely many fields attain it. Already for \(n=4\) we obtain
+\((\Z/16)^8\). The choice of primes matters. If we use only
+the admissible three-cycle primes of Section~\ref{sec:cubes},
+the maximum in degree four is eight (Theorem~\ref{th:equalfour}).
+Transposition primes move the initial Selmer planes. Three-cycle
+primes let us vary their higher pairings.
+
+\paragraph{A route through the argument.}
+Sections~\ref{sec:arithmetic-graphs}--\ref{sec:secondpair}
+identify the classes and compare their lifts. The reader interested
+in change of field can pass from Section~\ref{sec:cubes} to
+Sections~\ref{sec:multiquadratic}--\ref{sec:sha-actions}.
+The distribution of a single prime in Section~\ref{sec:spin}
+uses an additional short character sum hypothesis. The maximum
+above does not require that hypothesis.
+\subsection*{What is shared by two lifting problems?}
+For the opposite pair \(73,239\) on the cycle of Section~\ref{sec:arithmetic-graphs}, \(15193\) and
+\(19417\) give the same first bit, zero. For the first prime
+the whole plane survives every step. For the second it dies at
+the next step (Theorem~\ref{th:primebits}). Two primes can even
+agree in the full first-pairing field and differ at the next
+step, by Corollary~\ref{th:samefield}.
+
+With \(k\) admissible primes ordered by size and their product
+bounded by \(X\), use the second pairing on each two-prime twist
+as an edge bit. In the limit each labelled graph has probability
+\(2^{-\binom{k}{2}}\) for fixed \(k\). The quadratic law in
+Section~\ref{sec:prime-pairings} recovers every subproduct bit
+from the edges and singletons. The unconditional individual prime law remains open. For several curves with a common twist the vertex test
+of Theorem~\ref{th:vertex} controls the later forms. Four shared
+planes can have eight or sixteen possible second tuples even
+with the same graph and initial forms.
+
+\paragraph{An elliptic curve with exponent eight.}
+At conductor \(431\cdot3643\cdot98299\), a choice of product sign
+allows a further halving. On the resulting cover the norm of
+a section certifies the next obstruction. For the curve of
+Theorem~\ref{th:eight} this gives
+\[
+     \operatorname{rank} A(\Q)=0,\qquad
+     \Sha(A/\Q)[2^\infty]\simeq(\Z/8)^2.
+\]
+Proposition~\ref{th:raisedtransport} transports the old Selmer space
+through infinitely many raises under its local conditions. It does
+not assert the same exponent at all of those levels.

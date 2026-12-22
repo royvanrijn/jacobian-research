@@ -313,13 +313,13 @@ and against additional individual prime weights.
 
 To check this version, place the fixed twisting primes, including
 19417, in the excluded set \(D\) of
-[Theorem H, “What the induction keeps”](../../unpublished/hecke-algebras-at-2/04-selmer/rank-zero.tex).
+[Theorem H, “What the induction keeps”](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 Use its list at \(d=0\). This allows products of primes in \(D\) as
 fixed twists, with common coordinate sum the identity on \(S\).
 The earlier history is exactly zero on the listed planes. A common
 translation by the nonzero alternating form on \(S\) reverses this
 character because the list has odd size. Thus the
-[box estimate of P14](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex)
+[box estimate of P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
 applies. Choose \(t\) active primes meeting the blocks of \(I\)
 and including the largest prime of this subset. Each single-prime
 weight omits another active prime. Freezing the outside primes,

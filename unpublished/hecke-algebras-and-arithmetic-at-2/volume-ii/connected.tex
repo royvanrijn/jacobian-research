@@ -1,0 +1,178 @@
+\section{Connected lines and four-torsion}\label{sec:connected}
+
+The generic two-torsion of an ordinary abelian variety can be
+constant at two. Which of its lines extends to the connected
+part of the integral model? We first identify the line in the
+local Kummer image. We then read it on halves of the nonzero
+two-torsion points at level \(431\).
+\paragraph{The family.}
+
+Let the elliptic curve \(E/\Q\) have odd squarefree conductor \(N\) and negative
+discriminant. Suppose \(V=E[2]\) has image \(S_3\), Serre
+conductor \(N\) and trivial restriction at \(2\). Thus \(E\)
+is ordinary at \(2\) and the quadratic subfield of \(\Q(V)\)
+splits there. These are the odd squarefree hypotheses of
+\cite[Assumption 2.1]{LHL} with (4) reversed.
+Take a finite set \(Q\) of transvection primes away from \(2N\).
+Consider weight-two newforms of trivial character and level
+\(N\prod_{q\in Q}q\) in the residual block of \(E\), with
+\(U_q=+1\) at every added prime. Such forms exist by
+Theorem C (Volume I, paper~2), since the conductor forces
+newness also at \(N\).
+
+Use \(A\) here for the associated abelian variety with action
+by the full ring of integers of the Hecke field, as in
+\cite[Definitions 2.11 and 6.3]{LHL}. At the chosen prime
+\(\lambda\mid2\) write \(\cO\) for the completed integers,
+\(\pi\) for a uniformizer, \(k\) for the residue field and
+\(V_k=V\otimes_{\F_2}k\). Fix \(A[\lambda]\simeq V_k\),
+unique up to scalar. Denote by \(W_A\subset V_k\) the generic
+line of the connected part at \(2\).
+
+Define two binary Selmer groups \(S^-(Q)\subset S^+(Q)\)
+for \(V\). Use unramified conditions at odd primes outside \(Q\)
+and at \(q\in Q\) take the image of
+\(H^1(\Q_q,V^{\operatorname{Frob}_q})\) in \(H^1(\Q_q,V)\).
+At infinity the local group is zero. At \(2\) use the respective
+conditions
+\[
+ U=[5]V,\qquad U^+=[5]V+[-1]V
+ \quad\text{in}\quad
+ H^1(\Q_2,V)=(\Q_2^\times/\Q_2^{\times2})\otimes_{\F_2}V .
+\]
+Put \(b_Q=\dim_{\F_2}S^-(Q)\) and let \(D_Q\subset V\) be the
+image of \(S^+(Q)\) under the coefficient of \([-1]\) at \(2\).
+
+Here \([a]\) denotes the square class of \(a\). The three classes
+\([2],[-1],[5]\) form a basis, with \([5]\) giving the unramified
+quadratic extension. Both bounds exclude the valuation coordinate
+\([2]\). Passing from the smaller bound to the larger one frees
+just the coefficient of \([-1]\). In particular there is an exact
+sequence
+\[
+  0\longrightarrow S^-(Q)\longrightarrow S^+(Q)
+   \xrightarrow{\ \operatorname{loc}_{2,[-1]}\ }D_Q\longrightarrow0 .
+\]
+The two lines come from different sources. The global
+group supplies \(D_Q\). The integral model of \(A\) supplies \(W_A\), which tells
+us which coefficients come from local points.
+
+\Needspace{7\baselineskip}\phantomsection
+\begin{lemma*}[Kummer conditions with trivial residual action at two]\label{lem:localmodel}
+With the above hypotheses, the local images away from two are
+the stated common conditions extended to \(k\). At two the image
+is \([5]V_k+[-1]W_A\). In particular only the coefficient of
+\([-1]\) requires the connected line.
+\end{lemma*}
+\begin{proof}
+
+\emph{The line at two.}
+The ordinary connected--\'etale sequence on \(A[\lambda]\)
+over \(\Z_2\) has multiplicative and \'etale terms
+\(\mu_2\otimes k\) and the constant group \(k\).
+Indeed the ordinary \(\lambda\)-divisible group has rank one
+over \(\cO\) on each side on Tate modules, and the residual
+unramified characters are trivial. We use only the ordinary
+filtration in \cite[proof of Lemma 6.6(4)]{LHL}.
+Here the generic sequence splits and the residual action singles
+out no line. We split this particular model directly. A lift of a
+basis of its quotient extends to a section by properness.
+Taking its \(k\)-multiples splits the sequence over \(\Z_2\).
+
+The Kummer image is the image of flat cohomology. To see this,
+use an endomorphism of valuation one at \(\lambda\) and valuation
+zero at the other primes over \(2\). Apply the flat Kummer sequence
+on the good abelian scheme and take the \(\lambda\)-part.
+All torsors under the abelian scheme have a point by Lang's
+theorem on the special fibre and smooth lifting. Properness
+identifies integral and rational local points. Thus the connected
+line contributes the two unit classes \([-1],[5]\), while
+a complement contributes only the unramified class \([5]\).
+This proves the local formula independently of the splitting.
+
+\emph{The other places.}
+
+Le Hung and Li \cite[Remark 2.5]{LHL} use Assumption 2.1(4)
+only for the condition at \(2\) and for level raising. We have
+treated \(2\) above and used Theorem C (Volume I, paper~2)
+to raise the level. Here is why the proof of their Lemma 6.6(1--3)
+still identifies our conditions, after extension to \(k\), with
+the Kummer images elsewhere.
+
+At \(v\mid N\), the torus in the special fibre supplies the
+entire one-dimensional space of inertia invariants in
+\(A[\lambda]\), by minimality of the conductor. Thus the
+component group has no \(\lambda\)-torsion. This also holds at
+good primes, so the odd-prime condition outside \(Q\) is
+unramified \cite[Lemmas 3, 4 and 6]{GPdiv}. At infinity complex
+conjugation \(c\) is a transvection, so \(V^c=(1+c)V\).
+At \(q\in Q\), split toric uniformisation gives a torus with
+\(\lambda\)-torsion \(V_k^{\operatorname{Frob}_q}\) and a trivial
+Galois action on the period lattice. The latter has zero
+\(H^1\), so local points lift to the torus. Hilbert 90 now
+identifies the Kummer image with the stated image from the
+fixed line. It is a line since \(\operatorname{Frob}_q-1\)
+maps onto the fixed line, killing just the unramified class
+under inclusion. Both the unramified conditions and this
+isotropic line are self-dual by local duality and the local
+Euler characteristic formula.
+
+\end{proof}
+
+\subsection{Reading the line on halves}
+Let \(P_i\) be the point above the \(i\)-th division root.
+Identify it with the even-sum vector zero at position \(i\).
+Write \(\tau\) for the element read by reciprocity at \(-1\)
+on the first congruence quotient, and \(H=\rho(\tau)-1\).
+At \(431\) take the curves \([1,0,0,0,-1]\) and
+\([1,-1,1,-9,-8]\). In \(y^3-y-8=0\) the respective division
+roots are \((y^2-1)/4,(3y^2+7y)/8\).
+Order the embeddings by \(y\equiv24,13,27\bmod32\).
+
+The unique nonzero point reducing to the origin has
+\(x\)-valuation \(-2\). The division roots above give the
+indices \(1,2\), respectively.
+For both curves one can also read the line on \(4\)-torsion.
+After completing the square write \(Y^2=\prod_i(X-a_i)\).
+For \(2B=P_i\), the \(j\)-th coordinate of \((\tau-1)B\)
+for \(j\ne i\) is the quadratic character of \(a_i-a_j\)
+evaluated at \(-1\) by reciprocity. Indeed the duplication
+formula gives a square root of \(X(2B)-a_j\) at \(B\),
+\[
+ \frac{(X(B)-a_j)^2-\prod_{t\ne j}(a_j-a_t)}{2Y(B)} .
+\]
+Translation by \(P_j\) fixes this function by substitution.
+The other two nonzero translations negate it, since invariance
+under all translations by the two-torsion would make \(X-a_j\)
+a square on the elliptic curve, contrary to its divisor.
+Thus the character reads precisely the coordinate with
+kernel \(\langle P_j\rangle\). It is one in additive notation
+when the odd part of the difference is \(3\bmod4\). Filling the missing coordinate
+by the even-sum rule gives the images of \(H/2\bmod2\),
+with connected indices \(1,2\) in the order above.
+
+\subsection{Geometric simplicity at squarefree level}
+The next lemma lets us distinguish the simple factors before
+comparing their integral lattices.
+\begin{lemma}[Squarefree newform quotients]\label{lem:squarefreevarieties}
+The simple newform quotient attached to a weight-two newform of
+trivial character and squarefree level is semistable and absolutely
+simple. Two such quotients of different levels are geometrically
+nonisogenous.
+\end{lemma}
+\begin{proof}
+The newform quotient is simple over \(\Q\) and its
+Tate representations have unipotent inertia at the primes of
+the squarefree level, nontrivial at each, using auxiliary
+characteristic distinct from the prime tested
+\cite[Proposition 1.49 and Theorem 3.1]{DDT}.
+Intersecting the invariant subspace with the Tate lattice gives
+trivial inertia there and on the quotient. Thus the variety is
+semistable by \cite[IX, Proposition 3.5]{SGAsemi}.
+On the geometric endomorphisms of a
+product of any two such quotients inertia acts through a finite
+group and unipotently by conjugation on Tate modules. Hence
+it acts trivially. The field of definition is unramified at
+all finite primes and so is \(\Q\) by Minkowski. This proves
+absolute simplicity and also geometric nonisogeny for distinct levels, since the ramification sets differ.
+\end{proof}

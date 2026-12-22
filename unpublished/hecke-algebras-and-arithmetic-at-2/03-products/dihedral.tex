@@ -1,0 +1,1286 @@
+\section{Dihedral reconstruction}\label{ch:6}\label{sec:reconstruct}
+
+The real cubic fields of Theorem~\xref{th:real} show that even
+all graded dimensions together can miss a product. In the imaginary
+case the two-primary class quotient adds another source of products.
+At \(354871\) cubic products survive. To bound the length we
+separate the quotient visible to ideal classes and study its kernel.
+The sign and descent results of Section~\xref{sec:geometry} give the
+lower bound. The local equations of Section~\xref{sec:galois} bound
+the number of generators and their products.
+Fix the inducing character first.
+Its values select the part of the unit calculation that enters
+the equations at \(2\). We will prove the length and presentation
+together, specialise to cubic fields, and then return to the two
+characters at \(354871\).
+
+\subsection{The field and the two local coefficients}\label{sec:dihedral}
+
+In a cubic field of odd class number one unit supplies the
+nonscalar tangent direction. For a character of higher order
+the reflection field has more units, but a specified pair of
+rotation characters still sees at most one direction. Two
+local coefficients of that direction will control the answer.
+At order seven both are needed.
+
+Let \(-N\) be an odd squarefree discriminant congruent to
+\(1\bmod8\), \(N>4\), and \(k_0=\Q(\sqrt{-N})\).
+Take a class character \(\psi\) of odd order \(n>1\) trivial
+at a prime over 2. Let \(\Omega/k_0\) be its cyclic extension,
+\(K\) the field fixed by a reflection in
+\(\Gal(\Omega/\Q)=D_n\) of order \(2n\).
+Thus 2 splits completely in \(\Omega\).
+Use the residual induction of \(\psi\), with coefficients
+reduced at 2. Write \(k\) for its trace field, and keep
+\(P,c,m,C,A,J,L\) as in Section~\xref{sec:negative}, now over \(k\).
+Here \(P\) is the two-primary part of the class group of
+\(k_0\), \(c\) the projected class of a prime above two and \(m=|c|\).
+Inside the full special fibre \(A\), let \(C\) be the algebra of good
+odd traces. Write \(J\) for the kernel of its class quotient
+\(\mathcal D\) and \(L=\mathcal D/(c+c^{-1})\).
+One can calculate over a finite extension containing the
+\(n\)-th and third roots of unity. Dimensions always refer to
+one residual system, over its coefficient field.
+
+\paragraph{Reading a unit.}\label{sec:unitcoeff}
+
+In the induced basis take a rotation \(r\) with eigenvalues
+\(\zeta,\zeta^{-1}\), where \(\zeta\) has order \(n\), and a
+reflection interchanging the lines. Index the embeddings of
+\(K\) by the reflections fixing them, with matrices
+\[
+ S_i=\begin{pmatrix}0&\zeta^{2i}\\\zeta^{-2i}&0\end{pmatrix},
+ \qquad t_i=\zeta^{2i}+\zeta^{-2i},\qquad i\in\Z/n .
+\]
+Translation by \(r\) adds one to the index. For a unit
+\(\eta\) of \(K\) let \(u_i\) be its value in \(\Z_2^\times\)
+at the corresponding place, fixing one embedding of \(\Omega\)
+at 2. Form the two matrices
+\[
+ \mathsf D_{\eta}=\sum_i \frac{u_i-1}{2} S_i,\qquad
+ G=\sum_i \frac{u_i^2-1}{8} S_i
+\]
+with coefficients reduced modulo 2. Require
+\(a=\sqrt{\det \mathsf D_{\eta}}\ne0\). The first coefficient is
+\[
+                         \lambda=\Tr(\mathsf D_{\eta}G)/a^2 .
+\]
+At \(p\mid N\) centre the indices at the vertex fixed by inertia.
+There is one simple prime and a ramified prime for each pair
+\(\{i,-i\}\), since the normaliser of a reflection subgroup is
+itself. Write \(\nu_{p,0},\nu_{p,i}\) for the corresponding
+nonsquare bits of \(\eta\), and put
+\[
+ d_p=\nu_{p,0}+\sum_{i=1}^{(n-1)/2}t_i\nu_{p,i}.
+\]
+For a set \(I\) of level primes whose classes multiply to
+\(c^{m/2}\), the second coefficient is
+\[
+               b=\sum_{p\in I}\bigl(d_p/a+\xi(p)\bigr),
+               \qquad \xi(p)=(p-1)/2\bmod 2 .
+\]
+Simultaneous conjugation changes neither trace nor determinant.
+Reversing the orientation preserves each \(t_i\).
+Changing the rotation generator reindexes the same weighted
+pairs. The proof explains the correction by \(\xi\).
+
+In the cyclic presentation below, \(X\) lifts a parameter of the
+class quotient, \(h,j\) are entries of the dyadic inertia matrix,
+and \(Z\) is a shifted and rescaled ordinary operator. Thus the
+first two lines of relations record products among traces. The
+last line records what adjoining \(T_2\) does to them.
+
+\begin{theorem}[Dihedral reconstruction]\label{th:oddorder}
+Suppose \(K\) has odd class number and the above unit and set
+\(I\) exist. Assume one of the following conditions.
+\[
+      m=4,\quad b\ne\lambda
+      \qquad\text{or}\qquad
+      m\ge8,\quad b\ne0 .
+\]
+Then \(T_2J\subset J,\ J^3=0\) and \(J/J^2,J^2\) are free
+of rank two over \(L\), which becomes the group algebra of
+\(P/\langle c^2\rangle\) over a splitting field. We have
+\[
+ \dim C=|P|+8|P|/m,\qquad \dim A=2|P|+8|P|/m,\qquad t(A)=3 .
+\]
+The refined deformation ring of Section~\xref{sec:deform} over the unramified
+coefficient ring \(W(k)\) maps isomorphically to the integral
+Hecke block. The finite linear calculation of the proof below gives
+a presentation after scalar extension. If \(P=\langle c\rangle\)
+and \(Y=T_v/\bar T_v+1\) for a split prime in \(k_0\) of
+nonzero residual trace whose projected class generates \(P\),
+then
+\[
+ Y^2J=\begin{cases}0&\lambda=0,\\ J^2&\lambda\ne0.\end{cases}
+\]
+Here \(v\nmid 2N\). In this cyclic case no further Kummer
+calculation is needed. After scalar extension the following
+relations on \(X,h,j,Z\) present \(A\), with the first two
+lines presenting \(C\) and \(W=\lambda^2 j^2+
+\sum_{i\ge1,\,2^i\le m} X^{2^i}\).
+\[
+ \begin{gathered}
+ (h,j)^3=0,\qquad h^2=0,\qquad X^m=b^2j^2,\\
+ X^2h=\lambda hj,\qquad X^2j=\lambda(hj+j^2),\\
+ Zh=Zj=0,\qquad Z^2=WZ+W^2+\lambda^2j^2 .
+ \end{gathered}
+\]
+\end{theorem}
+
+This determines the rank of the full Fricke shift as well.
+By Theorem~\xref{th:frickequot},
+\[
+      \dim(1+W_N)A=\tfrac12(\dim A-2|P|)=4|P|/m .
+\]
+In the proof we use a different involution to force the lower
+bound. Its image in \(P\) is \(c^{m/2}\ne1\), whereas the
+Fricke product has trivial image.
+
+\paragraph{Plan of the proof.}
+We \hyperref[pr:generators]{bound the generators} and
+\hyperref[pr:upper]{impose the local equations} in finite
+quotients of the deformation ring. We then pass to the Hecke
+block to \hyperref[pr:lower]{prove both layers free}. Equality
+of lengths gives the integral comparison. It remains to
+\hyperref[pr:products]{compute the products} and
+\hyperref[pr:cyclic]{simplify the cyclic presentation}.
+
+Throughout this proof \(T\) denotes the ordinary parameter
+in characteristic two, equal to \(T_2\) in the Hecke block.
+We work also in every sufficiently deep radical quotient \(S\)
+of the refined special fibre mapping onto \(A\). Use \(C_S\)
+for its trace ring. The class map on it factors through \(C\).
+All dimensions can be checked after extending the residue field.
+
+\begin{proof}
+\stage{I. The class quotient and the possible generators}{pr:generators}
+We need the doubled class quotient and a bound on the number of
+additional trace generators. The latter is a tangent-space
+calculation on one pair of rotation characters.
+
+\emph{The block and its class quotient.}
+Section~\xref{sec:negative} gives the two class quotients of
+dimensions \(|P|,2|P|\), the ordinary projector, sign freeness
+by Theorem~\xref{th:criterion} and type at least three. The genus
+grading of Section~\xref{sec:grading} works by the same diamond
+derivations since every genus degree contains a prime with rotation
+\(r\). Sections~\xref{sec:orders} and~\xref{sec:deform} give the
+representation, ordered identities and refined surjection over
+\(W(k)\). Unramified coefficient extension in the lattice argument
+amounts to taking several copies over \(\Z_2\).
+
+\emph{The nonscalar tangent space.}
+Work over a splitting field. The trace-zero matrices are the
+sum of the scalar line and the off-diagonal plane \(V\).
+The latter has rotation characters \(\zeta^{\pm2}\) and is
+a direct summand of the permutation module on the embeddings
+by the map
+\[
+                     (v_i)\longmapsto\sum_i v_iS_i .
+\]
+Indeed the two Fourier lines with those characters map
+isomorphically, since \(n\) is odd, and reflection interchanges
+them. A trace tangent as in Section~\xref{sec:selmer} is a cocycle modulo
+coboundaries from all matrices. The extra coboundary from a
+diagonal matrix unit is the scalar quadratic character of \(k_0\).
+Thus the scalar part is bounded by rational square classes
+generated by \(-1\) and the level primes, modulo \(-N\).
+Here finite flatness excludes odd valuations at 2 by applying
+the finite flat test (Lemma~\xref{lem:flattest}) to binary coordinates.
+
+Embed the plane component in the permutation module by the
+Fourier section and use Shapiro. Its square classes have even
+valuations everywhere. Indeed the lift of tame inertia squares
+to one, so the character on its square at each ramified prime
+is zero. At the simple prime it vanishes on inertia itself
+because the vector has sum zero and the entries in transposed
+pairs agree. At 2 all coordinates are unit classes. Outside
+\(2N\) the cocycle is unramified. Odd class number therefore
+puts these classes in the span of units of \(K\).
+
+To count their projections restrict to \(G_\Omega\).
+Restriction is injective on the plane cohomology since
+\(H^1(D_n,V)=0\), by the odd rotation subgroup and \(V^{\langle r\rangle}=0\).
+The restriction is equivariant and comes from the conjugate
+units in \(\Omega\). Each nontrivial rotation character occurs
+once in the units of \(\Omega\) modulo squares after scalar
+extension. Indeed the \(n\) complex places form one free
+rotation orbit. The logarithm lattice spans its augmentation
+space by the unit theorem \cite[Theorem 5.9]{MilneANT}.
+The characteristic polynomial on units modulo torsion reduces
+unchanged in degree, with distinct roots since \(n\) is odd.
+Torsion adds only a trivial line. Reflection interchanges
+the two selected characters, so the invariant tensors with
+\(V\) have dimension one. This proves the upper bound. The
+projection of \(\eta\) spans this line since its value on
+dyadic inertia is \(\mathsf D_{\eta}\ne0\).
+
+On elements of \(G_\Omega\) the projected cocycle is precisely
+the sum of the conjugate Kummer readings times \(S_i\).
+This gives \(\mathsf D_{\eta},G\) at the local elements for \(-1,2\).
+At a level prime choose Frobenius with trivial residual image.
+Its components evaluate at the simple and ramified residue
+fields, all of degree one. The matrix is \(d_p S_0\) in
+centred coordinates since \(S_i+S_{-i}=t_i S_0\).
+Thus \(d_p\) is the derivative on the inertia coinvariant.
+For later use, at a good prime with reflection Frobenius the
+trace derivative is instead
+\[
+                      \sum_{i=1}^{(n-1)/2} t_i\nu_i ,
+\]
+where the bits are taken at degree-two places. Indeed the
+trace pairs the cocycle with \(S_0\), killing the fixed
+coordinate. Each moving pair sums to the reading on the
+square of Frobenius.
+
+\emph{Choosing coordinates.}
+Take an order-\(n\) lift of \(r\) in the finite image, by
+raising a lift to a large power of two congruent to one
+modulo \(n\). Its eigenvalues are constant in characteristic
+two by separability. On its two ordered eigenspaces define
+\(R\) to have eigenvalues the two primitive cube roots in
+a fixed order. This auxiliary matrix is a linear combination
+of the identity and the lifted rotation. In this proof \(R\)
+always denotes this matrix, while \(\mathcal R\) denotes the
+deformation ring. The matrix need not be a group element. Conversely fixing \(R\) fixes the rotation.
+Since \(\mathsf D_{\eta}/a\) interchanges the eigenlines and squares to one,
+we may take simultaneously
+\[
+ R=\begin{pmatrix}1&1\\1&0\end{pmatrix},\qquad
+ \mathsf D_{\eta}/a=\begin{pmatrix}1&0\\1&1\end{pmatrix}
+\]
+in the residual coordinates. Indeed the displayed matrices
+satisfy the inversion relation and scaling one eigenvector
+normalises the exchange. Lift the basis with \(R\) constant
+by the two eigenprojectors.
+
+Write \(P=\prod_i\langle d_i\rangle\) with \(n_i=|d_i|\ge2\).
+Use genus theory to choose sets of level primes \(I_i\) representing
+\(d_i^{n_i/2}\), independently of the given set \(I\) for
+\(c^{m/2}\). Put \(U(I)=\prod_{p\in I}U_p\). Write
+\[
+  H=\begin{pmatrix}h&k_{12}\\j&h\end{pmatrix},\qquad
+  V=\Tr(FR),\quad X=1+1/V,\quad Z=1+T/V .
+\]
+Here \(H,F\) are the local matrices of (\xref{eq:ord}). We use
+\(F'=F\) until the final cyclic calculation.
+Take the trace shifts \(Y_i=T_{\ell_i}/\bar T_{\ell_i}+1\)
+at good split primes of projected classes \(d_i\) and rotation
+\(r\). Such primes exist by Chebotarev, since the odd and
+2-primary class quotients are disjoint over \(k_0\).
+They read all the positive genus characters by genus
+theory. Together with \(h,j\) they span the trace cotangent
+space, also in the finite quotients \(S\) of Section~\xref{sec:deform}.
+In fact \(j\) reads \(a\) on the projected unit and zero
+on scalar classes. The scalar \(-1\) reads one on \(h\).
+After killing \(j,h\) only the positive genus characters
+remain, modulo the scalar coboundary above. This is a spanning
+argument in the space of possible tangents, without assuming
+their realisation.
+
+The class images of the \(Y_i\) have linear term \(d_i-1\)
+in their cyclic factors. Indeed the normalised trace is a linear
+combination of \(d_i,d_i^{-1}\) with coefficient sum one.
+Thus \(\mathcal D\) has presentation \(Y_i^{n_i}=0\) over the
+splitting field. Likewise the class image \(x\) of \(X\) is a
+parameter in the algebra of \(\langle c\rangle\), since the
+eigenvalues of \(R\) sum to one. Hence
+\[
+ L=\mathcal D/(x^2),\qquad \dim L=2|P|/m,\qquad
+ \beta_i=U(I_i)+1+Y_i^{n_i/2}\in J,\quad \beta_i^2=Y_i^{n_i}.
+\]
+Here and below \(J\) denotes the class kernel in the current
+trace ring. If \(d_0=c\), we may take \(Y_0=X\), since \(F\)
+has genus class \(c\) and \(R\) has degree zero. The same
+half-power calculation applies to \(1/V\).
+
+Write \(J,\mathfrak n\) also for the odd kernel and trace
+radical in \(S\). The normalised trace
+units raised to the half-orders read the corresponding
+involutions, since the two scalar coefficients sum to one.
+In particular the pure \(Y_i\)-part of any element of \(J\)
+belongs to \((Y_i^{n_i})\subset J^2\). Nakayama gives
+\(J=(h,j)\) and
+\(J\cap\mathfrak n^2=\mathfrak nJ\). With \(X=1+1/\Tr(FR)\),
+\[
+ \beta_c=U(I)+1+X^{m/2}\in J,\quad \beta_c^2=X^m,\quad
+ \beta_c\equiv b j+\sigma h\bmod\mathfrak nJ,\qquad
+ \sigma=\sum_{p\in I}\xi(p).
+\]
+Indeed the sign kills the genus characters because
+\(c^{m/2}\in P^2\). It reads \(\sigma\) on the scalar
+\(-1\), while \(h,j\) both read \(a\) on the projected
+unit. This gives exactly the formula for \(b\).
+
+\stage{II. Local equations give the upper bound}{pr:upper}
+We have two generators \(h,j\) of \(J\). The next goal is to
+make \(X^2\) carry \(J\) into \(J^2\), then compare two expressions
+for \(X^m J\) to eliminate \(J^3\). This comparison is the only
+reason for the different tests at \(m=4\) and \(m\ge8\).
+Write \(k_{12}\) for the upper right entry of \(H\) and
+\(l,g\) for the off-diagonal entries of \(F\).
+We have \(k_{12}\in\mathfrak nJ\), \(h^2=k_{12}j\).
+In the chosen basis \(G_{12}/a=\Tr(\mathsf D_{\eta}G)/a^2\).
+Consequently
+\[
+ s\equiv X^2,\qquad l\equiv X^2+\lambda j,\qquad
+ g\equiv X^2+\gamma j
+       \pmod{\mathfrak n X^2+\mathfrak nJ}
+\]
+for some \(\gamma\). Indeed modulo \(J\), \(l=g=s\) by
+commutation with \(R\), and \(s\) has leading coefficient
+one in \(X^2\). The differences belong to \(J\) and their
+linear terms follow from the tangent readings, since the
+trace has zero linear term and scalar characters do not
+contribute off the diagonal.
+
+Put \(e=T+F_{11}\). The equations
+\(eh=k_{12}g,\ ej=hg\) give \(TJ\subset J\) and
+\(eJ\subset X^2J+J^2\). Using \(hl=(e+s)k_{12}\) and
+\(jl+k_{12}g=sh\) in that order gives
+\(X^2J\subset\mathfrak n X^2J+J^2\), hence \(X^2J\subset J^2\).
+Substituting back gives the more precise relations
+\[
+ X^2h\equiv\lambda hj,\qquad
+ X^2j\equiv\lambda(hj+j^2)\pmod{\mathfrak nJ^2}.
+\]
+Applying \(X^2\) again gives \(X^4v\equiv\lambda^2j^2v\)
+modulo \(\mathfrak nJ^3\) for \(v=h,j\). The two terms in
+\(hj^2\) cancel for \(v=j\). But \(X^mv\equiv b^2j^2v\)
+there by the sign square. For \(m\ge8\) the left side is
+zero modulo \(\mathfrak nJ^3\). For \(m=4\) subtract the
+two expressions. In either case \(j^2J\subset\mathfrak nJ^3\)
+by hypothesis. Since \(h^2\in\mathfrak nJ^2\), Nakayama gives
+\(J^3=0\). The layers are killed by \(X^2\), so are modules
+over \(L\) with at most two generators each, since
+\(h^2=k_{12}j\) and \(k_{12}\in\mathfrak n J\).
+The ordinary polynomial leaves at most \(2|P|\) dimensions
+modulo \(J\). This proves the claimed upper bound in every \(S\).
+
+\stage{III. Two free layers in the Hecke block}{pr:lower}
+Now work in \(A\). Part II gives \(T_2J\subset J\), so
+Theorem~\xref{th:frickecancel} gives the first reading on the
+chosen trace component. It remains to show why this one reading
+suffices for both generators.
+Put \(u=U(I)+1\), the sign difference attached to \(I\). This sign
+is allowed since \(c^{m/2}\ne1\) and the Fricke product maps
+to 1. Sign freeness applies to \(A\). The quotient \(A/J\)
+has dimension \(2|P|\) by the class quotient and the upper
+bound. On each of its two copies of the regular class module
+the sign permutes the class basis in pairs by \(c^{m/2}\).
+Thus \(A/J\) is free over the sign algebra. The sequence splits
+over that algebra, and \(J\) is projective, hence free.
+Since \(X^{m/2}J\subset J^2\) and \(X^2J^2=0\),
+\[
+ uJ\subset J^2\subset\ker(u|_J)=uJ .
+\]
+Multiplication by \(u\) therefore identifies \(M=J/J^2\)
+with \(J^2\) over \(L\). The scalar reading gives an \(L\)-linear
+map \(M\to L\) sending \(h,j\) to \(1,0\).
+In a relation \(ph+qj=0\) this gives \(p=0\). Then \(q\)
+kills \(hj,j^2\), hence \(J^2\), hence \(M\) by the sign
+isomorphism. Evaluating at \(h\) gives \(q=0\). This proves
+both bases. In particular multiplication by \(j\) identifies the
+first with the second. The ordinary class quotient has a socle
+line, since it is a monic quadratic extension of a local complete
+intersection with a double root on the residue field. The socle of
+\(A\) maps into that line and meets \(J\) inside \(J^2\)
+by the kernel of \(u\). Its intersection has dimension at most
+two since \(L\) is a complete intersection. The multiplicity
+bound forces type three. The dimension attains the upper bound
+in every sufficiently deep \(S\), hence also on the finite
+quotient \(S_*\) of Theorem A.1 (Paper 1) with
+all signs retained. This proves integral equality.
+
+\stage{IV. Recovering the products}{pr:products}
+If \(P=\langle c\rangle\), the displayed presentation in the
+theorem is already a recipe. For a general \(P\) we must also
+determine how the relations in \(\mathcal D\) lift to \(C\).
+The key is that two lifts of a class element that agree modulo
+\(J^2\) have equal squares, since \(J^3=0\). We can therefore
+work first with a square-zero extension.
+
+\emph{The finite linear system.}
+For clarity, \(\beta_i\) and \(\beta_c\) denote the corrected level
+operators above. The scalar \(b\) is the unit reading, and
+\(k_{12}\) is the upper right inertia entry. Our unknown is a
+cocycle with values in the first kernel layer. It will determine
+the products because multiplication by \(j\) identifies the
+layers.
+Write \(\tilde x\) for the polynomial in the \(Y_i\)
+representing \(x\) in the box of exponents \(<n_i\).
+This polynomial is known by the class model, with the
+Frobenius orientations fixed there.
+The \(Y_i\) give a section of \(C/J^2\to\mathcal D\)
+since \(Y_i^{n_i}=\beta_i^2\). In this split extension by \(M\),
+\(X^2=\tilde x^2\) by squaring and \(x^2M=0\). Therefore
+\[
+             C/(X^2,J^2)=L\oplus M,\qquad M^2=0 .
+\]
+In particular no part of \(M\) is lost, even when \(x\) is
+a dependent parameter.
+
+Fix matrix coordinates over the splitting field. For complex conjugation
+with matrix \(D_c\) set
+\[
+ a_0=\Tr(RD_c),\qquad D_*=(D_c+a_0 I)/(1+a_0).
+\]
+In the eigenbasis of \(R\) the diagonal entries of \(D_c\) are
+both \(a_0\) since its trace is zero. Thus \(D_*^2=1\) and
+\(D_*R D_*=R^{-1}\). The denominator is a unit since
+\(a_0\) has zero residue. The matrices \(I,R,D_*,RD_*\)
+form a basis by reduction and have the constant multiplication
+table of their reductions. Transport the associated matrix units
+by choosing a basis on the first summand and carrying it to the second by the corresponding matrix unit. We may therefore take \(R,D_*\) to be their
+residual matrices. In this basis every group matrix has entries
+of its genus degree by the trace pairing, since \(R,D_c\) have
+degree zero. In particular \(h,j,k_{12}\) are invariant.
+
+Let \(\rho_0\) be the known induced model over \(L\) in these
+coordinates. It can be formed over the splitting field and brought down
+using the trace pairing just described. At 2 it is unramified
+and \(\rho_0(\sigma)=(1+x)I\) since \(c^2=1\) there.
+Solve for
+\[
+       \rho_1=(1+\phi)\rho_0,\qquad
+       \phi\in Z^1(G_{\Q},M\otimes_L\mathfrak{sl}_2(L))
+\]
+with action by conjugation through \(\rho_0\). Use the following
+affine linear conditions.
+\begin{enumerate}
+\item Keep \(R,D_*\) constant. Prescribe
+\(\Tr\rho_1(\operatorname{Frob}_{\ell_i})=\bar T_{\ell_i}(1+Y_i)\) for each \(i\).
+If \(Y_0=X\), use instead at index zero the trace
+\(1/(1+X)\) on the matrix product \(F'R\).
+Prescribe the first diagonal and lower left entries of
+\(\rho_1(\tau)-I\) to be \(h,j\).
+\item Require no ramification outside \(2N\) and
+\(\rho_1(\tau_v)^2=I\) for tame generators at \(v\mid N\),
+with wild inertia trivial.
+\item At 2 require the binary coefficients of \(\phi\) to be
+Kummer characters of units. They are characters since the local
+action on the coefficients is trivial.
+\end{enumerate}
+
+For a prescribed \(R\) we fix the lifted rotation, and conversely.
+An expression with \(R\) is evaluated using its two spectral
+projectors. It does not require \(R\) to be a group element.
+For finiteness let \(E\) be the field cut out by \(\rho_0\).
+Adjoin to \(E\) the square roots of all classes with even
+valuations outside \(2N\). This is a finite Galois extension of
+\(\Q\), by finiteness of the class group and finite generation
+of the units with these primes inverted. The restriction of
+\(\phi\) to \(G_E\) is additive and unramified elsewhere, so
+the resulting finite group suffices. Choose the rotation lift by
+a sufficiently large power of two congruent to one modulo \(n\),
+as above.
+
+Existence follows from the actual representation. For the last
+condition kill the scalar by the unramified quadratic extension
+at 2. Over that base the restriction of \(\rho_1\) is \(1+\phi\).
+The representation on \((L\oplus M)^2\) is finite
+flat by the lattice argument of Section~\xref{sec:rows} applied to this finite
+quotient of the trace ring. Extending coefficients just takes copies on underlying
+binary spaces. Apply the finite flat test (Lemma~\xref{lem:flattest})
+to read each binary coordinate of \(\phi\) as a unit class.
+Valuation parity descends through the unramified extension.
+
+To prove uniqueness, take the difference of two solutions at
+its first nonzero layer for the radical filtration over \(L\).
+A coordinate over the splitting field gives a residual trace-zero
+cocycle. Its values on the two prescribed inertia entries vanish.
+By the tangent calculation these entries detect the projected
+unit and the scalar class of \(-1\), leaving only the positive
+genus characters modulo coboundaries. The prescribed traces
+detect all these characters on the \(d_i\), so the difference
+is a matrix coboundary. The infinitesimal conjugating
+matrix must commute with \(R,D_*\), both fixed by the
+normalisation. It is scalar, hence even the cocycle is zero.
+This contradicts the choice of layer.
+
+\emph{From the solution to a presentation.}
+All the following data in \(M\) can now be read from \(\rho_1\).
+Read \(k_{12},\beta_i,\beta_c,X-\tilde x\) modulo \(J^2\), using the free inertia
+coinvariant line for the level values. In reading any element
+of \(J\), the additional quotient by \(X^2\) loses nothing
+because of the section. Put \(W=s/V\) and
+\[
+                 \mathsf D_F=F'/V-I-WR^2.
+\]
+This matrix belongs to \(M_2(J)\), since \(F'\) commutes with
+\(R\) modulo \(J\) and \(\Tr(F'R)=V\). Denote its upper and lower
+off-diagonal entries modulo \(J^2\) by \(l_*,g_*\).
+Multiplication \(\mu\) of two elements in \(M\) is now known
+in the basis \(hj,j^2\), since \(h^2=k_{12}j\).
+
+In the eigenbasis of \(R\) let \(\Delta_F\in J^2\) be the product
+of the off-diagonal entries of \(\mathsf D_F\), computed by \(\mu\).
+The product is unchanged on exchanging the two eigenlines.
+In this basis \(\mathsf D_F\) has zero diagonal by its
+traces against \(I,R\). Taking the determinant of \(F'/V\) gives
+\[
+ W+W^2=X^2+\Delta_F,\qquad
+ W=\Delta_F+\sum_{i\ge1}X^{2^i}.
+\]
+The sum stops before \(2^i\ge m+2\) since \(X^m=\beta_c^2\).
+In particular \(W\) acts by \(X^2\) on \(J\).
+
+Let \(P_0,E_0\colon M\to J^2\) be the actions of \(X^2,e/V\).
+Both multipliers kill the second layer. The ordered equations read
+\[
+ \begin{aligned}
+ E_0(h)&=P_0(k_{12})+k_{12} g_*, & E_0(j)&=P_0(h)+h g_*,\\
+ P_0(h)+h l_*&=E_0(k_{12})+P_0(k_{12}),&
+ P_0(j)+j l_*+P_0(k_{12})+k_{12} g_*&=P_0(h).
+ \end{aligned}
+\]
+Each product of two elements of \(M\) uses \(\mu\). This system is
+invertible over \(L\). Modulo its maximal ideal \(k_{12}\) vanishes,
+and the last two equations first determine \(P_0\), then the
+first two determine \(E_0\). Since the lower diagonal entry of
+\(R\) is zero, the action of \(Z\) is
+\[
+                   Z_0(v)=E_0(v)+(l_*+g_*)v .
+\]
+
+For a presentation in \(Y_i,h,j\), use
+\(Q_X=\tilde x^2+\mu(X-\tilde x,X-\tilde x)\)
+for \(X^2\). This is an equality in \(C\), since the error
+in the reading of \(X-\tilde x\) lies in \(J^2\). With
+\(J=(h,j)\) impose
+\[
+ \begin{gathered}
+ J^3=Q_X J^2=0,\qquad h^2=k_{12}j,\qquad
+ Y_i^{n_i}=\beta_i^2,\qquad Q_X^{m/2}=\beta_c^2,\\
+ Q_Xh=P_0(h),\qquad Q_Xj=P_0(j).
+ \end{gathered}
+\]
+For \(A\) adjoin \(Z\) with
+\[
+  ZJ^2=0,\qquad Zh=Z_0(h),\qquad Zj=Z_0(j),\qquad
+  Z^2=WZ+W+Q_X .
+\]
+The last equation is the ordinary polynomial divided by \(V^2\).
+All coefficients in the kernel products can be lifted arbitrarily
+from \(L\) on \(J^2\). Use \(Q_X\) also in the expression for \(W\). The presentations
+span at most \(|P|\) and \(2|P|\) words modulo \(J\).
+Each layer is generated over \(L\) by at most two elements,
+since \(Q_X\) kills both layers and \(h^2=k_{12}j\) with \(k_{12}\)
+in the radical times \(M\). Thus the proved lengths give equality.
+
+In the cyclic case \(Y\) and \(X\) have the same
+linear term in the quotient parameter. Thus \(Y^2\) and
+\(X^2\) act identically on \(J\) by \(J^3=X^4J=0\).
+On both layers \(L\) becomes the algebra of dual numbers in \(Y\) over the splitting field.
+The genus grading has odd unit \(1+Y\) and
+\(h,j\) have degree zero by the normalisation above.
+The invariant part of \(L\) consists of constants. Since
+\(Y^2\) has degree zero, the two displayed congruences for
+its action on \(h,j\) are exact in the basis \(hj,j^2\).
+The resulting matrix is \(\lambda\) times an invertible
+one.
+
+\stage{V. Why the cyclic case needs only two coefficients}{pr:cyclic}
+When \(P=\langle c\rangle\), the genus grading just used
+also removes the unknown higher terms from the Frobenius matrix.
+We change the Frobenius matrix first and then shift \(Z\).
+These choices give the coordinates of the statement.
+Replace \(F\) by \(F'=F(1+\gamma H)\) and now use
+\(V=\Tr(F'R),\ X=1+1/V,\ W=s/V\). This removes the
+linear term of the lower left entry without changing the trace,
+determinant, ordered equations or dihedral image. The actions of
+\(X^2\) above are unchanged. The sign square gives \(X^m=b^2j^2\)
+since \((\mathfrak n J)^2=0\) and \(h^2=0\). Indeed
+\(k_{12}\) is invariant with zero linear term, so it vanishes
+in \(J/J^2\). The same invariance applies to
+\(\mathsf D_F=F'/V-1-WR^2\) since \(F',V,s\) have the same genus
+degree. Its upper and lower off-diagonal entries in the first
+layer are therefore \(\lambda j,0\). Its trace and its pairing
+with \(R\) are zero. Hence the determinant correction
+\(\Delta_F\) above is \(\lambda^2j^2\), and
+\[
+ W+W^2=X^2+\lambda^2j^2 .
+\]
+This gives the stated polynomial since \(X^{m+2}=0\).
+The four ordered equations above now give
+\(E_0(h)=0,\ E_0(j)=X^2h\), so \(1+T_2/V\) acts on \(J\)
+as \(X^2\). Put \(Z=1+T_2/V+W\). It kills \(J\) and the
+ordinary quadratic gives the claimed equation.
+Modulo \((h,j)\) at most \(2m\) words remain, and the two
+layers add at most four each, using \(1,X\) as coefficients.
+The proved lengths show completeness.
+\end{proof}
+
+\subsection{The cubic test in every position of the dyadic class}\label{sec:twofactors}
+
+We spell out the specialisation to cubic fields. It gives
+binary coordinates for the examples below. Keep the notation
+of Section~\xref{sec:negative}, with \(n=3\), let \(m=|c|\), and take
+\(L=\mathcal D/(c+c^{-1})\). Thus
+\(L_{\F_4}=\F_4[P/\langle c^2\rangle]\).
+For a set \(I\) of level primes write \(U(I)=\prod_{p\in I}U_p\)
+and let \(\epsilon_p\) be the nonsquare bit of the chosen fundamental
+unit at the ramified cubic place at \(p\).
+
+\begin{corollary}[Reconstruction from a marked dyadic class]\label{th:position}
+Suppose \(K\) has odd class number and a norm \(-1\)
+fundamental unit \(\eta\) with ordered dyadic residues
+\(1,7,1\) or \(5,7,5\) modulo 8. Suppose \(m\ge4\), and
+that for some \(I\) the ramified classes multiply to
+\(c^{m/2}\) and \(\sum_{p\in I}\epsilon_p=1\) in \(\F_2\).
+Then \(T_2J\subset J,\ J^3=0\), and freely over \(L\)
+\[
+      J/J^2=Lh\oplus Lj,\qquad J^2=Lhj\oplus Lj^2 .
+\]
+In particular
+\[
+ \dim C=|P|+8|P|/m,\qquad
+ \boxed{\dim A=2|P|+8|P|/m},\qquad t(A)=3 .
+\]
+The refined comparison of Theorem~\xref{th:comparison} is an
+integral isomorphism. A finite linear system over \(\F_2\)
+determines presentations of both algebras from the field data.
+\end{corollary}
+
+Only the lengths are asserted to depend on \(|P|,m\) alone.
+Section~\ref{sec:marked} shows why the multiplication needs more information.
+For comparison, Deo and Wiese \cite[Theorems 1.1 and 1.5]{DW}
+give criteria for a deformation to be dihedral. Their number
+field criterion excludes ramification at the residue characteristic.
+For the prime-level bounds of Kedlaya and Medvedovsky
+and Taylor see Section~\xref{sec:normal}.
+
+\begin{proof}
+Apply Theorem~\ref{th:oddorder} with \(n=3\) and the unramified
+cubic character of Section~\xref{sec:negative}. Number the exceptional
+residue second. Since \(S_0+S_1+S_2=0\), the two patterns both
+give \(\mathsf D_{\eta}=S_{\rm exc}\) and \(a=1\). The dyadic Frobenius matrix
+\(G\) is zero for \(171\) and equals \(\mathsf D_{\eta}\) for \(575\). Thus
+\(\lambda=0\) in both cases. At a level prime \(t_1=1\).
+The norm of the unit modulo \(p\) is its simple residue times
+the square of its ramified residue. Its norm being \(-1\),
+the simple nonsquare bit is \(\xi(p)\). Hence
+\[
+      d_p=\xi(p)+\epsilon_p,\qquad b=\sum_{p\in I}\epsilon_p .
+\]
+The two alternatives of the theorem both reduce to \(b=1\).
+This explains the need for the correction in \(b\). With three
+distinct residues the same cancellation holds but \(\lambda=1\)
+for \(135\), so the \(m=4\) test instead requires \(b=0\).
+
+For the binary presentation take the order-three lift itself
+for \(R\), with matrix
+\(\left(\begin{smallmatrix}1&1\\1&0\end{smallmatrix}\right)\).
+Use \(F'=F\) for \(171\) and \(F'=F(I+H)\) for \(575\).
+In the latter case \(G=\mathsf D_{\eta}\), so this removes the nonscalar first
+order. It preserves determinant, trace and the ordered equations
+by \(H^2=0,\ FH=T^{-1}H,\ \Tr H=0\). It also preserves the
+class image and the genus degree. In the system above use \(F'\)
+in \(V,X,Z,\mathsf D_F\), with \(Z=1+T_2/V\), before the optional cyclic
+change of \(Z\). In particular \(X^2J\subset\mathfrak nJ^2\)
+by the congruences with \(\lambda=0\).
+
+All trace coordinates are now binary. Take \(Y_i=T_{\ell_i}+1\)
+with the good primes inert in the cubic and reading \(d_i\)
+up to inversion, or \(Y_0=X\) if \(d_0=c\). The \(Y_i\) give
+the truncated polynomial presentation of the descended class
+algebra by faithful scalar extension. The matrix normalisation
+uses the binary basis \(I,R,D_*,RD_*\). Thus the system and its
+unique solution descend to \(\F_2\), even though descent on the
+original group basis includes inversion.
+\end{proof}
+
+\subsection{A closed presentation with one higher cyclic factor}\label{sec:single}
+
+\begin{corollary}[One higher cyclic factor]\label{prop:elim}
+Suppose \(D=-N\) and \(d\ge1\). Assume the following field conditions.
+\begin{enumerate}
+\item \(P\simeq C_m\times C_2^{d-1}\), \(m=2^f\ge4\), and \(c\)
+has order \(m\). In this corollary write \(n=m/2\).
+\item The cubic class number is odd and a fundamental unit of norm
+\(-1\) has residues \(1,1,7\) modulo 8 above 2 in some order.
+\item The \(d+1\) level rows in \(\mathcal Y\) are independent.
+\end{enumerate}
+Then
+\[
+ A\simeq E_{d-1}\otimes_{\F_2} B[X]/(X^2+W+W^2)
+\]
+where the complete presentation of \(B\) on \(W,Z,a,b\) is
+\[
+ \begin{gathered}
+ W^{n+1}=W^nZ=0,\qquad Z^2=WZ+W^2,\\
+ Wa=Wb=Za=Zb=0,\qquad a^2=b^2=W^n .
+ \end{gathered}
+\]
+In particular \(ab,W^n\) are independent. The length is
+\(2^d(m+4)\), the type three and the Hilbert series
+\[
+ (1+z)^d\left(\sum_{j=0}^{m-1}z^j+2z+z^2+z^m\right).
+\]
+
+The refined map of Theorem~\xref{th:comparison} is an isomorphism.
+\end{corollary}
+
+\begin{proof}
+
+Choose a set \(I_0\) representing \(c^{m/2}\). Its complement
+represents the same class. Both sums of level rows kill the
+positive genus divisors since \(c^{m/2}\in P^2\). The two sums
+are independent by the row hypothesis and the sets are nonempty
+and disjoint. They therefore span the plane of \(h_0,b_0\) in
+Section~\xref{sec:units}. At least one reads the unit nontrivially.
+Corollary~\ref{th:position} gives the integral comparison, type and
+\[
+  \dim A=2|P|+8|P|/m=2^d(m+4).
+\]
+It remains to identify the generators and check that the closed
+presentation attains this length.
+
+\emph{Removing the elementary directions.}
+Choose \(d-1\) ramified classes independent modulo \(P^2\). They
+generate a complement to \(\langle c\rangle\) in \(P\), since their
+images span \(L_0=\operatorname{im}(P[2]\to G)\) complementary to
+the class of \(c\). Project onto \(L_0\) along \(c\). Killing their
+level shifts identifies the resulting \(C',A'\) with the degree-zero
+subalgebras for this projection. In particular
+\(A=E_{d-1}\otimes A'\). On the target the same operation kills
+the complement and leaves the cyclic group algebra. The last two
+ramified classes agree there by the product relation and generate
+the remaining 2-torsion. Both map to \(c^n\). Write \(u,v_0\) for
+their shifts. The remaining grading on \(A'\) is by the line of
+\(c\), with odd projection a derivation \(\partial\).
+
+\emph{Three trace coordinates.}
+The level rows together with \(z_0\) form a basis of \(\mathcal Y\)
+by their restrictions to the genus divisors and the independence
+hypothesis. Modulo the chosen \(d-1\) rows the remaining two span
+the plane of \(h_0,b_0\). Number the exceptional unit residue second.
+Then the inertia rows are \(h_0,h_0+b_0,h_0\), and the three
+Frobenius rows are all \(z_0\). Write \(\mathfrak n=\m_{C'}\).
+After applying the quotient to the representation, we have
+\[
+ H=\begin{pmatrix}h&k_{12}\\j&h\end{pmatrix},\qquad
+ F=I+\begin{pmatrix}z&l\\g&z+s\end{pmatrix},\qquad
+ s=\Tr F=T_2+T_2^{-1}.
+\]
+Thus \(h,j,z\) represent \(h_0,b_0,z_0\) and
+\(k_{12},l,g,s\in\mathfrak n^2\). This only uses the row surjection.
+
+Choose \(R\) of order three lifting a residual 3-cycle by raising
+a lift to a sufficiently large power of two in the finite
+image. This kills its genus degree. It comes from the quadratic
+subgroup and has trace 1 since \(R^2+R+I=0\). Put
+\[
+ v=\Tr(FR),\qquad w=v+1,\qquad E=T_2+v .
+\]
+The units \(v,T_2\) are odd for the remaining grading. Indeed
+traces are homogeneous by Chebotarev in the joint finite
+representation and genus quotient. The degrees here already
+lie on the line of \(c\) before projection. Also
+\(w\equiv z\bmod\mathfrak n^2\).
+
+In the cyclic target over \(\mathbb F_4\) put \(x=c-1\).
+There \(F,R\) commute, \(F\) has trace \(c+c^{-1}\), and \(H\)
+vanishes. This follows from the trace comparison above. The order-three element has eigenvalues
+\(\zeta,\zeta^2\), so \(\theta(v)=\zeta c+\zeta^2 c^{-1}\) up to
+interchanging them. Thus \(\theta(w)\equiv x\bmod x^2\). Powers
+through \(m-1\) give a basis of the descended target by scalar extension.
+
+Take \(a,b\) lifting the remaining two level rows and killing their
+images in the dihedral quotient by subtracting combinations of
+\(w^2,\ldots,w^{m-1}\), possible since \(\theta(u)=\theta(v_0)=x^n\).
+For instance start with \(u,v_0\) themselves. The row bound gives
+\(\mathfrak n=(w,a,b)\). For \(J=(a,b)\subset C'\) we have
+\[
+  u+a=w^n r+P_1,\qquad v_0+b=w^n r'+P_2,
+  \qquad r,r'\in1+\mathfrak n,\quad P_i\in\mathfrak nJ .
+\]
+Indeed our specific subtractions have leading coefficient 1 at
+degree \(n\), and one may take \(P_i=0\) for these choices.
+Squaring the first equation gives \(w^m\in J^2\). Thus
+\(C'/J\) has length at most \(m\), forcing equality and
+\(J=\ker(\theta|_{C'})\). In particular \(\partial J\subset J\).
+Moreover \(J\cap\mathfrak n^2=\mathfrak nJ\), by reducing the
+pure polynomial in \(w\) modulo \(w^m\). Consequently \(J=(h,j)\)
+by Nakayama and \(k_{12}\in\mathfrak nJ\).
+
+\emph{Annihilating the kernel.}
+The kernel in \(C'\) is the image of the original kernel,
+since the class algebra is quotiented by the images of precisely
+the same level shifts. Thus \(J^3=0\). In the notation of
+Corollary~\ref{th:position} we may use the same order-three
+lift for \(R\), so \(w=X/(1+X)\). The corollary gives
+\(w^2J\subset\mathfrak nJ^2\), hence
+\(\mathfrak n^2J\subset\mathfrak nJ^2\). Put \(e=T_2+1+z\).
+The ordered equations give \(eh=k_{12}g,\ ej=hg\), so \(eJ\)
+lies in \(\mathfrak n^2J\). As \(E+e=w+z\in\mathfrak n^2\),
+we obtain \(EJ\subset\mathfrak nJ^2\) as well.
+
+Now \(I=w^2J+EJ\) is a
+\(\partial\)-stable ideal of \(C'\) since \(\partial E=E\).
+For \(wq_0+q_1\in I\) with \(q_0\in J^2,q_1\in J^3\),
+differentiate modulo \(\mathfrak nJ^2\). As
+\(\partial w=1+w\), this gives \(q_0\in\mathfrak nJ^2\).
+Consequently \(I\subset w^2J^2+J^3\subset JI+J^3\), giving
+\(I\subset J^3\). Thus \(w^2J=EJ=0\). As \(w^m\in J^2\)
+and \(\mathfrak n^2J^2=0\), squaring the level comparisons gives
+\(w^{m+2}=0,\ a^2=b^2=w^m\).
+
+\emph{An exact equation for Frobenius.} Diagonalise \(R\) over
+\(\mathbb F_4\), using its two distinct constant eigenvalues.
+Both off-diagonal entries of \(F\) are in \(J\) by commutation
+modulo \(J\), and in \(\mathfrak n^2\) by its scalar first order.
+Each therefore lies in \(J\cap\mathfrak n^2=\mathfrak nJ\), so
+their product lies in \(\mathfrak n^2J^2=0\). Its diagonal
+entries \(d_1,d_2\) satisfy \(d_1d_2=1\). From
+\(s=d_1+d_2,\ v=\zeta d_1+\zeta^2 d_2\) we obtain over \(\mathbb F_2\)
+\[
+                     v^2+vs+s^2=1 .
+\]
+This choice of the trace \(v\) avoids a separate expansion at each
+new class-group order. Set
+\[
+ W=s/v,\quad Z=1+T_2/v,\quad X=1+1/v .
+\]
+The first two are invariant. The equations give
+\(X^2=W+W^2,\ Z^2=WZ+W^2\). In particular \(W\) is a polynomial
+in \(X^2\), by iterating \(W=X^2+W^2\) until the last power vanishes.
+It follows that \(WJ=ZJ=0\) and \(W^n=X^m=w^m\).
+
+Replace \(a,b\) by invariant lifts in \(J\). For \(a=a_0+a_1\)
+in even and odd parts take \(a_0+a_1/v\). This changes \(a\)
+by an element of \(wJ\) and preserves its square. Likewise for \(b\).
+They still generate \(J\), and \(C'\) is generated by \(w,a,b\) by the cotangent bound. The invariant presentation has \(W^nZ=0\) since \(W^n\in J^2\).
+The proposed algebra surjects onto \(A'\), since \(v=1/(1+X)\)
+recovers \(w\) and \(Z\) recovers \(T_2\). The relations for
+\(B\) leave at most the \(m\) words \(W^i,W^i Z\) with \(i<n\)
+and the four words \(W^n,a,b,ab\). The monic equation in \(X\)
+at most doubles this number. Equality follows from the length
+just proved and \(A=E_{d-1}\otimes A'\).
+
+For the filtration take the words \(1,X,\ldots,X^{m-1}\) and
+their products with \(Z\), then \(a,b,X^m,ab\) and their products
+with \(X\). These span by the relations, and the length gives
+independence. Reduction never lowers total degree in \(X,Z,a,b\),
+using \(W=X^2+X^4+\cdots\) and \(X^mZ=0\). Tensoring with
+\(E_{d-1}\) gives the asserted Hilbert series.
+\end{proof}
+
+\paragraph{Finite examples.}
+The field checks in \texttt{check\_one\_cyclic\_factor.py} give
+the following instances. They include certification of the class
+groups, the order of \(c\), the unit residues and the level rows.
+The last column follows from the corollary.
+\[
+ \begin{array}{c|l|r|c|c|r}
+ N&\text{polynomial}&h(K)&P&m&\dim A\\\hline
+ 12599& x^3+23x-8&1&C_{16}&16&40\\
+ 23991& x^3-x^2+28x+96&13&C_{16}\times C_2&16&80\\
+ 38519& x^3-x^2+18x+64&7&C_{32}&32&72
+ \end{array}
+\]
+For \(m=4\) the two independent classes above are \(X^5,Xab\).
+The proof uses no modular-symbol dimension or theta witness for
+this independence.
+
+\subsection{Which finite data determine the block?}\label{sec:transfer}
+
+The calculation in Section~\ref{sec:reconstruct} gives a sufficient quotient of
+the Galois group. Its markings matter. We specify them to
+distinguish determining an algebra from recovering its inputs.
+
+Let \(E\) be cut out by the truncated dihedral model \(\rho_0\)
+in Corollary~\ref{th:position}. Let \(\Gamma\) be the Galois group
+over \(\Q\) after adjoining to \(E\) square roots of all classes
+of even valuation outside \(2N\). Use the following marks.
+\begin{itemize}
+\item Keep \(P,c\), its chosen generators and the model \(\rho_0\)
+on \(\Gamma\), with the coefficient algebra identified by the
+chosen trace parameters. Record their full dihedral
+images and that of \(X\) in \(\mathcal D\), including the
+orientations in the class model. Mark the elements for \(R,D_c\) and
+the chosen good Frobenius elements.
+\item Mark the local images at 2, the elements for \(\tau,\sigma\)
+and which lift \(F'\) is used. Mark also the subspace of
+binary characters on the dyadic image whose pullbacks are
+unit classes. Equivalently require vanishing on the image of \(5\)
+under local reciprocity.
+\item For each level prime keep the images of wild inertia,
+a tame generator and a Frobenius lift. Retain the subsets
+\(I,I_i\) and their matching with the class data.
+\end{itemize}
+
+\begin{theorem}[Transfer from marked finite quotients]\label{th:transfer}
+Within Corollary~\ref{th:position} the following assertions hold.
+\begin{enumerate}
+\item An isomorphism of the marked data above gives isomorphisms
+of \(C,A\) preserving \(Y_i,h,j,Z\).
+\item For transfer of the actual operators, start instead from
+the field cut out by the \emph{full} dihedral model over
+\(\mathcal D\). Perform the same Kummer adjunction twice,
+using the new field at the second step. In this quotient
+mark the dihedral model, inertia subgroups at the level
+primes, and the homomorphism from \(G_{\Q_2}\) up to
+conjugacy. An isomorphism respecting these marks identifies
+the full blocks with \(T_2\) and their odd trace subalgebras.
+It identifies the traces at any matched good Frobenius
+elements, and the level operators for matched Frobenius
+lifts at the corresponding level primes.
+\end{enumerate}
+\end{theorem}
+
+\begin{proof}
+A binary character of the dyadic image pulls back to a
+quadratic character of \(\Q_2\). The unramified quadratic
+extension is given by 5. Its norm subgroup consists of
+elements of even valuation. By symmetry of the Hilbert
+symbol the characters arising from unit square classes are
+exactly those vanishing on the image of 5 under reciprocity.
+
+Transport the cocycle along the first isomorphism. The
+normalisation fixes its matrix coordinates. Uniqueness in
+Corollary~\ref{th:position} identifies the two solutions, so
+the level readings, \(k_{12},\mathsf D_F\) modulo the second layer and
+\(X-\tilde x\) modulo that layer agree. The determinant and
+the four ordered equations give identical presentations,
+including \(Q_X\). This preserves the ordinary coordinate
+\(Z\). Recovering \(T_2=V(1+Z)\) also requires the value of
+\(V\) beyond its square and its first-layer reading.
+
+For the second assertion use the universal pair modulo 2,
+which lives over \(A\) by Corollary~\ref{th:position}. Its
+reduction modulo \(J\) is the dihedral model by the trace
+pairing. The kernel over this model lies in \(1+M_2(J)\),
+with successive elementary abelian quotients modulo
+\(1+M_2(J^2)\) and then 1, since \(J^3=0\). Thus the two
+Kummer steps suffice. At each step a quadratic extension
+unramified outside \(2N\) has even valuations away from these
+places. The entire tower is Galois over \(\Q\).
+
+Pull the universal pair across the marked isomorphism.
+In characteristic two the fixed cyclotomic determinant reduces
+to one. The inertia traces agree, and the actual local
+representation at 2 is unchanged up to conjugacy. Thus
+finite flatness and both refined equations hold with the
+same parameter. Universality gives a map of blocks in the
+opposite direction. The inverse transport gives its inverse
+by uniqueness, aligning the residual bases. The odd
+subalgebras are generated by all group traces by Chebotarev.
+The parameter reduces to \(T_2\), and the free coinvariant
+lines recover the matched level operators.
+\end{proof}
+
+The second marking is finite. For instance one can record
+the images of generators of the relevant local quotient
+together with its quotient map. An abstract local subgroup
+alone would not test finite flatness. The assertion gives
+sufficient data, without claiming their recovery from the
+block or an integral transfer.
+
+\Needspace{10\baselineskip}
+\subsection{Two characters of the same extension}\label{sec:orbits}
+
+\begin{theorem}[Two actions at one level]\label{th:orbit17}
+Let \(N=354871=11\cdot32261\). Take the two orbits of
+order-17 characters of the class group of \(k_0=\Q(\sqrt{-N})\),
+up to inversion and coefficient Frobenius. Both cut out the
+same extension. Both blocks over \(\F_{16}\) have length 16
+and type three, with \(\dim C=12\). Put \(t=\bar T_7\)
+and \(Y=T_7/t+1\). Then
+\[
+\begin{array}{c|c|c}
+ \text{minimal polynomial of }t&
+ \operatorname{rank}(Y^2:J/J^2\to J^2)&
+ \dim\mathfrak m_A^2/\mathfrak m_A^3\\\hline
+ T^4+T+1&0&5\\
+ T^4+T^3+T^2+T+1&4&4
+\end{array}
+\]
+The same ranks hold for \(X^2\) after scalar extension.
+Even the unmarked algebras stay distinct over the algebraic closure.
+\end{theorem}
+
+\begin{proof}
+\emph{The field and the marks.}
+See \texttt{check\_order17\_orbits.py} for the finite calculations. The quadratic class group
+is cyclic of order 476. In one choice of generator the
+exponents at \(2,32261,7\) are \(17,238,453\), respectively.
+Thus all order-17 characters kill the dyadic class, \(P=\langle
+c\rangle\) has order four and \(I=\{32261\}\) represents \(c^2\).
+Since \(2^4=-1\bmod17\), the sixteen faithful characters
+of this quotient give two orbits.
+
+Appendix~\ref{app:certificate} identifies the reflection field,
+proves its class number odd and specifies the ordering of its
+seventeen embeddings. It uses no Hecke data. We now hold this
+field and its unit fixed.
+
+\emph{Changing only the character.}
+The square of Frobenius at 7 moves one edge. Take it as \(r\)
+and write \(z=\zeta^2\), so \(z+z^{-1}=t^4\).
+The first unit of the checker has the following residues
+modulo eight in the polygon order of the certificate.
+\[
+                  1,7,5,3,5,5,1,5,5,5,1,1,1,1,3,1,1 .
+\]
+At 32261 precisely distances five and six give nonsquares.
+The checker uses the same quadratic factor to order the
+dyadic roots and the pairs at the ramified prime. For
+\(E=(\mathsf D_{\eta})_{12}, H=G_{12}\) put \(A_0=E^{17}\). Inversion on the
+roots is sixteenth powering. Thus
+\[
+ \lambda=(EH^{16}+HE^{16})/A_0,\qquad
+ b=(z^5+z^{-5}+z^6+z^{-6})/A_0^8 .
+\]
+Reducing modulo the two factors of \(\Phi_{17}\) in the order
+of the table gives
+\[
+\begin{array}{c|c|c|c}
+ \text{polynomial of }z & A_0 &\lambda& b\\\hline
+ T^8+T^5+T^4+T^3+1&z^6+z^5+z^2+1&0&z^7+z^4+z^3+z^2+z+1\\
+ T^8+T^7+T^6+T^4+T^2+T+1&z^5+z^4+z^2&A_0&1
+\end{array}
+\]
+Both rows have \(A_0\ne0\), \(b\ne0\) and \(b\ne\lambda\).
+Theorem~\ref{th:oddorder} applies with \(m=4\). The class of
+\(7\) generates \(P\) since its exponent \(453\) is odd. Thus the
+two columns of the action of \(Y^2\), in the bases \(h,j\) and
+\(hj,j^2\), are those of
+\[
+                \lambda\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\]
+In particular, under these cyclic hypotheses the rank is zero
+exactly when \(EH^{16}=HE^{16}\), equivalently \(H/E\in\F_{16}\).
+Otherwise the displayed matrix is invertible over \(L\) and the
+rank is four since \(\dim L=2\). The hypothesis on \(b\) ensures
+the presentation applies. It is \(\lambda\) that distinguishes
+the actions.
+
+To forget the operators, take the quadratic parts of the cyclic
+presentation. Since \(b\ne0\), the equation \(X^4=b^2j^2\)
+kills \(j^2\) modulo \(\m^3\). In both rows \(h^2,Zh,Zj,Z^2\)
+also vanish there. The equations for \(X^2h,X^2j\) kill \(hj\)
+precisely when \(\lambda\ne0\). No further quadratic parts arise,
+since every defining relation starts in degree at least two.
+Thus the common surviving monomials are
+\[
+                       X^2,\ XZ,\ Xh,\ Xj .
+\]
+Only the first row retains \(hj\) as a fifth quadratic class.
+
+In the second row \(hj\) has radical order \emph{exactly} three.
+Work in the polynomial ring truncated after degree three.
+Give a linear functional the values
+\[
+             hj\longmapsto 1,\qquad
+             X^2h,\ X^2j\longmapsto\lambda
+\]
+and zero on every other monomial. It kills both relations
+for \(X^2h,X^2j\), since it kills \(j^2\). It also kills
+the other defining relations and all positive-degree multiples
+of the relations. Indeed none of their quadratic terms divides
+\(X^2h\) or \(X^2j\), and the other cubic terms involve
+\(Z\) or belong to \((h,j)^3\). Thus the functional descends
+to \(A/\m^4\) after scalar extension and detects \(hj\).
+This proves the distinction in Section~\ref{sec:intro} from
+the field alone.
+\end{proof}
+
+\paragraph{A modular-symbol calculation of the quadratic dimensions.}
+We check the last column independently of the unit and length calculations. In
+\texttt{check\_354871\_symbols.py} the relative Manin space
+has binary dimension \(64525\). Both elliptic stabilisers are
+excluded at \(11\). Cut successively by the primary spaces for
+\(T_2+1,T_3\) and the product of the two displayed quartics
+at \(T_7\). The dimensions are \(1369,265,256\).
+Here \(3\) is inert in the quadratic field and \(2\) has
+trivial residual Frobenius. The last cut removes the boundary.
+Each quartic leaves dimension \(128\).
+
+On either space \(T_7^{256}\) generates the residue field
+inside the operator algebra. Subtract the corresponding
+field values from the operators at \(2,3,5,7,11,13\).
+The shifted products with field scalars span binary dimension
+\(64\), attaining half the homology dimension. Indeed the
+primary summand lifts integrally by idempotent lifting and
+in characteristic zero the two conjugate copies give this
+upper bound by coefficient duality. Thus the local image is
+the full reduction, as in Appendix~\xref{app:symbols}.
+Spanning successive radical powers gives, in table order,
+\[
+            (1,4,5,3,2,1),\qquad (1,4,4,3,3,1)
+\]
+over \(\F_{16}\). This checks the unmarked distinction.
+The ranks on \(J\) and the position of \(hj\) use the
+arithmetic identification above.
+
+\subsection{Four blocks from the same calculation}\label{sec:examples}
+
+Changing the character can alter the algebra at a fixed level.
+Conversely, changing even the order of the character can leave
+the algebra unchanged. The last row below gives a separate test
+of the prediction by modular symbols (Appendix~\ref{sec:pencil}).
+
+\begin{corollary}[Four dihedral blocks]\label{cor:dihedral}
+Use the characters of the indicated orders from the fields
+in the proof. Write \(t=\bar T_v\) and \(Y=T_v/t+1\).
+\[
+\begin{array}{c|c|c|c|c|c|c|c}
+ N& n & k & v & m &\dim C & \dim A &Y^2J\\\hline
+ 2631&3&\F_2&5&16&24&40&J^2\\
+ 12599&3&\F_2&3&16&24&40&0\\
+ 6527&5&\F_4&7&16&24&40&0\\
+ 17831&7&\F_8&17&4&12&16&J^2
+\end{array}
+\]
+All four have type three and the refined integral comparison.
+Over \(\F_{16}\), the blocks at 12599
+and 6527 are isomorphic as algebras. The block at 2631 stays
+distinct over every common extension.
+At 6527 put \(Q_7=T_7^2+T_7+1\). In the Hecke algebra
+\[
+ T_5^2=Q_7^{16},\qquad Q_7^{17},\ Q_7T_5(U_{107}+1)
+                      \quad\text{are independent}.
+\]
+At 17831 put \(B=U_{1621}+1+Y^2\). Then \(Y^5,Y^3B\)
+are independent.
+\end{corollary}
+
+\begin{proof}
+Here are the field inputs, reproducible by
+\texttt{check\_dihedral\_fields.py}. For the last two rows take
+the reflection fields defined by
+\[
+ \begin{aligned}
+ &x^5-x^4+13x^3+9x^2-14x-40,\\
+ &x^7-2x^6+38x^5-140x^4+217x^3+14x^2-128x-1408 .
+ \end{aligned}
+\]
+Their groups are dihedral of orders 10 and 14, with one
+real embedding and field discriminants \((-N)^{(n-1)/2}\).
+Both class numbers are one. Inertia at each level prime
+is a reflection. Indeed these primes are prime to the group
+order and a nontrivial rotation would have discriminant
+exponent \(n-1\). Thus the quadratic subfield is \(k_0\)
+and the cyclic extension is unramified. The quadratic class
+groups are cyclic of orders 80 and 140. The exponents of the
+primes over \(2,p,v\) in a choice of generators are
+\((5,40,39),(7,70,89)\), respectively, with \(p=61,1621\).
+In particular \(I=\{p\}\) works for the class condition,
+and every primitive character gives this same extension.
+
+For the reproducibility of the local readings the checker
+gives a norm-one unit in each power basis. Fix the polygon
+of embeddings by taking a quadratic factor over the reflection
+field. Its two roots are the neighbours of the chosen vertex,
+and conjugating gives all edges. Since \(n\) is prime these
+edges form one polygon. Use the same factor locally at all
+places. The dyadic residues in cyclic order, followed by
+the nonsquare bits at \(p\) in order of distance from the
+simple prime, are
+\[
+\begin{array}{c|c|c|c|c}
+ N&(u_i\bmod8)&(\nu_{p,i})&\lambda& b\\ \hline
+ 6527 &(1,3,7,7,3)&(0,0,1)&0&t_2\\
+ 17831&(1,3,7,7,3,3,3)&(0,1,1,0)&t_2+t_3&t_1+t_2
+\end{array}
+\]
+For example, at 1621 the simple root is 436 and the double
+roots at distances one through three are \(249,308,847\).
+The factor at 436 reduces to \((x-249)^2\).
+At both levels \(\mathsf D_{\eta}=\sum_{i\ne0}S_i=S_0\), so \(a=1\).
+At 6527 the two Frobenius bits at distance one are equal.
+At 17831 exactly the pairs at distances two and three
+have unequal bits. The \(t_i\) for distinct positive distances
+are distinct and nonzero. Thus Theorem~\ref{th:oddorder}
+applies, including the inequality at \(m=4\).
+
+In both examples \(Y^m=X^m=b^2j^2\). Indeed the parameter
+change has leading coefficient one, \(X^{m+2}=0\), and
+\((\mathfrak nJ)^2=0\) since \(Y^2J^2=0\). Also
+\(\xi(p)=0\), so \(U_p+1+Y^{m/2}\equiv b j\bmod\mathfrak nJ\).
+At 17831 this gives
+\[
+             Y^3B=b\lambda Y(hj+j^2),\qquad
+             Y^5=b^2 Yj^2 .
+\]
+
+Here \(b\lambda\ne0\) by the unit calculation. In the free
+second layer, \(Yhj\) and \(Yj^2\) are independent over the
+coefficient field because \(1,Y\) form a basis of \(L\) after
+scalar extension. The two displayed products are related to
+them by an invertible triangular matrix.
+
+At 6527 the rotation at 7 moves a vertex by distance two,
+so \(t=t_1\) and \(b=t_2=t^2\). At 5 the simple root is zero
+and the adjacent pair has polynomial \(x^2+x+2\).
+Only this pair has nonsquare unit. Thus \(T_5\in J\) reads
+\(t j\) modulo \(\mathfrak nJ\). Since \(t^2+t+1=0\),
+\[
+ T_5^2=(t/b)^2Y^{16}=tY^{16}=Q_7^{16},\qquad
+ Q_7=tY+t^2Y^2 .
+\]
+The element \(U_{107}+1+Y^8\) lies in \(J\) and has
+\(h\)-coefficient one since \(107\equiv3\bmod4\).
+The correction \(Y^8\) kills \(J\). Hence \(Q_7T_5(U_{107}+1)\)
+has nonzero \(Yhj\)-coefficient, while \(Q_7^{17}\) spans
+the line of \(Yj^2\). Both independence assertions now
+follow from the second layer basis.
+
+For the first two rows take the cubics \(x^3-x^2+14x-8\)
+and \(x^3+23x-8\) of Section~\xref{sec:units}. Both have class number one.
+Their quadratic class groups have orders \(48,144\) and are
+cyclic. For \(p=877,293\) respectively the exponents at
+\(2,p,v\) are \((3,24,35),(3,72,137)\). The norm \(-1\)
+units have patterns \(135,117\). In each case centre the
+polygon at the unique odd inertia bit. Thus \(a=1\), and
+\(\lambda\) is the sum of the other two Frobenius bits, giving
+one and zero respectively. At \(p\) the simple and ramified
+bits are \(0,1\), so \(b=1\) in both cases. This proves the
+first two rows and brings pattern \(135\) into the reconstruction.
+
+For \(\lambda=0\) replace \(j\) by \(bj\) in the cyclic
+presentation to remove \(b\). This identifies the algebras at
+12599 and 6527 over \(\F_{16}\), which contains the third
+and fifth roots of unity.
+The coefficient of degree two in the radical Hilbert series
+is five when \(\lambda=0\) and four at 2631. Indeed the
+quadratic parts of the relations always kill
+\(h^2,j^2,Zh,Zj,Z^2\), and kill \(hj\) exactly when
+\(\lambda\ne0\). There are no linear relations.
+\end{proof}
+
+Proposition~\ref{prop:pencil} extracts the same pair of
+products from the Hecke action on plus modular symbols at
+\(17831\). It needs neither the unit calculation nor the
+predicted dimension to isolate the system.
+
+\subsection{Geometric classification in the cyclic case}\label{sec:geometric}
+
+\begin{corollary}[Cyclic classification]\label{cor:geomclasses}
+In Theorem~\ref{th:oddorder} with \(P=\langle c\rangle\),
+the data \(m,\lambda,b\) determine the geometric algebra
+independently of the character order. For fixed \(m\ge8\)
+only the vanishing of \(\lambda\) matters. The two cases both
+occur at \(m=16\).
+
+\end{corollary}
+
+\begin{proof}
+The determination by these data follows from the cyclic presentation.
+Scale \(X\) by \(d\ne0\) and \(h,j\) both by \(v\ne0\).
+The new coefficients are \(d^2\lambda/v,d^{m/2}b/v\).
+Indeed \(W\) is a polynomial in \(X\) with leading term \(X^2\)
+after replacing \(j^2\) by \(X^m/b^2\) when \(m\ge8\).
+The transformed polynomial \(W'\) is \(UW\) for a polynomial
+unit with constant term \(d^2\), by division after removing
+\(X^2\). Replace \(Z\) by \(UZ\). Since \(X^2j^2=0\), this
+gives exactly the transformed ordinary equation. Normalise
+\(b\) to one and, when nonzero, \(\lambda\) to one over the
+algebraic closure, using \(d^{m/2-2}=\lambda/b\) in the latter
+case. The degree-two Hilbert coefficients distinguish the two
+possibilities by Corollary~\ref{cor:dihedral}, which also gives
+the examples.
+
+\end{proof}

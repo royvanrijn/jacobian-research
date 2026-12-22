@@ -1,0 +1,67 @@
+\section{Rational Kummer lines and visibility}\label{sec:visibility}
+
+Equality of ranks does not identify a rational point in a common
+residual representation. For two factors of coefficient rank
+one, each rational Kummer image is a line. We ask when the two
+lines agree and when a point on one factor gives a nonzero class
+on the other. Indeed, on the common initial Selmer space the
+kernel of the map to the second primary group at level one is
+exactly \(R_1\) by the Kummer sequence. Thus the nonzero class of
+\(R_0\) gives a nonzero class on the second factor precisely when
+the lines differ. This comparison uses the residual identification
+and requires no isomorphism of rational abelian varieties.
+\subsection{Which rational lines agree?}
+
+Fix the residual identification of Theorem~\ref{th:jointprimary}.
+On a twist of coefficient rank one let \(R_i\) be the Kummer
+image modulo two of the \(\lambda_i\)-component of the completed
+Mordell--Weil group. This is a line in \(H^1(\Q,U)\).
+It records the reduction of a local generator, without choosing
+a rational point of a particular height.
+
+\begin{corollary}[Coincidence of rational lines]\label{th:rationallines}
+At 5603 condition on both signs being negative and a common
+initial Selmer dimension \(n\). The limiting probability that
+\(R_0=R_1\) is
+\[
+                         \frac{1}{2^n-1}.
+\]
+It is unchanged on further prescribing any two primary groups
+of positive conditional mass in (J1). In particular it is
+\(1/7\) for the two groups of Corollary~\ref{th:twoperiods},
+regardless of their exponents.
+\end{corollary}
+
+\begin{proof}
+Write \(S_i\) for the projected infinite Selmer group. Its
+divisible part is the rational Kummer image by finiteness.
+There is no rational residual torsion. Consequently
+\(F_{i,j}=2^{j-1}S_i[2^j]\) contains \(R_i\) and equals it as
+soon as \(2^{j-1}\) kills the primary group. There is no need to
+approximate this stopping time on a fixed prescription.
+
+In a common random basis of the initial space, the proof of
+Theorem~\ref{th:jointprimary} gives independent uniform alternating
+\emph{forms} at every fixed finite depth given the past. This is
+stronger than independence of the dimensions. Prescribing the
+groups fixes the two dimension paths down to one by (J1), outside
+a density-zero set. The paths impose separate conditions on
+the two chains. Each final line remains uniform by invariance
+under change of basis and the lines remain independent. There
+are \(2^n-1\) lines. Without a prescription truncate both chains
+at a fixed depth. The limiting mass not yet at one tends to zero
+by absorption, proving the same formula.
+\end{proof}
+
+At 13361 one can already see this effect at the first possible
+separation. Take twists ramified at 31 with common negative sign,
+and condition on initial dimension three. The first four common
+forms vanish and both fifth forms have rank two with probability
+\(8^{-4}(7/8)^2\) by Theorem~\ref{th:separation}. On this event
+both primary groups are \((\Z/32)^2\), the two sixth images
+are rational lines and they agree with probability \(1/7\).
+Indeed the common dimension stays three through step five and
+drops to one at step six. Parity and finiteness force rank one
+and the dimension drops give two cyclic factors of order \(32\).
+This use of the first separation needs no joint higher-step law
+at 13361.

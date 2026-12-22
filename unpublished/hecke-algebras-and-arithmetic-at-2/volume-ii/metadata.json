@@ -1,0 +1,29 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2. Volume II. Integral Geometry and Modular Quotients",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "II",
+  "short_title": "Integral Geometry and Modular Quotients",
+  "question": "How does one rational packet give three different multiplicities?",
+  "summary": "Connected lines detect the Manin index at 431. At level 1077931 a common Hecke order acts on three lattices with residual multiplicities 2, 8 and 18.",
+  "source": "main.tex",
+  "pdf": "volume-ii.pdf",
+  "build": "python3 ../build.py --article II",
+  "abstract": "At level \\(431\\cdot41\\cdot61\\) three integral lattices in the\nsame rational Jacquet--Langlands packet have residual multiplicities\n\\(2,8,18\\). We compare the embedded modular dual, the Shimura\nJacobian and the optimal modular quotient. We determine component\ngroups, polarisation kernels and directed isogeny minima on this\npacket. Even two isogenies of minimum degree in the same direction\ncan have nonisomorphic kernels. The local calculation starts with\nconnected lines on four-torsion and detects the missing differential\nat \\(431\\) by the coefficient difference \\(a_2-a_1\\).",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Audit the integral transfer, the component corrections and the six directed minima separately.",
+    "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
+  ],
+  "dependencies": "Volume I, papers 1 and 2, supplies the local equations, the sign lattices and the scalar raising theorem."
+}

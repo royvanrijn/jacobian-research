@@ -1,0 +1,382 @@
+\section{Integral Jacquet--Langlands correspondence}\label{sec:jl-transfer}
+
+Fix the binary system at 431 cut out by \(X^3-X-8\). At discriminant
+\(41\cdot61=2501\) and Eichler level 431 the Shimura Jacobian has
+\emph{eight} residual copies. Its integral Hecke order is the same as
+the simultaneous-new modular order at 1077931. The modular optimal
+quotient has \emph{eighteen} copies and its embedded dual has \emph{two}.
+
+\begin{center}\small
+\setlength{\tabcolsep}{4pt}\renewcommand{\arraystretch}{1.1}
+\begin{tabular}{@{}lccccc@{}}
+\toprule
+Object & Rank & Type & Tate rank & Top & Multiplicity\\
+\midrule
+Full modular Jacobian & 488 & 3 & 976 & 4 & 2\\
+Simultaneous-new optimal quotient & 288 & 27 & 576 & 4 & 18\\
+Embedded modular dual & 288 & 27 & 576 & 36 & 2\\
+Shimura Jacobian & 288 & 27 & 576 & 16 & 8\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+Ranks are over \(\mathbb Z_2\). Type means socle dimension of the
+order modulo two. Tate top means dimension modulo the maximal ideal.
+Multiplicity counts copies of the \emph{two-dimensional} residual
+representation in the maximal-ideal torsion. The factor of two
+between Tate top and multiplicity in the last row comes from
+self-duality. One cannot read that row from the type by the full
+modular Jacobian formula.
+
+\subsection{Transfer with one ramified prime held fixed}
+
+Take a prime \(a\ge5\) satisfying the minimal hypotheses and \emph{both}
+base inputs of Type under scalar level raising~(\xref{th:scalar})
+at \(N=a\). In particular the conductor forces nontrivial transvection
+inertia at \(a\). Write \(k\) for the residual trace field and
+\(W=W(k)\). At 431 these inputs are supplied by the
+base calculation~(\xref{th:scalar}).
+Let \(Q\) be distinct primes \(\ge5\) away from \(a\) of residual
+trace zero, with the marks \(U_q\equiv1\). Each residual Frobenius
+is scalar or a transvection. Write \(d_S=\prod_{q\in S}q\),
+\(s=s(S)\) for the number of scalar primes in \(S\subseteq Q\), and
+\[
+ T=T_Q,\qquad E_S=T/(U_q^2-1:q\in S),\qquad
+ D_S=\begin{cases}d_S& |S|\text{ even},\\ a d_S& |S|\text{ odd}.\end{cases}
+\]
+Use the full local order including \(T_2\). Let \(J_S\) be the Jacobian
+of discriminant \(D_S\), Eichler level \(a d_Q/D_S\), with \(D=1\)
+meaning the modular curve. Thus \(J_\varnothing\) is at the \emph{full}
+level. Denote the localised covariant Tate lattice by \(V_S\).
+
+\begin{theorem}[Integral transfer at two]\label{th:jltransfer}
+The Hecke image on \(J_S\)
+is \(E_S\), of type \(3^{1+s}\). Let \(\rho_S\) be the marked
+two-dimensional representation over this order. With the local
+modules below, all extended to \(E_S\), there is an isomorphism
+of Hecke and Galois modules
+\[
+ V_S\simeq \rho_S\otimes_{E_S} N_S,\qquad
+ N_S=\mathcal L_2\otimes_{E_S}\bigotimes_{q\in S} C_q,\qquad
+ C_q=\operatorname{coker}[\,P_q\ M_q\,].
+ \tag{JL1}
+\]
+Here \(P_q=\rho_S(\tau_q)-1\), \(M_q=U_q^{-1}\rho_S(F_q)-1\)
+for a tame generator and arithmetic Frobenius. The cokernel uses
+\emph{all four columns} in the two-row matrix. The dyadic factor
+\(\mathcal L_2\) is (JL9) of the
+\hyperref[th:opteigenspace]{modular lattice calculation}.
+At a transvection prime \(C_q\) is free of rank one. At a scalar
+prime it contributes a factor two to both top and reduced socle.
+In particular
+\[
+ \dim_k N_S/\mathfrak m N_S
+ =\dim_k\operatorname{soc}(N_S/2)=2^{1+s},\qquad
+ J_S[\mathfrak m]\simeq\bar\rho^{\oplus 2^{1+s}} .
+ \tag{JL2}
+\]
+For the same rational constituents the modular optimal quotient
+uses only \(\mathcal L_2\) over \(E_S\). Its embedded dual uses the
+dual coefficient lattice, with adjoints identified by Fricke.
+Their multiplicities are \(2\cdot3^s\) and \(2\).
+
+In particular, take \emph{any even number} \(s\) of completely split
+primes for the 431 field, and put all of them in the discriminant.
+Multiplicities on these Shimura curves are unbounded at a fixed
+residual representation. The primes are available by Chebotarev
+in the fixed \(S_3\) splitting field. Neither 2 nor 3 is needed
+as a discriminant prime.
+\end{theorem}
+
+\paragraph{Proof. Orders and character groups}
+
+The \href{https://publications.ias.edu/sites/default/files/automorphic-forms-on-gl2\_rpl\_9.pdf}{classical correspondence}
+and the Jacobian isogeny identify the characteristic-zero representations
+on the two sides. See \href{https://arxiv.org/abs/2607.23244v1}{Hamidi, \S{}2}
+and \href{https://arxiv.org/abs/1705.09251}{Pastén, \S{}4}.
+All constituents are new at \(a\) by inertia. At a transferred
+prime use the operator normalised to match the modular Steinberg
+root \(U_q\). At a retained split place the same local representation
+on Iwahori invariants gives the same operator, including on both
+old translates. This identifies the \emph{generated} integral orders
+by identifying generators inside the rational endomorphism algebra.
+No integral isogeny is being assumed. The mixed image theorem
+(S1) for scalar raises~(\xref{th:scalar}) now gives
+the stated order and type.
+
+On this rational representation Galois acts by the matrices of
+\(\rho_S\) on the first factor, identically on translates. Four
+Galois elements forming a residual matrix basis still form an
+\(E_S\)-basis of the matrix algebra since the determinant is a unit.
+Thus the matrix units preserve \(V_S\). Splitting by them gives
+\(V_S=\rho_S\otimes N\) integrally with \(N\) a \(W\)-lattice,
+generically free of rank one. For the latter assertion each two-copy
+old space is cyclic for its companion matrix, even in the event of a
+repeated root. Products of such spaces are cyclic for the several
+commuting marks.
+
+For semistable reduction at \(v\ne2\) write \(X_v(J)\) for the
+characters of the torus of the \emph{dual} Jacobian, completed and
+localised, covariant in \(J\). Then
+\[
+ X_v(J)=V/V^{I_v}.
+ \tag{JL3}
+\]
+Indeed the toric Tate module of the dual is saturated and is
+the orthogonal complement of the invariants by
+\href{https://grothendiecksga.com/read/sga7/fr/9-2.html}{SGA 7 I, IX, \S{}2}
+and \href{https://grothendiecksga.com/read/sga7/en/9-9.html}{\S{}9.2}.
+Dualising its inclusion using the perfect Weil pairing gives (JL3).
+Invariants are saturated. Replacing them by the image of a tame
+difference without checking its index would be wrong at a scalar prime.
+At \(a\), however, \(P_a^2=0\) and \((P_a e,e)\) is a basis for a
+suitable \(e\) by residual ramification. So \(X_a(J_S)=N\) whether
+\(a\) divides the discriminant or the level.
+
+\subsubsection{The local quotient and saturation}
+
+Over the new scalar ring \(S_q\) of
+(S2) in the local calculation~(\xref{th:scalar}),
+the matrix pair has all two-row minors zero. Apart from the sign
+ring \(W[U_q]/(U_q^2-1)\) the ring is free of rank four over
+\(W[[b,z,c-y]]\), in the coordinates there. Reducing the parameters,
+two and \(U_q-1\) leaves \(k[A,C,X]/(A,C,X)^2\) and
+\[
+ P=\begin{pmatrix}A&0\\ C&A\end{pmatrix},\qquad
+ M=\begin{pmatrix}X&C\\0&X\end{pmatrix}.
+\]
+The cokernel has basis \(e_1,e_2,Ce_1,Ce_2\) since
+\(Ae_1=Ce_2,\ Ae_2=Xe_1=0,\ Xe_2=Ce_1\).
+The last two form its socle and the ring acts faithfully.
+The same four generators lift over the parameters \emph{with} the sign
+ring. On inverting two, \(M/(q-1)\) is a rank-one idempotent and all
+columns lie in its image. Hence the surjection from the free module
+on these four generators is an isomorphism after inverting two
+and therefore integrally. For a socle computation with parameters
+alone the extra sign factor reduces to \(k[v]/v^2\), with socle
+dimension one. At a transvection prime \(M\) has a unit entry,
+so the minors already give a free line as cokernel.
+
+For \(\mathcal L_2\) the local test in (JL9) gives the same module
+up to a rotation of the two coordinates. In particular it too is
+faithful on its separate parameter reduction. Take completed tensor
+products over \(W\) in the independent local variables, with the
+smooth variables of the raised presentation. All modules just used
+are free over the product of the parameter rings, so are maximal
+Cohen--Macaulay. The lifted global equations and two are parameters
+for every mixture of full and new rings by
+Changing several conditions~(\xref{th:scalar}).
+Consequently all the tensor products cut by these equations are
+\(W\)-free. This argument also applies if a further prime is made
+new in the \emph{ring} before its module \(C_q\) is inserted.
+
+Suppose (JL1) holds at \(S'\) and \(q\notin S'\). First project its
+coefficient lattice to \(E_{S'\cup\{q\}}\). Then quotient the two
+copies by the four displayed columns acting on that projection.
+The result is
+\[
+ X_q(J_{S'})\simeq
+ (N_{S'}\otimes_{E_{S'}}E_{S'\cup\{q\}})\otimes C_q .
+ \tag{JL4}
+\]
+Indeed the map from the Tate lattice to the right is onto.
+Rationally the projection kills the unramified translates and on
+every Steinberg constituent the columns span the inertia-fixed
+line since \(P_q\ne0\). The target is torsion-free by the preceding
+paragraph. The kernel is therefore exactly the saturation in (JL3).
+This also removes dependence on the choice of lift of Frobenius
+or generator of tame inertia.
+
+\subsubsection{Changing the discriminant}
+
+Start at \(S=\varnothing\) with the modular lattice (10) in the
+scalar-raise proof~(\xref{th:scalar}).
+For \(q\in S\) put \(S'=S-\{q\}\) and \(m=d_{Q-S}\).
+There are two different steps.
+
+\begin{itemize}
+\item If \(|S|\) is odd, put \(D=d_{S'}\). The character sequence is
+  \[
+  0\longrightarrow X_a(J_0^{Daq}(m))
+   \longrightarrow X_q(J_0^D(maq))
+   \longrightarrow X_q(J_0^D(mq))^{\oplus2}\longrightarrow0.
+  \]
+  The right term vanishes locally. Every characteristic-zero
+  representation there is unramified at \(a\), impossible for
+  our residual system, and the lattice is torsion-free.
+  See \href{https://arxiv.org/pdf/math/0401265}{Helm, Theorem 5.4 and \S{}10}
+  and \href{https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf}{Kohel, Theorem 4.2}.
+\item If \(|S|\) is even, the two groups
+  \[
+      X_a(J_0^{d_S}(ma)),\qquad X_q(J_0^{a d_{S'}}(mq))
+  \]
+  are both the degree-zero divisor lattice of the definite
+  quaternion algebra of discriminant \(a d_S\) with Eichler
+  level \(m\). Use \href{https://www.i2m.univ-amu.fr/perso/david.kohel/pub/hecke.pdf}{Kohel, \S{}3 and Theorem 4.3}
+  and \href{https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf}{Buzzard, Theorems 4.7 and 4.10}
+  with the coarse-model discussion in Helm.
+
+\end{itemize}
+Here is the operator detail needed for iteration. Kohel states
+compatibility away from the level. On the common definite set keep
+the same Iwahori flags at each \(\ell\mid m\). At either reduction
+prime the two degeneracies at \(\ell\) forget the oriented edge
+or take its other endpoint. This follows directly by transporting
+the prime-to-reduction subgroup on the supersingular object through
+the isogeny. Hence the correspondence for \(U_\ell\) sums the
+continuations other than the reverse edge on \emph{both} sets.
+On degree-zero graph cycles the forward map for forgetting sends
+an edge to its image. The transpose for the weighted monodromy
+pairing counts each lift with weight the ratio of the stabiliser
+orders downstairs and upstairs, precisely the number of lines
+in its orbit. Equivalently one can count the lifts on a fine
+cover first. Reversing the convention for characters transposes
+the action by the pairing and is intertwined by reversing the
+\(\ell\)-edge on both sides. This proves the needed compatibility
+also at the remaining old places, without dividing a lattice by a
+stabiliser order. On the common support the new marks are already
+determined rationally by the good eigenvalues and multiplicity one.
+Equality of maps of free lattices can be checked rationally.
+Localisation away from the level selects the desired marks since
+all allowed roots reduce to one.
+
+Both steps identify \(X_a(J_S)\) with \(X_q(J_{S'})\). Applying
+(JL4) proves (JL1). Top dimensions multiply before cutting and are
+unchanged by the local quotient. Reduced socle dimensions can be
+computed with any parameters on a maximal Cohen--Macaulay module
+by regular-element change of rings for Ext from \(k\). Compute
+with the separate local cuts and take simultaneous kernels in
+each factor. This gives (JL2). The modular comparison is
+\hyperref[th:opteigenspace]{(S7) for optimal quotients}.
+This proof uses the integral character sequence at two, independently
+of the odd-prime multiplicity theorem of
+\href{https://arxiv.org/pdf/1902.06878\#page=2}{Manning, Theorem 1.1}.
+
+\subsection{Projectors, degrees and signs}
+
+\begin{theorem}[Transfer of congruence exponents]\label{th:jldepth}
+For \(S=Q\) let
+\(E=E_Q\). For any rational projector in the new Hecke algebra,
+the least power of two clearing it on the Shimura lattice, the
+modular optimal lattice and the embedded dual is the same as in
+\(E\). On the full modular lattice use \(T\) instead. These statements
+hold also after extending \(W\) to a splitting DVR \(\mathcal O\),
+using its uniformiser \(\pi\).
+
+In particular, at one new eigenpoint \(\lambda\), write \(e_\lambda\)
+for its primitive projector and \(c_R(\lambda)\) for the least \(i\)
+with \(\pi^i e_\lambda\in R\otimes_W\mathcal O\), extending by zero on
+the old space for \(R=T\). Then
+\[
+ c_T(\lambda)-c_E(\lambda)
+   =\sum_{q\in Q} \min_{i,j} v_\pi\bigl(\lambda(P_{q,ij})\bigr).
+ \tag{JL5}
+\]
+The right side measures precisely the depths of trivial inertia,
+with zero allowed. The sum concerns a \emph{single eigenpoint}.
+\end{theorem}
+
+\paragraph{Proof. Faithfulness through the cut}
+
+For each of the coefficient modules in (JL1) and the optimal quotient,
+the ring acts faithfully \emph{modulo two}. Here are the details that
+allow a change of parameters in this assertion. Before the global cut
+map the product algebra to several copies of the product module by
+evaluating on generators. Modulo the separate parameters and two
+this map is injective by the explicit two-generator calculations
+above, tensoring the faithful representations over \(k\). A regular
+module at a remaining factor is harmless. Source and target are finite
+free over the regular parameter ring, so a maximal minor is a unit.
+The cokernel is free over that parameter ring and therefore maximal
+Cohen--Macaulay if nonzero. The injection survives the global equations
+and two. The dual case follows by transposition.
+
+Thus the multiplier order of each lattice is exactly its Hecke order.
+Indeed if a rational multiplier stabilises the lattice, clear a minimal
+power of two to put it in the ring. A positive power would give a
+nonzero residue acting as zero. The same proof works after extension
+using \(\pi\). This proves the projector assertion.
+
+For (JL5) let \(I_q=(P_{q,ij})\) in the full local ring \(L_q\).
+The old ring is \(O_q=L_q/I_q\). The identity
+\(I_q=\operatorname{ann}_{L_q}(\delta_q)\) follows since
+\(\delta_q=U_q^2-1\) is regular on \(O_q\) and kills \(I_q\).
+The module \(I_q\) is maximal Cohen--Macaulay by the sequence with
+quotient \(O_q\), and is canonical over \(S_q\) by this annihilator
+description and Gorensteinness of \(L_q\). In detail, reduce by
+common parameters and two. The inclusion of \(I_q\) survives since
+\(O_q\) has full depth. Its reduced image in the Artin Gorenstein
+ring is the whole annihilator of \(\delta_q\) by length, using
+\(0\to O_q\xrightarrow{\delta_q}L_q\to S_q\to0\)
+and \(0\to I_q\to L_q\to O_q\to0\).
+Thus the reduction is the dual of the reduced \(S_q\), in particular
+faithful.
+
+Tensor the inclusions \(I_q\subset L_q\) before the global cut.
+The cokernel is filtered by products with one \(O_q\) and remaining
+factors \(I_r\) or \(L_r\), by changing one factor at a time.
+All have full depth. The product inclusion therefore stays saturated
+over \(W\) after cutting. Its image \(J=\prod I_q T\) is exactly
+the lattice of elements of \(T\) supported on the simultaneous-new
+space, since every new inertia is nontrivial in characteristic zero.
+Viewed in \(E\), \(J\) has multiplier order \(E\) by the same
+faithfulness argument with the canonical factors. These statements
+persist over \(\mathcal O\).
+
+On the \(\lambda\)-coordinate the projection of \(J\) is
+\(\pi^b\mathcal O\) for \(b\) the sum in (JL5), whereas its intersection
+with that coordinate is \(\pi^{c_T(\lambda)}\mathcal O\). The least
+\(i\) with \(\pi^i e_\lambda J\subset J\) is consequently
+\(c_T(\lambda)-b\). By the multiplier assertion it equals
+\(c_E(\lambda)\), proving (JL5).
+
+For any of these lattices \(V\), the congruence group for a projector
+\(e\) is
+\[
+ V/\big((V\cap eV[1/2])+(V\cap(1-e)V[1/2])\big)
+       \simeq eV/(V\cap eV[1/2]).
+\]
+Its exponent is precisely the denominator on \(V\). For a self-adjoint
+orbit projector on a principally polarised Jacobian this is the local
+kernel of the polarisation restricted to the embedded factor. Indeed
+the orthogonal projection of a unimodular lattice is dual to its
+saturated intersection, since integral functionals on that intersection
+extend. For an optimal elliptic factor the restricted polarisation is
+multiplication by the parametrisation degree. Thus for an elliptic
+newform in this setting the drop from the classical modular degree
+to the Shimura degree in two-adic valuation is (JL5) over \(\mathbb Z_2\).
+Use the standard optimal degrees with compatible degree-one divisor
+normalisation, or intrinsically the polarisation integers. This is
+a conditional application to such eigenforms, not an assertion that
+a given block contains an elliptic factor. For higher-dimensional
+orbits the projector determines the \emph{exponent} locally. To get
+the order one needs all the elementary divisors. Compare
+\href{https://arxiv.org/abs/2607.23244v1}{Hamidi, Theorems A and B},
+whose Theorem B treats odd residue characteristic.
+
+\subsubsection{Simultaneous signs}
+
+For \(G=C_2^{|Q|}\) acting by the new marks, \(E\) and the three
+coefficient lattices are free over \(W[G]\). Indeed before the global
+cut the separate new factors and modules are free over the independent
+sign rings, by the calculation above and the transvection presentation.
+They are flat over \(W[G]\), being finite free over power series in
+the separate parameters over this ring. Resolve the global cut by
+its Koszul complex. After sign augmentation and reduction modulo two
+the equations are still parameters on the remaining Cohen--Macaulay
+products, since the quotient is finite length and removing the signs
+modulo two removes only nilpotents. Thus first Tor with \(k\) vanishes,
+which implies freeness for finite modules over the local sign ring.
+Duality preserves regular summands. Replacing \(U_q\) by \(-U_q\)
+only relabels the characters.
+
+If a lattice has regular rank \(b\), its quotient by the sum of all
+simultaneous sign eigensublattices is
+\[
+ \bigoplus_{i=1}^{|Q|}(W/2^i)^{b\binom{|Q|}{i}}.
+ \tag{JL6}
+\]
+Indeed the inclusion matrix per regular summand is the tensor power
+of the two-sign character table, with Smith factors 1 and 2 at each
+step. These exponents grow even with the residual representation
+fixed. They concern sign lattices as a whole.

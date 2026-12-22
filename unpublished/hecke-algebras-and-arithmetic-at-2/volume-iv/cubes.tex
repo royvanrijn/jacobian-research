@@ -1,0 +1,554 @@
+\section{Higher reciprocity on cubes}\label{sec:cubes}
+
+Take the first opposite pair of the 431 cycle. Multiply four disjoint
+blocks of four admissible primes in all sixteen ways. If every curve
+retains its Selmer plane through the first two pairings, then the
+\emph{sixteen third bits sum to zero}. This is the only constraint besides
+the zero at the empty product. Conditional on survival, each of the
+\(2^{14}\) patterns has limiting probability \(2^{-14}\), in product
+order. In particular \emph{fourteen} of the fifteen nonempty twists can
+have rank zero and primary group \((\mathbb Z/8)^2\) at once. All
+fifteen cannot.
+
+The \hyperref[th:growing]{growing-dimension result}
+counts the largest surviving cube both for a partition fixed in
+advance and for disjoint blocks chosen after the pairings are known.
+
+Two different principles explain the answer.
+
+\begin{itemize}
+\item Taking a difference in one direction lowers the pairing height by one.
+  Full survival makes the lifts in this comparison interchangeable.
+  After \(j-1\) differences only a first pairing remains.
+\item On an input involving \(d\) blocks, a test at height \(t\) can be
+  separated from all tests on proper subproducts when one can choose
+  \(t\) distinct primes meeting every one of the \(d\) blocks. For
+  constant block size \(s\) this is exactly \(d\le t\le sd\).
+
+\end{itemize}
+The first principle gives an identity on each cube. The second gives
+the distribution. The field calculation below gives exact
+primary groups over multiquadratic fields of unbounded degree.
+Already over \(\mathbb Q(\sqrt{69765281})\) it gives a
+\hyperref[th:ordereight]{concrete pair of order-eight classes}
+by combining two rational descents.
+
+One can instead fix \(T=A^{(19417)}\) and require \emph{every} rational
+character group to be \((\mathbb Z/4)^2\), with rank zero. For
+\hyperref[th:equalfour]{admissible directions} the group over the
+field is the square of a cyclic group-ring module and its exponent
+is unbounded. At degree four the maximum is eight. Allowing
+\hyperref[th:maxsha]{transposition primes} moves the rational
+Selmer planes and raises the maximum to \(4[F:\mathbb Q]\) in
+every degree, including sixteen at degree four.
+
+\subsection{The family and the meaning of probability}
+
+Use the notation of \hyperref[sec:prime-pairings]{Second pairings}.
+Let \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\), \(V=A[2]\).
+An admissible prime is positive, is one modulo eight, is a nonzero
+square at each of \(431,73,79,239,743\), and makes \(X^3-X-8\)
+irreducible. Denote the set by \(\mathcal U_0\). Also consider the
+smaller set \(\mathcal P\) where \(B_1(p)=0\) on this plane.
+These are fixed Frobenius sets of prime densities \(1/192,1/384\)
+respectively, by \hyperref[th:pairgraph]{the graph count}.
+We give the probabilities for both conventions.
+
+Fix \(n\) labelled blocks, each of \(s\ge1\) distinct primes, with
+no prime reused. Write \(u_i\) for the product in block \(i\),
+\(m_I=\prod_{i\in I}u_i\), and \(A_I=A^{(m_I)}\) for
+\(I\subseteq[n]\). The \(u_i\) are independent square classes.
+We count by \(m_{[n]}\le Y\), or equivalently by the largest
+conductor in the family, \(N(A)m_{[n]}^2\). One may assign any
+fixed partition of the \(ns\) increasing prime positions to the
+blocks, including consecutive groups, or count every labelled
+partition. The primes are all in \(\mathcal U_0\) unless specified.
+For a fixed partition the denominator, with prime density \(\delta\),
+is asymptotic to
+\[
+       \frac{\delta^{ns}}{(ns-1)!}
+       \frac{Y(\log\log Y)^{ns-1}}{\log Y}.
+\]
+This is the fixed-set count in the graph argument. Allowing all
+partitions multiplies it by \((ns)!/(s!)^n\).
+
+By the \hyperref[cor:graphsha]{graph construction}
+all the two-Selmer groups are the same plane \(S\) in
+\(H^1(\mathbb Q,V)\). At a new prime \(H^1(\mathbb Q_p,V)=0\)
+by the three-cycle action and local duality. At the original places,
+including two and infinity, the twist is locally square.
+Use \hyperref[sec:secondpair]{the lifting rule}
+\[
+ F_t(I)=2^{t-1}\operatorname{Sel}_{2^t}(A_I),\qquad
+ B_t(I)(x,y)=2^{t-1}\langle x_t,y_t\rangle_{\rm CT},\qquad
+ \operatorname{rad}B_t(I)=F_{t+1}(I).
+\]
+Here \(x_t,y_t\) are Selmer lifts and the value is read in binary
+units. A bit is the value of the alternating form on a basis of
+the full plane. After the plane dies we assign no further bits.
+Let \(\mathcal E_j\) mean \(F_j(I)=S\) for every \(I\), including
+the empty set. Thus \(\mathcal E_1\) is automatic. The point and
+torsion calculation in \hyperref[th:pairlaw]{the quadratic law}
+gives a nonzero rational class on \(A\) after replacing a
+nontorsion point by a primitive one. It lifts forever. Alternation on
+a plane forces \(B_t(\varnothing)=0\) and full survival for all \(t\).
+
+\subsection{A difference lowers the height}
+
+\begin{theorem}[Higher reciprocity]\label{th:cubediff}
+For any disjoint nonempty blocks as above, even of different sizes,
+on \(\mathcal E_j\) the function \(I\mapsto B_j(I)\) has Boolean
+degree at most \(j\). More precisely, for \(D\cap I=\varnothing\),
+\(0\le |D|<j\), put \(K_D=\mathbb Q(\sqrt{u_i}:i\in D)\) and
+\[
+ R_D=\operatorname{Res}_{K_D/\mathbb Q}A_{K_D},\qquad
+ T_D=\operatorname{Sel}_2(R_D).
+\]
+The two-Selmer space of \(R_D^{(m_I)}\) is \(T_D\), of dimension
+\(2^{|D|}\dim S\). It survives in full through height \(j-|D|\).
+With \(\pi_D:T_D\to S\) the surjective coordinate sum, its pairing
+there is
+\[
+ B^{R_D}_{j-|D|}(I)=
+ \pi_D^*\left(\sum_{J\subseteq D} B_j(I\cup J)\right).            \tag{CU1}
+\]
+The same result holds on a fixed higher-dimensional initial space
+with all earlier forms zero, using form-valued differences.
+\end{theorem}
+
+\paragraph{Proof.}
+The coefficient module for \(R_D[2]\) is \(V\) tensored with a
+regular permutation module of an elementary abelian two-group.
+Its augmentation filtration refines to copies of \(V\). Hence it has
+no global invariants and zero local \(H^1\) at all admissible
+primes, including primes dividing the defining blocks. All the
+two-Selmer spaces in the statement are consequently fixed. The
+geometric product polarisation and sum of origin divisors descend.
+The lifting rule applies to these varieties as well.
+
+Suppose at one step the variety is \(B=R_D\), the current height
+is \(k\ge2\), and \(a=u_i\) is a new direction. Suppress a common
+remaining twist. Assume both \(B,B^{(a)}\) retain their whole
+two-Selmer space \(T\) through \(k\). Pass to
+\(R=\operatorname{Res}_{\mathbb Q(\sqrt a)/\mathbb Q}B_{\mathbb Q(\sqrt a)}\).
+Write \(T'\) for its two-Selmer space. We claim
+\[
+  0\longrightarrow T\xrightarrow{\Delta} T'
+        \xrightarrow{\pi} T\longrightarrow0,\qquad
+  F_{k-1}(R)=T',\qquad
+  B^R_{k-1}=\pi^*(B^B_k+B^{B^{(a)}}_k).                       \tag{CU2}
+\]
+In the residual sequence the maps are diagonal and sum. There are
+no invariants in the quotient, so the diagonal is injective on
+cohomology. For the middle kernel its unique preimage is Selmer.
+At the original places the quadratic extension splits. At the
+added primes there is local vanishing. Elsewhere inertia acts
+trivially on the residual sequence, so restriction to inertia
+detects the unramified condition also on the preimage.
+
+For the other assertions take paired \(2^k\)-Selmer lifts \(v\)
+of \((x,x)\), for every \(x\in T\), and use
+\[
+ \phi:B\times B^{(a)}\longrightarrow R,\qquad
+       (P,Q)\longmapsto(P+Q,P-Q).
+\]
+In geometric coordinates \(\phi^\dagger\phi=[2]\). The image of
+\(v\) in the infinite Selmer group is killed by \(2^{k-1}\)
+since \(\phi\) kills the diagonal on two-torsion. Finite Selmer
+identifies with the corresponding torsion in infinite Selmer by
+absence of global invariants. Thus \(X=2^{k-2}\phi v\in F_{k-1}(R)\)
+and \(\phi^\dagger X=(x,x)\), so \(\pi X=x\). The entire diagonal
+also belongs to \(F_{k-1}(R)\), by functoriality of the inclusion
+\(B\to R\) on lifts. This proves surjectivity and full survival.
+
+For paired lifts \(v,w\) naturality gives
+\(2^{k-2}\langle\phi v,\phi w\rangle=2^{k-1}\langle v,w\rangle\).
+Every diagonal element pairs to zero against \(T'\) since the
+adjoint of the inclusion is trace and \(B^B_{k-1}=0\). Thus the
+calculation on these lifts proves (CU2) on \emph{all} of \(T'\).
+This uses \href{https://arxiv.org/pdf/2103.08530v3\#page=5}{Morgan--Smith, Theorem 1.3(ii) and Example 1.4}
+as in \hyperref[th:secondpair]{the comparison in Theorem H}.
+The full-survival assumption is what removes the need to choose
+orthogonal representatives in that comparison.
+
+Iterate (CU2). The fields are disjoint in the successive quadratic
+directions, the traces compose, and induction gives (CU1).
+For \(|D|=j-1\) we have a \emph{first} pairing on fixed inputs. Its
+change is additive in the remaining blocks. Here the local
+qualification in \href{https://arxiv.org/pdf/2309.02374\#page=10}{Morgan, Proposition 3.3}
+matters. Take a cup primitive \(\gamma\) for inputs \(x,y\)
+unramified outside the original and defining primes, removing
+extraneous odd inertia by quadratic characters as in Theorem G.
+At an original place the twisting character is trivial. At a
+defining prime the character can be unramified nontrivial. Write
+\(x=dP\) locally by vanishing and use the coboundary lift of
+\(1\otimes P\) in Morgan's (3.5)--(3.6). The contribution is
+\(\operatorname{inv}_v(\chi\cup(P\cup y+\gamma))\), linear in
+\(\chi\). At each new ramified prime Frobenius minus one is
+invertible by the filtration and the contribution is the fixed
+single-prime reading of that proposition. This gives additivity
+including the previously introduced bad places. Two more
+differences therefore vanish. Pullback by \(\pi_D\) is injective,
+so all differences of order \(j+1\) vanish. This includes \(j=1\)
+with no restrictions of scalars. Boolean inversion proves the claim.
+
+\subsubsection{The fourth difference}
+
+Write \(\Delta_i b(I)=b(I\cup\{i\})+b(I)\) for \(i\notin I\).
+For \(n=4\), \(j=3\), apply (CU1) with \(D=\{1,2\}\).
+The auxiliary space has dimension eight. On any two fixed lifts
+of the original basis its first bits at \(1,u_3,u_4,u_3u_4\)
+are \(c,c+v,c+w,c+v+w\). Thus
+\[
+         \bigoplus_{I\subseteq[4]} B_3(I)
+            =\Delta_4\Delta_3\Delta_2\Delta_1 B_3(\varnothing)=0 .
+\]
+This proves the test on the actual pairings, with no density
+exception. It uses full survival even at the last corner.
+
+\subsection{The distribution in product order}
+
+Put \(m_t=\sum_{d=1}^{\min(t,n)}\binom nd\). The binary coefficient
+at \(D\ne\varnothing\) is
+\[
+ c_{D,t}=\sum_{I\subseteq D} B_t(I).
+\]
+On \(\mathcal E_t\) one has
+\(B_t(I)=\sum_{\varnothing\ne D\subseteq I,\ |D|\le t}c_{D,t}\).
+
+\begin{theorem}[Uniform coefficients]\label{th:uniformcube}
+For any fixed \(j\ge1\) and \(s\ge j\), in the \(\mathcal U_0\)
+population,
+\[
+ \Pr(\mathcal E_j)\ \longrightarrow\
+       2^{-\sum_{t=1}^{j-1}m_t},\qquad
+ \Pr((c_{D,j})_{1\le |D|\le j}=v\mid\mathcal E_j)\
+       \longrightarrow 2^{-m_j}                               \tag{CU3}
+\]
+for every word \(v\). In the \(\mathcal P\) population all first
+bits vanish. For \(j\ge2\) start the exponent sum at \(t=2\)
+and keep the same conditional law. The survival formula alone
+requires only \(s\ge j-1\).
+
+Consequently for any list of subproducts the incidence matrix
+with entries \(\mathbf1_{D\subseteq I}\), \(1\le |D|\le j\),
+gives the exact limiting support and law. The image is the support,
+each value has probability two to the negative rank, and the left
+kernel gives every linear relation. There is no additional exclusion
+even of a single polynomial. In particular these are all universal
+relations in the stated range of block sizes.
+\end{theorem}
+
+\subsubsection{The estimate on one subset}
+
+Write \(d=|I|\ge1\). On the twist by \(m_I\) put
+\[
+ f_{I,t}=\mathbf1_{F_t(I)=S}\,(-1)^{B_t(I)}
+\]
+with value zero when the bit is unavailable. For each
+\(d\le t\le sd\) the mean of this function times \emph{any product}
+of bounded functions of the primes on subsets \(J\) not containing
+\(I\) is \(o(1)\). Take a bounded number of weights, of modulus
+at most one, allowed to depend on \(Y\). In the \(\mathcal P\)
+population use this only for \(t\ge2\).
+
+Here are the analytic inputs and the uniformity needed for this
+assertion. First count the \(b=sd\) primes of \(I\) alone, in
+their inherited order, with cutoff \(X\) on their product. A
+weight on a proper subset of the blocks omits every prime of
+at least one block. Among the \(b\) prime positions choose \(t\)
+active ones meeting every block, including the largest position.
+This is possible also at \(t=d\). Each weight can be assigned
+to one active position it omits. Multiply together the weights
+assigned to the same position. For \(t\ge2\) we may also impose
+\(\mathcal P\) instead of \(\mathcal U_0\) by single-prime
+indicators, each assigned to another position.
+
+We use the box estimate of \hyperref[sup:fixedcount]{P14, One small prime for each reduction}
+in the proof of \hyperref[th:secondpair]{Theorem H}.
+The multiplicative-weight assertion alone would not suffice.
+Specifically, in a box of disjoint ordered small prime intervals
+and one independent large prime range, freeze the \(b-t\) inactive
+small primes. For a character at height \(t\) nontrivial on the
+simultaneous translations, with the earlier history prescribed,
+the normalised sum against
+\(\prod_{\nu=1}^t w_\nu(\mathbf p_{\widehat\nu})\)
+is \(o(1)\) uniformly. Our one remaining plane has nonzero
+exterior square, and the indicator in \(f_{I,t}\) prescribes
+exactly the zero earlier history.
+
+For clarity, the following are the steps in applying that estimate.
+
+\begin{enumerate}
+\item For the unweighted first step with no frozen primes use
+   \hyperref[th:jointpair]{Theorem G}.
+   In the uniform box argument there can also be frozen primes,
+   paired comparison primes and auxiliary restrictions. These
+   are exactly the moving lists of P14. All frozen twists are
+   locally square at the original places. The extra local terms
+   use only quadratic labels by the coboundary calculation above.
+   The final prime estimate there uses the nested commutator on
+   the full set of comparison indices and the two conjugate-class
+   estimates of \href{https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf\#page=6}{Thorner--Zaman, Theorems 1.4 and 3.1}.
+   The element changing the sign fixes quadratic labels and kills
+   the input cocycles. P14 checks cancellation of a possible
+   exceptional term. Its bounded-degree fields have log discriminant
+   \(O_b(1+\log Z)\), \(Z=X^{1/\log\log X}\).
+\item At height \(t>1\), Cauchy--Schwarz in the other positions removes
+   the first weight. Expanding in the first position gives a diagonal
+   of cost at most the reciprocal of its prime count. Off the
+   diagonal replace the two values by one comparison pair.
+   Their sign product is a height-\((t-1)\) test on a restriction,
+   with the old factors kept for the two history indicators.
+   The full translation on the enlarged list preserves those
+   indicators and reverses the character. This is the orthogonal
+   comparison of H, with its zero extension when lifts fail.
+   Each surviving weight still omits its assigned position. Thus
+   the induction costs no division by a history probability.
+\item To pass to the product cutoff let the \(b-1\) small primes run
+   in disjoint geometric intervals of ratio \(1+\epsilon\)
+   between \(\log X\) and \(Z\), taking the large prime last.
+   The omitted tuples have negligible relative mass by the
+   harmonic count of P14. On a box replace the last cutoff by
+   its minimum. The relative loss is \(O_b(\epsilon)+o(1)\)
+   by the prime number theorem in the fixed set. Uniform bounds
+   on the other weights suffice. Sum the boxes, then let
+   \(\epsilon\) tend to zero. At \(b=1\) use the ordinary prime
+   count. The resulting signed sum is \(o(N_b(X))\) uniformly,
+   where \(N_b\) denotes the increasing \(b\)-tuple count.
+
+\end{enumerate}
+Finally fix the primes \emph{outside} \(I\), of product \(a\).
+The remaining cutoff is \(X=Y/a\). Every other weight now omits
+a block of \(I\). Ordering relative to the outside primes imposes
+only individual intervals. For \(t\ge2\) absorb these as additional
+weights. At \(t=1\), \(I\) is one block and the remaining weights
+are constant. The same small-prime boxes work by discarding boxes
+crossing a fixed interval endpoint, of bounded harmonic mass.
+For the largest prime subtract two cutoffs. A cutoff below
+\(\sqrt X\) is negligible, and for larger cutoffs the same final
+prime bound holds, since \(\log Z=o(\log\sqrt X)\). Equivalently
+at \(t=1\) use additivity of first changes and the prime number
+theorem for the two fixed first colours of the largest prime.
+This covers also \(b=1\).
+
+Summing the unsigned \(N_b(Y/a)\) over the frozen tuples costs
+\(O(N_{ns}(Y))\). Indeed, even allowing coincidences this counts
+products of \(ns\) primes with boundedly many decompositions.
+For products above \(\sqrt Y\) count a largest prime last using
+the prime upper bound, and sum the other reciprocal weights.
+Smaller products cost \(O_{ns}(\sqrt Y)\). For \(Y/a\) bounded
+the \(b\) free primes have finitely many choices and the
+\(ns-b\) remaining primes give negligible mass. First taking a
+large fixed lower cutoff on \(Y/a\), then sending it to infinity,
+proves the asserted mean. In particular one need not assume
+that the largest prime of the entire tuple is in the tested subset.
+
+\subsubsection{From the estimate to a joint law}
+
+On \(\mathcal E_t\), the values at nonempty subsets of size at
+most \(t\) and the coefficients of degree at most \(t\) determine
+one another by a triangular binary change of coordinates. We
+count \emph{values} first. Impose \(\mathcal E_j\) and prescribe
+these values at height \(j\). Process subsets in decreasing
+order of cardinality. A subset \(I\) of size \(d\le j\) asks for
+zero bits through \(j-1\), followed by one specified bit at \(j\).
+There are no tests on larger subsets. Indeed to get
+\(\mathcal E_{t+1}\) from \(\mathcal E_t\) one need only require zero
+at sizes through \(t\), by higher reciprocity. This proves the
+equivalence of the tests inductively starting at \(t=1\).
+
+At the current \(I\), all remaining factors apart from its own
+test omit a block of \(I\). For any requested bit \(b'\) use
+\[
+ \mathbf1_{F_t(I)=S,\ B_t(I)=b'}
+    =\tfrac12\mathbf1_{F_t(I)=S}+\tfrac12(-1)^{b'} f_{I,t}.     \tag{CU4}
+\]
+The second term costs \(o(1)\) in the original average. The
+first drops one requirement and supplies the factor \(1/2\).
+Continue down to \(t=d\). The remaining requirement \(F_d(I)=S\)
+is automatic in the presence of the proper-subset requirements.
+Indeed at any earlier step \(v<d\), once all vertices of this
+face survive to \(v\), the \(v\)-th polynomial on the face vanishes
+on every proper subset. Its degree is less than \(d\), so it
+vanishes on \(I\) too. Induct from \(v=1\). For \(\mathcal P\)
+stop at \(t=\max(d,2)\) since the first form is already zero.
+This reasoning never assigns an arbitrary bit to a dead plane.
+
+Thus each \(I\) costs \(j-d+1\) fair bits in the first population,
+with one saved for a singleton in the second. Summing by height
+and dividing by the survival probability gives (CU3). The proof
+for survival alone ends at \(j-1\).
+
+\subsubsection{Exactly what fixed block size gives}
+
+There is a useful stronger version when \(s<j\). Set
+\(d_0=\lceil j/s\rceil\). For \(j\ge2\) and either population,
+keep all coefficients with \(d_0\le |D|\le j\). Write \(M\)
+for their number. For any event \(W\) depending on the primes
+in the smaller subsets \emph{through a product of boundedly many
+indicators, one per subset} of size less than \(d_0\), one has
+\[
+ \Pr_Y(\mathcal E_j,W,\text{kept coefficients}=v)
+        = 2^{-M}\Pr_Y(\mathcal E_j,W)+o(1).                   \tag{CU5}
+\]
+Indeed process the large subsets as above and leave all smaller
+requirements in the weights. For prescribed coefficients expand
+over the finitely many possible smaller height-\(j\) values.
+Each specification of the smaller values simply translates the
+triangular change of variables. For survival alone the same
+elimination stops a step earlier on each large subset. If a
+size-\(j\) test was removed, survival on that subset was already
+automatic from its proper subsets.
+
+In particular \emph{the homogeneous degree-\(j\) coefficients} are
+independently fair on every survival event of positive lower
+density, for every fixed \(s\ge1\). For \(s=4\) this gives a
+conditional law without further assumptions through \(j=5\).
+At five the singleton fifth bits are outside the estimate. At
+six even the frequency of the conditioning event involves those
+bits. Formula (CU5) has an absolute error before conditioning and
+does not assert a relative estimate for a rare event. Taking
+\(s\ge j\) gives the full law at arbitrary height without that issue.
+
+\subsubsection{Arbitrary height with four-prime directions and a moving base}
+
+A common twist can supply all the extra primes. This changes
+the experiment, since the base curve now varies as well. Choose
+\(b\ge1\) additional admissible primes, the \emph{smallest} \(b\)
+positions in product order, and let \(v\) be their product.
+Use a fixed partition into \(n\) blocks of size \(s\) on the
+other positions. Count with \(v m_{[n]}\le Y\). Put
+\(B_t^v(I)=B_t(v m_I)\) in twist notation and let
+\(\mathcal E_j^v\) refer only to these translated vertices.
+
+For every \(j\le b\), even with \(s=4\) or \(s=1\), (CU3) holds
+with \(m_t\) replaced by \(1+m_t\) and \emph{including the constant
+coefficient}. The first bit is again identically zero for
+primes in \(\mathcal P\), with the same omission of the first
+stage. Thus one may also prescribe zero at the translated origin
+at height \(j\) and retain the full nonconstant law.
+
+To prove this, use (CU2) with the common twist included. At primes
+of \(v\) the local cohomology still vanishes, and the extra
+term in the first variation is linear just as at a defining
+prime. Hence the degree bound holds on this face without any
+condition on the opposite face. Now include the empty subset
+in decreasing-subset elimination. At \(I\) of size \(d>0\),
+each remaining weight may depend on \emph{all} the primes of \(v\),
+but it misses at least one of the \(d\) other blocks. For
+\(d\le t\le b+sd\) choose a prime in each of these blocks,
+including the largest prime of \(v m_I\), and fill out the
+\(t\) active positions arbitrarily from \(v m_I\). The choice
+of the smallest positions for \(v\) guarantees that the largest
+is available even at \(t=d\). The box estimate applies unchanged.
+At \(I=\varnothing\) there is just the single twist by \(v\)
+and heights \(1\) through \(b\) are available. At \(t=1,d=1\)
+any remaining weight on \(v\) omits the largest prime, so use
+the same two-colour argument as before.
+
+\subsection{Simultaneous primary groups over the rationals}
+
+Write \(h_I\) for the first nonzero bit at a vertex, allowing
+infinity. If \(h_I=h<\infty\), then
+\[
+  \operatorname{rank}A_I(\mathbb Q)=0,\qquad
+  \Sha(A_I/\mathbb Q)[2^\infty]\simeq(\mathbb Z/2^h)^2 .          \tag{CU6}
+\]
+Indeed the successive residual images have dimension two through
+height \(h\) and zero thereafter. They count the cyclic summands
+of length at least that height, including any divisible part.
+The infinite Selmer group is therefore finite of the displayed
+type. Apply Kummer. No central value or finiteness conjecture is
+used. At the empty vertex we always have \(h_\varnothing=\infty\).
+
+\begin{corollary}[Simultaneous prescription]\label{th:cubeprimary}
+Assume \(2\le n\le s\). Choose any collection \(\mathcal L\) of
+nonempty subsets of \([n]\) and prescribe integers \(h_I^*\) with
+\[
+                    n\le h_I^*\le s|I|\qquad(I\in\mathcal L).
+\]
+Require \(\mathcal E_n\) and \(h_I=h_I^*\) on the chosen subsets.
+The limiting probability in the full admissible population is
+\[
+    2^{-\sum_{t=1}^{n-1}m_t-\sum_{I\in\mathcal L}(h_I^*-n+1)} .  \tag{CU7}
+\]
+In the \(\mathcal P\) population omit \(m_1\). This allows \emph{all}
+nonempty vertices at once. In particular for a common prescribed
+height \(h\) and \(s\ge h\), simultaneous first failure at \(h\)
+on every nonempty vertex is possible exactly when \(h\ge n\)
+in the full admissible population.
+\end{corollary}
+
+\paragraph{Proof.}
+In the decreasing-subset elimination, first use (CU4) at each selected
+\(I\) down from its own height through \(n\), before removing its
+survival requirements below \(n\). Every other remaining test
+still omits a block and all these additional heights are in
+\([|I|,s|I|]\). This gives (CU7). For necessity, a bit which is
+one exactly away from the origin has Boolean polynomial
+\(1+\prod_{i=1}^n(1+x_i)\), of degree \(n\).
+
+More generally, on \(\mathcal E_j\) for \(n>j\), at least
+\(2^{n-j}-1\) nonempty twists must lift further. Indeed \(1+B_j\)
+is one at the origin. Choose a highest monomial, of degree \(d\le j\).
+On fixing the other coordinates, the sum on each resulting
+\(d\)-dimensional face is one. Hence there are at least
+\(2^{n-d}\) zeros of \(B_j\), including the origin. Equality
+in the claimed bound is attained with positive conditional
+probability for \(s\ge j\), by taking
+\(B_j=1+\prod_{i=1}^{j}(1+x_i)\) in (CU3). Thus the sharp maximum
+number of simultaneous height-\(j\) failures is
+\(2^n-2^{n-j}\).
+
+There is also a version of (CU7) for a moving base which allows
+the directions to contain just one prime each. Use the positions
+and cutoff of the \hyperref[th:uniformcube]{translated cube}
+with \(b\ge n\). Prescribe a first failure \(a_I\) at \emph{every}
+translated vertex, including the origin, subject to
+\(n\le a_I\le b+s|I|\). In the full population the probability
+tends to
+\[
+        2^{-\sum_{I\subseteq[n]}(a_I-\max(1,|I|)+1)}.          \tag{CU7a}
+\]
+Indeed the translated estimate removes one test per height from
+\(a_I\) down through \(\max(1,|I|)\) at each subset. All lower
+steps on that subset follow from the proper subsets, which are
+still required to vanish below \(n\). This only uses a degree
+bound on faces where all earlier forms vanish.
+
+\subsubsection{The sixteen vertices}
+
+Take \(s=n=4\). The first two layers have respectively four
+and ten independent entries on the all-surviving branch. Thus
+\(\mathcal E_3\) has relative density \(2^{-14}\), or \(2^{-10}\)
+for primes in \(\mathcal P\). Given that event, the third bit is
+\[
+ \sum_i a_i x_i+\sum_{i<j} b_{ij}x_i x_j+
+              \sum_{i<j<k}c_{ijk}x_i x_j x_k .
+\]
+All fourteen coefficients are independent fair bits. Equivalently
+the support on the fifteen nonempty vertices is a uniform even
+subset. Its size \(w\) has probability \(\binom{15}{w}/2^{14}\)
+for \(w\) even.
+
+One can also stop \emph{all} the remaining nonempty vertices at the
+very next step. For a prescribed subset \(Z\) of nonempty vertices
+ask for (CU6) at height four on \(Z\) and height three elsewhere.
+Given \(\mathcal E_3\) the limiting probability is
+\[
+             \begin{cases}
+              2^{-14-|Z|} & |Z|\ \text{odd},\\
+              0 & |Z|\ \text{even}.
+             \end{cases}                                      \tag{CU8}
+\]
+To see this, eliminate the largest subsets first as above,
+removing a fourth test by (CU4) wherever requested. At the
+four-element subset keep only the third value forced by the
+proper subsets and the fourth-difference identity. If it is
+inconsistent, the event is empty. Otherwise its prescribed
+history through three is automatic on the remaining event.
+The other third entries give the fourteen free bits. This
+proves (CU8) even when the sole height-four vertex is the full set.
+For any specified singleton \(Z\) the unconditional density
+in the full population is \(2^{-29}\).

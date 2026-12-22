@@ -1,0 +1,55 @@
+# Hecke Algebras and Arithmetic at 2
+
+Four volumes by Roy van Rijn. Working edition for mathematical review.
+
+[Read the collection](hecke-algebras-and-arithmetic-at-2.pdf) · [Standalone TeX](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+
+## Reading order
+
+| Volume | Pages | Main question |
+|---|---:|---|
+| [I. Reconstruction and Structure](volume-i.pdf) | 337 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 43 | How does one rational packet give three different multiplicities? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 95 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 103 | How large can the exponent become if every rational group is fixed? |
+
+## Where the proofs live
+
+Volume I contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III or IV identifies a volume. The numbers P1–P14 identify supplementary proofs. The build rejects forward citations between texts. Each result has one proof location in the series.
+
+1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 97 pages
+2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 118 pages
+3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 121 pages
+
+The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices E–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
+
+[Volume II](volume-ii/) uses only the first two papers of Volume I. Chapter 1 contains the [local calculation and squarefree quotient lemma](volume-ii/connected.tex). Chapters 2–3 compare the Manin index, the optimal quotient and its embedded dual. Chapters 4–6 treat integral transfer, component groups, polarisations and isogeny minima. At level 431 · 41 · 61 the embedded dual, Shimura Jacobian and optimal quotient have multiplicities 2, 8 and 18.
+
+[Volume III](volume-iii/) uses Volumes I and II. The [graph construction](volume-iii/graphs.tex) and [inverse Selmer argument](volume-iii/inverse-selmer.tex) are here. The rank transfer uses the December finiteness preprint and the split ordinary converse. At 5603 the limiting correlation is −6/7 in absolute discriminant order. Chapter 9 compares the rational Kummer lines.
+
+[Volume IV](volume-iv/) opens with the four-cycle at 431 and develops the higher pairing argument. Readers interested in the sharp exponent can follow Chapters 1–3, 5 and 10–12. For the specified curve, the maximum over totally real multiquadratic fields of degree n = 2ʳ, r ≥ 1, is 4n when every rational character twist has rank zero and two-primary group (ℤ/4)². The restricted three-cycle family has a different sharp bound. The individual prime law and the one-prime saving in Chapters 7–8 require the short character sum hypothesis.
+
+The [arithmetic notes](../../research/arithmetic/) and [dependency graph](../../research/MATH_STATUS.json) record hypotheses, proof dependencies and checks. Update the relevant note and proof before moving the [research snapshot](metadata.json).
+
+## Build and update
+
+Use Python 3.12 with pypdf and pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
+
+~~~sh
+python3 build.py --changes
+python3 build.py --order
+python3 build.py --refresh-refs
+python3 bundle.py
+python3 bundle.py --check
+sha256sum -c computations.zip.sha256
+~~~
+
+The first command reports changes to the notes and computation inputs, including untracked files. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III or IV. Each exported TeX file compiles independently with three pdfLaTeX passes.
+
+See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
+
+## Review
+
+The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
+
+Each source directory lists the mathematical review still needed. Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.

@@ -1,0 +1,59 @@
+\documentclass[11pt,a4paper]{article}
+\input{../signs.tex}
+\input{../references.tex}
+\renewcommand{\HyperDestNameFilter}[1]{I.1.#1}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2. Volume I. Paper 1. Reconstruction from Sign Actions and Local Galois Equations}}
+\title{Volume I. Paper 1}
+\subtitle{Reconstruction from Sign Actions and Local Galois Equations}
+\runningtitle{I.1. Sign Actions and Local Galois Equations}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Local Galois equations bound the products of Hecke operators.
+Independent sign calculations on modular curves can certify which
+products survive. At \(431\) an unramified unit accounts for the
+fourth direction. For cubic fields of negative prime discriminant
+and odd class number split completely at two, the first failed
+marked lift determines the full algebra modulo two. For a class
+of fields with \(2\)-class group \(C_2\), paired weight-one forms
+give an integral comparison without patching and a length-twelve
+algebra with a cubic correction to a quadratic relation.
+\end{abstract}
+\begingroup\small\tableofcontents\endgroup
+
+\medskip
+\noindent\small\emph{Reading guide.} This paper develops the method from the example at \(431\).
+Appendices A and B give the integral input and the modular-symbol
+checks. P2 and P7 contain the longer local calculations.\par\normalsize
+\input{introduction.tex}
+
+\input{fricke.tex}
+
+\input{local-equations.tex}
+
+\input{real-cubics.tex}
+
+\input{comparison.tex}
+
+\input{prime-level.tex}
+
+\input{balanced-signs.tex}
+
+\appendix
+\input{integral-data.tex}
+
+\input{modular-symbols.tex}
+\supplements
+\input{P2.tex}
+
+\input{P7.tex}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+The author also used Claude (Anthropic) through Claude Code.
+
+\input{bibliography.tex}
+\end{document}

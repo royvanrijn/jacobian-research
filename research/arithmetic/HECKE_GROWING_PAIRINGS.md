@@ -353,7 +353,7 @@ and on the fixed labels. It is central in the compositum by
 projection to the factors.
 
 Apply [Thorner and Zaman, Theorems 1.4 and 3.1](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=6)
-as in [P14](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex).
+as in [P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 For clarity, for a class representative \(g\) and its translate
 \(zg\) use the same abelian subgroup \(\langle g,z\rangle\).
 The log of its discriminant-conductor parameter is polynomial
@@ -487,7 +487,7 @@ Here are two details about uniformity of the final field.
    list. Partition by earlier histories and extend by zero if
    a lift fails. Each character used is nontrivial on the full
    translation. The number of terms is bounded by the augmentation
-   filtration argument in [P14](../../unpublished/hecke-algebras-at-2/04-selmer/P14.tex).
+   filtration argument in [P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
    Repetition gives first forms on the list of restrictions from
    products of the \(t-1\) comparison pairs, with twists by
    comparison primes. This is a pointwise expansion before the

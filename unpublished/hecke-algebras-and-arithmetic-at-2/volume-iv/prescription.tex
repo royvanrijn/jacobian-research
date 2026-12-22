@@ -1,0 +1,465 @@
+\section{Prescribing higher primary groups}\label{sec:secondpair}
+
+For the curves of \hyperref[th:jointpair]{Theorem G} let \(B_{i,j}(m)\)
+be the \hyperref[par:liftrule]{lifting pairing} on \(F_{i,j}(m)\),
+so \(F_{i,1}=S_i\) and \(F_{i,j+1}=\operatorname{rad}B_{i,j}\).
+Smith \cite[Theorems 1.5, 4.18 and 8.12]{SmithSha},
+\cite[Theorem 2.14 and Example 3.3]{SmithII} treats rank sequences
+for unrestricted \(S_3\) twists. Our three-cycles cannot supply
+the active indices of \cite[Definition 4.19]{SmithSha}.
+Instead a Weil restriction lowers the step by one.
+
+\Needspace{11\baselineskip}\phantomsection
+\renewcommand{\mainletter}{H}
+\begin{theorem*}[Marked higher pairings in conductor order]\label{th:secondpair}
+Fix \(j\ge2\) and prescribe all earlier pairings on all the
+curves. On this event take \(t_i\in\bigwedge^2 F_{i,j}\) and put
+\(f(m)=(-1)^{\sum_i B_{i,j}(m)(t_i)}\), extending by zero off the
+event. If \(\sum_i t_i\ne0\) in \(\bigwedge^2 U\), then
+\[
+  \sup_{\substack{|g|\le1\\g\ {\rm multiplicative}}}
+  \left|\sum_{\substack{m\le Y\\m\ {\rm admissible}}}
+                            g(m) f(m)\right|=o(N(Y)),
+\]
+where \(N(Y)\) counts all admissible products up to \(Y\).
+The estimate still holds on restricting \emph{both} sum and count
+to exactly \(s\) prime factors for any fixed \(s\ge j\), even if
+each prime is required to be individually admissible. In these
+counts the first forms have the law of Theorem G for every \(s\ge1\).
+Thus on every earlier event of positive relative density, entries
+with independent wedges are jointly uniform in maximum conductor
+order. At each such step the next form on one curve is uniform
+alternating. The forms on a list are jointly independent and uniform if \(\bigoplus_i\bigwedge^2 S_i\to\bigwedge^2 U\)
+is injective.
+\end{theorem*}
+
+\begin{proof}
+\emph{The comparison.}
+Let \(B\) be a principally polarised variety occurring below
+and \(B_p,B_q\) its twists by distinct admissible primes. Put
+\(K=\Q(\sqrt{pq})\) and \(A=\operatorname{Res}_{K/\Q}(B_p)_K\).
+Suppress a further common twist by \(n\). In geometric coordinates
+\[
+ \phi:B_p\times B_q\longrightarrow A,\qquad
+             (P,Q)\longmapsto(P+Q,P-Q).
+\]
+It descends since conjugation interchanges the outputs and
+changes the relative sign of \(Q\). For the product polarisation
+\(\phi^\dagger\phi=[2]\). On two-torsion \(\phi\) kills the
+diagonal and \(\phi^\dagger=(\pi,\pi)\) where \(\pi\) sums the
+two coordinates. We use \(\pi\) also on cohomology.
+
+Take \(x,y\) in both \(j\)-th spaces, under the identification
+of the two-torsion. Write \(T=F_{A,j-1}\), \(C=B_{A,j-1}\) and
+\(K_0=\ker(\pi|_T)\). Choose \(X,Y\in T\) over \(x,y\),
+orthogonal to \(K_0\) for \(C\). Then
+\[
+       B_{p,j}(x,y)+B_{q,j}(x,y)=C(X,Y).                 \tag{*}
+\]
+Indeed lift \(x\) on both sides to a pair \(u\) of \(2^j\)-Selmer
+classes. Then \(2^{j-1}\phi u=\phi(x,x)=0\), so \(\phi u\)
+belongs to \(D_{A,j-1}\). Put \(X=2^{j-2}\phi u\).
+Applying \(\phi^\dagger\) gives \((x,x)\), and for \(k\in K_0\)
+we have \(C(X,k)=\langle u,\phi^\dagger k\rangle_{\rm CT}=0\).
+With \(v\) lifting \(y\) similarly, the right side is
+\(2^{j-2}\langle\phi u,\phi v\rangle_{\rm CT}
+=2^{j-1}\langle u,v\rangle_{\rm CT}\) by naturality
+\cite[Theorem 1.3(ii) and Example 1.4]{MSct}.
+This proves existence and the identity. Two orthogonal choices
+differ in \(K_0\cap K_0^\perp\), so the answer is intrinsic.
+Adding a form pulled back by \(\pi\) to \(C\) leaves the choices
+unchanged and adds exactly its value on \(x,y\) to the answer.
+
+\emph{What the induction keeps.}
+Fix a finite set \(D\subset\mathcal U\) of excluded primes and
+\(d\) disjoint pairs in \(D\) of admissible primes. Index the
+pairs by \(1,\ldots,d\). For \(J\subseteq\{1,\ldots,d\}\)
+adjoin the square roots of the products of the pairs in \(J\)
+to get \(K_J\). Allow any finite list of restrictions of
+scalars from \(K_J\) of the original curves, also twisted by
+products of primes in \(D\). The two-torsion of such a variety is
+\[
+             W_J=V[\operatorname{Gal}(K_J/\Q)],\qquad
+             \pi_J:W_J\to V\quad\text{(coordinate sum)} .
+\]
+The action combines the residual action with translations of the
+indices. The pairing is the orthogonal sum of copies of \(e\).
+
+All factors in a filtration of \(W_J\) by the augmentation ideal
+are copies of \(V\), refining each graded piece if necessary.
+Thus there is no rational two-torsion. At every prime of
+\(\mathcal U\) the full local \(H^1\) vanishes, first for \(V\)
+by the three-cycle action and local duality, then for \(W_J\)
+by exactness, even at the excluded primes. Consequently the
+two-Selmer spaces stay fixed for admissible \(n\) prime to \(D\).
+At \(\Sigma\) use local squareness and elsewhere good reduction
+away from the twist and excluded primes. The lifting rule applies
+unchanged. The sum of the origin divisors on the geometric factors
+descends, so the pairings are alternating.
+
+On these products we prove the following induction assertion.
+Fix all forms before step \(j\). Counts of the step \(j\) tuple
+are unchanged up to \(o(N(Y))\) by
+\[
+           C_i\longmapsto C_i+\pi_J^*\beta
+               \quad\text{on the factors with }J=\{1,\ldots,d\},
+                                                        \tag{**}
+\]
+leaving every other factor alone. Here \(\beta\) is any alternating
+form on the span in \(H^1(\Q,V)\) of the coordinate sums.
+For \(j\ge2\) allow the weights in the theorem.
+Equivalently, by finite Fourier inversion, every character
+nontrivial on these translations has negligible sum.
+We prove this for all \(d,D\) at each step. For \(d=0,D=\varnothing\)
+it is the desired result.
+
+\emph{First forms.}
+Use the primitive formula in \hyperref[th:jointpair]{Theorem G}
+on each \(W_J\), with representatives and primitives unramified
+outside \(\Sigma\cup D\). There is one adjustment to Morgan's
+hypotheses. At \(v\in D\) the twisting character \(\chi_n\)
+can be unramified nontrivial. For local inputs \(a,b\) write
+\(a=dP_v\) by the vanishing above. In
+\cite[(3.5)--(3.6), proof of Proposition 3.3]{MorganTwist}
+use \(d(1\otimes P_v)\) as local lift. Its class is zero and
+the extra term is
+\[
+     \operatorname{inv}_v\big(\chi_n\cup(P_v\cup b+\gamma_{ab})\big).
+\]
+The inner expression is a fixed character since its differential
+vanishes. Thus this term is additive in the prime factors of \(n\)
+and uses only quadratic residue bits at \(D\).
+
+Choose \(h,h'\) fixing \(V\) and all the quadratic fields of the
+pairs. Their evaluations on the coordinate sums still fill the
+two copies of the evaluation space of Theorem G independently,
+since that module has no trivial quotient.
+Starting with \(b_0=h\), put \(b_r=[g_r,b_{r-1}]\) for inertia
+\(g_r\) interchanging the indices of pair \(r\) only.
+Each \(b_r\) acts trivially on every \(W_J\). For any input \(a\),
+\[
+                 a(b_r)=(g_r-1)a(b_{r-1}).
+\]
+Hence \(a(b_d)=0\) if an index is missing. Otherwise it is the
+constant vector with entry \((\pi_J a)(h)\), since the product
+of the differences is the group norm.
+
+Now \([b_d,h']\) kills all input cocycles and quadratic labels.
+As in Theorem G, multiplying Frobenius by this commutator adds to
+the primitive on a full set of indices precisely
+\[
+ e((\pi_J a)(h),(\pi_J b)(h'))+
+ e((\pi_J a)(h'),(\pi_J b)(h)).
+\]
+It adds zero on the other sets. These translations span \((**)\).
+Thus for a character nontrivial on \((**)\) its prime bit is
+balanced over each old local square label by Chebotarev.
+Apply \cite[Theorem 6]{BScoeff} to that bit together with
+the local square labels, excluding \(D\). The flip supplies
+both bits above every label, so the generated group is the
+product. This proves the unweighted assertion for \(j=1\).
+
+\emph{Reducing the step.}
+Let \(f\) be a character as above times the indicator of the
+prescribed earlier forms. For fixed distinct admissible primes
+\(p,q\notin D\) we claim
+\[
+     \sum_{\substack{n\le Y,\ n\ {\rm admissible}\\(n,pq\prod_{v\in D}v)=1}}
+                              f(pn)f(qn)=o(N(Y)).
+\]
+Enlarge \(D\) by \(p,q\) as one new pair. Include in the new list
+both twists \(B_p,B_q\) and the variety \(A\) of \((*)\) for
+each old \(B\). The former omit the new index. The latter adds
+it to \(J\) since the quadratic fields are independent, and its
+coordinate sum is \(\pi_J\pi\).
+
+Partition by all earlier forms through step \(j-2\) on this list.
+On each part, the two original indicators are functions of
+the step \(j-1\) forms on the factors omitting the new index.
+Where both hold, compute the product of characters by \((*)\)
+on the remaining factors. This defines a function of the step
+\(j-1\) tuple alone. Extend it to formal tuples by zero if either
+indicator fails or an orthogonal lift does not exist.
+These tests are invariant under \((**)\) for the enlarged list,
+since each added form factors through \(\pi\).
+By the last assertion of \((*)\) the function transforms by the
+original nontrivial character of translations. Explicitly, let
+\(t_i\) index the original character and sum
+\(t=\sum_i(\wedge^2\pi_J)t_i\) over the old full sets only.
+Choose \(\beta(t)=1\), extending the form to the sum of the old
+and new projected spaces. If \(H\) is the function of the new
+tuple and \(\tau_\beta\) the new translation, then
+\[
+           H(\mathbf C+\tau_\beta)=(-1)^{\beta(t)}H(\mathbf C)
+                                    =-H(\mathbf C).
+\]
+The induction hypothesis at \(j-1,d+1\) gives
+the claim. In particular no frequency estimate for individual
+parts of the partition was assumed.
+
+\emph{Averaging with the conductor cutoff.}
+Fix a finite set \(P\) of admissible primes outside \(D\).
+Among admissible \(m\le Y\) prime to \(D\), their divisibility
+indicators are asymptotically independent with means \(1/(p+1)\).
+Indeed removing them preserves local squareness, and subsets
+of product \(a\) have weights proportional to \(1/a\) by
+the count in Theorem G. Put \(L_P=\sum_{p\in P}1/(p+1)\).
+The number \(\omega_P\) of such divisors has limiting variance
+at most \(L_P\).
+
+As in K\'atai's argument (cf. \cite[Theorem 1.2]{KataiCrit}),
+weight the sum by \(\omega_P\), write \(m=pn\) and apply
+Cauchy--Schwarz in \(n\). Its absolute square is bounded by
+\[
+ N(Y)\sum_n\left|\sum_{\substack{p\in P,\ p\nmid n\\pn\le Y}}
+                                  g(p)f(pn)\right|^2
+\]
+over admissible \(n\le Y\) prime to \(D\).
+The diagonal inside the outer sum costs at most
+\((L_P+o(1))N(Y)\) and each cross term is negligible by the
+claim with cutoff \(Y/\max(p,q)\). Replacing \(\omega_P\) by
+\(L_P\) costs at most \((\sqrt{L_P}+o(1))N(Y)\) by the variance.
+The normalised limsup is therefore at most \(2/\sqrt{L_P}\).
+Let \(P\) grow now, using positive prime density. This proves
+the induction for unrestricted products.
+
+\emph{One new prime per step.}
+Choose one individually admissible prime from each of \(s\ge j\)
+disjoint doubling intervals. With \(R\) choices in the first,
+Cauchy--Schwarz in the remaining product \(n\) gives for \(j>1\)
+\[
+ |\mathbb E_m g(m)f(m)|^2\le R^{-1}
+ +R^{-2}\sum_{p\ne q}|\mathbb E_n f(pn)f(qn)|.
+\]
+Each cross term reduces to step \(j-1\) on \(s-1\) intervals.
+At step one use unweighted Chebotarev in the last interval.
+Taking successive limsups from last to first kills every cross term
+and then the diagonal. This proves existence by Fourier inversion.
+P14 makes the last estimate uniform in the moving pairs and
+sums the boxes in conductor order with either label condition.
+\end{proof}
+\Needspace{14\baselineskip}\phantomsection
+\begin{corollary*}[Prescribed flags in the primary group]\label{cor:graphfour}
+In the \hyperref[cor:graphsha]{graph construction at \(431\)}
+choose a vertex kernel \(S\) and any flag
+\[
+ S=R_1\supseteq R_2\supseteq\cdots\supseteq R_{h+1}=0,\qquad
+ s_j=\dim R_j,\qquad s_j-s_{j+1}=2a_j.
+\]
+Write \(P_{2a}=\prod_{k=1}^a(1-2^{1-2k})\). Among admissible
+products in conductor order the relative proportion giving rank
+zero and
+\[
+ \Sha[2^\infty]\simeq\bigoplus_{j=1}^h(\Z/2^j)^{2a_j},
+ \qquad 2^{j-1}\Sha[2^j]=R_j\subseteq\Sha[2]=S
+\]
+is
+\[
+             \prod_{j=1}^h 2^{\binom{2a_j}2-\binom{s_j}2}P_{2a_j}.
+\]
+The same proportion holds with exactly \(s\ge h\ge1\) additional
+twisting primes for each fixed \(s\), also with individual admissibility.
+For several vertex kernels with independent exterior squares,
+the proportions multiply for a common twist using the largest height.
+The bound counts primes beyond the fixed graph. We claim no minimality.
+\end{corollary*}
+
+\begin{proof}
+At step \(j\) ask for exactly \(R_{j+1}\) as radical. These
+forms are pullbacks of perfect alternating forms on the quotient.
+The \hyperref[cor:graphsha]{first count} gives the displayed factor
+by Theorem G at step one and \hyperref[th:secondpair]{Theorem H}
+thereafter, for every earlier choice. Repeated subspaces require
+the zero form. Vanishing of \(F_{h+1}\) gives rank zero and the
+whole primary group by the lifting rule. Conversely at rank zero
+the marked subgroups are exactly the successive \(F_j\).
+The pairing is perfect. Indeed a nonzero class of order two lies
+in a last \(F_j\) and pairs nontrivially with a lift at that step.
+This excludes any nonzero radical. Splitting off pairs of maximal
+order gives the symplectic decomposition.
+Use \(2\sum a_j\) isolated vertices for existence.
+\end{proof}
+
+On a plane ask for \(h-1\) zero forms and then a perfect form.
+With exactly \(2,3,4\) new primes respectively, the proportions
+for \((\Z/4)^2,(\Z/8)^2,(\Z/16)^2\) are \(1/4,1/8,1/16\).
+Every fixed finite list of
+auxiliary primes may be avoided.
+
+\paragraph{When the total wedge vanishes.}
+Fix the first forms. For any two marked curves, or any finite
+list of the graph curves at \(431\), the sums of second entries with
+zero total wedge have a joint law given by finitely many
+Frobenius and local square labels, even on prime twists.
+On products the remaining entries are uniform subject to these
+relations.
+
+Repeat curves to write the test as a sum on pairs \(x_i,y_i\)
+in their first radicals. Seek a self-dual binary code \(L=L^\perp\)
+for the dot product on the list of copies, with both tuples in
+\(L\otimes U\) (enlarging \(U\) if necessary). For two curves
+the cancelling wedges are equal on the intersection of the
+radicals, by extending a basis of the intersection. Repeat each
+simple wedge on both curves and use the diagonal code on each pair.
+
+For graph curves put \(M=\sum_i x_i y_i^{\rm tr}\) in vertex
+coordinates. It is symmetric since the wedges cancel. At each
+vertex \(v\), \(\sum_{w\sim v}M_{vw}=0\) since \(x_i,y_i\)
+belong to the same induced kernel. Hence \(M\) is a sum of
+\(zz^{\rm tr}\) for indicators of sets inducing even degrees.
+Indeed the occupied edges form an even subgraph. Split cycles
+along chords to write it modulo two as a sum of induced cycles.
+Subtract their squares, then use nonedge pairs and singletons.
+
+For each such \(z\) on \(s\) vertices add a curve with Selmer
+space exactly \(\langle z\rangle\). Adjoin \(s-1\) independent
+vertices with incidence columns a basis of \(z^\perp\) on its
+support (Theorem~\xref{th:selmergraph}). The new rows force the
+old coordinates into \(\langle z\rangle\), then the old rows force
+the new coordinates to vanish. This remains true under all our
+twists, unramified at these transvection primes, by the split-line
+argument above. The line lifts by alternation. Append \((z,z)\),
+contributing zero to the test. Now \(M=0\). Append also
+\((x_i,0),(0,y_i)\) for every current pair. The rows of the two
+coordinate matrices together are totally isotropic. Pad to even
+length with a zero pair and extend to \(L\) by adjoining the
+all-ones vector and completing in its symplectic perpendicular
+quotient.
+
+On the product \(B\) take \(\phi:B\to A=B/(L\otimes V)\).
+The kernel is maximal isotropic. Writing \(\psi\phi=[2]\),
+we have \(\psi(A[2])=\ker\phi\), so \(\psi^\vee\) kills this
+kernel by Weil duality. It factors through \(\phi\) by an
+isomorphism \(A\to A^\vee\) by degrees, pulling back to twice
+the product polarisation. Thus \(\phi^\dagger=\psi\).
+Both tuples are killed by \(\phi\) on cohomology. The proof of
+\((*)\) with \(\pi=\psi\) computes the test from the first pairing
+on \(A^{(m)}\) by orthogonal lifts of the two tuples. This uses
+symmetry, with no need for alternation on \(A\).
+
+The factors of \(A[2]\) are copies of \(V\). Partition by local
+square classes at the added vertices and in each occurring
+part choose one reference twist \(m_0\). Compare to \(A^{(m_0)}\)
+by the character of \(mm_0\), trivial at the old bad places and
+added vertices. At primes of \(m_0\) local \(H^1\) vanishes,
+so the same local coboundary calculation works even for a ramified
+character, using its local square class. Elsewhere Morgan's
+formula gives sums of fixed prime labels. This proves the
+finite rule by Chebotarev on primes and \cite[Theorem 6]{BScoeff}
+on products, separating divisibility at the finitely many reference
+primes. Label indicators expand in multiplicative weights, so
+Theorem H kills every remaining Fourier character on products.
+
+\subsection{The eight outcomes on the four-cycle}
+
+\label{par:cyclepair}
+In the cycle of Section~\ref{intro:cycle}, order the vertices
+as \(73,79,239,743\). The opposite pairs and the full cycle give
+the three independent wedges
+\[
+ e_1\wedge e_3,\qquad e_2\wedge e_4,\qquad
+ (e_1+e_3)\wedge(e_2+e_4).
+\]
+Thus all eight patterns have relative density \(1/8\) in both
+orderings, without adding vertices. Here \(1\) means a
+perfect pairing and \(0\) means both basis classes lift.
+At \(\ell=19417\) all three \(4\)-Selmer groups are \((\Z/4)^2\).
+At \(\ell=63097\) they are \((\Z/2)^2\), and all three curves
+have rank zero with the prescribed planes as their entire
+\(2\)-primary Tate--Shafarevich groups.
+\[
+\begin{array}{c|rrrrrrrr}
+ \text{pattern}&000&001&010&011&100&101&110&111\\\hline
+ \ell&19417&2393&15193&7673&3593&8849&36833&63097
+\end{array}
+\]
+For each listed prime \(\ell\), the three curves are the twists
+of \(E\) by \(-17447\ell\), \(58697\ell\) and \(-1024086559\ell\).
+Run \texttt{check\_\allowbreak{}selmer\_\allowbreak{}line.py} with \texttt{-{}-pairings}
+to check admissibility and read twice each bit from the
+third entry \(\dim_{\F_2}(\Sha[2]/2\Sha[4])\) of PARI/GP 2.15.4
+\texttt{ellrank} \cite{PariRanks}. All 28 products satisfy
+\(b(pq)=b(p)+b(q)+b(1)\) with \(b(1)=011\). The extra primes
+enter squared. For squarefree level see Theorem~\xref{th:semimulti}.
+
+On the \hyperref[par:cyclepair]{three planes} ask for \(b_i-1\)
+zeros then a one on plane \(i\), with \(b_i\ge1\). Independence
+on every surviving subset gives rank zero and \((\Z/2^{b_i})^2\)
+simultaneously with frequency \(2^{-\sum_i b_i}\), even with exactly
+\(\max_i b_i\) extra primes. Thus two suffice for exponent four
+at frequency \(1/64\), three for eight at \(1/512\). This works for
+all nonedges. Prime \(19417\) tests only the first zeros.
+
+\phantomsection
+\begin{corollary*}[The limits of prime labels]\label{cor:primelabels}
+On one curve of Theorem G write \(B_j(m)\) for its \(j\)-th
+form. Take distinct admissible primes
+\(p_0,\ldots,p_t\), \(t\ge1\), with the same first form.
+Fix \(B_1(r)\) as the admissible prime \(r\) varies.
+On the common radical \(F\) of the first forms at \(p_i r\),
+the differences \(B_2(p_i r)+B_2(p_0 r)\), \(1\le i\le t\),
+are independent uniform alternating forms in prime density.
+If \(\dim F\ge2\), any finite Galois extension of \(\Q\)
+governing this tuple by Frobenius at \(r\) ramifies at every
+\(p_i\) and has degree divisible by \(2^{t\binom{\dim F}2}\).
+\end{corollary*}
+
+\begin{proof}
+Apply \((*)\) of \hyperref[th:secondpair]{Theorem H} to the
+restrictions from \(\Q(\sqrt{p_0p_i})\). Inertia at \(p_i\),
+\(i>0\), swaps only the \(i\)-th pair. Its double commutator
+translates just that form, leaving the first forms fixed.
+P14.a proves the assertions and the extension below.
+\end{proof}
+
+The first coordinate \(\epsilon\) of the table has
+\(\epsilon(1)=\epsilon(19417)=\epsilon(2393)=0\).
+For \(\epsilon(r)=0\) the two products disagree on lifting to
+\(8\)-Selmer half the time. Any finite labelling identifies two
+primes with first bit zero. For infinitely many larger \(r\)
+their products with \(r\) have identical labels and opposite answers.
+
+On products of \(j\ge2\) primes where this plane survives to
+step \(j\), every binary prediction from finite labels on all
+proper subproducts has accuracy \(1/2+o(1)\) in conductor order.
+For a single prime, Theorem~\ref{th:primebits} exhibits both
+outcomes. Their distribution remains open. On two-prime twists
+Theorem~\ref{th:pairgraph} gives the graph law in product order.
+\subsection{What prime labels miss}\label{intro:labels}
+The distribution theorem has to move higher pairings without losing
+the names of the classes whose survival was prescribed. Its basic
+operation compares the twists of a curve \(B\) by two admissible
+primes \(p,q\). Over \(\Q(\sqrt{pq})\) the twists are isomorphic.
+The sum and difference map
+\[
+ (P,Q)\longmapsto(P+Q,P-Q)
+\]
+descends to an isogeny from their product to the restriction of
+scalars of one twist. Composing with its adjoint doubles points.
+Consequently a sum of two step-\(j\) readings can be expressed by a
+step-\((j-1)\) pairing on that restriction of scalars. The comparison
+requires lifts orthogonal to the kernel of coordinate sum. This is
+why the earlier forms can be held fixed in Theorem H.
+
+\paragraph{A consequence already visible on two primes.}
+On the first plane of the cycle the initial bit and the bits at
+\(19417\) and \(2393\) are zero. For admissible primes \(r\)
+with zero first bit, the products
+\[
+                     19417r \quad\text{and}\quad 2393r
+\]
+disagree on lifting to \(8\)-Selmer half the time in prime density.
+The uniformity assertion is about the difference of two readings.
+
+Here is why no finite labelling of individual primes suffices. Infinitely
+many admissible primes have zero first bit. Two distinct such primes
+\(p,q\) must share a label. The first forms at \(pr,qr\) agree and
+vanish for \(r\) as above, by Theorem G. The difference theorem P14.a
+applies to any such pair \(p,q\). Infinitely many larger \(r\) therefore
+give opposite answers despite equal ordered labels.\proofend
+
+The stronger estimate of P14.a gives success rate \(1/2+o(1)\) for
+binary prediction from bounded finite labels on all proper subproducts
+of a product of \(j\) primes, for the step-\(j\) bit on a surviving
+plane, \(j\ge2\). The individual second pairing on prime twists is a
+separate question.
