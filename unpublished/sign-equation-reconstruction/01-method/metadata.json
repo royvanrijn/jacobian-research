@@ -1,0 +1,29 @@
+{
+  "title": "Sign–Equation Reconstruction of Hecke Algebras at 2",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "I",
+  "short_title": "Hecke algebras at 2",
+  "question": "How can the signs certify that no further relation survives?",
+  "summary": "The level-431 calculation leads to a finite comparison test and the prime-level normal form.",
+  "source": "main.tex",
+  "pdf": "reconstruction.pdf",
+  "build": "python3 ../build.py --article I",
+  "abstract": "Local Galois equations constrain products of Hecke operators. Independent\nsign calculations on modular curves can certify that those products\nsurvive. We give an integral comparison criterion, then work through the\nordinary weight-two block at level \\(431\\). Its fourth direction records\nan unramified unit. For cubic fields of negative prime discriminant and\nodd class number with complete splitting at two, the first failed marked\nlift determines the full algebra modulo two.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the integral comparison in the absence of a free Fricke sign and the hypotheses of the Hilbert variant.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "I is independent of the other articles."
+}

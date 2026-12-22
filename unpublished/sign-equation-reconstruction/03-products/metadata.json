@@ -1,0 +1,29 @@
+{
+  "title": "Sign–Equation Reconstruction III: What Determines a Hecke Product?",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "III",
+  "short_title": "What determines a Hecke product?",
+  "question": "How much multiplication can a splitting field distinguish?",
+  "summary": "Two characters of the same field, a determinant pencil and a least governing field illustrate progressively finer tests.",
+  "source": "main.tex",
+  "pdf": "products.pdf",
+  "build": "python3 ../build.py --article III",
+  "abstract": "A splitting field and the dimensions of the radical layers can each miss\ninformation about multiplication in a weight-two Hecke algebra modulo two.\nWe distinguish two characters at level \\(354871\\), then two algebras\nwith equal Hilbert functions at \\(4481\\) and \\(11321\\). In a squarefree\ntower above \\(431\\), the least field determining a specified cubic\nproduct has relative degree \\(2^{t(t+1)/2}\\) over the field of the\nprescribed first readings.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check the field and symbol certificates separately. Distinguish results on decoded tables from assertions about their modular origin.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "III uses the real cubic examples and local equations of I and the transvection theorem and cohomology of II."
+}

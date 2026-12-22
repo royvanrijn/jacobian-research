@@ -1,0 +1,697 @@
+\section{The limits of reconstruction}\label{ch:9}\label{app:slices}
+Three assumptions have different jobs. The odd class number
+controls descent. The position of the dyadic class affects the
+kernel. At an added prime a scalar Frobenius can change even the
+type of the new quotient. Here is the last distinction in numbers.
+\begin{center}
+\begin{tabular}{@{}lrr@{}}
+\toprule
+Added to \(431\)&Full type&Simultaneous new type\\\midrule
+\(7,13\) (transvections)&3&3\\
+\(41\) (scalar)&3&9\\\bottomrule
+\end{tabular}
+\end{center}
+The calculation in Section~\xref{ch:11} needs
+the integral new quotient. We first examine the two boundaries
+that can already occur before raising the level.
+
+\subsection{The conductor and the extra direction at 13823}
+
+The prime-level obstruction concerned a single element
+\(x\in J_C\) for which \(T_2x\) leaves \(C\). We can measure all
+such failures at once, also at composite level. In the negative
+cubic setting write \(J_C=\ker(C\to\mathcal D)\) and \(J_A=AJ_C\).
+The conductor
+\[
+  \mathfrak f=\{a\in C:T_2a\in C\},\qquad D_1=C/\mathfrak f
+\]
+is the largest ideal of \(A\) contained in \(C\), since \(A\)
+is generated as a \(C\)-module by \(1,T_2\).
+The ordinary quadratic gives
+\[
+ C/\mathfrak f\xrightarrow{\ \sim\ } A/C,\qquad
+       a\longmapsto T_2a\bmod C ,
+ \qquad
+ A/\mathfrak f=D_1[T]/(T^2+sT+1).
+\]
+The first is an isomorphism of \(C\)-modules. The second follows
+by reducing to a linear remainder and using the first.
+The ideal \(\mathfrak f\) is contained in \(J_C\) by the free quadratic class
+quotient. In particular
+\[
+         J_A/J_C\simeq J_C/\mathfrak f,\qquad
+         \dim A=\dim C+\dim D_1 .
+\]
+Compare the prime-level index theorem of
+\cite[Theorem 1.1]{NTindex}. These formulas concern the image of
+the trace order after reduction and keep its module structure.
+
+The genus directions and the cubic class characters play
+different roles in this quotient. Write \(T(D_1)\) for its
+tangent space \((\m_{D_1}/\m_{D_1}^2)^\vee\). Via the row
+injection of Section~\xref{sec:rows} regard it as a subspace of
+\(\mathcal X/\langle D\rangle\). Write \(V=\operatorname{Cl}(K)/2\operatorname{Cl}(K)\),
+\(\rho_K=\dim_{\F_2} V\) and view \(V^\vee\) there by Kummer
+theory. These are characters unramified at finite places and
+trivial at the real place. Put
+\[
+  U_K=T(D_1)\cap V^\vee,\qquad
+  G_{\rm gen}=\langle p^*:p\mid N\rangle/\langle D\rangle .
+\]
+
+\begin{proposition}[Inertia and the conductor]\label{prop:conductor}
+Let \(K\) be a cubic field of negative odd squarefree discriminant
+\(D=-N\) in which \(2\) splits completely. Put \(d=\omega(N)-1\).
+Then
+\[
+ T(D_1)=G_{\rm gen}\oplus U_K,\qquad
+ e(D_1)=d+\dim U_K,\qquad d\le e(D_1)\le d+\rho_K.
+\]
+For each \(p\mid N\) write
+\(p\cO_K=\mathfrak s_p\mathfrak r_p^2\) and put
+\(V_{\rm ram}=\langle[\mathfrak r_p]:p\mid N\rangle\subset V\).
+Then
+\[
+ V_{\rm ram}^{\perp}\subset U_K,\qquad
+ A\twoheadrightarrow
+   \big(\F_2\oplus(V/V_{\rm ram})\big)[t]/(t^2).
+\]
+Here the vector summand is square-zero and the trace rule of
+Theorem~\xref{th:oct} holds modulo \(V_{\rm ram}\).
+In particular \(e(D_1)\ge d+\rho_K-\dim V_{\rm ram}\).
+At prime level \(U_K=V^\vee\), so
+\[
+  e(D_1)=\rho_K,\qquad
+  \delta=\dim_{\F_2}(\mathfrak f+\m_A^2)/\m_A^2 .
+\]
+At \(13823=23\cdot601\) the stored block attains the upper
+bound \(e(D_1)=1+1\). Put \(y=T_7+1,\ b=T_5\). In the
+conductor quotient we have
+\[
+  D_1=\F_2[y,b]/(y^2b,\ b^2+y^4),\qquad
+  1+W_N=yb+y^5,\qquad b^2=y^4\ne0 .
+\]
+The first-order reading dual to \(b\) is the unramified
+cubic class character.
+\end{proposition}
+
+\begin{proof}
+\emph{The upper bound.}
+For a dyadic inertia element \(\tau\) the ordered identity
+gives \(T_2(\rho(\tau)-I)=(\rho(\tau)-I)F\) over \(C\).
+Thus the entries of \(\rho(\tau)-I\) belong to \(\mathfrak f\),
+and the trace representation over \(D_1\) is unramified at \(2\).
+A tangent character in Section~\xref{sec:rows} therefore gives an
+unramified square class at each dyadic place.
+
+Remove the valuation bits at the simple primes over \(p\mid N\)
+by multiplying by the corresponding \(p^*\). Each \(p^*\) has
+even valuation at the ramified prime and is unramified at \(2\)
+since \(p^*\equiv1\bmod4\). The remaining class has even
+valuation everywhere and is unramified at all finite places.
+Its norm is a signed square. At \(2\) each local unit part is
+\(1\bmod4\), so the sign is positive. The unique real place
+therefore splits. Class field theory puts the remainder in
+\(V^\vee\). The simple valuations distinguish the \(p^*\)
+modulo their product \(D\), so the sum with \(V^\vee\) is direct
+and the genus space has dimension \(d\).
+
+\emph{Every genus direction occurs.}
+Since \(\mathfrak f\subset J_C\), the map \(D_1\to\mathcal D\)
+is onto. For an additive genus character \(\chi:P/P^2\to\F_2\),
+specialise the class basis after extension to \(\F_4\) by
+\(a\mapsto1+\epsilon\chi(a)\), with \(\epsilon^2=0\).
+This descends to \(\F_2\) since inversion preserves \(\chi\).
+For the genus character of \(p^*\), the derivative at a good
+split prime is its quadratic character bit times the residual
+trace. At an inert prime both traces vanish. This is precisely
+the row of \(p^*\), since the three equal coordinates in
+\(\mathsf M\) give a scalar matrix. The good traces generate
+\(D_1\), proving the asserted decomposition.
+
+\emph{Which octahedral lifts have level \(N\)?}
+For \(0\ne\lambda\in V^\vee\), use the same three conjugate
+square roots as in the proof of Theorem~\xref{th:oct}. The
+argument giving projective image \(S_4\), oddness and
+unramifiedness over the normal closure works prime by prime.
+We claim that the minimum conductor of a complex lift is
+\[
+             N\prod_{\substack{p\mid N\\
+                   \lambda([\mathfrak r_p])=1}}p .
+\]
+Indeed the local splitting field at \(p\) is the ramified
+quadratic completion \(K_{\mathfrak r_p}\). The simple branch
+contributes nothing further, since
+\([\mathfrak s_p]=-2[\mathfrak r_p]\) in the class group.
+On each of the other two branches the extension is split or
+the unique unramified quadratic extension of that completion,
+according to the bit \(\lambda([\mathfrak r_p])\).
+Thus the projective decomposition group has order two or
+four. It centralises the transposition generating inertia,
+so in the latter case it is Klein four. The tame conductor
+exponents are respectively one and two, and the local minima
+can be attained simultaneously
+\cite[Theorem 3.1 and Proposition 3.3]{BG}.
+
+For characters killing \(V_{\rm ram}\) choose these minimal
+lifts. At every ramified prime the fixed line forces determinant
+\(-1\) on a generator of inertia, hence the global determinant
+is \(\chi_{-N}\). Langlands--Tunnell
+\cite[Theorem 2.1]{BG} and multiplication by the principal
+theta series now give the same four-cycle readings and free
+pair \(1,T_2\) as at prime level. Combining a basis of
+\(V_{\rm ram}^{\perp}\) gives the claimed quotient by the same
+Chebotarev argument (use the residual class quotient if the
+basis is empty). Its odd projection kills \(\mathfrak f\)
+by freeness on the pair, proving the inclusion.
+
+For example, at \(3431=47\cdot73\) take \(x^3-x^2+14x-16\).
+The class group is \(C_2\), the two ramified bits are zero
+and the degree-two prime over \(7\) is nonprincipal.
+Hence \(e(D_1)=2\). The image of \(T_7\) generates the
+square-zero summand, so \((T_2-1)T_7\ne0\) even modulo \(C\).
+In fact \(T_7\in J_C\) since \(7\) is inert in the quadratic
+field. At \(13823\) both ramified bits are one, so the minimum
+conductor for the nonzero character is \(13823^2\).
+The field checks are in \texttt{check\_ramified\_classes.py}.
+
+\emph{Prime level.}
+The quotient in Theorem~\xref{th:oct} is free quadratic over
+its odd image \(B\), with basis \(1,T_2\). Thus its odd
+projection kills \(\mathfrak f\). Since \(e(B)=\rho_K\)
+and \(d=0\), the upper bound is attained.
+Since \(s=\Tr F\in\mathfrak n^2\), the displayed quadratic for
+\(A/\mathfrak f\) adds one tangent dimension. Subtract from
+\(e(A)=1+\rho_K+\delta\).
+
+\emph{The composite example.} At \(13823\), \texttt{check\_index\_two\_tables.py} checks that
+multiplying the eight elements
+\[
+                   1,y,y^2,y^3,y^4,y^5,b,yb
+\]
+by \(T_2\) gives independent vectors modulo \(C\), and that the
+stated relations map to zero there. They span since \(y^6=y^2b^2=0\).
+The class projection has kernel \((b)\) in \(D_1\) with basis
+\(b,yb,y^4,y^5\). This accounts for the four extra dimensions
+when extending \(J_C\) to \(J_A\). The stored length \(52\) splits as \(44+8\).
+The Fricke shift has rank 22 on the full table, giving the
+independent count \(2\cdot4+2\cdot22\) by
+Theorem~\xref{th:frickequot}.
+
+Neither relation in the presentation has a linear term, so
+\(e(D_1)=2\). The cubic class group is \(C_2\) and \(d=1\).
+Thus \(U_K=V^\vee\) here as well. The genus generator can be
+represented by \(601\), a square at \(2\).
+The degree-two prime at 5 represents the nonzero class by the
+field check in the same script. A rational unit at 5 reads zero
+in the quadratic residue extension. At 7 the degree-three
+prime is principal and 601 is a nonsquare modulo 7. These
+are precisely the two dual readings claimed.
+\end{proof}
+
+Thus the conductor test is exact for this complex lift. The
+table at \(13823\) shows that the corresponding mod-2 direction
+can occur even when the lift needs higher level. Determining
+the remaining directions and their products in general is open.
+
+\subsection{What slice ranks detect}\label{sec:slices}
+
+For a finite local algebra \(R\) with residue field \(k\), a
+functional \(\lambda\) gives the slice
+\(B_\lambda(x,y)=\lambda(xy)\). Its rank is the length of
+\(R/\operatorname{Ann}(\lambda)\), where the annihilator is
+taken for the dual module action. For nonzero \(\lambda\) this
+quotient is Gorenstein, since the orthogonal complement of its
+maximal ideal is its socle line. Conversely a functional nonzero
+on the socle line of a Gorenstein quotient detects every nonzero
+ideal there. Thus the largest rank measures the largest Gorenstein
+quotient. The kernel on \(\soc R\) alone gives the bound
+\(\dim R-t(R)+1\).
+
+At 4481 and 11321 a nonzero restriction to \(\m^2\)
+contributes two ranks in addition to the matrix rank in Section~\xref{sec:matrices}.
+Indeed the unit pairs with a socle vector, leaving the form on
+\(\m/\m^2\). Each such restriction has 32 extensions. Evaluating
+at the seven nonzero triples gives
+\[
+\begin{array}{c|rrrrrrr}
+ \text{rank}&0&1&2&3&4&5&6\\\hline
+ 4481&1&1&30&0&96&64&64\\
+ 11321&1&1&30&0&32&64&128
+\end{array}
+\]
+Both reach six. At the second level twice as many functionals do so.
+
+\begin{proposition}[A deficit from the tensor factor]\label{prop:tensorslice}
+Let \(A=E_j\otimes B\) have type three, with \(B\) local
+of residue field \(k\) and \(E_j=k[e_1,\ldots,e_j]/(e_i^2)\).
+Over every extension of \(k\) the maximum rank is at most
+\(\dim A-2^{j+1}\). In Theorem~\xref{th:elementary} the maximum
+is exactly \(2^{d+1}\), giving deficit \(2^{d+1}-2\) from
+the type bound.
+\end{proposition}
+\begin{proof}
+Put \(n=2^j\). The socle of \(E_j\) is the line spanned
+by the product of the variables. Taking annihilators of the
+two radicals in turn gives \(t(B)=t(A)=3\).
+On \(V_{\rm soc}=E_j\otimes\soc B\) the action of \(A\) factors through
+\(E_j\). Hence \(x\in V_{\rm soc}\) annihilates \(\lambda\) exactly when
+\(\lambda(ex)=0\) for the \(n\) squarefree monomials \(e\).
+These are at most \(n\) conditions on \(3n\) dimensions.
+In the elementary case killing two of the three radical
+generators of the second factor leaves \(E_{d+1}\). The
+functional reading the top monomial pairs complementary
+monomials perfectly, attaining the bound.
+\end{proof}
+
+\paragraph{The 153 decoded tables.}
+For the characteristic-two records with residue field \(\F_2\)
+in the Kilford--Wiese data \cite{KW}, we use the companion tables
+decoded in descending lexicographic monomial order. Each has type
+three. Subtract the largest rank from \(\dim R-2\). The counts are
+\[
+\begin{array}{c|rrrr}
+ \text{deficit}&0&2&4&6\\\hline
+ \text{number of tables}&131&17&4&1
+\end{array}
+\]
+The 22 positive deficits occur in all 13 records from the
+squarefree-level file and nine of the 140 from the prime-level
+file. The last entry is level 3471. Its length is 16 and the
+largest Gorenstein quotient has length eight.
+
+\paragraph{The deficit at \(3471\).}
+The field calculation explains the deficit of six. For
+\(3471=3\cdot13\cdot89\) the cubic \(x^3-x^2+6x-24\)
+has discriminant \(-3471\) in its maximal order, splits at 2
+and has class number one. The unit residues are \(1,3,5\)
+and the imaginary quadratic class group is \(C_{30}\times C_2\),
+as verified by \texttt{check\_genus\_splitting.py}.
+Thus \(P=C_2^2\). Theorem~\xref{th:elementary} gives length
+16 and Proposition~\ref{prop:tensorslice} gives maximum rank
+eight and deficit six without the table.
+
+The certificates give both bounds over every extension. A binary
+functional attains each stated rank. For each positive deficit
+there is also a subspace \(U\subset\m/\soc R\) whose products
+vanish. If \(s=\dim(\m/\soc R)\), the restricted matrix has
+rank at most \(2(s-\dim U)\) by its zero \(U\times U\) block.
+Adding the unit row and column costs at most two. This upper
+bound matches the functional in every deficient case.
+
+The companion directory \texttt{hecke-slice-profiles} supplies
+the full data. Its program \texttt{check\_slice\_profiles.py}
+checks the algebras, the ranks and the bounds using the following
+files in \texttt{data}.
+\[
+ \begin{array}{ll}
+ \text{153 multiplication tables}&\texttt{decoded\_gf2\_lexdesc.json}\\
+ \text{22 certificates}&\texttt{singular\_factor\_certificates.json}
+ \end{array}
+\]
+These counts concern the decoded tables.
+The original archive encoding and the identification of every
+record with its modular origin have not been independently replayed.
+No survey count enters the reconstruction proofs.
+
+\subsection{A test that survives a change of generators}
+
+If the named \(w,z\) lay in distinct tensor factors, the equality
+would give \(w^{16}\otimes z^2=1\otimes z^6\). Applying the residue
+map to the first factor contradicts nonvanishing. To go further
+we need to control all possible lifts, including those involving
+\(T_2\).
+
+Let \(R\) be a finite commutative local algebra over a field \(k\)
+of characteristic two, with residue field \(k\). Write
+\[
+ I_r(R)=(y^{2^r}:y\in\m_R),\qquad
+ K_r(R)=\{y\in\m_R:y^{2^r}=0\}.
+\]
+In a tensor product \(R=B\otimes_k D\) of such algebras,
+\[
+ I_r(R)=I_r(B)\otimes D+B\otimes I_r(D),\qquad
+ R/I_r(R)=(B/I_r(B))\otimes(D/I_r(D)).
+\]
+Indeed the radical is the sum of the two extended radicals and
+Frobenius is additive. Thus the quotient lengths must factor
+at every \(r\), as must the Hilbert series by the tensor product
+filtration. Indeed the degree-\(n\) graded piece is the direct sum
+of the tensor products of graded pieces of degrees \(i,j\) with
+\(i+j=n\), by choosing bases adapted to both filtrations. A sharper test retains the map on degree one.
+
+\begin{proposition}[Frobenius obstruction]\label{prop:frob}
+Suppose \(s\ge r\), \(I_s(R)\ne0\) and \(I_r(R)I_s(R)=0\).
+Put \(R_*=R/\operatorname{Ann}_R(I_s(R))\).
+If the image of \(K_r(R)\) in \(\m_{R_*}/\m_{R_*}^2\) is
+zero, every tensor decomposition of \(R\) has a factor \(k\).
+\end{proposition}
+\begin{proof}
+Suppose \(R=B\otimes D\). The factors embed as subalgebras, so
+are finite local with residue field \(k\). A nontrivial idempotent
+would persist, and the residue map restricts to each factor.
+After interchanging them \(I_s(B)\ne0\). A product of nonzero
+elements from separate factors is a nonzero pure tensor, so
+\(I_r(D)=0\), hence \(I_s(D)=0\). It follows that
+\[
+ R_*=(B/\operatorname{Ann}_B I_s(B))\otimes D .
+\]
+Indeed one can test annihilation of \(I_s(B)\otimes1\) coefficient
+by coefficient in a basis of \(D\). The map \(D\to R_*\)
+has a retraction by the residue map of the first factor. It is
+therefore injective on cotangent spaces. But \(\m_D\subset K_r(R)\)
+inside \(R\), so its image there is zero. Nakayama gives \(D=k\).
+\end{proof}
+
+\Needspace{10\baselineskip}
+\subsection{The full block is tensor indecomposable}
+
+\begin{theorem}[Level 26855]\label{th:indecomp}
+Over \(k=\overline{\F}_2\) the entire ordinary block \(A\) at
+26855 is tensor indecomposable. In fact
+\[
+ I_4(A)=(w^{16}),\qquad I_2(A)I_4(A)=0,\qquad
+ A/\operatorname{Ann} I_4(A)\simeq k[w,z]/(w^2,z^4).
+\]
+Every fourth-power-zero element is in \(JA+\m_A^2\).
+In particular \(\dim I_4(A)=8\), and \(I_5(A)=0\).
+\end{theorem}
+\begin{proof}
+Extend all rings and ideals to \(k\). Theorem~\ref{th:mixed}
+gives \(w^{16}z^2=z^6\ne0\). It also gives the independence
+of \(z^4,w^{16}\) over \(k\).
+
+\emph{The Frobenius ideals.}
+Write \(T=T_2\), \(s=\operatorname{tr}F=T+T^{-1}\) and
+\(\mathfrak n=\m_C\). The earlier calculation gave
+\[
+ \mathfrak n=(w,z,J),\quad J^3=0,\quad
+ w^2J^2=0,\quad w^{16},z^4\in J^2,\qquad
+ C/J=k[w,z]/(w^{16},z^4).
+\]
+In this quotient \(s=c+c^{-1}\) has initial degree two in the
+parameter \(w\) on the cyclic group algebra of \(\langle c\rangle\).
+Hence \(s=w^2 u(w)+j\) in \(C\), with \(u(0)\ne0,\ j\in J\).
+In particular \(sJ^2=0\). Since \((T+1)^2=sT\), we have
+\[
+ (T+1)^{16}=s^8T^8=w^{16}u(w)^8T^8,\qquad
+ (T+1)^4=s^2T^2 .
+\]
+Together with \(w^{18}=z^8=0\) these identities give
+\(I_4=(w^{16})\), \(I_2I_4=0\), and \(I_5=0\).
+Also \(JA\) annihilates \(I_4\).
+
+\emph{The last nonzero ideal.}
+Put \(A_*=A/\operatorname{Ann} I_4\). From the ordinary equations
+above, \(e=T+1+v\) satisfies \(eJ\subset w^2J+\mathfrak nJ^2\).
+Thus \(eJ^2=0\), so \(T=1+v\) in \(A_*\), with \(v\in C\).
+Consequently \(A_*\) is a quotient of \(k[w,z]/(w^2,z^4)\).
+By the basis of \(J^2\) in the proof of Theorem~\ref{th:mixed},
+\(w^{16}=b^2\) freely generates a copy of this algebra as a
+module. Hence the quotient is an isomorphism and multiplication
+by \(w^{16}\) identifies \(A_*\) with the eight-dimensional
+ideal \(I_4\). The Hilbert series of \(A_*\) is
+\((1+x)(1+x+x^2+x^3)\).
+
+\emph{Fourth powers in the full block.}
+We must exclude a cancellation using the additional generator
+\(T\). Write \(y=P+QT\), with \(P,Q\in C\), using
+\(T^2=1+sT\). If \(y^4=0\), then
+\begin{equation}\label{eq:fourth}
+ 0=(P+Q)^4+Q^4s^2+Q^4s^3T .
+\end{equation}
+In the dihedral quotient \(1,Y\) are free over \(C/J\). The
+\(Y\)-coefficient therefore forces
+\(\bar Q^{\,4}w^6=0\) there. In the truncated polynomial basis
+this says \(Q\in(w^3,z)+J\), since the pure powers
+\(1,w,w^2\) contribute the distinct surviving terms
+\(w^6,w^{10},w^{14}\). Write \(Q=w^3 R+zS+j'\), \(j'\in J\).
+Then
+\[
+ Q^4s^2=(w^{12}R^4+z^4 S^4)(w^4u(w)^2+j^2)
+        =w^{16}R^4u(w)^2\in k w^{16}.
+\]
+Indeed \(w^2J^2=J^3=0\), \(w^{18}=0\) and \(I_2I_4=0\).
+Multiplication by \(s\) kills this expression, so the last
+term of \eqref{eq:fourth} is zero.
+
+It follows that \((P+Q)^4\in k w^{16}\). In \(C/J\) this
+forces \(P+Q\in(w^4,z)+J\). Write
+\(P+Q=w^4R'+zS'+j''\) with \(j''\in J\). Its fourth power is
+\[
+ R'(0)^4 w^{16}+S'(0)^4z^4,
+\]
+where \((0)\) denotes the residue. Indeed \(w^4,z^4,J^4\)
+annihilate both displayed powers. Independence now gives
+\(S'(0)=0\). Thus \(P+Q\in\mathfrak n^2+J\). Since \(Q\in\mathfrak n\), we get
+\(y=(P+Q)+Q(T+1)\in\m_A^2+JA\).
+Since \(JA\) dies in \(A_*\), Proposition~\ref{prop:frob}
+applies with \(r=2\) and index \(4\) for the nonzero ideal.
+\end{proof}
+
+In particular the obstruction uses only the last nonzero Frobenius
+ideal and the image of the fourth-power kernel on its annihilator
+quotient.
+
+\subsection{Slice rank and the limits of the argument}\label{sec:limits}
+
+One can also ask how much of a block a single linear
+functional detects. For a finite local algebra \(R\), the slice
+attached to \(\ell\in R^\vee\) is the bilinear form
+\((a,b)\mapsto\ell(ab)\). For \(\ell\ne0\) its rank is the length of the
+Gorenstein quotient it detects. For type three the socle gives
+the bound \(\dim R-2\). The deficit is the difference between
+this bound and the largest rank (Section~\ref{app:slices}).
+Here we calculate it from the presentation, then compare the
+calculation with two stored tables outside the hypotheses.
+
+\Needspace{12\baselineskip}
+For \(x^3-x^2-20x-92\), the field discriminant is \(-14351\),
+the class number is one and the unit residues are \(5,7,5\).
+The quadratic class group is \(C_{144}\). On its 2-part
+the classes above \(2,3,11\) have exponents \(6,13,6\)
+up to signs. The cubic splitting types at \(3,7,11\) are
+\((3),(1,2),(3)\). The class at 113 is the involution and the
+unit is nonsquare at the ramified cubic place there. Thus
+\(n_0=16,\ \ell=3,\ p=113\). The field inputs are
+checked by \texttt{check\_index\_two\_14351.py}.
+
+\begin{corollary}[Length and slice rank at 14351]\label{th:indextwo}
+For \(N=113\cdot127=14351\) put \(Y=T_3+1\).
+The odd trace kernel \(J\) is also the full kernel, and
+\[
+  J^3=0,\qquad J/J^2,\ J^2\ \text{are free of rank two over }
+   \F_2[Y]/Y^4 .
+\]
+The lengths of \(C,A\) are \(32,48\). The refined integral
+comparison of Theorem~\xref{th:comparison} is an isomorphism.
+The genus-invariant algebra \(B\) and \(A\) have type three.
+Their maximum slice ranks over every field extension are
+respectively 20 and 40, giving deficits 2 and 6. In \(B\)
+the embedding dimension is four and the second socle has dimension
+eight.
+\end{corollary}
+
+\begin{proof}
+Apply Corollary~\ref{th:position}, with \(I=I_0=\{113\}\).
+Put \(b=U_{113}+1+Y^8\), so \(b^2=Y^{16}\).
+
+\emph{The extra deficit.}
+Use \(F'=F(I+H)\) as in the proof of Corollary~\ref{th:position}.
+Set \(q=Y^2,\ V=\Tr(F'R),\ Z=1+T_2/V\), where \(R\) here
+is the order-three matrix. The normalisation in Section~\ref{sec:reconstruct}
+makes \(h,j\) invariant, and \(V,T_2\) are even since
+\(c\in P^2\). Put \(I=B\cap J\).
+The unit \(1+Y\) gives \(A=B\oplus YB\) and \(J=I\oplus YI\).
+Consequently \(I^2=B\cap J^2\),
+\(I/I^2,I^2\) are free over \(\F_2[q]/q^2\) on the indicated
+pairs of generators and \(t(B)=t(A)=3\). A basis of \(B\) is
+\[
+ q^i,\ q^iZ\ (0\le i<8),\qquad h,j,qh,qj,\qquad hj,j^2,qhj,qj^2 .
+\]
+Indeed the pure words are a basis modulo \(I\) by the free
+ordinary quotient. The upper bound and the expression for
+\(V\) give
+\[
+ q^2 I+ZI\subset qI^2,\qquad q^3I=ZI^2=q^2I^2=0 .
+\]
+For \(Z\), the difference \(V+F'_{11}\) is a combination of
+\(s,l,g\), so use the estimate for \(eJ\) and take invariants
+in \(\mathfrak nJ^2=YJ^2\).
+Also \(q^8=b^2\in I^2\) with \(q^8\equiv j^2\bmod qI^2\).
+Modulo \(I\) the trace equation \(V^2+Vs+s^2=1\) gives
+\(Z^2=(s/V)Z+(s/V)^2\), with \(s/V\in(q^2)\) there.
+These equations imply \(q^6 Z^2=0\), since \(q^8Z=q^{10}=0\).
+
+Now the following 14-dimensional subspace has all products zero.
+\[
+    qI+I^2+
+       \langle q^5,q^6,q^7,\ q^3 Z,q^4 Z,q^5 Z,q^6 Z,q^7 Z\rangle .
+\]
+Here \(qI+I^2\) has dimension six. This gives the upper bound
+\(2(24-14)=20\) for any slice, over any field extension.
+
+For equality choose a functional taking value one on
+\(q^7Z,qhj\) and zero on \(q^8,q^9\). These prescriptions
+are compatible since \(q^9=qj^2\) and \(q^8\) has leading
+term \(j^2\) in \(I^2\). Restrict the pairing to the sixteen
+pure words and \(h,j,qh,qj\). A vector in its radical has zero
+pure coefficients in degrees \(0,\ldots,4\) in \(q\).
+Indeed test successively against \(q^{7-i},q^{7-i}Z\) for
+\(i=0,\ldots,4\). The \(I\)-part pairs to zero, higher terms
+do not contribute, and the two by two matrix on degree \(i\)
+has off-diagonal entries one and lower diagonal entry zero.
+The remaining pure terms kill \(I\). On the four other vectors
+the cross pairing of \(h,j\) with \(qh,qj\) is invertible
+since \(h^2\in qI^2\) and the functional detects \(qhj\).
+Their coefficients therefore vanish. The same pure-word
+test finishes degrees \(5,6,7\). This proves rank at least 20.
+
+In \(A\) adjoining the \(Y\)-multiples doubles the zero-product
+space. Extending the functional to read only the coefficient
+of \(Y\) doubles its rank, proving the rank assertion.
+
+\emph{The second socle.}
+Write \(\mathfrak b=\m_B\). The three independent elements
+\(qhj,qj^2,q^7Z\) exhaust the socle by the type calculation.
+We claim
+\[
+ \operatorname{Ann}_B(\mathfrak b^2)
+      =I^2+\langle qh,qj,q^6Z,q^7Z\rangle .
+\]
+Each displayed element multiplies \(\mathfrak b\) into the
+socle by the relations above. Conversely \(q^2x=0\) leaves only
+degrees six and seven in the pure words of \(x\) modulo \(I\).
+Discard the displayed subspace. Pairing with \(qh,qj\) now
+forces the coefficients of \(j,h\) to vanish, in that order.
+The remaining terms \(q^6,q^7\) have independent products
+\(q^8,q^9\) with \(q^2\). This proves the claim.
+
+Finally \(V^2+Vs+s^2=1\) holds even modulo \(I^2\), by taking
+the determinant in the eigenbasis of \(R\). Both off-diagonal
+entries of \(F'\) there belong to \(I\) after scalar extension.
+Write \(\xi(q)\in(q^2)\) for a polynomial lifting \(s/V\)
+modulo \(I\). Modulo \(qI+I^2\) we have
+\(q^8=0,\ Z^2=\xi Z+\xi^2\), since \(ZI\subset qI^2\).
+Thus the pure words split off a subalgebra isomorphic to
+\(B/I\) in this quotient. Its radical kills the two remaining
+classes \(h,j\), which multiply to zero there. This gives
+\(e(B)=2+2=4\), so the second socle modulo the socle has
+dimension \(5>e(B)\).
+\end{proof}
+
+Corollary~\ref{th:position} gives two facts about the odd trace kernel.
+It is stable under \(T_2\), and its cube vanishes. The two smaller cases
+in the table below have \(n_0=4\). They show why the index of the dyadic
+class alone cannot give these conclusions.
+
+The field inputs are checked by \texttt{check\_index\_two\_14351.py}.
+Write \(h_K\) for the cubic class number and
+\(n_0=|P|\). In all three rows \(P\) is cyclic. The last column
+gives the residues of a norm \(-1\) fundamental unit.
+\[
+ \begin{array}{r|l|rrrr}
+ N&\text{polynomial}&h_K&n_0&|c|&\text{residues}\\\hline
+ 7223 &x^3-x^2-2x-32&1&4&2&5,5,7\\
+ 13823&x^3-x^2+22x+16&2&4&2&3,3,7\\
+ 14351&x^3-x^2-20x-92&1&16&8&5,5,7
+ \end{array}
+\]
+The following calculation uses the stored named tables.
+Write \(J_C\) for the kernel in the odd trace algebra,
+\(J_A=AJ_C\), and take \(Y=T_\ell+1\) for the indicated \(\ell\).
+All entries after \(\ell\) are dimensions except the last,
+which is the maximum slice rank in the even subalgebra \(B\).
+The subspace \(Z_B\) defined below controls that rank.
+\[
+\begin{array}{r|r|rrrrrrrr|rrr}
+ N&\ell&C&A&J_C&J_A&J_C^2&J_A^2&J_A^3&Y^4J_A&B&Z_B&r_B\\\hline
+ 7223 &3&20&24&16&16& 8& 8& 4& 4&12& 8& 8\\
+ 13823&7&44&52&40&44&30&32&24&16&26&15&22\\
+ 14351&3&32&48&16&16& 8& 8& 0& 0&24&14&20
+\end{array}
+\]
+The checker \texttt{check\_index\_two\_tables.py} generates
+\(C\) using only good odd traces. In it take the ideal generated
+by \(Y^{n_0}\), both \(U_v+1+Y^{n_0/2}\) for \(v\mid N\) and the
+listed traces at primes inert in the quadratic field.
+Modulo this ideal the first \(n_0\) powers of \(Y\) are a basis,
+and all odd operators have the prescribed images in
+\(\F_4[P]\). Extending the ideal gives its sum with its
+\(T_2\)-multiple. The checker verifies the doubled basis
+and the ordinary equation in this quotient. This identifies
+both kernels in the stored tables.
+
+The three tables admit the same rank argument. For the level prime
+\(p\equiv3\bmod4\) put \(u=U_p+1\), and let \(\mathfrak b\)
+be the radical of the even part for the other prime's character.
+Set
+\[
+ Z_B=\operatorname{Ann}_B(\mathfrak b^2)+
+       \bigl(\mathfrak b^2\cap\operatorname{Ann}_B(u\mathfrak b)\bigr).
+\]
+In each table \(Z_B^2=0\) and a binary functional attains
+\(2(\dim B-\dim Z_B)\). Thus the extra deficit of two in \(B\)
+has a common linear algebra explanation, even though the
+kernel products differ.
+
+At 7223 the recorded length 24 agrees numerically with
+\(2(n_0+4)\), yet \(\dim J_A^3=4\). The sign square now gives
+\(Y^4\), and the estimate on \(Y^8J_A\) cannot kill
+\(Y^4J_A\). At 13823 the cubic class group contributes an
+additional square-class direction, since \(h_K=2\). The unit
+pattern differs as well. Here the argument breaks earlier.
+Adjoining \(T_2\) enlarges the kernel from dimension 40 to 44,
+so \(T_2J_C\not\subset J_C\).
+
+\subsection{Two boundaries of the prime-level formula}\label{sec:boundaries}
+
+Put \(d=\dim C/uC\), taking both \(C\) and \(A\) over the
+residue field of one ordinary refinement.
+
+\begin{proposition}[Failure of the length equality]\label{prop:boundaries}
+Dropping either the odd class number or the complete splitting
+hypothesis in Theorem~\xref{th:primenormal} can destroy the
+equality \(\dim A=2d\). For the following negative prime
+discriminants the dimensions are
+\[
+\begin{array}{c|c|c|c|r|r|r|r}
+ N& K\text{ defined by}&h(K)&2\text{ in }K&\dim C&\dim uC&2d&\dim A\\ \hline
+ 3407&x^3-x^2+10x+16&4&\text{split}&11&5&12&16\\
+ 23&x^3-x-1&1&\text{inert}&1&0&2&1
+\end{array}
+\]
+The failure at \(3407\) is compatible with the integral
+isomorphism of the two-direction comparison in Theorem~\xref{th:3407}. Its ideal obstruction
+uses the full class group modulo two. In the
+scalar obstruction lemma (Lemma~\xref{lem:scalarobs}) we instead
+invert the primes above two, which generate this class group.
+\end{proposition}
+
+\begin{proof}
+The script \texttt{check\_prime\_boundaries.py} certifies the
+fields. In the homology cut of the two-direction comparison in Theorem~\xref{th:3407} the shifts
+at \(3,5,7,11,13,2\) together with \(u\) already generate all
+sixteen dimensions. Omitting the dyadic
+shift gives a subalgebra \(C_*\subset C\) of dimension \(11\)
+with \(\dim uC_*=5\). To see equality, \(e(A)=4\) forces the
+image of the radical of \(C_*\) in \(\m_A/\m_A^2\) to have
+dimension at least three. But \(e(C)\le3\) by the row bound
+of Section~\xref{sec:selmer} and the computation of the Selmer
+dimension in Theorem~\xref{th:oct}, since \(\operatorname{Cl}(K)=C_4\).
+Thus the shifts from \(C_*\) span the cotangent space of \(C\)
+itself and generate \(C\).
+
+At \(23\) the cubic class form \(g\) has \(a_2(g)=1\bmod2\)
+since dyadic Frobenius has order three. The two forms
+\(g\Theta_0,g^2\) constructed as in Section~\xref{sec:negative}
+are independent by their leading terms and fill the space of
+dimension two. The odd operators act by scalars, with \(u=0\).
+Coefficient extraction at \(2\) sends the first reduction to
+the sum of the two, and the second to the first. Thus
+\(T_2\) has polynomial \(X^2+X+1\), giving two distinct
+one-dimensional blocks over \(\F_4\). The shallow system
+still has dimension two. As a separate check, PARI gives
+\(X^2+X-1\) for the characteristic polynomial of \(T_2\)
+on the characteristic-zero space.
+\end{proof}

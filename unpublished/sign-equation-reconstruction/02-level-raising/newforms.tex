@@ -1,0 +1,552 @@
+\section{Congruent newforms and coefficient fields}\label{ch:15}
+
+\subsection{Two lines with opposite root numbers}
+Use the repeated-root family of Section~\xref{ch:5} and the integral
+sign lattice of Theorem D. We first count the lines locally,
+then ask how large their global coefficient fields can be.
+
+\Needspace{16\baselineskip}\phantomsection
+\begin{corollary*}[Newforms with opposite root numbers]\label{cor:localpairs}
+For \(p,q,j\) as in Theorem~\xref{th:raised431}, including \(j=2\)
+for the unequal pair, the dimensions on the newspace at \(pq\) are
+\[
+\begin{array}{c|cc}
+     &W_q=+1&W_q=-1\\ \hline
+ W_p=+1&j+1&j+1\\
+ W_p=-1&j-1&j-1
+\end{array}
+\]
+For each such \(p\), in particular \(431\), a set of primes \(q\)
+of natural density \(1/8\) gives two normalised newforms of
+weight two and level \(pq\), congruent modulo \(2\) and of
+opposite root numbers. Each coefficient field has a place
+above \(2\) with completion \(\Q_2\).
+
+More generally take the prime system of Theorem~\xref{th:primenormal}
+at \(p\) and a nonempty set \(Q\) of \(t\) distinct odd primes inert
+in \(\Q(\sqrt{-p})\). Let \(D_Q\) be the dimension new at all
+primes of \(p\prod_{q\in Q}q\) in this system. For every choice of
+the added signs, the dimension with \(W_p=\epsilon\) is
+\[
+                  D_Q/2^{t+1}+(-1)^{t+1}\epsilon .
+\]
+Every joint sign occurs. The quotient by the sum of the integral
+sign lattices has exponent \(2^{t+1}\), also the exact denominator
+of each joint sign projector in the new order.
+\end{corollary*}
+
+\begin{proof}
+At prime level \(d=2\) by genus theory. For each fixed pattern
+of added signs, \hyperref[th:signlattice]{Theorem D} contributes
+\(a\) to each original sign and two more to \(\epsilon_t\).
+For a single eligible prime the full rank is \(4(j+2)\)
+by Theorem~\xref{th:raised431}. Subtracting the two translates
+of the rank-four base gives \(D_Q=4j\) and \(a=j-1\).
+Thus the integral statement behind the table is
+\[
+ E_{\{q\}}\simeq\Z_2[G]^{j-1}\oplus\Z_2[\langle W_q\rangle]_+^{\,2},
+ \qquad
+ E_{\{q\}}\Big/\sum_\chi E_{\{q\}}^\chi
+       \simeq C_2^{\,2j}\oplus C_4^{\,j-1}.
+\]
+At either \(W_q\)-sign, fixing \(W_p=-1\) gives
+\(\Z_2^{j-1}\oplus\F_2^2\) before removing torsion.
+The last row uses the \hyperref[par:scalar41]{two-prime check}.
+\[
+\begin{array}{c|c|c|c|c}
+  \text{level}& Q&D_Q&a&E_Q/\sum_\chi E_Q^\chi\\ \hline
+ 5603&\{13\}&8&1&C_2^4\oplus C_4\\
+ 15947&\{37\}&16&3&C_2^8\oplus C_4^3\\
+ 39221&\{7,13\}&16&1&C_2^7\oplus C_4^5\oplus C_8
+\end{array}
+\]
+
+The denominator and the occurrence of both original signs
+follow directly from \hyperref[th:signlattice]{Theorem D}.
+
+\emph{The two lines over \(\Q_2\).}
+By the ray count (\S\xref{par:raycounts}) the case
+\(j=2\) has density \((1/4)(1/2)=1/8\). The good projector
+is defined over \(\Z_2\) since the residual system is binary.
+The two sign spaces with \(W_p=-1\) are therefore lines over
+\(\Q_2\). All Hecke operators act on each by scalars in
+\(\Q_2\). The normalised eigenform on each line thus has all
+coefficients in \(\Z_2\) and the completion they generate is
+\(\Q_2\). The reductions agree at every index, including the
+bad primes. In weight two the Fricke functional equation gives
+root number \(-W_pW_q\). The rational signs are Galois invariant,
+so the two forms belong to distinct global orbits.
+\end{proof}
+
+The density counts the primes selected by \(j=2\). Larger sign
+spaces might also contain lines over \(\Q_2\).
+
+\Needspace{15\baselineskip}\phantomsection
+\begin{corollary*}[Wiles defect on the two new lines]\label{cor:raiseddefect}
+Take \(p,q\) as in Theorem~\xref{th:raised431} with \(j=2\).
+Let \(E\) be the integral \(q\)-new Hecke image in this block,
+retaining both signs. For \(\sigma=\pm1\), let
+\(\lambda_\sigma:E\to\Z_2\) be the line with
+\(U_p=1,\ U_q=\sigma\), of root number \(-\sigma\).
+The lengths at this point, in the notation of
+Theorem A (Paper I), are
+\[
+\begin{array}{c|ccc}
+ \text{order}&\ell\Phi&\ell\Psi&\delta_{\lambda_\sigma}\\ \hline
+ E&4&2&2\\
+ E_\sigma=E/(U_q-\sigma)&3&1&2
+\end{array}
+\]
+Here \(E_\sigma\) is the integral image on the indicated \(q\)-sign.
+For each such \(p\), including \(431\), these \(q\) have natural
+density \(1/8\) among primes.
+\end{corollary*}
+
+\begin{proof}
+Write \(k=\F_2,\ \bar E=E/2E,\ u=1+U_p,\ v=1+U_q\).
+In the \hyperref[th:branches]{common quotient} modulo two,
+\(v^2=0\) kills the old \(T_q\). The radical of the base has
+square zero and basis \(u,T_2+1,T_q\) by the proof of
+Theorem~\xref{th:raised431}. Thus \(u,v\) are independent
+modulo the radical square. Fixing both gives \(k[c,z]/(c,z)^2\)
+by the same theorem.
+Hence \(e(\bar E)=4\), dropping to three on fixing \(U_q\).
+
+\emph{Congruences.}
+The \hyperref[cor:localpairs]{sign table} makes each indicated
+space a single line. Its supported lattice is the annihilator
+of the evaluation kernel. By \hyperref[th:signlattice]{Theorem D}
+there is one regular summand. Hence \(u(1+\sigma U_q)/4\)
+has exact denominator four, giving \(\ell\Psi=2\). On fixing
+\(U_q\) the \hyperref[cor:signedcuts]{signed quotient} is the
+integral image and retains a regular pair for \(U_p\).
+The projector \(u/2\) gives \(\ell\Psi=1\).
+
+\emph{Cotangents.}
+On the two \(U_p=1\) lines the image is \(R=\Z_2[U_q]\)
+since all eigenvalues agree modulo two and \(1,U_q\) give
+\((1,1),(1,-1)\). Hence
+\(J=\ker\lambda_\sigma=\Z_2(U_q-\sigma)+K\) with \(K=\ker(E\to R)\).
+Now \((U_q-\sigma)^2=-2\sigma(U_q-\sigma)\) and
+\(2K=(1-U_p)K\subset J^2\). Thus \(2J\subset J^2\)
+also on passing to the fixed sign. Since the augmentation
+splits, \(J\cap2E=2J\). The cotangent lengths are therefore
+the two embedding dimensions above. Both defects follow
+since the ramification index is one.
+\end{proof}
+
+\Needspace{16\baselineskip}\phantomsection
+\begin{corollary*}[Two global degrees]\label{cor:localsigns}
+At \(5603\) the two newforms with \(W_{431}=-1\) in this block
+have coefficient fields of degrees \(108,87\) over \(\Q\) for
+\(W_{13}=+1,-1\), respectively. Neither comes from an elliptic
+curve over \(\Q\).
+\end{corollary*}
+
+\begin{proof}
+We check the new ranks directly at two levels.
+On rational plus modular symbols take the cuspidal newspace
+and split it by \(W_{431},W_q\). In each piece choose a lattice
+stable at \(2\) for \(T_3,T_5\). Count the generalised kernel
+of \(T_3-1\) modulo two, then impose \(T_5-1\) in the same way.
+These primary ranks lift by idempotent lifting. The relative
+symbol calculation in \S\xref{sec:raised431}
+identifies the joint projector. In order \(++,+-,-+,--\),
+\[
+\begin{array}{c|c|c|c}
+ N &\text{new before localisation}&T_3&T_3,T_5\\ \hline
+ 5603 &(107,129,108,87)&(3,4,2,1)&(3,3,1,1)\\
+ 15947&(316,350,329,296)&(13,14,12,11)&(5,5,3,3)
+\end{array}
+\]
+On each of the last two rational pieces at \(5603\) the
+characteristic polynomial of \(T_2\) is irreducible over \(\Q\).
+Thus \(a_2\) alone has the indicated degree. All conjugates
+remain in the same rational sign space, so the coefficient
+field can be no larger.
+\end{proof}
+
+The script \texttt{check\_431\_signs.py} with \texttt{-{}-new}
+gives the table. Its shorter route imposes \(U_q=-W_q\)
+on the sign spaces of all plus symbols. The old polynomial
+excludes these roots on the \(q\)-old cusp space, \(T_3-1\)
+removes the rational cusp boundary, and residual ramification
+excludes \(431\)-old forms. This gives the same final column.
+Both give base ranks \(1,3\) in order \(+,-\).
+
+\subsection{Two calculations at the original level}
+\paragraph{Cutting out the sign.}\label{par:signcut}
+In the block \(B\) at \(431\), the sign \(U_{431}=-1\)
+has rank one by Theorem~\xref{th:wiles}. Write \(e_1\) for its
+rational projector. Then \(2e_1=1-U_{431}\) is primitive in
+\(B\), since \(e_1\) would otherwise be an idempotent in a
+local order. It therefore generates the entire intersection
+of its rational line with \(B\). Hence \(B/(1-U_{431})\)
+is exactly the integral image on the other sign.
+
+\paragraph{The two curves.}
+Use \(E_0,E_1\) on page~1 and order the roots of \(y^3-y-8\)
+at two by \(24,13,27\bmod32\). Take an eligible \(q\) and
+the normalised \(x\) of Theorem~\xref{th:raised431}. Write
+\(i=2\) or \(3\) for the position of its unique residue
+\(3\bmod4\).
+
+\phantomsection\label{par:both431}\emph{One divisibility test for both curves.}
+For either curve \(E_j\) at \(431\), we claim
+\[
+        4\mid\#E_j(\F_q)\quad\Longleftrightarrow\quad i=2 .
+\]
+Complete the square to get \(Y^2=F_j(X)\). With the division
+roots \(a_0=(y^2-1)/4,\ a_1=(3y^2+7y)/8\), set \(D_j=F'_j(a_j)\).
+Direct substitution gives
+\[
+ F_0=X^3+X^2/4-1,\qquad
+ F_1=X^3-3X^2/4-17X/2-31/4,\qquad
+ D_1=D_0\big((y^2+5y+8)/8\big)^2 .
+\]
+Both derivatives have norm \(431/16\). At the degree-one prime
+over \(q\), each curve has just one nonzero rational two-torsion
+point. In coordinates centred at its root write the equation
+as \(Y^2=s(s^2+As+D_j)\). Duplication shows that a half must
+have \(s^2=D_j\). Conversely, if \(D_j\) is square, one of
+\(A\pm2\sqrt{D_j}\) is square since their product is the
+nonsquare discriminant of the quadratic factor. That choice
+gives a half. This proves the divisibility test reduces to the
+common square class of the derivatives.
+
+The only odd prime dividing \(D_1\) is the ramified prime
+over \(431\), where \(x\) is square. The real value of \(D_1\)
+is positive. Its dyadic valuations are \(0,-4,0\) and its odd
+parts are \(1,1,7\bmod8\). Thus in reciprocity for \((D_1,x)\)
+the symbol at the simple prime over \(q\) equals the symbol
+at the third dyadic place. It is trivial precisely for
+\(x_3\equiv1\bmod4\), proving the claim.
+
+\subsection{Large coefficient fields on two prescribed lines}\label{sec:pairdegrees}
+
+The two lines at \(5603\) above have
+global degrees \(108\) and \(87\). To force both degrees to grow
+we use congruences with one elliptic curve and find two coefficients
+that detect the exact precision. Three questions give different
+answers. How long does the line agree with the elliptic curve?
+How long is it unramified at the added prime? How far can a weak
+eigensystem common to both levels lift if we let the line move?
+
+Let \(E=[1,-1,1,-9,-8]\) be the conductor-\(431\) curve with
+\(U_{431}=1\) and \(a_2=-1,\ a_3=3\). Take
+\(K=\Q(y)\), \(y^3-y-8=0\), ordering the dyadic roots by
+\(24,13,27\bmod32\). Take the eligible primes \(q\) in the
+unequal-pair row of Theorem~\xref{th:raised431}. Thus \(j=2\).
+Write \(\mathcal Q\) for the half with exceptional position
+\(i=2\), that is, normalised residues \((1,*,5)\) or \((5,*,1)\)
+with \(*=3,7\). For \(\sigma=\pm1\), let \(f_\sigma\) be the new
+line above \(E[2]\) at level \(431q\) with \(U_{431}=1,\ U_q=\sigma\).
+At its specified place above two put
+\[
+ \Delta_\sigma=\sigma(q+1)-a_q(E),\qquad d_\sigma=v_2(\Delta_\sigma),
+ \qquad t_\sigma=\max\{n:\rho_{f_\sigma}\bmod 2^n
+                       \text{ is unramified at }q\}.
+\]
+We use the Tamagawa exponent convention of Kim and Ota
+\cite[Definition 2.12]{KimOta}. Their congruence-ideal comparison
+in Theorem 1.1 assumes \(2\le k\le p-1\), excluding coefficient
+prime two. Here we compute with the integral common quotient
+of \hyperref[th:branches]{Theorem C}, including its torsion.
+
+\begin{theorem}[Two independent congruence depths]\label{th:pairdegrees}
+For every eligible \(q\) with \(j=2\) the two newforms have root numbers
+\(-\sigma\) and coefficient field completions \(\Q_2\).
+Put \(d=d_\sigma,\ t=t_\sigma\). Then
+\[
+ t=\begin{cases}
+ 1 & i=3\quad(d=1),\\
+ 5 & i=2,\ d=2,\\
+ d+2 & i=2,\ d>2 .
+ \end{cases}
+\]
+For \(i=2\) one always has \(d\ge2\). The classical congruence is
+\[
+ \begin{aligned}
+ a_n(f_\sigma)&\equiv a_n(E)\pmod{2^d} &&(q\nmid n),\\
+ v_2(a_2(f_\sigma)+1)&=v_2(a_3(f_\sigma)-3)=d &&(i=2).
+ \end{aligned}
+\]
+With both signs fixed the common old and new quotient is
+\[
+       (\Z/2^{t+1})[\epsilon]/(2\epsilon,\epsilon^2).
+\]
+There are two maps to \(\Z/2^{t+1}\). Both reduce to
+\(f_\sigma\) modulo \(2^t\), and exactly one preserves its
+\(T_2\) at the extra digit. At any prime \(\ell\equiv3\bmod4\) inert
+in \(K\), their \(T_\ell\) differs from \(a_\ell(f_\sigma)\)
+by \(2^t\) exactly when \((\ell/q)=1\).
+
+The set \(\mathcal Q\) has natural density \(1/16\). Within it
+\(d_+-2,d_--2\) are independent with mass \(2^{-k-1}\) at \(k\ge0\).
+For \(a,b\ge2\) the density among all primes is
+\[
+         \operatorname{dens}\{q\in\mathcal Q:
+                d_+\ge a,\ d_-\ge b\}=2^{-a-b}.
+\]
+On \(\mathcal Q\), for \(\ell=2,3\) each form satisfies
+\[
+ [\Q(a_\ell(f_\sigma)):\Q]\ \ge\
+    \frac{d_\sigma}{\log_2(|a_\ell(E)|+2\sqrt\ell)} .
+\]
+In particular for each integer \(B\ge1\) a set of primes of
+density \(2^{-4B}\) gives \emph{both} \(a_2\)-degrees greater
+than \(B\), with the same residual system and the sign orders
+of the \hyperref[cor:raiseddefect]{raised defect corollary}.
+\end{theorem}
+
+Dieulefait, Jim\'enez Urroz and Ribet \cite[Theorem 1 and
+\S\S2,4]{DJRlarge} obtain large coefficient fields at squarefree
+levels with any prescribed number of factors. Their two-prime
+argument uses a varying Eisenstein prime. We use the same norm
+estimate with a fixed absolutely irreducible residual representation
+at two. The two forms are singled out before any degree estimate.
+Martin's Conjecture~A \cite{MartinMaeda} concerns all squarefree
+levels with a fixed number of prime factors. Levels \(431q\) have
+relative density zero among the two-prime levels. Even for
+\(q\in\mathcal Q\), irreducibility of \(T_2\) on each entire
+rational sign space on a common positive-density set remains open.
+
+\begin{proof}
+\emph{The first two bits.}
+The \hyperref[cor:localpairs]{sign calculation} gives the lines,
+their local fields and their root numbers. In the ray count (\S\xref{par:raycounts}), fixing \(i=2\) selects half of the
+unequal pairs. The exceptional entry and the real sign of the
+generator \(z\) are independent free bits. Taking the norm shows
+that \(q\bmod8\) is uniform on the four odd classes in \(\mathcal Q\).
+
+By the \hyperref[par:both431]{common divisibility test},
+\(4\mid\#E(\F_q)\) precisely for \(i=2\).
+Since \(\Delta_+-\Delta_-=2(q+1)\), the two depths are
+both one for \(i=3\) and both at least two for \(i=2\).
+The Hasse bound makes them finite.
+
+\emph{The common quotient measures the precision on a line.}
+Fix \(\sigma\), abbreviating \(d=d_\sigma,\ \Delta=\Delta_\sigma\).
+Let \(S\) be the base block with \(U_{431}=1\). This is the
+integral image on that sign, since \(1-U_{431}\) generates the
+kernel by the \hyperref[par:signcut]{sign calculation above}. Let \(R\) be the \(q\)-new
+order in our block modulo \(U_{431}-1,U_q-\sigma\), retaining
+all torsion. By \hyperref[th:signlattice]{Theorem D} and
+Theorem~\xref{th:raised431},
+\[
+ R=\Z_2\oplus J,\qquad J\simeq\F_2^2,\qquad J^2=0 ,
+\]
+where the augmentation \(\lambda\) is evaluation on \(f_\sigma\).
+Indeed the integral sign module gives the two torsion summands,
+and \(J\) injects modulo two where the radical squares to zero.
+
+For \(b\in R\) take the inertia coefficient of
+Theorem~\xref{th:raised431}, using the \hyperref[par:unitpivot]{unit pivot}. It generates the inertia ideal at
+\(q\) in \hyperref[th:branches]{Theorem C}. Taking the common quotient
+of the old and new orders, then fixing the signs, gives
+\[
+ R/(b)= S/(T_q^{(0)}-\sigma(q+1)).
+ \tag{*}
+\]
+Here the old Hecke operator is at the base level. On the old side
+impose \(U_q^2=1\) and use the old quadratic at \(U_q=\sigma\).
+On the new side impose unramifiedness by killing \(b\).
+All operators away from \(q\), including \(T_2\), agree in this
+quotient. Since \(b\) lies in the maximal ideal and \(\lambda(b)\ne0\)
+by newness, \(bR=\Z_2 b\) meets \(J\) trivially.
+By Theorem C we have \(t=v_2(\lambda(b))\), since the entries
+of the inertia differences generate \((b)\). Thus the left
+length in \((*)\) is \(t+2\).
+
+To compute the right length put \(x=T_3-3\) and
+\(X=T_q^{(0)}-a_q(E)\) in \(S\). Both generate the same trace
+order \(\Z_2[x]=\Z_2[X]\). Indeed the base radical has basis
+\(1+U_{431},1+T_2,T_q^{(0)}\) modulo two by eligibility in
+Theorem~\xref{th:raised431}. The row of \(T_3\) on the unit is
+nonzero by inertness and the nonsquare norm \(-1\bmod3\).
+Thus either trace supplies the parameter of
+Theorem~\xref{th:wiles} after fixing the sign. In particular
+\(X=x\,u(x)\) for a polynomial with odd constant term, by the
+augmentation at \(E\) and the nonzero tangent.
+
+On the two remaining embeddings of \(S\), the quadratic factor
+in the calculation at \(431\) (\S\xref{par:manincert}) becomes
+\(x^2+40x+240\bmod256\) after translation by three. Thus
+\(v_2(x)=2\). To handle possible cancellation write \(x=4z\).
+The monic polynomial for \(z\) reduces to
+\(z^2+10z+15\bmod16\). Translating by one gives even linear
+coefficient and constant term \(2\bmod4\), so
+\(v_2(z-1)=1/2\). Since \(u(x)\equiv1\bmod2\), the same
+holds for \(X/4-1\). On either embedding we get
+\[
+ v_2(X-\Delta)=
+ \begin{cases}
+  1&d=1,\\
+  5/2&d=2,\\
+  2&d>2.
+ \end{cases}
+\]
+On \(E\) the valuation is \(d\). The determinant on the right
+of \((*)\) therefore gives \(t+2=d+2v_2(X-\Delta)\), using
+either quadratic embedding in the last term. This gives
+the stated values of \(t\).
+
+\emph{One more digit.}
+Write \(b=\lambda(b)+j_0\) in \(R\). The class \(j_0\) is
+nonzero. Indeed \(S/2S\) has square-zero radical of dimension
+two and \(X\) is nonzero in it. Thus the right side of \((*)\)
+has dimension two modulo two, forcing \(b\ne0\bmod2R\).
+Complete \(j_0\) to a basis \(j_0,\epsilon\) of \(J\).
+Eliminating \(j_0=-\lambda(b)\) gives the displayed common
+quotient, since \(2j_0=0\) and \(t\ge1\). Its characteristic
+is exactly \(2^{t+1}\).
+
+Each map from that quotient to \(\Z/2^{t+1}\) sends
+\(\epsilon\) to zero or \(2^t\). It agrees with \(\lambda\) modulo \(2^t\) since
+\(J\) maps to elements killed by two. Subtracting \(\lambda\)
+and dividing by \(2^t\) gives a derivation into the residue
+field by the product rule, taking value one on \(b\). In the fixed-sign special fibre \(b=c\)
+in the coordinates of Theorem~\xref{th:raised431}.
+The other tangent only moves the ordinary unit. Thus exactly
+one of the two maps agrees with \(\lambda\) at \(T_2\), since
+\(T_2=\alpha+2/\alpha\) has unit derivative. Both see the same
+change at odd good traces. At an inert \(\ell\) the row for
+\(c\) reads the norm of the normalised generator, of square
+class \(-q^*\), by the tangent calculation there
+(\(q^*=(-1)^{(q-1)/2}q\)).
+For \(\ell\equiv3\bmod4\) the symbol is
+\((-q^*/\ell)=-(\ell/q)\), proving the test.
+
+\emph{Two individual coefficients.}
+For \(i=3\) the congruence is just residual agreement.
+Now restrict to \(q\in\mathcal Q\). We have \(t\ge d+2\).
+The line itself therefore factors through \((*)\) modulo
+\(2^{d+2}\). Under this map \(X\) goes to \(\Delta\), so \(x\)
+has exact valuation \(d\). By Theorem~\xref{th:wiles}, \(S\)
+has basis \(1,x,y'\) with \(2y'=x(x+2)\), since the other
+sign has \(T_3=1\). Thus \(y'\equiv x\bmod2^{d+1}\) in the target.
+Both \(x,y'\) vanish at \(E\). This proves the claimed congruence
+at every index prime to \(q\).
+
+Write \(T_2+1=A x+B y'\) in \(S\). In the quadratic image
+\(O=\Z_2[T_3]\) the translated polynomial gives
+\(y'\equiv-19x-120\equiv x\bmod 2O\). The same
+integral calculation (\S\xref{par:manincert}) gives
+\(T_2\equiv T_3\bmod 2O\). Since \(x\ne0\bmod 2O\), we have
+\(A+B\) odd. Thus \(T_2+1\) also has exact valuation \(d\)
+on the raised line.
+
+In fact no classical level-\(431\) eigenform agrees away from
+\(q\) to precision \(2^{d+1}\), meaning valuation at least
+\(d+1\) with \(v_2(2)=1\). Such a form would be in the same
+block by the residual traces and would have \(U_{431}=1\).
+We just excluded \(E\). On either other embedding the difference
+at three has valuation two if \(d>2\) and \(5/2\) if \(d=2\),
+by the calculation of \(v_2(z-1)\) and rationality of the new
+coefficient over \(\Q_2\).
+
+\emph{Joint distribution.}
+We must count the higher trace and determinant digits while keeping
+the ray classes fixed. The image of \(G_\Q\) on \(T_2 E\) is
+\({\rm GL}_2(\Z_2)\). Indeed inertia at \(431\) is unipotent
+by modularity \cite[Theorem 0.4]{WilesMod} and \cite[Theorem 3.1(e)]{DDT}. It contains a transvection
+nontrivial modulo two since the cubic discriminant is \(-431\).
+Conjugate it to one with a different residual fixed line using
+the residual \(S_3\). Taking primitive generators of the two
+fixed lines as basis, the two unipotents are upper and lower
+elementary matrices with unit entries off the diagonal. Their
+closed cyclic subgroups give both elementary groups. These
+generate \({\rm SL}_2(\Z_2)\) by elimination, and the determinant
+is cyclotomic.
+
+Over \(K\) the image is the preimage of the stabiliser of the
+first basis vector modulo two, choosing this vector to correspond
+to the root \(a\). Fix one allowed ray class modulo squares in
+the count above. Its Frobenius matrices \(g\) reduce to the
+nonidentity upper transvection. In the joint image of the ray
+group and the Tate representation, the kernel of projection to
+the ray group maps onto a subgroup containing
+\[
+               I+4e_{21},\qquad I+8M_2(\Z_2).
+\]
+Indeed every square in the image over \(K\) lifts to this kernel.
+The first matrix is \((I+2e_{21})^2\), and matrices congruent to
+\(I\) modulo eight have square roots congruent to \(I\) modulo
+four, by the convergent binomial series.
+
+At each finite precision Chebotarev over \(K\) counts the joint
+image uniformly for the conjugacy-invariant conditions in use
+\cite[8.30--8.31]{MilneANT}. Degree-one primes suffice and
+there is precisely one above each selected rational prime.
+Right multiplication by \(I+4e_{21}\) fixes the determinant and
+changes the trace by \(4g_{12}\equiv4\bmod8\). Higher digits
+of trace and determinant are jointly uniform. For \(n\ge3\),
+multiplication by \(I+2^n Z\) adds the two digits
+\[
+            \Tr(\bar g\bar Z),\qquad \Tr(\bar Z)
+\]
+modulo two, independently because \(\bar g\) is nonscalar.
+These permutations are used on elements of the finite image
+before collecting conjugacy classes.
+
+Consequently, conditional on \(\mathcal Q\), the determinant
+\(q\) is uniform on odd residues, and given \(q\) the trace
+\(a_q(E)\) is uniform subject to \(a_q(E)\equiv q+1\bmod4\).
+All uniformity statements mean at each fixed finite precision.
+Hence
+\[
+       U=(q+1)/2,\qquad V=(a_q(E)-(q+1))/4
+\]
+are independent uniform \(2\)-adic integers in this sense.
+The pair \((V,V+U)\) is again uniform, and the two depths
+are \(2+v_2(V),\,2+v_2(V+U)\). This proves the density formula.
+In particular, conditional on \(\mathcal Q\), the two Tamagawa
+exponents are independent, each equal to five with probability
+\(3/4\) and at least \(k\) with probability \(2^{4-k}\) for
+\(k\ge6\).
+
+\emph{Global degrees.}
+The algebraic integer \(a_\ell(f_\sigma)-a_\ell(E)\) is nonzero
+and has valuation \(d_\sigma\) at the specified degree-one place.
+Thus its absolute norm from \(\Q(a_\ell(f_\sigma))\) is divisible
+by \(2^{d_\sigma}\). Every conjugate
+has absolute value at most \(|a_\ell(E)|+2\sqrt\ell\)
+by \cite[Th\'eor\`eme 8.2]{DelWeil}. Taking logarithms proves
+the bound. Take \(a=b=2B\) and use \(1+2\sqrt2<4\).
+\end{proof}
+
+\paragraph{The extra digit at \(431\cdot31\).}
+The signed symbol calculation gives
+\[
+\begin{array}{c|c|cc|rrr}
+ q& U_q & d &t & a_2 &a_3 &a_{19}\\ \hline
+ 13&+1&4&6&15&211&183\\
+ 13&-1&2&5&59&7&211\\
+ 31&+1&2&5&203&119&163\\
+ 31&-1&2&5&139&119&227
+\end{array}
+\]
+The three coefficients are modulo \(256\), computed on the dual
+of the sign cuts by removing
+the images of high powers of \(T_3-1,T_5-1\). The columns \(d,t\)
+come from the theorem.
+
+For \(q=31\), both lines give \((11,55,35)\bmod64\).
+The primes \(3,19\) are inert in \(K\), with symbols
+\((3/31)=-1,\ (19/31)=1\). Thus the weak lift matching \(T_2,T_3\) must give \(3\)
+at \(T_{19}\).
+One can check this directly. In \(S/64S\), reducing the operators
+from the base calculation (\S\xref{par:manincert}) in the
+basis \(1,x,y'\) gives
+\[
+ \begin{pmatrix}T_2\\T_{19}\\T_{31}\end{pmatrix}=
+ \begin{pmatrix}63&16&21\\7&47&52\\4&55&36\end{pmatrix}
+ \begin{pmatrix}1\\x\\y'\end{pmatrix}.
+\]
+The \(T_2,T_3\) readings force \(x=52,\ y'=28\). These values
+respect the three basis products and give \(T_{31}=32\) for
+either sign, but \(T_{19}=3\). Thus the first two readings
+alone would overstate the precision of level lowering.
+The check uses the quadratic factor lifted modulo \(2^{20}\)
+before division, with denominators dividing eight in the
+operator calculation and four in the products.

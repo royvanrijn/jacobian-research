@@ -1,0 +1,255 @@
+\setcounter{section}{13}
+\section{Theorem H and the limits of prime labels}\label{sup:fixedcount}
+
+Fix \(s\ge1\). In the notation of Theorem G write
+\(\Lambda=\Gal(A_\Sigma/K_2)\) for the group of local square
+labels on \(\mathcal U\). Each label has prime density
+\(\alpha=1/(3|\Lambda|)\). With the product label trivial the
+number of admissible \(m\le Y\) with \(\omega(m)=s\) is
+\[
+ N_s(Y)\sim |\Lambda|^{s-1}\alpha^s
+       \frac{Y}{\log Y}\frac{(\log\log Y)^{s-1}}{(s-1)!}.
+\]
+For individually admissible factors omit \(|\Lambda|^{s-1}\).
+We prove the translation assertion \((**)\) of Theorem H at
+step \(j\le s\) with errors \(o(N_s(Y))\) for either count.
+This includes the unweighted first step of Theorem G. The same
+asymptotics hold after excluding any fixed finite set of primes.
+For maximum conductor \(X\) take \(Y=(X/\max_i N(E_i))^{1/2}\).
+
+\paragraph{The moving lists.}
+Use the lists of restrictions of scalars and the notation
+\(D,d,J,W_J,\pi_J\) of Theorem H. Allow the two primes of
+each pair to have any \emph{equal} labels, so their product
+is square at \(\Sigma\). Fix the label of each remaining variable,
+without requiring their sum to be zero. Their product now has a
+fixed local square class at \(\Sigma\). Hence for each variety
+on the list its two-Selmer space is constant as the variables
+move. At \(\Sigma\) compare two choices by their locally square
+ratio. At the varying primes and at \(D\) use the vanishing
+of local \(H^1\) for \(W_J\), and elsewhere unramified conditions.
+
+All bounds below are uniform for bounded list size and bounded
+\(|D|\), with the original curves and \(s\) fixed. Indeed
+\(H^1(G_{\Q,\Sigma\cup D},V)=H^1(G_{\Q,\Sigma},V)\) by the
+same local vanishing and trivial inertia on \(V\) at \(D\).
+Here \(G_{\Q,T}\) allows ramification only at \(T\).
+The augmentation filtration thus bounds
+\(\dim H^1(G_{\Q,\Sigma\cup D},W_J)\) uniformly by exactness.
+So the numbers of histories, forms and Fourier characters at
+the finitely many steps are bounded independently of the primes.
+
+\paragraph{One large prime.}
+Put \(Z=Y^{1/\log\log Y}\). Suppose all primes in \(D\) are
+at most \(Z\), and let \(\sqrt Y<\ell\le x\), \(Y^{3/4}\le x\le Y\).
+Fix its label. For any first-form character nontrivial under
+\((**)\) we claim a signed sum \(o(x/\log x)\), uniformly.
+Any further small factors already fixed can be included in \(D\)
+and in the twists of the list.
+
+Compare the twist by \(\ell\) to the twist by a reference prime
+\(r\) of the same label outside \(D\), chosen from a sufficiently
+large fixed finite set for each label. The character of \(r\ell\)
+is trivial at \(\Sigma\). At \(v\in D\cup\{r\}\) use the
+coboundary lift of Theorem H in \cite[(3.5)--(3.6)]{MorganTwist}.
+For \(a=dP_v\) the extra invariant pairs this character with
+\(P_v\cup b+\gamma_{ab}\), a fixed local character.
+This works also at \(r\) where the twist is ramified, since
+the lift is a coboundary and the only varying input is the
+square class of the unit \(\ell\). These terms require just
+quadratic labels. At \(\ell\) the primitive formula applies
+since Frobenius minus one is invertible on every graded piece.
+
+Thus, including the constant from the reference twist, the
+sign is a class function of Frobenius at \(\ell\).
+It factors through a Galois field \(L/\Q\)
+cut out by the actions on the \(W_J\), the quadratic labels,
+the input cocycles and their primitives. As in Theorem G remove
+unwanted odd inertia of the primitives by quadratic characters.
+The degree is bounded since the actions, labels and cocycles
+take boundedly many values and each primitive on their joint
+kernel is a binary character invariant under conjugation.
+The field is unramified outside \(\Sigma\cup D\cup\{r\}\), so
+\(\log|\operatorname{disc}L|\ll 1+\log Z\) by tameness at
+large primes and bounded local discriminants at the others.
+
+The commutator \(z=[b_d,h']\) in the first-form proof of
+Theorem H can be chosen to reverse this sign. Inertia still
+interchanges just its own pair and the evaluation argument uses
+only quadratic fields alongside the residual field. The element
+\(z\) fixes all actions, labels and cocycles. Thus \(z\) is
+central by the conjugation invariance just proved. Multiplication
+by \(z\) pairs the allowed conjugacy classes with equal sizes.
+
+\Needspace{6\baselineskip}
+\paragraph{Why an exceptional zero does not bias the sign.}
+For a pair represented by \(g,zg\) use the \emph{same} abelian
+subgroup \(B=\langle g,z\rangle\) in Thorner--Zaman
+\cite[Theorem 1.4]{TZuniform}. For \(K=L^B\), \(n_K=[K:\Q]\),
+their parameter \(|\operatorname{disc} K|\,Q_B n_K^{n_K}\),
+with \(Q_B\) the maximum conductor norm, is at most
+\(|\operatorname{disc} L|\,[L:\Q]^{[L:\Q]}\) by conductor--discriminant.
+Its logarithm is \(o(\log x)\) uniformly. Both class estimates
+therefore have error \(o(x/\log x)\). The main terms agree.
+The only possible difference is the factor \(\chi(g)\) versus
+\(\chi(zg)\) on a term involving \(\operatorname{Li}(x^\beta)\)
+for a real character of \(B\). We may discard
+\(1-\beta\ge c/(1+\log|\operatorname{disc} L|)\) for fixed
+\(c>0\), since that term is already \(o(x/\log x)\).
+
+For \(c\) sufficiently small the remaining zero of \(\zeta_L\)
+is simple by \cite[Theorem 3.1]{TZuniform} and bounded degree.
+In the factorisation over the fixed field of \emph{any} abelian
+subgroup exactly one character vanishes there, since all factors
+are holomorphic at \(\beta<1\). Take
+\(B'=\langle b_d,z\rangle\). Conjugation by \(h'\) normalises
+\(B'\) and sends \(b_d\) to \(z^{-1}b_d\). It preserves the
+Hecke \(L\)-functions up to permuting characters, so the unique
+vanishing character is trivial on \(z\). The product of the
+factors trivial on \(z\) is \(\zeta_{L^{\langle z\rangle}}\).
+This zeta function therefore vanishes at \(\beta\). Factoring
+it now over \(K\) shows \(\chi(z)=1\) for the exceptional
+character of \(B\) as well. The two secondary terms therefore agree. This proves
+cancellation, and
+discarding primes up to \(\sqrt Y\) costs \(o(x/\log x)\).
+
+\paragraph{One small prime for each reduction.}
+Fix \(0<\epsilon<1\). Give the \(s-1\) small primes disjoint
+intervals \([P,(1+\epsilon)P)\) in \([\log Y,Z]\) with fixed
+labels, excluding \(D\). Each has size tending uniformly to
+infinity by the prime number theorem for the fixed label fields.
+Use the independent large-prime range above. Freeze \(s-j\)
+small primes and order the remaining variables as
+\(\mathbf p=(p_1,\ldots,p_j)\) with \(\ell\) last.
+In the normalised character sums for \((**)\) allow weights
+\[
+            \prod_{i=1}^j w_i(\mathbf p_{\widehat i}),
+              \qquad |w_i|\le1 ,
+\]
+where the hat omits a coordinate. This includes multiplicative
+weights for \(j\ge2\). At \(j=1\) the weight is constant.
+Use the uniform large-prime estimate in this case.
+
+For \(j>1\) apply Cauchy--Schwarz in the last \(j-1\) variables,
+removing \(w_1\) before expanding the square in the first.
+The diagonal costs the reciprocal of the first interval's prime
+count. For a cross term \(p,q\) the remaining weights are
+\(w_i(p,\cdot)\overline{w_i(q,\cdot)}\) for \(i>1\).
+Each still omits coordinate \(i\), exactly the induction hypothesis
+at \(j-1\). The labels of \(p,q\) agree. Add them
+to \(D\) as a pair and include the two twists and their Weil
+restriction as in \((*)\). The partition by earlier forms and
+the orthogonal lift test are unchanged by \((**)\) on the
+enlarged list. The product of signs reverses under one such
+translation, so its Fourier expansion uses only nontrivial
+characters of these translations. The bounded number of terms
+and uniform induction at \(j-1\) give \(o(1)\) for each cross
+average. This proves the box assertion.
+
+\paragraph{Returning to conductor order.}
+Discard \(m\le\sqrt Y\). The largest prime is now at least
+\(Y^{1/(2s)}\). For the product \(a\) of the others there
+are \(O_s(Y/(a\log Y))\) choices. By Mertens the harmonic
+mass of primes up to \(Y\) outside \([\log Y,Z]\) is
+\(O(\log\log\log Y)\), hence negligible compared to
+\(\log\log Y\). Partition that range geometrically as above.
+The final incomplete interval and repetitions of an interval
+also give negligible totals, since each interval has bounded
+harmonic mass. These bounds apply to absolute values of weights.
+For the remaining prefixes \(Y/a\ge Y^{3/4}\) eventually, and
+largest primes below \(\sqrt Y\) cost at most \(\sqrt Y Z^{s-1}\).
+On each box freeze the cutoff \(Y/a\) at its minimum. By the
+prime number theorem the loss is at most
+\((O_s(\epsilon)+o(1))Y/(a\log Y)\) per prefix. Sum the
+uniform box estimates and then send \(\epsilon\) to zero.
+
+For \(s=1\) there is no prefix and the argument uses only
+the last prime. For the unsigned count each small label contributes harmonic
+mass \(\sim\alpha\log\log Y\) and the last label contributes
+\(\sim\alpha Y/(a\log Y)\) choices. Order the small primes,
+sum over \(|\Lambda|^{s-1}\) label assignments with the last
+forced (one assignment for individual admissibility), and
+divide by \((s-1)!\). This gives the stated count and completes
+the fixed-prime proof.
+
+\subsection{What prime labels cannot recover}\label{sup:primelabels}
+
+\paragraph{Several comparisons with a common prime.}
+Write \(B_j(m)\) for the \(j\)-th form on the twist of \(E\).
+For \(r\) outside the fixed list, Theorem G gives
+\(B_1(p_i r)=B_1(p_i)+B_1(r)+B_1(1)\).
+Each choice of \(B_1(r)\) has positive prime density and fixes
+the common radical \(F\).
+For \(K_i=\Q(\sqrt{p_0p_i})\) put
+\(A_i=\operatorname{Res}_{K_i/\Q}(E^{(p_0)})_{K_i}\)
+and write \(\pi_i\) for coordinate sum. The two-Selmer spaces
+\(T_i\) of \(A_i^{(r)}\) stay fixed by the local vanishing in
+Theorem H. By \((*)\), \(F\subseteq\pi_i T_i\).
+The \(i\)-th difference is the orthogonal reduction of the
+first form \(C_i(r)\) on \(T_i\). Adding \(\pi_i^*\beta\)
+to \(C_i(r)\) preserves the orthogonal lifts and adds
+\(\beta|_F\) to that difference.
+
+Use the joint field of the first forms on \(E,A_1,\ldots,A_t\)
+from the large-prime calculation, with the local quadratic
+labels at all the \(p_i\). The fields \(K_i\) share \(p_0\),
+so we check the inertia argument. For \(i>0\) take inertia
+\(g_i\) at \(p_i\) swapping just the two \(i\)-th coordinates.
+It acts trivially on \(V\). Choose \(h,h'\) fixing \(V\) and
+all the \(K_i\). Their evaluations on the span of the coordinate
+sums and \(S=\operatorname{Sel}_2(E)\) are arbitrary, as in
+Theorem G, since adjoining quadratic fields imposes no relation
+on the evaluation module. For a cocycle \(a\), the evaluation
+\(a([g_i,h])=(g_i-1)a(h)\) is zero on the other modules and
+on \(V\), and equals the constant pair with entry
+\((\pi_i a)(h)\) on the \(i\)-th module. Thus \(z_i=[[g_i,h],h']\)
+fixes all cocycles and quadratic labels. By the primitive
+calculation in Theorem H it fixes \(B_1(r)\) and all the other
+\(C_k(r)\), adding to \(C_i(r)\) the pullback of
+\[
+ (x,y)\longmapsto
+       e(x(h),y(h'))+e(x(h'),y(h)).
+\]
+These forms span all alternating forms on \(F\) by extending
+linear functionals from \(F\). Products of these translations
+therefore act transitively on the difference tuples. They
+preserve the conditioning and are bijections on group elements.
+Chebotarev counts these elements with equal weight since each
+event is a union of classes. This proves conditional uniformity.
+
+\paragraph{The price of a governing field.}
+Let \(M/\Q\) be finite Galois and suppose the Frobenius class
+of \(r\) in \(M\) determines the tuple on this conditioning.
+Work in the compositum with the joint field. As \(h,h'\) vary, the subgroup
+generated by the \(z_i\) maps onto the additive space of
+translations by its action on the tuples. An element acting trivially on \(M\) must give
+zero translation, since otherwise multiplying an allowed
+Frobenius by it and applying Chebotarev would contradict
+determination. Thus the translation quotient factors through
+a subgroup of \(\Gal(M/\Q)\), proving the degree bound.
+If \(M\) were unramified at \(p_i\), every corresponding \(g_i\)
+would act trivially on it. For \(\dim F\ge2\) this contradicts
+the nonzero translations. Changing the reference index is an
+invertible change of difference coordinates, giving the same
+conclusion at \(p_0\). Thus the differences have a finite governing field for each
+fixed list. Its ramification must change as the list grows.
+
+\paragraph{Labels of proper subproducts.}
+More generally fix \(s\ge j\ge2\) and any history of positive
+relative density in Theorem H on products of \(s\) primes.
+Order the primes increasingly. Give every subtuple of at most
+\(j-1\) primes an arbitrary label in a fixed finite set. Even
+given these labels and the history, every binary predictor of
+a step-\(j\) entry of nonzero total wedge has success frequency
+\(1/2+o(1)\) in conductor order. Indeed expand its sign by the
+finitely many label patterns. On each box the order is fixed.
+Every indicator involves at most \(j-1\) active variables,
+so assign it to one omitted coordinate in the weight above.
+The signed average vanishes asymptotically for each pattern,
+uniformly even for labels depending on the cutoff. Divide by
+the positive history frequency. In particular at \(s=j\) even
+all proper subproducts together, with bounded information per
+subproduct, cannot decide the next lift on a surviving plane.
+Here the earlier forms must all vanish on that plane when it
+is the whole initial space. This event has frequency \(2^{1-j}\).
+The next radical is the plane or zero, giving the two answers.

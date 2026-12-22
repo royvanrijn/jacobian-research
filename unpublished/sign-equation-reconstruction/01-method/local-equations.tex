@@ -1,0 +1,1107 @@
+\section{Local Galois equations}\label{ch:3}\label{sec:galois}
+
+The geometry gave lower bounds without a list of generators.
+We now work in the other direction. We first impose ordinarity
+on matrices over the integral order. For cubic fields, a calculation
+with square classes turns those equations into relations on Hecke
+operators. We apply this calculation to the length-eight
+blocks at \(4481\) and \(11321\). For the general dihedral
+argument we will also need the class grading
+and the refined deformation problem. The reciprocity test
+certifies linear constraints. We also give a lifting test
+that distinguishes a global obstruction from the failure
+of a local equation.
+
+\subsection{From a field to a multiplication table}\label{sec:rows}
+
+Start with a cubic system as in Section~\ref{sec:cubicsigns},
+of either sign of discriminant. We use the representation of
+Section~\ref{sec:orders} over the good odd trace order \(C_0\),
+its reduction in \(C\), and the full local order \(\mathcal T\)
+with reduction \(A=C[T_2]\). A row below means a linear
+functional on a space of square classes. It gives a candidate
+first-order expression for a Hecke operator.
+
+\paragraph{Ordinarity before reduction.}\label{sec:ordinary}
+Let \(\alpha\) be the unit root of \(X^2-T_2X+2\) in \(\mathcal T\)
+and \(\psi_2\) the unramified character with that Frobenius value.
+For all \(g,h\) in the decomposition group at 2,
+\[
+ (\rho(g)-\chi_{\rm cyc}(g)\psi_2(g)^{-1}I)
+ (\rho(h)-\psi_2(h)I)=0\quad\text{in }M_2(\mathcal T).
+\]
+In each specialisation the right factor lands in the line killed by
+the left factor, by the ordinary quotient in Section~\ref{sec:local}.
+Apply the integral injection entry by entry. We never need to choose
+a common ordinary line over the order. The order of multiplication
+matters when the residual characters coincide.
+
+Take inertia \(\tau\) and a Frobenius lift \(\sigma\) corresponding
+under local reciprocity to \(-1,2\). Reduce now, and put
+\[
+ H=\rho(\tau)-I,\qquad F=\rho(\sigma),\qquad
+ t=T_2-1,\qquad s=\Tr F=T_2+T_2^{-1}.
+\]
+Thus \(\Tr H=0\), \(s=t^2/(1+t)\), and exactly in \(A\)
+\begin{equation}\label{eq:ord}
+ H^2=0,\qquad H(F-I)=tH,\qquad HF+FH=sH,\qquad
+ (F-T_2^{-1}I)(F-T_2 I)=0 .
+\end{equation}
+In particular the reverse product \((F-I)H\) is \((t+s)H\).
+
+\subsubsection{A space of rows computed in the cubic field}\label{sec:selmer}
+
+At \(p\mid N\) there is one simple and one ramified prime of \(K\).
+Let \(\mathcal X\subset K^\times/K^{\times2}\) consist of classes
+with even valuations except possibly at these simple primes. Put
+\[
+ \mathcal Y=(\mathcal X/\langle D\rangle)^\vee,\qquad
+ \mathfrak n=\mathfrak m_C .
+\]
+Then \(\mathcal Y\) maps onto \(\mathfrak n/\mathfrak n^2\).
+A row for \(T_r-\Tr\bar\rho(\operatorname{Frob}_r)\), \(r\nmid2N\),
+is zero for complete splitting. Otherwise use the nonsquare bit at
+the prime of degree two or three. For \(U_p-1\) use the nonsquare
+bit at the ramified prime. Remove an even uniformiser power before
+taking any such bit. In particular use \(D/p\) in place of \(p\)
+there since \(D\) is locally square. If the class number of \(K\)
+is odd, \(\mathcal X\) has basis \(-1\), fundamental units and
+the rational primes dividing \(N\). Indeed the latter realise the
+free valuation bits, and an ideal with principal square is principal.
+
+\paragraph{Why the row map is surjective.}
+A functional on \(\mathfrak n/\mathfrak n^2\) gives a representation
+\((1+\epsilon\varphi)\bar\rho\) over the dual numbers with determinant
+one. For a nonzero functional this specialises the full lattice over
+an Artinian quotient of \(C_0\). Its cocycle takes values in the trace-zero matrices. Write
+\[
+ \mathsf M(v)=\sum v_i n_i=
+ \begin{pmatrix}v_3&v_1+v_3\\ v_2+v_3&v_3\end{pmatrix}.
+\]
+Conjugation permutes the three nonzero square-zero matrices \(n_i\)
+as the embeddings of \(K\). Shapiro and Kummer therefore identify
+the class with a square class of \(K\). Changing the lifting basis
+allows coboundaries from all matrices. Modulo trace-zero matrices
+there is one generator, a diagonal matrix unit. Its coboundary on
+the stabiliser of \(n_1\) evaluates in coordinate 1 to the sign
+character (conjugate by \(1+n_1\)). This accounts precisely for
+\(D\). A zero class modulo this ambiguity fixes all traces, hence
+the original functional is zero.
+
+Outside \(2N\) the class is unramified. At \(p\mid N\) the
+transposition fixes one coordinate and exchanges two. The trace
+condition on \(\tau_p\) says the two exchanged coefficients sum
+to zero. This sum is the coefficient on \(\tau_p^2\) at the
+ramified prime, giving even valuation. At 2 all three characters
+are unit classes by the flatness argument below. This constructs
+the dual injection into \(\mathcal X/\langle D\rangle\).
+
+For good Frobenius of order two or three in the residual image,
+\(\Tr(\varphi(g)\bar\rho(g))\) is the sum on the moving orbit,
+by multiplication with the \(n_i\). It evaluates the character on
+\(g^2\) or \(g^3\) at the indicated prime. At a level prime choose
+a Frobenius lift with trivial residual image and take
+\(\bar\rho(\tau_p)=1+n_1\). On the coinvariant line the variation
+is the lower right entry of \(\varphi\), the third coefficient,
+at this Frobenius of the ramified completion. This proves the
+row rules.
+
+\paragraph{The flatness input at 2.}
+The rational representation on \(C_0^2\) is a subquotient of a
+finite sum of rational Tate modules of \(J_1(N)\), by the
+coefficient projections and \cite[(3.1.1)]{DDT}. Intersect the
+subspace with the ambient Tate lattice and take its image.
+This lattice and \(C_0^2\) are commensurable. Sandwiching the
+latter and the kernel of its dual-number specialisation between
+two powers of 2 times the former realises the specialisation as
+a subquotient of finite torsion. This torsion is finite flat at 2
+by good reduction. Subgroups extend by schematic closure
+(torsion-free over the DVR), and the quotient by translation
+is finite flat by the torsor construction \cite[Tag 07S7]{Stacks}.
+Indeed the affine quotient is finite by integrality and finiteness
+of the original algebra over the base, and flatness descends.
+
+For a dual-number representation with trivial residual action
+the following test says that each binary coefficient of the
+cocycle is a unit class. Indeed unit characters form a subspace,
+and the unramified quadratic character is itself a unit class.
+We give both directions for use at higher orders.
+
+\Needspace{6\baselineskip}\phantomsection
+\begin{lemma*}[Finite flat test]\label{lem:flattest}
+Let \(V\) be a finite binary Galois module over an unramified
+finite extension of \(\Q_2\), with trivial composition factors.
+Write \(H_i=\rho(i)-I\) for inertia differences. A finite flat
+model exists if and only if
+\begin{enumerate}
+\item \(H_iH_j=0\) for all inertia elements \(i,j\), and
+\item over a finite unramified extension on which the image
+equals the inertia image, the additive entries of \(H_i\)
+are restrictions of Kummer characters of units.
+\end{enumerate}
+One can take the extension degree divisible by the order of
+the image of a fixed Frobenius lift.
+In particular, for a module admitting such a model, any binary
+character factoring through the image is a unit character.
+\end{lemma*}
+
+\begin{proof}
+A composition series extends by closure and quotient
+\cite[III, Appendix B, Lemma B.1]{MilneADT}. Each factor
+is constant or \(\mu_2\). Indeed the coordinate order has
+basis \(1,v=(0,2^a)\) and the coefficient of \(v\otimes v\)
+in the coproduct of \(v\) is \(-2^{1-a}\), forcing \(a=0,1\).
+An extension with constant subgroup and quotient \(\mu_2\)
+splits. The \'etale cover of \(\mu_2\) has a section through
+the identity by henselianity, and the section respects the
+group law by uniqueness on the connected square. Interchanging
+adjacent factors puts the multiplicative ones below the
+constant ones. The bottom has \'etale dual and the quotient
+is \'etale, so inertia differences map into a fixed subspace.
+
+Over the extension in the statement put \(V_0=\sum_i H_i V\).
+An entry \(i\mapsto\lambda(H_i y)\), for \(y\notin V_0\)
+and a nonzero binary functional on \(V_0\), occurs on
+\((\F_2y+V_0)/\ker\lambda\). This order-four subquotient
+is finite flat. Equal factors give unramified classes by
+\'etaleness or duality. In the remaining nonsplit case the
+fibre over one of the constant quotient is a \(\mu_2\)-torsor
+over the valuation ring, hence comes from a unit.
+This proves necessity.
+
+Conversely \(V_0\) and \(V/V_0\) are trivial over that extension.
+Each entry of the extension matrix is a unit character there,
+since an unramified difference is a unit character. A unit \(a\)
+gives a model with fibres \(y^2=a^i\), \(i=0,1\), multiplying
+coordinates and dividing by \(a\) on a carry. Combine these
+extensions by sums, pullback on the quotient and pushout on
+the subgroup. Weil restriction back along the finite \'etale
+base change is finite flat, as seen after splitting the base.
+The original generic module embeds in its generic fibre by
+adjunction. Take schematic closure.
+
+For the last assertion, over that unramified extension the image
+is the additive space of inertia differences. A binary character
+is a linear combination of matrix entries there, so has even
+valuation. Valuation parity is unchanged by unramified extension.
+\end{proof}
+
+\Needspace{10\baselineskip}
+\subsubsection{Reading the quadratic equations}
+
+At each of the three places over 2 take the bits
+\(\varepsilon_i=[u\equiv3\bmod4]\) and
+\(\gamma_i=[u\equiv3,5\bmod8]\) on the unit part \(u\) of a
+class. These are the Hilbert symbols against \(-1,2\) written
+additively. Since the residual restriction is trivial, the first
+orders of \(H,F-I\) are \(\mathsf M(\varepsilon),\mathsf M(\gamma)\) in \(C\).
+Writing \(e_2(v)=\sum_{i<j}v_iv_j\), the six equations in
+\(\m^2/\m^3\) from \eqref{eq:ord} are
+\begin{equation}\label{eq:quad}
+ e_2(\varepsilon)=0,\qquad e_2(\gamma)=t^2,\qquad
+ \mathsf M(\varepsilon)\mathsf M(\gamma)=t\mathsf M(\varepsilon).
+\end{equation}
+Here \(\mathsf M(v)^2=e_2(v)I\). Add the squares of all level shifts.
+For \(D>0\) also add \(e_2(\delta)=0\), where \(\delta_i\) is
+the sign bit at a real place, since complex conjugation reduces to
+the identity and squares to one. These are necessary relations.
+Using rows as generators requires only the surjection above.
+
+\subsubsection{Which obstruction is measured by multiplication?}
+
+A second-order lift makes the role of cohomology explicit.
+Let \(V=\m/\m^2\), \(V_2=\m^2/\m^3\), and
+\(\mu:\operatorname{Sym}^2 V\to V_2\) be multiplication.
+Choose a vector-space splitting of the radical modulo \(\m^3\)
+and write a determinant-one lift modulo 2 in the form
+\[
+ \rho(g)=(1+c(g)+b(g))\bar\rho(g),
+ \quad c(g)\in M_2(\F_2)\otimes V,\quad b(g)\in M_2(\F_2)\otimes V_2 .
+\]
+Here \(g\) acts on matrices by conjugation by \(\bar\rho(g)\).
+Multiplication and determinant give
+\[
+ dc=0,\quad \Tr c=0,\qquad
+ db(g,h)=\mu\big(c(g)\,g c(h)\big),\qquad
+ \Tr b(g)=\mu(\det c(g)).
+\]
+In the product of cochains we multiply matrices in the indicated
+order and project the coefficient tensor to the symmetric square.
+There is no division by two. Thus the usual cup obstruction
+is the class of \(c\smile c\) in
+\(H^2(G_{\Q,2N},\operatorname{End}(\bar\rho))\) with the
+coefficient variables carried along. Its image under \(\mu\)
+must vanish. Here ramification at infinity is allowed. The trace condition
+records the fixed determinant. In characteristic two one must
+allow coboundaries from all matrices when taking strict
+equivalence, even though first-order values have trace zero.
+This accounts for the discriminant quotient in the row calculation.
+
+There is more information in the local lifting problem. At 2
+the residual representation is trivial. The two factors of the
+ordered ordinary identity have zero constant part, so their
+degree-two product uses only the first-order cochains and the
+unramified parameter \(t\). No choice of \(b\) changes that
+product. For example its value for \((\tau,\sigma)\) is
+\[
+           \mathsf M(\varepsilon)\bigl(\mathsf M(\gamma)+tI\bigr).
+\]
+The two square equations and this matrix give \eqref{eq:quad}.
+Likewise the real involution and the level line supply the other
+squares. The unramified parameter may deform even with constant
+first-order representation. Hence ordinary global cup classes
+alone would omit a variable.
+
+Let \(Q\) be the span of these local quadrics in the symmetric
+square of the formal row generators together with \(t\).
+When the generators are independent and the relations complete
+in degree two, the multiplication matrices in
+Section~\ref{sec:matrices} span exactly the annihilator \(Q^\perp\).
+Indeed the dual of the multiplication quotient embeds as that space
+of symmetric forms, including their diagonal entries.
+Theorem~\ref{th:real} proves both requirements by length. No identification of all local equations with classes
+in unrestricted global \(H^2\) is needed.
+
+\subsection{The grading on the class quotient}\label{sec:grading}
+
+For the two real cubics of Theorem~\ref{th:real}, degree two suffices.
+At negative discriminant the class quotient can already contain
+long strings of nonzero powers. We use its genus characters to
+separate the directions that come from the level. Return to the
+cubic case \(n=3,\ k=\F_2\) of Section~\ref{sec:negative}.
+
+We need two ways to measure the same direction. One acts on \(A\)
+and the other reads its value in a class group. We give both
+constructions to justify their use on level operators.
+
+\paragraph{Derivations from the adjoint.}
+Use the free upstairs algebra \(\mathbb T\) of Section~\ref{sec:local}
+over the 2-primary effective diamonds \(C_N\). For the augmentation
+ideal \(I\) we have \(\mathbb T/I\mathbb T=A\). The integral local algebra upstairs
+is generated by good operators including \(T_2\) and diamonds.
+Indeed, for fixed residual diamonds and good system every full
+residual system occurs downstairs by the same norm argument applied
+to its summand. There it is unique since the \(U_p\) reduce to 1.
+Thus the projector is cut out by good operators and diamonds.
+Modulo 2 and the diamond augmentation these generate by the
+description \(A=C[T_2]\). Nakayama over the integral diamond ring
+gives generation, the odd diamond part having trivial character.
+
+The Petersson adjoint preserves this summand. On good operators
+it sends \(T_r\) to \(\langle r\rangle^{-1}T_r\) by the inverse
+double coset, and it inverts diamonds. Hence it fixes the residual
+system and acts on the commutative integral algebra. Denote the
+reduced involution by \(\iota\). It fixes \(A\) and acts trivially on
+\[
+ I\mathbb T/I^2\mathbb T=A\otimes_{\F_2} I/I^2,\qquad I/I^2=C_N/2C_N,
+\]
+by freeness and inversion. Therefore
+\(y\mapsto\iota(\tilde y)-\tilde y\bmod I^2\mathbb T\) is a well-defined
+derivation on \(A\). Pairing with an additive even character
+\(\chi\) gives \(\partial_\chi(T_r)=\chi(r)T_r\).
+These derivations commute and satisfy \(\partial_\chi^2=\partial_\chi\) on
+generators and hence everywhere. Their eigenspaces give \(G\)-gradings
+of \(A,C\). Every degree contains a unit already in \(C\).
+Indeed the real multiquadratic field of these characters meets
+the normal closure only in \(\Q\), so Chebotarev gives trace one
+in each degree.
+
+The maps are graded, giving \(Y\) the degree of \(c\), by the
+genus character formula on good generators. The representation
+on the trace quotient agrees up to matrix algebra isomorphism
+with the induction of \(\psi[\cdot]\) reduced modulo 2. Indeed
+traces agree by Chebotarev, and traces of products and triple
+products determine the basis coordinates and structure constants
+in the proof of \hyperref[lem:fourmat]{trace descent}. In particular
+\(H\) maps to zero and \(F\) has eigenvalues \(c,c^{-1}\)
+in the induced basis.
+
+\paragraph{Splitting off level shifts.}
+For a radical element \(y\) put
+\(\chi(\pi(y))=\partial_\chi(y)\bmod\m\).
+The graded quotient shows that \(\pi(U_p-1)\) is the class
+of the ramified prime modulo \(P^2\). This assertion only concerns
+the derivative at the residue field. It needs no homogeneity of
+\(U_p\) for characters ramified at \(p\).
+
+Project the grading onto any \(j\) coordinates and let \(B_0\)
+be its degree-zero subalgebra. Choose homogeneous units \(v_i\)
+in the basis degrees. Products with exponents zero and one are
+a \(B_0\)-basis since multiplication by a unit identifies each
+component with \(B_0\). Thus the equations are \(V_i^2=v_i^2\),
+and the fibre is
+\(E_j=\F_2[y_1,\ldots,y_j]/(y_1^2,\ldots,y_j^2)\).
+The derivatives give its cotangent coordinates. If \(j\) level
+shifts have independent projected derivatives, their squares are
+zero and they generate this fibre. Nakayama and equal ranks give
+\(A=E_j\otimes B_0\) with these very shifts, and similarly for
+\(C\). Killing the shifts identifies the quotient with the
+subalgebra by restriction. Any remaining grading is taken on
+that subalgebra. For the full grading put \(B=A_0\).
+Then \(t(B)=t(A)\), since the socle of \(A\) lies over
+\(\soc B\) and the fibre has a one-dimensional socle.
+Explicitly \(\operatorname{Ann}_A(\m_B)\) is a direct sum of
+\(t(B)\) copies of the regular fibre module by the displayed basis.
+
+\Needspace{10\baselineskip}
+\subsection{When the quadratic 2-class group is elementary}\label{sec:units}
+
+Suppose the cubic class number is odd. Order the square classes
+as \((-1,\eta,p_1,\ldots,p_{d+1})\) with \(\eta\) a fundamental
+unit of norm \(-1\). We use the following rows in \(\mathcal Y\).
+\[
+ \begin{aligned}
+ h_0&=(1,0,([p_i\equiv3\bmod4])_i),&
+ b_0&=(0,1,0,\ldots,0),\\
+ z_0&=(0,0,([p_i\equiv3,5\bmod8])_i).
+ \end{aligned}
+\]
+They kill \(D\) since \(D\equiv1\bmod8\). The positive genus
+divisors span a \(d\)-space with annihilator
+\(\langle h_0,b_0\rangle\) in the \((d+2)\)-dimensional row space.
+Restriction to these divisors sends the level rows to the
+ramified columns in \(G\). For a divisor prime to \(p\) this
+is its Legendre symbol there, and otherwise one uses its signed
+complement by multiplying by \(D\). The restriction of \(z_0\)
+gives \(c\bmod P^2\) by the symbol at 2.
+
+\begin{theorem}[Elementary case]\label{th:elementary}
+Suppose \(P\) is elementary abelian, the class number of \(K\)
+is odd, and a fundamental unit of norm \(-1\) has three distinct
+residues modulo 8 above 2. Choose any \(d\) independent ramified
+columns. Then, with the corresponding level shifts as generators
+of \(E_d\),
+\[
+ A\simeq E_d\otimes_{\F_2}\F_2[x,b,h]/(x,b,h)^2 .
+\]
+Its Hilbert series is \((1+z)^d(1+3z)\), its length \(4\cdot2^d\)
+and its type three.
+\end{theorem}
+\begin{proof}
+Kill the chosen shifts, identifying the quotient with \(B\).
+Their rows together with \(h_0,b_0\) span \(\mathcal Y\).
+Use \(h,b\) for the images of these last two rows and set
+\(x=t+z_0\) in first order. The unit residues can be numbered
+\(5,3,1\) by the norm. Then
+\[
+ \varepsilon=(h,h+b,h),\qquad \gamma=(z_0+b,z_0+b,z_0).
+\]
+The six equations \eqref{eq:quad} give
+\(h^2,x^2+b^2,hx,hb,bx,hx+b^2\), spanning all quadrics
+in the three generators. Nakayama gives \(\m_B^2=0\).
+The selected signs generate a group of order \(2^d\) missing
+Fricke. Theorem~\ref{th:free} forces length at least four in the
+quotient. This proves independence. Taking the lifts in \(B\)
+and using the splitting proves the presentation even when the
+full block has surviving cubics.
+\end{proof}
+
+\paragraph{Unit patterns}
+The sorted residues of a norm \(-1\) fundamental unit are
+\(117,135,557,337,777\), writing triples without commas.
+Indeed a repeated entry squares to one, and the product is
+seven. In the last two cases \(-\eta\) is positive at the real
+place and \(1\bmod4\) at all dyadic places. Thus adjoining its
+square root gives a quadratic extension unramified at every
+finite place and split at infinity. It is nontrivial since
+\(\eta\) is fundamental, so class field theory forces the cubic class number to be even.
+
+All five patterns occur even with \(P=1\). With \(P=C_{16}\),
+\(c\) a generator and cubic class number one, all three remaining
+patterns occur. The following field calculations are certified
+by \texttt{check\_residue\_patterns.py}. Here \(P\) is the
+2-primary part of the imaginary quadratic class group.
+\[
+ \begin{array}{r|l|rrr}
+ N&\text{cubic}&|P|&|c|&\text{residues}\\\hline
+ 431&x^3-x-8&1&1&135\\
+ 2351&x^3-x^2+6x+16&1&1&557\\
+ 5791&x^3-x^2-6x+32&1&1&117\\
+ 3407&x^3-x^2+10x+16&1&1&337\\
+ 37087&x^3-x^2+28x+128&1&1&777\\\hline
+ 2631&x^3-x^2+14x-8&16&16&135\\
+ 3095&x^3-13x-28&16&16&557\\
+ 12599&x^3+23x-8&16&16&117
+ \end{array}
+\]
+
+\subsection{The refined deformation problem}\label{sec:deform}
+
+The local upper bounds have a Galois interpretation. We specify
+the deformation problem because at scalar Frobenius even the
+choice of an ordinary parameter affects the tangent space.
+
+Use the cubic hypotheses of Section~\ref{sec:cubicsigns}. Let
+\(G\) be the Galois group of the maximal extension of \(\Q\)
+unramified outside \(2N\) and infinity, and put \(\chi=\chi_{\rm cyc}\).
+On Artinian local \(\Z_2\)-algebras \(B\) with residue field
+\(\F_2\), take lifts \(\rho_B\) of \(\bar\rho\) up to conjugation
+by matrices congruent to 1, with determinant \(\chi\).
+Include a unit \(\alpha\equiv1\) and let \(\psi\) be the
+unramified character at 2 taking arithmetic Frobenius to
+\(\alpha\). Impose the following conditions.
+\begin{enumerate}
+\item Every inertia element at \(p\mid N\) has trace 2.
+\item At 2 the underlying finite Galois module \(B^2\) is the
+generic fibre of a finite flat commutative group scheme over
+\(\Z_2\).
+\item For all \(g,h\) at 2 impose
+\[
+ \begin{gathered}
+ \Tr\rho_B(g)=\chi(g)\psi(g)^{-1}+\psi(g),\\
+ (\rho_B(g)-\chi(g)\psi(g)^{-1}I)
+ (\rho_B(h)-\psi(h)I)=0 .
+ \end{gathered}
+\]
+\end{enumerate}
+Call the representing ring \(\mathcal R\). The refinement consists of the
+unit and the equations. We do not choose a line over \(B\).
+The ordered condition is related to
+\cite[Definition 2.5 and Lemma 2.6]{CS}, which tests an ordered
+product against global traces. Our problem uses matrix identities
+and also requires finite flatness.
+
+\paragraph{Recovering every tame marking.}
+At \(p\mid N\) one can equivalently mark \(U_p\) and impose
+the same two displayed identities on \(G_p\) with unramified
+character of Frobenius value \(U_p\). The
+\hyperref[lem:tamemark]{tame mark lemma} with \(q=p\) makes
+forgetting these marks an isomorphism of functors.
+
+These are the matrix identities of Hsu, Pozzi and Wang-Erickson
+\cite[Definitions 4.3.4 and 5.2.4]{HPW} with fixed determinant.
+They assume residue characteristic at least three in those
+sections and at least five for their main conjectures.
+Here we compare actual lifts at 2. We retain finite flatness
+and the chosen unit \(\alpha\) there. In fact the constant
+binary representation over \(\F_2[e]/e^2\) at 2 admits both
+\(1\) and \(1+e\) as ordinary units. Its underlying module has
+a constant finite flat model and the products vanish since
+\(e^2=0\). This explains why the tame argument cannot remove
+the dyadic mark.
+
+\paragraph{Representability.}
+Absolute irreducibility gives an unrestricted universal ring by
+\cite[Theorem 2.3]{DL}. The tangent space is finite by
+inflation--restriction to the finite splitting field, where the
+coefficient action is trivial and the quadratic characters
+unramified outside a finite set form a finite group by Kummer
+theory. Thus the ring is Noetherian. Adjoin the parameter
+\(\alpha-1\) and impose the determinant, inertia and ordinary
+equations by a closed ideal.
+
+For the flat condition use the subquotient argument of
+\cite[Lemma 2.1 and the following discussion]{Ram}. We give details since the residual
+local representation is reducible. Flat finite modules are
+closed under direct sums, submodules and quotients as in
+Section~\ref{sec:rows}. Take the intersection of the open ideals for which
+the universal representation has flat reduction at 2. Intersections
+of finitely many such ideals work by embedding the module into
+the direct sum. Every open ideal containing their total intersection
+contains a finite intersection by compactness, so its quotient
+also works. For a map to \(B\), flatness over its image is
+equivalent to flatness after extension to \(B\). One direction
+uses the inclusion of the image module, the other a surjection
+from finitely many copies onto \(B^2\). This proves the assertion
+without a local irreducibility assumption.
+
+\phantomsection
+\begin{lemma*}[Integral comparison from the special fibre]\label{lem:integral}
+Let \(R\to T\) be a surjection of complete Noetherian local
+rings of residue characteristic \(p\) with \(T\) free of
+\(p\)-torsion and \(A=T/p\) of finite length. It is an
+isomorphism if every sufficiently deep radical quotient of
+\(R/p\) has length at most that of \(A\).
+\end{lemma*}
+
+\begin{proof}
+Those quotients surject onto \(A\), so equality and completeness
+give \(R/p\simeq A\). The kernel \(I\) of \(R\to T\) therefore
+satisfies \(I\subseteq pR\). Since multiplication by \(p\) on
+\(T\) is injective, \(I=I\cap pR=pI\). Now apply Nakayama.
+\end{proof}
+
+\subsection{Which linear constraints can reciprocity certify?}\label{sec:tests}
+
+A product calculation may require just one linear combination
+of local readings. We describe all combinations forced by
+reciprocity. This statement is independent of modularity. A related result of
+Dummit and Voight \cite[Theorem 6.1]{DV} gives maximal isotropy
+for the image of the 2-Selmer signature map. Here we retain
+both dyadic unit bits and allow odd dyadic valuations on the
+test side, so that the Frobenius bits can be read.
+
+Let \(E/F\) be a cubic extension with \([F:\Q]=t\).
+Assume 2 splits completely in \(E\) and that above each real
+place of \(F\) the algebra is \(\mathbb R\times\mathbb C\).
+In the application \(t=4\).
+Consider the following groups in \(E^\times/E^{\times2}\).
+\[
+ \begin{aligned}
+ \mathcal H&=\{x:N_{E/F}x=1\text{ in square classes},
+                 \ v(x)\text{ even at every finite place}\},\\
+ \mathcal U_{\rm test}&=\{\omega:v(\omega)\text{ even at every finite place away from }2\}.
+ \end{aligned}
+\]
+For \(x\in\mathcal H\) the dyadic unit classes give two sum-zero
+triples at each of the \(t\) places, one for each of
+\(\varepsilon,\gamma\). Write \(\mathcal Y_{\rm loc}\) for the space of all such
+formal readings, of dimension \(4t\). Let
+\(\operatorname{loc}_2:\mathcal H\to \mathcal Y_{\rm loc}\) record these triples
+and put \(V_{\rm loc}=\operatorname{loc}_2(\mathcal H)\). Each test gives a binary row
+\[
+ r_\omega(e,f)=\sum_{v\mid2}
+ \bigl(\varepsilon(u_v)e_v+(m_v\bmod2)f_v\bigr),
+ \qquad \omega_v=2^{m_v}u_v .
+\]
+Here \(e_v,f_v\) are the individual entries of the triples.
+
+Put \(a=\operatorname{rk}_2\operatorname{Cl}(E)-
+\operatorname{rk}_2\operatorname{Cl}(F)\) and let \(a_S\) be
+the same difference after inverting 2. Use ordinary class groups.
+
+\begin{theorem}[Completeness of the reciprocity tests]\label{th:rowspace}
+Without an injectivity hypothesis,
+\[
+ \dim V_{\rm loc}=t+a-a_S,\qquad
+ \{r_\omega:\omega\in\mathcal U_{\rm test}\}=V_{\rm loc}^\perp .
+\]
+On a subspace \(U\subset \mathcal Y_{\rm loc}\) the available tests are exactly
+the forms vanishing on \(U\cap V_{\rm loc}\).
+
+Suppose further that \(b:\mathcal Y_{\rm loc}\to\F_2^t\) reads only inertia
+bits and the composite
+\[
+  \mathcal H\xrightarrow{\operatorname{loc}_2}\mathcal Y_{\rm loc}
+     \xrightarrow{b}\F_2^t
+\]
+is injective on global classes. Then \(a=a_S=0\),
+the 2-units of square norm modulo squares map isomorphically
+onto \(V_{\rm loc}^\perp\), and every linear form on \(\ker b\)
+is the restriction of a test row.
+\end{theorem}
+
+\begin{proof}
+Every class in \(\mathcal H\) is positive at the real places
+by the norm condition. At odd places both valuations are even.
+Hilbert reciprocity gives the inclusion in \(V_{\rm loc}^\perp\).
+
+It suffices to use the square-norm subgroup
+\(\mathcal U_{\rm test}^0\subset\mathcal U_{\rm test}\). Adding the restriction
+of the norm projects to it since the degree is odd, and
+constant triples pair trivially. We have
+\[
+  \dim\mathcal H=t+a,\qquad \dim\mathcal U_{\rm test}^0=3t+a_S .
+\]
+Indeed classes with even valuations outside a given set
+map onto the 2-torsion of the corresponding class group by
+halving the divisor outside that set. The kernel consists of
+the corresponding units modulo squares. Subtract the dimensions
+for \(F\) from those for \(E\), since inclusion splits norm.
+The difference in archimedean place counts is \(t\), and
+inverting 2 adds another \(2t\). Roots of unity contribute
+one bit to each field \cite[Theorem 5.11]{MilneANT}.
+
+A zero row from \(\mathcal U_{\rm test}^0\) has constant coefficient
+triples. They have sum zero, hence vanish. This means even
+dyadic valuations and zero inertia bits, exactly everywhere
+unramified quadratic characters split at infinity in the
+norm kernel. Their dimension is \(a\) by the Hilbert class
+field theorem \cite[Theorems 0.4 and 0.8]{MilneCFT}.
+Requiring also splitting above 2 gives the kernel of
+\(\mathcal H\to \mathcal Y_{\rm loc}\), of dimension \(a_S\), since it kills
+the classes of the primes above 2. In both counts the
+norm on square classes preserves unramifiedness by local
+reciprocity (an unramified character is trivial on units),
+and preserves the splitting requirements. Inclusion splits
+it as before. Thus \(\dim V_{\rm loc}=t+a-a_S\), and the row rank is
+\(3t+a_S-a\), exactly the codimension. The restriction
+assertion follows by extending a form by zero on \(V_{\rm loc}\).
+
+Finally injectivity forces \(\dim\mathcal H\le t\), so
+\(a=0\). The localisation kernel is zero too. Hence the
+\(3t\)-dimensional norm kernel on 2-units already supplies
+all rows without redundancy, and \(\ker b\cap V_{\rm loc}=0\).
+\end{proof}
+
+Under the injectivity hypothesis, on any affine set \(p_0+U\) of readings fixed by
+earlier calculations, one can prescribe an arbitrary linear
+combination of the remaining entries of \(u=p-p_0\) if
+\(U\subset\ker b\). Solve for the row on \(U\) first. Evaluating
+that row on \(p_0\) then recovers the combination on \(u\),
+since it vanishes on \(p\in V_{\rm loc}\). A product can be treated this
+way once the dependence on the remaining entries is affine linear.
+
+\paragraph{One row for several coefficients.}
+Retain the injectivity hypothesis. Assume \(\mathcal Y_{\rm loc}=S^4\) in the coordinates \((a,b,l,g)\), where
+\(S=\F_2[q]/q^t\), and assume \(qV_{\rm loc}\subset V_{\rm loc}\).
+Suppose the readings \(p\in V_{\rm loc}\) with \(b=1\) are known modulo
+\(q^\nu\), with \(\nu<t\le2\nu\). Write \(p=p_0+u\) with \(b(p_0)=1\)
+and \(u\in U=q^\nu(S\times0\times S\times S)\). Then
+\[
+  \mathfrak d(p)=l+ag=\mathfrak d(p_0)+\lambda(u),\qquad
+  \lambda(u)=u_l+g(p_0)u_a+a(p_0)u_g .
+\]
+Indeed \(u_a u_g=0\). Choose a test whose restriction to \(U\)
+is \([q^{t-1}]\lambda\), possible by Theorem~\ref{th:rowspace}.
+Since \(r_\omega(q^j p)=0\), \(q^j u\in U\) and \(\lambda\)
+is \(S\)-linear,
+\[
+ [q^{t-1-j}]\mathfrak d(p)=[q^{t-1-j}]\mathfrak d(p_0)+r_\omega(q^j p_0),
+              \qquad 0\le j<t-\nu .
+\]
+Only the row on the unknown coordinates is prescribed. Its
+values on the known coordinates supply the answer. When
+\(2\nu<t\), the omitted quadratic term can survive.
+
+\subsection{Adjoint classes and the next relation}\label{sec:obstructions}
+
+A tangent calculation gives generators. To recover multiplication
+we must decide which simultaneous lifts of those generators exist.
+We explain the role of the local conditions, then give a test
+which will apply twice.
+
+\paragraph{Which part comes from the class group?}
+Over a splitting field \(k\) of characteristic two write
+\(\bar\rho=\operatorname{Ind}_{k_0}^{\Q}\psi\) as in
+Section~\ref{sec:negative}, and let \(\sigma\) denote conjugation.
+In the inducing basis the diagonal and off-diagonal matrices give
+\[
+ \operatorname{End}(\bar\rho)=
+ k[\Gal(k_0/\Q)]\oplus
+ \operatorname{Ind}_{k_0}^{\Q}(\psi/\psi^\sigma).
+\]
+Indeed conjugation interchanges the diagonal units, and the two
+off-diagonal lines carry reciprocal characters. The first summand
+is a nonsplit extension of the trivial module by itself. Its
+trace-zero line is scalar. In passing from trace-zero cocycles
+to strict equivalence we must also divide by the coboundary of
+a diagonal matrix unit, the additive quadratic character times
+the identity. This is the ambiguity \(D\) in Section~\ref{sec:selmer}.
+
+The quotient \(k[P]\) parametrises unramified changes of the
+inducing character by \(P\to1+\m_B\) on local Artin \(k\)-algebras
+\(B\). This follows from class field theory and the universal
+property of the group algebra. Its tangent is
+\(\operatorname{Hom}(P,k^+)\). These parameters already
+have relations. For a cyclic factor of order \(2^a>1\) the
+shift \(Y\) satisfies \(Y^{2^a}=0\). Sending \(Y\) to \(t\)
+modulo \(t^{2^a}\) cannot lift one degree further within
+this character functor. On restriction to \(G_{k_0}\)
+the two character changes are inverse, hence equal to first
+order. These classes are diagonal. The off-diagonal summand
+measures different deformations. Already for \(P=1\) a unit
+of the cubic field will give a nonzero trace tangent.
+
+\paragraph{Lifting with local conditions.}
+Let \(G\) be a global Galois group with ramification restricted
+to a finite set including the dyadic and infinite places.
+Use an absolutely irreducible residual representation over a
+finite field \(k\) of characteristic two. Assume the marked
+deformation problem is represented in characteristic two by a
+complete Noetherian local \(k\)-algebra \(B\) with residue field
+\(k\). Allow fixed determinant, finite flatness and the matrix
+and mark equations of Section~\ref{sec:deform}. One can also
+fix some marks. The image of the tangent in \(H^1(G,\operatorname{End}(\bar\rho))\)
+consists of the classes admitting the linearised local conditions
+and determinant. This is the adjoint Selmer space for those
+conditions. The kernel consists of variations of the marks with
+constant representation. Thus the parameters of a presentation
+are dual to the full tangent, including this kernel.
+
+Wang-Erickson gives presentations by coherent \(A_\infty\)-operations
+with local conditions \cite[Theorems 3.1.1 and 3.4.1, \S4.1]{WEinf}.
+In particular \cite[\S\S13.1--13.2, Propositions 13.1.1 and
+13.2.1]{WEinf} treats non-Eisenstein Hecke algebras. The argument
+there for the stable ordinary condition with fixed determinant
+assumes a ratio of residual local characters of order at least
+three. Here the ratio is trivial. We recall the elementary
+small-extension calculation to track the extra unit and the
+ordered equations explicitly. The arithmetic work will be to
+evaluate their defects and prove completeness for the refined ring.
+
+For a small extension with kernel \(J\) killed by the maximal
+ideal, lift the matrices as continuous functions and lift the marks.
+Record the defects of the group law and all the imposed equations.
+Changing the tentative lifts adds the linearised equations on
+continuous matrix cochains and mark increments with values in \(J\).
+Take the defects modulo this image. The result is a class in
+\(W\otimes_k J\), where \(W\) is the space of equation values
+over \(k\) modulo those linearised changes. This works even for
+infinitely many equations since \(J\) is finite dimensional.
+
+For finite flatness include the action of every element of
+the intersection of the annihilators in \(k[[G_v]]\) of finite
+flat local modules. These are linear tests on the matrix
+function, extended continuously to the completed group algebra.
+Indeed, for a representation killing this intersection, its
+open annihilator contains a finite intersection by compactness.
+The quotient by that finite intersection embeds as a left
+module into a sum of copies of the corresponding flat modules
+by evaluation on bases. The given module is a quotient of a
+finite sum of such regular modules. Closure under subquotients
+and sums proves sufficiency. Necessity follows by definition.
+
+\begin{proposition}[Relations from a small extension]\label{prop:relations}
+Choose minimal coordinates \(B=\Lambda/I\) with \(\Lambda=k[[X_1,\ldots,X_e]]\),
+\(\mathfrak t=(X_1,\ldots,X_e)\) and \(I\subset\mathfrak t^2\).
+Suppose \(\Lambda/I_n=B/\m_B^n\) is known, \(n\ge2\).
+Lift its universal pair tentatively to \(\Lambda/\mathfrak t I_n\),
+and let \(o\) be the defect class above, with
+\(J=I_n/\mathfrak t I_n\). Then
+\[
+ I_{n+1}/\mathfrak t I_n
+   =\operatorname{im}\big(W^\vee\xrightarrow{\ \lambda\mapsto
+     (\lambda\otimes1)o\ }J\big).
+\]
+Thus the successive tests recover \(B\) in the chosen coordinates, starting with \(I_2=\mathfrak t^2\).
+For a Hecke quotient the conclusion requires a comparison with
+the same marked problem.
+\end{proposition}
+
+\begin{proof}
+Contracting \(o\) against \(f\in J^\vee\) gives the obstruction
+to the corresponding pushout. Indeed vanishing is equivalent
+to correcting all equations there, and a change of lifting
+basis at the previous stage lifts too. In minimal coordinates
+a change of lifted variables by elements of a small kernel
+fixes the values of all relations, since they have degree
+at least two and the maximal ideal kills the kernel.
+Apply this observation to the characteristic-two surjection \(B\to B/\m_B^n\), with
+\(P=I,\ Q=I_n\). The kernel consists of the functionals killing
+the image of \(I\) in \(J\). Dualising gives the formula since
+\(I_n=I+\mathfrak t^n\) and
+\(I+\mathfrak t I_n=I+\mathfrak t^{n+1}\).
+\end{proof}
+
+\paragraph{Massey powers and local readings.}
+On \(k[t]/t^n\) write
+\(\rho=(1+\sum_{i=1}^{n-1}a_it^i)\bar\rho\).
+The group law gives the repeated defining system
+\[
+  da_i=\sum_{j=1}^{i-1}a_j\smile a_{i-j},\qquad
+  (a\smile b)(g,h)=a(g)\,g b(h)
+\]
+with conjugation action and matrix multiplication. The sum
+for \(i=n\) represents the matrix Massey power for this
+defining system. Its class tests the group law alone.
+For example at a trivial dyadic restriction the degree \(n\)
+defect of the ordered product is the sum of products of
+coefficients of positive degrees adding to \(n\). Neither
+unknown degree \(n\) matrix enters. This component can
+obstruct the lift even without evaluating the global class.
+
+\subsection{Keeping the tame sign}\label{sec:keepsign}
+
+A calculation after imposing \(U_p=1\) cannot by itself
+detect a product involving \(u=1+U_p\). We use two ways of
+retaining this variable. A twist isolates the other trace
+direction at prime level. A matrix identity then recovers
+the missing product. The same row calculation will be useful
+when we add a second prime.
+
+\begin{lemma}[Removing the sign from the traces]\label{lem:signtrace}
+Let \(K\) have negative prime discriminant \(-N\), odd class
+number and complete splitting at \(2\). In any Artinian quotient
+\(S\) of \(\mathcal R/2\) of Section~\ref{sec:deform}, write
+\(C_S\) for the trace algebra, \(u=1+U_N\) and \(\xi\) for
+the additive character of \(\Q(i)\). Set
+\[
+ R(g)=(1+u\xi(g))\rho(g),\qquad C'_S=\F_2[\Tr R(g):g\in G_\Q].
+\]
+Then \(C_S=C'_S[u]\), \(u^2=0\) and \(e(C'_S)\le1\).
+Up to conjugation over \(C_S\), \(R\) is defined over \(C'_S\).
+If \(e(C_S)=2\), then \(e(C'_S)=1\). The dimension drop
+need not persist in a quotient killing \(u\).
+\end{lemma}
+
+\begin{proof}
+By \hyperref[lem:fourmat]{trace descent}, conjugate the
+representation into \(C_S\). The \hyperref[lem:tamemark]{tame
+mark lemma} then puts \(u\) in \(C_S\) with
+\(u^2=0\). The twist is its own inverse, giving the generation
+claim. It preserves determinant and tame inertia and makes
+the coinvariant eigenvalue at \(N\) one, since
+\(\xi(\operatorname{Frob}_N)=1\). Apply \hyperref[lem:fourmat]{trace descent}
+to this twist.
+
+Apply the \hyperref[lem:flattest]{finite flat test} to
+\(\rho\) over an unramified extension killing a Frobenius
+power for \((\rho,\xi)\). The entries on inertia and \(\xi\)
+embed its inertia image into a binary vector space, since
+inertia differences have zero products. Every binary character
+of this image is a sum of the coordinate characters, hence
+a unit character. This uses flatness only before twisting.
+
+In particular it applies to the inertia readings of every
+tangent of \(C'_S\). The row bound of Section~\ref{sec:selmer}
+allows just \(-1\) and a fundamental unit modulo the
+discriminant. The level row vanishes for the twist and reads
+one on \(-1\), since \(N\equiv7\bmod8\). This removes one
+dimension. Conversely adjoining \(u\) adds at most one
+generator. When \(u=0\) the trace rings coincide.
+\end{proof}
+
+\begin{lemma}[Two rows of the ordered equation]\label{lem:tworows}
+Over a commutative ring of characteristic two put
+\[
+ H=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},\qquad
+ M=\begin{pmatrix}d&b\\ \ell&d+s\end{pmatrix},\qquad
+ P=(H+\lambda_H I)(M-\beta I).
+\]
+\begin{enumerate}
+\item Suppose \(P=0\), \(\kappa\in(w)\), \(w\kappa=0\),
+\(b\in(w^2)\), and for \(h\ge2\)
+\[
+ \ell=w^{h-1}e\quad(e\text{ a unit}),\qquad s\in(w^{h-1}).
+\]
+Then \(\lambda_H w^{h-1}=w^h=0\).
+\item Suppose \(\lambda_H=wz\), \(\kappa(d+\beta)=\kappa b=0\) and
+\(wz^2(M-\beta I)=0\). Then
+\[
+ P_{11}+zP_{12}=w\ell+wzs,\qquad P_{2*}=zP_{1*},
+\]
+where stars denote rows.
+\end{enumerate}
+\end{lemma}
+
+\begin{proof}
+Write \(\vartheta=d+\beta\). The entries are
+\[
+ P=\begin{pmatrix}
+ \lambda_H\vartheta+w\ell&\lambda_H b+w(\vartheta+s)\\
+ \kappa \vartheta+\lambda_H\ell&\kappa b+\lambda_H(\vartheta+s)
+ \end{pmatrix}.
+\]
+In the first case write \(\kappa=wk\). Multiply the upper
+right entry by \(k\). Since \(w^2k=0\), both \(kb\) and
+\(\kappa s\) vanish. Thus \(\kappa \vartheta=0\). The lower left
+entry gives \(\lambda_H\ell=0\), hence \(\lambda_H w^{h-1}=\lambda_H s=0\).
+The lower right now gives \(\lambda_H\vartheta=0\) and the upper left gives
+\(w^h=0\). In the second case substitute \(\lambda_H=wz\) in
+the displayed matrix.
+\end{proof}
+
+\Needspace{16\baselineskip}
+\subsection{The order of contact with the ordinary condition}\label{sec:contact}
+
+Fix the tame marks. What does adding the dyadic mark do to
+the finite flat deformation problem? There are two operations.
+An equation cuts down the ring carrying the representation,
+and the mark adds one socle line. We describe both locally.
+
+Let \(B\) be a complete Noetherian local algebra over a finite
+field \(k\) of characteristic two with residue field \(k\).
+For an unramified finite extension \(F/\Q_2\), let
+\(\rho:G_F\to{\rm SL}_2(B)\) be continuous, trivial
+residually and finite flat on every Artinian reduction.
+For \(i\) in its inertia group \(I_F\) and a Frobenius lift \(\sigma\), put
+\[
+ H_i=\rho(i)-I,\qquad M=\rho(\sigma),\qquad
+ \delta_i=\Tr\rho(i\sigma)-\Tr\rho(\sigma),\qquad
+ \Delta=(\delta_i:i\in I_F).
+\]
+Write \(\mathfrak i\) for the ideal of all entries of the
+\(H_i\). Over \(B\) adjoin \(\alpha\equiv1\) and impose both
+ordinary identities of Section~\ref{sec:deform} for all local
+pairs. Denote the resulting complete algebra by \(B^{\rm ord}\).
+
+\begin{theorem}[Dyadic contact]\label{th:contact}
+Each \(\delta_i\) is independent of the Frobenius lift,
+\(\mathfrak i\Delta=0\), and \(\Delta\) maps to zero in
+\(B^{\rm ord}\).
+
+Suppose now that \(B\) has embedding dimension one and
+some \(H_\tau\) has first coefficient a nonzero square-zero
+matrix. Then \(\Delta=(\delta_\tau)\) and, with \(\bar B=B/\Delta\),
+\[
+ \operatorname{im}(B\to B^{\rm ord})=\bar B,\qquad
+ B^{\rm ord}\simeq \bar B[z]/(\m_{\bar B} z,z^2).
+\]
+If \(\delta_\tau\ne0\), then \(B\) is Artinian and the order \(h=\max\{a:\Delta\subseteq\m_B^a\}\)
+is at least two. For every parameter \(X\) of \(B\),
+\[
+ B\simeq k[[X]]/(X^{h+1}),\qquad \bar B\simeq k[[X]]/(X^h).
+\]
+In particular the contact order \(h\) is the length of the
+ordinary image on representations.
+\end{theorem}
+
+\begin{proof}
+The \hyperref[lem:flattest]{finite flat test} gives
+\(H_iH_j=0\). Since \((I+H_i)^{-1}=I+H_i\) and the determinant
+is one, \(\Tr H_i=0\). Thus
+\(\delta_i=\Tr(H_i(M-I))\in\m_B^2\), unchanged on replacing
+\(M\) by \((I+H_j)M\) since \(H_iH_j=0\). For the annihilator use
+the \(2\times2\) adjugate identity
+\[
+ \delta_i H_j=H_i M H_j+\operatorname{adj}(M)H_iH_j=0.
+\]
+Indeed \(MH_jM^{-1}\) is another inertia difference. In
+\(B^{\rm ord}\) the character \(\psi\) is unramified and
+the determinant is trivial. Thus both \(i\sigma\) and \(\sigma\)
+have trace \(\alpha+\alpha^{-1}\), giving \(\delta_i=0\).
+
+In the one-parameter case \(B\) is a quotient of \(k[[X]]\)
+and \(\mathfrak i=\m_B=(X)\). Choose the residual basis
+with leading matrix \(e_{12}\). A lower shear with entry
+\((H_\tau)_{11}/(H_\tau)_{12}\) gives
+\[
+ H_\tau=\begin{pmatrix}0&w\\ \kappa&0\end{pmatrix},
+ \qquad (w)=(X),\quad X\kappa=0,\qquad
+ M=\begin{pmatrix}d_1&b\\ \ell&d_2\end{pmatrix}.
+\]
+From \(H_iH_\tau=H_\tau H_i=0\) every entry of \(H_i\)
+except its upper right is killed by \(X\). Therefore
+\[
+ \delta_i=(H_i)_{12}\ell,\qquad \delta_\tau=w\ell .
+\]
+This proves generation. If \(B=k[[X]]\), multiplication by
+\(X\) is injective, so \(X\Delta=0\) forces \(\Delta=0\).
+Otherwise \(B=k[[X]]/(X^e)\) for some \(e\ge2\).
+A nonzero \(\Delta\) then equals the one-dimensional
+annihilator \((X^{e-1})\) of \(X\), so \(h=e-1\).
+
+\phantomsection\emph{Restoring the mark.}\label{par:markchoice}
+Over \(\bar B\) we have \(X\ell=0\), hence \(d_1d_2=1\).
+The upper right of \(H_\tau(M-\alpha I)=0\) forces
+\(Xz=0\) for \(z=\alpha-d_2\). The trace equation gives
+\(z(z+d_1+d_2)=0\), hence \(z^2=0\).
+Conversely set \(\alpha=d_2+z\) in the claimed algebra.
+Its inverse is \(d_1+z\). For each \(i\), all but the upper
+right entry of \(H_i\) annihilate \(\m_{\bar B}\), and all entries
+kill \(z\). Direct multiplication gives
+\[
+ H_i(M-\alpha I)=(M-\alpha^{-1}I)H_i=0 .
+\]
+The two Frobenius factors multiply to zero by Cayley--Hamilton.
+These products and \(H_iH_j=0\) suffice for all pairs.
+Indeed, for \(D_\chi(g)=\rho(g)-\chi(g)I\), expand
+\(D_\chi(gg')\) as \(\rho(g)D_\chi(g')+\chi(g')D_\chi(g)\)
+in the left factor, and as \(D_\chi(g)\rho(g')+\chi(g)D_\chi(g')\)
+in the right. For the traces, the
+powers of \(M\) satisfy the same recurrence as those of
+\(\alpha,\alpha^{-1}\), and \(\Tr(H_i M^n)=0\).
+Continuity finishes the verification. The map from \(\bar B\)
+is injective by setting \(z=0\).
+\end{proof}
+
+This calculation also applies to a representation over an
+ordinary trace image \(\bar B=k[X]/X^h\) with the indicated inertia
+direction. Here \(\Delta=0\). Any quotient retaining \(\bar B\)
+and the independent mark tangent retains the whole presentation,
+since the only added vector is \(z\). With \(X\mapsto t\)
+over \(k[t]/t^n\), \(2\le n\le h\), the choices are exactly
+\(z\mapsto b t^{n-1}\), \(b\in k\). Only \(b=0\) extends
+one more step for \(n<h\). In Proposition~\ref{prop:relations}
+this gives two new quadrics and one relation of degree \(h\)
+for \(h>2\), or three quadrics for \(h=2\).
+
+\paragraph{Reading the next coefficient without lifting.}\label{par:nexttrace}
+On a representation modulo \(X^n\) we can already evaluate
+\[
+        \Tr\bigl(\widetilde H_\tau(\widetilde M-I)\bigr)
+                         \pmod {X^{n+1}}
+\]
+with arbitrary matrix lifts. Both factors start in positive
+degree, so the value is independent of the lifts. Lifting a
+change of basis proves conjugation invariance. If the
+representation has a flat continuation, the answer is
+\(\delta_\tau\) there. In the sheared coordinates this test
+reads \(w\ell+\kappa b\). In particular, if \(b\in(X^2)\),
+then \(X\kappa=0\bmod X^n\) removes the second term.
+This explains the lower entry in Lemma~\ref{lem:tworows}.
+That lemma retains the sign variables, which the trace test
+alone cannot recover.
+
+\Needspace{6\baselineskip}\phantomsection
+\begin{corollary*}[Several dyadic places]\label{cor:manycontact}
+Suppose \(s\ge1\) dyadic restrictions over the same \(B\)
+each satisfy Theorem~\ref{th:contact} with one parameter,
+and the only new conditions are the separate ordinary
+identities with independent marks. Put \(\bar B=B/\sum_v\Delta_v\).
+The resulting ring is
+\[
+  \bar B[z_1,\ldots,z_s]/(\m_{\bar B} z_i,z_i^2:1\le i\le s).
+\]
+If \(\bar B\) has finite length \(h\), the marked ring has length
+\(h+2^s-1\) and type two.
+\end{corollary*}
+
+\begin{proof}
+Take the tensor product of the marked rings over \(B\).
+The new basis vectors are the nonconstant square-free
+monomials. Since \(h\ge2\), the socle consists of the
+last power of the parameter and \(z_1\cdots z_s\).
+\end{proof}
+
+\paragraph{Why one parameter matters.}
+Take \(B=\F_2[x,y]/(x^2,y^2)\). Send the ramified unit
+character of \(-1\) and the unramified quadratic character
+to the commuting involutions
+\[
+ I+H=I+xI+y e_{12},\qquad M=I+y e_{21},
+\]
+respectively. Both have determinant one. The finite flat
+test applies since \(H^2=0\) and the inertia entries come
+from a unit. Here \(\mathfrak i=\m_B\) and \(\Delta=0\),
+yet the lower left of \(H(M-\alpha I)\) is \(xy\) for
+every mark. Thus even the image on representations can
+require more than the trace ideal in two variables.
+
+\subsection{The global obstruction on the scalar line}
+
+Theorem~\ref{th:contact} leaves a precise alternative.
+The trace ideal on a one-parameter flat ring is either zero
+or the last nonzero power of its maximal ideal. To decide
+between them in Section~\ref{ch:5} we will construct one further flat lift.
+Its global step uses the following form of duality.
+
+\Needspace{6\baselineskip}
+\phantomsection
+\begin{lemma*}[Scalar local obstructions]\label{lem:scalarobs}
+Let \(K/F\) be an odd-degree extension of number fields,
+\(\Sigma\) a finite set containing the ramified, dyadic and
+infinite places of \(F\), and \(k=\F_2\).
+Use the permutation module \(V=k[\operatorname{Hom}_F(K,\bar F)]\)
+with its constant line \(k\mathbf 1\). In \(H^2(G_{F,\Sigma},V)\)
+take the subspace \(E\) of classes locally zero off \(2\)
+and coming from this line at each \(v\mid2\).
+Write \(\operatorname{Cl}_\Sigma(K)\) for the ordinary class
+group modulo the primes over the finite places of \(\Sigma\).
+There is an exact sequence
+\[
+ 0\longrightarrow\operatorname{Cl}_\Sigma(K)/2
+  \longrightarrow E\longrightarrow
+  \ker\left(\bigoplus_{v\mid2} k\xrightarrow{\ \sum\ }k\right)
+  \longrightarrow0 .
+\]
+\end{lemma*}
+
+\begin{proof}
+By Shapiro \cite[II, Proposition 1.11]{MilneCFT} and its
+local decomposition, the kernel of localisation is the
+corresponding kernel for \(\mu_2\) over \(K\).
+Its dual consists of quadratic characters unramified outside
+\(\Sigma\) and trivial at all places over \(\Sigma\)
+\cite[I, Theorem 4.10(a)]{MilneADT}. Splitting at real
+places gives exactly the characters of the indicated ordinary
+class group by class field theory \cite[Theorem 0.5]{MilneCFT}.
+Dualising gives the left term.
+
+The sum of coordinates retracts the constant line since
+\([K:F]\) is odd. Thus the local scalar classes have well-defined
+binary invariants. By global duality
+\cite[I, Theorem 4.10(b)]{MilneADT}, a tuple comes from a
+global class precisely when it pairs to zero with every
+global invariant in the dual module. These invariants are
+the multiples of the sum of coordinates by transitivity.
+On the scalar line the pairing therefore just adds the local
+invariants. This gives both exactness and surjectivity.
+\end{proof}
+
+For \(F=\Q\) and odd class number both outer terms vanish.
+This step alone requires no splitting at \(2\). Complete
+splitting enters the matrix calculation that puts the
+obstruction on the scalar line, and the corrections at
+the three dyadic places.

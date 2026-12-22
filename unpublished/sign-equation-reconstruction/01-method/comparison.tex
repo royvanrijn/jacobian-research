@@ -1,0 +1,855 @@
+\section{The integral comparison theorem}\label{ch:4}
+
+\subsection{One comparison for different local problems}\label{sec:master}
+
+The comparison has two inputs. Equations in the deformation ring
+bound the number of independent products. Forms show which products
+survive. We can make the comparison on a smaller quotient, even
+when several trace directions interact. An integral basis then
+lifts from the surviving products. For the defect we need to know
+how their multiplication lifts as well.
+
+Let \(k\) be a finite field of characteristic two and \(W=W(k)\).
+Take a surjection \(R\twoheadrightarrow T\) of complete Noetherian
+local \(W\)-algebras with residue field \(k\), with \(T\) finite
+free over \(W\). In applications \(R\) represents the specified
+deformations with their marks. Constructing the map to the full
+Hecke order is part of each application. Put \(A=T/2T\).
+Choose \(a\ge0\) elements \(u_i\) of \(R/2R\) squaring to zero
+such that \(A\) is free over \(k[u_1,\ldots,u_a]/(u_i^2)\).
+Take \(a=0\) if no sign can be removed. Set
+\[
+ S=R/(2,u_1,\ldots,u_a),\quad B=A/(u_1,\ldots,u_a),\quad
+ K=\ker(S\to B),\qquad S_*=S/\m_S K .
+\]
+Thus every relation in \(B\) holds in \(S_*\) after multiplication
+by any radical element.
+
+Only for A.2, suppose \(T\) is generically
+\'etale of rank \(n>1\). Extend coefficients to a finite extension
+\(\cO/W\) of discrete valuation rings with uniformiser \(\pi\), \(e=\nu_\pi(2)\), and put
+\(E=T\otimes_W\cO\). For \(\lambda:E\to\cO\), \(J=\ker\lambda\),
+use the normalisation of \cite[\S2]{BKM},
+\[
+ e\,\delta_\lambda(E)=
+  \ell_{\cO}(J/J^2)-\ell_{\cO}\bigl(\cO/\lambda(\operatorname{Ann}_E J)\bigr).
+\]
+
+\Needspace{13\baselineskip}
+\phantomsection
+\begin{theorem*}[Reconstruction and Wiles defect]\label{th:master}
+\leavevmode
+\begin{enumerate}
+\item[\textbf{A.1}] \emph{Comparison.}
+The map \(R\to T\) is an isomorphism if and only if
+\(\dim_k S_*\le\dim_k B\).
+Alternatively choose \(I=(Y_1,\ldots,Y_s)\subseteq\m_S\)
+with \(S/I\) finite and \(I^lB=0\). Put \(D=S/I^{l+1}\).
+The same comparison holds if and only if
+\[
+                  (0:_D I)\longrightarrow B
+                  \quad\text{is injective}.
+\]
+It suffices to separate these vectors on \(A\) after multiplying
+arbitrary lifts of their images by \(u_1\cdots u_a\).
+
+If \(S\to B\) induces an isomorphism on cotangent spaces, use
+common minimal coordinates \(S=\Lambda/P,\ B=\Lambda/Q\)
+with \(\Lambda=k[[\mathbf X]]\) and \(\mathfrak t=(\mathbf X)\).
+For a represented problem let
+\[
+ \partial_{S,B}:(Q/\mathfrak t Q)^\vee\longrightarrow
+                  \mathcal E
+\]
+test lifting the object over \(B\) along the pushouts of
+\(\Lambda/\mathfrak t Q\to B\) to one-dimensional kernels.
+Use a linear obstruction map to a \(k\)-space \(\mathcal E\)
+whose vanishing is equivalent to liftability, as in
+Section~\ref{sec:obstructions}. Then
+\(\ker\partial_{S,B}=(K/\m_S K)^\vee\) under the natural
+inclusion. Thus \(R=T\) if and only if \(\partial_{S,B}\) is injective.
+
+\item[] \emph{Testing relations at their own degrees.}
+Lift a \(k\)-basis of \(B/IB\) to \(b_1,\ldots,b_d\) spanning
+\(S/I\). Take homogeneous module generators \(p\) of the relations
+of the corresponding presentation
+\[
+ k[\mathbf Y]^d\longrightarrow\operatorname{gr}_I B,\qquad
+ e_j\longmapsto [b_j].
+\]
+The comparison holds exactly when each such \(p\), of degree \(h\),
+satisfies
+\[
+                \sum_j p_j(\mathbf Y)b_j\in I^{h+1}S_* .
+\]
+One may use \(S\) in place of \(S_*\).
+On success the lifts of any graded basis, multiplied by all
+square-free sign monomials, give a basis of \(A\) and lift to a
+\(W\)-basis of \(R=T\).
+
+\item[\textbf{A.2}] \phantomsection\label{th:integralmult}\emph{Integral multiplication.}
+Choose \(b\ge0\) with \(J^2\subseteq\pi^b J\). In the generic
+fibre put \(L=\pi^{-b}J\), \(E_b=\cO\cdot1+L\).
+Write \(\epsilon\) for the identity of \(J[1/\pi]\) and
+\(c=\min\{j\ge0:\pi^j\epsilon\in L\}\). Then
+\[
+ \boxed{\quad e\,\delta_\lambda(E)
+     =(n-2)b+\ell_{\cO}(L/L^2)-c
+     =(n-2)b+e\,\delta_\lambda(E_b).\quad}
+\]
+If some divided multiplication \(v\mapsto xv/\pi^b\) on
+\(J/\pi J\), \(x\in J\), has square-free characteristic
+polynomial with nonzero constant term, \(E_b\) is finite
+\'etale. In this case \(E=\cO\cdot1+\pi^b E_b\) and
+\(\delta=(n-2)b/e\) at \emph{every} geometric eigenpoint.
+In general, adjoining independent factors \(v_i^2+2v_i=0\)
+preserves each defect.
+\end{enumerate}
+\end{theorem*}
+
+\begin{proof}
+\emph{The two finite quotients.}
+Equality \(S=B\) suffices. Lifts of a basis generate \(R/2R\)
+over the truncated sign algebra by nilpotence. Freeness on
+\(A\) gives the matching dimension, and the
+\hyperref[lem:integral]{special fibre lemma} applies.
+The common annihilator of the shifts in a free module is
+identified with its coinvariants by \(u_1\cdots u_a\).
+The kernel of \(S_*\to B\) is the finite space \(K/\m_S K\).
+Its vanishing gives \(K=0\) by Nakayama.
+
+For the other test, \(D\) is finite since every \(I\)-layer
+is finite over \(S/I\). Every nonzero ideal in \(D\) meets
+\((0:_D I)\) by taking its last nonzero \(I\)-multiple.
+Thus injectivity gives \(D=B\), whence
+\(I^l S=I^{l+1}S\) and \(I^l S=0\) by Nakayama.
+Both converses follow by reduction. The extra power matters
+already for \(k[Y]/Y^{l+1}\to k[Y]/Y^l\).
+
+\emph{Which small extensions lift?}
+The natural sequence
+\[
+ P/\mathfrak t P\longrightarrow Q/\mathfrak t Q
+       \longrightarrow K/\m_S K\longrightarrow0
+\]
+is exact since \(K=Q/P\). For a nonzero functional \(f\)
+the pushout divides \(\Lambda/\mathfrak t Q\) by \(\ker f\).
+A lift is a homomorphism from \(S\) to this ring over \(B\).
+Its coordinates can differ from the tautological ones only
+by elements killed by the radical. Since \(P\subset\mathfrak t^2\),
+this does not change the value of any relation in \(P\).
+Thus a lift exists precisely when \(f\) kills the first image.
+Duality proves the kernel formula. Equivalently, one can always
+use restriction to \(P/\mathfrak t P\) as an abstract obstruction.
+The equation test avoids computing \(P\).
+
+\emph{From graded to actual relations.}
+The hypotheses imply that \(S/I\) and \(B/IB\) have the
+same basis. The same free graded module surjects onto \(\operatorname{gr}_I S_*\).
+The stated tests factor this surjection through
+\(\operatorname{gr}_I B\), so the two graded modules agree.
+Summing dimensions proves the comparison in A.1. When testing in \(S\) the
+conditions imply those in \(S_*\), and necessity follows from
+equality. Lifting bases through the two filtrations and then
+modulo \(2\) proves the basis assertion. To obtain the actual
+products one still expands the higher terms in that basis.
+
+\emph{Dividing the augmentation ideal.}
+The containment on \(J^2\) makes \(L\) closed under multiplication,
+so \(E_b=\cO\oplus L\) is an order with the same generic fibre.
+Using \(J=\pi^b L\), we have
+\[
+ \ell(J/J^2)=(n-1)b+\ell(L/L^2).
+\]
+In the generic product the line supported at \(\lambda\) is
+spanned by \(1-\epsilon\). A scalar multiple \(t(1-\epsilon)\)
+belongs to \(E\) exactly when \(t\in\cO\) and \(t\epsilon\in\pi^bL\).
+No negative power of \(\pi\) times \(\epsilon\) can be integral
+on a complementary factor. Thus the congruence length is \(b+c\),
+and for \(E_b\) it is \(c\). These calculations apply also to
+a product of local orders.
+
+The value \(c\) can be read from multiplication alone. Solve
+for the identity in a basis of \(L[1/\pi]\) and take the least
+power of \(\pi\) clearing its denominators. The product columns
+give \(\ell(L/L^2)\) by their maximal minors.
+
+Put \(y=x/\pi^b\). In the square-free test multiplication by
+\(y\) on \(L\) is invertible, so \(y\epsilon=y\) implies
+\(\epsilon\in L\). On \(L/\pi L\) the minimal polynomial
+equals the characteristic polynomial, by separability.
+Since the regular action is faithful, \(y\) generates this
+algebra of dimension \(n-1\). It is a product of separable
+fields. Hence \(E_b=\cO(1-\epsilon)\times L\) is \'etale.
+After a splitting extension \(E\) consists of tuples agreeing
+modulo \(\pi^b\), symmetric in all coordinates. This proves
+the assertion for all points, with the valuation rescaled
+under ramified extension.
+
+Finally, on adjoining one factor, translate the chosen root
+to zero. Its cotangent summand is \(\cO/(2)\). The annihilator
+of the new variable is generated freely over \(E\) by the
+linear factor for the other root. Its evaluation is \(\pm2\),
+so the congruence length also increases by \(e\). Iterate.
+This is the finite free case of tensor additivity
+\cite[Proposition 3.30]{BKM}.
+\end{proof}
+
+\paragraph{Why a second precision is necessary.}
+Even knowing every product modulo two need not determine the
+defect. Take the orders \(\Z_2\cdot1+2^b\Z_2^n\) with
+\(b\ge1,\ n\ge3\), augmented at the first component.
+In the basis of shifted coordinate vectors \(2^b e_i\)
+for \(i>1\), the radical modulo two has square zero for every
+\(b\). The cotangent length is \((n-1)b\) and a function
+supported at the first point has value in \(2^b\Z_2\), giving
+defect \((n-2)b\). Even the value of the first shifted
+generator at the point is always zero. These are comparison
+orders. The Hilbert calculation explains how this integral
+structure can be recognised in a Hecke algebra.
+
+\paragraph{How to use the criterion.}
+For a single \(Y\) the homogeneous tests are just the ends of
+Jordan chains. With all radical generators in \(I\), the tests
+are the initial relations of the block. When predicting a
+presentation before knowing \(B\), it suffices to bound the
+graded pieces upstairs and find that many independent vectors
+downstairs. For example, a spanning set of \(d\) tangent
+coordinates and equations spanning all \(\binom{d+1}{2}\)
+quadrics give length at most \(d+1\). Equality forces the
+square-zero algebra. A rank calculation on tangents alone
+cannot give these equations. Even \(k[X]/X^h\) has the same
+tangent line for every \(h\ge2\).
+
+The divided multiplication uses only the products modulo
+\(\pi^{b+1}\) in an integral basis when the square-free test
+succeeds. The residual term in A.2 measures the additional
+integral calculation otherwise. Section~\ref{sec:wiles}
+gives another closed formula when a sign separates two
+monogenic trace images.
+
+\subsubsection{The map for cubic systems}
+
+\begin{theorem}[Integral comparison]\label{th:comparison}
+For every cubic system of Section~\ref{sec:cubicsigns} there is a surjection
+\[
+ \mathcal R\twoheadrightarrow\mathcal T,\qquad
+ \Tr\rho(\operatorname{Frob}_r)\mapsto T_r\ (r\nmid2N),\qquad
+ \alpha\mapsto\text{the unit root of }X^2-T_2X+2 .
+\]
+For \(H\) as in Theorem~\ref{th:free},
+\(\dim_{\F_2} \mathcal R/2\mathcal R\ge2M|H|\).
+For the unrestricted fixed-determinant ring without the parameter
+the corresponding lower bound is \(M|H|\).
+These are vector-space bounds, allowing infinite dimension.
+
+The displayed map is an isomorphism for the two real examples of
+Theorem~\ref{th:real} and under the hypotheses of
+Theorem~\ref{th:elementary}.
+Consequently their presentations also describe \(\mathcal R/2\mathcal R\).
+\end{theorem}
+
+\begin{proof}
+\emph{Constructing the map.}
+Use the representation of Section~\ref{sec:orders} extended from the trace ring
+to \(\mathcal T\). Its specialisations give the required inertia
+and ordered identities by the integral injection. For flatness
+apply the same lattice argument to \(\mathcal T^2\). Its rational
+representation is a subquotient of a finite sum of rational Tate
+modules, so each Artinian quotient is a subquotient of finite
+torsion at a good reduction prime. The unit root exists by
+Hensel lifting. The image contains the odd traces and
+\(T_2=\alpha+2/\alpha\) in the target, hence is the whole algebra.
+The length estimate follows from Theorem~\ref{th:free}.
+Without the refinement the image still contains \(C_0\).
+Modulo 2 its image contains \(C\), and \(A=C[T_2]\) is spanned
+over \(C\) by \(1,T_2\) since
+\(T_2^2+sT_2+1=0\) with \(s=\Tr F\in C\).
+This gives the second bound. The unrestricted framed ring
+also maps onto this trace image after choosing the lifted basis.
+
+\emph{Transporting the upper bounds.}
+It suffices to bound the lengths of finite quotients \(S\) of
+\(\mathcal R/2\mathcal R\) mapping onto \(A\). These include all sufficiently
+deep radical quotients. In \(S\) write \(C_S\) for the ring of
+traces and \(T=\alpha\). By \hyperref[lem:fourmat]{trace descent}
+the representation is defined over \(C_S\) up to strict conjugacy.
+The submodule \(C_S^2\subset S^2\) inherits flatness at \(2\).
+The \hyperref[lem:tamemark]{tame mark lemma} puts \(U_p\)
+in \(C_S\) with \(U_p^2=1\).
+
+In fact \(S=C_S[T]\). Otherwise a nonzero cotangent functional
+killing this subalgebra gives a nonconstant specialisation to
+the dual numbers with constant traces and mark. Uniqueness
+in trace descent makes the pair constant up to strict conjugacy,
+contrary to representability.
+
+Thus the row surjection, the exact ordinary identities with
+\(T\) in place of \(T_2\), and all local quadrics hold in \(S\).
+For the two real examples, the bound of eight from seven quadrics and
+the matching Hecke length are verified together in
+Section~\ref{sec:pair}.
+For Theorem~\ref{th:elementary} kill the \(d\) chosen level
+shifts. The same six products force length at most four in the
+quotient. Restoring each square-zero element at most doubles
+length, by the surjection from the quotient onto its principal
+ideal. The upper bound is \(4\cdot2^d\). Neither argument requires
+a twist grading on the deformation ring.
+
+In both cases the bound equals the Hecke length. In particular
+it holds on \(S_*\) of \hyperref[th:master]{Theorem A.1}
+with no signs removed, proving the comparison.
+\end{proof}
+
+\paragraph{Scope of the comparison.}
+These special fibres in the comparison cases are nontrivial local Artin rings with
+nilpotents, so the refined functor is obstructed. Formal smoothness
+would give a power series special fibre. The argument says nothing
+of this kind about smoothness of the unrestricted framed ring.
+
+\subsection{Adding each prime once}\label{sec:once}
+
+For a squarefree change the old forms already carry a new
+operator. We first determine its algebra, then ask when new
+forms can contribute. Throughout this subsection the weight
+is two and the character is trivial.
+
+\begin{theorem}[The old quotient and the smooth case]\label{th:once}
+Let \(N\) be odd squarefree and \(B\) a full integral Hecke
+block over the integers of a finite unramified extension of
+\(\Q_2\). Assume absolute residual irreducibility and residual
+prime-to-2 conductor \(N\). Take a finite set \(Q\) of primes
+away from \(2N\). At \(N\prod_{q\in Q}q\) retain the same
+residual good system, dyadic and original level marks, leaving
+all the added marks together. Write \(T_q^{(0)}\) for the
+operator at level \(N\).
+
+The image on the old space from \(B\) is canonically
+\[
+  B[U_q:q\in Q]\big/
+       (U_q^2-T_q^{(0)}U_q+q:q\in Q).
+\]
+It is free on squarefree monomials, independently of the order
+of addition. The formula commutes with coefficient change for
+this quotient. If all residual traces at \(Q\) are nonzero,
+this is the entire upper order. After unramified extension
+splitting the residual quadratics, each choice of roots then
+gives one copy of the base block.
+
+Nonzero residual trace at \(q\) is equivalent to formal
+smoothness of the following local problem at any residual
+root, after extending the residue field. Take framed lifts of
+the unramified residual representation at \(q\) with determinant
+cyclotomic and impose the marked trace and ordered matrix
+identities of Section~\ref{sec:deform} with unramified mark
+\(U_q\). No global smoothness assertion is made.
+\end{theorem}
+
+\begin{proof}
+\emph{The old image.} In characteristic zero take the translates
+\(f(dz)\), \(d\mid\prod_{q\in Q}q\), of each base eigenform
+\cite[Theorem 1.22]{DDT}. On each pair with indices \(d,dq\),
+\(q\nmid d\), the two columns of \(U_q\) are
+\((a_q,-q)^t,(1,0)^t\). Hence \(U_q\) is a unit in the
+integral image (its characteristic polynomial has unit constant
+term). The old scalar \(T_q^{(0)}\) is recovered there as
+\(U_q+qU_q^{-1}\). All other base operators act unchanged.
+This gives a surjection from the displayed free \(B\)-algebra.
+Applying the squarefree monomials to the translate with maximal
+index gives every basis vector exactly once. Thus the action
+is faithful after inverting 2 and hence integrally.
+
+\emph{Excluding new lines.} At a new prime of exponent one,
+local compatibility gives Frobenius trace
+\(\pm(1+q)\) on the semisimplified local representation
+\cite[Theorems 1.27 and 3.1(e)]{DDT}. This is zero residually.
+Thus for nonzero traces all lines come from the base level,
+since the original conductor primes cannot be dropped. The
+order acts faithfully there and the roots separate by Hensel's
+lemma.
+
+\emph{The marked local ring.} Write \(U=U_q\), let \(F\) be
+arithmetic Frobenius and \(1+P\) a generator of the pro-2
+tame inertia image. Other inertia is trivial by residual
+unramifiedness. Besides \(\det F=q\) the equations are
+\[
+ \Tr F=U+q/U,\quad
+ \Tr P=0,\quad P^2=0,\quad
+ (F-q/U)P=P(F-U)=0,\quad (U^2-1)P=0 .
+\]
+Indeed the last equality is the tame relation \(FP=qPF\)
+using the ordered products. Conversely these equations give
+\(\det(1+P)=1\) and the tame relation. For Frobenius alone
+the ordered identity follows by Cayley--Hamilton. For a word
+\((1+P)^iF^j\) the extra term is \(iU^jP\), of trace zero.
+It gives zero in all the ordered products by the displayed
+equations, first for integer powers and then by continuity.
+
+For nonzero residual trace, \(U^2-1\) is a unit. Inertia
+vanishes and the simple root lifts uniquely, leaving only
+the smooth fixed-determinant matrix \(F\).
+At trace zero with nonscalar residual Frobenius, keep the
+integral coefficients. Lift a cyclic vector \(y\) and use
+\(y,Fy\) as basis. The equations become
+\begin{equation}\label{eq:tamepair}
+ F=\begin{pmatrix}0&-q\\1&U+q/U\end{pmatrix},\qquad
+ P=b\binom{-U}{1}\begin{pmatrix}1&U\end{pmatrix},
+ \qquad b(U^2-1)=0 .
+\end{equation}
+Indeed \(P(F-U)=0\) gives the second column as \(U\) times
+the first. The bottom row of \((F-q/U)P=0\) gives the top
+entry of the first column as \(-U\) times its bottom entry.
+Conversely the formulas give every equation above. Thus
+\((b)\) is the intrinsic ideal of inertia differences, although
+\(b=P_{21}\) uses the basis.
+
+Reduce now to characteristic two and put \(v=U+1\).
+Taking \(b=v=x\) over \(k[x]/x^3\) cannot lift modulo
+\(x^4\), since \(bv^2\) would have leading term \(x^3\).
+We may keep \(y\) fixed in every lift.
+If residual Frobenius is scalar, take
+\(F=I+xE_{12},\ P=xE_{21},\ U=1\) modulo \(x^2\).
+In any lift modulo \(x^3\), \((F-q/U)P\) has nonzero
+coefficient \(E_{11}\) at \(x^2\). Here \(E_{ij}\) are
+matrix units. Both failures already occur over the residue
+field \(k\), proving necessity.
+\end{proof}
+
+\subsection{An integral comparison over a real quadratic field}\label{sec:hilbertfull}
+At norm \(40289\) the comparison gives a rank-six order
+with five independent tangent directions. The second inertia
+generator at the inert dyadic place is decisive for the upper
+bound. For the lower bound we use definite quaternionic forms.
+In fact the level involution cannot act freely on this block.
+
+\paragraph{What doubling alone gives.}\label{par:hilbertdouble}
+For dihedral induction with a class quotient one needs a quotient
+\((C_3\times P)\rtimes C_2\) with inversion action.
+Over a totally real field one must impose this action,
+since the norm of an ideal may give a nontrivial extended
+class. The same two trace combinations span the group algebra
+and the Kummer construction still cuts out the linearised
+cocycles by restriction to the kernel of the model.
+Deo, Dimitrov and Wiese \cite[Theorem 0.1]{DDW} give
+dyadic unramifiedness for the cuspidal parallel weight-one
+Hilbert pseudo-representation at level prime to the coefficient
+prime. We can compare the dyadic marks themselves as follows.
+
+Let \(F\) be totally real, \(k\) a finite field of characteristic
+two, and \(B\) a finite local \(k\)-algebra with residue \(k\).
+Suppose there is a normalised parallel weight-one cuspidal
+eigenform over \(B\) (in the Katz space tensored with \(B\)),
+of odd level \(\mathfrak N\) and trivial character. Assume its
+good eigenvalues away from \(2\mathfrak N\) generate \(B\)
+and write \(a_v\in\m_B\) for its eigenvalues at \(v\mid2\).
+Suppose a matching determinant-one representation over \(B\)
+is unramified at each \(v\mid2\) with Frobenius trace \(a_v\).
+Then both the ring of dyadic refinements of this fixed
+representation and the image of the good and dyadic operators
+on its doubled weight-two forms are
+\[
+  B[U_v:v\mid2]/(U_v^2+a_vU_v+1:v\mid2).
+\]
+
+Indeed the unramified representation has a finite \'{e}tale
+model. The trace condition at Frobenius gives the quadratic.
+For all powers the trace follows by recurrence and the ordered
+product by Cayley--Hamilton, since each difference is divisible
+by the corresponding linear factor in Frobenius. Continuity
+gives both identities on the whole group.
+
+On the form side take the partial Frobenius translates
+\(V_{\mathfrak d}f\) for squarefree \(\mathfrak d\mid2\),
+including the Hasse multiple. Use Dimitrov--Wiese
+\cite[Proposition 3.6, Lemma 3.7 and Proposition 4.1]{DWH}
+with \(p=2\). Their operator formulas extend by linearity.
+The coefficients at the same squarefree ideals form a triangular
+matrix with diagonal one, since the coefficient at \(\mathfrak b\)
+is that of \(f\) at \(\mathfrak b/\mathfrak d\), zero for
+nonintegral index. Good operators act by the original scalars.
+At \(v\) the operator sends a translate indexed by a multiple
+of \(v\) to the one with \(v\) removed. For \(v\nmid\mathfrak d\)
+it sends \(V_{\mathfrak d}f\) to
+\(a_vV_{\mathfrak d}f+V_{v\mathfrak d}f\). Applying squarefree products
+to the translate indexed by all dyadic primes gives the basis.
+This proves faithfulness of the displayed algebra on this
+subspace, including for nonreduced \(B\).
+
+For \(s\) dyadic primes the length is \(2^s\dim_k B\).
+Reduction over \(B\) gives \(k[x_v]/(x_v^2:v\mid2)\) with
+\(x_v=U_v+1\). The type of the displayed algebra is that of
+\(B\). Indeed its socle lies in the free span of squarefree
+monomials with coefficients in \(\soc(B)\), where the \(x_v\)
+kill exactly the common top monomial with those coefficients.
+Thus a field-valued packet alone gives type one. This calculation
+identifies a quotient on the forms side. To reach a full
+integral block we need different bounds. We obtain them from
+relative cubic units and definite quaternionic forms.
+
+\paragraph{The field and level.}
+
+Write \(F=\Q(w)\), \(w^2=w+1\), with \(w>0\). The field has
+narrow class number one by Minkowski and the unit of norm \(-1\).
+Let \(v=(2)\) and put
+\[
+ \mathfrak p=(491w-830),\quad {\rm N}\mathfrak p=40289,\qquad
+ E:\ y^2+xy=x^3-(1+w)x^2+x+w-1 .
+\]
+Use \(\bar\rho=E[2]\) and parallel weight two, trivial character.
+Let \(\mathcal T\) be the full integral Hecke order on the ordinary
+cuspidal block of level \(\Gamma_0(\mathfrak p)\) with this residual
+system, including \(T_v\) and \(U_{\mathfrak p}\). We take the order
+generated on characteristic-zero forms and complete at the residual
+ideal. No lifting assertion about all mod 2 Hilbert forms is involved.
+
+Over Artinian local \(\Z_2\)-algebras with residue \(\F_2\)
+use strict lifts of \(\bar\rho\) with cyclotomic determinant,
+unramified at finite places outside \(v,\mathfrak p\), with
+inertia trace two at \(\mathfrak p\). At \(v\) require the
+underlying module to have a finite flat model over \(\cO_{F_v}\).
+Mark a variable unit \(\alpha\equiv1\), with unramified
+character \(\psi\) of arithmetic Frobenius value \(\alpha\).
+Require for all \(g,h\in G_{F_v}\), with \(\chi\) cyclotomic,
+\[
+ \begin{split}
+ \Tr\rho(g)&=\chi(g)\psi(g)^{-1}+\psi(g),\\
+ (\rho(g)-\chi(g)\psi(g)^{-1}I)(\rho(h)-\psi(h)I)&=0 .
+ \end{split}
+\]
+There are no additional conditions at infinity. Denote the
+representing ring by \(\mathcal R\).
+
+\Needspace{11\baselineskip}
+\begin{theorem}[A Hilbert block of type five]\label{th:hilbertfull}
+The natural map \(\mathcal R\longrightarrow\mathcal T\) is an
+isomorphism of finite free \(\Z_2\)-algebras of rank six. It
+takes \(\alpha\) to the unit root of \(X^2-T_vX+4\). Both
+special fibres are
+\[
+                 \F_2[X_1,\ldots,X_5]/(X_1,\ldots,X_5)^2 .
+\]
+The five generators can be taken to be the operators at
+\((2),(2+w),(3),(4-w),(7)\), each shifted by its residue.
+The Fricke shift \(1+W_{\mathfrak p}\) has rank one by
+multiplication on the special fibre and rank two on the
+selected quaternionic module modulo 2.
+\end{theorem}
+
+\begin{proof}
+\emph{The residual system.}
+The discriminant of the displayed equation is \(491w-830\).
+Its valuation one gives multiplicative reduction at \(\mathfrak p\),
+and the curve has good reduction elsewhere. The nonzero
+2-division points give a relative cubic field \(K\) by setting
+\(X=4x\), with polynomial
+\[
+          X^3-(3+4w)X^2+16X+64(w-1).
+\]
+Its discriminant is \(256(491w-830)\). Below we check that it
+is irreducible, with \(v\) split completely in \(K/F\).
+Hence the image is \(S_3={\rm GL}_2(\F_2)\), absolutely
+irreducible, with transvection inertia at \(\mathfrak p\)
+and trivial restriction at \(v\). In particular the conductor
+away from 2 is \(\mathfrak p\). The curve is ordinary at \(v\)
+with trace \(-1\).
+
+By Freitas, Le Hung and Siksek \cite[Theorem 1]{FLS5} the
+curve is modular. Its compatible system fixes the central
+character and level by the determinant and local compatibility
+away from the coefficient prime, varying the latter
+\cite[\S2.4.1]{Allen5}. This places the specified system in
+our space. Every characteristic-zero constituent in the block
+is new at \(\mathfrak p\) by residual ramification. The
+local factor is an unramified twist of Steinberg, since the
+conductor exponent is one and the central character is trivial.
+Thus the tame mark is the Frobenius value on inertia
+coinvariants and equals \(U_{\mathfrak p}=\pm1\).
+
+\emph{The map on integral rings.}
+The argument of Section~\ref{sec:deform} for representability
+applies over \(F\), using finiteness of the square classes
+unramified outside a finite set over the splitting field.
+Chebotarev puts all traces in the closed order generated
+away from \(\mathfrak p\). Apply \hyperref[lem:fourmat]{trace
+descent} there. The \hyperref[lem:tamemark]{tame mark lemma}
+with \(q=40289\) recovers \(U_{\mathfrak p}\) in that order.
+It remains to check the condition at \(v\).
+
+On each eigenline the ordinary stabilisation at \(v\) has
+unit eigenvalue \(\alpha\) as in the statement. In parallel
+weight two the ordinary quotient of the Galois representation
+is unramified with that Frobenius value
+\cite[\S2.4.1, arithmetic Frobenius convention]{Allen5}.
+The other character is \(\chi\psi^{-1}\). Hence both identities
+hold on the order by its integral embedding into the product of
+the rings of integers. Saito \cite[Theorems 0 and 1]{Saito}
+applies in even degree because \(\mathfrak p\) supplies a
+discrete-series place. At \(v\) the local factor is spherical,
+so the potentially semistable representation has trivial
+Weil--Deligne inertia and zero monodromy, hence is crystalline.
+We use the Tate-module normalisation. The characters give weights \(0,1\) at both embeddings in the
+convention of cyclotomic weight one.
+
+Now regard \(\mathcal T^2\) as a single \(\Z_2\)-lattice.
+Its rational representation at \(v\) is crystalline with
+these weights. The lattice theorem \cite[Theorem 2.2.1]{Liu5}
+realises this very lattice as the Tate module of a
+Barsotti--Tate group over \(\cO_{F_v}\). Finite quotients
+are subquotients of its finite flat torsion, so the flat
+condition holds on all Artinian reductions. This step controls
+the integral lattice across congruent eigenlines.
+We obtain a surjection \(\mathcal R\to\mathcal T\), since the
+image contains the tame operator, the good odd traces and
+\(T_v=\alpha+4/\alpha\).
+
+\emph{Four unit directions and one mark.}
+Here \(2\) is inert in \(F\). Type five comes from several
+directions at a single dyadic place. The one-parameter
+hypothesis of Theorem~\ref{th:contact} will fail.
+As in Section~\ref{sec:selmer}, write a first-order lift as
+\((1+eZ)\bar\rho\), \(e^2=0\). The three nonzero square-zero
+matrices form a permutation basis of the traceless matrices.
+Shapiro identifies the cohomology class with a square class
+of \(K\). Allowing all matrix coboundaries kills the class
+of \(491w-830\), the sign character on the stabiliser of a
+letter. Away from \(v,\mathfrak p\) all valuations are even.
+At the ramified prime above \(\mathfrak p\) the two exchanged
+coordinates sum to zero on tame inertia by the trace condition,
+giving even valuation there too. At \(v\) the \hyperref[lem:flattest]{finite flat test}
+applies since
+\(F_v/\Q_2\) is unramified and the residual action is trivial.
+The one free valuation at the simple prime over \(\mathfrak p\)
+is removed by the sign class. As \(K\) has class number one,
+only units modulo squares remain. These have dimension four
+by signature \((2,2)\). With the mark this bounds the tangent
+dimension by five. We require no realisation assertion about
+these classes for the upper bound.
+
+Here are reproducible inputs for the local calculation.
+Take \(Y\) with minimal polynomial
+\(Y^6-Y^5-2Y^4-9Y^3-15Y^2-14Y-4\). In increasing order of
+powers of \(Y\) the coefficients of ten times \(w,a,b\) are
+\[
+  \begin{pmatrix}
+  28&39&28&4&7&-4\\
+  -26&-38&-31&-8&-4&3\\
+  2&16&27&6&-2&-1
+  \end{pmatrix}.
+\]
+The cubic root is \(Y^4-2Y^3-Y^2-6Y-4\). The checker verifies
+the equations, degree, signature and absolute discriminant
+\(125\cdot40289\), certifies class number one by PARI and
+checks the unit basis \((-1,w,a,b)\) modulo squares.
+At the three dyadic primes the residues modulo 8, written
+as pairs in \(1,w\), are
+\[
+ \begin{array}{c|ccc}
+ -1&(7,0)&(7,0)&(7,0)\\
+ w &(0,1)&(0,1)&(0,1)\\
+ a &(7,1)&(1,7)&(5,0)\\
+ b &(3,4)&(5,7)&(3,6)
+ \end{array}.
+\]
+For a local unit \(d\) read the two binary coordinates of
+\((d^3-1)/2\bmod2\). These are the evaluations on two fixed
+inertia elements. Indeed cubing removes the residue group,
+and these two additive coordinates on unit square classes
+have common kernel the unramified line. To see the kernel,
+units \(1+4c\) give the equation \(Z^2+Z=c\) on extracting
+a square root. They are square or unramified according to the
+residue trace of \(c\), by Hensel. Both coordinates are onto
+jointly by testing \(1+2c\). Local Kummer duality now gives
+the required inertia elements. For a Frobenius lift from
+reciprocity of 2 the bit is
+\(({\rm N}_{F_v/\Q_2}(d)^2-1)/8\bmod2\) by compatibility of
+Hilbert symbols with norm.
+
+Use cotangent coordinates \(d_1,\ldots,d_4\) dual to the
+listed units and set
+\(x=d_1+d_4,\ y=d_2+d_4,\ z=d_3,\ s=d_4,\ t=\alpha-1\).
+These denote images in the cotangent space, without presuming
+independence. Applying the matrix \(\mathsf M\) of
+Section~\ref{sec:selmer} to each triple gives the two inertia
+differences and the Frobenius difference from \(\alpha I\)
+to first order.
+\[
+ A=\begin{pmatrix}x&0\\z&x\end{pmatrix},\qquad
+ B=\begin{pmatrix}y&z+s\\z&y\end{pmatrix},\qquad
+ C=\begin{pmatrix}t&s\\s&t\end{pmatrix}.
+\]
+The nonsquare bits at the ramified prime are \(0,1,0,1\),
+so \(U_{\mathfrak p}-1\) has first part \(y\).
+Indeed a Frobenius lift with trivial residual action reads
+one exchanged coordinate on the deformed coinvariant line.
+
+In the associated graded of \(\mathcal R/2\) every ordered
+product of these matrices vanishes in degree two, since
+\(\alpha^{-1}=\alpha\) to first order. From \(AC\) we get
+\(xt=xs=zt=zs=0\). Then \(AB\) gives
+\(xy=xz=yz=z^2=0\), and \(BC\) gives
+\(yt=s^2=ys=st=0\). The squares give \(x^2=y^2=t^2=0\).
+Thus the radical has square zero by Nakayama, and length is
+at most six.
+
+\emph{The independent lower bound.}
+The prediction of this square-zero algebra was recorded
+\href{https://github.com/royvanrijn/jacobian-research/commit/93e20f4f648741f1ac8e495b6e7cb59aae855628}{before computing the Hecke action}.
+The two parts of \texttt{check\_hilbert\_40289.py} use separate
+inputs. The automorphic part uses the curve and level, with
+no unit or deformation data.
+
+Use the definite method of Demb\'el\'e and Voight
+\cite[Theorem 3.9, Examples 4.4 and 4.6]{DV5}. The Hamilton
+algebra over \(F\) ramifies precisely at the two real places.
+The maximal order with basis
+\[
+  1,\ i,\ k,\ ik,\qquad k=((1+w)+wi+j)/2,\qquad
+  i^2=j^2=-1,\quad ij=-ji
+\]
+has class number one. Its norm-one units modulo signs give
+\(\Gamma\) of order 60. Use the integral permutation module
+on \(\Gamma\backslash\mathbf P^1(\F_{40289})\).
+In characteristic zero the cuspidal part gives the entire
+Hilbert cusp space, since the finite discriminant is one.
+
+Reduce \(w\) to \(3448\), take \(i={\rm diag}(r,-r)\) with
+\(r^2=-1\), and \(j=\left(\begin{smallmatrix}0&-1\\1&0\end{smallmatrix}\right)\).
+The 672 orbits index the columns. For a totally positive
+generator \(\pi\) of a good prime, send an orbit representative
+\(P\) to the sum of the orbits of \(\gamma P\) for the
+elements of norm \(\pi\) modulo left norm-one units.
+To enumerate, write \(2\gamma\) in Hamilton coordinates over
+\(\Z[w]\) and require the sum of their squares to equal
+\(4\pi\), checking membership in the order. The search is
+exhaustive since \(\Tr((m+nw)^2)=m^2+(m+n)^2+2n^2\).
+The checker verifies \(1+{\rm N}(\pi)\) cosets and also
+reproduces the five matrices of \cite[Example 4.4]{DV5}
+at norm 61 up to a common permutation.
+
+The following cuts take the generalised eigenspace at the
+curve trace modulo 2, in the order displayed. The final row
+counts independent shifts cumulatively on the last space.
+\[
+ \begin{array}{c|rrrrr}
+ \pi&2&2+w&3&4-w&7\\ \hline
+ a_\pi(E)&-1&2&-4&3&-5\\
+ \text{dimension after cut}&7&7&7&6&6\\
+ \text{rank of span}&1&2&3&4&5
+ \end{array}
+\]
+The cut at \(4-w\) excludes the constant system, since
+\(1+11\) is even and the curve trace is odd.
+
+The selected lattice has rank six by lifting the primary
+idempotents in the finite Hecke order. On this lattice first
+take just the order generated away from \(\mathfrak p\).
+The characteristic-zero Hecke isomorphism identifies the
+two generated orders, since a polynomial relation with integral
+coefficients can be tested after inverting 2. By simultaneous
+diagonalisation this order has rank at most six. Its reduction
+has image of dimension at least six, since the five shifts have
+pairwise zero products and are independent together with the
+identity. Thus the reduction acts faithfully and is local.
+The selection is a single residual system containing \(E\).
+Its tame operator is recovered integrally as above. No
+identification of the two lattices was required.
+These six independent operators attain the bound from the
+fifteen quadrics. Apply \hyperref[th:master]{Theorem A.1}
+with no free sign.
+
+Finally the tangent bound is attained, so \(y\ne0\).
+On the Steinberg new line \(W_{\mathfrak p}=-U_{\mathfrak p}\).
+Indeed in the model by functions on the local projective line
+modulo constants the Fricke matrix exchanges the two Iwahori
+orbits. The untwisted \(U\) acts by one, as seen by summing
+the translates of the characteristic function of the integers
+over the residue classes. The unramified twist multiplies both
+operators by its uniformiser value. Thus the shift generates
+a one-dimensional ideal. Freeness would require dimension three.
+
+The same shift on the quaternionic module can be read off
+from two good primes. In the relative cubic their splitting
+types at \(2+w,7\) are \(1+2,3\). A transposition reads
+the nonsquare bit on the exchanged pair, and a three-cycle
+reads the bit on its orbit, by the trace formula of
+Section~\ref{sec:selmer}. In the order \((-1,w,a,b)\),
+raising the units to the half-orders of the multiplicative
+groups of \(\F_{25},\F_{7^6}\) gives rows \(0001,0100\).
+Their sum is \(y\). Since the radical has square zero this
+gives the exact identity modulo 2
+\[
+  1+W_{\mathfrak p}=T_{(2+w)}+(T_{(7)}+1).
+\]
+The sum of these two shifts has matrix rank two on the
+six-dimensional primary space.
+\end{proof}
+
+\paragraph{How many equations does the lifting test detect?}
+For a square-zero radical of dimension \(e\), the image in
+Proposition~\ref{prop:relations} at \(n=2\) is the entire
+space of \(e(e+1)/2\) quadrics. Thus we obtain fifteen here.
+For a square-zero radical of dimension three the same test gives six. These counts include the local equations
+and the dyadic mark. They give no count of independent ordinary
+cup classes in global cohomology. In each application it is
+the automorphic lower bound that justifies passing from the
+deformation ring to the Hecke algebra.
+
+\Needspace{10\baselineskip}
+\phantomsection
+\begin{corollary*}[The integral order at norm \(40289\)]\label{cor:hilbertdefect}
+Let \(W_4=W(\F_{16})\), the unramified quartic order. In
+Theorem~\ref{th:hilbertfull} one has
+\[
+ \mathcal T\simeq \Z_2\cdot1+2(\Z_2\times\Z_2\times W_4).
+\]
+The six geometric eigenpoints have normalised Wiles defect four.
+
+\end{corollary*}
+
+\begin{proof}
+Use the augmentation given by the curve. Subtract the five
+curve traces in the table of Theorem~\ref{th:hilbertfull} from
+the corresponding Hecke operators, in the same order, to get
+\(x_1,\ldots,x_5\). They form an integral basis of the
+augmentation ideal \(J\), since together with \(1\) they give
+a basis modulo two. The square-zero calculation gives
+\(J^2\subseteq 2J\). We need just five products modulo four.
+In row convention the coefficient matrix of \(x_2 x_i/2\)
+in \(J/2J\) is
+\[
+ \begin{pmatrix}
+ 0&1&0&0&1\\
+ 0&0&1&0&0\\
+ 1&0&1&0&0\\
+ 1&0&0&1&0\\
+ 0&1&0&1&0
+ \end{pmatrix},
+ \qquad
+ \chi(Z)=(Z+1)(Z^4+Z^3+1).
+\]
+The quartic has no root and is prime to \(Z^2+Z+1\).
+
+Here are details of the precision and lattice check in
+\texttt{check\_hilbert\_defect.py}. Use the same \(672\) orbits
+as before. Write \(D_i\) for the integral Brandt matrices
+shifted by the curve traces. On the selected lattice every
+\(D_i^2\) is divisible by two. Thus the reduction modulo four
+of that direct summand lies in the common left kernel of
+\(D_1^4,D_4^4\). Their horizontal concatenation has rank \(666\)
+modulo two. A unit minor therefore leaves at most six free
+coordinates in the kernel, and the rank-six summand fills it.
+Lift the kernel basis with six identity columns by solving
+modulo two for the correction divided by two. Restrict each
+\(D_i\) to these rows. The flattened matrices and the identity
+have a unit minor of size six. Solving there and checking all
+entries gives the products, which we can now divide by two in
+the order. Repeating modulo \(16\) with \(D_4^8,D_2^8,D_1^8\)
+gives the same coefficients modulo four before division.
+
+Apply \hyperref[th:integralmult]{Theorem A.2} with \(n=6,b=e=1\).
+The curve supplies one rational factor. The two irreducible
+factors of \(\chi\) give the other rational factor and the
+unramified quartic. In particular at the original six points
+the cotangent and congruence lengths over a splitting
+unramified ring are five and one.
+\end{proof}

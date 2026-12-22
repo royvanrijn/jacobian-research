@@ -1,0 +1,150 @@
+\subsection{When the Hilbert function agrees}\label{sec:matrices}
+
+Can the algebras still differ when every graded dimension
+agrees? Consider a local \(\F_2\)-algebra of length eight
+with Hilbert function \((1,4,3)\). Its multiplication is
+determined by the symmetric map
+\[
+  \mu\colon V\times V\longrightarrow V_2,\qquad
+  V=\m/\m^2,\quad V_2=\m^2 .
+\]
+Indeed \(\m^3=0\), so the choice of lifts is immaterial.
+To display the map, apply a variable functional
+\(\lambda=(x,y,z)\in V_2^\vee\) to each product. The coefficients
+of \(x,y,z\) in entry \((i,j)\) are the three coordinates of
+the product of the \(i\)-th and \(j\)-th generators. Consider
+\[
+ \begin{pmatrix}
+ x&0&y&0\\0&x&z&z\\y&z&0&x\\0&z&x&x
+ \end{pmatrix}
+ \qquad\qquad
+ \begin{pmatrix}
+ x&x&y&z\\ x&0&y+z&y+z\\y&y+z&0&x\\z&y+z&x&0
+ \end{pmatrix}.
+\]
+Each gives an algebra on \(\F_2\oplus V\oplus V_2\) by setting
+\(V_2\m=0\). The three coefficient matrices in each case are
+independent. Direct expansion gives the respective determinants
+\[
+              (x+y)^2(x+z)^2,\qquad (x+y+z)^4.
+\]
+Both determinants are nonzero polynomials, so no additional
+socle vector comes from \(V\). But the reduced degeneracy loci in
+\(\mathbb P(V_2^\vee)\) consist of two lines and one line. An algebra
+isomorphism would identify these loci by a projective linear map.
+Thus the algebras remain distinct even over an algebraic closure.
+
+Here are the fields giving the two laws, in the same order.
+The coordinates on \(V_2\) are the products in positions
+\((1,1),(1,3),(2,3)\) of the first matrix and
+\((1,1),(1,3),(1,4)\) of the second.
+\begin{center}
+\begin{tabular}{@{}lll@{}}
+\toprule
+Cubic polynomial & Level & Ordered coordinates of \(V\)\\
+\midrule
+\(X^3-17X-8\) & \(4481\) & \(T_2-1,T_7-1,T_3,T_{17}\)\\
+\(X^3-29X-44\) & \(11321\) & \(T_2-1,T_7-1,T_{11},T_{23}\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+
+For example, the \((1,2)\) entries say that
+\((T_2-1)(T_7-1)\) vanishes at \(4481\) and equals
+\((T_2-1)^2\ne0\) at \(11321\). The determinant argument shows
+that changing the generators cannot remove the distinction.
+
+\paragraph{How to certify eight dimensions.}
+In each example the field supplies four candidate generators and
+seven independent relations among their ten quadratic monomials.
+All cubics then vanish. This gives an upper bound of
+\(1+4+(10-7)=8\). The lower bound comes from a different source.
+Let \(W_N\) denote the Fricke involution and put \(u=1+W_N\).
+Since \(u^2=0\), its Jordan blocks have size one or two.
+Theorem~\ref{th:free} excludes blocks of size one for these real
+cubics. It also shows that the coinvariant algebra \(A/uA\)
+retains at least three independent socle elements, that is,
+elements killed by its maximal ideal.
+Including the unit, the coinvariants therefore have dimension at
+least four. Doubling gives eight. This proves at once that the
+four generators and the three surviving quadratic products are
+independent in their respective degrees. Theorem~\ref{th:real}
+carries out both calculations.
+
+\subsection{The two real cubic fields}\label{sec:pair}
+
+\begin{theorem}[The two real cubics]\label{th:real}
+The ordinary blocks of the two fields in Section~\ref{sec:matrices} have the
+two multiplication laws displayed there, in that order. Each has length eight,
+Hilbert function \((1,4,3)\), type three and multiplicity two.
+Put \(t=T_2-1\). At \(4481\) set \(a=T_7-1,\ b=T_3,\ c=T_{17}\). A presentation
+on \(t,a,b,c\) is
+\[
+ ta=tc=b^2=0,\qquad a^2=c^2=bc=t^2,\qquad ac=ab .
+\]
+At \(11321\) set \(p=T_7-1,\ q=T_{11},\ r=T_{23}\). A presentation
+on \(t,p,q,r\) is
+\[
+ tp=qr=t^2,\qquad p^2=q^2=r^2=0,\qquad pq=pr=t(q+r).
+\]
+\end{theorem}
+\begin{proof}
+\emph{Field computation.}
+Both polynomials are irreducible modulo 7. Their discriminants are
+four times the indicated primes. A simple odd root lifts at 2,
+and the discriminant is a square in \(\Q_2\), so the remaining
+two roots are also rational there. Thus the odd discriminants are
+the field discriminants. PARI/GP with \texttt{bnfcertify} gives
+class number one in each case and the following fundamental units
+at a root \(\xi\), in order.
+\[
+\begin{array}{c|rr}
+4481 &2\xi^2-2\xi-29&-11\xi^2+9\xi+199\\
+11321 &-9\xi^2+15\xi+235&-126\xi^2+522\xi+1429
+\end{array}
+\]
+The following triples use the basis \(-1\) followed by these units.
+The level prime is last in the list of odd rows. The last two
+columns give one triple per place, with 1 denoting a negative sign.
+\[
+\begin{array}{c|c|c|c}
+ N &\text{odd rows in operator order}&
+            \text{values modulo }8&\text{real signs}\\ \hline
+ 4481&110,\ 011,\ 001,\ 011&737,\ 731,\ 777&100,\ 110,\ 100\\
+ 11321&100,\ 001,\ 011,\ 001&775,\ 751,\ 735&111,\ 100,\ 111
+\end{array}
+\]
+These data are reproducible by residue-field exponentiation,
+2-adic evaluation and rational isolation of the real roots in
+\texttt{check\_sign\_freeness.py}.
+
+\emph{Local upper bound.}
+The first three odd rows form a basis in each case. Thus the
+indicated operators generate by the row surjection and Nakayama.
+To reproduce the elimination, interpret a bit string as a row,
+express it in the first three rows and replace the coefficients
+by the corresponding linear combination of the odd generators.
+For instance at \(4481\), \(100=a+b+c,\ 010=b+c,\ 001=c\).
+Substitution in (\ref{eq:quad}), the level square and the real
+equation gives the seven independent quadrics displayed in each
+case, initially in the associated graded ring.
+
+At \(4481\) the surviving products are spanned by \(t^2,tb,ab\).
+All three are killed by the generators in the homogeneous quotient,
+using \(t^3=ta^2=0\) and \(t^2b=bcb=0\). At \(11321\) use
+\(t^2,tq,tr\). Here \(t^3=t^2p=0\) and \(t^2q=t^2r=0\).
+Thus \(\m^3=\m^4\) and Nakayama gives \(\m^3=0\). The relations
+hold on the named lifts and the length is at most eight.
+
+\emph{Global lower bound.}
+Since \(D>0\), Theorem~\ref{th:free} applies to \(\{1,N\}\).
+The coinvariants have length at least four, forcing length eight
+and \(M=2\). This proves independence in both degrees. Reading
+the products in the indicated spanning sets gives the two matrices.
+\end{proof}
+
+For \(4481\) the retraction can use \(l=7\). The cubic is
+irreducible modulo 7 and \((-4481/7)=-1\). On the trivial-character
+row take \(s=l\). The return composite is \(T_7^2\) modulo 2.
+Each Fricke sign has multiplicity four in this residual system.
+Appendix~\ref{app:symbols} gives the modular-symbol check for both fields.

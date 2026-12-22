@@ -1,0 +1,1174 @@
+\section{Class groups and units}\label{ch:7}\label{sec:products}
+
+\subsection{The cost of extra cubic classes}
+
+\subsubsection{How many generators can one prime require?}\label{sec:normplane}
+
+Kilford and Wiese \cite[\S5]{KW} record embedding dimensions
+\(3,4,5\) and ask whether there is a uniform bound. We give a
+prime-level lower bound of fourteen. The certificate uses only
+values of a binary cubic and quadratic residue tests at small
+primes. We first explain in what sense this search is complete.
+
+For an algebraic integer \(\theta\) with \(K=\Q(\theta)\), consider
+nonzero \(a-b\theta\) with \(a,b\in\Z\), square norm, even finite
+valuations and dyadic unit parts \(1\bmod4\). These conditions make
+the associated quadratic character everywhere unramified and split
+at the real place. For a finite list form a binary matrix with
+rows indexed by the list. A column at a good rational prime of type
+\((1,2)\) evaluates each character at its degree-two prime.
+At a place of even valuation read the unit part.
+
+\phantomsection
+\begin{lemma*}[A common plane for the class characters]\label{lem:normplane}
+In Theorem~\xref{th:oct} the maximum rank of these matrices,
+allowing the generator, list and primes to vary, is \(\rho_K\).
+One generator suffices for all characters simultaneously.
+A nonsingular minor of size \(s\) gives \(s\) independent good
+Hecke shifts in the cotangent space, independent also of \(T_2-1\).
+\end{lemma*}
+
+\begin{proof}
+The rank bound and independence follow by evaluating the quotient
+of Theorem~\xref{th:oct}. The degree-two classes span, as proved
+there. It remains to put all the characters into one plane.
+We give the short trace-form argument, including the needed
+special case of Hecke's theorem on the different. We use that
+a nonsingular rational ternary form is isotropic if it is so at all
+but one place. Also, two such forms with identical isotropy at all
+but one place agree there on isotropy. Indeed diagonalisation
+reduces the local test to a Hilbert symbol, whose product is one
+\cite[Proposition 14.2.1 and \S14.3]{VQ}.
+
+Write \(\mathfrak P\) for the ramified prime of \(K\) above \(N\).
+The different is \(\mathfrak P\) by tame ramification. To see that
+its class is a square, let \(\alpha\) represent an unramified
+quadratic character split at infinity. Compare
+\(q_\alpha(y)=\Tr_{K/\Q}(\alpha y^2)\) with \(q_1\).
+At odd primes away from \(N\), remove local squares to make
+\(\alpha\) a unit. The trace lattice is unimodular, so its
+reduction has a nonsingular zero and Hensel applies.
+At infinity the complex factor gives isotropy. At \(2\) the
+three square classes are \(1\) or \(5\) with square product.
+The forms are isometric since \(\langle5,5\rangle\simeq
+\langle1,1\rangle\) by the two columns \((1,2),(-2,1)\).
+
+Thus the isotropy tests agree at \(N\). Locally \(K\) is the
+product of \(\Q_N\) and \(\Q_N(\sqrt{-N})\).
+The simple component of \(\alpha\) is square by the norm, and
+a rational unit \(b\) represents the ramified component.
+The form is \(\langle1,2b,-2Nb\rangle\). It is isotropic exactly
+when \(-2b\) is square modulo \(N\), by reduction of a primitive
+zero and Hensel lifting. Comparison with \(b=1\) forces \(b\)
+square. Every character therefore kills \([\mathfrak P]\).
+
+Choose \(d\in K^\times\) with \((d)=\mathfrak P^{-1}\mathfrak a^2\).
+For every such \(\alpha\), including \(1\), the ternary form
+\(\Tr(d\alpha y^2)\) is isotropic at infinity and at every odd
+prime. Indeed, after removing local squares the coefficient
+generates the codifferent, so the trace pairing is unimodular
+even at \(N\). The all-but-one test gives a nonzero rational
+zero \(y_\alpha\in K\). The plane
+\[
+ y_1^{-2}\ker\bigl(z\mapsto\Tr(dz)\bigr)
+\]
+contains \(1\) and \(\alpha(y_\alpha/y_1)^2\) for every character.
+Complete \(1\) to a basis with an integral \(\theta\).
+It generates the cubic field. Clearing denominators by rational
+squares proves the assertion.
+\end{proof}
+
+\phantomsection
+\begin{corollary*}[Fourteen directions at one prime]\label{cor:fourteen}
+Let
+\[
+ \begin{aligned}
+ N&=9150211199044732107852562243564202986835133128423,\\
+ F(Z)&=Z^3+5Z^2-3014625194819268192Z\\
+     &\hspace{35mm}{}+2277342231454624604806748160 .
+ \end{aligned}
+\]
+The field of \(F\) satisfies Theorem~\xref{th:oct} and has
+\(\rho_K\ge13\). In the corresponding block \(T_2-1\) and the
+following \(T_\ell\) are independent modulo the radical square:
+\[
+      \ell=5,29,53,59,61,67,71,73,79,89,101,103,113 .
+\]
+In particular \(e(A)\ge14\) and \(\dim A\ge28\).
+\end{corollary*}
+
+\begin{proof}
+The following certificate is replayed by
+\texttt{check\_prime\_fourteen.py}. It proves primality by the
+Lucas criterion. The cubic is irreducible modulo \(7\) and has
+discriminant \(-1824^2N\), with \(1824=2^5\cdot3\cdot19\).
+At \(2,3,19\) there is a simple root modulo the prime. The remaining
+quadratic algebra has square class of discriminant \(-N\), so
+it splits at \(2,3\) and is unramified nonsplit at \(19\).
+Thus the field discriminant is \(-N\).
+
+For a root \(\theta\), take the seventeen elements
+\(4n-d^2\theta\) given by the pairs \((n,d)\) below. They come
+from the abscissae \(n/d^2\) in Rubinstein's Mestre data
+\cite{RubData}. Only the displayed integers are needed.
+\[
+\begin{array}{rr|rr|rr}
+n&d&n&d&n&d\\ \hline
+128328863922&1&-670899675318&61&281278494&1\\
+7626258134&1&-1533106462296&55&317563059&1\\
+1296264336&1&-398265942283&28&779886054&1\\
+366200171266&25&50675795&1&-82452714759&16\\
+347293522504&57&139274954&1&-879413016&5\\
+-141229203246&49&236367728&1&&
+\end{array}
+\]
+Read down each pair of columns. All norms are positive squares.
+Outside \(2,3,19\) the order is maximal and the two coefficients
+are coprime locally. A prime dividing a linear value must come
+from a single linear factor, so its valuation is even, also at \(N\).
+
+On the binary space of products take all valuation parities above
+\(2,3,19\) and the bits of the dyadic unit parts modulo four.
+As masks with the first entry least significant the distinct
+nonzero rows are
+\[
+               89343,\quad94866,\quad127205,\quad69005 .
+\]
+These have rank four. At \(19\) the valuation on the quadratic
+component is half the norm valuation left after removing the
+linear component. At each displayed good prime there is one
+linear and one quadratic factor. Test squareness on the latter
+by taking the quadratic residue bit of the finite-field norm.
+Appending the thirteen rows to the four masks gives rank
+seventeen. Thus the good primes give an isomorphism on the
+thirteen-dimensional local kernel. The products need no longer be linear.
+Apply Theorem~\xref{th:oct} directly to their characters.
+At a transposition the residual trace is zero. The dimension bound uses the doubled
+class quotient.
+\end{proof}
+
+\phantomsection
+\begin{corollary*}[An upper bound for the tail]\label{cor:primetail}
+Write \(A_K\) for the block of Theorem~\xref{th:oct}.
+Uniformly for \(X\ge3\) and integers \(d\ge4\),
+\[
+ \#\{K:\ |\operatorname{disc} K|<X,\ e(A_K)\ge d\}
+ \ \ll\ \frac{X}{(2^{d-3}-1)\log X}.
+\]
+Here we count isomorphism classes of the eligible cubic fields.
+The same bound holds for the number of distinct prime levels
+supporting such a block.
+\end{corollary*}
+
+\begin{proof}
+Recall the part of Heilbronn's correspondence used in
+\cite[Corollary 7.12]{BG}. The proof of Theorem~\xref{th:oct}
+gives \(2^{\rho_K}-1\) distinct \(S_4\)-quartic fields of
+discriminant \(-N\) with cubic resolvent \(K\). To check
+distinctness, partition the four sign triples according to
+one coordinate. The three partitions recover the three
+embeddings of \(K\). The stabiliser of a partition acts on
+its two parts by the original quadratic character, since
+it fixes that coordinate index. This recovers the character
+unambiguously as \(K\) has no nontrivial automorphisms.
+For the count use
+\(\rho_K\ge d-3\) and sum over resolvents. Bhargava and Ghate
+\cite[Theorem 7.11]{BG} bound the total number of \(S_4\)-quartics
+of prime absolute discriminant below \(X\) by \(O(X/\log X)\).
+\end{proof}
+
+\paragraph{The remaining growth problem.}
+At the prime above, the thirteen independent characters give at
+least \(8191\) quartics with one resolvent. Unbounded embedding
+dimension here is equivalent to unbounded matrix rank in the lemma. This requires genuinely global input.
+For complex cubic fields with finitely many local specifications,
+Bhargava and Varma \cite[Theorem 1(b)]{BVrank} obtain mean
+\(\#\operatorname{Cl}(K)[2]=3/2\). Thus at least half in lower
+density have odd class number. A prime discriminant is a global
+restriction outside that argument. Gillibert and Levin
+\cite[Theorem 1.6]{GLrank} obtain rank at least eleven in a
+family of complex cubics without requiring prime discriminant.
+Nor does reflection by itself force growth. For the normal closure
+\(E\) of \(K\), Lemmermeyer's decomposition
+\cite[\S5, (5)]{Lemrank} gives
+\(\operatorname{Cl}(E)_{(2)}\simeq\operatorname{Cl}(K)_{(2)}^2\),
+since the quadratic factor has odd class number.
+Finally an odd polynomial discriminant for a monic integral cubic
+is impossible here. It would make the order maximal at \(2\)
+and require three distinct roots over \(\F_2\).
+
+Return to the hypotheses of Corollary~\ref{th:position}.
+There is now enough sign freeness to determine the length.
+With two independent class directions, which products depend
+on more than the class group and the dyadic class?
+
+We first keep the operators named. At \(26855\) a mixed product
+is a nonzero pure power. Theorem~\ref{th:norm} then computes
+products from a relative norm, and Theorem~\ref{th:markedD4}
+reads local data back from them. Finally we forget the names.
+Corollary~\ref{cor:twofactorlimit} distinguishes two algebras
+with the same abelian data by the ranks of multiplication maps,
+just as the pair at \(354871\) uses a count of quadratic products.
+
+\subsection{Two directions at level 26855}\label{sec:mixed}
+
+Consider the least \(N\) with \(D=-N\) odd and squarefree, 2 split
+completely in the cubic field and
+\(\dim_{\F_2} P^2/P^4=2\). It is
+\[
+ N=26855=5\cdot41\cdot131,\qquad K=\Q[x]/(x^3-x^2-30x-80).
+\]
+In \(C\) put \(J=\ker(\theta|_C)\), the kernel of the odd trace
+map to the dihedral quotient. The accompanying prediction
+\texttt{prediction\_26855.json} specifies \(w,z\) and the equality
+\(w^{16}z^2=z^6\ne0\) before the Hecke calculation. We prove it by
+first comparing the two powers and then using the free second
+layer to prove nonvanishing. Differentiating a level operator
+gives the stronger identity for \(z^4+w^{16}\). Here \(d\)
+denotes a class above \(3\).
+
+\begin{theorem}[A mixed power]\label{th:mixed}
+For \(w=T_{23}+1\) and \(z=T_3T_{23}^4+1\) in the ordinary block,
+\[
+ 0\ne w^{16}z^2=z^6\in J^2,\qquad w^{18}=z^8=0 .
+\]
+In fact \(z^4+w^{16}=z^2w^{16}=1+T_3^4\). Thus the two powers
+\(z^4,w^{16}\) are linearly independent. The block has length
+160 and type three. The common mixed class dies in \(A/(w)\) and \(A/(z)\). Over any field
+extension there is no tensor product decomposition placing
+these two operators in separate factors.
+\end{theorem}
+
+The identity rules out separating \(w\) and \(z\) in these
+coordinates. The stronger assertion that no change of generators
+can produce a nontrivial tensor decomposition requires a different
+argument (Theorem~\ref{th:indecomp}).
+
+\paragraph{Field computations.}
+The field calculation uses \texttt{check\_field\_26855.py}.
+Genus theory requires at least
+three prime divisors and splitting requires \(N\equiv7\bmod8\).
+Among the 704 squarefree integers in this range through 26855
+with at least three prime divisors, 24 have 4-rank two and ten of
+these have quadratic class number divisible by three. The checker certifies the
+quadratic class groups with PARI/GP. The normal closure must give
+an unramified cyclic cubic extension of the quadratic subfield
+in which the prime above 2 splits, by the discriminant and splitting
+conditions. Thus there must be a nonzero homomorphism from the
+quadratic class group to \(\mathbb F_3\) vanishing on that prime.
+Only 26855 passes. There the polynomial is irreducible of index two
+in its maximal order, has field discriminant \(-26855\), and splits
+over \(\mathbb Q_2\). The cubic class number is one. The quadratic
+class group is \(C_{48}\times C_4\), so the cyclic cubic quotient
+is unique, giving one cubic field up to isomorphism.
+
+\paragraph{Choosing the lifts.}
+Over \(\mathbb F_4\) the trace quotient is the group algebra of
+\(P=C_{16}\times C_4\). Denote the map by \(\theta\).
+Write \(c,d,r\) for the projected classes above \(2,3,23\),
+respectively. The first two generate the direct factors, and
+\(r\) is an odd power of \(c\). Up to choices of primes the
+coordinates returned by the checker are
+\[
+\begin{array}{c|cccccc}
+ \text{prime}&2&3&23&5&41&131\\\hline
+ \text{class}&(13,1)&(12,1)&(7,3)&(0,2)&(8,0)&(8,2)
+\end{array}
+\]
+In particular the last three entries are \(c^8d^2,c^8,d^2\).
+Both 3 and 23 have degree three in the cubic field. Their traces
+map to \(\zeta g+\zeta^2g^{-1}\), with \(\zeta\) a primitive
+cube root and \(g=d,r\), allowing inversion. Thus \(\theta(w)\)
+generates the augmentation ideal of \(\mathbb F_4[\langle c\rangle]\),
+and \(\theta(z)\) is a second parameter with linear term \(d-1\).
+We have
+\[
+    \theta(T_{23}^8)=c^8,\qquad
+    \theta(T_3^2)=d^2,\qquad
+    \theta((1+z)^2)=c^8d^2 .
+\]
+The correction \(T_{23}^4\) in \(1+z\) lines up its square with
+the ramified class at 5. There are now three elements of \(J\),
+\[
+       a=U_{131}+T_3^2,\quad b=U_{41}+T_{23}^8,\quad
+       b'=U_5+(1+z)^2 .
+\]
+Since all \(U_p^2=1\),
+\[
+           b^2=w^{16},\qquad (b')^2=z^4,\qquad
+           z^4=a^2+b^2+a^2b^2 .\tag{*}\label{eq:mixedpowers}
+\]
+
+\begin{proof}
+\emph{The equality and vanishing bounds.}
+Put \(\mathfrak n=\mathfrak m_C\). In the basis
+\((-1,\eta,5,41,131)\), where \(\eta\) is a fundamental unit of
+norm \(-1\), the level rows at 5 and 41 are both \(01000\),
+and that at 131 is \(10001\). Write \(j_0,h_0\) for these two
+distinct rows, respectively. They are the rows of \(b,b'\) and
+of \(a\), since the good powers in those expressions are squares.
+They annihilate the positive genus divisors \(5,41\).
+The good rows of \(w,z\) restrict there to independent functionals,
+by the two Legendre symbols at 23 and 3. Thus these four rows
+span the dimension-four formal space modulo the discriminant.
+The cotangent bound gives \(\mathfrak n=(w,z,a,b)\).
+
+In \(C/(a,b)\), \((*)\) gives \(w^{16}=z^4=0\). This gives an upper
+bound of 64, attained by the dihedral quotient. Consequently
+\(J=(a,b)\) and \(J\cap\mathfrak n^2=\mathfrak nJ\). For the
+intersection, any pure polynomial in \(w,z\) in the kernel belongs
+to \((w^{16},z^4)\) by the 64 independent quotient words, and both
+powers lie in \(J^2\). In particular
+\[
+                         b+b'\in\mathfrak nJ.          \tag{**}\label{eq:mixedfirst}
+\]
+For the desired equality it remains to show that \(z^2\) kills
+squares of elements of \(\mathfrak nJ\).
+
+The unit residues modulo 8 are \(1,1,7\). Number the exceptional
+entry second, so the inertia rows are \(h_0,h_0+j_0,h_0\).
+The three Frobenius rows coincide. With the local elements of the
+ordinary proof, write
+\[
+ H=\rho(\tau)-1=\begin{pmatrix}h&k\\ j&h\end{pmatrix},\qquad
+ F=\rho(\sigma)=1+\begin{pmatrix}v&l\\g&v+s\end{pmatrix},
+ \qquad e=T_2+1+v,\quad s=\operatorname{tr}F .
+\]
+The inertia entries belong to \(J\) by trace comparison. Their
+first-order rows give \(h+a,j+b,k\in\mathfrak nJ\), hence
+\(J=(h,j)\).
+
+The class at \(41\) is \(c^8\), and its row \(01000\) gives
+\(\epsilon_{41}=1\). Corollary~\ref{th:position} applies with
+\(I=\{41\}\) and \(m=16\). We obtain \(J^3=0\),
+\(T_2J\subset J\) and the integral comparison. In the class
+quotient \(\theta(w)^2\) generates the same ideal as \(c+c^{-1}\),
+since \(\theta(w)\) is a parameter on the cyclic factor. Hence
+\[
+ L=\F_2[w,z]/(w^2,z^4),\qquad w^2J^2=z^4J^2=0 .
+\]
+Here \(L\) acts on both layers, and \(z^4\) already lies in \(J^2\)
+by \eqref{eq:mixedpowers}. Also \(w^2J\subset\mathfrak n J^2\), since modulo
+\(J\) we have \(w=X\) times a unit in the cyclic class algebra,
+and squaring the error contributes nothing on \(J\).
+Write \(b+b'=wA_1+zA_2+A_3\) with \(A_1,A_2\in J,\ A_3\in J^2\)
+by \eqref{eq:mixedfirst}. In characteristic two
+\[
+             z^2(b+b')^2=z^2w^2 A_1^2+z^4 A_2^2+z^2 A_3^2=0 .
+\]
+It is important here to square the element. Expanding the entire
+ideal \(\mathfrak n^2J^2\) would also introduce \(wzJ^2\).
+Substitution from \eqref{eq:mixedpowers} proves
+\(w^{16}z^2=z^6\). Equation \eqref{eq:mixedpowers} also gives the two asserted
+vanishing bounds since \(w^{16},z^4\in J^2\). This proves the
+equality without using the dimension of the block.
+
+\emph{Why the mixed class survives.}
+By the two bases in Corollary~\ref{th:position}, \(h,j\) and
+\(hj,j^2\) freely generate the respective layers over \(L\).
+The congruences \(a\equiv h,\ b\equiv j\bmod\mathfrak nJ\)
+give the same bases after reduction modulo the radical of \(L\).
+The two changes of basis are therefore invertible. In particular
+\[
+                  J^2=L\,ab\oplus L\,b^2 .
+\]
+In \(C\) its annihilator is exactly \((w^2,z^4,J)\), the kernel
+of \(C\to L\). Multiplication by \(b\) identifies the basis
+\(a,b\) of \(J/J^2\) with \(ab,b^2\). We obtain
+\[
+ z^2w^{16}=z^2b^2\ne0,\qquad
+ \dim J=2\dim J^2=32,\qquad \dim A=160 .
+\]
+
+\emph{Differentiating a ramified level operator.}
+Let \(\chi\) be the additive quadratic character of conductor 41
+and let \(\partial=\partial_\chi\) be the derivation of Section~\xref{sec:grading}.
+Since 23 is a square modulo 41 and 3 is a nonsquare,
+\[
+ \partial w=0,\qquad \partial z=1+z .
+\]
+We will show
+\[
+                  \partial(b+b')\equiv b\bmod\mathfrak nJ .
+\]
+Here the way inertia changes under twisting is essential.
+
+Over \(C[\epsilon]/(\epsilon^2)\) the representation obtained by
+applying \(1+\epsilon\partial\) to coefficients has the same
+traces as the twist by \(1+\epsilon\chi\), first on good
+Frobenius elements and then everywhere by Chebotarev.
+By uniqueness in trace descent (Lemma~\xref{lem:fourmat})
+these lifts are strictly conjugate. The action on a free inertia coinvariant
+line therefore computes the derivative of the level eigenvalue.
+At 5 the local character is trivial, so \(\partial U_5=0\).
+
+At 41 choose a Frobenius lift \(\Phi\) with residual image 1.
+Here \(-26855/41=-655\equiv1\bmod41\), so the residual local
+quadratic field is \(\Q_{41}(\sqrt{41})\). Thus
+\(\chi(\Phi)=0\), whereas \(\chi(\tau_{41})=1\).
+In the inertia basis of Section~\xref{sec:orders}, writing \(E_{12}\) for the
+matrix unit, we have
+\[
+ \rho(\tau_{41})=1+E_{12},\qquad
+ \rho(\Phi)=U_{41}I+\beta E_{12},\qquad \beta\in\mathfrak n .
+\]
+Indeed Frobenius commutes with the transvection in characteristic
+two. After twisting, the two columns of the inertia difference
+are \(\epsilon e_1\) and \((1+\epsilon)e_1+\epsilon e_2\).
+The first is \(\epsilon\) times the second. Thus on coinvariants
+\(e_1=\epsilon e_2\), giving \(\partial U_{41}=\beta\).
+
+To read \(\beta\) to first order, use the cocycle matrix \(\mathsf M(v)\)
+of Section~\xref{sec:rows}, with the simple place numbered first. Its upper
+right entry is \(v_1+v_3\). Since \(\Phi\) is residually trivial,
+these entries of the vector are the Frobenius evaluations at
+the simple and ramified places. Both have residue degree one.
+Use representatives \((-1,\eta,5,-655,131)\) for these evaluations,
+replacing 41 by \(D/41\) modulo the discriminant. All entries are
+units at 41. The two rows are
+\[
+               00000,\qquad 01000 .
+\]
+Indeed the rational entries are squares. The unit is a nonsquare
+at the ramified place by the level row, and a square at the
+simple place since its norm is \(-1\), a square modulo 41.
+Thus \(\beta\equiv b\bmod\mathfrak n^2\). Both lie in \(J\)
+since \(\partial J\subset J\) and \(\partial b=\beta\).
+The intersection formula and \(\partial b'=0\) give the desired
+congruence.
+
+\emph{Reading the square.}
+In the expansion \(b+b'=wA_1+zA_2+A_3\) above, differentiating
+modulo \(\mathfrak nJ\) gives \(A_2\equiv b\bmod\mathfrak nJ\).
+Squaring now gives
+\[
+ z^4+w^{16}=(b+b')^2=z^2 A_2^2=z^2 b^2=z^2w^{16}\ne0 .
+\]
+Here \(w^2J^2=J^3=0\) removes the other terms and
+\(z^2\) kills squares from \(\mathfrak nJ\). Thus \(z^4\)
+and \(w^{16}\) are independent, since they are \(1+z^2\)
+and \(1\) times the same free basis element. In particular
+\(T_3^4+1=z^2w^{16}\) by \eqref{eq:mixedpowers}.
+This proof uses the general dihedral quotient of Section~\xref{sec:negative}
+and no separate theta witnesses at this level.
+\end{proof}
+
+\subsubsection{Multiplication on the dihedral kernel}\label{sec:kernel}
+
+There is still a multiplication problem even after the length
+is known. The equation \(w^2J^2=0\) makes \(w^2\) act from one
+layer to the next. To compute this action we restrict the Galois
+representation to a real quadratic field. This turns the dihedral
+representation into a scalar twist of the residual one modulo
+\(w^2\), so that the row method works again, now over a sextic field.
+
+\begin{theorem}\label{th:kernel}
+At level 26855 put \(q=z^2\), \(L=\F_2[w,z]/(w^2,z^4)\).
+For the odd trace kernel \(J\subset C\) of Theorem~\ref{th:mixed}
+the \(L\)-linear map has matrix
+\[
+  w^2\colon J/J^2\longrightarrow J^2,\qquad
+  \begin{array}{c|cc}
+     &a&b\\\hline ab&0&0\\ b^2&0&0
+  \end{array}
+  \qquad
+  (a=U_{131}+T_3^2,\ b=U_{41}+T_{23}^8).
+\]
+In particular \(C\) has length 96 and complete presentation
+on \(w,z,a,b\) with relations
+\begin{equation}\label{eq:odd96}
+ w^2a=w^2b=0,\qquad b^2=w^{16},\qquad
+ a^2=q w^{16},\qquad z^4=(1+q)w^{16}.
+\end{equation}
+In the full block \(A\), \(JA=J\). Choose an order-three lift
+\(R\) as in Section~\ref{sec:single}, and use
+\[
+ \begin{gathered}
+ V=\Tr(FR),\qquad X=1+1/V,\qquad Z=1+T_2/V,\\
+ W=X^2+X^4+X^8+X^{16},\qquad \vartheta=(1+X)(1+z).
+ \end{gathered}
+\]
+For \(A\) use the generators \(X,z,a,b,Z\). Replace \(w\) by \(X\)
+in \eqref{eq:odd96} and complete the presentation by
+\begin{equation}\label{eq:full160}
+ Z^2=WZ+W^2,\qquad Za=q\vartheta ab,\qquad Zb=q(ab+\vartheta b^2).
+\end{equation}
+Thus \(T_2=(1+Z)/(1+X)\). The coordinate \(X\) belongs to \(C\).
+\end{theorem}
+
+\begin{proof}
+\emph{The square-zero extension.}
+Put \(M=J/J^2\). In \(C/J^2\) the quotient map to \(C/J\)
+has a ring section given by \(w,z\), since \(w^{16},z^4\in J^2\).
+As \(w^2M=0\), killing \(w^2\) in this split extension leaves
+the whole kernel layer intact. Thus
+\[
+             C/(w^2,J^2)=L\oplus M,\qquad M^2=0 .
+\]
+This construction uses the odd trace algebra. We will use the
+ordered ordinary equations in \(A\) to lift its consequences.
+
+\emph{Choice of matrix coordinates.}
+Work over \(\F_4\) when diagonalising \(R\). We can arrange that
+\(R\) is constant, that the basis modulo \(J\) agrees with the
+induced model up to a constant change, and that \(H\) has entries
+of genus degree zero. Here are details. Take \(R\) by raising
+a lift to a large power of two, and let \(D_c\) denote the image
+of complex conjugation. Both elements have trivial genus degree,
+as does \(\tau\). If \(P_1,P_2\) are the spectral projectors of
+\(R\), use them as diagonal matrix units and take
+\[
+ P_2D_cP_1,\qquad P_1D_cP_2/\Tr(P_2D_cP_1D_c)
+\]
+as the other units. The denominator reduces to 1, since in the
+induced model \(R\) has trivial 2-class component and \(D_c\)
+exchanges its two lines. These are matrix units by multiplication
+on the two free eigenlines. Pairing \(H\) with them gives
+degree-zero entries by homogeneity of traces in Section~\xref{sec:grading}.
+Make the constant change to the residual basis of Section~\xref{sec:rows},
+with the exceptional dyadic place numbered second. We keep the
+letters \(h,k,j,v,l,g,s,e\) in this basis. In particular
+\(h+a,j+b,k\in\mathfrak nJ\) still hold.
+
+\emph{Restriction to the kernel of the character at 41.}
+Let \(F_0=\Q(\sqrt{41})\), \(K'=KF_0\).
+On \(G_{k_0}\), for \(k_0=\Q(\sqrt{-26855})\), the two class
+factors in the induced model are \(c^i d^j\) and its inverse.
+In \(L\) we have
+\[
+ c=1+w,\qquad c^2=1,\qquad d^2=1+q,\qquad d^4=1 .
+\]
+Indeed \(r\) is an odd power of \(c\) and \(w\) generates the
+augmentation ideal on that cyclic factor. The character at 41
+is trivial on \(c\) and nontrivial on \(d\), so \(j\) is even
+on \(G_{k_0}\cap G_{F_0}\). There the two factors coincide.
+Complex conjugation fixes \(F_0\), giving the same scalar twist
+description on all of \(G_{F_0}\). Hence over \(L\oplus M\)
+\[
+ \rho|_{G_{F_0}}=\lambda(1+\varphi)\bar\rho,\qquad
+ \lambda^2=1,\qquad
+ \varphi\in Z^1(G_{F_0},M\otimes_{\F_2}\mathfrak{sl}_2(\F_2)).
+\]
+Here \(\lambda\) uses the section above and the trace-zero
+condition follows from the determinant. At 2 it is unramified
+with \(\lambda(\sigma)=1+w\). Modulo \(q\) the same construction
+works on all of \(G_{\Q}\), since then \(d^2=1\).
+
+\emph{Which square classes can occur?}
+The residual image over \(F_0\) is still \(S_3\) since the
+quadratic subfield of the normal closure is imaginary. Apply
+any binary linear functional on \(M\), including the scalar
+extension in its underlying binary space. The permutation basis
+\(n_i\) of Section~\xref{sec:rows}, Shapiro and Kummer give a square class of
+\(K'\). It has even valuations except possibly at the two simple
+primes over each of 5 and 131.
+
+Indeed there is no ramification away from \(2N\). At 41 the
+inertia of \(F_0\) is killed since \(F_0\) is ramified quadratic
+there and tame inertia acts by an involution. At 5 and 131
+the field \(F_0\) splits. At a ramified cubic place inertia
+uses the square of a tame generator, again killed by \(\rho\).
+In both arguments the scalar character is also trivial on the
+indicated inertia, by reduction to \(L\).
+
+At 2 kill the scalar \(\lambda\) by the unramified quadratic
+extension. The finite flat test (Lemma~\xref{lem:flattest})
+then shows that every binary coordinate
+is a unit class. This descends because the extension is unramified.
+
+\emph{The two residue identities.}
+The field \(K'\) has signature \((2,2)\) and class number one.
+Thus we need just eight columns, from \(-1\), three fundamental
+units and generators of the four simple primes. The following
+table gives their residues modulo 8, one digit per column.
+Write \(\xi\) for the root of the cubic polynomial defining \(K\).
+The checker \texttt{check\_kernel\_26855.py} certifies the class
+number and checks the identities for both signs of \(\sqrt{41}\).
+\[
+ \begin{array}{c|r|c|cc}
+ i&\xi\bmod256&\eta\bmod8&\sqrt{41}\equiv3&\sqrt{41}\equiv5\\\hline
+ 1&43 &1&77153175&71757357\\
+ 2&14 &7&77775737&71111573\\
+ 3&200&1&77133113&71737331
+ \end{array}
+\]
+With the bits of Section~\xref{sec:rows}, each column satisfies
+\[
+  \gamma_1+\gamma_3=0,\qquad
+  \gamma_2+\gamma_3=\varepsilon_1+\varepsilon_3 .
+\]
+The three completions use the same choice of \(\sqrt{41}\).
+The local residual action is trivial, so coboundaries do not
+affect the evaluations. Since \(H=\varphi(\tau)\) and
+\(F=(1+w)(1+\varphi(\sigma))\) here, the matrix \(\mathsf M(v)\)
+of Section~\xref{sec:rows} gives
+\[
+              l=s=0,\qquad g=(1+w)k
+                     \quad\bmod (w^2,J^2).
+\]
+Repeat the argument modulo \(q\) on \(G_{\Q}\). The classes
+now come from \(K\), with generators \(-1,\eta,5,41,131\)
+as in Theorem~\ref{th:mixed}. All have
+\(\varepsilon_1=\varepsilon_3\), giving \(k=0\) in \(M/qM\).
+In particular \(k\in qJ+J^2\) back in \(C\).
+
+\emph{Lifting to an exact zero.}
+Because the image of \(l\) modulo \(J\) generates \((w^2)\),
+we have \(l=w^2u_0\bmod J^2\) for a unit \(u_0\).
+Also \(s\in(w^2,J^2)\), \(g\in (1+w)k+(w^2,J^2)\) and
+\(k^2=0\) since \(q^2J=J^3=0\). The ordered equations
+\(eh=kg,\ ej=hg\) give
+\[
+ eJ\subset w^2J+qJ^2,\qquad eJ^2=0 .
+\]
+Here \(e=T_2+1+v\) belongs to the full block. Using \(k\in qJ+J^2\)
+and \(w^2J^2=0\), we get successively
+\[
+ lh=(e+s)k\in q w^2J,\qquad
+ lj=kg+sh\in q w^2J .
+\]
+For the second inclusion use \(w^2h\in q w^2J\) from the first.
+Thus \(w^2J=q w^2J=0\) by nilpotence. The map vanishes in
+the original odd trace ring by injectivity into \(A\).
+We used \(T_2\) only through the ordinary identities in this lift.
+Indeed for \(k=xh+yj\) one may replace \(ek\) by \(xkg+yhg\)
+throughout. No matrix of \(T_2\) was computed.
+
+The remaining relations of \eqref{eq:odd96} follow from
+\eqref{eq:mixedpowers}, \(J^3=0\) and Theorem~\ref{th:mixed}.
+They suffice. In the proposed quotient \(w^{18}=0\).
+Modulo \((a,b)\) there are at most 64 words and the ideal is
+spanned by \(a,b,ab,b^2\) times \(w^i z^j\) for \(i<2,j<4\),
+using the squares to reduce all triples to zero. This gives
+\(64+32=96=\dim C\).
+
+\emph{The additional ordinary operator.}
+In an eigenbasis of \(R\) the off-diagonal entries of \(F\)
+belong to \(J\) since \(F\) commutes with \(R\) modulo \(J\).
+They lie in \(qJ+J^2\), because \(F\) is scalar modulo
+\((w^2,J^2,q)\) and the section identifies the surviving layer
+with \(M/qM\). Their product is therefore zero. The diagonal
+entries \(d_1,d_2\) have product one. As in Section~\ref{sec:single},
+\(V=\zeta d_1+\zeta^2 d_2\) and \(s=d_1+d_2\) give
+\[
+ V^2+Vs+s^2=1,\qquad X^2=s/V+(s/V)^2 .
+\]
+Modulo \(J\), \(V\) is \(\zeta c+\zeta^2 c^{-1}\) up to
+inverting \(c\). Its linear term in \(c-1\) agrees with that of \(1+w\).
+Thus \(X-w\in(w^2,J)\) and
+\(X^2J=0,\ X^{16}=w^{16},\ X^{18}=0\). Iterating the last
+display gives \(s/V=W\). Dividing \(T_2^2+sT_2+1=0\) by
+\(V^2\) gives \(Z^2=WZ+W^2\).
+
+To keep \(a,b\) as named, compare them with \(h,j\) in \(M/qM\).
+The latter are an invariant basis over \(L/qL\). The units
+\(1+w,1+z\) have degrees \((1,0),(1,1)\) for the characters
+at 5 and 41. Their products with exponents zero or one form the
+four one-dimensional components of \(L/qL\). Both characters
+are locally trivial at 131, and the character at 5 is locally
+trivial at 41. Hence \(a\) is invariant and \(b\) has only
+degrees \((0,0),(0,1)\). By the derivative at 41 computed in
+Theorem~\ref{th:mixed}, the second component of \(b\) reduces to
+\(b\) modulo \(\mathfrak nJ\). Reduction on each individual
+component of \(M/qM\) is an isomorphism to \(J/\mathfrak nJ\),
+since its spanning unit reduces to 1. We get
+\[
+        a=h,\qquad b=\vartheta j\qquad\text{in }M/qM ,
+\]
+where \(\vartheta\) acts there as \((1+w)(1+z)\). Squaring gives
+\(h^2=q b^2,\ j^2=(1+q)b^2\). Multiplication by \(j\)
+identifies \(M\) with \(J^2\), since it does so modulo \(q\)
+by the result for \(b\), and both modules are free of rank two.
+Now \(kj=h^2=qj^2\) forces \(k=qj\bmod J^2\).
+
+In the residual basis the two off-diagonal entries of the constant
+order-three matrix \(R\) are 1. Thus
+\(VZ=e+l+g+\alpha s\) for some \(\alpha\in\F_2\).
+On \(J\), \(l,s\) act by zero and \(g\) acts by \((1+w)k\).
+The equations for \(eh,ej\) give
+\[
+       Zh=qhj,\qquad Zj=q(hj+j^2),
+\]
+since \(V\) acts by \(1+w\) on \(J^2\).
+In particular \(ZJ\subset qJ^2\) and \(ZJ^2=0\).
+We can therefore substitute \(a=h,\ b=\vartheta j\) modulo \(qJ+J^2\)
+in these products. As \(q\vartheta^2=q\) on \(J^2\), this gives
+\eqref{eq:full160}.
+
+Finally \(X,z\) generate \(C/J\), and \(a,b,ab,b^2\) generate
+its two kernel layers over \(L\) with the same action of \(X\)
+as of \(w\). Thus \(X,z,a,b\) generate \(C\) and give the same
+presentation by length. The extra relations leave at most the
+64 further words \(X^i z^j Z\), \(i<16,\ j<4\), since
+\(Zb^2=Za^2=0\). The full length 160 proves completeness.
+All presentation generators are defined over \(\F_2\), so the
+calculation after scalar extension suffices.
+\end{proof}
+
+The relation that led to this calculation was
+\[
+ \boxed{\quad (T_{23}+1)^{16}(T_3T_{23}^4+1)^2
+                  =(T_3T_{23}^4+1)^6\ne0 .\quad}
+\]
+The two directions cannot be separated by any change of generators.
+
+\subsection{The first coefficient from one norm}\label{sec:norm}
+
+The calculation at \(26855\) used individual operators. We
+now ask for a field calculation of the same kind of map in
+a family. We stay in the cubic case, so from this point through
+Section~\ref{sec:marked} the letter \(n\) denotes the order of
+the second class factor. The inducing character has order three.
+
+For the norm calculation specialise Corollary~\ref{th:position}
+to three level primes, unit residues \(1,7,1\), and
+\[
+ P=\langle c\rangle\times\langle d\rangle,\qquad
+ |c|=m\ge4,\quad |d|=n\ge4 .
+\]
+Take \(d_0=c,\ d_1=d\), and let \(p,r\) be the unique level
+primes with classes \(c^{m/2},d^{n/2}\), respectively.
+Use \(I=I_0=\{p\}\) with \(\epsilon_p=1\), and \(I_1=\{r\}\).
+Write \(Y_0=X,\ Y_1=Y=T_\ell+1,\ q=Y^2\), and denote
+the two level shifts by \(b_p,b_r\), reserving \(\mathsf U\)
+for a matrix below.
+Thus \(F'=F,\ Q_X=X^2,\ L=\F_2[X,Y]/(X^2,Y^n)\).
+The lengths are \(mn+8n,2mn+8n\). We can recover the
+first coefficients without solving the entire system.
+
+Let \(\chi\) be the genus character trivial on \(c\) and nontrivial
+on \(d\), and let \(F_0\) be its real quadratic field. It splits
+at 2. Put \(K'=KF_0\). For a class \(\delta\) of \(K'\) with even
+finite valuations, read \(\varepsilon_i,\gamma_i\) as in Section~\xref{sec:rows}
+at the three places over one fixed dyadic place of \(F_0\).
+For the norm pair them with the places over the other dyadic place. Define
+\[
+ \kappa=\varepsilon_1+\varepsilon_3,\qquad
+ \alpha=\gamma_1+\gamma_3,\qquad \beta=\gamma_2+\gamma_3,
+ \qquad \mathsf U=\begin{pmatrix}1&1\\0&1\end{pmatrix}.
+\]
+
+\begin{theorem}[Relative norm formula]\label{th:norm}
+With the two-factor hypotheses and coordinates just specified,
+there exists a square class \(\delta\) of \(K'\) with even
+valuations at all finite places and
+\[
+                 N_{K'/K}\delta=[-\eta].
+\]
+The three bits above are independent of this choice and of the
+dyadic place of \(F_0\). In the bases \(h,j\) and \(hj,j^2\),
+modulo \(Y^4\) on the two layers, we have
+\[
+       h^2=\kappa q j^2,\qquad
+       [X^2]=\alpha q \mathsf U,\qquad [Z]=(\alpha+\beta)q \mathsf U .
+\]
+For \(n=4\) these are exact. In that case \(\Delta_F=0\) and,
+writing \(\epsilon_v\) for the nonsquare bit of \(\eta\) at
+the ramified cubic place at \(v\), put
+\[
+   \lambda_v=\sigma_v\kappa+
+        (\epsilon_v+\sigma_v)\chi(\tau_v),\qquad
+   \sigma_v=[v\equiv3\bmod4].
+\]
+Then \(X^m=(1+\lambda_p q)j^2\) and
+\(Y^4=(\epsilon_r+\lambda_r q)j^2\). These data give the
+entire presentation without solving the larger linear system.
+\end{theorem}
+
+\begin{proof}
+\emph{The restriction and its conjugate.}
+Reduce the square-zero system modulo \(Y^4\). On \(G_{F_0}\)
+the representation \(\rho_0\) is a scalar twist of \(\bar\rho\),
+as in Theorem~\ref{th:kernel}. Indeed \(c^2=1\) and
+\(d^2=1+q\) here, and \(\chi\) reads the parity of the
+\(d\)-exponent. The entries of \(\phi\) have genus degree zero
+since \(\rho_1\) and the section lift of \(\rho_0\) have the
+same homogeneous degree on every group element. Thus on this
+subgroup \(\phi\) has four ordinary residual cocycle coefficients,
+on \(h,j,qh,qj\). Denote their classes over \(K'\) by
+\(a_h,a_j,b_h,b_j\) in additive notation.
+
+On trace-zero matrices let \(\Pi\) retain the two off-diagonal
+entries in the eigenbasis of \(R\), killing the scalar part.
+In permutation coordinates it adds the sum of the three entries
+to each coordinate, since the invariant line is spanned by
+\((1,1,1)\) and the other summand is the sum-zero plane.
+On square classes it adds the pullback of the norm to \(F_0\)
+by Shapiro, since summing the three conjugate Kummer characters
+gives the character of the norm.
+
+Let \(\iota\) generate \(\mathrm{Gal}(K'/K)\). We claim
+\[
+             (1+\iota)b_u=\Pi a_u,\qquad u=h,j .
+\]
+Indeed on an element outside \(G_{F_0}\) the adjoint action
+of \(\rho_0\) differs from the residual one by \(1+q\Pi\).
+In the two eigenlines the extra class factors have ratio
+\(d^{2i}=1+q\) for odd \(i\), and its inverse is the same.
+Complex conjugation interchanges the lines. Conjugate the
+restricted cocycle by a lift of \(\iota\) in \(G_K\). For a
+global cocycle the conjugated cocycle using the full action
+differs by the coboundary of its value on the lift, by the
+cocycle identity. Using the residual action alone therefore
+multiplies the class by \(1+q\Pi\), whose square is one.
+In the Shapiro coordinate fixed by \(G_K\), conjugation with
+the residual action is exactly \(\iota\). Comparing coefficients
+of \(qu\) proves the claim.
+
+The classes \(a_h,a_j\) come by restriction from \(K\), by
+setting \(X=Y=0\) in the system. The dyadic lower left entry
+of inertia reads the coefficient of \(\eta\) in the cubic
+square-class basis. All other basis elements are rational.
+Since this entry is \(j\), the projected classes \(\Pi a_h,\Pi a_j\)
+are the restrictions of \(0,[-\eta]\), respectively.
+It follows that the norms to \(K\) of \(\Pi b_h,\Pi b_j\)
+are \(0,[-\eta]\) already over \(K\). Indeed the only possible
+ambiguity is the defining class of \(F_0\), the kernel of
+restriction to \(K'\). It has nonsquare norm to \(\Q\) since
+\(K\) has odd degree, whereas the two projected classes have
+square norm to \(F_0\) and \(-\eta\) has norm one to \(\Q\).
+
+\emph{Parity and independence.}
+As in Section~\ref{sec:mixed} the restricted classes have even valuations
+except possibly at simple cubic places above level primes
+unramified in \(F_0\). At primes ramifying in \(F_0\) the
+restricted inertia is killed. At other level primes use the
+square of tame inertia on the ramified cubic branch, and at
+2 use the unit condition. Projection by \(\Pi\) preserves the
+bound since a base class pulls back with even valuation on
+the ramified branch. For \(\Pi b_j\), the norm to \(K\) has
+even valuations, so the two parities over a split simple place
+agree. They can be removed by multiplying by the rational
+level prime. At an inert simple place the single parity can
+be removed the same way. This keeps the relative norm class
+and all three differences of bits. It gives the required \(\delta\).
+
+Any class of relative square norm descends from \(K\). In fact
+divide its representative by a square root of the norm to get
+an element \(t\) of norm one. Write \(t=v/\iota v\), using
+\(v=1+t\) for \(t\ne-1\) and a trace-zero element otherwise.
+Modulo squares this is a base class. If the original valuations
+satisfy the preceding parity bound, the descended class has even
+valuations away from the simple level primes of \(K\). Indeed
+\(K'/K\) can ramify only at such primes, since ramification of a
+quadratic field is removed over a ramified quadratic completion
+at an odd prime. Thus the cubic basis applies. Its elements have
+equal first and third inertia bits and all three Frobenius bits
+equal. This proves independence, and also gives zero differences
+for \(\Pi b_h\). Switching the dyadic place adds the bits of
+the relative norm, again with zero differences.
+
+\emph{The two matrices.}
+Projection does not change any of the three differences.
+Evaluating the cocycle on \(\tau,\sigma\) now gives in \(M/Y^4M\)
+\[
+       k=\kappa qj,\qquad l_*=\alpha qj,\qquad g_*=\beta qj .
+\]
+For the last two, the scalar factor of \(\rho_0(\sigma)\)
+is removed by division by \(V\), and \(s=0\) in the split
+extension since the first-order variation of a scalar matrix
+of determinant one is traceless. In the system of
+Corollary~\ref{th:position} all four unknown columns vanish
+modulo \(q\). Thus \(E_0(k),P_0(k),kg_*\) vanish modulo \(q^2\).
+Substitution gives \(P_0(h)=\alpha qhj\) and
+\(P_0(j)=\alpha q(hj+j^2)\), then the two stated columns of
+\(Z_0\). Also \(h^2=kj=\kappa qj^2\) there.
+
+\emph{The two powers for \(n=4\).}
+Now \(q^2J=0\). The off-diagonal entries in the eigenbasis of
+\(R\) lie in \(qJ+J^2\), since \(F\) is scalar in the split
+extension modulo \(q\). Thus \(\Delta_F=0\).
+For \(v=p,r\) we have \(b_v=\sigma_v h+\epsilon_v j\)
+modulo \(\mathfrak nJ\). We need only the coefficient of \(Y\)
+in the error, since \(X^2J^2=Y^4J=J^3=0\). Apply the genus
+derivation for \(\chi\), which kills \(X,h,j\) and sends
+\(Y\) to \(1+Y\).
+
+In the calculation of the coinvariant line in
+Theorem~\ref{th:mixed}, a residual-trivial Frobenius lift
+at \(v\) has \(\chi\)-value zero. Indeed on the local quadratic
+subgroup the genus character is unramified with value on the
+ramified class, which lies in \(P^2\). The same two-column
+calculation therefore gives the derivative of \(U_v\) as
+\(\chi(\tau_v)\) times the upper right Frobenius entry in the
+inertia basis. To first order that entry adds the simple and
+ramified evaluations. Rational classes give equal bits, using
+\(D/v\) for \(v\) modulo the discriminant. For \(\eta\) the
+simple bit is \(\sigma_v\) by norm \(-1\), and the ramified
+bit is \(\epsilon_v\). Thus the derivative modulo
+\(\mathfrak nJ\) is
+\(\chi(\tau_v)(\sigma_v+\epsilon_v)j\). Here we use
+\(J\cap\mathfrak n^2=\mathfrak nJ\) and stability of \(J\).
+Squaring the expansion gives
+\(b_v^2=(\epsilon_v+\lambda_v q)j^2\), as claimed.
+\end{proof}
+
+\subsubsection{Two different actions}\label{sec:actions}
+
+In each row of the table \(K\) is generated by a root of the
+listed polynomial. The real field \(F_0\) is \(\Q(\sqrt p)\)
+and \(r\) is the prime with projected class \(d^{n/2}\).
+\[
+ \begin{array}{r|l|rr|rrr|rr}
+ N&\text{polynomial}&m&n&\ell&p&r&\dim C&\dim A\\\hline
+ 26855&x^3-x^2-30x-80&16&4&3&41&131&96&160\\
+ 165783&x^3-x^2-48x-624&4&4&31&73&3&48&64\\
+ 231519&x^3-x^2+58x-96&16&8&11&337&3&192&320
+ \end{array}
+\]
+The field calculations in \texttt{check\_two\_factors.py}
+certify the quadratic and cubic class groups. In each case
+\(\epsilon_p=1,\epsilon_r=0\). Here are the residues of a
+sextic unit at the two triples of places, in the order specified
+by the cubic root \(\xi\).
+\[
+ \begin{array}{r|ccc|cc|ccc}
+ N&\multicolumn{3}{c|}{\xi\bmod256}&
+ \multicolumn{2}{c|}{\delta\bmod8}&\kappa&\alpha&\beta\\\hline
+ 26855&43&14&200&315&513&1&0&1\\
+ 165783&36&60&161&537&331&1&1&1\\
+ 231519&46&112&99&315&513&1&0&1
+ \end{array}
+\]
+Each pair multiplies coordinatewise to \(7,1,7\). This verifies
+the relative norm class since \(-1,\eta\) are independent in
+the dyadic square classes and generate the cubic units modulo
+squares. No sextic class number assumption enters this test.
+
+For the first two fields \(h^2=Y^4=qj^2\) and
+\(X^m=(1+q)j^2\). At 26855 the \(X^2\) action vanishes.
+At 165783 the two actions exchange roles. We get
+\[
+      \boxed{X^2h=Y^2hj,\qquad X^2j=Y^2(hj+j^2),\qquad ZJ=0.}
+\]
+Both kernel layers have binary dimension sixteen at each of these
+levels.
+
+We can read this change on named operators at 165783. Set
+\[
+  w=T_{71}+1,\quad Y=T_{31}+1,\quad a=U_3+T_{31}^2,\quad
+  b=U_{73}+T_{71}^2,\quad \vartheta=(1+w)(1+Y).
+\]
+The class at 71 is \(c^{\pm1}\) and 71 is inert in \(K\).
+Hence \(w-X\in(X^2,J)\), so \(w^2\) and \(X^2\) act identically
+on \(J\). For the characters at 757 and 73 the degrees of
+\(1+w,1+Y\) are \((1,0),(1,1)\). Both characters are locally
+trivial at 3 and the first is trivial at 73. The derivative
+calculation above gives \(\partial_{\chi_{73}}b=j\bmod\mathfrak nJ\).
+As in Theorem~\ref{th:kernel}, each component of \(M/qM\)
+reduces bijectively to \(J/\mathfrak nJ\). Hence \(a=h,\ b=\vartheta j\)
+in \(M/qM\). Since \(q^2J=0\) the products are
+\[
+    \boxed{w^2a=q\vartheta ab,\qquad w^2b=q(ab+\vartheta b^2).}
+\]
+These \(a,b\) and \(ab,b^2\) are bases by reduction at the
+maximal ideal. Here are the actions side by side, with the
+operators named separately at each level.
+\[
+ \begin{array}{c|c|c|c}
+ N &[w^2]\ \text{in the named bases}&\text{image}&\F_2\text{-rank}\\\hline
+ 26855&0&0&0\\[2pt]
+ 165783&Y^2\begin{pmatrix}\vartheta&1\\0&\vartheta\end{pmatrix}&Y^2L^2&8
+ \end{array}
+\]
+Indeed \(\vartheta\) is a unit and \(\dim Y^2L=4\). The layer dimensions
+alone do not distinguish these actions. The class groups of
+the two examples differ, so this comparison does not fix the
+class group.
+
+At 231519 the length is 320. The zero from Theorem~\ref{th:norm}
+is only the zero map modulo \(Y^4\), namely
+\(X^2J\subset Y^4J^2\). Appendix~\ref{app:231519} determines the higher coefficients and the power relations.
+
+\subsection{Which local data do the products recover?}\label{sec:marked}
+
+The three bits of Theorem~\ref{th:norm} have a converse
+interpretation. Fix the ordering of the cubic places and
+write \(b=[-\eta]\). For a norm solution \(\delta\) let
+\[
+ u=\delta+\operatorname{res}_{K'/F_0}N_{K'/F_0}\delta
+      \quad\text{in }K'^\times/K'^{\times2},\qquad
+ \Omega_8=K'(\sqrt b,\sqrt u).
+\]
+We use additive notation for classes and choose representatives
+under square roots. Mark \(K'/K\), \(K(\sqrt b)/K\), and the
+three ordered dyadic places. The extra local data are the
+inertia and unramified bits of \(u\) at the triple over one
+place of \(F_0\), modulo adding \(b\) simultaneously.
+
+\begin{theorem}[Recovering the dyadic restrictions]\label{th:markedD4}
+The extension \(\Omega_8/K\) is independent of the solution and
+dihedral of order eight. The marked local data above are
+equivalent to the three products
+\[
+                    h^2,\qquad X^2h,\qquad Zh
+                  \qquad\text{in }J^2/Y^4J^2
+\]
+in the marked bases of Corollary~\ref{th:position}.
+All three are values of a single connecting homomorphism
+for derived base change on the two kernel layers.
+\end{theorem}
+
+\begin{proof}
+The projection defining \(u\) kills base classes from \(F_0\)
+and gives square norm to \(F_0\). Its norm to \(K\) is \(b\),
+since the absolute norm of \(\delta\) is square. The ambiguity
+in \(\delta\) descends to a class on \(K\) generated by the
+rational level primes, \(-1\) and \(\eta\), by the parity
+argument in Theorem~\ref{th:norm}. Projection therefore leaves
+only \(0,b\). The latter is nonzero even on \(K'\) by its
+dyadic residues \(7,1,7\). Conjugation over \(K\) sends
+\(u\) to \(u+b\), so \(u,b\) are independent. Thus \(\Omega_8/K\)
+is Galois of order eight with a Klein four subgroup on which
+conjugation is nontrivial. This identifies the dihedral group.
+Its central quadratic step lies over \(K'(\sqrt b)\).
+The radicands over \(K'\) have even valuations, allowing
+ramification at 2 and infinity.
+
+Let \(e_i,f_i\) be the inertia and Frobenius bits of \(u\).
+Both triples have sum zero. Adding \(b\) changes just the first
+and third inertia bits, and interchanging the two places of
+\(F_0\) has this same effect. Consequently the entire ambiguity
+is displayed by
+\[
+ (e_1,e_2,e_3)=(i,\kappa,i+\kappa),\quad
+ (f_1,f_2,f_3)=(\beta,\alpha,\alpha+\beta),\qquad i\in\F_2 .
+\]
+By Theorem~\ref{th:norm} the coefficients of \(Y^2j^2\)
+in the first product and of \(Y^2hj\) in the other two
+are \(\kappa,\alpha,\alpha+\beta\). They recover the triples
+modulo the indicated ambiguity and conversely determine all
+three products. The ordering and the marked generators matter.
+
+For the connecting map let \(P_0\) be a polynomial ring over
+\(\F_2\) in symbols \(X,Y,Z,h,j\) acting by the indicated
+operators, and let \(I=(X^2,Y^n,Z,h,j)\). Then \(P_0/I=L\)
+and \(I\) kills both \(M=J/J^2\) and \(J^2\). The exact
+sequence of the layers induces
+\[
+ \partial\colon
+ \operatorname{Tor}_1^{P_0}(L,M)
+       =(I/I^2)\otimes_L M\longrightarrow J^2,\qquad
+ [a]\otimes v\longmapsto a\tilde v .
+\]
+Indeed tensor the presentation of \(L\) by \(M\), then lift
+the relation to \(J\) and take its boundary
+\cite[Tag 00M0]{Stacks}. Changing the lift adds an element
+of \(J^2\), killed by \(a\). Evaluate at
+\([h],[X^2],[Z]\) tensored with \(h\) and reduce the target
+modulo \(Y^4\). This gives precisely the asserted products.
+\end{proof}
+
+\paragraph{Equal abelian marks and different products.}
+Compare 165783 with \(67802599=113\cdot4027\cdot149\)
+and cubic \(x^3-x^2+210x-3016\). In both rows
+\(P=\langle c\rangle\times\langle d\rangle=C_4\times C_4\),
+where \(c\) is the dyadic class and \(d\) is read by \(\ell\).
+Mark the three level classes in order \(c^2,d^2,c^2d^2\).
+Their rational primes have residues \(1,3,5\bmod8\) and
+nonsquare bits \(1,0,1\). Both unit triples are \(1,7,1\)
+and both lengths are \(48,64\) for the odd and full algebras.
+The odd parts of the class groups are not among these marks.
+\[
+\begin{array}{r|rrrr|ccc|r}
+ N&p&r&\ell&v&\kappa&\alpha&\beta&\operatorname{rank} X^2\\\hline
+ 165783&73&3&31&71&1&1&1&8\\
+ 67802599&113&4027&5&11&1&0&0&0
+\end{array}
+\]
+The rank is from \(J/J^2\) to \(J^2\). One local sum already
+separates the rows. For \(537\) the Frobenius bits in positions
+one and three are \(1,0\), whereas for \(771\) they are \(0,0\).
+Thus \(\alpha\) changes from one to zero. Since \(n=4\), the
+matrix \(\alpha Y^2\mathsf U\) is exact and the image has
+dimension \(2\dim Y^2L=8\) or zero.
+The field checker
+\texttt{check\_two\_factors.py} gives residues \(771,177\)
+for a norm solution in the second row, with the cubic roots
+ordered \(108,210,195\bmod256\). The class at \(v\) is
+\(c^{\pm1}\), with \(v\) inert in the cubic, so
+\(T_v+1-X\in(X^2,J)\). The level shift \(U_r+T_\ell^2\)
+belongs to \(J\) and has row \(h\). Thus
+\[
+ (T_v+1)^2(U_r+T_\ell^2)
+ \quad\text{is nonzero at 165783 and zero at 67802599}.
+\]
+Indeed the squared trace shift acts as \(X^2\) on \(J\)
+since \(J^3=X^4J=0\). The first matrix is \(Y^2 \mathsf U\) with \(\mathsf U\) invertible
+and the shifted level operator is primitive in \(M\).
+The second matrix vanishes. This distinguishes the indicated
+dyadic restrictions, without recovering an unmarked global tower.
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{corollary*}[A norm bit from a density]\label{cor:rankbit}
+For the two rows above the density of rank eight is
+\(\alpha/12\). The complete distributions and least field
+degrees for the three outcomes are
+\[
+ \begin{array}{c|ccc|c}
+ N&R_\ell=0&R_\ell=8&R_\ell=\bot&[E:\Q]\\\hline
+ 165783&3/4&1/12&1/6&24\\
+ 67802599&5/6&0&1/6&12
+ \end{array}
+\]
+\end{corollary*}
+\begin{proof}
+Apply the \hyperref[cor:ranklaw]{squared trace law} with
+inducing order three. For \(\alpha=1\) we have \(B=C_2^2\)
+and \(\gamma\ne1\). Two of the \(24\) group elements give
+rank eight and four give no map. For \(\alpha=0\) we have
+\(B=C_2\), \(\gamma=1\), and two of the \(12\) elements give
+no map. All remaining elements give rank zero.
+\end{proof}
+
+\begin{corollary}[Two factors with the same abelian marks]\label{cor:twofactorlimit}
+For general \(P\), even \((P,c,\lambda,b)\) does not suffice.
+At 165783 and 67802599 these data agree, but over every extension
+of \(\F_2\) the respective values of
+\[
+      \min_{a\in\m_A,\ a^4\ne0}\operatorname{rank}(a^2:A\to A)
+\]
+are 28 and 24.
+\end{corollary}
+
+\begin{proof}
+For the two fields in Section~\ref{sec:marked} we have
+\(P=C_4^2\), with the first generator \(c\), and
+\(\lambda=0,\ b=1\) by the residues \(171\) and the sign at
+\(p\). Use \(X,Y,Z,h,j\) of Corollary~\ref{th:position}
+and Theorem~\ref{th:norm}. In both cases \(ZJ=0\),
+\(W=X^2+X^4\) and \(Z^2=WZ+X^4\). Thus \(Z^4=0\).
+Also \(X^4\) is a unit times \(j^2\), and \(Y^4\in J^2\).
+The difference is the action of \(X^2\) on \(J\), with
+image \(Y^2J^2\) and zero respectively by
+Theorem~\ref{th:markedD4} and the two readings following it.
+
+Write the linear part of \(a\) as
+\(dX+eY+fZ+gh+ij\). In
+\[
+ A/J=R[Z]/(Z^2+X^2Z),\qquad R=k[X,Y]/(X^4,Y^4),
+\]
+the square acts triangularly on \(R+RZ\) with both diagonal
+entries \(d^2X^2+e^2Y^2+\nu X^2Y^2\) for some \(\nu\).
+Indeed squares of multiples of \(Z\) are divisible by \(X^2Z\).
+If \(d,e\) are not both zero this diagonal has rank eight on
+\(R\), by taking a new linear coordinate and absorbing the
+last term by a unit. Thus the quotient contributes at least
+sixteen. At least one of \(d,e\) is nonzero since all fourth
+powers of radical products vanish.
+
+If \(e\ne0\), multiplication on each of \(J/J^2,J^2\) by
+\(a^2\) is multiplication by \(e^2Y^2\), of rank eight.
+This gives at least 32 in total. If \(e=0\), then
+\(a^4=d^4X^4\), so the image contains \(j^2L\) of dimension
+eight. On \(J\) the square acts as \(d^2X^2\), since even
+\(X^2Y^2J=0\). At the first level this adds a further four
+dimensions from \(Y^2Lhj\). Here \(L=k[X,Y]/(X^2,Y^4)\).
+All bounds in this second case are attained by \(a=X\).
+Indeed on the quotient the rank is sixteen and the kernel
+is generated there by \(X^2\). Thus
+\[
+               X^2 A\cap J=X^4 A+X^2J=j^2L+X^2J .
+\]
+This proves the two minima and rules out any isomorphism.
+\end{proof}

@@ -1,0 +1,166 @@
+\section{Modular-symbol checks and integral data}\label{app:symbols}
+
+We check the products at \(4481,11321\), the depths at
+\(2351,5791\) and the prediction at \(59471\).
+\small
+\subsection{Replaying the modular operators}
+
+\paragraph{Relative homology and the dimension bound.}\label{par:manin}
+Several checks use the same integral calculation at primes
+\(N\equiv11\bmod12\).
+Use Manin symbols indexed by bottom rows in \(\mathbf P^1(\F_N)\)
+as in \cite[Theorem 3.13]{Stein}. The order-two and order-three
+permutations are
+\[
+ (c,d)\mapsto(d,-c),\qquad(c,d)\mapsto(d,-c-d).
+\]
+The second cycles the edges of the triangle with vertices
+\(0,1,\infty\). Neither permutation has fixed points since
+\(N\equiv11\bmod12\). After orienting each paired edge, the
+triangle relations form a signed incidence matrix with one
+column for each edge and one row for each triangle. A spanning
+tree eliminates all but one of the triangle equations, the last
+being redundant. Thus there is no torsion to remove. The
+relative dimension is \((N+1)/6+1\).
+
+For the free edges \([s:1]\) use paths \(\{0,1/s\}\).
+Apply the \(p+1\) maps \(z\mapsto pz,(z+a)/p\) for \(0\le a<p\)
+and reduce by continued fractions. Fricke sends this path to
+\(\{\infty,-s/N\}\) and complex conjugation replaces \(s\) by
+\(-s\). Take simultaneous primary spaces by repeated
+preimages of zero under the shifted operators. Once the
+Eisenstein boundary is removed, a space of dimension \(2d\)
+bounds the dimension of the reduced Hecke action by \(d\).
+Indeed the projector lifts integrally, and characteristic-zero
+cuspidal homology has two copies per eigenform at prime level.
+The corresponding order thus has rank \(d\). If the shifts
+generate \(d\) independent matrices, the action is faithful
+after reduction. If they are also nilpotent, the selected
+algebra is local.
+
+\subsection{The operators at 4481 and 11321}\label{sec:realcheck}
+
+There is a separate numerical way to read six named
+operators, including those outside the chosen generators.
+The following table gives their elements in the two presentations.
+Together with the products in Theorem~\ref{th:real} it specifies
+their matrices by regular multiplication.
+\[
+ \begin{array}{c|cccccc}
+ N&T_2&T_3&T_7&T_{11}&T_{17}&T_{23}\\ \hline
+ 4481&1+t&b&1+a&1+a&c&0\\
+ 11321&1+t&0&1+p&q&1+t^2&r
+ \end{array}
+\]
+For example, the shift at 17 in the second row has zero cotangent
+class but is nonzero in the square of the radical.
+
+\paragraph{Finite calculation.}
+We used PARI/GP 2.15.4 modular symbols of sign \(+1\)
+(\texttt{msinit}, \texttt{mshecke}). Over characteristic zero
+the cuspidal part has the faithful action of the cusp Hecke
+algebra by the integration pairing \cite[Chs.~8--9]{Stein}.
+A lattice choice is essential for reduction. From a seeded
+integral vector \(u\) take \(v=(T_3-4)u\), killing the Eisenstein
+quotient. Form the \(\Z_2\)-span \(L\) of \(T_jv\) through
+\(\lfloor(N+1)/6\rfloor+1\), which suffices for the integral
+Hecke algebra by \cite[Theorem 9.23]{Stein}.
+The two cuspidal dimensions are 373 and 943. In integral
+coordinates obtained by dropping a coordinate on which the
+Eisenstein functional is odd, the Hermite computations modulo
+\(2^{256}\) give index valuations 27 and 71 respectively.
+If the index valuation of \(L+2^{256}\Z_2^g\) is \(e<256\),
+then \(2^e\Z_2^g\subset L+2^{e+1}\Z_2^g\), hence
+\(2^e\Z_2^g\subset L\) by Nakayama. Thus \(L\) has full rank.
+The map \(T\mapsto Tv\) onto \(L\) is injective since an operator
+killing \(v\) kills its spanning orbit. This gives the regular
+action after reduction.
+
+The program \texttt{check\_opening\_operators.py} takes the
+twelve commuting matrices for primes through 37. It selects the
+joint primary space by \(T_2=1\) residually and by testing the
+cubic for a root modulo each odd prime. Both primary spaces
+have dimension eight. On the first use the ordered words
+\(1,t,a,b,c,t^2,tb,ab\), and on the second use
+\(1,t,p,q,r,t^2,tq,tr\). Their restricted matrices are independent
+in each case. Thus the regular summand is a single local factor,
+since the generated algebra has a unique residual character and
+already fills its dimension. Expressing the six matrices in
+these bases gives the table. The program checks all 49 products
+of nonconstant basis elements in each case. The modular-symbol
+calculation relies on the PARI implementation. The arithmetic
+proof of Theorem~\ref{th:real} uses none of these matrices.
+
+\subsection{Two prime levels with trivial dyadic class}\label{sec:primecheck}
+Here we use the cubics of Section~\ref{sec:units} at \(5791,2351\),
+in the order displayed below.
+Here is a short check independent of the stored tables.
+On integral sign-plus modular symbols as in Section~\ref{sec:realcheck}
+reduce the Hecke matrices modulo 2. Intersect successive
+generalised eigenspaces for the indicated residues. On the
+final space take ranks of successive powers of \(T_3\) minus
+its residue, starting with power zero.
+\[
+ \begin{array}{c|c|c|c}
+ N & (T_2,T_3,T_5)\text{ used}&\text{dimensions}&\text{ranks}\\\hline
+ 5791&(1,0,1)&17,9,8&8,6,4,2,0\\
+ 2351&(1,1,\text{--})&7,6&6,4,2,0
+ \end{array}
+\]
+The script \texttt{check\_dyadic\_position.py} verifies these
+data. For both tests it checks that
+the basis evaluates integrally on the path generators with
+full column rank modulo 2. Thus it spans the lattice of integral
+symbols over \(\Z_2\), stable under all Hecke operators.
+The trace one at an odd prime excludes the Eisenstein
+line. The desired block cuts out a nonzero invariant direct
+summand by its integral idempotent. Its dimension equals the
+length by characteristic-zero multiplicity one on prime-level
+cuspidal symbols and preservation of rank under reduction.
+There are two equal Jordan blocks. A proper nonzero summand
+would have a single block of size \(b\), so the powers through
+degree \(b-1\) of the shifted operator would span the algebra
+of length \(b\). This contradicts Theorem~\ref{th:oct}.
+As a check of the presentation, put \(x=T_3-\bar T_3\).
+The ranks of \(ux^i\), starting with \(i=0\), are \(2,1,0\)
+at 2351 and \(3,2,1,0\) at 5791. In each case the matrices
+\[
+  1,x,\ldots,x^{r-1},\quad u,ux,\ldots,ux^{r-2},\quad T_2-1
+\]
+are linearly independent. Their number is the full length, so
+the action is faithful and the observed \(x^r=0\) holds in the algebra.
+
+\subsection{The prediction at 59471}\label{sec:59471}
+
+On 20 December 2026, before computing the symbols, we recorded
+the prediction by a relative norm calculation at revision
+\texttt{1287312c9a6e30be872df05912f0b4a95e8240c6}.
+With \(x=T_3+1,\ u=1+W_N\) it gives length eight and
+independent \(x^3,ux^2\). The check
+\texttt{check\_59471\_symbols.py} cuts out the full \(x\)-primary
+space of dimension \(16\) in \(9913\), removing the boundary
+where \(T_3=4\). The nilpotent shifts \(x,u,T_2+1\) give
+eight independent matrices \(1,x,x^2,x^3,u,ux,ux^2,T_2+1\),
+so the \hyperref[par:manin]{dimension bound} verifies the
+prediction. The further readings \(z=T_2+1+x^2\),
+\(T_5+1=0,\ T_7+1=x+x^2+x^3\) came from the action.
+
+\normalsize
+
+\paragraph{The prime sample.}\label{par:primesample}
+Kedlaya and Medvedovsky \cite[Table 2]{KM} aggregate systems
+at each level. The following counts instead use the 77 unique
+matches by level with the Kilford--Wiese prime file, under
+Theorem~\ref{th:primenormal}. Columns give half-length \(r\).
+\[
+\begin{array}{c|rrrrrr}
+ &2&3&4&5&6&7\\\hline
+ 135&35&0&0&0&0&0\\
+ 557&0&30&0&0&0&0\\
+ 117&0&0&8&2&1&1
+\end{array}
+\]
+All 77 have the predicted Hilbert function
+\((1,3,\underbrace{2,\ldots,2}_{r-2})\)
+(\texttt{check\_prime\_sample.py}). For the last row see the
+individual Hilbert symbols (\S\ref{par:quarticreplay}) in Section~\ref{ch:5}.

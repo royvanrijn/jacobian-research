@@ -1,0 +1,589 @@
+\setcounter{section}{9}
+\section{Minimal lifting at two}\label{sup:minimal}\label{group:p10}
+Let \(N>4\) be odd and squarefree. Take an absolutely irreducible
+\(\bar\rho:G_\Q\to{\rm SL}_2(k)\) of conductor \(N\) away from
+two, with \(k\) its finite trace field of characteristic two,
+trivial at two and with transvection inertia at every \(p\mid N\).
+Assume it occurs in the ordinary weight-two space of trivial
+character at level \(N\). Over \(W=W(k)\) take the full marked
+problem of Section~\xref{sec:deform}, with determinant cyclotomic,
+ramification confined to \(2N\infty\), inertia trace two at the
+level, finite flatness and both ordinary identities with variable
+unit at two. Put \(A=\mathcal T/2\).
+
+\begin{theorem}[Three socle classes without patching]\label{th:threeclasses}
+The framed dyadic ring is given by the \(2\times2\) minors of
+\([H\ J]\), where \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\),
+with traces \(-2,\alpha^{-1}-\alpha\) and reciprocity arguments
+\(-1,2\), respectively. It is finite free of rank four over a
+power series ring in four variables over \(W\).
+
+Choose a frame on the universal strict lift. Adjoin enough power series variables to the framed dyadic ring
+modulo two to obtain a surjection
+\(C\twoheadrightarrow\mathcal R/2\twoheadrightarrow A\). Put
+\(d=\dim C\). Take \(d\) elements \(f_i\) of the first kernel.
+The Koszul complex on \(f\), augmented to \(k\), gives a map
+\[
+  \operatorname{Ext}^d_C(k,C)\longrightarrow C/(f)
+                      \longrightarrow A .
+\]
+If its rank is three then \(\mathcal R\simeq\mathcal T\),
+\(A\) has type three and the number of minimal defining relations
+of \(A\) is \(e(A)+3\). For \(\mathfrak m_A^n=0\) it suffices to
+know the \(f_i\) modulo \(\mathfrak m_C^{n+1}\).
+\end{theorem}
+
+\begin{theorem}[Minimal comparison for nonsolvable image]\label{th:minimalns}
+With the same local conditions, suppose the residual image is
+nonsolvable, for instance \(A_5\). Then
+\[
+       \mathcal R\xrightarrow{\sim}\mathcal T,\qquad
+       \dim_k\soc A=3,\qquad
+          \#\text{ minimal relations of } A=e(A)+3 .
+\]
+There is no bound required on the tangent dimension. The proof
+uses finiteness of Khare--Wintenberger, modularity of Tung and
+adjoint Selmer vanishing of Newton--Thorne, all with patching
+in their proofs. For \(N=p\equiv3\bmod4\) the multiplicity is two.
+In the notation of \ref{th:a5prime} and \ref{prop:a5detect},
+\(b=a,\ e(A)=a+4,\ e(A/uA)=a+3\). Thus in that family
+unbounded embedding dimension is equivalent to unbounded
+relative class rank.
+\end{theorem}
+
+\paragraph{Two routes to equality.}
+At \(431\), coefficient duality detects all three classes in degree
+one. In \ref{th:minimalns} duality counts relations and finiteness
+makes them parameters. The seventeen systems of Corollary~\ref{cor:seventeen}
+have four generators, seven minimal relations and multiplicity two.
+For dihedral image the unrestricted count allows one extra relation.
+With a real transvection Theorem~\ref{th:realderived} explains how the tame signs remove it.
+Finiteness is still needed.
+
+\paragraph{Modularity lifting.}
+Under either theorem, a lift to the integers of a finite extension
+of \(\Q_2\) satisfying the conditions compatibly on all finite
+reductions gives a point of the full order after coefficient
+extension. Its traces identify it with a weight-two newform of
+level \(N\), trivial character and prescribed ordinary root.
+The integral comparison also treats lifts to rings with nilpotents.
+
+\subsection*{Proofs}
+
+The two theorems use the same local calculation. In the first,
+three classes certify integral equality even when the image is
+dihedral. In the second, a relation count and a finiteness theorem
+supply the entire special fibre without any Hecke calculation.
+Keeping the unit is important. Over a field of characteristic zero
+one can divide by two to recover it. Over the residue field one
+can change it without changing the representation.
+
+Snowden \cite[\S\S3--5, especially Proposition 5.1.1]{SnowMin}
+uses an extra Frobenius root and passes from local Cohen--Macaulay
+rings to integral comparisons. His matrix calculation in \S3
+assumes characteristic different from two. We compute the marked
+finite flat ring directly and include the real place in the count.
+For the passage through the generic fibre compare Allen
+\cite[\S4.6]{AllenWatkins}, whose integral theorem has different
+dyadic hypotheses.
+
+\subsection{The four local basis elements}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:threeclasses}
+\begin{proof}[\textbf{\ref{th:threeclasses}\quad Three socle classes without patching}]
+Take \(\tau\) in inertia over \(-1\) and \(F\) an arithmetic
+Frobenius over \(2\). Thus \(\chi(\tau)=-1,\ \chi(F)=1\).
+First treat the dyadic problem in a fixed basis. It is
+represented by the local version of the intersection of ideals
+in Section~\xref{sec:deform}, starting from the framed ring with
+one extra variable \(t=\alpha-1\). Write \(D\) for the quotient
+of the formal power series ring over \(W\) in \(t\) and six
+entries of two matrices by the minors in the statement. In each
+matrix use the prescribed trace to eliminate entry \(22\).
+
+There is a surjection from \(D\) to the framed ring. Indeed
+\(\det H=\det J=0\) and the ordered equation
+\((H+2I)J=0\) says \(\operatorname{adj}(H)J=0\), giving the
+four mixed minors. For generation, a framed tangent at two is
+an additive matrix character with trace zero and a change of
+unit. By the finite flat test (Lemma~\xref{lem:flattest}) each
+binary coordinate is a unit character. The classes of \(-1,5\)
+are distinguished by evaluation on \(\tau,F\), so the entries
+and \(t\) detect every tangent. Complete Nakayama gives the
+surjection.
+
+\emph{The size and integrity of the matrix ring.}
+Use the four parameters
+\[
+               t,\quad H_{12},\quad J_{21},\quad H_{21}-J_{12}.
+\]
+After killing them and two, the matrices become
+\[
+ \begin{pmatrix}a&0\\c&a\end{pmatrix},\qquad
+ \begin{pmatrix}b&c\\0&b\end{pmatrix}.
+\]
+Their minors generate \((a,b,c)^2\). Thus \(1,H_{11},H_{21},J_{11}\)
+span \(D\) over the indicated four-variable ring. We verify
+independence and at the same time prove that \(D\) is a domain.
+
+In \(W[[t,u,v,s]]\) conjugate
+\[
+ \begin{pmatrix}-2&u\\0&0\end{pmatrix},\qquad
+ \begin{pmatrix}\alpha^{-1}-\alpha&v\\0&0\end{pmatrix}
+ \quad\text{by}\quad
+ \begin{pmatrix}1&0\\s&1\end{pmatrix}
+\]
+with this last matrix on the left. The common image line
+gives a map out of \(D\). Reduce modulo two and take initial
+forms in \(t,u,v\), keeping \(s\) in the coefficients. The
+four parameters have initial forms \(t,u,v s^2,u s^2+v\).
+The proposed basis has initial forms \(1,us,us^2,vs\).
+Put \(w=u s^2+v,\ y=v s^2\). Over \(k(t,u,w)\), \(s\)
+is transcendental and \(y=u s^4+w s^2\) has degree four in
+\(s\). Hence the parameters are independent and
+\[
+             [k(t,u,w,s):k(t,u,w,y)]=4 .
+\]
+Indeed the powers \(1,s,s^2,s^3\) are independent by degrees
+modulo four after clearing denominators in \(y\). Since
+\(vs=ws+us^3\), the four initial basis elements are independent
+over the smaller field. Taking the least total order in any
+putative relation, counting the last three basis vectors with
+order one, proves injectivity on their span modulo two.
+Cancelling common powers of two in the target proves it
+integrally. This gives both assertions and shows that \(D\)
+is Cohen--Macaulay of type three.
+
+\emph{Why no other dyadic equation is missing.}
+Forget the mark on the framed ring. The kernel from the
+unrestricted fixed-determinant framed ring vanishes on all
+crystalline points of weights \(0,1\) with determinant \(\chi\).
+In fact Khare--Wintenberger \cite[Lemma 3.5, \S3.2.2 and
+Proposition 3.6]{KhWII} give the ordinary form in this
+residually trivial case. The unramified quotient supplies the
+unit and both identities. Every stable lattice is Barsotti--Tate
+by \cite[Theorem 2.2.1]{Liu5}, so all its finite reductions
+qualify. The closure of these points in the unmarked space has
+relative dimension four by the same Proposition 3.6. The marked
+ring is finite over the image of the unmarked ring since
+\(\alpha^2-\Tr\rho(F)\alpha+1=0\). Thus it has dimension at
+least five. The domain \(D\) has dimension five, so its
+surjection is an isomorphism. The same dimension argument
+shows that the marked crystalline points are dense: take
+the quotient by their common kernel. Its unmarked image is
+exactly the crystalline closure. In particular \(D\) is finite
+over that closure and agrees with it after inverting two, since
+\[
+            2\alpha=\Tr((\rho(\tau)+I)\rho(F)).
+\]
+This argument uses dimensions only after proving integrality
+of the source. It identifies the functor on Artinian rings.
+
+\emph{The other local factors.}
+At \(p\mid N\) put \(P=\rho(\tau_p)-I\). By the
+tame mark calculation (Lemma~\xref{lem:tamemark}), for fixed \(y\)
+with \((Py,y)\) a basis, choose the two entries of \(Py\),
+the upper Frobenius entry in this basis, and \(U_p\) with
+\(U_p^2=1\). Indeed \(P^2=0\) fixes \(P\) in the basis, and
+Frobenius has diagonal \(pU_p,U_p\). These choices also suffice
+by the tame relation. Thus the framed ring is a power series
+ring in three variables over \(W[C_2]\).
+
+At infinity \(c^2=1,\det\rho(c)=-1\) are equivalent to trace
+zero and determinant \(-1\), by Cayley--Hamilton. At a
+transvection one off-diagonal entry is a unit and this gives a
+smooth ring in two variables. At the identity the ring is
+\(W[[a,b,c']]/(a^2+2a+bc')\), with \(1+a\) the first diagonal
+entry. These factors are flat complete intersections. In both
+cases the relative dimension is two.
+
+Let \(S\) consist of \(2,\infty\) and the primes of \(N\).
+The completed local product over \(W\) has relative dimension
+\(3|S|\). It is Cohen--Macaulay of type three. Indeed it is
+finite free over the product of the parameter rings, and
+reduction by two and the parameters tensors the four-dimensional
+algebra above with algebras of type one. For the real scalar
+case use \(b,c'\) as parameters. Adding formal variables does
+not change the type.
+
+\emph{The two surjections.}
+Use one global frame. Impose the local conditions by base change, including the unit
+at two. The constrained ring
+is the completed tensor product of the unrestricted global
+ring with the product of the conditions over the unrestricted
+local base. All local frames are obtained by restricting the
+same representation. Choose three matrix entries transverse to
+conjugation and fix them at lifts of their residual values.
+They exist by the scalar centraliser. At each small extension
+the three independent coboundary coordinates give a unique
+adjustment modulo scalar conjugation. This identifies the
+slice with the strict deformation functor. Thus adding generators
+to the local base and taking a quotient gives \(\mathcal R\).
+
+The map to the full Hecke order follows as in the construction
+of Theorem~\xref{th:comparison}. Conductor \(N\) forces newness
+at each level prime. Absolute irreducibility gives the integral
+matrix representation over the trace ring. The tame operators
+are recovered there. On ordinary eigenlines the unit is the
+unramified quotient value, and \(T_2=\alpha+2/\alpha\).
+The identities pass to the torsion-free order. Its rank-two
+lattice over the order, regarded over \(\Z_2\), has crystalline
+rational representation of weights \(0,1\), so \cite[Theorem
+2.2.1]{Liu5} gives finite flatness on finite quotients.
+This gives the second surjection including the mark.
+For a larger finite residue field the same slice gives
+unramified base change. Indeed a normalised lift over an
+Artin ring with enlarged residue is defined over the subring
+generated by its entries and mark over \(W\), with residue
+\(k\). Flatness descends by submodule closure and ascends
+by taking a quotient of a finite direct sum. The localised
+Hecke order extends by scalars at the chosen embedding.
+
+\emph{Testing three classes.}
+For \(C\) keep only the dyadic factor modulo two and adjoin
+variables surjecting onto the remaining generators. Choose any
+representative of the universal strict class for the frame.
+The tame and real equations can be included among the relations. It is Cohen--Macaulay of dimension \(d\) and
+type three. Write \(I=\ker(C\to A)\). Lift the augmentation of
+the Koszul complex \(K(f)\) to a free resolution of \(k\)
+over \(C\) and dualise into \(C\). In degree \(d\) this gives
+the stated map, independent of the lift up to homotopy. Its
+image in \(A\) lies in the socle since the source is killed
+by the maximal ideal.
+
+If \(f\) is a system of parameters it is a regular sequence.
+In this case the first arrow identifies the source with the
+socle of \(C/(f)\). Indeed the dual Koszul complex has single
+cohomology \(C/(f)\) in degree \(d\). By derived adjunction
+\(\operatorname{Ext}^d_C(k,C)=\operatorname{Hom}_{C/(f)}(k,C/(f))\),
+with the arrow induced by \(C/(f)\to k\). Every nonzero ideal
+of this Artin ring meets the socle. Thus rank three forces
+\(I=(f)\), proving the comparison by the
+integral comparison lemma (Lemma~\xref{lem:integral}).
+
+Here is why one need not even check that \(f\) is a system
+of parameters. Let the tuple \(x\) generate \(\mathfrak m_C\). Changing
+the tuple to \(f+Mx\), with entries of \(M\) in \(I\), gives
+the same map into \(A\). Compare both Koszul complexes to
+\(K(f,x)\) by the inclusions on degree-one generators with
+coefficient matrices \((1,0)\) and \((1,M)\) in row notation.
+Both compositions with a single lift to the free resolution
+compute the required map. After dualising and reducing to \(A\)
+the maps agree. This also proves the precision assertion since
+\(\mathfrak m_C^n\subset I\). In particular one may compute
+relations in \((\mathcal R/2)/\mathfrak m^{n+1}\) and use
+any representatives in \(C\): each differs from a genuine
+relation by an element of \(\mathfrak m_C^{n+1}\).
+
+Perturb the \(f_i\) successively in \(\mathfrak m_C^{n+1}\)
+to parameters \(g_i\). At each step avoid the nonmaximal
+minimal primes of the preceding cut. For a prime containing
+\(f_i\) choose a term outside that prime, in all the others
+and in \(\mathfrak m_C^{n+1}\). Such a term exists by
+incomparability. Adding the sum of these terms avoids every
+prime, also over a finite field. Rank three now gives
+\(I=(g)\). Since \(g-f\) has entries in \(\mathfrak m_C I\),
+Nakayama gives \(I=(f)\) as well. Conversely
+if \(I=(f)\) the map has rank three.
+
+\emph{Counting minimal relations.}
+Write \(C=P/J_0\) with \(P\) a power series ring in \(d+3\)
+variables. The six minors minimally generate \(J_0\):
+the linear cut used above takes them to a basis of the six
+quadrics in three variables. Lift \(f\) to \(P\). Since the
+tuple is regular modulo \(J_0\), its Koszul syzygies give
+\((f)\cap J_0=(f)J_0\): subtract lifts of the Koszul
+syzygies from the coefficients of a combination in \(J_0\).
+Thus the six generators remain minimal upon adjoining the
+\(d\) relations, which are minimal modulo \(J_0\). Eliminating
+each independent linear part removes one variable and one
+relation, leaving an excess of three.
+\end{proof}
+
+\paragraph{The test at \(431\).}
+Use only \(C=D/2\). The three independent dyadic linear
+coordinates \(h,b,x\) of Theorem~\xref{th:elementary} span
+the cotangent space of \(\mathcal R/2\): the unit rows
+bound its dimension by three including the mark, while the
+automorphic lower bound forces the length-four quotient with
+radical square zero. More explicitly the six initial
+quadrics there span all quadrics in the three coordinates,
+and the off-diagonal readings and scalar entries
+of \(H,J\) together detect them. Thus \(C\) surjects.
+Take four elements of its kernel lifting a basis of the
+linear relations on the seven entries including the mark.
+After this cut the six minors still kill all quadrics in the
+associated graded ring. Hence the cut is a parameter quotient
+of length four. Its three socle classes map to the span of
+\(h,b,x\) on forms. This uses precisely the row and lower
+bound calculations of the elementary case.
+More generally coefficient duality lets one test the three
+classes against three forms irrespective of the block length.
+Using relations known only on forms would give no upper bound.
+
+\subsection{Removing the tangent bound for nonsolvable images}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:minimalns}
+\begin{proof}[\textbf{\ref{th:minimalns}\quad Minimal comparison for nonsolvable image}]
+The first step counts equations. The second proves that they
+cut in the expected dimension. Only then can we recover the
+integral ring from its generic fibre.
+
+\emph{Relative equations.}
+Put \(M=\operatorname{ad}^0\bar\rho\),
+\(\eta=\dim_k H^0(\Q,M^\vee(1))\).
+Use one global frame and put \(S=\{2,\infty\}\cup\{p:p\mid N\}\).
+Over the unrestricted fixed-determinant framed local base
+the unrestricted global framed ring has a presentation with
+\(g\) variables and \(r\) relations satisfying
+\[
+                        g-r\ \ge\ 3(1-|S|)-\eta .
+\]
+We give the count to highlight the possible extra equation.
+Compare \cite[\S4.2, Lemma 4.6]{KhWII} with independent frames.
+Take \(g\) to be the kernel dimension on restricting global
+\(Z^1(M)\) to the sum of the local \(Z^1(M)\). The relation
+number is bounded by the cokernel dimension on these cocycles
+plus the kernel dimension on restriction in \(H^2(M)\).
+Indeed, in a small extension with prescribed local lifts,
+lift the global matrices with their determinant, possible by
+smoothness of determinant. The multiplication errors give the
+second-cohomology obstruction, locally zero. After correcting
+it the discrepancies with the local lifts are cocycles, taken
+modulo restrictions of global cocycles. These two linear tests
+bound the number of relations. Explicitly, in a minimal relative
+presentation with kernel \(L\) and ambient maximal ideal
+\(\mathfrak n\), apply them to the extension with kernel
+\(L/\mathfrak n L\), cutting also by a sufficiently high power
+of \(\mathfrak n\) so the kernel is unchanged by Artin--Rees.
+First take the kernel of the first test on one-dimensional
+pushouts, then apply the second there. No nonzero functional
+passes both: changing lifted variables by the small kernel
+cannot alter any relation, by relative minimality.
+
+By Poitou--Tate, restriction in \(H^2\) has cokernel dimension
+at most \(\eta\). For \(h^i=\dim H^i(M)\) use
+\(\dim Z^1=3-h^0+h^1\). The truncated Euler characteristics
+\(h^0-h^1+h^2\) globally and locally sum as follows
+\cite[I, Theorems 2.8, 4.10 and 5.1]{MilneADT}:
+\[
+ \chi_{\Q,S}=h^0_\infty-3,\qquad
+ \chi_2=-3,\qquad \chi_p=0\ (p\mid N),\qquad
+ \chi_\infty=h^0_\infty .
+\]
+For the last equality use periodicity in positive degrees
+at the real place. Subtraction gives the bound.
+
+Here \(M^\vee(1)\) is the space of all matrices modulo scalars.
+An invariant class is represented by a matrix whose conjugates
+differ from it by an additive scalar character. By
+\cite[Lemma 4.3(2)]{KhWII} this space of invariants is zero
+for nonsolvable image. Indeed the projective image is
+\({\rm SL}_2(\F_{2^j})\), \(j>1\), which is perfect, so the
+character vanishes and the matrix is scalar.
+Base change to the local rings of \ref{th:threeclasses} keeps
+the same equations. Fixing the frame adds three. We have
+at most \(g+3|S|=d\) equations over a Cohen--Macaulay base
+of relative dimension \(d\) and type three.
+
+\emph{Finiteness and torsion.}
+Khare--Wintenberger \cite[Theorem 10.1]{KhWII} applies to the
+unmarked local closures with signs fixed. The residual image
+is nonsolvable, the determinant is cyclotomic, and the trivial
+restriction at two has weight two. Use their crystalline ring
+of Proposition 3.6 at two, the odd ring at infinity and
+\S3.3.4 with unramified character of value \(+1\) at each
+level prime. The latter is exactly the \(U_p=1\) ring:
+transvection inertia gives the basis above, and all such lifts
+have the indicated triangular form. Conversely that triangular
+form has inertia trace two and the prescribed quotient, and
+the explicit fixed-sign ring is smooth, so its points are dense.
+The real ring likewise gives the odd closure. In the scalar
+case its displayed equation gives a flat ring with smooth
+generic fibre. Thus no reduction of a global deformation ring
+has been inserted.
+
+The dyadic ring is finite over its unmarked closure by
+\ref{th:threeclasses}. Adjoining its generator is finite also
+globally: with a fixed global frame on the slice this is just
+base change by the finite local algebra. Equivalently, the
+underlying unmarked representation factors through the
+unmarked problem, and only the integral element \(\alpha\)
+remains to be adjoined. Hence \(\mathcal R/(U_p-1:p\mid N)\)
+is finite over \(W\). In \(\mathcal R/2\) each removed shift
+squares to zero. The filtration by their ideal gives finiteness
+of this whole special fibre, hence of \(\mathcal R\).
+
+Put the tame and real factors in power series coordinates
+over the dyadic ring. Each tame factor adds four variables
+and one equation. The real factor adds two variables, or
+three and one equation. Thus each additional hypersurface
+increases the ambient relative dimension and the equation
+count by one. Redefine \(d\) to be this ambient relative
+dimension. The equations together with two now cut out a zero-dimensional
+quotient of a local ring of dimension \(d+1\). There must be
+exactly \(d\) equations, and together with two they are a
+regular sequence. In particular \(\mathcal R\) is flat over
+\(W\) and its special fibre has type three. The count in
+\ref{th:threeclasses} gives the excess of three relations. This also explains
+why the rank test of \ref{th:threeclasses} uses precisely three
+classes for a minimal relative presentation.
+
+\emph{Generic points and tangents.}
+Every geometric point in the generic fibre gives a continuous
+irreducible odd representation, crystalline at two with weights
+\(0,1\). Here we use the identification with the crystalline
+closure after inverting two. By \cite[Theorem A]{Tung} it is
+modular up to twist. As in Section~\ref{ch:12}, the twist is
+de Rham by the Hom representation, the weight difference forces
+weight two, and the determinant makes the twist finite order.
+Absorb it in the newform. By \cite[Theorem 1]{Saito} and
+\cite[Theorem 3.1(d)]{DDT} the level is prime to two and
+exactly \(N\): inertia is unipotent at the level primes and
+nontrivial even after reduction. The unramified quotient at two
+determines the ordinary refinement (its unit value is recovered
+by the trace formula above). Thus every point comes from
+\(\mathcal T\).
+
+We must exclude nilpotents at these points. Over a finite
+coefficient field extension of \(\Q_2\) a dual-number tangent
+gives a class in \(H^1(\Q,\operatorname{ad}\rho)\).
+The class detects the tangent since the mark is recovered
+and absolute irreducibility fixes the normalised frame.
+At \(p\mid N\) the inertia representation is constant up to
+conjugation by the basis \((Py,y)\). Hence the class is
+unramified there, as it is at the other odd primes.
+
+At two the idempotent \((I-\rho(\tau))/2\) cuts out a free
+line over the dual numbers. The two orders of the identity
+with one argument \(\tau\) give the action \(\chi\psi^{-1}\)
+on this line and \(\psi\) on the quotient. Regarded as
+representations over the coefficient field both are crystalline,
+being unramified up to a Tate twist. For the Hom from the
+quotient to the line the four constituents are
+\(\chi\psi_0^{-2}\), where \(\psi_0\) denotes the specialised
+character. We have \(\psi_0(F)^2\ne1\): otherwise
+\(a_2=\pm3\), contradicting the Weil bound
+\cite[Th\'eor\`eme 8.2]{DelWeil}. Thus \(H^0,H^2\) vanish
+for this Hom, by local duality. Its \(H^1\) has dimension
+four, as does \(H^1_f\) by the Bloch--Kato dimension formula
+\cite[Corollary 3.8.4]{BKMin}, since all four weights are
+cyclotomic. Every such extension is crystalline. In particular
+the tangent, viewed as a self-extension of the point, is finite
+at two.
+
+The point is non-CM since its residual image is nonsolvable.
+Newton--Thorne \cite[Theorem B(1)]{NTAdj} now kills the global
+class. The finite generic fibre is therefore reduced at every
+geometric point. The surjection to \(\mathcal T\) is an
+isomorphism after inverting two and its kernel vanishes by
+flatness.
+
+For prime \(p\equiv3\bmod4\) the effective diamond group has
+odd order. Thus the local full block upstairs is the
+trivial-character block, and \cite[Situation 1.1(II),
+Corollary 4.2]{Wmult} gives \(2M-1=3\). In
+\ref{th:a5prime} the entire deformation tangent now occurs on
+forms, including its fixed-sign subspace. This gives both
+embedding dimensions and \(b=a\) in \ref{prop:a5detect}.
+The inequalities \(a\le d\le 2a+1\) of \ref{th:a5prime},
+with \(d\) now denoting half the class-rank difference, give
+the assertion about growth.
+\end{proof}
+
+\paragraph{The boundary.}
+For odd-order dihedral induction, in a rotation basis the
+diagonal matrix unit modulo scalars is invariant. Rotations
+force every invariant to be diagonal, so \(\eta=1\). The
+unrestricted count allows one extra equation. For a real
+transvection Section~\ref{sec:beforegluing} removes it by varying the tame signs.
+Theorem 10.1 of \cite{KhWII} still requires nonsolvable image. The test in
+\ref{th:threeclasses} uses neither that count nor finiteness.
+The sign and chain arguments of Sections~\xref{ch:4} and~\xref{ch:5}
+give other ways of proving integral equality in this case.
+The general dihedral comparison remains open here.
+
+\clearpage
+\subsection{Three resolutions from one dyadic ring}
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:univbetti}
+\begin{proof}[\textbf{\ref{th:univbetti}\quad Three resolutions at minimal level}]
+\emph{Two parameter quotients.}
+In \ref{th:threeclasses} the rank test gives \(A=C/(f)\)
+with \(f\) a regular sequence of length \(d=\dim C\).
+In \ref{th:minimalns} put the tame and real hypersurface
+equations among the global equations as above. The sequence
+consisting of two followed by those \(d\) equations is regular.
+Reducing first by two therefore gives the same description.
+Here \(C\) is the dyadic ring modulo two with formal variables
+adjoined, and \(A\) is the actual Hecke special fibre by the
+integral comparison in each case.
+
+Kill the extra variables instead, together with
+\(t,H_{12},J_{21},H_{21}-J_{12}\). These \(d\) elements are
+regular by the free basis in \ref{th:threeclasses}. They give
+\[
+                  E=k[a,b,c]/(a,b,c)^2 .
+\]
+Thus \(\mathcal P(A)=\mathcal P(C)=\mathcal P(E)\) by
+\cite[Theorem 6.1]{AHS} with the normalisation of Section~\ref{ch:13}.
+This uses the actual embedding dimensions, even for equations
+with independent linear parts. Over \(E\) the first kernel of
+\(E\to k\) is \(k^3\), so \(P_k^E=1/(1-3z)\). Both endpoints
+have depth zero, giving the first formula. The change of level
+formula in Section~\ref{ch:13} gives it for every indicated \(R\).
+Subtracting \(\binom{e}{2}\) from the quadratic coefficient
+as in that section gives \(e+3\) relations.
+
+\emph{The dual.}
+The residue-field theorem alone would not compute this series.
+For an Artin ring \(R\) here, duality over \(k\) identifies the
+dual of \(\operatorname{Tor}_i^R(k,R^\vee)\) with
+\(\operatorname{Ext}^i_R(k,R)\). For either parameter quotient
+\(S=A,E\), the dual Koszul complex and adjunction give
+\[
+        \operatorname{Ext}^i_S(k,S)
+            \simeq\operatorname{Ext}^{i+d}_C(k,C).
+\]
+Over \(E\) the dual needs three generators, since the socle
+of \(E\) has dimension three. Its minimal cover has kernel of
+dimension \(3\cdot4-4=8\), killed by the radical. This gives
+\(3+8z/(1-3z)\). For a cut by an exact zero-divisor \(x\) on
+a ring \(L\), the alternating resolution gives
+\(\operatorname{Ext}^{>0}_L(L/xL,L)=0\) and
+\((0:x)\simeq L/xL\). The same adjunction now has shift zero.
+The two regular cuts comparing an old root to its base have
+the same shift one. Thus every step of the change of level
+argument preserves the dual series.
+
+\emph{Cohomology.}
+Write \(V=H_\varnothing/2H_\varnothing\).
+Use the fixed-character passage in the proof of Theorem C
+at the base level. It only uses ordinarity, absolute irreducibility,
+odd squarefree level and residual unramifiedness at two. It gives
+\[
+                        0\to A\to V\to A^\vee\to0 .
+\]
+The matrix units there make \(V\) a sum of two isomorphic
+\(A\)-modules. Its minimal generator count is therefore even.
+It lies between three and four by the sequence, hence equals
+four. By the modified pairing this gives full multiplicity
+two. Also \(k\otimes_A A\to k\otimes_A V\) is injective. The Tor sequence gives the same positive Betti
+numbers for \(V\) and \(A^\vee\). Reducing by two preserves
+the Betti numbers of the integral lattice since two is regular
+on the order and on the lattice. Now apply Theorem~\ref{th:cohraise}
+to the mixed projections. No assertion about a further sign
+quotient of the cohomology lattice is needed.
+\end{proof}
+
+\paragraph{A check in three embedding dimensions.}
+In the dyadic ring modulo two set \(t=H_{21}-J_{12}=0\).
+With \(x=H_{12},\ y=J_{21}\), impose \(x^i=y^j=0\). The
+matrix of minors comes from
+\(\left(\begin{smallmatrix}a&x&b&c\\ c&a&y&b\end{smallmatrix}\right)\).
+The free basis gives length \(4ij\). These are local models.
+The first five free ranks for \(k\) at \((i,j)=(1,1),(2,1),(2,2)\)
+are respectively
+\[
+ (1,3,9,27,81),\qquad (1,4,13,40,121),\qquad (1,5,18,58,179).
+\]
+The dual has ranks \(3,8,24,72,216\) in all three cases.

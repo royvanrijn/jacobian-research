@@ -1,0 +1,186 @@
+\section{Introduction}\label{intro:II}
+\paragraph{An integral question about old and new forms.}
+A newform at level \(Nq\) can be congruent to a form coming from
+level \(N\). Over the fraction field the two spaces are disjoint.
+The congruence asks how they meet in an integral lattice. With two
+new primes we can first require newness at one and then oldness at
+the other. What ensures that no integral relation disappears when we
+reverse the calculation?
+
+Take \(N\) odd and squarefree. Fix a full ordinary weight-two
+\(\Gamma_0(N)\) block at two with absolutely irreducible residual
+representation unramified at two. Add a finite set \(Q\) of primes
+away from \(2N\) with residual trace zero. Write \(T\) for the full
+integral order at the raised level, retaining all original operators
+and \(U_q\equiv1\) for \(q\in Q\).
+
+At a transvection prime define \(\delta_q=U_q^2-1\).
+Let \(b_q\) generate the ideal of entries of the inertia differences,
+as in Theorem C. The ideal is intrinsic. One does
+not need a canonical generator.
+
+Newness is imposed by \(\delta_q=0\). Oldness is imposed by
+\(b_q=0\). The arithmetic assertion is that each element generates the
+whole annihilator of the other, integrally and modulo two.
+
+In the setting of Theorem C, at most one added Frobenius may be
+scalar. Newness there can be required first. The exact pairs at the
+remaining primes survive the successive cuts.
+
+\subsection{Why the equations compose}\label{intro:exact}
+For one pair write \(b=b_q\) and \(\delta=\delta_q\).
+The equalities \((0:b)=(\delta)\) and \((0:\delta)=(b)\) give the
+two-periodic exact complex
+\[
+  \cdots\longrightarrow T\xrightarrow{b}T
+  \xrightarrow{\delta}T\xrightarrow{b}T\longrightarrow\cdots.
+\]
+In particular multiplication by \(b\) identifies the quotient
+\(T/(\delta)\) with the ideal \((b)\) inside \(T\). This last
+identification is useful when counting the socle.
+
+\paragraph{A proof that type survives.}
+Work over the residue characteristic in a finite local algebra \(R\),
+and assume the exact pair survives there. The socle is the subspace
+annihilated by the maximal ideal \(\m\). Since \(\delta\in\m\),
+\[
+ \operatorname{soc}(R)\ \subseteq\ (0:\delta)=(b).
+\]
+Consequently the submodule \((b)\) has exactly the socle of \(R\).
+The isomorphism \(R/(\delta)\simeq(b)\) identifies this subspace
+with the socle of the new quotient. Interchanging \(b\) and \(\delta\)
+does the same for the old quotient. Repetition proves equality of
+types as long as exactness persists.\proofend
+
+For disjoint \(O,J\subseteq Q\) consisting of transvection primes, the
+arithmetic identification in Theorem C gives the order old at \(O\)
+and new at \(J\) as
+\[
+       T/\big((b_q)_{q\in O}+(\delta_j)_{j\in J}\big).
+\]
+The independence of the order of the cuts is now visible in the ideal.
+
+\paragraph{Comparison with earlier sign results.}
+Le Hung and Li \cite[Theorem 2.9]{LHL} prescribe signs for
+elliptic curves under Assumption 2.1(1--4). At odd conductor
+(4) excludes trivial restriction at two. Theorem C allows this
+restriction and non-elliptic systems, requiring nonidentity Frobenius
+at all but one added prime. The one-prime result
+(Lemma~\ref{lem:newquot}) applies even without ordinarity.
+
+\paragraph{A failure at 41.}
+At \(431\cdot41\) the full algebra has dimension 52 and type three.
+Its new quotient has dimension 44 and type nine. Here the annihilator
+of \(\delta_{41}\) needs three generators. A single complementary
+element could never account for this change in type.
+
+\subsection{What it costs to separate the signs}\label{intro:lattice}
+The presence of all sign patterns leaves another question. How large
+is the quotient of the integral lattice by the sum of its rational
+sign spaces intersected with that lattice?
+
+Let \(G=(\Z/2)^m\), let \(\mathcal O\) be an unramified dyadic
+coefficient ring and start with \(L=\mathcal O[G]\). Each character
+\(\chi:G\to\{\pm1\}\) gives a primitive integral vector
+\(\sum_{g\in G}\chi(g)g\). These generate the respective eigensublattices,
+since their coordinates are units. For one involution their inclusion
+matrix in the group basis is
+\[
+             \begin{pmatrix}1&1\\1&-1\end{pmatrix}.
+\]
+Subtract the first row from the second and then the first column
+from the second. Changing a sign gives diagonal entries \(1,2\).
+For \(m\) involutions the character matrix is the tensor product of
+\(m\) copies of this matrix. Tensoring the invertible row and column
+operations gives elementary divisors \(2^i\) with multiplicity
+\(\binom mi\).
+
+\paragraph{The Fricke correction.}
+In the odd-order dihedral setting of Theorem D, start at a level
+\(N\) as in Section~\xref{sec:negative} and add \(t\) inert primes. Take all original
+and added signs on the simultaneous new lattice. Put
+\(m=\omega(N)+t\). The arithmetic theorem identifies the lattice
+with \(a>0\) regular copies for all \(m\) signs and \(d\) copies
+regular for a complement of the original Fricke involution. On
+the latter copies that involution acts by one prescribed sign.
+Applying the preceding calculation separately to these summands gives
+\[
+ \frac{L}{\sum_\chi L^\chi}\ \simeq\
+ \bigoplus_{i=1}^{m}(\mathcal O/2^i\mathcal O)^{
+      a\binom mi+d\binom{m-1}i}.
+\]
+The term at \(i=m\) has multiplicity \(a\). Thus the exact exponent
+is \(2^m\) even though each involution separately costs only a factor
+of two.
+
+\subsection{Two generators for every prime}\label{intro:growth}
+Fix either embedding of the \(A_5\) system at \(212651\) over
+\(\F_4\). Theorem E selects a sequence of transvection primes starting
+with \(631\) and \(3319\). For any finite subset of \(t\) primes the
+full special fibre and the reduction of the simultaneously new order
+have the following invariants.
+\begin{center}
+\begin{tabular*}{.96\linewidth}{@{\extracolsep{\fill}}rrrr@{}}
+\toprule
+\textbf{Raises}&\textbf{Generators}&\textbf{Relations}&\textbf{Full multiplicity}\\
+\midrule
+0&4&7&2\\
+1&6&9&2\\
+2&8&11&2\\
+\(t\)&\(4+2t\)&\(7+2t\)&2\\
+\bottomrule
+\end{tabular*}
+\end{center}
+One direction per prime is the sign mark. The other is an independent
+ramified deformation. Fixing every new sign removes \(t\) directions
+and leaves the second contribution intact. The minimal comparison
+and resolution theorem give the relation count. For embedding
+dimension \(e\), the residue-field series is
+\[
+       P_k(z)=\frac{1}{(1-3z)(1-z)^{e-3}}.
+\]
+Its first coefficient records \(e\). Its quadratic coefficient is
+\(\binom e2+e+3\), the sum of \(\binom e2\) Koszul relations and
+\(e+3\) minimal defining relations.
+
+\paragraph{What stays fixed.}
+The image, the original representation and its full multiplicity
+remain fixed. The conductor varies. This leaves the prime-level
+boundedness question of Kilford and Wiese \cite[Question 1.9]{KW} open. At prime conductor
+in the indicated icosahedral family the corresponding test is instead
+\(e=4+m_V\), where \(m_V\) counts the adjoint plane in the largest
+semisimple quotient of the residual field's ordinary class group
+modulo two after scalar extension.
+
+The seventeen fields in Corollary~\ref{cor:seventeen} illustrate the
+distinction. The class calculation and minimal comparison give four
+generators and multiplicity two at all seventeen levels. The elementary
+column test certifies multiplicity two at fourteen of them without
+using the minimal comparison.
+
+\paragraph{The first step beyond four.}
+There is a shorter class group test for this prime-level family.
+Take the fixed field \(M\) of the normalizer of a Sylow \(5\)-subgroup
+and write \(\rho_M\) for the ordinary binary class rank. Theorem~\ref{th:sextic}
+gives \(e(A)=4+\lfloor\rho_M/2\rfloor\). One need only distinguish
+the adjacent pairs of ranks. At \(p=1\,628\,697\,788\,147\) the
+bounds \(2\le\rho_M\le3\) give five generators and eight minimal
+relations, with multiplicity still two (Theorem~\ref{th:five}).
+This proves no unboundedness assertion at prime level.
+
+\paragraph{Plan of the paper.}
+Theorem~\hyperref[th:branches]{C} describes the simultaneous quotients.
+Theorem~\hyperref[th:signlattice]{D} determines their integral sign
+lattices under the dihedral hypotheses. Theorem~\hyperref[th:icosagrowth]{E}
+concerns an icosahedral system. For the structural input see Paper I,
+Sections~\xref{ch:2}--\xref{ch:4}. In this paper Sections~\ref{sec:cut}
+and~\ref{sup:minimal} give two ways to establish integral comparison.
+The first uses explicit trace readings. The second applies at minimal
+level with nonsolvable image and has no bound on tangent dimension.
+Sections~\ref{sup:cohomology} and~\ref{sup:unified} explain the corresponding
+cohomology and class group calculations.
+
+For comparison with these integral results,
+Section~\ref{app:boundary} relates the cohomological index to the
+Wiles defect. Section~\ref{sup:hilbertprimes} gives the corresponding
+two-chain calculation over a real quadratic field.

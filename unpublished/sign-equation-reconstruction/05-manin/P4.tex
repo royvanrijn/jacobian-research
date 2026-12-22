@@ -1,0 +1,763 @@
+\setcounter{section}{3}
+\section{The connected lattice and the Manin index}\label{sup:manin}\label{group:p4}
+Use the full local order \(T\) of Section~\ref{ch:20} at odd level
+with trivial character, residue field \(k\) of characteristic two
+and ordinary localised \(2\)-divisible group. Let \(V\) be its
+covariant Tate lattice and \(C\) the Tate lattice of its multiplicative
+connected part. The quotient is \'etale. Write \(L^0=L[1/2]\).
+For any idempotent \(X\in T^0\) put
+\[
+ O_X=XT,\quad S_X=XV\cap XC^0,\quad
+ c_X(L)=\ell_{\Z_2}\big(XL/(L\cap XL^0)\big),\quad
+ i(X)=\tfrac12 c_X(V)-c_X(T).
+\]
+For a newform orbit projector \(e\), \(i(e)=i_T(g)\) by the
+\hyperref[par:maninprojection]{lattice comparison in Section~\ref{ch:20}}.
+
+\begin{theorem}[The connected lattice formula]\label{th:maninconnected}
+The lattice \(C\) is free of rank one over \(T\). Choose a generator \(v\) of \(C\). Then
+\[
+ i(X)=\ell_{\Z_2}(S_X/XC)
+     =\dim_{\F_2}\ker\bigl(O_X/2O_X\longrightarrow XV/2XV,\
+                                      t\longmapsto tv\bigr).
+\]
+In fact \(2S_X\subset XC\). If \(X=e\), the local differential
+index group itself is killed by two.
+\end{theorem}
+
+Now assume absolute residual irreducibility. Use the integral
+matrix representation \(\rho:G_\Q\to{\rm GL}_2(T)\) of Theorem C
+and put \(2M=\dim_k(V/2V)[\m_T]\). For \(X\ne0\) supported on newforms
+write \(O=O_X,\ K=O[1/2]\). Choose dyadic inertia \(\tau\) of
+cyclotomic value \(-1\). Take a generator \(w=(w_1,w_2)^t\)
+of the image of \(X(\rho(\tau)-I)\) over the product of fields \(K\).
+Put \(J=Ow_1+Ow_2\) and \((J:J)=\{z\in K:zJ\subseteq J\}\).
+Rescaling \(w\) or changing the integral basis preserves this ring.
+
+\begin{theorem}[The dyadic multiplier ring]\label{th:maninmult}
+One has
+\[
+ 2(J:J)\subset O,\qquad
+ i(X)\ge\ell_{\Z_2}((J:J)/O).
+\]
+If \(M\le2\), equality holds. In this case the same number
+is the binary dimension of the annihilator of \(XV/2XV\) in
+\(O/2O\).
+\end{theorem}
+
+\begin{corollary}[Endomorphisms of the optimal quotient]\label{cor:maninend}
+Let \(X=e\) come from one rational newform orbit. Write
+\(\mathcal E\) for the corresponding completion of
+\(\operatorname{End}_{\Q}(A_g)\) over the coefficient order \(O_g\),
+so \(O=eT\) is the corresponding completion of \(O_g\).
+Then
+\[
+ 2\mathcal E\subset O,\qquad
+ \ell_{\Z_2}(\mathcal E/O)\le i_T(g).
+\]
+For \(M\le2\) one has
+\[
+             \mathcal E=(J:J),\qquad
+             i_T(g)=\ell_{\Z_2}(\mathcal E/O).
+\]
+\end{corollary}
+
+\paragraph{Several rational lines.}
+For \(k=\F_2\) take the principal projection of
+Section~\ref{ch:20}, \(B=PT,\ D=PV\), with \(X=P-e=\sum_{i=1}^n e_i\)
+a sum of \(n\ge1\) distinct \(\Q_2\)-lines with the same absolutely
+irreducible residual representation. Let \(R=\Z_2^n,\ F=XT\),
+\(d=\ell_{\Z_2}(R/F)\) and let \(\tau_i\) be the least power
+of two times \(e_i\) belonging to \(B\).
+
+\begin{proposition}[The cost of joint projection]\label{prop:maninlines}
+One has \(i_T(g)\le n-1\). Equality \(i_T(g)=d\) holds exactly
+when \(D\to\bigoplus_i e_iD\) is onto, which requires \(n\le M\).
+In that case \(2R\subset F\) and \(d=n-1\).
+
+If the \(\tau_i\) are independent modulo \(2B\), then
+\[
+ i_T(g)=d-\ell_{\Z_2}\left(\bigoplus_i e_iD\,/\,XD\right).
+\]
+For \(M=2\) under this independence hypothesis there are at most
+three lines. Two give \(d=i_T(g)=1\). Three give \(d=2\) or
+\(3\) and \(i_T(g)=d-2\).
+\end{proposition}
+
+\begin{corollary}[Quadratic coefficient orders]\label{cor:maninbase}
+In Theorem~\ref{th:maninmult} let \(R_0\subset O_X\) be a
+finite flat local \(\Z_2\)-order. Suppose \(K\) has an order
+\(S=R_0\oplus R_0\theta\) containing \(O_X\), and the connected
+line has a generator \(w=(1,a+b\theta)^t\), with \(a,b\in R_0\),
+in an integral basis. Write \(O_X=R_0+I\theta\), where \(I\)
+is an ideal of finite colength in \(R_0\). Then
+\[
+  2b\in I,\qquad
+  i(X)\ge\ell_{\Z_2}\big((I+bR_0)/I\big),
+\]
+with equality for \(M\le2\). In particular if \(I=2R_0\)
+and \(b\) is a unit the lower bound is
+\(\operatorname{rank}_{\Z_2} R_0\).
+\end{corollary}
+
+The next construction is local. It does not realise a modular quotient.
+
+\begin{lemma}[Local data with growing multiplier quotient]\label{lem:maninmodel}
+For \(h=2^{s-2}\), \(s\ge3\), there is a totally real field
+of degree \(2h\) with one place above two, and an order there
+with binary residue field, admitting the following local data.
+The representation at two is ordinary with cyclotomic determinant,
+trivial residual action and finite flat reductions. Its multiplier
+quotient has binary dimension \(h\). The weight-two coefficient
+at two and two unramified traces at \(3,5\) generate the order.
+All three coefficients satisfy the weight-two archimedean bounds.
+\end{lemma}
+
+\subsection*{Proofs}
+
+\subsection{Recognising the multiplicative part on four-torsion}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninfour}
+\begin{proof}[\textbf{Theorem~\ref{th:maninfour}\quad Four-torsion criterion for the Manin index}]
+We prove the local formula for any exact sequence of abelian
+varieties \(0\to B\to J\xrightarrow{\pi} A\to0\) over \(\Q_2\)
+with \(J\) semistable. Only the last step uses modularity.
+Raynaud already gives the smoothness test in terms of the
+multiplicative subgroups of the N\'eron models
+\cite[Appendix A, Corollary A.1(4)--(5)]{AUManin}.
+We explain why the finite Galois modules in the statement recover
+these subgroups on two-torsion, and why the test counts the entire loss.
+
+\emph{The local calculation.}
+All three varieties are semistable. For each \(Y\) write
+\(G_Y^c\) and \(G_Y^\mu\) for the connected and multiplicative
+\(2\)-divisible groups of its N\'eron model, formed from the
+finite parts as in \cite[pp.~280--282]{AUManin}. They sit in
+\(Y[2^\infty]\) on the generic fibre. We claim, on geometric points,
+\[
+                     D(Y)=G_Y^\mu[2](\overline\Q_2).
+\]
+Indeed the multiplicative group splits over the strict henselisation
+at each finite stage by Cartier duality. Its two-torsion points
+have halves in \(G_Y^\mu[4]\) on which inertia acts by \(\chi_4\).
+
+Conversely, suppose \(P\) is such a signed point in \(Y[4]\).
+The quotient of \(Y[2^\infty]\) by the generic fibre of \(G_Y^c\)
+is unramified by \cite[Appendix A, Lemma A.1]{AUManin}.
+An inertia element acting by inversion on \(\mu_4\) exists since
+\(\Q_2(i)/\Q_2\) is totally ramified. Its action on the image
+of \(P\) gives \(2P\in G_Y^c[2]\). Inertia fixes \(2P\),
+so this point is defined over a finite unramified extension.
+Over that extension it defines a generic morphism
+\(\mu_2\to G_Y^c[2]\) by sending \(-1\) to \(2P\).
+Both models are connected. At absolute ramification \(1=2-1\)
+full faithfulness on connected finite flat groups
+\cite[p.~280]{AUManin} extends the morphism. It factors through
+the maximal multiplicative subgroup, proving the claim.
+Merely requiring inertia to fix the original two-torsion point
+would miss the step putting it in the connected group.
+
+\emph{Counting the loss.}
+Work over the completed maximal unramified extension, with integers
+\(R\). Put \(m_Y=\operatorname{ht}G_Y^\mu\). The maps on the
+split multiplicative groups are matrices over \(\Z_2\).
+By \cite[Appendix A, Lemmas A.2--A.3 and (10)--(11)]{AUManin},
+the biconnected Lie sequence is exact and the cokernel on Lie
+algebras of the N\'eron models is the cokernel on the multiplicative
+parts. Indeed the connected parts have the full Lie algebras and
+the quotient by each multiplicative part is biconnected.
+The snake lemma gives the identification. This cokernel is
+killed by two by Raynaud's Theorem A.1 there. Hence its length
+equals the dimension of the cokernel modulo two. The same matrix
+acts on the generic multiplicative Tate lattices, since raising
+to a \(2\)-adic power acts by that scalar on both. Reduction
+modulo two gives exactly \(D(J)\to D(A)\), so
+\[
+ \ell_{\Z_2}\operatorname{coker}(\operatorname{Lie}\mathcal J
+           \to\operatorname{Lie}\mathcal A)
+       =m_A-\dim_{\F_2}\pi D(J).
+\]
+Here \(\mathcal J,\mathcal A\) denote the N\'eron models before
+base change. Unramified base change preserves length.
+Since \(J\) is isogenous to \(B\times A\), functoriality and
+an inverse up to multiplication give \(m_J=m_B+m_A\).
+Rank-nullity now gives the second expression.
+
+\emph{A smaller input on the middle variety.}
+Use the dual sequence \(0\to Y=A^\vee\to J^\vee\to B^\vee\to0\).
+Its Lie cokernel has the same length by
+\cite[Corollary 3.12]{CesManin}. For any \(Z\) in this sequence
+the connecting homomorphism
+\[
+ \beta_Z: Z[2]^{I_2}\longrightarrow H^1(I_2,Z[2]),\qquad
+ b\longmapsto[\,\sigma\mapsto\sigma\widetilde b
+                          -\chi_4(\sigma)\widetilde b\,],
+ \quad 2\widetilde b=b,
+\]
+is the Bockstein for \(Z[4](-1)\), since the mod-two twist is
+trivial and \(\chi_4^{-1}=\chi_4\). Changing the half adds a
+coboundary, and \(\ker\beta_Z=D(Z)\). The kernel expression
+already proved for the dual sequence is therefore the dimension of
+\[
+ \operatorname{im}\beta_Y\ \cap\
+ \ker\bigl(H^1(I_2,Y[2])\to H^1(I_2,J^\vee[2])\bigr).
+\]
+Indeed a class \(\beta_Y(b)\) dies precisely when the image of
+\(b\) lies in \(D(J^\vee)\), by naturality. The second space
+in the intersection is itself the image of the connecting map
+from \(B^\vee[2]^{I_2}\), since the dual sequence is exact on
+geometric two-torsion. In particular any inertia-equivariant
+retraction on two-torsion forces the Lie cokernel to vanish.
+
+\emph{The modular step.}
+The Jacobian is semistable at two when \(4\nmid M\)
+\cite[\S2.1]{CesManin}, and optimality makes \(B\) connected.
+By \cite[Lemma 5.4]{CesManin} the integral Fourier lattice on the
+newform orbit equals the saturation of the pulled-back differentials
+also when \(2\parallel M\). Transposing the Lie map in Smith bases
+therefore gives \(v_2 I(g)\). At squarefree level every odd part
+vanishes by \cite[Theorem 5.19]{CesManin}.
+All statements concern the full newform orbit. No multiplicity or
+residual irreducibility condition enters.
+\end{proof}
+
+\paragraph{One binary calculation.}
+Take generators \(\Sigma\) of the joint finite inertia image
+on \(Y[4],J^\vee[2],\mu_4\). Set \(U=Y[2]\subset V=J^\vee[2]\).
+For a basis of \(U^{I_2}\) choose arbitrary halves in \(Y[4]\).
+Let \(W\subset U^\Sigma\) be the span of the resulting columns
+of cocycle values, and for \(L=U,V\) put
+\(R_L=\{((\sigma-1)x)_{\sigma\in\Sigma}:x\in L\}\).
+Then the answer is
+\[
+             \dim_{\F_2}\big((W+R_U)\cap R_V\big)-\dim_{\F_2} R_U .
+\]
+Equality to a coboundary on generators suffices on the entire
+group, since these cocycles factor through the chosen image.
+Adding elements of \(R_U\) to the columns changes nothing.
+Thus we need the actual inclusion \(U\subset V\), but never a
+four-division field of the whole Jacobian.
+
+On an ordinary block of odd level the multiplicative part is the
+whole connected part. With the notation of P4.1 the map on these
+points is \(C/2C\to S_e/2S_e\). Thus the finite test and the
+projector calculation measure the same defect. For instance, in
+the binary block at \(431\) the degree-\(24\) orbit has local degree
+two and loses one dimension. The map there has rank one.
+
+\paragraph{Why go to four?}
+Even the isomorphism class of the exact sequence on geometric
+two-torsion with Galois action does not suffice in the local theorem.
+Take the Tate curve \(E/\Q_2\) of period \(16\).
+In the basis given by \(i,2\) on \(E[4]\) the action is
+\(\operatorname{diag}(\chi_4,1)\) by \cite[Theorem 1]{TateManin}.
+On \(E[2]\) use the doubled basis \(e_1,e_2\). Write
+\(\eta=(\chi_4-1)/2\bmod2\), nonzero on inertia.
+Then \(\operatorname{im}\beta_E=\langle\eta e_2\rangle\).
+
+For \(\phi=1+E_{12}\) or \(1+E_{21}\), using matrix units, set
+\(L_\phi=(E\times E)/\{(\phi t,t):t\in E[2]\}\).
+This is semistable by isogeny. Use as the dual sequence
+\[
+  0\longrightarrow E\xrightarrow{x\mapsto[x,0]}L_\phi
+           \xrightarrow{[x,y]\mapsto2y}E\longrightarrow0 .
+\]
+On two-torsion lift \(b\in E[2]\) by \([x,y]\) with
+\(2x=\phi b,\ 2y=b\), first for basis vectors. Their classes
+have order two, so extend the resulting section linearly.
+For \(P=\operatorname{diag}(1,0)\), the Galois difference is
+represented by \((\eta P\phi b,\eta P b)\). Subtracting the graph
+gives the connecting class \(\eta(P\phi+\phi P)b\).
+Thus in this section the two off-diagonal blocks are \(\eta E_{12}\) and
+\(\eta E_{21}\), conjugate by swapping the basis on both ends.
+The images of the connecting maps meet \(\langle\eta e_2\rangle\) in dimensions zero
+and one. These are the Lie losses for the dualised sequences.
+The swap does not preserve the line selected by four-torsion.
+This example concerns semistable varieties over \(\Q_2\) alone.
+
+\subsection{Saturation of the connected part}
+
+Use the full local order \(T\) of Section~\ref{ch:20} at odd
+level and trivial character, with residue field \(k\) of characteristic two.
+Assume the localised \(2\)-divisible group is ordinary, with
+multiplicative connected part and \'etale quotient. This is
+the ordinary filtration used in Section~\xref{sec:local}
+\cite[Theorem 2.1(a), Situation 1.1(II)]{Wmult}. At level
+\(\Gamma_0\) one can also see ordinarity from the ordinary
+\(\Gamma_1\) part by pullback up to isogeny. Indeed
+pushforward after pullback is multiplication by the degree,
+diamonds act trivially on the image and the good operators
+including \(T_2\) commute with pullback. This argument applies under the absolute irreducibility
+hypothesis of that theorem.
+
+Write \(V\) for the corresponding covariant Tate lattice of
+\(J_0\), \(C\subset V\) for the connected Tate lattice and
+\(L^0=L[1/2]\). Use the Fricke-modified Weil pairing as in
+\hyperref[par:maninprojection]{the projection argument of Section~\ref{ch:20}}.
+This identifies \(V\) with the cohomology lattice there up to
+twist, with self-adjoint Hecke action. For an idempotent
+\(X\in T^0\) put
+\[
+ O_X=XT,\qquad
+ S_X=XV\cap XC^0,\qquad
+ i(X)=\tfrac12 c_X(V)-c_X(T).
+\]
+Here \(X\) may be a sum of local projectors. For the projector
+\(e\) of a single rational newform orbit, \(i(e)=i_T(g)\)
+by \cite[(5.7.1) and Proposition 5.8]{CesManin}.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninconnected}
+\begin{proof}[\textbf{\ref{th:maninconnected}\quad The connected lattice formula}]
+First \(C\) is free of rank one over \(T\). Over the completed
+maximal unramified extension the multiplicative part is a product
+of copies of \(\mu_{2^\infty}\), by trivialising its \'etale
+Cartier dual. On that product a matrix over \(\Z_2\) acts by
+the same matrix on the Lie algebra and on the Tate module
+after a choice of roots of unity. The \'etale part has zero Lie
+algebra. Thus after unramified base change \(C\) identifies
+as a module with the base change of the Lie lattice, free of
+rank one by \cite[Proposition 2.2(i)]{CesManin}. Descend by
+reducing modulo the maximal ideal of \(T\), lifting a generator
+and comparing ranks. The pairing vanishes on \(C\) since
+an inertia element \(\tau\) with cyclotomic character \(-1\)
+acts by \(-1\) on each argument and by \(-1\) on the target.
+The lattice \(C\) is saturated with half the total rank, so
+\(V/C=C^\vee(1)\).
+
+Suppress the Tate twist. In the space \(XV^0\), the lattice
+dual to \(XV\) is \(V\cap XV^0\). The map to \(X((C^0)^\vee)\)
+induced by pairing has image \(X(C^\vee)\) on \(XV\).
+On its dual lattice the image is \(S_X^\vee\), since a
+functional on the saturated sublattice \(S_X\subset XV\)
+extends to \(XV\). The respective kernels are \(S_X\)
+and \(C\cap XC^0\). As \(X(C^\vee)\) is itself dual to
+\(C\cap XC^0\), the two indices in this comparison agree.
+Consequently
+\[
+ c_X(V)=2\ell_{\Z_2}\bigl(S_X/(C\cap XC^0)\bigr).
+\]
+Subtract \(2c_X(C)=2c_X(T)\). Now \(\tau-1\) for the chosen
+inertia element carries \(V\) into \(C\) and acts on \(C\)
+by \(-2\). Applying it to \(S_X\) proves the inclusion.
+Multiplication by two identifies the quotient with the
+displayed kernel.
+
+For the last assertion the optimal map is onto on Tate modules
+by connectedness of its kernel. Thus its target lattice on this
+summand identifies with \(eV\). The target has good reduction
+and its ordinary summand has connected lattice \(S_e\), by
+saturation and the rational inertia action. Trivialising both
+multiplicative groups as above identifies the Lie map after
+unramified base change with the map \(C\to S_e\). Faithful
+flatness and transposition in Smith bases give the assertion
+for differentials.
+\end{proof}
+
+By symmetry \(i(X)=i(1-X)\). More generally if \(P\) is the
+principal projection of Section~\ref{ch:20} and \(eP=e\),
+then \(i(e)=i(P-e)\). Indeed the determinant corrections cancel
+for both idempotents and the two indices on \(PT,PV\) are
+symmetric. This allows either side of a sign space to be used.
+
+\paragraph{A restriction on the dyadic coefficient.}
+For \(X\) supported on newforms there is a second annihilator.
+Write \(T_2\) for its image in \(O_X\). Then
+\[
+           i(X)\le\dim_{\F_2} O_X/(2,T_2^2-1).
+\]
+Work first on the full block. Let \(\alpha\in T^\times\)
+be the unit root of \(Z^2-T_2Z+2\), and take a Frobenius
+lift \(F\) at two with cyclotomic character one. On \(V/C\)
+it acts by \(\alpha\) and on \(C\) by \(\alpha^{-1}\), by the
+ordinary filtration and determinant as in Section~\xref{sec:local}.
+These identities hold rationally on every constituent including
+all old translates, hence on the lattices. Thus
+\((F-\alpha)V\subset C\). Projection gives
+\((F-\alpha)XV\subset XC\), and
+\((\alpha^{-1}-\alpha)S_X\subset XC\). Since \(\alpha\equiv
+T_2\bmod2\), the displayed kernel in Theorem~\ref{th:maninconnected}
+is killed by \(T_2^2-1\). Apply rank-nullity on \(O_X/2O_X\).
+In particular, if \(T_2\) alone generates \(O_X\) over \(\Z_2\),
+then \(i(X)\le2\).
+
+\subsection{A calculation in the coefficient order}
+
+Assume now absolute residual irreducibility. Use the integral
+matrix action on \(V\) of the proof of Theorem C in Paper II, so that
+\(V=L\oplus L\) by matrix units, with Galois action through
+\(\rho:G_\Q\to{\rm GL}_2(T)\). To recall the input, good
+traces determine the matrices by
+four-matrix trace descent (Lemma~\xref{lem:fourmat}). Their
+multiplication rules hold on the rational Tate space with its
+oldform multiplicities and hence on the lattice. The four
+residual basis matrices span the full matrix algebra over \(T\)
+by Nakayama. Write \(M\) for the multiplicity, so that
+\(\dim_k (V/2V)[\mathfrak m_T]=2M\).
+
+For \(X\ne0\) supported on newforms write \(O=O_X,\ K=O[1/2]\).
+Here \(K\) is a product of fields. Take a column \(w=(w_1,w_2)^t\)
+generating over \(K\) the image of
+\[
+                       X(\rho(\tau)-1)
+\]
+for the same \(\tau\) as above. This image has rank one on
+each factor by ordinarity. One may combine columns separately
+on different factors. Form the fractional \(O\)-module
+\(J=Ow_1+Ow_2\) in \(K\), and its multiplier ring
+\((J:J)=\{z\in K:zJ\subseteq J\}\).
+Rescaling on each factor or changing basis over \(O\) leaves
+this ring unchanged.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:maninmult}
+\begin{proof}[\textbf{\ref{th:maninmult}\quad The dyadic multiplier ring}]
+The lattice \(XL\) has generic rank one over \(K\) by
+newform multiplicity one. Embed it as a lattice \(L_X\) in
+\(K\). The two coordinates of \(Xv\) generate the connected
+line over \(K\), so use \(Xv\) as \(w\). Then \(J\subseteq L_X\).
+In the coordinate \(w\), the inclusion of Theorem~\ref{th:maninconnected}
+reads
+\[
+             O\ \subseteq\ (J:J)\ \subseteq\
+             (L_X:J)=S_X\ \subseteq\ \tfrac12 O .
+\]
+
+It remains to show that the two entries of \(v\) generate
+\(L\) when \(M\le2\). The perfect pairing gives
+\(\dim_k V/\mathfrak m_T V=2M\). From \(V/C=C^\vee(1)\)
+we deduce
+\(\dim_k\soc(T/2T)\ge2M-1\) by reduction modulo
+\(\mathfrak m_T\) and duality. If the entries
+span only \(r<M\) dimensions in \(L/\mathfrak m_TL\),
+a basis change puts all but \(r\) entries in \(\mathfrak m_TL\).
+The injection \(T/2T\to V/2V\) given by \(v\) would send its
+socle into \(r\) copies of \((L/2L)[\mathfrak m_T]\). This
+would give \(2M-1\le rM\), impossible for \(M=1,2\).
+Thus \(J=L_X\), giving equality. Killing \(Xv\)
+modulo two is now equivalent to killing both copies of \(L_X/2L_X\).
+\end{proof}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:maninend}
+\begin{proof}[\textbf{\ref{cor:maninend}\quad Endomorphisms of the optimal quotient}]
+We verify the integral identification
+\(\mathcal E=(L_e:L_e)\).
+Every rationally defined endomorphism commutes with the
+coefficient field on the rational Tate module. Indeed at good
+primes \(l\) the operator \(T_l\) is
+\(\operatorname{Frob}_l+l\operatorname{Frob}_l^{-1}\)
+by the characteristic polynomial on each constituent.
+These operators generate the coefficient field by multiplicity
+one \cite[Theorem 1.22 and (3.1.1)]{DDT}. The completed endomorphisms
+therefore preserve the block. On it they commute with the
+matrix units, hence are scalars in \(K\) preserving \(L_e\).
+
+Conversely, extend such a scalar by zero on the other completions
+and multiply by \(2^b\) to put it in \(O_g\otimes\Z_2\).
+The resulting operator kills \(A_g[2^b]\) since the full
+Tate lattice is the product of the projected lattices.
+An integral representative modulo \(2^b\) thus factors through
+multiplication by \(2^b\) over \(\Q\). Dividing recovers the
+scalar in the completed endomorphism ring. The same divisibility
+argument gives faithfulness after completion, since the
+endomorphism group has finite rank by its action on integral
+homology. This proves the identification. Now use
+\((L_e:L_e)\subseteq(L_e:J)\) and Theorem~\ref{th:maninmult}.
+\end{proof}
+
+Compare \v{C}esnavi\v{c}ius \cite[Corollary 5.18]{CesManin},
+who obtains equality with the coefficient order for squarefree
+level when at every place above two the coefficient order is
+regular or the Hecke ring is Gorenstein. The formula here
+measures the failure of equality in an ordinary block.
+At \(431\) the type in Theorem~\xref{th:primenormal} gives
+multiplicity two by \cite[Corollary 2.5 and Proposition 2.6]{KW}.
+Thus the endomorphism order contains the local coefficient
+order with index two and has index two in the normalisation
+by Section~\ref{sec:manintwists}.
+
+There is also a direct reading in the family of
+Theorem~\ref{th:semimanin}. In the quadratic factor the first
+column of \(H/2\) reduces to \((1,\beta)^t\), with
+\(\beta^2+\beta+1=0\). Its two entries therefore generate
+\(W(\F_4)\) over \(\Z_2\). The multiplier ring alone forces a
+missing differential. Here multiplicity two follows from the
+type in Theorem~\xref{th:primenormal} and
+\cite[Corollary 2.5 and Proposition 2.6]{KW}
+at \(8623\) and its preservation at a transvection prime by
+Theorem C. Thus \(\mathcal E=W(\F_4)\).
+
+\subsection{Several rational lines}
+
+Let \(k=\F_2\). In the principal projection \(B=PT,\ D=PV\)
+of Section~\ref{ch:20} let \(X=P-e=\sum_{i=1}^n e_i\)
+consist of \(n\ge1\) distinct \(\Q_2\)-lines, and put
+\[
+ R=\Z_2^n,\qquad F=XT,\qquad d=\ell_{\Z_2}(R/F).
+\]
+Assume the same absolutely irreducible residual representation
+on all these lines. For each \(i\) let \(\tau_i\) be the least
+power of two times \(e_i\) belonging to \(B\).
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:prop:maninlines}
+\begin{proof}[\textbf{\ref{prop:maninlines}\quad The cost of joint projection}]
+The vector \(e_iv\) is primitive in \(e_iV\). In fact
+\(PC\subset D\) is saturated, since multiplication by the
+generator of the supported ideal identifies this inclusion with
+\(C\cap PV^0\subset V\cap PV^0\). Thus divisibility of \(e_iv\)
+by two would imply divisibility of \(\tau_i v\) in \(D\),
+contrary to minimality in \(B\simeq PC\).
+Consequently in the coordinate \(Xv\) one has
+\[
+                 F\subset S_X\subset R,\qquad 2S_X\subset F .
+\]
+The quotient \(R/F\) needs \(n-1\) binary generators since
+the residue image in \(R/2R\) is diagonal. Its subgroup killed
+by two has that same dimension. This gives the bound.
+Equality with \(d\) means \(S_X=R\), or equivalently that
+\(XD\) contains each individual vector \(e_iv\). Its Galois
+translates then generate \(e_iD\) by irreducibility and Nakayama.
+The converse is immediate. The target modulo the maximal ideal
+has dimension \(2n\), giving \(n\le M\).
+
+Now assume independence. The intersection \(B\cap XB^0\)
+is the direct sum of the \(\Z_2\tau_i\), by saturation.
+Thus \(c_X(B)=\sum_i b_i-d\), with \(\tau_i=2^{b_i}e_i\).
+The lattice \(D\) is self-dual for the modified pairing of
+Section~\ref{ch:20}. For each \(i\) the image of \(\tau_i\)
+modulo two has rank two by faithfulness and irreducibility.
+Hence \(D\cap e_iD^0=2^{b_i}e_iD\).
+Taking the dual of the inclusion
+\(XD\subset\bigoplus_i e_iD\) gives the same colength
+on the intersection lattices. Subtracting both colengths
+from \(2\sum_i b_i\) gives \(c_X(D)\). This proves the formula.
+
+Under independence each pair projects jointly by the
+two-line argument of Section~\ref{ch:20}. Indeed coincident
+simple images modulo two would give the same kernels by
+self-adjointness and the same maps by Schur's lemma over
+\(\F_2\). The pair projection thus has order colength one
+by the first part, applied to that pair using \(i(X)\) in
+place of \(i_T(g)\). Now take \(M=2\). The kernels of the surjections
+\(L/\mathfrak m_TL\to e_i L/2e_i L\) are pairwise distinct.
+There are only three lines in a binary plane.
+
+For three lines the order \(F\) contains \(4R\). For each
+coordinate multiply two elements with value two there, each
+vanishing on one of the other coordinates. Modulo the diagonal
+in \(R/4R\), the order contains at least one nonzero difference
+by pair projection. Thus \(2\le d\le3\). The correction is
+positive since \(3>M\), and even by the matrix units.
+Nonnegativity forces it to be two.
+\end{proof}
+
+\subsection{Two branches over a larger base}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:cor:maninbase}
+\begin{proof}[\textbf{\ref{cor:maninbase}\quad Quadratic coefficient orders}]
+Subtracting the constant coefficient gives the indicated
+description of \(O_X\). The module \(J\) contains \(1\) and
+is \(R_0+(I+bR_0)\theta\). It is a ring by the quadratic
+relation for \(\theta\), so \((J:J)=J\). Apply
+Theorem~\ref{th:maninmult}.
+\end{proof}
+
+For the split order \(S=R_0^2\) take \(\theta=(0,1)\).
+Then \(O_X=R_0\times_{R_0/I} R_0\) and \(b\) is the
+difference of the two slopes. For two rational lines we can
+always choose a basis giving finite integral slopes \(t_1,t_2\).
+At most two of the three residual lines are forbidden for the
+kernel of the first coordinate. With \(R_0=\Z_2,\ I=2^d\Z_2\)
+and \(M=2\), the formula becomes
+\[
+ i_T(g)=d-\min\{d,v_2(t_1-t_2)\}\in\{0,1\}
+\]
+with \(v_2(0)=\infty\). At \(431\) the two slopes differ
+modulo two, as also seen from the two connected lines in
+Section~\xref{sec:selmerline}. The nonsplit order
+\(S=W(\F_4)\) over \(\Z_2\) gives the calculation at \(8623q\).
+
+\subsection{A local test in unbounded rank}
+
+The bound from Frobenius restricts the choice of the dyadic trace.
+In the case \(I=2R_0\) with \(b\) a unit,
+\(S/O_X\) is a copy of \(R_0/2R_0\). Thus
+\(T_2^2=1\) modulo \(2S\) is necessary. One can meet
+this condition and generate the whole order by traces at a
+fixed number of places.
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:lem:maninmodel}
+\begin{proof}[\textbf{\ref{lem:maninmodel}\quad Local data with growing multiplier quotient}]
+Take a primitive \(2^s\)-th root \(\zeta\) and put
+\[
+ u=\zeta+\zeta^{-1},\qquad \theta=(1+\sqrt5)/2,\qquad
+ R_0=\Z_2[u],\quad S=R_0[\theta],\quad O=R_0+2S .
+\]
+The shifted cyclotomic polynomial \((1+X)^{2h}+1\)
+is Eisenstein. Thus \(v_2(u-2)=v_2((\zeta-1)^2/\zeta)=1/h\).
+Since \(u\) has at most \(h\) conjugates, this gives full
+degree and total ramification. The powers of \(u-2\) through
+degree \(h-1\) have distinct valuations modulo one and hence
+give an integral basis. The equation for \(\theta\) is irreducible
+modulo the uniformiser, giving the unramified quadratic extension.
+Thus \(\Q(u,\theta)\) already has its full degree locally.
+
+Let \(\alpha\) be the unramified character at two with arithmetic
+Frobenius value the unit root of \(X^2+X+2\). For the
+cyclotomic character \(\chi\) use
+\[
+ \rho(\sigma)=\alpha(\sigma)I_2+
+       (\chi(\sigma)\alpha(\sigma)^{-1}-\alpha(\sigma))
+                \begin{pmatrix}1&0\\\theta&0\end{pmatrix}.
+\]
+The constant matrix on the right is idempotent and its coefficient is
+even. This gives a representation over \(O\) with the asserted
+determinant and reduction. Over \(S\) it splits as the indicated
+unramified character and its cyclotomic dual. Their torsion
+models are \'etale and of multiplicative type. Since
+\(2S^2\subset O^2\subset S^2\), each \(O^2/2^nO^2\) is a
+subquotient of \(S^2/2^{n+1}S^2\). Schematic closure and the
+finite flat translation quotient as in the
+finite flat test (Lemma~\xref{lem:flattest}) give finite flat models.
+The connected column is \((1,\theta)^t\), so
+\(J=S\) and \((J:J)/O=S/O\simeq R_0/2R_0\).
+
+Finally take \(a_2=-1,\ a_3=u,\ a_5=2\theta\). These generate
+\(O\) over \(\Z_2\), and every conjugate has absolute value at
+most \(2\sqrt l\) at the respective prime \(l\).
+For \(l=3,5\) take the unramified representation with Frobenius
+the companion matrix of \(X^2-a_l X+l\). Its determinant is
+cyclotomic. These choices give separate local representations.
+\end{proof}
+
+The first test has \(h=2\), with coefficients
+\(-1,\sqrt2,1+\sqrt5\). No global representation joining the
+three places has been constructed. Even matching those three
+coefficients on a newform would leave the full coefficient order,
+the connected line in a common integral basis and the orbit
+projection to check. Unboundedness requires simultaneous
+realisation with unbounded rank.
+
+\subsection{Two missing differentials at prime level}
+
+\Needspace{4\baselineskip}\phantomsection\label{pf:th:manin1319}
+\begin{proof}[\textbf{Theorem~\ref{th:manin1319}\quad Manin index four at \(1319\)}]
+A missing line over \(\F_4\) costs two binary dimensions.
+We first give a criterion for detecting the entire connected lattice
+from the action of twice a projector. We then check that the resulting
+line accounts for the global index.
+
+\emph{The rank test.}
+In the notation of Theorem~\ref{th:maninconnected} suppose
+\(2e\in T\), and write \(O=eT\), \(r=\operatorname{rank}_{\Z_2}O\)
+and \(\mathfrak f=T\cap eT^0\).
+Use \(ev\) as coordinate on the rational connected part.
+If \(2e\) has binary rank \(2r\) on \(V/2V\), then
+\[
+  S_e=\tfrac12\mathfrak f,\qquad
+  i(e)=r-\operatorname{rank}_{\F_2}(2e\mid T/2T).
+\]
+Indeed \(2eV\) has its full rational rank after reduction, so it
+equals \(V\cap eV^0\). Intersect with the connected subspace.
+Saturation of \(C=Tv\) gives \(2S_e=\mathfrak f v\).
+The image of \(2e\) on \(T/2T\) is \(2O/2\mathfrak f\).
+Taking lengths between \(2O,\mathfrak f,O\) proves the formula.
+In particular, suppose \(T\) is local with residue degree \(f\),
+\(e\ne0,1\) and \(r=2f\). Under this rank hypothesis \(i(e)=f\).
+Indeed the rank on the order is a multiple of \(f\), is positive
+since \(e\notin T\), and is less than \(r\) since
+\(\mathfrak f\ne O\). Thus a single such projection suffices
+for a factor \(2^f\).
+
+\emph{Which orbit?}
+On weight-two cusp forms of level \(1319\), \(T_3\) has
+squarefree characteristic polynomial \(P\) with irreducible
+factor degrees \(2,2,4,33,69\). All forms are new.
+Thus the factor \(R\) of degree \(69\) defines a single rational
+orbit, with projector \(e\). Semistability and absolute simplicity
+follow by the inertia argument at the end of the proof of
+Theorem~\ref{th:semimanin}.
+Let \(\phi=X^2+X+1\). Its multiplicities in \(P,R\) modulo two
+are \(4,2\). We write a subscript \(\phi\) for the corresponding
+primary summand for \(T_3\). On the full order and cohomology the
+integral operator \(2e\) has the following binary ranks.
+\[
+\begin{array}{c|rr|rr}
+ &\multicolumn{2}{c|}{\text{lattice rank}}&
+   \multicolumn{2}{c}{\text{rank of }2e\bmod2}\\
+ &\text{total}&\phi&\text{total}&\phi\\ \hline
+ \text{order}&110&8&33&2\\
+ \text{cohomology}&220&16&70&8
+\end{array}
+\]
+Duality gives the same ranks on the Tate lattice.
+On the \(\phi\)-part \(T_2-1\) is nilpotent modulo two, so this
+part is ordinary. On its projected order \(O\) of rank four the
+binary ranks of \(\phi(T_3),\phi(T_3)^2,T_2-1,(T_2-1)^2\)
+are \(2,0,2,0\). Thus the minimal polynomial of \(T_3\) on
+\(O/2O\) is \(\phi^2\), of degree four. In particular
+\(O/2O=\F_2[X]/\phi^2\), a local ring. The rank test adds over local factors and applies on
+the whole primary summand, with \(r=4\), giving
+\[
+                  i(e)=4-2=2,\qquad S_e=\tfrac12\mathfrak m_O .
+\]
+Indeed \(\mathfrak f\) has colength two in \(O\), so is its maximal
+ideal. The radical modulo two has binary basis
+\(T_2-1,T_3(T_2-1)\) since it is a line over \(\F_4\).
+The connected calculation of Theorem~\ref{th:maninconnected}
+identifies the added Lie lattice modulo \(O\) with this radical
+by multiplication by two. The coefficient pairing of
+Section~\ref{sec:manintwists} therefore gives the two asserted
+conditions, using \(T_3T_2=T_6\).
+
+For every lattice \(L\) on which \(2e\) is integral,
+multiplication by two identifies \(eL/(L\cap eL^0)\)
+with the image of \(2e\) on \(L/2L\).
+Thus the global contribution at two is \(70/2-33=2\)
+by \cite[Proposition 5.8]{CesManin}. Nonnegativity excludes
+any further contribution. The odd parts vanish by
+\cite[Theorem 5.19]{CesManin} since the level is squarefree.
+
+\emph{The local order.}
+In fact put \(W=W(\F_4)\). The coefficient order and its
+connected saturation in this calculation are
+\[
+ O=\{(a,b)\in W^2:a\equiv b\bmod 2W\},\qquad S_e=W^2 .
+\]
+Modulo eight, \(R\) is divisible by
+\((X^2+5X+3)(X^2+3X+5)\) with quotient prime to \(\phi\)
+modulo two. Over \(W\) each root of either quadratic lifts to
+a root of \(R\) congruent modulo four by Hensel's lemma.
+Indeed the other quadratic has value of valuation one there,
+so \(R'\) has valuation one. The two roots over the same
+residue differ by twice a unit. Hence the local algebra is
+a product of two unramified quadratic fields. By Nakayama
+\(O=\Z_2[T_3]\) on this summand. Matching the residue embeddings,
+it contains the diagonal \(W\) by lifting a primitive cube
+root of unity. The difference of the two \(T_3\) values now
+gives the claimed order and \(S_e=\tfrac12\mathfrak m_O=W^2\).
+
+\emph{Reproducing the ranks.}
+The calculation in \texttt{check\_manin\_1319.py} uses PARI/GP
+\(2.15.4\). Remove the boundary factor \(X-4\) from the rational
+plus symbols to obtain \(P\). On those symbols take the vector
+\((T_3-4)(1,2,\ldots,111)^t\). Its images under \(T_j\) through
+\(220\) span rank \(110\), so their Hermite basis represents the
+full order by the integration pairing and the generation bound
+\cite[Chs.~8--9 and Theorem 9.23]{Stein}.
+For cohomology use full relative symbols of rank \(221\).
+As at \(431\), the effective group has no elliptic stabilisers,
+and path evaluations are integral of full rank modulo two.
+The boundary has eigenvalue \(4\) and \(R(4)\) is odd, so it
+adds nothing to either projector rank.
+
+Put \(h=(X-4)P/R\), \(E=h(h^{-1}\bmod R)\). The coefficient
+denominator of \(E\) at two is \(16\). Evaluate \(16E(T_3)\)
+modulo \(32\) on both lattices. All entries are divisible by
+eight, giving \(Z=2e\bmod4\) after division. The primary rank
+on its binary image is the nullity of \(\phi(T_3)^8\) there.
+For the projected order reduce modulo two the vectors \(u\)
+with \(Zu=0\bmod4\). Indeed a class maps to zero in \(eT/2eT\)
+exactly when it admits such a lift, since \(eu\in2T\) implies
+\(eu\in2eT\). The resulting kernel has dimension \(41\).
+Taking the primary part of the quotient gives the four operator
+ranks above.
+\end{proof}

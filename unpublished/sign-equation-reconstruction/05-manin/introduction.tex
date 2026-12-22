@@ -1,0 +1,117 @@
+\section{Introduction}\label{intro:V}
+\paragraph{An integral question about a quotient.}
+Let \(\pi:J_0(M)\to A_g\) be the optimal quotient for a weight-two
+newform of trivial character. Its kernel \(B\) is connected. The
+pullbacks of invariant differentials on the N\'eron model of \(A_g\)
+lie in the lattice of forms in the rational orbit of \(g\) with
+integral Fourier coefficients at infinity. The Manin index \(I(g)\)
+measures the index of the first lattice in the second.
+
+At \(431\), two elliptic curves and two conjugate eigenforms occur in
+a common local block. The conjugate forms belong to a rational orbit
+of degree 24. It is the projection onto this larger orbit that interests
+us here. A rational idempotent cuts out the required vector space, yet
+the lattice obtained by projection can be larger than the one obtained
+by intersection.
+
+\paragraph{The discrepancy at 431.}
+\v{C}esnavi\v{c}ius \cite[Theorem 5.10]{CesManin} proved the failure of
+the higher-dimensional Manin conjecture at \(431\) and \(2089\).
+Here we identify the missing coefficient condition and follow it under
+twisting.
+Let \(T\) be the local order, \(H\) the corresponding integral
+cohomology, and \(e\) the rational orbit projector. For a lattice \(L\)
+define \(c_e(L)\) to be the \(\Z_2\)-length of \(eL/(L\cap eL[1/2])\).
+Section~\ref{ch:20} gives local contribution \(\tfrac12 c_e(H)-c_e(T)\).
+At \(431\) the lengths are \(8\) and \(3\), respectively. Thus one
+binary dimension is missing. The question is which one.
+
+\subsection{The missing coefficient condition}\label{intro:coefficient}
+Write \(O=eT\) on the affected summand at \(431\). The integral
+calculation in Theorem~\ref{th:manintwists} identifies
+\[
+ O/2O \simeq \F_2[\alpha]/((\alpha-1)^2),\qquad
+ T_2\equiv\alpha\pmod{2O}.
+\]
+The Jacobian Lie lattice has image \(O\) in the rational quotient.
+The target Lie lattice contains it with index two. Its image in
+\(\tfrac12O/O\simeq O/2O\) must be a one-dimensional \(O\)-submodule.
+In the ring of dual numbers just displayed the only such submodule
+is the line of \(\alpha-1\). Consequently the larger lattice is
+\[
+                        O+\Z_2\,\frac{T_2-1}{2}.
+\]
+An integral functional on \(O\) extends integrally across this lattice
+if and only if it takes an integral value on the extra generator.
+Under the coefficient pairing \(t,h\mapsto a_1(th)\), that value is
+\[
+                  \frac{a_2(h)-a_1(h)}2.
+\]
+This proves the coefficient condition once the lattice comparison
+has been made. Every other summand is saturated. The global index at
+this squarefree level is therefore two.
+
+In the full block \(T_2-1\) supplied a direction beyond
+the good odd traces. After projection onto the degree-24 orbit, the
+same operator, divided by two, tests a differential. The projection
+and the division are both essential.
+
+\paragraph{Persistence under twisting.}
+Let \(Q\) be a finite set of primes \(q\ne431\) congruent to
+\(3\bmod4\) and inert in the cubic field of \(y^3-y-8\).
+Twisting by the product of their Legendre characters changes the level
+to \(431\prod_{q\in Q}q^2\). The local congruence and modular-degree
+valuations become \(3+2|Q|\) and \(4+2|Q|\). The binary contribution
+stays one on the transported block.
+
+\subsection{Testing a half on four-torsion}\label{intro:torsion}
+Let \(I_2\) be inertia at two and let \(\chi_4\) be the cyclotomic
+character modulo four. For an abelian variety \(Y/\Q_2\) put
+\[
+ D(Y)=2\{P\in Y[4](\overline{\Q}_2):
+       \sigma P=\chi_4(\sigma)P\text{ for every }\sigma\in I_2\}.
+\]
+This retains a two-torsion point precisely when it has a half on
+which inertia acts by the specified sign. Theorem~\ref{th:maninfour} gives,
+for \(4\nmid M\) and \(J=J_0(M)\),
+\[
+ v_2 I(g)=\dim_{\F_2}D(A_g)/\pi D(J)
+         =\dim_{\F_2}(B[2]\cap D(J))/D(B).
+\]
+Thus a point of the kernel may acquire the required half in the
+Jacobian even though no such half exists in the kernel. At squarefree
+level every odd contribution vanishes. The marked quotient map is
+part of the input.
+
+\paragraph{Two binary dimensions at 1319.}
+At prime level \(1319\), let \(e\) project to the unique degree-69
+orbit, and restrict to the \(T_3^2+T_3+1\) primary summand. The
+projected order has rank four. The calculation of P4 gives
+\[
+\begin{array}{l|rr}
+ &\text{summand rank}&\operatorname{rank}_{\F_2}(2e\bmod2)\\ \hline
+ \text{order}&8&2\\
+ \text{cohomology}&16&8
+\end{array}
+\]
+The latter binary rank is twice the projected rank, as required by
+the connected-lattice criterion. The contribution is \(4-2=2\).
+The remaining summands are saturated. The two missing conditions are
+\(a_2=a_1\) and \(a_6=a_3\) modulo two on this summand. Hence
+the quotient of differentials is \((\Z/2)^2\) and \(I(g)=4\).
+
+Varying the bad primes in the separate family of Theorem~\ref{th:semimanin} gives
+infinitely many geometrically nonisogenous, absolutely simple
+semistable optimal quotients of even index at levels \(8623q\).
+The specified block contributes one to the valuation. Unbounded
+valuation remains open.
+
+\paragraph{Plan of the paper.}
+Theorem~\ref{th:manintwists} concerns the twists at \(431q^2\).
+Theorem~\ref{th:semimanin} instead varies the bad primes in a
+semistable family. The projection in Section~\ref{sec:manintwists}
+uses the full integral Hecke order. Its computation at \(431\)
+is reproduced in Appendix~\xref{par:manincert}. Section~\ref{sup:manin}
+proves the lattice formula and the four-torsion criterion.
+The connected line in these arguments is the local line studied in
+Paper IV, Section~\xref{sec:selmerline}.

@@ -1,0 +1,504 @@
+\section{Graphs and the distribution of Selmer ranks}\label{ch:17}\label{sec:selmergraph}
+
+At \(431\) a two-vertex test already reads an edge.
+Adjacency gives strict dimension zero and nonadjacency gives
+two. Even allowing one extra class, the two ranges are disjoint.
+The issue is to impose these tests simultaneously.
+
+At base level \(431\), take two primes from the set we will
+construct. At the level raised by both, a rank of zero or one
+means they are adjacent. A rank of two or three means they are
+not. One can use \emph{any} of the qualifying newforms at that
+level. This works simultaneously for the pairs of any prescribed
+graph, and the same edges determine the two candidate ranks for
+every larger subset.
+
+Keep the hypotheses and the split signs \(U_q=+1\) of
+Theorem~\ref{th:selmerline}. Write \(b=b_\varnothing\),
+\(D=D_\varnothing\) and \(B^\pm=S^\pm(\varnothing)\).
+For a finite set \(S\) of primes write \(\Gamma[S]\) for a principal
+submatrix and \(\nu\) for nullity over \(\F_2\), with
+\(\nu(\varnothing)=0\).
+
+\Needspace{17\baselineskip}
+\begin{theorem}[Graphs from Selmer ranks]\label{th:selmergraph}
+The set
+\[
+           \mathcal P=\{q\nmid 2N:\operatorname{Frob}_q
+               \text{ is a transvection on } V,\ b_{\{q\}}=b+1\}
+\]
+has natural density \(2^{-b-3}\) among all primes. It carries a
+canonical simple graph with adjacency matrix \(\Gamma\) such that,
+for every finite \(S\subset\mathcal P\),
+\[
+ D_S=D,\qquad
+ S^-(S)/B^-\simeq\ker \Gamma[S],\qquad
+ \dim_k\operatorname{Sel}_\lambda(A/\Q)
+      = b+\nu(\Gamma[S])+\mathbf1_{\{W_A=D\otimes k\}} .
+\]
+For any \(m\) distinct vertices, every prescribed pattern of
+adjacencies to them occurs with relative natural density
+\(2^{-m}\) in \(\mathcal P\). In particular every finite or
+countable simple graph occurs as an induced subgraph.
+\end{theorem}
+
+For \(b=0\) this gives the adjacency nullity itself as the
+strict dimension. In general subtract \(b\) from a two-prime
+rank to apply the test above. The density is for the next
+prime with the earlier vertices fixed.
+
+\paragraph{Relation to other rank constructions.}
+Le Hung and Li \cite[Lemmas 8.5--8.7]{LHL} arrange an isotropic
+new line and zero localisation on the previous Selmer group to
+raise the rank. Here we retain a separate class for each prime
+and prescribe its localisation at every later prime. We use the
+evaluation argument of Mazur and Rubin \cite[Lemma 3.5]{MRtwists}.
+Graphs also occur in isogeny descent on twists. For example
+Feng and Xiong \cite[Lemma 1 and p.~15]{FXgraph} count even
+partitions using a graph Laplacian. Here deleting a prime just
+deletes its row and column. The diagonal is a local quadratic
+obstruction fixed before any neighbours are chosen.
+
+We give one matrix for arbitrary subsets of transvection primes.
+This extra generality will let us count transitions even after
+a prime at which the split line is not isotropic for the original
+quadratic form.
+
+Write \(d\) for the nonzero vector of \(D\) and choose \(c\in V\)
+independent of \(d\). For a binary line \(L\subset V\) write
+\(H_L(S)\) for the group with local condition \(U+[-1]L\) at
+two and the odd conditions of \(S^-(S)\). These conditions are
+self-dual by the alternating pairing on \(V\) and the Hilbert
+symbol. Thus
+\(\dim H_L(S)=b_S+\mathbf1_{\{D_S=L\}}\).
+
+\Needspace{16\baselineskip}\phantomsection
+\begin{lemma*}[A symmetric matrix with one extra row]\label{lem:selmermatrix}
+Choose an auxiliary set \(R\) of \(b\) transvection primes as
+in the proof. It can avoid any fixed finite set. There is a symmetric binary
+matrix indexed by all transvection primes, and a binary vector
+on the same indices. The \(R\)-corner and \(R\)-part are zero.
+For finite \(S\) disjoint from \(R\), restrict both to
+\(R\cup S\), writing \(M_S,v_S\) for these restrictions. Then
+\[
+ S^-(S)\simeq\ker\binom{M_S}{v_S^{\rm tr}},\qquad
+ S^+(S)\simeq\{(x,t):M_Sx=t v_S\}.
+\]
+The coefficient of \([-1]\) on the latter is
+\((v_S^{\rm tr}x)c+td\). For fixed \(S\), as a fresh transvection
+prime varies, the new column including its diagonal and the new
+vector entry are jointly uniform in \(\F_2^{b+|S|+2}\) in relative
+natural density.
+\end{lemma*}
+
+\begin{proof}
+\emph{The local coordinates and their distribution.}
+At a transvection prime \(q\nmid2N\) let \(f_q,t_q\) be
+the nonzero elements of the unramified and split toric lines
+in \(H^1(\Q_q,V)\). These form a basis, paired to one by local
+Tate duality. Indeed the fixed vector is in the image of
+Frobenius minus one, so its unramified character dies, while its
+ramified character survives on inertia. Write \(\ell_q\) for
+the \(f_q\)-coordinate. On an unramified class it is evaluation
+at Frobenius in \(V/(\operatorname{Frob}_q-1)V\simeq\F_2\).
+
+Use the quadratic form \(\mathcal Q_q\) of
+\cite[Definition 8.1]{LHL}, the Brauer boundary for translation
+by \(E[2]\) on the \(X\)-line. Its polar form is the Tate pairing.
+The original Kummer condition is totally isotropic
+\cite[Remark 8.3]{LHL}, so \(\mathcal Q_q(f_q)=0\).
+Put \(\delta_q=\mathcal Q_q(t_q)\). We first show that for
+\emph{any} finite-dimensional \(C_*\subset H^1(\Q,V)\),
+\[
+             (\ell_q|_{C_*},\delta_q)
+           \quad\text{is uniform on }C_*^\vee\times\F_2
+\]
+among transvection primes away from the finite ramification set.
+
+Complete the square in a minimal equation for \(E\) to write
+\(Y^2=F(X)\) with \(F\) monic cubic. Let \(a\) be its unique
+root in \(\Q_q\) and put \(\Delta_q=F'(a)\), a unit.
+In the coordinate \(X-a\), translation by \((a,0)\) acts by
+\(z\mapsto\Delta_q/z\), as in \cite[proof of Lemma 8.6]{LHL}.
+Represent \(t_q\) by this point times the quadratic character
+of \(q\). The matrix of the involution squares to
+\(\Delta_q I\), so the boundary is the cyclic algebra
+\((q,\Delta_q)\). Its bit is the nonsquare bit of \(\Delta_q\).
+
+Take a root \(\theta\) of \(F\) in the cubic field and set
+\[
+       B=\operatorname{Norm}_{K/\Q}F'(\theta)
+            =-\operatorname{disc} F,\qquad
+       \alpha=B F'(\theta).
+\]
+The norm \(B^4\) makes \(\alpha\) a class in \(H^1(\Q,V)\).
+At a transvection prime it is unramified. In the even-sum
+module the coordinate of the fixed letter identifies the
+Frobenius coinvariants with \(\F_2\). Thus the degree-one
+residue of \(\alpha\) gives
+\[
+                \delta_q=\ell_q(\alpha)+\chi_B(q)
+\]
+for the additive quadratic character of \(B\).
+
+Enlarge \(C_*\) by \(\alpha\) if necessary. Over
+\(\Q(V)\) restriction of a basis of \(C_*\) cuts out the
+full group \(V^{\dim C_*}\). Indeed restriction is injective
+since \(H^1(S_3,V)=0\) by the odd rotation subgroup. Its joint
+image is an \(S_3\)-submodule. A proper submodule would be
+killed by a nonzero equivariant map to \(V\), since a sum of
+simple modules is semisimple. Such a map is a binary linear
+combination of projections by \(\operatorname{End}_{S_3}V=\F_2\),
+contradicting independence.
+
+Here \(B>0\) and \(B\) has square class \(-1\) at \(2\)
+since \(F\) splits there. Thus \(\Q(\sqrt B)\) is real
+quadratic, whereas the unique quadratic subfield of \(\Q(V)\)
+is imaginary. Adjoining \(\sqrt B\) over \(\Q(V)\) is independent
+of the preceding extension since \(V^{\dim C_*}\) has no trivial
+\(S_3\)-quotient. For each fixed residual reflection its lifts
+therefore give uniform evaluations on \(C_*^\vee\) and a
+separate fair bit \(\chi_B\). Indeed multiplication by elements
+over \(\Q(V)\) translates the cocycle values freely before
+passing to coinvariants. The binary evaluations are conjugacy
+invariant, so Chebotarev gives the assertion.
+
+\emph{Removing the initial kernel.}
+Choose \(R\) successively so that the \(\ell_p\), \(p\in R\),
+give a dual basis on \(B^-\), and let \(a_p\) be the primal
+basis. Choose \(a_*\in B^+\) with dyadic coefficient \(d\),
+subtracting the \(a_p\) as needed to make it zero locally at
+\(R\). Now \(H_{\langle c\rangle}(R)=0\). Indeed an element
+pairs globally with each \(a_p\) and the only possible local
+contribution is its \(t_p\)-coordinate at \(p\). Hence it
+vanishes on \(R\) and belongs to
+\(H_{\langle c\rangle}(\varnothing)=B^-\), where these
+localisations are injective.
+
+For each remaining transvection prime \(q\), relax this zero
+group at \(q\) to the full plane. The dual group stays zero,
+so \cite[Theorem 2.18]{DDT} gives a unique nonzero class \(a_q\).
+Its localisation is \(t_q+M_{qq} f_q\). Define \(v_q\) by its
+dyadic coefficient \(v_q c\). Pairing with \(a_*\) gives
+\(v_q=\ell_q(a_*)\), since the pairing of the two \([-1]\)
+directions \(c,d\) is one. Put
+\[
+       M_{iq}=M_{qi}=\ell_q(a_i)\qquad(i\ne q).
+\]
+For \(i\notin R\) the two definitions agree by reciprocity
+on \(a_i,a_q\). For \(p\in R\) the same pairing gives
+\(\operatorname{loc}_p a_q=M_{pq}t_p\).
+
+\emph{Restoring the original conditions.}
+At \(R\) we want the unramified lines again. Every class
+with the larger condition at two, unrestricted at \(R\cup S\)
+and unramified at all other odd primes, is uniquely
+\[
+                 \sum_{i\in R\cup S} x_i a_i+t a_* .
+\]
+Indeed subtract the \(a_q\), \(q\in S\), matching its ramification.
+The remainder has split localisation at \(R\) after removing
+its \(f_p\)-coordinates by the \(a_p\). Subtract \(a_*\) if
+necessary to leave dyadic coefficient in \(\langle c\rangle\).
+The resulting class belongs to the zero group above.
+Each subtraction was forced.
+Conversely a combination restores the unramified lines at
+\(R\) precisely when its \(t_p\)-coordinates vanish there.
+These are the first \(b\) rows of \(M_Sx=t v_S\). The remaining
+rows impose the split lines at \(S\). The dyadic coefficient
+is as stated. This proves both kernel descriptions.
+
+\emph{Why an earlier diagonal does not bias the next one.}
+Let \(\kappa=\mathcal Q_2([-1]c)\). Quadratic reciprocity on
+\(a_q\) gives
+\[
+          M_{qq}=\delta_q+\kappa v_q+
+                       \sum_{p\in R}\delta_p M_{pq}.
+\]
+Indeed the terms at \(q,R,2\) are respectively
+\(\delta_q+M_{qq}\), \(\delta_p M_{pq}\), and \(\kappa v_q\),
+since \(U\) is totally isotropic and perpendicular to \(U^+\).
+All other local values vanish. The classes \(a_i\) for
+\(i\in R\cup S\), together with \(a_*\), are independent by
+ramification at \(S\) and the basis of \(B^+\). Their
+evaluations give exactly the new entries off the diagonal
+and the vector bit. Even after fixing them, \(\delta_q\)
+is uniform by the first step. This proves the lemma.
+\end{proof}
+
+\begin{proof}[Proof of the graph theorem]
+A prime \(p\in R\) cannot increase \(b\). Pairing with
+\(a_p\) forces the ramified coordinate to vanish. For
+\(q\notin R\) the strict kernel has dimension \(b+1\)
+exactly when the whole one-prime matrix and its extra row
+are zero. Thus in addition to the transvection condition of
+density \(1/2\), we impose \(b+2\) zero bits.
+
+On these vertices the auxiliary rows, the vector and the
+diagonal vanish identically. The remaining entries give
+the asserted graph. They are intrinsic since for a pair the
+strict dimension is \(b\) on an edge and \(b+2\) otherwise.
+The auxiliary coordinates give precisely \(B^-\), and
+\(a_*\) still gives the line \(D\). The new off-diagonal
+entries against any \(m\) previous vertices remain independent
+fair bits. Choosing vertices successively in any enumeration
+realises the desired induced graph.
+\end{proof}
+
+\paragraph{All ranks in pairs.}
+An infinite edgeless graph now gives \(b_S=b+|S|\) and \(D_S=D\)
+simultaneously for all finite subsets. More generally every
+\(n\ge0\) occurs as \(b_Q\) with \(D_Q=D\) at infinitely many
+levels. For \(n\ge b\) take \(n-b\) isolated vertices and
+arbitrarily many disjoint edges. For \(n<b\) start with those
+edges alone and lower the minimum one step at a time.
+When \(b_Q>0\), choose a nonzero strict class. Its restriction
+over \(\Q(V)\) surjects onto \(V\) by the same evaluation
+argument. Choose a fresh transvection prime detecting it.
+For each binary line \(D'\subset V\) impose \(U+[-1]D'\)
+at two. These three conditions are self-dual by the alternating
+pairing on \(V\) and the Hilbert symbol. All three groups contain
+the detected class. Each dimension therefore drops by one on
+imposing the new split line \cite[Lemma 7.1(2)]{LHL}.
+The minimum drops and the unique maximising line stays fixed.
+Thus every specified newform at the resulting levels has rank
+\(n\) or \(n+1\).
+
+\Needspace{17\baselineskip}
+\paragraph{A four-cycle at \(431\).}\label{par:selmercycle}
+In \(K=\Q(y)\), \(y^3-y-8=0\), take \(u=13-6y\) as above.
+Here \(b=0\) and \(B^+=\langle u\rangle\). At each prime in
+the table \(u\) is a square at the degree-two place. Put
+\(z_q=q w_q u^{e_q}\). Each integral \(w_q\) has norm \(q\),
+so \(z_q\) has square norm and valuations \(2,1\) at the
+degree-one and degree-two places. Its three dyadic residues
+put it in the strict condition. Thus it represents \(a_q\).
+\[
+\begin{array}{c|r|c|c|c}
+ q&w_q&e_q&z_q\bmod8&M_{\cdot q}\\ \hline
+ 73 &9-4y&0&155&0101\\
+ 79 &2y+3&1&155&1010\\
+ 239&2y^2+2y-13&0&515&0101\\
+ 743&4y+7&0&155&1010
+\end{array}
+\qquad
+\vcenter{\hbox{\begin{tikzpicture}[x=1.6cm,y=1.12cm,
+every node/.style={fill=white,inner sep=2pt}]
+\draw[ink,thick] (0,1) -- (1,1) -- (1,0) -- (0,0) -- cycle;
+\node at (0,1) {\(73\)}; \node at (1,1) {\(79\)};
+\node at (1,0) {\(239\)}; \node at (0,0) {\(743\)};
+\end{tikzpicture}}}
+\]
+To read row \(p\) of column \(q\), test \(z_q\) for nonsquareness
+at the degree-two place of \(p\), dividing first by \(p\) if
+\(p=q\). Indeed the toric line restricts from rational square
+classes there, so removing the uniformiser leaves a square on
+that line. The four columns give the cycle
+\(73,79,239,743,73\). The nullities are one for singletons
+and triples, zero for edges, two for opposite pairs and two
+for the whole cycle. Thus the full level gives rank two or
+three. The script \texttt{check\_selmer\_line.py} also counts
+the strict classes directly for all sixteen subsets and checks
+a nonzero diagonal at \(7\).
+
+\phantomsection\label{route:graph}
+
+\subsection{Successive prime selection}\label{sec:selmerlaw}
+
+We now allow every transvection prime, including those which
+change the global line. Keep the hypotheses of
+Theorem~\ref{th:selmerline}. Given a finite prefix \(Q\), take
+relative natural density among fresh transvection primes
+\(q\nmid2N\). For several steps use iterated density. Average
+over the last prime with its predecessors fixed, take its cutoff
+to infinity, then do the same for the preceding prime and work
+backwards. One may require increasing primes. This is a law on
+sequences of levels. It assigns no weights to eigenforms within
+a level. The \hyperref[lem:selmermatrix]{matrix lemma} gives
+a single model for all subsets of a finite list. Starting with
+the zero auxiliary corner and vector, append independent fair
+bits at each step and restrict to the desired indices.
+
+\Needspace{20\baselineskip}
+\begin{theorem}[The strict dimension and the global line]\label{th:selmerlaw}
+Under successive relative natural densities among transvection primes, the pairs \((b_Q,D_Q)\) form a Markov
+chain. At \(b_Q=j\) the next strict dimension has law
+\[
+\begin{array}{c|ccc}
+       &j-1&j&j+1\\ \hline
+ \Pr   &1-2^{-j}&3\cdot2^{-j-2}&2^{-j-2}.
+\end{array}
+\]
+On a change of dimension the line stays fixed. On a hold it is
+uniform over the three binary lines, including the previous one.
+
+Starting at any fixed prefix, the limiting law is the product
+of the uniform law on lines and
+\[
+ \boxed{\displaystyle
+ \pi_j=\prod_{i=2}^{\infty}(1+2^{-i})^{-1}
+                  \frac{2^{-j}}{\prod_{i=1}^{j}(2^i-1)}
+ \qquad(j\ge0).}
+\]
+After \(t\) steps from dimension \(b_0\) the joint total variation
+error is \(O((1+2^{b_0})2^{-t})\). The expected size of the strict
+group is \(3/2+(2^{b_0}-3/2)2^{-t}\).
+\end{theorem}
+
+\begin{proof}
+\emph{The three ranks at a fixed level.}
+In the \hyperref[lem:selmermatrix]{matrix lemma} choose \(R\)
+disjoint from the prefix \(Q\). Write \(M=M_Q,\ v=v_Q\).
+For \(L=\langle c\rangle,\langle c+d\rangle,\langle d\rangle\)
+respectively, \(h_L=\dim H_L(Q)\) is the nullity of
+\[
+      M,\qquad M+vv^{\rm tr},\qquad
+             \begin{pmatrix}M&v\\v^{\rm tr}&0\end{pmatrix}.
+\]
+Indeed the respective conditions on \((x,t)\) are
+\(t=0,\ t=v^{\rm tr}x,\ v^{\rm tr}x=0\).
+Two ranks equal \(j\) and the one at \(D_Q\) equals \(j+1\).
+
+Write the new column of \(M\) as \((w,z)\), and let \(e\)
+be the new entry of \(v\). The three matrices acquire symmetric
+borders with column and diagonal
+\[
+ (w,z),\qquad(w+ev,z+e),\qquad ((w,e),z)
+\]
+after reordering. Each border separately is uniform. Their
+dependence will determine the line.
+
+For a symmetric matrix of nullity \(h\) a uniform border gives
+a drop with probability \(1-2^{-h}\). This happens precisely
+when the column pairs nontrivially with the kernel. Otherwise
+it is in the image. Subtracting a suitable combination of the
+old columns and the same combination of rows leaves a single
+fair diagonal bit, giving a hold or a rise equally often.
+In particular the probability of a rise is \(2^{-h-1}\).
+
+\emph{Combining the three tests.}
+On the strict kernel \(\ker M\cap v^\perp\) all three columns
+read \(w\), using \((x,0)\) for the third matrix. If this
+reading is nonzero all three ranks drop. Otherwise the two
+smaller ranks cannot drop since their entire kernels are strict.
+The strict dimension can therefore decrease only in the first
+case, of probability \(1-2^{-j}\).
+
+If the largest rank rises, both smaller ranks must rise and
+the line stays fixed. This has probability \(2^{-j-2}\).
+If the largest rank drops while the other two do not drop,
+exactly one of those two rises and becomes the new maximum.
+Each smaller rank rises with probability \(2^{-j-1}\), of
+which \(2^{-j-2}\) is the common rise. Thus each switch has
+probability \(2^{-j-2}\). The remaining probability \(2^{-j-2}\)
+is a hold with the same line. This proves the joint transition
+at every fixed prefix. Iterating the prime averages gives the
+Markov assertion.
+
+\emph{Limit and rate.}
+Detailed balance gives
+\(\pi_{j+1}/\pi_j=1/(2(2^{j+1}-1))\).
+The generating function after normalisation is
+\[
+                 \sum_{j\ge0}\pi_j s^j
+          =\prod_{i\ge2}\frac{1+s2^{-i}}{1+2^{-i}} .
+\]
+Indeed replacing \(s\) by \(2s\) multiplies the product by
+\(1+s/2\), giving the same coefficient recursion. At \(s=2\)
+the value is \(3/2\). The transition sends the function \(2^j\)
+to \(2^{j-1}+3/4\), proving the finite-time expectation.
+
+Couple two dimensions by the same uniform quantile at each step.
+This preserves order since the chance of rising from \(j\)
+is at most that of staying at or above \(j+1\) from \(j+1\).
+Thus the expected distance \(|2^i-2^j|\) halves at every step.
+Starting one chain in stationarity bounds the dimension error by
+\(2^{-t}(2^{b_0}+3/2)\). For the line, the first hold makes it
+uniform even conditional on the dimension path. Removing the
+hold term from the transition sends \(2^j\) to \(2^{j-1}\),
+so the probability of no hold is at most \(2^{b_0-t}\).
+Adding these bounds proves joint convergence.
+\end{proof}
+
+\paragraph{Which rank has this law?}
+For \(b_Q\) from zero to four the limiting percentages
+are \(62.9134,31.4567,5.2428,0.3745,0.0125\), respectively.
+For a fixed binary line \(L\) the limiting mass of \(h_L=j\)
+is \((2\pi_j+\pi_{j-1})/3\), with \(\pi_{-1}=0\).
+The first law describes the lower endpoint of the two possible ranks for
+all the split-sign forms at that level. For example, on a set
+of limiting mass \(\pi_0\) every such form has rank at most one.
+The fixed-line law describes a prescribed local condition.
+Theorem~\ref{th:selmerline} uses the connected line of the
+actual eigenpoint, which can vary with the level and the form.
+Theorem~\ref{th:conductorlaw} gives the strict law in conductor order. Corollary~\ref{cor:actualranks}
+shows why the lines are dependent on the negative sign at \(431\).
+For a positive-sign selection, Theorem~\ref{th:parityfrequency}
+gives finite ranks zero, one and two in proportions \(8:10:1\)
+on a family specified by two dyadic readings.
+
+\paragraph{Comparison.}
+Klagsbrun, Mazur and Rubin \cite[Theorem A and Definition 2.1]{KMRmarkov}
+use a parity-reversing transition in their model for quadratic
+twists. Here the diagonal bit allows a hold even for one fixed
+line. The transition for \(h_L\) agrees numerically with
+\cite[(5.2)]{ShuCM} at \(q=2,\epsilon=1\), in a paper on CM
+twists. Its limiting law is the symmetric matrix law of
+\cite[(20) and Theorem 4.1]{FGmatrix}. The strict transition
+corresponds formally to \(\epsilon=2\) in the same expression,
+outside the two cases of \cite[Theorem 5.7]{ShuCM}. The extra
+row and the line calculation here account for the difference.
+
+\paragraph{Direct count at \(431\).}
+The option \texttt{-{}-transitions} of \texttt{check\_selmer\_line.py}
+runs through the transvection primes below \(10^5\), omitting
+the prefix. The middle columns count holds by the resulting
+line \(\langle P_i\rangle\) of Section~\ref{sec:selmerline}.
+\[
+\begin{array}{c|cc|r|rrr|r}
+ Q&b_Q&i\ (D_Q)&-1&1&2&3&+1\\ \hline
+ \varnothing&0&1&0&1204&1153&1220&1215\\
+ \{7\}&0&1&0&1205&1204&1169&1213\\
+ \{73\}&1&1&2388&602&585&620&596\\
+ \{73,239\}&2&1&3578&303&294&317&298\\
+ \{7,13\}&0&2&0&1223&1186&1188&1193
+\end{array}
+\]
+The last row includes a nonzero diagonal and a change of line.
+For each set of primes use the norm-one unit and one class
+\(q w_q\) per prime as in the four-cycle, without imposing
+dyadic conditions on the generators. These span the candidates
+by class number one and the valuation parities. Take the kernel
+of the odd local tests, then read the image and kernel of the
+dyadic bits on it. This count uses no transition probabilities.
+
+\subsection{Twisting a fixed pair instead of raising the level}
+There is a second way to vary the Selmer group. Keep both newforms
+of Section~\xref{ch:15} at \(5603\) and give them the \emph{same} quadratic
+twist. They have dimensions \(108\) and \(87\), but each has a
+place at which its Tate module has rank two over \(\Z_2\).
+It is this single factor that enters Smith's distribution theorem
+\cite[Theorem 2.14]{SmithII}.
+
+Order fundamental discriminants of both signs by absolute value.
+Write \(s_{108},s_{87}\) for the two Selmer coranks at these places.
+Theorem~\ref{th:twistlaw} gives
+\[
+\begin{array}{c|cccc}
+(s_{108},s_{87}) &(0,0)&(0,1)&(1,0)&(1,1)\\ \hline
+\text{density}&1/28&13/28&13/28&1/28 .
+\end{array}
+\]
+The two signs are opposite until the twist ramifies at \(13\).
+There the local sign forgets which Steinberg line we started with.
+In particular both Mordell--Weil groups are finite on a set of
+density at least \(1/28\). For almost all twists the only possible
+rational ranks of the first variety are \(0,108\), and of the
+second \(0,87\). A corank of one still leaves room for a divisible
+Tate--Shafarevich class.
+
+Even with both ranks zero we can prescribe the primary group
+\(B\oplus B\) at either one of these places with positive density,
+for any finite abelian \(2\)-group \(B\).
+The next section asks for different control. It bounds the number
+of new ramified primes, or keeps track of particular global classes.

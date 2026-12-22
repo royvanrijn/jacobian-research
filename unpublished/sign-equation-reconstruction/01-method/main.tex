@@ -1,0 +1,52 @@
+\documentclass[11pt,a4paper]{article}
+\input{../signs.tex}
+\renewcommand{\HyperDestNameFilter}[1]{I.#1}
+\hypersetup{pdftitle={Sign--Equation Reconstruction of Hecke Algebras at 2}}
+\title{Sign--Equation Reconstruction\\of Hecke Algebras at 2}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+Local Galois equations constrain products of Hecke operators. Independent
+sign calculations on modular curves can certify that those products
+survive. We give an integral comparison criterion, then work through the
+ordinary weight-two block at level \(431\). Its fourth direction records
+an unramified unit. For cubic fields of negative prime discriminant and
+odd class number with complete splitting at two, the first failed marked
+lift determines the full algebra modulo two.
+\end{abstract}
+\begingroup\small\tableofcontents\endgroup
+
+\medskip
+\noindent\small\emph{Reading guide.} This paper develops the method from the example at \(431\).
+Appendices A and B give the integral input and the modular-symbol
+checks. P2 and P7 contain the longer local calculations.\par\normalsize
+\input{introduction.tex}
+
+\input{fricke.tex}
+
+\input{local-equations.tex}
+
+\input{real-cubics.tex}
+
+\input{comparison.tex}
+
+\input{prime-level.tex}
+
+\appendix
+\input{integral-data.tex}
+
+\input{modular-symbols.tex}
+\supplements
+\input{P2.tex}
+
+\input{P7.tex}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+The author also used Claude (Anthropic) through Claude Code.
+
+\input{bibliography.tex}
+\end{document}

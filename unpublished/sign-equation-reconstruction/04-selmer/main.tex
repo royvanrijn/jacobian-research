@@ -1,0 +1,54 @@
+\documentclass[11pt,a4paper]{article}
+\input{../signs.tex}
+
+\input{../references.tex}
+\renewcommand{\HyperDestNameFilter}[1]{IV.#1}
+\hypersetup{pdftitle={Sign--Equation Reconstruction IV: Selmer Graphs and Lifting to Higher Powers of Two}}
+\title{Sign--Equation Reconstruction IV\\[3pt]\large Selmer Graphs and Lifting to Higher Powers of Two}
+\author{Roy van Rijn}
+\date{}
+\begin{document}
+\maketitle
+\begin{abstract}
+For the residual system at \(431\), the strict Selmer dimensions at selected
+squarefree raises are nullities of induced graphs. We use marked graph
+kernels in a restricted family of quadratic twists to describe which
+classes lift through a specified number of steps. On three curves a common
+twist by three primes gives three groups \((\Z/8)^2\) with relative
+frequency \(1/512\). We distinguish this construction from an elliptic
+example of exponent four at squarefree conductor.
+\end{abstract}
+\begingroup\small\tableofcontents\endgroup
+
+\medskip
+\noindent\small\emph{Reading guide.} The local input comes from Paper I, the raised quotients from
+Paper II and the class group calculations from Paper III.
+Roman prefixes in references identify these papers.\par\normalsize
+\input{introduction.tex}
+
+\input{connected-lines.tex}
+
+\input{graphs.tex}
+
+\input{rank-zero.tex}
+
+\input{parity.tex}
+
+\appendix
+\input{exponent-four.tex}
+\supplements
+\input{P5.tex}
+
+\input{P6.tex}
+
+\input{P11.tex}
+
+\input{P14.tex}
+
+\paragraph{AI assistance and review.}
+ChatGPT (OpenAI) assisted with mathematical arguments, literature checks,
+exposition, proof review and verification code.
+The author also used Claude (Anthropic) through Claude Code.
+
+\input{bibliography.tex}
+\end{document}

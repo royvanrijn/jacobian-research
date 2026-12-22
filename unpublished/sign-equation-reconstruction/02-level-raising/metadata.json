@@ -1,0 +1,29 @@
+{
+  "title": "Sign–Equation Reconstruction II: Integral Level Raising",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "number": "II",
+  "short_title": "Integral level raising",
+  "question": "Why do old and new equations commute at transvection primes?",
+  "summary": "Exact pairs describe simultaneous level raising. The embedding dimension grows at fixed multiplicity in a tower. A sextic calculation gives five generators at one prime level.",
+  "source": "main.tex",
+  "pdf": "level-raising.pdf",
+  "build": "python3 ../build.py --article II",
+  "abstract": "At a transvection prime the equations selecting old and new forms\nannihilate one another. We explain how this permits simultaneous\nchanges of level in ordinary weight-two blocks at two, even when\nmultiplicity one fails. A fixed icosahedral representation gives\nexamples with \\(4+2t\\) generators after \\(t\\) selected raises and\nresidual multiplicity two. At prime level a\nsextic class group calculation gives an example with five generators.\nScalar Frobenius at an added prime changes\nthe conclusion about type.",
+  "abstract_format": "latex",
+  "abstract_source": "main.tex",
+  "verification": {
+    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+  },
+  "next_steps": [
+    "Check minimal lifting at the seventeen earlier levels and audit the sextic rank bound separately from the symbol examples.",
+    "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
+  ],
+  "dependencies": "II uses the comparison, real cubics, ray counts and integral input of I."
+}

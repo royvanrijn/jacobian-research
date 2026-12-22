@@ -1,0 +1,78 @@
+\section{The field certificate for level 354871}\label{app:certificate}
+
+Use the quadratic generator and order-17 quotient of
+Theorem~\ref{th:orbit17}. We verify the field, its class-number
+parity and the common indexing used for the unit.
+The finite computations are in \texttt{check\_order17\_orbits.py}.
+
+For reproducibility the checker starts from a monic polynomial
+\(p\) of degree 17. Its coefficients below the leading one, in
+descending order, are
+\[
+\begin{gathered}
+ -1,186,-40,13034,36958,465852,3605872,8543837,\\
+ 146715163,179092578,1032121936,4481239360,5101669232,\\
+ 605137056,55397211776,-29138402304,62786469888 .
+\end{gathered}
+\]
+It is irreducible, with field discriminant \(N^8\) and
+signature \((1,8)\). Over \(K=\Q[y]/p(y)\) take the quadratic
+factor \(f(x,y)\) of \(p(x)\) specified in the checker.
+It excludes \(y\) and divides \(f(y,x)\) in \(K[x]\).
+This defines an invariant undirected graph of degree two on
+the roots. Its cycles all have the same size by transitivity,
+so it is a 17-gon. The faithful Galois action is transitive
+and contains a reflection by complex conjugation. It is
+therefore the full dihedral group of order 34. Both ramified
+primes are tame and inertia has order two by the discriminant
+exponents. Thus the quadratic subfield is \(k_0\) and the
+cyclic extension above it is unramified, necessarily the
+one just specified.
+
+\emph{Certifying odd class number.}
+We give details since a list of candidate units alone would
+not suffice. The checker verifies integrality and absolute norm
+one for eight units. Together with \(-1\) their dyadic bits
+modulo four have rank nine. Thus they generate a subgroup
+of odd index \(e\) in the units. Let \(R_*\) be its regulator,
+using \(2\log|\sigma(u)|\) at the eight complex places.
+We prove \(h_K R_K=R_*=e R_K\).
+
+Take the reduced forms \([a_j,b_j,c_j]\) representing powers
+\(0\le j<476\) of \([35,-13,2536]\), checked to be distinct.
+Put \(z_j=(-b_j+i\sqrt N)/(2a_j)\) and
+\(F_j=\log(\sqrt{\Im z_j}\,|\eta(z_j)|^2)\), with Dedekind's
+eta function. Then
+\[
+ h_K R_K=\prod_{\ell=1}^8
+ \left|\sum_{j=0}^{475}F_j\cos(2\pi\ell j/17)\right| .
+\]
+Indeed the permutation representation gives
+\(\zeta_K(s)/\zeta(s)=\prod_{\ell=1}^8 L_{k_0}(s,\psi^\ell)\)
+by pairing inverse characters. At a ramified prime the
+reflection fixes one vertex and pairs the others, and the
+ramified ideal has trivial character. The partial zeta function
+of a class is half the Epstein sum for its form, up to inversion
+of the class. By the first limit formula
+\cite[(15)--(19)]{DIT} its constant term at one, up to a
+common summand, is \(-2\pi F_j/\sqrt N\). In fact the form
+is \(\sqrt N/(2\Im z_j)\) times the squared lattice norm.
+The common term cancels, and inverse classes have equal sums.
+The analytic class number formula \cite[Theorem 19.12]{AVS}
+now gives the display since \(K\) has only two roots of unity.
+
+Arb interval evaluation of the determinant and product at
+3072 and 1024 bits respectively gives
+\(\left|R_*-h_KR_K\right|<10^{-150}\).
+For a simple separation bound put \(M=10^{17}\) and
+\(\delta=1/(8M)\). If a nontorsion unit has all eight log
+coordinates smaller than \(\delta\) in absolute value, the
+omitted real log is smaller than \(8\delta\). Its powers
+from zero through \(M\) then have all seventeen real coordinates
+in \([-3,3]\), separating real and imaginary parts. Divide
+each interval into ten equal bins. Two powers lie in the same
+box, so their nonzero integral difference has absolute value
+less than one at every place at infinity, impossible by norm.
+An open cube of side \(\delta\) therefore embeds in the log
+torus. Hence \(R_K\ge\delta^8>10^{-144}\), proving the equality
+of the integer multiples. In particular \(h_K\) is odd.

@@ -1,0 +1,521 @@
+\section{Simultaneous level raising}\label{ch:11}\label{sec:twists}
+
+A single equation selects the newforms. At a transvection
+prime the inertia entries give a second equation selecting the
+oldforms. Each equation generates the annihilator of the other.
+This is the reason we can change level several times without
+losing control of integral congruences.
+
+\subsection{Two complementary equations}\label{sec:transvection}
+
+Let \(B\) be an ordinary full integral weight-two block of
+\(\Gamma_0(N)\) over \(\cO=W(k)\), with \(N\) odd squarefree
+and \(\bar\rho\) absolutely irreducible and unramified at two.
+Add a finite set \(Q\) of primes away from \(2N\) of residual
+trace zero. Their Frobenius matrices are transvections or the
+identity. Let \(T\) be the full upper block at \(N\prod_{q\in Q}q\),
+retaining all original marks including \(T_2\), with each
+\(U_q\equiv1\) residually. Set \(\delta_q=U_q^2-1\).
+At a transvection prime write \(b_q\) for the generator of the
+inertia-entry ideal in (\xref{eq:tamepair}). Only its ideal is
+intrinsic. All images are integral images on rational subspaces.
+
+\Needspace{17\baselineskip}\phantomsection
+\renewcommand{\mainletter}{C}
+\begin{theorem*}[Simultaneous old and new conditions]\label{th:branches}
+Suppose at most one added Frobenius is scalar. At each transvection
+prime \(q\), integrally and modulo two, the complex
+\[
+ \cdots\xrightarrow{\ b_q\ }T\xrightarrow{\ \delta_q\ }T
+       \xrightarrow{\ b_q\ }T\xrightarrow{\ \delta_q\ }\cdots
+\]
+is exact. It stays exact after imposing old or new conditions
+at any other transvection primes in any order, also if we first
+require newness at the scalar prime.
+
+For disjoint \(O,J\subseteq Q\), with only transvections in \(O\),
+the image old at \(O\), new at \(J\) and unrestricted elsewhere is
+\[
+             T/\big((b_q)_{q\in O}+(\delta_j)_{j\in J}\big).
+\]
+Oldness at \(O\)
+is equivalent to unramifiedness there even for Artinian systems.
+If all added primes are transvections, every such image has the
+type of \(B\) and the residual multiplicity at the full ideal
+on \(J_0\) is unchanged.
+
+A map \(\theta:B\to S\) to a local Artinian \(\cO\)-algebra
+with chosen roots \(a_q\) occurs on both the full old space
+from \(N\) and the simultaneous new space exactly when
+\[
+       a_q^2=1,\qquad \theta(T_q^{(0)})=(q+1)a_q
+                              \quad(q\in Q).
+\]
+Every added sign pattern occurs in characteristic zero.
+\end{theorem*}
+
+The assertion about maps means factorisation through the
+indicated orders. A weak eigenform need not lift to a single
+classical eigenform. No deformation comparison is assumed.
+The sign patterns will follow from the common quotient.
+Freeness for those signs needs the equivariant map in
+Section~\ref{ch:13}.
+
+\Needspace{13\baselineskip}\phantomsection
+\begin{lemma*}[Successive exact pairs]\label{lem:exactcuts}
+Let \(R\) be finite free and local over \(\cO\), with pairs
+\(x_i,y_i\) in its radical. Call a pair exact if the alternating
+multiplications are exact, equivalently
+\((0:x_i)=(y_i),\ (0:y_i)=(x_i)\).
+Suppose each pair is exact after killing any subset of the
+\emph{other} \(x_j\), including the empty subset. Then this
+holds also when some \(y_j\) are killed instead.
+
+Choose one equation \(a_i\) from each of \(s\) distinct pairs
+and let \(c_i\) be its partner. Put \(I=(a_i)\). Then \(R/I\)
+is free over \(\cO\), and integrally and modulo two
+\[
+ R/I\xrightarrow[\sim]{\,\prod c_i\,}
+       (0:I)=\bigcap_i c_iR=\Big(\prod_i c_i\Big)R .
+\]
+The special fibre keeps its socle dimension. The minimal
+resolution of \(R/I\) over \(R\) has series \((1-z)^{-s}\)
+integrally and after reduction modulo two.
+\end{lemma*}
+\begin{proof}
+One pair gives
+\(0\to R/(x_i)\xrightarrow{y_i}R\to R/(y_i)\to0\)
+and the reverse sequence. Both quotients embed in \(R\), hence
+are free over \(\cO\). Induct on the number of \(y\)'s killed,
+allowing arbitrary other \(x\)'s throughout. Just before killing
+\(y_i\), the periodic complex at each remaining index is exact
+on the middle and left terms by induction. The homology
+sequence gives exactness on the right. The sequences split over
+\(\cO\), so the argument survives reduction.
+
+For the remaining assertions we need only that each chosen pair
+stays exact after any subset of the other chosen equations.
+This is a strong sequence of exact zero-divisors in the sense
+of \cite[Definition 4.1]{DGpairs}. Multiplication by \(c_1\)
+identifies \(R/(a_1)\) with \((0:a_1)\). Taking the annihilator
+of the remaining equations inside it proves the formula by
+induction. This submodule contains the whole socle modulo two.
+Finally tensor the one-sided periodic resolutions over \(R\).
+At each step resolving the earlier quotient first leaves the
+next resolution over that quotient, exact in positive degrees.
+The total resolution is minimal since all entries are radical.
+Each factor contributes \(1/(1-z)\).
+\end{proof}
+
+\subsection{Saturation in the two directions}\label{sec:saturation}
+
+Tsaknias and Wiese \cite[Theorem 5, Corollary 6 and the discussion
+after Proposition 11]{TWweak} exclude unramified scalar Frobenius
+at \(2\) in residue characteristic two. They ask whether this
+hypothesis is needed. The difficulty is proving faithfulness
+on the torsion killed by an arbitrary eigenform ideal. At odd
+level it suffices to work with one endomorphism, invertible
+rationally on the old space. This also handles scalar Frobenius
+at the \emph{added} prime.
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{lemma*}[The integral new quotient]\label{lem:newquot}
+Let \(B\) be a full weight-two block of \(\Gamma_0(N)\) at \(2\)
+with \(N\) odd and \(\bar\rho\) absolutely irreducible. Here
+\(N\) need not be squarefree and ordinarity is unnecessary.
+Let \(q\nmid 2N\) have residual trace zero. Work over \(W(k)\)
+with the residual system defined over \(k\). Write \(T\) for the
+block at \(Nq\) retaining all the other marks, \(U=U_q\equiv1\)
+residually, and \(\delta=U^2-1\). If \(D\) and \(E\) are the
+images on the \(q\)-old and \(q\)-new spaces, respectively, then
+\[
+ D=B[U]/(U^2-T_q^{(0)}U+q),\qquad E=T/(\delta),\qquad
+ 0\longrightarrow D\xrightarrow{\ \delta\ } T
+       \longrightarrow E\longrightarrow0 .
+\]
+The injection multiplies any lift by \(\delta\). In particular
+for a local Artinian \(W(k)\)-algebra \(S\), an old system given
+by \(\theta:B\to S\) and a proposed root \(a\in S^\times\)
+also occurs \(q\)-new with this root exactly when
+\[
+             a^2=1,\qquad \theta(T_q^{(0)})=(q+1)a .
+\]
+\end{lemma*}
+
+\begin{proof}
+The translate argument of Theorem~\xref{th:once} uses only
+\(q\nmid N\) for the old image. All earlier translate
+multiplicities are retained. The other marks determine the
+lower block since the missing good operator is \(U+q/U\)
+in the old image. In characteristic zero \(\delta\) is zero
+on the new space and a unit on the old space. Indeed a root
+\(\pm1\) on the latter would give \(T_q^{(0)}=\pm(q+1)\),
+excluded by the Weil bound. Thus multiplication by \(\delta\)
+embeds \(D\) into the kernel on the new space. We must prove
+that this inclusion is saturated at \(2\).
+
+Use Ribet's description of the intersection of the old and new
+subvarieties of \(J_0(Nq)\)
+\cite[\S2, Propositions 1--2, (3) and Theorem 2]{RibRaise}.
+On two copies of \(J_0(N)\) the map to the old subvariety is the
+sum of the degeneracy pullbacks. With \(T_0=T_q^{(0)}\), the
+operator \(U\) and the composite with the dual map are
+\[
+ L=\begin{pmatrix}T_0&q\\-1&0\end{pmatrix},\qquad
+ G=\begin{pmatrix}q+1&T_0\\T_0&q+1\end{pmatrix},\qquad
+ L^2-I=\begin{pmatrix}-1&T_0\\0&-1\end{pmatrix}G .
+\]
+On the selected \(2\)-primary part the map is injective and
+the intersection is exactly the image of \(\ker G\).
+Indeed the antidiagonal Shimura kernel and the Cartier dual
+discarded in taking its perpendicular both disappear.
+A good \(T_s-(s+1)\) invertible on our block by absolute
+irreducibility and Chebotarev kills the kernel, and also the dual
+by self-adjointness for the polarisation pairing. The quadratic
+for \(L\) has just one residual root.
+
+Let \(M\) be the lower summand of the \(2\)-adic Tate module
+over \(W(k)\). The action of \(B\) on \(M\) is saturated.
+Agashe--Ribet--Stein \cite[Proposition 5.10]{ARSsat} give
+saturation in the endomorphism ring at \(2\nmid N\).
+An endomorphism killing \(J_0(N)[2]\) factors through
+multiplication by two. Thus the action modulo two is faithful,
+also after flat scalar extension and projection to a direct
+factor. Clearing powers of two proves saturation. The same
+holds for \(D\) on \(M^2\) since the bottom row of \(aI+cL\)
+recovers both coefficients.
+
+On \(M[1/2]^2/M^2\) the intersection is therefore
+\(\delta^{-1}M^2/M^2\). An element of \(T\) killing the new
+space kills that group. Its old component divided by \(\delta\)
+preserves \(M^2\), so belongs to \(D\). This proves the
+sequence. The common quotient is \(D/(\delta)\), which gives
+the two conditions by substitution.
+\end{proof}
+
+\begin{proof}[Proof of Theorem C in \S\ref{th:branches}]
+\emph{One transvection prime.}
+Absorb the other primes into the lower level for now.
+Write \(A=T/2T,\ b=b_q,\ \delta=\delta_q\), and use
+\(D,E\) from the \hyperref[lem:newquot]{integral new quotient lemma}.
+On old translates \(b=0\) and \(\delta\) is invertible
+rationally. On new lines the reverse holds by conductor exponent
+one. Indeed trace descent (Lemma~\xref{lem:fourmat}) with all
+translates retained gives the integral matrix model.
+Cayley--Hamilton on the old part and triangularity
+\cite[Theorem 3.1(d,e)]{DDT} on the new part give the ordered
+equations by torsion-freeness. Thus (\xref{eq:tamepair}) holds
+and the lemma gives \((0:b)=(\delta)\).
+It remains to show that \(bT\) fills the integral old kernel
+\((0:\delta)\).
+
+\emph{Why inertia has full rank modulo two.}
+Let \(V\) be the upper localised \(2\)-adic Tate lattice over \(W(k)\)
+and \(V_k=V/2V\).
+The Galois action on \(V\) factors through \(M_2(T)\) in
+the following sense. In fact the four group matrices in trace
+descent span this algebra over \(T\). Their multiplication
+identities hold on the rational Tate module, a sum of the
+corresponding two-dimensional representations with translate
+multiplicities \cite[Theorem 1.22 and (3.1.1)]{DDT}, hence on
+the lattice. The matrix units identify \(V\) with two copies of
+one module. The displayed outer product has a primitive column
+and a primitive row. Consequently the rank of \(b\) is twice
+that of \(\tau-1\), both rationally and modulo two.
+
+Every inertia-fixed element of \(V_k\) lifts to an inertia-fixed
+element of \(V\). Indeed, over the strict henselisation at \(q\)
+the N\'eron model identifies unramified \(2^n\)-torsion with
+geometric \(2^n\)-torsion of the special fibre. Multiplication by
+\(2^n\) is \'etale there, so torsion points lift uniquely with
+specified reduction. The component group disappears on this
+summand by Ribet \cite[Theorem 3.12]{RibComp}, since every good
+\(T_s-(s+1)\) kills it and one is a unit. On the identity component multiplication by two is
+surjective on geometric points, being \'etale with open image
+in a connected group.
+Thus one can take successive halves, projecting to the summand
+at each stage. This proves the lifting assertion. Inertia here
+acts through the pro-\(2\) tame quotient by residual
+unramifiedness and the matrix action above. Hence \(\tau-1\)
+has the same rank in both characteristics, and so does \(b\).
+
+\emph{From the Jacobian to the order.}
+Put \(d=\operatorname{rank}_{W(k)}D\). The rational old Tate
+space has dimension \(2d\) by the two translates and
+the coefficient pairing. It is the kernel of \(b\). Thus
+\(\dim_k V_k[b]=2d\).
+We need the corresponding dimension on \(A\). Use the exact
+sequence of \(A\)-modules
+\[
+                0\longrightarrow A\longrightarrow V_k
+                     \longrightarrow A^\vee\longrightarrow0 .
+\]
+Here is the fixed-character passage in detail. At \(\Gamma_1\)
+use \cite[Situation 1.1(II), Corollary 2.3]{Wmult} with
+trivial residual diamonds. The outside terms are the full
+upstairs algebra and its dual. They are free over the effective
+diamond \(2\)-group by Proposition~\xref{prop:split} and the
+coefficient pairing of Section~\xref{sec:local}. Indeed at the
+upper level \(M\) we can take auxiliary primes \(l\equiv3\bmod4\)
+and \(s\equiv1\bmod M\) with nonzero traces. The image of the
+kernel of the cyclotomic character modulo \(M\) contains a
+nonidentity element of odd order. Otherwise this normal
+\(2\)-group would act trivially by absolute irreducibility,
+leaving an abelian image. Such an element has nonzero trace.
+Inertia at \(2\) fixes the residual field and \(\Q(\zeta_M)\)
+and can change the residue modulo four. Chebotarev now gives
+both primes. Thus taking diamond invariants is exact on this
+sequence by splitting over the group algebra. The norm and the
+fixed-character calculation of Section~\xref{sec:local} identify
+the outer terms, since dualising coinvariants gives
+invariants of the dual. The middle term is the full
+localised \(J_0(M)[2]\) by \cite[proof of Proposition 2.6]{KW}.
+No condition of newness was used here.
+
+The lemma gives \(\dim_k\delta A=d\) by saturation, and the
+rank on \(A^\vee\) is also \(d\). Thus \(\delta V_k\) has
+dimension at least \(2d\). But it lies in \(V_k[b]\), of
+dimension exactly \(2d\). Equality forces
+\[
+            A[b]=A\cap\delta V_k=\delta A .
+\]
+Indeed the projection of \(\delta V_k\) has rank \(d\), leaving
+exactly \(d\) dimensions in \(A\). Therefore \(bA\) has the
+dimension of the kernel on the old quotient. That kernel
+commutes with reduction since \(D\) is free. Nakayama gives
+\(\ker(T\to D)=bT\), as required.
+
+\emph{Several primes.}
+For the \hyperref[lem:exactcuts]{exact-pair lemma} take
+\(x_q=b_q,\ y_q=\delta_q\). Killing any other \(b_i\)'s removes
+those primes and adjoins their old roots by monic quadratics.
+This follows one prime at a time by the old kernel calculation.
+It is free base change, and the other inertia ideals pull back
+by trace descent. Thus the hypothesis of the lemma holds.
+
+If a scalar prime is required new, first apply the
+\hyperref[lem:newquot]{one-prime sequence} there, also after
+any of these old conditions. On the old term and the full
+term every remaining transvection pair is exact by the preceding
+argument. Hence it is exact on the scalar new quotient.
+Apply the lemma starting there. Every quotient obtained is
+torsion-free and has the prescribed rational support, so is
+the integral image. Killing inertia gives the assertion for
+Artinian systems.
+
+When all primes are transvections the lemma compares the type
+of every mixed image with the all-old one. Each old quadratic
+preserves type. Take the annihilator of the base radical in
+the free basis, then the kernel of \(U_q-1\) on each residual
+copy of \(k[v]/v^2\). Apply \cite[Corollary 2.5 and Proposition 2.6]{KW}
+at the two full levels. Induction from \(\Q(i)\) is excluded
+since an inertia element at two would exchange the inducing lines.
+
+\emph{The common quotient.}
+On the all-old order impose all \(\delta_q=0\). Substituting
+\(U_q=a_q\) in the old quadratics gives exactly the stated test.
+Taking the group generators as roots gives a quotient of the
+simultaneous new order onto \(k[(C_2)^Q]\). For each sign pattern
+\(\epsilon\), the element \(n_\epsilon=\prod_q(1+\epsilon_q U_q)\)
+vanishes on all other patterns and maps to the nonzero sum of
+the group basis. This proves occurrence.
+\end{proof}
+
+\Needspace{15\baselineskip}\subsection{All added signs}\label{sec:allsigns}
+
+\Needspace{12\baselineskip}\phantomsection
+\begin{corollary*}[The entire base order on each sign]\label{cor:allsigns}
+In \hyperref[th:branches]{Theorem C} let \(C\) be any nonzero
+Artinian quotient of \(B\) in which \(q+1=T_q^{(0)}=0\) for
+all \(q\in Q\). The image new at every added prime surjects
+onto \(C[(C_2)^Q]\). For each sign vector the integral image
+on that characteristic-zero sign subspace surjects onto \(C\),
+preserving every base operator away from \(Q\).
+Writing \(d_C=\dim_k(C/2C)\), each
+such sign image has rank at least \(d_C\). The full upper order
+has rank at least \(4^{|Q|}d_C\).
+
+If residual complex conjugation is nontrivial, for every
+\(a\ge1\) there is a positive-density set of primes from which
+one may take any finite \(Q\) with \(C=B/2^aB\).
+\end{corollary*}
+
+\begin{proof}
+Use the group generators as roots in the common quotient.
+For the sign assertion let \(f\) vanish on that sign. Then
+\(n_\epsilon f=0\) on the simultaneous new space. In the group
+algebra the coefficient at the identity of this product is
+the evaluation of \(f\) at \(\epsilon\). Thus evaluation factors
+through the integral sign image, with no division by \(2^{|Q|}\).
+Surjectivity follows since the omitted \(T_q^{(0)}\) map to
+zero. Reduction modulo two gives the rank bound.
+
+For each \(J\subseteq Q\) apply this to \(J\) alone. At the
+other primes retain both old translates. The old image adjoins
+one root by a monic quadratic at each step, including on each
+chosen sign space. Thus the \(2^{|J|}\) sign spaces new at \(J\)
+and old elsewhere contribute at least
+\(2^{|J|}2^{|Q|-|J|}d_C\) in all. Different \(J\)'s have
+disjoint rational support by the conductor at the added primes.
+Summing gives the full bound.
+
+Use the Chebotarev argument of \cite[Corollary 7]{TWweak}
+with the entire base representation modulo \(2^aB\).
+Take the conjugacy class of complex conjugation.
+The trace is zero and determinant \(-1\) integrally by oddness
+on each characteristic-zero constituent. Hence \(T_q^{(0)}=0\)
+and \(q=-1\) in \(C\). The residual involution is a transvection.
+\end{proof}
+
+In the prime family of Theorem~\xref{th:primenormal} complex
+conjugation is nontrivial. Thus the full rank is at least
+\(2r\cdot4^{|Q|}\) for these primes, with multiplicity two.
+We do not assert that every weak map lifts to a classical eigenform.
+
+\subsection{Passing the comparison through a repeated root}
+\paragraph{Above 431.}\label{par:raisedtype}
+In \(K=\Q(y)\), \(y^3-y-8=0\), the class number is one and
+the fundamental unit \(6y-13\) has residues \(3,1,5\).
+Every odd inert prime of \(\Q(\sqrt{-431})\) is a transvection
+prime. By \hyperref[th:branches]{Theorem C}, any number of
+these raises preserves full multiplicity two and mixed type
+three. For one prime with \(6y-13\) nonsquare at the degree-two
+place, Theorem~\xref{th:raised431} gives rank \(4(j+2)\).
+Multiplying the relative densities (\S\xref{par:raycounts})
+by \(1/4\) gives \(1/8,1/16,1/16\) for \(16,20,\ge24\).
+
+\paragraph{An inertia parameter in the integral order.}\label{par:unitpivot}
+Fix the sign \(U_q=\sigma\) on the new factors at a transvection
+prime. Allow old factors as well. In a common integral matrix
+model write \(D=F_q-\sigma I\), \(P=\rho(\tau_q)-I\).
+Choose an off-diagonal unit \(D_{ab}\), possible by the
+residual transvection in characteristic two. In the basis
+\(De_b,e_b\) we have
+\[
+ PDe_b=0,\qquad Pe_b=cDe_b,\qquad
+ c=P_{ab}/D_{ab},\qquad cD^2=\sigma(q-1)cD .
+\]
+Indeed on each new point \(D\) maps to the Steinberg line,
+on which \(P\) vanishes and \(D\) acts by \(\sigma(q-1)\).
+On old points \(P=c=0\). Faithfulness after inverting two
+and torsion-freeness give these identities in the order.
+Thus \(c\) generates the inertia-entry ideal and \(P=cD\)
+modulo two. These identities persist in any quotient.
+
+We return to the refined problem of Section~\xref{sec:deform}
+over \(\cO=W(k)\) at odd squarefree level with transvection
+inertia at the conductor primes. We allow earlier added primes
+with the equations of Theorem~\xref{th:once}. Let \(D_0\) be the
+lower order. Add one transvection prime \(q\), keeping both old
+and new forms, with \(U=U_q\) residually one. The forward
+comparison below needs only the one-prime lemma, so does not
+require the extra residual hypothesis at \(2\) of
+\hyperref[th:branches]{Theorem C}.
+
+\begin{theorem}[Integral comparison at a transvection]\label{th:transvection}
+If the full refined map at \(N\) is an isomorphism, so is
+\(\mathcal R_{Nq}\to\mathcal T_{Nq}\). Put \(\delta=U^2-1\).
+There is a generator \(b\) of the ideal of ramification at \(q\)
+such that in either upper ring
+\[
+ \operatorname{Ann}(b)=(\delta),\qquad
+ \operatorname{Ann}(\delta)=(b),\qquad
+ \mathcal T_{Nq}/(b)=D:=D_0[U]/(U^2-T_q^{(0)}U+q).
+\]
+Here \(T_q^{(0)}\) is the good operator at the lower level.
+The congruence quotient common to the old and new orders is
+\(D/(\delta)\). The comparison iterates at any finite set of
+such primes. Under the hypotheses of
+\hyperref[th:branches]{Theorem C} the converse holds as well.
+After a base comparison, imposing any of the simultaneous old
+and new conditions at transvection primes gives the corresponding integral
+comparison by the same equations.
+\end{theorem}
+
+\begin{proof}
+Write \(R_+=\mathcal R_{Nq},\ T_+=\mathcal T_{Nq}\).
+Extend the surjection of Theorem~\xref{th:comparison} by retaining
+all translates. Cayley--Hamilton on old forms and triangularity
+on newforms give the ordered equations by torsion-freeness.
+Each mark supplies its \(U\), with no change at two.
+
+In \(R_+\) itself, (\xref{eq:tamepair}) gives \(b\delta=0\).
+Killing \(b\) leaves only the old quadratic. By the base comparison
+\(R_+/(b)\to D\) is an isomorphism. Hence \(bT_+\) is the
+old kernel, equal to \((0:\delta)\) by rational invertibility
+on the old part. It fills the rational new part, so
+\((0:b)=(\delta)\) by the \hyperref[lem:newquot]{one-prime lemma}.
+This proves the pair without any extra hypothesis at two.
+
+Now \(I=\ker(R_+\to T_+)\subset bR_+\).
+For \(br\in I\) we have \(r\in\delta R_++I\), so \(I=bI=0\)
+by the universal relation and Nakayama. Killing both partners
+gives \(D/(\delta)\). Iterate on every subset of primes.
+Old roots give free base change, so the
+\hyperref[lem:exactcuts]{exact-pair lemma} identifies every
+mixed quotient with its integral image as in Theorem C.
+Conversely, under \hyperref[th:branches]{Theorem C} the old
+kernel is known independently. Killing \(b\) in an upper
+isomorphism gives the lower map with a monic quadratic adjoined.
+Comparing the free bases \(1,U\) proves descent.
+\end{proof}
+
+\phantomsection\label{par:scalar41}
+
+\paragraph{The distinction at a scalar prime.}
+At \(431\) take the field \(y^3-y-8=0\). Frobenius is a
+transvection at \(7,13\) and scalar at \(41\). Here are the
+dimensions and types of the reductions of the integral images.
+\[
+\begin{array}{c|c|c|c}
+ \text{level}&\text{new at}&\dim&\text{type}\\ \hline
+ 431\cdot7\cdot13&\varnothing&64&3\\
+                 &7\text{ or }13\text{ separately}&32&3\\
+                 &7,13&16&3\\
+ 431\cdot41&\varnothing&52&3\\
+           &41&44&9
+\end{array}
+\]
+At \(41\), \(K=(0:\delta_{41})\) has dimension \(44\) and
+\(\m K\) dimension \(41\). It needs three generators.
+Both principality and type preservation fail.
+
+The checker \texttt{check\_squarefree\_431.py} cuts by \(T_3+1,T_5+1\)
+to dimensions \(8065,376,128\) and \(3025,136,104\), respectively.
+With indices \(2,3,5,7,13\) and also \(17,23,41\) in the second
+case, the generated algebras reach half the final dimensions.
+Compute each socle by the joint kernel of the shifted generators
+modulo the indicated \(\delta_q\)'s. At \(39221\) the checker
+also tests the nine combinations of old, new and fixed-sign
+equations in Section~\ref{ch:13} in both orders modulo two.
+It lifts generators of \((0:\delta_q)/\m(0:\delta_q)\).
+Their identification with inertia uses Theorem C.
+
+\paragraph{How far from a free lattice?}
+Let \(H_Q\) be the localised \(H^1(X_0(N\prod_{q\in Q}q),\cO)\).
+Its generic rank over the full order is two. Write \(h\) for twice
+the residual multiplicity at the base.
+
+\begin{theorem}[Integral cohomology under transvection raises]\label{th:cohraise}
+In Theorem C take \(t\) transvection primes and no others. For
+any mixed image \(T'\) there, let \(H'\) be the projection of
+\(H_Q\) onto the corresponding rational summand. Then
+\[
+ H_Q\otimes_T T'=H',\qquad \operatorname{Tor}_i^T(H_Q,T')=0
+ \quad(i>0),\qquad \beta_i^{T'}(H')=\beta_i^B(H_\varnothing)
+ \quad(i\ge0).
+\]
+Here \(\beta_i\) counts generators in degree \(i\) of a minimal
+free resolution. Both the top and the socle of \(H'/2H'\)
+have dimension \(h\) over \(k\). On the common quotient \(R=k[(C_2)^Q]\),
+\(H'\otimes_{T'}R\simeq R^h\). Thus every \(T'\)-linear map
+\((T')^2\to H'\) misses at least \((h-2)2^t\) dimensions
+modulo two, with this minimum attained after passage to \(R\).
+If \(s\) of the added \(U_q\)'s are omitted from the generating
+operators of the full order, \(H_Q\) needs exactly \(h2^s\)
+generators over the resulting suborder.
+\end{theorem}
+At \(431\) and \(212651\) the Betti numbers are \(4,8,24,72,\ldots\).
+Every full-rank free pair therefore has \(\cO\)-colength at least
+\(2^{t+1}\) although the full multiplicity stays two. See P12 for
+the proof and the distinction between full and omitted operators.

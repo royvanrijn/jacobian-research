@@ -1,0 +1,61 @@
+\usepackage[T1]{fontenc}
+\usepackage[margin=25mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm,microtype,booktabs,xcolor}
+\usepackage{needspace}
+\usepackage{tikz}
+\usetikzlibrary{arrows.meta}
+
+\usepackage[bookmarksnumbered,bookmarksopen,bookmarksopenlevel=1,
+hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
+\definecolor{ink}{gray}{0}
+\definecolor{copper}{gray}{.34}
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\newtheorem*{corollary*}{Corollary}
+\newtheorem*{lemma*}{Lemma}
+\newcommand{\mainletter}{A}
+\newtheorem*{theorem*}{Theorem \mainletter}
+\DeclareFontFamily{U}{wncyr}{}
+\DeclareFontShape{U}{wncyr}{m}{n}{<->wncyr10}{}
+\DeclareSymbolFont{shaLetters}{U}{wncyr}{m}{n}
+\DeclareMathSymbol{\Sha}{\mathord}{shaLetters}{"58}
+\newcommand{\F}{\mathbb F}
+\newcommand{\Q}{\mathbb Q}
+\newcommand{\Z}{\mathbb Z}
+\newcommand{\cO}{\mathcal O}
+\newcommand{\cW}{\mathcal W}
+\newcommand{\m}{\mathfrak m}
+\newcommand{\Tr}{\operatorname{Tr}}
+\newcommand{\soc}{\operatorname{soc}}
+\newcommand{\Gal}{\operatorname{Gal}}
+\setlength{\emergencystretch}{2em}
+\raggedbottom
+\widowpenalty=5000
+\clubpenalty=5000
+\setlength{\headheight}{15pt}
+\pagestyle{plain}
+
+\setcounter{secnumdepth}{3}
+\setcounter{tocdepth}{1}
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd{\l@section}{1.5em}{2.8em}{}{\errmessage{Could not set contents width}}
+\patchcmd{\l@section}{1.0em}{.7em}{}{}
+\makeatother
+\newcommand{\Sel}{\operatorname{Sel}}
+\newcommand{\tr}{\operatorname{tr}}
+\newcommand{\shae}{\Sha[2^\infty]}
+\newcommand{\proofend}{\unskip\nobreak\hfill\(\square\)}
+\newcommand{\stage}[2]{\par\Needspace{5\baselineskip}\medskip
+  \phantomsection\label{#2}\noindent\textbf{#1}\par\nobreak\smallskip\noindent}
+\newcommand{\booklink}[2]{\hyperref[#1]{#2} (p.~\pageref{#1})}
+\newcommand{\supplements}{%
+  \renewcommand{\thesection}{P\arabic{section}}%
+  \renewcommand{\theHsection}{supp.\arabic{section}}%
+  \renewcommand{\thesubsection}{\thesection.\alph{subsection}}}
+\newcommand{\serieslabel}[2]{\expandafter\def\csname series@#1\endcsname{#2}}
+\newcommand{\xref}[1]{\ifcsname series@#1\endcsname
+  \textup{\csname series@#1\endcsname}\else
+  \textbf{??}\typeout{Missing cross-reference #1}\fi}

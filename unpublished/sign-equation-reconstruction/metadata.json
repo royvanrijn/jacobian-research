@@ -1,0 +1,32 @@
+{
+  "title": "Sign–Equation Reconstruction",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "status": "draft",
+  "published": false,
+  "catalogued_on": "2026-12-22",
+  "summary": "Five papers on sign and local equations for Hecke algebras at two, with applications to level raising, Hecke products, Selmer groups and the Manin index.",
+  "source": "build.py",
+  "pdf": "sign-equation-reconstruction.pdf",
+  "build": "python3 build.py",
+  "mathematical_snapshot": "3b57842500f48f743f05617542cac04abda3b4ba",
+  "papers": [
+    "01-method",
+    "02-level-raising",
+    "03-products",
+    "04-selmer",
+    "05-manin"
+  ],
+  "verification": {
+    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "compilation": "Each article has its own bibliography and only cites earlier papers. Rebuilds resolve cross-references by TeX label. The combined copy is checked against the individual PDF destinations."
+  },
+  "next_steps": [
+    "Check new research against the recorded snapshot before switching writing to the series.",
+    "Recheck proof dependencies and complete a separate blind reading of each paper before release."
+  ],
+  "source_bundle": "sources.zip",
+  "computations": "computations.zip"
+}

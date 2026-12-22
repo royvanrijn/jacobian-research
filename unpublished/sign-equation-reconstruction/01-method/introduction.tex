@@ -1,0 +1,338 @@
+\section{Introduction}\label{intro:I}
+\paragraph{The same point counts modulo two.}
+Two elliptic curves of conductor \(431\) give the same answer to the following
+experiment. Choose any odd prime of good reduction, count the points on the
+curve over the residue field and retain only the parity of that count. No
+choice of prime will tell the curves apart.
+
+Here are the curves.
+\[
+ \begin{aligned}
+ E_0 \colon\quad &y^2+xy=x^3-1,\\
+ E_1 \colon\quad &y^2+xy+y=x^3-x^2-9x-8.
+ \end{aligned}
+\]
+They even agree on the integer \(a_2=-1\). Their two-torsion
+points can be identified over \(\Q\) as Galois modules. Under that
+identification, does the same point reduce to the identity at \(2\)?
+We shall see that the integral traces answer this question.
+
+\paragraph{Four eigenforms, one residual system.}
+Kilford \cite[Theorems 1 and 2]{Kil} studied this pair in his proof that multiplicity one can fail at
+prime level. His computation identifies the completed integral order.
+Here we ask which local equations and sign actions account for it. Over \(\overline{\Q}_2\) there are four eigenforms in the
+corresponding block. Two come from the displayed curves. The other two
+are conjugate over \(\Q_2\). All four have the same residual system of
+eigenvalues.
+
+There are two ways to reduce these data. Reducing the eigenvalues
+separately leaves one system. Forming the full integral Hecke order
+\(\mathcal T\) first and then reducing preserves a four-dimensional
+algebra \(A=\mathcal T/2\mathcal T\). This algebra records congruences between the eigenforms.
+
+Inside \(A\), the operators at good odd primes generate an algebra
+of dimension three. What supplies the fourth dimension, and how can we
+predict it without first finding all four eigenforms?
+
+The answer begins with a choice in the ordinary local representation.
+At \(431\) it accounts for exactly one extra vector. At other prime
+levels the same local equations measure the length of an entire chain
+of products.
+
+\subsection{Where the fourth direction lives}\label{intro:fourth}
+Write \(K=\Q(\theta)\), where \(\theta^3-\theta-8=0\). The field has
+discriminant \(-431\) and class number one. Its three embeddings into
+\(\Q_2\) will eventually distinguish the two curves. For the moment
+their very existence creates a difficulty. The local Galois action on the
+residual two-torsion is trivial, so the residual representation cannot
+distinguish an ordinary quotient.
+
+\paragraph{A choice that can move while the matrices stand still.}
+In the ordinary deformation problem we retain the unramified unit
+\(\alpha\) on the quotient. A first-order change can be modelled over
+the dual numbers \(k[\varepsilon]/(\varepsilon^2)\), with \(k=\F_2\).
+The unit \(1+\varepsilon\) is its own inverse. With the residual
+matrices fixed, its two diagonal characters have the prescribed sum
+and product, and the ordered ordinary identity has only a multiple of
+\(\varepsilon^2\) left to test. Thus a change in the unit can escape
+every trace of the underlying matrices.
+
+This gives a candidate direction. Showing that it occurs on modular
+forms is the substantial step.
+
+\paragraph{Counting from the other side.}
+The local equations bound what can survive. Geometry gives a count in
+the opposite direction. The two possible signs of the Fricke involution
+\(W_{431}\) coincide modulo two, but the operator
+\(u=1+W_{431}=1+U_{431}\) has rank one by Theorem~\ref{th:primenormal} at depth two. In the fixed-point
+formula the quadratic \(2\)-class group here is trivial. The sign
+calculation in Theorem~\ref{th:frickequot} therefore gives \(2+2\cdot1=4\) dimensions.
+
+Put \(x=T_3+1\) and take \(z=T_2-1\) at this level. The calculation
+gives
+\[
+  \underbrace{\langle 1,u,x\rangle_k}_{\text{good odd traces}}
+   \ \oplus\ \underbrace{\langle z\rangle_k}_{\text{ordinary unit}}
+   = A,\qquad (u,x,z)^2=0.
+\]
+Every product among \(u,x,z\) vanishes. The socle,
+the subspace killed by the maximal ideal, is consequently the whole
+three-dimensional maximal ideal. This explains the failure of the
+Gorenstein property in this example.
+\paragraph{What we mean by sign--equation reconstruction.}
+Retain the local choices when writing down the Galois equations.
+Use the equations to bound the possible products, then test the last
+surviving terms on modular forms with the help of the sign action.
+The two tests have different jobs. The first rules out an algebra
+that is too large. The second rules out a further quotient.
+
+\subsection{What the sign counts}\label{intro:sign}
+For an involution \(W\) acting on a finite-dimensional vector space \(V\)
+in characteristic two, put \(u=1+W\). The identity \(u^2=0\) gives
+\(uV\subseteq\ker u\). Rank-nullity now reads
+\[
+  \dim V=2\dim uV+\dim(\ker u/uV).
+\]
+The term on the right after the plus sign counts the one-dimensional
+Jordan blocks. It vanishes when the sign action is free. In a Hecke
+block it can also be measured by the fixed points of the involution
+on the modular curve.
+
+\paragraph{The correction at prime level.}
+Take a cubic field of negative prime discriminant \(-N\) with odd class
+number and complete splitting at two. Write \(A\) for the corresponding
+ordinary block modulo two, \(C\) for the image of the good odd traces
+and \(u=1+U_N\) for the Fricke difference. Here are the three inputs
+from the Fricke quotient and descent theorems and the first step of
+the prime normal form.
+\begin{enumerate}
+\item The dimension of \(\ker u/uA\) is twice the order of the
+two-primary quadratic class group, hence two by genus theory.
+\item \(C\) contains \(u\). Its quotient \(C/uC\) is a single chain
+\(k[x]/x^r\), and \(A=C\oplus kz\) with \(z\) in the socle.
+\item The sign satisfies \(u^2=0\).
+\end{enumerate}
+Put \(s=\dim uC\). Since \(uz=0\), we have \(uA=uC\).
+The trace calculation gives \(r+s+1\) dimensions. The sign
+calculation gives \(2s+2\). Equating the counts yields
+\[
+              s=r-1,\qquad \dim A=2r.
+\]
+Multiplication by \(u\) maps \(C/uC\) onto \(uC\). Its kernel is a
+one-dimensional ideal of \(k[x]/x^r\), necessarily the span of
+\(x^{r-1}\). Thus the sign count forces the precise endpoint
+\(ux^{r-1}=0\) and also forces \(ux^{r-2}\ne0\).
+
+\subsection{How to rule out one more relation}\label{intro:criterion}
+Suppose the marked deformation problem has supplied a surjection
+\(R\twoheadrightarrow T\) of complete Noetherian local algebras over a
+complete discrete valuation ring \(W\) with uniformiser \(2\) and common
+residue field \(k\). Assume \(T\) is finite free over \(W\).
+On \(R/2R\) take elements \(u_i\) with \(u_i^2=0\). Suppose
+\(A=T/2T\) is free over
+\(P=k[U_1,\dots,U_a]/(U_1^2,\dots,U_a^2)\), where \(U_i\) acts by
+\(u_i\). Take \(a=0\) when no sign is known to be free.
+
+One first removes the free signs, then computes the endpoints of
+chains allowed by the local equations. Testing these endpoints in
+the modular forms suffices even when several chains intersect.
+
+\paragraph{The sign and equation test.}
+Set \(S=R/(2,u_1,\dots,u_a)\), \(B=A/(u_1,\dots,u_a)\).
+Choose an ideal \(I\) contained in the maximal ideal of \(S\) with \(S/I\)
+finite dimensional over \(k\), and choose \(\ell\ge1\) with \(I^\ell B=0\).
+Put \(D=S/I^{\ell+1}\).
+The map \(R\to T\) is an isomorphism precisely when
+\((0:_D I)\to B\) is injective. For the test in \(A\), lift the
+images of a basis of this annihilator and multiply each lift by
+\(u_1\cdots u_a\). The resulting vectors must be independent.
+
+\textit{Proof.}
+The kernel of \(D\to B\), if nonzero, has a last nonzero multiple
+by a power of \(I\). It would meet \((0:_D I)\). Injectivity therefore
+gives \(D=B\). Now \(I^\ell S=I^{\ell+1}S\), whence \(I^\ell S=0\)
+by Nakayama. Thus \(S=B\).
+
+Lift a basis of \(B\) to \(R/2R\). It generates over \(P\), since the
+ideal of the \(U_i\) is nilpotent. Freeness on the target gives
+\(\dim_k A=2^a\dim_k B\), exactly the upper bound supplied by these
+generators. Hence \(R/2R\to A\) is an isomorphism. As \(T\) is
+\(W\)-free, the kernel of \(R\to T\) reduces to zero modulo two.
+Nakayama kills it. The converse follows by taking \(S=B\).
+
+Finally multiplication by \(U_1\cdots U_a\) embeds \(P/(U_i)\)
+into \(P\). Apply this on each free summand of \(A\) to obtain the
+claimed test independently of the lifts.\proofend
+
+\subsection{The first lift that fails}\label{intro:lift}
+What changes when the prime changes?
+
+Let \(K\) now be a cubic field of negative prime discriminant \(-N\),
+with odd class number and complete splitting at \(2\). Take the ordinary
+weight-two block attached to its binary \(S_3\) representation, and keep
+the ordinary unit and the sign at \(N\) in the deformation problem.
+
+Fix the sign \(U_N=1\) to measure depth. Choose a good-trace parameter
+\(x\). Let \(r\) be the largest \(n\) for which a marked lift sends \(x\)
+to \(t\) in \(\F_2[t]/(t^n)\). Restore the sign, writing \(u=1+U_N\).
+The comparison identifies the marked deformation ring with the
+integral Hecke order. Its reduction has the following presentation.
+\[
+  A=\frac{\F_2[u,x,z]}
+           {(u^2,\,ux^{r-1},\,x^r,\,uz,\,xz,\,z^2)}.
+\]
+Here \(z\) represents the class of \(T_2-1\) modulo the good-trace
+algebra. The pure powers of \(x\) give \(r\) terms, the multiples of
+\(u\) give \(r-1\), and the ordinary unit supplies the last one.
+The three endpoints \(x^{r-1},ux^{r-2},z\) span the socle.
+
+\begin{center}
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}rrrrr@{}}
+\toprule
+\textbf{Prime}&\textbf{Depth}&\textbf{Trace algebra}&\textbf{Full algebra}&\textbf{Socle}\\
+\midrule
+431&2&3&4&3\\
+2351&3&5&6&3\\
+5791&4&7&8&3\\
+10487&5&9&10&3\\
+\bottomrule
+\end{tabular*}
+\end{center}
+At \(431\) the fundamental unit \(6\theta-13\) has residues
+\(1,3,5\) modulo eight in some order. They force \(r=2\). The
+finite flat representation still lifts through \(t^3=0\). At the next
+coefficient the ordered ordinary equation fails for both choices
+of the mark. The difference between the two lifting problems locates
+the endpoint of the trace chain.
+
+The same counting argument now reads in reverse. Each extra successful
+step adds two dimensions to the block and leaves its socle dimension
+unchanged. The full residual multiplicity remains two.
+
+\subsection{The next coefficient}\label{intro:contact}
+Here is the obstruction at \(431\) in two matrices. Write \(e_{ij}\)
+for a matrix unit. Order the embeddings by the unit residues \(3,5,1\).
+Over \(k[t]/(t^2)\), the reciprocity calculation of Section~\ref{ch:5} gives the
+inertia difference \(H\) and adjusted Frobenius \(M\) as
+\[
+  H=t e_{12},\qquad M=I_2+t(e_{12}+e_{21}).
+\]
+With the sign fixed we may send \(x=T_3+1\) to \(t\). The two choices of
+ordinary mark are \(\alpha=1+at\) with \(a\in k\). The ordered identity
+requires \(H(M-\alpha I_2)=0\).
+
+\paragraph{Why no correction can work.}
+Try to lift to \(k[t]/(t^3)\). One may change all three quantities
+by terms of degree two. Both factors in the product already vanish
+modulo \(t\), so none of these changes affects its quadratic coefficient.
+That coefficient is
+\[
+ e_{12}(e_{12}+e_{21}-a I_2)=e_{11}-a e_{12}.
+\]
+Its upper left entry is one for either value of \(a\). This proves the
+failure of the next marked lift from the first-order readings alone.
+The existence of a finite flat continuation without this mark uses
+Theorem~\ref{th:flatdepth}.
+
+\paragraph{What the integral point remembers.}
+The length \(2r\) describes all four dimensions at \(431\), but a
+different depth belongs to each characteristic-zero eigenpoint.
+Write \(e=v_\pi(2)\) in its coefficient ring and let \(t_\lambda\) be
+the largest integer for which the stable lattice has trivial local
+Galois action at two modulo \(\pi^{t_\lambda}\). In this prime-level
+family Theorem B.2 identifies the normalised Wiles defect with
+\(2t_\lambda/e\). It is two throughout the block at \(431\).
+At \(2351\) two values occur within one block.
+
+The integral point also remembers which line of two-torsion is connected.
+That is the information required by the two curves with which we began.
+
+\subsection{Which point reduces to the identity?}\label{intro:line}
+Identify the nonzero two-torsion points of \(E_0\) and \(E_1\) by their
+abscissae in the same cubic field. Their respective coordinates are
+\[
+  x_0=\frac{\theta^2-1}{4},\qquad
+  x_1=\frac{3\theta^2+7\theta}{8}.
+\]
+Substitution into the two division polynomials verifies the identification.
+For each conjugate the nonzero point is unique. The identification is
+therefore Galois equivariant, which explains the parity observation at
+the start.
+
+Order the dyadic roots of \(\theta^3-\theta-8\) by their residues below
+and call the corresponding nonzero points \(P_1,P_2,P_3\). A point
+of negative abscissa valuation on either minimal model reduces to the
+identity. The entries in the first two rows follow by substitution.
+\begin{center}
+\begin{tabular*}{.93\linewidth}{@{\extracolsep{\fill}}lccc@{}}
+\toprule
+\(\theta\bmod32\)&24&13&27\\
+\midrule
+\(x_0\)&\textbf{negative valuation}&integral&integral\\
+\(x_1\)&integral&\textbf{negative valuation}&integral\\
+
+\bottomrule
+\end{tabular*}
+\end{center}
+The two connected lines are consequently \(\langle P_1\rangle\) and
+\(\langle P_2\rangle\). The two curves agree even on \(a_2\). The reduction of their
+points distinguishes them.
+
+\subsection{Reading the line from traces}\label{intro:return}
+There is a way to make the same distinction when no equation of an
+elliptic curve is available. At our two rational eigenpoints, choose
+inertia \(\tau\) corresponding to \(-1\) by local reciprocity and
+put \(H=\rho(\tau)-I_2\) on the integral Tate lattice. The connected
+line is stable, the quotient is unramified and the cyclotomic character
+takes value \(-1\) on \(\tau\). Thus \(H\) has trace \(-2\) and image
+in the connected lattice. Since \(H\) vanishes modulo two,
+\(H/2\bmod 2\) has nonzero trace and image exactly the connected line.
+
+Choose \(g_0=1,g_1,g_2,g_3\) whose residual matrices span
+\(M_2(\F_2)\). Absolute irreducibility ensures that such a basis
+exists. The four values
+\[
+ \frac{\tr\rho(\tau g_i)-\tr\rho(g_i)}2\bmod 2
+     =\tr\big((H/2\bmod 2)\bar\rho(g_i)\big)
+\]
+determine the matrix by the perfect trace pairing. The value at
+\(g_0\) is already known. Three trace differences modulo four therefore
+suffice. This is a second use of the integral order at \(431\).
+
+\paragraph{A test for any proposed reconstruction.}
+The primes \(13\) and \(37\) give the same nonzero good operator in
+the original algebra modulo two. Both act as transpositions on the
+two-torsion. Raise the level at one of them and keep the sign variable.
+The results of Section~\ref{ch:5} are
+\[
+ \begin{array}{c|c|c}
+  \text{level}&\text{full length}&(T_3+1)^2\\ \hline
+  431\cdot13&16&0\\
+  431\cdot37&24&\ne0.
+ \end{array}
+\]
+The original trace does not determine the new product. A reconstruction
+at the higher level must explain which new equations distinguish these
+primes and which sign actions certify the surviving products.
+
+\paragraph{Plan of the paper.}
+Section~\ref{sec:geometry} obtains lower bounds from the sign action.
+The equations in Section~\ref{sec:galois} give upper bounds and
+determine the products in two length-eight examples. Theorem A in
+Section~\ref{ch:4} gives the comparison test. Theorems~\ref{th:primenormal}
+and~\ref{th:flatdepth} explain how to find the length at prime level,
+and Theorem~\ref{th:wiles} computes the Wiles defect. The repeated-root
+case in Section~\ref{sec:raised431} leads to higher coefficients in
+Section~\ref{sup:raised}. Section~\ref{sup:oddmark} considers the
+ordinary unit in odd characteristic.
+
+\paragraph{Notation.}
+At a fixed residual eigensystem we retain nilpotents. Dimension
+refers to the special fibre over its residue field unless specified.
+Characteristic-zero dimensions count all coefficient embeddings
+in the chosen summand.
+
+We use \(\mathcal R\) for the refined deformation ring, \(\mathcal T\)
+for the integral Hecke block and \(C_0\subseteq\mathcal T\) for the
+algebra of good odd traces. Inside \(A=\mathcal T/2\) their image is
+\(C\), with radical \(\mathfrak n\). The full radical is \(\m_A\).
