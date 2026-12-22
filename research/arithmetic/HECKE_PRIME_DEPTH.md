@@ -1234,13 +1234,16 @@ The derived comparison is a written argument.
 python3 research/arithmetic/hecke-slice-profiles/replay/check_real_sign_431.py
 ~~~
 
-**Open comparison.** The plus sign is imposed twice. A single
-sign cut on \(H\) has no higher Tor, and ordinary effective group
-homology is concentrated in degree one. Is there a comparison
-with operators from a geometric automorphic complex without
-repeating the sign cut, compatible with the higher real tangent
-classes? The sign construction does not give that comparison.
-
+**Beyond the second sign cut.** The [comparison in all
+degrees](HECKE_REAL_BAR.md) computes the real loop algebra by
+the reduced free simplicial abelian group on the real bar.
+Its projection to the ordinary bar first loses a copy of
+\(T/2T\) in degree three. Formal sums of lifts over the
+effective modular group detect it without a second sign cut.
+This enlarges the complex. On the original modular group homology
+the degree-one cap law forces the action through the ordinary
+bar. The comparison gives dual actions and rules out the
+literal graded isomorphism with the usual derived Hecke image.
 
 ## Why the special fibre cannot determine the Wiles defect
 
