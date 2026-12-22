@@ -10,11 +10,11 @@
   "number": "III",
   "short_title": "Selmer Groups, Congruences and Rational Points",
   "question": "Which congruences and rational lines can Selmer statistics recover?",
-  "summary": "Residual Selmer gaps, inverse congruence laws and the correlation of rational ranks at 5603 link level raising to rational points.",
+  "summary": "The pair at 5603 has limiting rank correlation −6/7. At 13361 rational points give reciprocal visible classes of order 32. The shifted logarithm law retains prescribed Selmer data.",
   "source": "main.tex",
   "pdf": "volume-iii.pdf",
   "build": "python3 ../build.py --article III",
-  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. Conversely, joint Selmer sizes\nrecover congruence depths and, within clusters agreeing modulo four,\nthe leading affine relations in the degree-one setting. Using the\nfiniteness preprint of OpenAI and Sweeting's split ordinary converse,\nwe pass from Selmer corank to coefficient rank and analytic order.\nA tail bound \\(C\\exp(-c\\sqrt R)\\) for central orders at least \\(R\\)\ngives all fixed joint rank moments. At level \\(5603\\) the rank pairs\nof the two factors of dimensions \\(108,87\\) have densities\n\\(1,13,13,1\\) divided by \\(28\\) and limiting correlation \\(-6/7\\)\nin absolute discriminant order.",
+  "abstract": "At \\(431\\) two elliptic curves with isomorphic two-torsion have\ndifferent Selmer dimensions. After level raising the gap can be\narbitrarily large even with fixed signs and connected line. Joint\nSelmer sizes recover congruence depths in the degree-one setting.\nWe use the finiteness preprint of OpenAI and Sweeting's split\nordinary converse to pass from coranks to rational and analytic\nranks. At \\(5603\\) the limiting rank correlation is \\(-6/7\\) in\nabsolute discriminant order. At \\(13361\\) rational points give\nreciprocal visible classes of order \\(32\\) on a positive density\nof twists. We prove a joint Gaussian law for shifted logarithms\nwith prescribed Selmer data and reduce the central law to\nindividual limits.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
@@ -29,6 +29,8 @@
     "Review 16. Verify the squarefree construction and the single-orbit depth test. See README.md#review.",
     "Review 25. Audit the five-prime bound and the old Kummer conditions. See README.md#review.",
     "Review 06. Check projected Kummer conditions and parity for ramified twists. See README.md#review.",
+    "Audit the passage to the embedded duals at the primitive twisted level, including twists ramified at two.",
+    "Check the history comparison, the mean-square extension and the distinction between shifted and central logarithms.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma."

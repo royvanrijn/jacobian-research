@@ -146677,7 +146677,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/equal-four.tex",
-              "sha256": "6b0d0de43a873f19ef63b3140e240e77d9f7a18d426cbea49d485ae1388a6eed",
+              "sha256": "6582f2cfd8a7590e8d23078c6ae631a1c2047fdaec445fdb01e20e83a996d221",
               "locator": "th:equivariant"
             }
           ]
@@ -146706,7 +146706,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/equal-four.tex",
-              "sha256": "6b0d0de43a873f19ef63b3140e240e77d9f7a18d426cbea49d485ae1388a6eed",
+              "sha256": "6582f2cfd8a7590e8d23078c6ae631a1c2047fdaec445fdb01e20e83a996d221",
               "locator": "th:pairtriple"
             }
           ]
@@ -146735,7 +146735,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/equal-four.tex",
-              "sha256": "6b0d0de43a873f19ef63b3140e240e77d9f7a18d426cbea49d485ae1388a6eed",
+              "sha256": "6582f2cfd8a7590e8d23078c6ae631a1c2047fdaec445fdb01e20e83a996d221",
               "locator": "th:equalfour"
             }
           ]
@@ -146764,7 +146764,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
-              "sha256": "0f2ac93575223644524eeb917d0d35f8215b9f0c966f7d06e0b9d0ff17c9d008",
+              "sha256": "ff040664244ae60162d11f40895f54d53b478624dab3a5a43b3f1d443fb1473d",
               "locator": "th:maxsha"
             }
           ]
@@ -146793,7 +146793,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
-              "sha256": "0f2ac93575223644524eeb917d0d35f8215b9f0c966f7d06e0b9d0ff17c9d008",
+              "sha256": "ff040664244ae60162d11f40895f54d53b478624dab3a5a43b3f1d443fb1473d",
               "locator": "th:bifield"
             }
           ]
@@ -146822,7 +146822,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
-              "sha256": "0f2ac93575223644524eeb917d0d35f8215b9f0c966f7d06e0b9d0ff17c9d008",
+              "sha256": "ff040664244ae60162d11f40895f54d53b478624dab3a5a43b3f1d443fb1473d",
               "locator": "th:signedfield"
             }
           ]
@@ -147195,6 +147195,11 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Proposition (Full torsion and descent)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+              "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+              "locator": "prop:brdescent"
             }
           ]
         },
@@ -147219,6 +147224,11 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Lemma (A rational character isolated by trace)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+              "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+              "locator": "lem:brtrace"
             }
           ]
         },
@@ -147247,6 +147257,11 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Proposition (A seed and two extension columns)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+              "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+              "locator": "prop:brauerseed"
             }
           ]
         },
@@ -147275,6 +147290,11 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Theorem (One curve in one tower)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+              "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+              "locator": "th:brauertower"
             }
           ]
         },
@@ -147303,6 +147323,11 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Corollary (A tower with all character groups fixed)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+              "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+              "locator": "cor:brauerfour"
             }
           ]
         },
@@ -147327,6 +147352,11 @@
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
               "locator": "Proposition (Reciprocal transport and the graph quotient)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+              "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+              "locator": "prop:graphtransport"
             }
           ]
         },
@@ -147351,6 +147381,11 @@
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
               "locator": "Theorem (Exact visible orders in positive density)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+              "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+              "locator": "th:visibleorder"
             }
           ]
         },
@@ -147375,6 +147410,11 @@
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
               "locator": "Lemma (One digit from the connected lattice)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+              "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+              "locator": "lem:vislattice"
             }
           ]
         },
@@ -147399,6 +147439,11 @@
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
               "locator": "Lemma (Twisting at two preserves the intersection)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+              "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+              "locator": "lem:vistwist"
             }
           ]
         },
@@ -147423,6 +147468,11 @@
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
               "locator": "Theorem (Visibility in the primitive modular Jacobian)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+              "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+              "locator": "th:visjac"
             }
           ]
         },
@@ -147447,6 +147497,11 @@
               "path": "arithmetic/HECKE_PROPER_SUBFIELDS.md",
               "sha256": "f0dc915f9a16df9071a9b0542c8e337de168fbee9f2bf245063220e3545c691e",
               "locator": "Proposition (Classification over the regular proper diagram)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+              "sha256": "6b15474c4ed50e65e3b7650cc39cd26a6c41aedbf51cc39c7af24e956a225e69",
+              "locator": "prop:regularfields"
             }
           ]
         },
@@ -147471,6 +147526,11 @@
               "path": "arithmetic/HECKE_PROPER_SUBFIELDS.md",
               "sha256": "f0dc915f9a16df9071a9b0542c8e337de168fbee9f2bf245063220e3545c691e",
               "locator": "Lemma (The auxiliary pairing test)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+              "sha256": "6b15474c4ed50e65e3b7650cc39cd26a6c41aedbf51cc39c7af24e956a225e69",
+              "locator": "lem:auxpair"
             }
           ]
         },
@@ -147495,6 +147555,11 @@
               "path": "arithmetic/HECKE_PROPER_SUBFIELDS.md",
               "sha256": "f0dc915f9a16df9071a9b0542c8e337de168fbee9f2bf245063220e3545c691e",
               "locator": "Lemma (Disjoint directions with simultaneous survival)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+              "sha256": "6b15474c4ed50e65e3b7650cc39cd26a6c41aedbf51cc39c7af24e956a225e69",
+              "locator": "lem:disjointfaces"
             }
           ]
         },
@@ -147519,6 +147584,11 @@
               "path": "arithmetic/HECKE_PROPER_SUBFIELDS.md",
               "sha256": "f0dc915f9a16df9071a9b0542c8e337de168fbee9f2bf245063220e3545c691e",
               "locator": "Theorem (Failure of reconstruction from all proper subfields)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+              "sha256": "6b15474c4ed50e65e3b7650cc39cd26a6c41aedbf51cc39c7af24e956a225e69",
+              "locator": "th:properfields"
             }
           ]
         },
@@ -147543,6 +147613,11 @@
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (Independence of prime sums from finite histories)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+              "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+              "locator": "lem:loghistory"
             }
           ]
         },
@@ -147567,6 +147642,11 @@
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (Approximation at a shrinking real shift)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+              "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+              "locator": "lem:logshift"
             }
           ]
         },
@@ -147591,6 +147671,11 @@
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (One-sided comparison at the centre)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+              "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+              "locator": "lem:logupper"
             }
           ]
         },
@@ -147615,6 +147700,11 @@
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Theorem (Transfer from individual laws to marked joint laws)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+              "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+              "locator": "th:logtransfer"
             }
           ]
         },
@@ -147639,6 +147729,11 @@
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+              "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+              "locator": "prop:logspace"
             }
           ]
         },
@@ -147663,6 +147758,11 @@
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
               "locator": "Theorem (Inverse matrices for the top layer)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "locator": "th:pathinverse"
             }
           ]
         },
@@ -147687,6 +147787,11 @@
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
               "locator": "Theorem (A tower with all rational Selmer groups zero)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "locator": "th:pathtower"
             }
           ]
         },
@@ -147711,6 +147816,11 @@
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
               "locator": "Proposition (Recursion with the common classes retained)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "locator": "prop:pathrecursion"
             }
           ]
         },
@@ -147735,6 +147845,11 @@
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
               "locator": "Proposition (The first extra bit)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "locator": "prop:pathoctic"
             }
           ]
         }
@@ -461548,7 +461663,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
-            "sha256": "6ad3eb1f597110f038e8efa5af1c49c022f7235af6ad1b30d911513a93146405",
+            "sha256": "706263fb24411ca7bf621939be043609d98c32e66cebc4f78e247c7ca6f201dd",
             "locator": "bibitem TZuniform"
           }
         ],
@@ -725267,7 +725382,8 @@
           "ARITH-HECKE-TWIST-RANK-LAW",
           "EXT-HECKE-NEKOVAR-TWIST-PARITY",
           "EXT-ARITH-OPENAI-SHA-FINITENESS",
-          "SRC-HECKE-SELMER-COMPANIONSHIP"
+          "SRC-HECKE-SELMER-COMPANIONSHIP",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW"
         ],
         "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
         "status": "proved",
@@ -725515,7 +725631,8 @@
           "EXT-HECKE-BRAUER-SUM",
           "EXT-HECKE-SHA-LOCAL-GLOBAL",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "EXT-HECKE-SHAPIRO-PAIRING"
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "ARITH-HECKE-SHA-SIGNED-DESCENT"
         ],
         "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
         "status": "proved",
@@ -753435,6 +753552,15 @@
                 "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
                 "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem Faltings",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -769292,6 +769418,16 @@
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "locator": "Lemma (Independence of prime sums from finite histories).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-RANKIN",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem HT",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-LOG-RANKIN",
@@ -812323,6 +812459,15 @@
                 "EXT-HECKE-VISIBILITY-ADJOINT",
                 "ARITH-HECKE-VISIBILITY-LATTICE"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem CesManin",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-ADJOINT",
+                "ARITH-HECKE-VISIBILITY-LATTICE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -812360,6 +812505,15 @@
             {
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-CONDUCTOR",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem CNS",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-VISIBILITY-CONDUCTOR",
@@ -812888,6 +813042,15 @@
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "locator": "Lemma (One-sided comparison at the centre).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOG-POSITIVITY",
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem CST",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-LOG-POSITIVITY",
@@ -834732,6 +834895,15 @@
                 "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
                 "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem WieseOne",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ]
             }
           ]
         },
@@ -836549,6 +836721,15 @@
             {
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "locator": "Lemma (Twisting at two preserves the intersection).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RIBET-INTERSECTION",
+                "ARITH-HECKE-VISIBILITY-DYADIC-TWIST"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem RibetLevels",
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-RIBET-INTERSECTION",
@@ -840368,6 +840549,15 @@
                 "EXT-HECKE-FISHER-BRAUER",
                 "ARITH-HECKE-BRAUER-TORSION"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem FisherQuartic",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FISHER-BRAUER",
+                "ARITH-HECKE-BRAUER-TORSION"
+              ]
             }
           ]
         },
@@ -841225,6 +841415,27 @@
                 "ARITH-HECKE-SHA-PATH-INVERSE",
                 "ARITH-HECKE-SHA-PATH-RECURSION"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem MSfield",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem MSfield",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-BRAUER-TRACE",
+                "ARITH-HECKE-CUBE-PROPER-DIAGRAM",
+                "ARITH-HECKE-SHA-PATH-INVERSE",
+                "ARITH-HECKE-SHA-PATH-RECURSION"
+              ]
             }
           ]
         },
@@ -841789,6 +842000,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem GA",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
             }
           ]
         },
@@ -841924,6 +842143,15 @@
                 "EXT-HECKE-CREUTZ-DESCENT",
                 "ARITH-HECKE-BRAUER-TORSION"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem Creutz",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CREUTZ-DESCENT",
+                "ARITH-HECKE-BRAUER-TORSION"
+              ]
             }
           ]
         },
@@ -841951,6 +842179,14 @@
               "nodes": [
                 "ARITH-HECKE-BRAUER-TOWER"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem BRS",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-TOWER"
+              ]
             }
           ]
         },
@@ -841971,6 +842207,14 @@
             {
               "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
               "locator": "Proposition (Reciprocal transport and the graph quotient).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-TRANSPORT"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem ASvis",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-VISIBILITY-TRANSPORT"
@@ -842003,6 +842247,14 @@
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem RSmoments",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ]
             }
           ]
         },
@@ -842027,6 +842279,14 @@
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem Hough",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
@@ -842059,6 +842319,14 @@
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem RSlower",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
             }
           ]
         },
@@ -842083,6 +842351,14 @@
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
               "locator": "Proposition (A necessary and sufficient spacing test under GRH).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
+              "locator": "bibitem Wong",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
@@ -842116,6 +842392,15 @@
                 "EXT-HECKE-SHA-SPLIT-SUM",
                 "ARITH-HECKE-SHA-PATH-INVERSE"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem MP",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-SPLIT-SUM",
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
             }
           ]
         },
@@ -842140,6 +842425,14 @@
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
               "locator": "Comparison and checks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem Paterson",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
@@ -842763,13 +843056,18 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
-          "sha256": "6ad3eb1f597110f038e8efa5af1c49c022f7235af6ad1b30d911513a93146405",
-          "bibitems": 40
+          "sha256": "706263fb24411ca7bf621939be043609d98c32e66cebc4f78e247c7ca6f201dd",
+          "bibitems": 47
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/bibliography.tex",
           "sha256": "addb28c38892cb97317ba0560817991701d2da02908009bb0e3b15fe1e95c978",
           "bibitems": 10
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+          "sha256": "f4154f492d4104c7cd36e4303c9616c3d8e40ee7a4d39fc2b6e291de546f9b2e",
+          "bibitems": 20
         }
       ],
       "metadata_sources": [
@@ -1162613,7 +1162911,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/README.md",
-          "sha256": "5f2b23726254f938999fe84d4b8c79ce0804ae790a17d0365afa79ff6bda36be",
+          "sha256": "5f4ef5835a464e413d12741ec48fbd906c62cf778606aa6e17e63bfa630226dc",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1164972,7 +1165270,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/README.md",
-          "sha256": "32995085b429be8a6fc7512b68045f5de0d61b711f72f110611d60293b08cb23",
+          "sha256": "bbe0c89cdcdae2302d0cef46c75d9e260c2cc1eacd5081d3f77b01e201c1535f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166300,7 +1166598,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "b2712ca4ca88febde41a43515c346ccecf6686937654e8cbe43e9522cc978c48",
+          "sha256": "a7e2b98f99735b489136b40095e780af235dfc43b8b524ca2185b58450e2cddd",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166310,7 +1166608,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/build.py",
-          "sha256": "2a33542b5a157695869f58153909b2b3ae5bfe047f31ae0b7d53aa02504db129",
+          "sha256": "c165b66a2077593ed68c8179609306861d200eeec2baf4994bed3e0f2c69c71a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166330,7 +1166628,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.pdf",
-          "sha256": "4df82251edff974000ebece94ffb7dc07fbec8262572dd45879b6942d74b4c41",
+          "sha256": "a6bd25381c21f6f03ed77fda84aa211735a5edc72857fc0898ee123f4701072b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166340,7 +1166638,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.tex",
-          "sha256": "78c5f63a445ab0abc0f15d6e4cd10e9fa4a3253ebbbaf385742c392f17f7dcf2",
+          "sha256": "50326218a9db6befdae7f179d3f0eb23081dfff803798a15cf4ea611adcdb416",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1166359,7 +1166657,10 @@
             "ARITH-HECKE-ICOSAHEDRAL-FIVE",
             "ARITH-HECKE-MS-SIGN-BALANCE-67",
             "ARITH-HECKE-MS-DIHEDRAL-FOUR-BLOCKS",
-            "ARITH-HECKE-MS-A5-READINGS"
+            "ARITH-HECKE-MS-A5-READINGS",
+            "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
+            "ARITH-HECKE-BRAUER-TOWER",
+            "ARITH-HECKE-SHA-PATH-OCTIC"
           ],
           "dependencies": [
             "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
@@ -1166422,7 +1166723,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "9063ec29ca3f53047e982296d8b9ef3d6ce2f818afa01c21d9552c1a7693b4f2",
+          "sha256": "586af82a74595385811d5771cced2fb5cedd1acc8b569ac110fe1a590eb5a554",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166432,7 +1166733,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "d6c3f8a4b548f1b66fb9d968bf907abcde05d84fa45242326bfb7c8887f97202",
+          "sha256": "028ad67019ae7457f26bbd886fa9c130a81a828b6e6f9ae7bb302677f67b4d81",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166442,7 +1166743,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "b38d3e68d707bf914fcc7c27e9226126fd59e6213feeda33484c792625ac89c5",
+          "sha256": "4cb23cb0c554c26a2e3de387d2aedf55e29f6c1fc555c66f7b64d79576e9ed45",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166452,7 +1166753,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/references.tex",
-          "sha256": "c916a415da17e175a02b1d3a1a2fbcc2d9c858b283e19cce5b4ee8832fc3a6d5",
+          "sha256": "cedba3b939320c68eaafeaad6ed27fd3b11c130ccf07ff6334556272b31fe336",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166462,7 +1166763,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/replay-commands.txt",
-          "sha256": "f92f997bb1e3908a25772e596a0349d89b6aed66c7ca6046e0205ba344b8c819",
+          "sha256": "d3135aa08ac466b756afc8d21b2b877a8561a0b932b95878ec4be14b26813f21",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166482,7 +1166783,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "b8e4e33971f5cd9fdff53e4feaa55e4157a972efb8d4e9ddb1d7cb80986d1af5",
+          "sha256": "e324985acfc3853c0da3d852a20e5139cc2d8e8162359c42e2830e6f4b26c756",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166595,7 +1166896,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/README.md",
-          "sha256": "4ef54ab50c0c2978e637c58b12abbe6cdbad408540c669d92a9a5adb0766fdbb",
+          "sha256": "0d1e055078959f61fed86b6441f1b3c0c1cf6e03199a6bcab60a1ed5b098d5e9",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166709,7 +1167010,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/introduction.tex",
-          "sha256": "3b76289929887ff3412b47ee5a65bfbece663b7207bd0c4b0f0e7695e823bca1",
+          "sha256": "55b29ab30f4bc857981c31e79bf09918f971ac9851cbcd9cdf574a6c3fa70563",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-MANIN-TWISTS",
@@ -1167058,7 +1167359,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/volume-ii.pdf",
-          "sha256": "aef89856ac8ad18005d217999b65c0c41402aefcf3af84d5f149dd7d3bf1ca13",
+          "sha256": "c3fa33f6b77e1acd9f2c428fc3e931fba55f8f942f62df1b5b37239bd310d6b7",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167323,7 +1167624,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "411cf885967ec4107c7dd72b28cf206210cf6777ddbfe14242f35affce381d9d",
+          "sha256": "f3b8e86b7d2141f90fa1501d1441007847fa316ae5718fef9a5468a044f61a56",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167333,7 +1167634,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
-          "sha256": "6ad3eb1f597110f038e8efa5af1c49c022f7235af6ad1b30d911513a93146405",
+          "sha256": "706263fb24411ca7bf621939be043609d98c32e66cebc4f78e247c7ca6f201dd",
           "role": "reference",
           "claims": [
             "EXT-HECKE-HILBERT-DV",
@@ -1167364,7 +1167665,20 @@
             "EXT-HECKE-SWEETING-SPLIT-ORDINARY",
             "EXT-HECKE-ONO-SKINNER-PRESCRIBED",
             "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
-            "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
+            "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
+            "EXT-HECKE-RIBET-INTERSECTION",
+            "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+            "EXT-HECKE-LOG-POSITIVITY",
+            "ARITH-HECKE-TWIST-LOG-UPPER",
+            "EXT-HECKE-VISIBILITY-ADJOINT",
+            "ARITH-HECKE-VISIBILITY-LATTICE",
+            "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+            "ARITH-HECKE-VISIBILITY-JACOBIAN",
+            "EXT-HECKE-LOG-RANKIN",
+            "ARITH-HECKE-TWIST-LOG-HISTORIES",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1167614,7 +1167928,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/introduction.tex",
-          "sha256": "010adda9c81fb232bbb5e6cac56501f90c241b4f069e94efb9fa898e7f71e7ca",
+          "sha256": "37a3638255ee07516bfbe6917d8b28367242bcd88829732ea82d0b4af12b1b74",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SELMER-LINE",
@@ -1167626,7 +1167940,10 @@
             "ARITH-HECKE-RATIONAL-LINES",
             "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
             "ARITH-HECKE-JOINT-TWIST-MOMENTS",
-            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR"
+            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR",
+            "ARITH-HECKE-VISIBILITY-FREQUENCY",
+            "ARITH-HECKE-VISIBILITY-JACOBIAN",
+            "ARITH-HECKE-TWIST-LOG-TRANSFER"
           ],
           "dependencies": [
             "SRC-HECKE-CONNECTED-KUMMER-LINE",
@@ -1167774,8 +1168091,92 @@
           ]
         },
         {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/logarithms.tex",
+          "sha256": "835553cab76fcf9b2dc59cf47c04531c2d67cfab31b92a139978adc65c363ca4",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-TWIST-LOG-TRANSFER",
+            "ARITH-HECKE-TWIST-LOG-HISTORIES",
+            "ARITH-HECKE-TWIST-LOG-SHIFT",
+            "ARITH-HECKE-TWIST-LOG-UPPER",
+            "ARITH-HECKE-TWIST-LOG-SPACING"
+          ],
+          "dependencies": [
+            "EXT-HECKE-LOG-BAER-SUM",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-LOG-RANKIN",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "ARITH-HECKE-TWIST-RANK-TRANSFER",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
+            "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
+            "EXT-HECKE-LOG-POSITIVITY",
+            "ARITH-HECKE-JOINT-PRIMARY-5603",
+            "ARITH-HECKE-RATIONAL-LINES"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-TWIST-LOG-CENTRE"
+          ],
+          "explanation": "Hecke Algebras and Arithmetic at 2. Logarithms of twists with prescribed Selmer data. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "th:logtransfer",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Transfer from individual laws to marked joint laws",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:loghistory",
+              "kind": "lemma",
+              "line": 116,
+              "title": "Independence of prime sums from finite histories",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-HISTORIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:logshift",
+              "kind": "lemma",
+              "line": 375,
+              "title": "Approximation at a shrinking real shift",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SHIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:logupper",
+              "kind": "lemma",
+              "line": 459,
+              "title": "One-sided comparison at the centre",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-UPPER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:logspace",
+              "kind": "proposition",
+              "line": 675,
+              "title": "A necessary and sufficient spacing test under GRH",
+              "nodes": [
+                "ARITH-HECKE-TWIST-LOG-SPACING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
-          "sha256": "414693639312f768d85d1d78e69db2a34ec5f31f7669458f9faf0344be276e2c",
+          "sha256": "9551153f7238bdd8e27fae520e7e04296c1af5bd64a570d3dcbc964d900bc85c",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SELMER-LINE",
@@ -1167783,7 +1168184,10 @@
             "ARITH-HECKE-TWIST-TWO-PERIODS",
             "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
             "ARITH-HECKE-JOINT-TWIST-MOMENTS",
-            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR"
+            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR",
+            "ARITH-HECKE-VISIBILITY-FREQUENCY",
+            "ARITH-HECKE-VISIBILITY-JACOBIAN",
+            "ARITH-HECKE-TWIST-LOG-TRANSFER"
           ],
           "dependencies": [
             "SRC-HECKE-CONNECTED-KUMMER-LINE",
@@ -1167813,7 +1168217,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/metadata.json",
-          "sha256": "e65bc1d4f88702c8e38258be388132ad3d550ad5ca3121751aadd32df2e6f758",
+          "sha256": "2617b7c518d1b681122c7e72469d9b157d4913e4169bdaa3a568e18fa5bfdc2a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168044,6 +1168448,91 @@
           ]
         },
         {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "sha256": "867869873b9fa498d535d48a28b30b99780e56979d68be8b42cfc63b13524f38",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-VISIBILITY-TRANSPORT",
+            "ARITH-HECKE-VISIBILITY-FREQUENCY",
+            "ARITH-HECKE-VISIBILITY-LATTICE",
+            "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+            "ARITH-HECKE-VISIBILITY-JACOBIAN"
+          ],
+          "dependencies": [
+            "SRC-HECKE-VISIBILITY-KUMMER",
+            "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+            "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "SRC-HECKE-SELMER-COMPANIONSHIP",
+            "EXT-HECKE-VISIBILITY-NEWFORMS",
+            "EXT-HECKE-VISIBILITY-ADJOINT",
+            "ARITH-HECKE-MANIN-CONNECTED",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR",
+            "EXT-HECKE-RIBET-INTERSECTION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-NEW-SIGN-COUNT",
+            "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS"
+          ],
+          "gaps": [],
+          "explanation": "Hecke Algebras and Arithmetic at 2. Reciprocal visibility in modular Jacobians. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "prop:graphtransport",
+              "kind": "proposition",
+              "line": 46,
+              "title": "Reciprocal transport and the graph quotient",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-TRANSPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:visibleorder",
+              "kind": "theorem",
+              "line": 123,
+              "title": "Exact visible orders in positive density",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-FREQUENCY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:vislattice",
+              "kind": "lemma",
+              "line": 197,
+              "title": "One digit from the connected lattice",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-LATTICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:vistwist",
+              "kind": "lemma",
+              "line": 252,
+              "title": "Twisting at two preserves the intersection",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-DYADIC-TWIST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:visjac",
+              "kind": "theorem",
+              "line": 328,
+              "title": "Visibility in the primitive modular Jacobian",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/scalar-lines.tex",
           "sha256": "81786945ab858132df76b9f36fae2997a22c076528c328178ef2b317b62fc4d4",
           "role": "manuscript",
@@ -1168143,7 +1168632,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/volume-iii.pdf",
-          "sha256": "339d25e3686077e4e5da31e808c86e214db08ab4fbd9cda017c777b71747811c",
+          "sha256": "7c465f9201be062739eae30adebe8cc8e30237590fc22a387c937e9549db85e7",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168182,7 +1168671,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "7c0c1b3b1b6aaf395dea8f4e548641d6107f8638fe52624987d919548e0c7319",
+          "sha256": "49ddf5268ae7ff0c166454a4a737b665825cb2589d635712ee1061411ee1b81a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168192,7 +1168681,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
-          "sha256": "0f2ac93575223644524eeb917d0d35f8215b9f0c966f7d06e0b9d0ff17c9d008",
+          "sha256": "ff040664244ae60162d11f40895f54d53b478624dab3a5a43b3f1d443fb1473d",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1168255,7 +1168744,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
-          "sha256": "2fb1533c0c00e4a7901d01c4236128d09a03a88fd96760955b63c061c0978922",
+          "sha256": "f4154f492d4104c7cd36e4303c9616c3d8e40ee7a4d39fc2b6e291de546f9b2e",
           "role": "reference",
           "claims": [
             "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
@@ -1168270,12 +1168759,107 @@
             "ARITH-HECKE-MS-JOINT-PAIRINGS",
             "ARITH-HECKE-MS-SECOND-PAIRINGS",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
-            "EXT-ARITH-OPENAI-BRAUER-PERIOD"
+            "EXT-ARITH-OPENAI-BRAUER-PERIOD",
+            "EXT-HECKE-SHA-SPLIT-SUM",
+            "ARITH-HECKE-SHA-PATH-INVERSE",
+            "EXT-HECKE-CREUTZ-DESCENT",
+            "ARITH-HECKE-BRAUER-TORSION",
+            "EXT-HECKE-FISHER-BRAUER",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "ARITH-HECKE-BRAUER-TRACE",
+            "ARITH-HECKE-CUBE-PROPER-DIAGRAM",
+            "ARITH-HECKE-SHA-PATH-RECURSION"
           ],
           "dependencies": [],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Sources cited by the volume.",
           "statements": []
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+          "sha256": "6ff52b84ed2ed87ce837c6e6a93c313c7f52205414f0ad75cc0aed5825199482",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-BRAUER-TOWER",
+            "ARITH-HECKE-BRAUER-TORSION",
+            "ARITH-HECKE-BRAUER-TRACE",
+            "ARITH-HECKE-BRAUER-SEED",
+            "ARITH-HECKE-BRAUER-ALL-FOUR"
+          ],
+          "dependencies": [
+            "EXT-HECKE-CREUTZ-DESCENT",
+            "EXT-HECKE-FISHER-BRAUER",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-HALVING-BRAUER",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "SRC-HECKE-BRAUER-TOWER",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-BRAUER-SUM",
+            "EXT-HECKE-QUARTIC-JACOBIAN",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "SRC-HECKE-SEL-PRIME-BOXES"
+          ],
+          "gaps": [],
+          "explanation": "Hecke Algebras and Arithmetic at 2. One genus-one curve in a tower of fields. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "th:brauertower",
+              "kind": "theorem",
+              "line": 12,
+              "title": "One curve in one tower",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:brdescent",
+              "kind": "proposition",
+              "line": 76,
+              "title": "Full torsion and descent",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-TORSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:brtrace",
+              "kind": "lemma",
+              "line": 128,
+              "title": "A rational character isolated by trace",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-TRACE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:brauerseed",
+              "kind": "proposition",
+              "line": 173,
+              "title": "A seed and two extension columns",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-SEED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:brauerfour",
+              "kind": "corollary",
+              "line": 381,
+              "title": "A tower with all character groups fixed",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-ALL-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/cubes.tex",
@@ -1168340,7 +1168924,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/equal-four.tex",
-          "sha256": "6b0d0de43a873f19ef63b3140e240e77d9f7a18d426cbea49d485ae1388a6eed",
+          "sha256": "6582f2cfd8a7590e8d23078c6ae631a1c2047fdaec445fdb01e20e83a996d221",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-CUBE-EQUAL-FOUR",
@@ -1168555,12 +1169139,18 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/introduction.tex",
-          "sha256": "ca6436e1171b45d6c10a120bc9616f8d6602430513b58e970c2cf113799d1e35",
+          "sha256": "f9db7837effc228891b7500ba586a8fd5cb51f5563131a8bd2b8f204a12dbccd",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
             "ARITH-HECKE-CUBE-EQUAL-FOUR",
-            "ARITH-HECKE-SQUAREFREE-EIGHT"
+            "ARITH-HECKE-SQUAREFREE-EIGHT",
+            "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
+            "ARITH-HECKE-BRAUER-TOWER",
+            "ARITH-HECKE-SHA-PATH-TOWER",
+            "ARITH-HECKE-BRAUER-ALL-FOUR",
+            "ARITH-HECKE-SHA-PATH-OCTIC",
+            "ARITH-HECKE-PRIME-PAIRING"
           ],
           "dependencies": [
             "SRC-HECKE-SQUAREFREE-EIGHT",
@@ -1168693,17 +1169283,22 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
-          "sha256": "f969d4978bff431ccefd9a1ecda50134337e1c890ea1fe07bf1fcb62143293fc",
-          "role": "documentation",
-          "claims": [],
+          "sha256": "ecd69439a5684ebc16eafc8d440b6c4c18785a998fbed803c123aedde4ba8d81",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+            "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
+            "ARITH-HECKE-BRAUER-TOWER",
+            "ARITH-HECKE-SHA-PATH-TOWER"
+          ],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Hecke Algebras and Arithmetic at 2. Typesetting, reading guide and reproducible distribution.",
+          "explanation": "The abstract and reading guide describe the indicated results. Their proofs appear in the chapters.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/metadata.json",
-          "sha256": "628d4f4644d105b4685886c954e007bae396b0cf7866e8b1e234aa6676bd2e5b",
+          "sha256": "6d71e154dccbfb7efcc1be4a8c4d67561c0e04bea000024f5aa6928bb67008f0",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168788,6 +1169383,73 @@
               "title": "Simultaneous Cassels--Tate pairings",
               "nodes": [
                 "ARITH-HECKE-MS-JOINT-PAIRINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+          "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-SHA-PATH-TOWER",
+            "ARITH-HECKE-SHA-PATH-INVERSE",
+            "ARITH-HECKE-SHA-PATH-RECURSION",
+            "ARITH-HECKE-SHA-PATH-OCTIC"
+          ],
+          "dependencies": [
+            "CERT-HECKE-SHA-PAIRED-PATHS",
+            "EXT-HECKE-SHA-SPLIT-SUM",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-BRAUER-SUM",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [],
+          "explanation": "Hecke Algebras and Arithmetic at 2. Maximal exponent with trivial rational Selmer groups. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "th:pathtower",
+              "kind": "theorem",
+              "line": 12,
+              "title": "A tower with all rational Selmer groups zero",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:pathinverse",
+              "kind": "theorem",
+              "line": 139,
+              "title": "Inverse matrices for the top layer",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:pathrecursion",
+              "kind": "proposition",
+              "line": 371,
+              "title": "Recursion with the common classes retained",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-RECURSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:pathoctic",
+              "kind": "proposition",
+              "line": 415,
+              "title": "The first extra bit",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-OCTIC"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1169233,8 +1169895,79 @@
           "statements": []
         },
         {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+          "sha256": "6b15474c4ed50e65e3b7650cc39cd26a6c41aedbf51cc39c7af24e956a225e69",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
+            "ARITH-HECKE-CUBE-PROPER-DIAGRAM",
+            "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+            "ARITH-HECKE-CUBE-DISJOINT-SURVIVAL"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUBE-INTEGRAL-ACTION",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "SRC-HECKE-PROPER-SUBFIELDS",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "ARITH-HECKE-CUBE-AUXILIARY-FACES",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV"
+          ],
+          "gaps": [],
+          "explanation": "Hecke Algebras and Arithmetic at 2. What all proper subfields miss. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "th:properfields",
+              "kind": "theorem",
+              "line": 21,
+              "title": "Failure of reconstruction from all proper subfields",
+              "nodes": [
+                "ARITH-HECKE-CUBE-PROPER-SUBFIELDS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "prop:regularfields",
+              "kind": "proposition",
+              "line": 78,
+              "title": "Classification over the regular proper diagram",
+              "nodes": [
+                "ARITH-HECKE-CUBE-PROPER-DIAGRAM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:auxpair",
+              "kind": "lemma",
+              "line": 149,
+              "title": "The auxiliary pairing test",
+              "nodes": [
+                "ARITH-HECKE-CUBE-HIGH-AUXILIARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:disjointfaces",
+              "kind": "lemma",
+              "line": 201,
+              "title": "Disjoint directions with simultaneous survival",
+              "nodes": [
+                "ARITH-HECKE-CUBE-DISJOINT-SURVIVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/volume-iv.pdf",
-          "sha256": "0a2e72911681d21e9a107f7b44aa698b561b0db942b7a985de055f0ffd76a1e3",
+          "sha256": "097842f36b44d4311ed626a4d9de3f1fef925a64249d2d9af748aa6b570b1c59",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1185150,6 +1185883,132 @@
           "proof_locator": "proof of th:semimanin beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/quotients.tex:412",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-MANIN"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+          "locator": "proof of cor:brauerfour; reference th:maxsha at line 432",
+          "conclusion": "ARITH-HECKE-BRAUER-ALL-FOUR",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex",
+          "dependency": "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
+          "reference": "th:maxsha",
+          "proof_locator": "proof of cor:brauerfour beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/brauer.tex:389",
+          "routes": [
+            "RULE-HECKE-BRAUER-ALL-FOUR"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+          "locator": "proof of lem:auxpair; reference th:cubediff at line 164",
+          "conclusion": "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+          "dependency": "ARITH-HECKE-CUBE-RECIPROCITY",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/cubes.tex",
+          "reference": "th:cubediff",
+          "proof_locator": "proof of lem:auxpair beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex:163",
+          "routes": [
+            "RULE-HECKE-CUBE-HIGH-AUXILIARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+          "locator": "proof of lem:auxpair; reference th:primebits at line 172",
+          "conclusion": "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex",
+          "dependency": "ARITH-HECKE-PRIME-PAIRING",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
+          "reference": "th:primebits",
+          "proof_locator": "proof of lem:auxpair beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/subfields.tex:163",
+          "routes": [
+            "RULE-HECKE-CUBE-HIGH-AUXILIARY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+          "locator": "proof of th:pathinverse; reference th:signedfield at line 185",
+          "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex",
+          "dependency": "ARITH-HECKE-SHA-SIGNED-DESCENT",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/actions.tex",
+          "reference": "th:signedfield",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/paths.tex:156",
+          "routes": [
+            "RULE-HECKE-SHA-PATH-INVERSE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "locator": "proof of th:visibleorder; reference th:separation at line 143",
+          "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "dependency": "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/companionship.tex",
+          "reference": "th:separation",
+          "proof_locator": "proof of th:visibleorder beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:138",
+          "routes": [
+            "RULE-HECKE-VISIBILITY-FREQUENCY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "locator": "proof of th:visibleorder; reference th:twistlaw at line 140",
+          "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "dependency": "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex",
+          "reference": "th:twistlaw",
+          "proof_locator": "proof of th:visibleorder beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:138",
+          "routes": [
+            "RULE-HECKE-VISIBILITY-FREQUENCY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "locator": "proof of th:visibleorder; reference th:mutual at line 175",
+          "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "dependency": "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/companionship.tex",
+          "reference": "th:mutual",
+          "proof_locator": "proof of th:visibleorder beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:138",
+          "routes": [
+            "RULE-HECKE-VISIBILITY-FREQUENCY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "locator": "proof of th:visibleorder; reference prop:graphtransport at line 171",
+          "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "dependency": "ARITH-HECKE-VISIBILITY-TRANSPORT",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "reference": "prop:graphtransport",
+          "proof_locator": "proof of th:visibleorder beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:138",
+          "routes": [
+            "RULE-HECKE-VISIBILITY-FREQUENCY"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "locator": "proof of th:visjac; reference th:onedigit at line 356",
+          "conclusion": "ARITH-HECKE-VISIBILITY-JACOBIAN",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex",
+          "dependency": "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/companionship.tex",
+          "reference": "th:onedigit",
+          "proof_locator": "proof of th:visjac beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:341",
+          "routes": [
+            "RULE-HECKE-VISIBILITY-JACOBIAN"
           ]
         }
       ],

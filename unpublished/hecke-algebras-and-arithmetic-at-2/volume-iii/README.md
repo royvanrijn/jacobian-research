@@ -2,9 +2,9 @@
 
 [Read Volume III](volume-iii.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
 
-Residual Selmer gaps, inverse congruence laws and the correlation of rational ranks at 5603 link level raising to rational points.
+The pair at 5603 has limiting rank correlation −6/7. At 13361 rational points give reciprocal visible classes of order 32. The shifted logarithm law retains prescribed Selmer data.
 
-Start with the difference of one in the two Selmer dimensions at 431. Chapter 2 shows how large the difference can become. Chapters 4–6 ask how to recover congruences from joint distributions. Chapters 7–9 turn the question around and locate rational lines.
+Start with the difference of one in the two Selmer dimensions at 431. Chapter 2 shows how large the difference can become. Chapters 4–6 ask how to recover congruences from joint distributions. Chapters 7–9 locate rational lines. At 13361 follow the sixteenth multiple of a transported Kummer class through Chapter 10. Chapter 11 returns to the pair at 5603 and asks how the two logarithms behave once the Selmer groups and lines are specified.
 
 Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma.
 
@@ -22,6 +22,8 @@ Volume I supplies the Hecke calculations. Volume II supplies the local Kummer ca
 - [7. From Selmer corank to rational and analytic rank](dyadic-converse.tex)
 - [8. Large analytic ranks and joint moments](rank-tails.tex)
 - [9. Rational Kummer lines and visibility](visibility.tex)
+- [10. Reciprocal visibility in modular Jacobians](reciprocal.tex)
+- [11. Logarithms of twists with prescribed Selmer data](logarithms.tex)
 - [P5 · Rank zero at squarefree levels](P5.tex)
 - [P6 · Counting levels by conductor](P6.tex)
 - [P11 · Quadratic twists of a fixed newform](P11.tex)
@@ -33,13 +35,18 @@ Volume I supplies the Hecke calculations. Volume II supplies the local Kummer ca
 - [Selmer companionship at a degree-one dyadic place](../../../research/arithmetic/HECKE_JOINT_PRIMARY.md)
 - [What joint Selmer laws remember about congruences](../../../research/arithmetic/HECKE_SELMER_INVERSE.md)
 - [What finiteness changes in the Selmer results](../../../research/arithmetic/HECKE_BSD.md)
-- [A dyadic converse for a modular factor](../../../research/arithmetic/HECKE_DYADIC_CONVERSE.md)
+- [Reciprocal visibility](../../../research/arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+- [Twist logarithms and finite Selmer data](../../../research/arithmetic/HECKE_TWIST_LOGARITHMS.md)
+
+Chapter 7 uses the finiteness preprint and an auxiliary split ordinary prime. The [separate dyadic converse](../../../research/arithmetic/HECKE_DYADIC_CONVERSE.md) proposes another route with three estimates still to audit. It is not a premise of the rank table. Chapter 11 uses the adjoint calculation (J4) of Chapter 6 and proves the difference identity on the induced module.
 
 ## Computations
 
 [Computational index](../computations-index.pdf) · [Replay package](../computations.zip) · [References](bibliography.tex)
 
 ## Review
+
+The modular-symbol replay at 13361 gives the two coefficients 163 and 227 modulo 256 at 19. This checks an upper bound on the depth. The visibility theorem also needs the integral comparison of the two models and the local conditions after twisting. The central joint Gaussian limit remains conditional on individual marginal laws.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 

@@ -113,3 +113,6 @@ python3 replay/check_prime_shorter.py
 python3 replay/check_squarefree_lifting.py --descent --box
 python3 replay/check_equal_four.py
 OPENBLAS_NUM_THREADS=3 sage -python replay/check_bianchi_marks.py
+python3 replay/check_proper_subfields.py
+python3 replay/check_brauer_tower.py
+python3 replay/check_paired_paths.py

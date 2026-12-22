@@ -12,6 +12,8 @@ Paper 1 is independent of the other articles. The supplementary sections cover P
 
 Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
 
+The [cotangent calculations](../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) compare prime-level directions with squarefree length bounds.
+
 ## Computations
 
 The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.

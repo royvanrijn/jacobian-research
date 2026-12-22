@@ -1,24 +1,19 @@
 \section*{Introduction}\label{intro:V}
-\paragraph{Three lattices at the same level.}
-At \(431\cdot41\cdot61\) the same rational constituents occur
-in an optimal modular quotient \(O\), its embedded dual \(D\)
-and a Shimura Jacobian \(H\) of discriminant \(41\cdot61\).
-The common local order has rank \(288\). Counting copies of the
-residual representation in the maximal-ideal torsion gives
-\[
-  \begin{array}{c|ccc}
-                  &D&H&O\\ \hline
-    \text{multiplicity}&2&8&18
-  \end{array}
-\]
-The transfer in Section~\ref{sec:jl-transfer} keeps the order
-and changes the Tate lattice. The component groups in
-Section~\ref{sec:components} measure the change in polarisation.
-For a rational Hecke-equivariant isogeny, minimise the contribution
-of this maximal ideal to the two-adic valuation of the degree.
-The minimum is \(302\) from \(O\) to \(H\) and \(798\) in the reverse
-direction (Theorem~\ref{th:minima}). The other maximal ideals
-make separate contributions.
+\paragraph{Which differential is missing?}
+Return to the pair of elliptic curves at \(431\). On each curve
+mark the three nonzero points of order two by the roots of
+\(y^3-y-8\), as in Section~\ref{sec:connected}. The first point on
+one curve and the second on the other reduce to the identity.
+What becomes of the third point on each curve?
+
+Map both points into \(J_0(431)\) by the duals of the optimal
+elliptic quotients and add them. The sum lies in the kernel of
+the quotient of dimension \(24\). It has a half in the Jacobian
+on which dyadic inertia acts through the cyclotomic character.
+No such half lies in the kernel. We will see the same discrepancy
+in a Fourier expansion, where a single parity test
+\(a_2(h)\equiv a_1(h)\pmod2\) determines which differentials
+come from the quotient.
 
 \paragraph{An integral question about a quotient.}
 Let \(\pi:J_0(M)\to A_g\) be the optimal quotient for a weight-two
@@ -99,13 +94,10 @@ for \(4\nmid M\) and \(J=J_0(M)\),
  v_2 I(g)=\dim_{\F_2}\frac{D(A_g)}{\pi D(J)}
          =\dim_{\F_2}\frac{B[2]\cap D(J)}{D(B)}.
 \]
-At \(431\) take the third division point on each elliptic curve in
-the ordering of Section~\ref{sec:connected}. Neither belongs to
-its connected line. Yet the sum of their images in \(J\) has
-a cyclotomic half in \(J\) and none in \(B\).
-The \hyperref[par:half431]{pairing calculation in P4} identifies
-this point without computing either projection length.
-The quotient map is part of the input.
+At \(431\) the sum in the opening paragraph generates the
+rightmost quotient. The \hyperref[par:half431]{pairing calculation in P4}
+uses both optimal elliptic maps and recovers this generator
+without computing either projection length.
 
 \paragraph{Two binary dimensions at 1319.}
 At prime level \(1319\), let \(e\) project to the unique degree-69
@@ -146,15 +138,38 @@ an upper bound of four at odd squarefree levels through \(1000\).
 The examples of degrees \(17,19,39\) at \(799,943,1727\)
 have index two.
 
-\paragraph{Which integral lattice?}
-A simultaneous new quotient and its embedded dual need not have
-the same residual multiplicity. For the parameter presentations
-of Theorem~\xref{th:scalar}, each added scalar prime at which we
-impose newness triples the former multiplicity. The latter stays
-at two. At \(431\cdot41\cdot61\) this gives \(18\) and \(2\),
-respectively. Section~\ref{sec:polarisation} computes the
-polarisation kernel on the indicated local block from smaller
-levels. Its binary dimension is \(192\), its length \(622\).
+\subsection*{Following the quotient and its dual}
+The point at \(431\) was constructed by embedding the duals of
+two quotients. How different can a quotient be from its own
+embedded dual? Add the scalar primes \(41\) and \(61\) and
+impose newness at each. In the presentations of
+Theorem~\xref{th:scalar}, the multiplicity on the quotient
+goes from \(2\) to \(6\) to \(18\). On the embedded dual it
+stays at \(2\). Section~\ref{sec:polarisation} measures the
+failure of the polarisation to identify the two lattices.
+Its kernel on this block has binary dimension \(192\) and
+length \(622\). There is a third lattice to compare.
+
+\paragraph{Three lattices at the same level.}
+At \(431\cdot41\cdot61\) the same rational constituents occur
+in an optimal modular quotient \(O\), its embedded dual \(D\)
+and a Shimura Jacobian \(H\) of discriminant \(41\cdot61\).
+The common local order has rank \(288\). Counting copies of the
+residual representation in the maximal-ideal torsion gives
+\[
+  \begin{array}{c|ccc}
+                  &D&H&O\\ \hline
+    \text{multiplicity}&2&8&18
+  \end{array}
+\]
+The transfer in Section~\ref{sec:jl-transfer} keeps the order
+and changes the Tate lattice. The component groups in
+Section~\ref{sec:components} measure the change in polarisation.
+For a rational Hecke-equivariant isogeny, minimise the contribution
+of this maximal ideal to the two-adic valuation of the degree.
+The minimum is \(302\) from \(O\) to \(H\) and \(798\) in the reverse
+direction (Theorem~\ref{th:minima}). The other maximal ideals
+make separate contributions.
 
 \paragraph{Where to find the proofs.}
 Theorem~\ref{th:manintwists} treats twists at \(431\prod_{q\in Q}q^2\).

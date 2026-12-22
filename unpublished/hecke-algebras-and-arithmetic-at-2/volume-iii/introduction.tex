@@ -1,5 +1,5 @@
 \section*{Introduction}\label{intro:IV}
-\paragraph{Two different ranks at the same level.}
+\paragraph{Which line survives descent?}
 In Section~\xref{intro:line} we identified the two-torsion of two
 elliptic curves \(E_0,E_1\) of conductor \(431\). Their connected
 lines are \(W_0=\langle P_1\rangle\) and \(W_1=\langle P_2\rangle\).
@@ -12,8 +12,17 @@ Thus the global line \(D\) is \(W_0\), and
   \dim_{\F_2}\Sel_2(E_i/\Q)=\mathbf1_{\{W_i=D\}}
     =\begin{cases}1&i=0,\\0&i=1.\end{cases}
 \]
-We ask what remains of this one-dimensional difference after
-adding several primes.
+The curves have the same residual Galois representation and the
+same value of \(a_2\). The dimension changes because just one of
+the two connected lines meets the global condition nontrivially.
+
+We follow the two-torsion of \(E_1\) to two levels. At
+\(431\cdot13=5603\) two factors have dimensions \(108\) and
+\(87\). As we twist both by the same character, how often do both
+have a rational point of infinite order? At \(431\cdot31=13361\)
+we can ask a finer question. If both have such a point, can
+one point account for an obstruction to divisibility on the
+other factor? We first explain how to read a rank from local lines.
 
 \paragraph{An edge that can be read from either rank.}
 Choose two primes. At the level obtained by adjoining both to 431, ask
@@ -115,3 +124,33 @@ correlation is \(-6/7\) in order of absolute discriminant.
 Ordering by the conductor of the twisted newform gives
 \((1-\sqrt{13})/(1+\sqrt{13})\) instead. A twist ramified at
 \(13\) costs less conductor and is exactly where the signs agree.
+
+\subsection*{What can one point on the first factor tell us about the second?}
+At \(13361\) impose ramification at \(31\), both negative signs
+and initial Selmer dimension three. Consider the twists on which
+both factors have coefficient rank one and each marked primary
+group is \((\Z/32)^2\). There are seven possible lines in the
+common three-dimensional binary space. Once the first rational
+line is fixed, six choices for the second give reciprocal classes
+of order \(32\).
+
+Here is the calculation. Transport the Kummer class of a primitive
+generator on the first factor modulo \(32\) and quotient by the
+rational image on the second. Its sixteenth multiple is the image
+of the first line modulo the second. Distinct lines make this
+multiple nonzero, proving exact order \(32\). The conditional
+probability of distinct lines is \(6/7\). Theorem~\ref{th:visjac}
+locates the two classes in the Jacobian of the primitive twisted
+level. At mutual congruence depth \(D\) the same test gives
+order \(2^{D-1}\) (Theorem~\ref{th:visibleorder}).
+
+\paragraph{Returning to \(5603\).}
+The orders of vanishing have correlation \(-6/7\). What about
+the sizes of the first nonzero Taylor coefficients? In
+Section~\ref{sec:logarithms} we move a little to the right of
+the centre. There the normalised logarithms have independent
+Gaussian limits even after fixing both primary groups and the
+incidence of the rational lines on a positive-density stratum.
+At the centre we obtain an upper bound for joint upper tails.
+Equality would follow from the two individual central limit laws.
+The lower tails of the individual logarithms remain open.

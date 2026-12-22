@@ -1,7 +1,32 @@
 \section*{Introduction}\label{intro:higher}
-\paragraph{Rational twists and a change of field.}
-Put \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and
-\(T=A^{(19417)}\). Write \(X(B/K)=\Sha(B/K)[2^\infty]\).
+\paragraph{Can seven quartic subfields detect an element of order eight?}
+Start with the curve \(E=[1,-1,1,-9,-8]\) of conductor \(431\).
+Put \(A=E^{(-17447)}\), \(T=A^{(19417)}\) and
+\(X(B/K)=\Sha(B/K)[2^\infty]\). At \(19417\) two independent
+classes lift once and fail at the next step. This gives
+\(X(T/\Q)=(\Z/4)^2\) (Theorem~\ref{th:primebits}).
+
+Adjoin three independent square roots. The resulting field has
+seven quadratic and seven quartic subfields. Suppose that over
+\emph{each} proper subfield \(K\) of degree \(m\) we find
+\[
+                       X(T/K)\simeq(\Z/4)^{2m}.
+\]
+Suppose we are also given the actions, pairings, restrictions and
+traces between all these fields. Can we tell whether an element
+of order eight appears over the full field?
+
+Theorem~\ref{th:properfields} gives two possible answers with
+identical data. In one field the group is \((\Z/4)^{16}\).
+In the other it is
+\[
+                (\Z/2)^2\oplus(\Z/4)^{12}\oplus(\Z/8)^2 .
+\]
+The two groups even have the same order. A fourth Cassels--Tate
+pairing on auxiliary twists detects the difference. The theorem
+constructs such pairs in every degree \(2^r\) with \(r\ge2\).
+
+\paragraph{How large can the exponent become?}
 Fix \(n=2^r\) with \(r\ge1\). Suppose every character twist
 \(T^\chi\) of a totally real multiquadratic field \(F\) of degree
 \(n\) has rank zero and \(X(T^\chi/\Q)\simeq(\Z/4)^2\).
@@ -21,7 +46,9 @@ primes let us vary their higher pairings.
 Sections~\ref{sec:arithmetic-graphs}--\ref{sec:secondpair}
 identify the classes and compare their lifts. The reader interested
 in change of field can pass from Section~\ref{sec:cubes} to
-Sections~\ref{sec:multiquadratic}--\ref{sec:sha-actions}.
+Sections~\ref{sec:multiquadratic}--\ref{sec:properfields}.
+For the two towers below, continue with
+Sections~\ref{sec:brauer} and~\ref{sec:pairedpaths}.
 The distribution of a single prime in Section~\ref{sec:spin}
 uses an additional short character sum hypothesis. The maximum
 above does not require that hypothesis.
@@ -55,3 +82,38 @@ Theorem~\ref{th:eight} this gives
 Proposition~\ref{th:raisedtransport} transports the old Selmer space
 through infinitely many raises under its local conditions. It does
 not assert the same exponent at all of those levels.
+
+\subsection*{One curve over larger fields}
+The intersection of quadrics at \(19417\) gives a class of order
+four. Double it and take the corresponding genus-one curve \(C\).
+Over the first three fields of Theorem~\ref{th:brauertower} we get
+\[
+\begin{array}{l|ccc}
+ &\Q & \Q(\sqrt{721}) & \Q(\sqrt{721},\sqrt{14017})\\ \hline
+ \text{period of }C &2&2&2\\
+ \text{index of }C &2&2&2\\
+ \text{least obstructing Brauer order}&4&8&16
+\end{array}
+\]
+The curve has points over every completion. The last row measures
+the least order of a Brauer class that rules out a global point.
+It is \(4[F:\Q]\) over every finite subfield of a single infinite
+totally real multiquadratic extension. Corollary~\ref{cor:brauerfour}
+obtains the same growth in a second tower with all the rational
+primary groups fixed at \((\Z/4)^2\).
+
+\paragraph{Back to the untwisted curve.}
+We began with \(E\), for which the rational two-Selmer group is
+zero. Can the exponent grow even if the two-Selmer group of
+\emph{every} rational character twist is zero? In the tower of
+Theorem~\ref{th:pathtower}, every finite subfield \(F\) satisfies
+\[
+       \operatorname{rank}E(F)=0,\qquad
+       \exp X(E/F)=[F:\Q].
+\]
+Section~\ref{sec:pairedpaths} starts with the radicands
+\(1919569,329\). Adjoining \(\sqrt{6930809}\) or
+\(\sqrt{7616641}\) gives the same exponent eight and different
+elementary divisors. These explicit fields illustrate a second
+question, distinct from the opening example. Once we know the
+largest order, how much of the rest of the group can we recover?

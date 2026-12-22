@@ -109,6 +109,16 @@ def check_proof_order(status):
         print(f"{PAPERS[i]} checked {len(seen)} proof and evidence nodes")
 
 
+def check_chapters(status, chapters):
+    """Make every included chapter a starting point for the proof-order check."""
+    docs = {doc["path"]: doc for doc in status["graph"]["coverage"]["documents"]}
+    for chapter in sorted(chapters):
+        key = "../" + chapter.relative_to(REPO).as_posix()
+        doc = docs.get(key)
+        if not doc or doc["role"] != "manuscript" or not doc["claims"]:
+            raise ValueError(f"Missing manuscript claims for {key}")
+
+
 def check_order():
     """Check labels, citations and transitive proof dependencies against the research graph."""
     if PAPERS != ["I.1", "I.2", "I.3", "II", "III", "IV"]:
@@ -116,12 +126,14 @@ def check_order():
     labels = {}
     groups = {}
     texts = []
+    chapters = set()
     for folder, meta in ARTICLES:
         number = meta["number"]
         main = (folder / meta["source"]).read_text()
         inputs = set(re.findall(r"\\input\{([^/{}]+\.tex)\}", main))
         if inputs != {p.name for p in folder.glob("*.tex") if p.name != meta["source"]}:
             raise ValueError(f"{number} has missing or unreferenced TeX files.")
+        chapters.update(folder / name for name in inputs if name != "bibliography.tex")
         source = main + "\n" + "\n".join((folder / f).read_text() for f in sorted(inputs))
         texts.append(source)
         for key in re.findall(r"\\label\{([^}]+)\}", source):
@@ -144,7 +156,9 @@ def check_order():
         if not targets.issubset(PAPERS[:PAPERS.index(number)]):
             raise ValueError(f"Forward or self-reference in Paper {number} to {targets}")
         print(number, "uses", ", ".join(p for p in PAPERS if p in targets) or "no other paper")
-    check_proof_order(json.loads((REPO / "research/MATH_STATUS.json").read_bytes()))
+    status = json.loads((REPO / "research/MATH_STATUS.json").read_bytes())
+    check_chapters(status, chapters)
+    check_proof_order(status)
 
 
 def changes():

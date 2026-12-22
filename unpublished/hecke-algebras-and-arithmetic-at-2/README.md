@@ -9,9 +9,20 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 | Volume | Pages | Main question |
 |---|---:|---|
 | [I. Reconstruction and Structure](volume-i.pdf) | 336 | How do sign actions and local Galois equations determine a Hecke algebra? |
-| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 44 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 95 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 103 | How large can the exponent become if every rational group is fixed? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 45 | How does one rational packet give three different multiplicities? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 111 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 120 | How large can the exponent become if every rational group is fixed? |
+
+## Following the curve of conductor 431
+
+Start with the two curves in [I.1](01-method/introduction.tex). Their point counts have the same parity at the good odd primes. Tracking the three nonzero points of order two gives a short way into each volume.
+
+| Question | Route |
+|---|---|
+| Which point reduces to the identity on each curve? | I.1 §§1, 4–5 and [II §1](volume-ii/connected.tex) |
+| What happens when we add the images of the two points labelled 3? | [II §2 and P4.b](volume-ii/P4.tex) give the missing differential. Follow the same block through §§3–6 to compare multiplicities 2, 8 and 18. |
+| Can a point on one factor give a class of order 32 on the other? | Take 431 · 31 in [III §§4, 9–10](volume-iii/reciprocal.tex). At 431 · 13, [§11](volume-iii/logarithms.tex) asks how the logarithms behave once the rational lines are fixed. |
+| Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through IV §§10–13. [§14](volume-iv/brauer.tex) doubles its torsor and [§15](volume-iv/paths.tex) returns to the untwisted curve. |
 
 ## Release scope
 
@@ -41,6 +52,8 @@ The method in the first paper is **Sign–Equation Reconstruction**. Local Galoi
 
 [Volume IV](volume-iv/) opens with the four-cycle at 431 and develops the higher pairing argument. Readers interested in the sharp exponent can follow Chapters 1–3, 5 and 10–12. For the specified curve, the maximum over totally real multiquadratic fields of degree n = 2ʳ, r ≥ 1, is 4n when every rational character twist has rank zero and two-primary group (ℤ/4)². The restricted three-cycle family has a different sharp bound. The individual prime law and the one-prime saving in Chapters 7–8 require the short character sum hypothesis.
 
+The chapter guides link the supporting notes, including the slice tables in I.3 and the alternative dyadic converse in III. The [weighted comparison for squared Hecke eigenvalues](../../research/arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md) belongs to the separate fixed-shift problem.
+
 The [arithmetic notes](../../research/arithmetic/) and [dependency graph](../../research/MATH_STATUS.json) record hypotheses, proof dependencies and checks. Update the relevant note and proof before moving the [research snapshot](metadata.json).
 
 ## Build and update
@@ -56,7 +69,7 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
-The first command reports changes to the notes and computation inputs, including untracked files. The order check reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III or IV. Each exported TeX file compiles independently with three pdfLaTeX passes.
+The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III or IV. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
@@ -65,6 +78,8 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
 For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. The second pass repeated lines 4, 23–24, 26–28 and 82, including the resolutions, the mixed cuts and the two Manin index examples. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
+
+The expanded archive adds commands 116–118 for the proper-subfield, Brauer and paired-prime examples. These and command 98 for the visibility example were rerun from the extracted archive. The review findings in III and IV distinguish finite checks from the general arguments.
 
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The six checklists below contain 34 checks for those entries. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 

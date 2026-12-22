@@ -12,6 +12,8 @@ Paper 3 uses the real cubic examples and local equations of paper 1 and the tran
 
 Topic sources include [deformation comparison](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) · [mixed product](../../../research/arithmetic/HECKE_MIXED_PRODUCT.md) · [dyadic class](../../../research/arithmetic/HECKE_DYADIC_CLASS.md) · [marked powers](../../../research/arithmetic/HECKE_FILTERED_SQUARES.md) · [real actions](../../../research/arithmetic/HECKE_REAL_BAR.md) · [split comparison](../../../research/arithmetic/HECKE_BIANCHI_COMPARISON.md) · [two-field comparison](../../../research/arithmetic/HECKE_BIANCHI_31.md) · [ordinary marks](../../../research/arithmetic/HECKE_BIANCHI_MARKS.md).
 
+The [slice calculations](../../../research/arithmetic/HECKE_SLICE_PROFILES.md) supply the tables at 4481 and 11321 and the larger database of tight ideals. See the [class groups and slices](../../../research/arithmetic/HECKE_GENUS_AND_SLICES.md) and the reconstructions with [one](../../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) and [two cyclic factors](../../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). The full database classification and the auxiliary grading tests remain in the supporting notes.
+
 ## Computations
 
 - [check_bianchi_marks.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)

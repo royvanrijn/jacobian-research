@@ -42,6 +42,17 @@ class HeckeOrderTests(unittest.TestCase):
             new.write_bytes(pdf(b"two", b"A"))
             self.assertFalse(build.same_article(old, new))
 
+    def test_unregistered_chapter_cannot_bypass_the_order_check(self):
+        chapter = SERIES / "volume-iii/logarithms.tex"
+        key = "../unpublished/" + SERIES.name + "/volume-iii/logarithms.tex"
+        docs = []
+        status = {"graph": {"coverage": {"documents": docs}}}
+        with self.assertRaisesRegex(ValueError, "logarithms.tex"):
+            build.check_chapters(status, [chapter])
+        docs.append({"path": key, "role": "documentation", "claims": []})
+        with self.assertRaisesRegex(ValueError, "logarithms.tex"):
+            build.check_chapters(status, [chapter])
+
     def test_manuscript_order(self):
         with redirect_stdout(StringIO()):
             build.check_order()
@@ -55,6 +66,7 @@ class HeckeOrderTests(unittest.TestCase):
             ("MINIMAL-CUBIC-TWELVE", "MS-PRIMITIVE-PARITY", "I.1 -> I.2"),
             ("MS-NEW-SIGN-COUNT", "MS-INERT-TRACE-IDEAL", "I.2 -> I.3"),
             ("MS-MANIN-QUADRATIC", "MS-SELMER-LINE", "II -> III"),
+            ("TWIST-LOG-HISTORIES", "JOINT-PAIRINGS", "III -> IV"),
         ):
             with self.subTest(conclusion=conclusion), redirect_stdout(StringIO()):
                 rule = rules["ARITH-HECKE-" + conclusion]

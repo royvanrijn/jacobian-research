@@ -4,7 +4,7 @@
 
 Connected lines detect the Manin index at 431. At level 1077931 a common Hecke order acts on three lattices with residual multiplicities 2, 8 and 18.
 
-At 431 the missing differential is detected by a coefficient congruence. Chapters 3–6 follow the raised packet through three lattices. The six directed minima concern the contribution of the chosen maximal ideal to the degree valuation.
+Start with the third nonzero two-torsion point on each elliptic curve at 431. Their sum has a cyclotomic half in the Jacobian and none in the kernel. The missing differential is detected by the congruence between the first two Fourier coefficients. Chapters 3–6 follow the raised packet through three lattices. The six directed minima concern the contribution of the chosen maximal ideal to the degree valuation.
 
 Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem.
 

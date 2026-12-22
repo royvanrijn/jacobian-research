@@ -10,11 +10,11 @@
   "number": "IV",
   "short_title": "Higher Reciprocity and Tate–Shafarevich Groups",
   "question": "How large can the exponent become if every rational group is fixed?",
-  "summary": "Higher reciprocity on cubes controls primary groups and sharp exponents over multiquadratic fields.",
+  "summary": "Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational two-Selmer group is zero.",
   "source": "main.tex",
   "pdf": "volume-iv.pdf",
   "build": "python3 ../build.py --article IV",
-  "abstract": "For a fixed elliptic curve over \\(\\Q\\), suppose that every\ncharacter twist of a totally real multiquadratic field of degree\n\\(n=2^r\\) has rank zero and two-primary Tate--Shafarevich group\n\\((\\Z/4)^2\\). For the curve specified here the largest possible\nexponent over the field is \\(4n\\), attained infinitely often for\nevery \\(r\\ge1\\). We determine a different sharp bound in a family\nof three-cycle primes. The proof compares successive Cassels--Tate\npairings on quadratic twists. Full survival forces a degree bound\non their differences. We count the surviving patterns on cubes,\ntreat growing families of disjoint supports, and give a conditional\nindividual prime law using an octic spin.",
+  "abstract": "For a fixed elliptic curve over \\(\\Q\\), rational character\ntwists of rank zero with two-primary Tate--Shafarevich group\n\\((\\Z/4)^2\\) can give exponent \\(4n\\) over a totally real\nmultiquadratic field of degree \\(n=2^r\\). This is sharp.\nEven the groups, pairings, restrictions and traces over all\nproper subfields can leave the exponent undetermined.\nWe construct one genus-one curve of period and index two whose\nleast obstructing Brauer order is \\(4n\\) over every finite\nsubfield of an infinite tower. In a separate tower all rational\ncharacter twists of the original curve have trivial two-Selmer\ngroup, yet the exponent over each finite subfield equals its degree.\nThe proofs use successive Cassels--Tate pairings and integral\nrestriction and trace.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
@@ -25,6 +25,9 @@
     "Review the simultaneous pairing argument, uniformity in growing dimensions, the conditional short sums and the integral action.",
     "Review 21. Verify the simultaneous first pairing and the count for a specified flag. See README.md#review.",
     "Review 20. Audit the higher pairing comparison, gluing and uniformity in conductor order. See README.md#review.",
+    "Check the three auxiliary faces and the simultaneous compatibility of traces, pairings and restrictions on all proper fields.",
+    "Check the passage from divisibility to full Brauer torsion, and the two tower inductions including non-coordinate subfields.",
+    "Audit the signed descent, quadratic pairing formula and the extra bit in the octic elementary divisors.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use."
