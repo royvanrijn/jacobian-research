@@ -459,7 +459,10 @@ biquadratic row is an arithmetic existence result, with no numerical
 biquadratic radicands certified here. The rational group orders alone
 do not select even that row. In higher degree (3) gives a full module
 test, while the prescription controls specified low coefficients.
-We have not shown that every abstract lift of them occurs.
+The [higher auxiliary pairing test](HECKE_PROPER_SUBFIELDS.md)
+realises both lifts above the regular proper-subfield diagram,
+even with compatible pairings, restrictions and traces on every
+proper field. Realisation of arbitrary lifts remains separate.
 
 For a totally real multiquadratic field outside the local hypotheses,
 (1) still gives rank zero, finiteness and the general bound \(2^{r+2}\)

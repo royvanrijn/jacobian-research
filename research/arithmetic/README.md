@@ -2861,6 +2861,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One digit from the connected lattice | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
 | The dyadic quadratic twist preserves marked intersections | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
 | Reciprocal visibility in the primitive modular Jacobian | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
+| The only ambiguity over the regular proper diagram | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
+| The last coefficient from three auxiliary twists | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
+| Disjoint directions with simultaneous survival | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
+| Failure of reconstruction from all proper subfields | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
