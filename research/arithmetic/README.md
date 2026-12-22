@@ -2723,6 +2723,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exponent four on a squarefree elliptic factor above 431 | Internal result | proved | [Source](HECKE_SQUAREFREE_FOUR.md) |
 | A sextic formula for the prime icosahedral tangent | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_FIVE.md) |
 | A prime icosahedral block of embedding dimension five | Internal result | proved | [Source](HECKE_ICOSAHEDRAL_FIVE.md) |
+| A Frobenius obstruction to descent | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| One relative norm for the remaining descent test | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| Nonzero ordinary transgression for the upper triangular subgroup | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| Vanishing in five nonic fields | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
 
 **Computed obligations:** 231 unresolved; 88 resolved within their exact scope.
 

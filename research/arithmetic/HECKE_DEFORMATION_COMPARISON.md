@@ -2292,6 +2292,16 @@ for(f=2,4,
 }
 ~~~
 
+There is an earlier [arithmetic obstruction](HECKE_DESCENT_CORRECTION.md#the-frobenius-sum).
+For \(\mathrm{SL}_2(\mathbb F_8)\) at prime level a nonzero correction
+requires \(D_p=I_p\), and \(p\equiv3\bmod4\) exactly when complex
+conjugation is nontrivial. For the surviving cases the
+[relative norm test](HECKE_DESCENT_CORRECTION.md#an-exact-test-when-the-local-obstructions-pass)
+uses the degree-63 Sylow fixed field and the dual Selmer space.
+The [upper triangular subgroup](HECKE_DESCENT_CORRECTION.md#realization-on-the-upper-triangular-subgroup)
+realizes the restricted class arithmetically. Realization for the
+full group with the required splitting at two is open here.
+
 ## Testing more than one direction at prime level
 
 **Theorem (A finite comparison by multiplication chains).**

@@ -100433,6 +100433,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof and SageMath with PARI/GP. Two verified ideal squares give the lower bound. Integral unit saturation and an unconditional one-sided explicit formula give class number below sixteen. The Hecke assertion uses the comparison theorem, without an independent modular-symbol computation.
 
+### ARITH-HECKE-DESCENT-FROBENIUS
+
+[A Frobenius obstruction to descent](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** For SL2 over F_(2^f), f at least three, unramified at two with odd transvection inertia, nonzero ordinary transgression forces the sum of b^2+b over the level primes to equal the complex conjugation bit plus the number of primes 3 mod 4 in the field. For odd f at prime level this forces both decomposition equal to inertia and matching parity.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Restriction of the length-two Witt extension supplies two additive characters on the Sylow fixed field. Hilbert reciprocity includes the square of a possibly order-four Frobenius.
+
+### ARITH-HECKE-DESCENT-NORM
+
+[One relative norm for the remaining descent test](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** In the split-at-two SL2(F8) minimal problem with decomposition equal to inertia at every level prime, epsilon is one exactly when a local quadratic-character system over the degree-63 field is soluble and a functional from one relative norm is zero on the dual Selmer group. It kills the inflated line. No arithmetic realization of one is asserted.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof using a seven-term cochain identity, affine transfer and Poitou–Tate. Any solution of the character and norm equations gives the same functional. The arithmetic controls do not test this remaining case.
+
+### ARITH-HECKE-DESCENT-BOREL
+
+[Nonzero ordinary transgression for the upper triangular subgroup](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** In the order-56 upper triangular subgroup of SL2(F8), a totally real system split at two realizes the restricted nonsplit Witt class. The unramified elementary extension has degree 64 above the Borel field. The residual representation is reducible with inertia of order seven at 631. This is outside the nonsolvable Hecke setting.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by Hilbert reciprocity, unit tests and odd transfer. SageMath verifies the septic field, class group quotient, fourteen residue patterns, splitting and unit rank. The existence proof does not compute the Hilbert class field.
+
+### ARITH-HECKE-DESCENT-NONICS
+
+[Vanishing in five nonic fields](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** For the five 9T27 fields in the checker of discriminants p^4 at p=1429,1567,1613,1693,1997 the ordinary class-group transgression vanishes. All are unramified at two and none is completely split there.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal SageMath and PARI checks of the five polynomials and the finite identities. These are controls for ordinary descent only, outside the scalar-at-two Hecke hypotheses.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
