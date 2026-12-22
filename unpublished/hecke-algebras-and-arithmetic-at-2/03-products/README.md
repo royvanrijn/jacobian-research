@@ -16,7 +16,6 @@ The [slice calculations](../../../research/arithmetic/HECKE_SLICE_PROFILES.md) s
 
 ## Computations
 
-- [check_bianchi_marks.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
 The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
 
 - [check_order17_orbits.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py)
@@ -28,6 +27,7 @@ The [download](../computations.zip) includes the data, a script index and replay
 - [check_bianchi_431_galois.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py)
 - [check_bianchi_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
 - [check_bianchi_coefficients.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
+- [check_bianchi_marks.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
 
 The [subsequent Bianchi argument](../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) selects the cyclic alternative of Appendix G at discriminant \(-7\) and distinguishes reduction of the ring map from testing it on valuation rings at \(-31\). This extension lies outside the present proofs. It retains the hypothesis of a representation over the full image.
 
@@ -64,6 +64,6 @@ At 354871 the two polynomial rows refer to dimensions over the residue field of 
 - In [the distribution arguments](distributions.tex) the antichain estimate first fixes the cutoff \(H\), then sends \(\eta\) to zero. The two error terms are \(O(H^{-1/2})\) and \(O(2^H\eta)\) after normalisation. The quartic count bounds the moment of \(2^{\rho_K}\) under both measures, giving the radical-layer bounds. The second measure weights by guaranteed dimension. The distribution of the remaining length is open. Retain the uniformity of the imported estimates in the next source review.
 - The [nonunit prime ideal calculation](distributions.tex) uses the sign quotient \(C/I\). A positive power of \(y\) kills the extra ordinary socle class. At exponent zero the parity of the dyadic exponent still matters. The field replay gave squarefree indices 13, 377, 663 and 214555 using the stated depths as inputs.
 - The decoder reproduced all 153 tables byte for byte from the parsed records with the [documented command](../computations.md). The default profile run leaves eight large profiles unrecomputed. Independent confirmation of the original encoding and modular origin remains open. Review precision over the split field separately from the symbol certificates.
-- Check the two relation counts, nonprincipal cusp incidences and stabilisers in [Appendix F](bianchi-relations.tex). Verify the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in [Appendix G](bianchi-marks.tex).
+- The internal replay of [command 115](../replay-commands.txt) from the supplied archive reproduced the relation counts in [Appendix F](bianchi-relations.tex). At discriminant \(-31\) it gave 15 relations modulo \(2^7\). At \(-7\) it gave 16 modulo \(2^8\). The selected operators agreed on the quotients of lengths 17 and 24, respectively, and the marked special fibre at \(-31\) had dimension 18. The nonprincipal cusp incidences and stabilisers still need a separate reading. In [Appendix G](bianchi-marks.tex) check the passage from the finite calculations to the integral two-mark quotient. The replay does not establish the existence of a representation over the full image.
 
 Build from this directory with `python3 ../build.py --article I.3` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
