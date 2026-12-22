@@ -242,10 +242,10 @@ since the adjoint annihilates \(K\). For the analogous lift \(v\)
 of \(y\), naturality gives
 \(2^{j-2}\langle\phi u,\phi v\rangle=2^{j-1}\langle u,v\rangle\)
 in the Cassels–Tate pairing. Any ambiguity is in \(K\cap K^\perp\).
-This is the comparison in the
-[proof of Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
-applied to the projected modules. It uses bilinearity and duality,
-without assuming an independent random form on the induced space.
+This is the adjoint calculation of
+[(J4) in the joint primary law](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/primary.tex)
+with the induced module in place of the diagonal quotient. The argument
+uses duality and the local conditions, with no law on the induced space.
 
 At \(j=1\) the difference is **constant over the remaining slots**.
 Use the Baer sum of the two sequences of four-torsion with common

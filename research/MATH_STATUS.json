@@ -147541,7 +147541,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (Independence of prime sums from finite histories)."
             }
           ]
@@ -147565,7 +147565,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (Approximation at a shrinking real shift)."
             }
           ]
@@ -147589,7 +147589,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Lemma (One-sided comparison at the centre)."
             }
           ]
@@ -147613,7 +147613,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Theorem (Transfer from individual laws to marked joint laws)."
             }
           ]
@@ -147637,7 +147637,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-              "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+              "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
               "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
             }
           ]
@@ -465234,7 +465234,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
             "locator": "What happens to a pairing under one difference"
           }
         ],
@@ -465252,7 +465252,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
             "locator": "Why individual central laws suffice"
           }
         ],
@@ -465275,7 +465275,7 @@
           },
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
             "locator": "The vertices have independent Gaussian limits"
           }
         ],
@@ -465295,7 +465295,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-            "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+            "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
             "locator": "The remaining analytic question"
           }
         ],
@@ -725423,14 +725423,14 @@
           "ARITH-HECKE-TWIST-RANK-LAW",
           "ARITH-HECKE-TWIST-RANK-TRANSFER",
           "EXT-ARITH-OPENAI-SHA-FINITENESS",
-          "ARITH-HECKE-JOINT-PAIRINGS"
+          "ARITH-HECKE-JOINT-PRIMARY-5603"
         ],
         "conclusion": "ARITH-HECKE-TWIST-LOG-HISTORIES",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "locator": "Lemma (Independence of prime sums from finite histories)."
         }
       },
@@ -725446,7 +725446,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "locator": "Lemma (Approximation at a shrinking real shift)."
         }
       },
@@ -725465,7 +725465,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "locator": "Lemma (One-sided comparison at the centre)."
         }
       },
@@ -725484,7 +725484,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "locator": "Theorem (Transfer from individual laws to marked joint laws)."
         }
       },
@@ -725501,7 +725501,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
         }
       },
@@ -1169510,7 +1169510,7 @@
         },
         {
           "path": "arithmetic/HECKE_TWIST_LOGARITHMS.md",
-          "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
+          "sha256": "3d09170580bb8e09d9a80a6bfd8360a74d3821e17ef61cdb81b9f193689fa662",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-LOG-TRANSFER",
@@ -1169529,7 +1169529,6 @@
             "ARITH-HECKE-TWIST-RANK-LAW",
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
-            "ARITH-HECKE-JOINT-PAIRINGS",
             "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
             "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
             "EXT-HECKE-LOG-POSITIVITY",
