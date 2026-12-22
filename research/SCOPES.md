@@ -100923,6 +100923,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction from the two finite tests under the stated local inputs. This leaves existence of a marked map with a nonzero kernel open.
 
+### ARITH-HECKE-MINIMAL-SIGN-CONORMAL
+
+[The missing tame equation](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** In the variable-sign minimal ordinary problem of P10.1 including scalar real restriction, the special fibre has at most d relations over the d-dimensional dyadic base with variables. Global invariant rows annihilate the tame squares in the conormal space after the real condition. Finiteness would imply type three.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by tame defects and global reciprocity. No assertion of finiteness or socle detection in general.
+
+### ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES
+
+[Products from paired weight-one forms](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** At negative split prime cubic discriminant with ordinary class rank h positive, set L=h(h+1)/2. Paired dihedral and octahedral forms detect L independent quadratic products and their ordinary multiples. The odd trace cube has dimension at least ceil(L/4) and the full length is at least max(2(1+h+L)+ceil(L/4),4(h+L)-2).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit joint reduction of the trace order and the integral cancellation of two.
+
+### ARITH-HECKE-MINIMAL-CUBIC-TWELVE
+
+[A length-twelve comparison with even class number](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+
+**Exact scope:** For negative prime cubic discriminant split at two with ordinary 2-class group C2 and the specified joint tame and dyadic rows of pattern 117 or 557, the refined minimal integral comparison holds. The full block has Hilbert function (1,4,4,3), equal nonzero cubes and a nonremovable filtered term T V^2. Six certified field instances.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and field certificate. The cubic identity uses a separate test for each of two possible primitives. No patched inputs or modular-symbol lower bound. Infinitude of the arithmetic hypotheses is open.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -104105,7 +104147,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH** (mathematical; open): Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.4, and what is its exact structure?
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; proved / discharged): Can the strict real contribution in P3.5 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
-- **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?
+- **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE** (mathematical; open): At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
@@ -104265,7 +104307,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER — mathematical; open.** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL — mathematical; open.** [Does the mod 2 Hecke factor at squarefree level N carry, for every d \| N, a derivation acting on T_p as multiplication by \[chi_d(p) = -1\]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH — mathematical; open.** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](arithmetic/HECKE_PRIME_DEPTH.md)
-- **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
+- **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
 - **GAP-ARITH-HECKE-TWIST-RANK-ONE — mathematical; open.** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)

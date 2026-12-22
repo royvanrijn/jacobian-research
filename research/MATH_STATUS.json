@@ -144472,6 +144472,59 @@
           "scope": "The specified minimal marked deformation ring cannot equal the derived-category Hecke image on the effective (431) complex over Q(sqrt(-7)). A surjection would imply length at least 87 on the source modulo 256 against 86 on the target.",
           "proof_type": "written",
           "verification_note": "Internal deduction from the two finite tests under the stated local inputs. This leaves existence of a marked map with a nonzero kernel open."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+          "title": "The missing tame equation",
+          "scope": "In the variable-sign minimal ordinary problem of P10.1 including scalar real restriction, the special fibre has at most d relations over the d-dimensional dyadic base with variables. Global invariant rows annihilate the tame squares in the conormal space after the real condition. Finiteness would imply type three.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof by tame defects and global reciprocity. No assertion of finiteness or socle detection in general."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "title": "Products from paired weight-one forms",
+          "scope": "At negative split prime cubic discriminant with ordinary class rank h positive, set L=h(h+1)/2. Paired dihedral and octahedral forms detect L independent quadratic products and their ordinary multiples. The odd trace cube has dimension at least ceil(L/4) and the full length is at least max(2(1+h+L)+ceil(L/4),4(h+L)-2).",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Audit joint reduction of the trace order and the integral cancellation of two."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+          "artifact_hash": "sha256:6e72410267e1d1fada711389b2c05c5072767049b053311e016b4b24e82fc73a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py"
+          ],
+          "id": "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+          "title": "A length-twelve comparison with even class number",
+          "scope": "For negative prime cubic discriminant split at two with ordinary 2-class group C2 and the specified joint tame and dyadic rows of pattern 117 or 557, the refined minimal integral comparison holds. The full block has Hilbert function (1,4,4,3), equal nonzero cubes and a nonremovable filtered term T V^2. Six certified field instances.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and field certificate. The cubic identity uses a separate test for each of two possible primitives. No patched inputs or modular-symbol lower bound. Infinitude of the arithmetic hypotheses is open."
         }
       ],
       "open_questions": [
@@ -145396,7 +145449,7 @@
         {
           "node": "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
           "kind": "mathematical",
-          "question": "Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?",
+          "question": "Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?",
           "source": "arithmetic/HECKE_DEFORMATION_COMPARISON.md"
         },
         {
@@ -449851,7 +449904,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The refined deformation problem"
           }
         ]
@@ -449899,7 +449952,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Separate regular-action calculation"
           }
         ]
@@ -449939,7 +449992,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "From a residual representation to a sign group"
           }
         ]
@@ -449979,7 +450032,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Even weights and exact divisors"
           }
         ]
@@ -450019,12 +450072,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The refined deformation problem"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Tame markings at squarefree level"
           },
           {
@@ -450131,7 +450184,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -451064,12 +451117,12 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Changing ramification at several primes"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Transport of the refinement at 2"
           }
         ]
@@ -451092,7 +451145,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -451166,7 +451219,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -451255,7 +451308,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Proof inputs and replay"
           }
         ]
@@ -451584,7 +451637,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Integral specialisation and dual restriction"
           },
           {
@@ -451635,7 +451688,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Class characters and auxiliary primes"
           }
         ]
@@ -451675,7 +451728,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Class characters and auxiliary primes"
           },
           {
@@ -452266,7 +452319,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The unrestricted prime at 37087"
           }
         ]
@@ -452329,12 +452382,12 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Predictions over three further cubic fields"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Prediction with a nonprincipal prime"
           },
           {
@@ -452369,7 +452422,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Predictions at 7327 and 175547"
           }
         ]
@@ -452437,7 +452490,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Predictions from the simple prime above q"
           },
           {
@@ -452513,7 +452566,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Distribution at a repeated root"
           },
           {
@@ -452564,7 +452617,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Fixed dyadic refinements over a totally real field"
           }
         ]
@@ -452647,7 +452700,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Adding each prime once"
           }
         ]
@@ -452710,7 +452763,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Integral comparison at 7223"
           }
         ]
@@ -452909,7 +452962,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Adjoint classes and the next relation"
           }
         ]
@@ -453270,7 +453323,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Prediction at 97079"
           }
         ]
@@ -454251,7 +454304,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The full socle at a repeated root"
           },
           {
@@ -454356,7 +454409,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Distribution at a repeated root"
           }
         ]
@@ -455039,7 +455092,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Corollary (Multiplicity from one dyadic test)."
           }
         ],
@@ -455084,7 +455137,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Lemma (Parity of a primitive)."
           }
         ],
@@ -455129,7 +455182,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Lemma (The graded cubic relation)."
           }
         ],
@@ -455340,7 +455393,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Comparing relations and computing the defect"
           }
         ],
@@ -455363,7 +455416,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "A cyclic trace order with two signs"
           }
         ],
@@ -455475,7 +455528,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The least field for the whole product"
           }
         ],
@@ -455516,7 +455569,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Multiplicity from the splitting field"
           }
         ],
@@ -455539,7 +455592,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Multiplicity from the splitting field"
           }
         ],
@@ -455849,7 +455902,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Simultaneous level raising and multiplicity"
           }
         ],
@@ -455872,7 +455925,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Simultaneous level raising and multiplicity"
           }
         ],
@@ -455895,7 +455948,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Simultaneous level raising and multiplicity"
           }
         ],
@@ -456035,7 +456088,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Lemma (Two prescribed inertia values)."
           }
         ],
@@ -456125,7 +456178,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Newforms with opposite root numbers"
           }
         ],
@@ -456714,7 +456767,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Wiles defect on the two new lines"
           }
         ],
@@ -456759,7 +456812,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The integral sign lattice"
           }
         ],
@@ -456782,7 +456835,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Integral congruences for the added signs and The integral sign lattice"
           }
         ],
@@ -456827,7 +456880,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Integral congruences for the added signs"
           }
         ],
@@ -456850,7 +456903,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Betti numbers under change of level"
           }
         ],
@@ -456873,7 +456926,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Betti numbers under change of level"
           }
         ],
@@ -456896,7 +456949,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Residue-field resolutions at 212651"
           }
         ],
@@ -456939,12 +456992,12 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Residue-field resolutions at 212651"
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Three resolutions at minimal level"
           }
         ],
@@ -457033,7 +457086,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The inert trace ideal"
           }
         ],
@@ -457056,7 +457109,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The inert trace ideal"
           }
         ],
@@ -457079,7 +457132,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The series at every prime depth"
           }
         ],
@@ -458018,7 +458071,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Large coefficient fields on two prescribed lines"
           }
         ],
@@ -458041,7 +458094,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Large coefficient fields on two prescribed lines"
           }
         ],
@@ -458064,7 +458117,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Large coefficient fields on two prescribed lines"
           }
         ],
@@ -458087,7 +458140,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Large coefficient fields on two prescribed lines"
           }
         ],
@@ -458115,7 +458168,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Large coefficient fields on two prescribed lines"
           },
           {
@@ -459061,7 +459114,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The ordinary unit at odd primes"
           }
         ],
@@ -459084,7 +459137,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The ordinary unit at odd primes"
           }
         ],
@@ -459107,7 +459160,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The ordinary unit at odd primes"
           }
         ],
@@ -459343,7 +459396,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Two chains at Hilbert prime level"
           }
         ],
@@ -459388,7 +459441,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Two chains at Hilbert prime level"
           }
         ],
@@ -459443,7 +459496,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Five Hilbert prime ideals"
           }
         ],
@@ -459489,7 +459542,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal dihedral comparison at arbitrary odd order"
           }
         ],
@@ -459539,7 +459592,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Four minimal levels"
           }
         ],
@@ -459620,7 +459673,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The algebra of successive conditions"
           }
         ],
@@ -459665,7 +459718,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "The ideal supported on prescribed signs"
           }
         ],
@@ -459948,7 +460001,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
@@ -459971,7 +460024,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
@@ -459994,7 +460047,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
@@ -460017,7 +460070,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
@@ -460040,7 +460093,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
@@ -460093,7 +460146,7 @@
       {
         "id": "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING",
         "title": "Minimal comparison without patched inputs",
-        "scope": "Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?",
+        "scope": "Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -460104,11 +460157,11 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Minimal lifting at two"
           }
         ],
-        "next_action": "Find a uniform arithmetic construction of a parameter tuple and test its three socle classes on forms, or control the single additional relation allowed in the dihedral count. The proof of P10.2 uses patched inputs."
+        "next_action": "Compare the unramified quadratic trace products with the first surviving mixed cubics. Control the remaining parameter equations and prove that the three socle classes survive for unrestricted unramified plane classes, starting with cyclic order divisible by four without a Hecke table."
       },
       {
         "id": "EXT-HECKE-TWIST-MODULE",
@@ -460663,7 +460716,7 @@
           },
           {
             "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-            "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+            "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
             "locator": "Two weight-three blocks"
           }
         ],
@@ -461527,6 +461580,24 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+        "title": "Field rows and the homogeneous bound for the length-twelve comparison",
+        "scope": "PARI certification of six cubic fields, ordinary class groups, ordered Kummer rows and ideal classes. Binary elimination of homogeneous relations through degree four and a comparison of graded and filtered square ranks. No Hecke input.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+            "sha256": "6e72410267e1d1fada711389b2c05c5072767049b053311e016b4b24e82fc73a",
+            "locator": "Entire checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -712556,7 +712627,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "From a residual representation to a sign group"
         }
       },
@@ -712593,7 +712664,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Even weights and exact divisors"
         }
       },
@@ -712638,7 +712709,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "The refined deformation problem"
         }
       },
@@ -713287,7 +713358,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Changing ramification at several primes"
         }
       },
@@ -713322,7 +713393,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Cubic at 4481"
         }
       },
@@ -713368,7 +713439,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Nondihedral system at 67"
         }
       },
@@ -713405,7 +713476,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Four branches over level 67"
         }
       },
@@ -713572,7 +713643,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Integral specialisation and dual restriction"
         }
       },
@@ -713609,7 +713680,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Class characters and auxiliary primes"
         }
       },
@@ -713962,7 +714033,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "The unrestricted prime at 37087"
         }
       },
@@ -714007,7 +714078,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Separate symbol checks"
         }
       },
@@ -714026,7 +714097,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Distribution at a repeated root"
         }
       },
@@ -714093,7 +714164,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Adding each prime once"
         }
       },
@@ -714126,7 +714197,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Integral comparison at 7223"
         }
       },
@@ -714265,7 +714336,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Adjoint classes and the next relation"
         }
       },
@@ -714490,7 +714561,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Refined A5 comparisons)."
         }
       },
@@ -714555,7 +714626,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Hilbert comparison at norm 40289 and quadratic twists)."
         }
       },
@@ -714574,7 +714645,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Marked products in a twist tower)."
         }
       },
@@ -714591,7 +714662,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Proposition (A class-group test for cubic products at 7223)."
         }
       },
@@ -714606,7 +714677,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Cubic products from an unramified cyclic extension of an octic field)."
         }
       },
@@ -714646,7 +714717,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Independent cubic readings)."
         }
       },
@@ -714675,7 +714746,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (One product in a squarefree tower)."
         }
       },
@@ -714729,7 +714800,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The simultaneous quotient)."
         }
       },
@@ -714760,7 +714831,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (A finite comparison by multiplication chains)."
         }
       },
@@ -714797,7 +714868,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Proposition (A scalar direction and three chains at 169019)."
         }
       },
@@ -714833,7 +714904,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Refined integral comparison at 169019)."
         }
       },
@@ -715202,7 +715273,7 @@
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
           "locator": "Theorem (Refined integral comparison at 3407).",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8"
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74"
         }
       },
       {
@@ -715280,7 +715351,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Integral comparison at a transvection)."
         }
       },
@@ -715317,7 +715388,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Two nonscalar directions over the icosahedral system at 212651)."
         }
       },
@@ -715365,7 +715436,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Multiplicity from one dyadic test)."
         }
       },
@@ -715393,7 +715464,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (Parity of a primitive)."
         }
       },
@@ -715428,7 +715499,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (The graded cubic relation)."
         }
       },
@@ -715444,7 +715515,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Refined integral comparison at 83591)."
         }
       },
@@ -715565,7 +715636,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Reconstruction and Wiles defect)."
         }
       },
@@ -715593,7 +715664,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (A cyclic trace order with two signs)."
         }
       },
@@ -715625,7 +715696,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The integral order at norm 40289)."
         }
       },
@@ -715665,7 +715736,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (The whole product in the tower)."
         }
       },
@@ -715697,7 +715768,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Later changes of the probe)."
         }
       },
@@ -715728,7 +715799,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (A dyadic bound on multiplicity)."
         }
       },
@@ -715762,7 +715833,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (An icosahedral multiplicity test)."
         }
       },
@@ -715795,7 +715866,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Seventeen prime levels)."
         }
       },
@@ -715891,7 +715962,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (The integral new quotient)."
         }
       },
@@ -715929,7 +716000,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Simultaneous old and new conditions)."
         }
       },
@@ -715962,7 +716033,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The entire base order on each sign)."
         }
       },
@@ -716012,7 +716083,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Lemma (Two prescribed inertia values)."
         }
       },
@@ -716051,7 +716122,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Cotangent growth with multiplicity two)."
         }
       },
@@ -716089,7 +716160,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Newforms with opposite root numbers)."
         }
       },
@@ -716121,7 +716192,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Two global degrees)."
         }
       },
@@ -716409,7 +716480,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Wiles defect on the two new lines)."
         }
       },
@@ -716450,7 +716521,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem D (The integral sign lattice)."
         }
       },
@@ -716486,7 +716557,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Freeness for the added signs)."
         }
       },
@@ -716519,7 +716590,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Betti numbers under change of level)."
         }
       },
@@ -716556,7 +716627,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The minimal resolutions at 212651)."
         }
       },
@@ -716592,7 +716663,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The inert trace ideal)."
         }
       },
@@ -716626,7 +716697,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (The series at every prime depth)."
         }
       },
@@ -717057,7 +717128,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Two independent congruence depths)."
         }
       },
@@ -717336,7 +717407,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (The prime-level tangent and the relative class group)."
         }
       },
@@ -717367,7 +717438,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Multiplicity from the relative class group)."
         }
       },
@@ -717396,7 +717467,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Proposition (A linear test for all the unramified directions)."
         }
       },
@@ -717425,7 +717496,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Proposition (Good primes detect the entire projective tangent)."
         }
       },
@@ -717852,7 +717923,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (A socle line from the ordinary unit)."
         }
       },
@@ -717883,7 +717954,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Corollary (Six quadrics at an odd prime)."
         }
       },
@@ -717916,7 +717987,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Proposition (Two weight-three blocks)."
         }
       },
@@ -718011,7 +718082,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Depth and quaternionic multiplicity)."
         }
       },
@@ -718045,7 +718116,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (The Hilbert comparison by minors)."
         }
       },
@@ -718063,7 +718134,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Five Hilbert prime ideals"
         }
       },
@@ -718106,7 +718177,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Minimal dihedral comparison)."
         }
       },
@@ -718123,7 +718194,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Four minimal levels"
         }
       },
@@ -718334,7 +718405,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Three socle classes without patching)."
         }
       },
@@ -718376,7 +718447,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Minimal comparison for nonsolvable image)."
         }
       },
@@ -718537,7 +718608,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Three resolutions at minimal level)."
         }
       },
@@ -718573,7 +718644,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (Class group multiplicity and embedding dimension)."
         }
       },
@@ -718715,7 +718786,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (The defect at one unramified dyadic place)."
         }
       },
@@ -719499,6 +719570,71 @@
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
           "sha256": "125deb768c04ce8b10acb4ea72643a7aa2bd9667511b266f7f2d8546272f84d3",
           "locator": "Theorem (Failure of the split marked comparison at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MINIMAL-SIGN-CONORMAL",
+        "premises": [
+          "EXT-HECKE-REPRESENTABILITY-FLAT",
+          "EXT-HECKE-EVEN-CHARACTER-DUALITY",
+          "EXT-HECKE-DUALITY-AND-CLOSURE",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "ARITH-HECKE-MS-BINARY-FLAT",
+          "ARITH-HECKE-MS-TAME-MARK"
+        ],
+        "conclusion": "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
+          "locator": "Theorem (The missing tame equation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+        "premises": [
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "ARITH-HECKE-MS-TAME-MARK",
+          "ARITH-HECKE-MS-FRICKE-QUOTIENT",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-OCTAHEDRAL-FORMS",
+          "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT"
+        ],
+        "conclusion": "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
+          "locator": "Theorem (Products from paired weight-one forms)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MINIMAL-CUBIC-TWELVE",
+        "premises": [
+          "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+          "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+          "ARITH-HECKE-MS-BINARY-FLAT",
+          "ARITH-HECKE-MS-PRIMITIVE-PARITY",
+          "ARITH-HECKE-MS-SPECIAL-FIBRE-CRITERION",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+          "EXT-HECKE-REPRESENTABILITY-FLAT",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
+        ],
+        "conclusion": "ARITH-HECKE-MINIMAL-CUBIC-TWELVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
+          "locator": "Theorem (A length-twelve comparison with even class number)."
         }
       }
     ],
@@ -752359,6 +752495,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-DESCENT-LOCALIZATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Theorem (The missing tame equation).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-SIGN-CONORMAL"
               ]
             }
           ],
@@ -805587,6 +805731,14 @@
               "nodes": [
                 "ARITH-HECKE-MANIN-SIGN-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Theorem (A length-twelve comparison with even class number).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -827569,6 +827721,14 @@
               "nodes": [
                 "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Theorem (A length-twelve comparison with even class number).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
+              ]
             }
           ]
         },
@@ -827902,6 +828062,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-KATZ-AND-STABLE-MODELS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Theorem (A length-twelve comparison with even class number).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
               ]
             }
           ]
@@ -828464,6 +828632,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-OCTAHEDRAL-FORMS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
+              "locator": "Theorem (Products from paired weight-one forms).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES"
               ]
             }
           ],
@@ -1151417,7 +1151593,7 @@
         },
         {
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
-          "sha256": "d90c165fe9e1152960c37609856acd0aae00945f0ec81916c0aa9d867f9856e8",
+          "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-GALOIS-SIGN-CRITERION",
@@ -1151494,7 +1151670,10 @@
             "ARITH-HECKE-MINIMAL-NONSOLVABLE",
             "ARITH-HECKE-MINIMAL-RESOLUTIONS",
             "ARITH-HECKE-CLASS-MULTIPLICITY",
-            "ARITH-HECKE-LOCAL-DEGREE"
+            "ARITH-HECKE-LOCAL-DEGREE",
+            "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
+            "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+            "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
           ],
           "dependencies": [
             "SRC-HECKE-GALOIS-SIGN-CRITERION",
@@ -1151597,7 +1151776,20 @@
             "ARITH-HECKE-DESCENT-NORM",
             "ARITH-HECKE-DESCENT-BOREL",
             "ARITH-HECKE-SCALAR-RAISES",
-            "ARITH-HECKE-ICOSAHEDRAL-SIX"
+            "ARITH-HECKE-ICOSAHEDRAL-SIX",
+            "EXT-HECKE-EVEN-CHARACTER-DUALITY",
+            "EXT-HECKE-DUALITY-AND-CLOSURE",
+            "ARITH-HECKE-MS-BINARY-FLAT",
+            "ARITH-HECKE-MS-TAME-MARK",
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "ARITH-HECKE-MS-FRICKE-QUOTIENT",
+            "EXT-HECKE-OCTAHEDRAL-FORMS",
+            "EXT-HECKE-THETA-TRANSFORMATION-STURM",
+            "SRC-HECKE-MINIMAL-CUBIC-TWELVE",
+            "ARITH-HECKE-MS-PRIMITIVE-PARITY",
+            "ARITH-HECKE-MS-SPECIAL-FIBRE-CRITERION",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING"
@@ -1151717,7 +1151909,7 @@
             {
               "locator": "Theorem (Minimal dihedral comparison).",
               "kind": "theorem",
-              "line": 619,
+              "line": 1199,
               "title": "Theorem (Minimal dihedral comparison).",
               "nodes": [
                 "ARITH-HECKE-MINIMAL-DIHEDRAL"
@@ -1151727,7 +1151919,7 @@
             {
               "locator": "Theorem (The old quotient and the smooth case).",
               "kind": "theorem",
-              "line": 708,
+              "line": 1288,
               "title": "Theorem (The old quotient and the smooth case).",
               "nodes": [
                 "ARITH-HECKE-ONCE"
@@ -1151737,7 +1151929,7 @@
             {
               "locator": "Theorem (Distribution at a repeated root).",
               "kind": "theorem",
-              "line": 863,
+              "line": 1443,
               "title": "Theorem (Distribution at a repeated root).",
               "nodes": [
                 "ARITH-HECKE-431-RAISES"
@@ -1151747,7 +1151939,7 @@
             {
               "locator": "Corollary (The inert trace ideal).",
               "kind": "corollary",
-              "line": 977,
+              "line": 1557,
               "title": "Corollary (The inert trace ideal).",
               "nodes": [
                 "ARITH-HECKE-INERT-TRACE-IDEAL"
@@ -1151757,7 +1151949,7 @@
             {
               "locator": "Theorem D (The integral sign lattice).",
               "kind": "theorem",
-              "line": 1019,
+              "line": 1599,
               "title": "Theorem D (The integral sign lattice).",
               "nodes": [
                 "ARITH-HECKE-INTEGRAL-SIGN-LATTICE"
@@ -1151767,7 +1151959,7 @@
             {
               "locator": "Corollary (Newforms with opposite root numbers).",
               "kind": "corollary",
-              "line": 1088,
+              "line": 1668,
               "title": "Corollary (Newforms with opposite root numbers).",
               "nodes": [
                 "ARITH-HECKE-NEW-SIGN-COUNT"
@@ -1151777,7 +1151969,7 @@
             {
               "locator": "Corollary (Two global degrees).",
               "kind": "corollary",
-              "line": 1129,
+              "line": 1709,
               "title": "Corollary (Two global degrees).",
               "nodes": [
                 "ARITH-HECKE-431-SIGN-DEGREES"
@@ -1151787,7 +1151979,7 @@
             {
               "locator": "Theorem (Two independent congruence depths).",
               "kind": "theorem",
-              "line": 1154,
+              "line": 1734,
               "title": "Theorem (Two independent congruence depths).",
               "nodes": [
                 "ARITH-HECKE-PAIR-DEGREES"
@@ -1151797,7 +1151989,7 @@
             {
               "locator": "Corollary (Wiles defect on the two new lines).",
               "kind": "corollary",
-              "line": 1252,
+              "line": 1832,
               "title": "Corollary (Wiles defect on the two new lines).",
               "nodes": [
                 "ARITH-HECKE-RAISED-LINE-DEFECT"
@@ -1151807,7 +1151999,7 @@
             {
               "locator": "Proposition (Higher readings at a repeated root).",
               "kind": "proposition",
-              "line": 1323,
+              "line": 1903,
               "title": "Proposition (Higher readings at a repeated root).",
               "nodes": [
                 "ARITH-HECKE-RAISED-RECIPROCITY"
@@ -1151817,7 +1152009,7 @@
             {
               "locator": "Theorem (Hilbert comparison at norm 40289 and quadratic twists).",
               "kind": "theorem",
-              "line": 1424,
+              "line": 2004,
               "title": "Theorem (Hilbert comparison at norm 40289 and quadratic twists).",
               "nodes": [
                 "ARITH-HECKE-HILBERT-INTEGRAL"
@@ -1151827,7 +1152019,7 @@
             {
               "locator": "Corollary (The integral order at norm 40289).",
               "kind": "corollary",
-              "line": 1470,
+              "line": 2050,
               "title": "Corollary (The integral order at norm 40289).",
               "nodes": [
                 "ARITH-HECKE-HILBERT-DEFECT"
@@ -1151837,7 +1152029,7 @@
             {
               "locator": "Theorem (Depth and quaternionic multiplicity).",
               "kind": "theorem",
-              "line": 1513,
+              "line": 2093,
               "title": "Theorem (Depth and quaternionic multiplicity).",
               "nodes": [
                 "ARITH-HECKE-HILBERT-CHAINS"
@@ -1151847,7 +1152039,7 @@
             {
               "locator": "Theorem (The Hilbert comparison by minors).",
               "kind": "theorem",
-              "line": 1548,
+              "line": 2128,
               "title": "Theorem (The Hilbert comparison by minors).",
               "nodes": [
                 "ARITH-HECKE-HILBERT-MINORS"
@@ -1151861,13 +1152053,13 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 1572,
+              "line": 2152,
               "title": "Theorem (The defect at one unramified dyadic place)."
             },
             {
               "locator": "Theorem (Simultaneous changes of ramification).",
               "kind": "theorem",
-              "line": 1659,
+              "line": 2239,
               "title": "Theorem (Simultaneous changes of ramification).",
               "nodes": [
                 "ARITH-HECKE-ONE-PRIME-TRANSPORT"
@@ -1151877,7 +1152069,7 @@
             {
               "locator": "Corollary (Changing the condition at 7 for the cubic at 4481).",
               "kind": "corollary",
-              "line": 1787,
+              "line": 2367,
               "title": "Corollary (Changing the condition at 7 for the cubic at 4481).",
               "nodes": [
                 "ARITH-HECKE-RAMIFICATION-4481"
@@ -1151887,7 +1152079,7 @@
             {
               "locator": "Corollary (An A5 system at 67).",
               "kind": "corollary",
-              "line": 1801,
+              "line": 2381,
               "title": "Corollary (An A5 system at 67).",
               "nodes": [
                 "ARITH-HECKE-RAMIFICATION-A5-67"
@@ -1151897,7 +1152089,7 @@
             {
               "locator": "Corollary (A square over level 67).",
               "kind": "corollary",
-              "line": 1832,
+              "line": 2412,
               "title": "Corollary (A square over level 67).",
               "nodes": [
                 "ARITH-HECKE-TWIST-SQUARE-67"
@@ -1151907,7 +1152099,7 @@
             {
               "locator": "Corollary (Refined A5 comparisons).",
               "kind": "corollary",
-              "line": 1914,
+              "line": 2494,
               "title": "Corollary (Refined A5 comparisons).",
               "nodes": [
                 "ARITH-HECKE-A5-INTEGRAL"
@@ -1151917,7 +1152109,7 @@
             {
               "locator": "Lemma (A dyadic bound on multiplicity).",
               "kind": "lemma",
-              "line": 1951,
+              "line": 2531,
               "title": "Lemma (A dyadic bound on multiplicity).",
               "nodes": [
                 "ARITH-HECKE-MULTIPLICITY-CUT"
@@ -1151927,7 +1152119,7 @@
             {
               "locator": "Theorem (An icosahedral multiplicity test).",
               "kind": "theorem",
-              "line": 1973,
+              "line": 2553,
               "title": "Theorem (An icosahedral multiplicity test).",
               "nodes": [
                 "ARITH-HECKE-ARTIN-MULTIPLICITY"
@@ -1151937,7 +1152129,7 @@
             {
               "locator": "Corollary (Seventeen prime levels).",
               "kind": "corollary",
-              "line": 1996,
+              "line": 2576,
               "title": "Corollary (Seventeen prime levels).",
               "nodes": [
                 "ARITH-HECKE-SEVENTEEN"
@@ -1151947,7 +1152139,7 @@
             {
               "locator": "Theorem (The prime-level tangent and the relative class group).",
               "kind": "theorem",
-              "line": 2033,
+              "line": 2613,
               "title": "Theorem (The prime-level tangent and the relative class group).",
               "nodes": [
                 "ARITH-HECKE-A5-PRIME-TANGENT"
@@ -1151957,7 +1152149,7 @@
             {
               "locator": "Corollary (Multiplicity from the relative class group).",
               "kind": "corollary",
-              "line": 2089,
+              "line": 2669,
               "title": "Corollary (Multiplicity from the relative class group).",
               "nodes": [
                 "ARITH-HECKE-A5-PRIME-SMALL"
@@ -1151967,7 +1152159,7 @@
             {
               "locator": "Proposition (A linear test for all the unramified directions).",
               "kind": "proposition",
-              "line": 2106,
+              "line": 2686,
               "title": "Proposition (A linear test for all the unramified directions).",
               "nodes": [
                 "ARITH-HECKE-A5-NORM-TEST"
@@ -1151977,7 +1152169,7 @@
             {
               "locator": "Proposition (Good primes detect the entire projective tangent).",
               "kind": "proposition",
-              "line": 2124,
+              "line": 2704,
               "title": "Proposition (Good primes detect the entire projective tangent).",
               "nodes": [
                 "ARITH-HECKE-A5-PRIME-READINGS"
@@ -1151991,13 +1152183,13 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 2149,
+              "line": 2729,
               "title": "Theorem (Class group multiplicity and embedding dimension)."
             },
             {
               "locator": "Theorem (A finite comparison by multiplication chains).",
               "kind": "theorem",
-              "line": 2260,
+              "line": 2840,
               "title": "Theorem (A finite comparison by multiplication chains).",
               "nodes": [
                 "ARITH-HECKE-TRACE-CUT"
@@ -1152007,7 +1152199,7 @@
             {
               "locator": "Proposition (A scalar direction and three chains at 169019).",
               "kind": "proposition",
-              "line": 2284,
+              "line": 2864,
               "title": "Proposition (A scalar direction and three chains at 169019).",
               "nodes": [
                 "ARITH-HECKE-A5-READINGS"
@@ -1152017,7 +1152209,7 @@
             {
               "locator": "Theorem (Refined integral comparison at 169019).",
               "kind": "theorem",
-              "line": 2317,
+              "line": 2897,
               "title": "Theorem (Refined integral comparison at 169019).",
               "nodes": [
                 "ARITH-HECKE-A5-INTEGRAL-169019"
@@ -1152027,7 +1152219,7 @@
             {
               "locator": "Corollary (Multiplicity from one dyadic test).",
               "kind": "corollary",
-              "line": 2361,
+              "line": 2941,
               "title": "Corollary (Multiplicity from one dyadic test).",
               "nodes": [
                 "ARITH-HECKE-CLASS-RANK-ONE-TYPE"
@@ -1152037,7 +1152229,7 @@
             {
               "locator": "Lemma (Parity of a primitive).",
               "kind": "lemma",
-              "line": 2375,
+              "line": 2955,
               "title": "Lemma (Parity of a primitive).",
               "nodes": [
                 "ARITH-HECKE-PRIMITIVE-PARITY"
@@ -1152047,7 +1152239,7 @@
             {
               "locator": "Lemma (The graded cubic relation).",
               "kind": "lemma",
-              "line": 2391,
+              "line": 2971,
               "title": "Lemma (The graded cubic relation).",
               "nodes": [
                 "ARITH-HECKE-GRADED-CUBIC"
@@ -1152057,7 +1152249,7 @@
             {
               "locator": "Theorem (Refined integral comparison at 3407).",
               "kind": "theorem",
-              "line": 2429,
+              "line": 3009,
               "title": "Theorem (Refined integral comparison at 3407).",
               "nodes": [
                 "ARITH-HECKE-INTEGRAL-3407"
@@ -1152067,7 +1152259,7 @@
             {
               "locator": "Theorem (Refined integral comparison at 83591).",
               "kind": "theorem",
-              "line": 2464,
+              "line": 3044,
               "title": "Theorem (Refined integral comparison at 83591).",
               "nodes": [
                 "ARITH-HECKE-INTEGRAL-83591"
@@ -1152077,7 +1152269,7 @@
             {
               "locator": "Lemma (The integral new quotient).",
               "kind": "lemma",
-              "line": 2498,
+              "line": 3078,
               "title": "Lemma (The integral new quotient).",
               "nodes": [
                 "ARITH-HECKE-NEW-QUOTIENT"
@@ -1152087,7 +1152279,7 @@
             {
               "locator": "Theorem (Simultaneous old and new conditions).",
               "kind": "theorem",
-              "line": 2524,
+              "line": 3104,
               "title": "Theorem (Simultaneous old and new conditions).",
               "nodes": [
                 "ARITH-HECKE-BRANCHES"
@@ -1152097,7 +1152289,7 @@
             {
               "locator": "Corollary (The entire base order on each sign).",
               "kind": "corollary",
-              "line": 2593,
+              "line": 3173,
               "title": "Corollary (The entire base order on each sign).",
               "nodes": [
                 "ARITH-HECKE-ALL-SIGNS"
@@ -1152107,7 +1152299,7 @@
             {
               "locator": "Corollary (Freeness for the added signs).",
               "kind": "corollary",
-              "line": 2617,
+              "line": 3197,
               "title": "Corollary (Freeness for the added signs).",
               "nodes": [
                 "ARITH-HECKE-ADDED-SIGN-LATTICE"
@@ -1152117,7 +1152309,7 @@
             {
               "locator": "Corollary (Betti numbers under change of level).",
               "kind": "corollary",
-              "line": 2693,
+              "line": 3273,
               "title": "Corollary (Betti numbers under change of level).",
               "nodes": [
                 "ARITH-HECKE-TRANSVECTION-BETTI"
@@ -1152127,7 +1152319,7 @@
             {
               "locator": "Corollary (The series at every prime depth).",
               "kind": "corollary",
-              "line": 2719,
+              "line": 3299,
               "title": "Corollary (The series at every prime depth).",
               "nodes": [
                 "ARITH-HECKE-PRIME-BETTI"
@@ -1152141,13 +1152333,13 @@
               ],
               "mapping_kind": "exact-statement",
               "kind": "theorem",
-              "line": 2756,
+              "line": 3336,
               "title": "Theorem (Three resolutions at minimal level)."
             },
             {
               "locator": "Theorem (Integral comparison at a transvection).",
               "kind": "theorem",
-              "line": 2855,
+              "line": 3435,
               "title": "Theorem (Integral comparison at a transvection).",
               "nodes": [
                 "ARITH-HECKE-TRANSVECTION"
@@ -1152157,7 +1152349,7 @@
             {
               "locator": "Theorem (Two nonscalar directions over the icosahedral system at 212651).",
               "kind": "theorem",
-              "line": 2874,
+              "line": 3454,
               "title": "Theorem (Two nonscalar directions over the icosahedral system at 212651).",
               "nodes": [
                 "ARITH-HECKE-A5-TWO-DIRECTIONS"
@@ -1152167,7 +1152359,7 @@
             {
               "locator": "Theorem (Cotangent growth with multiplicity two).",
               "kind": "theorem",
-              "line": 2922,
+              "line": 3502,
               "title": "Theorem (Cotangent growth with multiplicity two).",
               "nodes": [
                 "ARITH-HECKE-A5-COTANGENT-TOWER"
@@ -1152177,7 +1152369,7 @@
             {
               "locator": "Lemma (Two prescribed inertia values).",
               "kind": "lemma",
-              "line": 2952,
+              "line": 3532,
               "title": "Lemma (Two prescribed inertia values).",
               "nodes": [
                 "ARITH-HECKE-A5-PAIRED-INERTIA"
@@ -1152187,7 +1152379,7 @@
             {
               "locator": "Corollary (The minimal resolutions at 212651).",
               "kind": "corollary",
-              "line": 3007,
+              "line": 3587,
               "title": "Corollary (The minimal resolutions at 212651).",
               "nodes": [
                 "ARITH-HECKE-A5-BETTI"
@@ -1152197,7 +1152389,7 @@
             {
               "locator": "Theorem (Marked products in a twist tower).",
               "kind": "theorem",
-              "line": 3068,
+              "line": 3648,
               "title": "Theorem (Marked products in a twist tower).",
               "nodes": [
                 "ARITH-HECKE-MARKED-TOWER"
@@ -1152207,7 +1152399,7 @@
             {
               "locator": "Proposition (A class-group test for cubic products at 7223).",
               "kind": "proposition",
-              "line": 3339,
+              "line": 3919,
               "title": "Proposition (A class-group test for cubic products at 7223).",
               "nodes": [
                 "ARITH-HECKE-CUBIC-MARKS-7223"
@@ -1152217,7 +1152409,7 @@
             {
               "locator": "Theorem (Cubic products from an unramified cyclic extension of an octic field).",
               "kind": "theorem",
-              "line": 3399,
+              "line": 3979,
               "title": "Theorem (Cubic products from an unramified cyclic extension of an octic field).",
               "nodes": [
                 "ARITH-HECKE-CUBIC-MARKS"
@@ -1152227,7 +1152419,7 @@
             {
               "locator": "Theorem (Independent cubic readings).",
               "kind": "theorem",
-              "line": 3667,
+              "line": 4247,
               "title": "Theorem (Independent cubic readings).",
               "nodes": [
                 "ARITH-HECKE-INDEPENDENT-FLIPS"
@@ -1152237,7 +1152429,7 @@
             {
               "locator": "Theorem (One product in a squarefree tower).",
               "kind": "theorem",
-              "line": 3709,
+              "line": 4289,
               "title": "Theorem (One product in a squarefree tower).",
               "nodes": [
                 "ARITH-HECKE-FLIP-TOWER"
@@ -1152247,7 +1152439,7 @@
             {
               "locator": "Corollary (The simultaneous quotient).",
               "kind": "corollary",
-              "line": 3757,
+              "line": 4337,
               "title": "Corollary (The simultaneous quotient).",
               "nodes": [
                 "ARITH-HECKE-JOINT-QUOTIENT"
@@ -1152257,7 +1152449,7 @@
             {
               "locator": "Theorem (The whole product in the tower).",
               "kind": "theorem",
-              "line": 3803,
+              "line": 4383,
               "title": "Theorem (The whole product in the tower).",
               "nodes": [
                 "ARITH-HECKE-WHOLE-PRODUCT"
@@ -1152267,7 +1152459,7 @@
             {
               "locator": "Corollary (Later changes of the probe).",
               "kind": "corollary",
-              "line": 3874,
+              "line": 4454,
               "title": "Corollary (Later changes of the probe).",
               "nodes": [
                 "ARITH-HECKE-LATER-PROBE"
@@ -1152277,7 +1152469,7 @@
             {
               "locator": "Proposition (Integral control and the scalar restriction).",
               "kind": "proposition",
-              "line": 3917,
+              "line": 4497,
               "title": "Proposition (Integral control and the scalar restriction).",
               "nodes": [
                 "ARITH-HECKE-SCALAR-CONTROL"
@@ -1152287,7 +1152479,7 @@
             {
               "locator": "Theorem (Class characters and auxiliary primes).",
               "kind": "theorem",
-              "line": 3951,
+              "line": 4531,
               "title": "Theorem (Class characters and auxiliary primes).",
               "nodes": [
                 "ARITH-HECKE-SEPARATE-PRIMES"
@@ -1152297,10 +1152489,40 @@
             {
               "locator": "Proposition (Integral order on the modular points at 193).",
               "kind": "proposition",
-              "line": 4003,
+              "line": 4583,
               "title": "Proposition (Integral order on the modular points at 193).",
               "nodes": [
                 "ARITH-HECKE-POINT-ORDER-193"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The missing tame equation).",
+              "kind": "theorem",
+              "line": 627,
+              "title": "Theorem (The missing tame equation).",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-SIGN-CONORMAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Products from paired weight-one forms).",
+              "kind": "theorem",
+              "line": 777,
+              "title": "Theorem (Products from paired weight-one forms).",
+              "nodes": [
+                "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A length-twelve comparison with even class number).",
+              "kind": "theorem",
+              "line": 893,
+              "title": "Theorem (A length-twelve comparison with even class number).",
+              "nodes": [
+                "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1157577,6 +1157799,18 @@
           ],
           "gaps": [],
           "explanation": "Sage and M4RI linear algebra through precision 15 with spherical correspondences, projection, commutant and unequal-exponent Smith calculations.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py",
+          "sha256": "6e72410267e1d1fada711389b2c05c5072767049b053311e016b4b24e82fc73a",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-MINIMAL-CUBIC-TWELVE"
+          ],
+          "gaps": [],
+          "explanation": "PARI certification of six cubic fields, ordinary class groups, ordered Kummer rows and ideal classes. Binary elimination of homogeneous relations through degree four and a comparison of graded and filtered square ranks. No Hecke input.",
           "statements": []
         }
       ]
