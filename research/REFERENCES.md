@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2526 cited resources; 881 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2527 cited resources; 881 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7141 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7146 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1324,6 +1324,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Integers expressible as the sum of two rational cubes](https://arxiv.org/pdf/2210.10730) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-CUBIC-TANGENT-ROOT-SIGN-AND-SPLIT-RAY-HASSE-CRITERION, ARITH-GENUS-THREE-COMPANION-RELAXED-TWIST-MEAN, ARITH-MORDELL-PURE-CUBIC-RAY-TWO-TORSION-ACCEPTABLE-MEAN, EXT-ARITH-ALPOGE-BHARGAVA-SHNIDMAN-CUBIC-TWIST-TWO-SELMER-MEAN, EXT-ARITH-ALPOGE-BHARGAVA-SHNIDMAN-TWO-SELMER-ROOT-PARITY |
 | [Integers represented by positive-definite quadratic forms and Petersson inner products](https://arxiv.org/abs/1802.03437) | paper | source_read | [arithmetic/sources/rouse-1802.03437v1.pdf](arithmetic/sources/rouse-1802.03437v1.pdf) :: Equation1, Theorem3 and general all-n bound inSection5 | 10 uses; ARITH-PAIR-PRIMITIVE-QUATERNARY-LOCAL-GLOBAL, EXT-HECKE-THETA-TRANSFORMATION-STURM, EXT-ROUSE-QUATERNARY-UNIFORM-CUSP, GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER, GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL |
 | [Integrable Systems and Isomonodromy Deformations](https://arxiv.org/abs/solv-int/9801010) | paper | source_read | [dixmier/dixmier-formal-lifting/sources/beals-sattinger-solv-int-9801010v1.pdf](dixmier/dixmier-formal-lifting/sources/beals-sattinger-solv-int-9801010v1.pdf) :: Section9 pp43-47: lower flows, Theorem9.1, Lemmas9.2-9.3 and Theorem9.4 | 5 uses; DIX-COPRIME-SCALAR-ALGEBRAIC-BRANCH-EXCLUSION, DIX-POLYNOMIAL-WEYL-FIXED-SPECTRAL-TRANSITIVITY, DIX-POLYNOMIAL-WEYL-SMALL-ROOT-FRACTIONAL-POWER-MATE, DIX-QSO3A, DIX-QSO3A-ALGEBRAIC-RATIONALITY, DIXMIER-SKEWADJOINT-PRIME-STRING-OBSTRUCTION, EXT-BEALS-SATTINGER-COPRIME-FORWARD-STOKES, EXT-BEALS-SATTINGER-FORWARD-STOKES |
+| [Integral Closure of Ideals, Rings, and Modules](https://www.math.purdue.edu/~iswanso/book/SwansonHunekeCUP06.pdf) | book | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-BIANCHI-VALUATION-TEST |
 | [Integral models of certain Shimura curves](https://www.ma.imperial.ac.uk/~buzzard/maths/research/papers/shimura.pdf) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ABC-FREY-TAME-OLD-TRACE-ANNIHILATOR, ARITH-HECKE-JL-MULTIPLICITY, EXT-HECKE-JL-CHARACTER-GROUPS |
 | [Integral period relations and congruences](https://arxiv.org/abs/1811.11166) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-ARITH-ABC-FIXED-ABELIAN-MIXED-TWIST-HEIGHT |
 | [Integral points on elliptic curves and 3-torsion in class groups](https://arxiv.org/abs/math/0405180) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-LOCAL-MORDELL-PACKING-RESIDUAL, ARITH-ABC-MIXED-EUCLIDEAN-PACKING-WITH-PRICED-ACTUAL-FULL-DIVISORS |

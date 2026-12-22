@@ -2883,6 +2883,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A surviving subspace for every set of admissible primes | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
 | Arithmetic cancellation on one or two spaces of twists | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
 | Sharp typical dimension of the largest linear Selmer cube | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
+| Truncated valuation points measure integral closure | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
+| The missing Bianchi socle line is invisible on all valuation tests | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
+| A local lift with a global class obstruction over Q(sqrt(-7)) | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
+| The conditional Bianchi kernel is cyclic and invisible at discriminant minus seven | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
+| Shortest Artin test for the conditional Bianchi comparison | Internal result | proved | [Source](HECKE_BIANCHI_POINTS.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

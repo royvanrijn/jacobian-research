@@ -146966,7 +146966,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Theorem (Comparison on rational traces)."
             },
             {
@@ -146999,7 +146999,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Proposition (Trace kernel and annihilator)."
             },
             {
@@ -147032,7 +147032,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Theorem (Normalised special fibre)."
             },
             {
@@ -147065,7 +147065,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Theorem (Keeping the linear nonscalar directions)."
             },
             {
@@ -147098,7 +147098,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Proposition (Trace criterion for a marked quotient)."
             },
             {
@@ -147131,7 +147131,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Theorem (The missing relation at minus thirty-one)."
             },
             {
@@ -147164,7 +147164,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+              "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
               "locator": "Proposition (Small or large integral kernel)."
             },
             {
@@ -148091,6 +148091,138 @@
               "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
               "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
               "locator": "Theorem (Largest linear Selmer cubes)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BIANCHI-VALUATION-TEST",
+          "title": "Truncated valuation points measure integral closure",
+          "scope": "For a quotient of complete local presentations over a p-adic integer ring, agreement on all quotients of integer rings of finite extensions is equivalent to equality of the integral closures of the defining ideals. Arbitrary finite orders have more tests.",
+          "proof_type": "written",
+          "verification_note": "Written centred valuation argument. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+              "locator": "Theorem (Truncated valuation tests)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BIANCHI-POINTS-31",
+          "title": "The missing Bianchi socle line is invisible on all valuation tests",
+          "scope": "Conditional on the full marked representation at 431 over Q(sqrt(-31)), the comparison gives bijections on all truncated valuation rings despite the missing binary class.",
+          "proof_type": "written",
+          "verification_note": "Both possible lifts of the downstairs socle relation are included. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+              "locator": "Corollary (A socle line invisible at every precision)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+          "artifact_hash": "sha256:21031b4564a7337c8b9562f319756beaa1a7a5f63b6a89a8cfe3bc7f51449a46",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus7.json",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-TWIST-7",
+          "title": "A local lift with a global class obstruction over Q(sqrt(-7))",
+          "scope": "The mod-four twist of the first 431 curve by the generator 11+10o with the original dyadic marks admits local dyadic lifts modulo eight but no global marked lift. Repairing the tame trace requires odd valuation at exactly one nonprincipal ramified prime.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Local marked tangent argument and unconditional PARI class certification. No marked comparison hypothesis. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+              "locator": "Lemma (A marked point modulo four that cannot lift)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+          "artifact_hash": "sha256:21031b4564a7337c8b9562f319756beaa1a7a5f63b6a89a8cfe3bc7f51449a46",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus7.json",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-POINTS-7",
+          "title": "The conditional Bianchi kernel is cyclic and invisible at discriminant minus seven",
+          "scope": "Conditional on the full marked representation at 431 over Q(sqrt(-7)), the failed lift forces the cyclic alternative, generated by sixteen times a lift of Smith generator six. All truncated valuation tests give bijections.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The remaining equation and a product criterion with the stored finite table. No existence assertion. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+              "locator": "Proposition (Product test and the other split field)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+          "artifact_hash": "sha256:21031b4564a7337c8b9562f319756beaa1a7a5f63b6a89a8cfe3bc7f51449a46",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus7.json",
+            "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR",
+          "title": "Shortest Artin test for the conditional Bianchi comparison",
+          "scope": "At 431 over Q(sqrt(-31)), given the full marked map, the least length of any finite local Artin detector is 32. Every detecting quotient and every shortest detector has absolute embedding dimension seven and relative dimension six.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Additive duality and exact symbolic pivots cover every extension bit and arbitrary finite residue extensions. Internal replay on the stored tables. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+              "locator": "Theorem (Minimum Artin detector at minus thirty-one)."
             }
           ]
         }
@@ -463670,7 +463802,7 @@
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+            "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
             "locator": "A finite precision test and its limits"
           }
         ],
@@ -465743,6 +465875,52 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-POINTS",
+        "title": "Smith products and socle extensions over the two split fields",
+        "scope": "Certified ideal classes in the degree-six compositum, the dyadic roots and a weighted torsion identity at minus seven. For minus thirty-one the binary equations have affine dimension 24. Symbolic Gram reductions over Z/16 and the free-order saturation check give a length-32 detector. No full representation is constructed.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+            "sha256": "21031b4564a7337c8b9562f319756beaa1a7a5f63b6a89a8cfe3bc7f51449a46",
+            "locator": "Entire Sage checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus7.json",
+            "sha256": "2b567be390107a1837838fd173b87dfa3a27ded4a84ade76a83a6c36bdc1d084",
+            "locator": "Smith exponents and product coordinates"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/bianchi-marks/minus31.json",
+            "sha256": "9b4b1c68fde5341db41df7b5c7b206329b5a22368afc9ac694f6e5a08b23af4c",
+            "locator": "Smith exponents and product coordinates"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-CENTRED-TRAIT",
+        "title": "Centred mixed-characteristic curve through a blowup chart",
+        "scope": "Localising at the closed centre, completing and cutting a system of parameters while avoiding pf gives a finite integral domain over the coefficient DVR. Its normalisation supplies the separating valuation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+            "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+            "locator": "Proof of Theorem (Truncated valuation tests), converse construction"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -725419,7 +725597,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Theorem (Comparison on rational traces)."
         }
       },
@@ -725434,7 +725612,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Proposition (Trace kernel and annihilator)."
         }
       },
@@ -725453,7 +725631,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Theorem (Normalised special fibre)."
         }
       },
@@ -725474,7 +725652,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Theorem (Keeping the linear nonscalar directions)."
         }
       },
@@ -725492,7 +725670,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Proposition (Trace criterion for a marked quotient)."
         }
       },
@@ -725510,7 +725688,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Theorem (The missing relation at minus thirty-one)."
         }
       },
@@ -725528,7 +725706,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "locator": "Proposition (Small or large integral kernel)."
         }
       },
@@ -726149,6 +726327,83 @@
           "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
           "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
           "locator": "Theorem (Largest linear Selmer cubes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-VALUATION-TEST",
+        "premises": [
+          "SRC-HECKE-CENTRED-TRAIT"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-VALUATION-TEST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "locator": "Theorem (Truncated valuation tests)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-POINTS-31",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-KERNEL-31"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-POINTS-31",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "locator": "Corollary (A socle line invisible at every precision)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-TWIST-7",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-FINITE-431",
+          "SRC-HECKE-SELMER-LINE-CURVES",
+          "SRC-HECKE-BIANCHI-POINTS"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-TWIST-7",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "locator": "Lemma (A marked point modulo four that cannot lift)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-POINTS-7",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-KERNEL-7",
+          "ARITH-HECKE-BIANCHI-FINITE-431",
+          "ARITH-HECKE-BIANCHI-TWIST-7",
+          "SRC-HECKE-BIANCHI-POINTS"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-POINTS-7",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "locator": "Proposition (Product test and the other split field)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-MINIMUM-DETECTOR",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-KERNEL-31",
+          "ARITH-HECKE-BIANCHI-MARKS",
+          "SRC-HECKE-BIANCHI-POINTS"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "locator": "Theorem (Minimum Artin detector at minus thirty-one)."
         }
       }
     ],
@@ -842994,6 +843249,31 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CUBE-EXTENSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-INTEGRAL-CLOSURE",
+          "title": "Integral Closure of Ideals, Rings, and Modules",
+          "citation": "Craig Huneke and Irena Swanson, Integral Closure of Ideals, Rings, and Modules, London Mathematical Society Lecture Note Series 336, Cambridge University Press, 2006.",
+          "identifiers": {},
+          "urls": [
+            "https://www.math.purdue.edu/~iswanso/book/SwansonHunekeCUP06.pdf",
+            "https://www.math.purdue.edu/~iswanso/book/SwansonHunekeCUP06.pdf#page=148"
+          ],
+          "resource_type": "book",
+          "title_status": "source_title",
+          "verification": "citation_only",
+          "verification_basis": "Section 6.8, Proposition 6.8.2 and Theorem 6.8.3 on the valuative criterion and the blowup chart. The restriction to centred tests over finite extensions is proved directly here.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+              "locator": "Theorem (Truncated valuation tests).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-VALUATION-TEST"
               ]
             }
           ]
@@ -1163279,7 +1163559,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "e2fd11f92e529dc0bb6d6387d5b0ccfcee040869d36faebeb87fd7b99c12a34b",
+          "sha256": "0a76681098d9be7ae465dd77c63bad87c6d89da6fe63c4daf036a6e0d5c9e30d",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-MARKS",
@@ -1171224,6 +1171504,93 @@
               "title": "Lemma (Distribution on restrictions).",
               "nodes": [
                 "ARITH-HECKE-CUBE-RESTRICTIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py",
+          "sha256": "21031b4564a7337c8b9562f319756beaa1a7a5f63b6a89a8cfe3bc7f51449a46",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-POINTS"
+          ],
+          "gaps": [],
+          "explanation": "Certified ideal classes in the degree-six compositum, the dyadic roots and a weighted torsion identity at minus seven. For minus thirty-one the binary equations have affine dimension 24. Symbolic Gram reductions over Z/16 and the free-order saturation check give a length-32 detector. No full representation is constructed.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_BIANCHI_POINTS.md",
+          "sha256": "6d64c23a8bae0d102e6effa6cd3f20a2e3d94e9cbfce4cba8674a6fc0dc72699",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-VALUATION-TEST",
+            "ARITH-HECKE-BIANCHI-POINTS-31",
+            "ARITH-HECKE-BIANCHI-TWIST-7",
+            "ARITH-HECKE-BIANCHI-POINTS-7",
+            "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR"
+          ],
+          "dependencies": [
+            "SRC-HECKE-CENTRED-TRAIT",
+            "ARITH-HECKE-BIANCHI-KERNEL-31",
+            "ARITH-HECKE-BIANCHI-FINITE-431",
+            "SRC-HECKE-SELMER-LINE-CURVES",
+            "SRC-HECKE-BIANCHI-POINTS",
+            "ARITH-HECKE-BIANCHI-KERNEL-7",
+            "ARITH-HECKE-BIANCHI-MARKS"
+          ],
+          "gaps": [],
+          "explanation": "Integral closure, conditional point comparisons and the shortest finite local detector of the 431 discrepancy at discriminant minus thirty-one.",
+          "statements": [
+            {
+              "locator": "Theorem (Truncated valuation tests).",
+              "kind": "theorem",
+              "line": 19,
+              "title": "Theorem (Truncated valuation tests).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-VALUATION-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A socle line invisible at every precision).",
+              "kind": "corollary",
+              "line": 77,
+              "title": "Corollary (A socle line invisible at every precision).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-POINTS-31"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A marked point modulo four that cannot lift).",
+              "kind": "lemma",
+              "line": 114,
+              "title": "Lemma (A marked point modulo four that cannot lift).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-TWIST-7"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Product test and the other split field).",
+              "kind": "proposition",
+              "line": 203,
+              "title": "Proposition (Product test and the other split field).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-POINTS-7"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Minimum Artin detector at minus thirty-one).",
+              "kind": "theorem",
+              "line": 265,
+              "title": "Theorem (Minimum Artin detector at minus thirty-one).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR"
               ],
               "mapping_kind": "exact-statement"
             }
