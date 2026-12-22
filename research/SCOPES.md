@@ -101035,6 +101035,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof with Python 3.12.3 rational bounds and PARI/GP 2.15.4 signed traces. Audit especially Smith grid conditioning and the weighted tuple estimate for the difference form. No descent on an individual twist or empirical sampling.
 
+### ARITH-HECKE-PAIRING-GRAPH
+
+[The graph of second pairings](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** For every fixed k, take increasing primes of zero first bit on the first 431 opposite pair under the cycle admissibility tests. Ordered by product, their two-prime second bits and the unordered Legendre bits form two independent G(k,1/2) graphs in the limit. The absolute discrepancy is O_k(1/log log X) even with arbitrary bounded vertex weights.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the fixed-count comparison with uniform Chebotarev. Audit especially the central commutator and exceptional-zero terms, the variable pair cutoff after squaring, and the summation over frozen vertices. No numerical graph-frequency evidence.
+
+### ARITH-HECKE-PAIRING-SUBPRODUCTS
+
+[Quadratic law for the second bit](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** On every subproduct of these primes the second bit equals the induced edge sum plus, for odd cardinality only, the vertex bit sum. All third differences vanish. Given any positive lower density vertex pattern, incidence rank classifies the joint distribution on arbitrary subproducts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof via the diagonal kernel and trace map on the Selmer group of the restriction of scalars. Python 3.12.3 and PARI/GP 2.15.4 verify the base point, first inputs and finite Boolean identities. The distribution of single-prime bits remains open.
+
+### ARITH-HECKE-PAIRING-COLOURS
+
+[The coloured four-cycle law](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** On the same ordered primes, the other two first bits are independent fair vertex colours in the limit. Each additional plane is available across its colour cut. Conditional on the colours all available second tests on the three planes and all unordered Legendre bits are asymptotically independent and fair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the three independent wedges. The first triples and additivity on the stored 28 products were replayed with PARI/GP 2.15.4. No inference of the limiting law from those examples.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

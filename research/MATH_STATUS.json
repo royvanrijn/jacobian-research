@@ -144621,6 +144621,60 @@
           "scope": "In the one-digit setting at exact depth D the two marked radicals at step D have the independent alternating law given the common past, counting fundamental discriminants with the stated local conditions. At 13361 with 31 ramified the first possible separation occurs at 64-Selmer with limiting probability between 0.0091318290 and 0.0091318291. No assertion of full independence beyond this step.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal proof with Python 3.12.3 rational bounds and PARI/GP 2.15.4 signed traces. Audit especially Smith grid conditioning and the weighted tuple estimate for the difference form. No descent on an individual twist or empirical sampling."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PAIRING-GRAPH",
+          "title": "The graph of second pairings",
+          "scope": "For every fixed k, take increasing primes of zero first bit on the first 431 opposite pair under the cycle admissibility tests. Ordered by product, their two-prime second bits and the unordered Legendre bits form two independent G(k,1/2) graphs in the limit. The absolute discrepancy is O_k(1/log log X) even with arbitrary bounded vertex weights.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the fixed-count comparison with uniform Chebotarev. Audit especially the central commutator and exceptional-zero terms, the variable pair cutoff after squaring, and the summation over frozen vertices. No numerical graph-frequency evidence."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py",
+          "artifact_hash": "sha256:d9358d84bb2295826ba94c13d3c1c464f7b8890d3d9e94625b3098a0405b039c",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "title": "Quadratic law for the second bit",
+          "scope": "On every subproduct of these primes the second bit equals the induced edge sum plus, for odd cardinality only, the vertex bit sum. All third differences vanish. Given any positive lower density vertex pattern, incidence rank classifies the joint distribution on arbitrary subproducts.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof via the diagonal kernel and trace map on the Selmer group of the restriction of scalars. Python 3.12.3 and PARI/GP 2.15.4 verify the base point, first inputs and finite Boolean identities. The distribution of single-prime bits remains open."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PAIRING-COLOURS",
+          "title": "The coloured four-cycle law",
+          "scope": "On the same ordered primes, the other two first bits are independent fair vertex colours in the limit. Each additional plane is available across its colour cut. Conditional on the colours all available second tests on the three planes and all unordered Legendre bits are asymptotically independent and fair.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the three independent wedges. The first triples and additivity on the stored 28 products were replayed with PARI/GP 2.15.4. No inference of the limiting law from those examples."
         }
       ],
       "open_questions": [
@@ -385364,7 +385418,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
             "locator": "The full first-pairing field misses a lift"
           }
         ]
@@ -461110,7 +461164,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
             "locator": "The local obstruction at 19417"
           }
         ],
@@ -461151,7 +461205,7 @@
           },
           {
             "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-            "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+            "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
             "locator": "A point and a pencil"
           }
         ],
@@ -461768,6 +461822,29 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-PAIRING-GRAPH",
+        "title": "Base point, four-cycle inputs and finite identities for the pairing graph",
+        "scope": "On the first opposite pair verify a non-torsion point on the base, good reduction orders 1 and 13, and the original first-pairing data. On formal vertex and edge bits check the derivative, third differences and triangle ranks through six vertices. No two-prime second descent or statistical sampling.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py",
+            "sha256": "d9358d84bb2295826ba94c13d3c1c464f7b8890d3d9e94625b3098a0405b039c",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "gp and check_pairings"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -719510,7 +719587,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
           "locator": "Theorem (Two individual prime twists)."
         }
       },
@@ -719526,7 +719603,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
           "locator": "Proposition (A bound for individual biases across base twists)."
         }
       },
@@ -719543,7 +719620,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
           "locator": "Corollary (Equal Frobenius in the first field)."
         }
       },
@@ -719914,6 +719991,75 @@
           "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
           "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
           "locator": "Theorem (First separation of marked Selmer images)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIRING-GRAPH",
+        "premises": [
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-PRIME-LABELS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE",
+          "SRC-HECKE-SEL-COMMON-PRIME",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "SRC-HECKE-CT-CYCLE-CHECK",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-PAIRING-GRAPH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
+          "locator": "Theorem (The graph of second pairings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIRING-SUBPRODUCTS",
+        "premises": [
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "SRC-HECKE-PAIRING-GRAPH",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-PRIME-BIAS",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
+        ],
+        "conclusion": "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
+          "locator": "Theorem (Quadratic law for the second bit)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIRING-COLOURS",
+        "premises": [
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-CT-CYCLE-CHECK",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-PAIRING-COLOURS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
+          "locator": "Corollary (The coloured four-cycle law)."
         }
       }
     ],
@@ -789833,6 +789979,15 @@
               "nodes": [
                 "EXT-HECKE-UNIFORM-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "The two-prime estimate",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-GRAPH",
+                "ARITH-HECKE-PAIRING-COLOURS"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -832098,6 +832253,14 @@
                 "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
                 "ARITH-HECKE-FIRST-SELMER-SEPARATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "Reciprocity on all subproducts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -832582,6 +832745,14 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-SEL-TWO-RECTANGLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "Reciprocity on all subproducts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-SUBPRODUCTS"
               ]
             }
           ],
@@ -834063,6 +834234,32 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-RHOADES-LEGENDRE-GRAPHS",
+          "title": "2-Selmer Groups and the Birch-Swinnerton-Dyer Conjecture for the Congruent Number Curve",
+          "citation": "Robert C. Rhoades, arXiv:0706.4344, Theorem 4.1.",
+          "identifiers": {
+            "arxiv": "0706.4344"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0706.4344#page=11"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Theorem 4.1 on fixed residues modulo eight in increasing prime order with a product cutoff. The joint estimate here is proved directly on a different prime set.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_PAIRING.md",
+              "locator": "The two-prime estimate",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-GRAPH"
               ]
             }
           ]
@@ -1158209,12 +1158406,15 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
-          "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
+          "sha256": "aa86d207caf481c05e1efe5aa462a67a59219ec17ed7b0a0a92289352b9aa934",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-PAIRING",
             "ARITH-HECKE-PRIME-SAME-FIELD",
-            "ARITH-HECKE-PRIME-BIAS"
+            "ARITH-HECKE-PRIME-BIAS",
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-PAIRING-COLOURS"
           ],
           "dependencies": [
             "SRC-HECKE-PRIME-PAIRING",
@@ -1158225,15 +1158425,27 @@
             "ARITH-HECKE-PRIME-LABELS",
             "ARITH-HECKE-JOINT-PAIRINGS",
             "SRC-HECKE-PRIME-SAME-FIELD",
-            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "SRC-HECKE-SEL-COMMON-PRIME",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "SRC-HECKE-CT-CYCLE-CHECK",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-PAIRING-GRAPH",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
           ],
           "gaps": [],
-          "explanation": "Direct single-prime second Selmer lifting certificates, comparison to a fixed base, and the remaining moving evaluation.",
+          "explanation": "Second Selmer pairings on individual primes, the uniform graph on two-prime products, and the exact quadratic identity on all subproducts. Includes the remaining one-prime problem.",
           "statements": [
             {
               "locator": "Theorem (Two individual prime twists).",
               "kind": "theorem",
-              "line": 20,
+              "line": 26,
               "title": "Theorem (Two individual prime twists).",
               "nodes": [
                 "ARITH-HECKE-PRIME-PAIRING"
@@ -1158243,7 +1158455,7 @@
             {
               "locator": "Corollary (Equal Frobenius in the first field).",
               "kind": "corollary",
-              "line": 200,
+              "line": 206,
               "title": "Corollary (Equal Frobenius in the first field).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SAME-FIELD"
@@ -1158253,10 +1158465,40 @@
             {
               "locator": "Proposition (A bound for individual biases across base twists).",
               "kind": "proposition",
-              "line": 257,
+              "line": 263,
               "title": "Proposition (A bound for individual biases across base twists).",
               "nodes": [
                 "ARITH-HECKE-PRIME-BIAS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The graph of second pairings).",
+              "kind": "theorem",
+              "line": 345,
+              "title": "Theorem (The graph of second pairings).",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-GRAPH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Quadratic law for the second bit).",
+              "kind": "theorem",
+              "line": 542,
+              "title": "Theorem (Quadratic law for the second bit).",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (The coloured four-cycle law).",
+              "kind": "corollary",
+              "line": 688,
+              "title": "Corollary (The coloured four-cycle law).",
+              "nodes": [
+                "ARITH-HECKE-PAIRING-COLOURS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1158345,6 +1158587,19 @@
           ],
           "gaps": [],
           "explanation": "Signed symbol residues at 5603 and 13361, elliptic traces, mutual depth tail through threshold 11 and rational bounds on limiting separation probabilities for twists ramified at 31. No empirical sampling of Selmer groups.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py",
+          "sha256": "d9358d84bb2295826ba94c13d3c1c464f7b8890d3d9e94625b3098a0405b039c",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PAIRING-GRAPH",
+            "SRC-HECKE-CT-CYCLE-CHECK"
+          ],
+          "gaps": [],
+          "explanation": "On the first opposite pair verify a non-torsion point on the base, good reduction orders 1 and 13, and the original first-pairing data. On formal vertex and edge bits check the derivative, third differences and triangle ranks through six vertices. No two-prime second descent or statistical sampling.",
           "statements": []
         }
       ]

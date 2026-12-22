@@ -2766,6 +2766,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Mutual depth at opposite signs | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
 | One-digit Selmer companionship | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
 | First separation of marked Selmer images | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
+| The graph of second pairings | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| Quadratic law for the second bit | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| The coloured four-cycle law | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

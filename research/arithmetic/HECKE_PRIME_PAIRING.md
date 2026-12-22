@@ -1,4 +1,10 @@
-# The second lifting pairing at one prime
+# Second Cassels–Tate pairings on primes and their products
+
+On the first opposite pair of the 431 cycle, the second bits on
+two-prime twists give [a uniform random graph in product order](#the-graph-of-two-prime-twists).
+The [quadratic law](#reciprocity-on-all-subproducts) then determines
+the bits on all subproducts from this graph and the individual bits.
+The individual prime distribution remains open here.
 
 Put \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and \(A_m=A^{(m)}\).
 The opposite vertices \(73,239\) of the
@@ -321,6 +327,402 @@ upper frequency less than \(1/4+1/4\), by independence of the
 quadratic labels. But off their union the sign product is fixed,
 and that product is balanced on the intersection. This contradiction
 also proves the infinitude assertion. No individual limit was used.
+
+## The graph of two-prime twists
+
+Use \(\mathcal P\) as above, including the square tests at 79 and
+743. Take \(p_1<\cdots<p_k\) in \(\mathcal P\) with
+\(p_1\cdots p_k\le X\), each tuple counted once. Graph labels are
+the positions in this increasing order. Write
+\[
+ e_{ij}=B_2(p_i p_j),\qquad (-1)^{l_{ij}}=(p_i/p_j),\qquad i<j.
+\]
+By quadratic reciprocity \(l_{ij}=l_{ji}\) when extended to both
+orders. Every pair has first bit zero. An edge means that the entire plane
+stops at 4-Selmer, so the pair twist has rank zero and full
+two-primary Sha \((\mathbb Z/4)^2\). On a nonedge the entire
+plane lifts to 8-Selmer, leaving open how far it lifts.
+
+**Theorem (The graph of second pairings).**
+For three primes each of
+\(000,001,010,011,100,101,110,111\) in the order \(12,13,23\)
+has relative density \(1/8\). For every fixed \(k\ge2\) put
+\(m=\binom{k}{2}\) and write \(N_k(X)\) for the tuple count. Then
+\[
+ N_k(X)\sim \frac{1}{384^k}
+       \frac{X(\log\log X)^{k-1}}{(k-1)!\log X},\qquad
+ \Pr_X(e=G)=2^{-m}+O_k(1/\log\log X).
+\]
+Thus the limiting law is \(G(k,1/2)\). The graph \(l\) is a
+second independent copy in the limit. In fact for **arbitrary**
+vertex weights \(w_i(p)\) of absolute value at most one, possibly
+depending on \(X\), and any two labelled graphs \(G,H\),
+\[
+ \left|\mathbb E_X\!\left[
+    \left(\mathbf1_{e=G,\,l=H}-4^{-m}\right)\prod_i w_i(p_i)
+ \right]\right|\ll_k 1/\log\log X.                             \tag{G}
+\]
+In particular (G) applies with \(w_i\) the indicator of either
+value of \(B_2(p_i)\). The graph law survives conditioning on any
+such pattern of positive lower relative density. The error in (G)
+is absolute before conditioning. There is no assumption on the distribution of
+the individual bits.
+
+### Why sharing a vertex costs no independence
+
+Here is the reduction, first for \(k=3\). Write \(s(p,r)=(-1)^{B_2(pr)}\).
+In the triangle character \(s(p,q)s(p,r)s(q,r)\), fixing \(q\)
+leaves the first and last signs as separate weights in \(p\) and
+\(r\). The restrictions \(p<q<r\) also separate. The remaining
+sum is a weighted **single edge** under \(pr\le X/q\).
+This works for any nonempty edge set by keeping one of its edges.
+In particular, knowledge of every fixed-row difference law alone
+would miss the required uniformity in the weights and cutoff.
+
+**Proof of the reduction.** For \(a,b\in\mathbb F_2\) with
+\((a,b)\ne(0,0)\), the two-prime estimate proved below is
+\[
+ \sup_{|u|,|v|\le1}\left|
+ \sum_{\substack{p<r,\ pr\le Y\\p,r\in\mathcal P}}
+ u(p)v(r)s(p,r)^a (p/r)^b\right|
+       \ll \frac{Y}{\log(2Y)}\qquad(Y\ge1).                   \tag{P}
+\]
+Expand the two graph indicators in binary characters. Keep one
+edge with nonzero coefficient pair in a nonconstant character and
+freeze the other \(k-2\) primes, of product \(d\). Every other
+factor depends on at most one free endpoint. Each endpoint has
+its own allowed range between fixed neighbours, and \(p<r\)
+handles their mutual order. Apply (P) with \(Y=X/d\).
+
+The sum of these bounds for \(d\le X/2\) is
+\[
+ \ll_k \frac{X}{\log X}(1+\log\log X)^{k-2}.
+\]
+Indeed \(Y/\log(2Y)\ll\pi(Y)\) for \(Y\ge2\). Append one
+arbitrary prime, allowing repetitions. In a product of \(k-1\)
+primes exceeding \(\sqrt X\) the largest is at least
+\(X^{1/(2(k-1))}\). Count that prime last by the prime number
+upper bound, then sum the reciprocals of the others. Smaller
+products contribute \(O_k(\sqrt X)\) by unique factorisation.
+This proves the error in (G) once we count the denominator.
+
+The five odd square tests and the class \(1\bmod8\) cost
+\(2^{-5}/4\). They force splitting in \(\mathbb Q(\sqrt{-431})\),
+the maximal abelian subfield of the splitting field of \(x^3-x-8\).
+Among the remaining three elements two are three-cycles. Thus
+admissibility has prime density \(1/192\), halved by
+[Theorem G](HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings)
+to \(1/384\). This is a fixed Chebotarev set.
+For the tuple count put \(Z=X^{1/\log\log X}\).
+Discard products up to \(\sqrt X\), then count the largest prime
+last as above. Smaller primes exceeding \(Z\) cost negligible
+relative mass since their reciprocal sum is \(O(\log\log\log X)\).
+With those \(k-1\) primes at most \(Z\) and product \(d\), the
+last prime has \((1/384+o(1))X/(d\log X)\) choices uniformly.
+Its lower cutoff costs at most \(\sqrt X Z^{k-1}\) tuples in
+total. Partial summation gives harmonic mass
+\((1/384+o(1))\log\log X\) per small prime. Repeated primes have
+negligible mass, and sorting divides by \((k-1)!\). This proves
+the denominator. The same count for prescribed fixed Chebotarev
+colours at each position uses the product of their prime densities.
+Indeed the harmonic measures on the small primes, normalised within
+each colour and scaled by \(\log\log p/\log\log X\), all converge
+to uniform measure on \([0,1]\). The ordering simplex has boundary
+of measure zero.
+
+### The two-prime estimate
+
+[Rhoades, Theorem 4.1](https://arxiv.org/pdf/0706.4344#page=11)
+treats the Legendre graph in this ordering with prescribed residues
+modulo eight. We need the mixed character on a thinner set and
+weights on both primes. For the unweighted graph \(e\) alone,
+the qualitative version of (P) with error
+\(o(Y\log\log Y/\log Y)\) already follows from the
+[omitted-coordinate argument in P14](../../unpublished/sign-equation-reconstruction/04-selmer/P14.tex)
+at \(s=j=2\), with the first bits as vertex labels. The following
+proof keeps the product cutoff in the Cauchy–Schwarz step and
+makes the saving explicit.
+
+**Proof of (P).** Take \(Y\) sufficiently large and fix a small
+constant \(0<\eta<1/4\). Pairs with \(r\le\sqrt Y\) cost
+\(O(Y/\log^2 Y)\). Those with \(p>Y^\eta\) cost
+\(O_\eta(Y/\log Y)\) by summing \(Y/(p\log Y)\) up to \(\sqrt Y\).
+Group the remaining \(p\)'s in dyadic intervals \([P,2P)\),
+truncating the last one. Write \(R=Y/P\) and
+\[
+ H(P,Y)=\exp(-c\log Y/\log(2P))+\exp(-c\sqrt{\log Y})
+\]
+with a sufficiently small fixed \(c>0\).
+
+For distinct \(p,p'\) in the interval, put
+\(x=Y/\max(p,p')\). If \(a=1\), we have uniformly
+\[
+ \left|\sum_{\substack{\sqrt Y<r\le x\\r\in\mathcal P}}
+ s(p,r)s(p',r)(pp'/r)^b\right|
+     \ll \frac{R}{\log Y} H(P,Y).                             \tag{C}
+\]
+Here and below the harmless lower endpoint \(\sqrt Y\) can be
+subtracted trivially. We give the uniformity argument because
+using just a density for each fixed \(p,p'\) would not prove (P).
+
+* The [orthogonal comparison](HECKE_PRIME_DEPTH.md#marked-higher-pairings-in-conductor-order)
+  on the restriction of scalars from \(\mathbb Q(\sqrt{pp'})\)
+  expresses the sign product using a first pairing. As in
+  [P14.a](HECKE_PRIME_DEPTH.md#the-limits-of-prime-labels), the
+  double commutator \(z=[[g_p,h],h']\) with inertia \(g_p\)
+  translates it by the nonzero bit on the plane. It fixes the
+  old first form and both quadratic labels. In particular
+  \((pp'/r)^b\) is unchanged. The sign reversal holds on every
+  allowed Frobenius class, including when a quadratic label is
+  negative.
+* The joint Galois field \(L\) of P14 has bounded degree and
+  \(\log|\operatorname{disc}L|\ll\log(2P)\). Indeed the sum
+  filtration of the induced two-torsion has two factors \(E[2]\).
+  Allowing ramification at \(p,p'\) adds no classes for either
+  factor by local vanishing. Hence only boundedly many cocycles
+  and primitives are used. The auxiliary ramification is confined
+  to \(p,p'\) after the primitive adjustments, and the degree
+  bounds local discriminant exponents. The element \(z\) fixes
+  all actions and cocycles, so lies in the central kernel of
+  the primitive extension.
+* Apply [Thorner–Zaman, Theorems 1.4 and 3.1](https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf#page=6)
+  as in [the large-prime argument](HECKE_PRIME_DEPTH.md#a-fixed-number-of-twisting-primes).
+  For \(g,zg\) use the same abelian subgroup \(\langle g,z\rangle\).
+  The logarithm of its conductor parameter is \(O(\log(2P))\)
+  by conductor–discriminant, so \(x\ge Y^{1-\eta}\) suffices
+  on choosing \(\eta\) small. The classes have equal sizes.
+  Zeros with \(1-\beta\ge c_0/\log(2P)\) contribute at most the
+  stated error. For smaller distance choose \(c_0\) so that the
+  zero is simple in \(\zeta_L\). Put \(u=[g_p,h]\). In the
+  factorisation for \(\langle u,z\rangle\) the unique vanishing
+  character is fixed by conjugation by \(h'\), taking \(u\)
+  to \(z^{-1}u\). It kills \(z\), so the zeta function of the
+  fixed field of \(z\) also vanishes. Factoring this last zeta
+  function inside the factorisation for \(\langle g,z\rangle\)
+  forces its exceptional character to kill \(z\) too. Thus
+  both the principal and exceptional terms cancel. The two
+  exponential errors of Theorem 1.4 give (C).
+
+For \(a=0,b=1\), absorb the restriction \(r\in\mathcal P\) into
+\(v(r)\) and use **all** primes \(r\) after Cauchy–Schwarz. The
+cross sum is now the quadratic character \((pp'/r)\). The same
+estimate holds apart from at most one unordered pair per interval.
+Indeed apply the same prime count in \(\mathbb Q(\sqrt{pp'})\).
+Two distinct exceptional pairs would give distinct quadratic
+fields. Their biquadratic compositum has log discriminant
+\(O(\log(2P))\), and both real zeros occur in its zeta function
+by the Dirichlet factorisation, counted twice if equal. This
+contradicts Theorem 3.1 for sufficiently small \(c_0\).
+
+To finish, take Cauchy–Schwarz in \(r\), removing \(v\), and
+expand the square of the sum over \(p\). The upper endpoint
+in each cross term is exactly \(Y/\max(p,p')\). Write \(M\)
+for the number of small primes in the interval. Use the trivial
+prime bound on the diagonal and any exceptional pair. For the
+interval sum \(S_P\) this gives
+\[
+ |S_P|\ll \frac{R}{\log Y}
+        \left(\sqrt M+M\sqrt{H(P,Y)}\right).
+\]
+Since \(M\ll P/\log(2P)\), the diagonal costs \(O(Y/\log Y)\)
+over all intervals. The other term has the same bound since
+\[
+ \sum_{1\le h\le C\log Y}\frac{\exp(-c'\log Y/h)}h\ll 1
+\]
+by grouping \(h\) by powers of two, and
+\(\exp(-c'\sqrt{\log Y})\log\log Y=o(1)\). This proves (P)
+and completes the proof of (G).
+
+## Reciprocity on all subproducts
+
+The independence of the edges coexists with an exact relation
+as soon as we include the twist by the whole triangle. Write
+\(t_i=B_2(p_i)\) and \(b(I)=B_2(\prod_{i\in I}p_i)\). All
+subproducts have first bit zero by additivity of first changes.
+
+**Theorem (Quadratic law for the second bit).**
+For every tuple, with no density exception,
+\[
+ \boxed{\displaystyle
+ b(I)=\sum_{\{i,j\}\subseteq I}e_{ij}
+             + (|I|\bmod2)\sum_{i\in I}t_i.}                 \tag{Q}
+\]
+In particular
+\(B_2(pqr)=e_{12}+e_{13}+e_{23}+t_1+t_2+t_3\).
+For even subproducts all the vertex terms disappear. On the
+Boolean cube of these primes all third differences vanish.
+
+**Proof.** First \(b(\varnothing)=0\). On the PARI model of \(A\)
+as in [the point calculation](#a-point-and-a-pencil), take
+\[
+  \left(\frac{4957841435300389}{195827490576},
+        \frac{45213593463550772905181}{86658364439653824}\right).
+\]
+The good reduction orders at 3 and 11 are 1 and 13, forcing
+rational torsion to vanish. Thus the rational point gives positive
+rank. The nonzero Mordell–Weil contribution to the plane lifts
+at all steps, forcing the second form to vanish by alternation.
+
+Fix \(a\in\mathcal P\) and let \(m\) be any subproduct avoiding
+\(a\). We show that
+\[
+ D_a(m)=B_2(am)+B_2(m)
+\]
+is an affine sum of prime readings. Put \(V=A[2]\),
+\(S=\operatorname{Sel}_2(A)\) and
+\(R=\operatorname{Res}_{\mathbb Q(\sqrt a)/\mathbb Q}A_{\mathbb Q(\sqrt a)}\).
+On \(W=R[2]\) use the sequence
+\[
+ 0\longrightarrow V \xrightarrow{\Delta} W
+       \xrightarrow{\pi} V\longrightarrow0
+\]
+with diagonal and coordinate sum. All twists \(R^{(m)}\) have
+the same two-Selmer space \(T\). Indeed at the original places
+\(m\) is locally square. At \(a\) and the factors of \(m\),
+\(H^1(\mathbb Q_v,V)=0\) by the three-cycle action and local
+duality, so the sequence gives the same vanishing for \(W\).
+Elsewhere the conditions are unramified.
+
+The important point is that **one can use the same lifts for
+every \(m\)**. In fact
+\[
+             0\longrightarrow S \xrightarrow{\Delta} T
+                    \xrightarrow{\pi} S\longrightarrow0          \tag{R}
+\]
+is exact. Inclusion and trace carry Kummer classes to Kummer
+classes. The diagonal is injective on cohomology since \(V\)
+has no global invariants. A class in the kernel of \(\pi\)
+therefore has a unique diagonal preimage. This preimage is Selmer.
+At the original places use splitting of \(\sqrt a\), at the
+three-cycle primes use vanishing, and elsewhere use injectivity
+on unramified tests since inertia acts trivially on the sequence.
+For surjectivity take \(x\in S\) and lift it to 4-Selmer on both
+\(A_m\) and \(A_{am}\), possible since both first bits vanish.
+The sum-and-difference isogeny from their product to \(R^{(m)}\)
+sends this pair to a class killed by two, since it kills
+\((x,x)\) on two-torsion. This is a class in \(T\), as \(W\)
+has no global invariants. Applying the adjoint gives \((x,x)\)
+so the class maps to \(x\).
+
+Write \(C_m\) for the first form on \(T\). The diagonal and trace
+are adjoint. By [naturality](https://arxiv.org/pdf/2103.08530v3),
+\(C_m(\Delta x,Z)=B_{1}(m)(x,\pi Z)=0\).
+Thus the entire kernel in (R) is radical. Choose **any** fixed
+lifts \(X,Y\in T\) of a basis of \(S\). The
+[orthogonal comparison at step two](HECKE_PRIME_DEPTH.md#marked-higher-pairings-in-conductor-order)
+now reads
+\[
+                         D_a(m)=C_m(X,Y).
+\]
+Indeed the isogeny sends paired lifts to such lifts, and its
+adjoint composite is multiplication by two. This explains why
+the usual dependence of orthogonal reduction on the pairing
+itself disappears here.
+
+By the first-form calculation,
+\[
+ C_m(X,Y)+C_1(X,Y)=
+       \sum_{r\mid m}\big(C_r(X,Y)+C_1(X,Y)\big).
+\]
+To check the extra place in [Morgan, Proposition 3.3 and
+(3.5)–(3.6)](https://arxiv.org/pdf/2309.02374), use a cup
+primitive \(\gamma\) unramified outside the original places and
+\(a\), removing other odd inertia by quadratic characters.
+At \(a\) the twisting character \(\chi_m\) can be unramified
+nontrivial. Write the local cocycle \(X=dP\) using local vanishing
+and lift by the coboundary of \(1\otimes P\). The extra invariant
+is that of \(\chi_m\cup(P\cup Y+\gamma)\), linear in \(\chi_m\).
+At each prime dividing \(m\), Frobenius minus one is invertible
+on \(W\), so the remaining local term is the usual single-prime
+reading. At the original places the change is zero.
+
+Consequently
+\[
+ D_{p_i}(m)=t_i+\sum_{p_j\mid m}(e_{ij}+t_i+t_j)
+\]
+with symmetric edge indices. Starting at the empty set and
+adding one prime at a time gives (Q). The proof works with any
+fixed initial plane and zero first form under the same local
+hypotheses. For a nonzero constant second bit, apply the formula
+to \(B_2(m)+B_2(1)\).
+
+### Which dependencies survive?
+
+* The directed differences obey
+  \(D_{p_i}(p_j)+D_{p_j}(p_i)=t_i+t_j\).
+  The symmetrised differences therefore sum to zero around every
+  cycle. In contrast the triangle sum of the **edges** is fair.
+* For any list of subsets \(I\) form a binary matrix \(M\)
+  with one row per subset and one column per pair, entry one for
+  containment of the pair. Put \(v_I=(|I|\bmod2)\sum_{i\in I}t_i\).
+  Conditional on the vertex bits on a stratum of positive lower
+  density, the subproduct vector is asymptotically uniform on
+  \(v+\operatorname{im} M\), also after prescribing \(l\).
+  Each attainable vector has limiting probability
+  \(2^{-\operatorname{rank} M}\). Thus the left kernel gives
+  all the affine constraints there. Without any condition on
+  the vertex bits, every character outside the left kernel
+  still has mean tending to zero. A character in that kernel
+  is exactly its vertex sign by (Q).
+* For example, take all triples. In edge coordinates a triangle
+  records the sum around it, plus its three vertex bits.
+  The triangle sums have rank \(\binom{k-1}{2}\). The triangles
+  through vertex 1 have private opposite edges and span, since
+  the four boundaries of a tetrahedron add to zero. On four
+  vertices the four **triple twist** bits therefore sum to
+  \(\sum_i t_i\). This last term is invisible in the graph law.
+
+For a replay of the base point, the first inputs and finite
+checks of the identities run
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py
+~~~
+
+The [checker](hecke-slice-profiles/replay/check_pairing_graph.py)
+uses Python 3.12.3 and PARI/GP 2.15.4. Its graph enumeration is
+binary linear algebra on formal bits. It does not evaluate the
+second bits of any two-prime twists or estimate their density.
+
+## Three planes on the same vertices
+
+**Corollary (The coloured four-cycle law).**
+Retain the same prime set \(\mathcal P\). Write \(c_i\) for the
+triple of first bits at \(p_i\) on the [two opposite pairs and
+the cycle](HECKE_PRIME_DEPTH.md#three-simultaneous-descent-tests).
+Its first entry is zero. The other two entries give independent
+fair vertex colours in the limit, independently over the \(k\)
+vertices. Given the colours, the second tests on the first
+plane are available on every pair. On either other plane they
+are available exactly across the cut of its colour. **All**
+the available bits and the \(m\) unordered Legendre bits are
+jointly independent and fair in the limit.
+
+**Proof.** The three exterior squares are independent as in
+[the joint field calculation](#the-full-first-pairing-field-misses-a-lift).
+Theorem G and the ordered count give the vertex law.
+Since the untwisted triple is \(011\), the pair triple at
+\(ij\) is \(c_i+c_j+011\). A zero coordinate leaves the
+whole plane, while a one leaves no second test.
+
+For fixed vertex colours freeze all but the two endpoints of
+a pair carrying a nontrivial character, as in (G). In (P)
+replace the second bit by any nonempty sum of available bits
+on the edge. Restrict \(p,p'\) to the same specified first triple
+and \(r\) to its specified triple. Use the joint fields for their
+restrictions of scalars as in (C). The double commutator still
+fixes all three original first forms. It adds a common alternating
+form on the span of the coordinate sums, pulled back to each
+restriction. Each selected plane lies in those sums by the
+orthogonal lifts for both pair twists. Their wedges are independent,
+so some decomposable dual wedge evaluates to one on the selected
+sum. Its commutator reverses the character. The degree and
+discriminant bounds are unchanged up to constants for this fixed
+list. In the pure Legendre case absorb both colour restrictions
+into the weights. This proves the same bound and hence the
+conditional law. The cut constraint belongs to the first
+pairings. There is no further restriction on the available
+second tests.
 
 ## The remaining moving evaluation
 
