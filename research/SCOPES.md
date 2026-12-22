@@ -102559,6 +102559,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** An unramified bit from a sextic square class distinguishes the lower signed intersections. The checker verifies the examples by exact local tests. Written proof and internal finite checks. No independent review or formal verification.
 
+### ARITH-HECKE-CUBE-RELAXED-MATRIX
+
+[Two test primes read auxiliary pairings without a finiteness assumption](arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+
+**Exact scope:** For the admissible 431 cube with all first forms zero, one coefficient of a relaxed Selmer matrix modulo 64 reads the second through fourth bits where defined and projects to a relation generator modulo 64 on each equal-four face.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local graph coordinates and signed restriction identify all specialisations. No full Selmer finiteness on auxiliary faces. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-CONDITIONAL-LAW
+
+[Conditional law of the pair and triple coefficients](arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+
+**Exact scope:** For every fixed number of labelled disjoint blocks of fixed size at least two in product order, conditioned on all rational characters having first failure two, the pair and triple bits have the limiting independent fair law. This also holds with the individual first-prime restriction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the odd-list weighted estimate from the auxiliary-face argument and partitions all histories by fixed auxiliary labels. Positive proportion alone would not give the result. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-OCTIC-LAW
+
+[The octic lifting bit and the elementary-divisor distribution](arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+
+**Exact scope:** On the equal-four rational history of the fixed block law the limiting exponent probabilities are 1/2 each for four and eight in degree four, and 1/32, 15/32 and 1/2 for four, eight and sixteen in degree eight. The additional bit on the all-zero word is fair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Auxiliary planes are selected using proper vertices before applying the fourth sign. Smith tables are checked by finite algebra. The distribution of unused integral digits is not asserted. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-RANDOM-TRIPLES
+
+[Random parity of partitions into triples](arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+
+**Exact scope:** For a uniform binary alternating trivector in dimension 3k+d, the vector of triple-partition parities vanishes with probability tending to zero at fixed d at least one. At d zero the single bit tends to the fair law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Dimension bounds on contraction kernels and a one-variable exposure argument. Finite tests of identities are illustrative. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-FLUCTUATIONS
+
+[The exponent is within one doubling of its sharp bound with high probability](arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+
+**Exact scope:** For the independent fair pair and triple model, with any allowed higher digits, the deficit in binary exponent converges in total variation to a fair bit at increases of the sharp bound and to zero elsewhere. All fixed positive moments follow. The arithmetic result takes the product limit at fixed dimension first.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the random partition lemma on faces and the integral inverse expansion. No estimate uniform in dimension at a simultaneous prime cutoff. Written proof. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

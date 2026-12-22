@@ -147852,6 +147852,126 @@
               "locator": "prop:pathoctic"
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+          "title": "Two test primes read auxiliary pairings without a finiteness assumption",
+          "scope": "For the admissible 431 cube with all first forms zero, one coefficient of a relaxed Selmer matrix modulo 64 reads the second through fourth bits where defined and projects to a relation generator modulo 64 on each equal-four face.",
+          "proof_type": "written",
+          "verification_note": "Local graph coordinates and signed restriction identify all specialisations. No full Selmer finiteness on auxiliary faces. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+              "locator": "Lemma (Two relaxed primes)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+          "title": "Conditional law of the pair and triple coefficients",
+          "scope": "For every fixed number of labelled disjoint blocks of fixed size at least two in product order, conditioned on all rational characters having first failure two, the pair and triple bits have the limiting independent fair law. This also holds with the individual first-prime restriction.",
+          "proof_type": "written",
+          "verification_note": "Uses the odd-list weighted estimate from the auxiliary-face argument and partitions all histories by fixed auxiliary labels. Positive proportion alone would not give the result. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+              "locator": "Theorem (Conditional pair and triple law)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-OCTIC-LAW",
+          "title": "The octic lifting bit and the elementary-divisor distribution",
+          "scope": "On the equal-four rational history of the fixed block law the limiting exponent probabilities are 1/2 each for four and eight in degree four, and 1/32, 15/32 and 1/2 for four, eight and sixteen in degree eight. The additional bit on the all-zero word is fair.",
+          "proof_type": "written",
+          "verification_note": "Auxiliary planes are selected using proper vertices before applying the fourth sign. Smith tables are checked by finite algebra. The distribution of unused integral digits is not asserted. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+              "locator": "Theorem (Octic law)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-RANDOM-TRIPLES",
+          "title": "Random parity of partitions into triples",
+          "scope": "For a uniform binary alternating trivector in dimension 3k+d, the vector of triple-partition parities vanishes with probability tending to zero at fixed d at least one. At d zero the single bit tends to the fair law.",
+          "proof_type": "written",
+          "verification_note": "Dimension bounds on contraction kernels and a one-variable exposure argument. Finite tests of identities are illustrative. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+              "locator": "Lemma (Random triple partitions)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-FLUCTUATIONS",
+          "title": "The exponent is within one doubling of its sharp bound with high probability",
+          "scope": "For the independent fair pair and triple model, with any allowed higher digits, the deficit in binary exponent converges in total variation to a fair bit at increases of the sharp bound and to zero elsewhere. All fixed positive moments follow. The arithmetic result takes the product limit at fixed dimension first.",
+          "proof_type": "written",
+          "verification_note": "Uses the random partition lemma on faces and the integral inverse expansion. No estimate uniform in dimension at a simultaneous prime cutoff. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+              "locator": "Theorem (Fluctuations at the sharp bound)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -465456,6 +465576,29 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-EQUAL-FOUR-LAW",
+        "title": "Smith and exterior calculations for the equal-four law",
+        "scope": "Both biquadratic and all 32 normalised degree-eight Smith calculations, deterministic record checks through 500 and tests of the inverse and exterior identities through ten variables. The tensor checks use a fixed seed and supply no arithmetic distribution input.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_equal_four_law.py",
+            "sha256": "4d8df81db8832fc892cdef3d24156908d4b0d82684cb6093a4bdc4b98024a9cf",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_equal_four.py",
+            "sha256": "75e9256983e52b2fd67022f4b52991fc9f7d7e5ab724109f91a3b18782695dae",
+            "locator": "hadamard, rank, smith and v2"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -725693,6 +725836,104 @@
           "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
           "locator": "Proposition (The first extra bit)."
         }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-RELAXED-MATRIX",
+        "premises": [
+          "ARITH-HECKE-CUBE-INTEGRAL-ACTION",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "locator": "Lemma (Two relaxed primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-CONDITIONAL-LAW",
+        "premises": [
+          "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+          "ARITH-HECKE-CUBE-INTEGRAL-ACTION",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-CUBE-AUXILIARY-FACES",
+          "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE",
+          "EXT-HECKE-MORGAN-PRIME-TWIST"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "locator": "Theorem (Conditional pair and triple law)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-OCTIC-LAW",
+        "premises": [
+          "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+          "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+          "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-EQUAL-FOUR-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-OCTIC-LAW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "locator": "Theorem (Octic law)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-RANDOM-TRIPLES",
+        "premises": [
+          "SRC-HECKE-EQUAL-FOUR-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-RANDOM-TRIPLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "locator": "Lemma (Random triple partitions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-FLUCTUATIONS",
+        "premises": [
+          "ARITH-HECKE-CUBE-RANDOM-TRIPLES",
+          "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+          "ARITH-HECKE-CUBE-EQUAL-FOUR",
+          "SRC-HECKE-EQUAL-FOUR-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-FLUCTUATIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "locator": "Theorem (Fluctuations at the sharp bound)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -838823,6 +839064,15 @@
                 "ARITH-HECKE-SHA-PATH-INVERSE",
                 "ARITH-HECKE-SHA-PATH-RECURSION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "locator": "Lemma (Two relaxed primes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-LOCAL-GLOBAL",
+                "ARITH-HECKE-CUBE-RELAXED-MATRIX"
+              ]
             }
           ],
           "verification": "source_read",
@@ -839402,6 +839652,16 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-CUBE-DISJOINT-SURVIVAL",
                 "ARITH-HECKE-CUBE-PROPER-SUBFIELDS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "locator": "Removing the auxiliary conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+                "ARITH-HECKE-CUBE-OCTIC-LAW"
               ]
             }
           ],
@@ -842436,6 +842696,33 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-HOU-AX",
+          "title": "Polynomials meeting Ax’s bound",
+          "citation": "Xiang-dong Hou, Acta Arithmetica 176 (2016), 65–80.",
+          "identifiers": {
+            "doi": "10.4064/aa8405-7-2016"
+          },
+          "urls": [
+            "https://doi.org/10.4064/aa8405-7-2016",
+            "https://www.impan.pl/en/publishing-house/journals-and-series/acta-arithmetica/all/176/11/91783/polynomials-meeting-ax-s-bound"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "citation_only",
+          "verification_basis": "Journal metadata and abstract on detecting equality for the divisibility of zero counts. Context only. No theorem used to prove an inverse-denominator law.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+              "locator": "Attaining the bound",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUBE-FLUCTUATIONS"
               ]
             }
           ]
@@ -1170399,6 +1170686,103 @@
               "title": "Proposition (The first extra bit).",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-OCTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_equal_four_law.py",
+          "sha256": "4d8df81db8832fc892cdef3d24156908d4b0d82684cb6093a4bdc4b98024a9cf",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-EQUAL-FOUR-LAW"
+          ],
+          "gaps": [],
+          "explanation": "Both biquadratic and all 32 normalised degree-eight Smith calculations, deterministic record checks through 500 and tests of the inverse and exterior identities through ten variables. The tensor checks use a fixed seed and supply no arithmetic distribution input.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
+          "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+            "ARITH-HECKE-CUBE-OCTIC-LAW",
+            "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+            "ARITH-HECKE-CUBE-FLUCTUATIONS",
+            "ARITH-HECKE-CUBE-RANDOM-TRIPLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUBE-INTEGRAL-ACTION",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GRAPH-SHA",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-CUBE-AUXILIARY-FACES",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+            "SRC-HECKE-EQUAL-FOUR-LAW",
+            "ARITH-HECKE-CUBE-EQUAL-FOUR"
+          ],
+          "gaps": [],
+          "explanation": "Distribution of integral relation bits over the full equal-four rational history in disjoint blocks, the extra octic test, and the closing denominator in the iterated limit.",
+          "statements": [
+            {
+              "locator": "Theorem (Conditional pair and triple law).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (Conditional pair and triple law).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-CONDITIONAL-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Octic law).",
+              "kind": "theorem",
+              "line": 47,
+              "title": "Theorem (Octic law).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-OCTIC-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Two relaxed primes).",
+              "kind": "lemma",
+              "line": 72,
+              "title": "Lemma (Two relaxed primes).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RELAXED-MATRIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Fluctuations at the sharp bound).",
+              "kind": "theorem",
+              "line": 553,
+              "title": "Theorem (Fluctuations at the sharp bound).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-FLUCTUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Random triple partitions).",
+              "kind": "lemma",
+              "line": 596,
+              "title": "Lemma (Random triple partitions).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RANDOM-TRIPLES"
               ],
               "mapping_kind": "exact-statement"
             }
