@@ -100769,6 +100769,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal comparison of the three first forms and the affine cocycle conjugation. Uses PARI first-stage descent on the other planes and a point for the second prime. No assertion about density.
 
+### ARITH-HECKE-DESCENT-DUAL
+
+[Testing the Witt class against the lower Selmer coordinate](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** For full SL2(F8), trivial dyadic restriction and odd squarefree transvection conductor, epsilon is one exactly when (8) vanishes on the dual Selmer space. One soluble quadratic norm per independent lower coordinate suffices, even at order-four decomposition. This criterion does not give a full-image example or force uniform vanishing.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by ray class approximation, affine transfer and a cancelling cochain. SageMath checks the local projections and the differential as a polynomial identity. No admissible field is certified.
+
+### ARITH-HECKE-DESCENT-OCCURRENCE
+
+[From a full image field to a minimal Hecke system](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** A natural SL2(F8) representation over Q of odd squarefree conductor greater than four with transvection inertia and trivial dyadic restriction occurs in ordinary weight two at the exact conductor with trivial character. This is separate from the Witt class test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction using Serre modularity, the weight-two ordinary alternative and the diamond retraction with two auxiliary primes.
+
+### ARITH-HECKE-DESCENT-SIZE
+
+[A size obstruction for the correction](arithmetic/HECKE_DESCENT_CORRECTION.md)
+
+**Exact scope:** In the split-at-two SL2(F8) minimal problem epsilon one forces at least 24 times 2^(omega(N) + [N = 1 mod 4]) binary symbol dimensions on any joint primary space containing the block and its conjugates. This excludes epsilon one through 5000 at prime levels above three and through 1500 at odd squarefree composite levels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written deduction from the minimal comparison and full sign freeness. PARI/GP 2.15.4 checks 1038 levels. The final new-symbol bound at 791 is 82 below the required 96. No inference about untested levels.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

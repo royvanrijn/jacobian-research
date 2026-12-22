@@ -143870,7 +143870,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
-          "artifact_hash": "sha256:795291c19a5caca339cb110adc041ce211b6172dc21e5725c57b6f8e43aa388b",
+          "artifact_hash": "sha256:e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -143889,7 +143889,7 @@
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
-          "artifact_hash": "sha256:795291c19a5caca339cb110adc041ce211b6172dc21e5725c57b6f8e43aa388b",
+          "artifact_hash": "sha256:e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -144270,6 +144270,61 @@
           "scope": "The individual primes 19417 and 331217 have first triple 000 and conjugate Frobenius in the field of Theorem G for the three planes of the 431 cycle. On the first plane their second bits are one and zero. This excludes a pointwise rule on this field, allowing larger fields and finite exceptions.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal comparison of the three first forms and the affine cocycle conjugation. Uses PARI first-stage descent on the other planes and a point for the second prime. No assertion about density."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
+          "artifact_hash": "sha256:e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py"
+          ],
+          "id": "ARITH-HECKE-DESCENT-DUAL",
+          "title": "Testing the Witt class against the lower Selmer coordinate",
+          "scope": "For full SL2(F8), trivial dyadic restriction and odd squarefree transvection conductor, epsilon is one exactly when (8) vanishes on the dual Selmer space. One soluble quadratic norm per independent lower coordinate suffices, even at order-four decomposition. This criterion does not give a full-image example or force uniform vanishing.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof by ray class approximation, affine transfer and a cancelling cochain. SageMath checks the local projections and the differential as a polynomial identity. No admissible field is certified."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-DESCENT-OCCURRENCE",
+          "title": "From a full image field to a minimal Hecke system",
+          "scope": "A natural SL2(F8) representation over Q of odd squarefree conductor greater than four with transvection inertia and trivial dyadic restriction occurs in ordinary weight two at the exact conductor with trivial character. This is separate from the Witt class test.",
+          "proof_type": "written",
+          "verification_note": "Internal written deduction using Serre modularity, the weight-two ordinary alternative and the diamond retraction with two auxiliary primes."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp",
+          "artifact_hash": "sha256:6694924acf0711d230312c2f145900c2af87bdbe3d001a3b1e282b5413140300",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp"
+          ],
+          "id": "ARITH-HECKE-DESCENT-SIZE",
+          "title": "A size obstruction for the correction",
+          "scope": "In the split-at-two SL2(F8) minimal problem epsilon one forces at least 24 times 2^(omega(N) + [N = 1 mod 4]) binary symbol dimensions on any joint primary space containing the block and its conjugates. This excludes epsilon one through 5000 at prime levels above three and through 1500 at odd squarefree composite levels.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written deduction from the minimal comparison and full sign freeness. PARI/GP 2.15.4 checks 1038 levels. The final new-symbol bound at 791 is 82 below the required 96. No inference about untested levels."
         }
       ],
       "open_questions": [
@@ -460852,7 +460907,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
-            "sha256": "795291c19a5caca339cb110adc041ce211b6172dc21e5725c57b6f8e43aa388b",
+            "sha256": "e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
             "locator": "CASES, controls and identities"
           }
         ],
@@ -460861,7 +460916,7 @@
       {
         "id": "EXT-HECKE-DESCENT-RECIPROCITY",
         "title": "Hilbert reciprocity, quadratic norms and transfer",
-        "scope": "Use the product formula for binary cups, global reciprocity and existence on ideles, the cyclic Hasse norm theorem, the projection formula and compatibility of local invariants with corestriction.",
+        "scope": "Use the product formula for binary cups, global reciprocity and existence on ideles, the cyclic Hasse norm theorem, the projection formula and compatibility of local invariants with corestriction. Use the ray class field and Chebotarev to select an extra prime.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -460870,13 +460925,18 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-            "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
             "locator": "The Frobenius sum"
           },
           {
             "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-            "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
             "locator": "Proof of the norm test"
+          },
+          {
+            "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+            "locator": "A dual test for every squarefree conductor"
           }
         ],
         "evidence_type": "external_theorem"
@@ -460893,7 +460953,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-            "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
             "locator": "Proof of the norm test"
           }
         ],
@@ -460911,7 +460971,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
-            "sha256": "795291c19a5caca339cb110adc041ce211b6172dc21e5725c57b6f8e43aa388b",
+            "sha256": "e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
             "locator": "borel"
           }
         ],
@@ -461146,6 +461206,60 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
             "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
             "locator": "COMMON, PAIRINGS and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-FONTAINE-ORDINARY",
+        "title": "Ordinarity in weight two from local reducibility",
+        "scope": "Use the Deligne and Fontaine alternatives in Edixhoven, Theorems 2.5 and 2.6. For weight two at odd level in characteristic two a trivial local representation forces residual eigenvalue one at two.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+            "locator": "Occurrence of the residual system"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-DESCENT-PAIRING",
+        "title": "Both signs of cuspidal modular symbols",
+        "scope": "In characteristic zero the integration pairing on cuspidal symbols identifies the two contributions from cusp forms and their complex conjugates, equivariantly for good Hecke operators. Apply at weight two with trivial character.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+            "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+            "locator": "Excluding small conductors on modular symbols"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-DESCENT-SYMBOLS",
+        "title": "Primary dimension bounds on 1038 levels",
+        "scope": "Check generalized primary dimensions on the full PARI symbol lattice and the reduced forms test at 4289. Branch on every irreducible factor of X^8-X for the selected good odd operators, and at 791 check the ordinary dimension on the saturated new lattice.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp",
+            "sha256": "6694924acf0711d230312c2f145900c2af87bdbe3d001a3b1e282b5413140300",
+            "locator": "sldihedral, sltest and slrun"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -718492,7 +718606,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-          "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
           "locator": "Theorem (A Frobenius obstruction to descent)."
         }
       },
@@ -718509,7 +718623,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-          "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
           "locator": "Theorem (One relative norm for the remaining descent test)."
         }
       },
@@ -718527,7 +718641,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-          "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
           "locator": "Theorem (Nonzero ordinary transgression for the upper triangular subgroup)."
         }
       },
@@ -718542,7 +718656,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-          "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
           "locator": "Corollary (Vanishing in five nonic fields)."
         }
       },
@@ -718924,6 +719038,61 @@
           "path": "arithmetic/HECKE_PRIME_PAIRING.md",
           "sha256": "7299261d0b3e1ee5d5e087898aed68b6cbd24ecd37d5c51b36b29edb6c2d4d25",
           "locator": "Corollary (Equal Frobenius in the first field)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DESCENT-DUAL",
+        "premises": [
+          "ARITH-HECKE-DESCENT-NORM",
+          "ARITH-HECKE-DESCENT-FROBENIUS",
+          "EXT-HECKE-DESCENT-RECIPROCITY",
+          "EXT-HECKE-DESCENT-LOCALIZATION",
+          "ARITH-HECKE-CLASS-MULTIPLICITY"
+        ],
+        "conclusion": "ARITH-HECKE-DESCENT-DUAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+          "locator": "Theorem (Testing the Witt class against the lower Selmer coordinate)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DESCENT-OCCURRENCE",
+        "premises": [
+          "EXT-HECKE-SERRE-WEIGHT-TWO",
+          "EXT-HECKE-FONTAINE-ORDINARY",
+          "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+          "EXT-HECKE-DESCENT-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-HECKE-DESCENT-OCCURRENCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+          "locator": "Proposition (From a full image field to a minimal Hecke system)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-DESCENT-SIZE",
+        "premises": [
+          "ARITH-HECKE-DESCENT-OCCURRENCE",
+          "ARITH-HECKE-DESCENT-FROBENIUS",
+          "ARITH-HECKE-CLASS-MULTIPLICITY",
+          "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+          "SRC-HECKE-DESCENT-SYMBOLS",
+          "EXT-HECKE-DESCENT-PAIRING",
+          "ARITH-HECKE-MINIMAL-RESOLUTIONS"
+        ],
+        "conclusion": "ARITH-HECKE-DESCENT-SIZE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
+          "locator": "Corollary (A size obstruction for the correction)."
         }
       }
     ],
@@ -751296,10 +751465,26 @@
               "nodes": [
                 "EXT-HECKE-HALVING-BRAUER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+              "locator": "A dual test for every squarefree conductor",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-DESCENT-RECIPROCITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+              "locator": "Occurrence of the residual system",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-DESCENT-RECIPROCITY"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10.",
+          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10. For the Sylow field auxiliary prime, V, Theorems 3.5, 3.6 and 3.23 give primes in a specified ray class.",
           "retained_review_scope": "Previously recorded Artin/prime-pool applications; additionally the explicitly inspected localHilbert/cyclicHassenorm/dyadicformula statements andnorm-oneideal argument for maximal-order primitive genera. No whole-book or deep-proof verification."
         },
         {
@@ -826252,10 +826437,18 @@
               "nodes": [
                 "EXT-HECKE-THETA-TRANSFORMATION-STURM"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+              "locator": "Excluding small conductors on modular symbols",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-DESCENT-PAIRING"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "The statement of Theorem 9.23 and the theorem on the integration pairing in the chapter on general modular symbols were read in the online edition. Their proofs were not audited. Checked Theorem 9.18 for integral weight-two forms and the prime 2.",
+          "verification_basis": "The statement of Theorem 9.23 and the theorem on the integration pairing in the chapter on general modular symbols were read in the online edition. Their proofs were not audited. Checked Theorem 9.18 for integral weight-two forms and the prime 2. Theorem 1.39, Corollary 1.40 and Hecke compatibility in the modular symbols chapter give the two copies on full cuspidal symbols.",
           "local_sources": []
         },
         {
@@ -827601,7 +827794,8 @@
             "doi": "10.1007/s00222-009-0205-7"
           },
           "urls": [
-            "https://www.math.ucla.edu/~shekhar/papers/results.pdf"
+            "https://www.math.ucla.edu/~shekhar/papers/results.pdf",
+            "https://www.math.ucla.edu/~shekhar/papers/results.pdf#page=2"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -827652,6 +827846,14 @@
               "locator": "bibitem KhW",
               "role": "context",
               "nodes": []
+            },
+            {
+              "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+              "locator": "Occurrence of the residual system",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SERRE-WEIGHT-TWO"
+              ]
             }
           ],
           "verification": "source_read",
@@ -832659,6 +832861,30 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-EDIXHOVEN-WEIGHT",
+          "title": "The weight in Serre’s conjectures on modular forms",
+          "citation": "Bas Edixhoven, The weight in Serre’s conjectures on modular forms, Invent. Math. 109 (1992), 563–594.",
+          "identifiers": {},
+          "urls": [
+            "https://pub.math.leidenuniv.nl/~edixhovensj/public_html_rennes/publications/weight.html",
+            "https://pub.math.leidenuniv.nl/~edixhovensj/public_html_rennes/publications/weight.ps.gz"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
+              "locator": "Occurrence of the residual system",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FONTAINE-ORDINARY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Author PostScript, Theorems 2.5 and 2.6, Section 6. The weight range includes weight two in characteristic two and a zero coefficient implies local irreducibility."
         }
       ],
       "internal_citations": [
@@ -1156054,13 +1156280,16 @@
         },
         {
           "path": "arithmetic/HECKE_DESCENT_CORRECTION.md",
-          "sha256": "5ed0f3add5a38777b15f959deb62f9fd62770f318ee2fc40191b093fdf4f4aa3",
+          "sha256": "42cc785fc25f7f83d30e675dbcd399772cf47132b5948e475d11a23fa6fd96e1",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-DESCENT-FROBENIUS",
             "ARITH-HECKE-DESCENT-NORM",
             "ARITH-HECKE-DESCENT-BOREL",
-            "ARITH-HECKE-DESCENT-NONICS"
+            "ARITH-HECKE-DESCENT-NONICS",
+            "ARITH-HECKE-DESCENT-DUAL",
+            "ARITH-HECKE-DESCENT-OCCURRENCE",
+            "ARITH-HECKE-DESCENT-SIZE"
           ],
           "dependencies": [
             "ARITH-HECKE-CLASS-MULTIPLICITY",
@@ -1156068,15 +1156297,22 @@
             "EXT-HECKE-DESCENT-RECIPROCITY",
             "EXT-HECKE-DESCENT-LOCALIZATION",
             "SRC-HECKE-DESCENT-NONICS",
-            "SRC-HECKE-DESCENT-BOREL"
+            "SRC-HECKE-DESCENT-BOREL",
+            "EXT-HECKE-FONTAINE-ORDINARY",
+            "EXT-HECKE-SERRE-WEIGHT-TWO",
+            "ARITH-HECKE-ATKIN-LEHNER-FREENESS",
+            "ARITH-HECKE-RESIDUAL-SIGN-CRITERION",
+            "SRC-HECKE-DESCENT-SYMBOLS",
+            "EXT-HECKE-DESCENT-PAIRING",
+            "ARITH-HECKE-MINIMAL-RESOLUTIONS"
           ],
           "gaps": [],
-          "explanation": "Reciprocity obstruction to ordinary class-group transgression, one norm test in degree 63, nonzero Borel realization and five arithmetic controls.",
+          "explanation": "Frobenius sum, direct and dual norm tests over the Sylow field, modular occurrence under full image field hypotheses, Borel realization and nonic controls. Lower bound on primary dimensions and finite exclusions on full and new symbols.",
           "statements": [
             {
               "locator": "Theorem (A Frobenius obstruction to descent).",
               "kind": "theorem",
-              "line": 42,
+              "line": 51,
               "title": "Theorem (A Frobenius obstruction to descent).",
               "nodes": [
                 "ARITH-HECKE-DESCENT-FROBENIUS"
@@ -1156086,7 +1156322,7 @@
             {
               "locator": "Theorem (One relative norm for the remaining descent test).",
               "kind": "theorem",
-              "line": 153,
+              "line": 162,
               "title": "Theorem (One relative norm for the remaining descent test).",
               "nodes": [
                 "ARITH-HECKE-DESCENT-NORM"
@@ -1156094,9 +1156330,39 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Testing the Witt class against the lower Selmer coordinate).",
+              "kind": "theorem",
+              "line": 420,
+              "title": "Theorem (Testing the Witt class against the lower Selmer coordinate).",
+              "nodes": [
+                "ARITH-HECKE-DESCENT-DUAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (From a full image field to a minimal Hecke system).",
+              "kind": "proposition",
+              "line": 587,
+              "title": "Proposition (From a full image field to a minimal Hecke system).",
+              "nodes": [
+                "ARITH-HECKE-DESCENT-OCCURRENCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A size obstruction for the correction).",
+              "kind": "corollary",
+              "line": 627,
+              "title": "Corollary (A size obstruction for the correction).",
+              "nodes": [
+                "ARITH-HECKE-DESCENT-SIZE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Nonzero ordinary transgression for the upper triangular subgroup).",
               "kind": "theorem",
-              "line": 401,
+              "line": 752,
               "title": "Theorem (Nonzero ordinary transgression for the upper triangular subgroup).",
               "nodes": [
                 "ARITH-HECKE-DESCENT-BOREL"
@@ -1156106,7 +1156372,7 @@
             {
               "locator": "Corollary (Vanishing in five nonic fields).",
               "kind": "corollary",
-              "line": 503,
+              "line": 854,
               "title": "Corollary (Vanishing in five nonic fields).",
               "nodes": [
                 "ARITH-HECKE-DESCENT-NONICS"
@@ -1156117,7 +1156383,7 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py",
-          "sha256": "795291c19a5caca339cb110adc041ce211b6172dc21e5725c57b6f8e43aa388b",
+          "sha256": "e75ccd99e9b7b18d6c11b85ebc95d7f790738ccc6c8eb5092b588ef7470349ba",
           "role": "evidence",
           "claims": [],
           "dependencies": [
@@ -1156125,7 +1156391,7 @@
             "SRC-HECKE-DESCENT-BOREL"
           ],
           "gaps": [],
-          "explanation": "Septic Borel example, nonic local types, order-four Frobenius and finite trace identity checks.",
+          "explanation": "Septic Borel example, nonic local types, order-four Frobenius and finite trace identity checks. Also checks projections of the dual norm primitive, the old local obstruction and the polynomial cancellation.",
           "statements": []
         },
         {

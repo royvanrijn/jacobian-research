@@ -63,6 +63,45 @@ def identities():
     print("7 local trace identities, 512 binary-cup expansions")
 
 
+def dual_test():
+    """Squarefree test (8), including the order-four Frobenius case."""
+    F = GF(8, "a", modulus=[1, 1, 0, 1])
+    a = F.gen()
+    units = [z for z in F if z]
+    for x, v in product(F, repeat=2):
+        for j in (1, 3):
+            assert sum(z**j * (x/z).trace() * (z*v).trace()
+                       for z in units) == x**(1+j)*v
+
+    # Old binary norm fails locally for b=a, s=a^2.
+    s = a*a
+    assert not s.trace() and (s*a).trace() and (a/s + a*a*s).trace()
+    for b, c in product(F, (0, 1)):
+        total = F.zero()
+        for s in units:
+            r, t = 1/s, b*b/s
+            total += s*((F(c)+b)*r.trace() + t.trace())
+            for y in (r, t):
+                assert sum((z*y).trace()/z for z in units) == y
+            # The central local cup cancels, including under transport.
+            assert s*s*((F(c)+b*b)*r+t) + s**8*F(c) == 0
+        assert total == F(c)+b*b+b
+
+    # Check d(9) as a polynomial, with the two factors multiplied
+    # according to (2), the crossed-homomorphism law and dL3.
+    R = PolynomialRing(F, names="x,y,A,l,t,v,B,m,d,e,f")
+    x, y, A, l, t, v, B, m, d, e, f = R.gens()
+    def cup(x, y, A, d, e, f):
+        return A*e + y*(d+x**2*e) + x**4*f
+    boundary = (cup(t, v, B, d, e, f)
+                + cup(x+t, y+v, A+B+x**2*v+(x*t)**4, d, e, f)
+                + cup(x, y, A, l+d+t**2*e, m+e, t**4*e)
+                + cup(x, y, A, l, m, f))
+    # Only the sum of the last two L3 inputs matters, namely L3(i)+x(h)^4 ell(i).
+    assert boundary == 0
+    print("128 torus projections, 16 local sums, old-norm obstruction, cocycle (9)")
+
+
 def borel():
     """An arithmetic realization for the order-56 upper triangular subgroup."""
     R = PolynomialRing(QQ, "x")
@@ -103,5 +142,6 @@ if __name__ == "__main__":
     if not __debug__:
         raise RuntimeError("Enable assertions")
     identities()
+    dual_test()
     controls()
     borel()

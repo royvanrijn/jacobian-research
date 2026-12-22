@@ -8,6 +8,15 @@ pass, an exact criterion uses a quadratic character over the degree-63
 field, one relative norm and a linear functional. It does not require the
 class group of the degree-504 field.
 
+A [dual test](#a-dual-test-for-every-squarefree-conductor) also
+allows decomposition of order four at squarefree level. It pairs
+the Witt class directly with Selmer classes using one soluble
+quadratic norm per independent lower coordinate. Under the field
+hypotheses, [modular occurrence](#occurrence-of-the-residual-system)
+follows separately. A [size obstruction](#excluding-small-conductors-on-modular-symbols)
+rules out a nonzero correction at prime conductors up to 5000
+and odd squarefree composite conductors up to 1500.
+
 The [upper triangular subgroup](#realization-on-the-upper-triangular-subgroup)
 has the same degree-two cohomology and admits **nonzero** ordinary
 transgression in a totally real example split completely at two.
@@ -389,6 +398,348 @@ conditions persist. The top coordinate gives a primitive with zero
 errors off \(S\), so (7) holds. This version uses no global Selmer
 basis and no class group of \(\Omega\).
 
+## A dual test for every squarefree conductor
+
+Keep \(k=\mathbb F_8\), assume complete splitting at two, and now
+allow \(D_p>I_p\). At the seven fixed columns over \(p\) put
+\[
+  x_v=s(\chi+b_p\nu),\qquad \eta_v=s^{-1}(\chi+b_p^2\nu).
+\]
+At a real place in \(S\) put \(x_v=s\chi,\ \eta_v=s^{-1}\chi\).
+Thus \(\eta_v\) is the forced lower coordinate of a good lift.
+It is unchanged by replacing the Frobenius lift, which changes
+both \(\chi\) and \(b_p\). Write \(\operatorname{inv}\) for the
+binary invariant extended by linearity to \(k\).
+
+There is a reason to exchange the two inputs to the norm test.
+For \(b_p=\alpha,\ s=\alpha^2\), the old character \(X\) is
+unramified nonzero, while the old \(Y\) evaluated with \(y_v=\eta_v\)
+is ramified. Their local cup is nonzero. Even (1) allows two equal
+nonzero terms \(b_p^2+b_p\) to cancel. The following construction
+always has a soluble norm.
+
+**Theorem (Testing the Witt class against the lower Selmer coordinate).**
+Take \(d\in S_f(V)\) and write its restriction to \(G_E\) as
+\((a,\ell)\). Use one binary norm per independent nonzero lower
+coordinate. With the choices below set
+\[
+ \Theta(d)=
+ \sum_{v\in S}\operatorname{inv}_v
+       \big(\eta_v\cup a_v+x_v^4\cup L_{3,v}\big)
+  +\sum_{v\notin S,\ v\ \mathrm{odd}}
+       \operatorname{inv}_v(x_v^4\cup \lambda_v).                 \tag{8}
+\]
+Here \(\lambda_v\) extends the restriction of \(L_3\) to inertia.
+The functional is well defined and \(k\)-linear. Then
+\[
+       \epsilon=1\quad\Longleftrightarrow\quad
+       \Theta(d)=0\quad\text{for all } d\in S_f(V).
+\]
+Its value on the inflated generator \((x,0)\) over \(E\) is the
+left side of (1). Thus for a nonreal field with \(\dim_k S_0=1\),
+after (1) just one further \(k\)-value decides the question, even
+if some level primes have decomposition of order four.
+There is no preliminary search for the character in (4).
+
+**The norm and the local readings.** The cocycle equation says
+\(\partial a=x^2\cup\ell\). On \(S\) the character \(\ell\)
+vanishes on the *whole decomposition group*. At an odd prime
+subtract a coboundary to kill inertia. The remaining Frobenius value
+is fixed by inertia, hence on the upper line. At a real involution
+use \(H^1(C_2,V)=0\). Coboundaries have zero lower coordinate
+over \(E\). In particular \(a_v\) is a character at \(S\).
+
+Take the binary characters \(X=\operatorname{Tr}x\) and
+\(Z=\operatorname{Tr}\ell\). Their cup vanishes locally everywhere.
+Indeed \(\ell\) vanishes on \(S\), \(x\) vanishes at two and at
+the remaining real places, and both are unramified at every other
+finite place. With Kummer representatives \(A_X,A_Z\), solve
+\[
+ N_{E(\sqrt{A_X})/E}\theta=A_Z .
+\]
+This is possible by the cyclic Hasse norm theorem. As in the proof
+of (5), take \(L=l+XZ\) from the action on \(\sqrt\theta\), so
+\(\partial L=X\cup Z\). Use \(L=0\) for \(\ell=0\). Put
+\[
+ L_j(g)=\sum_{z\in k^\times} z^j L(h_z^{-1}gh_z)
+       \quad(j=1,3).
+\]
+Since conjugation here sends \((x,\ell)\) to \((x/z,z\ell)\),
+\[
+ \partial L_1=x^2\cup\ell,\qquad \partial L_3=x^4\cup\ell .
+\]
+Indeed \(2^i-2^m\) modulo seven, for \(0\le i,m\le2\), gives
+one only at \((1,0)\) and three only at \((2,0)\).
+
+At \(S\) use the full local characters, with \(a,L_3\) restricted
+using the same local embedding. At other odd places the inertia
+values of \(L_3\) are characters since \(x,\ell\) are unramified.
+They extend by the tame quadratic character coordinate by coordinate.
+The choice of unramified part has no effect. Equivalently multiply
+\(x(\mathrm{Frob}_v)^4\) by the weighted sum of the valuation
+parities of \(\theta\) at the transported places. The two parities
+agree when split. Only finitely many are nonzero.
+
+**Proof of completeness.** First suppose (1) holds. We construct
+a global lift with no restrictions, solely to justify the pairing.
+By weak approximation take a binary Kummer character \(\beta\)
+with readings \(\operatorname{Tr}\eta_v\) on \(S\), trivial at
+all remaining places over \(2N\) and infinity, and with just one
+additional ramified prime \(w\). For the last requirement start
+with an approximating element and take the part of its principal
+ideal away from \(2N\). Choose \(w\) in the same ray class, with
+modulus deep enough at \(2N\) to preserve square classes and with
+all real signs prescribed. Multiply the element by a generator of
+the quotient of these ideals congruent to one and totally positive.
+This uses [Milne V, Theorems 3.5, 3.6 and 3.23](https://www.jmilne.org/math/CourseNotes/CFT.pdf).
+
+For the seven places over \(p\) in \(S\), \(s\) runs through
+\(k^\times\). Since \(\sum_s s\operatorname{Tr}(u/s)=u\),
+their **sum** of invariants of \(x\cup\beta\) is
+\((p-1)/2+b_p^2+b_p\) in \(k\). The real sum is \(c_\infty\).
+Reciprocity therefore gives \(x(\mathrm{Frob}_w)=0\). This is
+where (1) ensures that the extra prime splits in \(\Omega/E\).
+Now take
+\[
+ y(g)=\sum_{z\ne0}z^{-1}\beta(h_z^{-1}gh_z).
+\]
+It has the prescribed values \(\eta_v\) on \(S\) by the same trace
+identity. Its extra ramification is confined to translates of \(w\)
+where \(x\) is locally zero. Hence \(x^2\cup y+x^4\cup x^4\) is
+locally trivial. At \(S\) this follows directly by lifting inertia
+to an involution and Frobenius to a commuting element using (2).
+The latter can have order four, so here the reference lift is a
+map from the tame local group and need not factor through \(D_p\).
+At infinity lift the involution, and elsewhere use unramifiedness
+or \(x=0\). Brauer injectivity gives a primitive. This constructs
+a lift over \(E\) to which the odd affine sum applies.
+
+Write \(P\) for its kernel column relative to the section in (2).
+For the differential with the \(V\)-action,
+\(\partial P=(x^4\cup x^4,0)\). The key cancellation is that
+\[
+            \langle P\cup d\rangle + x^4\cup L_3                 \tag{9}
+\]
+is an ordinary global two-cocycle. In the first term pair \(P(g)\)
+with \(g d(h)\) by determinant. Both differentials on \((g,h,i)\)
+are \(x(g)^4x(h)^4\ell(i)\). In particular one must keep the two
+terms together where \(L_3\) is not a character.
+
+Use the same expression for the local reference lifts pulled back
+from the rational places as in (6). At \(S\) their lower coordinates
+are forced, giving the first sum of (8). Off \(S\) the references
+are unramified at finite places because they kill the kernel of
+residual inertia. At an odd place replace \(L_3\) by
+\(L_3-\lambda_v\). This cochain factors through the unramified
+quotient by its differential and zero inertia restriction.
+The resulting (9) is unramified and has zero invariant. At two and
+the remaining real places take the trivial reference, since \(x=0\)
+there and the original rational representation is trivial there.
+Thus the sum for the references is exactly (8).
+
+Subtract (9) for the global lift. Its invariants sum to zero.
+What remains pairs the lift differences with \(d\). By the orbit
+calculation for (6) this is precisely the rational duality test
+for correcting the affine sum. That calculation only needs the
+references to be homomorphisms killing the kernel of inertia,
+with the required real splitting. It allows order-four Frobenius.
+This proves sufficiency. Necessity follows also by using an admissible
+global lift in (9) and restricting it to \(E\).
+
+The calculation gives linearity and independence from the choices.
+In particular two choices of \(L_3\) differ by a global character,
+whose cup with \(x^4\) sums to zero. A change of cocycle for \(d\)
+adds a coboundary. At \(S\) the change in \(a\) is \(x^2\) times a
+constant. The sum of \(\eta_v\cup x_v^2\) has zero invariant by
+summing \(s\) over each orbit. Transport of a local embedding
+by \(g\in G_E\) changes \(a_v,L_{3,v}\) at \(S\) respectively
+by \(x_v^2\ell(g),x_v^4\ell(g)\), by the two differential
+formulas. The resulting invariant is zero since
+\(x_v^2\cup\eta_v+x_v^4\cup x_v^4\) is locally trivial.
+Off \(S\) transport leaves the inertia readings unchanged.
+These arguments apply even if (1) fails. For the inflated generator (8) is exactly (1), so a failure
+already gives a nonzero test. This finishes the proof.
+
+### Computing the dual test entirely in degree 63
+
+One can dispense with a rational Selmer basis. Take \(\ell\) from
+\(T\otimes_{\mathbb F_2} k\) in (7) with inverse torus weight,
+using Kummer theory. Write \(a=L_1+\gamma\) for an additive
+\(k\)-character \(\gamma\). Impose unramifiedness of \((a,\ell)\)
+at odd places and unit Kummer coordinates at two. At \(S\) any
+upper inertia value is a coboundary. At other odd primes cancel
+the inertia of \(L_1\). This is a linear system on square classes
+with even valuations outside the finite places of \(S\), the dyadic
+places and the ramification of \(L_1\). For a basis of possible
+\(\ell\) before the linear constraints, one norm each gives both
+primitives. Combine the primitives linearly when solving the system.
+Include the solutions with \(\ell=0\).
+
+Testing (8) on this enlarged space is equivalent. It includes every
+restriction needed for sufficiency. For necessity the calculation
+with an admissible lift in (9) already works for these classes over
+\(E\), with no descent of the classes required. The tests with
+\(\ell=0\) alone give the diagonal condition (4) with \(\eta_v\)
+in place of \(s_v^{-1}\chi_v\). This explains why the dual test
+incorporates the first search in the earlier criterion.
+
+## Occurrence of the residual system
+
+**Proposition (From a full image field to a minimal Hecke system).**
+Suppose the full image, transvection inertia, odd squarefree conductor
+\(N>4\) and trivial dyadic hypotheses above hold. The natural
+two-dimensional representation occurs in weight two with trivial
+character at level \(N\) and residual \(T_2=1\).
+
+**Proof.** The natural representation is absolutely irreducible
+(the opposite unipotents have distinct fixed lines), odd in the
+determinant convention modulo two and finite at two by triviality.
+Each transvection contributes one to the tame conductor. Apply
+[Khare–Wintenberger I, Theorem 1.2(2)](https://www.math.ucla.edu/~shekhar/papers/results.pdf#page=2)
+at the exact conductor. The weight is two. On the resulting
+\(\Gamma_1(N)\) system the residual diamond character is trivial
+by determinant. By [Edixhoven, Theorems 2.5–2.6](https://pub.math.leidenuniv.nl/~edixhovensj/public_html_rennes/publications/weight.html),
+a zero \(T_2\) eigenvalue would give irreducible local restriction.
+In the ordinary case the eigenvalue gives an unramified quotient,
+so it is one.
+
+To descend the character, use the
+[diamond retraction](HECKE_ATKIN_LEHNER_FREENESS.md#the-auxiliary-prime)
+at \(\Gamma_1(N)\) with no level involutions. The auxiliary
+primes exist since \(G\) is perfect, so \(\Omega\) is disjoint
+from the cyclotomic field of conductor \(4N\). Take a sufficiently
+large prime \(l\equiv3\bmod4\) and a second prime \(s\equiv1\bmod N\),
+both with Frobenius of order three and trace one. These give
+the free auxiliary diamond action and the invertible composite
+\((T_s-(s+1))\langle l\rangle^{-1}T_l\) on the localized summand.
+Consequently that nonzero summand is free over the binary Sylow
+diamond group algebra. Its invariants are the image of the group
+sum and lift to the integral trivial-character lattice by taking
+that sum after averaging the odd diamonds. This proves occurrence
+at \(\Gamma_0(N)\). The conductor excludes oldforms. The traces
+generate \(k\) since determinant-one matrices realize every trace
+and Chebotarev realizes their conjugacy classes.
+
+This implication does not construct an eligible field. It separates
+the modular occurrence question from computing its correction.
+
+## Excluding small conductors on modular symbols
+
+**Corollary (A size obstruction for the correction).**
+In the full image problem above, put \(s=\omega(N)\) and
+\(t_N=\mathbf1_{N\equiv1\bmod4}\). If \(\epsilon=1\), every
+joint primary space on full binary modular symbols containing the
+system and its coefficient conjugates has dimension at least
+\[
+                  B_N=24\cdot 2^{s+t_N}.                         \tag{10}
+\]
+The same bound holds on new symbols. Consequently \(\epsilon=0\)
+for **all** such systems at prime conductors up to 5000 and at odd
+squarefree composite conductors up to 1500.
+
+**Proof.** By (1), \(t_N\) detects total reality in this implication.
+The preceding proposition supplies the modular system. By the
+[class-group comparison](HECKE_DEFORMATION_COMPARISON.md#class-groups-and-embedding-dimension)
+\(e(A)=s+3+t_N+\dim_k\ker\partial\). In fact every level sign
+acts freely together with all the others. Choose a large auxiliary
+prime \(l\equiv3\bmod4\) with \((p/l)=1\) for every \(p\mid N\)
+and residual trace one. Quadratic reciprocity specifies compatible
+classes modulo \(4N\), independently of the order-three conjugacy
+class by perfectness. Now \((-d/l)=-1\) for every \(d\mid N\),
+so the [residual sign criterion](HECKE_ATKIN_LEHNER_FREENESS.md#a-residual-criterion-without-ordinarity)
+applies to the full group. Set \(A'=A/(1+W_p:p\mid N)\). Then
+\(\dim_k A=2^s\dim_k A'\), and \(f=e(A')\ge3+t_N\). This already
+gives \(\dim_k A'\ge4\).
+
+For \(t_N=1\) the bound improves to eight. Write \(e=e(A)\),
+\(r=e-f\). Choose \(r\) independent sign shifts as the first
+variables of a minimal presentation of \(A\). By the
+[resolution theorem](HECKE_DEFORMATION_COMPARISON.md#three-resolutions-at-minimal-level)
+its ideal has \(e+3\) minimal generators. The squares of these
+\(r\) variables are among a possible set of generators, since
+they vanish in \(A\) and are independent quadrics whereas the
+maximal ideal times the relation ideal starts in degree three.
+Setting the variables to zero and imposing the other \(s-r\)
+shifts therefore costs at most \(f+3+s-r\le2f-1\) relations
+in \(f\) variables, all of order at least two. Counting through
+degree two gives
+\[
+ \dim_k A'\ge 1+f+\binom{f+1}{2}-(2f-1)\ge8
+                  \qquad(f\ge4).
+\]
+Here dimensions are per embedding of the residue field. There are
+three embeddings and two copies on cuspidal symbols by the
+[Hecke-compatible integration pairing](https://wstein.org/books/modform/modform/modular_symbols.html)
+(Theorem 1.39 and Corollary 1.40). Indeed the integral block is
+torsion free, its rank is the dimension of its reduction, and in
+characteristic zero all its forms are new with multiplicity one.
+The full symbol space includes this cuspidal contribution. On any
+stable integral lattice, simultaneous primary dimensions after
+reduction count the characteristic-zero eigenvalues with multiplicity.
+To see this, triangularize the commuting operators over a splitting
+field and intersect the flag with the lattice. These intersections
+are saturated, and localization of the reduced flag keeps exactly
+the required factors. This proves (10).
+
+**Finite check.** The [PARI/GP replay](hecke-slice-profiles/replay/check_sl28_symbols.gp)
+uses the whole space at first, retaining the generalized \(T_2=1\)
+space. At good primes among \(3,5,7,11,13\), branch on the four
+irreducible factors of \(X^8-X\) over the binary field. For a common
+power of two \(h\) larger than the ambient dimension, the kernel of
+\(P(T_\ell^h)=P(T_\ell)^h\) keeps the entire primary part for \(P\).
+All three embeddings follow the same branch. Discard a branch when
+its dimension is below (10), with the equality check at 4289 below. No assumption that these operators
+generate the algebra is needed.
+
+| Conductors | Tested | Discarded at two | At odd operators | On new symbols |
+|---|---:|---:|---:|---:|
+| Prime, 5 to 5000 | 667 | 635 | 32 | 0 |
+| Odd squarefree composite, through 1500 | 371 | 368 | 2 | 1 |
+
+For the remaining level \(791\) take the rational new subspace of
+full symbols, saturate its columns at two and verify independence
+after reduction. Computing the kernel of \((T_2-1)^h\) on those
+114 columns gives 82, below 96. The
+calculation trusts PARI/GP 2.15.4 for modular symbols and exact
+linear algebra. It excludes a nonzero correction in the stated
+ranges. It need not exclude the residual system itself.
+
+~~~sh
+gp -fq -s 512M research/arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp
+~~~
+
+**The equality case at 4289.** There is one extra exclusion. The
+ordinary primary space for \(T_3^3+T_3^2+1\) has dimension 96,
+exactly the required bound. It already contains a different residual
+system. The imaginary quadratic field of discriminant \(-4\cdot4289\)
+has class number 112 by counting reduced forms. The class of
+\((3,2,1430)\) has sixteenth power \((21,-20,209)\), nonprincipal.
+Its image in the order-seven quotient is nontrivial. Induce a
+faithful character of that quotient. The resulting absolutely
+irreducible dihedral system has trace at three of the form
+\(z+z^{-1}\) for \(z\) of order seven, a root of \(X^3+X^2+1\).
+
+Here the odd conductor is 4289. At two the prime above two has
+class killed by two, hence its character is trivial. The local
+representation is the regular binary representation of the ramified
+quadratic group. It is finite flat because its Kummer class
+\(-4289\) is a unit. Explicitly take the two fibres \(z^2=(-4289)^i\)
+for \(i=0,1\), multiplying the coordinates and dividing by
+\(-4289\) on a carry from \(1+1\). This finite flat group is killed
+by two and gives that extension of the constant group by \(\mu_2\).
+The same weight and local theorems above give weight two and
+residual \(T_2=1\). Diamond descent still works. The intersection
+with the cyclotomic field of conductor \(4\cdot4289\) is the
+quadratic field by abelianization. Take auxiliary Frobenius of
+order seven at both primes, hence nonzero trace. To get splitting
+in the quadratic field with \(l\equiv3\bmod4\) take \(l\) nonsquare
+modulo 4289. Take the second prime \(1\bmod 4\cdot4289\).
+This gives the required invertible trace composite. The dihedral
+and full images are distinct even after coefficient conjugation,
+so at least one of the 96 dimensions is unavailable to the proposed
+full image block. This argument uses no dimension estimate for the
+dihedral block itself.
+
 ## Realization on the upper triangular subgroup
 
 There is a sharp limit to what the Sylow calculation can exclude.
@@ -529,6 +880,9 @@ These are examples of vanishing for the ordinary class-group map.
 None has trivial residual restriction at two. They do not test (3)
 or give a Hecke dimension in the minimal scalar family. The checker
 also verifies (5) for all 512 triples and the local trace and
-commutation identities. The open case at nonreal prime level needs
+commutation identities, both projections for (8), the local sums
+including decomposition of order four, and the differential of (9)
+as a polynomial identity. It does not evaluate (8) on an eligible
+field. The open case at nonreal prime level needs
 \(p\equiv3\bmod4\), complete splitting at two and local pairs
 \((1,1),(2,1)^4\) at \(p\), followed by (4) and (3).

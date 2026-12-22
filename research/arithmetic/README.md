@@ -2747,6 +2747,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Both second pairings at individual prime twists on the 431 cycle | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 | A bound on individual second-pairing biases across fixed twists | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 | Conjugate Frobenius in the joint first field, different second lifts | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
+| Testing the Witt class against the lower Selmer coordinate | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| From a full image field to a minimal Hecke system | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
+| A size obstruction for the correction | Internal result | proved | [Source](HECKE_DESCENT_CORRECTION.md) |
 
 **Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
 
