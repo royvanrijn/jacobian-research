@@ -158,6 +158,11 @@ dimension bound. Both primary groups are \((\mathbb Z/32)^2\).
 The chance of coincidence given this event is again \(1/7\). No
 joint transition law after this step at 13361 is used.
 
+When the lines differ, the two rational generators give
+[reciprocal visible classes of order 32](HECKE_RECIPROCAL_VISIBILITY.md).
+Their sixteenth multiples survive modulo the opposite rational line.
+The same argument gives order \(2^{D-1}\) at mutual depth \(D\).
+
 ## Controlling rare large orders
 
 **Theorem (A uniform analytic tail).**

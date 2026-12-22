@@ -102307,6 +102307,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Interleave the two trees with the two-prime adjustment at each finite stage. Signed traces lift the rational torsor coordinate alone. No explicit first radicand claimed in this second construction. Internal proof. No independent review or formal verification.
 
+### ARITH-HECKE-VISIBILITY-TRANSPORT
+
+[Reciprocal visibility and the exact graph kernels](arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+
+**Exact scope:** For two degree-one dyadic components with matched local Kummer subgroups through r, absolutely irreducible common residual system and projected rational rank one, the graph quotient kills exactly a cyclic group of order 2^(r-c) on each side. Here c is the last precision of equality of the rational Kummer images.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Intersection of two cyclic rational images and the graph isogeny sequence. Written proof, without independent review or formal verification.
+
+### ARITH-HECKE-VISIBILITY-FREQUENCY
+
+[Reciprocal visible classes of every two-power order](arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+
+**Exact scope:** For each fixed q in the position-two unequal pair family, let D be the mutual depth. Twists ramified at q with common negative sign, both coefficient ranks one, both marked primary groups (Z/2^(D-1))^2 and distinct rational lines have density C/((q+1)8^(D-1)) among signed fundamental discriminants. Both transported generators have order 2^(D-1), in particular 32 at 13361. Every D at least two occurs on a positive density of raising primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Only the first independent pair of forms is needed. Uses the pinned finiteness preprint. No explicit twist or point coordinates. Written proof, without independent review or formal verification.
+
+### ARITH-HECKE-VISIBILITY-LATTICE
+
+[One digit from the connected lattice](arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+
+**Exact scope:** Two distinct degree-one new lines on an ordinary full block at odd level with absolutely irreducible residual representations and full order agreement through k digits share their embedded torsion through k-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Goursat on the projected lattice, duality for the saturated lattice and the connected lattice inclusion. Written proof, without independent review or formal verification.
+
+### ARITH-HECKE-VISIBILITY-DYADIC-TWIST
+
+[The dyadic quadratic twist preserves marked intersections](arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+
+**Exact scope:** At odd level the geometric twisting homomorphism for conductor 4 or 8 acts injectively on an ordinary degree-one new branch with full binary residual image.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reduce the sum of translations on two-torsion to two degeneracies and check the remaining pullback by parabolic generators. Written proof, without independent review or formal verification.
+
+### ARITH-HECKE-VISIBILITY-JACOBIAN
+
+[Reciprocal visibility in the primitive modular Jacobian](arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
+
+**Exact scope:** For every q in the selected family and every common quadratic twist ramified at q, the two embedded dual optimal factors in the Jacobian at the primitive twisted level share marked torsion to depth D-1 or D. The two visible classes die in their sum. The original twisted pair has intersection killed by two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Full congruence at the odd twisted level, injectivity at the dyadic twist and a check of the marked integral lattices. No assertion that this exhausts visibility in the ambient Jacobian. Written proof, without independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

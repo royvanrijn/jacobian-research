@@ -146375,7 +146375,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Theorem (Ranks of individual twists)."
             },
             {
@@ -146404,7 +146404,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Corollary (Joint ranks and two periods)."
             },
             {
@@ -146433,7 +146433,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Corollary (Coincidence of rational lines)."
             },
             {
@@ -146566,7 +146566,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Theorem (A uniform analytic tail)."
             }
           ]
@@ -146595,7 +146595,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -146624,7 +146624,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -147303,6 +147303,126 @@
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
               "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
               "locator": "Corollary (A tower with all character groups fixed)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-VISIBILITY-TRANSPORT",
+          "title": "Reciprocal visibility and the exact graph kernels",
+          "scope": "For two degree-one dyadic components with matched local Kummer subgroups through r, absolutely irreducible common residual system and projected rational rank one, the graph quotient kills exactly a cyclic group of order 2^(r-c) on each side. Here c is the last precision of equality of the rational Kummer images.",
+          "proof_type": "written",
+          "verification_note": "Intersection of two cyclic rational images and the graph isogeny sequence. Written proof, without independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+              "locator": "Proposition (Reciprocal transport and the graph quotient)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "title": "Reciprocal visible classes of every two-power order",
+          "scope": "For each fixed q in the position-two unequal pair family, let D be the mutual depth. Twists ramified at q with common negative sign, both coefficient ranks one, both marked primary groups (Z/2^(D-1))^2 and distinct rational lines have density C/((q+1)8^(D-1)) among signed fundamental discriminants. Both transported generators have order 2^(D-1), in particular 32 at 13361. Every D at least two occurs on a positive density of raising primes.",
+          "proof_type": "written",
+          "verification_note": "Only the first independent pair of forms is needed. Uses the pinned finiteness preprint. No explicit twist or point coordinates. Written proof, without independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+              "locator": "Theorem (Exact visible orders in positive density)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-VISIBILITY-LATTICE",
+          "title": "One digit from the connected lattice",
+          "scope": "Two distinct degree-one new lines on an ordinary full block at odd level with absolutely irreducible residual representations and full order agreement through k digits share their embedded torsion through k-1.",
+          "proof_type": "written",
+          "verification_note": "Goursat on the projected lattice, duality for the saturated lattice and the connected lattice inclusion. Written proof, without independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+              "locator": "Lemma (One digit from the connected lattice)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+          "title": "The dyadic quadratic twist preserves marked intersections",
+          "scope": "At odd level the geometric twisting homomorphism for conductor 4 or 8 acts injectively on an ordinary degree-one new branch with full binary residual image.",
+          "proof_type": "written",
+          "verification_note": "Reduce the sum of translations on two-torsion to two degeneracies and check the remaining pullback by parabolic generators. Written proof, without independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+              "locator": "Lemma (Twisting at two preserves the intersection)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-VISIBILITY-JACOBIAN",
+          "title": "Reciprocal visibility in the primitive modular Jacobian",
+          "scope": "For every q in the selected family and every common quadratic twist ramified at q, the two embedded dual optimal factors in the Jacobian at the primitive twisted level share marked torsion to depth D-1 or D. The two visible classes die in their sum. The original twisted pair has intersection killed by two.",
+          "proof_type": "written",
+          "verification_note": "Full congruence at the odd twisted level, injectivity at the dyadic twist and a check of the marked integral lattices. No assertion that this exhausts visibility in the ambient Jacobian. Written proof, without independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+              "locator": "Theorem (Visibility in the primitive modular Jacobian)."
             }
           ]
         }
@@ -462268,7 +462388,7 @@
           },
           {
             "path": "arithmetic/HECKE_BSD.md",
-            "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+            "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
             "locator": "Passing from Selmer to rational and analytic ranks"
           }
         ],
@@ -464669,6 +464789,96 @@
             "locator": "GP and EXPECTED, the two curves at 431 only"
           }
         ]
+      },
+      {
+        "id": "SRC-HECKE-VISIBILITY-KUMMER",
+        "title": "Kummer classes under coefficient inclusion",
+        "scope": "With integral dyadic projectors preserving Kummer subgroups and zero rational residual torsion, finite Kummer images inject under coefficient inclusion as multiples of the larger images. The cohomology kernel for the graph is obtained by setting the other component equal to zero.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+            "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+            "locator": "The exact kernel in the graph quotient"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-HECKE-VISIBILITY-NEWFORMS",
+        "title": "New lines and their rational Tate modules",
+        "scope": "Darmon–Diamond–Taylor, Theorem 1.22, 1.44–1.49 and Theorem 3.1. Primitive weight-two orbits of trivial character occur once at their level. The rational Tate modules have rank two over the coefficient algebra and good characteristic polynomials given by the newforms.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/darmon-diamond-taylor-fermat.pdf",
+            "sha256": "9884b64e9bf0f388259cbeb0880daa46531c3feeb09d105dc8a97ac5123ad291",
+            "locator": "Theorem 1.22, 1.44–1.49, Theorem 3.1(a) and (c)"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-VISIBILITY-CONDUCTOR",
+        "title": "Primitive conductors after ramified quadratic twisting",
+        "scope": "Česnavičius–Neururer–Saha §3.6. For unramified principal series and unramified twists of Steinberg of trivial central character, a ramified quadratic twist has conductor exponent twice the character exponent and Euler factor one.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+            "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+            "locator": "The primitive twisted level"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+        "title": "Katz doubling and determination by odd coefficients",
+        "scope": "Wiese (2.4), Lemma 2.3 and Proposition 2.4. At odd level on Gamma1 in characteristic two a weight-two cusp form supported on even powers is a Frobenius image. Such support in weight one forces zero. The weight-two operator on the Frobenius image gives the Hasse image.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+            "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+            "locator": "The primitive twisted level"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-VISIBILITY-ADJOINT",
+        "title": "Self-adjoint full order under the modified Weil pairing",
+        "scope": "On the modular Jacobian the Weil pairing modified by the Fricke involution is perfect and makes the full Hecke action self-adjoint. Use the integral pairing before taking the two rational dyadic projections.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cesnavicius-manin-semistable.pdf",
+            "sha256": "61cde659ac3089225539b58bfdf0082cb63ce39d1ca8bd7f8952b424e7132b6c",
+            "locator": "Proof of (5.7.1), Fricke adjointness"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -723916,7 +724126,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Theorem (Ranks of individual twists)."
         }
       },
@@ -723933,7 +724143,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Corollary (Joint ranks and two periods)."
         }
       },
@@ -723950,7 +724160,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Corollary (Coincidence of rational lines)."
         }
       },
@@ -723972,7 +724182,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Corollary (A rank-one lower bound)."
         }
       },
@@ -723987,7 +724197,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Corollary (Stopping or two rational points)."
         }
       },
@@ -724068,7 +724278,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "locator": "Ranks of individual twists, first paragraph and density on the negative sign"
         }
       },
@@ -724569,6 +724779,99 @@
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/connected.tex",
           "sha256": "11d81a2336e90ec6696e3b27844e2c5c99e33bc53ab525013621fc7686ec2fd5",
           "locator": "lem:squarefreevarieties"
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-TRANSPORT",
+        "premises": [
+          "SRC-HECKE-VISIBILITY-KUMMER"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-TRANSPORT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "locator": "Proposition (Reciprocal transport and the graph quotient)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-FREQUENCY",
+        "premises": [
+          "ARITH-HECKE-VISIBILITY-TRANSPORT",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "EXT-ARITH-OPENAI-SHA-FINITENESS",
+          "SRC-HECKE-SELMER-COMPANIONSHIP"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-FREQUENCY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "locator": "Theorem (Exact visible orders in positive density)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-LATTICE",
+        "premises": [
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-ADJOINT",
+          "ARITH-HECKE-MANIN-CONNECTED"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-LATTICE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "locator": "Lemma (One digit from the connected lattice)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-DYADIC-TWIST",
+        "premises": [
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-HECKE-RIBET-INTERSECTION",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "locator": "Lemma (Twisting at two preserves the intersection)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-VISIBILITY-JACOBIAN",
+        "premises": [
+          "ARITH-HECKE-VISIBILITY-TRANSPORT",
+          "ARITH-HECKE-VISIBILITY-FREQUENCY",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "ARITH-HECKE-VISIBILITY-LATTICE",
+          "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+          "ARITH-HECKE-NEW-SIGN-COUNT",
+          "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+          "EXT-HECKE-VISIBILITY-NEWFORMS",
+          "EXT-HECKE-VISIBILITY-CONDUCTOR",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-VISIBILITY-JACOBIAN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "locator": "Theorem (Visibility in the primitive modular Jacobian)."
         }
       }
     ],
@@ -752419,6 +752722,15 @@
               "nodes": [
                 "ARITH-LYW-CUBE-BOX-ASYMPTOTIC",
                 "EXT-FALTINGS-SATZ7"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ]
             }
           ],
@@ -810987,6 +811299,15 @@
               "nodes": [
                 "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-NEWFORMS",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -811037,7 +811358,8 @@
           "urls": [
             "https://arxiv.org/abs/1703.02951v3",
             "https://arxiv.org/pdf/1703.02951v3",
-            "https://arxiv.org/pdf/1703.02951v3#page=14"
+            "https://arxiv.org/pdf/1703.02951v3#page=14",
+            "https://arxiv.org/pdf/1703.02951v3#page=20"
           ],
           "local_sources": [
             {
@@ -811269,12 +811591,21 @@
               "nodes": [
                 "EXT-HECKE-CESNAVICIUS-MANIN-LATTICES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Lemma (One digit from the connected lattice).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-ADJOINT",
+                "ARITH-HECKE-VISIBILITY-LATTICE"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked the primewise conclusion for optimal new quotients, including multiplicative coefficient reduction. For the higher-dimensional case checked Propositions 2.2(i), 3.15 and 5.8, proof of Corollary 3.16, Lemma 5.4, Definition 5.6, (5.7.1), Theorems 5.15 and 5.19. The comparison of finite quotients bounds the étale length from above. Theorem 5.10 supplies context only, including the global valuations at 431. Checked Proposition 3.15 for the quotient by the sign-supported multiplier and two in the raised block. Corollary 5.18 checked as a comparison for P4.3. Squarefree level and regular coefficient order or Gorenstein Hecke ring at each place above two suffice for equality with the endomorphism order. For Theorem 20.4 also read Corollary 3.12 on dual lengths and the second assertion of Lemma 5.4 when two divides the level exactly once. For P12 read Corollary 3.16 including (3.16.1) and (3.16.4) for all maximal ideals at odd level."
+          "verification_basis": "Checked the primewise conclusion for optimal new quotients, including multiplicative coefficient reduction. For the higher-dimensional case checked Propositions 2.2(i), 3.15 and 5.8, proof of Corollary 3.16, Lemma 5.4, Definition 5.6, (5.7.1), Theorems 5.15 and 5.19. The comparison of finite quotients bounds the étale length from above. Theorem 5.10 supplies context only, including the global valuations at 431. Checked Proposition 3.15 for the quotient by the sign-supported multiplier and two in the raised block. Corollary 5.18 checked as a comparison for P4.3. Squarefree level and regular coefficient order or Gorenstein Hecke ring at each place above two suffice for equality with the endomorphism order. For Theorem 20.4 also read Corollary 3.12 on dual lengths and the second assertion of Lemma 5.4 when two divides the level exactly once. For P12 read Corollary 3.16 including (3.16.1) and (3.16.4) for all maximal ideals at odd level. Checked the pairing in the proof of (5.7.1)."
         },
         {
           "id": "REF-CESNAVICIUS-NEURURER-SAHA-MANIN-DEGREE",
@@ -811284,7 +811615,8 @@
             "doi": "10.4171/JEMS/1367"
           },
           "urls": [
-            "https://ems.press/content/serial-article-files/42577"
+            "https://ems.press/content/serial-article-files/42577",
+            "https://webspace.maths.qmul.ac.uk/abhishek.saha/research/manin-paper.pdf#page=16"
           ],
           "local_sources": [
             {
@@ -811301,12 +811633,21 @@
               "nodes": [
                 "ARITH-ABC-FREY-MULTIPLICATIVE-COEFFICIENT-ADJOINT-DEGREE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-CONDUCTOR",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
+              ]
             }
           ],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked the smooth formal neighborhood at infinity used with the Néron mapping property."
+          "verification_basis": "Checked the smooth formal neighborhood at infinity used with the Néron mapping property. Checked the ramified special and principal series conductor formulas in §3.6."
         },
         {
           "id": "REF-ARITH-KLASSEN-TZERMIAS-FERMAT-QUINTIC",
@@ -833560,13 +833901,14 @@
           },
           "urls": [
             "https://arxiv.org/pdf/1102.2302",
-            "https://arxiv.org/abs/1102.2302"
+            "https://arxiv.org/abs/1102.2302",
+            "https://arxiv.org/pdf/1102.2302#page=5"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Checked Proposition 2.2 and equations (2.3)–(2.4) for weight-two comparison and doubling. The nonscalar assumption in Theorem 1.2 is avoided.",
+          "verification_basis": "Checked Proposition 2.2 and equations (2.3)–(2.4) for weight-two comparison and doubling. The nonscalar assumption in Theorem 1.2 is avoided. Checked (2.4), Lemma 2.3 and Proposition 2.4 for odd-coefficient support.",
           "uses": [
             {
               "path": "arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md",
@@ -833638,6 +833980,15 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-ODD-QUADRICS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ]
             }
           ]
@@ -835393,7 +835744,8 @@
           "citation": "K. A. Ribet, Séminaire de théorie des nombres, Paris 1987–88, Progress in Mathematics 81 (1990), 259–271.",
           "identifiers": {},
           "urls": [
-            "https://math.berkeley.edu/~ribet/Articles/dpp.pdf"
+            "https://math.berkeley.edu/~ribet/Articles/dpp.pdf",
+            "https://math.berkeley.edu/~ribet/Articles/dpp.pdf#page=6"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -835450,6 +835802,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-SCALAR-POLARISATION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Lemma (Twisting at two preserves the intersection).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RIBET-INTERSECTION",
+                "ARITH-HECKE-VISIBILITY-DYADIC-TWIST"
               ]
             }
           ],
@@ -840266,6 +840627,15 @@
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Theorem (Exact visible orders in positive density).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-SHA-FINITENESS",
+                "ARITH-HECKE-VISIBILITY-FREQUENCY"
+              ]
             }
           ]
         },
@@ -840722,6 +841092,30 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-BRAUER-TOWER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-AGASHE-STEIN-VISIBILITY",
+          "title": "Visibility of Shafarevich–Tate Groups of Abelian Varieties",
+          "citation": "A. Agashe and W. Stein, Visibility of Shafarevich–Tate Groups of Abelian Varieties, Journal of Number Theory 97 (2002), 171–185.",
+          "identifiers": {},
+          "urls": [
+            "https://wstein.org/papers/visibility_of_sha/jnt_version.pdf#page=6"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Compared the point construction in §3.3 and the ramification and bad-prime hypotheses of Theorem 3.1. Its inequality excludes two. The marked local verification here uses companionship.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+              "locator": "Proposition (Reciprocal transport and the graph quotient).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-TRANSPORT"
               ]
             }
           ]
@@ -1160609,7 +1161003,7 @@
         },
         {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "c53f24b00a41dfbcc785395a7399705ef8cb0c450cb4844a20b2c84d8e4d4162",
+          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
@@ -1160683,7 +1161077,7 @@
             {
               "locator": "Theorem (A uniform analytic tail).",
               "kind": "theorem",
-              "line": 162,
+              "line": 167,
               "title": "Theorem (A uniform analytic tail).",
               "nodes": [
                 "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
@@ -1160693,7 +1161087,7 @@
             {
               "locator": "Corollary (Moments and the choice of height).",
               "kind": "corollary",
-              "line": 191,
+              "line": 196,
               "title": "Corollary (Moments and the choice of height).",
               "nodes": [
                 "ARITH-HECKE-JOINT-TWIST-MOMENTS",
@@ -1160704,7 +1161098,7 @@
             {
               "locator": "Corollary (A rank-one lower bound).",
               "kind": "corollary",
-              "line": 208,
+              "line": 213,
               "title": "Corollary (A rank-one lower bound).",
               "nodes": [
                 "ARITH-HECKE-CONDUCTOR-RANK-ONE"
@@ -1160714,7 +1161108,7 @@
             {
               "locator": "Corollary (Stopping or two rational points).",
               "kind": "corollary",
-              "line": 245,
+              "line": 250,
               "title": "Corollary (Stopping or two rational points).",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-DECISION"
@@ -1167914,6 +1168308,91 @@
               "title": "Corollary (A tower with all character groups fixed).",
               "nodes": [
                 "ARITH-HECKE-BRAUER-ALL-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_RECIPROCAL_VISIBILITY.md",
+          "sha256": "21a30d2a59550543565f20c101e533cb36956d32468d9ff80e6c6165df9e533d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-VISIBILITY-TRANSPORT",
+            "ARITH-HECKE-VISIBILITY-FREQUENCY",
+            "ARITH-HECKE-VISIBILITY-LATTICE",
+            "ARITH-HECKE-VISIBILITY-DYADIC-TWIST",
+            "ARITH-HECKE-VISIBILITY-JACOBIAN"
+          ],
+          "dependencies": [
+            "SRC-HECKE-VISIBILITY-KUMMER",
+            "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+            "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+            "ARITH-HECKE-TWIST-RANK-LAW",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+            "EXT-ARITH-OPENAI-SHA-FINITENESS",
+            "SRC-HECKE-SELMER-COMPANIONSHIP",
+            "EXT-HECKE-VISIBILITY-NEWFORMS",
+            "EXT-HECKE-VISIBILITY-ADJOINT",
+            "ARITH-HECKE-MANIN-CONNECTED",
+            "EXT-HECKE-VISIBILITY-CONDUCTOR",
+            "EXT-HECKE-RIBET-INTERSECTION",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-NEW-SIGN-COUNT",
+            "EXT-HECKE-VISIBILITY-WEIGHT-ONE",
+            "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS"
+          ],
+          "gaps": [],
+          "explanation": "Reciprocal visibility through marked Kummer images, its density and its realisation in the Jacobian of the primitive twists.",
+          "statements": [
+            {
+              "locator": "Proposition (Reciprocal transport and the graph quotient).",
+              "kind": "proposition",
+              "line": 45,
+              "title": "Proposition (Reciprocal transport and the graph quotient).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-TRANSPORT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact visible orders in positive density).",
+              "kind": "theorem",
+              "line": 119,
+              "title": "Theorem (Exact visible orders in positive density).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-FREQUENCY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (One digit from the connected lattice).",
+              "kind": "lemma",
+              "line": 192,
+              "title": "Lemma (One digit from the connected lattice).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-LATTICE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Twisting at two preserves the intersection).",
+              "kind": "lemma",
+              "line": 244,
+              "title": "Lemma (Twisting at two preserves the intersection).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-DYADIC-TWIST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Visibility in the primitive modular Jacobian).",
+              "kind": "theorem",
+              "line": 317,
+              "title": "Theorem (Visibility in the primitive modular Jacobian).",
+              "nodes": [
+                "ARITH-HECKE-VISIBILITY-JACOBIAN"
               ],
               "mapping_kind": "exact-statement"
             }

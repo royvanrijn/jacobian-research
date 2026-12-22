@@ -2856,6 +2856,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A biquadratic field and two extension columns | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 | One genus-one curve with unbounded minimum Brauer order in one tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 | A second Brauer tower retaining every rational primary group | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| Reciprocal visibility and the exact graph kernels | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
+| Reciprocal visible classes of every two-power order | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
+| One digit from the connected lattice | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
+| The dyadic quadratic twist preserves marked intersections | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
+| Reciprocal visibility in the primitive modular Jacobian | Internal result | proved | [Source](HECKE_RECIPROCAL_VISIBILITY.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
