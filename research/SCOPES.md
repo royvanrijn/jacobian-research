@@ -102629,6 +102629,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the random partition lemma on faces and the integral inverse expansion. No estimate uniform in dimension at a simultaneous prime cutoff. Written proof. No independent review or formal verification.
 
+### ARITH-HECKE-OVERLAP-RECIPROCITY
+
+[Reciprocity on overlapping squareclasses](arithmetic/HECKE_OVERLAPPING_CUBES.md)
+
+**Exact scope:** For the admissible 431 plane the restriction-of-scalars identity holds for independent directions sharing primes. On every affine space where all earlier tests vanish the t-th bit has Boolean degree at most t. One finite-precision character sum on the first kernel reads all the higher bits where defined.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Checks common ramification in the trace and the first-form calculation, and extends the relaxed matrix to arbitrary finite precision. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-EXTENSION
+
+[A surviving subspace for every set of admissible primes](arithmetic/HECKE_OVERLAPPING_CUBES.md)
+
+**Exact scope:** For k admissible primes and fixed j at least three, every maximal by inclusion subspace passing through j has dimension at least ((j-1)! k)^(1/(j-1))-O_j(1). At height two the lower bound is k/2-O(1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Extension uses one polynomial indicator per coset difference and parity of its zero test. Finite checks are illustrative. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-CUBE-RESTRICTIONS
+
+[Arithmetic cancellation on one or two spaces of twists](arithmetic/HECKE_OVERLAPPING_CUBES.md)
+
+**Exact scope:** In the size-conditioned tail of either 431 prime population, for one or two spaces with every j prime coordinates independent on each, any tested character at an active height t seeing a distinct-coordinate t-fold product cancels with the uniform face error on full earlier passage.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Only the charged character needs a single active evaluation. No joint distribution on all sparse twists is assumed. Written proof. No independent review or formal verification.
+
+### ARITH-HECKE-MAXIMAL-LINEAR-CUBES
+
+[Sharp typical dimension of the largest linear Selmer cube](arithmetic/HECKE_OVERLAPPING_CUBES.md)
+
+**Exact scope:** For either 431 population in product order with k growing up to C log log X, fixed j at least three and arbitrary overlapping directions, the maximum dimension with all twists retaining the plane in 2^(j+1)-Selmer is (j! k)^(1/(j-1)) up to a bounded loss and logarithmic upper error with high probability. Includes typical squarefree products and leading constant sqrt(6) at 16-Selmer.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Second moment after quotienting by short words, using the growing uniform face estimate (8). No coefficient law for a prescribed sparse space, or claim uniform in height. Written proof. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

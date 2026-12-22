@@ -814,9 +814,10 @@ gives two further distinctions in the \(\mathcal P\) population.
   equation suffices. This argument concerns height two only.
 
 These are asymptotic statements in maximum conductor, with no
-individual-prime equidistribution assumption. They do not determine
-higher lifting on arbitrary overlapping square classes or the
-untrimmed conditional law on exponentially rare full histories.
+individual-prime equidistribution assumption. For arbitrary overlapping
+squareclasses see [the linear subspace law](HECKE_OVERLAPPING_CUBES.md).
+The untrimmed conditional law on exponentially rare full histories
+does not follow from these arguments.
 
 ## Context and checks
 

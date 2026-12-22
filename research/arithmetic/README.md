@@ -2879,6 +2879,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The octic lifting bit and the elementary-divisor distribution | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | Random parity of partitions into triples | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | The exponent is within one doubling of its sharp bound with high probability | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
+| Reciprocity on overlapping squareclasses | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
+| A surviving subspace for every set of admissible primes | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
+| Arithmetic cancellation on one or two spaces of twists | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
+| Sharp typical dimension of the largest linear Selmer cube | Internal result | proved | [Source](HECKE_OVERLAPPING_CUBES.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

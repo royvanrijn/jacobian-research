@@ -146846,7 +146846,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
               "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
             },
             {
@@ -146875,7 +146875,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
               "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
             },
             {
@@ -146904,7 +146904,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
               "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
             },
             {
@@ -146933,7 +146933,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
               "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
             },
             {
@@ -147995,6 +147995,102 @@
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
               "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
               "locator": "th:expfluctuations"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "title": "Reciprocity on overlapping squareclasses",
+          "scope": "For the admissible 431 plane the restriction-of-scalars identity holds for independent directions sharing primes. On every affine space where all earlier tests vanish the t-th bit has Boolean degree at most t. One finite-precision character sum on the first kernel reads all the higher bits where defined.",
+          "proof_type": "written",
+          "verification_note": "Checks common ramification in the trace and the first-form calculation, and extends the relaxed matrix to arbitrary finite precision. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "locator": "Theorem (Overlap reciprocity)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-EXTENSION",
+          "title": "A surviving subspace for every set of admissible primes",
+          "scope": "For k admissible primes and fixed j at least three, every maximal by inclusion subspace passing through j has dimension at least ((j-1)! k)^(1/(j-1))-O_j(1). At height two the lower bound is k/2-O(1).",
+          "proof_type": "written",
+          "verification_note": "Extension uses one polynomial indicator per coset difference and parity of its zero test. Finite checks are illustrative. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "locator": "Proposition (Every choice of primes)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-RESTRICTIONS",
+          "title": "Arithmetic cancellation on one or two spaces of twists",
+          "scope": "In the size-conditioned tail of either 431 prime population, for one or two spaces with every j prime coordinates independent on each, any tested character at an active height t seeing a distinct-coordinate t-fold product cancels with the uniform face error on full earlier passage.",
+          "proof_type": "written",
+          "verification_note": "Only the charged character needs a single active evaluation. No joint distribution on all sparse twists is assumed. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "locator": "Lemma (Distribution on restrictions)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+          "title": "Sharp typical dimension of the largest linear Selmer cube",
+          "scope": "For either 431 population in product order with k growing up to C log log X, fixed j at least three and arbitrary overlapping directions, the maximum dimension with all twists retaining the plane in 2^(j+1)-Selmer is (j! k)^(1/(j-1)) up to a bounded loss and logarithmic upper error with high probability. Includes typical squarefree products and leading constant sqrt(6) at 16-Selmer.",
+          "proof_type": "written",
+          "verification_note": "Second moment after quotienting by short words, using the growing uniform face estimate (8). No coefficient law for a prescribed sparse space, or claim uniform in height. Written proof. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+              "locator": "Theorem (Largest linear Selmer cubes)."
             }
           ]
         }
@@ -465190,7 +465286,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-            "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+            "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
             "locator": "The saving in a box, faithful character quotients"
           }
         ],
@@ -465621,6 +465717,29 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_equal_four.py",
             "sha256": "75e9256983e52b2fd67022f4b52991fc9f7d7e5ab724109f91a3b18782695dae",
             "locator": "hadamard, rank, smith and v2"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-OVERLAPPING-CUBES",
+        "title": "Coset indicators, fibre ranks and short combinations of two spaces",
+        "scope": "Seed 431 on Python 3.12.3 checks 16,384 coset decisions, 65 fibre ranks and 1,073 pair ranks including 641 with nonzero short-word span. Finite tests of the algebra only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_overlapping_cubes.py",
+            "sha256": "8607efb7fda23310763ae7633656dba88b0a42fe93f4eca2505159467013d54d",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_growing_pairings.py",
+            "sha256": "e873506776673ff51a1db240ebc49f4d70ac1a386d98b7b4aac8c431b8fe55ca",
+            "locator": "rank"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -725219,7 +725338,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
           "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
         }
       },
@@ -725237,7 +725356,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
           "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
         }
       },
@@ -725259,7 +725378,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
           "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
         }
       },
@@ -725276,7 +725395,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
           "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
         }
       },
@@ -725958,6 +726077,78 @@
           "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
           "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
           "locator": "Theorem (Fluctuations at the sharp bound)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-OVERLAP-RECIPROCITY",
+        "premises": [
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-OVERLAP-RECIPROCITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "locator": "Theorem (Overlap reciprocity)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-EXTENSION",
+        "premises": [
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "SRC-HECKE-OVERLAPPING-CUBES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-EXTENSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "locator": "Proposition (Every choice of primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-RESTRICTIONS",
+        "premises": [
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "SRC-HECKE-OVERLAPPING-CUBES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-RESTRICTIONS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "locator": "Lemma (Distribution on restrictions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MAXIMAL-LINEAR-CUBES",
+        "premises": [
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-CUBE-RESTRICTIONS",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES",
+          "SRC-HECKE-OVERLAPPING-CUBES"
+        ],
+        "conclusion": "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "locator": "Theorem (Largest linear Selmer cubes)."
         }
       }
     ],
@@ -839098,6 +839289,15 @@
                 "EXT-HECKE-SHA-LOCAL-GLOBAL",
                 "ARITH-HECKE-CUBE-RELAXED-MATRIX"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "locator": "Theorem (Overlap reciprocity).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-LOCAL-GLOBAL",
+                "ARITH-HECKE-OVERLAP-RECIPROCITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -839490,7 +839690,8 @@
             "https://arxiv.org/abs/2309.02374",
             "https://arxiv.org/pdf/2309.02374",
             "https://api.repository.cam.ac.uk/server/api/core/bitstreams/cd15c83e-4515-41c7-b6bc-daf3c3b6f2c3/content",
-            "https://arxiv.org/pdf/2309.02374#page=10"
+            "https://arxiv.org/pdf/2309.02374#page=10",
+            "https://arxiv.org/pdf/2309.02374#page=11"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -839687,6 +839888,15 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
                 "ARITH-HECKE-CUBE-OCTIC-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "locator": "Theorem (Overlap reciprocity).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-OVERLAP-RECIPROCITY"
               ]
             }
           ],
@@ -842756,6 +842966,34 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-CUBE-FLUCTUATIONS"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-COHEN-TAL",
+          "title": "Two Structural Results for Low Degree Polynomials and Applications",
+          "citation": "Gil Cohen and Avishay Tal, APPROX/RANDOM 2015, LIPIcs 40, 680–709.",
+          "identifiers": {
+            "doi": "10.4230/LIPIcs.APPROX-RANDOM.2015.680"
+          },
+          "urls": [
+            "https://doi.org/10.4230/LIPIcs.APPROX-RANDOM.2015.680",
+            "https://drops.dagstuhl.de/storage/00lipics/lipics-vol040-approx-random2015/LIPIcs.APPROX-RANDOM.2015.680/LIPIcs.APPROX-RANDOM.2015.680.pdf",
+            "https://drops.dagstuhl.de/storage/00lipics/lipics-vol040-approx-random2015/LIPIcs.APPROX-RANDOM.2015.680/LIPIcs.APPROX-RANDOM.2015.680.pdf#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "citation_only",
+          "verification_basis": "Theorems 1 and 19 on constant subspaces for ordinary polynomials give context. The proof here uses integral character sums with carries and proves its bound directly.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+              "locator": "Proposition (Every choice of primes).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUBE-EXTENSION"
               ]
             }
           ]
@@ -1162936,7 +1163174,7 @@
         },
         {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "c05b0c32b8ffe1f396789d3978cf1232418dd3718d57d67ddb62764225989303",
+          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-GROWING-GRAPH",
@@ -1170905,6 +1171143,87 @@
               "title": "Lemma (Random triple partitions).",
               "nodes": [
                 "ARITH-HECKE-CUBE-RANDOM-TRIPLES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_overlapping_cubes.py",
+          "sha256": "8607efb7fda23310763ae7633656dba88b0a42fe93f4eca2505159467013d54d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-OVERLAPPING-CUBES"
+          ],
+          "gaps": [],
+          "explanation": "Seed 431 on Python 3.12.3 checks 16,384 coset decisions, 65 fibre ranks and 1,073 pair ranks including 641 with nonzero short-word span. Finite tests of the algebra only.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_OVERLAPPING_CUBES.md",
+          "sha256": "3f027f316204dd0c21cf7d57a609e0d38ca5705d5a1aa396281caca53d054c0d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-CUBE-EXTENSION",
+            "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+            "ARITH-HECKE-CUBE-RESTRICTIONS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GRAPH-SHA",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "SRC-HECKE-OVERLAPPING-CUBES",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-MAXIMAL-DISJOINT-CUBES"
+          ],
+          "gaps": [],
+          "explanation": "Higher lifting on overlapping admissible directions in the 431 plane, a deterministic bound and a sharp leading constant in product order using a two-space Fourier test.",
+          "statements": [
+            {
+              "locator": "Theorem (Overlap reciprocity).",
+              "kind": "theorem",
+              "line": 43,
+              "title": "Theorem (Overlap reciprocity).",
+              "nodes": [
+                "ARITH-HECKE-OVERLAP-RECIPROCITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Every choice of primes).",
+              "kind": "proposition",
+              "line": 150,
+              "title": "Proposition (Every choice of primes).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-EXTENSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Largest linear Selmer cubes).",
+              "kind": "theorem",
+              "line": 191,
+              "title": "Theorem (Largest linear Selmer cubes).",
+              "nodes": [
+                "ARITH-HECKE-MAXIMAL-LINEAR-CUBES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Distribution on restrictions).",
+              "kind": "lemma",
+              "line": 269,
+              "title": "Lemma (Distribution on restrictions).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RESTRICTIONS"
               ],
               "mapping_kind": "exact-statement"
             }
