@@ -142088,7 +142088,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-              "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+              "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
               "locator": "cor:hilberttwists and the defect calculation following its proof"
             }
           ]
@@ -144785,7 +144785,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/balanced-signs.tex",
-              "sha256": "c7496ce5a5b67391727d823490dd4b7dcbd73c4c9b2cb1481fe5c2d750fdb057",
+              "sha256": "54c8656720d7184e9f328898c80fed0e30965daf0d21de069d5ffbd4a3ca45a7",
               "locator": "th:signbalance"
             }
           ]
@@ -144809,7 +144809,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/balanced-signs.tex",
-              "sha256": "c7496ce5a5b67391727d823490dd4b7dcbd73c4c9b2cb1481fe5c2d750fdb057",
+              "sha256": "54c8656720d7184e9f328898c80fed0e30965daf0d21de069d5ffbd4a3ca45a7",
               "locator": "th:pairedforms"
             }
           ]
@@ -144835,7 +144835,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/balanced-signs.tex",
-              "sha256": "c7496ce5a5b67391727d823490dd4b7dcbd73c4c9b2cb1481fe5c2d750fdb057",
+              "sha256": "54c8656720d7184e9f328898c80fed0e30965daf0d21de069d5ffbd4a3ca45a7",
               "locator": "th:twelve"
             }
           ]
@@ -453964,7 +453964,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:67"
           }
         ]
@@ -455233,7 +455233,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "th:transport"
           }
         ]
@@ -455279,7 +455279,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:change67"
           }
         ]
@@ -455342,7 +455342,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "th:transport"
           }
         ]
@@ -455359,7 +455359,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:change4481"
           }
         ]
@@ -455376,7 +455376,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:change67"
           }
         ]
@@ -455416,7 +455416,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:square67"
           }
         ]
@@ -455695,7 +455695,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -455718,7 +455718,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -455786,7 +455786,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "th:separateprimes"
           }
         ]
@@ -455809,7 +455809,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "th:separateprimes"
           }
         ]
@@ -457631,7 +457631,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-            "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
             "locator": "cor:hilberttwists"
           }
         ]
@@ -466061,7 +466061,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/balanced-signs.tex",
-            "sha256": "c7496ce5a5b67391727d823490dd4b7dcbd73c4c9b2cb1481fe5c2d750fdb057",
+            "sha256": "54c8656720d7184e9f328898c80fed0e30965daf0d21de069d5ffbd4a3ca45a7",
             "locator": "th:twelve, the two readings following (*)"
           },
           {
@@ -717530,7 +717530,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "cor:67"
         }
       },
@@ -718329,7 +718329,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "th:transport"
         }
       },
@@ -718363,7 +718363,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "cor:change4481"
         }
       },
@@ -718404,7 +718404,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "cor:change67"
         }
       },
@@ -718445,7 +718445,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "cor:square67"
         }
       },
@@ -718615,7 +718615,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "prop:scalarcontrol"
         }
       },
@@ -718652,7 +718652,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "th:separateprimes"
         }
       },
@@ -719598,7 +719598,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "locator": "cor:hilberttwists"
         }
       },
@@ -1164919,7 +1164919,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/balanced-signs.tex",
-          "sha256": "c7496ce5a5b67391727d823490dd4b7dcbd73c4c9b2cb1481fe5c2d750fdb057",
+          "sha256": "54c8656720d7184e9f328898c80fed0e30965daf0d21de069d5ffbd4a3ca45a7",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MINIMAL-SIGN-CONORMAL",
@@ -1166948,7 +1166948,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex",
-          "sha256": "6f55deb79e2acc2f7de51db30349c7710822e867cf352792be5a6d286f9fb771",
+          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SIGN-BALANCE-67",
