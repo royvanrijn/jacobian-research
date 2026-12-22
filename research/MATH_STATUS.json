@@ -146030,6 +146030,91 @@
           "scope": "Assuming only the rank-zero dyadic specialisation (BSD0) of the stated low-corank BSD formula, the first failure is at v2(C_r)-1 for nonzero coefficient, and absent for zero coefficient. This gives 62 nonzero second bits among 123 survivors through 500000 and a conditional exact pair of order 64 at 11497.",
           "proof_type": "written",
           "verification_note": "The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SURVIVOR-SPIN",
+          "title": "Directed spin on the surviving Selmer subspaces",
+          "scope": "For the 431 comparison lists on fixed first histories, a character with nonzero projected full-index wedge admits a directed asymmetric residue formula on finitely many Frobenius pieces outside arbitrarily small upper density. No analytic cancellation assumed.",
+          "proof_type": "written",
+          "verification_note": "Written cochain comparison retaining the reference-prime invariant and proving asymmetry on the orbit of the inertia vector. The finite checks do not test local cohomology. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHORTER-LIFTS",
+          "title": "One fewer moving prime for marked lifts in successive limits",
+          "scope": "Under (C), height j at least two on at least j-1 distinct individually admissible primes has cancellation for the nonzero full-index projected wedges on prescribed histories, in successive limits over fixed Frobenius sets, uniformly against products of weights omitting the respective active coordinates.",
+          "proof_type": "written",
+          "verification_note": "Directed spin estimate on the final variable and orthogonal comparison on the remaining variables. No uniformity in the comparison fields or conductor order claimed. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHORTER-PRIMARY",
+          "title": "Exact primary groups with h minus one twisting primes",
+          "scope": "Under (C), for h at least two the first 431 opposite plane stops at height h with successive frequency 2^(1-h) using h-1 first-zero primes, giving rank zero and exact two-primary group (Z/2^h)^2. For h at least three every individual prime can already have exact group (Z/4)^2 and rank zero. With the specified two first labels all three cycle groups equal (Z/8)^2 with frequency 1/64.",
+          "proof_type": "written",
+          "verification_note": "Uses exact Kummer and radical implications without a leading-term formula. Fixed first labels and finite wedge calculations replayed, no higher prime table. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHORTER-LABELS",
+          "title": "The last bit escapes bounded labels on all proper subproducts",
+          "scope": "Under (C), for h at least three on h-1 first-zero primes, every predictor from bounded finite labels of all proper subtuples has success tending to one half on survival through h, in successive limits. The same holds with each individual twist stopping at height two.",
+          "proof_type": "written",
+          "verification_note": "Uniform omitted-coordinate estimate and expansion into boundedly many label patterns. No claim for unrestricted communication or conductor order. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-THIRD-REVERSAL",
+          "title": "Third pairings modulo simultaneous reversal",
+          "scope": "Under (C), for n distinct fixed multipliers equal to one or first-zero admissible primes and one moving first-zero prime, second bits are independent and third bits on survivors are conditionally uniform modulo constant one. Both third outcomes occur together with relative density 1-2(3/4)^n+2^(-n), including 1/8 for 15193 and 331217.",
+          "proof_type": "written",
+          "verification_note": "Even characters use disjoint pairs, with a distinguished inertia action. No marginal third law on the original curve follows. Replayed the anchor certificates and formal count only. No independent review."
         }
       ],
       "open_questions": [
@@ -462995,9 +463080,32 @@
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
             "sha256": "947e7e60b703d5cd18d63305e06523aa00bf41c331f7883235cf0f12ab90bdc8",
             "locator": "The octic residue formula, linear sums (7) and the conditional higher filtration"
+          },
+          {
+            "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+            "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+            "locator": "Two fixed multipliers, conditional law modulo simultaneous reversal"
           }
         ],
-        "next_action": "Obtain cancellation on average over the complement coordinates in (7) or otherwise overcome the individual character sums. For later steps a fixed coefficient valuation law would still need both a distribution and a justified comparison."
+        "next_action": "Obtain cancellation on average over the complement coordinates in the spin linear sums (7). For individual third pairings one common sign remains even under (C). The shorter product law uses successive prime limits and does not determine that sign."
+      },
+      {
+        "id": "SRC-HECKE-SHORTER-TESTS",
+        "title": "Finite tests for shortened Cassels–Tate descent",
+        "scope": "Primitive identities on 16384 tetrahedra with fixed seed, orthogonal lift tests on 1098 alternating forms, norm actions through six comparisons, 4096 binary cross terms, four-cycle restrictions and reversal counts through nine multipliers. Finite algebra only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_shorter.py",
+            "sha256": "b27037d4dafa6baf5cedb37dcccc96a22ca69f0da878b4a0c8769f25d2d04ab8",
+            "locator": "Complete checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -722067,6 +722175,118 @@
         "assumptions": [
           "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
         ]
+      },
+      {
+        "id": "RULE-HECKE-SURVIVOR-SPIN",
+        "premises": [
+          "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-SHORTER-TESTS"
+        ],
+        "conclusion": "ARITH-HECKE-SURVIVOR-SPIN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "locator": "Lemma (A spin on the surviving subspaces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHORTER-LIFTS",
+        "premises": [
+          "ARITH-HECKE-SURVIVOR-SPIN",
+          "ARITH-HECKE-PRIME-SPIN-LAW",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SHORTER-TESTS"
+        ],
+        "conclusion": "ARITH-HECKE-SHORTER-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "locator": "Theorem (One fewer moving prime)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-SHORTER-PRIMARY",
+        "premises": [
+          "ARITH-HECKE-SHORTER-LIFTS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-PRIME-BIAS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-CT-CYCLE-CHECK",
+          "SRC-HECKE-SHORTER-TESTS"
+        ],
+        "conclusion": "ARITH-HECKE-SHORTER-PRIMARY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "locator": "Corollary (Exact primary groups)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-SHORTER-LABELS",
+        "premises": [
+          "ARITH-HECKE-SHORTER-LIFTS",
+          "ARITH-HECKE-SHORTER-PRIMARY"
+        ],
+        "conclusion": "ARITH-HECKE-SHORTER-LABELS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "locator": "Corollary (A last bit invisible on every proper subproduct)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-THIRD-REVERSAL",
+        "premises": [
+          "ARITH-HECKE-SURVIVOR-SPIN",
+          "ARITH-HECKE-PRIME-SPIN-LAW",
+          "ARITH-HECKE-PRIME-BIAS",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-PRIME-SAME-FIELD",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SHORTER-TESTS"
+        ],
+        "conclusion": "ARITH-HECKE-THIRD-REVERSAL",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "locator": "Theorem (Third pairings modulo simultaneous reversal)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -834465,6 +834685,15 @@
               "nodes": [
                 "ARITH-HECKE-PRIME-CENTRAL-LIFT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+              "locator": "Reference-prime comparison (4) and orthogonal reduction, Theorem 1.3(ii)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SURVIVOR-SPIN",
+                "ARITH-HECKE-SHORTER-LIFTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -834967,6 +835196,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-FIRST-BIT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+              "locator": "The comparison varieties, Proposition 3.3 and the modification at the comparison primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SURVIVOR-SPIN"
               ]
             }
           ],
@@ -836841,6 +837078,14 @@
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+              "locator": "The comparison varieties, Theorem 4.5 and Example 4.6",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SURVIVOR-SPIN"
+              ]
             }
           ]
         },
@@ -836896,6 +837141,15 @@
               "nodes": [
                 "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
                 "ARITH-HECKE-PRIME-SPIN-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+              "locator": "From a single spin to all heights, Theorem 1 and the assumption of section 2.5",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHORTER-LIFTS",
+                "ARITH-HECKE-THIRD-REVERSAL"
               ]
             }
           ]
@@ -1161888,6 +1162142,109 @@
               "title": "Corollary (Conditional higher filtration from one coefficient).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_prime_shorter.py",
+          "sha256": "b27037d4dafa6baf5cedb37dcccc96a22ca69f0da878b4a0c8769f25d2d04ab8",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SHORTER-TESTS"
+          ],
+          "gaps": [],
+          "explanation": "Primitive identities on 16384 tetrahedra with fixed seed, orthogonal lift tests on 1098 alternating forms, norm actions through six comparisons, 4096 binary cross terms, four-cycle restrictions and reversal counts through nine multipliers. Finite algebra only.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PRIME_SHORTER.md",
+          "sha256": "40f119dea381130ca8218a219f2770ed927c7d053a5297f9e4e7b1571a99c281",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SURVIVOR-SPIN",
+            "ARITH-HECKE-SHORTER-LIFTS",
+            "ARITH-HECKE-SHORTER-PRIMARY",
+            "ARITH-HECKE-SHORTER-LABELS",
+            "ARITH-HECKE-THIRD-REVERSAL"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PRIME-CENTRAL-LIFT",
+            "ARITH-HECKE-PRIME-OCTIC-SPIN",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-KUMMER-DUALITY",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-SHORTER-TESTS",
+            "ARITH-HECKE-PRIME-SPIN-LAW",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-PRIME-BIAS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "SRC-HECKE-CT-CYCLE-CHECK",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-PRIME-SAME-FIELD"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Spin identity on radicals of the first pairings, conditional savings of one twisting prime in successive limits and third forms modulo simultaneous reversal.",
+          "statements": [
+            {
+              "locator": "Lemma (A spin on the surviving subspaces).",
+              "kind": "lemma",
+              "line": 89,
+              "title": "Lemma (A spin on the surviving subspaces).",
+              "nodes": [
+                "ARITH-HECKE-SURVIVOR-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One fewer moving prime).",
+              "kind": "theorem",
+              "line": 302,
+              "title": "Theorem (One fewer moving prime).",
+              "nodes": [
+                "ARITH-HECKE-SHORTER-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Exact primary groups).",
+              "kind": "corollary",
+              "line": 401,
+              "title": "Corollary (Exact primary groups).",
+              "nodes": [
+                "ARITH-HECKE-SHORTER-PRIMARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A last bit invisible on every proper subproduct).",
+              "kind": "corollary",
+              "line": 471,
+              "title": "Corollary (A last bit invisible on every proper subproduct).",
+              "nodes": [
+                "ARITH-HECKE-SHORTER-LABELS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Third pairings modulo simultaneous reversal).",
+              "kind": "theorem",
+              "line": 496,
+              "title": "Theorem (Third pairings modulo simultaneous reversal).",
+              "nodes": [
+                "ARITH-HECKE-THIRD-REVERSAL"
               ],
               "mapping_kind": "exact-statement"
             }

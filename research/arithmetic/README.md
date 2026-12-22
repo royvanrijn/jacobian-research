@@ -2815,6 +2815,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A ternary coefficient for the 431 prime-twist central ratios | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Vanishing coefficients and indefinite survival at 431 | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Conditional higher filtration from one fixed theta coefficient | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
+| Directed spin on the surviving Selmer subspaces | Internal result | proved | [Source](HECKE_PRIME_SHORTER.md) |
+| One fewer moving prime for marked lifts in successive limits | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
+| Exact primary groups with h minus one twisting primes | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
+| The last bit escapes bounded labels on all proper subproducts | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
+| Third pairings modulo simultaneous reversal | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

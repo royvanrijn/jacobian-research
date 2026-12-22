@@ -101725,6 +101725,84 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The rank-zero specialisation at 2 uses the same universal input recorded in the Mordell application, with the two-primary leading-term comparison still an assumption. No higher limiting law. No independent review.
 
+### ARITH-HECKE-SURVIVOR-SPIN
+
+[Directed spin on the surviving Selmer subspaces](arithmetic/HECKE_PRIME_SHORTER.md)
+
+**Exact scope:** For the 431 comparison lists on fixed first histories, a character with nonzero projected full-index wedge admits a directed asymmetric residue formula on finitely many Frobenius pieces outside arbitrarily small upper density. No analytic cancellation assumed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written cochain comparison retaining the reference-prime invariant and proving asymmetry on the orbit of the inertia vector. The finite checks do not test local cohomology. No independent review.
+
+### ARITH-HECKE-SHORTER-LIFTS
+
+[One fewer moving prime for marked lifts in successive limits](arithmetic/HECKE_PRIME_SHORTER.md)
+
+**Exact scope:** Under (C), height j at least two on at least j-1 distinct individually admissible primes has cancellation for the nonzero full-index projected wedges on prescribed histories, in successive limits over fixed Frobenius sets, uniformly against products of weights omitting the respective active coordinates.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Directed spin estimate on the final variable and orthogonal comparison on the remaining variables. No uniformity in the comparison fields or conductor order claimed. No independent review.
+
+### ARITH-HECKE-SHORTER-PRIMARY
+
+[Exact primary groups with h minus one twisting primes](arithmetic/HECKE_PRIME_SHORTER.md)
+
+**Exact scope:** Under (C), for h at least two the first 431 opposite plane stops at height h with successive frequency 2^(1-h) using h-1 first-zero primes, giving rank zero and exact two-primary group (Z/2^h)^2. For h at least three every individual prime can already have exact group (Z/4)^2 and rank zero. With the specified two first labels all three cycle groups equal (Z/8)^2 with frequency 1/64.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Uses exact Kummer and radical implications without a leading-term formula. Fixed first labels and finite wedge calculations replayed, no higher prime table. No independent review.
+
+### ARITH-HECKE-SHORTER-LABELS
+
+[The last bit escapes bounded labels on all proper subproducts](arithmetic/HECKE_PRIME_SHORTER.md)
+
+**Exact scope:** Under (C), for h at least three on h-1 first-zero primes, every predictor from bounded finite labels of all proper subtuples has success tending to one half on survival through h, in successive limits. The same holds with each individual twist stopping at height two.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Uniform omitted-coordinate estimate and expansion into boundedly many label patterns. No claim for unrestricted communication or conductor order. No independent review.
+
+### ARITH-HECKE-THIRD-REVERSAL
+
+[Third pairings modulo simultaneous reversal](arithmetic/HECKE_PRIME_SHORTER.md)
+
+**Exact scope:** Under (C), for n distinct fixed multipliers equal to one or first-zero admissible primes and one moving first-zero prime, second bits are independent and third bits on survivors are conditionally uniform modulo constant one. Both third outcomes occur together with relative density 1-2(3/4)^n+2^(-n), including 1/8 for 15193 and 331217.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Even characters use disjoint pairs, with a distinguished inertia action. No marginal third law on the original curve follows. Replayed the anchor certificates and formal count only. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
