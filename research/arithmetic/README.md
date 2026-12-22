@@ -2921,6 +2921,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A four-way dependence among exact eight counts at the same subproduct | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | Joint fluctuations of all four exact-eight face counts | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | The polar bit at 19417 and 2393 under rank-zero BSD | Internal result | conditional | [Source](HECKE_TWO_MARKS.md) |
+| An exact test for exceptional fixed twisting primes | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
+| Forcing perfect initial rows of increasing length | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
+| How many fixed marks can retain a bias? | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
+| Conditional uniformity for every small fixed mark | Internal result | conditional | [Source](HECKE_FIXED_MARKS.md) |
+| Successive tests at the first ten fixed twisting primes | Internal result | conditional | [Source](HECKE_FIXED_MARKS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

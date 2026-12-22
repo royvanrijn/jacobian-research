@@ -149240,6 +149240,128 @@
               "locator": "Corollary (Conditional four-way frequency at 19417 and 2393)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FIXED_MARKS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FIXED-MARK-TEST",
+          "title": "An exact test for exceptional fixed twisting primes",
+          "scope": "For the first 431 plane, a fixed first-zero mark up to exp(D(log k)^2) and k other primes in product order with k growing up to (log log X)/20, the total variation distance for the permuted quadratic table is the overlap deficit of two normal densities with a singleton shift and a scan loss. Only auxiliary row sets of product at most k are needed.",
+          "proof_type": "written",
+          "verification_note": "Written completion estimate with log smoothing, conditional truncated second moment and Gaussian comparison. This criterion does not by itself prove vanishing of the arithmetic shifts. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Theorem (Exact criterion for an exceptional mark)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FIXED_MARKS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FIXED-MARK-FORCE",
+          "title": "Forcing perfect initial rows of increasing length",
+          "scope": "For any s fixed first-zero probes at 431, varying the translating prime gives each translated singleton word with relative density 2^-s, even at prescribed quadratic labels. In (R,2R] this holds to relative error O(exp(-(log R)^(1/4))) uniformly for the first s probes up to c log log R.",
+          "proof_type": "written",
+          "verification_note": "Independently flippable differences with the moving prime as the mark. Paired Chebotarev counts retain a relative error even near an exceptional real zero. The mark varies with the word length. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Theorem (Prescribing the initial row)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FIXED_MARKS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FIXED-MARK-COUNT",
+          "title": "How many fixed marks can retain a bias?",
+          "scope": "In the same range the limsup of the number with distance above epsilon divided by k is at most 2/(pi t_epsilon^2) for the two-sided normal shift threshold t_epsilon. At fixed accuracy only O(k/log k) marks can require more than the singleton statistic.",
+          "proof_type": "written",
+          "verification_note": "Bessel energy and a normal absolute moment. Optimality for synthetic singleton labels alone gives no arithmetic examples. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Corollary (A constant in the exceptional-prime bound)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FIXED_MARKS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FIXED-MARK-SPIN",
+          "title": "Conditional uniformity for every small fixed mark",
+          "scope": "Under the short real character sum hypothesis (C), the total variation discrepancy in the fixed-mark theorem goes to zero uniformly in the allowed marks.",
+          "proof_type": "written",
+          "verification_note": "The same spin estimate with one additional ray character applies to either parity of auxiliary rows. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Corollary (No exceptions under the short-sum hypothesis)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_fixed_marks.py",
+          "artifact_hash": "sha256:33eb0025ca6a3c380e30a819a4427443f86eae66f03470142fb20a6d8f2c9d1d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_FIXED_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_fixed_marks.py"
+          ],
+          "id": "ARITH-HECKE-FIXED-MARK-SCREEN",
+          "title": "Successive tests at the first ten fixed twisting primes",
+          "scope": "Under the rank-zero BSD input only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Computed 215 integral coefficients using PARI/GP orbit enumeration. Rechecked the 30 singletons by the existing C++ code. The BSD input is needed for the interpretation as second bits, not for the coefficients. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Corollary (Conditional finite screen)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467135,6 +467257,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-FIXED-MARKS",
+        "title": "Screening 431 twist rows with 195 ternary coefficients",
+        "scope": "Thirty singletons, 45 internal pairs, 100 first follow-up pairs and 40 second follow-up pairs. Exact rational harmonic scores and comparison with all 1024 sign lists. Optional PARI and Sage regeneration with binary quadratic form orbits. No proof of asymptotic cancellation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_fixed_marks.py",
+            "sha256": "33eb0025ca6a3c380e30a819a4427443f86eae66f03470142fb20a6d8f2c9d1d",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -728229,6 +728369,100 @@
         "assumptions": [
           "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
         ]
+      },
+      {
+        "id": "RULE-HECKE-FIXED-MARK-TEST",
+        "premises": [
+          "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SELMER-MARKED-FACE",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-TEST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "locator": "Theorem (Exact criterion for an exceptional mark)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-MARK-FORCE",
+        "premises": [
+          "ARITH-HECKE-PRIME-BIAS",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-FORCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "locator": "Theorem (Prescribing the initial row)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-MARK-COUNT",
+        "premises": [
+          "ARITH-HECKE-FIXED-MARK-TEST",
+          "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+          "ARITH-HECKE-SELMER-MARKED-FACE"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-COUNT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "locator": "Corollary (A constant in the exceptional-prime bound)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIXED-MARK-SPIN",
+        "premises": [
+          "ARITH-HECKE-FIXED-MARK-TEST",
+          "ARITH-HECKE-SHUFFLED-SPIN",
+          "ARITH-HECKE-PRIME-SPIN-LAW",
+          "ARITH-HECKE-PRIME-OCTIC-SPIN"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "locator": "Corollary (No exceptions under the short-sum hypothesis)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-FIXED-MARK-SCREEN",
+        "premises": [
+          "SRC-HECKE-FIXED-MARKS",
+          "ARITH-HECKE-TWO-MARKS-PAIR",
+          "ARITH-HECKE-PRIME-THETA-RATIO",
+          "ARITH-HECKE-PRIME-THETA-FILTRATION",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "SRC-HECKE-PRIME-THETA"
+        ],
+        "conclusion": "ARITH-HECKE-FIXED-MARK-SCREEN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "locator": "Corollary (Conditional finite screen)."
+        },
+        "assumptions": [
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -798386,6 +798620,14 @@
                 "ARITH-HECKE-GRAPH-THRESHOLDS",
                 "ARITH-HECKE-GROWING-HYPERGRAPH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "locator": "Prescribing the initial row, Theorems 1.4 and 3.1 for paired classes and relative dyadic-interval counts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-FORCE"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -844281,6 +844523,14 @@
                 "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
                 "ARITH-HECKE-SHUFFLED-SPIN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "locator": "No exceptions under the short-sum hypothesis, comparison with Theorem 1 and the inverse exclusions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-SPIN"
+              ]
             }
           ]
         },
@@ -845492,6 +845742,29 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-QFBSOLVE",
+          "title": "Catalogue of GP/PARI Functions: Arithmetic functions",
+          "citation": "PARI/GP documentation, qfbsolve, flags 1 and 2 combined.",
+          "identifiers": {},
+          "urls": [
+            "https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html#qfbsolve"
+          ],
+          "local_sources": [],
+          "resource_type": "documentation",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "locator": "Arithmetic and replay, all proper automorphism orbits including imprimitive solutions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-SCREEN"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The qfbsolve entry specifies a single representative per proper automorphism orbit, all orbits with flag bit 1 and inclusion of imprimitive solutions with flag bit 2."
         }
       ],
       "internal_citations": [
@@ -1175167,6 +1175440,105 @@
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Typesetting, reading guide and reproducible distribution.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_fixed_marks.py",
+          "sha256": "33eb0025ca6a3c380e30a819a4427443f86eae66f03470142fb20a6d8f2c9d1d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-FIXED-MARKS"
+          ],
+          "gaps": [],
+          "explanation": "Thirty singletons, 45 internal pairs, 100 first follow-up pairs and 40 second follow-up pairs. Exact rational harmonic scores and comparison with all 1024 sign lists. Optional PARI and Sage regeneration with binary quadratic form orbits. No proof of asymptotic cancellation.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_FIXED_MARKS.md",
+          "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-FIXED-MARK-TEST",
+            "ARITH-HECKE-FIXED-MARK-FORCE",
+            "ARITH-HECKE-FIXED-MARK-COUNT",
+            "ARITH-HECKE-FIXED-MARK-SPIN",
+            "ARITH-HECKE-FIXED-MARK-SCREEN"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "ARITH-HECKE-SELMER-MARKED-FACE",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-PRIME-BIAS",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "ARITH-HECKE-SHUFFLED-SPIN",
+            "ARITH-HECKE-PRIME-SPIN-LAW",
+            "ARITH-HECKE-PRIME-OCTIC-SPIN",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+            "SRC-HECKE-FIXED-MARKS",
+            "ARITH-HECKE-TWO-MARKS-PAIR",
+            "ARITH-HECKE-PRIME-THETA-RATIO",
+            "ARITH-HECKE-PRIME-THETA-FILTRATION",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "SRC-HECKE-PRIME-THETA",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+          ],
+          "gaps": [],
+          "explanation": "A singleton count and a scan of correlations detect exceptions to the marked table law. Includes a smaller search range, a bound with constant, conditional convergence and a finite screen on successive prime ranges.",
+          "statements": [
+            {
+              "locator": "Theorem (Exact criterion for an exceptional mark).",
+              "kind": "theorem",
+              "line": 72,
+              "title": "Theorem (Exact criterion for an exceptional mark).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Prescribing the initial row).",
+              "kind": "theorem",
+              "line": 106,
+              "title": "Theorem (Prescribing the initial row).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-FORCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A constant in the exceptional-prime bound).",
+              "kind": "corollary",
+              "line": 514,
+              "title": "Corollary (A constant in the exceptional-prime bound).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-COUNT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (No exceptions under the short-sum hypothesis).",
+              "kind": "corollary",
+              "line": 587,
+              "title": "Corollary (No exceptions under the short-sum hypothesis).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional finite screen).",
+              "kind": "corollary",
+              "line": 609,
+              "title": "Corollary (Conditional finite screen).",
+              "nodes": [
+                "ARITH-HECKE-FIXED-MARK-SCREEN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

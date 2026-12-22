@@ -103221,6 +103221,80 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Sage, PARI/GP and the existing integral C++ enumerator with --theta. The central-ratio proof extends to the fundamental product discriminant. The numerical bit assignment requires the separate rank-zero leading-term input. No independent review or formal verification.
 
+### ARITH-HECKE-FIXED-MARK-TEST
+
+[An exact test for exceptional fixed twisting primes](arithmetic/HECKE_FIXED_MARKS.md)
+
+**Exact scope:** For the first 431 plane, a fixed first-zero mark up to exp(D(log k)^2) and k other primes in product order with k growing up to (log log X)/20, the total variation distance for the permuted quadratic table is the overlap deficit of two normal densities with a singleton shift and a scan loss. Only auxiliary row sets of product at most k are needed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written completion estimate with log smoothing, conditional truncated second moment and Gaussian comparison. This criterion does not by itself prove vanishing of the arithmetic shifts. No independent review or formal verification.
+
+### ARITH-HECKE-FIXED-MARK-FORCE
+
+[Forcing perfect initial rows of increasing length](arithmetic/HECKE_FIXED_MARKS.md)
+
+**Exact scope:** For any s fixed first-zero probes at 431, varying the translating prime gives each translated singleton word with relative density 2^-s, even at prescribed quadratic labels. In (R,2R] this holds to relative error O(exp(-(log R)^(1/4))) uniformly for the first s probes up to c log log R.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Independently flippable differences with the moving prime as the mark. Paired Chebotarev counts retain a relative error even near an exceptional real zero. The mark varies with the word length. No independent review or formal verification.
+
+### ARITH-HECKE-FIXED-MARK-COUNT
+
+[How many fixed marks can retain a bias?](arithmetic/HECKE_FIXED_MARKS.md)
+
+**Exact scope:** In the same range the limsup of the number with distance above epsilon divided by k is at most 2/(pi t_epsilon^2) for the two-sided normal shift threshold t_epsilon. At fixed accuracy only O(k/log k) marks can require more than the singleton statistic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Bessel energy and a normal absolute moment. Optimality for synthetic singleton labels alone gives no arithmetic examples. No independent review or formal verification.
+
+### ARITH-HECKE-FIXED-MARK-SPIN
+
+[Conditional uniformity for every small fixed mark](arithmetic/HECKE_FIXED_MARKS.md)
+
+**Exact scope:** Under the short real character sum hypothesis (C), the total variation discrepancy in the fixed-mark theorem goes to zero uniformly in the allowed marks.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** The same spin estimate with one additional ray character applies to either parity of auxiliary rows. No independent review or formal verification.
+
+### ARITH-HECKE-FIXED-MARK-SCREEN
+
+[Successive tests at the first ten fixed twisting primes](arithmetic/HECKE_FIXED_MARKS.md)
+
+**Exact scope:** Under the rank-zero BSD input only 6217 and 22993 retain their signed direction after both smallest-observation deletion and the next ten primes. Both reverse on the following ten. The unique perfect mixed pair 28537 and 51473 on the first ten has seven matches in the last ten. These are finite second-pairing tests at 431.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+
+**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
+
+**Verification limits:** Computed 215 integral coefficients using PARI/GP orbit enumeration. Rechecked the 30 singletons by the existing C++ code. The BSD input is needed for the interpretation as second bits, not for the coefficients. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
