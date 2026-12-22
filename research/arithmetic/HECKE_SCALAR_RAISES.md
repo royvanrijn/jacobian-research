@@ -591,12 +591,12 @@ gives full lengths 52 and 56 and new lengths 44 and 48.
 In each case \(\operatorname{Ann}(\delta_q)\) needs three
 generators. The joint row follows from the proof.
 
-As a constraint on any future computation, if the full length at the joint
-level is \(n\), the two old subspaces have dimensions
+The [joint Brandt calculation](HECKE_INTEGRAL_JL.md#the-rank-calculation)
+gives full length \(488\). The two old subspaces have dimensions
 \(2\cdot56\) and \(2\cdot52\), with intersection of dimension
 \(4\cdot4\) from the translates of the base block. Thus the
-simultaneously new length is \(n-200\). We have not measured \(n\)
-or run modular symbols at the joint level.
+simultaneously new length is \(488-200=288\). At discriminant
+\(41\cdot61\) the Shimura lattice has multiplicity eight.
 
 ## The polarisation on the 431 system
 

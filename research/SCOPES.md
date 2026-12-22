@@ -101539,6 +101539,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The proof uses the signed invariants and trace argument in (10) directly, without the higher distribution estimate. The rational descents and quadratic twist identity were checked internally. No independent review.
 
+### ARITH-HECKE-JL-MULTIPLICITY
+
+[Residual multiplicity on Shimura Jacobians at two](arithmetic/HECKE_INTEGRAL_JL.md)
+
+**Exact scope:** For a prime conductor at least five with transvection inertia, trivial dyadic restriction and both scalar-raising base inputs, transfer across trace-zero primes at least five inserts the four-column cokernel at each transferred prime. With s transferred scalar primes, Shimura multiplicity is 2^(1+s) and type is 3^(1+s). At 431 this is unbounded on even products of split primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by alternating the Ribet sequence and the common definite character group. Integral steps include the action at remaining flags and saturation after the parameter cut. No independent review.
+
+### ARITH-HECKE-JL-EXPONENTS
+
+[Congruence exponents and the inertia cost of transfer](arithmetic/HECKE_INTEGRAL_JL.md)
+
+**Exact scope:** With all added primes transferred, projector exponents agree on the Shimura, modular optimal and embedded lattices and the new order. At a single split eigenpoint the full to new denominator drop is the sum of the inertia depths. For elliptic optimal factors this compares two-adic polarisation degrees. Sign groups are given by (6).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by faithful reduction of the coefficient modules and product inertia ideal. No claim about individual higher-dimensional kernel orders from exponents alone. No independent review.
+
+### ARITH-HECKE-JL-COMPONENTS
+
+[Local component groups and the simultaneous-new polarisation length](arithmetic/HECKE_INTEGRAL_JL.md)
+
+**Exact scope:** On the transferred packet the geometric component group at an added discriminant prime q is the cokernel of the two by two matrix with diagonal q+1 and off-diagonal T_q on the lower Shimura coefficient lattice. The modular polarisation length is twice the sum of these component lengths.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using the primitive invariant line and a filtration by local canonical modules. Only lengths are added. No independent review.
+
+### ARITH-HECKE-JL-2501
+
+[The 431 system at discriminant 2501](arithmetic/HECKE_INTEGRAL_JL.md)
+
+**Exact scope:** At discriminant 41 times 61 and level 431 the binary Hecke order has rank 288 and type 27, Tate rank 576 and Shimura multiplicity eight against 18 and two on the modular quotients. The coefficient lattice is even unimodular and the component lengths at 41 and 61 are 156 and 155. The sign exponent is four and the simultaneous-new projector denominator in the rank-488 full order is 2^16.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed both definite calculations with Sage and the lower-level polarisation calculation with Python. The lattice identification uses the written comparison, not a second direct Shimura computation. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

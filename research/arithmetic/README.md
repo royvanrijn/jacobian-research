@@ -2802,6 +2802,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Simultaneous exact primary groups on the nonempty twists | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
 | Integral elementary divisors over multiquadratic fields | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
 | Two order-eight classes for one fixed curve over real quadratic fields | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
+| Residual multiplicity on Shimura Jacobians at two | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
+| Congruence exponents and the inertia cost of transfer | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
+| Local component groups and the simultaneous-new polarisation length | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
+| The 431 system at discriminant 2501 | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

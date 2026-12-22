@@ -145809,6 +145809,74 @@
           "scope": "Fix the twist of the first opposite 431 curve by 19417. Over Q(sqrt(19417p)) for every admissible prime of first bit one it has rank zero and full two-primary Sha (Z/8)^2. The parameter primes have density 1/384 among all primes. At p=3593 the field discriminant is 69765281.",
           "proof_type": "written",
           "verification_note": "The proof uses the signed invariants and trace argument in (10) directly, without the higher distribution estimate. The rational descents and quadratic twist identity were checked internally. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-MULTIPLICITY",
+          "title": "Residual multiplicity on Shimura Jacobians at two",
+          "scope": "For a prime conductor at least five with transvection inertia, trivial dyadic restriction and both scalar-raising base inputs, transfer across trace-zero primes at least five inserts the four-column cokernel at each transferred prime. With s transferred scalar primes, Shimura multiplicity is 2^(1+s) and type is 3^(1+s). At 431 this is unbounded on even products of split primes.",
+          "proof_type": "written",
+          "verification_note": "Internal proof by alternating the Ribet sequence and the common definite character group. Integral steps include the action at remaining flags and saturation after the parameter cut. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-EXPONENTS",
+          "title": "Congruence exponents and the inertia cost of transfer",
+          "scope": "With all added primes transferred, projector exponents agree on the Shimura, modular optimal and embedded lattices and the new order. At a single split eigenpoint the full to new denominator drop is the sum of the inertia depths. For elliptic optimal factors this compares two-adic polarisation degrees. Sign groups are given by (6).",
+          "proof_type": "written",
+          "verification_note": "Written proof by faithful reduction of the coefficient modules and product inertia ideal. No claim about individual higher-dimensional kernel orders from exponents alone. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-COMPONENTS",
+          "title": "Local component groups and the simultaneous-new polarisation length",
+          "scope": "On the transferred packet the geometric component group at an added discriminant prime q is the cokernel of the two by two matrix with diagonal q+1 and off-diagonal T_q on the lower Shimura coefficient lattice. The modular polarisation length is twice the sum of these component lengths.",
+          "proof_type": "written",
+          "verification_note": "Written proof using the primitive invariant line and a filtration by local canonical modules. Only lengths are added. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-JL-2501",
+          "title": "The 431 system at discriminant 2501",
+          "scope": "At discriminant 41 times 61 and level 431 the binary Hecke order has rank 288 and type 27, Tate rank 576 and Shimura multiplicity eight against 18 and two on the modular quotients. The coefficient lattice is even unimodular and the component lengths at 41 and 61 are 156 and 155. The sign exponent is four and the simultaneous-new projector denominator in the rank-488 full order is 2^16.",
+          "proof_type": "written",
+          "verification_note": "Replayed both definite calculations with Sage and the lower-level polarisation calculation with Python. The lattice identification uses the written comparison, not a second direct Shimura computation. No independent review."
         }
       ],
       "open_questions": [
@@ -462505,6 +462573,105 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-JL-2501",
+        "title": "Hecke actions on simultaneous 41 and 61 flags",
+        "scope": "Exact two-flag Brandt calculation at definite discriminant 431. Tests local ranks 488 and 288, Hilbert functions, order types 3 and 27 and sign product rank 72. This does not compute the Shimura lattice by reduction of the modular quotient.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_integral_jl.py",
+            "sha256": "c1f0a414b5d15cca268a1342e16e03e9c82118391bb1f36c9ab6c8c029e44958",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/integral_jl.cpp",
+            "sha256": "19f4c4c84ff55ca461465b0fbda4fe2e63c69da5648e7cf0371c5f9268b8896d",
+            "locator": "T3+1 inverse images"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_raised_brandt.py",
+            "sha256": "e5450c5e09d41c786320d563f37735bf26a6450389357effd485ea6265221603",
+            "locator": "O, ideals and hom"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-JL-COMPONENTS",
+        "title": "Definite checks of the local component matrices",
+        "scope": "Lower definite lattices of discriminants 41 and 61 with level 431. Tests tops and socles four and 32-bit Smith exponents through 12 for the geometric component groups in (7).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_jl_components.py",
+            "sha256": "215896b3a7d6cf30091bd35f117ce195e31e13f7edc62611a19ef256427d330f",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+            "sha256": "c744b340737865c2f3764518d1edae6795e777629db65e9a4bccc4906786e268",
+            "locator": "lift, restriction, bits and smith"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py",
+            "sha256": "ca5ec7b1cabc318c9928ae0c7b2cf2bd1ebed00ee4fd7815840f79621674f115",
+            "locator": "echelon, divide, primary and apply"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py",
+            "sha256": "935b0c0a92ba32f8aa77eff0fbf22cf4c9ad8a5c9af145a3e82ba17dbfadf6f5",
+            "locator": "Imported by the polarisation checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py",
+            "sha256": "2816a0dbb944634591ce93f9175620dac8063fd9c90d3d1cfd740525cab3b7b6",
+            "locator": "Imported by the polarisation checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-JL-CHARACTER-GROUPS",
+        "title": "Character lattices in integral Jacquet–Langlands transfer",
+        "scope": "Rational Jacquet–Langlands and Jacobian isogeny, semistable character quotient via orthogonality, monodromy component sequence, Ribet character sequence and definite divisor description with stabiliser weights. Kohel gives good operators. The remaining flag actions and saturated scalar cokernel are treated in the internal argument.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/kohel-hecke-module-structure.pdf",
+            "sha256": "65a1fe6127ad0c0ff5caf951b85aa1c50562fc02c8487212c73ac2da36418487",
+            "locator": "Sections 3 and 4, Theorems 4.1 to 4.3"
+          },
+          {
+            "path": "arithmetic/sources/grothendieck-sga7-ix-2-toric-part.html",
+            "sha256": "5ca921c7d89e8f533f8dfef7d6ddd81cd8a887bb0673c1b01793b7f9a9bea3eb",
+            "locator": "Exposé IX, 2.4"
+          },
+          {
+            "path": "arithmetic/sources/hamidi-d-new-modular-shimura-degree-2607.23244v1.pdf",
+            "sha256": "960fc0429bcba4b0c91126b1d560b2f6c1951f32f919fe862421f0555c9f201b",
+            "locator": "Section 2, Jacquet–Langlands isogeny (1)"
+          },
+          {
+            "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+            "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+            "locator": "Orders and character groups, Changing the discriminant, SGA 7 IX §9.2 and Helm Theorem 5.4"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -720028,7 +720195,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "8b906ccfb57c6eed73f5ad4055d1e0db75da16507b57a971f3b8be902a00047b",
+          "sha256": "49fd2e9fb1676542b47deb1f29df999385b681a1ce5d293dc261b26ee279d303",
           "locator": "Theorem (Type under scalar level raising)."
         }
       },
@@ -720564,7 +720731,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "8b906ccfb57c6eed73f5ad4055d1e0db75da16507b57a971f3b8be902a00047b",
+          "sha256": "49fd2e9fb1676542b47deb1f29df999385b681a1ce5d293dc261b26ee279d303",
           "locator": "Theorem (Multiplicity in simultaneous-new optimal quotients)."
         }
       },
@@ -720585,7 +720752,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "8b906ccfb57c6eed73f5ad4055d1e0db75da16507b57a971f3b8be902a00047b",
+          "sha256": "49fd2e9fb1676542b47deb1f29df999385b681a1ce5d293dc261b26ee279d303",
           "locator": "Proposition (The three local polarisation kernels)."
         }
       },
@@ -721330,6 +721497,78 @@
           "path": "arithmetic/HECKE_PAIRING_CUBES.md",
           "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
           "locator": "Corollary (A pair of order-eight classes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-JL-MULTIPLICITY",
+        "premises": [
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+          "EXT-HECKE-JL-CHARACTER-GROUPS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-JL-MULTIPLICITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+          "locator": "Theorem (Integral transfer at two)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-JL-EXPONENTS",
+        "premises": [
+          "ARITH-HECKE-JL-MULTIPLICITY",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
+        ],
+        "conclusion": "ARITH-HECKE-JL-EXPONENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+          "locator": "Theorem (Transfer of congruence exponents)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-JL-COMPONENTS",
+        "premises": [
+          "ARITH-HECKE-JL-MULTIPLICITY",
+          "ARITH-HECKE-JL-EXPONENTS",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+          "EXT-HECKE-JL-CHARACTER-GROUPS"
+        ],
+        "conclusion": "ARITH-HECKE-JL-COMPONENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+          "locator": "Theorem (Component groups and the total congruence length)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-JL-2501",
+        "premises": [
+          "ARITH-HECKE-JL-MULTIPLICITY",
+          "ARITH-HECKE-JL-EXPONENTS",
+          "ARITH-HECKE-JL-COMPONENTS",
+          "SRC-HECKE-JL-COMPONENTS",
+          "ARITH-HECKE-SCALAR-POLARISATION",
+          "EXT-HECKE-431-BRANDT",
+          "SRC-HECKE-JL-2501",
+          "EXT-HECKE-JL-CHARACTER-GROUPS"
+        ],
+        "conclusion": "ARITH-HECKE-JL-2501",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+          "locator": "Proposition (The packet at discriminant 2501)."
         }
       }
     ],
@@ -750622,6 +750861,15 @@
               "nodes": [
                 "EXT-HEEGNER-D43-D67-D163-CLASSICAL-HECKE-INPUTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Orders and character groups, rational transfer",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -759838,6 +760086,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-431-BRANDT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "The rank calculation, mass formula Theorem 25.1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-JL-2501"
               ]
             }
           ],
@@ -802640,6 +802896,23 @@
               "nodes": [
                 "ARITH-ABC-FREY-TORIC-GLOBAL-PERIODS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Orders and character groups, §4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Component groups and the modular polarisation length, comparison with §6.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-JL-COMPONENTS"
+              ]
             }
           ]
         },
@@ -805432,6 +805705,17 @@
                 "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
                 "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Changing the discriminant and The two pairings, §§3 and 4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY",
+                "ARITH-HECKE-JL-COMPONENTS",
+                "ARITH-HECKE-JL-2501"
+              ]
             }
           ]
         },
@@ -805455,6 +805739,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-ABC-FREY-TAME-OLD-TRACE-ANNIHILATOR"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Changing the discriminant, Theorems 4.7 and 4.10",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY"
               ]
             }
           ]
@@ -808748,6 +809041,23 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-ABC-FREY-CLASSICAL-D-NEW-CONGRUENCE-MINORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Orders and character groups, §2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Faithfulness through the cut, comparison with Theorems A and B",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-JL-EXPONENTS"
               ]
             }
           ]
@@ -813404,7 +813714,8 @@
             "https://grothendiecksga.com/read/sga7/fr/9-2.html",
             "https://link.springer.com/book/10.1007/BFb0068688",
             "https://grothendiecksga.com/read/sga7/fr/9-3.html",
-            "https://doi.org/10.1007/BFb0068688"
+            "https://doi.org/10.1007/BFb0068688",
+            "https://grothendiecksga.com/read/sga7/en/9-9.html"
           ],
           "local_sources": [
             {
@@ -813448,6 +813759,17 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-SEMISTABLE-NEWFORMS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Orders and character groups and The two pairings, IX §§2 and 9.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY",
+                "ARITH-HECKE-JL-COMPONENTS",
+                "ARITH-HECKE-JL-2501"
               ]
             }
           ]
@@ -835574,6 +835896,14 @@
               "nodes": [
                 "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Changing the discriminant",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-JL-MULTIPLICITY"
+              ]
             }
           ]
         },
@@ -835873,6 +836203,33 @@
               "nodes": [
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-HELM-CHARACTERS",
+          "title": "On maps between modular Jacobians and Jacobians of Shimura curves",
+          "citation": "David Helm, arXiv:math/0401265v1, Theorem 5.4 and §10.",
+          "identifiers": {
+            "arxiv": "math/0401265"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0401265"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Theorem 5.4 gives the integral equivariant character sequence. Only the sequence and the discussion of level structures are used, not a multiplicity theorem at two.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+              "locator": "Changing the discriminant, odd step",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-JL-CHARACTER-GROUPS",
+                "ARITH-HECKE-JL-MULTIPLICITY"
               ]
             }
           ]
@@ -1158325,7 +1158682,7 @@
         },
         {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "8b906ccfb57c6eed73f5ad4055d1e0db75da16507b57a971f3b8be902a00047b",
+          "sha256": "49fd2e9fb1676542b47deb1f29df999385b681a1ce5d293dc261b26ee279d303",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SCALAR-RAISES",
@@ -1160568,6 +1160925,109 @@
               "title": "Corollary (A pair of order-eight classes).",
               "nodes": [
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_jl_components.py",
+          "sha256": "215896b3a7d6cf30091bd35f117ce195e31e13f7edc62611a19ef256427d330f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-COMPONENTS",
+            "SRC-HECKE-SCALAR-POLARISATION"
+          ],
+          "gaps": [],
+          "explanation": "Lower definite lattices of discriminants 41 and 61 with level 431. Tests tops and socles four and 32-bit Smith exponents through 12 for the geometric component groups in (7).",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_integral_jl.py",
+          "sha256": "c1f0a414b5d15cca268a1342e16e03e9c82118391bb1f36c9ab6c8c029e44958",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-2501",
+            "SRC-HECKE-431-BRANDT"
+          ],
+          "gaps": [],
+          "explanation": "Exact two-flag Brandt calculation at definite discriminant 431. Tests local ranks 488 and 288, Hilbert functions, order types 3 and 27 and sign product rank 72. This does not compute the Shimura lattice by reduction of the modular quotient.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/integral_jl.cpp",
+          "sha256": "19f4c4c84ff55ca461465b0fbda4fe2e63c69da5648e7cf0371c5f9268b8896d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-JL-2501"
+          ],
+          "gaps": [],
+          "explanation": "Exact two-flag Brandt calculation at definite discriminant 431. Tests local ranks 488 and 288, Hilbert functions, order types 3 and 27 and sign product rank 72. This does not compute the Shimura lattice by reduction of the modular quotient.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_INTEGRAL_JL.md",
+          "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-JL-MULTIPLICITY",
+            "ARITH-HECKE-JL-EXPONENTS",
+            "ARITH-HECKE-JL-COMPONENTS",
+            "ARITH-HECKE-JL-2501"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+            "EXT-HECKE-JL-CHARACTER-GROUPS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "SRC-HECKE-JL-COMPONENTS",
+            "ARITH-HECKE-SCALAR-POLARISATION",
+            "EXT-HECKE-431-BRANDT",
+            "SRC-HECKE-JL-2501"
+          ],
+          "gaps": [],
+          "explanation": "Integral Jacquet–Langlands with a ramified prime fixed. Character quotients, three different lattices, projector denominators and the discriminant 2501 packet.",
+          "statements": [
+            {
+              "locator": "Theorem (Integral transfer at two).",
+              "kind": "theorem",
+              "line": 44,
+              "title": "Theorem (Integral transfer at two).",
+              "nodes": [
+                "ARITH-HECKE-JL-MULTIPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Transfer of congruence exponents).",
+              "kind": "theorem",
+              "line": 246,
+              "title": "Theorem (Transfer of congruence exponents).",
+              "nodes": [
+                "ARITH-HECKE-JL-EXPONENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Component groups and the total congruence length).",
+              "kind": "theorem",
+              "line": 382,
+              "title": "Theorem (Component groups and the total congruence length).",
+              "nodes": [
+                "ARITH-HECKE-JL-COMPONENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The packet at discriminant 2501).",
+              "kind": "proposition",
+              "line": 496,
+              "title": "Proposition (The packet at discriminant 2501).",
+              "nodes": [
+                "ARITH-HECKE-JL-2501"
               ],
               "mapping_kind": "exact-statement"
             }
