@@ -2915,6 +2915,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A second-pairing test for the lowest count bit at every height | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
 | Distinct exact-eight twists and occurrences counted by conductor | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
 | The odd binomial law for exact eight counts on six-spaces | Internal result | proved | [Source](HECKE_EIGHT_COUNT.md) |
+| Simultaneous exact eight groups for two fixed multipliers | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
+| Joint second pairing on two marked prime faces | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
+| A four-way dependence among exact eight counts at the same subproduct | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
+| Joint fluctuations of all four exact-eight face counts | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
+| The polar bit at 19417 and 2393 under rank-zero BSD | Internal result | conditional | [Source](HECKE_TWO_MARKS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

@@ -148906,6 +148906,136 @@
               "locator": "Corollary (Odd binomial counts)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "artifact_hash": "sha256:d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWO_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_two_marks.py"
+          ],
+          "id": "ARITH-HECKE-TWO-MARKS-FIXED",
+          "title": "Simultaneous exact eight groups for two fixed multipliers",
+          "scope": "For any distinct first-zero admissible marks a,b on the 431 opposite plane and a common product of 3 to C log log X other such primes, the outcomes exact (4,4), exact (8,8), and survival to 16 have joint limiting law (1/2,1/4,1/4) squared. The law holds empirically in a growing cube. With all four fixed translations the second bits have one sum constraint and available third bits are jointly fair in the limit. The sum of four available third bits is a fixed first reading on the double restriction. Two moving primes give the mixed third event with frequency 1/8 without an orientation claim.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written product and private-position argument using the mixed difference and original denominator. The checks concern the model and the separate arithmetic eligibility inputs. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+              "locator": "Theorem (Simultaneous stopping at two fixed marks)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "artifact_hash": "sha256:d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWO_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_two_marks.py"
+          ],
+          "id": "ARITH-HECKE-TWO-MARKS-TABLES",
+          "title": "Joint second pairing on two marked prime faces",
+          "scope": "For uniform marks sampled with the k unmarked primes in first-zero product order, two different nonempty translations have one common uniform polar matrix and independent linear terms in averaged total variation with marks revealed. The proof covers invertible combinations of s marks below (1-epsilon) log_2 k and gives the leading cutoff when the small-prime set is also revealed and k/log log X is bounded below.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written simultaneous row replacement and injection bound, with enumerated face identities. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+              "locator": "Theorem (Two marked tables)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "artifact_hash": "sha256:d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWO_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_two_marks.py"
+          ],
+          "id": "ARITH-HECKE-TWO-MARKS-FOUR",
+          "title": "A four-way dependence among exact eight counts at the same subproduct",
+          "scope": "For two random marks in one growing 431 first-zero sample, the four second bits empirically have just their prescribed sum constraint. On the surviving faces the third bits are jointly fair in the limit. The simultaneous four-exact-eight proportion is 1/128 or zero according to the polar bit of the marks.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written sign test on pairs of subproducts. The finite control checks the mixed triple with both marks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+              "locator": "Corollary (A four-way dependence)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "artifact_hash": "sha256:d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_TWO_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_two_marks.py"
+          ],
+          "id": "ARITH-HECKE-TWO-MARKS-COUNTS",
+          "title": "Joint fluctuations of all four exact-eight face counts",
+          "scope": "In the two random mark sample, the four normalized counts have the discrete shifts and independent Gaussian corrections in (5), along each parity of the number of unmarked primes. Their common radical forces the sum relation among the four restriction vectors. Averaged conditional on numerical marks.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written basis change on unmarked coordinates, quadratic sign and weighted moment argument. Finite tests only concern algebra. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+              "locator": "Theorem (Joint fluctuations at two marks)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "artifact_hash": "sha256:d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_TWO_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_two_marks.py"
+          ],
+          "id": "ARITH-HECKE-TWO-MARKS-PAIR",
+          "title": "The polar bit at 19417 and 2393 under rank-zero BSD",
+          "scope": "The exact ternary coefficients at the two marks and their product are 120, 0 and 168. Under (BSD0) for these twists the polar bit is zero, giving limiting four-way frequency 1/128. No BSD premise is used in the distribution theorems.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Sage, PARI/GP and the existing integral C++ enumerator with --theta. The central-ratio proof extends to the fundamental product discriminant. The numerical bit assignment requires the separate rank-zero leading-term input. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+              "locator": "Corollary (Conditional four-way frequency at 19417 and 2393)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -466760,6 +466890,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-TWO-MARKS",
+        "title": "Two-mark face identities and finite sign checks",
+        "scope": "Enumerates the 32,768 binary quadratic tables in five variables and all pairs of translated tables. Checks the inertia and indicator identities, 106 private-coordinate tests, the four-way dependence and quadratic sign means through symplectic dimension six. Optional --theta checks the two marks and their product, including exact coefficients 120, 0 and 168. No prime sampling or proof of limits.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+            "sha256": "d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -727729,6 +727877,112 @@
           "sha256": "0060e41fd5f9c111a918bb900f6372bc786ffaa49c721c875c0079981966e878",
           "locator": "Corollary (Odd binomial counts)."
         }
+      },
+      {
+        "id": "RULE-HECKE-TWO-MARKS-FIXED",
+        "premises": [
+          "ARITH-HECKE-PRIME-LABELS",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "SRC-HECKE-TWO-MARKS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-MARKS-FIXED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "locator": "Theorem (Simultaneous stopping at two fixed marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-MARKS-TABLES",
+        "premises": [
+          "ARITH-HECKE-SELMER-MARKED-FACE",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "SRC-HECKE-TWO-MARKS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-MARKS-TABLES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "locator": "Theorem (Two marked tables)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-MARKS-FOUR",
+        "premises": [
+          "ARITH-HECKE-TWO-MARKS-TABLES",
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "SRC-HECKE-TWO-MARKS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-MARKS-FOUR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "locator": "Corollary (A four-way dependence)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-MARKS-COUNTS",
+        "premises": [
+          "ARITH-HECKE-TWO-MARKS-TABLES",
+          "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "SRC-HECKE-TWO-MARKS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-MARKS-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "locator": "Theorem (Joint fluctuations at two marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWO-MARKS-PAIR",
+        "premises": [
+          "ARITH-HECKE-TWO-MARKS-FIXED",
+          "ARITH-HECKE-PRIME-THETA-RATIO",
+          "ARITH-HECKE-PRIME-PAIRING",
+          "SRC-HECKE-PRIME-THETA",
+          "SRC-HECKE-TWO-MARKS"
+        ],
+        "conclusion": "ARITH-HECKE-TWO-MARKS-PAIR",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "locator": "Corollary (Conditional four-way frequency at 19417 and 2393)."
+        },
+        "assumptions": [
+          "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -841529,6 +841783,14 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-SHUFFLED-SPIN"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_TWO_MARKS.md",
+              "locator": "Why the product of two third signs needs only two moving primes, local triviality hypothesis of Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-FIXED"
               ]
             }
           ],
@@ -1173607,6 +1173869,108 @@
               "title": "Corollary (Odd binomial counts).",
               "nodes": [
                 "ARITH-HECKE-EIGHT-ODD"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_two_marks.py",
+          "sha256": "d955b38307c96eb2d5cebfc6910105e5f21c35b8dbf7872428a348e809b1671d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-TWO-MARKS"
+          ],
+          "gaps": [],
+          "explanation": "Enumerates the 32,768 binary quadratic tables in five variables and all pairs of translated tables. Checks the inertia and indicator identities, 106 private-coordinate tests, the four-way dependence and quadratic sign means through symplectic dimension six. Optional --theta checks the two marks and their product, including exact coefficients 120, 0 and 168. No prime sampling or proof of limits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_TWO_MARKS.md",
+          "sha256": "c411447beb3bd49ba176a0f17b6ff5cf32ef64014ded7d25f890e80fb71e38b2",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-TWO-MARKS-FIXED",
+            "ARITH-HECKE-TWO-MARKS-TABLES",
+            "ARITH-HECKE-TWO-MARKS-FOUR",
+            "ARITH-HECKE-TWO-MARKS-COUNTS",
+            "ARITH-HECKE-TWO-MARKS-PAIR"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PRIME-LABELS",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-EIGHT-COUNT",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-SIXTEEN-JOINT",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "SRC-HECKE-TWO-MARKS",
+            "ARITH-HECKE-SELMER-MARKED-FACE",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "ARITH-HECKE-EIGHT-MOMENTS",
+            "ARITH-HECKE-SELMER-SPARSE-BASIS",
+            "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+            "ARITH-HECKE-PRIME-THETA-RATIO",
+            "SRC-HECKE-PRIME-THETA",
+            "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
+          ],
+          "gaps": [],
+          "explanation": "Two 431 twists on the same subproduct. Fixed multipliers give a simultaneous stopping law. Uniformly selected marks give one shared polar matrix, a parity test on four faces and a joint count law.",
+          "statements": [
+            {
+              "locator": "Theorem (Simultaneous stopping at two fixed marks).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (Simultaneous stopping at two fixed marks).",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-FIXED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two marked tables).",
+              "kind": "theorem",
+              "line": 293,
+              "title": "Theorem (Two marked tables).",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-TABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A four-way dependence).",
+              "kind": "corollary",
+              "line": 411,
+              "title": "Corollary (A four-way dependence).",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Joint fluctuations at two marks).",
+              "kind": "theorem",
+              "line": 470,
+              "title": "Theorem (Joint fluctuations at two marks).",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Conditional four-way frequency at 19417 and 2393).",
+              "kind": "corollary",
+              "line": 600,
+              "title": "Corollary (Conditional four-way frequency at 19417 and 2393).",
+              "nodes": [
+                "ARITH-HECKE-TWO-MARKS-PAIR"
               ],
               "mapping_kind": "exact-statement"
             }

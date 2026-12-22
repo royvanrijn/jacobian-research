@@ -103135,6 +103135,78 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written dual polynomial dimension and two-space variance argument. All linear shifts of the symplectic control have the asserted restriction ranks. No independent review or formal verification.
 
+### ARITH-HECKE-TWO-MARKS-FIXED
+
+[Simultaneous exact eight groups for two fixed multipliers](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** For any distinct first-zero admissible marks a,b on the 431 opposite plane and a common product of 3 to C log log X other such primes, the outcomes exact (4,4), exact (8,8), and survival to 16 have joint limiting law (1/2,1/4,1/4) squared. The law holds empirically in a growing cube. With all four fixed translations the second bits have one sum constraint and available third bits are jointly fair in the limit. The sum of four available third bits is a fixed first reading on the double restriction. Two moving primes give the mixed third event with frequency 1/8 without an orientation claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written product and private-position argument using the mixed difference and original denominator. The checks concern the model and the separate arithmetic eligibility inputs. No independent review or formal verification.
+
+### ARITH-HECKE-TWO-MARKS-TABLES
+
+[Joint second pairing on two marked prime faces](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** For uniform marks sampled with the k unmarked primes in first-zero product order, two different nonempty translations have one common uniform polar matrix and independent linear terms in averaged total variation with marks revealed. The proof covers invertible combinations of s marks below (1-epsilon) log_2 k and gives the leading cutoff when the small-prime set is also revealed and k/log log X is bounded below.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written simultaneous row replacement and injection bound, with enumerated face identities. No independent review or formal verification.
+
+### ARITH-HECKE-TWO-MARKS-FOUR
+
+[A four-way dependence among exact eight counts at the same subproduct](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** For two random marks in one growing 431 first-zero sample, the four second bits empirically have just their prescribed sum constraint. On the surviving faces the third bits are jointly fair in the limit. The simultaneous four-exact-eight proportion is 1/128 or zero according to the polar bit of the marks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written sign test on pairs of subproducts. The finite control checks the mixed triple with both marks. No independent review or formal verification.
+
+### ARITH-HECKE-TWO-MARKS-COUNTS
+
+[Joint fluctuations of all four exact-eight face counts](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** In the two random mark sample, the four normalized counts have the discrete shifts and independent Gaussian corrections in (5), along each parity of the number of unmarked primes. Their common radical forces the sum relation among the four restriction vectors. Averaged conditional on numerical marks.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written basis change on unmarked coordinates, quadratic sign and weighted moment argument. Finite tests only concern algebra. No independent review or formal verification.
+
+### ARITH-HECKE-TWO-MARKS-PAIR
+
+[The polar bit at 19417 and 2393 under rank-zero BSD](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** The exact ternary coefficients at the two marks and their product are 120, 0 and 168. Under (BSD0) for these twists the polar bit is zero, giving limiting four-way frequency 1/128. No BSD premise is used in the distribution theorems.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+
+**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
+
+**Verification limits:** Sage, PARI/GP and the existing integral C++ enumerator with --theta. The central-ratio proof extends to the fundamental product discriminant. The numerical bit assignment requires the separate rank-zero leading-term input. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
