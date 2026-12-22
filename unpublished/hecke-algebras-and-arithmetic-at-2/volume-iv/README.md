@@ -4,7 +4,7 @@
 
 Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational two-Selmer group is zero.
 
-For the exponent theorem, read Chapters 1–3, 5 and 10–12. For the two fields in the introduction, follow 19417 from Chapter 4 through Chapters 11 and 13. Chapter 14 doubles the same torsor. Chapter 15 returns to the untwisted curve of conductor 431. For individual prime twists, read Chapters 4, 7 and 8. The latter distribution uses a short character sum hypothesis. The exponent theorem does not require that estimate.
+For the exponent theorem, read Chapters 1–3, 5 and 10–12. For the two fields in the introduction, follow 19417 from Chapter 4 through Chapters 11 and 13. Chapter 14 counts the possible groups for fixed blocks of primes. Chapter 15 doubles the torsor at 19417. Chapter 16 returns to the untwisted curve of conductor 431. For individual prime twists, read Chapters 4, 7 and 8. The latter distribution uses a short character sum hypothesis. The exponent theorem does not require that estimate.
 
 Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use.
 
@@ -28,8 +28,9 @@ Volume III supplies the graph construction, the squarefree level results and the
 - [11. Unbounded exponent with fixed rational groups](equal-four.tex)
 - [12. Sharp exponent bounds and Galois actions](actions.tex)
 - [13. What all proper subfields miss](subfields.tex)
-- [14. One genus-one curve in a tower of fields](brauer.tex)
-- [15. Maximal exponent with trivial rational Selmer groups](paths.tex)
+- [14. The distribution of exponents with fixed rational groups](distribution.tex)
+- [15. One genus-one curve in a tower of fields](brauer.tex)
+- [16. Maximal exponent with trivial rational Selmer groups](paths.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
 ## Proof sources
@@ -48,6 +49,7 @@ Volume III supplies the graph construction, the squarefree level results and the
 - [The largest exponent over a totally real multiquadratic field](../../../research/arithmetic/HECKE_SHA_EXPONENT.md)
 
 - [Two full fields above the same proper-subfield diagram](../../../research/arithmetic/HECKE_PROPER_SUBFIELDS.md)
+- [Conditional distributions and the sharp exponent](../../../research/arithmetic/HECKE_EQUAL_FOUR_LAW.md)
 - [One genus-one curve and two towers](../../../research/arithmetic/HECKE_BRAUER_TOWER.md)
 - [Paired primes and elementary divisors in degree eight](../../../research/arithmetic/HECKE_PAIRED_PATHS.md)
 
@@ -57,7 +59,7 @@ Volume III supplies the graph construction, the squarefree level results and the
 
 ## Review
 
-The proper-subfield check evaluates formal modules in ranks two through five. The Brauer calculation verifies the quartic and all 31 nonempty products through degree 32. The paired-prime calculation verifies four sextic readings, both graph families through six pairs and the finite doubling calculation on 2825 subspaces. The prime selections and infinite tower arguments require mathematical review.
+The proper-subfield check evaluates formal modules in ranks two through five. The Brauer calculation verifies the quartic and all 31 nonempty products through degree 32. The paired-prime calculation verifies four sextic readings, both graph families through six pairs and the finite doubling calculation on 2825 subspaces. The distribution calculation tests Smith forms and tensor identities on finite inputs. The prime selections, the order of limits in the exponent law and the infinite tower arguments require mathematical review.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 

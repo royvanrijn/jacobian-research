@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2525 cited resources; 880 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2525 cited resources; 881 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2021,7 +2021,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Polynomial scales for failures of a directed Collatz test](https://rstation.ai/problems/collatz/papers/348) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-COLLATZ-PAIRED-RETURN-COUNT, ARITH-COLLATZ-PAIRED-TARGET-CLASSES, ARITH-COLLATZ-SEPARATED-WINDOWS |
 | [Polynomial solutions of the Monge–Ampère equation in four variables: affine directions and the Legendre transform](https://arxiv.org/pdf/2611.37416) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
 | [Polynomials f(X,Y,Z) of low LND-degree](https://aix1.uottawa.ca/~ddaigle/articles/lndeg.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HOPF-LND-EXACT-EVENTUAL-ORBIT-DEGREE, HOPF-LND-KERNEL-AND-LAST-DERIVATIVE |
-| [Polynomials meeting Ax’s bound](https://doi.org/10.4064/aa8405-7-2016) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-CUBE-FLUCTUATIONS |
+| [Polynomials meeting Ax’s bound](https://doi.org/10.4064/aa8405-7-2016) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-CUBE-FLUCTUATIONS |
 | [Polynomials represented by norm forms via the beta sieve](https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/polynomials-represented-by-norm-forms-via-the-beta-sieve/967CC74D681A1832C0AA219B4DF1A6CB) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-M12-NORM-FORM-APPLICABILITY-LIMITS |
 | [Polynomials represented by norm forms via the beta sieve](https://doi.org/10.1017/S1474748025000076) | paper | source_read | [arithmetic/sources/shute-norm-polynomials-beta-sieve-2025.pdf](arithmetic/sources/shute-norm-polynomials-beta-sieve-2025.pdf) :: Definition(1.3), Theorem1.1 and following optimisation remark; T(G)<1/2 barrier. Actual conclusion concerns rational points | 1 uses; ARITH-ERDOS675-NORM-FIELD-BARRIER, EXT-ERDOS675-SHUTE-NORM-SIEVE |
 | [Polynomials vanishing on Cartesian products: The Elekes–Szabó Theorem revisited](https://arxiv.org/pdf/1504.05012) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-COHERENT-NORM-CUBE-CLASS-COMPLETIONS |

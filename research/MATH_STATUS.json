@@ -147874,6 +147874,11 @@
               "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
               "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
               "locator": "Lemma (Two relaxed primes)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+              "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+              "locator": "lem:relaxedmatrix"
             }
           ]
         },
@@ -147898,6 +147903,11 @@
               "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
               "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
               "locator": "Theorem (Conditional pair and triple law)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+              "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+              "locator": "th:pairtriplelaw"
             }
           ]
         },
@@ -147922,6 +147932,11 @@
               "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
               "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
               "locator": "Theorem (Octic law)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+              "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+              "locator": "th:octiclaw"
             }
           ]
         },
@@ -147946,6 +147961,11 @@
               "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
               "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
               "locator": "Lemma (Random triple partitions)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+              "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+              "locator": "lem:randomtriples"
             }
           ]
         },
@@ -147970,6 +147990,11 @@
               "path": "arithmetic/HECKE_EQUAL_FOUR_LAW.md",
               "sha256": "683792b0370e8617b2065c53cf23253c07311563e4f4840d5e8874b507def1e6",
               "locator": "Theorem (Fluctuations at the sharp bound)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+              "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+              "locator": "th:expfluctuations"
             }
           ]
         }
@@ -842724,6 +842749,14 @@
               "nodes": [
                 "ARITH-HECKE-CUBE-FLUCTUATIONS"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
+              "locator": "bibitem HouAx",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUBE-FLUCTUATIONS"
+              ]
             }
           ]
         }
@@ -843353,8 +843386,8 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
-          "sha256": "f4154f492d4104c7cd36e4303c9616c3d8e40ee7a4d39fc2b6e291de546f9b2e",
-          "bibitems": 20
+          "sha256": "ed3b662d67677db1270707ac782cb56d42d6f71862fa31dbce6ef3cc53a44d9e",
+          "bibitems": 21
         }
       ],
       "metadata_sources": [
@@ -1166885,7 +1166918,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "a7e2b98f99735b489136b40095e780af235dfc43b8b524ca2185b58450e2cddd",
+          "sha256": "58d7c12de5849696942ec8e7c324eca6b77b1f3b7d5737dab417ef25780a1603",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166915,7 +1166948,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.pdf",
-          "sha256": "a6bd25381c21f6f03ed77fda84aa211735a5edc72857fc0898ee123f4701072b",
+          "sha256": "3c084bf667f804c43617887412f99b25a4387dc7d5377248b6c350782e9fbc73",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166925,7 +1166958,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.tex",
-          "sha256": "50326218a9db6befdae7f179d3f0eb23081dfff803798a15cf4ea611adcdb416",
+          "sha256": "6a4ddab11d6e00f08d9510c65b57cd1da47ce0b8b42faeaf1040ecd5baf7170e",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1166947,7 +1166980,8 @@
             "ARITH-HECKE-MS-A5-READINGS",
             "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
             "ARITH-HECKE-BRAUER-TOWER",
-            "ARITH-HECKE-SHA-PATH-OCTIC"
+            "ARITH-HECKE-SHA-PATH-OCTIC",
+            "ARITH-HECKE-CUBE-OCTIC-LAW"
           ],
           "dependencies": [
             "ARITH-HECKE-GENUS-TWIST-DIRECTIONS",
@@ -1167010,7 +1167044,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "586af82a74595385811d5771cced2fb5cedd1acc8b569ac110fe1a590eb5a554",
+          "sha256": "1237ecd1af77570312afe56f8048a94a87cdbcce58c2e8d382ab16f034e57cce",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167020,7 +1167054,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "028ad67019ae7457f26bbd886fa9c130a81a828b6e6f9ae7bb302677f67b4d81",
+          "sha256": "5ebe2376555f2f2c91699d6cb82df26939128f5ce48d79a1a26a86f97e3df44f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167030,7 +1167064,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "4cb23cb0c554c26a2e3de387d2aedf55e29f6c1fc555c66f7b64d79576e9ed45",
+          "sha256": "5793de6df21bf703b806e4a7bf19328ec5c6c454858c874fcaf18d9033d8dfa8",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167040,7 +1167074,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/references.tex",
-          "sha256": "cedba3b939320c68eaafeaad6ed27fd3b11c130ccf07ff6334556272b31fe336",
+          "sha256": "b4669d7396e1d237e2a242a36649c37a88f2b8cd03d204599065e6c6041f988c",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167050,7 +1167084,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/replay-commands.txt",
-          "sha256": "d3135aa08ac466b756afc8d21b2b877a8561a0b932b95878ec4be14b26813f21",
+          "sha256": "522fc74a2863db2b3f824cfc7b1addf9ced2a5efb7796b59b227684302dcaf37",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167070,7 +1167104,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "e324985acfc3853c0da3d852a20e5139cc2d8e8162359c42e2830e6f4b26c756",
+          "sha256": "e42b30f88bd89895130c715ad9ab6fd54b7ebfb40dfbfa9e7c5e98bb0ac0fd77",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1168958,7 +1168992,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "49ddf5268ae7ff0c166454a4a737b665825cb2589d635712ee1061411ee1b81a",
+          "sha256": "48f60ae59f4b15a51973a38010ad62758b4da67ddb4f3a9d13b971d47a27c58b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1169031,7 +1169065,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/bibliography.tex",
-          "sha256": "f4154f492d4104c7cd36e4303c9616c3d8e40ee7a4d39fc2b6e291de546f9b2e",
+          "sha256": "ed3b662d67677db1270707ac782cb56d42d6f71862fa31dbce6ef3cc53a44d9e",
           "role": "reference",
           "claims": [
             "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
@@ -1169204,6 +1169238,91 @@
               "title": "Simultaneous prescription",
               "nodes": [
                 "ARITH-HECKE-CUBE-PRIMARY"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+          "sha256": "1a924b53022109017d25665e08149238177f837d92c418a3ab8ad7d3d68f5f23",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-CUBE-CONDITIONAL-LAW",
+            "ARITH-HECKE-CUBE-OCTIC-LAW",
+            "ARITH-HECKE-CUBE-RELAXED-MATRIX",
+            "ARITH-HECKE-CUBE-FLUCTUATIONS",
+            "ARITH-HECKE-CUBE-RANDOM-TRIPLES"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUBE-INTEGRAL-ACTION",
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-GRAPH-SHA",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-CUBE-AUXILIARY-FACES",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
+            "SRC-HECKE-EQUAL-FOUR-LAW",
+            "ARITH-HECKE-CUBE-EQUAL-FOUR"
+          ],
+          "gaps": [],
+          "explanation": "Hecke Algebras and Arithmetic at 2. The distribution of exponents with fixed rational groups. The chapter gives the statements and proofs with the hypotheses of the arithmetic note.",
+          "statements": [
+            {
+              "locator": "th:pairtriplelaw",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Conditional pair and triple law",
+              "nodes": [
+                "ARITH-HECKE-CUBE-CONDITIONAL-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:octiclaw",
+              "kind": "theorem",
+              "line": 49,
+              "title": "Octic law",
+              "nodes": [
+                "ARITH-HECKE-CUBE-OCTIC-LAW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:relaxedmatrix",
+              "kind": "lemma",
+              "line": 77,
+              "title": "Two relaxed primes",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RELAXED-MATRIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:expfluctuations",
+              "kind": "theorem",
+              "line": 566,
+              "title": "Fluctuations at the sharp bound",
+              "nodes": [
+                "ARITH-HECKE-CUBE-FLUCTUATIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "lem:randomtriples",
+              "kind": "lemma",
+              "line": 610,
+              "title": "Random triple partitions",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RANDOM-TRIPLES"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1169426,7 +1169545,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/introduction.tex",
-          "sha256": "f9db7837effc228891b7500ba586a8fd5cb51f5563131a8bd2b8f204a12dbccd",
+          "sha256": "52d140604c509e6df2461e34d7ec0c593ced8f6dce733cd9a6c82a209266e1e6",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1169437,7 +1169556,9 @@
             "ARITH-HECKE-SHA-PATH-TOWER",
             "ARITH-HECKE-BRAUER-ALL-FOUR",
             "ARITH-HECKE-SHA-PATH-OCTIC",
-            "ARITH-HECKE-PRIME-PAIRING"
+            "ARITH-HECKE-PRIME-PAIRING",
+            "ARITH-HECKE-CUBE-OCTIC-LAW",
+            "ARITH-HECKE-CUBE-FLUCTUATIONS"
           ],
           "dependencies": [
             "SRC-HECKE-SQUAREFREE-EIGHT",
@@ -1169570,13 +1169691,14 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
-          "sha256": "ecd69439a5684ebc16eafc8d440b6c4c18785a998fbed803c123aedde4ba8d81",
+          "sha256": "5d8ffa68ef64a4fc76434ee69ea8e211b2a22bf5f792fee8ad8584625a02000d",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
             "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
             "ARITH-HECKE-BRAUER-TOWER",
-            "ARITH-HECKE-SHA-PATH-TOWER"
+            "ARITH-HECKE-SHA-PATH-TOWER",
+            "ARITH-HECKE-CUBE-OCTIC-LAW"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1169585,7 +1169707,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/metadata.json",
-          "sha256": "6d71e154dccbfb7efcc1be4a8c4d67561c0e04bea000024f5aa6928bb67008f0",
+          "sha256": "50e06d76d1787aede5e261f1f18f1ffe14c631252f31f5013fe89503a7e4befb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1170254,7 +1170376,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/volume-iv.pdf",
-          "sha256": "097842f36b44d4311ed626a4d9de3f1fef925a64249d2d9af748aa6b570b1c59",
+          "sha256": "321c7c179049f6830337fc8c596b17746b9e1e8a3950eb795e8156873c0b0e51",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1186393,6 +1186515,20 @@
           "proof_locator": "proof of th:visjac beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/reciprocal.tex:341",
           "routes": [
             "RULE-HECKE-VISIBILITY-JACOBIAN"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+          "locator": "proof of th:octiclaw; reference th:cubediff at line 395",
+          "conclusion": "ARITH-HECKE-CUBE-OCTIC-LAW",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex",
+          "dependency": "ARITH-HECKE-CUBE-RECIPROCITY",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/cubes.tex",
+          "reference": "th:cubediff",
+          "proof_locator": "proof of th:octiclaw beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/distribution.tex:296",
+          "routes": [
+            "RULE-HECKE-CUBE-OCTIC-LAW"
           ]
         }
       ],

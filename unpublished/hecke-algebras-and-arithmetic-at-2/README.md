@@ -11,7 +11,7 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 | [I. Reconstruction and Structure](volume-i.pdf) | 336 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 45 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 111 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 120 | How large can the exponent become if every rational group is fixed? |
+| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 130 | How large can the exponent become if every rational group is fixed? |
 
 ## Following the curve of conductor 431
 
@@ -22,7 +22,7 @@ Start with the two curves in [I.1](01-method/introduction.tex). Their point coun
 | Which point reduces to the identity on each curve? | I.1 §§1, 4–5 and [II §1](volume-ii/connected.tex) |
 | What happens when we add the images of the two points labelled 3? | [II §2 and P4.b](volume-ii/P4.tex) give the missing differential. Follow the same block through §§3–6 to compare multiplicities 2, 8 and 18. |
 | Can a point on one factor give a class of order 32 on the other? | Take 431 · 31 in [III §§4, 9–10](volume-iii/reciprocal.tex). At 431 · 13, [§11](volume-iii/logarithms.tex) asks how the logarithms behave once the rational lines are fixed. |
-| Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through IV §§10–13. [§14](volume-iv/brauer.tex) doubles its torsor and [§15](volume-iv/paths.tex) returns to the untwisted curve. |
+| Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through IV §§10–13. [§14](volume-iv/distribution.tex) counts the groups, [§15](volume-iv/brauer.tex) doubles the torsor and [§16](volume-iv/paths.tex) returns to the untwisted curve. |
 
 ## Release scope
 
@@ -79,7 +79,7 @@ The build checks labels and PDF destinations. The six manuscript units and the i
 
 For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. The second pass repeated lines 4, 23–24, 26–28 and 82, including the resolutions, the mixed cuts and the two Manin index examples. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
 
-The expanded archive adds commands 116–118 for the proper-subfield, Brauer and paired-prime examples. These and command 98 for the visibility example were rerun from the extracted archive. The review findings in III and IV distinguish finite checks from the general arguments.
+The expanded archive adds commands 116–119 for the proper-subfield, Brauer, paired-prime and exponent distribution examples. These and command 98 for the visibility example were rerun from the extracted archive. The review findings in III and IV distinguish finite checks from the general arguments.
 
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The six checklists below contain 34 checks for those entries. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 

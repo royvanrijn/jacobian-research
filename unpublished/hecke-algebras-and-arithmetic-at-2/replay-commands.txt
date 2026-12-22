@@ -116,3 +116,4 @@ OPENBLAS_NUM_THREADS=3 sage -python replay/check_bianchi_marks.py
 python3 replay/check_proper_subfields.py
 python3 replay/check_brauer_tower.py
 python3 replay/check_paired_paths.py
+python3 replay/check_equal_four_law.py
