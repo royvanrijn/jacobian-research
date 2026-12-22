@@ -27,8 +27,21 @@ Volume I, papers 1 and 2, supplies the local equations, the sign lattices and th
 - [Three integral lattices in one Jacquet–Langlands packet](../../../research/arithmetic/HECKE_INTEGRAL_JL.md)
 - [Minimum Jacquet–Langlands isogenies at two](../../../research/arithmetic/HECKE_JL_MINIMA.md)
 
-## Computations and review
+## Computations
 
 [Computational index](../computations-index.pdf) · [Replay package](../computations.zip) · [References](bibliography.tex)
 
-Audit the integral transfer, the component corrections and the six directed minima separately. Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.
+## Review
+
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+- [ ] **05. Audit the four-torsion criterion and recover the marked input at 431.**
+  For the [four-torsion criterion](quotients.tex), check full faithfulness on connected finite flat groups and the dual Bockstein in [P4](P4.tex). Identify the marked quotient or dual inclusion used by the inertia test. Compute the [marked torsion at 431](../../../research/arithmetic/HECKE_PRIME_DEPTH.md#a-four-torsion-test-for-the-manin-index) from [halves](connected.tex) independently of the [integral lattice calculation](../01-method/integral-data.tex).
+- [ ] **17. Verify the connected lattice, multiplier ring and the index at 1319.**
+  In [P4.1–3 and P4.g](P4.tex), check connected saturation, the socle argument for two generators and completion of the endomorphism order. At 1319 verify the integral path basis, the projected lattice modulo four, the local order and both coefficient conditions. Recover the splitting lengths 33 on the order and 70 on cohomology, with primary ranks 2 and 8 respectively. The three larger residue degrees tested for the one-line obstruction leave the unbounded-degree rank test and the realisation of the P4.6 model on a single orbit to investigate. Check the [bound from the other forms](sign-bound.tex) before drawing conclusions about index eight.
+- [ ] **23. Check both projectors and the semistable Manin index argument.**
+  In [the twists at 431 and the family at \(8623q\)](quotients.tex), verify the direction of the quotient inequality in Česnavičius, Proposition 3.15, and identify the dual lattice after projection. Distinguish the twist projector's scalar denominator from the inertia generator used for the new sign. The modular-symbol exponents \((1,1,3,3)\) at 431 and \((2,2,4,4)\) at 3879 do not directly measure the Néron lattice. Check saturation for the new sign, the divided ordinary identity over the rank-three order and that the two surviving embeddings belong to one rational orbit. The argument counts only the specified block at two.
+
+### Further checks
+
+Audit the [integral transfer](transfer.tex), [component corrections](components.tex), [polarisations](polarisation.tex) and [six directed minima](isogenies.tex) separately.

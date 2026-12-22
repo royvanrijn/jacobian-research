@@ -42,8 +42,17 @@ done
 
 ## Review
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. Check the integral comparison without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant. See the [series review record](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
-Check the signed and unsigned lifts separately. For P2, distinguish the lower-entry test on the selected fields from the general lifting argument. For P7, verify the inertia test and the correction at 8699. The integral comparison at 8699 remains open.
+- [ ] **14. Check trace descent and the inertia test at odd primes.**
+  In [P7](P7.tex), verify the tame projector, ordinary quotient, weight-\(p\) trace descent and socle bound, then the determinant test. Check the orientation of local reciprocity in the principal idèle calculations at 1031 and 8699. Reproduce the three plus-symbol cuts and the correction at 8699. The integral comparison there remains open. The Kilford–Wiese dimensions serve only as comparisons.
+- [ ] **19a. Verify the reflection coordinates and the order-eight quotient.**
+  Reconstruct the quotient and the commutator in [the field calculation for both depths](prime-level.tex). The twelve Hilbert symbols test the depth-four criterion only. Check the quartic cochain separately at 10487.
+- [ ] **30. Check the prime-level presentation, flat lift and integral sign projection.**
+  In [B.1, the contact-order theorem and B.2](prime-level.tex), derive both universal top relations, construct the extra flat lift and verify the projection before reduction. Check the signed and unsigned lifts separately. Distinguish the lower-entry tests on selected fields in [P2](P2.tex) from the general lifting argument.
+
+### Further checks
+
+Check [integral comparison](comparison.tex) without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant. At norm 40289 distinguish the Fricke shift on the selected quaternionic module modulo two (rank two) from multiplication on the regular special fibre (rank one).
 
 Build from this directory with `python3 ../build.py --article I` or compile `reconstruction.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

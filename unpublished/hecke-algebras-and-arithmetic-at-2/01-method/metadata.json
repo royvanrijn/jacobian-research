@@ -23,6 +23,9 @@
   },
   "next_steps": [
     "Check the integral comparison without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant.",
+    "Review 14. Check trace descent and the inertia test at odd primes. See README.md#review.",
+    "Review 19a. Verify the reflection coordinates and the order-eight quotient. See README.md#review.",
+    "Review 30. Check the prime-level presentation, flat lift and integral sign projection. See README.md#review.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "Independent of the other papers."

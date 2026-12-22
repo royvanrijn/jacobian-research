@@ -27,12 +27,45 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. Audit saturation for mixed quotients, the four independent characters in the sextic example and the image hypotheses in the descent tests. See the [series review record](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
-At 212651 times 631, check both cases for the linear part of the complementary factor. The bound of 48 leaves the exact length open. The sign-product checks at 5603 and 15947 concern reduction modulo two. The integral elementary divisors and cotangent lengths require their own proofs.
+### Derived operations
 
-In P3.2 check the eigenlattice before reduction and distinguish local Bocksteins from direct degree-two labels. In P3.3 check the real condition, the allowed inertia character and both degree-one cokernel maps. In P3.4 check the tame obstruction pairing, the relative relations over the discrete dyadic base and the comparison of the two loop rings through degree two.
+- [ ] **31a. Check central restriction and transfer on modular group cohomology.**
+  In [P3.1](P3.tex), follow the double-coset operator through pullback, cup product and transfer. Verify compatibility with restriction to the central involution and the change to the effective group.
+- [ ] **13. Check the integral cup product and the precision of the labels.**
+  In [P3.2](P3.tex), verify the coefficient maps and saturation of the eigenlattice before reduction. Check the normal closure in the coinvariants and the precision threshold for degree-one labels local at \(q\). Distinguish a local Bockstein from a direct degree-two label.
+- [ ] **12. Verify the first homotopy bounds and the determinant splitting.**
+  In [P3.3](P3.tex), check the real condition and the homotopy pullback with one allowed tame inertia character. Recompute the two degree-one cokernel functionals and the strict trace-zero count. Verify the splitting over the determinant ring, the integral Bockstein class from the derived dual and the use of the classical quotient on the globally fixed determinant factor. Identify where the splitting depends on choices and where the finite conditions are assumed discrete.
+- [ ] **01a. Check the tame obstruction and the two loop rings.**
+  In [P3.4](P3.tex), test the obstruction pairing on the square-zero extension and attach the relative cells over the discrete dyadic base. Compare the loop rings through homotopy degree two. Identify where the sign intersection alone has different higher tangents.
 
-In P8 verify localisation of the stabiliser pairing and regularity after each cut. In P10 check that the framed presentation captures all finite flat lifts, the precision needed for the Koszul comparison and the change to a variable unit with all signs. In P12 verify saturation and the degeneracy basis at the old cut. The compact estimate counts only Shimura classes. In P13 check the count before strict conjugation, the contribution of a trivial real restriction and the rank after changing the two lifts.
+### Minimal comparison and descent
+
+- [ ] **07. Audit both proofs of minimal comparison.**
+  In [P10.1–2](P10.tex), test the framed presentation on Artinian rings for all finite flat lifts, the precision needed for the Koszul socle test and the adjoint Selmer condition on dual numbers. Recount relations with one frame. Check fixed-sign finiteness, the generic tangent and passage from the Khare–Wintenberger input to a variable unit and all signs. The first route needs actual Galois relations and a rank-three test. The second uses patching through its sources and assumes minimal squarefree level, ordinary modularity, trivial dyadic restriction and nonsolvable image. Removing that dependence in general and treating the extra dihedral relation remain separate problems.
+- [ ] **18. Verify the prime-level tangent and relative class group test.**
+  In [P1.5–8](P1.tex), check the projection, dual local conditions, class module filtration and norm test against the realisation in [P10.2](P10.tex). Distinguish the [six-generator construction](six-generators.tex) from unbounded growth of relative class ranks at prime level, which remains open.
+- [ ] **02. Check the two-involution test and the real local contribution.**
+  In [P13](P13.tex), repeat the count before strict conjugation, including trivial real restriction. Change both lifts and recompute the pushout rank. Verify the [image hypotheses](descent.tex) and the four independent characters in the [sextic construction](six-generators.tex) against the [class group formula](sextic.tex). The upper triangular example leaves open a nonzero correction for a minimal full-image residual field with trivial dyadic restriction and trace degree at least three. Unbounded simple quotient multiplicity at prime conductor is also open.
+- [ ] **11. Verify the Hilbert orbit pairing, Newton polygons and depth ideals.**
+  In [P8](P8.tex), localise the stabiliser pairing and check both end relations after rescaling. Derive the inertia half-traces, transport the divided relation into the curve augmentation ideal and verify the coordinate change before reading either polygon. Count the equations in P8.3, test regularity after every cut and control the difference of the marks when comparing the two depth ideals. At norms 21529 and 27809 check exactly where multiplication modulo four enters. P8.3 gives a defect formula under local hypotheses, leaving a general comparison at arbitrary unramified dyadic degree open.
+- [ ] **27. Check the two-prime lemma and the length bound at 212651 times 631.**
+  In [Theorem E and the two-direction calculation](icosahedral.tex), check the ray modulus at the first prime, the Frobenius lift in a possibly ramified compositum, the central defect over the degree-fifteen field, all three local defects and inertia cancellation at 631. Test both cases for the linear part of the complementary factor. The lower bound is 48. The exact length remains open.
+
+### Integral lattices and congruences
+
+- [ ] **28. Check saturation and propagation for simultaneous old and new conditions.**
+  In [the integral new quotient and Theorem C](old-and-new.tex), verify the fixed-character sequence on the Tate lattice, rank transfer through diamond invariants and the order of imposing the scalar condition. Follow the argument through mixed quotients. Check the type-three simultaneous new image at 39221 and type nine for the image new at 41 at level 17671. The nine binary cuts at 39221 leave the identification of the annihilator generators with inertia to the proof.
+- [ ] **08. Check the exact pairs with prescribed signs.**
+  In [the signed corollary](lattices.tex), derive both exact sequences after sign specialisation and the product formula for integral support. Verify integral freeness of both outside terms before fixing another sign.
+- [ ] **09. Verify the integral sign lattice in Theorem D.**
+  Check [ramified translations on the Fricke torsor](lattices.tex), splitting on stabilisers and the lift of the negative lattice. At 5603 and 15947 use the same residual projector for both spaces. At 4119 and 7279 compare the four characteristic-zero ranks before reduction. Binary sign products alone do not determine the integral elementary divisors.
+- [ ] **03. Check the two regular sequences and the cohomology series.**
+  In [P10.c](P10.tex), check both regular parameter sequences and the injection \(k\otimes_A A\to k\otimes_A V\) on tops in the cohomology argument. Follow the [Betti comparison](lattices.tex) through the mixed projections and compare it with the [lattice calculation in P12](P12.tex). Check residue-field and dual resolutions through degree four for the three dyadic cuts, 212651 and both images at 5603. Extension to arbitrary minimal dihedral systems remains open.
+- [ ] **04. Check both saturations and self-duality after projection.**
+  In [P12.a–b](P12.tex), verify the degeneracy basis at the old cut. Test whether the minimum index on the group algebra quotient is attained on the lattice. Separate the Shimura quotient from the boundary and look for additional compact Eisenstein classes. The compact estimate counts only Shimura classes and gives a lower bound.
+- [ ] **22. Check the common quotient and the two congruence depths.**
+  In [the two-depth theorem](newforms.tex), fix both signs, retain both torsion summands before evaluation and check the cotangent lengths, trace derivation and half-integral valuation on the quadratic embeddings at elliptic depth two. At [13361](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) compare the old and raised calculations separately. Both signs agree at 2 and 3 modulo 64, while at 19 the values are 35 versus 3. Check joint Chebotarev after fixing ray classes. A single orbit on each entire sign space remains open.
 
 Build from this directory with `python3 ../build.py --article II` or compile `level-raising.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

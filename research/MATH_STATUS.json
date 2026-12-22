@@ -1161586,7 +1161586,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/README.md",
-          "sha256": "a1f08738dff87846b25d2407bb98516b440576cbef5d86c90bd35181246054d6",
+          "sha256": "dcef46cf227edbe2bfb826c8732ce71115202620fde646bce3dd61a9be436be9",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1162237,7 +1162237,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/metadata.json",
-          "sha256": "85cfa8e53a6e34482972a2ee16572b93e30ab9cf4f2d906f65922abf81a6bd88",
+          "sha256": "8d56fb1422daef317d33dd7983c95bbd03797e7e8bfbd38772fddb62aa8d6525",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1162964,7 +1162964,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/README.md",
-          "sha256": "b1d44d229da2b87986dee44fb4148c8434eb0b2afc2d04121d061c95f17f9bcc",
+          "sha256": "ff5d42d85af3b9379f1db87fe0957c9c6ed3082592c8e3f255d0aa3c4d3cb53e",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1163424,7 +1163424,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/metadata.json",
-          "sha256": "4f43b1516a4aaff18abc209d538eeba5a9dae91373c2f8da64ac589979be9631",
+          "sha256": "ee39ee33e6a3ec4b0dc5b28a3e0f59c2f276fbc63f3a7647f889be5b9d84d7f7",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1163945,7 +1163945,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/README.md",
-          "sha256": "9bb8045c93311bb625699c71644655b2df09429450d427901192cc715190e0a5",
+          "sha256": "3fb976364e83c43d7d7539fed4f1c2440ab9de5695dbbb900f7b5cbb459b483b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1164869,7 +1164869,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/metadata.json",
-          "sha256": "1655afd9d840a9c7f3f59b6a936c71fefd25cc4e5425307095a6d6166815feba",
+          "sha256": "a73de341fb7c1caf8da51faeb024ef451f98ad783552d32412ff0eb2ffa71848",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1165273,7 +1165273,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "f2fe7c5a8643d12dc94d49e0db15616c04e43c02614e799c7466bf00a51768f7",
+          "sha256": "de5caa5bf3f7a35b9311c19386eca47ab420f93b09dcabe58f1dde7f32f9a0f5",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1165568,7 +1165568,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/README.md",
-          "sha256": "23adfe2a4aadc8a81546baba0d1a300bd42b1ed21625472c58ae63cafb426956",
+          "sha256": "e6488ff00c0affa21eacd4f76246a4d98e41666aea701398264fc756d4df0e5f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1165780,7 +1165780,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/metadata.json",
-          "sha256": "efa2fc3635ae023144cafa07862413f44f83e15464c12b136decf4eb4bd726c8",
+          "sha256": "e7854161c5089eadb624fbbf3788041c95e4e08bde5054f3ae36214132cdf9f5",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166296,7 +1166296,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "ae341492d30ad596597521c4641cd234f111328857cfdcabcad2c7550cbd8844",
+          "sha256": "411cf885967ec4107c7dd72b28cf206210cf6777ddbfe14242f35affce381d9d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1166786,7 +1166786,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/metadata.json",
-          "sha256": "f66e8b6b23bdf44ca4a2018b77d82771d67e61e4edb37512c05030ece19a8fa1",
+          "sha256": "e65bc1d4f88702c8e38258be388132ad3d550ad5ca3121751aadd32df2e6f758",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167155,7 +1167155,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "bb3232cfae0d9136e75261d1f3626f55229942a47bc206adeaf5373fe5e99fa2",
+          "sha256": "7c0c1b3b1b6aaf395dea8f4e548641d6107f8638fe52624987d919548e0c7319",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1167676,7 +1167676,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/metadata.json",
-          "sha256": "991f7906257053e25f2189ac039cf3251339b69a1837d544c36a77e24bcd68ee",
+          "sha256": "628d4f4644d105b4685886c954e007bae396b0cf7866e8b1e234aa6676bd2e5b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],

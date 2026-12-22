@@ -23,6 +23,8 @@
   },
   "next_steps": [
     "Review the simultaneous pairing argument, uniformity in growing dimensions, the conditional short sums and the integral action.",
+    "Review 21. Verify the simultaneous first pairing and the count for a specified flag. See README.md#review.",
+    "Review 20. Audit the higher pairing comparison, gluing and uniformity in conductor order. See README.md#review.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume III supplies the graph construction, the squarefree level results and the ordinary comparison. Earlier local inputs are cited at their use."

@@ -23,6 +23,12 @@
   },
   "next_steps": [
     "Check the moment estimates, degree-one projections, preprint hypotheses and rational-line comparison.",
+    "Review 24. Check finite parity over ramified coefficient rings. See README.md#review.",
+    "Review 26. Audit the law of the strict dimension and the global line. See README.md#review.",
+    "Review 15. Check the conductor average, parity frequencies and joint dimension count. See README.md#review.",
+    "Review 16. Verify the squarefree construction and the single-orbit depth test. See README.md#review.",
+    "Review 25. Audit the five-prime bound and the old Kummer conditions. See README.md#review.",
+    "Review 06. Check projected Kummer conditions and parity for ramified twists. See README.md#review.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma."

@@ -29,8 +29,24 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation. Check the two relation counts, nonprincipal cusp incidences and stabilisers in Appendix F. See the [series review record](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
-At 354871 the field calculation covers 952 elements per orbit. The polygon test uses four inert primes. The symbol calculation verifies Hilbert functions and leaves identification of the marked kernel to the proof. In §6.2 check the uniform divisor estimate near the square root and the transfer from quartic counts to radical layers. In P9 check Fricke descent one genus variable at a time and the genus norm in the negative integral sign image.
+- [ ] **29. Audit both bounds in dihedral reconstruction and the ordering of places.**
+  Verify [the lower and upper bounds](dihedral.tex), including the coefficient algebra supplied by [weight lowering](../01-method/fricke.tex) and scalar descent over the entire algebra. Check the same ordering of places throughout [Appendix A](field-certificate.tex). At 354871 the field calculation covers 952 elements per orbit and the polygon test uses four inert primes. The symbol calculation verifies Hilbert functions. Identifying the marked kernel requires a separate argument.
+- [ ] **10. Verify the minimal dihedral comparison and the three-class test.**
+  In [P9](P9.tex), descend Fricke cohomology one genus variable at a time. Show that the genus norm times the unit survives in the negative integral Fricke image. Check both universal row relations, parity of the coefficient cocycle in a rotation basis, the Nakayama step for dyadic minors and all four kernel equations in the three-class test. Keep the four symbol bounds separate from integral equality. Check where nonsplit rotations force the correction to vanish. The proof leaves open additional unramified plane classes and the case where the ramified classes fail to generate the group.
+- [ ] **19b. Check every index-two step in the depth law for random words.**
+  In [the random-word lemma](distributions.tex), verify additivity of the next bit, construct every odd and even order and check the cancellations after rotation. Separate the Haar law from the heuristic for primes.
+- [ ] **31b. Verify the degree-one operation at 17831.**
+  Trace the passage from the binary quotient to the coefficient field in [Appendix B](pencil.tex), using [central restriction](../02-level-raising/P3.tex). Check how the marking passes to the quotient.
+- [ ] **01b. Audit geometric detection without imposing the real sign twice.**
+  The [real restriction theorem](real-restriction.tex) now gives a comparison on formal sums of lifts. Check the hypotheses on the full order and the level prime, the two actions and the first kernel in degree three at 431. Distinguish this comparison from an identification with the usual derived Hecke algebra.
+
+### Further checks
+
+- In [the distribution arguments](distributions.tex), verify the uniform divisor estimate near the square root and the transfer from quartic counts to radical layers. The second measure weights by guaranteed dimension. The distribution of the remaining length is open.
+- In the same source, check how the rotation characters and the ordinary mark determine the ideal of nonunit prime operators. Separate the sign and dyadic factors at lower exponents. The squarefree coefficient tests use indices 13, 377, 663 and 214555.
+- Verify the field and symbol certificates separately, including precision over the split field. Independently confirm the original encoding and modular origin of the 153 stored multiplication tables.
+- Check the two relation counts, nonprincipal cusp incidences and stabilisers in [Appendix F](bianchi-relations.tex). Verify the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in [Appendix G](bianchi-marks.tex).
 
 Build from this directory with `python3 ../build.py --article III` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

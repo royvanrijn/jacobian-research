@@ -23,6 +23,9 @@
   },
   "next_steps": [
     "Audit the integral transfer, the component corrections and the six directed minima separately.",
+    "Review 05. Audit the four-torsion criterion and recover the marked input at 431. See README.md#review.",
+    "Review 17. Verify the connected lattice, multiplier ring and the index at 1319. See README.md#review.",
+    "Review 23. Check both projectors and the semistable Manin index argument. See README.md#review.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume I, papers 1 and 2, supplies the local equations, the sign lattices and the scalar raising theorem."

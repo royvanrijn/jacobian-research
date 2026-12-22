@@ -58,4 +58,17 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
-Each source directory lists the mathematical review still needed. Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.
+The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The six checklists below contain 34 checks for those entries. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
+
+| Source | Review items |
+|---|---|
+| [I.1 · Reconstruction](01-method/README.md#review) | 14, 19a, 30 |
+| [I.2 · Level raising](02-level-raising/README.md#review) | 01a, 02, 03, 04, 07, 08, 09, 11, 12, 13, 18, 22, 27, 28, 31a |
+| [I.3 · Products](03-products/README.md#review) | 01b, 10, 19b, 29, 31b |
+| [II · Integral geometry](volume-ii/README.md#review) | 05, 17, 23 |
+| [III · Selmer groups](volume-iii/README.md#review) | 06, 15, 16, 24, 25, 26 |
+| [IV · Higher reciprocity](volume-iv/README.md#review) | 20, 21 |
+
+Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
+
+Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.

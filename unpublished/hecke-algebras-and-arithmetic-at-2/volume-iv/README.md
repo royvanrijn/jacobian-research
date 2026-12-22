@@ -44,8 +44,25 @@ Volume III supplies the graph construction, the squarefree level results and the
 - [Unbounded exponent with every rational group fixed at four](../../../research/arithmetic/HECKE_EQUAL_FOUR.md)
 - [The largest exponent over a totally real multiquadratic field](../../../research/arithmetic/HECKE_SHA_EXPONENT.md)
 
-## Computations and review
+## Computations
 
 [Computational index](../computations-index.pdf) · [Replay package](../computations.zip) · [References](bibliography.tex)
 
-Review the simultaneous pairing argument, uniformity in growing dimensions, the conditional short sums and the integral action. Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.
+## Review
+
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+- [ ] **21. Verify the simultaneous first pairing and the count for a specified flag.**
+  In [Theorem G](pairings.tex), check the square primitives, shared exterior relations and minimality relative to the marked field. Derive the count for a specified flag in [Theorem H and its corollary](prescription.tex). Check independence of the exterior squares in the simultaneous prescription and the restriction to admissible products in the density. The twisting primes enter the conductor with exponent two. Compare the [squarefree examples](squarefree.tex) and [lifting results](lifting.tex) with the hypotheses of the prescription. General semistable prescription remains open.
+- [ ] **20. Audit the higher pairing comparison, gluing and uniformity in conductor order.**
+  - In [Theorem H](prescription.tex), check the adjoint, ambiguity of the orthogonal lift and Morgan's local coboundary terms at every excluded prime. Verify that earlier forms on both twists omit the latest quadratic factor. Translation of the enlarged tuple must preserve these forms and reverse the selected sign on the restriction of scalars. Take each conductor limit before enlarging the prime set.
+  - For zero wedges verify the self-dual code on the enlarged list of graph curves, the auxiliary lines, the local conditions at added vertices and the change to a fixed reference twist, including conditions at reference primes.
+  - In [P14](P14.tex), check the restriction \(s\ge j\) for exactly \(s\) twisting primes at pairing order \(j\), uniformity as the pairs move, the common abelian subgroup for the two Frobenius classes, the local comparison at the reference prime and cancellation of the exceptional character at the central commutator across paired classes.
+  - In P14.a check inertia at nonshared primes despite the shared reference prime, the passage to a quotient of a subgroup of the proposed field group and the variable omitted from each weight after every Cauchy–Schwarz reduction.
+  - Compare the [shared-plane relations](shared-planes.tex) and [cube identities](cubes.tex) with the hypotheses on survival before inferring higher zero-sum dependencies. Distinguish the [prime-pair law](prime-pairings.tex) from the conditional individual laws in [octic spins](spin.tex) and [the shorter construction](saving.tex). The unconditional individual prime-twist distribution remains open.
+
+### Scope of the checks
+
+The 111 internal descents test the four-cycle table through the first pairing. Check separately the marked radicals, the isogeny on four-torsion, orthogonal reduction on 64 forms, inertia differences through five pairs and graph gluing through five vertices. The higher pairings on curves and their conductor distribution need a proof review beyond these finite checks.
+
+Review [uniformity in growing dimensions](growing.tex), the short-sum hypotheses and the [integral action](actions.tex) separately.

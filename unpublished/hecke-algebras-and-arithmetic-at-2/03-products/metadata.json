@@ -25,6 +25,11 @@
     "Check the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in Appendix G.",
     "Check the two relation counts, nonprincipal cusp incidences and stabilisers in Appendix F.",
     "Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation.",
+    "Review 29. Audit both bounds in dihedral reconstruction and the ordering of places. See README.md#review.",
+    "Review 10. Verify the minimal dihedral comparison and the three-class test. See README.md#review.",
+    "Review 19b. Check every index-two step in the depth law for random words. See README.md#review.",
+    "Review 31b. Verify the degree-one operation at 17831. See README.md#review.",
+    "Review 01b. Audit geometric detection without imposing the real sign twice. See README.md#review.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "Uses Volume I, papers 1 and 2."
