@@ -2773,6 +2773,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Successive power tests | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
 | Squares in degrees five, seven and nine | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
 | A fourth power at 83591 | Internal result | proved | [Source](HECKE_FILTERED_SQUARES.md) |
+| Scalar toric conditions | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
+| Lifting isolated directions | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
+| The first two scalar primes | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
+| Unbounded Selmer gaps with fixed signs | Internal result | proved | [Source](HECKE_SCALAR_SELMER.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

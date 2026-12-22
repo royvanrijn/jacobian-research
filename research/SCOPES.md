@@ -101133,6 +101133,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Uses the paired weight-one quotient for the second coefficient and the homology calculation to calibrate the central sign at 3.
 
+### ARITH-HECKE-SCALAR-TORIC-LINES
+
+[Scalar toric conditions](arithmetic/HECKE_SCALAR_SELMER.md)
+
+**Exact scope:** For ordinary Theorem F eigenpoints also new at residual identity primes with either sign, the residual Kummer condition is a pair on the toric line for split sign or inertia depth below e, and the graph of divided inertia otherwise. Strict dimension plus connected-line agreement gives the Selmer dimension over the residue field.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal integral torsion and duality argument. This is a formula at an eigenpoint with maximal real multiplication.
+
+### ARITH-HECKE-SCALAR-LEADING-LIFTS
+
+[Lifting isolated directions](arithmetic/HECKE_SCALAR_SELMER.md)
+
+**Exact scope:** Over 431 at added split scalar primes 1 modulo 4 with the stated span condition, isolated affine or projective solutions of the divided leading minor equations with nonzero dyadic inertia lift to simultaneous-new eigenpoints. Either original sign works in the projective case.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. The lifting argument uses the full integral scalar comparison. The checker supplies the fixed 431 inputs.
+
+### ARITH-HECKE-SCALAR-SELMER-PAIR
+
+[The first two scalar primes](arithmetic/HECKE_SCALAR_SELMER.md)
+
+**Exact scope:** Exact residual Selmer dimension sets by sign at 431 times 41, 61 or both. At 1077931 there are congruent points with U signs +--, identical connected line and dimensions zero and one. Single-prime lines are classified. Two joint leading solutions have one unresolved toric line each, immaterial to dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. The checker treats leading data, not global orbit counts or higher matrices in the two unresolved entries.
+
+### ARITH-HECKE-SCALAR-SELMER-GAPS
+
+[Unbounded Selmer gaps with fixed signs](arithmetic/HECKE_SCALAR_SELMER.md)
+
+**Exact scope:** For every k positive infinitely many squarefree levels with 2k added scalar primes over 431 admit congruent new eigenpoints with identical signs and connected line, one of residual Selmer dimension zero and the other at least k. At 100890897479 the dimensions can be zero and two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. Chebotarev prescribes mutual maps only. A binary tree handles the unspecified self maps. This concerns residual Selmer dimensions, with no assertion on Mordell-Weil ranks.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

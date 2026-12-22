@@ -144755,6 +144755,83 @@
           "scope": "At 83591 the square of the good shift has hidden nonzero square precisely for inert primes 3 mod 4 with the same linear octahedral trace as 3. Density 1/12 and least governing field of degree 96. The shifts at 3 and 31 have the same tangent and different fourth powers.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal proof and replay with Python 3.12.3 and PARI/GP 2.15.4. Uses the paired weight-one quotient for the second coefficient and the homology calculation to calibrate the central sign at 3."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SCALAR-TORIC-LINES",
+          "title": "Scalar toric conditions",
+          "scope": "For ordinary Theorem F eigenpoints also new at residual identity primes with either sign, the residual Kummer condition is a pair on the toric line for split sign or inertia depth below e, and the graph of divided inertia otherwise. Strict dimension plus connected-line agreement gives the Selmer dimension over the residue field.",
+          "proof_type": "written",
+          "verification_note": "Internal integral torsion and duality argument. This is a formula at an eigenpoint with maximal real multiplication."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+          "artifact_hash": "sha256:4fc036f77352fd410ec65e9d3f220ac2017d50ab1173eb99c3588d7b6b41b5ce",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-SCALAR-LEADING-LIFTS",
+          "title": "Lifting isolated directions",
+          "scope": "Over 431 at added split scalar primes 1 modulo 4 with the stated span condition, isolated affine or projective solutions of the divided leading minor equations with nonzero dyadic inertia lift to simultaneous-new eigenpoints. Either original sign works in the projective case.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. The lifting argument uses the full integral scalar comparison. The checker supplies the fixed 431 inputs."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+          "artifact_hash": "sha256:4fc036f77352fd410ec65e9d3f220ac2017d50ab1173eb99c3588d7b6b41b5ce",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-SCALAR-SELMER-PAIR",
+          "title": "The first two scalar primes",
+          "scope": "Exact residual Selmer dimension sets by sign at 431 times 41, 61 or both. At 1077931 there are congruent points with U signs +--, identical connected line and dimensions zero and one. Single-prime lines are classified. Two joint leading solutions have one unresolved toric line each, immaterial to dimension.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. The checker treats leading data, not global orbit counts or higher matrices in the two unresolved entries."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+          "artifact_hash": "sha256:4fc036f77352fd410ec65e9d3f220ac2017d50ab1173eb99c3588d7b6b41b5ce",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-SCALAR-SELMER-GAPS",
+          "title": "Unbounded Selmer gaps with fixed signs",
+          "scope": "For every k positive infinitely many squarefree levels with 2k added scalar primes over 431 admit congruent new eigenpoints with identical signs and connected line, one of residual Selmer dimension zero and the other at least k. At 100890897479 the dimensions can be zero and two.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and replay with Python 3.12.3, PARI/GP 2.15.4 and Singular 4.3.2. Chebotarev prescribes mutual maps only. A binary tree handles the unspecified self maps. This concerns residual Selmer dimensions, with no assertion on Mordell-Weil ranks."
         }
       ],
       "open_questions": [
@@ -461953,6 +462030,29 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SCALAR-SELMER",
+        "title": "Leading scalar matrices and residual Selmer conditions",
+        "scope": "Recompute the Kummer and 4-division data for 431, 41, 61 and 3837469, decompose the leading ideals, read the nonzero pairs and compute Selmer nullities. Verify the small polynomial ideals and rank matrices for all eight self maps. Two joint toric readings are left undecided.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+            "sha256": "4fc036f77352fd410ec65e9d3f220ac2017d50ab1173eb99c3588d7b6b41b5ce",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON field setup"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -720248,6 +720348,78 @@
           "sha256": "592caa8feab3c09ff6984b1bfdae2dd7a3da892a0c7ad15a77cb46cc28c30768",
           "locator": "Theorem (A fourth power at 83591)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-TORIC-LINES",
+        "premises": [
+          "ARITH-HECKE-SELMER-LINE",
+          "ARITH-HECKE-MS-LOCAL-KUMMER",
+          "EXT-HECKE-LHL-SELMER-LINES",
+          "ARITH-HECKE-SCALAR-RAISES"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-TORIC-LINES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "locator": "Theorem (Scalar toric conditions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-LEADING-LIFTS",
+        "premises": [
+          "SRC-HECKE-SCALAR-SELMER",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-MINIMAL-DIHEDRAL",
+          "ARITH-HECKE-PARITY-FREQUENCY",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+          "ARITH-HECKE-MS-TAME-MARK"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-LEADING-LIFTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "locator": "Proposition (Lifting isolated directions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-SELMER-PAIR",
+        "premises": [
+          "ARITH-HECKE-SCALAR-TORIC-LINES",
+          "ARITH-HECKE-SCALAR-LEADING-LIFTS",
+          "SRC-HECKE-SCALAR-SELMER",
+          "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-SELMER-PAIR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "locator": "Theorem (The first two scalar primes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-SELMER-GAPS",
+        "premises": [
+          "ARITH-HECKE-SCALAR-TORIC-LINES",
+          "ARITH-HECKE-SCALAR-LEADING-LIFTS",
+          "SRC-HECKE-SCALAR-SELMER",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-SELMER-GAPS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "locator": "Theorem (Unbounded Selmer gaps with fixed signs)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -804023,6 +804195,14 @@
               "nodes": [
                 "ARITH-ABC-FREY-MONODROMY-NORM-HEIGHT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+              "locator": "The line and rank computation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-SELMER-PAIR"
+              ]
             }
           ]
         },
@@ -808026,6 +808206,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-SELMER-GRAPHS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+              "locator": "Repeating a difference",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-SELMER-GAPS"
               ]
             }
           ],
@@ -828890,6 +829078,14 @@
               "role": "context",
               "nodes": [
                 "SRC-HECKE-ATKIN-LEHNER-FREENESS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+              "locator": "The local condition",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-TORIC-LINES"
               ]
             }
           ]
@@ -1158874,6 +1159070,89 @@
               "title": "Theorem (A fourth power at 83591).",
               "nodes": [
                 "ARITH-HECKE-OCTAHEDRAL-FOURTH"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_selmer.py",
+          "sha256": "4fc036f77352fd410ec65e9d3f220ac2017d50ab1173eb99c3588d7b6b41b5ce",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SCALAR-SELMER",
+            "SRC-HECKE-SELMER-LINE-CURVES"
+          ],
+          "gaps": [],
+          "explanation": "Recompute the Kummer and 4-division data for 431, 41, 61 and 3837469, decompose the leading ideals, read the nonzero pairs and compute Selmer nullities. Verify the small polynomial ideals and rank matrices for all eight self maps. Two joint toric readings are left undecided.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SCALAR_SELMER.md",
+          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SCALAR-TORIC-LINES",
+            "ARITH-HECKE-SCALAR-LEADING-LIFTS",
+            "ARITH-HECKE-SCALAR-SELMER-PAIR",
+            "ARITH-HECKE-SCALAR-SELMER-GAPS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-LINE",
+            "ARITH-HECKE-MS-LOCAL-KUMMER",
+            "EXT-HECKE-LHL-SELMER-LINES",
+            "ARITH-HECKE-SCALAR-RAISES",
+            "SRC-HECKE-SCALAR-SELMER",
+            "ARITH-HECKE-MINIMAL-DIHEDRAL",
+            "ARITH-HECKE-PARITY-FREQUENCY",
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
+            "ARITH-HECKE-MS-TAME-MARK",
+            "EXT-ABC-RATIONAL-ELLIPTIC-MODULARITY",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [],
+          "explanation": "Scalar toric conditions, lifting isolated leading solutions through the integral comparison, fixed sign examples and an unbounded variation construction.",
+          "statements": [
+            {
+              "locator": "Theorem (Scalar toric conditions).",
+              "kind": "theorem",
+              "line": 19,
+              "title": "Theorem (Scalar toric conditions).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-TORIC-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Lifting isolated directions).",
+              "kind": "proposition",
+              "line": 154,
+              "title": "Proposition (Lifting isolated directions).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-LEADING-LIFTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The first two scalar primes).",
+              "kind": "theorem",
+              "line": 304,
+              "title": "Theorem (The first two scalar primes).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-SELMER-PAIR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Unbounded Selmer gaps with fixed signs).",
+              "kind": "theorem",
+              "line": 431,
+              "title": "Theorem (Unbounded Selmer gaps with fixed signs).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-SELMER-GAPS"
               ],
               "mapping_kind": "exact-statement"
             }
