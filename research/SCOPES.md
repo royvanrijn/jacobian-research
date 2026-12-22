@@ -100489,6 +100489,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal SageMath and PARI checks of the five polynomials and the finite identities. These are controls for ordinary descent only, outside the scalar-at-two Hecke hypotheses.
 
+### ARITH-HECKE-SEL-VERTEX-TEST
+
+[A vertex test for higher Selmer pairings](arithmetic/HECKE_SHARED_PLANES.md)
+
+**Exact scope:** For graph twists at 431 with prescribed earlier forms at depth j at least two, a character with nonzero total wedge or nonzero sum of wedges at any vertex has mean zero in the conductor limit. At fixed prime count s at least j the same holds, and s at least j-1 suffices for a cancelling sum detected at a vertex. The first affine constraint and successive uniform forms give the whole finite history law whenever the vertex test stays injective, including any two or three distinct sets. At step two cancelling characters also admit a finite calculation by quadratic forms on prime labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Applies fixed-module commutator translations to a polarised quotient by a self-dual code. Requires the counting arguments of H and P14. No independence claim for characters missed by the test.
+
+### ARITH-HECKE-SEL-THIRD-SUM
+
+[A shared plane through the third pairing](arithmetic/HECKE_SHARED_PLANES.md)
+
+**Exact scope:** On the 431 twists by -17447 and -9584282639, admissible products give two zero first and two zero second forms with probability 1/8. Conditional on this event the sum of third entries is fair. These hold also at fixed factor count s at least two. The four ordered third tuples are equally likely for unrestricted products and fixed s at least three. In unrestricted conductor order both curves have rank zero almost surely. They stop together at one with probability 1/2 or at u,v at least two with probability 2^(1-u-v).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written probability proof. Internal check with PARI/GP 2.15.4 of vertices, two first forms and a positive control. Code and norm checks are finite illustrations only. No computed third pairings.
+
+### ARITH-HECKE-SEL-FOUR-PLANES
+
+[Independence from step three for four common Selmer planes](arithmetic/HECKE_SHARED_PLANES.md)
+
+**Exact scope:** For four distinct graph twists with the same two-dimensional two-Selmer space at 431, all surviving forms at each fixed step j at least three are jointly uniform given any positive-density earlier history. This holds in conductor order and also at fixed s at least j. At step two only the four-term parity may remain, computable from first labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The fourth character uses the equality or difference of the second spaces of two restrictions. Fourier expansion preserves the last elliptic history before the biquadratic comparison.
+
+### ARITH-HECKE-SEL-TWO-RECTANGLES
+
+[Two different second-pairing laws on the same induced graph](arithmetic/HECKE_SHARED_PLANES.md)
+
+**Exact scope:** Starting from vertices 73,239 and the edge 641,857 there are infinitely many disjoint additional edges with four identical planes and zero initial forms giving uniform even parity at step two, and infinitely many giving uniform unrestricted second bits, conditional on survival. Both give independent third bits on common survival.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal construction by Chebotarev and a local coboundary computation at two transvection primes. No explicit second edge or higher-pairing computation is required.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

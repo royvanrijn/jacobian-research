@@ -2442,9 +2442,15 @@ and finitely many local square classes suffice. On primes apply
 Chebotarev. On products separate the finitely many reference
 primes, then apply the same squarefree count. Label indicators
 expand in multiplicative weights, so all other second entries
-are uniform subject to these sums on products. The individual
-prime-twist law, general dependencies beyond graph curves or two
-curves, and higher zero-sum laws remain open here.
+are uniform subject to these sums on products.
+
+The [vertex test](HECKE_SHARED_PLANES.md#the-vertex-test) now gives
+the joint law at every fixed depth for any two or three distinct
+graph twists. At the [shared plane](HECKE_SHARED_PLANES.md#two-curves-with-the-same-plane)
+the third sum is fair after both earlier forms vanish on both curves.
+For [four distinct twists on one plane](HECKE_SHARED_PLANES.md#four-curves-on-a-common-plane)
+dependencies at step two can disappear at step three. The general
+higher law and the individual prime-twist law remain open here.
 
 ## The limits of prime labels
 
