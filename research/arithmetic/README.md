@@ -2806,6 +2806,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Congruence exponents and the inertia cost of transfer | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
 | Local component groups and the simultaneous-new polarisation length | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
 | The 431 system at discriminant 2501 | Internal result | proved | [Source](HECKE_INTEGRAL_JL.md) |
+| The first lifting bit after a squarefree raise of the 431 curves | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
+| Detecting successive squarefree lifts at one fixed prime | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
+| The central sign on the ambient ray class | Internal result | proved | [Source](HECKE_SQUAREFREE_LIFTING.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

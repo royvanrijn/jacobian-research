@@ -101595,6 +101595,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Replayed both definite calculations with Sage and the lower-level polarisation calculation with Python. The lattice identification uses the written comparison, not a second direct Shimura computation. No independent review.
 
+### ARITH-HECKE-SQUAREFREE-FIRST-BIT
+
+[The first lifting bit after a squarefree raise of the 431 curves](arithmetic/HECKE_SQUAREFREE_LIFTING.md)
+
+**Exact scope:** In the two specified binary cubic progressions the first pairing on the old plane is a quadratic symbol at the moving linear prime in a fixed dihedral extension over the cubic field. Both outcomes occur at each reduction sign above each seed. The box of radius 100 gives 293 exact rank-zero binary pairs and 302 nonsplit survivors. In the nonsplit case a nonzero bit gives rank zero and exact binary group of order four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written cochain comparison with explicit four-torsion matching. Replayed both seed checkers, the 1182 prime values and eight worked examples with PARI two-descent cross-checks at four nonsplit raises. No independent review.
+
+### ARITH-HECKE-SQUAREFREE-STOPPING
+
+[Detecting successive squarefree lifts at one fixed prime](arithmetic/HECKE_SQUAREFREE_LIFTING.md)
+
+**Exact scope:** For nonsplit raises in the two progressions every surviving lift has four lifts relaxed at one old split prime. A single projected Frobenius bit there detects each obstruction. First failure at h is equivalent to rank zero and exact primary group (Z/2^h)^2. One can also test failure before correction at two split primes and at two. The residual correction system has fixed rank six or five. No higher lift distribution is assumed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using naturality, local Tate uniformisation and the Brauer injection. Higher norm procedure not implemented. No independent review.
+
+### ARITH-HECKE-SQUAREFREE-RAY-SIGN
+
+[The central sign on the ambient ray class](arithmetic/HECKE_SQUAREFREE_LIFTING.md)
+
+**Exact scope:** Each central sign has relative prime-ideal density one half on the specified narrow ray class and compatible fixed abelian refinements over the cubic field. No density or infinitude of a prescribed joint sign or stopping order on the binary values is deduced.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument by the two central lifts in a dihedral extension. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -145877,6 +145877,57 @@
           "scope": "At discriminant 41 times 61 and level 431 the binary Hecke order has rank 288 and type 27, Tate rank 576 and Shimura multiplicity eight against 18 and two on the modular quotients. The coefficient lattice is even unimodular and the component lengths at 41 and 61 are 156 and 155. The sign exponent is four and the simultaneous-new projector denominator in the rank-488 full order is 2^16.",
           "proof_type": "written",
           "verification_note": "Replayed both definite calculations with Sage and the lower-level polarisation calculation with Python. The lattice identification uses the written comparison, not a second direct Shimura computation. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+          "title": "The first lifting bit after a squarefree raise of the 431 curves",
+          "scope": "In the two specified binary cubic progressions the first pairing on the old plane is a quadratic symbol at the moving linear prime in a fixed dihedral extension over the cubic field. Both outcomes occur at each reduction sign above each seed. The box of radius 100 gives 293 exact rank-zero binary pairs and 302 nonsplit survivors. In the nonsplit case a nonzero bit gives rank zero and exact binary group of order four.",
+          "proof_type": "written",
+          "verification_note": "Written cochain comparison with explicit four-torsion matching. Replayed both seed checkers, the 1182 prime values and eight worked examples with PARI two-descent cross-checks at four nonsplit raises. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SQUAREFREE-STOPPING",
+          "title": "Detecting successive squarefree lifts at one fixed prime",
+          "scope": "For nonsplit raises in the two progressions every surviving lift has four lifts relaxed at one old split prime. A single projected Frobenius bit there detects each obstruction. First failure at h is equivalent to rank zero and exact primary group (Z/2^h)^2. One can also test failure before correction at two split primes and at two. The residual correction system has fixed rank six or five. No higher lift distribution is assumed.",
+          "proof_type": "written",
+          "verification_note": "Written proof using naturality, local Tate uniformisation and the Brauer injection. Higher norm procedure not implemented. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SQUAREFREE-RAY-SIGN",
+          "title": "The central sign on the ambient ray class",
+          "scope": "Each central sign has relative prime-ideal density one half on the specified narrow ray class and compatible fixed abelian refinements over the cubic field. No density or infinitude of a prescribed joint sign or stopping order on the binary values is deduced.",
+          "proof_type": "written",
+          "verification_note": "Written argument by the two central lifts in a dihedral extension. No independent review."
         }
       ],
       "open_questions": [
@@ -462672,6 +462723,75 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-SQUAREFREE-NORMS",
+        "title": "Fixed relative norms for two 431 planes",
+        "scope": "Two exact fixed relative norms, eight worked examples and 1182 prime values in the explicit congruence classes. Tests discriminants, conductors, markings and old detector valuations on the worked examples, fixed residues at 431 and both signs throughout the box. The optional PARI two-descent comparison is diagnostic.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_squarefree_lifting.py",
+            "sha256": "73ba18883319d80ef008cf450213f08fceeb43366e82beb65063eaf459a696e7",
+            "locator": "CERT and TEST"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-SQUAREFREE-COCHAINS",
+        "title": "Cassels–Tate variation with local conditions and ordinary Kummer comparison",
+        "scope": "Morgan–Smith Theorem 1.3, Example 1.4 and Definition 3.2 for multiplication sequences, local conditions and their enlargement. Česnavičius Proposition 2.5(d) for the good ordinary Kummer map. The matched four-torsion and varying cochain calculation are internal.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+            "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
+            "locator": "Matching the local conditions, The global primitive and its one local term and Single-place stopping rule"
+          },
+          {
+            "path": "arithmetic/sources/cesnavicius-selmer-flat-1301.4724v4.pdf",
+            "sha256": "5fb7c540d089f967d7432ad1ac2ed66e823d8e42ba2432c4933942bbb0433891",
+            "locator": "Proposition 2.5(d)"
+          },
+          {
+            "path": "arithmetic/sources/milne-arithmetic-duality-2006.pdf",
+            "sha256": "2c6195ec76a974f3f336c77cb71cc3845b018aad2d43136716b3477a3bc5fb31",
+            "locator": "Local Tate duality and I §6"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-SQUAREFREE-BRAUER",
+        "title": "Brauer injection and lifting cochains in the cubic field",
+        "scope": "Shapiro, Hilbert 90, relative Brauer injection, local-global injectivity over a number field and ray class field theory.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/milne-cft403.pdf",
+            "sha256": "50d79af78250a9f1117ad9d337e0b231704a533fc707966ed1bfa52e13d498f5",
+            "locator": "II 1.11, 1.22, VII Theorem 7.1, VIII §4 and ray class reciprocity"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -721570,6 +721690,64 @@
           "sha256": "a77bafb308df3ada487b64edc31863f400ec896525a5591377f412499552407f",
           "locator": "Proposition (The packet at discriminant 2501)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SQUAREFREE-FIRST-BIT",
+        "premises": [
+          "ARITH-HECKE-SEL-TRANSPORT",
+          "ARITH-HECKE-SQUAREFREE-FOUR",
+          "ARITH-HECKE-SQUAREFREE-EIGHT",
+          "SRC-HECKE-SQUAREFREE-NORMS",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-BINARY-CUBIC-PRIMES",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
+          "locator": "Theorem (First lifting bit at a binary cubic prime)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SQUAREFREE-STOPPING",
+        "premises": [
+          "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+          "SRC-HECKE-SQUAREFREE-NORMS",
+          "EXT-HECKE-SQUAREFREE-COCHAINS",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SQUAREFREE-STOPPING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
+          "locator": "Theorem (Single-place stopping rule)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SQUAREFREE-RAY-SIGN",
+        "premises": [
+          "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-SQUAREFREE-RAY-SIGN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
+          "locator": "Theorem (The ambient ray class and the binary restriction)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -754047,6 +754225,16 @@
               "nodes": [
                 "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "Constructing a relaxed lift and Where the distribution problem starts, Shapiro, Hilbert 90, VII 7.1 and VIII §4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SQUAREFREE-BRAUER",
+                "ARITH-HECKE-SQUAREFREE-STOPPING",
+                "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -754518,6 +754706,15 @@
               "nodes": [
                 "EXT-HECKE-EVEN-CHARACTER-DUALITY",
                 "ARITH-HECKE-MS-REAL-DERIVED"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "Single-place stopping rule, local duality and I §6",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SQUAREFREE-COCHAINS",
+                "ARITH-HECKE-SQUAREFREE-STOPPING"
               ]
             }
           ],
@@ -757005,6 +757202,14 @@
               "nodes": [
                 "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
                 "ARITH-LYW-DEGREE-TEN-TENTH-EXPONENT-PAIR-COUNT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "Where the distribution problem starts, Theorem 3.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
               ]
             }
           ],
@@ -810293,6 +810498,15 @@
                 "ARITH-HECKE-INVERSE-LEADING-TRACES",
                 "ARITH-HECKE-INVERSE-LIFT-ROW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "Matching the local conditions, Proposition 2.5(d)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SQUAREFREE-COCHAINS",
+                "ARITH-HECKE-SQUAREFREE-FIRST-BIT"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -833668,7 +833882,8 @@
             "https://arxiv.org/pdf/2103.08530v3#page=34",
             "https://arxiv.org/pdf/2103.08530v3#page=5",
             "https://arxiv.org/pdf/2103.08530v3#page=36",
-            "https://arxiv.org/pdf/2103.08530v3"
+            "https://arxiv.org/pdf/2103.08530v3",
+            "https://arxiv.org/pdf/2103.08530v3#page=11"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -833853,6 +834068,16 @@
                 "ARITH-HECKE-CUBE-FIELD-CHANGE",
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "The global primitive and its one local term and Single-place stopping rule, Theorem 1.3, Example 1.4 and Definition 3.2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SQUAREFREE-COCHAINS",
+                "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+                "ARITH-HECKE-SQUAREFREE-STOPPING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -833994,6 +834219,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-BINARY-CUBIC-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "A prime value and two signs, Theorem 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-FIRST-BIT"
               ]
             }
           ],
@@ -834339,6 +834572,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-CUBE-RECIPROCITY"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+              "locator": "The change in four-torsion, comparison with Proposition 3.3",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-FIRST-BIT"
               ]
             }
           ],
@@ -1161028,6 +1161269,76 @@
               "title": "Proposition (The packet at discriminant 2501).",
               "nodes": [
                 "ARITH-HECKE-JL-2501"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_squarefree_lifting.py",
+          "sha256": "73ba18883319d80ef008cf450213f08fceeb43366e82beb65063eaf459a696e7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SQUAREFREE-NORMS"
+          ],
+          "gaps": [],
+          "explanation": "Two exact fixed relative norms, eight worked examples and 1182 prime values in the explicit congruence classes. Tests discriminants, conductors, markings and old detector valuations on the worked examples, fixed residues at 431 and both signs throughout the box. The optional PARI two-descent comparison is diagnostic.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SQUAREFREE_LIFTING.md",
+          "sha256": "d1a364cbb21429abaf3cd1490bfb349ce155522bb03f402c716cf07d931a56a9",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SQUAREFREE-FIRST-BIT",
+            "ARITH-HECKE-SQUAREFREE-STOPPING",
+            "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SEL-TRANSPORT",
+            "ARITH-HECKE-SQUAREFREE-FOUR",
+            "ARITH-HECKE-SQUAREFREE-EIGHT",
+            "SRC-HECKE-SQUAREFREE-NORMS",
+            "EXT-HECKE-SQUAREFREE-COCHAINS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-HECKE-BINARY-CUBIC-PRIMES",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [],
+          "explanation": "First pairing after a semistable change of the cubic parameters, higher stopping rule at one old prime, and the difference between ambient prime ideals and binary values.",
+          "statements": [
+            {
+              "locator": "Theorem (First lifting bit at a binary cubic prime).",
+              "kind": "theorem",
+              "line": 68,
+              "title": "Theorem (First lifting bit at a binary cubic prime).",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-FIRST-BIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Single-place stopping rule).",
+              "kind": "theorem",
+              "line": 257,
+              "title": "Theorem (Single-place stopping rule).",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-STOPPING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The ambient ray class and the binary restriction).",
+              "kind": "theorem",
+              "line": 441,
+              "title": "Theorem (The ambient ray class and the binary restriction).",
+              "nodes": [
+                "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
               ],
               "mapping_kind": "exact-statement"
             }
