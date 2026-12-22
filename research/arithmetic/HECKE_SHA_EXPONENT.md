@@ -8,6 +8,12 @@ give rank zero and \(X(T/\mathbb Q)=(\mathbb Z/4)^2\).
 The residual image is \(S_3\) with quadratic subfield
 \(\mathbb Q(\sqrt{-431})\).
 
+For a fixed curve, [the Brauer tower](HECKE_BRAUER_TOWER.md)
+applies this trace calculation to the double of the 19417 torsor.
+It also gives a different nested construction with trivial primary
+groups on the nonidentity characters and minimum detecting Brauer
+order four times the field degree.
+
 **Theorem (Maximum over all totally real multiquadratic fields).**
 Let \(n=2^r\), \(r\ge1\). Among totally real multiquadratic fields
 \(F/\mathbb Q\) of degree \(n\) for which **every** rational

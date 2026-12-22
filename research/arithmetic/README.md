@@ -2851,6 +2851,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Where a full marked map could lose information | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | One conditional socle relation at discriminant minus thirty-one | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | A conditional kernel dichotomy at discriminant minus seven | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| Full Brauer torsion and descent on genus-one curves | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| Isolating the rational class by trace | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| A biquadratic field and two extension columns | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| One genus-one curve with unbounded minimum Brauer order in one tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| A second Brauer tower retaining every rational primary group | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
