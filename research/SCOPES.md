@@ -62001,7 +62001,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 233 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 234 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -102839,6 +102839,78 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python replay with --exhaust. Graphs and wedge flags, not numerical number fields. No independent review or formal verification.
 
+### ARITH-HECKE-SHUFFLED-TEST
+
+[An optimal test for the permuted Selmer graph](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+
+**Exact scope:** For the first opposite 431 plane, with k first-zero eligible primes tending to infinity and k at most (log log X)/20, the total variation distance after uniformly permuting every vertex equals a Gaussian scan probability plus o(1). Only odd harmonic prime sums indexed by sets of product at most k are needed. The observed Pearson scan attains the distance up to o(1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written harmonic coupling, truncated averaged likelihood and Gaussian comparison. The reduction does not assert cancellation of odd sums. No independent review or formal verification.
+
+### ARITH-HECKE-SHUFFLED-EXTREMES
+
+[Degrees and pairwise row correlations after permutation](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+
+**Exact scope:** In the same range the largest absolute pairwise row correlation has the uniform graph extreme-value law. For absolute degree deviations the distribution function at this scale is multiplied by one minus the singleton crossing probability, up to o(1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal factorial-moment argument for outside edges and character estimates on the retained rows. No independent review or formal verification.
+
+### ARITH-HECKE-SHUFFLED-SWITCHES
+
+[Convergence after a random permutation and fair switches](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+
+**Exact scope:** For k tending to infinity up to any fixed multiple of log log X, permutation and independent fair vertex switches give total variation convergence on all vertices. Without switches the same follows under the stated small harmonic bias bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written overlap calculation with one distinguished column. Switching is an additional operation. No independent review or formal verification.
+
+### ARITH-HECKE-SHUFFLED-SPIN
+
+[Conditional convergence of the permuted arithmetic graph](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+
+**Exact scope:** Assuming the short real character sum conjecture (C), the graph on all k first-zero eligible primes after permutation approaches the uniform graph for k tending to infinity up to any fixed multiple of log log X. This includes the typical conductor sample at its observed size.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** The fixed spin fields need only variable quadratic ray weights. Type I still requires (C). No independent review or formal verification.
+
+### ARITH-HECKE-SHUFFLED-TRIPLE
+
+[A synthetic hidden triple with the ordinary degree and correlation laws](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+
+**Exact scope:** For the specified switch at three fixed primes and k/(log log X) tending to c in (0,1/20], existence of a constant positive triple row product has a Bernoulli limit with parameter the product of c/(delta a+c) at the three primes. This is also the limiting distance. No such bias is asserted for the original graph.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written parity reduction. Finite likelihood and rank checks do not prove the asymptotics. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -106029,6 +106101,7 @@ Tracked obligations from the catalogue:
 - **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE** (mathematical; open): Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.
+- **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS** (mathematical; open): Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.
 
 Tracked obligations from the catalogue:
 
@@ -106190,6 +106263,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
+- **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS — mathematical; open.** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md)
 
 ## Formal verification
 

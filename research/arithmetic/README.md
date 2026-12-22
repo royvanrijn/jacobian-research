@@ -2894,8 +2894,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two-stage prescription for a shared Selmer line | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
 | Exactly two transposition primes per character at maximum multiplicity | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
 | Sharp transposition costs for small degrees and eight doubling families | Internal result | proved | [Source](HECKE_SHA_MULTIPLICITY.md) |
+| An optimal test for the permuted Selmer graph | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
+| Degrees and pairwise row correlations after permutation | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
+| Convergence after a random permutation and fair switches | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
+| Conditional convergence of the permuted arithmetic graph | Internal result | conditional | [Source](HECKE_SHUFFLED_GRAPH.md) |
+| A synthetic hidden triple with the ordinary degree and correlation laws | Internal result | proved | [Source](HECKE_SHUFFLED_GRAPH.md) |
 
-**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3259,5 +3264,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
+- **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

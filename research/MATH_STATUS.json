@@ -146846,7 +146846,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
               "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
             },
             {
@@ -146875,7 +146875,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
               "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
             },
             {
@@ -146904,7 +146904,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
               "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
             },
             {
@@ -146933,7 +146933,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-              "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+              "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
               "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
             },
             {
@@ -148371,6 +148371,129 @@
               "locator": "Theorem (Exact costs in small degrees and on eight progressions)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHUFFLED-TEST",
+          "title": "An optimal test for the permuted Selmer graph",
+          "scope": "For the first opposite 431 plane, with k first-zero eligible primes tending to infinity and k at most (log log X)/20, the total variation distance after uniformly permuting every vertex equals a Gaussian scan probability plus o(1). Only odd harmonic prime sums indexed by sets of product at most k are needed. The observed Pearson scan attains the distance up to o(1).",
+          "proof_type": "written",
+          "verification_note": "Written harmonic coupling, truncated averaged likelihood and Gaussian comparison. The reduction does not assert cancellation of odd sums. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "locator": "Theorem (Optimal hidden-row test)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHUFFLED-EXTREMES",
+          "title": "Degrees and pairwise row correlations after permutation",
+          "scope": "In the same range the largest absolute pairwise row correlation has the uniform graph extreme-value law. For absolute degree deviations the distribution function at this scale is multiplied by one minus the singleton crossing probability, up to o(1).",
+          "proof_type": "written",
+          "verification_note": "Internal factorial-moment argument for outside edges and character estimates on the retained rows. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "locator": "Corollary (Two different extreme-value laws)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHUFFLED-SWITCHES",
+          "title": "Convergence after a random permutation and fair switches",
+          "scope": "For k tending to infinity up to any fixed multiple of log log X, permutation and independent fair vertex switches give total variation convergence on all vertices. Without switches the same follows under the stated small harmonic bias bound.",
+          "proof_type": "written",
+          "verification_note": "Written overlap calculation with one distinguished column. Switching is an additional operation. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "locator": "Proposition (Small bias and switching)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHUFFLED-SPIN",
+          "title": "Conditional convergence of the permuted arithmetic graph",
+          "scope": "Assuming the short real character sum conjecture (C), the graph on all k first-zero eligible primes after permutation approaches the uniform graph for k tending to infinity up to any fixed multiple of log log X. This includes the typical conductor sample at its observed size.",
+          "proof_type": "written",
+          "verification_note": "The fixed spin fields need only variable quadratic ray weights. Type I still requires (C). No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "locator": "Theorem (Conditional convergence for the actual graph)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_shuffled_graph.py",
+          "artifact_hash": "sha256:d87c2d4d510fd036bb1a6b721d97e20af9c1afb95b98be56b6f926691b9d865f",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_shuffled_graph.py",
+            "arithmetic/hecke-slice-profiles/replay/check_growing_pairings.py"
+          ],
+          "id": "ARITH-HECKE-SHUFFLED-TRIPLE",
+          "title": "A synthetic hidden triple with the ordinary degree and correlation laws",
+          "scope": "For the specified switch at three fixed primes and k/(log log X) tending to c in (0,1/20], existence of a constant positive triple row product has a Bernoulli limit with parameter the product of c/(delta a+c) at the three primes. This is also the limiting distance. No such bias is asserted for the original graph.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written parity reduction. Finite likelihood and rank checks do not prove the asymptotics. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+              "locator": "Proposition (Triple test for a synthetic switch)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -149321,6 +149444,12 @@
           "kind": "mathematical",
           "question": "Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.",
           "source": "arithmetic/HECKE_TWIST_LOGARITHMS.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS",
+          "kind": "mathematical",
+          "question": "Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.",
+          "source": "arithmetic/HECKE_SHUFFLED_GRAPH.md"
         }
       ],
       "scope_notes": [
@@ -149845,7 +149974,8 @@
         "GAP-ARITH-HECKE-MANIN-EIGHT",
         "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
         "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
-        "GAP-ARITH-HECKE-TWIST-LOG-CENTRE"
+        "GAP-ARITH-HECKE-TWIST-LOG-CENTRE",
+        "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -465564,7 +465694,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-            "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+            "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
             "locator": "The saving in a box, faithful character quotients"
           }
         ],
@@ -466121,6 +466251,49 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-SHUFFLED-FINITE",
+        "title": "Finite hidden-triple likelihood checks",
+        "scope": "For 4, 5 and 6 vertices, binary rank and enumeration give the same second moment for a synthetic hidden triple. The cut marginal check and Walsh equality are finite only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_shuffled_graph.py",
+            "sha256": "d87c2d4d510fd036bb1a6b721d97e20af9c1afb95b98be56b6f926691b9d865f",
+            "locator": "Entire Python checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_growing_pairings.py",
+            "sha256": "e873506776673ff51a1db240ebc49f4d70ac1a386d98b7b4aac8c431b8fe55ca",
+            "locator": "rank, binary elimination"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS",
+        "title": "Odd harmonic shifts of the permuted Selmer graph",
+        "scope": "Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+            "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+            "locator": "What information is missing?"
+          }
+        ],
+        "next_action": "Estimate logarithmically weighted spin on fixed fields twisted by the small quadratic ray characters. Even correlation bounds and the law of differences alone do not control singleton or odd row sums."
       }
     ],
     "implications": [
@@ -725716,7 +725889,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
           "locator": "Theorem (Growing graphs).** Fix \\(C>0\\). For \\(2\\le k\\le CL\\)"
         }
       },
@@ -725734,7 +725907,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
           "locator": "Theorem (Three thresholds).** Let \\(k\\to\\infty\\), along nonempty"
         }
       },
@@ -725756,7 +725929,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
           "locator": "Theorem (Growing survival complex).** Fix \\(2\\le j\\le s\\)."
         }
       },
@@ -725773,7 +725946,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
           "locator": "Theorem (Largest surviving cubes).** Take \\(k\\to\\infty\\),"
         }
       },
@@ -726708,6 +726881,92 @@
           "path": "arithmetic/HECKE_SHA_MULTIPLICITY.md",
           "sha256": "30afbd1f9e38ec77ef3bf2edadde1a68c299ff7e1fbf0c695e5bb2281906f972",
           "locator": "Theorem (Exact costs in small degrees and on eight progressions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHUFFLED-TEST",
+        "premises": [
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-GRAPH-THRESHOLDS",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV"
+        ],
+        "conclusion": "ARITH-HECKE-SHUFFLED-TEST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "locator": "Theorem (Optimal hidden-row test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHUFFLED-EXTREMES",
+        "premises": [
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GROWING-GRAPH"
+        ],
+        "conclusion": "ARITH-HECKE-SHUFFLED-EXTREMES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "locator": "Corollary (Two different extreme-value laws)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHUFFLED-SWITCHES",
+        "premises": [
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-GRAPH-THRESHOLDS",
+          "ARITH-HECKE-GROWING-GRAPH"
+        ],
+        "conclusion": "ARITH-HECKE-SHUFFLED-SWITCHES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "locator": "Proposition (Small bias and switching)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHUFFLED-SPIN",
+        "premises": [
+          "ARITH-HECKE-SHUFFLED-SWITCHES",
+          "ARITH-HECKE-PRIME-SPIN-LAW",
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY"
+        ],
+        "conclusion": "ARITH-HECKE-SHUFFLED-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "locator": "Theorem (Conditional convergence for the actual graph)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
+      },
+      {
+        "id": "RULE-HECKE-SHUFFLED-TRIPLE",
+        "premises": [
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-SHUFFLED-EXTREMES",
+          "ARITH-HECKE-SHUFFLED-SWITCHES",
+          "SRC-HECKE-SHUFFLED-FINITE"
+        ],
+        "conclusion": "ARITH-HECKE-SHUFFLED-TRIPLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "locator": "Proposition (Triple test for a synthetic switch)."
         }
       }
     ],
@@ -840484,6 +840743,15 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-OVERLAP-RECIPROCITY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "locator": "The variable characters, Proposition 3.3 and the extra local term at a",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-SHUFFLED-SPIN"
+              ]
             }
           ],
           "verification": "source_read",
@@ -842618,6 +842886,15 @@
                 "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
                 "ARITH-HECKE-PRIME-SPIN-LAW"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "locator": "Odd rows on a fixed field, short sum hypothesis in section 2.5",
+              "role": "context",
+              "nodes": [
+                "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
+                "ARITH-HECKE-SHUFFLED-SPIN"
+              ]
             }
           ]
         },
@@ -843605,6 +843882,31 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-VALUATION-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-HIDDEN-SUBGRAPHS",
+          "title": "Detecting Arbitrary Planted Subgraphs in Random Graphs",
+          "citation": "Dor Elimelech and Wasim Huleihel, arXiv:2503.19069v2, Theorem 1.",
+          "identifiers": {
+            "arxiv": "2503.19069"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2503.19069",
+            "https://arxiv.org/pdf/2503.19069#page=9"
+          ],
+          "resource_type": "paper",
+          "verification": "source_read",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "locator": "Opening comparison of independent planted edges with random jointly distributed columns",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-TEST"
               ]
             }
           ]
@@ -1163785,7 +1164087,7 @@
         },
         {
           "path": "arithmetic/HECKE_GROWING_PAIRINGS.md",
-          "sha256": "e6b7fec092574406a2a1da8524d3e2aa59f8b475811f826c15862d2a65438cdb",
+          "sha256": "783109b913744102419a79f2bda8868bbc4b8b0414fe8490cf31d350571130f8",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-GROWING-GRAPH",
@@ -1172024,6 +1172326,98 @@
               "title": "Theorem (Exact costs in small degrees and on eight progressions).",
               "nodes": [
                 "ARITH-HECKE-SHA-BUDGET-TABLES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_shuffled_graph.py",
+          "sha256": "d87c2d4d510fd036bb1a6b721d97e20af9c1afb95b98be56b6f926691b9d865f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SHUFFLED-FINITE"
+          ],
+          "gaps": [],
+          "explanation": "For 4, 5 and 6 vertices, binary rank and enumeration give the same second moment for a synthetic hidden triple. The cut marginal check and Walsh equality are finite only.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+          "sha256": "eb16d4a8574f18308d7dcbde3279c59b46f2fcba2c5189dbbaeea394e7cf6622",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-SHUFFLED-EXTREMES",
+            "ARITH-HECKE-SHUFFLED-SWITCHES",
+            "ARITH-HECKE-SHUFFLED-SPIN",
+            "ARITH-HECKE-SHUFFLED-TRIPLE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-GRAPH-THRESHOLDS",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "ARITH-HECKE-PRIME-SPIN-LAW",
+            "ARITH-HECKE-PRIME-OCTIC-SPIN",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "SRC-HECKE-SHUFFLED-FINITE"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "explanation": "Permutation-averaged likelihood for the 431 graph, observed scan, extreme-value laws and the remaining uniform odd harmonic estimates.",
+          "statements": [
+            {
+              "locator": "Theorem (Optimal hidden-row test).",
+              "kind": "theorem",
+              "line": 91,
+              "title": "Theorem (Optimal hidden-row test).",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Two different extreme-value laws).",
+              "kind": "corollary",
+              "line": 458,
+              "title": "Corollary (Two different extreme-value laws).",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-EXTREMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Small bias and switching).",
+              "kind": "proposition",
+              "line": 523,
+              "title": "Proposition (Small bias and switching).",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-SWITCHES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Conditional convergence for the actual graph).",
+              "kind": "theorem",
+              "line": 570,
+              "title": "Theorem (Conditional convergence for the actual graph).",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Triple test for a synthetic switch).",
+              "kind": "proposition",
+              "line": 708,
+              "title": "Proposition (Triple test for a synthetic switch).",
+              "nodes": [
+                "ARITH-HECKE-SHUFFLED-TRIPLE"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -4205,7 +4205,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7095,6 +7095,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Two-stage prescription for a shared Selmer line](arithmetic/HECKE_SHA_MULTIPLICITY.md) | proved | proved | In the faithful even transposition graph with a common line the first forms can all be cancelled. Independence of the character-labelled wedges in each batch suffices to realise the exact primary group (Z/4)^2 on every twist. |
 | [Exactly two transposition primes per character at maximum multiplicity](arithmetic/HECKE_SHA_MULTIPLICITY.md) | proved | proved | At degree n with original local conditions fixed, maximum multiplicity 2n costs exactly 2n transpositions when the other primes are three-cycles. Every even multiplicity through 2n occurs. With split primes permitted zero transpositions suffice and the maximum costs n split primes without transpositions. |
 | [Sharp transposition costs for small degrees and eight doubling families](arithmetic/HECKE_SHA_MULTIPLICITY.md) | proved | proved | With original places fixed and no split primes, exact minima at every multiplicity in degrees four, eight and sixteen, and six primes for one pair in degree thirty-two with sharing. For n=16 times 2^j and a=c times 2^j with c from 8 through 15 the least cost of 2a maximal cyclic factors is 2a. |
+| [An optimal test for the permuted Selmer graph](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | proved | For the first opposite 431 plane, with k first-zero eligible primes tending to infinity and k at most (log log X)/20, the total variation distance after uniformly permuting every vertex equals a Gaussian scan probability plus o(1). Only odd harmonic prime sums indexed by sets of product at most k are needed. The observed Pearson scan attains the distance up to o(1). |
+| [Degrees and pairwise row correlations after permutation](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | proved | In the same range the largest absolute pairwise row correlation has the uniform graph extreme-value law. For absolute degree deviations the distribution function at this scale is multiplied by one minus the singleton crossing probability, up to o(1). |
+| [Convergence after a random permutation and fair switches](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | proved | For k tending to infinity up to any fixed multiple of log log X, permutation and independent fair vertex switches give total variation convergence on all vertices. Without switches the same follows under the stated small harmonic bias bound. |
+| [Conditional convergence of the permuted arithmetic graph](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | conditional | Assuming the short real character sum conjecture (C), the graph on all k first-zero eligible primes after permutation approaches the uniform graph for k tending to infinity up to any fixed multiple of log log X. This includes the typical conductor sample at its observed size. |
+| [A synthetic hidden triple with the ordinary degree and correlation laws](arithmetic/HECKE_SHUFFLED_GRAPH.md) | proved | proved | For the specified switch at three fixed primes and k/(log log X) tending to c in (0,1/20], existence of a constant positive triple row product has a Bernoulli limit with parameter the product of c/(delta a+c) at the three primes. This is also the limiting distance. No such bias is asserted for the original graph. |
 
 Tracked obligations (computed states):
 
@@ -7256,6 +7261,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
+- **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
 
 ## Formal verification
 

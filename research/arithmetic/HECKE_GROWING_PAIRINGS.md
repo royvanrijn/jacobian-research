@@ -4,7 +4,7 @@ In conductor order the largest set of primes on which all pair twists
 lift to 8-Selmer has size \((2+o_{\Pr}(1))\log_2 k\). This holds
 even for the typical number \(k\) of prime factors, where the full
 labelled graph **does not** approach a uniform random graph. The key
-is to keep the actual small prime data and randomise the other edges.
+is to keep the actual small prime data and randomise the other edges. For [uniformly permuted vertices](HECKE_SHUFFLED_GRAPH.md) the sharp obstruction is different.
 
 Allowing a direction to use a product of primes changes the scale.
 If the supports can be chosen freely but must be disjoint, the
