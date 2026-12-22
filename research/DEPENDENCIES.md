@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20269 claim/source nodes, 16517 implication rules and 150 documented equivalence components. conditional: 177; falsified: 46; open: 713; proved: 19333.
+The graph contains 20277 claim/source nodes, 16524 implication rules and 150 documented equivalence components. conditional: 177; falsified: 46; open: 713; proved: 19341.
 
 The complete endpoint inventory contains 879 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11709,6 +11709,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-GRAPH-THRESHOLDS](arithmetic/HECKE_GROWING_PAIRINGS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-GROWING-HYPERGRAPH](arithmetic/HECKE_GROWING_PAIRINGS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-MAXIMAL-DISJOINT-CUBES](arithmetic/HECKE_GROWING_PAIRINGS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-MARKS](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-TRACE-KERNEL](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-FIBRE-31](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-ALL-READINGS](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-TRACE-CRITERION](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-KERNEL-31](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-KERNEL-7](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11787,7 +11794,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | mathematical | open | partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT | mathematical | open | partial | Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | mathematical | open | partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES (open) |
-| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level. | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
+| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At the restriction of 431 to Q(sqrt(-7)) and Q(sqrt(-31)), does a marked representation exist over the full effective derived Hecke image, with all prescribed Frobenius values and a compatible nonfree derived action? Integral equality fails at both levels. The common rational-trace quotient and the conditional kernel calculations do not give existence. | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
 | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS | mathematical | open | partial | Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights. | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS (open) |
 | GAP-ARITH-HECKE-MANIN-EIGHT | mathematical | open | partial | Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large? | GAP-ARITH-HECKE-MANIN-EIGHT (open) |
 | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING | mathematical | open | partial | Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families? | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING (open) |
@@ -12570,7 +12577,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (6863 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (6871 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -2844,6 +2844,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The small prime obstruction and switching thresholds | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
 | The growing complex of surviving Selmer cubes | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
 | Largest simultaneous surviving cubes on disjoint prime supports | Internal result | proved | [Source](HECKE_GROWING_PAIRINGS.md) |
+| Two Bianchi ordinary units on rational traces | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| Kernels on restriction to rational traces | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| The marked Galois special fibre at minus thirty-one | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| Matching every listed Bianchi reading on explicit quotients | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| Where a full marked map could lose information | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| One conditional socle relation at discriminant minus thirty-one | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| A conditional kernel dichotomy at discriminant minus seven | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 

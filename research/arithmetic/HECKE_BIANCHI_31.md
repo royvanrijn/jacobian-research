@@ -8,6 +8,12 @@ than the Galois problem allows. At discriminant \(-31\), four dimensions of
 the reduced algebra disappear on cohomology with binary coefficients. The
 calculation below keeps them.
 
+The [normalised special fibre](HECKE_BIANCHI_MARKS.md#removing-a-possible-cubic-relation-at-minus-thirty-one)
+shows that the Galois length at minus thirty-one is exactly 18,
+and the [integral kernel calculation](HECKE_BIANCHI_MARKS.md#one-missing-binary-class-conditional-on-existence)
+identifies the missing class if a full marked map exists. The
+initial bounds below are inputs to that proof.
+
 Use \(W=\mathbb Z_2,\ k=\mathbb F_2\), the effective projective
 \(\Gamma_0((431))\), trivial central character, and the conventions of
 [the split Bianchi comparison](HECKE_BIANCHI_COMPARISON.md#the-galois-calculation).

@@ -10,6 +10,11 @@ Galois ring would allow at most two. The calculation below proves
 this obstruction without assuming a marked representation into the
 full derived Hecke image.
 
+The [comparison on rational traces](HECKE_BIANCHI_MARKS.md)
+keeps the two dyadic marks independent, computes the integral
+kernel on the selected Hecke side and gives a dichotomy for
+the kernel of any full marked surjection at this field.
+
 Use constant coefficients \(W\). Integral \(H^1\) is torsion-free by
 universal coefficients. The extra mod-two classes in degree one
 come from \(H^2[2]\), as in
