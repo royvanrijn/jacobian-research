@@ -145480,6 +145480,110 @@
           "scope": "In degree order 108,87 the analytic orders and coefficient ranks at discriminants 1,5,13,8,-91 are (0,1),(1,0),(1,1),(1,0),(0,0). The common companion -79 gives the derivative comparison over the full orbits. No converse or density input.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal PARI and real ball calculation. The passage to all embeddings and rank is a written argument. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "title": "Recovering depths and leading trace relations from marked Selmer laws",
+          "scope": "Under (L) and the P11.1 degree-one hypotheses recover every pairwise good-trace depth, the affine difference configuration for clusters agreeing modulo four and all products of that coordinate grade. On a surviving plane four distinct equidistant points give eight even words or all sixteen. Full projected order for independent points and the conditional probability of observing all relations on one twist.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-INVERSE-MOD-FOUR",
+          "title": "The marked joint law for pairwise distinct reductions modulo four",
+          "scope": "For a fixed list of P11.1 systems or fixed quadratic twists with common full binary residual module and every mutual depth one, the initial subspaces are asymptotically in direct sum and all marked pairing histories are independent given local twists. Only the parity mixture remains in the limiting configuration up to a common change of basis.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-INVERSE-SIZE-TEST",
+          "title": "Recovering congruences from sizes alone",
+          "scope": "For P11.1 systems and their fixed twists with common full binary residual module, bounded difference of log Selmer sizes at height h is equivalent to common good-trace depth at least h+1. If this fails both tails have positive lower density beyond each bound. In depth D at least two the rank losses from D-1 to D determine every leading affine relation. Finite-place matching is unnecessary for these support tests.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py",
+          "artifact_hash": "sha256:01fb95a11ac2a2941543d6fad1098ab29b604f61aeb07a908a7e807a81b77613",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py"
+          ],
+          "id": "ARITH-HECKE-INVERSE-TWIST-ORDERS",
+          "title": "Congruence products invisible to joint Selmer laws",
+          "scope": "Fixed quadratic twists of the elliptic curve at 431 give equal marked laws and different projected good orders. A plane and frame have indices 16 and 8. Face sets distinguish arbitrary product degrees. Two sets of sixteen give the same quadratic truncation with different cubic values of one marked expression. Conductors may differ.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof, binary evaluation, point counts and a PARI/GP 2.15.4 calculation of conductors, traces and lattice bases. No independent review or twist sampling."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-INVERSE-LIFT-ROW",
+          "title": "A second trace layer from lifting pairings",
+          "scope": "At common depth D at least three the rank of the pairing sum on the intersection, corrected for earlier dimension losses, recovers the next coordinate grade from any limiting marked law. Under (L) conditional on full survival the sum is zero for a liftable row and uniform otherwise. The test detects existence, not coefficients.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-INVERSE-RAISED-LISTS",
+          "title": "Whole projected orders from two successive pairing stages",
+          "scope": "For every D at least five, infinitely many primes supply opposite-sign pairs at levels 431q with all good-trace depths D. On any m pairs the marked law detects the common pair-sum code and all m-1 missing directions without local labels. The projected order has index valuation D(2m-1)+m-1. Both quartet configurations occur across squarefree levels.",
+          "proof_type": "written",
+          "verification_note": "Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review."
         }
       ],
       "open_questions": [
@@ -462107,6 +462211,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-INVERSE-TRACES",
+        "title": "Good trace marks for twist orders at 431",
+        "scope": "Quadratic symbols and integer point counts at the five isolating primes for twists of the elliptic curve at 431. Two four-point evaluation bases, the binary affine words and two sixteen-point bases with the integral filtered identities. The optional PARI mode checks 32 conductors, 160 traces and the four character lattices. No density estimate.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py",
+            "sha256": "01fb95a11ac2a2941543d6fad1098ab29b604f61aeb07a908a7e807a81b77613",
+            "locator": "Entire checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -720714,6 +720836,129 @@
           "sha256": "668933eca278a14d197a9bb9b4f29b241bae19f0e099b10fe3f1cedabdf1e729",
           "locator": "Proposition (Five individual twists)."
         }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-LEADING-TRACES",
+        "premises": [
+          "ARITH-HECKE-INVERSE-MOD-FOUR",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-LEADING-TRACES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Theorem (Inverse at the first differing pairing)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-MOD-FOUR",
+        "premises": [
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-JOINT-PRIMARY-5603",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-MOD-FOUR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Theorem (Independence for distinct reductions modulo four)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-SIZE-TEST",
+        "premises": [
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "ARITH-HECKE-INVERSE-MOD-FOUR",
+          "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-SIZE-TEST",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Theorem (Recovering congruences from sizes alone)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-TWIST-ORDERS",
+        "premises": [
+          "ARITH-HECKE-INVERSE-MOD-FOUR",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-INVERSE-TRACES"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-TWIST-ORDERS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Corollary (A square and a frame at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-LIFT-ROW",
+        "premises": [
+          "ARITH-HECKE-INVERSE-SIZE-TEST",
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-LIFT-ROW",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Theorem (Lifting a relation among traces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-INVERSE-RAISED-LISTS",
+        "premises": [
+          "ARITH-HECKE-INVERSE-LEADING-TRACES",
+          "ARITH-HECKE-INVERSE-LIFT-ROW",
+          "ARITH-HECKE-PAIR-DEGREES",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "EXT-HECKE-TWIST-LOCAL-SIGNS",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-INVERSE-RAISED-LISTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "locator": "Theorem (Opposite signs at several levels)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -809330,6 +809575,15 @@
                 "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
                 "EXT-HECKE-GOOD-REDUCTION-KUMMER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "What happens at the fixed places, Adding local lifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES",
+                "ARITH-HECKE-INVERSE-LIFT-ROW"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -832507,6 +832761,17 @@
                 "ARITH-HECKE-MS-TWIST-RANK-LAW",
                 "EXT-HECKE-TWIST-MODULE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Counting the characters of the law, Going through all the pairings",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES",
+                "ARITH-HECKE-INVERSE-MOD-FOUR",
+                "ARITH-HECKE-INVERSE-LIFT-ROW",
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
             }
           ],
           "verification": "source_read",
@@ -832753,6 +833018,16 @@
               "nodes": [
                 "ARITH-HECKE-MS-TWIST-RANK-LAW",
                 "EXT-HECKE-MORGAN-SMITH-REFINEMENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "What happens at the fixed places, Adding global lifts, A common subspace of bounded codimension",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES",
+                "ARITH-HECKE-INVERSE-LIFT-ROW",
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
               ]
             }
           ],
@@ -833271,6 +833546,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-JOINT-PAIRINGS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Scope of the inverse question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES"
               ]
             }
           ],
@@ -834005,6 +834288,17 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-MS-SECOND-PAIRINGS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Counting the characters of the law, Full ramification tuples, Mixed moments",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES",
+                "ARITH-HECKE-INVERSE-MOD-FOUR",
+                "ARITH-HECKE-INVERSE-LIFT-ROW",
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
               ]
             }
           ]
@@ -834747,7 +835041,7 @@
         {
           "id": "REF-HECKE-MAZUR-RUBIN-COMPANIONS",
           "title": "Selmer companion curves",
-          "citation": "Barry Mazur and Karl Rubin, Theorem 3.1 and Remark 3.2, arXiv:1203.0620.",
+          "citation": "Barry Mazur and Karl Rubin, Theorem 3.1, Remark 3.2 and §7.3 (Definition 7.11, Theorem 7.12 and Conjecture 7.14 in this arXiv text), arXiv:1203.0620.",
           "identifiers": {
             "arxiv": "1203.0620"
           },
@@ -834774,6 +835068,22 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Scope of the inverse question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Seeing a missing relation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
               ]
             }
           ]
@@ -834927,6 +835237,32 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-COMPLEX-31"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-YU-NEAR-COMPANIONS",
+          "title": "2-Selmer near-companion curves",
+          "citation": "Myungjun Yu, Theorem 2, arXiv:1610.01195.",
+          "identifiers": {
+            "arxiv": "1610.01195"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1610.01195"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Definition 1 and Theorem 2 on bounded differences for quadratic twists of elliptic curves and recovery of E[2]. This is a comparison only.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+              "locator": "Seeing a missing relation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
               ]
             }
           ]
@@ -1159121,6 +1159457,113 @@
           "gaps": [],
           "explanation": "PARI exact new trace averages and quadratic twist modular symbols at 5603, Arb enclosures and Deligne tails for central values and derivatives.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py",
+          "sha256": "01fb95a11ac2a2941543d6fad1098ab29b604f61aeb07a908a7e807a81b77613",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-INVERSE-TRACES"
+          ],
+          "gaps": [],
+          "explanation": "Quadratic symbols and integer point counts at the five isolating primes for twists of the elliptic curve at 431. Two four-point evaluation bases, the binary affine words and two sixteen-point bases with the integral filtered identities. The optional PARI mode checks 32 conductors, 160 traces and the four character lattices. No density estimate.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SELMER_INVERSE.md",
+          "sha256": "c14030073962c2a41cd17e7ee5b4e176a8a4911d64a0b60b9531aba1a53d8868",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-INVERSE-LEADING-TRACES",
+            "ARITH-HECKE-INVERSE-MOD-FOUR",
+            "ARITH-HECKE-INVERSE-SIZE-TEST",
+            "ARITH-HECKE-INVERSE-TWIST-ORDERS",
+            "ARITH-HECKE-INVERSE-LIFT-ROW",
+            "ARITH-HECKE-INVERSE-RAISED-LISTS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-MS-TWIST-RANK-LAW",
+            "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "EXT-HECKE-SMITH-GRID-TESTS",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SMITH-ALTERNATING-LAW",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-JOINT-PRIMARY-5603",
+            "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+            "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+            "EXT-HECKE-TWIST-LOCAL-SIGNS",
+            "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+            "SRC-HECKE-INVERSE-TRACES",
+            "ARITH-HECKE-PAIR-DEGREES"
+          ],
+          "gaps": [],
+          "explanation": "Joint marked residual Selmer flags. The good-trace inverse in a specified family, a second trace layer, the distinct-modulo-four joint law, and actual losses of multiplication in twist orders.",
+          "statements": [
+            {
+              "locator": "Theorem (Inverse at the first differing pairing).",
+              "kind": "theorem",
+              "line": 99,
+              "title": "Theorem (Inverse at the first differing pairing).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LEADING-TRACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Independence for distinct reductions modulo four).",
+              "kind": "theorem",
+              "line": 288,
+              "title": "Theorem (Independence for distinct reductions modulo four).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-MOD-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Recovering congruences from sizes alone).",
+              "kind": "theorem",
+              "line": 511,
+              "title": "Theorem (Recovering congruences from sizes alone).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A square and a frame at 431).",
+              "kind": "corollary",
+              "line": 647,
+              "title": "Corollary (A square and a frame at 431).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-TWIST-ORDERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Lifting a relation among traces).",
+              "kind": "theorem",
+              "line": 804,
+              "title": "Theorem (Lifting a relation among traces).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-LIFT-ROW"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Opposite signs at several levels).",
+              "kind": "theorem",
+              "line": 1082,
+              "title": "Theorem (Opposite signs at several levels).",
+              "nodes": [
+                "ARITH-HECKE-INVERSE-RAISED-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

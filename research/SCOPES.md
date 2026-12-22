@@ -101385,6 +101385,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal PARI and real ball calculation. The passage to all embeddings and rank is a written argument. No independent review.
 
+### ARITH-HECKE-INVERSE-LEADING-TRACES
+
+[Recovering depths and leading trace relations from marked Selmer laws](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** Under (L) and the P11.1 degree-one hypotheses recover every pairwise good-trace depth, the affine difference configuration for clusters agreeing modulo four and all products of that coordinate grade. On a surviving plane four distinct equidistant points give eight even words or all sixteen. Full projected order for independent points and the conditional probability of observing all relations on one twist.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
+
+### ARITH-HECKE-INVERSE-MOD-FOUR
+
+[The marked joint law for pairwise distinct reductions modulo four](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** For a fixed list of P11.1 systems or fixed quadratic twists with common full binary residual module and every mutual depth one, the initial subspaces are asymptotically in direct sum and all marked pairing histories are independent given local twists. Only the parity mixture remains in the limiting configuration up to a common change of basis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
+
+### ARITH-HECKE-INVERSE-SIZE-TEST
+
+[Recovering congruences from sizes alone](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** For P11.1 systems and their fixed twists with common full binary residual module, bounded difference of log Selmer sizes at height h is equivalent to common good-trace depth at least h+1. If this fails both tails have positive lower density beyond each bound. In depth D at least two the rank losses from D-1 to D determine every leading affine relation. Finite-place matching is unnecessary for these support tests.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
+
+### ARITH-HECKE-INVERSE-TWIST-ORDERS
+
+[Congruence products invisible to joint Selmer laws](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** Fixed quadratic twists of the elliptic curve at 431 give equal marked laws and different projected good orders. A plane and frame have indices 16 and 8. Face sets distinguish arbitrary product degrees. Two sets of sixteen give the same quadratic truncation with different cubic values of one marked expression. Conductors may differ.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof, binary evaluation, point counts and a PARI/GP 2.15.4 calculation of conductors, traces and lattice bases. No independent review or twist sampling.
+
+### ARITH-HECKE-INVERSE-LIFT-ROW
+
+[A second trace layer from lifting pairings](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** At common depth D at least three the rank of the pairing sum on the intersection, corrected for earlier dimension losses, recovers the next coordinate grade from any limiting marked law. Under (L) conditional on full survival the sum is zero for a liftable row and uniform otherwise. The test detects existence, not coefficients.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
+
+### ARITH-HECKE-INVERSE-RAISED-LISTS
+
+[Whole projected orders from two successive pairing stages](arithmetic/HECKE_SELMER_INVERSE.md)
+
+**Exact scope:** For every D at least five, infinitely many primes supply opposite-sign pairs at levels 431q with all good-trace depths D. On any m pairs the marked law detects the common pair-sum code and all m-1 missing directions without local labels. The projected order has index valuation D(2m-1)+m-1. Both quartet configurations occur across squarefree levels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

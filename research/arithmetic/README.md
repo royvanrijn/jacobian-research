@@ -2791,6 +2791,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Lemma (Weighted derivative coordinates). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
 | Corollary (A joint sign transform). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
 | Proposition (Five individual twists). | Internal result | proved | [Source](HECKE_DYADIC_CONVERSE.md) |
+| Recovering depths and leading trace relations from marked Selmer laws | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| The marked joint law for pairwise distinct reductions modulo four | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| Recovering congruences from sizes alone | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| Congruence products invisible to joint Selmer laws | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| A second trace layer from lifting pairings | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| Whole projected orders from two successive pairing stages | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
