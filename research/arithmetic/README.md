@@ -2753,8 +2753,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Depth ten at 13039043 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | A product of squares for the next lower entry | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Degrees for simultaneous additivity | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| The full sign quotient and the Manin index | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Prime levels through 4751 and odd squarefree levels through 1000 | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 
-**Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3116,5 +3118,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 - **mathematical / open:** [For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
+- **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

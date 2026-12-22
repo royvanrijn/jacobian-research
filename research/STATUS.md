@@ -4205,7 +4205,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 230 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -6954,6 +6954,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Depth ten at 13039043](arithmetic/HECKE_PRIME_DEPTH.md) | proved | proved | The eligible prime q=30253 has pattern 113 and exact depth ten, full block length 48. A single contributing orbit on the positive split sign has local degree nine and primary Tate–Shafarevich group (Z/2)^8 on a semistable absolutely simple rank-zero modular abelian variety. The degree-24 field calculation separately forces depth at least eight. |
 | [A product of squares for the next lower entry](arithmetic/HECKE_PRIME_DEPTH.md) | proved | proved | For i=3 and patterns 113 or 117 the same cubic element gives a dyadic product in the subgroup of squares over every eligible finite set. At 3 <= n < j the central bit of a lifted square word recovers the degree-n lower entry from the pure representation modulo c^n and an elementary abelian extension of its field over the cubic. |
 | [Degrees for simultaneous additivity](arithmetic/HECKE_PRIME_DEPTH.md) | proved | proved | For raw slopes in the P2 parameter above 431 with i=3, the minimal absolute degrees over the specified degree-24 field for additivity through seven and eight are 48 and 96 respectively when the precision exists. The relative degree through n is at least two to the number of odd d >= 3 with 3d <= n. Direct differences of seventh slopes at distinct primes remain nonadditive over fixed extensions unramified there. |
+| [The full sign quotient and the Manin index](arithmetic/HECKE_PRIME_DEPTH.md) | proved | proved | At odd squarefree level the optimal quotient for a full Atkin–Lehner sign space is smooth at two. For a single newform the Manin valuation is at most the smaller X+1 multiplicity for T2 on its orbit and on the rest of the full sign space. One can sum the local minima for matching good Hecke systems. Old directions count. |
+| [Prime levels through 4751 and odd squarefree levels through 1000](arithmetic/HECKE_PRIME_DEPTH.md) | proved | proved | The maximum higher-dimensional Manin index for optimal simple weight-two newform quotients of trivial character and prime level at most 4751 is four. The degree-69 orbit at 1319 attains it. The upper bound also holds at all odd squarefree levels through 1000. The degree-17, 19 and 39 quotients at 799, 943 and 1727 respectively have index exactly two. |
 
 Tracked obligations (computed states):
 
@@ -7113,6 +7115,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the three classes of P10.1 be detected uniformly at minimal squarefree level without using a theorem proved by patching, including the case of dihedral image with unrestricted unramified plane classes?](arithmetic/HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
 - **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 - **mathematical / open:** [For the 431 residual system restricted to Q(sqrt(-7)), does the split ordinary marked ring agree integrally with the full Hecke image in the derived category, and can a nonfree derived action be constructed geometrically?](arithmetic/HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
+- **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 
 ## Formal verification
 
