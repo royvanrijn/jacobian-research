@@ -194,4 +194,54 @@ Appendix~\xref{app:four}.
 \normalsize
 
 
+\clearpage
+\section*{From the local equations to arithmetic}
+\noindent
+The names below abbreviate \texttt{replay/check\_}\emph{name}\texttt{.py}.
+The file \texttt{COMMANDS.md} in the archive gives the complete commands,
+including the interpreter, options and any auxiliary programs.
+
+\paragraph{I. The length-twelve comparison (\xref{th:twelve}).}
+Use \texttt{minimal\_cubic\_twelve} for the field tests. The
+comparison also requires the paired forms and the conormal
+calculation in Section~\xref{sec:balanced-signs}.
+
+\paragraph{II. Local type and generators (\xref{th:scalar}, \xref{th:six}).}
+Use \texttt{scalar\_raises} for the local rings and the single-prime
+checks. For the lower bound of six at \(1884598182272715599\),
+\texttt{a5\_six} tests the characters in the sextic field.
+For the descent problem run \texttt{check\_sl28\_symbols.gp}
+and \texttt{sl28\_descent}. The upper triangular example
+in~\xref{th:borel} has smaller image than the full group.
+
+\paragraph{III. Powers and comparison maps.}
+For the shifts in~\xref{th:powers} and~\xref{th:fourth}
+use \texttt{filtered\_squares} with \texttt{-{}-shared},
+\texttt{cubic\_parity} and \texttt{cubic\_chains}.
+For~\xref{th:realbar} use \texttt{real\_sign\_431} and
+\texttt{real\_bar}. The calculation over \(\mathbf Q(\sqrt{-7})\)
+in~\xref{th:obstruction431} uses \texttt{bianchi\_431\_galois},
+\texttt{bianchi\_431} and \texttt{bianchi\_coefficients}.
+
+\paragraph{IV. Local lines and higher pairings.}
+For~\xref{th:twoscalar} use \texttt{scalar\_selmer}.
+The infinitude assertion in~\xref{th:fixedsigngaps} is separate.
+The two prime outcomes and the product law
+(\xref{th:primebits}, \xref{th:pairlaw}) use
+\texttt{prime\_pairing} and \texttt{pairing\_graph}.
+Use \texttt{shared\_planes} for~\xref{th:planes} and
+\texttt{selmer\_companionship} with \texttt{-{}-symbols}
+for the separation at \(13361\) in~\xref{th:separation}.
+
+For~\xref{th:eight}, \texttt{squarefree\_eight} checks the
+squarefree conductor \(154342503767\) and the halving data.
+For~\xref{th:depthten} use \texttt{raised\_reciprocity}
+with \texttt{-{}-through-six} and \texttt{raised\_brandt}
+with argument \(30253\).
+
+\paragraph{V. Sign bounds and polarisation.}
+Use \texttt{manin\_sign\_bound} for the two finite ranges
+in~\xref{th:signsurvey}. For the local kernels at
+\(431\cdot41\cdot61\) in~\xref{th:polarisation},
+use \texttt{scalar\_polarisation}.
 \end{document}

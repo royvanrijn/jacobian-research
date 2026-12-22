@@ -33,7 +33,8 @@ directories for the shell drivers.
 
 The recorded research environment includes Python 3.12, PARI/GP 2.15.4
 and SageMath 10.9. Sage commands use its Python interpreter. Some checks
-also require python-flint, Pillow, or a C++17 compiler with OpenMP. The
+also require Singular, NumPy, python-flint, Pillow, or a C++17 compiler with
+OpenMP. The
 Brandt routines use Sage's M4RI. Individual scripts document extra options
 and resource needs. The full symbol calculations can require 16 GiB or
 more. The archive includes code, input data and a reference index.

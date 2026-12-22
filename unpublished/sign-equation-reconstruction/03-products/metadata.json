@@ -10,19 +10,19 @@
   "number": "III",
   "short_title": "What determines a Hecke product?",
   "question": "How much multiplication can a splitting field distinguish?",
-  "summary": "Two characters of the same field, a determinant pencil and a least governing field illustrate progressively finer tests.",
+  "summary": "Class groups and local readings control some products. Marked squares at 4799, the real action and a split comparison over an imaginary quadratic field exhibit distinct limits.",
   "source": "main.tex",
   "pdf": "products.pdf",
   "build": "python3 ../build.py --article III",
-  "abstract": "A splitting field and the dimensions of the radical layers can each miss\ninformation about multiplication in a weight-two Hecke algebra modulo two.\nWe distinguish two characters at level \\(354871\\), then two algebras\nwith equal Hilbert functions at \\(4481\\) and \\(11321\\). In a squarefree\ntower above \\(431\\), the least field determining a specified cubic\nproduct has relative degree \\(2^{t(t+1)/2}\\) over the field of the\nprescribed first readings.",
+  "abstract": "A splitting field and the dimensions of the radical layers can\neach miss information about multiplication in a weight-two\nHecke algebra modulo two. We distinguish two characters at\n\\(354871\\) and two algebras with equal Hilbert functions at\n\\(4481,11321\\). Above \\(431\\), the least field for a cubic product\nhas relative degree \\(2^{t(t+1)/2}\\) over the prescribed first\nreadings. At \\(4799\\) an ordinary mark detects a cubic square\nmissed by good odd traces. We also determine a loss in the real\naction and an integral obstruction over \\(\\Q(\\sqrt{-7})\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Check the field and symbol certificates separately. Distinguish results on decoded tables from assertions about their modular origin.",
+    "Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "III uses the real cubic examples and local equations of I and the transvection theorem and cohomology of II."

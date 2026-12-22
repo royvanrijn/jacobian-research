@@ -6,8 +6,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Reconstructing Hecke Algebras at 2](hecke-blocks/) | draft |
-| [Sign–Equation Reconstruction](sign-equation-reconstruction/) | five working papers |
+| [Sign–Equation Reconstruction](sign-equation-reconstruction/) | five active Hecke papers |
 | [All-index coprimality and nonvanishing for elliptic factorial moments](elliptic-factorial-moments/) | draft |
 | [Minimal cones and interior regularity for planar fractional perimeter](planar-fractional-perimeter-cones/) | ready for author review and Hexagon upload |
 | [Finite Tests for Mixed Moments of Regular Functions](finite-tests-for-mixed-moments/) | draft |
@@ -21,6 +20,7 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
+| [Reconstructing Hecke Algebras at 2](hecke-blocks/) | frozen reference for [Sign–Equation Reconstruction](sign-equation-reconstruction/) |
 | [Cubic sphere moments and the two-pair Image problem](cubic-sphere-image/) | parked |
 | [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](common-arithmetic-fibers/) | parked |
 | [Quantitative Hasse-Principle Failures in the Fibers of a Fixed Keller Map](fixed-map-hasse-failures/) | parked |

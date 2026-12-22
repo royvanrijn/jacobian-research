@@ -10,19 +10,19 @@
   "number": "I",
   "short_title": "Hecke algebras at 2",
   "question": "How can the signs certify that no further relation survives?",
-  "summary": "The level-431 calculation leads to a finite comparison test and the prime-level normal form.",
+  "summary": "The integral comparison at 431 leads to a prime-level normal form. Paired weight-one forms also give a length-twelve block with even class number.",
   "source": "main.tex",
   "pdf": "reconstruction.pdf",
   "build": "python3 ../build.py --article I",
-  "abstract": "Local Galois equations constrain products of Hecke operators. Independent\nsign calculations on modular curves can certify that those products\nsurvive. We give an integral comparison criterion, then work through the\nordinary weight-two block at level \\(431\\). Its fourth direction records\nan unramified unit. For cubic fields of negative prime discriminant and\nodd class number with complete splitting at two, the first failed marked\nlift determines the full algebra modulo two.",
+  "abstract": "Local Galois equations bound the products of Hecke operators.\nIndependent sign calculations on modular curves can certify which\nproducts survive. At \\(431\\) an unramified unit accounts for the\nfourth direction. For cubic fields of negative prime discriminant\nand odd class number split completely at two, the first failed\nmarked lift determines the full algebra modulo two. For a class\nof fields with \\(2\\)-class group \\(C_2\\), paired weight-one forms\ngive an integral comparison without patching and a length-twelve\nalgebra with a cubic correction to a quadratic relation.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Check the integral comparison in the absence of a free Fricke sign and the hypotheses of the Hilbert variant.",
+    "Check the integral comparison without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "I is independent of the other articles."

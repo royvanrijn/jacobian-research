@@ -11,7 +11,7 @@
   "source": "build.py",
   "pdf": "sign-equation-reconstruction.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "3b57842500f48f743f05617542cac04abda3b4ba",
+  "mathematical_snapshot": "6c28fcaefaea2593423d9f3f0f1da54275c344eb",
   "papers": [
     "01-method",
     "02-level-raising",
@@ -20,11 +20,11 @@
     "05-manin"
   ],
   "verification": {
-    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "Each article has its own bibliography and only cites earlier papers. Rebuilds resolve cross-references by TeX label. The combined copy is checked against the individual PDF destinations."
   },
   "next_steps": [
-    "Check new research against the recorded snapshot before switching writing to the series.",
+    "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
     "Recheck proof dependencies and complete a separate blind reading of each paper before release."
   ],
   "source_bundle": "sources.zip",

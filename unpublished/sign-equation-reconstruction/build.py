@@ -55,8 +55,8 @@ def check_order():
 
 
 def changes():
-    """Compare the live monograph and topic inputs with this edition."""
-    paths = ["unpublished/hecke-blocks", "research/arithmetic/HECKE*.md",
+    """Compare Hecke notes and computation inputs with this edition."""
+    paths = ["research/arithmetic/HECKE*.md",
              "research/arithmetic/hecke-slice-profiles"]
     base = SERIES["mathematical_snapshot"]
     print("Changes since the series snapshot at", base[:9], flush=True)

@@ -2,15 +2,15 @@
 
 [Paper V](manin.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
 
-The extra operator of the 431 block reappears after projection and division by two. At 1319 the differential quotient has order four.
+A four-torsion calculation gives the missing differential at 431. Signs bound the Manin index, and the optimal quotient and its embedded dual can have different residual multiplicities.
 
 ## Reading guide
 
-Section 2 begins with the lattice at 431 and its twists and continues with the semistable family. P4 proves the connected lattice and four-torsion formulas.
+Section 2 begins with the lattice at 431 and its twists and continues with the semistable family. P4 proves the connected lattice and four-torsion formulas. Section 3 gives the sign bound and finite surveys. Section 4 compares the optimal quotient with its embedded dual, using the scalar type formula of II.
 
 V uses the integral computation from I, the sign lattices of II and the connected lines and squarefree newform lemma of IV. The supplementary sections cover P4. See the [map of the original proofs](../README.md#where-the-proofs-live).
 
-Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md).
+Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [optimal quotients](../../../research/arithmetic/HECKE_SCALAR_RAISES.md).
 
 ## Computations
 
@@ -18,9 +18,11 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 - [check_manin_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py)
 - [check_manin_1319.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_1319.py)
+- [check_manin_sign_bound.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_sign_bound.py)
+- [check_scalar_polarisation.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py)
 
 ## Review
 
-Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition. Recheck the precise higher-dimensional Manin formulation and the difference between projected and full coefficient lattices. See the [series review record](../README.md#review).
+Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding. Check the exact higher-dimensional Manin formulation, the finite ranges of the sign bound and the distinction between the projected and embedded lattices. See the [series review record](../README.md#review).
 
 Build from this directory with `python3 ../build.py --article V` or compile `manin.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

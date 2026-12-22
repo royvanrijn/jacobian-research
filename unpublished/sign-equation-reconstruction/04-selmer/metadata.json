@@ -9,20 +9,20 @@
   "catalogued_on": "2026-12-22",
   "number": "IV",
   "short_title": "Selmer graphs and lifting to higher powers of two",
-  "question": "Which marked classes survive a common twist?",
-  "summary": "Graph kernels lead to marked flags. A separate squarefree example has an elliptic primary group of exponent four.",
+  "question": "Can signs and a connected line bound residual Selmer dimensions?",
+  "summary": "At levels above 431, residual Selmer dimensions can differ arbitrarily with all signs and the connected line fixed. Higher pairings govern a separate family of twist laws.",
   "source": "main.tex",
   "pdf": "selmer.pdf",
   "build": "python3 ../build.py --article IV",
-  "abstract": "For the residual system at \\(431\\), the strict Selmer dimensions at selected\nsquarefree raises are nullities of induced graphs. We use marked graph\nkernels in a restricted family of quadratic twists to describe which\nclasses lift through a specified number of steps. On three curves a common\ntwist by three primes gives three groups \\((\\Z/8)^2\\) with relative\nfrequency \\(1/512\\). We distinguish this construction from an elliptic\nexample of exponent four at squarefree conductor.",
+  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. We construct such pairs using\nscalar level raising. We also obtain a graph law for second pairings\non two-prime twists, a joint primary law modulo divisible subgroups\nat \\(5603\\), and the first separation of marked images at \\(13361\\).\nAn elliptic curve of squarefree conductor \\(154\\,342\\,503\\,767\\)\nhas rank zero and two-primary Tate--Shafarevich group \\((\\Z/8)^2\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Review the counting hypotheses, including the use of preprints, the local hypotheses on level raising and the rank-zero implications. Check the tangent certificate against Appendix A.",
+    "Audit the isolated lifts and local Kummer conditions, the counting hypotheses, the use of preprints and the rank-zero implications. Check the two halving certificates separately.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "IV uses the two local lines of I, the raised quotients of II and class calculations of III."

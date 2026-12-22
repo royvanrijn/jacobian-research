@@ -28,8 +28,7 @@ def sources():
              "check_arithmetic_fingerprints.py", "check_slice_profiles.py"]
     archive = git("archive", "--format=zip", f"{REV}:{BASE}", *paths)
     with zipfile.ZipFile(io.BytesIO(archive)) as z:
-        files = {f.filename: z.read(f) for f in z.infolist() if not f.is_dir()
-                 and f.filename != "replay/check_bianchi_coefficients.py"}
+        files = {f.filename: z.read(f) for f in z.infolist() if not f.is_dir()}
     # Only the historical table decoder needs path substitutions. Never write
     # to the stored input tables. Keep its mathematical operations unchanged.
     path = "src/decode2.py"
@@ -43,15 +42,8 @@ def sources():
 
 
 def commands(files):
-    notes = git("show", REV + ":unpublished/hecke-blocks/README.md").decode()
-    book = git("show", REV + ":unpublished/hecke-blocks/main.tex").decode()
-    commands = [s for s in notes.splitlines() if s.startswith(("python3 ", "sage -python "))]
-    commands.extend(["python3 replay/check_squarefree_four.py", "sage -python replay/check_a5_sextic.py"])
     by_name = {Path(p).name: p for p in files}
-    prose = notes + "\n" + book.replace(r"\_", "_")
-    missing = set(CODE.findall(prose)) - by_name.keys()
-    if missing:
-        raise ValueError(f"Missing programs from the monograph {missing}")
+    commands = (ROOT / "replay-commands.txt").read_text().splitlines()
     rows = ["# Computations by paper", "",
             "Use the commands below from the extracted directory. The paper lists",
             "identify programs cited by name. Some programs serve several papers.",

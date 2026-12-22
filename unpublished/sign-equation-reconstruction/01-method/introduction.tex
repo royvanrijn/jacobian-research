@@ -315,6 +315,35 @@ The original trace does not determine the new product. A reconstruction
 at the higher level must explain which new equations distinguish these
 primes and which sign actions certify the surviving products.
 
+\subsection{What changes when the class number is even?}
+For a cubic of discriminant \(-p\), one unramified quadratic
+character can change the answer in two distinct ways. It supplies
+new products in the radical, and it can change a relation without
+changing its leading term. In Section~\ref{sec:balanced-signs} we
+separate the two effects.
+
+First count the equations with the tame signs still free.
+Theorem~\ref{th:signbalance} removes a redundant square, even
+when complex conjugation is scalar. This balances the number of
+equations with the dimension of the parameter ring. It does not
+by itself prove finiteness. To obtain a lower bound, take the
+weight-one dihedral and octahedral systems together before
+reduction. The products detected in their joint order give
+Theorem~\ref{th:pairedforms}.
+
+For ordinary \(2\)-class group \(C_2\) and the local rows of
+Theorem~\ref{th:twelve}, these bounds meet without patching.
+The Hilbert function is \(1,4,4,3\). A relation in the resulting
+algebra illustrates why its filtration matters:
+\[
+                 (T+V)^2=TV^2\ne0,\qquad
+                 (\bar T+\bar V)^2=0
+                 \quad\text{in the associated graded algebra}.
+\]
+The right hand side of the first equality is in the socle.
+No choice of coordinates removes the correction. The six field
+examples include \(4799\).
+
 \paragraph{Plan of the paper.}
 Section~\ref{sec:geometry} obtains lower bounds from the sign action.
 The equations in Section~\ref{sec:galois} give upper bounds and

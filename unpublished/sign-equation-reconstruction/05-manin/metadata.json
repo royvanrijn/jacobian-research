@@ -10,19 +10,19 @@
   "number": "V",
   "short_title": "The Manin index from four-torsion",
   "question": "Which integral Fourier expansions are pullbacks of differentials?",
-  "summary": "The extra operator of the 431 block reappears after projection and division by two. At 1319 the differential quotient has order four.",
+  "summary": "A four-torsion calculation gives the missing differential at 431. Signs bound the Manin index, and the optimal quotient and its embedded dual can have different residual multiplicities.",
   "source": "main.tex",
   "pdf": "manin.pdf",
   "build": "python3 ../build.py --article V",
-  "abstract": "For an optimal newform quotient at squarefree level, a comparison of\ncyclotomic halves on geometric four-torsion determines the Manin\nindex. We describe how the test is reflected in the integral Fourier\nlattice. At \\(431\\) one missing binary differential is detected by\n\\(a_2-a_1\\) on the relevant summand. At \\(1319\\) a missing line over\n\\(\\F_4\\) gives index four on the quotient of dimension 69.",
+  "abstract": "For an optimal newform quotient at squarefree level, a comparison of\ncyclotomic halves on geometric four-torsion determines the Manin\nindex. At \\(431\\) the missing binary differential is detected by\n\\(a_2-a_1\\) on the relevant summand. At odd squarefree level the\nother forms with matching signs give an upper bound. The maximum\nindex at prime levels through \\(4751\\) is four. We also compare\nthe residual multiplicities and integral lattices of simultaneous\nnew quotients and their embedded duals.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft. Editorial separation of the monograph and its proof companion. No independent proof replay, blind-reader test, formal verification or external review of this edition.",
+    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Recheck the precise higher-dimensional Manin formulation and the difference between projected and full coefficient lattices.",
+    "Check the exact higher-dimensional Manin formulation, the finite ranges of the sign bound and the distinction between the projected and embedded lattices.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
   "dependencies": "V uses the integral computation from I, the sign lattices of II and the connected lines and squarefree newform lemma of IV."

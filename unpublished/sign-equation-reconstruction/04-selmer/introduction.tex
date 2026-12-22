@@ -160,7 +160,10 @@ primary group to be killed by two. At \(431q\), the branch in
 Theorem~\ref{th:singleorbit} has a single contributing
 local orbit of binary dimension \(j-2\). The exact depths \(j=7,9,9\)
 for \(q=2131,8447,38921\) thus give dimensions \(5,7,7\). These
-are primary components of higher-dimensional varieties.
+are primary components of higher-dimensional varieties. At
+\(q=30253\) the depth reaches ten. The positive split sign gives
+one contributing local orbit of totally ramified degree nine and
+primary group \((\Z/2)^8\) (Theorem~\ref{th:depthten}).
 
 For a different example, take the elliptic curve
 \[
@@ -221,6 +224,67 @@ its degree-two pencil would admit a rational half of degree one,
 giving a rational branch point. Irreducibility excludes this.
 Thus \([C]\) has order four. A class outside the doubles has maximal
 order in this group, so \(m=2\).
+
+\subsection{How far do the signs and the line determine the rank?}
+At \(431\) changing the connected line changes the answer.
+One might therefore keep both the signs and the line. At a new
+scalar prime a further choice survives. The toric line of each
+eigenpoint enters its Kummer condition (Theorem~\ref{th:scalartoric}).
+At \(431\cdot41\cdot61\), with the same three signs and the
+same connected line, two residual Selmer dimensions are zero and
+one. At \(431\cdot61\cdot3837469\) they are zero and two.
+
+Theorem~\ref{th:fixedsigngaps} makes the difference arbitrarily large.
+For every \(k\ge1\) there are infinitely many squarefree levels
+with \(2k\) added scalar primes where two congruent new eigenpoints
+have \(U_{431}=+1\), every added sign \(U_q=-1\), and connected
+line \(P_2\). One residual Selmer space is zero. The other has
+dimension at least \(k\). The construction needs actual eigenpoints,
+so the lifting step in Proposition~\ref{th:isolated} is essential.
+The conclusion concerns residual Selmer dimensions over the two
+residue fields. No Mordell--Weil rank assertion follows from the gap.
+
+\subsection{What is shared by two lifting problems?}
+For the opposite pair \(73,239\) on the cycle, \(15193\) and
+\(19417\) give the same first bit, zero. For the first prime
+the whole plane survives every step. For the second it dies at
+the next step (Theorem~\ref{th:primebits}). Two primes can even
+agree in the full first-pairing field and differ at the next
+step, by Corollary~\ref{th:samefield}.
+
+With \(k\) admissible primes ordered by size and their product
+bounded by \(X\), use the second pairing on each two-prime twist
+as an edge bit. In the limit each labelled graph has probability
+\(2^{-\binom{k}{2}}\) for fixed \(k\). The quadratic law in
+Section~\ref{sec:prime-pairings} recovers every subproduct bit
+from the edges and singletons. This leaves the individual prime
+law open. For several curves with a common twist the vertex test
+of Theorem~\ref{th:vertex} controls the later forms. Four shared
+planes can have eight or sixteen possible second tuples even
+with the same graph and initial forms.
+
+\paragraph{Two opposite signs.}
+At \(5603=431\cdot13\), Theorem~\ref{th:jointprimary} gives a
+joint law on all four sign families for the finite quotients of
+the two primary groups by their maximal divisible subgroups.
+The starting dimensions are coupled. The subsequent nullity
+transitions factor. At \(13361=431\cdot31\), the two representations
+agree modulo \(64\). For twists ramified at \(31\), their marked
+images agree through \(32\)-Selmer. At \(64\)-Selmer the subspaces
+can differ even when their dimensions agree.
+
+\paragraph{An elliptic curve with exponent eight.}
+At conductor \(431\cdot3643\cdot98299\), a choice of product sign
+allows a further halving. On the resulting cover the norm of
+a section certifies the next obstruction. For the curve of
+Theorem~\ref{th:eight} this gives
+\[
+     \operatorname{rank} A(\Q)=0,\qquad
+     \Sha(A/\Q)[2^\infty]\simeq(\Z/8)^2.
+\]
+Proposition~\ref{th:raisedtransport} transports the old Selmer space
+through infinitely many raises under its local conditions. It does
+not assert the same exponent at all of those levels.
 
 \paragraph{Plan of the paper.}
 Theorem~\ref{th:selmerline} gives the local condition at two.
