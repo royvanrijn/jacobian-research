@@ -100549,7 +100549,7 @@ Tracked obligations from the catalogue:
 
 [Joint primary law at 5603](arithmetic/HECKE_JOINT_PRIMARY.md)
 
-**Exact scope:** Order all signed fundamental discriminants by absolute value. For the degree-108 and degree-87 lines with full integer action at the specified binary places, the rank-zero finite primary pairs have mass 1/28. On that stratum both groups have the same binary generator count drawn from the even alternating nullity limit. From there their sequences of layer dimensions follow independent alternating transitions. Every pair of doubled groups with equal generator counts has positive mass. No assertion about full Sha or rational ranks on negative signs.
+**Exact scope:** For the degree-108 and degree-87 lines at 5603 on full integer models, count signed fundamental discriminants by absolute value. On every ordered sign family the two primary groups modulo their maximal divisible subgroups follow (1). Equal signs give identical initial binary Selmer spaces. For mixed signs and positive-side dimension n, the negative side has dimension n+1 with probability 2^(-n), otherwise n-1. From those dimensions the alternating transitions are independent. Simultaneous rank zero with finite primary groups has mass 1/28, with every pair of doubled groups of equal generator count having positive mass. No rank-one converse on negative signs.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -100557,7 +100557,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Audit especially the common local condition on ramified twists, the marked parameter count and the simultaneous version of the higher grid test (7). Only the eigenvalue inputs were replayed for 5603. No independent proof review or numerical distribution check.
+**Verification limits:** Internal written proof. Audit especially the common dyadic condition, the signed count with one nonzero localisation at 13, and the simultaneous grid argument (7). Only eigenvalue inputs were replayed for 5603. No independent proof review or numerical sampling of twist frequencies.
 
 ### Supporting statements and targets
 

@@ -1,11 +1,15 @@
 # Two primary groups on the same quadratic twist at 5603
 
-At simultaneous rank zero with finite primary groups, the two groups
-must have the **same number of binary generators**.
-Once this number is fixed, their exponents can be prescribed separately.
+The two newforms have opposite signs at 13. When the twist ramifies
+there, their two-Selmer spaces coincide. Otherwise one is a hyperplane
+in the other. Once the two starting dimensions are known, the later
+lifting steps on the two factors are independent in the limit.
+
+At simultaneous rank zero with finite primary groups this gives a
+sharp prescription rule. The groups must have the **same number of
+binary generators**. Their exponents can then be specified separately.
 For instance one group can be \((\mathbb Z/8)^2\) and the other
-\((\mathbb Z/2)^2\). One cannot be trivial while the other is nonzero
-on a twist with both ranks zero and both primary groups finite.
+\((\mathbb Z/2)^2\).
 
 ## The distribution
 
@@ -18,42 +22,85 @@ Use the full integer models and the indicated degree-one places
 \[
  X_i(d)=\Sha(A_i^{(d)}/\mathbb Q)[\lambda_i^\infty].
 \]
-Count all fundamental discriminants of either sign by \(|d|\).
+Count all fundamental discriminants of either sign by \(|d|\). Put
+\(Y_i=X_i/(X_i)_{\rm div}\), the finite quotient by the maximal
+divisible subgroup. Use the root number of the individual twisted
+newform, writing \(b_i=0\) for \(+\) and \(b_i=1\) for \(-\).
 
 Let \(p(a\mid n)\) be the probability of nullity \(a\) for a uniform
 alternating binary matrix of size \(n\), including \(p(0\mid0)=1\).
-For even \(n\ge0\) put
+For \(n\ge0\) of parity \(b\) put
 \[
- p_0(n)=
+ p_b(n)=
  \frac{2^{-n(n-1)/2}\prod_{l\ge1}(1-2^{1-2l})}
       {\prod_{l=1}^n(1-2^{-l})}.
 \]
+It is zero on the opposite parity. Write \(C=p_0(0)\simeq0.41942\)
+in the numerical examples.
 
 **Theorem (Joint primary law at 5603).**
-For finite abelian 2-groups \(B_i\) put
-\(n_{i,j}=2\dim_{\mathbb F_2}(2^{j-1}B_i/2^j B_i)\).
-The density of twists on which both Mordell–Weil ranks are zero and
-\(X_i(d)\simeq B_i\oplus B_i\) for both \(i\) is zero if
-\(n_{0,1}\ne n_{1,1}\). In that case the event is empty.
-For \(n_{0,1}=n_{1,1}=n\) the density is
+For any finite abelian 2-groups \(B_i\) define the desired
+Selmer dimensions by
+\[
+ n_{i,j}=b_i+2\dim_{\mathbb F_2}(2^{j-1}B_i/2^j B_i),
+ \qquad n_i=n_{i,1}.
+\]
+The density of twists with the specified ordered signs and
+\(Y_i\simeq B_i\oplus B_i\) for both \(i\) is
 \[
  \boxed{\displaystyle
- \frac{p_0(n)}{28}\prod_{i=0}^1\prod_{j\ge1}
-                     p(n_{i,j+1}\mid n_{i,j}).}                 \tag{1}
+ w(b_0,b_1)\,M(n_0,n_1)
+ \prod_{i=0}^1\prod_{j\ge1}p(n_{i,j+1}\mid n_{i,j}).}            \tag{1}
 \]
-Every such mass is positive. These masses sum to \(1/28\).
-The assertion concerns just the indicated primary components.
+Here \(w=1/28\) for each equal-sign pair and \(13/28\) for each
+mixed pair. The initial probability \(M\), conditional on the signs,
+is given by this table. For mixed signs, \(n_+\) and \(n_-\)
+follow the signs, independently of the order of the two factors.
 
-For example, given two positive signs and common dimension two, the
-two groups are \((\mathbb Z/2^{a_i})^2\) with probabilities
-\(2^{-a_0-a_1}\) for \(a_0,a_1\ge1\). Given two positive signs,
-the chance that **both** groups vanish is \(p_0(0)\), about \(0.41942\).
+| Signs | Starting dimensions | \(M\) |
+|---|---|---:|
+| Equal, with bit \(b\) | \(n_0=n_1=n\) | \(p_b(n)\) |
+| Mixed | \(n_-=n_++1\) | \(2^{-n_+}p_0(n_+)\) |
+| Mixed | \(n_-=n_+-1\) | \((1-2^{-n_+})p_0(n_+)\) |
+| Any | All other cases | \(0\) |
 
-There are three steps. A congruence modulo four identifies the first
-Selmer spaces. The failure of congruence modulo eight makes the
-**difference** of the first pairings random. At every later step we
-lower a difference of pairings by one level on an auxiliary lattice.
-This last argument needs simultaneous tests on Smith's grids. Applying
+All products terminate because \(p(b\mid b)=1\). These masses sum
+to one. The conditional law is unchanged on any nonempty family
+with fixed local quadratic characters at \(2,13,431,\infty\).
+
+**Both signs positive.** Formula (1) gives the density of rank
+zero on both factors with the actual \(X_i\) finite and prescribed,
+without any conjecture on finiteness. Unequal generator counts
+are impossible in this event, even on exceptional twists. Every
+compatible prescription has positive mass. Given common dimension
+two on this stratum, the two groups are \((\mathbb Z/2^{a_i})^2\)
+with probabilities \(2^{-a_0-a_1}\) for \(a_0,a_1\ge1\).
+
+**Mixed signs.** The negative-sign finite quotient has either the
+same number of binary generators as the positive one or two fewer,
+up to density zero. In either ordered mixed family the probabilities
+for the pair \((Y_+,Y_-)\) are
+
+| Outcome | Conditional probability |
+|---|---:|
+| Both trivial | \(C\) |
+| Only \(Y_-\) trivial | \(C\) |
+| Only \(Y_+\) trivial | \(0\) |
+| Both nontrivial | \(1-2C\) |
+
+Indeed \(n_+=0\) forces \(n_-=1\), and \(p_1(1)=2C\).
+When \(n_+=2\), the negative starting dimension is one with
+probability \(3/4\) and three with probability \(1/4\).
+The negative-sign calculation leaves open whether the missing
+corank comes from rational points or divisible Tate–Shafarevich
+classes.
+
+There are three steps. Identify the two first spaces using the
+congruence modulo four and the one exceptional local condition.
+The failure of congruence modulo eight makes the **difference**
+of the first pairings random on the intersection. At every later
+step we lower a difference of pairings by one level on an auxiliary
+lattice. This needs simultaneous tests on Smith's grids. Applying
 a one-module distribution theorem to a direct sum would predict
 spurious entries between the summands.
 
@@ -92,13 +139,24 @@ For the auxiliary module we give the pairing below. Write \(i\)
 instead of \(N_i\) in subscripts.
 
 By P11.1 and its [proof](../../unpublished/sign-equation-reconstruction/04-selmer/P11.tex),
-parity equals root sign on each twist, and \(S_i\) is finite on
-almost every positive-sign twist. Finiteness of \(S_i\) is equivalent
-to rank zero and finiteness of \(X_i\), in which case \(S_i=X_i\).
-The joint positive-sign family has density \(1/28\). It requires
-\(13\mid d\), since the signs at 13 are opposite. We work in each
-fixed local family there, including ramification at two and at 431.
-In particular no support restriction on moving primes will enter.
+parity equals root sign on each twist, in the sense that
+\(\dim F_{i,1}\equiv b_i\bmod 2\). The Selmer corank equals
+\(b_i\) outside a density-zero set simultaneously for the two
+factors. The Kummer kernel of \(S_i\to X_i\) is divisible.
+Consequently \(Y_i=S_i/(S_i)_{\rm div}\) on every twist, since
+the inverse image of a divisible subgroup under this surjection
+is divisible. This quotient is a doubled finite group by
+alternation and nondegeneracy. The eventual Selmer dimension adds
+to each layer dimension of \(Y_i\), giving the formula for
+\(n_{i,j}\) off the exceptional set. Finiteness of \(S_i\) is
+equivalent to rank zero and finiteness of \(X_i\), in which case
+\(S_i=X_i\) and necessarily \(b_i=0\).
+
+The two signs agree exactly for \(13\mid d\) by P11.1, with
+probability \(1/14\). The common sign factor is fair in each
+case, giving \(w\). We work in each fixed local family, allowing
+ramification at two and at 431. No support restriction on moving
+primes will enter.
 
 ## The common first space
 
@@ -137,7 +195,8 @@ modulo eight, contradicting \(a_3\).
 
 **Local comparison.** For \(13\mid d\), the two local conditions on
 \(H^1(\mathbb Q_v,U)\) coincide at every place. Denote them by \(L_v\)
-and write \(S=F_{0,1}=F_{1,1}\subset H^1(\mathbb Q,U)\).
+in this case. For \(13\nmid d\) only the condition at 13 changes
+between the factors.
 
 At odd good primes with unramified twist use the unramified condition.
 For a ramified twist at an odd good prime or at 13 the twisted inertia
@@ -163,7 +222,7 @@ The second coordinate of this half is killed by four, so the possible
 difference of upper right entries, divisible by four, has no effect.
 At infinity the residual transvection gives zero cohomology.
 
-At two the residual action is trivial. The two connected lines coincide
+For now assume \(13\mid d\). At two the residual action is trivial. The two connected lines coincide
 by the [inertia calculation in Theorem F](../../unpublished/sign-equation-reconstruction/04-selmer/connected-lines.tex)
 applied before twisting. Denote the line by \(W\). The unramified
 ordinary quotient characters agree modulo four because their unit
@@ -204,19 +263,54 @@ at two is
 Its orthogonal is the same space since
 \((G\cap P^\perp)^\perp=G+P\) (the sum is closed as \(P\) is
 compact open). This image is also totally singular by reciprocity
-for the same theta group. Reduce it along the common intersection \(I\) by intersecting with \(I^\perp\) and
+for the same theta group. Reduce it along the common intersection
+\(I\) by intersecting with \(I^\perp\) and
 projecting modulo \(I\). It gives a singular line in the hyperbolic
 plane \(I^\perp/I\), necessarily one of the two proposed lines.
 Thus the two global Selmer dimensions would differ by one, since
 their strict kernels agree. This contradicts equal sign parity.
-This finishes the local comparison.
+This proves the claim at two for \(13\mid d\). Every dyadic
+square class occurs among twists ramified at 13 by weak approximation.
+The local comparison at two therefore holds for every twist.
+
+### The two possibilities at 13
+
+Write \(S=F_{0,1}+F_{1,1}\) and \(H=F_{0,1}\cap F_{1,1}\) in
+the common \(H^1(\mathbb Q,U)\). If \(13\mid d\) we have
+\(S=H=F_{0,1}=F_{1,1}\). Otherwise Frobenius at 13 acts on
+\(U\) as a transvection by eligibility, so the local cohomology
+has dimension two by local duality and the Euler characteristic.
+The local conditions are lines. They must differ, since the two
+global parities differ and all other local conditions agree.
+Their intersection is zero. Thus \(H\) is the space with zero
+localisation at 13. The relaxed global image at 13 has dimension
+one by the same orthogonality argument as at two. Each initial
+space contains \(H\) with codimension at most one, and the two
+codimensions have opposite parities. Hence one space is \(H\)
+and the other is the full relaxed group \(S\).
+
+The two marginal laws in P11.1 now determine the joint starting
+law. In the mixed case the only edges are between neighbouring
+nonnegative integers of opposite parity. The mass at zero fixes
+the first edge. Successive subtraction at \(1,2,\ldots\) fixes
+all remaining edges. To check the table, write \(p(n)\) for
+\(p_{n\bmod 2}(n)\) in this paragraph. Then
+\[
+       p(n)(1-2^{-n})=2^{1-n}p(n-1)\qquad(n\ge1).
+\]
+Thus the mass of edge \((n,n+1)\) is \(2^{-n}p(n)\) and the
+two incident masses at every vertex sum to its marginal. This
+also establishes uniqueness of the limit by tightness of the
+marginals.
 
 ## Randomness of the first difference
 
-Put \(L=b_{0,1}+b_{1,1}\) on \(S\). We first prove that, given
-\(\dim S=n\), the matrix of \(L\) in a uniformly chosen ordered basis
-tends to the uniform alternating law. No higher-grid estimate is
-needed for this assertion.
+Put \(L=b_{0,1}|_H+b_{1,1}|_H\). Given both initial dimensions,
+we will prove that the matrix of \(L\) in a uniformly chosen ordered
+basis of \(H\) tends to the uniform alternating law. We work with
+the larger initial space \(S\), of dimension \(n\). In the mixed
+case we test separately each choice of larger factor, without
+assuming this choice is independent of the pairings.
 
 Take a common unpacked starting tuple \((K/\mathbb Q,\Sigma,2)\)
 as in I, Proposition 3.12, containing \(2,13,431,\infty\) in
@@ -226,9 +320,12 @@ consists of an old class and ramification vectors
 \(n_{x,s}\in U^{\sigma_s}\) at the moving primes. Here \(\sigma_s\)
 represents the prescribed Frobenius class. For clarity write
 \(\mathcal M\) for the parameter space and \(\mathcal M_0\) for the
-subspace imposing the fixed local conditions.
+subspace imposing the fixed local conditions for whichever single
+factor is being counted. In (2) we use only arguments in \(H\).
+In the mixed case the extra condition cutting out \(H\) inside
+either initial space is the vanishing of the localisation at 13.
 
-For \(x,y\in S\),
+For \(x,y\in H\),
 \[
  L(x,y)=L_\Sigma(x,y)+
               \sum_s e\big(Z(\sigma_s)n_{x,s},n_{y,s}\big).      \tag{2}
@@ -241,7 +338,9 @@ What remains is the sum of local pairings of the difference of
 the two local lifts of \(x\) with \(y\). This is well defined on
 local classes. Changing either lift adds a two-condition, and
 changing its preimage adds a connecting class of local invariants,
-also in the two-condition. These annihilate \(y\).
+also in the two-condition. These annihilate \(y\). In the mixed
+case both arguments are locally zero at 13, so that place contributes
+zero despite the different local lines.
 
 At a moving prime \(s\) the twist has inertia \(-1\) on the lattice.
 Thus \(x\) locally is the connecting class of \(n_{x,s}\), read
@@ -261,8 +360,8 @@ by I, Proposition 4.8, first paragraph of the proof.
 Use the good filtered grids and refinements of II, §§8–10. All uses
 of the estimates below are for fixed tuple size and fixed step as
 height tends to infinity. The bad ideals have negligible mass, also
-with any fixed moment weight for \(N_0\), by II, Theorem 2.6 and
-§§9–10. The two Tamagawa ratios for \(N_0\) are one. A fixed local
+with any fixed moment weight for either \(N_i\), by II, Theorem 2.6 and
+§§9–10. Both ratios for each \(N_i\) are one. A fixed local
 family has positive density and height a constant times \(|d|\).
 
 For an ordered independent \(t\)-tuple, \(t\) fixed, the ramification
@@ -276,7 +375,7 @@ It vanishes on \(G_K\) by I, Remark 3.7, and \(H^1(S_3,U)=0\).
 Conversely full \(Q\) implies independence.
 
 Here is the useful quantifier in II, Assumption 7.6 and Proposition 7.7.
-Take \(N=N_0^t,\ a=b=t,\ Q=U^t\). **Any subset** of the
+Take \(N=N_i^t,\ a=b=t,\ Q=U^t\) for either \(i\). **Any subset** of the
 full-\(Q\) parameters in \(\mathcal M_0^t\) is allowed in this case.
 Indeed an equivariant alternating map to the dual is a symmetric
 binary matrix of copies of \(e\). They all commute with the connecting
@@ -292,40 +391,67 @@ The expected count of tuple parameters in any such subset is
 \(2^{t(t+1)/2}\) times its proportion among full-\(Q\) parameters
 plus \(o(1)\), uniformly by II, Proposition 9.3.
 
-Choose a nonzero wedge \(w\in\bigwedge^2\mathbb F_2^t\).
-Apply this twice, splitting according to the sign of (2) tested
-on \(w\). The right side of (2) defines a quadratic polynomial on
-the parameters by taking the indicated sum of entries above the
-diagonal. Its polar rank tends to infinity. Indeed choose a
+### Conditioning on which space is larger
+
+Let \(\epsilon=0\) for equal signs and \(1\) for mixed signs.
+Choose \(i=0\) for equal signs. In the mixed case run the following
+count for each \(i\) separately. We want only the event
+\(S=F_{i,1}\), with \(\dim S=n\), \(\dim H=n-\epsilon\).
+
+Choose a nonzero wedge \(w\in\bigwedge^2\mathbb F_2^t\). For any
+fixed \(a\ge0\) count independent tuples of length \(t+\epsilon+a\)
+in \(F_{i,1}\), weighting them by the sign of (2) on \(w\) on the
+first \(t\) arguments. In the mixed case require those arguments
+to have zero localisation at 13 and the next argument to have
+**nonzero** localisation there. The latter is a single prescribed
+value in a binary line. It selects exactly the event that \(i\)
+is larger. The last \(a\) arguments have no extra restrictions.
+
+Apply the preceding parameter count to the two signs separately.
+The new requirements are affine conditions of bounded codimension
+on the parameters, since the restrictions at 13 are fixed linear
+functions throughout the grid. If inconsistent the sum is zero.
+Otherwise the exponent of the sign is a quadratic polynomial by
+(2). Its polar rank tends to infinity. Indeed choose a
 \(\sigma\in G_K\) with \(Z(\sigma)\ne0\). Its class in
 \(\operatorname{Gal}(K(\Sigma)/\mathbb Q)\) is a singleton in
 the equivalence of I, Definition 3.6. A growing number of positions
 have this class, and each supplies a nonzero polar block on \(U^t\)
 by any nonzero entry of \(w\). Blocks have disjoint variables.
-The old restrictions contribute bounded rank, and restriction to
-\(\mathcal M_0^t\) costs at most twice its bounded codimension.
-Full \(Q\) has proportion \(1-o(1)\) there by the growing number of
-identity positions and the finite union over nonzero combinations.
+The old restrictions contribute bounded rank, and restriction
+to the fixed local conditions and the specified affine slice costs
+at most twice their bounded codimension. Full \(Q\) has proportion
+\(1-o(1)\) even after slicing by the growing number of identity
+positions and the finite union over nonzero combinations.
 Squaring the mean of a quadratic sign and summing over differences
 bounds its absolute value by \(2^{-\mathrm{rank}/2}\) for polar
 rank \(\mathrm{rank}\). This proves vanishing of the expected
-**sum** of the sign over independent tuples.
+**sum** of the sign over the specified tuples.
 
-To condition on the dimension, take any subsequential limits \(a_n\)
-of the probability of dimension \(n\) times the conditional mean
-of this sign on a random independent \(t\)-tuple, zero for \(n<t\).
-Pad \(w\) by \(b\) zero coordinates for every \(b\ge0\). Writing
-\(J(t,n)=\prod_{l<t,\,l\ge0}(2^n-2^l)\), we have
-\(\sum_n a_nJ(t+b,n)=0\) by the preceding count and uniform
-integrability from II, Theorem 2.6. These identities are triangular
-in powers of \(2^n\). Hence
-\(f(z)=\sum_n a_n J(t,n) z^n\) vanishes at every \(2^b\) and by
-parity at \(-2^b\). Since \(|a_n|\le p_0(n)\), its maximum on
-\(|z|=2^m\) is at most \(2^{m^2/2+O_t(m+1)}\).
+Let \(a_n\) be any simultaneous subsequential limits of the
+probability of the indicated event at dimension \(n\) times the
+conditional sign mean on a random independent \(t\)-tuple in
+\(H\), zero for \(n<t+\epsilon\). Put
+\[
+ J(t,h)=\prod_{l=0}^{t-1}(2^h-2^l),\qquad
+ A_n=a_n J(t,n-\epsilon)\,2^{\epsilon(n-1)}\quad(n\ge t+\epsilon)
+\]
+and \(A_n=0\) below this range. The factor \(2^{n-1}\) in the
+mixed case counts the choices outside \(H\), all independent
+of the first \(t\) vectors. Thus for every \(a\ge0\)
+\[
+ \sum_n A_n\prod_{l=t+\epsilon}^{t+\epsilon+a-1}(2^n-2^l)=0
+\]
+by the preceding count and uniform integrability from II, Theorem
+2.6. These identities are triangular in powers of \(2^n\). Hence
+\(f(z)=\sum_n A_n z^n\) vanishes at every \(2^a\) and by fixed
+parity at \(-2^a\). Since \(|a_n|\le p_{b_i}(n)\), its maximum
+on \(|z|=2^m\) is at most \(2^{m^2/2+O_t(m+1)}\).
 If nonzero, after dividing out its initial power of \(z\), Jensen's
 formula at that radius gives at least \(2^{m(m+1)+O_t(m+1)}\)
-from the paired zeros, a contradiction. Taking \(t=n\) separately
+from the paired zeros, a contradiction. Taking \(t=n-\epsilon\)
 for each \(n\) and using binary Fourier inversion proves the claim.
+In dimensions zero and one there is just the zero alternating form.
 
 ## Lowering the higher differences
 
@@ -359,7 +485,7 @@ The maps respect the local conditions in both directions.
 
 Write \(\pi(x,z)=x,\ \iota(z)=(0,z)\).
 On two-torsion \(\psi=(\pi,\pi)\) and \(\phi(u,v)=\iota(u+v)\).
-Thus \(\pi F_{C,1}\subset S\) and
+Thus \(\pi F_{C,1}\subset H\) and \(\iota S\subset F_{C,1}\). In fact
 \[
                  \ker(\pi|F_{C,1})=\iota S.                   \tag{3}
 \]
@@ -368,8 +494,11 @@ satisfies a local condition. Its image in \(H^1(C)\) is represented
 by a rational finite class. Lift this class on the rational space
 to \(B\) and subtract its image from \((z,0)\) in \(H^1(B)\).
 The result comes from \(H^1(\Delta U)\). Thus \(z\) is a sum of
-classes satisfying the two original local conditions, both \(L_v\).
-Doing this at every place proves (3).
+classes satisfying the two original local conditions. The sum
+is \(L_v\) where the conditions coincide, and the full local
+space at 13 for mixed signs. The resulting global space is
+exactly \(S\) in both cases by the calculation at 13. This
+proves (3).
 
 For \(j\ge2\) take \(x,y\in F_{0,j}\cap F_{1,j}\) and put
 \(T=F_{C,j-1},\ K'=\ker(\pi|T),\ \beta=b_{C,j-1}\).
@@ -395,7 +524,8 @@ maps on two-Selmer groups above are fixed in the parameters of I,
 Definition 4.7 and Proposition 4.8, using the same ramification
 sections for direct sums. Put \(c=\dim\pi F_{C,1}\), choose a basis
 \(x_1,\ldots,x_n\) of \(S\) starting with a basis of this image,
-and take lifts \(X_l=(x_l,z_l)\) for \(l\le c\). By (3) these lifts
+extending first to \(H\), and take lifts \(X_l=(x_l,z_l)\) for
+\(l\le c\). By (3) these lifts
 and the \(\iota x_i\) form a basis upstairs.
 
 The following availability statement is for almost all twists,
@@ -411,16 +541,18 @@ Here and below discard whole initial classes, using properties of
 their two-Selmer parameters. We give the count since applying the
 one-place theorem to \(C\) would bypass an extra submodule.
 
-1. For the \(x_i\) alone, the full-\(Q\) count above implies the
-   assertion by counting deficient parameter tuples. On a growing
-   set of positions fixed by the residual action, independent
+1. Choose \(i\) with \(F_{i,1}=S\), treating each possibility
+   separately. For the \(x_l\) alone the full-\(Q\) count on
+   \(N_i^n\) bounds all deficient tuples and hence those with the
+   chosen larger factor. On a growing set of positions fixed by
+   the residual action, independent
    uniform coordinates miss a given pattern except a bounded number
    of times with probability exponentially small in the set size.
    The same bound up to a constant holds on the bounded-codimension
    subspace. This also applies to the growing set of positions with
    the particular class \(\sigma\) of (2), where \(Z(\sigma)\ne0\).
 2. Regard the whole tuple as a Selmer element for
-   \(N'=C^c\oplus N_0^{n-c}\). Its ramification submodule must be
+   \(N'=C^c\oplus N_i^{n-c}\). Its ramification submodule must be
    full outside the exceptional set in step 1. Otherwise a binary
    combination of the \(z_l\) with coefficients \(a_l\), not all
    zero, would agree at every position with a combination of the
@@ -583,17 +715,22 @@ need to infer conditional independence from uniform marginals.
 ## Separating the two chains
 
 Work first in a good initial class of bounded dimension. All estimates
-below are in mass relative to this class. Label \(S\) using any
-ordered basis, with the same labels on both components.
+below are in mass relative to this class. Label \(S\) in a basis
+adapted to \(H\), with the same labels on the intersection.
 
 At the first step (5) permits \(a_i(v)=l(v)u,\ b_i(v)=m(v)v_0\)
-for **both** original modules, for any linear forms \(l,m\) on
-\(S\) and any \(e(u,v_0)=1\). Thus (7) gives all common translations
-by \(l\wedge m\), which span the alternating forms. Since \(L\) is
-fixed on this class, the pair has law \((B,B+L)\) with \(B\)
-uniform to \(o(1)\). Now average over classes in a random common
-basis. By (2) and the signed count, conditional on \(n\) the two
-first forms are independent uniform forms in the limit.
+on **both** original modules by restriction, for any linear forms
+\(l,m\) on \(S\) and any \(e(u,v_0)=1\). Thus (7) gives common
+translations by \(l\wedge m\), which span all alternating forms
+on \(S\). These translations are transitive on pairs with the
+given difference \(L\) on \(H\). In fact one factor has initial
+space \(S\), so its entire form can be translated arbitrarily,
+and the other form on \(H\) is then its restriction plus \(L\).
+Thus the larger form is uniform to \(o(1)\) on each initial class.
+Average over classes in a random basis of \(H\) extended to \(S\).
+By the signed count with the localisation test, conditional on both
+starting dimensions the first forms are independent uniform forms
+in the limit.
 
 At step \(j\ge2\) fix the earlier original forms. A character is
 specified by two wedges \(w_i\in\bigwedge^2 F_{i,j}\). If their
@@ -628,22 +765,24 @@ invariant and never occurs on the specified actual history.
 The resulting mean is zero in the limit. There are only boundedly
 many histories in this calculation.
 
-Thus, given their common starting dimension, the two strings have
+Thus, given the two starting dimensions, the two strings have
 independent uniform alternating transitions at every fixed finite
-depth. For any requested finite pair we only need the finite history
-up to the two first zeros. Marginally the probability of never
-reaching zero in the even chain is zero, since there is a positive
-chance of decreasing from each positive state. The same holds for
-the pair by the union bound. Summing the local families gives (1).
+depth. For a finite prescription it suffices to reach \(b_i\) at
+the required step on each side, since the parity prevents any
+further decrease. The probability of never reaching \(b_i\) in
+the limiting chain is zero, since there is a positive chance of
+decreasing from each larger state. The same holds for the pair
+by the union bound. Summing over the local families gives (1).
 
 ### What is being counted
 
-The new simultaneous inputs are the weighted first difference (2),
+The simultaneous inputs are the weighted first difference (2)
+with a prescribed local reading when the signs differ,
 the use of \(Z\) to force the extra coordinates in (5), and the
 restricted test (7). The latter is a proof adaptation of Smith I,
 not an assertion that the direct sum satisfies its full readiness
 hypothesis. The numerical check at 5603 only checks the eigenvalue
 input. No empirical sampling of the joint distribution enters the
-proof. A joint law for actual finite groups on the negative-sign
-strata would also require control of Mordell–Weil rank versus
-divisible Tate–Shafarevich corank there.
+proof. On a negative sign, almost surely the coefficient rank and
+the divisible primary corank sum to one. The joint law of the
+finite quotients does not separate these alternatives.
