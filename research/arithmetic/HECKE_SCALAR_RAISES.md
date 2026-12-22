@@ -96,7 +96,7 @@ reduces to the pro-two tame quotient, and in
 \((1+P)^i F^j\) the extra term \(iU^jP\) has zero trace and
 vanishes in the required ordered products. Frobenius powers alone
 satisfy them by the characteristic polynomial. This is the marked
-local problem of [the old quotient theorem](../../unpublished/hecke-blocks/main.tex)
+local problem of [the old quotient theorem in Paper I, §4.2](../../unpublished/sign-equation-reconstruction/01-method/comparison.tex)
 at a repeated scalar root.
 
 Write \(O_q=L/(P)\) and \(S_q=L/(\delta)\), with \((P)\)

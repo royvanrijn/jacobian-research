@@ -1,6 +1,6 @@
 # Exponent four at squarefree level above 431
 
-The strict dimension zero hypothesis of [P5.1](../../unpublished/hecke-blocks/main.tex)
+The strict dimension zero hypothesis of [Paper IV, Theorem P5.1](../../unpublished/sign-equation-reconstruction/04-selmer/P5.tex)
 matters even for elliptic factors. Here the strict dimension is one.
 An intersection of two quadrics gives a class of order four. A single
 Hilbert reciprocity test on its tangent planes proves that the class
@@ -48,8 +48,7 @@ An isogeny to the optimal curve makes no difference at two. After
 factoring out multiplications by two, the kernel has odd order by
 irreducibility of the two-torsion.
 
-Here are the two binary matrices for [Theorem F and the cubic
-calculation of Chapter 17](../../unpublished/hecke-blocks/main.tex).
+Here are the two binary matrices for [Paper IV, Theorem F](../../unpublished/sign-equation-reconstruction/04-selmer/connected-lines.tex) and [the cubic calculation in §3](../../unpublished/sign-equation-reconstruction/04-selmer/graphs.tex).
 Use columns
 
 \[

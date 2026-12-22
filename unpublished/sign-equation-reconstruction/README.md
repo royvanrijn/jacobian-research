@@ -28,7 +28,9 @@ To work on one paper in isolation, extract its single TeX file from [sources.zip
 
 ## Where the proofs live
 
-These five papers are the active manuscript. Record results, evidence, qualifications and open questions in the [research notes](../../research/arithmetic/) and [mathematical status and proof graph](../../research/MATH_STATUS.json). Update the corresponding paper and any later paper that uses it. Keep the [monograph](../hecke-blocks/) frozen for its historical references. The series and its computations use research revision `6c28fcaef`. The graph retains the earlier sources and points the proof routes to the articles.
+The five papers are the manuscript for this project. The [research notes](../../research/arithmetic/) give proof details and reproducible inputs. The [dependency graph](../../research/MATH_STATUS.json) records the scope, hypotheses and status of each result. In the notes, a Roman numeral identifies the paper. For example, Theorem III.4.4 is Theorem 4.4 of Paper III.
+
+When a result changes, update the relevant note, checker and graph record, then revise the paper that proves it. Check later papers that use the result. The mathematical snapshot is recorded in [the series metadata](metadata.json).
 
 | Paper | Further results and their scope |
 |---|---|
@@ -38,17 +40,15 @@ These five papers are the active manuscript. Record results, evidence, qualifica
 | IV | [Fixed signs and line](04-selmer/scalar-lines.tex) allow unbounded residual Selmer gaps. The [second pairing law](04-selmer/prime-pairings.tex) counts products of primes. Both single-prime outcomes occur, with their frequencies still open. See also [shared planes](04-selmer/shared-planes.tex), the [joint primary law modulo divisible subgroups](04-selmer/companionship.tex), the [exponent-eight curve](04-selmer/exponent-eight.tex) and [depth ten](04-selmer/P5.tex). |
 | V | The [sign bound](05-manin/sign-bound.tex) gives a maximum Manin index of four at prime levels through 4751. The [optimal quotient and its embedded dual](05-manin/polarisation.tex) have residual multiplicities 18 and 2 at \(431\cdot41\cdot61\). |
 
-### Concordance with the earlier manuscript
+### Supplementary proofs
 
-| Paper | Monograph material | Supplementary sections |
-|---|---|---|
-| I | Chapters 2–5, the two real cubics of Chapter 6, the prime sample, the ray count and the fixed-level calculations from Appendix B | P2, P7 |
-| II | Chapters 11–15, minimal comparison, cohomology and the Hilbert examples | P1, P3, P8, P10, P12, P13 |
-| III | Chapters 6–10, Appendices A and C, the pencil and its derived action at 17831 | P9 and the application from P3 |
-| IV | Chapters 16–19 and the squarefree newform lemma used again in V | P5, P6, P11, P14 |
-| V | Chapter 20, using the integral 431 certificate from I and the squarefree lemma from IV | P4 |
-
-Each opening replaces the corresponding part of the original overview. The appendix letters, local theorem numbers and parts of P3 have changed. The comparative table and the guide to computations are in the separate index. At the seventeen icosahedral levels, the minimal comparison now gives the conclusion directly. The column argument remains useful as a separate test.
+| Paper | Proofs |
+|---|---|
+| I | [P2 on raised reciprocity](01-method/P2.tex) and [P7 on the ordinary unit in odd characteristic](01-method/P7.tex) |
+| II | [P1 on integral comparison](02-level-raising/P1.tex), [P3 on group cohomology and the defect](02-level-raising/P3.tex), [P8 on Hilbert primes](02-level-raising/P8.tex), [P10 on minimal lifting](02-level-raising/P10.tex), [P12 on the full ideal](02-level-raising/P12.tex) and [P13 on class multiplicity](02-level-raising/P13.tex) |
+| III | [P9 on minimal dihedral comparison](03-products/P9.tex), [Appendix B on the pencil at 17831](03-products/pencil.tex) and [Appendix C on reciprocity at 231519](03-products/reciprocity.tex) |
+| IV | [P5 on squarefree levels](04-selmer/P5.tex), [P6 on counting by conductor](04-selmer/P6.tex), [P11 on twists](04-selmer/P11.tex) and [P14 on prime labels](04-selmer/P14.tex) |
+| V | [P4 on the connected lattice and four-torsion](05-manin/P4.tex) |
 
 ## Build and update
 
@@ -65,11 +65,11 @@ python3 bundle.py --check
 
 The first command reports changes to the Hecke notes and computation files since the recorded snapshot, including uncommitted changes. Review those differences before moving the snapshot in [metadata.json](metadata.json). It does not import changes. The order check rejects references to later papers. If labels move, use `python3 build.py --refresh-refs` to update [references.tex](references.tex) and rebuild the PDFs and standalone sources. Rebuild the computations archive afterward so its index agrees.
 
-The [computation guide](computations.md) describes replay commands, dependencies and the limits of the stored data. The archive takes its programs and data from the pinned Git revision. The decoder uses relative input and output paths. Maintain the [command list](replay-commands.txt) here when adding programs. Neither build reads the monograph. No Zenodo registration or release has taken place.
+The [computation guide](computations.md) describes replay commands, dependencies and the limits of the stored data. The archive takes its programs and data from the pinned Git revision. The decoder uses relative input and output paths. Maintain the [command list](replay-commands.txt) here when adding programs. No Zenodo registration or release has taken place.
 
 ## Review
 
-Each standalone TeX export was compiled in isolation. Its text and rendered pages matched the corresponding PDF. The combined copy was checked for internal link destinations. All 179 labelled statements in the earlier manuscript have matching article labels. The article catalogue includes 57 further statements from the current revision of the research notes since the initial split. These checks cover document structure and traceability.
+Each standalone TeX export was compiled in isolation. Its text and rendered pages matched the corresponding PDF. The combined copy was checked for internal link destinations. The dependency graph indexes 240 declarations in the series, including one proof component. These checks cover document structure and traceability.
 
 A clean extraction passed the checksums and selected checks for the opening operators, Selmer lines, squarefree exponent four, the length-twelve block, six generators, the pairing graph, the real bar action, prime pairings, shared planes and scalar Selmer lines. The full suite has not been independently replayed for this edition. The stored tables retain the qualifications in Paper III.
 

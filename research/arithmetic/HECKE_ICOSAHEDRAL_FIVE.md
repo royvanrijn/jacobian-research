@@ -40,7 +40,7 @@ uses \(V\), the Frobenius twist of the natural column over \(k\), and
 \(m_V=\dim_k S_0(V)-1\). Its deformation dimensions give the two Hecke
 dimensions by the [minimal nonsolvable comparison](HECKE_DEFORMATION_COMPARISON.md#minimal-lifting-at-two).
 Occurrence in weight two is the [icosahedral construction](HECKE_DEFORMATION_COMPARISON.md#prime-level-growth-for-a-fixed-icosahedral-image)
-of Theorem 14.4. The remaining assertion is a calculation with \(S_0\).
+of Theorem II.5.4. The remaining assertion is a calculation with \(S_0\).
 
 On the six letters let \(P=\mathbb F_2^6\), \(U=\ker(\sum:P\to\mathbb F_2)\),
 \(C\) the constant line and \(W=U/C\). An involution fixes two letters

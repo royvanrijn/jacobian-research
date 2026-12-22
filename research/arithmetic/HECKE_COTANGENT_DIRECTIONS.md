@@ -1,7 +1,7 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See the [paper, Chapters 5, 7 and 10](../../unpublished/hecke-blocks/hecke-blocks.pdf)
-and [complete proofs](../../unpublished/hecke-blocks/main.tex).
+See [Paper I, §5](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex), [Paper III, §3](../../unpublished/sign-equation-reconstruction/03-products/units.tex)
+and [Paper III, §6](../../unpublished/sign-equation-reconstruction/03-products/distributions.tex).
 The results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
 character for a cubic field \(K\) of odd squarefree discriminant
@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem 10.2](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=133)
+The [proof of Theorem III.6.2](../../unpublished/sign-equation-reconstruction/03-products/distributions.tex)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -215,7 +215,7 @@ unit parts \(1\bmod4\). Take the binary matrix of these characters
 on degree-two primes over good primes of type \((1,2)\). The
 maximum rank over finite lists of values and primes is exactly \(h\).
 
-The trace argument in [§7.1.1](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=93)
+The trace argument in [Paper III, §3.1.1](../../unpublished/sign-equation-reconstruction/03-products/units.tex)
 first shows that the different is square in the class group by
 comparing the isotropy of \(\operatorname{Tr}(\alpha y^2)\) and
 \(\operatorname{Tr}(y^2)\) away from \(N\) and then at \(N\).
@@ -240,7 +240,7 @@ we have \(h\ge13\), \(e(A)\ge14\) and \(\dim A\ge28\).
 The independent operators are \(T_2-1\) and \(T_\ell\) for
 \(\ell=5,29,53,59,61,67,71,73,79,89,101,103,113\).
 
-The [certificate](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=93)
+The [certificate in Paper III, §3.1.1](../../unpublished/sign-equation-reconstruction/03-products/units.tex)
 uses seventeen square norms from the abscissae in
 [Rubinstein's Mestre tables](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre).
 The [integer checker](hecke-slice-profiles/replay/check_prime_fourteen.py)
@@ -354,7 +354,7 @@ On basis points \(T_2\) is the squaring permutation and the
 Atkin–Lehner operators permute the markings. No action by all
 bad-prime Hecke operators on the old space is asserted.
 
-[Theorem 2.9](../../unpublished/hecke-blocks/main.tex) uses
+[Theorem I.2.9](../../unpublished/sign-equation-reconstruction/01-method/fricke.tex) uses
 Lemma 2.8 independently of scalar descent in Theorem 2.11.
 At each fixed point the displacement has order two, so the lower
 jump is one. By [Köck, Corollary 2.3](sources/koeck-weak-ramification.pdf)
@@ -410,7 +410,7 @@ both forms and modular symbols, and saturates the sign spaces
 separately in coefficients through 19. The combined Smith factors
 are seven units and three twos. This accounts for the three
 conjugate systems over \(\mathbb F_2\). See the example after
-[Corollary 2.10](../../unpublished/hecke-blocks/main.tex) for the
+[Corollary I.2.10](../../unpublished/sign-equation-reconstruction/01-method/fricke.tex) for the
 argument from the integral lattice to the order.
 
 ## A prime-level normal form
@@ -457,8 +457,8 @@ descent applies. This is the prime specialisation of the
 Both \(uC\) and \(C/uC\) are cyclic over \(\mathbb F_2[x]\).
 Their socle bound and the lower type bound force a socle lift of
 \(T_2-1\) modulo \(C\). Hence \(uA=uC\) and the Fricke quotient
-gives \(\dim uC=r-1\). See [§5.2](../../unpublished/hecke-blocks/main.tex).
-The auxiliary sign of Theorem 12.8 specialises back to the
+gives \(\dim uC=r-1\). See [Paper I, §5.2](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex).
+The auxiliary sign of Theorem II.3.8 specialises back to the
 original sign and supplies no further power relation.
 
 The [arithmetic depth test](HECKE_PRIME_DEPTH.md) in §5.2 gives
@@ -512,7 +512,7 @@ Then
 \]
 The class quotient realises every genus character. Subtracting
 their simple valuation bits leaves classes unramified at every
-finite prime and split at the real place. Proposition 9.1 gives
+finite prime and split at the real place. Proposition III.5.1 gives
 the direct sum and the dyadic norm argument. Full realisation
 of the cubic class characters is open in this generality.
 
@@ -521,7 +521,7 @@ be the span of the ramified prime ideals of the cubic in
 \(V=\operatorname{Cl}(K)/2\). Then \(V_{\rm ram}^\perp\subset U_K\)
 and the free quadratic class quotient of Theorem 5.1 holds with
 \(V/V_{\rm ram}\) in place of \(V\). For the proof see
-[Proposition 9.1](../../unpublished/hecke-blocks/main.tex).
+[Proposition III.5.1](../../unpublished/sign-equation-reconstruction/03-products/limits.tex).
 In the octahedral extension for a nonzero character \(\lambda\),
 the local decomposition group at \(p\mid N\) is cyclic or Klein four
 according as \(\lambda([\mathfrak r_p])=0\) or \(1\), where
@@ -540,7 +540,7 @@ At \(13823\) the minimum complex conductor is \(13823^2\).
 
 At \(13823=23\cdot601\) the stored block gives \(e(D_1)=2\),
 attaining the bound with \(d=h=1\).
-[Proposition 9.1](../../unpublished/hecke-blocks/main.tex) gives
+[Proposition III.5.1](../../unpublished/sign-equation-reconstruction/03-products/limits.tex) gives
 \[
     D_1=\mathbb F_2[y,b]/(y^2b,b^2+y^4),
     \qquad y=T_7+1,\quad b=T_5 .

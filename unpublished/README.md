@@ -20,7 +20,6 @@ Drafts and standalone notes with their current review status.
 
 | Paper | Status |
 |---|---|
-| [Reconstructing Hecke Algebras at 2](hecke-blocks/) | frozen reference for [Sign–Equation Reconstruction](sign-equation-reconstruction/) |
 | [Cubic sphere moments and the two-pair Image problem](cubic-sphere-image/) | parked |
 | [Over Characteristic Zero, Every Finite Etale Algebra of Rank at Least Three Is a Full Keller Fiber](common-arithmetic-fibers/) | parked |
 | [Quantitative Hasse-Principle Failures in the Fibers of a Fixed Keller Map](fixed-map-hasse-failures/) | parked |

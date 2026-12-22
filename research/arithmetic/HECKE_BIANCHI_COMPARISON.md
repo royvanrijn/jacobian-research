@@ -109,7 +109,7 @@ tame relation has error \(1+t^2E_{12}\). Pushing out by
 The pushed-out error is independent of the lifts since the
 exponent sums \(0,1-\mathrm Nv\) are even. A nonzero value
 therefore detects a nonzero central obstruction. This is the
-finite-place argument of [P3.5](HECKE_PRIME_DEPTH.md#the-real-contribution-after-fixing-the-determinant).
+finite-place argument of [P3.4](HECKE_PRIME_DEPTH.md#the-real-contribution-after-fixing-the-determinant).
 The assumed injectivity proves surjectivity in tangent degree one.
 
 Thus the relative tangent dimensions are \(g,g+9\) in degrees
@@ -121,11 +121,11 @@ choose \(g+9\) relative paths giving a basis on relative cotangents.
 Each consists of an element of \(B\) and a nullhomotopy in
 \(\mathscr R\). Attaching the corresponding one-cells gives a
 tangent equivalence, hence an equivalence, as in the relative
-cell argument of P3.5. This uses their formal machinery only.
+cell argument of P3.4. This uses their formal machinery only.
 The underlying module is the Koszul complex \(K_B(f)\), with
 \(K_i\) in cohomological degree \(-i\).
 
-By the local part of [P10.1](../../unpublished/hecke-blocks/hecke-companion.pdf#page=69),
+By the local part of [Paper II, Theorem P10.1](../../unpublished/sign-equation-reconstruction/02-level-raising/P10.tex),
 \(B\) is finite free of rank sixteen over
 \(P=W[[t_1,\ldots,t_d]]\), with parameter fibre
 \[
@@ -177,7 +177,7 @@ is onto since the quadratic extension ramifies at seven. Thus two
 base lifts strictly conjugate after restriction were already strictly
 conjugate before it. This gives injection on tangent spaces, hence
 surjection of the complete local rings. The comparison and rank
-four on the right are [Theorem B.1 at 431](../../unpublished/hecke-blocks/hecke-blocks.pdf#page=56).
+four on the right are [Paper I, Theorem B.1 at 431](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex).
 The base computation gives three tangent directions. Over \(F\) one
 can vary just the second dyadic mark over the dual numbers, holding
 the underlying residual representation fixed. Indeed the new unit

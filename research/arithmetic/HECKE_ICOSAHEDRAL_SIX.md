@@ -109,7 +109,7 @@ two and variable level sign, finite flatness and both ordered identities
 at two with variable ordinary unit. The image is nonsolvable. Thus
 [P10.2](HECKE_DEFORMATION_COMPARISON.md#minimal-lifting-at-two)
 supplies the integral comparison, type, multiplicity and \(e(A)+3\)
-relations. Theorem 14.7, P1 and P13 in the
+relations. Theorem II.5.7, P1 and P13 in the
 [class group calculation](HECKE_DEFORMATION_COMPARISON.md#class-groups-and-embedding-dimension)
 and the sextic formula give \(m_V=\lfloor\rho_M/2\rfloor\ge2\).
 The projective tangent has dimension \(m_V+1\), and adding the marks

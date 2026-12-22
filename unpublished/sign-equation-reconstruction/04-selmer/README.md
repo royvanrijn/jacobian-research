@@ -8,7 +8,7 @@ At levels above 431, residual Selmer dimensions can differ arbitrarily with all 
 
 Sections 2 and 3 give the connected line and graph theorem. Section 4 treats prescribed pairings and Section 5 treats finite parity. Appendix A gives the squarefree order-four example. P5 includes the squarefree newform lemma. Section 6 gives unbounded gaps with fixed signs and line. Sections 7–9 treat second pairings on products of primes, shared planes and the first separation of marked images. Appendix B gives the squarefree exponent-eight example. P5 continues through depth ten.
 
-IV uses the two local lines of I, the raised quotients of II and class calculations of III. The supplementary sections cover P5, P6, P11 and P14. See the [map of the original proofs](../README.md#where-the-proofs-live).
+IV uses the two local lines of I, the raised quotients of II and class calculations of III. The supplementary sections cover P5, P6, P11 and P14. See the [guide to the proofs](../README.md#where-the-proofs-live).
 
 Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [squarefree four](../../../research/arithmetic/HECKE_SQUAREFREE_FOUR.md) · [fixed signs](../../../research/arithmetic/HECKE_SCALAR_SELMER.md) · [second pairings](../../../research/arithmetic/HECKE_PRIME_PAIRING.md) · [shared planes](../../../research/arithmetic/HECKE_SHARED_PLANES.md) · [joint law](../../../research/arithmetic/HECKE_JOINT_PRIMARY.md) · [squarefree eight](../../../research/arithmetic/HECKE_SQUAREFREE_EIGHT.md).
 
@@ -29,6 +29,8 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
-Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding. Audit the isolated lifts and local Kummer conditions, the counting hypotheses, the use of preprints and the rank-zero implications. Check the two halving certificates separately. See the [series review record](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. Audit the isolated lifts and local Kummer conditions, the counting hypotheses, the use of preprints and the rank-zero implications. Check the two halving certificates separately. See the [series review record](../README.md#review).
+
+For the sieve check uniformity at square arguments and preservation of old local conditions. The certificate at 79 and 113 concerns a twist of conductor 431·79²·113². At 431·79·113 only the strict classes are verified. In P5.5 check the ramified unit calculation and the change of frame between the split places. In P11 check the Kummer conditions after projection to one place and the signs at primes dividing both conductor and discriminant. Keep the divisible primary subgroup separate when interpreting corank one.
 
 Build from this directory with `python3 ../build.py --article IV` or compile `selmer.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

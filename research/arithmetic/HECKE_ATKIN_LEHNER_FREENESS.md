@@ -54,7 +54,7 @@ by torsion freeness. By newness all \(U_p=-W_p\) reduce to eigenvalue
 argument below give algebra freeness and the two identities. An
 absolutely irreducible residual representation ramified at all level
 primes ensures newness by the conductor argument. The
-[paper, Theorem 2.1](../../unpublished/hecke-blocks/main.tex) also
+[Paper I, Theorem 2.1](../../unpublished/sign-equation-reconstruction/01-method/fricke.tex) also
 gives a sufficient test for the full group if restriction to the
 cyclotomic kernel modulo \(4N\) remains absolutely irreducible.
 The cubic application uses the separate diamond calculation with
@@ -292,7 +292,7 @@ and hence free over the local ring \(k[P]\). Lifting a free basis
 gives freeness of \(\mathcal L_L\) over \(\mathcal O[P]\).
 For regular differentials and a general free action the kernel
 of a free cover of the augmentation ideal can be more complicated
-than a single trivial summand. Chapter 2 explains this for \(C_2^2\).
+than a single trivial summand. Paper I, §2 explains this for \(C_2^2\).
 
 Write \(C_R\) for the 2-part of \(\Delta_R\). Then \(C_L\subset P\)
 and \(P/C_L=H\). Taking \(C_L\)-invariants of the regular lattice

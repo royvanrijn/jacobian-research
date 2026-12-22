@@ -20,7 +20,7 @@
     "05-manin"
   ],
   "verification": {
-    "scope": "Working draft based on the Hecke research notes and the earlier manuscript. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "Each article has its own bibliography and only cites earlier papers. Rebuilds resolve cross-references by TeX label. The combined copy is checked against the individual PDF destinations."
   },
   "next_steps": [

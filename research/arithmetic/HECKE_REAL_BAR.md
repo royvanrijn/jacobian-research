@@ -26,7 +26,7 @@ degree operation survives the localisation.
 ## The comparison
 
 Use the strict pointed determinant fibre **before** gluing in
-[P3.5](HECKE_PRIME_DEPTH.md#the-real-contribution-after-fixing-the-determinant),
+[P3.4](HECKE_PRIME_DEPTH.md#the-real-contribution-after-fixing-the-determinant),
 with its transverse frame, discrete marked finite conditions,
 variable tame signs, residual complex conjugation a transvection
 and finite classical special fibre. In particular we are in weight
@@ -49,7 +49,7 @@ nerve. The singleton \(i:BC\to X\) is a section as spaces.
 **Theorem (Real homotopy and the two actions).**
 
 1. As an algebra over the real factor, with the choice of
-   splitting in P3.5,
+   splitting in P3.4,
    \[
      R_*\simeq T\widehat\otimes_W^{\mathbf L} W[X],
      \qquad X\simeq\prod_{j\ge0}K(\mathbb Z/2,2j+1).
@@ -111,7 +111,7 @@ with the whole smooth Ext algebra.
 ## Computing the real factor
 
 Let \(Y\) represent pointed derived characters of \(C\) at the
-trivial character. P3.5 gives the splitting over
+trivial character. P3.4 gives the splitting over
 \(Z=W\otimes_Y^{\mathbf L}W\). We compute this pushout by its
 functor, avoiding an inference from tangent dimensions alone.
 
@@ -242,7 +242,7 @@ at squarefree level the good operators act by \(l+1\) on the
 cusps and some good residual trace is nonzero. Denote the
 remaining homology by \(V\). It is the reduction of the localised
 compact homology and is faithful over \(A\), by the odd-level
-saturation argument of [P3.f](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex).
+saturation argument of [P3.d](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex).
 In detail a Hecke endomorphism killing two-torsion factors through
 multiplication by two. Saturation at the odd level, then projection
 to the block, gives faithfulness after reduction.
@@ -254,7 +254,7 @@ addition. It commutes with the indicated Hecke correspondences.
 On homology these are exactly translations in the Pontryagin
 algebra. An element \(\sum a_j\otimes x_j\) with independent
 \(x_j\) is detected on \(V\otimes1\) by faithfulness of \(V\).
-This gives (2). The splitting of P3.5 was used to prove an
+This gives (2). The splitting of P3.4 was used to prove an
 isomorphism on homotopy. No choice of its equations enters
 the operators.
 
@@ -425,7 +425,7 @@ translation algebra on the full block. We do not infer saturation
 of a projected new homology lattice from this operation.
 
 To check the derived assertion, repeat the relative tangent
-calculation of [P3.f](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex)
+calculation of [P3.d](../../unpublished/sign-equation-reconstruction/02-level-raising/P3.tex)
 over the completed product of the framed dyadic ring, the
 added discrete framed local inputs and \(Z\). In particular
 one does **not** count a singular new ring as a hypersurface.
@@ -442,7 +442,7 @@ at every added prime because the residual representation is.
 If zero on the original tame inertia it is unramified at
 all finite primes and hence trivial, and then \(B\) is scalar.
 The original variable signs supply the functionals on that
-inertia as in P3.f.
+inertia as in P3.d.
 
 The relative tangent is therefore in degrees zero and one with
 dimensions \(g,g+4+3|Q|\). After adjoining \(g\) variables the
