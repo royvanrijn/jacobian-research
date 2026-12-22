@@ -355,10 +355,12 @@ This is an isomorphism. Indeed the only term in total degree
 three in the extension spectral sequence is
 \(H^1(\bar\Gamma,\cO/2)\), and reduction onto it from
 \(H^1(\bar\Gamma,\cO)\) is surjective by cohomological dimension.
-The parabolic lattice is obtained by killing the cusp restrictions.
-It is saturated, and \(L_\lambda\) has rank two by
-\cite[Theorem 1.22 and Lemma 1.37]{DDT}, since every form here
-is new. Thus its reduction embeds under the displayed map.
+The parabolic lattice is saturated since the cusp restrictions
+take values in torsion-free \(H^1\). Intersecting with the
+rational eigenspace preserves saturation. Thus \(L_\lambda\)
+has rank two by \cite[Theorem 1.22 and Lemma 1.37]{DDT}
+and newness, and \(L_\lambda\cap 2H^1(\Gamma,\cO)=2L_\lambda\).
+Its reduction therefore embeds under the displayed map.
 
 At finite coefficients the pullback, cup and transfer description
 uses exactly the restriction and induction argument above, valid
@@ -369,8 +371,9 @@ the local character. This follows by lifting that character as a
 cochain, taking its coboundary and dividing by \(2^j\).
 
 The label at \(q\) takes value \(2^{s-1}\) at \(-I\).
-Its Bockstein restricts to \(1\) by the cyclic resolution
-and hence equals the pullback of \(c\) on the correspondence.
+In the cyclic resolution the next differential doubles this
+lift. Dividing by \(2^s\) gives \(1\bmod 2\), so the Bockstein
+equals the pullback of \(c\) on the correspondence.
 The projection formula now gives
 \[
               D_q(v)=\lambda(T_q)\,v\smile c .
@@ -435,8 +438,10 @@ residual absolute irreducibility. The \(\cO\)-span of the global
 image is the full matrix algebra by reduction and Nakayama.
 The relations defining coinvariants under \(H_2\) are the global
 translates of \((g-1)L_\lambda\) for \(g\in G_{\Q_2}\).
-They therefore generate \(\pi^{t_\lambda}L_\lambda\), since the
-entries of the differences generate \((\pi^{t_\lambda})\).
+Applying matrix units to each column places any of its
+entries in either coordinate. The relations therefore generate
+\(\pi^{t_\lambda}L_\lambda\), since the entries of the
+differences generate \((\pi^{t_\lambda})\).
 Cup product followed by passage to the quotient has just this
 kernel. Normal closure is essential to this argument.
 \end{proof}
@@ -690,8 +695,11 @@ argument works after derived reduction to \(k\). Here one can work modulo succes
 two and with Postnikov truncations. The normalised bar chains
 are finite free in each degree and the inverse systems of
 homology of these finite reductions are Mittag--Leffler.
-The projection can use \(r\) and an ordering. The displayed subalgebra uses
-only the determinant and degree zero.
+The retraction uses \(r\) and an ordering of its eigenvalues.
+The inclusion uses only the determinant and degree zero.
+In particular we truncate the global factor only to construct
+the retraction. The finite local conditions were discrete inputs
+from the start.
 
 \emph{The two actions.}
 The mod-two bar homology has basis \(\gamma_i\) dual to \(z^i\),
@@ -848,7 +856,8 @@ Both finite conditions have fixed determinant, and global
 reciprocity kills this sum on global classes since their real
 component vanishes \cite[I, Theorem 4.10(b)]{MilneADT}.
 It is nonzero on the full dyadic term since \(M\) is trivial
-there and trace is onto.
+there and trace is onto. It is independent of the real
+functional, which vanishes on both finite summands.
 
 The tangent of the pullback is the fibre of \(U\to V'\).
 Taking dimensions through the cokernel in degree one gives, with \(a(R_{\rm loc})=3\),
@@ -912,9 +921,10 @@ in degree one, cannot detect these classes by raising degree.
 
 Complex conjugation \(c\) and the central matrix \(-I\) give
 different groups of order two. The central shift disappears
-on the effective modular curve. We will see the real contribution
-by imposing the same conjugation sign twice. First we must
-show that the finite places leave no further derived factor.
+on the effective modular curve. We first isolate the real factor on the Galois side.
+At the end we detect its first homotopy group by imposing
+the plus sign a second time on the plus lattice. This
+last construction tests degree one only.
 
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:realderived}
 \begin{proof}[\textbf{\ref{th:realderived}\quad The real contribution}]
@@ -1002,6 +1012,8 @@ For \(F\) this Frobenius, the relation error is
 \[
  F(1+E)F^{-1}(1+E)^{-p}=1+t^2E .
 \]
+Indeed conjugation multiplies \(E\) by
+\((1+t)^{-2}=1+t^2\) in this ring, and \((1+E)^p=1+E\).
 This computes the image of the obstruction \(U_p^2-1\) of the
 tame hypersurface in unrestricted fixed-determinant \(H^2\),
 by naturality for the indicated small extension. More explicitly,

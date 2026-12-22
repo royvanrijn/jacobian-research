@@ -8,10 +8,10 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i.pdf) | 336 | How do sign actions and local Galois equations determine a Hecke algebra? |
-| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 45 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 111 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 130 | How large can the exponent become if every rational group is fixed? |
+| [I. Reconstruction and Structure](volume-i.pdf) | 356 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 137 | How large can the exponent become if every rational group is fixed? |
 
 ## Following the curve of conductor 431
 
@@ -40,9 +40,9 @@ Three distinctions matter when reading the first paper.
 - The [integral order at norm 40289](01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](02-level-raising/ramification.tex) preserves it.
 - The [length-twelve proof](01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](02-level-raising/P1.tex) has different dyadic hypotheses.
 
-1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 96 pages
-2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 119 pages
-3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 120 pages
+1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 102 pages
+2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 125 pages
+3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 128 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices E–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -58,7 +58,7 @@ The [arithmetic notes](../../research/arithmetic/) and [dependency graph](../../
 
 ## Build and update
 
-Use Python 3.12 with pypdf (available in the repository virtual environment) and pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
+Use Python 3.12 with pypdf (available in the repository virtual environment) and pdfLaTeX with the AMS packages, T1 fonts, Marcellus (including its Type 1 fonts and map), mathpazo, fix-cm, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
 
 ~~~sh
 python3 build.py --changes
@@ -74,6 +74,8 @@ The first command reports changes to the notes and computation inputs, including
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
 ## Review
+
+**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The mathematical snapshot is unchanged. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 

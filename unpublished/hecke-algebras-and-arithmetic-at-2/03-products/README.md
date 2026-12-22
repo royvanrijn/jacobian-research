@@ -29,6 +29,8 @@ The [download](../computations.zip) includes the data, a script index and replay
 - [check_bianchi_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
 - [check_bianchi_coefficients.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
 
+The [subsequent Bianchi argument](../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) selects the cyclic alternative of Appendix G at discriminant \(-7\) and distinguishes reduction of the ring map from testing it on valuation rings at \(-31\). This extension lies outside the present proofs. It retains the hypothesis of a representation over the full image.
+
 ## Review
 
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
@@ -41,24 +43,27 @@ At 354871 the two polynomial rows refer to dimensions over the residue field of 
 
 ### Proof checklist
 
-- [ ] **29. Audit both bounds in dihedral reconstruction and the ordering of places.**
+- [x] **29. Audit both bounds in dihedral reconstruction and the ordering of places.**
   Verify [the lower and upper bounds](dihedral.tex), including the coefficient algebra supplied by [weight lowering](../01-method/fricke.tex) and scalar descent over the entire algebra. Check the same ordering of places throughout [Appendix A](field-certificate.tex). At 354871 the field calculation covers 952 elements per orbit and the polygon test uses four inert primes. The symbol calculation verifies Hilbert functions. Identifying the marked kernel requires a separate argument.
-- [ ] **10. Verify the minimal dihedral comparison and the three-class test.**
+  **Internal check.** The sign square and the second application of \(X^2\) give the two distinct nonvanishing tests that force \(J^3=0\). The doubled class quotient is free for the chosen sign. Multiplication by its shift identifies the two layers, and the scalar reading over all of \(L\) gives independence even for radical coefficients. The order-17 replay used the edge of Frobenius squared at 7 for both the cycle and the folded path, with nonsquares at distances five and six. Four inert tests and the two counts of 952 group elements agreed. The separate Sage run gave Hilbert functions \(1,4,5,3,2,1\) and \(1,4,4,3,3,1\). These dimensions alone do not identify a marked kernel.
+- [x] **10. Verify the minimal dihedral comparison and the three-class test.**
   In [P9](P9.tex), descend Fricke cohomology one genus variable at a time. Show that the genus norm times the unit survives in the negative integral Fricke image. Check both universal row relations, parity of the coefficient cocycle in a rotation basis, the Nakayama step for dyadic minors and all four kernel equations in the three-class test. Keep the four symbol bounds separate from integral equality. Check where nonsplit rotations force the correction to vanish. The proof leaves open additional unramified plane classes and the case where the ramified classes fail to generate the group.
+  **Internal check.** For each genus variable freeness identifies kernel with cokernel via the natural map, forcing the connecting nilpotent to vanish. The norm times the ordinary unit survives on the integral negative sign by the doubled class action. The two rows give \(hL=0,wL=hs\). In the nonsplit case the first even off-diagonal error is a cocycle vanishing after normalisation on inertia and the rotation, so parity forces \(s\in(w^{r-1})\). The four lifted relations leave the minors and a spanning list of length \(2r\) modulo \(\mathfrak t I\). The four symbol bounds were replayed separately.
 - [x] **19b. Check every index-two step in the depth law for random words.**
   In [the random-word lemma](distributions.tex), verify additivity of the next bit, construct every odd and even order and check the cancellations after rotation. Separate the Haar law from the heuristic for primes.
   **Internal check.** The lower entry is additive at its first possible degree because both diagonal entries are one modulo \(X\). Rotation of the commutator gives every odd order. For order \(2d\), cancelling the intervening odd bits preserves the invertible leading matrix of \(g-I\) at degree \(d\). Its determinant fixes the order of the trace at \(2d\). The even-word identity then forces the lower entry to have that order. Thus every index is two, including the first. The resulting law is for Haar measure only.
 - [x] **31b. Verify the degree-one operation at 17831.**
   Trace the passage from the binary quotient to the coefficient field in [Appendix B](pencil.tex), using [central restriction](../02-level-raising/P3.tex). Check how the marking passes to the quotient.
   **Internal check.** The first-row map is linear for the dual action. The 17831 replay gives binary dimension 48 and row ranks 24, 12 and 12 on \(J,J^2,Y^2J\). The trace pairing over \(\mathbb F_8\) and projection to a common embedding give the surjection from dimension 16 to 8. Since \(Q(T_3)^3=0\) and \(Q\mid X^7+1\), one has \(T_3^{28}=1\). This yields the rank-four boundary on the quotient. The argument uses the dual action of \(T_2\), which discarding even coefficients alone would lose.
-- [ ] **01b. Audit geometric detection without imposing the real sign twice.**
+- [x] **01b. Audit geometric detection without imposing the real sign twice.**
   The [real restriction theorem](real-restriction.tex) now gives a comparison on formal sums of lifts. Check the hypotheses on the full order and the level prime, the two actions and the first kernel in degree three at 431. Distinguish this comparison from an identification with the usual derived Hecke algebra.
+  **Internal check.** The full-order comparison uses faithful reduction and a level prime \(3\bmod4\) splitting the centre. The auxiliary retract alone gives no such coefficient comparison. Translation and cap are detected on opposite sides of the pairing. Primitivity kills the product \(b\), whereas the singleton reads one. At 431 both checkers reproduced the coefficient test and the identity pairing in degree three. The first kernel has four binary dimensions. This concerns formal sums of lifts, with the cap law imposed on the ordinary quotient.
 
 ### Further checks
 
-- In [the distribution arguments](distributions.tex), verify the uniform divisor estimate near the square root and the transfer from quartic counts to radical layers. The second measure weights by guaranteed dimension. The distribution of the remaining length is open.
-- In the same source, check how the rotation characters and the ordinary mark determine the ideal of nonunit prime operators. Separate the sign and dyadic factors at lower exponents. The squarefree coefficient tests use indices 13, 377, 663 and 214555.
-- Verify the field and symbol certificates separately, including precision over the split field. Independently confirm the original encoding and modular origin of the 153 stored multiplication tables.
+- In [the distribution arguments](distributions.tex) the antichain estimate first fixes the cutoff \(H\), then sends \(\eta\) to zero. The two error terms are \(O(H^{-1/2})\) and \(O(2^H\eta)\) after normalisation. The quartic count bounds the moment of \(2^{\rho_K}\) under both measures, giving the radical-layer bounds. The second measure weights by guaranteed dimension. The distribution of the remaining length is open. Retain the uniformity of the imported estimates in the next source review.
+- The [nonunit prime ideal calculation](distributions.tex) uses the sign quotient \(C/I\). A positive power of \(y\) kills the extra ordinary socle class. At exponent zero the parity of the dyadic exponent still matters. The field replay gave squarefree indices 13, 377, 663 and 214555 using the stated depths as inputs.
+- The decoder reproduced all 153 tables byte for byte from the parsed records with the [documented command](../computations.md). The default profile run leaves eight large profiles unrecomputed. Independent confirmation of the original encoding and modular origin remains open. Review precision over the split field separately from the symbol certificates.
 - Check the two relation counts, nonprincipal cusp incidences and stabilisers in [Appendix F](bianchi-relations.tex). Verify the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in [Appendix G](bianchi-marks.tex).
 
 Build from this directory with `python3 ../build.py --article I.3` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

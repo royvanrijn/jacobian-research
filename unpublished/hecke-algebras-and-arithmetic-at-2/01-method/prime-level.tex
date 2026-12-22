@@ -540,8 +540,10 @@ for \(557\). Write \(F_*=\rho(\sigma_*)\). We first exclude
 a particular shape of \(F_*\) over \(C/uC\).
 
 Project the integral order onto its image on \(W_N=-1\)
-and reduce that image modulo two, killing \(u\) since
-\(U_N=-W_N\). Here \(T_2\) still lies outside the trace image.
+and only then reduce modulo two. Since \(U_N=-W_N\), this
+gives a quotient of \(A/uA\). We need no assertion that the
+quotient map is injective. Even in this quotient \(T_2\)
+lies outside the trace image.
 Indeed the cubic class form \(g\) has rational integral
 coefficients since \(P=1\). Both \(g\Theta_0\) and \(g^2\)
 of Section~\ref{sec:negative} have sign \(-1\) by squaring
@@ -568,8 +570,10 @@ Multiplying by \(P_\tau\), taking traces and cancelling two gives
 \[
        \alpha=\tilde d+\tilde s(P_\tau)_{22}/2+\Tr(P_\tau Q).
 \]
-The last two terms reduce into the image of \(\mathfrak n\),
-an ideal in \(A\). This contradicts the assertion about \(T_2\).
+Modulo two the middle term is a multiple of \(s\) and
+the last is a sum of multiples of entries of \(H\).
+Both lie in the image of \(\mathfrak n\), an ideal in \(A\)
+by Step~1. But \(\alpha\) reduces to \(T_2\), a contradiction.
 In particular \(F_*\) is nonscalar in \(C/uC\). It is scalar
 to first order, since the unit Frobenius bits are zero for
 \(117\) and become constant after adding inertia for \(557\).
@@ -635,7 +639,9 @@ equation by the two twist units gives
  (H_0+uI)(M_0-\beta I)=0 .
 \]
 Lemma~\ref{lem:tworows}(1) with \(\lambda_H=u,\ h=r\)
-gives \(uw^{r-1}=w^r=0\). In particular \(us=0\).
+first gives \(uw^{r-1}=0\) from the lower left entry,
+then \(w^r=0\) from the upper left. Both hold in \(S\)
+before we set \(u=0\). In particular \(us=0\).
 For either choice of \(\sigma_*\) we have
 \(\Tr F_*=\Tr F\), since \(\Tr(FH)=\alpha\Tr H=0\).
 Thus \(us=u(1+u\xi(\sigma_*))\Tr F=u\Tr F\).
@@ -1643,9 +1649,11 @@ R_{\rm fl}\). The first-order rows give a nonzero
 square-zero inertia tangent. By Theorem~\ref{th:contact}, adjoining
 the mark to \(R_{\rm fl}/\Delta\) adds exactly one dimension.
 As \(R_{\rm fix}\) has length \(h+1\), the ordinary image has
-length \(h\). It remains only to construct one flat lift to
-\(D_{h+1}\). This forces \(\Delta\ne0\), and the same theorem
-then gives both presentations and the order \(h\).
+length \(h\). It remains to construct a flat lift to \(D_{h+1}\) with
+\(X=t\). Indeed this would give a surjection from \(R_{\rm fl}\)
+onto a ring of length \(h+1\), whereas its quotient by
+\(\Delta\) has length \(h\). Thus \(\Delta\ne0\), and the
+same theorem gives both presentations and the order \(h\).
 
 Start with \(\rho_h\) over \(D_h\) given by \(X=t,z=0\).
 Write \(H_i=\rho_h(i)-I\) for \(i\in I_2\), \(H=H_\tau\)
@@ -1723,7 +1731,9 @@ This proves the scalar assertion also in this case.
 
 In the permutation basis \(I=n_1+n_2+n_3\). Thus
 \(o\) belongs to \(E\) in the \hyperref[lem:scalarobs]{scalar
-obstruction lemma}, so \(o=0\).
+obstruction lemma}. Its class group term vanishes by odd
+class number. The sum map has just one summand over \(\Q\),
+so its kernel also vanishes. Hence \(o=0\).
 
 \paragraph{Preserving the local conditions.}
 First the inertia differences of \(\rho_h\) are strictly upper

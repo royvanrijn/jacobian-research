@@ -296,10 +296,11 @@ Start with the generic \(2\)-by-\(n\) matrix ring
 \(\cO[[X]]/I_2(X)\), Cohen--Macaulay of dimension \(n+2\).
 At a nonzero rank-one point it is regular in the generic fibre.
 Iyengar, Khare and Manning \cite[Proposition 4.2]{IKMprimes}
-give length defect \((n-2)w\). Adjoin the \(\mathbf x\)
-and impose the \(2n\) entries of \(X-D\) and the \(b\) equations.
-They form a regular sequence since the resulting finite flat order
-has dimension one. At the generic section the final local ring is
+give length defect \((n-2)w\). Adjoining the \(n-1+b\) variables gives dimension \(2n+1+b\).
+Impose the \(2n\) entries of \(X-D\) and the \(b\) equations.
+These \(2n+b\) elements, followed by \(\pi\), are parameters
+since the final order is finite flat. Hence they form a regular
+sequence. At the generic section the final local ring is
 a field by \'etaleness. The equations therefore form regular
 parameters there, so all intermediate sections are regular in
 the generic fibre. Each cut adds the same length to cotangent
@@ -582,8 +583,9 @@ of the minors argument.
 
 \paragraph{Divided products and all eigenpoints.}
 For the test in P8.b use the shifts by the integral curve
-values to lift \(s_0,a_0\). Both top products are even matrices.
-Divide by two and reduce modulo two. Adjoining the results for
+values to lift \(s_0,a_0\). Compute both top products modulo
+four before dividing their even entries by two. Multiplication
+in the special fibre alone would give zero for both. Adjoining the results for
 \(s_0^r,a_0s_0^{r-1}\) separately to the span of radical products
 increases its rank by one and zero respectively at each level.
 This computes \(\beta\) because the reduced action is faithful.

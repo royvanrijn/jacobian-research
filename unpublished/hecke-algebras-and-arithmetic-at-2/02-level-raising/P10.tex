@@ -177,8 +177,10 @@ over that closure and agrees with it after inverting two, since
 \[
             2\alpha=\Tr((\rho(\tau)+I)\rho(F)).
 \]
-This argument uses dimensions only after proving integrality
-of the source. It identifies the functor on Artinian rings.
+The dimension argument uses the domain property of \(D\).
+A nonzero ideal in \(D\) would lower the dimension, so the
+surjection has zero kernel even before reduction. In particular
+the presentation covers Artinian lifts with nilpotents.
 
 \emph{The other local factors.}
 At \(p\mid N\) put \(P=\rho(\tau_p)-I\). By the
@@ -411,9 +413,11 @@ base change by the finite local algebra. Equivalently, the
 underlying unmarked representation factors through the
 unmarked problem, and only the integral element \(\alpha\)
 remains to be adjoined. Hence \(\mathcal R/(U_p-1:p\mid N)\)
-is finite over \(W\). In \(\mathcal R/2\) each removed shift
-squares to zero. The filtration by their ideal gives finiteness
-of this whole special fibre, hence of \(\mathcal R\).
+is finite over \(W\). In \(\mathcal R/2\) let \(I\) be the ideal of the removed
+shifts. Each squares to zero, so \(I^{1+\omega(N)}=0\).
+Each successive quotient is a finite module over the finite
+fixed-sign fibre. This gives finiteness of the whole special
+fibre, hence of \(\mathcal R\) by completeness.
 
 Put the tame and real factors in power series coordinates
 over the dyadic ring. Each tame factor adds four variables
@@ -469,9 +473,10 @@ character. We have \(\psi_0(F)^2\ne1\): otherwise
 for this Hom, by local duality. Its \(H^1\) has dimension
 four, as does \(H^1_f\) by the Bloch--Kato dimension formula
 \cite[Corollary 3.8.4]{BKMin}, since all four weights are
-cyclotomic. Every such extension is crystalline. In particular
-the tangent, viewed as a self-extension of the point, is finite
-at two.
+cyclotomic. Every such extension is crystalline. The tangent, viewed
+as a self-extension of the point, therefore satisfies the finite
+condition at two. Together with unramifiedness at the odd primes
+this puts its class in the global adjoint Selmer group.
 
 The point is non-CM since its residual image is nonsolvable.
 Newton--Thorne \cite[Theorem B(1)]{NTAdj} now kills the global

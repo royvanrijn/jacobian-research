@@ -1,6 +1,9 @@
 \usepackage[T1]{fontenc}
-\usepackage[margin=25mm]{geometry}
-\usepackage{amsmath,amssymb,amsthm,microtype,booktabs,xcolor,mathrsfs}
+\usepackage[hmargin=27.5mm,top=28mm,bottom=26mm,headsep=7mm]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[sc]{mathpazo}
+\usepackage{microtype,booktabs,xcolor,mathrsfs}
+\linespread{1.035}
 \usepackage{needspace}
 \usepackage{tikz}
 \usetikzlibrary{arrows.meta}
@@ -9,6 +12,12 @@
 hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \definecolor{ink}{gray}{0}
 \definecolor{copper}{gray}{.34}
+\pdfmapfile{=marcellus.map}
+\DeclareFontFamily{U}{rsfs}{\skewchar\font127}
+\DeclareFontShape{U}{rsfs}{m}{n}{<-6.5> rsfs5 <6.5-8> rsfs7 <8-> rsfs10}{}
+\definecolor{accent}{HTML}{6C342A}
+\newtheoremstyle{book}{10pt plus 2pt minus 1pt}{9pt plus 2pt minus 1pt}{\itshape}{}{\normalfont\scshape\color{accent}}{.}{.66em}{}
+\theoremstyle{book}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
 \newtheorem{proposition}[theorem]{Proposition}
@@ -39,62 +48,74 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \newcommand{\subtitle}[1]{\def\papersubtitle{#1}}
 \newcommand{\runningtitle}[1]{\def\papermark{#1}}
 \makeatletter
+\newcommand{\classicface}{\normalfont\fontfamily{cmr}\selectfont}
+\newcommand{\marcellus}[1]{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{#1}{11}\selectfont}
+\newcommand{\caps}[2][95]{\textls[#1]{\MakeUppercase{#2}}}
+\newcommand{\Folio}{\classicface\fontsize{9}{11}\selectfont\thepage}
 \def\ps@papers{%
-  \def\@oddhead{\normalfont\footnotesize
+  \def\@oddhead{\marcellus{7.8}%
     \ifodd\c@page
-      \hfil\textls[65]{\MakeUppercase{\papermark}}\hfil\llap{\thepage}%
+      \hfil\caps[112]{\papermark}\hfil\llap{\Folio}%
     \else
-      \rlap{\thepage}\hfil\textls[90]{\MakeUppercase{\@author}}\hfil
+      \rlap{\Folio}\hfil\caps[130]{\@author}\hfil
     \fi}%
   \let\@evenhead\@oddhead
   \let\@oddfoot\@empty\let\@evenfoot\@empty}
 \pagestyle{papers}
 \renewcommand{\maketitle}{%
-  \thispagestyle{plain}%
-  \vspace*{1.1\baselineskip}%
+  \thispagestyle{plain}
+  \vspace*{1pt}%
   {\centering
-   \large\bfseries\textls[43]{HECKE ALGEBRAS AND ARITHMETIC AT 2}\par
-   \vspace{9pt}
-   \normalfont\small\textls[85]{\MakeUppercase{\@title}}\par
-   \vspace{5pt}%
-   \normalfont\normalsize\scshape\textls[35]{\papersubtitle}\par
-   \vspace{15pt}%
-   \normalfont\small\textls[100]{\MakeUppercase{\@author}}\par}%
-  \vspace{17pt}}
+   {\marcellus{7.8}\caps[132]{\@title}\par}\vspace{15pt}
+   {\marcellus{14.55}\textls[85]{HECKE ALGEBRAS AND ARITHMETIC AT 2}\par}
+   \vspace{5pt}
+   {\classicface\itshape\fontsize{10.95}{13.5}\selectfont\papersubtitle\par}
+   \vspace{13pt}
+   {\marcellus{8.35}\caps[132]{\@author}\par}
+   \vspace{3pt}\rule{26pt}{.40pt}\par}
+  \vspace{16pt}}
 \renewenvironment{abstract}
-  {\small\list{}{\leftmargin=2.6em\rightmargin=\leftmargin
+  {\small\list{}{\leftmargin=1em\rightmargin=\leftmargin
      \topsep=0pt\partopsep=0pt\parsep=0pt}%
    \item\relax\textsc{Abstract.}\enspace\ignorespaces}
   {\endlist}
+\newenvironment{readingguide}
+  {\medskip\small\leftskip=1em\rightskip=1em\noindent\emph{Reading guide.}\space\ignorespaces}
+  {\par\clearpage}
 
 % Small capitals distinguish the section divisions from numbered results.
 \setcounter{secnumdepth}{3}
 \setcounter{tocdepth}{1}
 \renewcommand{\@seccntformat}[1]{\csname the#1\endcsname.\enspace}
 \renewcommand{\section}{\@startsection{section}{1}{\z@}%
-  {-3.4ex plus -1ex minus -.2ex}{1.35ex plus .2ex}%
-  {\centering\normalfont\large\scshape}}
+  {-3.4ex plus -.5ex minus -.2ex}{1.6ex plus .1ex}%
+  {\centering\classicface\fontsize{12}{16}\selectfont\scshape}}
 \renewcommand{\subsection}{\@startsection{subsection}{2}{\z@}%
-  {-2.7ex plus -.6ex minus -.2ex}{1ex plus .2ex}%
-  {\normalfont\normalsize\bfseries}}
+  {-2.85ex plus -.4ex minus -.2ex}{1.1ex}%
+  {\classicface\fontsize{10.95}{13.5}\selectfont\bfseries}}
 \renewcommand{\subsubsection}{\@startsection{subsubsection}{3}{\z@}%
   {-2.2ex plus -.5ex minus -.2ex}{.8ex plus .2ex}%
   {\normalfont\normalsize\itshape}}
 \renewcommand{\paragraph}{\@startsection{paragraph}{4}{\z@}%
   {1.8ex plus .4ex minus .2ex}{-.65em}%
   {\normalfont\normalsize\itshape}}
+% Align the section labels and page numbers independently.
 \renewcommand{\l@section}[2]{%
-  \begingroup
-  \def\numberline##1{\makebox[0pt][r]{\makebox[2.8em][l]{##1}}}%
-  \@dottedtocline{1}{2.8em}{0pt}{#1}{#2}%
-  \endgroup}
+  \par\begingroup\leftskip=2.9em\rightskip=1.8em\parfillskip=-\rightskip
+  \parindent=0pt\interlinepenalty\@M
+  \def\numberline##1{\llap{\makebox[2.9em][l]{##1}}}%
+  \leavevmode #1\nobreak\hfil\nobreak\hb@xt@1.8em{\hfil #2}\par\endgroup}
 \renewcommand{\tableofcontents}{%
-  \par\addvspace{15pt}%
-  {\centering\normalfont\scshape Contents\par}%
-  \nobreak\vspace{8pt}%
-  \noindent\hspace*{2.6em}\begin{minipage}{\dimexpr\linewidth-5.2em\relax}
-    \small\setlength{\parskip}{1.4pt}\@starttoc{toc}%
-  \end{minipage}\par\medskip}
+  \par\addvspace{19pt}\centerline{\classicface\scshape Contents}\nobreak\vspace{10pt}
+  \noindent\hspace*{1em}\begin{minipage}{\dimexpr\linewidth-2em\relax}
+    \small\setlength{\parskip}{2.7pt}\@starttoc{toc}%
+  \end{minipage}\par\vspace{14pt}%
+  \noindent\hspace*{1em}\textcolor[gray]{.56}{\rule{\dimexpr\linewidth-2em\relax}{.34pt}}\par\vspace{2pt}}
+\setlength{\parindent}{1.4em}
+\AtBeginDocument{%
+  \let\baseNormal\normalsize
+  \renewcommand{\normalsize}{\baseNormal\fontsize{10.62}{13.5}\selectfont}%
+  \normalsize}
 \makeatother
 \usepackage{etoolbox}
 \newcommand{\Sel}{\operatorname{Sel}}

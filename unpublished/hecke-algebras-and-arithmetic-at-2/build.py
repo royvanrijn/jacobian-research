@@ -232,7 +232,13 @@ def index(items, docs, folder, first):
     source = r"""\documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[margin=30mm]{geometry}
-\usepackage{amsmath,microtype}
+\usepackage{amsmath}
+\usepackage[sc]{mathpazo}
+\pdfmapfile{=marcellus.map}
+\usepackage{microtype,graphicx}
+\linespread{1.035}
+\newcommand{\cmface}{\normalfont\fontfamily{cmr}\selectfont}
+\newcommand{\smallhead}[1]{{\centering\cmface\large\scshape #1\par}}
 \pagestyle{empty}
 \setlength{\parindent}{0pt}
 \newwrite\positions
@@ -240,28 +246,28 @@ def index(items, docs, folder, first):
 \newcommand{\entry}[4]{%
   \noindent\pdfsavepos
   \write\positions{\the\pdflastxpos\space\the\pdflastypos}%
-  \makebox[2.5em][l]{#1}\textsc{#2}\enspace\dotfill\enspace #3\par
+  \makebox[2.5em][l]{\cmface #1}\textsc{#2}\enspace\hfill\enspace #3\par
   \if\relax\detokenize{#4}\relax\else
     \vspace{2pt}{\small\itshape\noindent\hspace*{2.72em}#4\par}%
-    \vspace{14pt}%
+    \vspace{16pt}%
   \fi}
 \begin{document}
-\vspace*{16pt}
+\vspace*{6pt}
 {\centering
-  \Large\bfseries\textls[32]{HECKE ALGEBRAS AND}\par
-  \vspace{4pt}
-  \Large\bfseries\textls[32]{ARITHMETIC AT 2}\par
-  \vspace{12pt}
-  \normalfont\large\scshape\textls[32]{% SCOPE}\par
-  \vspace{18pt}
-  \normalfont\small\textls[100]{ROY VAN RIJN}\par}
-\vspace{31pt}
-{\centering\large\scshape Contents\par}
-\vspace{14pt}
-% ENTRIES
-\vspace{18pt}
-{\centering\rule{4em}{.35pt}\par}
+  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{7.8}{11}\selectfont\textls[132]{\MakeUppercase{% SCOPE}}\par}
+  \vspace{15pt}
+  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{% TITLE SIZE}{21}\selectfont\textls[100]{HECKE ALGEBRAS AND}\par
+   \vspace{3pt}\textls[100]{ARITHMETIC AT 2}\par}
+  \vspace{15pt}
+  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}{11}\selectfont\textls[132]{ROY VAN RIJN}\par}
+  \vspace{3pt}\rule{26pt}{.40pt}\par}
+\vspace{26pt}
+\smallhead{Contents}
 \vspace{15pt}
+% ENTRIES
+\vspace{19pt}
+{\centering\rule{4em}{.35pt}\par}
+\vspace{18pt}
 % ROUTE
 \vfill
 {\centering\footnotesize\itshape
@@ -270,7 +276,7 @@ Page numbers here refer to this copy. Each text retains its own pagination.\par}
 """
     if first:
         scope = "Volume I. Reconstruction and Structure"
-        route = r"""{\centering\large\scshape The example at 431\par}
+        route = r"""{\centering\cmface\large\scshape The example at 431\par}
 \[
   \begin{aligned}
     E_0 \colon\quad &y^2+xy=x^3-1,\\
@@ -287,7 +293,7 @@ relations survive an integral comparison.
 \end{quotation}"""
     else:
         scope = "In four volumes"
-        route = r"""{\centering\large\scshape From the local algebra to rational points\par}
+        route = r"""{\centering\cmface\large\scshape From the local algebra to rational points\par}
 \begin{quotation}
 \noindent
 Start with the two elliptic curves at \(431\) in Volume~I.
@@ -296,6 +302,7 @@ Volume~III, Chapter~1 uses those lines to explain the two Selmer
 dimensions. The four-cycle at the beginning of Volume~IV leads
 to the sharp exponent theorem in Chapter~12.
 \end{quotation}"""
+    source = source.replace("% TITLE SIZE", "17.4" if first else "16.2")
     source = source.replace("% SCOPE", scope).replace("% ROUTE", route)
     (folder / "contents.tex").write_text(source.replace("% ENTRIES", "\n".join(rows)))
     run = subprocess.run(
