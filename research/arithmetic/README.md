@@ -2870,6 +2870,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Upper comparison for values and derivatives | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
 | Marked joint logarithms from individual central laws | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
 | Equivalence with a spacing test under GRH | Internal result | proved | [Source](HECKE_TWIST_LOGARITHMS.md) |
+| The final doubling layer is a sum of inverse matrices | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
+| Maximal primary exponent with vanishing rational Selmer groups | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
+| Elementary divisors from the two signed restrictions | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
+| Octic fields with the same graph and different elementary divisors | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
 
 **Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
 

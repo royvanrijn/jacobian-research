@@ -102503,6 +102503,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Proof of the equivalence only. Neither GRH nor this small-spacing condition is established. Written proof only. No independent review or formal verification.
 
+### ARITH-HECKE-SHA-PATH-INVERSE
+
+[The final doubling layer is a sum of inverse matrices](arithmetic/HECKE_PAIRED_PATHS.md)
+
+**Exact scope:** For the paired primes at 431 with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Quadratic Cassels–Tate form from sum and intersection conditions, then signed adjunction on the common restricted classes. Written proof and internal finite checks. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-PATH-TOWER
+
+[Maximal primary exponent with vanishing rational Selmer groups](arithmetic/HECKE_PAIRED_PATHS.md)
+
+**Exact scope:** For [1,-1,1,-9,-8] there is a totally real multiquadratic tower with trivial rational two-Selmer on every character including the original curve. Every finite subfield has rank zero and primary Sha exponent equal to its degree. Paired paths suffice on successive prefixes, with exactly two maximal factors at each positive step.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Successive prime prescription and a shortest spanning interval in the triangular graph give the assertion for all finite subfields. Written proof and internal finite checks. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-PATH-RECURSION
+
+[Elementary divisors from the two signed restrictions](arithmetic/HECKE_PAIRED_PATHS.md)
+
+**Exact scope:** At a quadratic step of the paired construction the lengths of all doubled groups follow from the common lower Selmer classes and the ranks of the sum of the two lower lifting pairings on them.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Adjunction gives the image of the joint trace as the orthogonal of the common classes. The finite check enumerates 2825 subspaces in a test group. Written proof and internal finite checks. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-PATH-OCTIC
+
+[Octic fields with the same graph and different elementary divisors](arithmetic/HECKE_PAIRED_PATHS.md)
+
+**Exact scope:** Two paths with radicands 1919569, 329 and either 6930809 or 7616641 give primary groups C8^2 C4^6 C2^6 and C8^2 C4^4 C2^10. Corresponding proper subfields have equal elementary divisors. Replacing the last radicands by 185376137 and 66849281 gives the same distinction inside towers with maximal exponent on every finite subfield. Both outcomes occur infinitely often.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An unramified bit from a sextic square class distinguishes the lower signed intersections. The checker verifies the examples by exact local tests. Written proof and internal finite checks. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

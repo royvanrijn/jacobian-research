@@ -147641,6 +147641,102 @@
               "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PATH-INVERSE",
+          "title": "The final doubling layer is a sum of inverse matrices",
+          "scope": "For the paired primes at 431 with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).",
+          "proof_type": "written",
+          "verification_note": "Quadratic Cassels–Tate form from sum and intersection conditions, then signed adjunction on the common restricted classes. Written proof and internal finite checks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "locator": "Theorem (Inverse matrices for the top layer)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PATH-TOWER",
+          "title": "Maximal primary exponent with vanishing rational Selmer groups",
+          "scope": "For [1,-1,1,-9,-8] there is a totally real multiquadratic tower with trivial rational two-Selmer on every character including the original curve. Every finite subfield has rank zero and primary Sha exponent equal to its degree. Paired paths suffice on successive prefixes, with exactly two maximal factors at each positive step.",
+          "proof_type": "written",
+          "verification_note": "Successive prime prescription and a shortest spanning interval in the triangular graph give the assertion for all finite subfields. Written proof and internal finite checks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "locator": "Theorem (A tower with all rational Selmer groups zero)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PATH-RECURSION",
+          "title": "Elementary divisors from the two signed restrictions",
+          "scope": "At a quadratic step of the paired construction the lengths of all doubled groups follow from the common lower Selmer classes and the ranks of the sum of the two lower lifting pairings on them.",
+          "proof_type": "written",
+          "verification_note": "Adjunction gives the image of the joint trace as the orthogonal of the common classes. The finite check enumerates 2825 subspaces in a test group. Written proof and internal finite checks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "locator": "Proposition (Recursion with the common classes retained)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PATH-OCTIC",
+          "title": "Octic fields with the same graph and different elementary divisors",
+          "scope": "Two paths with radicands 1919569, 329 and either 6930809 or 7616641 give primary groups C8^2 C4^6 C2^6 and C8^2 C4^4 C2^10. Corresponding proper subfields have equal elementary divisors. Replacing the last radicands by 185376137 and 66849281 gives the same distinction inside towers with maximal exponent on every finite subfield. Both outcomes occur infinitely often.",
+          "proof_type": "written",
+          "verification_note": "An unramified bit from a sextic square class distinguishes the lower signed intersections. The checker verifies the examples by exact local tests. Written proof and internal finite checks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "locator": "Proposition (The first extra bit)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -465204,6 +465300,47 @@
           }
         ],
         "next_action": "Control the lower deviation from the short prime sum. Under quadratic-twist GRH this is exactly the single-coordinate noncentral spacing problem (7). Exact ranks do not bound this deviation."
+      },
+      {
+        "id": "CERT-HECKE-SHA-PAIRED-PATHS",
+        "title": "Local and finite matrix checks on paired graphs",
+        "scope": "PARI/GP and Python check the 431 curve, cubic field, local Selmer conditions, two paths and two triangular graphs on six vertices with four readings over the sextic field. Finite tests of the inverse and intersection formulas do not prove the unbounded statements.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_paired_paths.py",
+            "sha256": "0edc6ce87658b1249f670aafe77e6f95c04ab40f2bfbf37b5aa72e0e23b42b5e",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-SHA-SPLIT-SUM",
+        "title": "Pairing for a sum of two Kummer conditions",
+        "scope": "Morgan–Paterson, Lemma 4.17 and Remark 4.18, identify sum and intersection conditions for a quadratic extension. Morgan–Smith §§6.1–6.3, especially (6.5), give the local pairing expression for the split sequence with those conditions and its classical interpretation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+            "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+            "locator": "The quadratic calculation"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -725367,6 +725504,78 @@
           "sha256": "75d64c26405895edaf2f6e8efe8827a5cdd2689a0a9f203321cc0dc8e87841af",
           "locator": "Proposition (A necessary and sufficient spacing test under GRH)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PATH-INVERSE",
+        "premises": [
+          "CERT-HECKE-SHA-PAIRED-PATHS",
+          "EXT-HECKE-SHA-SPLIT-SUM",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-SHA-TWIST-LINES",
+          "EXT-HECKE-BRAUER-SUM",
+          "EXT-HECKE-SHA-LOCAL-GLOBAL",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SHAPIRO-PAIRING"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "locator": "Theorem (Inverse matrices for the top layer)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PATH-TOWER",
+        "premises": [
+          "ARITH-HECKE-SHA-PATH-INVERSE",
+          "CERT-HECKE-SHA-PAIRED-PATHS",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PATH-TOWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "locator": "Theorem (A tower with all rational Selmer groups zero)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PATH-RECURSION",
+        "premises": [
+          "ARITH-HECKE-SHA-PATH-INVERSE",
+          "CERT-HECKE-SHA-PAIRED-PATHS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SHAPIRO-PAIRING"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PATH-RECURSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "locator": "Proposition (Recursion with the common classes retained)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PATH-OCTIC",
+        "premises": [
+          "ARITH-HECKE-SHA-PATH-INVERSE",
+          "ARITH-HECKE-SHA-PATH-RECURSION",
+          "CERT-HECKE-SHA-PAIRED-PATHS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PATH-OCTIC",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "locator": "Proposition (The first extra bit)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -813683,6 +813892,15 @@
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS",
                 "ARITH-HECKE-BRAUER-TOWER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Theorem (A tower with all rational Selmer groups zero).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+                "ARITH-HECKE-SHA-PATH-TOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -837742,6 +837960,16 @@
                 "EXT-HECKE-SHA-TWIST-LINES",
                 "ARITH-HECKE-BRAUER-SEED"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Theorem (Inverse matrices for the top layer).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-ISOTROPIC-SWITCH",
+                "EXT-HECKE-SHA-TWIST-LINES",
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -838043,7 +838271,8 @@
             "https://arxiv.org/pdf/2103.08530v3",
             "https://arxiv.org/pdf/2103.08530v3#page=11",
             "https://arxiv.org/pdf/2103.08530v3#page=13",
-            "https://arxiv.org/pdf/2103.08530v3#page=21"
+            "https://arxiv.org/pdf/2103.08530v3#page=21",
+            "https://arxiv.org/pdf/2103.08530v3#page=42"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -838401,10 +838630,22 @@
                 "EXT-HECKE-LOG-BAER-SUM",
                 "ARITH-HECKE-TWIST-LOG-HISTORIES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Theorem (Inverse matrices for the top layer).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "EXT-HECKE-SHA-LOCAL-GLOBAL",
+                "EXT-HECKE-SHA-SPLIT-SUM",
+                "ARITH-HECKE-SHA-PATH-INVERSE",
+                "ARITH-HECKE-SHA-PATH-RECURSION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4.",
+          "verification_basis": "Read Notation 1.5, Definition 1.6, Theorem 1.7, Remark 1.8, Proposition 4.11 and Theorem 5.17. Perfect rescalings are used in their theorem. Nonunit tests follow by additivity with a fixed dual identification. Checked Theorem 1.3 and Example 1.4 for the two successive Kummer sequences at two. Checked the two kernels and naturality in Theorem 1.3, the pairing on Sha in (1.4)–(1.5) and Example 1.4 for consecutive exponents and the product isogeny. P11.1 uses the invariant refinement on a binary plane in Remark 1.8 with the determinant pairing. The shared plane comparison uses the morphism of Kummer sequences in Theorem 1.3(ii) and Example 1.4. Definition 3.2, proof of Proposition 3.5 (global image orthogonality at p. 13) and §5.3, especially (5.18) and Proposition 5.21, for transport of the local form along a paired four-torsion identification. Also checked finite Poitou–Tate duality as stated in (3.7), including the quotient by everywhere locally trivial classes on the dual side. Checked additivity in the Baer sum of extensions at Definition 4.3 and Proposition 4.4. Checked the split-sequence calculation for sums of local conditions in Sections 6.1–6.3, especially (6.5).",
           "local_sources": []
         },
         {
@@ -840974,6 +841215,16 @@
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-TWIST-LOG-HISTORIES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Theorem (Inverse matrices for the top layer).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-SHA-PATH-INVERSE",
+                "ARITH-HECKE-SHA-PATH-RECURSION"
+              ]
             }
           ]
         },
@@ -841530,6 +841781,14 @@
               "nodes": [
                 "ARITH-HECKE-SHA-SIGNED-DESCENT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Comparison and checks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
             }
           ]
         },
@@ -841827,6 +842086,63 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-SHA-PATH-MP",
+          "title": "On 2-Selmer groups of twists after quadratic extension",
+          "citation": "Adam Morgan and Ross Paterson, On 2-Selmer groups of twists after quadratic extension, arXiv:2011.04374.",
+          "identifiers": {
+            "arxiv": "2011.04374"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2011.04374",
+            "https://arxiv.org/pdf/2011.04374",
+            "https://arxiv.org/pdf/2011.04374#page=13"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Lemma 4.17 and Remark 4.18 identify the local conditions in the restriction of scalars sequence.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Theorem (Inverse matrices for the top layer).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHA-SPLIT-SUM",
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-SHA-PATH-PATERSON",
+          "title": "2-Selmer Groups over Multiquadratic Extensions",
+          "citation": "Ross Paterson, 2-Selmer Groups over Multiquadratic Extensions, arXiv:2401.08828.",
+          "identifiers": {
+            "arxiv": "2401.08828"
+          },
+          "urls": [
+            "https://arxiv.org/abs/2401.08828",
+            "https://arxiv.org/pdf/2401.08828",
+            "https://arxiv.org/pdf/2401.08828#page=5"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Proposition 2.2 bounds the Selmer dimension using the fixed space and corestriction image.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+              "locator": "Comparison and checks",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
               ]
             }
           ]
@@ -1169272,6 +1169588,85 @@
               "title": "Proposition (A necessary and sufficient spacing test under GRH).",
               "nodes": [
                 "ARITH-HECKE-TWIST-LOG-SPACING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_paired_paths.py",
+          "sha256": "0edc6ce87658b1249f670aafe77e6f95c04ab40f2bfbf37b5aa72e0e23b42b5e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "CERT-HECKE-SHA-PAIRED-PATHS"
+          ],
+          "gaps": [],
+          "explanation": "PARI/GP and Python check the 431 curve, cubic field, local Selmer conditions, two paths and two triangular graphs on six vertices with four readings over the sextic field. Finite tests of the inverse and intersection formulas do not prove the unbounded statements.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PAIRED_PATHS.md",
+          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SHA-PATH-TOWER",
+            "ARITH-HECKE-SHA-PATH-INVERSE",
+            "ARITH-HECKE-SHA-PATH-RECURSION",
+            "ARITH-HECKE-SHA-PATH-OCTIC"
+          ],
+          "dependencies": [
+            "CERT-HECKE-SHA-PAIRED-PATHS",
+            "EXT-HECKE-SHA-SPLIT-SUM",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-SHA-TWIST-LINES",
+            "EXT-HECKE-BRAUER-SUM",
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+          ],
+          "gaps": [],
+          "explanation": "Signed descent from vanishing rational Selmer groups, maximal exponent over every finite subfield of a real tower, and different elementary divisors for two identical paths.",
+          "statements": [
+            {
+              "locator": "Theorem (A tower with all rational Selmer groups zero).",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (A tower with all rational Selmer groups zero).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Inverse matrices for the top layer).",
+              "kind": "theorem",
+              "line": 135,
+              "title": "Theorem (Inverse matrices for the top layer).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-INVERSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Recursion with the common classes retained).",
+              "kind": "proposition",
+              "line": 362,
+              "title": "Proposition (Recursion with the common classes retained).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-RECURSION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The first extra bit).",
+              "kind": "proposition",
+              "line": 403,
+              "title": "Proposition (The first extra bit).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PATH-OCTIC"
               ],
               "mapping_kind": "exact-statement"
             }
