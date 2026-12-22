@@ -427,6 +427,83 @@ rows. One can use \(M_q\) through \(4\pi\) at 61 or \(8\pi\)
 at 41 by the trace bound. No higher matrix reading is assumed
 in the tables.
 
+### Bounds on the two undecided lines
+
+One further consequence of the integral equations is accessible
+without computing their quadratic coefficients. The missing
+\(L_{61}\) is **binary**. In the other row either \(L_{41}=2\),
+or \(M_{41}\) is divisible by four. In this last case a nonzero
+reduction of \(M_{41}/4\) gives a line over \(\mathbb F_4\).
+Here \(M_q\) denotes the undivided operator.
+
+To see this use the \(r=1\) chart. Write \(x_{41}=(a,b,c)\),
+\(x_{61}=(d,l,f)\) for its scaled coordinates in the valuation
+ring. The matrix entries after division by two are the affine
+expressions (3) plus twice integral series. The same holds for
+the preservation equation after eliminating the mark by a pivot.
+The error divided by two evaluates residually in \(\mathbb F_2\)
+at either of the two binary points, since the ambient elimination
+and the pivot are defined over \(\mathbb Z_2\). The mark residue
+itself is binary by uniqueness.
+
+For the missing 61 line use deviations
+\[
+ T=s-1,\qquad A=a-1+c,\qquad B'=b+c,\qquad d,l,f.
+\]
+Let \(\mu\) be the minimum of their valuations and \(e\).
+We can omit the remaining variable \(c\) because changing the
+41 triple by a constant triple affects only the 41 inertia
+matrix in (3). Its effect there is scalar. In computing the
+mixed minors with the 41 Frobenius matrix it multiplies entries
+already vanishing to order \(\mu\). Thus these minors, and
+preservation at two, can be read after division by an element
+of valuation \(\mu\) (use 2 for \(\mu=e\)). Denote divided
+residues by the same letters. The bottom row of the first
+41 Frobenius variation must vanish since the pivot is \(n_1\).
+Preservation of \(P_3\) for the residual exchange matrix is
+stationary to first order in the line, since that matrix has
+a repeated eigenvalue. Consequently the three equations are
+\[
+ T=0,\qquad A+d+f=0,\qquad T+A+B'=0
+\]
+up to additive binary constants when \(\mu=e\). For the last
+equation one can just sum the two off-diagonal variations of
+the dyadic Frobenius. The 61 Frobenius variation therefore has
+the form
+\[
+ C+(l+f)(I+n_2)
+\]
+with \(C=0\) below \(e\), and binary \(C\) of trace one at
+\(e\), by \((61-1)/4=15\). Below \(e\), zero determinant forces
+\(l=f\). The 61 inertia variation is then \(fI+(d+f)n_1\),
+so \(f=0\) and necessarily \(d\ne0\) by minimality. The line
+is \(P_1\). At \(e\) put \(t=l+f\). The determinant equation
+is \(t^2+(1+C_{12})t+\det C=0\). If \(C_{12}=0\), the two
+binary diagonal entries differ and \(\det C=0\). Otherwise
+the middle term vanishes. Either way \(t\) is binary, and
+trace one supplies a nonzero matrix.
+
+For the missing 41 line take all deviations
+\(T=s-1,a,b,c,D=d-1,l,f\) in the minimum with \(e\).
+The corresponding divided equations from (3) are
+\[
+ l+f=0,\qquad T+l+f=0,\qquad D+l+b+c=f,\qquad
+ a+c=0,
+\]
+again up to binary constants at \(e\). Indeed the first is the
+61 inertia determinant, the next two equate the bottom rows of
+the variations of the two matrices reducing to \(n_1\), and
+the last is preservation at \(P_2\) by the repeated-root
+dyadic matrix. Below \(e\) the 41 inertia variation becomes
+\(cI+(b+c)n_2\) and the Frobenius variation is
+\((b+c+f)(I+n_1)\). Their determinants force \(c=0,\ b=f\ne0\),
+giving \(P_2\). At \(e\) we get a binary constant matrix plus
+a multiple of \(I+n_1\) for \(M_{41}/4\). Since \(I+n_1\) is
+invertible the determinant gives a monic quadratic for that
+multiple. This proves the claimed bound whenever the reduction
+is nonzero. Its trace is zero since \(41-1=40\), so the argument
+at 61 cannot exclude one more division here.
+
 ## Repeating a difference
 
 **Theorem (Unbounded Selmer gaps with fixed signs).**

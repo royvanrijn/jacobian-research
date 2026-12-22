@@ -720362,7 +720362,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_SELMER.md",
-          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "locator": "Theorem (Scalar toric conditions)."
         }
       },
@@ -720382,7 +720382,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_SELMER.md",
-          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "locator": "Proposition (Lifting isolated directions)."
         }
       },
@@ -720399,7 +720399,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_SELMER.md",
-          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "locator": "Theorem (The first two scalar primes)."
         }
       },
@@ -720417,7 +720417,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_SELMER.md",
-          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "locator": "Theorem (Unbounded Selmer gaps with fixed signs)."
         }
       }
@@ -1159090,7 +1159090,7 @@
         },
         {
           "path": "arithmetic/HECKE_SCALAR_SELMER.md",
-          "sha256": "f61db626e144b7f13f371a54b4e3916a569b045add8b58b023eed5b835dc04fc",
+          "sha256": "0f7d78b5a2d3f97248d0f5bfdc44058a619dbc98bcfd3d747ef4f5ce768e52db",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SCALAR-TORIC-LINES",
@@ -1159149,7 +1159149,7 @@
             {
               "locator": "Theorem (Unbounded Selmer gaps with fixed signs).",
               "kind": "theorem",
-              "line": 431,
+              "line": 508,
               "title": "Theorem (Unbounded Selmer gaps with fixed signs).",
               "nodes": [
                 "ARITH-HECKE-SCALAR-SELMER-GAPS"
