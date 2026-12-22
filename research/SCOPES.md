@@ -100993,6 +100993,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof and exact replay with signed relative symbols modulo 2^32. The joint calculation uses commuting degeneracy maps on the lower levels and the proved saturation and rational ranks. No joint symbolic computation at 1077931.
 
+### ARITH-HECKE-MUTUAL-SIGN-DEPTH
+
+[Mutual depth at opposite signs](arithmetic/HECKE_JOINT_PRIMARY.md)
+
+**Exact scope:** On the specified two-depth primes over 431 the exact mutual Galois depth is min(1+v2(q+1),1+t_+,1+t_-) with the stated conditional tail. It is six at 13361, despite elliptic depths two, and two at 5603.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof and signed symbol replay modulo 256 with PARI/GP 2.15.4. The trace at 19 checks the upper bound. Audit especially the common weak quotient and the extra digit on good traces.
+
+### ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP
+
+[One-digit Selmer companionship](arithmetic/HECKE_JOINT_PRIMARY.md)
+
+**Exact scope:** At ordinary degree-one places above two with full binary residual image trivial at two, same odd squarefree level and trivial character, a matching modulo 2^D for D at least two matches local Kummer images and finite Selmer through 2^(D-1). Require common signs at primitive Steinberg primes and ramified twists at all remaining level primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit especially torsor extension at good reduction and the quotient character and boundary classes on ramified dyadic twists.
+
+### ARITH-HECKE-FIRST-SELMER-SEPARATION
+
+[First separation of marked Selmer images](arithmetic/HECKE_JOINT_PRIMARY.md)
+
+**Exact scope:** In the one-digit setting at exact depth D the two marked radicals at step D have the independent alternating law given the common past, counting fundamental discriminants with the stated local conditions. At 13361 with 31 ramified the first possible separation occurs at 64-Selmer with limiting probability between 0.0091318290 and 0.0091318291. No assertion of full independence beyond this step.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with Python 3.12.3 rational bounds and PARI/GP 2.15.4 signed traces. Audit especially Smith grid conditioning and the weighted tuple estimate for the difference form. No descent on an individual twist or empirical sampling.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

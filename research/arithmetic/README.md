@@ -2763,6 +2763,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A length-twelve comparison with even class number | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Multiplicity in simultaneous-new optimal quotients | Internal result | proved | [Source](HECKE_SCALAR_RAISES.md) |
 | The three local polarisation kernels | Internal result | proved | [Source](HECKE_SCALAR_RAISES.md) |
+| Mutual depth at opposite signs | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
+| One-digit Selmer companionship | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
+| First separation of marked Selmer images | Internal result | proved | [Source](HECKE_JOINT_PRIMARY.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 

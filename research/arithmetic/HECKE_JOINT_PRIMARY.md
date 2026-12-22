@@ -1,13 +1,26 @@
-# Two primary groups on the same quadratic twist at 5603
+# Selmer companionship at a degree-one dyadic place
 
-The two newforms have opposite signs at 13. When the twist ramifies
-there, their two-Selmer spaces coincide. Otherwise one is a hyperplane
-in the other. Once the two starting dimensions are known, the later
+At \(13361=431\cdot31\) the two opposite-sign lines are congruent
+as Galois representations modulo \(64\), although each agrees with
+the old elliptic curve only modulo four. On **every** quadratic twist
+ramified at 31 the marked images from \(2,4,8,16,32\)-Selmer agree.
+The first possible separation occurs at \(64\)-Selmer. It has
+positive density, even if we require equal dimensions and different
+subspaces. See [the mutual depth](#the-mutual-depth-of-the-two-lines),
+[the local comparison](#one-digit-for-the-kummer-conditions) and
+[the separation law](#how-often-the-marked-spaces-first-separate).
+
+At \(5603=431\cdot13\) the mutual depth is two. Here we can
+follow the two groups beyond the first possible separation.
+
+When the twist ramifies at 13 their two-Selmer spaces coincide.
+Otherwise one is a hyperplane in the other.
+Once the two starting dimensions are known, the later
 lifting steps on the two factors are independent in the limit.
 
 At simultaneous rank zero with finite primary groups this gives a
 sharp prescription rule. The groups must have the **same number of
-binary generators**. Their exponents can then be specified separately.
+binary generators**. Their exponents can then be specified separately at 5603.
 For instance one group can be \((\mathbb Z/8)^2\) and the other
 \((\mathbb Z/2)^2\).
 
@@ -109,8 +122,8 @@ spurious entries between the summands.
 Use the following primary sources, with theorem numbers in the linked versions.
 
 * [Morgan–Smith](https://arxiv.org/pdf/2103.08530v3) (MS), Theorem 1.3,
-  Example 1.4, Theorem 1.7, Remark 1.8 and §5.3, for naturality,
-  alternation and the local quadratic form.
+  Example 1.4, Theorem 1.7, Remark 1.8 and Definition 3.2, for
+  naturality, alternation and the local difference formula.
 * [Smith I](https://arxiv.org/pdf/2207.05674v2) (I), §§3–4 for
   ramification parameters and pairings, §§6–8 for the test estimate.
 * [Smith II](https://arxiv.org/pdf/2207.05143v2) (II), §2 for the
@@ -152,126 +165,261 @@ to each layer dimension of \(Y_i\), giving the formula for
 equivalent to rank zero and finiteness of \(X_i\), in which case
 \(S_i=X_i\) and necessarily \(b_i=0\).
 
-The two signs agree exactly for \(13\mid d\) by P11.1, with
+At 5603 the two signs agree exactly for \(13\mid d\) by P11.1, with
 probability \(1/14\). The common sign factor is fair in each
 case, giving \(w\). We work in each fixed local family, allowing
 ramification at two and at 431. No support restriction on moving
 primes will enter.
 
-## The common first space
+## The mutual depth of the two lines
 
-[The two congruence depths](../../unpublished/sign-equation-reconstruction/02-level-raising/newforms.tex)
-are \(2,4\) in our order. The
-[sign calculation](hecke-slice-profiles/replay/check_431_signs.py)
-gives the following residues modulo 256 (the two rows of
-the depth check for \(q=13\)). To reproduce both rows run
-`python3 research/arithmetic/hecke-slice-profiles/replay/check_431_signs.py --depths`
-with PARI/GP 2.15.4. The full command also checks \(q=31\).
+Use the set \(\mathcal Q\) of [the two-depth theorem](HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines).
+Thus \(q\) is inert in the quadratic resolvent at 431 and the
+normalised dyadic residues are \(1,*,5\) or \(5,*,1\), with
+\(*=3,7\). The two lines have \(U_{431}=1,\ U_q=\sigma=\pm1\).
+Set
+\[
+ d_\sigma=v_2(\sigma(q+1)-a_q(E)),\qquad
+ t_\sigma=\begin{cases}5&d_\sigma=2,\\ d_\sigma+2&d_\sigma>2,\end{cases}
+ \quad E=[1,-1,1,-9,-8].
+\]
+The first depth compares a line with \(E\). The second is the last
+precision at which that line is unramified at \(q\).
 
-| Degree | \(U_{13}\) | \(a_2\) | \(a_3\) | \(a_{19}\) |
+**Theorem (Mutual depth at opposite signs).**
+The largest \(D\) for which the two integral Galois representations
+are isomorphic modulo \(2^D\) is
+\[
+ \boxed{D=\min\{1+v_2(q+1),\,1+t_+,\,1+t_-\}.}
+\]
+The comparison uses all good traces. The separate operators \(U_q\)
+already differ modulo four. Conditional on \(q\in\mathcal Q\),
+for \(s\ge2\) the natural prime density of \(D\ge s\) is
+\[
+  2^{-(s-2)-a(s)},\qquad
+  a(s)=\begin{cases}0&2\le s\le6,\\ s-5&s\ge7.\end{cases}
+\]
+
+**Proof.** Put \(c=v_2(2(q+1))\), \(t=\min t_\sigma\).
+Steinberg Frobenius has trace \(\sigma(q+1)\), giving the bound
+\(c\). For a common lift modulo \(2^h\), a common inertia
+difference \(P=\rho(\tau_q)-I\) satisfies \(P(F_q-\sigma I)=0\)
+for both signs. Hence \(2P=0\) at this precision. Choosing the
+tame generator, its least entry valuation on the shallower side
+is \(t\), giving the bound \(t+1\).
+
+For the converse use the [signed old and new intersection](../../unpublished/sign-equation-reconstruction/02-level-raising/newforms.tex)
+in the proof of “Two independent congruence depths”. In the 431 order \(S\) at
+\(U_{431}=1\), all good traces lie in \(\mathbb Z_2[T_q^{(0)}]\).
+Indeed they lie in the trace order generated by \(T_3\) after
+fixing the sign, and \(T_q^{(0)}-a_q(E)\) is a power series in
+\(T_3-3\) with unit linear coefficient. For this generation
+use the [cyclic trace order lemma](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex)
+at depth two. The two good traces have nonzero row on the
+unit after fixing the conductor sign, as checked in that proof
+of the two-depth theorem. For each sign the common
+weak quotient is
+\[
+ S/(T_q^{(0)}-\sigma(q+1))
+  \simeq(\mathbb Z/2^{t_\sigma+1})[\epsilon]/(2\epsilon,\epsilon^2).
+\]
+Choose either of its two evaluations into the constant ring.
+It agrees with the new line through \(t_\sigma\) digits. Thus
+through \(\min(c,t)\) both lines give the same good traces.
+
+If \(c>t\), then \(d_+=d_-\), since otherwise \(c=\min d_\sigma\).
+Compare both weak evaluations through \(t+1\) digits. They still
+give the same good traces. We must check that the corrections
+back to the new lines agree. Subtract the actual evaluation from
+the weak one on the **full raised order** and divide by \(2^t\)
+modulo two. The two resulting derivations kill both tame marks
+and take value one on the same inertia entry at \(q\). Indeed
+the weak system is unramified, and the entry is a unit pivot
+times the inertia coefficient in the full order, as in
+[the integral inertia calculation](../../unpublished/sign-equation-reconstruction/02-level-raising/old-and-new.tex).
+By [the fixed-mark tangent calculation](../../unpublished/sign-equation-reconstruction/01-method/prime-level.tex)
+at the repeated root, the only tangent killing both marks and
+that entry moves just the ordinary unit. It kills every good
+odd trace. Apply this to the difference of the derivations.
+This proves the extra digit on all good traces.
+
+Chebotarev gives equality of traces on the whole group. Lift
+four residual basis matrices. Their trace Gram matrix is a unit,
+and the triple traces recover all structure constants. Matching
+the matrices gives an algebra automorphism taking each group
+element to its mate by the same trace pairing. Matrix units
+show it is inner over the local coefficient ring. This proves
+the Galois assertion and also shows that any two matchings differ
+by a scalar, harmless for the marked subspaces.
+
+For the density use the simultaneous trace and determinant digits
+in the proof of the two-depth theorem. Conditional on the selection,
+\(V=(a_q(E)-q-1)/4\) and \(U'=(q+1)/2\) are independent Haar
+integers at every finite precision. Thus \(V,V+U'\) are independent.
+The trace bound requires them to agree modulo \(2^{s-2}\).
+The inertia bounds require both to be divisible by \(2^{a(s)}\).
+Since \(a(s)\le s-2\), these tests give the stated probability.
+In particular arbitrarily large mutual depths occur.
+
+**The two checks.** At 13 the depths \(d_+,d_-\) are \(4,2\)
+and \(D=2\). At 31 we have \(a_{31}(E)=4\), \(d_+=d_-=2\),
+\(t_+=t_-=5\), \(c=6\). The signed [symbol calculation](hecke-slice-profiles/replay/check_431_signs.py)
+gives the following residues modulo 256.
+
+| Level | \(U_q\) | \(a_2\) | \(a_3\) | \(a_{19}\) |
 |---:|---:|---:|---:|---:|
-| 108 | −1 | 59 | 7 | 211 |
-| 87 | +1 | 15 | 211 | 183 |
+| 5603 | +1 | 15 | 211 | 183 |
+| 5603 | −1 | 59 | 7 | 211 |
+| 13361 | +1 | 203 | 119 | 163 |
+| 13361 | −1 | 139 | 119 | 227 |
 
-At all good primes both traces agree with the 431 curve modulo four.
-By Chebotarev this holds on the Galois group. Four residual basis
-matrices lift to bases with the same invertible trace Gram matrix.
-Triple traces determine multiplication, so matching these bases
-identifies the two representations modulo four by a matrix algebra
-automorphism. It is inner over the local ring (use the images of the
-matrix units). Choose bases accordingly, with determinant pairings
-agreeing in these coordinates. Define
+At 13361 the difference at 19 has valuation six, an independent
+upper bound. Agreement of a few coefficients would give no
+lower bound without the trace argument.
+
+## One digit for the Kummer conditions
+
+[Mazur–Rubin, Theorem 3.1 and Remark 3.2](https://arxiv.org/pdf/1203.0620)
+already use an extra digit at two and identify actual subgroups for
+elliptic curves. Their dyadic hypothesis excludes good reduction
+over \(\mathbb Q_2\) at two.
+[Jha–Majumdar–Shekhar, Corollary 0.2](https://arxiv.org/pdf/1806.04944)
+assume an odd prime. [Abhishek–Jha–Shekhar, Theorem 0.3](https://arxiv.org/pdf/2506.23805)
+compare residual Greenberg groups at two under conductor equality
+at the odd level primes. Here at \(q\) the conductor drops, and we
+compare the Kummer conditions at every indicated power.
+
+**Theorem (One-digit Selmer companionship).**
+Take two weight-two newforms of the same odd squarefree level
+and trivial character as in P11.1, with coefficient completions
+\(\mathbb Q_2\), good ordinary at two and the same residual
+representation \(U\) of image \({\rm GL}_2(\mathbb F_2)\).
+Assume \(U\) is trivial at two and the Tate lattices agree modulo
+\(2^D\), \(D\ge2\). At each odd level prime require either
+
+* primitive transvection inertia and the same Steinberg sign, or
+* trivial residual inertia and a **ramified** local quadratic twist.
+
+Twist both by the same quadratic character, arbitrary elsewhere.
+Then for \(1\le j<D\) all local Kummer subgroups match and
 \[
- Z(g)=\frac{\rho_1(g)\rho_0(g)^{-1}-1}{4}\pmod 2
-             \in\operatorname{End}U.
+ \operatorname{Sel}_{2^j}(N_0^{(d)})
+   =\operatorname{Sel}_{2^j}(N_1^{(d)}),\qquad F_{0,j}=F_{1,j}.
 \]
-It is a cocycle unchanged by the common twist. On \(G_K\), for
-\(K=\mathbb Q(U)\), it is a nonzero homomorphism. Indeed
-\(H^1(S_3,\operatorname{End}U)=0\), by inflation from the quotient
-of order two acting by Frobenius on the \(C_3\)-invariants
-\(\mathbb F_4\), a free binary module. If \(Z\) vanished on \(G_K\),
-conjugation by a matrix \(1+4X\) would identify the representations
-modulo eight, contradicting \(a_3\).
+The finite groups here are at the specified places, in common
+cohomology under the matching. The pairings on these marked
+spaces agree for \(j<D-1\).
 
-**Local comparison.** For \(13\mid d\), the two local conditions on
-\(H^1(\mathbb Q_v,U)\) coincide at every place. Denote them by \(L_v\)
-in this case. For \(13\nmid d\) only the condition at 13 changes
-between the factors.
+**Proof.** Write \(T,V,N\) for the lattice, rational space and
+divisible group of one factor, with twist understood. The coefficient
+at level \(j\) is \(M_j=T/2^j=N[2^j]\).
+Use local Kummer images \(L_{v,j}\) as in P11.1. Reduction
+\(L_{v,h}\to L_{v,j}\) for \(h\ge j\) is onto, and reduction to
+level one has kernel \(2L_{v,h}\). This follows from the description
+by local points modulo powers of two on the full integer model.
+The preimage convention in the inputs above gives the same groups.
 
-At odd good primes with unramified twist use the unramified condition.
-For a ramified twist at an odd good prime or at 13 the twisted inertia
-difference is twice an invertible matrix. At 13 this uses the two
-inertia depths \(5,6\) in the congruence theorem. Thus the local
-invariants on \(N_i^{(d)}\) are killed by two, and their connecting
-classes are determined modulo four. These classes are the entire
-condition since the rational finite subspace is zero at odd primes.
+**Odd places.** At good primes with unramified twist the condition
+is unramified. At every odd place the rational finite space is zero,
+so the local condition consists of connecting classes of \(N^{G_v}\).
+When the twist ramifies and the original inertia is residually
+trivial, a tame generator has twisted difference
+\(-2I-P\), with \(P\) even and \(P^2=0\). This is twice an
+invertible matrix. The invariants are killed by two, so taking
+their \(2^j\)-th roots to form the connecting classes requires
+only precision \(j+1\).
 
-At 431 use the primitive transvection. Before twisting its saturated
-image line is recovered even modulo four from the inertia difference.
-Choose adapted bases agreeing modulo four. The two diagonal characters
-are identical integrally by the common Steinberg sign. The inertia
-invariants for an unramified twist lie on the divisible first line,
-so the local condition is unramified (the connecting classes are
-unramified and both spaces have dimension one). For a ramified
-twist an inertia generator acts by minus a primitive unipotent.
-Its fixed subgroup has order four by the determinant of its difference
-from one. Its second coordinates are killed by two. Thus the two
-local invariant groups agree inside the identified four-torsion.
-To take a connecting class halve an invariant in the eight-torsion.
-The second coordinate of this half is killed by four, so the possible
-difference of upper right entries, divisible by four, has no effect.
-At infinity the residual transvection gives zero cohomology.
+At a primitive Steinberg prime adapt both bases to the image of
+the inertia difference before twisting. This saturated line is
+recovered modulo \(2^D\) from a primitive column, so the bases can
+still be matched to that precision. The diagonal characters agree
+integrally by the sign hypothesis. For an unramified twist inertia
+invariants are the entire divisible first line. Taking roots there
+shows the connecting condition agrees. For a ramified twist the
+fixed subgroup of the twisted inertia generator has order four
+by the determinant of its difference from one, and its second
+coordinates are killed by two. The invariant subgroups therefore
+agree in the matched four-torsion. Align roots of a common invariant
+in the two rational coordinate systems. Only the upper right
+entry can differ and the second coordinate of a root is killed
+by \(2^{j+1}\). Thus the coboundaries agree even if the first
+coordinate requires \(j+2\) digits.
 
-For now assume \(13\mid d\). At two the residual action is trivial. The two connected lines coincide
-by the [inertia calculation in Theorem F](../../unpublished/sign-equation-reconstruction/04-selmer/connected-lines.tex)
-applied before twisting. Denote the line by \(W\). The unramified
-ordinary quotient characters agree modulo four because their unit
-roots solve \(\alpha=a_2-2/\alpha\) and \(a_2\) agrees modulo four.
-Project the local conditions to \(H^1(\mathbb Q_2,U/W)\).
-Their projections lie in a common line. Indeed the rational finite
-condition projects to zero on the twisted ordinary quotient. Over
-the field killing the twist the projection is unramified by good
-ordinary reduction (project the integral Kummer torsors to the
-étale quotient), and rational unramified cohomology there vanishes
-since the unit root is no root of unity. Restriction on rational
-cohomology is injective by corestriction. Thus the projections
-lie in the connecting line of the invariants of the twisted divisible
-quotient. For the unramified character this line is unramified.
-For a ramified character the invariants have order two, so the
-character modulo four determines the line.
+At infinity the negative cubic discriminant gives
+a transvection in the 431 examples. Whenever complex conjugation
+acts by a residual transvection, the finite module is induced
+from the trivial subgroup (use a cyclic vector), so \(H^1=0\).
+If conjugation reduces to the identity, the rational finite
+condition is zero and its integral eigenspaces split under
+\((1\pm\rho(c_\infty))/2\). Their reductions agree through
+\(D-1\), giving the same condition from the negative eigenspace
+by the cyclic cohomology formula.
 
-Each local condition is Lagrangian of dimension three. Inside
-\(H^1(\mathbb Q_2,W)\) both contain the two-dimensional annihilator
-of that projection line. Here we use self-duality and the perfect
-pairing between the line and quotient cohomologies. They also
-annihilate the **same quadratic form**. Indeed the local theta
-construction of MS, Definition 5.19, Example 5.20 and Proposition 5.21,
-uses the paired four-torsion, which agrees. The local four-conditions
-map onto the two-conditions by divisibility and are self-orthogonal,
-as required by (5.18).
+**The dyadic line.** Before twisting write \(T^+\) for the
+multiplicative line and \(T^-\) for the unramified quotient.
+For inertia \(\tau\) with cyclotomic value \(-1\), the image
+of \((\rho(\tau)-I)/2\) is exactly \(T^+\). Indeed it is integral
+by the residual hypothesis, lands in that saturated line, and acts
+on it by \(-1\). This lifts [the connected-line test](../../unpublished/sign-equation-reconstruction/04-selmer/connected-lines.tex)
+through \(D-1\) digits. The quotient characters even agree through
+\(D\). In common coordinates with the first line horizontal,
+the second has slope in \(2^{D-1}\mathbb Z_2\). Shearing it to
+the horizontal changes its lower diagonal entry by the slope times
+an even upper right entry. The common twist preserves the two
+comparisons.
 
-If the conditions differed, their intersection would have dimension
-two. The image of global classes relaxed at two with all remaining
-conditions imposed is Lagrangian by Poitou–Tate. Explicitly, in
-the restricted product let \(G\) be the global image and \(P\)
-the local conditions away from two with zero at two. By MS,
-proof of Proposition 3.5, (2) on p. 13, \(G=G^\perp\). The image
-at two is
-\[
- ((G\cap P^\perp)+P)/P\ \subset\ P^\perp/P=H^1(\mathbb Q_2,U).
-\]
-Its orthogonal is the same space since
-\((G\cap P^\perp)^\perp=G+P\) (the sum is closed as \(P\) is
-compact open). This image is also totally singular by reciprocity
-for the same theta group. Reduce it along the common intersection
-\(I\) by intersecting with \(I^\perp\) and
-projecting modulo \(I\). It gives a singular line in the hyperbolic
-plane \(I^\perp/I\), necessarily one of the two proposed lines.
-Thus the two global Selmer dimensions would differ by one, since
-their strict kernels agree. This contradicts equal sign parity.
-This proves the claim at two for \(13\mid d\). Every dyadic
-square class occurs among twists ramified at 13 by weak approximation.
-The local comparison at two therefore holds for every twist.
+For unramified dyadic twists use good reduction. The local image
+is flat cohomology by [Česnavičius, Proposition 2.5(d)](https://arxiv.org/pdf/1301.4724v4)
+applied to multiplication by \(2^j\), then projected to the
+chosen place. The matching extends to the ordinary finite flat
+groups. In fact it respects the connected parts and étale
+quotients, where it extends by étale equivalence and Cartier duality.
+After finite unramified extension making the quotients constant,
+the fibres are torsors for the connected part. Over each section
+the equivariant isomorphisms form a finite flat torsor, so the
+given generic isomorphism extends by properness. Compatibility
+with addition and descent follow from generic equality and
+flatness.
+
+For ramified dyadic twists let the superscripts \(+,-\) now
+include the twist. The rational finite space is the image of
+\(H^1(\mathbb Q_2,V^+)\). Indeed after restriction to the field
+killing the twist, Kummer classes project to unramified classes
+on the étale quotient, by good reduction. Rationally this projection
+vanishes because the unit root is no root of unity by the Weil
+bound. Restriction is injective rationally. Both spaces have
+dimension one by the local point rank and Euler characteristic,
+since \(H^0(V^-)=0\) and \((V^+)^*(1)=V^-\).
+
+The preimage of this space in \(H^1(T)\) is the sum of the
+image of \(H^1(T^+)\) and the connecting classes of \(H^0(N)\).
+Indeed its projection to \(H^1(T^-)\) is torsion. This torsion
+comes from \(H^0(N^-)\), of order two by ramification. It lifts
+to \(H^0(N)\) since \(N[2]\) is trivial locally. Subtract the
+lifted boundary and use exactness. Reducing this integral
+preimage gives the finite Kummer image by the inverse limit of
+the local Kummer sequences. It suffices to add the boundary
+of a single invariant of order two projecting nontrivially,
+computed at precision \(j+1\).
+
+Finally the image of \(H^1(T^+)\) in \(H^1(M_j^+)\) annihilates
+exactly the connecting subgroup from \(H^0(N^-)/2^j\) in
+\(H^1(M_j^-)\). This is local Tate duality applied to reduction
+of \(T^+\) and the dual inclusion \(M_j^-\to N^-\). Again
+\(j+1\) digits of the quotient character suffice, and the inclusion
+of the positive line is needed only modulo \(2^j\). This proves
+the local claim. The global equalities follow by taking kernels.
+For the pairing at step \(j\), use I (4.6) with middle term
+\(M_{j+1}\) and end terms \(U,M_j\). All finite local conditions
+in this sequence agree for \(j+1<D\).
+
+## The common first space at 5603
+
+Apply the local comparison with \(D=2\), \(q=13\), common
+Steinberg sign and primitive inertia at 431. For \(13\mid d\)
+the residual conditions \(L_v\) coincide everywhere. Otherwise
+they agree outside 13. At that prime the two twisted Steinberg
+signs remain opposite.
 
 ### The two possibilities at 13
 
@@ -280,16 +428,25 @@ the common \(H^1(\mathbb Q,U)\). If \(13\mid d\) we have
 \(S=H=F_{0,1}=F_{1,1}\). Otherwise Frobenius at 13 acts on
 \(U\) as a transvection by eligibility, so the local cohomology
 has dimension two by local duality and the Euler characteristic.
-The local conditions are lines. They must differ, since the two
-global parities differ and all other local conditions agree.
+The local conditions are lines by self-duality. They must
+differ, since the global parities differ and all other local
+conditions agree.
 Their intersection is zero. Thus \(H\) is the space with zero
 localisation at 13. The relaxed global image at 13 has dimension
-one by the same orthogonality argument as at two. Each initial
+one. Indeed it is isotropic by global reciprocity and the
+self-dual conditions elsewhere, in a nondegenerate local
+plane. It is nonzero by the different global parities. Each initial
 space contains \(H\) with codimension at most one, and the two
 codimensions have opposite parities. Hence one space is \(H\)
 and the other is the full relaxed group \(S\).
 
-The two marginal laws in P11.1 now determine the joint starting
+This hyperplane argument applies unchanged at every
+\(q\in\mathcal Q\) for \(q\nmid d\), since the good local
+comparisons elsewhere still apply and the signs differ by P11.1.
+Thus the residual images differ on every unramified twist at the
+added prime, even for arbitrarily deep congruences.
+
+At 5603 the two marginal laws in P11.1 now determine the joint starting
 law. In the mixed case the only edges are between neighbouring
 nonnegative integers of opposite parity. The mass at zero fixes
 the first edge. Successive subtraction at \(1,2,\ldots\) fixes
@@ -303,57 +460,127 @@ two incident masses at every vertex sum to its marginal. This
 also establishes uniqueness of the limit by tightness of the
 marginals.
 
-## Randomness of the first difference
+## The first difference at exact depth
 
-Put \(L=b_{0,1}|_H+b_{1,1}|_H\). Given both initial dimensions,
-we will prove that the matrix of \(L\) in a uniformly chosen ordered
-basis of \(H\) tends to the uniform alternating law. We work with
-the larger initial space \(S\), of dimension \(n\). In the mixed
-case we test separately each choice of larger factor, without
-assuming this choice is independent of the pairings.
+Return to the one-digit theorem. Suppose the mutual depth
+\(D\) is finite and exact. Put \(r=D-1\). On the twists specified
+there write \(S=H=F_{0,1}=F_{1,1}\), \(n=\dim S\).
+We also allow the earlier mixed case at 5603 with \(D=2\),
+\(S\) the larger space and \(H\) the smaller one.
+
+**Theorem (First separation of marked Selmer images).**
+Count signed fundamental discriminants by absolute value on
+any nonempty family with fixed local twists at the level, two
+and infinity, subject to the ramification requirements. Use
+a uniform basis of \(S\) to record the marks. Start with
+the initial dimension law \(p_b\) of P11.1 at the common root
+sign. Until \(F_r\) use one chain of uniform alternating forms
+and take their radicals. Given this history, the two forms at
+step \(r\) on the common \(F_r\) are independent uniform alternating
+forms in the limit. In particular, conditional on \(\dim F_r=m\),
+the limiting probability that \(F_{0,D}\ne F_{1,D}\) is
+\[
+  1-\sum_{h=0}^m \frac{p(h\mid m)^2}{G(m,h)},
+  \qquad G(m,h)=\#\{h\text{-planes in }\mathbb F_2^m\}.
+\]
+Thus \(D\) is the **first** possible separation. This statement
+concerns twists with matching residual conditions. For the mixed
+case at 5603 we use only the difference calculation below on \(H\).
+
+The argument has two parts. We compute the difference on the
+surviving space from a bilinear form on the **initial** space.
+Then we show that the difference and the history of either
+single factor are asymptotically independent. This avoids applying
+a one-module distribution theorem to the direct sum.
+
+### A form visible before the higher lifts
+
+Choose bases agreeing modulo \(2^D\), normalising the unit
+multiples of the determinant pairings in these coordinates. Define
+\[
+ Z(g)=\frac{\rho_1(g)\rho_0(g)^{-1}-I}{2^D}\bmod 2
+       \ \in\operatorname{End}U.
+\]
+It is a cocycle unchanged by the common twist. On \(G_K\),
+\(K=\mathbb Q(U)\), it is a nonzero homomorphism. Indeed
+\(H^1(S_3,\operatorname{End}U)=0\), by inflation from the quotient
+of order two acting by Frobenius on the \(C_3\)-invariants
+\(\mathbb F_4\), a free binary module. If \(Z\) vanished on \(G_K\),
+a conjugation by \(1+2^D X\) would give one more digit of
+congruence, contradicting exactness.
+
+In both examples we can give a specific element. Take arithmetic
+Frobenius \(g\) at 19 before twisting. The two traces are odd
+with difference of valuation exactly \(D\), so the common
+residual matrix has order three. For \(B_i=\rho_i(g)\) and
+\(a_i=\operatorname{tr}B_i\), Cayley–Hamilton gives
+\[
+  B_i^3=(a_i^2-19)B_i-19a_i I.
+\]
+The first terms agree modulo \(2^{D+1}\) since \(a_i^2-19\)
+is even and \(a_1^2-a_0^2\) is divisible by \(2^{D+1}\).
+Thus \(g^3\in G_K\) and \(Z(g^3)=I\). On the corresponding
+moving prime class the summand in (2) is simply the determinant
+of the two ramification vectors.
+
+At a fixed place \(v\), lift a common local class at level \(r\)
+to the two Kummer conditions at level \(D\). Their difference in
+\(H^1(M_D)\) comes from \(H^1(U)\). Its preimage is well defined
+modulo \(L_{v,1}\). Indeed each lift ambiguity comes from
+\(L_{v,1}\) by the preimage condition, and the connecting classes
+of local invariants lie there too. Thus the difference is additive
+into a binary quotient. It factors through \(L_{v,1}\) on the
+source since \(L_{v,r}/2=L_{v,1}\). Pair it with a second
+residual local class by Tate duality. This gives a bilinear
+form independent of the lifts by self-orthogonality. In the
+mixed case take the term at 13 to be zero since both arguments
+restrict to zero there.
+
+Let \(L\) on \(H\) be the sum of these forms on restrictions.
+Then
+\[
+             b_{0,r}(x,y)+b_{1,r}(x,y)=L(x,y)
+\]
+for \(x,y\) in \(F_r\), or in \(H\) in the mixed case.
+To see this, lift \(x\) to one common level-\(r\) Selmer class.
+In MS, Definition 3.2, use the same global cochain and correction
+cochain for both sequences \(0\to U\to M_D\to M_r\to0\).
+The remaining local terms are exactly the differences above
+paired with \(y\), by I (4.6). For \(r>1\) this argument proves
+alternation only on \(F_r\). We address the initial space below.
 
 Take a common unpacked starting tuple \((K/\mathbb Q,\Sigma,2)\)
-as in I, Proposition 3.12, containing \(2,13,431,\infty\) in
-\(\Sigma\). Fix the local characters there. In the notation of
+as in I, Proposition 3.12, containing two, infinity and all level
+primes in \(\Sigma\). Fix the local characters there. In the notation of
 II, §5.2, a parameter \(m_x=(\phi_x,(n_{x,s})_s)\) for \(x\in S\)
 consists of an old class and ramification vectors
 \(n_{x,s}\in U^{\sigma_s}\) at the moving primes. Here \(\sigma_s\)
-represents the prescribed Frobenius class. For clarity write
-\(\mathcal M\) for the parameter space and \(\mathcal M_0\) for the
-subspace imposing the fixed local conditions for whichever single
-factor is being counted. In (2) we use only arguments in \(H\).
+represents the prescribed Frobenius class. Write \(\mathcal M\)
+for the parameter space and \(\mathcal M_0\) for the subspace
+imposing the fixed local conditions on the factor being counted.
 In the mixed case the extra condition cutting out \(H\) inside
-either initial space is the vanishing of the localisation at 13.
+either initial space is vanishing of the localisation at 13.
 
 For \(x,y\in H\),
 \[
  L(x,y)=L_\Sigma(x,y)+
               \sum_s e\big(Z(\sigma_s)n_{x,s},n_{y,s}\big).      \tag{2}
 \]
-The term \(L_\Sigma\) factors through restriction at the fixed
-places. Its rank is bounded independently of the grid. To see the
-formula, use MS, Definition 3.2, with the same global cochain and
-the same correction cochain for both four-torsion sequences.
-What remains is the sum of local pairings of the difference of
-the two local lifts of \(x\) with \(y\). This is well defined on
-local classes. Changing either lift adds a two-condition, and
-changing its preimage adds a connecting class of local invariants,
-also in the two-condition. These annihilate \(y\). In the mixed
-case both arguments are locally zero at 13, so that place contributes
-zero despite the different local lines.
-
-At a moving prime \(s\) the twist has inertia \(-1\) on the lattice.
-Thus \(x\) locally is the connecting class of \(n_{x,s}\), read
-off on inertia. Lift to the four-condition by taking the coboundary
-of a fourth root of \(n_{x,s}\) in the eight-torsion, using the same
-coordinate vector for the two roots. The difference is unramified
-and evaluates on Frobenius to \(Z(\sigma_s)n_{x,s}\) in coinvariants.
-Pairing with the inertia value of \(y\) gives (2) by local duality.
-The formula is constant in the moving prime classes by I, Remark 3.7,
-applied to \(Z\) and then evaluated on a fixed vector. In particular
-\(L\) is fixed on each initial grid class, with the coordinates of I.
-For fixed parameters the old restrictions are fixed throughout the grid
-by I, Proposition 4.8, first paragraph of the proof.
+Indeed \(L_\Sigma\) factors through restriction at just the fixed
+places. At a moving prime \(s\) the twist has inertia \(-1\)
+on the lattice. The local class comes from the invariant
+\(n_{x,s}\), read off on inertia. Lift to the level-\(D\)
+condition by taking the coboundary of a \(2^D\)-th root of
+\(n_{x,s}\) in the \(2^{D+1}\)-torsion, in the same coordinates
+for both roots. The difference is unramified with Frobenius
+value \(Z(\sigma_s)n_{x,s}\) in coinvariants. Pairing with
+the inertia value of \(y\) gives the summand by local duality.
+The formula is constant in the moving prime classes by I,
+Remark 3.7, applied to \(Z\) and then evaluated on a fixed vector.
+At good unramified places the difference vanishes since both
+conditions are unramified. Thus \(L\) is fixed on each initial
+grid class, using I, Proposition 4.8 and the first paragraph
+of its proof for the old restrictions.
 
 ### Counting with the sign in (2)
 
@@ -393,10 +620,14 @@ plus \(o(1)\), uniformly by II, Proposition 9.3.
 
 ### Conditioning on which space is larger
 
-Let \(\epsilon=0\) for equal signs and \(1\) for mixed signs.
+Let \(\epsilon=0\) for the common space and \(1\) for mixed signs.
 Choose \(i=0\) for equal signs. In the mixed case run the following
 count for each \(i\) separately. We want only the event
 \(S=F_{i,1}\), with \(\dim S=n\), \(\dim H=n-\epsilon\).
+
+For the common space test the strictly upper triangular entries
+in the ordered basis. This convention works before alternation
+on the entire space has been checked.
 
 Choose a nonzero wedge \(w\in\bigwedge^2\mathbb F_2^t\). For any
 fixed \(a\ge0\) count independent tuples of length \(t+\epsilon+a\)
@@ -453,9 +684,139 @@ from the paired zeros, a contradiction. Taking \(t=n-\epsilon\)
 for each \(n\) and using binary Fourier inversion proves the claim.
 In dimensions zero and one there is just the zero alternating form.
 
+### Independence from the common history
+
+For the common-space assertion we need only **one** original
+module here. On a ready initial grid class of bounded dimension,
+Smith I, Definition 6.1 and Theorem 6.2, give vanishing of every
+nontrivial alternating character at each fixed step, restricted
+to any given earlier history. The mean is normalised by the size
+of the initial class. There are no invariant vectors to divide
+out, so the prefix kernels identify with the full initial spaces.
+The size condition (6.2) holds for bounded dimensions and steps
+as height grows. Fourier inversion and induction give uniform
+alternating transitions in the common labels, with additive \(o(1)\)
+on each prescribed history. The discarded mass tends to zero
+by II, §10.4, using the single-module hypotheses of P11.1. In
+particular, the chance of all forms through \(r-1\) being zero
+on such a class is \(2^{-(r-1)\binom n2}+o(1)\). Hence on each
+sufficiently large ready class some twist has \(F_r=S\).
+Equation (2) is fixed there, so \(L\) is alternating on all
+of \(S\). Exceptional classes also have negligible tuple mass
+by II, Theorem 2.6. This justifies using wedges in the preceding
+signed count. Equivalently, test the upper triangular entries
+first and discard the exceptional classes at the end.
+
+In a random initial basis, the signed count with \(\epsilon=0\)
+therefore makes \(L\) uniform on alternating forms conditional
+on \(n\). The single-module estimate on each initial class
+is uniform in the labelling, and \(L\) is already fixed on that
+class. Consequently the whole fixed finite history of factor
+zero is independent of \(L\) in the limit. Restriction of a
+uniform alternating form to any fixed subspace is uniform, by
+extending a basis. Conditional on the common past, adding
+\(L|_{F_r}\) to the uniform \(b_{0,r}\) thus gives an independent
+uniform \(b_{1,r}\). Truncation at bounded \(n\) costs arbitrarily
+little by P11.1. A uniform alternating form of nullity \(h\) has
+uniform radical among the \(h\)-planes by change of basis.
+This proves the formula. Positive mass at initial dimension
+two or three according to parity, followed by zero forms up
+to \(r-1\), proves sharpness in either parity. Only the single
+module estimates of Smith are needed for this conclusion.
+
+### How often the marked spaces first separate
+
+For \(q\in\mathcal Q\), consider the largest \(k\) for which
+every twist ramified at \(q\) has matching images through
+\(2^k\)-Selmer. It is exactly \(D-1\). Indeed the one-digit
+argument applies since 431 is primitive with common sign and
+the residual inertia at \(q\) is trivial. The separation law
+gives positive density of exceptions at \(k+1\) for each fixed
+\(q\). Thus the proportion of these primes with \(k\ge s-1\)
+is \(2^{-(s-2)-a(s)}\) for \(s\ge2\). This counts primes after
+determining the threshold for each one, with no uniform error
+estimate in the twist count.
+
+At 13361 impose \(31\mid d\), with either local character there.
+At 431 use primitive inertia from the discriminant of \(E\) and
+the common sign. The residual restriction at two is trivial by
+complete splitting. We obtain the following comparison.
+
+| \(j\) | Marked images in \(H^1(\mathbb Q,U)\) |
+|---|---|
+| 1 through 5 | Equal on every twist in the family, including the full finite Selmer comparison at each precision |
+| 6 | Two radicals on \(F_5\) with the independent law above |
+| \(j>6\) | Each lies in its own sixth image. The individual chains follow P11.1. |
+
+When \(F_5\) is a plane the sixth images are independently the
+whole plane or zero, each with probability \(1/2\). Conditional
+on a plane at **level one**, four common zero forms are required
+first. Hence the chance of separation at six is \(2^{-4}/2=1/32\).
+When \(\dim F_5=3\), each radical is the full space or one of its
+seven lines with equal weights. The probability of different
+subspaces is \(7/8\), while that of different dimensions is \(7/32\).
+
+For every fixed \(j\ge6\) there is also a positive-density
+event on which just one image is still the initial plane.
+Given that plane at level one, the chance that factor zero
+keeps it through \(j\) while factor one dies at six is \(2^{-j}\).
+Indeed the first \(j-1\) forms of factor zero must vanish and
+the independent \(L\) must be nonzero. We make no joint
+independence claim beyond the first separation step when both
+sixth images survive.
+
+For example, conditional on a common plane at level one, for each
+\(a\ge6\) the ordered pair of primary groups
+\[
+           (\mathbb Z/2^a)^2,\quad(\mathbb Z/32)^2
+\]
+with both factors of rank zero occurs with probability
+\(2^{-a-1}\). The first form of factor zero that is nonzero
+is its \(a\)-th, and \(L\) is nonzero on the plane. These
+conditions are necessary and sufficient on that stratum.
+Both chains terminate, so the Kummer formula identifies the
+actual primary groups. Interchanging the factors gives the
+same probability.
+
+For an unconditional calculation **within** \(31\mid d\), start
+with \(p_b\), apply the transition \(p(h\mid m)\) four times and
+average the separation formula. For dimension alone delete the
+Gaussian denominator. Both signs have weight \(1/2\) by P11.1.
+The following are lower endpoints for the limiting probabilities,
+each with error less than \(10^{-10}\).
+
+| Common twisted root sign | Different sixth images | Different sixth dimensions |
+|---|---:|---:|
+| Positive | 0.0182291669 | 0.0182291665 |
+| Negative | 0.0000344912 | 0.0000086228 |
+| Either | 0.0091318290 | 0.0091188947 |
+
+The [rational calculation](hecke-slice-profiles/replay/check_selmer_companionship.py)
+uses alternating-matrix counts, with the convention checked at
+the end of P11.1. It also grows the matrices by one row and column
+at a time. A uniform column kills the old radical of dimension
+\(h\) with probability \(2^{-h}\), increasing nullity by one,
+and otherwise decreases it by one. For the initial law retain
+\(n\le15\) and bound the omitted unnormalised mass by twice the
+next term, since consecutive weights have ratio \(2/(2^{n+1}-1)\).
+These are bounds on limiting constants, with no numerical
+estimate for the error at a finite conductor cutoff.
+
+From the repository root run
+
+~~~sh
+python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py --symbols
+~~~
+
+Python 3.12.3 and PARI/GP 2.15.4 suffice. Omitting the flag skips
+the original modular-symbol replay. The remaining checks include
+the elliptic traces, the congruence-depth count through threshold
+11 and the rational probability bounds. No individual twist
+descent or empirical twist frequency enters the calculation.
+
 ## Lowering the higher differences
 
-Take \(B=N_0\oplus N_1\) and \(C=B/\Delta U\) with quotient
+Return now exclusively to 5603, so \(D=2\). Take \(B=N_0\oplus N_1\) and \(C=B/\Delta U\) with quotient
 \(\phi\) and reverse map \(\psi\) induced by multiplication by two.
 These are maps of twistable modules. On the common rational space
 use twice the sum of determinants for \(C\). In the bases above the
@@ -781,7 +1142,7 @@ with a prescribed local reading when the signs differ,
 the use of \(Z\) to force the extra coordinates in (5), and the
 restricted test (7). The latter is a proof adaptation of Smith I,
 not an assertion that the direct sum satisfies its full readiness
-hypothesis. The numerical check at 5603 only checks the eigenvalue
+hypothesis. The numerical check at 5603 concerns the eigenvalue
 input. No empirical sampling of the joint distribution enters the
 proof. On a negative sign, almost surely the coefficient rank and
 the divisible primary corank sum to one. The joint law of the

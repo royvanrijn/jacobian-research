@@ -144564,6 +144564,63 @@
           "scope": "At 431 raised by 41, 61 or both with all added primes new, optimal multiplicities are 6, 6, 18 and embedded multiplicities 2, 2, 2. On these blocks the induced polarisation kernels have binary dimensions 16, 16, 192 and lengths 42, 54, 622 with the displayed elementary divisors.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal proof and exact replay with signed relative symbols modulo 2^32. The joint calculation uses commuting degeneracy maps on the lower levels and the proved saturation and rational ranks. No joint symbolic computation at 1077931."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+          "artifact_hash": "sha256:c709f3393181d5bc70566e616b6e42fe05ad0307083dd3d99b6dd1a6256fac7d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+            "arithmetic/hecke-slice-profiles/replay/check_431_signs.py"
+          ],
+          "id": "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "title": "Mutual depth at opposite signs",
+          "scope": "On the specified two-depth primes over 431 the exact mutual Galois depth is min(1+v2(q+1),1+t_+,1+t_-) with the stated conditional tail. It is six at 13361, despite elliptic depths two, and two at 5603.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written proof and signed symbol replay modulo 256 with PARI/GP 2.15.4. The trace at 19 checks the upper bound. Audit especially the common weak quotient and the extra digit on good traces."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "title": "One-digit Selmer companionship",
+          "scope": "At ordinary degree-one places above two with full binary residual image trivial at two, same odd squarefree level and trivial character, a matching modulo 2^D for D at least two matches local Kummer images and finite Selmer through 2^(D-1). Require common signs at primitive Steinberg primes and ramified twists at all remaining level primes.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Audit especially torsor extension at good reduction and the quotient character and boundary classes on ramified dyadic twists."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+          "artifact_hash": "sha256:c709f3393181d5bc70566e616b6e42fe05ad0307083dd3d99b6dd1a6256fac7d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+            "arithmetic/hecke-slice-profiles/replay/check_431_signs.py"
+          ],
+          "id": "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+          "title": "First separation of marked Selmer images",
+          "scope": "In the one-digit setting at exact depth D the two marked radicals at step D have the independent alternating law given the common past, counting fundamental discriminants with the stated local conditions. At 13361 with 31 ramified the first possible separation occurs at 64-Selmer with limiting probability between 0.0091318290 and 0.0091318291. No assertion of full independence beyond this step.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof with Python 3.12.3 rational bounds and PARI/GP 2.15.4 signed traces. Audit especially Smith grid conditioning and the weighted tuple estimate for the difference form. No descent on an individual twist or empirical sampling."
         }
       ],
       "open_questions": [
@@ -461258,7 +461315,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
-            "sha256": "aef3193e163c5c1a59a59c137f92b13a3e7841e8a0e8dc36a06ba7ad2f682a91",
+            "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
             "locator": "Counting with the sign in (2), Enough independent coordinates and A restricted simultaneous grid test"
           }
         ],
@@ -461276,7 +461333,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
-            "sha256": "aef3193e163c5c1a59a59c137f92b13a3e7841e8a0e8dc36a06ba7ad2f682a91",
+            "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
             "locator": "The common first space and Randomness of the first difference"
           }
         ],
@@ -461670,6 +461727,47 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SELMER-COMPANIONSHIP",
+        "title": "Signed trace checks and radical counts for the first separation",
+        "scope": "Signed symbol residues at 5603 and 13361, elliptic traces, mutual depth tail through threshold 11 and rational bounds on limiting separation probabilities for twists ramified at 31. No empirical sampling of Selmer groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+            "sha256": "c709f3393181d5bc70566e616b6e42fe05ad0307083dd3d99b6dd1a6256fac7d",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_431_signs.py",
+            "sha256": "56b980fad05149356fec45b452add0271e32d726ec459057381f1a048fb23dd1",
+            "locator": "DEPTHS and check_depths"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+        "title": "Flat Kummer images at good reduction",
+        "scope": "For multiplication by powers of two on an abelian scheme over the local integers at good reduction, the local Kummer condition is the flat cohomology image. The component groups are trivial.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/cesnavicius-selmer-flat-1301.4724v4.pdf",
+            "sha256": "5fb7c540d089f967d7432ad1ac2ed66e823d8e42ba2432c4933942bbb0433891",
+            "locator": "Proposition 2.5(d)"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -719159,14 +719257,16 @@
           "ARITH-HECKE-MS-SELMER-LINE",
           "ARITH-HECKE-MS-PAIR-DEGREES",
           "ARITH-HECKE-MS-431-SIGN-DEGREES",
-          "SRC-HECKE-PAIR-TRACES"
+          "SRC-HECKE-PAIR-TRACES",
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
         ],
         "conclusion": "ARITH-HECKE-JOINT-PRIMARY-5603",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
-          "sha256": "aef3193e163c5c1a59a59c137f92b13a3e7841e8a0e8dc36a06ba7ad2f682a91",
+          "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
           "locator": "Theorem (Joint primary law at 5603)."
         }
       },
@@ -719750,6 +719850,70 @@
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
           "sha256": "59bde1fdae3b5f1735e09c0486c1081de2fde3a011ea6a363350338738480376",
           "locator": "Proposition (The three local polarisation kernels)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-MUTUAL-SIGN-DEPTH",
+        "premises": [
+          "ARITH-HECKE-PAIR-DEGREES",
+          "ARITH-HECKE-MS-PAIR-DEGREES",
+          "ARITH-HECKE-MS-431-RAISES",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "ARITH-HECKE-MS-431-SIGN-DEGREES",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-PAIR-TRACES",
+          "SRC-HECKE-SELMER-COMPANIONSHIP"
+        ],
+        "conclusion": "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
+          "locator": "Theorem (Mutual depth at opposite signs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ONE-DIGIT-COMPANIONSHIP",
+        "premises": [
+          "ARITH-HECKE-MS-LOCAL-KUMMER",
+          "ARITH-HECKE-MS-SELMER-LINE",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-GOOD-REDUCTION-KUMMER"
+        ],
+        "conclusion": "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
+          "locator": "Theorem (One-digit Selmer companionship)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FIRST-SELMER-SEPARATION",
+        "premises": [
+          "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+          "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+          "SRC-HECKE-SELMER-COMPANIONSHIP",
+          "EXT-HECKE-SMITH-GRID-TESTS",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-SMITH-ALTERNATING-LAW",
+          "ARITH-HECKE-MS-TWIST-RANK-LAW",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY"
+        ],
+        "conclusion": "ARITH-HECKE-FIRST-SELMER-SEPARATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+          "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
+          "locator": "Theorem (First separation of marked Selmer images)."
         }
       }
     ],
@@ -808228,6 +808392,15 @@
                 "EXT-CESNAVICIUS-X011-QUADRATIC-SELMER-COMPARISON",
                 "ARITH-X011-NEGATIVE-TWIST-FIVE-SELMER-CLASS-COMPARISON"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "One digit for the Kummer conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+                "EXT-HECKE-GOOD-REDUCTION-KUMMER"
+              ]
             }
           ],
           "title_status": "source_title",
@@ -831715,6 +831888,15 @@
                 "EXT-HECKE-SMITH-GRID-TESTS",
                 "ARITH-HECKE-JOINT-PRIMARY-5603"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "Independence from the common history",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+                "ARITH-HECKE-FIRST-SELMER-SEPARATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -831906,6 +832088,15 @@
               "nodes": [
                 "EXT-HECKE-MS-THETA-FOUR",
                 "ARITH-HECKE-JOINT-PRIMARY-5603"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "A form visible before the higher lifts",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+                "ARITH-HECKE-FIRST-SELMER-SEPARATION"
               ]
             }
           ],
@@ -833192,6 +833383,14 @@
                 "EXT-HECKE-SMITH-GRID-TESTS",
                 "ARITH-HECKE-JOINT-PRIMARY-5603"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "Counting with the sign in (2)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-FIRST-SELMER-SEPARATION"
+              ]
             }
           ]
         },
@@ -833786,6 +833985,84 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-MAZUR-RUBIN-COMPANIONS",
+          "title": "Selmer companion curves",
+          "citation": "Barry Mazur and Karl Rubin, Theorem 3.1 and Remark 3.2, arXiv:1203.0620.",
+          "identifiers": {
+            "arxiv": "1203.0620"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1203.0620"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the cited companion theorem for its local and residual hypotheses. This comparison uses the Kummer conditions directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "One digit for the Kummer conditions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-JHA-MAJUMDAR-SHEKHAR-COMPANIONS",
+          "title": "p^r-Selmer companion modular forms",
+          "citation": "Somnath Jha, Dipramit Majumdar and Sudhanshu Shekhar, Corollary 0.2, arXiv:1806.04944.",
+          "identifiers": {
+            "arxiv": "1806.04944"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1806.04944"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the cited companion theorem for its local and residual hypotheses. This comparison uses the Kummer conditions directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "One digit for the Kummer conditions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-ABHISHEK-JHA-SHEKHAR-COMPANIONS",
+          "title": "2-Selmer companion modular forms",
+          "citation": "Abhishek, Somnath Jha and Sudhanshu Shekhar, Theorem 0.3, arXiv:2506.23805.",
+          "identifiers": {
+            "arxiv": "2506.23805"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2506.23805"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the cited companion theorem for its local and residual hypotheses. This comparison uses the Kummer conditions directly.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
+              "locator": "One digit for the Kummer conditions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
               ]
             }
           ]
@@ -1157546,10 +1157823,13 @@
         },
         {
           "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
-          "sha256": "aef3193e163c5c1a59a59c137f92b13a3e7841e8a0e8dc36a06ba7ad2f682a91",
+          "sha256": "996a3432ad89134c303ea1c1558a080d3e4ad205420fa275d46bdc8804b9cc57",
           "role": "evidence",
           "claims": [
-            "ARITH-HECKE-JOINT-PRIMARY-5603"
+            "ARITH-HECKE-JOINT-PRIMARY-5603",
+            "ARITH-HECKE-MUTUAL-SIGN-DEPTH",
+            "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP",
+            "ARITH-HECKE-FIRST-SELMER-SEPARATION"
           ],
           "dependencies": [
             "EXT-HECKE-SMITH-GRID-TESTS",
@@ -1157562,18 +1157842,56 @@
             "ARITH-HECKE-MS-SELMER-LINE",
             "ARITH-HECKE-MS-PAIR-DEGREES",
             "ARITH-HECKE-MS-431-SIGN-DEGREES",
-            "SRC-HECKE-PAIR-TRACES"
+            "SRC-HECKE-PAIR-TRACES",
+            "ARITH-HECKE-PAIR-DEGREES",
+            "ARITH-HECKE-MS-431-RAISES",
+            "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+            "SRC-HECKE-SELMER-COMPANIONSHIP",
+            "ARITH-HECKE-MS-LOCAL-KUMMER",
+            "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+            "EXT-HECKE-GOOD-REDUCTION-KUMMER",
+            "EXT-HECKE-NEKOVAR-TWIST-PARITY"
           ],
           "gaps": [],
-          "explanation": "Joint finite primary quotients on common quadratic twists in all four sign families at 5603.",
+          "explanation": "Opposite-sign congruence depths, local Kummer comparison and the first separation of marked Selmer images at 13361. The full joint primary law at 5603.",
           "statements": [
             {
               "locator": "Theorem (Joint primary law at 5603).",
               "kind": "theorem",
-              "line": 40,
+              "line": 53,
               "title": "Theorem (Joint primary law at 5603).",
               "nodes": [
                 "ARITH-HECKE-JOINT-PRIMARY-5603"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Mutual depth at opposite signs).",
+              "kind": "theorem",
+              "line": 188,
+              "title": "Theorem (Mutual depth at opposite signs).",
+              "nodes": [
+                "ARITH-HECKE-MUTUAL-SIGN-DEPTH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One-digit Selmer companionship).",
+              "kind": "theorem",
+              "line": 291,
+              "title": "Theorem (One-digit Selmer companionship).",
+              "nodes": [
+                "ARITH-HECKE-ONE-DIGIT-COMPANIONSHIP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (First separation of marked Selmer images).",
+              "kind": "theorem",
+              "line": 470,
+              "title": "Theorem (First separation of marked Selmer images).",
+              "nodes": [
+                "ARITH-HECKE-FIRST-SELMER-SEPARATION"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1158015,6 +1158333,18 @@
           ],
           "gaps": [],
           "explanation": "Lift signed relative symbols modulo 2^32 at 431, 17671 and 26291. Test top and socle for both single raises and compute the three local polarisation kernels from the two lower levels. The joint multiplicity uses the module theorem.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_companionship.py",
+          "sha256": "c709f3393181d5bc70566e616b6e42fe05ad0307083dd3d99b6dd1a6256fac7d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SELMER-COMPANIONSHIP"
+          ],
+          "gaps": [],
+          "explanation": "Signed symbol residues at 5603 and 13361, elliptic traces, mutual depth tail through threshold 11 and rational bounds on limiting separation probabilities for twists ramified at 31. No empirical sampling of Selmer groups.",
           "statements": []
         }
       ]
