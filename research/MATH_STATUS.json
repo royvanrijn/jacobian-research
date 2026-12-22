@@ -145724,6 +145724,91 @@
               "locator": "th:oppseveral"
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-RECIPROCITY",
+          "title": "Higher reciprocity on a cube of twists",
+          "scope": "On the first opposite 431 plane, when all subproducts of disjoint admissible blocks survive through height j, each d-fold difference for d<j is the height j-d pairing on a Weil restriction pulled back by coordinate sum. All (j+1)-st differences vanish.",
+          "proof_type": "written",
+          "verification_note": "The written proof uses full survival and the extra excluded-place terms in the first variation. The checker verifies the formal fourth difference. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "title": "Universality of the surviving pairing coefficients",
+          "scope": "In product order on n blocks of s individually admissible primes, s at least j, conditional on full survival the nonconstant Boolean coefficients through degree j are jointly uniform. Four blocks of four give fourteen free third bits. At fixed smaller s the estimate for degrees at least ceil(j/s) is absolute before conditioning. With a moving base of at least j smallest admissible primes the full law includes the constant for any s.",
+          "proof_type": "written",
+          "verification_note": "Internal extension of the weighted box argument of P14. Finite tests of incidence and counting identities do not verify limiting distributions. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-PRIMARY",
+          "title": "Simultaneous exact primary groups on the nonempty twists",
+          "scope": "On full survival to n with 2<=n<=s one may prescribe any first failures from n through s times subset size. At n=s=4 one may also prescribe fourteen binary pairs of exponent eight and one of exponent sixteen on the fifteen rank-zero twists. All fifteen of exponent eight are impossible. On a translated cube with b>=n smallest primes in the base one may prescribe all heights from n through b+s|I|.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof from the joint law and Kummer theory. Existence without an explicit tuple of sixteen primes. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-FIELD-CHANGE",
+          "title": "Integral elementary divisors over multiquadratic fields",
+          "scope": "On the translated face of rank-zero twists with strictly inclusion-increasing first failures a_I and a_empty at least r, the field of degree 2^r has primary exponents a_I+2|I|-r twice each, dropping zeros. A positive proportion with r+1 smallest primes for the base and even one per direction yields exponents 1+3k with multiplicity twice binom(r,k). Both curve and field vary.",
+          "proof_type": "written",
+          "verification_note": "Internal proof via signed invariants, norm surjectivity and an integral presentation. Numerical Smith tests use synthetic unit blocks. No sample over a specific degree-eight field. No independent review."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUBE-QUADRATIC-EIGHT",
+          "title": "Two order-eight classes for one fixed curve over real quadratic fields",
+          "scope": "Fix the twist of the first opposite 431 curve by 19417. Over Q(sqrt(19417p)) for every admissible prime of first bit one it has rank zero and full two-primary Sha (Z/8)^2. The parameter primes have density 1/384 among all primes. At p=3593 the field discriminant is 69765281.",
+          "proof_type": "written",
+          "verification_note": "The proof uses the signed invariants and trace argument in (10) directly, without the higher distribution estimate. The rational descents and quadratic twist identity were checked internally. No independent review."
         }
       ],
       "open_questions": [
@@ -462369,6 +462454,57 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-CUBE-TABLES",
+        "title": "The fourth difference and the integral character matrices",
+        "scope": "Replays the base point and first bits at 431, the second bit at 19417 and the two rational inputs over the quadratic field of discriminant 69765281. Tests all 32768 formal origin-zero tables for the fourth difference, the incidence calculation through eight directions and 15 integral Smith examples. No numerical sixteen-curve third descent or statistical sample.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pairing_cubes.py",
+            "sha256": "97790f3c6eea8843f7ba17747e91ecd9a0fca49726253523ee4fdd24e1a7d6a3",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pairing_graph.py",
+            "sha256": "d9358d84bb2295826ba94c13d3c1c464f7b8890d3d9e94625b3098a0405b039c",
+            "locator": "BASE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "check_pairings and gp"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_prime_pairing.py",
+            "sha256": "4b5452088c7ca963bd016c4e7ed90903cc6336666c40740dbc11356a919b8266",
+            "locator": "BASE, PENCIL and LOCAL"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-SHAPIRO-PAIRING",
+        "title": "Shapiro and Kummer conditions for Weil restriction",
+        "scope": "Morgan and Smith, Theorem 4.5 and Example 4.6. For a finite separable extension in characteristic zero the Shapiro isomorphism respects the multiplication-by-n Kummer conditions for the Weil restriction and identifies the Cassels–Tate pairing under the induced duality.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+            "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+            "locator": "Integral change of field, identification of X"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -721099,6 +721235,102 @@
           "sha256": "ed97a2509cd515997eb950d6217d9b29b9fa0776faaeeb93ed777e2c4b65d77e",
           "locator": "Theorem (Opposite signs at several levels)."
         }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-RECIPROCITY",
+        "premises": [
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+          "SRC-HECKE-CUBE-TABLES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-RECIPROCITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "locator": "Theorem (Higher reciprocity)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-COEFFICIENTS",
+        "premises": [
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-SEL-PRIME-BOXES",
+          "SRC-HECKE-SEL-OMITTED-COORDINATE",
+          "EXT-HECKE-UNIFORM-CHEBOTAREV",
+          "SRC-HECKE-CUBE-TABLES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-COEFFICIENTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "locator": "Theorem (Uniform coefficients)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-PRIMARY",
+        "premises": [
+          "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "ARITH-HECKE-GRAPH-SHA",
+          "SRC-HECKE-CUBE-TABLES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-PRIMARY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "locator": "Corollary (Simultaneous prescription)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-FIELD-CHANGE",
+        "premises": [
+          "ARITH-HECKE-CUBE-RECIPROCITY",
+          "ARITH-HECKE-CUBE-PRIMARY",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-CUBE-TABLES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-FIELD-CHANGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "locator": "Theorem (Integral change of field)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUBE-QUADRATIC-EIGHT",
+        "premises": [
+          "ARITH-HECKE-PRIME-PAIRING",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-CUBE-TABLES"
+        ],
+        "conclusion": "ARITH-HECKE-CUBE-QUADRATIC-EIGHT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "locator": "Corollary (A pair of order-eight classes)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -791058,6 +791290,14 @@
               "nodes": [
                 "EXT-HECKE-UNIFORM-CHEBOTAREV"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+              "locator": "The estimate on one subset",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-CUBE-COEFFICIENTS"
+              ]
             }
           ],
           "verification_basis": "Checked Theorem 1.4 with the same abelian subgroup meeting two classes, the conductor parameter (1-11), and Theorem 3.1 on simplicity of a sufficiently close exceptional zero. The cancellation across the two classes is proved in P14."
@@ -832838,7 +833078,8 @@
             "https://arxiv.org/pdf/2207.05674#page=29",
             "https://arxiv.org/pdf/2207.05674#page=33",
             "https://arxiv.org/pdf/2207.05674v2#page=65",
-            "https://arxiv.org/pdf/2207.05674v2"
+            "https://arxiv.org/pdf/2207.05674v2",
+            "https://arxiv.org/pdf/2207.05674v2#page=33"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -832982,6 +833223,14 @@
                 "ARITH-HECKE-INVERSE-MOD-FOUR",
                 "ARITH-HECKE-INVERSE-LIFT-ROW",
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+              "locator": "Checks and boundaries",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUBE-COEFFICIENTS"
               ]
             }
           ],
@@ -833271,6 +833520,16 @@
                 "ARITH-HECKE-INVERSE-LEADING-TRACES",
                 "ARITH-HECKE-INVERSE-LIFT-ROW",
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+              "locator": "A difference lowers the height and Integral change of field",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RECIPROCITY",
+                "ARITH-HECKE-CUBE-FIELD-CHANGE",
+                "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
               ]
             }
           ],
@@ -833638,7 +833897,8 @@
             "https://doi.org/10.1112/plms.70066",
             "https://arxiv.org/abs/2309.02374",
             "https://arxiv.org/pdf/2309.02374",
-            "https://api.repository.cam.ac.uk/server/api/core/bitstreams/cd15c83e-4515-41c7-b6bc-daf3c3b6f2c3/content"
+            "https://api.repository.cam.ac.uk/server/api/core/bitstreams/cd15c83e-4515-41c7-b6bc-daf3c3b6f2c3/content",
+            "https://arxiv.org/pdf/2309.02374#page=10"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -833749,6 +834009,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+              "locator": "A difference lowers the height",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RECIPROCITY"
               ]
             }
           ],
@@ -835575,6 +835843,36 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-SHAPIRO-FIELD",
+          "title": "Field change for the Cassels–Tate pairing and applications to class groups",
+          "citation": "Adam Morgan and Alexander Smith, Research in Number Theory 10 (2024), article 61, arXiv:2206.13403, Theorem 4.5 and Example 4.6.",
+          "identifiers": {
+            "arxiv": "2206.13403",
+            "doi": "10.1007/s40993-024-00545-2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2206.13403",
+            "https://doi.org/10.1007/s40993-024-00545-2",
+            "https://arxiv.org/pdf/2206.13403#page=13"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read the Shapiro pairing identity (4.7) and the multiplication-by-n local conditions (4.8). The signed descent and integral character-table argument are separate.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+              "locator": "Integral change of field, identification of X",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
               ]
             }
           ]
@@ -1160172,6 +1160470,104 @@
               "title": "Opposite signs at several levels",
               "nodes": [
                 "ARITH-HECKE-INVERSE-RAISED-LISTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_pairing_cubes.py",
+          "sha256": "97790f3c6eea8843f7ba17747e91ecd9a0fca49726253523ee4fdd24e1a7d6a3",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-CUBE-TABLES",
+            "SRC-HECKE-PAIRING-GRAPH",
+            "SRC-HECKE-CT-CYCLE-CHECK",
+            "SRC-HECKE-PRIME-PAIRING"
+          ],
+          "gaps": [],
+          "explanation": "Replays the base point and first bits at 431, the second bit at 19417 and the two rational inputs over the quadratic field of discriminant 69765281. Tests all 32768 formal origin-zero tables for the fourth difference, the incidence calculation through eight directions and 15 integral Smith examples. No numerical sixteen-curve third descent or statistical sample.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PAIRING_CUBES.md",
+          "sha256": "f57db2b98485e4ae759fa30f96844f03580728eccafec03b15198d2dd6f6535d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-CUBE-RECIPROCITY",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "ARITH-HECKE-CUBE-PRIMARY",
+            "ARITH-HECKE-CUBE-FIELD-CHANGE",
+            "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-HECKE-MORGAN-SMITH-REFINEMENT",
+            "SRC-HECKE-CUBE-TABLES",
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "SRC-HECKE-SEL-OMITTED-COORDINATE",
+            "EXT-HECKE-UNIFORM-CHEBOTAREV",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "ARITH-HECKE-PRIME-PAIRING"
+          ],
+          "gaps": [],
+          "explanation": "Higher differences via full survival on Weil restrictions, omitted-prime estimates on proper subsets, rank-zero simultaneous prescriptions and integral multiquadratic descent.",
+          "statements": [
+            {
+              "locator": "Theorem (Higher reciprocity).",
+              "kind": "theorem",
+              "line": 82,
+              "title": "Theorem (Higher reciprocity).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-RECIPROCITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Uniform coefficients).",
+              "kind": "theorem",
+              "line": 202,
+              "title": "Theorem (Uniform coefficients).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-COEFFICIENTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Simultaneous prescription).",
+              "kind": "corollary",
+              "line": 445,
+              "title": "Corollary (Simultaneous prescription).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-PRIMARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Integral change of field).",
+              "kind": "theorem",
+              "line": 542,
+              "title": "Theorem (Integral change of field).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-FIELD-CHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A pair of order-eight classes).",
+              "kind": "corollary",
+              "line": 649,
+              "title": "Corollary (A pair of order-eight classes).",
+              "nodes": [
+                "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
               ],
               "mapping_kind": "exact-statement"
             }

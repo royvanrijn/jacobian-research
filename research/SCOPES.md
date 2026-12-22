@@ -101469,6 +101469,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument. Uses the stated Smith grid inputs and the restricted simultaneous test. The mixed moment and local comparison arguments have no external review.
 
+### ARITH-HECKE-CUBE-RECIPROCITY
+
+[Higher reciprocity on a cube of twists](arithmetic/HECKE_PAIRING_CUBES.md)
+
+**Exact scope:** On the first opposite 431 plane, when all subproducts of disjoint admissible blocks survive through height j, each d-fold difference for d<j is the height j-d pairing on a Weil restriction pulled back by coordinate sum. All (j+1)-st differences vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The written proof uses full survival and the extra excluded-place terms in the first variation. The checker verifies the formal fourth difference. No independent review.
+
+### ARITH-HECKE-CUBE-COEFFICIENTS
+
+[Universality of the surviving pairing coefficients](arithmetic/HECKE_PAIRING_CUBES.md)
+
+**Exact scope:** In product order on n blocks of s individually admissible primes, s at least j, conditional on full survival the nonconstant Boolean coefficients through degree j are jointly uniform. Four blocks of four give fourteen free third bits. At fixed smaller s the estimate for degrees at least ceil(j/s) is absolute before conditioning. With a moving base of at least j smallest admissible primes the full law includes the constant for any s.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal extension of the weighted box argument of P14. Finite tests of incidence and counting identities do not verify limiting distributions. No independent review.
+
+### ARITH-HECKE-CUBE-PRIMARY
+
+[Simultaneous exact primary groups on the nonempty twists](arithmetic/HECKE_PAIRING_CUBES.md)
+
+**Exact scope:** On full survival to n with 2<=n<=s one may prescribe any first failures from n through s times subset size. At n=s=4 one may also prescribe fourteen binary pairs of exponent eight and one of exponent sixteen on the fifteen rank-zero twists. All fifteen of exponent eight are impossible. On a translated cube with b>=n smallest primes in the base one may prescribe all heights from n through b+s|I|.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof from the joint law and Kummer theory. Existence without an explicit tuple of sixteen primes. No independent review.
+
+### ARITH-HECKE-CUBE-FIELD-CHANGE
+
+[Integral elementary divisors over multiquadratic fields](arithmetic/HECKE_PAIRING_CUBES.md)
+
+**Exact scope:** On the translated face of rank-zero twists with strictly inclusion-increasing first failures a_I and a_empty at least r, the field of degree 2^r has primary exponents a_I+2|I|-r twice each, dropping zeros. A positive proportion with r+1 smallest primes for the base and even one per direction yields exponents 1+3k with multiplicity twice binom(r,k). Both curve and field vary.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof via signed invariants, norm surjectivity and an integral presentation. Numerical Smith tests use synthetic unit blocks. No sample over a specific degree-eight field. No independent review.
+
+### ARITH-HECKE-CUBE-QUADRATIC-EIGHT
+
+[Two order-eight classes for one fixed curve over real quadratic fields](arithmetic/HECKE_PAIRING_CUBES.md)
+
+**Exact scope:** Fix the twist of the first opposite 431 curve by 19417. Over Q(sqrt(19417p)) for every admissible prime of first bit one it has rank zero and full two-primary Sha (Z/8)^2. The parameter primes have density 1/384 among all primes. At p=3593 the field discriminant is 69765281.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof uses the signed invariants and trace argument in (10) directly, without the higher distribution estimate. The rational descents and quadratic twist identity were checked internally. No independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

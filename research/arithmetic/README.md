@@ -2797,6 +2797,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Congruence products invisible to joint Selmer laws | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
 | A second trace layer from lifting pairings | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
 | Whole projected orders from two successive pairing stages | Internal result | proved | [Source](HECKE_SELMER_INVERSE.md) |
+| Higher reciprocity on a cube of twists | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
+| Universality of the surviving pairing coefficients | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
+| Simultaneous exact primary groups on the nonempty twists | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
+| Integral elementary divisors over multiquadratic fields | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
+| Two order-eight classes for one fixed curve over real quadratic fields | Internal result | proved | [Source](HECKE_PAIRING_CUBES.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
