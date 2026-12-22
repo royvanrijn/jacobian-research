@@ -11,7 +11,7 @@
   "source": "build.py",
   "pdf": "hecke-algebras-at-2.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "eea074fac92aaa6cd702d17516eb6604fd919357",
+  "mathematical_snapshot": "ef8543dddcc563da8e56b7d39215f4bc4b93370c",
   "papers": [
     "01-method",
     "02-level-raising",

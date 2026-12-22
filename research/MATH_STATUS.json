@@ -1157692,7 +1157692,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-at-2/computations.zip",
-          "sha256": "0b3038edaff73ceff3b590618defaed700c0db329d7331c61e15873903a255b3",
+          "sha256": "798783a215e33ddd6f635a762e42ce7e2b45a81746230fa5dc59a90df8a54c45",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1157702,7 +1157702,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-at-2/metadata.json",
-          "sha256": "fb23071c382ed7da4f4ec29fc5a686b6ba5865d7fe2b407642c96c9cd333d7a4",
+          "sha256": "b7d183bb2fb8ca7bf78425931cf6e11600ea0131328bd90f47efbc1dff601ef3",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
