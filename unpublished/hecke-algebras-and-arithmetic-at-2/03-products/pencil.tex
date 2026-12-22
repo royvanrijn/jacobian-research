@@ -266,11 +266,17 @@ of \(a\). These rows have binary rank \(24=\dim_{\F_2}J\)
 in \texttt{check\_17831\_symbols.py}, proving surjectivity.
 The ranks on \(J^2,Y^2J\) are both \(12\).
 
-The field trace identifies the binary dual with
-\(\operatorname{Hom}_k(J,k)\) as an \(A\)-module. Extend scalars
-and project to the same embedding on both sides. This gives
-\(V_+\twoheadrightarrow W_0\) of dimensions \(16\) and \(8\)
-over \(k\). The quotient extends degree by degree with the full
+Composition with \(\operatorname{Tr}_{k/\F_2}\) identifies
+\(\operatorname{Hom}_k(J,k)\) with the binary dual as an \(A\)-module.
+Indeed, for a nonzero functional choose \(a\in J\) on which it takes
+value one. Its trace there is one since \([k:\F_2]=3\), and the
+binary dimensions agree. The first-row map respects the action
+of \(t\), even though \(\ell\) itself is only binary linear.
+After extending scalars, the three idempotents of
+\(k\otimes_{\F_2}k\simeq\prod_{\iota:k\hookrightarrow k}k\)
+therefore split the surjection into three surjections.
+The summand for the chosen embedding gives
+\(V_+\twoheadrightarrow W_0\) of dimensions \(16\) and \(8\) over \(k\). The quotient extends degree by degree with the full
 graded action. In particular \(T_2\) acts by duality on \(J\).
 Discarding the even coefficients of a form would not define
 its \(T_2\)-image.

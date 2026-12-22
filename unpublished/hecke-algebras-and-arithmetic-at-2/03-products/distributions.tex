@@ -772,9 +772,12 @@ For Haar probability on \(\Gamma\), \(R=1+\operatorname{ord}_X c(g)\)
 satisfies \(\Pr(R\ge k)=2^{2-k}\) for \(k\ge2\).
 \end{lemma*}
 \begin{proof}
-On the subgroup \(c\in(X^m)\) the degree \(m\) bit is additive.
-Its kernel is the next subgroup, by \(g\equiv I\bmod X\).
-We exhibit every order \(m\). For odd \(m\) construct
+Put \(\Gamma_m=\{g\in\Gamma:c(g)\in(X^m)\}\) for \(m\ge1\).
+The identities \(c(g^{-1})=c(g)\) and
+\(c(gh)=c(g)h_{11}+g_{22}c(h)\) show that \(\Gamma_m\) is a
+subgroup. Both diagonal entries reduce to one modulo \(X\).
+Thus \([X^m]c\) is additive on \(\Gamma_m\) with kernel
+\(\Gamma_{m+1}\). We exhibit every order \(m\). For odd \(m\) construct
 \(g_m=I+X^m(I+n_0)+O(X^{m+1})\) and rotate the letters for a nonzero
 lower entry. Rotation is conjugation by a constant three-cycle.
 Start with \(S_1S_2\) and \((S_0S_1)^2(S_0S_2)^2\) for \(1,3\),
@@ -794,10 +797,12 @@ For order \(2d\) start with \(g_d\) for odd \(d\) and
 triangular and invertible. Cancel the odd bits of \(c\) between
 \(d\) and \(2d\) in order by rotations of \(g_j\).
 Still \(V=\Tr g=\det(g-I)\) has order \(2d\).
-By the word trace identity (Lemma~\xref{lem:wordparity}),
+By the matrix trace identity in the proof of Lemma~\xref{lem:wordparity},
 \(V,U\in\F_2[X^2]\) where \(Xc=V+\Tr(S_0g)=V+(1+X)U\).
 The cancelled odd bits give \(U\equiv V\bmod X^{2d+2}\), and the even part of \(c\)
 is \(U\). This gives order \(2d\), hence every index is two.
+Since \(\Gamma_1=\Gamma\), the event \(R\ge k\) is the subgroup
+\(\Gamma_{k-1}\) of index \(2^{k-2}\).
 \end{proof}
 
 The first two bits of \(c\) are the sum and product of the last

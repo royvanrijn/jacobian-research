@@ -14,12 +14,13 @@
   "source": "main.tex",
   "pdf": "volume-ii.pdf",
   "build": "python3 ../build.py --article II",
-  "abstract": "At level \\(431\\cdot41\\cdot61\\) three integral lattices in the\nsame rational Jacquet--Langlands packet have residual multiplicities\n\\(2,8,18\\). We compare the embedded modular dual, the Shimura\nJacobian and the optimal modular quotient. We determine component\ngroups, polarisation kernels and directed isogeny minima on this\npacket. Even two isogenies of minimum degree in the same direction\ncan have nonisomorphic kernels. The local calculation starts with\nconnected lines on four-torsion and detects the missing differential\nat \\(431\\) by the coefficient difference \\(a_2-a_1\\).",
+  "abstract": "At level \\(431\\cdot41\\cdot61\\) the embedded modular dual, the\nShimura Jacobian and the optimal modular quotient have residual\nmultiplicities \\(2,8,18\\), respectively, in the same rational\nJacquet--Langlands packet. We compute component groups, polarisation\nkernels and, in each direction, the minimum contribution of the\nchosen maximal ideal to \\(v_2(\\deg f)\\) for a rational Hecke-equivariant\nisogeny \\(f\\). Two minimisers in the same direction can have\nnonisomorphic local kernels. We also give a four-torsion criterion\nfor the Manin index. At \\(431\\) the missing differential is detected\nby \\(a_2-a_1\\) modulo two.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
+    "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
   "next_steps": [
     "Audit the integral transfer, the component corrections and the six directed minima separately.",
@@ -28,5 +29,5 @@
     "Review 23. Check both projectors and the semistable Manin index argument. See README.md#review.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
-  "dependencies": "Volume I, papers 1 and 2, supplies the local equations, the sign lattices and the scalar raising theorem."
+  "dependencies": "Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem."
 }

@@ -5,6 +5,7 @@ from importlib.util import module_from_spec, spec_from_file_location
 from io import StringIO
 import json
 from pathlib import Path
+from tempfile import TemporaryDirectory
 import unittest
 
 
@@ -16,6 +17,31 @@ spec.loader.exec_module(build)
 
 
 class HeckeOrderTests(unittest.TestCase):
+    def test_frozen_article_commands(self):
+        scope = build.SERIES["release_scope"]["frozen"]
+        self.assertEqual(scope, ["I.1", "I.2", "I.3", "II"])
+        self.assertEqual(build.PAPERS[:len(scope)], scope)
+        for folder, meta in build.ARTICLES[:len(scope)]:
+            with self.subTest(source=folder.name):
+                command = f"python3 ../build.py --article {meta['number']}"
+                self.assertEqual(meta["build"], command)
+                self.assertIn(command, (folder / "README.md").read_text())
+
+    def test_only_the_trailer_identifier_can_vary(self):
+        def pdf(body, tag):
+            pair = b"/ID [<" + tag * 32 + b"> <" + tag * 32 + b">]"
+            return (body + b"xref\ntrailer\n<<" + pair + b">>\nstartxref\n"
+                    + str(len(body)).encode() + b"\n%%EOF\n")
+
+        with TemporaryDirectory() as tmp:
+            old, new = Path(tmp) / "old.pdf", Path(tmp) / "new.pdf"
+            new.write_bytes(pdf(b"one", b"A"))
+            self.assertFalse(build.same_article(old, new))
+            old.write_bytes(pdf(b"one", b"B"))
+            self.assertTrue(build.same_article(old, new))
+            new.write_bytes(pdf(b"two", b"A"))
+            self.assertFalse(build.same_article(old, new))
+
     def test_manuscript_order(self):
         with redirect_stdout(StringIO()):
             build.check_order()

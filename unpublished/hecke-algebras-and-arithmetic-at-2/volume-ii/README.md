@@ -4,9 +4,9 @@
 
 Connected lines detect the Manin index at 431. At level 1077931 a common Hecke order acts on three lattices with residual multiplicities 2, 8 and 18.
 
-The example at 431 leads from a missing differential to the Manin index. Chapters 3–6 follow the same packet through three lattices and six directed isogeny problems.
+At 431 the missing differential is detected by a coefficient congruence. Chapters 3–6 follow the raised packet through three lattices. The six directed minima concern the contribution of the chosen maximal ideal to the degree valuation.
 
-Volume I, papers 1 and 2, supplies the local equations, the sign lattices and the scalar raising theorem.
+Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem.
 
 ## Contents
 
@@ -27,13 +27,25 @@ Volume I, papers 1 and 2, supplies the local equations, the sign lattices and th
 - [Three integral lattices in one Jacquet–Langlands packet](../../../research/arithmetic/HECKE_INTEGRAL_JL.md)
 - [Minimum Jacquet–Langlands isogenies at two](../../../research/arithmetic/HECKE_JL_MINIMA.md)
 
+Build this volume from this directory with `python3 ../build.py --article II`.
+
 ## Computations
 
 [Computational index](../computations-index.pdf) · [Replay package](../computations.zip) · [References](bibliography.tex)
 
 ## Review
 
+[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+### Findings on this edition
+
+For the projection argument, Česnavičius, Proposition 3.15 bounds the étale quotient length from above. Subtracting from the common rank gives the required lower bound on the rank modulo two. In P4, Abbes–Ullmo, Appendix A, pp. 280–285 supplies connected full faithfulness and the multiplicative comparison. The twisted connecting cocycle has two-torsion values, so multiplying by the cyclotomic sign preserves its class. Česnavičius, Corollary 3.12 applies to both Lie cokernels over \(\mathbb Q_2\). At levels divisible by two exactly once, Lemma 5.4 applies on the orbit. Recovering the marked quotient at 431 independently of the lattice calculation remains open. The two elliptic lines alone do not determine it.
+
+The 1319 replay returned splitting lengths 33 and 70 and primary ranks 2 and 8. The two component calculations give lengths 155 and 156. The polarisation has length 622. The six directed minima and the two distinct kernel lists for the arrow from the optimal quotient to the Shimura Jacobian agree with the computation. Each of the latter lists has weighted sum 151. The degree valuation on that summand is 302. These computations use the stated lattice identifications, whose general proofs still need review.
+
+### Proof checklist
 
 - [ ] **05. Audit the four-torsion criterion and recover the marked input at 431.**
   For the [four-torsion criterion](quotients.tex), check full faithfulness on connected finite flat groups and the dual Bockstein in [P4](P4.tex). Identify the marked quotient or dual inclusion used by the inertia test. Compute the [marked torsion at 431](../../../research/arithmetic/HECKE_PRIME_DEPTH.md#a-four-torsion-test-for-the-manin-index) from [halves](connected.tex) independently of the [integral lattice calculation](../01-method/integral-data.tex).

@@ -13,6 +13,12 @@ Four volumes by Roy van Rijn. Working edition for mathematical review.
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 95 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Higher Reciprocity and Tate–Shafarevich Groups](volume-iv/volume-iv.pdf) | 103 | How large can the exponent become if every rational group is fixed? |
 
+## Release scope
+
+**Volumes I and II are closed to new results for this edition.** The baseline is the four manuscript units at `101fcac3a`. Corrections to proofs, hypotheses, attributions, examples and exposition remain in scope. A gap may require a narrower statement. New results belong in the research notes and graph until a later edition.
+
+The one possible exception is the Bianchi comparison in [I.3, Appendices E–G](03-products/README.md#review). The existing relation counts and the conditional kernel statements remain distinct. Any proposed extension needs its own proof and evidence check before inclusion. No Bianchi extension is assumed here. Volumes III and IV remain open to development.
+
 ## Where the proofs live
 
 Volume I contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III or IV identifies a volume. The numbers P1–P14 identify supplementary proofs. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
@@ -24,8 +30,8 @@ Three distinctions matter when reading the first paper.
 - The [length-twelve proof](01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](02-level-raising/P1.tex) has different dyadic hypotheses.
 
 1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 97 pages
-2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 118 pages
-3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 121 pages
+2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 119 pages
+3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 120 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices E–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -39,7 +45,7 @@ The [arithmetic notes](../../research/arithmetic/) and [dependency graph](../../
 
 ## Build and update
 
-Use Python 3.12 with pypdf and pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
+Use Python 3.12 with pypdf (available in the repository virtual environment) and pdfLaTeX with the AMS packages, T1 fonts, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
 
 ~~~sh
 python3 build.py --changes
@@ -58,6 +64,8 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 The build checks labels and PDF destinations. The six manuscript units and the index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
+For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
+
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The six checklists below contain 34 checks for those entries. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 
 | Source | Review items |
@@ -69,6 +77,6 @@ The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. Th
 | [III · Selmer groups](volume-iii/README.md#review) | 06, 15, 16, 24, 25, 26 |
 | [IV · Higher reciprocity](volume-iv/README.md#review) | 20, 21 |
 
-Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
+A tick records an internal check of the specified step, with the finding beside it. Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
 
 Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.

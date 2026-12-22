@@ -368,6 +368,24 @@ def export_sources(out):
     source_zip.replace(ROOT / source_zip.name)
 
 
+def same_article(old, new):
+    """pdfTeX includes its temporary build directory in the trailer identifier."""
+    if not old.exists():
+        return False
+
+    def content(path):
+        data = path.read_bytes()
+        last = re.search(rb"startxref\s+(\d+)\s+%%EOF\s*\Z", data)
+        if not last:
+            return data
+        start = int(last[1])
+        # Only the matching ID pair in the final cross-reference section can vary.
+        trailer = re.sub(rb"/ID \[<([0-9A-F]{32})> <\1>\]", b"/ID []", data[start:], count=1)
+        return data[:start] + trailer
+
+    return content(old) == content(new)
+
+
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
     options = parser.add_mutually_exclusive_group()
@@ -404,10 +422,12 @@ def main():
             bind(entries, [first, *files[3:], idx], series)
             first.replace(ROOT / first.name)
             export_sources(out)
-            idx.replace(ROOT / INDEX["pdf"])
+            if not same_article(ROOT / INDEX["pdf"], idx):
+                idx.replace(ROOT / INDEX["pdf"])
             series.replace(ROOT / SERIES["pdf"])
         for src, (d, m) in zip(files, selected):
-            src.replace(d / m["pdf"])
+            if not same_article(d / m["pdf"], src):
+                src.replace(d / m["pdf"])
 
 
 if __name__ == "__main__":

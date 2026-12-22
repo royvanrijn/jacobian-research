@@ -27,12 +27,19 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
+[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+### Findings on this edition
+
+The transvection argument of Theorem C allows at most one scalar prime. The scalar-prime theorem in §7 uses both base inputs. The 431 sign calculations, the scalar raises and the four characters of the sextic example were replayed. The finite checks do not establish saturation in all mixed quotients. The central-restriction check is recorded in 31a below.
 
 ### Derived operations
 
-- [ ] **31a. Check central restriction and transfer on modular group cohomology.**
+- [x] **31a. Check central restriction and transfer on modular group cohomology.**
   In [P3.1](P3.tex), follow the double-coset operator through pullback, cup product and transfer. Verify compatibility with restriction to the central involution and the change to the effective group.
+  **Internal check.** For a stabiliser \(H\) containing the centre \(\Delta\), the inverse image under multiplication is \(H\times\Delta\). The projection formula leaves the central factor unchanged. At \(q\equiv3\bmod4\) the quadratic character splits off \(\Delta\), and the effective group has no even stabilisers. This gives injectivity on the \(T_q\)-invertible part. Cup powers on that same coset give surjectivity. Venkatesh's local coefficient assumption excludes residue characteristic two, so the proof supplies the injective-resolution argument at two.
 - [ ] **13. Check the integral cup product and the precision of the labels.**
   In [P3.2](P3.tex), verify the coefficient maps and saturation of the eigenlattice before reduction. Check the normal closure in the coinvariants and the precision threshold for degree-one labels local at \(q\). Distinguish a local Bockstein from a direct degree-two label.
 - [ ] **12. Verify the first homotopy bounds and the determinant splitting.**
@@ -68,4 +75,4 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 - [ ] **22. Check the common quotient and the two congruence depths.**
   In [the two-depth theorem](newforms.tex), fix both signs, retain both torsion summands before evaluation and check the cotangent lengths, trace derivation and half-integral valuation on the quadratic embeddings at elliptic depth two. At [13361](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) compare the old and raised calculations separately. Both signs agree at 2 and 3 modulo 64, while at 19 the values are 35 versus 3. Check joint Chebotarev after fixing ray classes. A single orbit on each entire sign space remains open.
 
-Build from this directory with `python3 ../build.py --article II` or compile `level-raising.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../build.py --article I.2` or compile `level-raising.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

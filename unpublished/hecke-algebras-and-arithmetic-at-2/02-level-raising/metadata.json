@@ -14,16 +14,16 @@
   "source": "main.tex",
   "pdf": "level-raising.pdf",
   "build": "python3 ../build.py --article I.2",
-  "abstract": "We impose simultaneous old and new conditions in integral Hecke\norders at two. Under a parameter hypothesis at the base, the\ntype of a mixed quotient is \\(3^{1+s}\\), where \\(s\\) counts scalar\nprimes at which newness is imposed. For a fixed icosahedral\nrepresentation, selected transvection raises give \\(4+2t\\)\ngenerators and multiplicity two. At a single prime, four\nunramified characters of a sextic field certify at least six\ngenerators with multiplicity two. We also give local obstructions\nand a norm test for the class group descent correction.",
+  "abstract": "We determine how old and new conditions interact in integral\nweight-two Hecke orders at two. At transvection primes the two\nconditions give exact pairs under the hypotheses of Theorem C.\nFor minimal systems trivial at two, assume integral comparison and\na parameter presentation at the base level. The mixed quotient then\nhas type \\(3^{1+s}\\), where \\(s\\) counts scalar primes at which\nnewness is imposed. For a fixed icosahedral representation, \\(t\\)\nsuitably chosen transvection primes give \\(4+2t\\) generators with\nmultiplicity two. At one prime level, four quadratic characters of\na sextic field certify at least six generators with multiplicity two.\nWe also give local obstructions and a norm test for the class group\ndescent correction.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
+    "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
   "next_steps": [
     "Audit saturation for mixed quotients, the four independent characters in the sextic example and the image hypotheses in the descent tests.",
-    "Review 31a. Check central restriction and transfer on modular group cohomology. See README.md#review.",
     "Review 13. Check the integral cup product and the precision of the labels. See README.md#review.",
     "Review 12. Verify the first homotopy bounds and the determinant splitting. See README.md#review.",
     "Review 01a. Check the tame obstruction and the two loop rings. See README.md#review.",

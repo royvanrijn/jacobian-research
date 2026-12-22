@@ -131,8 +131,10 @@ Put \(G={\rm GL}_2(\mathbb A_f)\), \(U=K_0(N)\), and
              \mathcal H^*=\operatorname{Ext}^*_{G,\mathrm{sm}}(P,P)
 \]
 in smooth \(k\)-representations, with all finite places included.
-We use the Ext construction of Venkatesh
-\cite[\S\S2.2--2.5]{VenDH}. The remark after (23) there
+We use the Ext definition of Venkatesh
+\cite[\S\S2.2--2.5]{VenDH}. His local construction takes the residue
+cardinality to be invertible in the coefficient ring. At the place
+\(2\) we must justify the action separately. The remark after (23) there
 already gives multiplicative restriction to a subgroup fixing
 \(G/U\) pointwise. Our question is whether this restriction
 accounts for the \emph{entire image} after localisation.
@@ -194,9 +196,9 @@ preserves injectives. Evaluation at the base coset gives
 \]
 Indeed continuous cochains on the compact group have finite
 image, so one can decompose into finite orbits and apply
-Shapiro. On \(\Lambda\) the action of such a label is pullback,
-cup with the restricted class, then transfer, as in
-\cite[Lemma 2.11]{VenDH}. To see this with stabilisers, restrict
+Shapiro. On \(\Lambda\) we obtain the pullback, cup product and
+transfer formula of \cite[Lemma 2.11]{VenDH} by the following direct
+argument, valid also at two. Restrict
 the orbit to \(\Gamma\). For each \(\Gamma\)-orbit choose a
 representative \(aU\) with \(a\in\Lambda\). Evaluating an
 extension at that coset restricts its label, after conjugation,
@@ -253,9 +255,12 @@ the one-periodic resolution with differential \(1+(-I)\).
 These coefficients commute with restriction, conjugation
 fixing \(\Delta\), and transfer. For transfer, the inverse image of a subgroup
 \(H\) containing \(\Delta\) is \(H\times\Delta\), with
-coset representatives \((a,1)\). Thus pulling back the
-transfer gives the transfer on the first factor. In particular \(p_n\) commutes with ordinary
-Hecke operators. On the subspace where \(T_q\) is invertible
+coset representatives \((a,1)\). The resulting square of coset
+sets is a pullback, so restriction along multiplication carries
+transfer from \(H\) to transfer from \(H\times\Delta\). On a
+K\"unneth tensor \(b\otimes z^j\) this last map is
+\(\operatorname{cor}_H^\Gamma(b)\otimes z^j\) by the projection
+formula. In particular \(p_n\) commutes with ordinary Hecke operators. On the subspace where \(T_q\) is invertible
 we have \(x|_\Delta=0\), by the degree \(q+1\) on this
 coefficient.
 

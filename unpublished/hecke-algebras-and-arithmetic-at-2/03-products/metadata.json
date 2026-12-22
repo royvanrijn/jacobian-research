@@ -14,12 +14,13 @@
   "source": "main.tex",
   "pdf": "products.pdf",
   "build": "python3 ../build.py --article I.3",
-  "abstract": "A splitting field and the dimensions of the radical layers can\neach miss information about multiplication in a weight-two\nHecke algebra modulo two. We distinguish two characters at\n\\(354871\\) and two algebras with equal Hilbert functions at\n\\(4481,11321\\). Above \\(431\\), the least field for a cubic product\nhas relative degree \\(2^{t(t+1)/2}\\) over the prescribed first\nreadings. At \\(4799\\) an ordinary mark detects a cubic square\nmissed by good odd traces. We also determine a loss in the real\naction. Over \\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the selected\nintegral Hecke image at \\(431\\) needs one more relation than\nthe minimal marked Galois problem allows.",
+  "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. We also compare two actions at the real place. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe selected integral Hecke images at \\(431\\) exceed the respective\nGalois upper bounds by one. The finer description of the kernel at\ndiscriminant \\(-31\\) assumes a marked representation.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
+    "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
+    "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
   "next_steps": [
     "Check the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in Appendix G.",
@@ -27,8 +28,6 @@
     "Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation.",
     "Review 29. Audit both bounds in dihedral reconstruction and the ordering of places. See README.md#review.",
     "Review 10. Verify the minimal dihedral comparison and the three-class test. See README.md#review.",
-    "Review 19b. Check every index-two step in the depth law for random words. See README.md#review.",
-    "Review 31b. Verify the degree-one operation at 17831. See README.md#review.",
     "Review 01b. Audit geometric detection without imposing the real sign twice. See README.md#review.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],

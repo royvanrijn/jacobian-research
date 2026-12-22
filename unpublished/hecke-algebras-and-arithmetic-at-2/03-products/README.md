@@ -29,16 +29,26 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
+[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+### Findings on this edition
+
+At 354871 the two polynomial rows refer to dimensions over the residue field of order 16. The order-17 field calculation and the separate ranks were checked. At 17831 the modular-symbol calculation starts with the ambient plus lattice and recovers the binary quotient ranks used in 31b. The individual checks below apply only to their indicated arguments. For Appendix F the two symbol runs gave 15 relations in relative embedding dimension 6 at precision 7 and 16 in dimension 7 at precision 8. The marked quotient runs gave lengths 17 and 24. In Appendix G the marked representation remains a hypothesis for the kernel conclusions.
+
+### Proof checklist
 
 - [ ] **29. Audit both bounds in dihedral reconstruction and the ordering of places.**
   Verify [the lower and upper bounds](dihedral.tex), including the coefficient algebra supplied by [weight lowering](../01-method/fricke.tex) and scalar descent over the entire algebra. Check the same ordering of places throughout [Appendix A](field-certificate.tex). At 354871 the field calculation covers 952 elements per orbit and the polygon test uses four inert primes. The symbol calculation verifies Hilbert functions. Identifying the marked kernel requires a separate argument.
 - [ ] **10. Verify the minimal dihedral comparison and the three-class test.**
   In [P9](P9.tex), descend Fricke cohomology one genus variable at a time. Show that the genus norm times the unit survives in the negative integral Fricke image. Check both universal row relations, parity of the coefficient cocycle in a rotation basis, the Nakayama step for dyadic minors and all four kernel equations in the three-class test. Keep the four symbol bounds separate from integral equality. Check where nonsplit rotations force the correction to vanish. The proof leaves open additional unramified plane classes and the case where the ramified classes fail to generate the group.
-- [ ] **19b. Check every index-two step in the depth law for random words.**
+- [x] **19b. Check every index-two step in the depth law for random words.**
   In [the random-word lemma](distributions.tex), verify additivity of the next bit, construct every odd and even order and check the cancellations after rotation. Separate the Haar law from the heuristic for primes.
-- [ ] **31b. Verify the degree-one operation at 17831.**
+  **Internal check.** The lower entry is additive at its first possible degree because both diagonal entries are one modulo \(X\). Rotation of the commutator gives every odd order. For order \(2d\), cancelling the intervening odd bits preserves the invertible leading matrix of \(g-I\) at degree \(d\). Its determinant fixes the order of the trace at \(2d\). The even-word identity then forces the lower entry to have that order. Thus every index is two, including the first. The resulting law is for Haar measure only.
+- [x] **31b. Verify the degree-one operation at 17831.**
   Trace the passage from the binary quotient to the coefficient field in [Appendix B](pencil.tex), using [central restriction](../02-level-raising/P3.tex). Check how the marking passes to the quotient.
+  **Internal check.** The first-row map is linear for the dual action. The 17831 replay gives binary dimension 48 and row ranks 24, 12 and 12 on \(J,J^2,Y^2J\). The trace pairing over \(\mathbb F_8\) and projection to a common embedding give the surjection from dimension 16 to 8. Since \(Q(T_3)^3=0\) and \(Q\mid X^7+1\), one has \(T_3^{28}=1\). This yields the rank-four boundary on the quotient. The argument uses the dual action of \(T_2\), which discarding even coefficients alone would lose.
 - [ ] **01b. Audit geometric detection without imposing the real sign twice.**
   The [real restriction theorem](real-restriction.tex) now gives a comparison on formal sums of lifts. Check the hypotheses on the full order and the level prime, the two actions and the first kernel in degree three at 431. Distinguish this comparison from an identification with the usual derived Hecke algebra.
 
@@ -49,4 +59,4 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 - Verify the field and symbol certificates separately, including precision over the split field. Independently confirm the original encoding and modular origin of the 153 stored multiplication tables.
 - Check the two relation counts, nonprincipal cusp incidences and stabilisers in [Appendix F](bianchi-relations.tex). Verify the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in [Appendix G](bianchi-marks.tex).
 
-Build from this directory with `python3 ../build.py --article III` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../build.py --article I.3` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.

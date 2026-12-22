@@ -14,9 +14,11 @@ residual representation in the maximal-ideal torsion gives
 The transfer in Section~\ref{sec:jl-transfer} keeps the order
 and changes the Tate lattice. The component groups in
 Section~\ref{sec:components} measure the change in polarisation.
-Direction matters even for the least possible degree. The
-minimum two-adic valuation is \(302\) from \(O\) to \(H\)
-and \(798\) on the reverse arrow (Theorem~\ref{th:minima}).
+For a rational Hecke-equivariant isogeny, minimise the contribution
+of this maximal ideal to the two-adic valuation of the degree.
+The minimum is \(302\) from \(O\) to \(H\) and \(798\) in the reverse
+direction (Theorem~\ref{th:minima}). The other maximal ideals
+make separate contributions.
 
 \paragraph{An integral question about a quotient.}
 Let \(\pi:J_0(M)\to A_g\) be the optimal quotient for a weight-two
@@ -94,8 +96,8 @@ This retains a two-torsion point precisely when it has a half on
 which inertia acts by the specified sign. Theorem~\ref{th:maninfour} gives,
 for \(4\nmid M\) and \(J=J_0(M)\),
 \[
- v_2 I(g)=\dim_{\F_2}D(A_g)/\pi D(J)
-         =\dim_{\F_2}(B[2]\cap D(J))/D(B).
+ v_2 I(g)=\dim_{\F_2}\frac{D(A_g)}{\pi D(J)}
+         =\dim_{\F_2}\frac{B[2]\cap D(J)}{D(B)}.
 \]
 Thus a point of the kernel may acquire the required half in the
 Jacobian even though no such half exists in the kernel. At squarefree
@@ -151,8 +153,8 @@ respectively. Section~\ref{sec:polarisation} computes the
 polarisation kernel on the indicated local block from smaller
 levels. Its binary dimension is \(192\), its length \(622\).
 
-\paragraph{The four-torsion criterion.}
-Theorem~\ref{th:manintwists} concerns the twists at \(431q^2\).
+\paragraph{Where to find the proofs.}
+Theorem~\ref{th:manintwists} treats twists at \(431\prod_{q\in Q}q^2\).
 Theorem~\ref{th:semimanin} instead varies the bad primes in a
 semistable family. The projection in Section~\ref{sec:manintwists}
 uses the full integral Hecke order. Its computation at \(431\)

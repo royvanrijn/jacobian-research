@@ -65,5 +65,16 @@
         "volume-iv"
       ]
     }
-  ]
+  ],
+  "release_scope": {
+    "baseline": "101fcac3a82c9fc3a3be0286818b138a4f654434",
+    "frozen": [
+      "I.1",
+      "I.2",
+      "I.3",
+      "II"
+    ],
+    "possible_extension": "I.3, Appendices E–G, Bianchi comparison only. Inclusion remains undecided.",
+    "policy": "Correct and review the existing results. Keep additional research in the notes and graph for a later edition."
+  }
 }

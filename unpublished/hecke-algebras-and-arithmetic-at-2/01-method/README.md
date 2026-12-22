@@ -8,7 +8,7 @@ The integral comparison at 431 leads to a prime-level normal form. Paired weight
 
 The sign and Galois arguments lead to Theorem A. Section 3 gives the real cubic examples. The prime normal form and the defect are in Section 5. Appendices A and B provide the integral calculation at 431 and the modular-symbol certificates. Section 6 treats the missing tame equation and the paired forms giving the length-twelve comparison.
 
-I is independent of the other articles. The supplementary sections cover P2 and P7. See the [guide to the proofs](../README.md#where-the-proofs-live).
+Paper 1 is independent of the other articles. The supplementary sections cover P2 and P7. See the [guide to the proofs](../README.md#where-the-proofs-live).
 
 Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
 
@@ -42,12 +42,22 @@ done
 
 ## Review
 
+[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+
+### Findings on this edition
+
+The two division polynomials and the dyadic roots in the introduction give connected indices 1 and 2, also recovered on halves by the 431 line check. In B.1 the shallow ideal leaves the ordinary class in the quotient. Killing the full maximal ideal removes it. The resulting eigenspace dimensions are two and one respectively. The two universal top relations are unchanged on replacing the parameter by \(wP+uQ\) because \(u^2=uw^{r-1}=w^r=0\). The flat continuation and integral sign projection in item 30 still require review.
+
+The field replay at 10487 gives the cubic and quartic readings for both orderings. The length-twelve replay gives graded dimensions \(1,4,4,3\) and distinct graded and filtered square ranks. Neither calculation certifies the general lifting argument.
+
+### Proof checklist
 
 - [ ] **14. Check trace descent and the inertia test at odd primes.**
   In [P7](P7.tex), verify the tame projector, ordinary quotient, weight-\(p\) trace descent and socle bound, then the determinant test. Check the orientation of local reciprocity in the principal idèle calculations at 1031 and 8699. Reproduce the three plus-symbol cuts and the correction at 8699. The integral comparison there remains open. The Kilford–Wiese dimensions serve only as comparisons.
-- [ ] **19a. Verify the reflection coordinates and the order-eight quotient.**
-  Reconstruct the quotient and the commutator in [the field calculation for both depths](prime-level.tex). The twelve Hilbert symbols test the depth-four criterion only. Check the quartic cochain separately at 10487.
+- [x] **19a. Verify the reflection coordinates and the order-eight quotient.**
+  In [the field calculation for both depths](prime-level.tex), changing the sign of \(i\) alone or changing both \(i\) and \(\sqrt\eta\) gives the two reflections. Their commutator negates the last radical. The coordinates are \(\chi_\eta,\chi_{-\eta}\), so the central bit of the even word is \(p_{10}+p_{20}\). For a relator, rotation makes the three pair counts equal and the quadratic matrix term makes their sum zero. This permits the second quotient, killing \(\tau_0\) and reading \(p_{12}\). The twelve Hilbert symbols agree with the first decision. Separately, expanding the slope law gives the fourth coboundary \(d_g(d_h+c_h)\). At 10487 both orderings give corrected cubic bit zero and quartic bit one. The field replay verifies the norm, the two corrections and even valuations at all six places.
 - [ ] **30. Check the prime-level presentation, flat lift and integral sign projection.**
   In [B.1, the contact-order theorem and B.2](prime-level.tex), derive both universal top relations, construct the extra flat lift and verify the projection before reduction. Check the signed and unsigned lifts separately. Distinguish the lower-entry tests on selected fields in [P2](P2.tex) from the general lifting argument.
 
@@ -55,4 +65,4 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 Check [integral comparison](comparison.tex) without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant. At norm 40289 distinguish the Fricke shift on the selected quaternionic module modulo two (rank two) from multiplication on the regular special fibre (rank one).
 
-Build from this directory with `python3 ../build.py --article I` or compile `reconstruction.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../build.py --article I.1` or compile `reconstruction.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
