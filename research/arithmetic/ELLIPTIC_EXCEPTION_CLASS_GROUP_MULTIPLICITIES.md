@@ -329,20 +329,23 @@ realization or a substitute for a Poitou--Tate calculation.
 Outside the finite exceptional set, the exact nonzero-Sha prime set
 is `{p:c_p>=3}`. The primes with a deep formal image and zero
 `Sha[p]` are exactly `{p:c_p=2}`. The two-copy set in EWC3 is
-the disjoint union of these two multiplicity ranges. Its density-zero
-condition still requires control of both rational simultaneous
-Wieferich primes and the Sha contribution, as proved in EOI2.
-No density estimate for either multiplicity range is obtained here.
+the disjoint union of these two multiplicity ranges.
 
-The parity result does not prove that `Sha` is finite, that its
-odd-primary divisible coranks vanish, or that infinitely many primes
-satisfy `e_p=1`. It also does not decide the branch-offset condition
-needed for fatal primes, any conditional correlation estimate, or
-the all-primes Hasse measure. The distinction between fixed-prime
-module structure and varying-prime density remains essential.
+**Corollary ESM4 (eventual two-copy bound).**
+For all sufficiently large primes, \(c_p=1+\mathbf1_{\{e_p>1\}}\).
+Indeed [OpenAI, Theorem 1.1](sources/openai-sha-finiteness-2026-12-19.pdf)
+gives finiteness for this fixed curve. Only primes dividing the order
+of that one finite group can have nonzero Sha at \(p\). Outside those
+primes and the ESM3 exceptions, (3.3) gives the formula.
+
+Thus third-copy primes form a finite set. Second-copy density zero
+is equivalent to density zero for the simultaneous Wieferich primes
+alone. No effective last exceptional prime, offset estimate or density
+for the deep images follows. The proof of ESM3 itself needs no
+finiteness theorem.
 
 All new cohomological and group-theoretic steps are the written
 arguments above. The p-parity theorem and Cassels--Tate duality
-are primary imports with exact locators. No new artificial finite
+are primary imports with exact locators. ESM4 adds the December finiteness preprint. No new artificial finite
 checker, formal verification, external review or analytic-rank
 computation is claimed.

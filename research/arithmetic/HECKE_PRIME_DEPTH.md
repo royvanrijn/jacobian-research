@@ -1723,7 +1723,10 @@ Hence each binary diagonal pair on this event has limiting mass
 \(\pi_0/3\), and agreement has lower limiting probability at least
 \(\pi_0=0.62913\ldots\). The product of the marginals gives at most
 \(1/3+o(1)\). Even fair sign sampling contradicts independence
-conditional on \(b_Q=0\). Corank one does not identify Mordell–Weil rank.
+conditional on \(b_Q=0\). By [finiteness](HECKE_BSD.md#negative-signs-in-conductor-order)
+the two strata \(b_Q=0,1\) both force coefficient and analytic rank one on the
+negative sign, using a split nonvanishing companion for the analytic
+statement. This gives lower limiting mass at least \(3\pi_0/2\).
 On the positive sign, a set of limiting mass \(\pi_0\) satisfies the
 [rank-zero and primary group formula](#rank-zero-at-squarefree-levels).
 Indeed avoiding eligible primes costs \(O((\log X)^{-1/4})\) in relative
@@ -2007,15 +2010,15 @@ density exactly when the two \(B_i\) have the same number of
 generators. The congruence modulo four forces that restriction.
 The first difference modulo eight separates the chains.
 
-**Rank-one boundary.** On the negative sign outside a density-zero
-set, coefficient rank one is equivalent to finiteness of the
-\(\lambda\)-primary Tate–Shafarevich group. Corank one also allows
-rank zero and one divisible copy of \(\mathbb Q_2/\mathbb Z_2\).
-The [elliptic converse](sources/openai-goldfeld-two-converse-2026-10-07.pdf#page=1)
-does not supply a result for these factors. Positive density of
-coefficient rank one remains open here, as does a corresponding
-argument for an icosahedral residual image. The primary result
-neither bounds the number of twist primes nor proves full finiteness.
+**Rank-one boundary.** The [rank transfer](HECKE_BSD.md)
+uses finiteness over number fields to give \(r_d=s_d\) on every
+twist. Conditional on the negative sign, coefficient rank one has
+density one. An auxiliary split ordinary place also gives the
+individual analytic order when either order or rank is at most one.
+The joint primary law now concerns actual groups on all four sign
+families. The degree-one twist argument does not bound the number
+of twisting primes or give the analogous distribution for an
+icosahedral residual image.
 
 ## Rank zero after bounded extra ramification
 
@@ -2630,8 +2633,9 @@ gives the following table.
 In the last two rows \(X\) is the entire primary group. The unequal
 residues 1 and 5 force \(d=e\) since the first Frobenius matrix would
 otherwise move the connected line. This gives both finite ranks at a set
-of added primes of density \(1/8\). There is no Mordell–Weil rank assertion
-on the negative sign.
+of added primes of density \(1/8\). On the negative sign
+[finiteness](HECKE_BSD.md) gives coefficient rank one and trivial
+primary group, so \(X\) is the entire primary group in every row.
 
 The normalized generator \(x\) has exceptional index \(i\). The
 class \(x\operatorname{Nm}(x)\) gives the global line \(P_i\).

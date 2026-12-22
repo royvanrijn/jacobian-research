@@ -2813,7 +2813,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An octic spin for an individual prime twist | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Conditional fair second bits on each fixed Frobenius stratum | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
 | A ternary coefficient for the 431 prime-twist central ratios | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
-| Vanishing coefficients and indefinite survival at 431 | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Seven rank-two prime twists of the 431 curve | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | Conditional higher filtration from one fixed theta coefficient | Internal result | conditional | [Source](HECKE_PRIME_SPIN.md) |
 | Directed spin on the surviving Selmer subspaces | Internal result | proved | [Source](HECKE_PRIME_SHORTER.md) |
 | One fewer moving prime for marked lifts in successive limits | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
@@ -2822,8 +2822,16 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Third pairings modulo simultaneous reversal | Internal result | conditional | [Source](HECKE_PRIME_SHORTER.md) |
 | Six directed Jacquet–Langlands minima on the 431 packet | Internal result | proved | [Source](HECKE_JL_MINIMA.md) |
 | Branch valuation formula and growth of minimum isogeny degrees | Internal result | proved | [Source](HECKE_JL_MINIMA.md) |
+| Individual low analytic orders and coefficient ranks of twists | Internal result | proved | [Source](HECKE_BSD.md) |
+| Simultaneous rank-one twists with two prescribed torsor periods | Internal result | proved | [Source](HECKE_BSD.md) |
+| Probability that rational Kummer lines coincide | Internal result | proved | [Source](HECKE_BSD.md) |
+| Coefficient and analytic rank one on at least 3 pi_0/2 of negative-sign levels above 431 | Internal result | proved | [Source](HECKE_BSD.md) |
+| A terminating two-branch test on the squarefree Selmer plane | Internal result | proved | [Source](HECKE_BSD.md) |
+| Eventually at most two quotient copies in the fixed elliptic division fields | Internal result | proved | [Source](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) |
+| The negative row of the split raise has coefficient rank one | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
+| Joint density of small analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
 
-**Computed obligations:** 233 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3055,7 +3063,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Complete Campaign D in the remaining0<theta<=5/6 range: prove sharp four-form energy or equivalently full-count power-window variance; the wide-power range is proved.](BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md) — GAP-ARITH-FROBENIAN-BINARY-MAIN-TERM
 - **mathematical / open:** [Remove exceptional targets to prove the uniform FBS-U lower bound; a complete pointwise asymptotic need not be required.](BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md) — GAP-ARITH-FROBENIAN-BINARY-EXCEPTION-REMOVAL
 - **verification / open:** [The original 1993 comparison is complete. Audit later removal of its growing-shift hypothesis, possible balanced adaptations, and priority/ranges beyond the stated density-one and variance results.](BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md) — GAP-ARITH-FROBENIAN-BINARY-PRIORITY
-- **mathematical / open:** [Determine whether second-copy primes have density zero, or prove sufficient depth-density control. Outside a fixed finite set, EOI2 identifies the second-copy set as deep-image primes union nonzero-Sha primes. ESM3 identifies nonzero-Sha primes exactly by c_p>=3, and deep primes with zeroSha by c_p=2; t_p=2 floor((c_p-1)/2) without Sha finiteness. No density estimate for either multiplicity range is proved. One copy is already forced, so ordinaryp-regularity cannot supply the missing input.](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) — GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY
+- **mathematical / open:** [Determine whether second-copy primes have density zero for the fixed elliptic division fields. By ESM4 third-copy primes form a finite set. Second-copy primes agree up to finitely many exceptions with deep simultaneous Wieferich primes.](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) — GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY
 - **mathematical / open:** [Prove a sufficient actual fixed-prefix relative covariance, uniform integrability or Fourier-tail estimate for weighted hazards or pole returns. EFC1-EFC4 control every fixed mode and give an equivalent-Haar weak limit only after projecting away exceptional primary coordinates. They do not control finite-time energy in growing character orders. EPS2 has Haar weak limit without recurrence. The arithmetic large common-quotient tail and its relation to actual hazard recurrence remain open.](ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md) — GAP-ARITH-ELLIPTIC-CONDITIONAL-HAZARD-VARIANCE
 - **mathematical / open:** [Establish centered full-count variance in the remaining0<theta<=5/6 range, preserving its exact arithmetic model.](PRESCRIBED_PRIME_BINARY_VARIANCE.md) — GOAL-ARITH-FBS-POWER-CENTERED-VARIANCE
 - **mathematical / open:** [Prove the sharp four-form upper energy in the remaining0<theta<=5/6 range; theta>5/6 including.99 is proved.](PRESCRIBED_PRIME_BINARY_VARIANCE.md) — GAP-ARITH-FBS-SHARP-FOUR-FORM-ENERGY
@@ -3183,7 +3191,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Does the mod 2 Hecke factor at squarefree level N carry, for every d | N, a derivation acting on T_p as multiplication by [chi_d(p) = -1]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL
 - **mathematical / open:** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH
 - **mathematical / open:** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](HECKE_DEFORMATION_COMPARISON.md) — GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING
-- **mathematical / open:** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-TWIST-RANK-ONE
 - **mathematical / open:** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](HECKE_BIANCHI_COMPARISON.md) — GAP-ARITH-HECKE-BIANCHI-COMPARISON
 - **mathematical / open:** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](HECKE_PRIME_DEPTH.md) — GAP-ARITH-HECKE-MANIN-EIGHT
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS

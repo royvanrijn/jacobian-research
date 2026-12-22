@@ -104,9 +104,8 @@ for the pair \((Y_+,Y_-)\) are
 Indeed \(n_+=0\) forces \(n_-=1\), and \(p_1(1)=2C\).
 When \(n_+=2\), the negative starting dimension is one with
 probability \(3/4\) and three with probability \(1/4\).
-The negative-sign calculation leaves open whether the missing
-corank comes from rational points or divisible Tate–Shafarevich
-classes.
+By [finiteness](HECKE_BSD.md) all the corank comes from rational
+points. The quotient calculation here does not require that input.
 
 There are three steps. Identify the two first spaces using the
 congruence modulo four and the one exceptional local condition.
@@ -1144,6 +1143,6 @@ restricted test (7). The latter is a proof adaptation of Smith I,
 not an assertion that the direct sum satisfies its full readiness
 hypothesis. The numerical check at 5603 concerns the eigenvalue
 input. No empirical sampling of the joint distribution enters the
-proof. On a negative sign, almost surely the coefficient rank and
-the divisible primary corank sum to one. The joint law of the
-finite quotients does not separate these alternatives.
+proof. The [application to rational lines](HECKE_BSD.md)
+uses the uniform marked transitions proved here, together with
+finiteness, to compare reductions of Mordell–Weil classes.

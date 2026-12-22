@@ -1,0 +1,239 @@
+# What finiteness changes in the Selmer results
+
+The decisive input for the factors of dimensions 108 and 87 is
+**finiteness over number fields**. Rank BSD for elliptic curves alone
+would leave both factors out of reach. The distinction matters a second
+time when passing to an auxiliary imaginary quadratic field.
+
+## External inputs and their scope
+
+* OpenAI, [Finiteness of Tate–Shafarevich groups of abelian varieties
+  over number fields](sources/openai-sha-finiteness-2026-12-19.pdf),
+  Theorem 1.1 and Corollary 1.10. These give finiteness for every
+  abelian variety over a number field and an algebraic Brauer witness
+  with prescribed evaluation sum for a locally soluble torsor of
+  known period.
+* OpenAI, [On the Birch and Swinnerton-Dyer Conjecture for elliptic
+  curves over Q](sources/openai-elliptic-bsd-rank-2026-12-19.pdf),
+  Theorem 1.1. This gives rank equality for elliptic curves over
+  the rationals. No leading coefficient is imported.
+* N. Sweeting, [Kolyvagin's conjecture, bipartite Euler systems, and
+  higher congruences of modular forms](sources/sweeting-kolyvagin-conj-2026-06.pdf#page=71),
+  (75), Theorem 8.1.1, §8.1.2 and Corollary 8.1.3. We use the split
+  ordinary case at an odd auxiliary prime. This uses a patched input.
+  It is independent of the proposed dyadic interpolation estimates.
+* K. Ono and C. Skinner, [Non-vanishing of quadratic twists of modular
+  L-functions](sources/ono-skinner-nonvanishing-1998.pdf#page=3),
+  Corollary 3 and the definition on p. 2 of the author version. This
+  allows prescribed signs of the quadratic character at a finite list
+  of primes, with both signs of discriminant initially allowed.
+
+The two December preprints are pinned at
+[openai/math, 25d68c07](https://github.com/openai/math/tree/25d68c071b4859f800ddbe07a3d51f37830104d2/preprints).
+[Andrew Sutherland's checks](https://math.mit.edu/~drew/openai-bsd/)
+concern the exported formal statements. We have checked the statements
+and their application here, without independently replaying the proofs
+or formalising the deductions below.
+
+## Passing from Selmer to rational and analytic ranks
+
+**Theorem (Ranks of individual twists).**
+In the
+[degree-one twist law](HECKE_PRIME_DEPTH.md#quadratic-twists-at-a-degree-one-place)
+let \(s_d\) denote the dyadic Selmer corank, \(r_d\) the rank divided by
+the degree of the coefficient field \(L\), and \(\nu_d\) the central
+order of the primitive twisted newform at any embedding. For every
+fundamental discriminant \(d\), including 1,
+\[
+ r_d=s_d,\qquad
+ \min(\nu_d,s_d)\le1\ \Longrightarrow\
+ \nu_d=r_d=(1-w_d)/2 .
+\]
+Thus coefficient rank and individual analytic order are each zero
+and one with densities one half and one half. Only the coefficient
+rank mean follows here.
+
+**Proof.** The exact hypotheses are weight two, trivial character,
+odd squarefree level \(M\), \(L_\lambda=\mathbb Q_2\), ordinarity and
+full binary residual image. Use the full integer model for primary
+groups. The projected Kummer sequence and finiteness give equality
+of coefficient rank and corank on every twist. The parity theorem in
+[P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
+applies to the original ordinary form and the twisting character,
+including at even \(d\). This already settles the rational rank question.
+
+For clarity, the additional analytic argument in
+[Paper IV, Appendix C](../../unpublished/hecke-algebras-at-2/04-selmer/dyadic-converse.tex)
+works as follows. Fix \(d\) first. Take a large \(p>5\) outside \(2Md\)
+and the discriminant of \(L\), with binary Frobenius of order three.
+The coefficient at \(p\) is nonzero and has some ordinary place above
+\(p\), since otherwise division by \(p\) would give a nonzero algebraic
+integer of house less than one. At any such place absolute reducibility
+would give a globally unramified constituent of the original form
+by Steinberg inertia and good ordinarity. This forces the Eisenstein
+trace at a fixed good prime modulo that place, excluding just finitely
+many \(p\) by the Weil bound. Twisting preserves absolute irreducibility,
+ordinarity there and nonzero monodromy at a level prime, excluding CM.
+
+Take negative fundamental \(D<-4\) congruent to one modulo eight and
+all odd primes of \(Mdp\). The companion twists \(dD\) form a set of
+positive density, since this is a fixed squarefree progression before
+scaling by \(|d|\). These are fundamental discriminants and their signs
+are opposite to \(w_d\). Choose one having the predicted corank by P11.1.
+This step would fail for a density assertion only over prime twists.
+
+Over \(K=\mathbb Q(\sqrt D)\) the compact Selmer group of Sweeting
+at index one has rank \(r_d+r_{dD}\). Indeed after inverting \(p\)
+its finite conditions are the Kummer conditions on the corresponding
+two-dimensional summand. Finiteness over \(K\) kills the Tate module
+of Sha. The two eigenspaces of the rational points give the stated sum.
+All primes of the twisted level split in \(K\), so \(N^-=1\), even
+for nonsquarefree twisted level. Since \(p\) is split ordinary,
+Hypothesis 8.5.4 plays no role. Corollary 8.1.3 and factorisation give
+\[
+ r_d+r_{dD}=1\ \Longleftrightarrow\ \nu_d+\nu_{dD}=1.
+\]
+If \(s_d\le1\), parity gives the left side, and signs separate the
+two orders. If \(\nu_d\le1\), use the direction just proved for the
+companion to get the right side. This proves the equivalence.
+The density and mean statements now follow from P11.1.
+
+**Corollary (Joint ranks and two periods).**
+The
+[joint sign transform](HECKE_DYADIC_CONVERSE.md#several-forms-on-a-common-twist)
+applies to actual ranks and orders for a fixed finite list. At 5603
+the rational ranks \((0,0),(0,87),(108,0),(108,87)\) have masses
+\((1,13,13,1)/28\). The [joint primary law](HECKE_JOINT_PRIMARY.md)
+now gives the actual groups on all four sign families. With positive
+rank on both factors one may prescribe
+\((\mathbb Z/2^{h_i})^2\) at the respective places, \(h_i\ge1\), with
+density
+\[
+ \frac{p_1(3)}{28}\,8^{2-h_0-h_1}(7/8)^2 .
+\]
+There are simultaneous locally soluble torsors of these periods,
+each with one algebraic Brauer class giving the constant local
+evaluations of sum \(1/2^{h_i}\) in \(\mathbb Q/\mathbb Z\).
+
+**Proof.** Intersect the finitely many density-one sets and use the
+common root-number formula. At 5603 agreement is equivalent to
+ramification at 13, of probability \(1/14\). A common sign bit is
+fair. Finiteness identifies the quotient groups in the joint law with
+the primary groups themselves. With both signs negative, start both
+chains in dimension three. Each stays there with probability \(1/8\)
+per transition and otherwise drops to one. The joint law makes the
+transitions independent given the start. Take a class of maximum
+order in each group and use Corollary 1.10 above. No explicit
+equations for the torsors or Brauer representatives are asserted.
+
+**Corollary (Coincidence of rational lines).**
+At 5603 on the
+double negative sign with starting dimension \(n\), the two rational
+Kummer lines in the common residual space agree with limiting probability
+\(1/(2^n-1)\). This holds conditional on any group prescription of
+positive mass there. In particular the answer is \(1/7\) for the two
+prescribed pairs above, independently of both exponents.
+
+**Proof.** With no invariant residual torsion, write \(S_i\) for
+infinite projected Selmer. Its divisible subgroup is the Kummer image.
+For rank one, \(2^{j-1}S_i[2^j]\) becomes exactly the line of rational
+reductions once \(2^{j-1}\) annihilates the finite primary group.
+[Separating the two chains](HECKE_JOINT_PRIMARY.md#separating-the-two-chains)
+proves independent uniform *forms* at every fixed depth given the past
+in a common random basis. Nullity statistics alone would not suffice.
+Specifying the groups fixes the dimensions down to one off a null set.
+Those conditions factor by chain, preserving independence and linear
+invariance. Count the lines. Without a fixed prescription the probability
+that either chain has not reached one by a fixed cutoff tends to zero
+as the cutoff tends to infinity, by almost sure absorption of each
+limiting chain.
+
+At 13361 on twists ramified at 31 with common negative sign and
+initial dimension three, [first separation](HECKE_JOINT_PRIMARY.md#the-first-difference-at-exact-depth)
+already gives a related event of conditional mass \(8^{-4}(7/8)^2\).
+The four common forms vanish and the two fifth forms have rank two.
+Both sixth images are rational lines by parity, finiteness and the
+dimension bound. Both primary groups are \((\mathbb Z/32)^2\).
+The chance of coincidence given this event is again \(1/7\). No
+joint transition law after this step at 13361 is used.
+
+## Negative signs in conductor order
+
+**Corollary (A rank-one lower bound).**
+In the [431 conductor law](../../unpublished/hecke-algebras-at-2/04-selmer/P6.tex)
+give each nonempty level equal weight and choose any qualifying
+negative-sign point with the prescribed added signs. On all levels with
+strict dimension \(b_Q\le1\) every such point has coefficient rank one
+and analytic order one at every embedding.
+Thus the lower limiting proportion is at least
+\(\pi_0+\pi_1=3\pi_0/2=0.9437\ldots\).
+This concerns varying squarefree levels, separately from the fixed-form
+twist distribution above.
+
+**Proof.** By the line formula and corank parity,
+\(r_\lambda\le H=b_Q+\mathbf1_{W_A=D_Q}\le2\)
+and \(r_\lambda\) is odd. Finiteness and projected Kummer turn this
+corank into the coefficient rank. For \(b_Q=0\) the primary group
+vanishes. For \(b_Q=1\) its residual dimension is exactly the line
+indicator, giving zero or a nontrivial cyclic module over the local
+integers. This accounts for the unresolved finite-rank frequency
+without needing it for the bound. The conductor law gives the mass
+of these levels, and the same limit holds in successive prime selection.
+
+For the analytic claim no degree-one hypothesis is needed here.
+For each fixed negative-sign form of level \(M\), apply Ono–Skinner,
+Corollary 3 with all symbols positive at the primes of \(2M\).
+Nonvanishing forces \(D<0\) since the twist sign is
+\(-\operatorname{sgn}D\). Choose \(D<-4\). The companion has coefficient
+rank zero by [Kato as in the rank-zero argument](HECKE_PRIME_DEPTH.md#rank-zero-after-bounded-extra-ramification).
+Choose the auxiliary place **after** \(D\). Splitting in the quadratic
+field is compatible with order three in the residual image, since the
+intersection is at most quadratic. The nonzero trace and Steinberg
+argument above works even at higher dyadic degree. Finiteness over
+the quadratic field gives compact Selmer rank one and Sweeting gives
+a simple zero. Thus both ranks are one on the same set of levels,
+without uniformity in the companion or an assertion of exact density.
+
+## A decision procedure for the squarefree lifting test
+
+**Corollary (Stopping or two rational points).**
+In the
+[single-place stopping rule](HECKE_SQUAREFREE_LIFTING.md#one-old-prime-at-all-heights)
+run the successive finite tests and enumerate rational points in
+parallel. Stop at the first nonzero bit or upon finding two independent
+images modulo doubling. Exactly one branch terminates, giving either
+rank zero with the prescribed exact primary group, or rank two with
+trivial two-primary group. This does not require the leading-term formula.
+
+**Proof.** The two-dimensional plane persists or drops to zero.
+Finiteness implies that the eventual image equals the rational Kummer
+space. There is no rational two-torsion. Persistence therefore forces
+rank two, exhausting the plane. To certify independence test the two
+points and their sum for divisibility by two over the rationals,
+a finite calculation on the fibres of multiplication by two. Enumeration
+finds such a pair in rank two. Otherwise the stopping theorem gives the
+first alternative. This is a pointwise termination proof with no
+uniform bound on the search.
+
+## Boundaries of the transfer
+
+* The [individual spin calculation](HECKE_PRIME_SPIN.md#reading-every-stage-under-the-rank-zero-bsd-input)
+  now distinguishes rank two from rank zero exactly. A rank law for
+  all fundamental discriminants cannot be restricted to a density-zero
+  set of prime parameters. The spin cancellation estimate and the
+  valuation formula at nonzero coefficients have different inputs.
+* For [the fixed elliptic division fields](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md)
+  only finitely many third-copy primes remain. For the
+  [tangent cubics](ABC_CUBIC_TANGENT_COMMON_SELMER_CLASS.md#the-explicit-genus-one-curve-on-the-third-twist)
+  any everywhere soluble failure has period three by the cubic
+  extension point, hence a single Brauer witness of sum \(1/3\).
+  This does not produce infinitely many such specialisations.
+* Finiteness does not bound the varying [genus-three companion rank](GENUS_THREE_MORDELL_COMPANION_DESCENT.md#remaining-uniform-bound),
+  force unbounded raised depth on one orbit, or prescribe Selmer lifts.
+  It removes the divisible ambiguity on the negative row of the
+  [split raise](HECKE_PRIME_DEPTH.md) without computing any new depth.
+* The [Mordell leading term](MORDELL_RAY_CASSELS_TATE_PAIRING.md)
+  and the nonzero spin valuations still require the separate exact BSD
+  input. Neither rank equality nor finiteness alone gives the order of
+  a finite group. No comparison of integral Hecke orders, Manin
+  lattices or Jacquet–Langlands kernels follows from these imports.

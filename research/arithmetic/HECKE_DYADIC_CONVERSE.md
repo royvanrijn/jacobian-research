@@ -3,7 +3,7 @@
 At level \(5603=431\cdot13\), two congruent newforms have opposite
 signs at 13. Both have \(W_{431}=-1\). Their coefficient fields have
 degrees \(108,87\), in order of \(W_{13}=+1,-1\), but both chosen
-completions are \(\mathbb Q_2\). The expected rational ranks after
+completions are \(\mathbb Q_2\). The rational rank distribution after
 a common quadratic twist, in this order, are
 
 | Rational ranks | Density from the converse | Local condition |
@@ -19,9 +19,11 @@ an exceptional set of density zero. The
 [degree calculation](../../unpublished/hecke-algebras-at-2/02-level-raising/newforms.tex)
 and [P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
 already give the table for *Selmer coranks* after dividing the two
-columns of ranks by 108 and 87. The difficulty is at corank one.
-A divisible summand of the primary Tate–Shafarevich group could
-account for the entire corank.
+columns of ranks by 108 and 87. The [rank transfer](HECKE_BSD.md)
+now gives these ranks and analytic orders using finiteness and an
+auxiliary ordinary prime. What follows retains a separate approach
+to a converse directly at two. None of its three proposed estimates
+is needed for the rank table.
 
 This note isolates the arithmetic replacements in the irreducible
 proof of the [7 October 2026 elliptic converse](sources/openai-goldfeld-two-converse-2026-10-07.pdf),
@@ -32,8 +34,8 @@ derivatives** to a calculation before character evaluation, and
 compares determinants without choosing compatible bases. This is
 a research proof proposal. We record the implication separately
 from the application of G's interpolation arguments to projected
-coefficients. The latter requires an audit before treating the
-analytic density table as established.
+coefficients. The latter requires an audit before it can serve as
+an independent proof by dyadic methods.
 G, Theorem 9.1, has an elliptic curve in its hypothesis. Neither
 restriction to a degree-one place nor projection of the conclusion for
 an elliptic curve gives a theorem for the two factors above.

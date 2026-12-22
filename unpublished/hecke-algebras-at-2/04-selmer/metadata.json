@@ -10,11 +10,11 @@
   "number": "IV",
   "short_title": "Selmer Groups, Congruences and Higher Pairings",
   "question": "Which congruences can be recovered from Selmer groups?",
-  "summary": "Residual Selmer dimensions can differ arbitrarily with all signs and the connected line fixed. Joint Selmer sizes recover pairwise congruence depths. At level 5603 five twists realise four rational rank pairs.",
+  "summary": "Residual Selmer dimensions can differ arbitrarily with all signs and the connected line fixed. Joint Selmer sizes recover pairwise congruence depths. At 5603 the four rank pairs have densities 1, 13, 13, 1 divided by 28, using the December finiteness preprint.",
   "source": "main.tex",
   "pdf": "selmer.pdf",
   "build": "python3 ../build.py --article IV",
-  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. We construct such pairs using\nscalar level raising. We also obtain a graph law for second pairings\non two-prime twists, a joint primary law modulo divisible subgroups\nat \\(5603\\), and the first separation of marked images at \\(13361\\).\nConversely, joint Selmer sizes in the degree-one setting recover\npairwise congruence depths and, within clusters agreeing modulo\nfour, the leading affine relations. At \\(5603\\) five twists realise\nfour rational rank pairs. We give a conditional density formula\nunder three interpolation estimates.\nAn elliptic curve of squarefree conductor \\(154\\,342\\,503\\,767\\)\nhas rank zero and two-primary Tate--Shafarevich group \\((\\Z/8)^2\\).",
+  "abstract": "At squarefree levels above \\(431\\), the residual Selmer dimensions\nof two new eigenpoints with the same signs and the same connected\nline can differ by arbitrarily much. We construct such pairs using\nscalar level raising. We also obtain a graph law for second pairings\non two-prime twists, a joint primary law\nat \\(5603\\), and the first separation of marked images at \\(13361\\).\nConversely, joint Selmer sizes in the degree-one setting recover\npairwise congruence depths and, within clusters agreeing modulo\nfour, the leading affine relations. Using OpenAI's finiteness preprint and\nSweeting's split ordinary converse, we pass from Selmer corank\nto analytic order and coefficient rank in the degree-one twist law.\nAt \\(5603\\) the four rank pairs on the factors of dimensions\n\\(108,87\\) have densities \\(1,13,13,1\\) divided by \\(28\\).\nIn a separate count of squarefree levels above \\(431\\), the lower\nlimiting proportion with both coefficient and analytic rank one on\nthe prescribed negative sign is at least \\(94.37\\%\\).\nAn elliptic curve of squarefree conductor \\(154\\,342\\,503\\,767\\)\nhas rank zero and two-primary Tate--Shafarevich group \\((\\Z/8)^2\\).",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
@@ -22,7 +22,7 @@
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Check the joint moment and support arguments in Section 10. Audit the three interpolation estimates in Appendix C before any claim of unconditional rank densities.",
+    "Check the joint moment and support arguments in Section 10. Audit the finiteness input, the auxiliary ordinary place and the use of Sweeting over the split quadratic field in Appendix C.",
     "Audit the isolated lifts and local Kummer conditions, the counting hypotheses, the use of preprints and the rank-zero implications. Check the two halving certificates separately.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],

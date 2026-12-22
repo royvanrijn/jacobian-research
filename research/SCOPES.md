@@ -62001,7 +62001,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 233 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 232 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -100549,7 +100549,7 @@ Tracked obligations from the catalogue:
 
 [Joint primary law at 5603](arithmetic/HECKE_JOINT_PRIMARY.md)
 
-**Exact scope:** For the degree-108 and degree-87 lines at 5603 on full integer models, count signed fundamental discriminants by absolute value. On every ordered sign family the two primary groups modulo their maximal divisible subgroups follow (1). Equal signs give identical initial binary Selmer spaces. For mixed signs and positive-side dimension n, the negative side has dimension n+1 with probability 2^(-n), otherwise n-1. From those dimensions the alternating transitions are independent. Simultaneous rank zero with finite primary groups has mass 1/28, with every pair of doubled groups of equal generator count having positive mass. No rank-one converse on negative signs.
+**Exact scope:** For the degree-108 and degree-87 lines at 5603 on full integer models, count signed fundamental discriminants by absolute value. On every ordered sign family the two primary groups modulo their maximal divisible subgroups follow (1). Equal signs give identical initial binary Selmer spaces. For mixed signs and positive-side dimension n, the negative side has dimension n+1 with probability 2^(-n), otherwise n-1. From those dimensions the alternating transitions are independent. Simultaneous rank zero with finite primary groups has mass 1/28, with every pair of doubled groups of equal generator count having positive mass. The quotient proof itself needs no finiteness input. The rank transfer identifies the groups on both signs.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -101697,9 +101697,9 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-PRIME-ZERO-COEFFICIENT
 
-[Vanishing coefficients and indefinite survival at 431](arithmetic/HECKE_PRIME_SPIN.md)
+[Seven rank-two prime twists of the 431 curve](arithmetic/HECKE_PRIME_SPIN.md)
 
-**Exact scope:** The seven zero coefficients in the table through 500000 imply survival at all stages by the accepted all-prime low-corank converse for elliptic curves over Q. No rank in these cases follows from survival alone.
+**Exact scope:** For every admissible prime the rank is two with trivial two-primary Sha when C_r=0, and otherwise zero. The seven zero rows through 500000 occur at 2393, 15193, 27457, 251561, 331217, 413417 and 418073. No leading-term formula is used.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -101707,7 +101707,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the existing external preprint acceptance at corank zero. The full imported proof was not reaudited. No independent review.
+**Verification limits:** Replayed all 223 coefficient rows with check_prime_spin.py --jobs 4 --table. Rank uses the two December preprints and the residual plane. No independent replay.
 
 ### ARITH-HECKE-PRIME-THETA-FILTRATION
 
@@ -101830,6 +101830,118 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written determinant and lattice proof, with a bound on the cost of simultaneous lifts over finite residue fields. No independent review.
+
+### ARITH-HECKE-TWIST-RANK-TRANSFER
+
+[Individual low analytic orders and coefficient ranks of twists](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** Under the ordinary degree-one binary hypotheses of the twist law, every fundamental twist has coefficient rank equal to Selmer corank. If either the corank or individual central order is at most one they coincide, at every embedding. Orders zero and one each have density one half. No mean analytic rank assertion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using finiteness over Q and over the auxiliary quadratic field, positive-density companion selection and Sweeting at a split ordinary place. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-TWIST-TWO-PERIODS
+
+[Simultaneous rank-one twists with two prescribed torsor periods](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** At 5603 the four rational ranks in degree order 108,87 have masses (1,13,13,1)/28. Both ranks positive and primary groups (Z/2^h_i)^2 occur with density p_1(3) 8^(2-h_0-h_1) (7/8)^2 /28. Each torsor of the indicated period has a single Brauer witness of evaluation sum 1/2^h_i.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Joint alternating transitions at initial dimension three. The two Brauer witnesses are existential. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-RATIONAL-LINES
+
+[Probability that rational Kummer lines coincide](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** At 5603 conditioned on both signs negative and common starting dimension n, the rational lines coincide with probability 1/(2^n-1), unchanged after any positive-mass primary group prescription. At 13361 conditional on initial dimension three, common negative sign and ramification at 31, the first separation gives a specified event of mass 8^(-4)(7/8)^2 with both groups (Z/32)^2 and coincidence probability 1/7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the marked alternating forms and absorption. No independence of later stages at 13361 assumed. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-CONDUCTOR-RANK-ONE
+
+[Coefficient and analytic rank one on at least 3 pi_0/2 of negative-sign levels above 431](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** In the transvection conductor law with the prescribed added signs, every negative-sign point has coefficient and analytic rank one at strict dimension zero or one. Equally weighted levels give lower limiting mass at least 0.94370049, also in successive prime selection. The finite primary group at strict dimension one is nontrivial cyclic exactly for equal lines.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Parity, Kummer, a nonzero central value with prescribed local symbols, then Sweeting with a split auxiliary prime. No assertion about eigenpoint weighting or uniformity in the auxiliary field. No independent review.
+
+### ARITH-HECKE-SQUAREFREE-DECISION
+
+[A terminating two-branch test on the squarefree Selmer plane](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** Under the single-place stopping hypotheses a finite nonzero bit gives the exact primary group at rank zero. Otherwise two rational images independent modulo doubling eventually certify rank two and trivial two-primary group. Parallel enumeration always terminates per curve, with no uniform bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the dichotomy of the marked plane and a finite doubling-fibre test. External theorems imported at stated scope. No independent review.
+
+### ARITH-ELLIPTIC-EVENTUAL-TWO-COPY-BOUND
+
+[Eventually at most two quotient copies in the fixed elliptic division fields](arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md)
+
+**Exact scope:** For the fixed curve of ESM3, outside a finite set c_p=1+1_{e_p>1}. Third-copy primes are finite. The second-copy density reduces entirely to the simultaneous Wieferich question.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply finiteness to one group before varying p. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-SPLIT-RANK-ONE
+
+[The negative row of the split raise has coefficient rank one](arithmetic/HECKE_PRIME_DEPTH.md)
+
+**Exact scope:** Under the split raise hypotheses the negative row has coefficient rank one and trivial primary group even over a ramified coefficient completion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Combine the original corank and zero finite quotient with finiteness. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-RANK-SIGN-TRANSFORM
+
+[Joint density of small analytic orders and coefficient ranks](../unpublished/hecke-algebras-at-2/04-selmer/dyadic-converse.tex)
+
+**Exact scope:** The sign transform for a fixed finite list in the degree-one twist law gives actual joint ranks and analytic orders on a density-one set, without the dyadic interpolation estimates.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Take finite intersections and expand all sign moments using the common local symbols. External theorems imported at stated scope. No independent review.
 
 ### Supporting statements and targets
 
@@ -104602,7 +104714,6 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-FIXED-DENSITY-SQUARE-SUMMABILITY | claim | proved / partial | The sum of squared fixed-character factoring densities outside Sigma is at most sum_(n>=2)1/J2(n)<infinity. For T_Y=sum_(good p<=Y)(r_p/p)1_(pole) and H_Y=sum1/p, every fixed Fourier coefficient of T_Y/H_Y tends to delta_chi. This is fixed-mode convergence, not a bound on complete finite-time Fourier energy. | [arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md](arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md): EFC3 |
 | ARITH-ELLIPTIC-PRIME-ORDER-CHARACTER-SHARP-SCALE | claim | proved / partial | For every prime ell outside Sigma and every order-ell character, (ell-2)/ell^3 <= delta_chi <=1/(ell^2-1). Thus delta_chi=ell^-2+O(ell^-3). The lower bound comes from distinct eigenvalues1,lambda, a valuation-one lift, and a nonzero cyclic translation image. Active-prime plus non-three-divisible reduction gating multiplies the absolute density by1/4. | [arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md](arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md): EFC2 |
 | ARITH-HECKE-MS-PRESENTATION-231519 | claim | proved / complete | At 231519 take Y=T11+1 and q=Y^2 with the vertex at 129 fixed as origin and the Frobenius orientation of Appendix C.3. For K1=q+q^3, L1=q^2+q^3, G1=q+q^2 the two powers are X^16=(1+q+q^2+q^3)j^2 and Y^8=K1 j^2=h^2. The plane determinant is L1 j^2. The displayed relations including the ordinary Z action give complete presentations in lengths 192 and 320. This computation uses the global units and the level-prime readings in addition to the dyadic inputs. | [../unpublished/hecke-algebras-at-2/03-products/higher-products.tex](../unpublished/hecke-algebras-at-2/03-products/higher-products.tex): th:powers231519; [../unpublished/hecke-algebras-at-2/03-products/reciprocity.tex](../unpublished/hecke-algebras-at-2/03-products/reciprocity.tex): sec:power |
-| ARITH-HECKE-MS-ACTUAL-RANKS | claim | proved / complete | Above 431 count nonempty levels equally with split added signs, choosing one qualifying point of a specified root number per level. At strict dimension zero every negative-sign point has connected line equal to the global line and Selmer dimension and corank one. The event has mass 0.62913... in conductor order and in the iterated limit. With an eligible prime, at every strict dimension joint inertia depth e forces finite parity. The error of rounding the strict rank up to the sign is the finite parity failure probability up to o(1). Independence fails on the negative sign at every fixed positive number of raises as well. At one added transvection prime, a set of relative density 3/16 supports both ranks zero and one on the positive sign. The full frequencies and eigenpoint-weighted law remain open. | [../unpublished/hecke-algebras-at-2/04-selmer/P6.tex](../unpublished/hecke-algebras-at-2/04-selmer/P6.tex): cor:actualranks |
 | ARITH-HECKE-MS-SEMISTABLE-CHECK | claim | proved / complete | Positive split signs in the selected blocks at 7327 and 20257 each have one contributing local orbit. Their primary groups have binary dimensions two and one. All selected central values are nonzero. | [../unpublished/hecke-algebras-at-2/04-selmer/P5.tex](../unpublished/hecke-algebras-at-2/04-selmer/P5.tex): prop:semicheck |
 | ARITH-HECKE-MS-SEMISTABLE-GRAPH | claim | proved / complete | Every finite or countable simple graph has distinct eligible primes above 431 with independently prescribed binary primary dimension zero, one or at least two on each single positive split raise. The strict dimension on every finite subset is the binary nullity of identity plus induced adjacency. The edgeless graph gives a single infinite sequence. Every nonempty nonsingular subset has the positive-sign rank zero and minimum inertia formula. No prescription of the joint depths or higher pairings. | [../unpublished/hecke-algebras-at-2/04-selmer/P5.tex](../unpublished/hecke-algebras-at-2/04-selmer/P5.tex): cor:semigraph |
 | ARITH-HECKE-MS-SINGLE-ORBIT-SHA | claim | proved / complete | At 431q on the positive split sign with normalised residues 113 or 117, three degree-24 square-class tests imply j at least seven. If D_0(A)=0 or the residues are 117, they imply j at least eight. At q=2131 a separate symbol bound gives j=7 exactly. At q=8447 and 38921 the field tests give j at least eight and the Brandt sign calculation gives exactly nine, hence seven binary dimensions. For eligible 117 primes every possible Frobenius class in the maximal elementary abelian 2-extension of the normal closure unramified outside 2 and 431, taken over Q, occurs at both depths four and nine. One totally ramified local orbit of degree j minus one has primary group (Z/2)^(j-2) on a semistable absolutely simple rank-zero variety. Infinitude at these depths and unboundedness remain open. | [../unpublished/hecke-algebras-at-2/04-selmer/P5.tex](../unpublished/hecke-algebras-at-2/04-selmer/P5.tex): th:singleorbit |
@@ -104621,6 +104732,7 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-EXACT-Q2-Q3-Q5-Q11-Q17-LOCAL-COUNT | claim | proved / partial | For tests at2,3,5,11,17 the whole-slice classcoefficients are6724/8860327,205/2456,533/55860,1/8 inclasses1,2,5q0,10q0. Theirsum116302241/531619620 multipliesC_ElogB withO_E(sqrtlogB) error and boundsallplacesHasse targets above. No allplaces asymptotic or infinitude is claimed. | [arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_SIEVE.md](arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_SIEVE.md): J23511173 |
 | ARITH-ELLIPTIC-EXPLICIT-SMALL-PRIME-WITNESSES | claim | proved / partial | The exact points Q=P2 in class2 and U=2P+3Q+T in class5q0 are admissible full quadratic-times-cubic field targets passing2,3,5. The U denominator depths and numerator residues are (v2c,v5c,v3c,a mod3,v3b)=(9,0,0,1,4); cubic irreducibility is certified modulo7 for U and29 for Q. Baseline positivity in all four classes was already implied by the stronger exact2,3,5,17 coefficients; these are explicit witnesses, not a new all-finite-place theorem. | [arithmetic/ELLIPTIC_EXCEPTION_FINITE_OBSTRUCTION_CERTIFICATES.md](arithmetic/ELLIPTIC_EXCEPTION_FINITE_OBSTRUCTION_CERTIFICATES.md): EFO1 |
 | ARITH-HECKE-MS-PARITY-FREQUENCY | claim | proved / complete | Above 431 with nonempty transvection sets and all added U_q=1, choose one positive root number point of minimum d_Q/e per level. Requiring the dyadic [5] reading to embed the strict group in the global line and to omit zero on the translated relaxed classes retains limiting mass 19π₀/32. The finite Selmer dimensions 0, 1, 2 have limiting frequencies 8/19, 10/19, 1/19 there. Only the last two occur below depth e, with conditional parity failure 10/11. Without the tests, conditional on strict dimension zero, the positive sign has dimension 3, 4 or at least 5 with limiting proportions 1/2, 1/4, 1/4. In dimension four the minimum depth ratios 1/2, 2/3, 3/4, 1 have limiting weights 4, 2, 1, 1 out of eight. Thus the failure frequency tends to 7/8. Across all three rows the lower and upper limits are bounded by 7/16 and 15/32. The remaining mass 1/32 has both projected readings and the scalar bit zero. Conductor order or successive selection with growing prime count. This leaves the unrestricted law open. P5.4 combined with the determinant gives vanishing primary groups at 749509 on the positive split sign. There are infinitely many eligible primes giving rank zero on that sign at every nonempty finite subset, with no contribution for even cardinality and a unique primary orbit of binary dimension at least two for odd cardinality. | [../unpublished/hecke-algebras-at-2/04-selmer/P6.tex](../unpublished/hecke-algebras-at-2/04-selmer/P6.tex): th:parityfrequency |
+| GAP-ARITH-HECKE-TWIST-RANK-ONE | gap | proved / partial | At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one? | [arithmetic/HECKE_PRIME_DEPTH.md](arithmetic/HECKE_PRIME_DEPTH.md): Rank-one boundary; [arithmetic/HECKE_DYADIC_CONVERSE.md](arithmetic/HECKE_DYADIC_CONVERSE.md): Proof boundaries and references; [arithmetic/HECKE_BSD.md](arithmetic/HECKE_BSD.md): Passing from Selmer to rational and analytic ranks |
 | ARITH-POLYNOMIAL-CYCLIC-WREATH-CUBIC-LIFT-FAMILY | claim | proved / partial | For every b>=2, the block-size-b sector of passport(2^(2b)1^(3b))^3,(b1^(6b)) has two same embedded C_b-wr-A7 components with identical intrinsic branch classes. Pulling back3.A7 through the quotient supplies a stem class-splitting C3 extension separating them by z and z^-1. This includes3\|b through canonical quotient-image sections. Counts4116 literal/588 absolute and deck b are retained from L7; other sectors are excluded explicitly. | [arithmetic/POLYNOMIAL_INTRINSIC_CLASSES_AND_LIFTING.md](arithmetic/POLYNOMIAL_INTRINSIC_CLASSES_AND_LIFTING.md): Theorem D6. An infinite family with identical intrinsic classes |
 | GAP-ARITH-ABC-SHALLOW-LATIN-THREE-CAP-LIFT-SAVING | gap | proved / partial | Find a fixed positive loss below n^(1/3) for genuine lifts of the three shallow register arrays without repeated pairs in the small-budget balanced charts, retaining primitive sums of original height X/2<C<=X and all three original radical caps. The numerical count is eventually zero by strict radical finiteness. A proof using only the register constraints remains separate. | [arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md](arithmetic/ABC_SHALLOW_RESIDUE_REGISTER_SATURATION.md): Sharpness and the lifting requirement |
 | ARITH-ABC-VANISHING-WEIGHT-VALUATION-BAND-MODULUS | claim | proved / partial | With genuine grid orders at least L^(-alpha), alpha>2/3, the positive grid root mass on one letter supplies a dyadic band whose actual modulus supports the rectangular determinant and amplification even as log_X of the modulus tends to zero. The cost is at most the grid mass plus the coefficient radical cost on the other letters. | [arithmetic/ABC_TWO_VALUATION_GRIDS.md](arithmetic/ABC_TWO_VALUATION_GRIDS.md): A thin-band modulus raises the joint coefficient cap to four ninths |
@@ -104633,6 +104745,7 @@ Tracked obligations from the catalogue:
 | ARITH-ELLIPTIC-COFINITE-ONE-PRIME-EXTENSIONS | claim | proved / partial | Every feasible finite set S in class a contains a clopen profinite coset P0+M Gammahat with even M. Positivity survives adding any prime outside the explicit finite set consisting of small and bad primes, divisors of M, and denominator primes of x([2M]P). The set is computable from the coset certificate, and changes with S. This does not prove positivity for all finite sets. | [arithmetic/ELLIPTIC_EXCEPTION_ONE_PRIME_POSITIVITY.md](arithmetic/ELLIPTIC_EXCEPTION_ONE_PRIME_POSITIVITY.md): EOP2 |
 | ARITH-ELLIPTIC-EXACT-SIX-PRIME-LOCAL-COUNT | claim | proved / partial | For tests at2,3,5,11,17,53, the whole-slice coefficients in classes1,2,5q0,10q0 are1251298964/1648862553065,205/2456,533/55860,13361/114520. Their sum2081912199403/9893175318390 multiplies C_E logB with square-root logarithmic error. This gives all-places Hasse upper bounds, not an all-places asymptotic or infinitude. | [arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_53_SIEVE.md](arithmetic/ELLIPTIC_EXCEPTION_JOINT_2_3_5_11_17_53_SIEVE.md): J533 |
 | ARITH-ELLIPTIC-EXPLICIT-DEPENDENCY-CORE | claim | proved / partial | The tests at C0={2,3,5,1889} and the four-class map use only primary factors D={2,3,5,7,1889}. Every class has positive full-field coefficient at C0, witnessed by Q and U=2P+3Q+T in the two remaining classes. At5 the quotient byE1 has order8; at1889 a valuation-one node contradiction gives E=E0 and quotient order1890. In classes2 and5q0, q0 and all primes1mod3 are automatic; every other noncore test is at a good active prime>=11. | [arithmetic/ELLIPTIC_EXCEPTION_DEPENDENCY_CLOSED_CORE.md](arithmetic/ELLIPTIC_EXCEPTION_DEPENDENCY_CLOSED_CORE.md): EDC1 |
+| ARITH-HECKE-MS-ACTUAL-RANKS | claim | proved / complete | Above 431 count nonempty levels equally with split added signs, choosing one qualifying point of a specified root number per level. At strict dimension zero every negative-sign point has connected line equal to the global line and Selmer dimension and corank one. The event has mass 0.62913... in conductor order and in the iterated limit. With an eligible prime, at every strict dimension joint inertia depth e forces finite parity. The error of rounding the strict rank up to the sign is the finite parity failure probability up to o(1). Independence fails on the negative sign at every fixed positive number of raises as well. At one added transvection prime, a set of relative density 3/16 supports both ranks zero and one on the positive sign. The full frequencies and eigenpoint-weighted law remain open. | [../unpublished/hecke-algebras-at-2/04-selmer/P6.tex](../unpublished/hecke-algebras-at-2/04-selmer/P6.tex): cor:actualranks |
 | ARITH-ABC-SPARSE-AFFINE-LINE-MODULUS-CONTENT | claim | proved / partial | For fixed full divisor records F,G and a target interval of width X^h, a full target lock whose weight exceeds the affine determinant threshold forces collinearity. On a primitive nondegenerate line au+bv=c, the exact identity gcd(Fb-Ga,M)=gcd(c,M) gives both separate cofactor congruences and a full divisor of the intercept. | [arithmetic/ABC_SPARSE_AFFINE_CONTENT.md](arithmetic/ABC_SPARSE_AFFINE_CONTENT.md): A fixed divisor supplies a primitive shifted line |
 | ARITH-ABC-MINIMAL-REPAIR-TARGET-RADICAL-WEIGHTED-TAIL | claim | proved / partial | The repaired exponent equals the exponent of sum over R of its maximum fixed-c count among c of radical R and H_M(c)<=Y, since there are only Y^o(1) supported c per R. A fixed-shift saving bounds each weight but target occurrence alone does not bound the weighted sum. | [arithmetic/ABC_MINIMAL_REPAIR_SUPPORT_OCCURRENCE.md](arithmetic/ABC_MINIMAL_REPAIR_SUPPORT_OCCURRENCE.md): Exact weighted form on the repaired target radical alone |
 | ARITH-ABC-VARYING-SHIFT-CRT-OVERLAP-PRUNING | claim | proved / partial | An original root of cap exceeding the density deficit permits pruning the fixed positive overlap penalty. For a sufficiently narrow diffuse row band, the unequal-height wider factor estimate gives a weaker penalty when the density deficit is below three quarters of the row cap. | [arithmetic/ABC_AGGREGATE_SHIFT_DICTIONARY_STARS.md](arithmetic/ABC_AGGREGATE_SHIFT_DICTIONARY_STARS.md): Removing the overlap penalty for certain row blocks |
@@ -104741,7 +104854,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-FROBENIAN-BINARY-EXCEPTION-REMOVAL** (mathematical; open): Establish the global FBS-U lower bound for all compatible sufficiently large targets in its remaining instances. The q3 lower-count scale is now proved at2/3<theta<1, including matching singular-factor comparability, while smaller q3 windows and the remaining every-target C12 power windows remain open. Unrestricted and macroscopic C12 counts are separately proved. No pointwise leading-constant asymptotic is required for this lower-bound goal. Current pointwise and variance campaigns are alternative approaches, not necessary logical stages; power exceptional sets do not remove every exceptional target.
 - **GOAL-ARITH-FIXED-MODULUS-BALANCED** (mathematical; proved / discharged): For everyfixedq>=3, all sufficientlylargeN=2modL, L=lcm(2,q), have a+b witha,b inCq andN/3<=a,b<=2N/3. Proved byH={1}modL andtheuniformintervalestimate: main (L/3)cq^2*C_E*J_E(N)*N/log^(2-2/phiq) withrelativeerrorlog^-1/(8192phiq). Foroddq, p1modq isodd and1mod2q, so thesemigroup isexactlythesubgroupcore. Thresholddependsq; no growingq orpower-shortFBS-U conclusion.
 - **GAP-ARITH-FROBENIAN-BINARY-PRIORITY** (verification; open): Historical priority remains unaudited for these internally derived results. Dq gives lower counts at theta>1/3 with arbitrary logarithmic exceptional savings; Vq gives fixed-width variance; VqPower gives full-count power variance and energy at5/6<theta<1 with the stated logarithmic errors. Semigroup-scale density one at theta<=1/3, residual variance/energy at0<theta<=5/6, general power-saving full-count asymptotic rates and every-target FBS-U remain open in this programme, without a complete literature-frontier claim. EisValueCounts improves the one-ring value count but does not reach H/log. The original 1993 Iwaniec-Pomykala audit is complete: conditional quartic sums and unconditional differences are direct antecedents. Later removal of the growing-shift hypothesis, balanced adaptations and broader priority remain to be checked; no novelty is asserted. D12Power is a separately accepted lower-count theorem at q12,theta=.99; its novelty and stronger extensions are not asserted. EisSemigroupScale now achieves the q3 pointwise order in its stated power/central ranges, with no leading-constant or priority claim. SimNormPower provides full weighted C12 means/marginals outside power exceptions only; source comparisons with2019 q4 existence and fixed-body LM asymptotics are contextual.
-- **GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY** (mathematical; open): Determine whether second-copy primes have density zero, or prove sufficient depth-density control. Outside a fixed finite set, EOI2 identifies the second-copy set as deep-image primes union nonzero-Sha primes. ESM3 identifies nonzero-Sha primes exactly by c_p>=3, and deep primes with zeroSha by c_p=2; t_p=2 floor((c_p-1)/2) without Sha finiteness. No density estimate for either multiplicity range is proved. One copy is already forced, so ordinaryp-regularity cannot supply the missing input.
+- **GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY** (mathematical; open): Determine whether second-copy primes have density zero for the fixed elliptic division fields. By ESM4 third-copy primes form a finite set. Second-copy primes agree up to finitely many exceptions with deep simultaneous Wieferich primes.
 - **GAP-ARITH-ELLIPTIC-CONDITIONAL-HAZARD-VARIANCE** (mathematical; open): Prove a sufficient actual fixed-prefix relative covariance, uniform integrability or Fourier-tail estimate for weighted hazards or pole returns. EFC1-EFC4 control every fixed mode and give an equivalent-Haar weak limit only after projecting away exceptional primary coordinates. They do not control finite-time energy in growing character orders. EPS2 has Haar weak limit without recurrence. The arithmetic large common-quotient tail and its relation to actual hazard recurrence remain open.
 - **GOAL-ARITH-FBS-POWER-CENTERED-VARIANCE** (mathematical; open): For every fixedq>=3 and fixed0<theta<=5/6, H=X^theta, prove sum_(X<N<=2X)abs(r_(q,H)(N)-H m_X^2 S(N))^2=o(XH^2 m_X^4), with the established explicit model and mean normalization. This residual full-count power-window statement remains open. VqPower separately proves the complementary range5/6<theta<1 with a logarithmic variance saving. Dq remains a lower-bound theorem with its own wider range and exceptional savings.
 - **GAP-ARITH-FBS-SHARP-FOUR-FORM-ENERGY** (mathematical; open): For every fixedq>=3 and fixed0<theta<=5/6, H=X^theta, prove sum_(X<N<=2X)sum_(abs(2a-N)<=H,abs(2c-N)<=H)f(a)f(N-a)f(c)f(N-c)<=(K_q+o(1))XH^2 m_X^4, with positive summands or f extended by0 and K_q=L product_bad(1+(p-1)^(-3)). Its matching lower bound is proved. Eq makes this residual sharp upper bound equivalent to the residual centered variance. The unspecified F8 constant is insufficient. VqPower separately proves energyK_q+O((log X)^(-1/8)) in5/6<theta<1; neither the residual bound nor Dq is inferred from that complementary-range theorem. The exact completed-row theorem acts on different sextic coefficients and uses a common column vector. The available transfer needs a centered additive-energy identity or a controlled common-vector decomposition.
@@ -105014,7 +105127,6 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure?
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; proved / discharged): Can the strict real contribution in P3.4 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?
-- **GAP-ARITH-HECKE-TWIST-RANK-ONE** (mathematical; open): At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
 - **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
@@ -105048,7 +105160,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-FROBENIAN-BINARY-MAIN-TERM — mathematical; open.** [Complete Campaign D in the remaining0<theta<=5/6 range: prove sharp four-form energy or equivalently full-count power-window variance; the wide-power range is proved.](arithmetic/BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md)
 - **GAP-ARITH-FROBENIAN-BINARY-EXCEPTION-REMOVAL — mathematical; open.** [Remove exceptional targets to prove the uniform FBS-U lower bound; a complete pointwise asymptotic need not be required.](arithmetic/BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md)
 - **GAP-ARITH-FROBENIAN-BINARY-PRIORITY — verification; open.** [The original 1993 comparison is complete. Audit later removal of its growing-shift hypothesis, possible balanced adaptations, and priority/ranges beyond the stated density-one and variance results.](arithmetic/BINARY_SUMS_WITH_PRESCRIBED_PRIME_FACTORS.md)
-- **GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY — mathematical; open.** [Determine whether second-copy primes have density zero, or prove sufficient depth-density control. Outside a fixed finite set, EOI2 identifies the second-copy set as deep-image primes union nonzero-Sha primes. ESM3 identifies nonzero-Sha primes exactly by c_p>=3, and deep primes with zeroSha by c_p=2; t_p=2 floor((c_p-1)/2) without Sha finiteness. No density estimate for either multiplicity range is proved. One copy is already forced, so ordinaryp-regularity cannot supply the missing input.](arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md)
+- **GAP-ARITH-ELLIPTIC-CLASS-GROUP-EXTRA-COPY-DENSITY — mathematical; open.** [Determine whether second-copy primes have density zero for the fixed elliptic division fields. By ESM4 third-copy primes form a finite set. Second-copy primes agree up to finitely many exceptions with deep simultaneous Wieferich primes.](arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md)
 - **GAP-ARITH-ELLIPTIC-CONDITIONAL-HAZARD-VARIANCE — mathematical; open.** [Prove a sufficient actual fixed-prefix relative covariance, uniform integrability or Fourier-tail estimate for weighted hazards or pole returns. EFC1-EFC4 control every fixed mode and give an equivalent-Haar weak limit only after projecting away exceptional primary coordinates. They do not control finite-time energy in growing character orders. EPS2 has Haar weak limit without recurrence. The arithmetic large common-quotient tail and its relation to actual hazard recurrence remain open.](arithmetic/ELLIPTIC_EXCEPTION_FIXED_CHARACTER_DENSITIES.md)
 - **GOAL-ARITH-FBS-POWER-CENTERED-VARIANCE — mathematical; open.** [Establish centered full-count variance in the remaining0<theta<=5/6 range, preserving its exact arithmetic model.](arithmetic/PRESCRIBED_PRIME_BINARY_VARIANCE.md)
 - **GAP-ARITH-FBS-SHARP-FOUR-FORM-ENERGY — mathematical; open.** [Prove the sharp four-form upper energy in the remaining0<theta<=5/6 range; theta>5/6 including.99 is proved.](arithmetic/PRESCRIBED_PRIME_BINARY_VARIANCE.md)
@@ -105176,7 +105288,6 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL — mathematical; open.** [Does the mod 2 Hecke factor at squarefree level N carry, for every d \| N, a derivation acting on T_p as multiplication by \[chi_d(p) = -1\]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH — mathematical; open.** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
-- **GAP-ARITH-HECKE-TWIST-RANK-ONE — mathematical; open.** [At either degree-one place in the non-elliptic pair at 5603, can a positive proportion of negative-sign twists be shown to have coefficient rank one?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)

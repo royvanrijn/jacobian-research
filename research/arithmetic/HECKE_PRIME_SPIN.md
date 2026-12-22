@@ -702,15 +702,27 @@ hypothesis it too misses the second bit.
 ## Reading every stage under the rank-zero BSD input
 
 **Corollary (Vanishing and indefinite survival).**
-Under the
-[all-prime Selmer converse, Theorem 1.1](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
-at \(p=2\), the seven zero coefficients imply indefinite survival.
+For every admissible prime the rank of \(A_r\) is two when
+\(C_r=0\) and zero otherwise. In the first case every lift survives
+and the entire two-primary Tate–Shafarevich group is trivial. The
+seven primes through 500000 in the first case are
+\[
+ 2393,\ 15193,\ 27457,\ 251561,\ 331217,\ 413417,\ 418073 .
+\]
 
-**Proof.** Any finite first failure gives full two-power Selmer corank
-zero, hence analytic nonvanishing by that converse. This uses the
-project's accepted preprint input and no exact leading term. It
-does not determine the rank in the seven cases. For the other 116
-survivors (10) and Kato already imply finite first failure.
+**Proof.** By (10) the central value vanishes exactly for \(C_r=0\).
+Use [OpenAI, rank equality, Theorem 1.1](sources/openai-elliptic-bsd-rank-2026-12-19.pdf)
+over the rationals. A vanishing central value gives positive rank.
+The residual plane has dimension two with no rational two-torsion.
+By [finiteness, Theorem 1.1](sources/openai-sha-finiteness-2026-12-19.pdf)
+the two-torsion dimension of Sha is even by the perfect alternating
+Cassels–Tate pairing on the elliptic curve. Kummer thus forces rank
+two and zero two-primary group. Rational points lift at every stage.
+For the nonzero coefficients rank zero and finiteness force a finite
+first failure. The seven values follow by taking the zero rows in
+the replay above. The previous
+[all-prime Selmer converse, Theorem 1.1](sources/openai-selmer-converse-every-prime-2026-10-07.pdf#page=3)
+also gives survival by contraposition, without deciding its source.
 
 Assume (BSD0) for these twists. When the full two-power Selmer
 corank is zero, the central value is nonzero and the **two-part**

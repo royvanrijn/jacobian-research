@@ -42,6 +42,13 @@ is at least \(\pi_0=0.62913\ldots\), and
   \pi_0\ \le\ \liminf\Pr(H=1)\ \le\ \limsup\Pr(H=1)
                          \ \le\ \pi_0+\pi_1 .
 \]
+For the ranks of the newforms the negative sign gives more.
+At every level with \(b_Q\le1\) all such negative-sign points
+have coefficient rank one and a simple central zero. In particular
+\[
+  \liminf\Pr(\text{both ranks one}\mid w=-1)
+      \ \ge\ \pi_0+\pi_1=3\pi_0/2=0.9437\ldots .
+\]
 On the positive sign, a set of levels of limiting mass \(\pi_0\)
 has \(b_Q=0\) and every selected form there has Mordell--Weil
 rank zero and \(H=\mathbf1_{\{d_Q<e\}}\).
@@ -378,7 +385,39 @@ Here \(r_\lambda\) is the corank of the infinite Selmer group
 and \(X_\lambda\) its quotient by the divisible part.
 For \(b_Q=0\) the upper bound is one, forcing equality on
 the negative sign and \(X_\lambda=0\). Apply
-Theorem~\ref{th:conductorlaw}. On the positive sign apply
+Theorem~\ref{th:conductorlaw}. More generally if \(b_Q\le1\),
+then \(H\le2\). The only possible odd corank is one.
+Finiteness \cite[Theorem 1.1]{OAIsha} and the projected Kummer
+sequence identify this with coefficient rank. When \(b_Q=1\)
+the primary group is therefore trivial for unequal lines and
+nonzero cyclic over \(\cO\) for equal lines, by the dimension
+of its \(\pi\)-torsion. The bound follows from \(\pi_1=\pi_0/2\).
+
+\emph{The analytic rank at negative sign.}
+Here the dyadic completion need not have degree one. Fix the
+point and put \(M=431\prod_{q\in Q}q\). We need only coefficient
+rank one and sign \(-1\). Choose a squarefree fundamental
+discriminant \(D\) with \(\chi_D(\ell)=1\) at every \(\ell\mid 2M\)
+and \(L(f\otimes\chi_D,1)\ne0\) by \cite[Corollary 3]{OSnonvan}.
+The sign of this twist is \(-\operatorname{sgn}D\), so necessarily
+\(D<0\), and we can take \(D<-4\). Its coefficient rank is zero
+by \cite[Corollary 14.3]{KatoSha}, using conjugacy of nonvanishing
+as in Section~\ref{ch:18}.
+
+Now choose the ordinary prime in the proof of
+Theorem~\ref{th:individualrank} \emph{after} fixing \(D\).
+An order-three element of the binary image fixes its intersection
+field with \(K=\Q(\sqrt D)\), so we can impose splitting in \(K\).
+The trace is still one in the residue field at two. The argument
+with the Weil bound and Steinberg inertia therefore gives a split
+ordinary place with absolutely irreducible reduction for this \(f\).
+By \cite[Theorem 1.1]{OAIsha} over \(K\) the compact Selmer rank
+there is \(1+0=1\). As all primes of \(M\) split, the same application
+of \cite[Corollary 8.1.3]{SweetOrd} gives a simple zero for \(f\)
+at every embedding. The companion may vary with the point.
+No uniform twist estimate is needed for this implication.
+
+On the positive sign apply
 Theorem~\ref{th:semimulti}. Indeed by the
 ray count (\S\xref{par:raycounts}) the transvection primes
 remaining after excluding eligible ones have density \(1/4\)
@@ -460,8 +499,8 @@ missing negative-sign frequency satisfies
 \]
 Up to a set of density zero, a contribution to \(\xi_1\) requires
 \(d_Q<e\). Determining its size requires information on the
-chosen points. Corank one by itself gives no assertion here
-of Mordell--Weil rank one.
+chosen points. This ambiguity at \(b_Q=1\) concerns the finite
+primary group. The coefficient rank there is already determined.
 
 \paragraph{How much of the rank distribution remains to be determined?}
 For a fixed root number \(w\), round \(b_Q\) up to the nearest

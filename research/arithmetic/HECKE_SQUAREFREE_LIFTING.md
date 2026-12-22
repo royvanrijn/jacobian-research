@@ -328,8 +328,10 @@ of order \(2^{h+1}\). The plane at \(h\) then forces exactly two
 cyclic factors of order \(2^h\), since the entire group has binary
 rank two. The converse follows by the same count. See also
 [Milne, Arithmetic Duality Theorems, I §6](sources/milne-arithmetic-duality-2006.pdf)
-for the divisible radical. Indefinite survival alone would not
-separate rational rank from divisible classes.
+for the divisible radical. With the additional finiteness input,
+[indefinite survival is equivalent to rank two](HECKE_BSD.md#a-decision-procedure-for-the-squarefree-lifting-test).
+Searching simultaneously for independent rational images modulo two
+gives a terminating test for each curve.
 
 ### Constructing a relaxed lift
 
