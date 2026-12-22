@@ -144525,6 +144525,45 @@
           "scope": "For negative prime cubic discriminant split at two with ordinary 2-class group C2 and the specified joint tame and dyadic rows of pattern 117 or 557, the refined minimal integral comparison holds. The full block has Hilbert function (1,4,4,3), equal nonzero cubes and a nonremovable filtered term T V^2. Six certified field instances.",
           "proof_type": "written+exact_certificate",
           "verification_note": "Internal written proof and field certificate. The cubic identity uses a separate test for each of two possible primitives. No patched inputs or modular-symbol lower bound. Infinitude of the arithmetic hypotheses is open."
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_RAISES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+          "title": "Multiplicity in simultaneous-new optimal quotients",
+          "scope": "Under the two base hypotheses of scalar level raising, impose newness at a subset with s scalar primes, retaining both signs. The optimal quotient has residual multiplicity 2 times 3^s, the embedded dual has multiplicity two, and the polarisation kills its residual eigenspace for any nonempty subset. Multiplicity in these optimal quotients is unbounded already over 431.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Audit especially the identification of the multiplicity module by the connected generator and its integral parameter specialisations, including the dual lattice."
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+          "artifact_hash": "sha256:c744b340737865c2f3764518d1edae6795e777629db65e9a4bccc4906786e268",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SCALAR_RAISES.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+            "arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py",
+            "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py"
+          ],
+          "id": "ARITH-HECKE-SCALAR-POLARISATION",
+          "title": "The three local polarisation kernels",
+          "scope": "At 431 raised by 41, 61 or both with all added primes new, optimal multiplicities are 6, 6, 18 and embedded multiplicities 2, 2, 2. On these blocks the induced polarisation kernels have binary dimensions 16, 16, 192 and lengths 42, 54, 622 with the displayed elementary divisors.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal proof and exact replay with signed relative symbols modulo 2^32. The joint calculation uses commuting degeneracy maps on the lower levels and the proved saturation and rational ranks. No joint symbolic computation at 1077931."
         }
       ],
       "open_questions": [
@@ -461598,6 +461637,39 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SCALAR-POLARISATION",
+        "title": "Signed degeneracy maps and local Smith forms over 431",
+        "scope": "Lift signed relative symbols modulo 2^32 at 431, 17671 and 26291. Test top and socle for both single raises and compute the three local polarisation kernels from the two lower levels. The joint multiplicity uses the module theorem.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+            "sha256": "c744b340737865c2f3764518d1edae6795e777629db65e9a4bccc4906786e268",
+            "locator": "Entire checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py",
+            "sha256": "2816a0dbb944634591ce93f9175620dac8063fd9c90d3d1cfd740525cab3b7b6",
+            "locator": "profile"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_7223_symbols.py",
+            "sha256": "935b0c0a92ba32f8aa77eff0fbf22cf4c9ad8a5c9af145a3e82ba17dbfadf6f5",
+            "locator": "Composite"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_59471_symbols.py",
+            "sha256": "ca5ec7b1cabc318c9928ae0c7b2cf2bd1ebed00ee4fd7815840f79621674f115",
+            "locator": "Manin, primary and echelon"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -719119,7 +719191,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "b68d74fcd961ccc2a003855405613445483f230484db9b89718a3df9ae953a90",
+          "sha256": "59bde1fdae3b5f1735e09c0486c1081de2fde3a011ea6a363350338738480376",
           "locator": "Theorem (Type under scalar level raising)."
         }
       },
@@ -719635,6 +719707,49 @@
           "path": "arithmetic/HECKE_DEFORMATION_COMPARISON.md",
           "sha256": "bba303060f832e0d4b3bfc09403a1c7f18e9378bd5a562f162f29af952027a74",
           "locator": "Theorem (A length-twelve comparison with even class number)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-NEW-MULTIPLICITY",
+        "premises": [
+          "ARITH-HECKE-SCALAR-RAISES",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MS-MANIN-CONNECTED",
+          "ARITH-HECKE-MS-MANIN-MULTIPLIER",
+          "ARITH-HECKE-MS-FOUR-MATRIX-DESCENT",
+          "EXT-HECKE-CESNAVICIUS-MANIN-LATTICES",
+          "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
+          "EXT-HECKE-JACOBIAN-MULTIPLICITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+          "sha256": "59bde1fdae3b5f1735e09c0486c1081de2fde3a011ea6a363350338738480376",
+          "locator": "Theorem (Multiplicity in simultaneous-new optimal quotients)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SCALAR-POLARISATION",
+        "premises": [
+          "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+          "ARITH-HECKE-SCALAR-RAISES",
+          "SRC-HECKE-SCALAR-POLARISATION",
+          "SRC-HECKE-SCALAR-RAISES",
+          "EXT-HECKE-RIBET-INTERSECTION",
+          "EXT-HECKE-CESNAVICIUS-MANIN-LATTICES",
+          "ARITH-HECKE-MS-NEW-QUOTIENT",
+          "EXT-HECKE-SATURATION-ODD"
+        ],
+        "conclusion": "ARITH-HECKE-SCALAR-POLARISATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+          "sha256": "59bde1fdae3b5f1735e09c0486c1081de2fde3a011ea6a363350338738480376",
+          "locator": "Proposition (The three local polarisation kernels)."
         }
       }
     ],
@@ -805970,6 +806085,15 @@
               "nodes": [
                 "ARITH-HECKE-MANIN-SIGN-BOUND"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+              "locator": "The module before imposing newness",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+                "ARITH-HECKE-SCALAR-POLARISATION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -827729,6 +827853,14 @@
               "nodes": [
                 "ARITH-HECKE-MINIMAL-CUBIC-TWELVE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+              "locator": "The module before imposing newness",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
+              ]
             }
           ]
         },
@@ -830025,6 +830157,14 @@
               "nodes": [
                 "EXT-HECKE-RIBET-INTERSECTION",
                 "ARITH-HECKE-SCALAR-RAISES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+              "locator": "Computing the intersection on smaller lattices",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-POLARISATION"
               ]
             }
           ],
@@ -833620,6 +833760,32 @@
               "nodes": [
                 "EXT-HECKE-BIANCHI-431-INPUTS",
                 "ARITH-HECKE-BIANCHI-COMPLEX-431"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-HECKE-MANNING-PATCHING-1902-06878",
+          "title": "Patching and Multiplicity 2^k for Shimura Curves",
+          "citation": "Jeffrey Manning, arXiv:1902.06878v2, Theorem 1.1.",
+          "identifiers": {
+            "arxiv": "1902.06878"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1902.06878#page=2"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification_basis": "Read Theorem 1.1 for comparison with the odd characteristic multiplicity theorem on Shimura curves. The proof here uses the projected integral lattice in characteristic two.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SCALAR_RAISES.md",
+              "locator": "Multiplicity in the optimal quotient and its dual",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
               ]
             }
           ]
@@ -1157415,10 +1157581,12 @@
         },
         {
           "path": "arithmetic/HECKE_SCALAR_RAISES.md",
-          "sha256": "b68d74fcd961ccc2a003855405613445483f230484db9b89718a3df9ae953a90",
+          "sha256": "59bde1fdae3b5f1735e09c0486c1081de2fde3a011ea6a363350338738480376",
           "role": "evidence",
           "claims": [
-            "ARITH-HECKE-SCALAR-RAISES"
+            "ARITH-HECKE-SCALAR-RAISES",
+            "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY",
+            "ARITH-HECKE-SCALAR-POLARISATION"
           ],
           "dependencies": [
             "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
@@ -1157435,18 +1157603,42 @@
             "SRC-HECKE-RESIDUE-PATTERNS",
             "SRC-HECKE-SCALAR-RAISES",
             "EXT-HECKE-SATURATION-ODD",
-            "EXT-HECKE-RIBET-INTERSECTION"
+            "EXT-HECKE-RIBET-INTERSECTION",
+            "ARITH-HECKE-MS-MANIN-CONNECTED",
+            "ARITH-HECKE-MS-MANIN-MULTIPLIER",
+            "EXT-HECKE-CESNAVICIUS-MANIN-LATTICES",
+            "SRC-HECKE-SCALAR-POLARISATION"
           ],
           "gaps": [],
-          "explanation": "Parameter lifting from the all-old order and the full and simultaneous new socles at scalar primes.",
+          "explanation": "Type and residual multiplicity under scalar raising, saturated mixed Tate lattices, and the polarisation kernels over 431.",
           "statements": [
             {
               "locator": "Theorem (Type under scalar level raising).",
               "kind": "theorem",
-              "line": 38,
+              "line": 44,
               "title": "Theorem (Type under scalar level raising).",
               "nodes": [
                 "ARITH-HECKE-SCALAR-RAISES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Multiplicity in simultaneous-new optimal quotients).",
+              "kind": "theorem",
+              "line": 363,
+              "title": "Theorem (Multiplicity in simultaneous-new optimal quotients).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-NEW-MULTIPLICITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The three local polarisation kernels).",
+              "kind": "proposition",
+              "line": 602,
+              "title": "Proposition (The three local polarisation kernels).",
+              "nodes": [
+                "ARITH-HECKE-SCALAR-POLARISATION"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1157811,6 +1158003,18 @@
           ],
           "gaps": [],
           "explanation": "PARI certification of six cubic fields, ordinary class groups, ordered Kummer rows and ideal classes. Binary elimination of homogeneous relations through degree four and a comparison of graded and filtered square ranks. No Hecke input.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_scalar_polarisation.py",
+          "sha256": "c744b340737865c2f3764518d1edae6795e777629db65e9a4bccc4906786e268",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SCALAR-POLARISATION"
+          ],
+          "gaps": [],
+          "explanation": "Lift signed relative symbols modulo 2^32 at 431, 17671 and 26291. Test top and socle for both single raises and compute the three local polarisation kernels from the two lower levels. The joint multiplicity uses the module theorem.",
           "statements": []
         }
       ]

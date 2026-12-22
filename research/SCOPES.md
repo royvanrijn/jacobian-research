@@ -100965,6 +100965,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof and field certificate. The cubic identity uses a separate test for each of two possible primitives. No patched inputs or modular-symbol lower bound. Infinitude of the arithmetic hypotheses is open.
 
+### ARITH-HECKE-SCALAR-NEW-MULTIPLICITY
+
+[Multiplicity in simultaneous-new optimal quotients](arithmetic/HECKE_SCALAR_RAISES.md)
+
+**Exact scope:** Under the two base hypotheses of scalar level raising, impose newness at a subset with s scalar primes, retaining both signs. The optimal quotient has residual multiplicity 2 times 3^s, the embedded dual has multiplicity two, and the polarisation kills its residual eigenspace for any nonempty subset. Multiplicity in these optimal quotients is unbounded already over 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Audit especially the identification of the multiplicity module by the connected generator and its integral parameter specialisations, including the dual lattice.
+
+### ARITH-HECKE-SCALAR-POLARISATION
+
+[The three local polarisation kernels](arithmetic/HECKE_SCALAR_RAISES.md)
+
+**Exact scope:** At 431 raised by 41, 61 or both with all added primes new, optimal multiplicities are 6, 6, 18 and embedded multiplicities 2, 2, 2. On these blocks the induced polarisation kernels have binary dimensions 16, 16, 192 and lengths 42, 54, 622 with the displayed elementary divisors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact replay with signed relative symbols modulo 2^32. The joint calculation uses commuting degeneracy maps on the lower levels and the proved saturation and rational ranks. No joint symbolic computation at 1077931.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

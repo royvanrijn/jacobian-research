@@ -2761,6 +2761,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The missing tame equation | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | Products from paired weight-one forms | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
 | A length-twelve comparison with even class number | Internal result | proved | [Source](HECKE_DEFORMATION_COMPARISON.md) |
+| Multiplicity in simultaneous-new optimal quotients | Internal result | proved | [Source](HECKE_SCALAR_RAISES.md) |
+| The three local polarisation kernels | Internal result | proved | [Source](HECKE_SCALAR_RAISES.md) |
 
 **Computed obligations:** 231 unresolved; 89 resolved within their exact scope.
 
