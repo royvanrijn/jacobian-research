@@ -1951,8 +1951,10 @@ the conditions \(r_d=s_d=0\) and
 \(\Sha(A_f^{(d)}/\mathbb Q)[\lambda^\infty]\simeq B\oplus B\)
 hold together on a set of positive density.
 
-[Paper IV, Theorem P11.1](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
-and [proof](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex).
+[Paper IV, Theorem P11.1 and proof](../../unpublished/hecke-algebras-at-2/04-selmer/P11.tex)
+give the Selmer law. For the separate analytic argument, all fixed
+rank moments and the change to ordering by newform conductor, see
+[the large-order estimate](HECKE_BSD.md#controlling-rare-large-orders).
 The input is [Smith II, Case 2.13 and Theorems 2.6 and 2.14](https://arxiv.org/pdf/2207.05143v2#page=9)
 on Galois modules. Here is why the large dimension of the variety
 does not introduce extra terms.

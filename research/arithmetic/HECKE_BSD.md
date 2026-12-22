@@ -50,8 +50,9 @@ fundamental discriminant \(d\), including 1,
  \nu_d=r_d=(1-w_d)/2 .
 \]
 Thus coefficient rank and individual analytic order are each zero
-and one with densities one half and one half. Only the coefficient
-rank mean follows here.
+and one with densities one half and one half. The argument here controls the coefficient rank mean. The
+[analytic tail estimate](#controlling-rare-large-orders) below supplies the
+mean analytic order and all fixed moments separately.
 
 **Proof.** The exact hypotheses are weight two, trivial character,
 odd squarefree level \(M\), \(L_\lambda=\mathbb Q_2\), ordinarity and
@@ -156,6 +157,52 @@ Both sixth images are rational lines by parity, finiteness and the
 dimension bound. Both primary groups are \((\mathbb Z/32)^2\).
 The chance of coincidence given this event is again \(1/7\). No
 joint transition law after this step at 13361 is used.
+
+## Controlling rare large orders
+
+**Theorem (A uniform analytic tail).**
+For a fixed holomorphic weight-two newform of trivial character at
+any level, in each fixed embedding, the number of fundamental
+discriminants with absolute value at most Y and central order at
+least R is at most
+\[
+                  C_f Y\exp(-c_f\sqrt R)\qquad(Y\ge2,\ R\ge1).
+\]
+The same estimate holds in signed squarefree parameters.
+The [proof in Paper IV, Appendix D](../../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex)
+is analytic and does not use finiteness of Sha or a zero hypothesis.
+
+The analytic input is the proof of §§2–5 of OpenAI's
+[mean analytic rank preprint](sources/openai-mean-analytic-rank-2026-10-06.pdf).
+Its Proposition 6.1 has polynomial decay for elliptic curves and
+a restricted derivative range. The transfer to newforms uses the
+primitive twist at every bad prime. The crucial changes are as follows.
+
+* Average completed derivatives of the required parity in a Poisson
+  window. The truncated power now has exponentially small error on
+  the first piece, including the fixed derivatives needed for Fourier inversion.
+* At shift \(K/\log X\) the first multiplier uses primes up to
+  \(X^{1/\sqrt K}\). Taking the block truncation and the prime sum
+  moment of order a small constant times \(\sqrt K\) keeps both
+  the length and the error of complete periods under control.
+* For \(K>\sqrt{\log X}\) a single later short piece suffices. This
+  allows \(K\) up to \((\log X)/1000\). The individual bound from
+  Jensen then covers all thresholds with the same square-root exponent.
+
+**Corollary (Moments and the choice of height).**
+In the degree-one setting of the joint sign transform every fixed
+mixed rank moment converges to the corresponding sign moment. The
+first size moment of the Selmer group and the analytic tail give
+uniform integrability to every fixed power. At 5603 the means of
+the two central orders tend to \(1/2\), and the mean of their product
+tends to \(1/28\), giving correlation \(-6/7\). The same holds for
+the coefficient ranks. Ordering these same twists by newform
+conductor changes the correlation to \((1-\sqrt{13})/(1+\sqrt{13})\).
+Indeed the conductor is \(5603d^2/\gcd(d,5603)\), so the probability
+of ramification at 13 changes from \(1/14\) to \(1/(1+\sqrt{13})\).
+The conditional sign calculation is unchanged. This orders twists
+of fixed forms, separately from counting raised levels below.
+Neither count supplies a limit for twists by single primes.
 
 ## Negative signs in conductor order
 

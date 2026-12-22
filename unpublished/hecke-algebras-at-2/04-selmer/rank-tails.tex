@@ -1,0 +1,432 @@
+\section{Large analytic ranks in a quadratic twist family}\label{sec:ranktails}
+
+The sign calculation in Appendix~\ref{sec:dyadic-converse} determines
+the limiting frequencies. An exceptional set of density zero could
+still change a mean or a higher moment. We bound its contribution by
+using many derivatives at once. If the central order exceeds \(2K\),
+every derivative through \(2K\) vanishes. The functional equation
+lets us use half of them. A Poisson average over that half produces
+an exponential weight with exponentially small error.
+
+\begin{theorem}[A uniform tail for central orders]\label{th:ranktail}
+Fix a holomorphic weight-two newform \(f\) with trivial character,
+in one complex embedding. Write \(\nu_d\) for the central order of
+its primitive quadratic twist by the fundamental discriminant \(d\).
+There are \(c,C>0\) depending on \(f\) such that for \(Y\ge2,\ R\ge1\)
+\[
+ \#\{0<|d|\le Y:\ d\text{ fundamental},\ \nu_d\ge R\}
+       \le C Y\exp(-c\sqrt R).
+\]
+The bound holds also for signed squarefree twist parameters.
+There is no residual, ordinarity or squarefree level hypothesis.
+\end{theorem}
+
+Miller and Wong \cite[Theorem 1.1 and Corollary 1.2]{MWranks}
+bound weighted moments for elliptic curves under the Riemann
+hypothesis for their twists. Our input is the analytic argument of
+OpenAI \cite[\S\S2--5]{OAImean}. Its Proposition 6.1 counts orders
+above \(k\) with a \(k^{-2}\) saving up to \((\log X)^{3/5}\) for
+elliptic curves. We use its short polynomial comparison and its
+bound for long sums. We give the changes to the derivative weights,
+the Euler products and the range of uniformity below. In particular
+we do not assume a rank comparison or a zero hypothesis for this bound.
+
+\begin{proof}
+\emph{The analytic inputs.}
+Use unitary normalisation, with centre \(1/2\). Put \(S=\{p:p\mid 2N_f\}\)
+and take the finite family of primitive twists \(F\) of \(f\) by
+signed squarefree products of primes in \(S\). Removing that part of
+a signed squarefree parameter and adjusting its sign leaves a signed
+\(d\equiv1\bmod4\) prime to \(S\). This reduction has bounded fibres
+and does not increase height. Call the remaining parameters admissible.
+For \(F\) of level \(N_F\) put \(C_F=\sqrt{N_F}/(2\pi)\).
+For admissible \(d\) the coefficients are \(\lambda_F(n)\chi_d(n)\),
+where \(\lambda_F(n)=a_n(F)/\sqrt n\), and the completion uses
+\((C_F|d|)^s\Gamma(s+1/2)\). Indeed the twist is unramified at
+\(S\), and at a prime of \(d\) the unramified two-dimensional
+parameter acquires conductor exponent two and no inertia invariants.
+
+Here are the hypotheses needed to use the proofs of Propositions
+3.1, 3.2 and 3.7 of \cite{OAImean} for this family.
+The normalised coefficients are real and multiplicative. The inverse
+local polynomial is \(1-\lambda_F(p)T+{\bf1}_{p\nmid N_F}T^2\).
+At good primes its parameters have modulus one by the
+Ramanujan--Petersson bound, at primes dividing the level exactly
+once the parameter is \(\pm p^{-1/2}\), and at the remaining bad
+primes the polynomial is one by newform theory. Thus
+\(|\lambda_F(n)|\le\tau(n)\), with \(\tau\) the divisor function.
+The completed functions are entire of finite order with self-dual
+functional equation. These give (2.1)--(2.4) there. In the dual
+frequency calculation (3.7), outside \(S\) the same quadratic twist
+rule holds for \emph{every} signed squarefree parameter. In particular
+a prime dividing the frequency exactly once and prime to the multiplier
+has trivial twisted Euler factor there. At \(S\) only bounded inverse
+local factors are needed. The square inflation identity (3.18) uses
+multiplicativity, and the height induction closes within this finite
+family since the reduction above never increases height. The contour
+identity (3.23) uses exactly the completion just given. This verifies
+the changes of input in those proofs, including when a dual twist
+ramifies at two.
+
+Work on \(X\le|d|<2X\) with \(X\) dyadic, and write
+\(\ell=\log X,\ x=d/X,\ u=\log n/\ell\).
+Use the integer character \(z_m(p)=(m/p)\) at odd primes, with
+\(z_m(2)\) fixed to one of \(1,-1\). Its comparison model \(Z\)
+has the same fixed value at two and independent odd-prime values
+\(0,1,-1\) of probabilities \(1/p,(1-1/p)/2,(1-1/p)/2\).
+Extend both completely multiplicatively. We will use two estimates.
+\begin{itemize}
+\item For sums \(S_V(x)=\sum_n\lambda_F(n)V(n)n^{-1/2}w_x(u)\)
+of length \(X^{1-\Delta}\), \(\ell^{-1/10}/4\le\Delta\le1/2\),
+let \(H(V)=\sum_{r\le L}h_rV(r)\), \(L\le X^{\eta\Delta}\),
+\(\sum|h_r|\ll L^2\), with \(\eta\) as in (3.32) of \cite{OAImean}.
+Then the smooth integer mean square of \(H S-A(x)\), normalised
+by \(X\), is its integrated model mean square up to
+\(O(e^{-\Delta\ell/2})\) by (3.31) there. Use a fixed smooth
+nonnegative majorant of the two intervals in the \(x\)-variable
+supported away from zero. The weights and \(A\) need polynomial
+bounds in \(\ell\) for a fixed number of scaled derivatives.
+\item For the part near and beyond length \(X\) we use (4.18)
+there, the mean square bound for a smooth dyadic block of length
+\(N\) with extra phase \(n^{-it}\). It costs at most
+\(\ell^B(1+|t|)^B(1+N/X)^B\) for a fixed \(B\).
+\end{itemize}
+
+\emph{Averaging derivatives of one parity.}
+Take an integer \(K_0\le K\le\ell/1000\), with \(K_0\) a sufficiently
+large fixed constant. Set \(s=K/\ell\). For each sign
+\(\epsilon\in\{1,-1\}\) put
+\[
+ P(t)=2e^{-K}\!\!\sum_{\substack{K/2\le h\le2K\\(-1)^h=\epsilon}}
+                  \frac{K^h}{h!}\,t_+^h,\qquad
+ W_x(u)=\int_0^\infty e^{-v}
+       P\bigl(1-u+\ell^{-1}\log(C_F|x|v)\bigr)\,dv .
+\]
+When the twist has sign \(\epsilon\) and order \(>2K\), we have
+\[
+       \sum_{n\ge1}\frac{\lambda_F(n)\chi_d(n)}{\sqrt n}W_x(u)=0 .
+                                                               \tag{D1}
+\]
+Indeed for each \(h\) the sum with \(t_+^h\) alone is
+\(g_d^{(h)}(0)/(2\ell^h)\) by the contour shift in
+\cite[Lemma 4.1]{OAImean}, where
+\(g_d(z)=(C_F|d|)^z\Gamma(1+z)L_{F\otimes\chi_d}(1/2+z)\)
+in unitary normalisation.
+
+For each fixed derivative order \(a\), uniformly for \(|z|\le K/8\),
+\[
+ \left(\frac{d}{dz}\right)^a P(1-z/K)
+      =(-1)^a e^{-z}\bigl(1+O_a(e^{-cK})\bigr).
+                                                               \tag{D2}
+\]
+After differentiation the sum divided by \((-1)^ae^{-z}\) is twice
+the probability that a Poisson variable of mean \(K-z\), increased
+by \(a\), has the indicated parity and lies in the window.
+The parity error for the full sum is \(e^{-2(K-z)}\). The discarded
+tails are exponentially small by the exponential moment formula
+\(\mathbb E e^{tN}=\exp((K-z)(e^t-1))\).
+For every real \(z\) the derivative has absolute value at most
+\(2e^{-z}\), including the cutoff at \(z=K\) once \(K/2>a\).
+
+
+\emph{Lengths and the first weight.}
+If \(K\le\sqrt\ell\) put \(J=\lfloor(\log_2\ell)/10\rfloor\).
+Otherwise take \(J=1\). Put \(\delta_j=2^{-j}\) for \(0\le j\le J\)
+and \(F_j(u)=\phi((1-u)/\delta_j)\) for a fixed smooth nondecreasing
+cutoff, zero up to \(1/4\) and one from \(1/2\) onwards.
+Split \(W_x\) using \(F_0,F_j-F_{j-1}\ (1\le j\le J),1-F_J\).
+Write \(w_{j,x},w_{*,x}\) for the resulting weights and
+\(S_{j,V},S_{*,V}\) for their sums. The short sums have
+\(\Delta_j=\delta_j/4\).
+
+Let \(A(x)=(C_F|x|)^s\Gamma(1+s)\), bounded above and away from zero.
+For \(y\ge-2\), through every required fixed order \(a\),
+\[
+ \left|\partial_y^a\bigl(w_{0,x}(y/K)-A(x)e^{-y}\bigr)\right|
+                  \ll_a e^{-cK}e^{-3y/4}.                    \tag{D3}
+\]
+To see this put \(z=y-s\log(C_F|x|v)\) in (D2).
+For \(|z|>K/8\) bound the error by \(3e^{-z}\).
+If \(y\ge K/16\) the factor \(e^{-y/4}\) pays for this.
+For \(-2\le y<K/16\) the exceptional range requires
+\(|s\log(C_F|x|v)|>K/16\). Against \(e^{-v}(C_F|x|v)^s\,dv\)
+its mass is exponentially small, by inserting the factor
+\((C_F|x|v)^{\pm s}\) with the appropriate sign. Derivatives of
+the cutoff cost bounded factors and its transition has \(y\ge K/2\).
+This proves (D3). Multiplying the difference by \(e^{y/2}\)
+and cutting it off smoothly to the left of \(-1\), vanishing by
+\(-2\), gives a function whose Fourier transform is
+\(O_a(e^{-cK}(1+|\theta|)^{-a})\).
+
+For clarity, the other weight estimates remain uniform even in
+the larger range of \(K\). For \(1\le j\le J\), on the support of
+the \(j\)-th piece, \(1-u\le\delta_j\). Differentiating a summand
+of degree \(h\) through total order \(a\) in \(u,x\) gives the bound
+\[
+  |\partial^{a} w_{j,x}|\ll_a (K/\delta_j)^a\delta_j^{K/2}.
+                                                               \tag{D4}
+\]
+Indeed the remaining power of degree \(h-b\), \(b\le a\), is at
+most \(\delta_j^{h-b}(C_F|x|v)^{(h-b)/(\ell\delta_j)}\).
+The exponent is at most one by the choice of \(J\), the gamma
+integral is bounded and the mixing coefficients sum to at most
+two. The same calculation with \(1+(\log 2)/\ell\) in place of
+\(\delta_j\) bounds the first piece by \(O_a(K^a)\) on \(n\ge1/2\).
+As in \cite[Corollary 4.3]{OAImean} cut off between \(1/2\) and
+one. These bounds verify the smoothness required for the short sums.
+
+For the terminal weight use (D4) with \(j=J\) and the extra
+factor \(e^{-c n/X}\), since positive powers require
+\(v>n/(C_F|x|X)\) and we may keep half the exponential decay.
+Mellin inversion on each dyadic length \(N\) now gives a kernel
+bounded uniformly in \(x\) by
+\(\ell^{O_a(1)}\delta_J^{K/2}(1+N/X)^{-a}(1+|t|)^{-a}\)
+by integration by parts. Take \(a>B+2\), apply the long sum
+estimate and sum the dyadic norms as in \cite[Proposition 4.4]{OAImean}.
+Thus for a fixed \(B'\)
+\[
+ \frac1X\sum_{\substack{d\ {\rm admissible}\\ X\le|d|<2X}}
+      |S_{*,\chi_d}(d/X)|^2
+       \ll \ell^{B'}2^{-JK}\ll 2^{-3JK/4}.                   \tag{D5}
+\]
+For \(K\le\sqrt\ell\) choose \(K_0\) large after \(B'\) is fixed.
+For larger \(K\) the exponential already absorbs this loss.
+
+\emph{The cost of approximating Euler products.}
+For \(Y_j=X^{\delta_j^2/\sqrt K}\) write
+\[
+ D_p(b,V)=1-\lambda_F(p)V(p)p^{-1/2-b}
+       +{\bf1}_{p\nmid N_F}V(p)^2p^{-1-2b},\qquad
+ P_j(V)=\prod_{p\le Y_j}D_p(s,V)^{-1}.
+\]
+All \(P_j\) are positive. As in \cite[(5.7)]{OAImean}, in each block
+\(I_{ji}=(Y_j^{2^{-i-1}},Y_j^{2^{-i}}]\) of primes, \(i\ge0\),
+truncate the product of the \(D_p(s,V)\) by total degree in \(V(p)\)
+at
+\[
+                   m_{ji}=\lceil\beta\sqrt K+j+i\rceil ,
+\]
+where \(\beta>0\) is fixed and sufficiently small. Multiply the
+truncations to get \(H_j\). Here and below empty blocks are omitted.
+Its length \(L_j\) satisfies
+\[
+ \log L_j\le (2\beta\sqrt K+2j+4)\log Y_j\le\eta\Delta_j\ell
+\]
+on first choosing \(2\beta<\eta/8\) and then increasing \(K_0\),
+since \((j+2)\delta_j\) is bounded. Its coefficients are bounded
+by \(\tau(r)/\sqrt r\) at index \(r\).
+
+We claim that outside \(O(Xe^{-c\sqrt K})\) integers \(X\le|m|<2X\)
+we have, at \(V=z_m\),
+\[
+ \tfrac12\le H_jP_j\le2,\qquad
+ P_j\le2^{jK/8}P_0\quad(1\le j\le J),\qquad
+ 1\le2^{JK/8}P_0 .                                            \tag{D6}
+\]
+Here the first inequality includes \(j=0\).
+For a set \(I\) of primes up to \(Y_0\) put
+\(B_I=\sum_{p\in I}\lambda_F(p)V(p)p^{-1/2-s}\),
+\(v_I=1+\sum_{p\in I}1/p\). Take \(q=\lfloor\sqrt K/16\rfloor\).
+Then
+\[
+ X^{-1}\sum_{X\le |m|<2X}|B_I(z_m)|^{2q}\ll(Cqv_I)^q .
+\]
+Indeed the centred independent odd-prime terms have moment
+generating function bounded in product by \(\exp(Ct^2 v_I)\)
+using \(\cosh u\le e^{u^2/2}\). Integrating the resulting Gaussian
+tail and restoring the bounded term at two gives the model bound.
+The discrepancy on expanding the moment is
+\(O(2^{2q}Y_0^{4q}/X)\) by complete periods, since the number of
+tuples and each period are at most \(Y_0^{2q}\). The discrepancy is \(O(X^{-1/2})\)
+in our range.
+
+In a block \(v_I\ll1\). The proportion where some
+\(|B_{I_{ji}}|>m_{ji}/100\) is
+\[
+ \ll (Cq)^q\sum_{i,j\ge0}(\beta\sqrt K+i+j)^{-2q}
+ \ll e^{-c\sqrt K}.
+\]
+On the complement, inserting a variable marking degree and using
+Cauchy's bound on the circle of radius two gives relative truncation
+error \(\ll 2^{-m_{ji}}\exp(3|B_{I_{ji}}|)\) per block, as in
+(5.13) of \cite{OAImean}. Summation gives the first assertion.
+For the other two use \(\log\prod_{p\in I}D_p(s,V)^{-1}
+=B_I+O(v_I)\). On \((Y_j,Y_0]\) one has \(v_I\ll1+j\),
+and on all primes up to \(Y_0\) one has \(v_I\ll1+\log\ell\).
+In the latter case \(1+\log\ell\ll J\) in the small range,
+and \(1+\log\ell=o(K)\) when \(J=1\) in the large range.
+The moment bound at thresholds \((\log 2)jK/16\) and
+\((\log 2)JK/16\) gives a total exceptional proportion
+\[
+ \ll \sum_{j=1}^J\left(\frac{Cq}{jK^2}\right)^q+
+ \left(\frac{Cq(1+\log\ell)}{J^2K^2}\right)^q
+ \ll e^{-c\sqrt K}.
+\]
+This proves (D6).
+
+
+\emph{Comparison and nonvanishing.}
+In the independent model let \(L_Q(b)=\prod_{p\le Q}D_p(b,Z)^{-1}\)
+with finite \(Q\ge Y_0\) exceeding every short sum length.
+The required \(L^2\) bounds are uniform in \(Q\) and take the form
+\[
+\begin{aligned}
+ \|H_0L_Q(s)-1\|_2&\ll e^{-c\sqrt K},\\
+ \|H_0L_Q(s/2+i\theta s)\|_2&\ll(1+|\theta|)^C,\\
+ \|H_jL_Q((1+i\theta)/\ell)\|_2
+                   &\ll(K2^j)^C(1+|\theta|)^C.
+\end{aligned}                                                  \tag{D7}
+\]
+For \(P_j^{-1}\) in place of \(H_j\) these are precisely the
+estimates from \cite[Lemma 5.4]{OAImean}. The first uses
+\(s\log Y_0=\sqrt K\), the second \((s/2)\log Y_0=\sqrt K/2\),
+and the last uses \(\log Y_j/\ell=\delta_j^2/\sqrt K\).
+That lemma allows all these shifts between zero and one in real
+part. Lemma 5.5 there bounds the norm of the change relative to
+the untruncated norm by
+\(\exp(C\sum_i2^{-m_{ji}})-1\ll e^{-c\sqrt K}\).
+Indeed each block has bounded reciprocal-prime sum. The exact
+block times its local \(L\)-factors has norm bounded below, and
+inserting a degree variable of modulus two bounds the norm above,
+by centring at odd primes. Cauchy's estimate and independence then
+give this relative bound. These arguments use neither the original
+degree cutoff nor a restriction \(K\le\ell^{3/5}\).
+
+Fourier inversion of the extended error in (D3), evaluated at
+\(y=s\log n\), expresses \(S_{0,Z}-A(x)L_Q(s)\) as the integral
+of \(L_Q(s/2+i\theta s)\) against that Fourier transform divided
+by \(2\pi\). This is an identity of absolutely convergent expansions
+at finite \(Q\). All indices in the short sum are present, and
+the weight is zero for omitted indices. Thus (D7) gives
+\[
+           \|H_0S_{0,Z}-A(x)\|_2\ll e^{-c\sqrt K}.
+\]
+For \(j\ge1\) invert \(e^u w_{j,x}(u)\) at \(u=\log n/\ell\).
+By (D4) its Fourier transform is
+\(O_a((K2^j)^a2^{-jK/2}(1+|\theta|)^{-a})\).
+Using the last line of (D7) with \(a>C+2\) gives
+\(\|H_jS_{j,Z}\|_2\ll(K2^j)^{C'}2^{-jK/2}\).
+
+Transfer these squares to integers. The error
+\(e^{-\Delta_j\ell/2}\) is at most \(2^{-2jK}\) for \(j\ge1\),
+since \(\delta_J\ell\gg\ell^{9/10}\) in the small range and
+\(J=1,\ K\le\ell/1000\) otherwise. At \(j=0\) it is \(e^{-\ell/8}\).
+Thus the later mean squares are \(\ll 2^{-3jK/4}\).
+Restrict the nonnegative estimates to admissible parameters of
+the chosen dyadic character value. By Chebyshev and (D5), outside
+\(O(Xe^{-c\sqrt K})\) exceptions we have simultaneously
+\[
+ |H_0S_0-A(x)|< A(x)/2,\qquad
+ |H_jS_j|\le 2^{-jK/4}\ (1\le j\le J),\qquad
+ |S_*|\le2^{-JK/4}.
+\]
+Together with (D6) these give \(|S_0|\ge A(x)P_0/4\), whereas
+\[
+        \sum_{j=1}^J |S_j|+|S_*|
+        \le P_0\left(2\sum_{j=1}^J2^{-jK/8}+2^{-JK/8}\right)
+        < A(x)P_0/4
+\]
+for large \(K_0\). This contradicts (D1). Summing over the two
+signs and two values at the prime two proves the count for \(\nu_d>2K\).
+
+Finally \(\nu_d\ll_F\log X\) on this block by Jensen's formula
+as in \cite[Lemma 6.2]{OAImean}. It uses the uniform Euler-product
+lower bound at \(2\) and polynomial growth on the disc of radius
+\(5/2\) about \(2\) in unitary normalisation. In the nonempty range
+choose \(K=\min(\lfloor R/3\rfloor,\lfloor\ell/1000\rfloor)\).
+Then \(K\gg_F R\) for large \(R\). Bounded thresholds and small
+blocks are covered by increasing the constant. Summing dyadically
+and undoing the bounded-fibre reduction gives the assertion for
+signed squarefree parameters. A fundamental discriminant corresponds
+injectively to such a parameter of no greater absolute value.
+\end{proof}
+
+\subsection{Mixed moments at level 5603 and beyond}
+
+\begin{corollary}[Joint rank moments]\label{th:rankmoments}
+In Corollary~\ref{th:jointsign} all fixed mixed moments of analytic
+orders, coefficient ranks and Selmer coranks converge to those of
+the repeated sign vector. More precisely,
+the average of any fixed polynomial in those coordinates tends to
+its expectation under \textup{(R1)}, substituting the same sign bit
+for each of the three ranks of a given form. This holds under
+either ordering of Theorem~\ref{th:ranktail} and on conditioning
+on any fixed positive-density local family with its corresponding
+sign law. In particular every fixed positive power of an individual
+analytic order has limiting mean \(1/2\) in the full family.
+
+At \(5603\), write \(U,V\) for the central orders in degree order
+\(108,87\). For any fixed \(a,b>0\),
+\[
+ \lim\mathbb E(U^a V^b)=1/28,\qquad
+ \lim\operatorname{Cov}(U,V)=-3/14,\qquad
+ \lim\operatorname{Corr}(U,V)=-6/7 .
+\]
+The same limits hold with the respective coefficient ranks in
+either or both slots.
+\end{corollary}
+
+\begin{proof}
+By Theorem~\ref{th:ranktail} the average of \(\exp(c'\sqrt{\nu_d})\) is uniformly bounded for small \(c'>0\), by summing the tail. For the other two ranks the first size moment in the
+proof of Theorem~\ref{th:twistlaw} bounds the average of \(2^{s_d}\),
+and \(r_d\le s_d\). For signed squarefree parameters this bound
+transfers by the height change of at most four. The maximum over
+a fixed finite list therefore has uniformly bounded moments of
+every fixed order. Restriction to a positive-density family changes
+the upper bounds by a bounded factor. By Cauchy--Schwarz the
+exceptional set of Corollary~\ref{th:jointsign} contributes \(o(1)\)
+to each fixed product, also for nonnegative real powers. On the
+complement each positive power equals its bit. The two bits at
+\(5603\) have joint mass \(1/28\) at \((1,1)\) and each has
+variance \(1/4\), giving the displayed limits.
+\end{proof}
+
+For a fixed elliptic curve over \(\Q\) the same analytic tail also
+upgrades \cite[Theorem 1.2]{GoldfeldSha} to the limit \(1/2\) for
+every positive analytic moment in the signed squarefree ordering.
+Indeed the curve is modular and the order on the exceptional set
+is uniformly integrable to every fixed power by the theorem above.
+We make no passage from these moments to a density on prime twists.
+
+\subsection{Ordering the twists by conductor}
+
+\begin{corollary}[Changing the height]\label{th:twistheight}
+For the same fixed list of levels \(M_i\), count a common twist
+once, in order of the largest of the individual newform conductors.
+Write \(T\) for the subset of primes dividing \(\prod_i M_i\) that
+ramify in the twisting field. Keep the conditional sign law given
+\(T\) in \textup{(R1)} and multiply the probability of \(T\) by
+\[
+       \left(\max_i\frac{M_i}{\prod_{p\in T,\ p\mid M_i}p}
+       \right)^{-1/2}
+\]
+before normalising to total mass one. The resulting law gives
+all the mixed moments in Corollary~\ref{th:rankmoments}.
+
+At level \(5603\) the four masses in lexicographic order become
+\[
+           \frac{(1,\sqrt{13},\sqrt{13},1)}{2(1+\sqrt{13})}.
+\]
+Thus the marginal means are still \(1/2\), while the limiting
+correlation becomes \((1-\sqrt{13})/(1+\sqrt{13})\).
+\end{corollary}
+
+\begin{proof}
+The individual conductor is \(M_i d^2/\gcd(M_i,d)\).
+At a ramified odd prime the conductor exponent is two, including
+when a Steinberg parameter loses its inertia-fixed line. At two
+the original parameter is unramified, so the new exponent is
+twice the character exponent. All remaining exponents are unchanged.
+Consequently a conductor cutoff \(Y\) restricts \(|d|\) to
+\(\sqrt Y\) times the displayed weight on each of finitely many
+strata. The count of fundamental discriminants on each stratum
+is asymptotically linear in its own cutoff by the squarefree count
+in Theorem~\ref{th:twistlaw}. The conditional moment limits thus
+mix with exactly these weights.
+
+For a common level the weight is proportional to
+\(\prod_{p\in T}\sqrt p\). The independent ramification probabilities
+change from \(1/(1+p)\) to \(1/(1+\sqrt p)\), with the conditional
+Legendre symbols unchanged. At \(5603\) precisely ramification
+at \(13\) gives equal signs, proving the formulas.
+\end{proof}

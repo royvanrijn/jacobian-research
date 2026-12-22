@@ -2830,6 +2830,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Eventually at most two quotient copies in the fixed elliptic division fields | Internal result | proved | [Source](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) |
 | The negative row of the split raise has coefficient rank one | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
 | Joint density of small analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
+| A uniform tail for central orders in quadratic twist families | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
+| All fixed joint moments of analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
+| Weighting the joint twist law by the largest newform conductor | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
+| Every fixed positive analytic moment of elliptic twists | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-at-2/04-selmer/README.md) |
 
 **Computed obligations:** 232 unresolved; 89 resolved within their exact scope.
 

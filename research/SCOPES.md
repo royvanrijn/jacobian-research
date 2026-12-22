@@ -101835,7 +101835,7 @@ Tracked obligations from the catalogue:
 
 [Individual low analytic orders and coefficient ranks of twists](arithmetic/HECKE_BSD.md)
 
-**Exact scope:** Under the ordinary degree-one binary hypotheses of the twist law, every fundamental twist has coefficient rank equal to Selmer corank. If either the corank or individual central order is at most one they coincide, at every embedding. Orders zero and one each have density one half. No mean analytic rank assertion.
+**Exact scope:** Under the ordinary degree-one binary hypotheses of the twist law, every fundamental twist has coefficient rank equal to Selmer corank. If either the corank or individual central order is at most one they coincide, at every embedding. Orders zero and one each have density one half. The separate moment theorem adds analytic uniform integrability.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
@@ -101942,6 +101942,62 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Take finite intersections and expand all sign moments using the common local symbols. External theorems imported at stated scope. No independent review.
+
+### ARITH-HECKE-TWIST-ANALYTIC-TAIL
+
+[A uniform tail for central orders in quadratic twist families](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex)
+
+**Exact scope:** For every fixed holomorphic weight-two newform of trivial character and fixed embedding, the number of primitive quadratic twists with central order at least R and absolute fundamental discriminant at most Y is at most C Y exp(-c sqrt(R)), also in signed squarefree parameters. Constants depend on the form.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Adapts the analytic proofs in the October 2026 mean rank preprint. Average same-parity derivatives and change the Euler truncation, moment order and length partition. No zero hypothesis or arithmetic density premise. External inputs at stated scope. Independent review outstanding.
+
+### ARITH-HECKE-JOINT-TWIST-MOMENTS
+
+[All fixed joint moments of analytic orders and coefficient ranks](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex)
+
+**Exact scope:** Under the hypotheses of the degree-one twist law the joint sign transform gives all fixed mixed moments of central orders, coefficient ranks and projected coranks. At 5603 positive mixed powers of the two orders average 1/28 and correlation tends to -6/7 in absolute discriminant order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uniform integrability from the analytic tail and first residual Selmer size moment. The joint sign transform supplies the density-one statement. External inputs at stated scope. Independent review outstanding.
+
+### ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR
+
+[Weighting the joint twist law by the largest newform conductor](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex)
+
+**Exact scope:** For a fixed list as in P11.1 the conditional sign laws mix with the inverse square root of the local conductor factor in maximum individual newform conductor order. At 5603 the weights become (1,sqrt(13),sqrt(13),1)/(2(1+sqrt(13))).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Count fundamental discriminants separately on each fixed ramification stratum. Only twists of fixed forms are counted. External inputs at stated scope. Independent review outstanding.
+
+### ARITH-HECKE-ELLIPTIC-TWIST-ORDER-MOMENTS
+
+[Every fixed positive analytic moment of elliptic twists](../unpublished/hecke-algebras-at-2/04-selmer/rank-tails.tex)
+
+**Exact scope:** For every elliptic curve over Q, all fixed positive real moments of analytic rank tend to 1/2 over signed squarefree twist parameters in absolute-value order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Apply modularity, the analytic tail theorem and the signed squarefree density input for elliptic curves. External inputs at stated scope. Independent review outstanding.
 
 ### Supporting statements and targets
 

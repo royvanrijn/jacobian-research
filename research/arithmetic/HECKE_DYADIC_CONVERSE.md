@@ -1194,7 +1194,8 @@ Without any converse this is the joint law of the Selmer coranks.
 Congruence is allowed and no independence of the Selmer groups
 is required. Each marginal gives mass one half to each order.
 The mean **coefficient rank** tends to one half under the converse.
-No assertion about the mean analytic order follows from this argument.
+For the separate analytic estimate that gives all fixed moments see
+[the rank tail argument](HECKE_BSD.md#controlling-rare-large-orders).
 
 **Proof.** By P11.1 the union of the exceptions for the fixed list
 has density zero. On the complement put \(w_j=(-1)^{a_j}\).
