@@ -142508,7 +142508,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-              "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+              "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
               "locator": "cor:hilberttwists and the defect calculation following its proof"
             }
           ]
@@ -144321,7 +144321,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:frobtest"
             }
           ]
@@ -144345,7 +144345,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:normtest"
             }
           ]
@@ -144371,7 +144371,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:borel"
             }
           ]
@@ -144397,7 +144397,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:fivefields"
             }
           ]
@@ -144700,7 +144700,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:six"
             }
           ]
@@ -144724,7 +144724,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:canonicalchar"
             }
           ]
@@ -144750,7 +144750,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:penciltest"
             }
           ]
@@ -144776,7 +144776,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:oneline"
             }
           ]
@@ -144800,7 +144800,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:threshold"
             }
           ]
@@ -144824,7 +144824,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-              "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+              "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
               "locator": "th:tuples"
             }
           ]
@@ -144851,7 +144851,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:primebits"
             }
           ]
@@ -144875,7 +144875,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:bias"
             }
           ]
@@ -144902,7 +144902,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:samefield"
             }
           ]
@@ -144928,7 +144928,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:dualselmer"
             }
           ]
@@ -144952,7 +144952,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:occurrence"
             }
           ]
@@ -144978,7 +144978,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-              "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+              "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
               "locator": "th:smallconductor"
             }
           ]
@@ -145410,7 +145410,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:pairgraph"
             }
           ]
@@ -145437,7 +145437,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:pairlaw"
             }
           ]
@@ -145461,7 +145461,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "th:coloured"
             }
           ]
@@ -146363,7 +146363,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/components.tex",
-              "sha256": "b8504a43e1cb9223c6f56e7c142393b41278fc0b5bc1bc2a19f9dd023fa5006e",
+              "sha256": "be0ab77b6a41c259dc0682e987a33ece4b46401085cf454f44e2fdaf9d808329",
               "locator": "th:jlcomponent"
             }
           ]
@@ -146387,7 +146387,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/components.tex",
-              "sha256": "b8504a43e1cb9223c6f56e7c142393b41278fc0b5bc1bc2a19f9dd023fa5006e",
+              "sha256": "be0ab77b6a41c259dc0682e987a33ece4b46401085cf454f44e2fdaf9d808329",
               "locator": "th:jlpacket"
             }
           ]
@@ -150828,7 +150828,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-              "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+              "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
               "locator": "lem:pointplane"
             }
           ]
@@ -457699,7 +457699,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "th:elementary"
           }
         ]
@@ -457768,7 +457768,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:67"
           }
         ]
@@ -457884,7 +457884,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "Representability."
           }
         ]
@@ -458047,7 +458047,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "Recovering every tame marking."
           }
         ]
@@ -458121,7 +458121,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "The trace retained modulo 2."
           }
         ]
@@ -458196,7 +458196,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:oct"
           }
         ]
@@ -458403,7 +458403,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "th:lift231519"
           }
         ]
@@ -458426,7 +458426,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "th:lift231519"
           }
         ]
@@ -458494,7 +458494,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -458517,22 +458517,22 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "The order-four quotient."
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "Projecting the finite system."
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "Why four columns suffice."
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "th:reciprocity231519"
           }
         ]
@@ -458572,7 +458572,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "th:rowspace"
           }
         ]
@@ -458600,7 +458600,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "th:rowspace"
           }
         ]
@@ -458651,7 +458651,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "Finding a certificate at 231519."
           }
         ]
@@ -458838,7 +458838,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "sec:power"
           }
         ]
@@ -458871,7 +458871,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "Unit patterns"
           }
         ]
@@ -458961,7 +458961,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-            "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+            "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
             "locator": "sec:power"
           }
         ]
@@ -459037,7 +459037,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "th:transport"
           }
         ]
@@ -459083,7 +459083,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:change67"
           }
         ]
@@ -459146,7 +459146,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "th:transport"
           }
         ]
@@ -459163,7 +459163,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:change4481"
           }
         ]
@@ -459180,7 +459180,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:change67"
           }
         ]
@@ -459220,7 +459220,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:square67"
           }
         ]
@@ -459499,7 +459499,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -459522,7 +459522,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "prop:scalarcontrol"
           }
         ]
@@ -459590,7 +459590,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "th:separateprimes"
           }
         ]
@@ -459613,7 +459613,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "th:separateprimes"
           }
         ]
@@ -460312,12 +460312,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:raised431"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "par:raycounts"
           }
         ]
@@ -460411,12 +460411,12 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:raised431"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "par:raycounts"
           }
         ]
@@ -460769,7 +460769,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "prop:relations"
           }
         ]
@@ -460804,7 +460804,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:primenormal"
           }
         ]
@@ -460832,7 +460832,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:primenormal"
           }
         ]
@@ -460895,7 +460895,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "par:quarticreplay"
           }
         ]
@@ -461435,7 +461435,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-            "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+            "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
             "locator": "cor:hilberttwists"
           }
         ]
@@ -461858,7 +461858,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:flatdepth"
           }
         ]
@@ -461875,7 +461875,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:flatdepth"
           }
         ]
@@ -461898,7 +461898,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:fulltype"
           }
         ]
@@ -461984,7 +461984,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:wiles"
           }
         ]
@@ -462001,7 +462001,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:wiles"
           }
         ]
@@ -462024,7 +462024,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:fulltype"
           }
         ]
@@ -462041,7 +462041,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "th:fulltype"
           }
         ]
@@ -462064,7 +462064,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:signtrace"
           }
         ]
@@ -462081,7 +462081,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:signtrace"
           }
         ]
@@ -462109,7 +462109,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:tworows"
           }
         ]
@@ -462126,7 +462126,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:tworows"
           }
         ]
@@ -462154,7 +462154,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:primereadings"
           }
         ]
@@ -462171,7 +462171,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:primereadings"
           }
         ]
@@ -462194,7 +462194,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:flatsearch"
           }
         ]
@@ -462211,7 +462211,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:flatsearch"
           }
         ]
@@ -462234,7 +462234,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:flattest"
           }
         ]
@@ -462251,7 +462251,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:flattest"
           }
         ]
@@ -462274,7 +462274,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "th:contact"
           }
         ]
@@ -462291,7 +462291,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "th:contact"
           }
         ]
@@ -462314,7 +462314,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "cor:manycontact"
           }
         ]
@@ -462331,7 +462331,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "cor:manycontact"
           }
         ]
@@ -462354,7 +462354,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:wordparity"
           }
         ]
@@ -462371,7 +462371,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:wordparity"
           }
         ]
@@ -462394,7 +462394,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:scalarobs"
           }
         ]
@@ -462411,7 +462411,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:scalarobs"
           }
         ]
@@ -462516,7 +462516,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:integral"
           }
         ]
@@ -462533,7 +462533,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "lem:integral"
           }
         ]
@@ -462659,7 +462659,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "par:wilesexample"
           }
         ]
@@ -462722,7 +462722,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:dyadictype"
           }
         ],
@@ -462740,7 +462740,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:dyadictype"
           }
         ]
@@ -463016,7 +463016,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:signorder"
           }
         ],
@@ -463074,7 +463074,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:signorder"
           }
         ]
@@ -463154,7 +463154,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:multcut"
           }
         ],
@@ -463295,7 +463295,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "lem:multcut"
           }
         ]
@@ -463445,7 +463445,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "par:dyadicquadrics"
           }
         ]
@@ -464232,7 +464232,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "sec:selmer"
           },
           {
@@ -465971,7 +465971,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:worddepth"
           }
         ]
@@ -465988,7 +465988,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-            "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+            "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
             "locator": "cor:quarticdepth"
           }
         ]
@@ -466600,7 +466600,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-            "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+            "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
             "locator": "sec:selmer"
           }
         ],
@@ -466668,7 +466668,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:hilbertminors"
           }
         ],
@@ -466691,7 +466691,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:hilbertchains"
           }
         ],
@@ -466709,7 +466709,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:hilbertchains"
           }
         ]
@@ -466731,7 +466731,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:hilbertminors"
           }
         ],
@@ -466749,7 +466749,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:hilbertminors"
           }
         ]
@@ -466781,7 +466781,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "sec:hilbertexamples"
           }
         ],
@@ -467098,7 +467098,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P2.tex",
-            "sha256": "597aaadb7790ab9bd3e9422bc84a50e4a3eb3c9c3a2d852dd86bb643ccf9db9a",
+            "sha256": "808e0bb27dd23d73b71aeb981c7837e11e138c1efb5d7f01a1b6dd13ca980db3",
             "locator": "sec:depthsix"
           }
         ],
@@ -467872,7 +467872,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-            "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+            "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
             "locator": "th:localdegree"
           }
         ]
@@ -722445,7 +722445,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "th:elementary"
         }
       },
@@ -722538,7 +722538,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "cor:67"
         }
       },
@@ -722828,7 +722828,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:oct"
         }
       },
@@ -723005,7 +723005,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-          "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+          "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
           "locator": "th:lift231519"
         }
       },
@@ -723057,7 +723057,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-          "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+          "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
           "locator": "th:reciprocity231519"
         }
       },
@@ -723074,7 +723074,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "th:rowspace"
         }
       },
@@ -723337,7 +723337,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "th:transport"
         }
       },
@@ -723371,7 +723371,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "cor:change4481"
         }
       },
@@ -723412,7 +723412,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "cor:change67"
         }
       },
@@ -723453,7 +723453,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "cor:square67"
         }
       },
@@ -723623,7 +723623,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "prop:scalarcontrol"
         }
       },
@@ -723660,7 +723660,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "th:separateprimes"
         }
       },
@@ -724129,7 +724129,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:raised431"
         }
       },
@@ -724317,7 +724317,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "prop:relations"
         }
       },
@@ -724363,7 +724363,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:primenormal"
         }
       },
@@ -724606,7 +724606,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "locator": "cor:hilberttwists"
         }
       },
@@ -724781,7 +724781,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P2.tex",
-          "sha256": "597aaadb7790ab9bd3e9422bc84a50e4a3eb3c9c3a2d852dd86bb643ccf9db9a",
+          "sha256": "808e0bb27dd23d73b71aeb981c7837e11e138c1efb5d7f01a1b6dd13ca980db3",
           "locator": "sec:depthsix"
         }
       },
@@ -724946,7 +724946,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:flatdepth"
         }
       },
@@ -725018,7 +725018,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:wiles"
         }
       },
@@ -725050,7 +725050,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "th:fulltype"
         }
       },
@@ -725088,7 +725088,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "lem:signtrace"
         }
       },
@@ -725102,7 +725102,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "lem:tworows"
         }
       },
@@ -725120,7 +725120,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "cor:primereadings"
         }
       },
@@ -725141,7 +725141,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "cor:flatsearch"
         }
       },
@@ -725157,7 +725157,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "lem:flattest"
         }
       },
@@ -725172,7 +725172,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "th:contact"
         }
       },
@@ -725187,7 +725187,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "cor:manycontact"
         }
       },
@@ -725204,7 +725204,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "lem:wordparity"
         }
       },
@@ -725220,7 +725220,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "lem:scalarobs"
         }
       },
@@ -725310,7 +725310,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "locator": "lem:integral"
         }
       },
@@ -725417,7 +725417,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "cor:dyadictype"
         }
       },
@@ -725645,7 +725645,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "lem:signorder"
         }
       },
@@ -725780,7 +725780,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "lem:multcut"
         }
       },
@@ -727295,7 +727295,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "cor:worddepth"
         }
       },
@@ -727327,7 +727327,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "locator": "cor:quarticdepth"
         }
       },
@@ -728070,7 +728070,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-          "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+          "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
           "locator": "pf:th:hilbertchains"
         }
       },
@@ -728104,7 +728104,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-          "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+          "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
           "locator": "pf:th:hilbertminors"
         }
       },
@@ -728773,7 +728773,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-          "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+          "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
           "locator": "th:localdegree"
         }
       },
@@ -734701,7 +734701,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-          "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+          "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
           "locator": "lem:pointplane"
         }
       },
@@ -1174565,7 +1174565,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P2.tex",
-          "sha256": "597aaadb7790ab9bd3e9422bc84a50e4a3eb3c9c3a2d852dd86bb643ccf9db9a",
+          "sha256": "808e0bb27dd23d73b71aeb981c7837e11e138c1efb5d7f01a1b6dd13ca980db3",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-431-RAISES",
@@ -1175127,7 +1175127,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
-          "sha256": "6963cd0a0675b8b3ca25b5c20217d440ba60f1705a5d5679f9583051a207b356",
+          "sha256": "565393ff4a8c4ade8e0d65613edabf27d8fdcd88e3f6dba12a0b53d958d6e0df",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-BINARY-FLAT",
@@ -1175335,7 +1175335,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex",
-          "sha256": "5c9e4b79ae1d3a483efb595258da11659eae0d0d069357931cf1193c1eba39b0",
+          "sha256": "eb27b789cf7156c39924673142c3926d1c707956ee6caac9a1a0b70b4ff36fff",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-PRIME-CLASS-QUOTIENT",
@@ -1175960,7 +1175960,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex",
-          "sha256": "f11e06382fcdf799ae9a92dfe905d36210395fe0ce75093a4c71ac2d2dfb8dad",
+          "sha256": "a753d226a5516c8c6a0bc61f5f0adb03a6716c13ecc776897fcf73bebff7cd1f",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-HILBERT-CHAINS",
@@ -1176078,7 +1176078,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/descent.tex",
-          "sha256": "2fd45064ba16ede0377996f92e1f6b2f3838df672744bfe28abaeccd464f8fda",
+          "sha256": "948d31150bdfa7b9210a570db7f2f771425c81c5d3867c8b698ed82dcc3b6636",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-DESCENT-FROBENIUS",
@@ -1176148,7 +1176148,7 @@
             {
               "locator": "th:borel",
               "kind": "theorem",
-              "line": 774,
+              "line": 777,
               "title": "Nonzero ordinary transgression for the upper triangular subgroup",
               "nodes": [
                 "ARITH-HECKE-DESCENT-BOREL"
@@ -1176158,7 +1176158,7 @@
             {
               "locator": "th:fivefields",
               "kind": "corollary",
-              "line": 882,
+              "line": 885,
               "title": "Vanishing in five nonic fields",
               "nodes": [
                 "ARITH-HECKE-DESCENT-NONICS"
@@ -1176686,7 +1176686,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex",
-          "sha256": "7e0a9e4820666c250a0dea352ef40d9527d629161a1ec0c98397f9fbe31136d2",
+          "sha256": "c6f05a7f603530f11ec4e0cad1beb0ea3975016ac30eef8527aaf804955d671c",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SIGN-BALANCE-67",
@@ -1176891,7 +1176891,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/six-generators.tex",
-          "sha256": "d1492f9ecba1f539e48f3c0d0a0fe10b664a8d43be5f9a3fac0719ea17a3b23a",
+          "sha256": "91fd2e82a9b579d2c8b51fd61d360430aefe70d015230d1085a4d0bf8eb54117",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-ICOSAHEDRAL-SIX",
@@ -1178042,7 +1178042,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex",
-          "sha256": "c0dda990080111885527505273cd9b86ffeb3e55f1da56985495519f35b9141e",
+          "sha256": "99e0b5619a1f6d6584c4b69162c85f2d973c669def293085b0fca199113757e3",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-LIFT-231519",
@@ -1178376,7 +1178376,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.tex",
-          "sha256": "555abec1a5806c90e494419a8ecb288603bae1fb8716e2f3ae92b9776de30e5b",
+          "sha256": "68d50c4678b7920e301e31edb8f3943d05a2841694bd5c9ee35fcbcb67414062",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1178522,7 +1178522,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/signs.tex",
-          "sha256": "2fa42607b638e777670d0e1789fe82db0dce9da3771eb78d3cdc6fde6f589ef8",
+          "sha256": "3333e54388a90462591eae0f389d69ad19a3f0d297efa835a413356e0cd90906",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178685,7 +1178685,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/components.tex",
-          "sha256": "b8504a43e1cb9223c6f56e7c142393b41278fc0b5bc1bc2a19f9dd023fa5006e",
+          "sha256": "be0ab77b6a41c259dc0682e987a33ece4b46401085cf454f44e2fdaf9d808329",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-JL-COMPONENTS",
@@ -1180788,7 +1180788,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-          "sha256": "34bbb4ecdc4f5e60b25cb40629452de1267202dd2f91030308228fef7d8970a2",
+          "sha256": "79c666ab8b9d728f5e6d0131bb1a555d0a269fc926227b6ffb823d5f36a57d2e",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-PRIME-PAIRING",
