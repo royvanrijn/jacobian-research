@@ -12,7 +12,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Topic scope:** Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have native integer, radial-primitive absolute scalar-nonpower witnesses in balanced degree4 and EVERY degree>=6, with the SAME fixed original markerZ surviving EVERY positive order. Every pure radially primitive balanced quintic is safe. Allowing radial factors gives degree-five counterexamples by padding an unsafe quartic. Three or more pairs have witnesses in EVERY balanced degree>=2 with one fixed marker at every order. All polynomial automorphisms preserve the normalized rank-one trace for every n>=2. Further reductions classify noncentral constant affine cubic shapes, exclude unsafe degree5/7 in the entire invariant-zero mixed cubic branch, and prove actual prime-balanced Image counterexamples automatically absolute scalar-nonpower. A constant-invariant/fixed-shape bridge isolates the smooth elliptic j frontier without treating constant j as a constant K(x)-curve. Every hypothetical unsafe exact-height3 degree5/7 member has nonzero discriminant and nonconstant j. The full automorphism orbits of the three specified Hopf seeds now have exact degree spectra: f4 all even degrees>=4, f6 all multiples of3>=6, and f8 the stated odd-multiplier spectrum with first prime11. Every affine reductive homogeneous space now has a normalized trace preserved by all algebraic automorphisms over every characteristic-zero extension. The trace is independent of presentation, preserved by isomorphisms, and compatible with marked normalized algebra trace along arbitrary finite-etale maps within the class; geometric K-action forms need no K-point. Explicit standard rational-form product and quaternion pairs now fail Mathieu over every characteristic-zero field, and EVERY nondegenerate even-dimensional quadratic complement of dimension>=4 has the same fixed-marked all-order failure. Over every formally real field, the standard compact-form factors and scalar torus separately have Mathieu kernels while their product fails, proved by rational Gram/SOS and exact Laurent cancellation. Every isotropic nondegenerate quadratic complement of dimension>=3 over any characteristic-zero field now has explicit all-order fixed-marker Mathieu counterexamples, including an absolutely non-proper-power phase. The seed has exact mixed moments and sharp pure-power and monomial-marker thresholds. A direct uniform normalizer now supplies a regular absolutely unit-nonpower pure phase and ONE fixed marker surviving every positive order on EVERY nondegenerate quadratic complement of dimension>=3 over EVERY characteristic-zero field, with sharp pure-power and monomial-marker thresholds. The normalized Reynolds kernel on a nondegenerate positive-dimensional quadratic complement is now classified over EVERY characteristic-zero field: Mathieu iff dimension<=2 iff no absolute unit-nonpower pure phase with ONE all-orders surviving marker. Within this exact family the global property and strong-witness existence are invariant under every scalar extension. Polyhedral joint-density normalizers give one fixed unit at every order on compact rational torus-normalizer quotients. Radial-wall invariant tests construct rational all-order unit counterexamples from actual nonabelian zero-submersion data. An exact ternary unitary/orthogonal radius law yields rational sharp pure-power and scalar-marker profiles on all specified data and full normalizer quotients. Positive polyhedral strata and actual invariant tests give fixed all-order Laurent units; a principal Weyl-face construction realizes this over every characteristic-zero extension for actual compact rational quotients with nonideal stabilizer Lie algebra. Algebraic reconstruction of actual principal-face densities and conditional finite amplifier certification are recorded with exact-data and full-component symmetry gates. A fixeddegree4 SO3-radius circuit gives explicit unitary-block product counterexamples in every n>=3 and sharp scalar-monomial marker profiles for every sufficient pure family a>=2n-3. The unitary SO3-block family now has a complete eventual scalar Laurent marker classification: the safe space is exactly tK[t^-1]. A terminating exact presentation-to-witness algorithm is proved for promised compact rational nonideal homogeneous inputs. A self-contained Gaussian method obstruction proves eventual positivity for every nonzero real polynomial radial amplifier in the displayed Laurent normalizer. For every characteristic-zero field and positive Laurent rank, the Gaussian_n times Laurent constant-term kernel is Mathieu exactly when n<=2; n>=3 has a native rational quadratic all-order unit counterpair. Exact circular homogenization gives the stated fixed-degree structured Gaussian/nullcone classifications. Native affine Gaussian phases in every Gaussian dimension and Laurent rank have exact pure/eventual/all-marker-safe classification by omission of zero from conv(supp a union supp sum b_i^2), with fixed-power large-prime detections in the opposite case. At positive Laurent rank the universal bounded-Gaussian-degree pure-to-safe implication holds exactly when n<=2 or d<=1. Full-sphere leading binary-form packets and exact-half roots have elementary infinite-nonvanishing obstructions; specified quintic four-root and five-double-root configurations are also excluded using scoped ordinary-prime theorems and locally verified full-End cases. The all-degree sphere phase class P(y)+xS(t) has exact pure/eventual/fullambient-marker classification by P(0)=0 and(P=0 or S=0),with uniform safe cutoff m>deg(marker). Every degree<=6 sphere phase of angular support[-1,1] has exact pure/eventual/full-sphere-marker classification: one-sided with zero height core or isotropic linear; safe members obey m>deg(marker). Newtonfaces reduce genuineQnonzero strippedquintics to exact18/15-dimensional residuals;evenmixedpurequintics requirext4andatleasttwo specifiednegativeleaders. Prime-face residue identities give individualeventualparameterdependence and properPURE/fixedtail parameterimages; explicitresidual andEVENquinticapplications leave finiteorproperalgebraictargets. Local End-case analysis reduces the specified cyclotomic E7/E9 sixfold signature to the absolutely simple full-EndE frontier; any field defining that action containsE. Known ordinary cases and the optional prime-face reverse refinement are tracked separately. Existing computable sphere prefixes and prime-face rigidity combine into algorithms for necessary parameter polynomials and exact finite geometric PURE parameter sets in the specified one-parameter charts. Balanced Prym ordinarity excludes the entire even D=0,BCnonzero quintic chart over every characteristic-zero field; with the old Newton boundary, a genuine mixed even eventual quintic must have nonzero y^5 coefficient. An exact rational chart certificate excludes finite native moment vanishing through14 in the normalized odd-angular D0 quintic slice. Repeated-cubic full-BD even quintic faces are non-eventually-pure; the distinct-root E5-sixfold residual reduces to absolutely simple full EndE5. The eight-coefficient odd-angular quintic family with BC nonzero has an exact sharp native moment14 obstruction, with a separate smooth Q101/number-field prefix13 witness. The seven-term C0 odd-angular quintic family with BD nonzero has an exact sharp native moment12 obstruction, with separate smooth Q103 and number-field prefix11 witnesses. In the exact eight-dimensional even-t/odd-angular stripped quintic subspace, PURE phases are exactly angular one-sided; all such phases are safe against every full quadric-algebra marker.
 
-**Computed obligation progress:** 12 falsified; 60 open; 23 proved / discharged.
+**Computed obligation progress:** 12 falsified; 61 open; 23 proved / discharged.
 
 **Authored scope assessment:** The universal GVC/GMC dimension classifications and Gaussian dimension-degree boundary are claimed closed in their exact domains. Higher-dimensional GMC is refuted by witnesses; general Gaussian extensions is not an unrestricted open GMC claim.
 
@@ -206,7 +206,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Authored scope assessment:** The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.
 
-**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(3000)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale.
+**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.873769) and global tetrahedral optimality remains open.
 
 **Authored scope assessment:** The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.
 
@@ -30224,6 +30224,90 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** Internal written argument with the indicated inputs. No formal verification or independent review.
 
+### PIS-NEGATIVE-VOTING-REDUCED-CUTOFF
+
+[Negative Gaussian voting for log alphabet size at least 160](plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md)
+
+**Exact scope:** For k>=ceil(exp(160)), d>=k-1, and 0<r<=1/(k-1), the regular simplex uniquely minimizes S_{-r} up to symmetries for measurable fractional assignments with free masses. The low-degree low-influence negative discrete conclusion holds uniformly on the same interval.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Re-estimates the numerical steps in VC, LC and EC. The independent review of the analytic argument remains open. Internal only.
+
+### PIS-FOUR-CUT-POSTERIOR-DEFICIT
+
+[A global four-cell deficit beyond the separate halfspace comparisons](plurality-stability/FOUR_CUT_INTERPOLATION.md)
+
+**Exact scope:** For four measurable fractional labels in every finite Gaussian dimension, S_{-1/3} is at least 4h(1/4)+0.000755+0.194 times the squared Euclidean mass error, with the last coefficient applying only to the error. In particular S_{-1/3}>0.126231.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rational verification checks the scalar estimates. The opposite-observation interpolation is a written proof. Internal only.
+
+### PIS-MAX-K-CUT-ENDPOINT
+
+[The single Gaussian correlation determining MAX-k-CUT](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+
+**Exact scope:** For every fixed k>=3 let B_k be the supremum of disagreement at correlation -1/(k-1) over arbitrary measurable Gaussian k-partitions in finite dimension. Deterministic polynomial approximation achieves B_k minus any fixed positive error. The gap between cut fractions 1-epsilon and B_k+epsilon is NP-hard even for simple unweighted graphs for sufficiently small fixed epsilon.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses Isaksson–Mossel replacement and imports the stated Unique Games theorem. The endpoint ratio proof applies to arbitrary partitions. Internal only.
+
+### PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP
+
+[Sharp Frieze–Jerrum threshold for every sufficiently large fixed alphabet](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+
+**Exact scope:** For each fixed k>=ceil(exp(160)), the approximation threshold in the arbitrary fixed error sense is 1-P_k(-1/(k-1)). Hardness holds on simple unweighted graphs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the free-mass Gaussian minimum at the left endpoint only. Independent review of the analytic input remains open. Internal only.
+
+### PIS-MAX-K-CUT-FINITE-CONES
+
+[Finite cone approximations to Gaussian disagreement](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+
+**Exact scope:** For any k>=3 and d>=100, maximizing Gaussian disagreement at -1/(k-1) over colourings of the cones of a rational unit 1/d-net approximates the supremum over all finite dimensions to additive error at most 40/d.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A finite approximation with dimension increasing as accuracy increases. Internal only.
+
+### PIS-MAX-4-CUT-BOUNDS
+
+[An interval for the MAX-4-CUT threshold](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+
+**Exact scope:** The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<0.873769. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The global comparison with the tetrahedron remains open. Internal only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -30358,7 +30442,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 | SRC-PIS-NEGATIVE-SATURATED-TRANSFER-ESTIMATES | claim | proved / partial | For each fixed simplex cell count, the exact negative OU score gap is positive on the appropriate cell side and satisfies the Gaussian-weighted saturated normal estimate. At r<=1/16 this implies the active-slice transfer mass and exterior bounds in N7. The proof applies to measurable fractional ordered label transfers. | [plurality-stability/NEGATIVE_SMALL_CORRELATION.md](plurality-stability/NEGATIVE_SMALL_CORRELATION.md): N4–N7: reflection, local derivative, normal mass cost and active weighted exterior control |
 | VERIFY-PIS-ALL-CELL-NEAR-ONE-SEPARATED-EXTERIOR | gap | open / partial | Independently reconstruct CT12-CT13, the merging and reference-change estimates, the randomized seam and dimension-uniform active slicing, and the thin perturbation scale example. The higher-junction problem remains separate. | [plurality-stability/THREE_CELL_EXTERIOR_TUBES.md](plurality-stability/THREE_CELL_EXTERIOR_TUBES.md): Changes away from higher junctions for any cell count; thin balanced changes |
 | VERIFY-PIS-DIMENSION-INDEPENDENT-LOCAL-COMPARISON | gap | open / partial | Independently review the dimension-uniform local and global proofs: conditional facet covariance and centered edge potentials, exact nearest-moment alignment, transverse Hermite cancellation, the sharp cost for averaged facet flux, and the qualitative localization derived from Zhang's covariance comparison. | [plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md](plurality-stability/SMALL_POSITIVE_CORRELATION_INTERVAL.md): Dimension-independent local comparison, L1-L3; [../results/plurality-small-positive-correlations/main.tex](../results/plurality-small-positive-correlations/main.tex): Normal flux and quantitative comparison, prop:local and thm:main |
-| VERIFY-PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT | gap | open / partial | Independently reconstruct VL1–VL12, PN1–PN11 and VG1–VG2, including the centered weighted Hessian mass penalty, prescribed-mass covariance path, and smoothed ordering application. Verify the cited multi-bubble and common-noise maximum results in the scopes used. The current audit is internal. Reconstruct the quantitative cutoff in VC9, LC1–LC8 and EC1–EC3. | [plurality-stability/NEGATIVE_VOTING_INTERVAL.md](plurality-stability/NEGATIVE_VOTING_INTERVAL.md): VG1–VG2 and their proof notes; [plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md](plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md): EC1–EC3 and supporting numerical estimates |
+| VERIFY-PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT | gap | open / partial | Independently reconstruct VL1–VL12, PN1–PN11 and VG1–VG2, including the centered weighted Hessian mass penalty, prescribed-mass covariance path, and smoothed ordering application. Verify the cited multi-bubble and common-noise maximum results in the scopes used. The current audit is internal. Reconstruct the quantitative cutoff in VC9, LC1–LC8 and EC1–EC3. Check the reduced cutoff proof through RC1–RC2 and its use in K2. | [plurality-stability/NEGATIVE_VOTING_INTERVAL.md](plurality-stability/NEGATIVE_VOTING_INTERVAL.md): VG1–VG2 and their proof notes; [plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md](plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md): EC1–EC3 and supporting numerical estimates; [plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md](plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md): RC1–RC2 and quantitative local and global bounds; [plurality-stability/MAX_K_CUT_THRESHOLD.md](plurality-stability/MAX_K_CUT_THRESHOLD.md): Large-alphabet consequence K2 |
 | VERIFY-PIS-QUANTITATIVE-CORE-TAIL-CONTINUATION | gap | open / partial | Check the normal projection, compact interaction estimate and correction maps of B15-B16, the band truncation and strict certificate completeness of B17, and the equality continuation past 221/500. The finite-amplitude directed certificate retains its separate review scope. | [plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md](plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md): Effective local radius, B15-B16; finite band certificate, B17; strict continuation past 221/500 |
 | HOPF-STRIPPED-NONZERO-INTEGER-BEZOUT-IDENTITY | claim | proved / partial | The retained four integer multiplier polynomials of degrees9,8,7,6 (168,119,80,50 terms) multiply the four exact scaled generators to only one positive457-digit integer constant, with every other coefficient zero. This exact identity holds over every characteristic-zero field. | [foundations/extended-geometry/HOPF_DIRICHLET_LAW_AND_QUINTIC_SUBALGEBRA_OBSTRUCTION.md](foundations/extended-geometry/HOPF_DIRICHLET_LAW_AND_QUINTIC_SUBALGEBRA_OBSTRUCTION.md): Section2, equation15 and complete integer certificate |
 | HOPF-WINDING-ONE-CUBIC-QUARTIC-FINITE-NODES-DETECT-INVERSE-PERIOD | claim | proved / partial | For the trigonal pencil with the stated models over u=0,infinity and interior Morse points at distinct nonzero values, suppose the normalized model over u=1 is smooth with disjoint pole sections, and both sides of the large inverse circle have connected preimages. Then the inverse-branch period cannot vanish. At value zero the two node period rows are independent under the stated derivative condition. | [foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md](foundations/extended-geometry/WINDING_ONE_CUBIC_QUADRUPLE_ROOT_LEFSCHETZ_EXCLUSION.md): Lemma FiniteNodesDetectInversePeriod.** Consider the same trigonal |
@@ -33307,6 +33391,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 - **GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT** (mathematical; proved / discharged): For every even k>=4, m>=2, d>=2 and 0<rho<1, replacing the central pair of balanced quantile slabs by the split of their union at the sign of a perpendicular coordinate strictly increases unanimous agreement. The two outer halfspaces and all other labels are retained.
 - **GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER** (mathematical; open): For balanced three-cell measurable Gaussian partitions in the plane, determine V_2(r) and the maximizing partitions at each fixed r>0. The regular simplex is strictly suboptimal at every positive radius, and the small- and large-radius leading values are known.
 - **GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED** (mathematical; open): For all d>=2 and 1867/2000<rho<1-2*10^(-42), show that the regular simplex maximizes Gaussian noise stability over ordinary measurable balanced three-cell partitions, with equality only on its orbit up to null sets.
+- **GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON** (mathematical; open): Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?
 
 Tracked obligations from the catalogue:
 
@@ -33327,6 +33412,7 @@ Tracked obligations from the catalogue:
 - **GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY — mathematical; open.** [Selective Gaussian lifts at nonsimplex maximizers](plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md)
 - **GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON — mathematical; open.** [Sharp integrated three-cell Borell comparison on a common history](plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md)
 - **GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS — mathematical; open.** [Sharp label-plane surface interaction at an unrestricted right contact](plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md)
+- **GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON — mathematical; open.** [Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?](plurality-stability/MAX_K_CUT_THRESHOLD.md)
 
 ## Jacobian and Keller maps
 

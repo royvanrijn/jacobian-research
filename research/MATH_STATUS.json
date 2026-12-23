@@ -49972,6 +49972,196 @@
           ],
           "checker": null,
           "artifact_hash": null
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF",
+          "title": "Negative Gaussian voting for log alphabet size at least 160",
+          "scope": "For k>=ceil(exp(160)), d>=k-1, and 0<r<=1/(k-1), the regular simplex uniquely minimizes S_{-r} up to symmetries for measurable fractional assignments with free masses. The low-degree low-influence negative discrete conclusion holds uniformly on the same interval.",
+          "proof_type": "written",
+          "verification_note": "Re-estimates the numerical steps in VC, LC and EC. The independent review of the analytic argument remains open. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md",
+              "sha256": "d155db6af431ce43392c786a170501c7717fb389baeb8f23f28b6972de516a63",
+              "locator": "RC1–RC2, local radius and comparison of radii"
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_COVARIANCE.md",
+              "sha256": "cede56950f70368dccbcca60b70e2ef5e0efa790332fe1a36006d7abb3fa9fbe",
+              "locator": "Numerical proof with constants revised in RC1–RC2"
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_LOCAL_CONSTANTS.md",
+              "sha256": "9a8e0eeda19b4c990339ae0ab5c73f37e9b60d99ba01d139099f54d1375aecc0",
+              "locator": "Numerical proof with constants revised in RC1–RC2"
+            },
+            {
+              "path": "plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md",
+              "sha256": "2a899649980c8c446030720f9617514330e4f49af93c3ac87c9e4918dd7fbce1",
+              "locator": "Numerical proof with constants revised in RC1–RC2"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "upper",
+              "quantity": "Sufficient alphabet cutoff for negative Gaussian voting",
+              "expression": "ceil(exp(160))",
+              "domain": "Free-mass measurable fractional same-assignment Gaussian voting",
+              "parameters": {
+                "d": "d>=k-1",
+                "r": "0<r<=1/(k-1)"
+              },
+              "units": "labels"
+            }
+          ]
+        },
+        {
+          "checker": "plurality-stability/check_four_cut_interpolation.py",
+          "artifact_hash": "sha256:3fab63e8f512df89ffdbec3eb950f5f14b31e1fc9dd36b15cb84bf99290a775f",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/check_four_cut_interpolation.py"
+          ],
+          "id": "PIS-FOUR-CUT-POSTERIOR-DEFICIT",
+          "title": "A global four-cell deficit beyond the separate halfspace comparisons",
+          "scope": "For four measurable fractional labels in every finite Gaussian dimension, S_{-1/3} is at least 4h(1/4)+0.000755+0.194 times the squared Euclidean mass error, with the last coefficient applying only to the error. In particular S_{-1/3}>0.126231.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The rational verification checks the scalar estimates. The opposite-observation interpolation is a written proof. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+              "sha256": "0128f31779dfe8e725ad53a6b60056e81955e60287ae5dc362e1a613d4f1fb88",
+              "locator": "FC1–FC5 and rational bounds"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "PIS-MAX-K-CUT-ENDPOINT",
+          "title": "The single Gaussian correlation determining MAX-k-CUT",
+          "scope": "For every fixed k>=3 let B_k be the supremum of disagreement at correlation -1/(k-1) over arbitrary measurable Gaussian k-partitions in finite dimension. Deterministic polynomial approximation achieves B_k minus any fixed positive error. The gap between cut fractions 1-epsilon and B_k+epsilon is NP-hard even for simple unweighted graphs for sufficiently small fixed epsilon.",
+          "proof_type": "written",
+          "verification_note": "Uses Isaksson–Mossel replacement and imports the stated Unique Games theorem. The endpoint ratio proof applies to arbitrary partitions. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+              "locator": "K1, K3, algorithm, verifier and simple graph conversion"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP",
+          "title": "Sharp Frieze–Jerrum threshold for every sufficiently large fixed alphabet",
+          "scope": "For each fixed k>=ceil(exp(160)), the approximation threshold in the arbitrary fixed error sense is 1-P_k(-1/(k-1)). Hardness holds on simple unweighted graphs.",
+          "proof_type": "written",
+          "verification_note": "Uses the free-mass Gaussian minimum at the left endpoint only. Independent review of the analytic input remains open. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+              "locator": "K2 and audit of the inputs"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "PIS-MAX-K-CUT-FINITE-CONES",
+          "title": "Finite cone approximations to Gaussian disagreement",
+          "scope": "For any k>=3 and d>=100, maximizing Gaussian disagreement at -1/(k-1) over colourings of the cones of a rational unit 1/d-net approximates the supremum over all finite dimensions to additive error at most 40/d.",
+          "proof_type": "written",
+          "verification_note": "A finite approximation with dimension increasing as accuracy increases. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+              "locator": "K4 and the random projection proof"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "PIS-MAX-4-CUT-BOUNDS",
+          "title": "An interval for the MAX-4-CUT threshold",
+          "scope": "The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<0.873769. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.",
+          "proof_type": "written",
+          "verification_note": "The global comparison with the tetrahedron remains open. Internal only.",
+          "sources": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+              "locator": "The four-colour question"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "lower",
+              "quantity": "MAX-4-CUT approximation threshold",
+              "value": 0.857487,
+              "domain": "Simple unweighted graphs",
+              "units": "ratio"
+            },
+            {
+              "sense": "upper",
+              "quantity": "MAX-4-CUT approximation threshold",
+              "value": 0.873769,
+              "domain": "Simple unweighted graphs",
+              "units": "ratio"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -50076,6 +50266,12 @@
           "source": "plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md",
           "kind": "mathematical",
           "node": "GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS"
+        },
+        {
+          "question": "Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?",
+          "source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "kind": "mathematical",
+          "node": "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
         }
       ],
       "scope_notes": [
@@ -50175,7 +50371,7 @@
         "At rho=-1/3 the four-cell matched-mass tetrahedral pair has a certified weighted Hessian gap modulo common rotations. The gap upgrades to nearby measurable fractional pairs in a dimension-independent neighborhood of the pair orbit and the correlation. The common mass vector is free.",
         "GAC1-GAC9 retain global angular compatibility across radii at every feasible amplitude. The exact rank-one loss is a2D disk optimization; three half-mass types have a sharp positive loss despite zero pairwise penalties. GAC10-GAC13 approximate the true prescribed-profile optimum with an explicit uniform finite-angular-order error. Neither a positive correction nor an approximation error proves the remaining global sign; this bound alone supplies no new cutoff; the separate current all-mass scalar proof reaches53/100.",
         "The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.",
-        "The full negative voting interval is proved for all k>=ceil(exp(3000)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale.",
+        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.873769) and global tetrahedral optimality remains open.",
         "The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.",
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
@@ -50282,7 +50478,8 @@
         "GAP-PIS-MANY-SAMPLE-CONVEX-CONDITIONING",
         "GAP-PIS-MANY-SAMPLE-EVEN-SLAB-IMPROVEMENT",
         "GAP-PIS-MANY-SAMPLE-POSITIVE-RADIUS-EROSION-OPTIMIZER",
-        "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+        "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED",
+        "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
       ],
       "scope_note": " Any specified compact semisimple G/Q and positive-dimensional Qtorus S; full H normalizingS. Marker t^dimS is least unsafe, not all larger markers classified. Native all-char0 pair versus formally-real individual factors; no arbitrary old-phase descent or worldwide-priority assertion. Actual compactQ G/H with positive-dimensionalh and xQ in hperp Lie-free. One-point zero-submersion versus globalregularzero distinct; no generalleast=e, allH classification or complex-priority claim. NativeQ/allchar0 pair and formallyreal factors separately scoped. Actual E=Qsqrt(-d),positive rationalq and chosenrationalP; no allAIform classification. Purea>=3 families have leastunsafe2 and exacteveryorder ranges. Nativeallchar0 versusformalreal factors; complexunit/geometricstrength already has known-pair antecedents.Principal-face route has no CDKW or normal-delta premise. Exact input existence iff nonideal is distinct from product-failure classification. Only stated actual rational models and their scalar extensions are covered.Exact ALG cell/action input and native moment access are assumptions for finite reconstruction; additional positive-strata hypotheses gate finite amplification. No automatic computation or nonsymmetric-measure coefficient claim. UnsafeIFFell>=2;EVERYorderseedIFF2..a,modifiedIFF2..a+1 for a>=D,notasharpgeneralDpuritycutoff. Nativeallchar0pair versusformallyrealindividualMathieufactors; honestnonsphericitybounds. ScalarcoefficientsinKonly,notO(X). EventualsafetyIFFsupport<=1;initialcancellationspreventaneveryordernonmonomialclassification. Existingall-nconstructionandsourcepinsunchanged.Promises and finite Hopf/matrix input format are explicit. Raw original PS remains guarded source/resource evidence outside document-inventory suffixes, with no coverage entry. No first-DH-algorithm or converse classification is claimed. Specificone-variableGaussian+CTansatzwithrealamplifier; noarbitrarycomplexf, fullGaussianMathieuclassificationorJacobianresolution. DLMFcontextonly,allneededidentitieslocallyderived.The sharp boundary requires at least one Laurent variable. Formal-real positivity concerns the separate Gaussian factor only. Structured Gaussian classification keeps fixed degree in EACH constrained circular pair and the full rotational weights; no arbitrary ternary/higher or r=0 arbitrary-field classification.Affine criterion allows Laurent rank zero and variance cancellation. The degree boundary requires positive Laurent rank; degree-bounded phase classes are not algebras, and no rank-zero all-field arbitrary-degree boundary or minimal ordinary total degree is asserted. DG8 gives the optimal first-moment norm-and-closure coefficient near balanced circular profiles and repairs one explicit profile at3/5, but certifies failure of its separated upper-bound criterion at7/10. The all-positive-correlation target remains open; DG10 now gives the direct lower interval through11/25. DG9 retains the exact arc interaction with a globally valid mass-dependent secant penalty. It proves the explicit restricted profile comparison at9/10, but its sufficient all-profile criterion fails at99/100 for the different bounded six-exponential profile. The all-positive-correlation target remains open. DG10 proves every balanced competitor for0<rho<=11/25 by a complete directed isolated-eigenvalue certificate; the intermediate gap before the separate qualitative near-one interval remains unresolved. The adopted ST1-ST6 proof gives a qualitatively longer direct interval strictly beyond the first scalar obstruction rho_s in(11/25,1/2); no new numerical cutoff or all-rho closure is asserted. FA1-FA7 and DG17 now give the explicit all-partition direct cutoff221/500=.442 by finite-amplitude radial/angular domination. This is global in partition distance and uses no continuation. The all-positive-correlation target remains open. GAC7 now improves the all-amplitude angular bound by preserving common moments across radii; its sharp three-type boundary loss is invisible to pairwise optimization. GAC13 gives a global finite-angular-order error uniform over all profiles on compact correlation ranges, but the coupled radial sign remains open. TME1-TME11 sharpen the first/second-harmonic tradeoff to its optimal constant, add a global shared second-mode loss, and certify the explicit radial family at3/5 for all centered unit label directions and|epsilon|<=1/40. TME6 excludes exact shared first moments as a repair for the DG39 witness. These statements do not close all positive correlations. DG20 now adopts the stronger current unrestricted all-mass scalar interval through53/100 from GH1-GH10. Earlier221/500 and finite-amplitude endpoints retain their original scopes; no all-rho closure is inferred."
     },
@@ -406741,7 +406938,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "V1 and V2: scope and use of Theorems 1.1–1.2"
           }
         ]
@@ -406758,7 +406955,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "Exact results and the remaining comparison, Theorem 7.1"
           },
           {
@@ -406797,7 +406994,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "VG1: exact Gaussian simplex minimization"
           },
           {
@@ -407391,7 +407588,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "V12a: common Gaussian shift and ordered smoothed scores"
           }
         ]
@@ -408119,7 +408316,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "VG2: Theorem 7.1, Lemma 7.3 and negative branch of Theorem 1.10"
           }
         ]
@@ -408128,7 +408325,7 @@
         "id": "VERIFY-PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT",
         "kind": "gap",
         "title": "Review the exact negative voting theorem and its external inputs",
-        "scope": "Independently reconstruct VL1–VL12, PN1–PN11 and VG1–VG2, including the centered weighted Hessian mass penalty, prescribed-mass covariance path, and smoothed ordering application. Verify the cited multi-bubble and common-noise maximum results in the scopes used. The current audit is internal. Reconstruct the quantitative cutoff in VC9, LC1–LC8 and EC1–EC3.",
+        "scope": "Independently reconstruct VL1–VL12, PN1–PN11 and VG1–VG2, including the centered weighted Hessian mass penalty, prescribed-mass covariance path, and smoothed ordering application. Verify the cited multi-bubble and common-noise maximum results in the scopes used. The current audit is internal. Reconstruct the quantitative cutoff in VC9, LC1–LC8 and EC1–EC3. Check the reduced cutoff proof through RC1–RC2 and its use in K2.",
         "status": "open",
         "topic": "moments",
         "origin": "internal",
@@ -408136,13 +408333,23 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "VG1–VG2 and their proof notes"
           },
           {
             "path": "plurality-stability/NEGATIVE_VOTING_EXPLICIT_CUTOFF.md",
             "sha256": "2a899649980c8c446030720f9617514330e4f49af93c3ac87c9e4918dd7fbce1",
             "locator": "EC1–EC3 and supporting numerical estimates"
+          },
+          {
+            "path": "plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md",
+            "sha256": "d155db6af431ce43392c786a170501c7717fb389baeb8f23f28b6972de516a63",
+            "locator": "RC1–RC2 and quantitative local and global bounds"
+          },
+          {
+            "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+            "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+            "locator": "Large-alphabet consequence K2"
           }
         ],
         "gap_kind": "verification",
@@ -414149,7 +414356,7 @@
           },
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "Full three-cell matched-mass comparison, including arXiv:2306.03312v3 §9, (54) and (65)"
           },
           {
@@ -414173,7 +414380,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "Full three-cell matched-mass comparison"
           }
         ]
@@ -414191,7 +414398,7 @@
         "sources": [
           {
             "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-            "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+            "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
             "locator": "Full three-cell matched-mass comparison, fractional equality via purity"
           }
         ]
@@ -470254,6 +470461,103 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-PIS-FOUR-CUT-SCALAR-BOUNDS",
+        "title": "Scalar bounds in the four-label interpolation",
+        "scope": "Verify the normal quantile, curvature, four halfspace first moments, the exponential comparison (FC5) and the midpoint bound for 4h(1/4) using rational arithmetic.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/check_four_cut_interpolation.py",
+            "sha256": "3fab63e8f512df89ffdbec3eb950f5f14b31e1fc9dd36b15cb84bf99290a775f",
+            "locator": "Rational Taylor and square-root bounds"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-PIS-HJN-PROPELLER-THREE-DIMENSIONS",
+        "title": "Propeller upper bound in Gaussian dimension three",
+        "scope": "For a measurable partition of three-dimensional Gaussian space into finitely many cells, the sum of squared unnormalized cell first moments is at most 9/(8 pi). Applies after conditioning on the span of four centroids.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+            "sha256": "0128f31779dfe8e725ad53a6b60056e81955e60287ae5dc362e1a613d4f1fb88",
+            "locator": "A pointwise bound on four posterior moments"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+        "title": "Certified Frieze–Jerrum value for four colours",
+        "scope": "Theorem 4.8 and Table 3 enclose 1-P_4(-1/3) between 0.857487 and 0.857488. The numerical enclosure is imported.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+            "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+            "locator": "The four-colour question"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-PIS-MAX-K-CUT-PROJECTION",
+        "title": "Normalized Gaussian projection and the Hermite Taylor remainder",
+        "scope": "The normalized sample correlation has bias at most 1/(2d) and squared error at most 7.5/d. At the endpoint the collision Taylor error is at most four times the squared displacement.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+            "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+            "locator": "A finite approximation to the remaining optimizer"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON",
+        "kind": "gap",
+        "title": "Global tetrahedral optimality and the MAX-4-CUT constant",
+        "scope": "Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+            "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+            "locator": "The four-colour question"
+          },
+          {
+            "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+            "sha256": "0128f31779dfe8e725ad53a6b60056e81955e60287ae5dc362e1a613d4f1fb88",
+            "locator": "Global bound FC1"
+          }
+        ],
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "next_action": "Close the deficit between FC1 and the tetrahedral value outside the local N1 neighbourhood, or construct a strict Gaussian improvement. The finite approximation K4 has a nonzero error."
       }
     ],
     "implications": [
@@ -663394,7 +663698,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "Exact results and the remaining comparison: weak atomwise rounding and compactness"
         },
         "dependency_coverage": "partial"
@@ -663408,7 +663712,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "V1–V4: convex benchmark, Gumbel limit, second-degree comparison and higher Hermite bounds"
         },
         "dependency_coverage": "partial"
@@ -663718,7 +664022,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "V8–V10: maxima, geometric distance, axial second moment and Hermite remainder"
         },
         "dependency_coverage": "partial"
@@ -664204,7 +664508,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "V11–V15: assigned score distribution and the zero-sum matrix projection"
         },
         "dependency_coverage": "partial"
@@ -664222,7 +664526,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "V16–V21: combined deficit absorption, polar alignment and relative Hermite remainder"
         },
         "dependency_coverage": "partial"
@@ -664771,7 +665075,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "VG2: endpoint-inclusive transfer and finite-net uniformization"
         },
         "dependency_coverage": "partial"
@@ -664800,7 +665104,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "VG1 covers the entire exact target"
         },
         "dependency_coverage": "partial"
@@ -665440,7 +665744,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "V18 and the centroid-length spread estimate following it"
         },
         "dependency_coverage": "partial"
@@ -677746,7 +678050,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "Full three-cell matched-mass comparison, strict first angular moment and common active plane"
         }
       },
@@ -677761,7 +678065,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "Full three-cell matched-mass comparison, last two paragraphs"
         }
       },
@@ -677775,7 +678079,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "locator": "Full three-cell matched-mass comparison, set f=g"
         }
       },
@@ -732886,6 +733190,105 @@
           "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
           "sha256": "1471cbbdc8ed540422be5efb0b1d385c28b066e38aef08619aeb1de63f800188",
           "locator": "Corollary (All transfer patterns on one marked twist)."
+        }
+      },
+      {
+        "id": "RULE-PIS-NEGATIVE-VOTING-REDUCED-CUTOFF",
+        "premises": [
+          "PIS-NEAR-UNIFORM-GAUSSIAN-COVARIANCE-COERCIVITY",
+          "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-PAIRED-HESSIAN",
+          "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-POLYNOMIAL-LOCAL-RADIUS",
+          "PIS-NEGATIVE-SIMPLEX-WEIGHTED-DIMENSION-LIFT",
+          "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+          "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
+          "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS",
+          "EXT-PIS-SMOOTHED-GAUSSIAN-MAXIMUM-COMPARISON",
+          "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXPONENTIAL-LOCALIZATION",
+          "PIS-NEGATIVE-SIMPLEX-RELATIVE-QUADRATIC-HERMITE",
+          "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER"
+        ],
+        "conclusion": "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md",
+          "sha256": "d155db6af431ce43392c786a170501c7717fb389baeb8f23f28b6972de516a63",
+          "locator": "RC1–RC2, local radius and comparison of radii"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-POSTERIOR-DEFICIT",
+        "premises": [
+          "EXT-PIS-HJN-PROPELLER-THREE-DIMENSIONS",
+          "SRC-PIS-FOUR-CUT-SCALAR-BOUNDS"
+        ],
+        "conclusion": "PIS-FOUR-CUT-POSTERIOR-DEFICIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+          "sha256": "0128f31779dfe8e725ad53a6b60056e81955e60287ae5dc362e1a613d4f1fb88",
+          "locator": "FC1–FC5 and rational bounds"
+        }
+      },
+      {
+        "id": "RULE-PIS-MAX-K-CUT-ENDPOINT",
+        "premises": [
+          "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER",
+          "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS"
+        ],
+        "conclusion": "PIS-MAX-K-CUT-ENDPOINT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+          "locator": "K1, K3, algorithm, verifier and simple graph conversion"
+        }
+      },
+      {
+        "id": "RULE-PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP",
+        "premises": [
+          "PIS-MAX-K-CUT-ENDPOINT",
+          "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF"
+        ],
+        "conclusion": "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+          "locator": "K2 and audit of the inputs"
+        }
+      },
+      {
+        "id": "RULE-PIS-MAX-K-CUT-FINITE-CONES",
+        "premises": [
+          "SRC-PIS-MAX-K-CUT-PROJECTION"
+        ],
+        "conclusion": "PIS-MAX-K-CUT-FINITE-CONES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+          "locator": "K4 and the random projection proof"
+        }
+      },
+      {
+        "id": "RULE-PIS-MAX-4-CUT-BOUNDS",
+        "premises": [
+          "PIS-MAX-K-CUT-ENDPOINT",
+          "PIS-FOUR-CUT-POSTERIOR-DEFICIT",
+          "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO"
+        ],
+        "conclusion": "PIS-MAX-4-CUT-BOUNDS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+          "locator": "The four-colour question"
         }
       }
     ],
@@ -801020,6 +801423,15 @@
               "nodes": [
                 "GAP-PIS-BALANCED-FOUR-SYMBOL-GAUSSIAN-QUANTIZATION"
               ]
+            },
+            {
+              "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+              "locator": "A pointwise bound on four posterior moments",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-HJN-PROPELLER-THREE-DIMENSIONS",
+                "PIS-FOUR-CUT-POSTERIOR-DEFICIT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -828763,6 +829175,14 @@
               "nodes": [
                 "PIS-THREE-CELL-DIRECT-GLOBAL-THROUGH-3503-5000"
               ]
+            },
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "locator": "Audit of the inputs and the verifier",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-MAX-K-CUT-ENDPOINT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -829013,6 +829433,14 @@
               "nodes": [
                 "PIS-REAL-POWER-DIMENSION",
                 "PIS-REAL-POWER-SLAB-EXCLUSION-OF-TRIPOD"
+              ]
+            },
+            {
+              "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+              "locator": "Opposite observations",
+              "role": "context",
+              "nodes": [
+                "PIS-FOUR-CUT-POSTERIOR-DEFICIT"
               ]
             }
           ],
@@ -831712,6 +832140,14 @@
                 "PIS-MAX-2-LIN-3-OPTIMIZED-FOLDED-HARDNESS",
                 "PIS-HEILMAN-RANK-CUT-SHARP-HARDNESS",
                 "PIS-HEILMAN-FULL-QUANTUM-MAX-CUT-HARDNESS"
+              ]
+            },
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "locator": "Audit of the inputs and the verifier",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-MAX-K-CUT-ENDPOINT"
               ]
             }
           ],
@@ -851589,6 +852025,87 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the definition of extension levels, decreasing changes and the discussion of repeated ring vertices. Our budget counts intervals in a fixed-bit round."
+        },
+        {
+          "id": "REF-PIS-FJ-ENDPOINT",
+          "title": "Hermite Brings a Laptop: Analyzing Frieze-Jerrum Rounding Yields Improved Approximations for Clustering Problems",
+          "title_status": "source_title",
+          "citation": "David García-Soriano and Atsushi Miyauchi, Theorem 4.8 and Table 3.",
+          "identifiers": {
+            "arxiv": "2609.35453"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2609.35453"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "locator": "Algorithm and the endpoint, the four-colour question",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+                "PIS-MAX-K-CUT-ENDPOINT",
+                "PIS-MAX-4-CUT-BOUNDS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 4.8 for all K>=3 and the certified four-colour interval in Table 3. The arbitrary-partition argument is given directly."
+        },
+        {
+          "id": "REF-PIS-LU-POSITIVE-SYMMETRY-BREAKING",
+          "title": "Symmetry Breaking and Phase Transitions in Gaussian Noise Stability",
+          "title_status": "source_title",
+          "citation": "ZeHua Lu, introduction p. 3.",
+          "identifiers": {
+            "arxiv": "2612.31389"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.31389"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "locator": "Audit of the inputs",
+              "role": "context",
+              "nodes": [
+                "PIS-MAX-K-CUT-ENDPOINT",
+                "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The stated symmetry breaking addresses positive correlations. The negative MAX-k-CUT endpoint is separated explicitly."
+        },
+        {
+          "id": "REF-PIS-GKR-GAUSSIAN-DIMENSION",
+          "title": "Dimension Reduction for Polynomials over Gaussian Space and Applications",
+          "title_status": "source_title",
+          "citation": "Badih Ghazi, Pritish Kamath and Prasad Raghavendra, introduction and Appendix A.1.",
+          "identifiers": {
+            "arxiv": "1708.03808"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1708.03808"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+              "locator": "A finite approximation to the remaining optimizer",
+              "role": "context",
+              "nodes": [
+                "PIS-MAX-K-CUT-FINITE-CONES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the noise stability objective and normalized correlated Gaussian projection approach. No quantitative theorem is imported."
         }
       ],
       "internal_citations": [
@@ -1086548,7 +1087065,7 @@
         },
         {
           "path": "plurality-stability/NEGATIVE_VOTING_INTERVAL.md",
-          "sha256": "09d7c1cb6286f787904961ae5181443455da039274cb9e9e051c90682a1ed05a",
+          "sha256": "b1aeb2107f32462ea88f97250150fa8a19848910b2c7bacc7007b9e1650b9777",
           "role": "proof",
           "claims": [
             "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
@@ -1183306,6 +1183823,141 @@
               "title": "Corollary (All transfer patterns on one marked twist).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-UNIVERSAL-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "plurality-stability/check_four_cut_interpolation.py",
+          "sha256": "3fab63e8f512df89ffdbec3eb950f5f14b31e1fc9dd36b15cb84bf99290a775f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-PIS-FOUR-CUT-SCALAR-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Verify the normal quantile, curvature, four halfspace first moments, the exponential comparison (FC5) and the midpoint bound for 4h(1/4) using rational arithmetic.",
+          "statements": []
+        },
+        {
+          "path": "plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md",
+          "sha256": "d155db6af431ce43392c786a170501c7717fb389baeb8f23f28b6972de516a63",
+          "role": "evidence",
+          "claims": [
+            "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF"
+          ],
+          "dependencies": [
+            "PIS-NEAR-UNIFORM-GAUSSIAN-COVARIANCE-COERCIVITY",
+            "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-PAIRED-HESSIAN",
+            "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-POLYNOMIAL-LOCAL-RADIUS",
+            "PIS-NEGATIVE-SIMPLEX-WEIGHTED-DIMENSION-LIFT",
+            "EXT-PIS-NELSON-GAUSSIAN-HYPERCONTRACTIVITY",
+            "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
+            "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS",
+            "EXT-PIS-SMOOTHED-GAUSSIAN-MAXIMUM-COMPARISON",
+            "PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXPONENTIAL-LOCALIZATION",
+            "PIS-NEGATIVE-SIMPLEX-RELATIVE-QUADRATIC-HERMITE",
+            "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER"
+          ],
+          "gaps": [
+            "VERIFY-PIS-LARGE-ALPHABET-NEGATIVE-VOTING-EXACT"
+          ],
+          "explanation": "Revised quantitative covariance, weighted Hessian and minimizer localization estimates on the full negative interval.",
+          "statements": [
+            {
+              "locator": "Theorem.** For \\(k\\ge\\lceil e^{160}\\rceil\\), every finite",
+              "kind": "theorem",
+              "line": 2,
+              "title": "Theorem.** For \\(k\\ge\\lceil e^{160}\\rceil\\), every finite",
+              "nodes": [
+                "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
+          "sha256": "0128f31779dfe8e725ad53a6b60056e81955e60287ae5dc362e1a613d4f1fb88",
+          "role": "evidence",
+          "claims": [
+            "PIS-FOUR-CUT-POSTERIOR-DEFICIT"
+          ],
+          "dependencies": [
+            "EXT-PIS-HJN-PROPELLER-THREE-DIMENSIONS",
+            "SRC-PIS-FOUR-CUT-SCALAR-BOUNDS"
+          ],
+          "gaps": [
+            "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+          ],
+          "explanation": "Pointwise use of the three-dimensional propeller bound and a scalar certificate in a Gaussian interpolation.",
+          "statements": [
+            {
+              "locator": "Theorem.** For every measurable \\(f:\\mathbb R^d\\to\\Delta_4\\), in every",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem.** For every measurable \\(f:\\mathbb R^d\\to\\Delta_4\\), in every",
+              "nodes": [
+                "PIS-FOUR-CUT-POSTERIOR-DEFICIT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
+          "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
+          "role": "evidence",
+          "claims": [
+            "PIS-MAX-K-CUT-ENDPOINT",
+            "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP",
+            "PIS-MAX-K-CUT-FINITE-CONES",
+            "PIS-MAX-4-CUT-BOUNDS"
+          ],
+          "dependencies": [
+            "EXT-PIS-ISAKSSON-MOSSEL-NEGATIVE-VOTING-TRANSFER",
+            "EXT-UNIQUE-GAMES-UNWEIGHTED-BIPARTITE-TRANSLATIONS",
+            "PIS-MAX-K-CUT-ENDPOINT",
+            "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF",
+            "SRC-PIS-MAX-K-CUT-PROJECTION",
+            "PIS-FOUR-CUT-POSTERIOR-DEFICIT",
+            "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+            "PIS-TETRAHEDRAL-NEGATIVE-PAIRED-MEASURABLE-MINIMUM",
+            "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS"
+          ],
+          "gaps": [
+            "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+          ],
+          "explanation": "Sharp large-alphabet threshold, finite approximations to the endpoint and a bounded interval for four colours.",
+          "statements": [
+            {
+              "locator": "Theorem (one-correlation threshold).** For every fixed \\(k\\ge3\\)",
+              "kind": "theorem",
+              "line": 14,
+              "title": "Theorem (one-correlation threshold).** For every fixed \\(k\\ge3\\)",
+              "nodes": [
+                "PIS-MAX-K-CUT-ENDPOINT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (large alphabets).** For every fixed",
+              "kind": "corollary",
+              "line": 24,
+              "title": "Corollary (large alphabets).** For every fixed",
+              "nodes": [
+                "PIS-LARGE-ALPHABET-MAX-K-CUT-SHARP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition.** In dimension \\(d\\ge 100\\), choose a finite Euclidean",
+              "kind": "proposition",
+              "line": 213,
+              "title": "Proposition.** In dimension \\(d\\ge 100\\), choose a finite Euclidean",
+              "nodes": [
+                "PIS-MAX-K-CUT-FINITE-CONES"
               ],
               "mapping_kind": "exact-statement"
             }

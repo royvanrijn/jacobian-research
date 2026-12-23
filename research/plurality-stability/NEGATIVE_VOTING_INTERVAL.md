@@ -20,9 +20,9 @@ where \(T_k\) is the regular central simplex extended cylindrically
 to dimension \(d\). The cell masses are unrestricted. Equality
 holds exactly for a regular central simplex assignment, up to
 orthogonal maps, labels and null sets. The
-[explicit cutoff proof](NEGATIVE_VOTING_EXPLICIT_CUTOFF.md)
-tracks the constants through both comparisons below and uses
-first variation at a minimizer for the preliminary mass bound.
+[explicit proof](NEGATIVE_VOTING_EXPLICIT_CUTOFF.md) gives this cutoff.
+The [sharper estimates](NEGATIVE_VOTING_REDUCED_CUTOFF.md) give (VG1) and (VG2)
+already at \(M=\lceil e^{160}\rceil\), with a [MAX-k-CUT application](MAX_K_CUT_THRESHOLD.md).
 
 For the qualitative argument, consider an assignment with
 \(S_{-r}(f)\le S_{-r}(1_{T_k})\).

@@ -2156,8 +2156,14 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | A simultaneous radial minimum forces prime-index nonvanishing | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
 | A unique opposite pair of maximal balanced degree prevents purity | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
 | Neutral projection and the necessary highest-degree tie | Internal result | proved | [Source](../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) |
+| Negative Gaussian voting for log alphabet size at least 160 | Internal result | proved | [Source](../plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md) |
+| A global four-cell deficit beyond the separate halfspace comparisons | Internal result | proved | [Source](../plurality-stability/FOUR_CUT_INTERPOLATION.md) |
+| The single Gaussian correlation determining MAX-k-CUT | Internal result | proved | [Source](../plurality-stability/MAX_K_CUT_THRESHOLD.md) |
+| Sharp Frieze–Jerrum threshold for every sufficiently large fixed alphabet | Internal result | proved | [Source](../plurality-stability/MAX_K_CUT_THRESHOLD.md) |
+| Finite cone approximations to Gaussian disagreement | Internal result | proved | [Source](../plurality-stability/MAX_K_CUT_THRESHOLD.md) |
+| An interval for the MAX-4-CUT threshold | Internal result | proved | [Source](../plurality-stability/MAX_K_CUT_THRESHOLD.md) |
 
-**Computed obligations:** 60 unresolved; 35 resolved within their exact scope.
+**Computed obligations:** 61 unresolved; 35 resolved within their exact scope.
 
 
 Scope limits:
@@ -2258,7 +2264,7 @@ Scope limits:
 - At rho=-1/3 the four-cell matched-mass tetrahedral pair has a certified weighted Hessian gap modulo common rotations. The gap upgrades to nearby measurable fractional pairs in a dimension-independent neighborhood of the pair orbit and the correlation. The common mass vector is free.
 - GAC1-GAC9 retain global angular compatibility across radii at every feasible amplitude. The exact rank-one loss is a2D disk optimization; three half-mass types have a sharp positive loss despite zero pairwise penalties. GAC10-GAC13 approximate the true prescribed-profile optimum with an explicit uniform finite-angular-order error. Neither a positive correction nor an approximation error proves the remaining global sign; this bound alone supplies no new cutoff; the separate current all-mass scalar proof reaches53/100.
 - The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.
-- The full negative voting interval is proved for all k>=ceil(exp(3000)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale.
+- The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.873769) and global tetrahedral optimality remains open.
 - The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.
 - A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.
 - Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.
@@ -2289,5 +2295,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Selective Gaussian lifts at nonsimplex maximizers](../plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) — GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY
 - **mathematical / open:** [Sharp integrated three-cell Borell comparison on a common history](../plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) — GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON
 - **mathematical / open:** [Sharp label-plane surface interaction at an unrestricted right contact](../plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) — GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS
+- **mathematical / open:** [Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?](../plurality-stability/MAX_K_CUT_THRESHOLD.md) — GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

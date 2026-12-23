@@ -16,7 +16,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 [Topic guide](moments/README.md)
 
-**Computed obligations:** 60 unresolved; 35 resolved within their exact scope.
+**Computed obligations:** 61 unresolved; 35 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -2168,6 +2168,12 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [A simultaneous radial minimum forces prime-index nonvanishing](foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) | proved | proved | For any finite ternary circular support with a balanced distribution simultaneously minimizing the mean W exponent and the mean T exponent, some fixed b gives nonzero moments at every bp for all sufficiently large primes p. |
 | [A unique opposite pair of maximal balanced degree prevents purity](foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) | proved | proved | For arbitrary finite circular support, if a unique balanced distribution maximizes total degree and it is an opposite pair, infinitely many pure moments are nonzero. Includes zero T-degree of the pair and arbitrary complex lower coefficients. |
 | [Neutral projection and the necessary highest-degree tie](foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md) | proved | proved | When all nonzero charges have the same sign, purity and safety are equivalent to the corresponding properties of the neutral part for exponential U and normal T. A nonzero pure neutral part requires a highest-degree tie and a lower term. |
+| [Negative Gaussian voting for log alphabet size at least 160](plurality-stability/NEGATIVE_VOTING_REDUCED_CUTOFF.md) | proved | proved | For k>=ceil(exp(160)), d>=k-1, and 0<r<=1/(k-1), the regular simplex uniquely minimizes S_{-r} up to symmetries for measurable fractional assignments with free masses. The low-degree low-influence negative discrete conclusion holds uniformly on the same interval. |
+| [A global four-cell deficit beyond the separate halfspace comparisons](plurality-stability/FOUR_CUT_INTERPOLATION.md) | proved | proved | For four measurable fractional labels in every finite Gaussian dimension, S_{-1/3} is at least 4h(1/4)+0.000755+0.194 times the squared Euclidean mass error, with the last coefficient applying only to the error. In particular S_{-1/3}>0.126231. |
+| [The single Gaussian correlation determining MAX-k-CUT](plurality-stability/MAX_K_CUT_THRESHOLD.md) | proved | proved | For every fixed k>=3 let B_k be the supremum of disagreement at correlation -1/(k-1) over arbitrary measurable Gaussian k-partitions in finite dimension. Deterministic polynomial approximation achieves B_k minus any fixed positive error. The gap between cut fractions 1-epsilon and B_k+epsilon is NP-hard even for simple unweighted graphs for sufficiently small fixed epsilon. |
+| [Sharp Frieze–Jerrum threshold for every sufficiently large fixed alphabet](plurality-stability/MAX_K_CUT_THRESHOLD.md) | proved | proved | For each fixed k>=ceil(exp(160)), the approximation threshold in the arbitrary fixed error sense is 1-P_k(-1/(k-1)). Hardness holds on simple unweighted graphs. |
+| [Finite cone approximations to Gaussian disagreement](plurality-stability/MAX_K_CUT_THRESHOLD.md) | proved | proved | For any k>=3 and d>=100, maximizing Gaussian disagreement at -1/(k-1) over colourings of the cones of a rational unit 1/d-net approximates the supremum over all finite dimensions to additive error at most 40/d. |
+| [An interval for the MAX-4-CUT threshold](plurality-stability/MAX_K_CUT_THRESHOLD.md) | proved | proved | The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<0.873769. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3. |
 
 Tracked obligations (computed states):
 
@@ -2188,6 +2194,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Selective Gaussian lifts at nonsimplex maximizers](plurality-stability/THREE_CELL_CONDITIONAL_FIBER_ROTATIONS.md) — GAP-PIS-THREE-CELL-COMPACT-SELECTIVE-RESAMPLING-RIGIDITY
 - **mathematical / open:** [Sharp integrated three-cell Borell comparison on a common history](plurality-stability/THREE_CELL_JOINT_BORELL_STACKING.md) — GAP-PIS-THREE-CELL-JOINT-BORELL-INTEGRATED-COMPARISON
 - **mathematical / open:** [Sharp label-plane surface interaction at an unrestricted right contact](plurality-stability/THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md) — GAP-PIS-THREE-CELL-SHARP-LABEL-PLANE-SURFACE-STRESS
+- **mathematical / open:** [Does the regular tetrahedral partition minimize S_{-1/3} over all measurable four-label Gaussian partitions in arbitrary finite dimension with unrestricted masses?](plurality-stability/MAX_K_CUT_THRESHOLD.md) — GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON
 
 ## Jacobian and Keller maps
 
