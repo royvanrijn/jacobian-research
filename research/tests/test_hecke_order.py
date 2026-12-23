@@ -91,6 +91,8 @@ class HeckeOrderTests(unittest.TestCase):
             ("MS-HILBERT-DEFECT", "MS-HILBERT-SQUARE-LEVELS", "I.1 -> I.2"),
             ("MINIMAL-CUBIC-TWELVE", "MS-PRIMITIVE-PARITY", "I.1 -> I.2"),
             ("MS-NEW-SIGN-COUNT", "MS-INERT-TRACE-IDEAL", "I.2 -> I.3"),
+            ("ALIGNED-CLASS-COTANGENT", "MS-MANIN-CONNECTED", "I.3 -> II"),
+            ("DYADIC-ROW-SLICE", "MS-MANIN-MULTIPLIER", "I.3 -> II"),
             ("MS-MANIN-QUADRATIC", "MS-SELMER-LINE", "II -> III"),
             ("TWIST-LOG-HISTORIES", "JOINT-PAIRINGS", "III -> IV"),
             ("OVERLAP-RECIPROCITY", "CUBE-RELAXED-MATRIX", "IV -> V"),

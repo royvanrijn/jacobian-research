@@ -1752,7 +1752,7 @@ only \(Vx,Vd\) can be needed beyond degree one.
 **A short chain in the Tate module.** Write the local Tate
 lattice as \(\mathcal L\oplus\mathcal L\) by matrix units and
 put \(L=\mathcal L/2\mathcal L\). We use the
-[connected lattice and multiplier arguments in Volume II](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex)
+[ordinary lattice lemma in Paper I.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 only for the following facts. The connected submodule is free
 of rank one over the integral order, by the Lie lattice at good
 reduction. The modified Weil pairing identifies the quotient

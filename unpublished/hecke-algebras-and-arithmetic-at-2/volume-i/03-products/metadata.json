@@ -6,7 +6,7 @@
   },
   "status": "draft",
   "published": false,
-  "catalogued_on": "2026-12-22",
+  "catalogued_on": "2026-12-23",
   "number": "I.3",
   "short_title": "What Determines a Hecke Product?",
   "question": "How much multiplication can a splitting field distinguish?",
@@ -14,7 +14,7 @@
   "source": "main.tex",
   "pdf": "products.pdf",
   "build": "python3 ../../build.py --article I.3",
-  "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe integral Hecke images at \\(431\\) require one more relation\nthan the marked Galois rings allow. We construct the underlying\nrepresentation with the good traces and reduce the marked\ncomparison to three local tests at finite precision.",
+  "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt negative prime discriminant we isolate the only possible\ncotangent loss for a cyclic cubic 2-class group and exclude it\nin particular when the class number is twice an odd number.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe integral Hecke images at \\(431\\) require one more relation\nthan the marked Galois rings allow. We construct the underlying\nrepresentation with the good traces and reduce the marked\ncomparison to three local tests at finite precision.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {

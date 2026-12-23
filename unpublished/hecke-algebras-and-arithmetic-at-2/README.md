@@ -36,6 +36,8 @@ Exploratory work for the first edition is closed. The text follows research revi
 
 | Result | Location and scope |
 |---|---|
+| Cubic cotangent space | [I.1 §3](volume-i/01-method/local-equations.tex) proves the upper bound. [I.3 §5](volume-i/03-products/cotangent.tex) isolates the sign in cyclic class rank one and gives the proved cases and the remaining tests. The general equality is open. The count agrees on all 153 decoded tables by level, using multisets at 28279. |
+| Quotients and precision | The [free-extension theorem](volume-i/01-method/local-equations.tex) preserves type and multiplies geometric lengths. [I.3 §5](volume-i/03-products/limits.tex) distinguishes the rational maximum. [I.3 §7](volume-i/03-products/witt.tex) gives the precision for reading a product from regular determinants. |
 | Near-companionship | [III §5](volume-iii/retention.tex) treats arbitrary number fields with one full binary image. It also proves the retention of classes needed in V. |
 | Graphs on marked groups | [IV §3](volume-iv/marked-graphs.tex) gives the ambient group test, the minimum and the relative frequencies with the vertices fixed. |
 | Individual prime spins | [IV §8](volume-iv/spin.tex) gives the unconditional conductor range for a fixed divisor. The short-sum hypothesis remains in the half-density theorem. |
@@ -43,7 +45,9 @@ Exploratory work for the first edition is closed. The text follows research revi
 | Simultaneous rational images | [V §4](volume-v/kummer.tex) gives the parity and exterior-square test for zero spaces and lines with distinct labels. |
 | Two Kummer surfaces | [V §4](volume-v/surfaces.tex) gives the Brauer obstruction, the four outcomes on positive classes of even valuation at 431 and the prime and squarefree counts. Positive realisations in both parts of §4 use the cited low-corank converse preprint. |
 
-The broader [cotangent calculations](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md), [Witt calculations](../../research/arithmetic/HECKE_WITT.md), [signed parameters](../../research/arithmetic/HECKE_KUMMER_SIGNS.md) and [octic refinements](../../research/arithmetic/HECKE_KUMMER_OCTICS.md) remain in the research notes. They are unnecessary for these statements. The paired-path, field and graph calculations already used elsewhere in the text keep their own proof locations.
+The [cotangent proofs](volume-i/03-products/cotangent.tex) use the [cubic Selmer bound and twist grading](volume-i/01-method/local-equations.tex). The [Witt calculation](volume-i/03-products/witt.tex) uses the square above 67. The full spectral packet comparisons at 431 stay in the [Witt notes](../../research/arithmetic/HECKE_WITT.md).
+
+Volume V keeps the paired surfaces and the distribution theorem together. The test for Brauer obstructions on the locally soluble surfaces for [all signed parameters](../../research/arithmetic/HECKE_KUMMER_SIGNS.md) and the [octic refinements](../../research/arithmetic/HECKE_KUMMER_OCTICS.md) remain in the research notes.
 
 ## Where the proofs live
 

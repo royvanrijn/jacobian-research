@@ -12,7 +12,7 @@ Paper 1 is independent of the other articles. The supplement is P2. The odd-char
 
 Topic sources include [prime depth](../../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
 
-The [cotangent calculations](../../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) compare prime-level directions with squarefree length bounds.
+The [cotangent calculations](../../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) supply the field tests. [Section 3](local-equations.tex) states the cubic Selmer conjecture with its upper bound, proves the twist grading and computes what a free extension with complete intersection fibre preserves. [Section 5](prime-level.tex) specialises the same Selmer bound to prime level.
 
 ## Computations
 

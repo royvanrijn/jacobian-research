@@ -138,3 +138,7 @@ python3 replay/check_lifting_universality.py
 python3 replay/check_spin_sieve.py
 gp -fq -s 256M < replay/check_kummer_quartics.gp
 gp -fq -s 256M < replay/check_kummer_norms.gp
+python3 replay/check_hecke_witt.py
+python3 replay/check_cotangent_rows.py
+gp -fq -s 256M < replay/check_cotangent_rows.gp
+python3 check_arithmetic_fingerprints.py

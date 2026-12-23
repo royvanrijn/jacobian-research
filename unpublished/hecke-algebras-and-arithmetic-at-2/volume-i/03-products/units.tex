@@ -396,30 +396,18 @@ We will show
 \]
 Here the way inertia changes under twisting is essential.
 
-Over \(C[\epsilon]/(\epsilon^2)\) the representation obtained by
-applying \(1+\epsilon\partial\) to coefficients has the same
-traces as the twist by \(1+\epsilon\chi\), first on good
-Frobenius elements and then everywhere by Chebotarev.
-By uniqueness in trace descent (Lemma~\xref{lem:fourmat})
-these lifts are strictly conjugate. The action on a free inertia coinvariant
-line therefore computes the derivative of the level eigenvalue.
+By the matrix form of the twist grading (Section~\xref{sec:grading}),
+compute the derivative on the free inertia coinvariant line of the
+twist by \(1+\epsilon\chi\).
 At 5 the local character is trivial, so \(\partial U_5=0\).
 
 At 41 choose a Frobenius lift \(\Phi\) with residual image 1.
 Here \(-26855/41=-655\equiv1\bmod41\), so the residual local
 quadratic field is \(\Q_{41}(\sqrt{41})\). Thus
 \(\chi(\Phi)=0\), whereas \(\chi(\tau_{41})=1\).
-In the inertia basis of Section~\xref{sec:orders}, writing \(E_{12}\) for the
-matrix unit, we have
-\[
- \rho(\tau_{41})=1+E_{12},\qquad
- \rho(\Phi)=U_{41}I+\beta E_{12},\qquad \beta\in\mathfrak n .
-\]
-Indeed Frobenius commutes with the transvection in characteristic
-two. After twisting, the two columns of the inertia difference
-are \(\epsilon e_1\) and \((1+\epsilon)e_1+\epsilon e_2\).
-The first is \(\epsilon\) times the second. Thus on coinvariants
-\(e_1=\epsilon e_2\), giving \(\partial U_{41}=\beta\).
+The derivative formula of Section~\xref{sec:grading} now gives
+\(\partial U_{41}=\beta\) for the upper right entry of
+\(\rho(\Phi)\) in the tame basis.
 
 To read \(\beta\) to first order, use the cocycle matrix \(\mathsf M(v)\)
 of Section~\xref{sec:rows}, with the simple place numbered first. Its upper
@@ -887,12 +875,11 @@ in the error, since \(X^2J^2=Y^4J=J^3=0\). Apply the genus
 derivation for \(\chi\), which kills \(X,h,j\) and sends
 \(Y\) to \(1+Y\).
 
-In the calculation of the coinvariant line in
-Theorem~\ref{th:mixed}, a residual-trivial Frobenius lift
+A residual-trivial Frobenius lift
 at \(v\) has \(\chi\)-value zero. Indeed on the local quadratic
 subgroup the genus character is unramified with value on the
-ramified class, which lies in \(P^2\). The same two-column
-calculation therefore gives the derivative of \(U_v\) as
+ramified class, which lies in \(P^2\). The ramified derivative formula
+of Section~\xref{sec:grading} gives the derivative of \(U_v\) as
 \(\chi(\tau_v)\) times the upper right Frobenius entry in the
 inertia basis. To first order that entry adds the simple and
 ramified evaluations. Rational classes give equal bits, using

@@ -64,10 +64,48 @@ is zero for complete splitting. Otherwise use the nonsquare bit at
 the prime of degree two or three. For \(U_p-1\) use the nonsquare
 bit at the ramified prime. Remove an even uniformiser power before
 taking any such bit. In particular use \(D/p\) in place of \(p\)
-there since \(D\) is locally square. If the class number of \(K\)
-is odd, \(\mathcal X\) has basis \(-1\), fundamental units and
-the rational primes dividing \(N\). Indeed the latter realise the
-free valuation bits, and an ideal with principal square is principal.
+there since \(D\) is locally square.
+
+\paragraph{The cubic-field Selmer group.}
+Write \(K_3=K\) to distinguish the cubic field from its quadratic
+resolvent. Here \(\operatorname{Sel}_2(K_3)\) means the group of
+square classes with even valuations at \emph{all finite places},
+including those above 2. There is no positivity condition. Sending
+\((a)=\mathfrak a^2\) to the class of \(\mathfrak a\) gives
+\[
+ 0\longrightarrow\mathcal O_K^\times/\mathcal O_K^{\times2}
+ \longrightarrow\operatorname{Sel}_2(K_3)
+ \longrightarrow\operatorname{Cl}(K)[2]\longrightarrow0 .
+\]
+Indeed every ideal class killed by two gives such a generator,
+unique up to a unit and a square. Thus the dimension is \(r_1+r_2+h\)
+for signature \((r_1,r_2)\) and \(h=\dim_{\F_2}\operatorname{Cl}(K)[2]\).
+The rational primes \(p\mid N\) split off the free valuation bits
+of \(\mathcal X\), since each has odd valuation only at its own
+simple prime. Hence
+\[
+ \mathcal X=\operatorname{Sel}_2(K_3)\oplus
+              \bigoplus_{p\mid N}\F_2[p].
+\]
+The row map removes one dimension for \(D\). Adjoining \(T_2\)
+can restore at most one. For \(e(A)=\dim_{\F_2}\m_A/\m_A^2\)
+this proves the upper bound in the following prediction.
+
+\begin{conjecture}[The cubic cotangent space]\label{conj:cubic-cotangent}
+For the full ordinary block of Section~\ref{sec:cubicsigns}, with
+odd squarefree discriminant \(D=\pm N\) and 2 completely split,
+\[
+ \boxed{\displaystyle e(A)=\omega(N)+\dim_{\F_2}\operatorname{Sel}_2(K_3).}
+\]
+\end{conjecture}
+Equality asks for three things. The row map must be an isomorphism,
+\(\mathfrak n/\mathfrak n^2\to\m_A/\m_A^2\) must be injective,
+and \(T_2-1\) must contribute a new direction. Indeed the images of
+the rows and this last class span since \(A=C[T_2]\).
+Theorems~\ref{th:real}, \ref{th:elementary} and \ref{th:primenormal}
+give equality for the two real examples, the indicated elementary
+case and every negative prime discriminant of odd cubic class number,
+respectively.
 
 \paragraph{Why the row map is surjective.}
 A functional on \(\mathfrak n/\mathfrak n^2\) gives a representation
@@ -262,7 +300,7 @@ of symmetric forms, including their diagonal entries.
 Theorem~\ref{th:real} proves both requirements by length. No identification of all local equations with classes
 in unrestricted global \(H^2\) is needed.
 
-\subsection{The grading on the class quotient}\label{sec:grading}
+\subsection{One grading by even quadratic twists}\label{sec:grading}
 
 For the two real cubics of Theorem~\ref{th:real}, degree two suffices.
 At negative discriminant the class quotient can already contain
@@ -273,6 +311,16 @@ cubic case \(n=3,\ k=\F_2\) of Section~\ref{sec:negative}.
 We need two ways to measure the same direction. One acts on \(A\)
 and the other reads its value in a class group. We give both
 constructions to justify their use on level operators.
+
+\begin{lemma*}[The twist grading]\label{lem:twist-grading}
+For \(D=-N\) the even quadratic characters of conductor dividing \(N\)
+grade \(C\) and \(A\) by \(G=P/P^2\). Both are free of rank
+\(2^d=2^{\omega(N)-1}\) over their even parts, with fibre \(E_d\).
+For \(B=A_0\) and \(r_4=\dim_{\F_2}P^2/P^4\),
+\[
+ e(A)=e(B)+d-r_4 .
+\]
+\end{lemma*}
 
 \paragraph{Derivations from the adjoint.}
 Use the free upstairs algebra \(\mathbb T\) of Section~\ref{sec:local}
@@ -306,7 +354,32 @@ Indeed the real multiquadratic field of these characters meets
 the normal closure only in \(\Q\), so Chebotarev gives trace one
 in each degree.
 
-The maps are graded, giving \(Y\) the degree of \(c\), by the
+There is a useful matrix form of this rule. On \(C\) the map
+\(a\mapsto a+\epsilon\partial_\chi(a)\), \(\epsilon^2=0\),
+carries \(\rho\) to a conjugate of
+\(g\mapsto(1+\epsilon\chi(g))\rho(g)\).
+Indeed the traces agree on good Frobenius elements, hence everywhere.
+The four-matrix argument of Section~\ref{sec:orders} identifies
+the two matrix bases by an algebra automorphism reducing to the
+identity modulo \(\epsilon\). Lifting matrix units, or choosing a
+generator in the first idempotent summand and applying the second
+matrix unit, gives a conjugator congruent to the identity.
+This also gives a rule at a ramified level prime. In the tame
+basis of Section~\ref{sec:orders}, take inertia \(1+E_{12}\)
+and a Frobenius lift \(\Phi\) of trivial residual image.
+Frobenius commutes with the transvection in characteristic two,
+so \(\rho(\Phi)=U_p I+\beta E_{12}\). Write \(a=\chi(\tau_p)\).
+The inertia difference after twisting has columns
+\(\epsilon a e_1\) and \((1+\epsilon a)e_1+\epsilon a e_2\).
+The first is \(\epsilon a\) times the second. On the resulting
+free coinvariant line \(e_1=\epsilon a e_2\), and hence
+\[
+           \partial_\chi U_p=\chi(\Phi)U_p+\chi(\tau_p)\beta .
+\]
+This is a derivative formula even when \(U_p\) has no assigned
+degree for the character.
+
+The class quotient maps are graded, giving \(Y\) the degree of \(c\), by the
 genus character formula on good generators. The representation
 on the trace quotient agrees up to matrix algebra isomorphism
 with the induction of \(\psi[\cdot]\) reduced modulo 2. Indeed
@@ -321,7 +394,7 @@ For a radical element \(y\) put
 \(\chi(\pi(y))=\partial_\chi(y)\bmod\m\).
 The graded quotient shows that \(\pi(U_p-1)\) is the class
 of the ramified prime modulo \(P^2\). This assertion only concerns
-the derivative at the residue field. It needs no homogeneity of
+the derivative at the residue field. We do not assume homogeneity of
 \(U_p\) for characters ramified at \(p\).
 
 Project the grading onto any \(j\) coordinates and let \(B_0\)
@@ -344,6 +417,150 @@ Explicitly \(\operatorname{Ann}_A(\m_B)\) is a direct sum of
 \(t(B)\) copies of the regular fibre module by the displayed basis.
 
 \Needspace{10\baselineskip}
+\paragraph{The cost of a square.}
+For a homogeneous unit \(v_g\) of degree \(g\) put
+\(L(g)=v_g^2-1\bmod\m_B^2\). This is additive and independent
+of the units, since a change multiplies the square by a square
+in \(1+\m_B\). Linearising the equations for \(V_i-1\) gives
+\[
+ G\xrightarrow{L}\m_B/\m_B^2\longrightarrow
+ \m_A/\m_A^2\xrightarrow{\pi}G\longrightarrow0 .
+\]
+Over \(\F_4\), evaluate the graded class quotient at \(Y=c\).
+On even parts it maps onto \(\F_4[P^2]\), so \(L\) projects
+to squaring \(P/P^2\to P^2/P^4\). Indeed the cotangent space of
+a binary group algebra of an abelian 2-group \(Q\) is the scalar
+extension of \(Q/Q^2\), by presenting each cyclic factor with
+variable \([q]-1\). The kernel of squaring is the image of
+\(P[2]\), generated by the ramified classes. Each has a unit lift
+\(U_p\) of square one with the prescribed derivative. Even without
+homogeneity, write \(U_p-1\) to first order in the \(V_i-1\)
+over \(B\). Since \(\m_A^2\subset\m_B A+((V_i-1)(V_j-1):i\ne j)\),
+squaring the discarded terms lands in \(\m_B^2 A\).
+Hence \(L\) kills these classes. The same calculation for any
+square-zero element puts its derivative in \(\ker L\). Thus
+\(\pi\{y\in\m_A:y^2=0\}=\ker L\), precisely the \(d-r_4\)
+directions that split off by level shifts. This proves the rank and
+dimension formula. Conjecture~\ref{conj:cubic-cotangent} now asks
+exactly for \(e(B)=1+\dim\operatorname{Sel}_2(K_3)+r_4\).
+
+\subsubsection{What passes from the even part to the full block}
+
+The grading gives more than a count of generators. A single
+functional on the algebra measures products by the rank of the
+bilinear form \(\lambda(xy)\). How much of the block can such a
+measurement recover? The following argument also treats several
+functionals at once.
+
+Let \(B\) be a finite-dimensional commutative local algebra over a field
+\(k\), with residue field \(k\). Put \(t(B)=\dim_k\operatorname{soc} B\).
+For \(s\ge1\) write \(g_s(B;k)\) for the largest length of a quotient
+of type at most \(s\), where type is socle dimension. Write \(g_s(B)\)
+for the same maximum after extending to an algebraic closure. These
+are ranks of explicit matrices. For \(\lambda_1,\ldots,\lambda_s\in B^*\)
+stack the \(s\) matrices of the forms \(\lambda_i(xy)\) vertically.
+The rank is the length of \(B/\bigcap_i\operatorname{Ann}_B(\lambda_i)\).
+The dual of this quotient is generated over \(B\) by the \(\lambda_i\).
+Conversely the minimum number of generators of the dual of a local
+quotient is its type, by Nakayama and duality. Thus every quotient
+under consideration occurs. In particular \(g_1\) is the
+maximum rank of a single multiplication pairing, or slice.
+
+\begin{theorem}[Lengths under free complete-intersection extensions]\label{th:ci-length}
+Let \(A\) be another such algebra, free of rank \(q\) over \(B\), with
+\(A/\mathfrak m_B A\) a complete intersection. Then
+\[
+ t(A)=t(B),\qquad
+ qg_s(B;k)\ \le\ g_s(A;k)\ \le\ g_s(A)=qg_s(B)
+ \quad(s\ge1).
+\]
+In particular equality holds throughout if the maximum for \(B\) is
+attained over \(k\), for example over any infinite field. For the
+geometric deficit \(\Delta(B)=\dim B-t(B)+1-g_1(B)\) this gives
+\[
+ \Delta(A)=(q-1)(t(B)-1)+q\Delta(B).
+\]
+\end{theorem}
+\begin{proof}
+Write \(F=A/\mathfrak m_B A\). This Artin complete intersection
+has socle dimension one. Indeed present it by a regular sequence of
+length \(e\) in \(k[[X_1,\ldots,X_e]]\) with all terms in the maximal
+ideal. The top Tor of \(F\) with \(k\) has dimension one by the
+resolution on the equations, and equals the socle by the resolution
+on the variables. By freeness the annihilator of \(\mathfrak m_B\)
+in \(A\) is \(\operatorname{soc}(B)\otimes_k F\) as an \(F\)-module,
+by multiplication of lifts. Taking its socle proves the type assertion.
+
+Lift a functional nonzero on the socle of \(F\) to a \(B\)-linear
+map \(\tau:A\to B\). The pairing \(\tau(xy)\) is perfect over \(B\)
+since its reduction is perfect (every nonzero ideal of \(F\) meets
+the socle). For any tuple on \(B\) with common annihilator \(I\),
+the tuple \(\lambda_i\circ\tau\) has common annihilator \(IA\).
+Indeed testing also on all \(B\)-multiples of an argument says that
+\(\tau(xA)\subset I\), equivalent to \(x\in IA\) by perfectness.
+This proves the lower bound and uses only a Gorenstein fibre.
+
+For the upper bound we give the deformation in detail, including
+inseparable characteristic. Lift the variables to \(\mathfrak m_A\)
+and the equations to \(f_i\in B[[X]]\) vanishing in \(A\). Such lifts
+exist since \(B[[X]]\to A\) is onto by Nakayama, and the kernel
+reduces onto the kernel for \(F\) by flatness of \(A\). With independent
+parameters \(t,S_1,\ldots,S_e\) use the local homomorphism
+\[
+ B[[t,S]]\longrightarrow B[[t,X]],\qquad S_i\longmapsto f_i(X)+tX_i .
+\]
+This makes the target free of rank \(q\) over the source. First reduce
+modulo \(\mathfrak m_B\). A monomial basis of \(F\) generates the
+target over the source by successive expansion in the parameters and
+completeness, since \((t,\bar f_i+tX_i)\) has finite colength.
+This sequence is regular by reducing first by \(t\), so the Koszul
+resolution of the residue field gives vanishing of the first Tor.
+The generating set is a basis by Nakayama. This is also
+\href{https://stacks.math.columbia.edu/tag/00R4}{miracle flatness, Stacks Project, Tag 00R4}
+for regular rings of equal dimension and zero-dimensional fibre.
+Now lift the same basis over \(B\). On each successive quotient for
+the finite filtration by powers of \(\mathfrak m_B\), the proposed
+basis map is a direct sum of copies of the one just proved. Thus it
+is an isomorphism. The fibre at \(t=S=0\) maps onto \(A\) and has
+the same rank over \(B\), so equals \(A\).
+
+Let \(K\) be an algebraic closure of the fraction field of \(k[[t,S]]\).
+Modulo \(\mathfrak m_B\) the generic extension is separable. The
+Jacobian determinant \(\det(\partial\bar f_i/\partial X_j+tI_{ij})\)
+is monic in \(t\) inside \(k[[t,X]]\). It becomes a unit over the
+generic point because the reduced-base target is a finite domain
+over the source. Hence the relative differentials vanish there.
+Indeed the monomial basis gives algebra generators and the differential
+identities for formal series follow by continuity, since the finite
+module of relative differentials is complete. After extending to \(K\)
+we get \(K^q\) modulo \(\mathfrak m_B\). Lift these idempotents over
+the nilpotent ideal. Each component is free of rank one over \(B_K\)
+and its unit generates, so the geometric generic algebra is \(B_K^q\).
+
+The stacked matrices have maximum rank \(qg_s(B)\) on that product,
+by independence on the components. No larger minor can be nonzero
+on the special fibre. In a free basis over \(k[[t,S]]\) each such
+minor is a polynomial in the coordinates of the functionals and
+vanishes identically over \(K\), hence also after specialisation.
+Maximal ranks over algebraically closed fields are unchanged by further
+field extension by the same polynomial test. This proves the formula.
+Over an infinite field a nonzero minor polynomial has a rational
+nonzero value.
+\end{proof}
+
+Return to the cubic setting of the twist grading. Write \(q=2^d,\ h_2=|P|\) and let \(M\) be the multiplicity on
+\(J_1(N)\) as in Section~\ref{sec:negative}. Then
+\[
+ t(B)=t(A)=2M-1,\qquad
+ \dim A\ge 2h_2+q(2M-2),\qquad
+ \Delta(A)=(q-1)(2M-2)+q\Delta(B).
+\]
+Indeed the graded class quotient over \(\F_4\) maps the even part
+onto a free quadratic algebra on \(Y/c\) over \(\F_4[P^2]\).
+This is a complete intersection of length \(2h_2/q\), so its
+socle has dimension one. The kernel therefore contains at least
+\(t(B)-1\) dimensions of the socle of \(B\) after scalar extension.
+
 \subsection{When the quadratic 2-class group is elementary}\label{sec:units}
 
 Suppose the cubic class number is odd. Order the square classes

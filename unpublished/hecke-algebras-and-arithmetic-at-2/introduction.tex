@@ -107,6 +107,62 @@ then \(z\). Three endpoints span the socle.
 At \(431\) all products in the radical vanish. The ordinary unit
 is still needed to account for its third direction.
 
+\leaf{I.1 and I.3}{How many generators?}
+At \(431\) we needed three generators. One can try to count them
+without calculating any products. Let \(K_3\) be a cubic field of
+odd squarefree discriminant \(\pm N\) in which 2 splits completely.
+Its Selmer group consists of square classes with even valuations at
+every finite place. The number \(\omega(N)\) counts the primes dividing \(N\).
+The dimension on the left below is the minimum number of algebra
+generators for the ordinary block. We predict
+\[
+ \boxed{\dim_{\F_2}\m/\m^2
+       =\omega(N)+\dim_{\F_2}\operatorname{Sel}_2(K_3).}
+\]
+The right side is a proved upper bound. Equality is
+Conjecture~\xref{conj:cubic-cotangent}. The count starts with
+the cubic units, the 2-torsion in the cubic class group and the
+primes dividing \(N\). The discriminant removes one direction
+from the odd traces. The operator \(T_2\) can restore at most one.
+
+For discriminant \(-p\), \(p\) prime, the target is \(3+h\) where
+\(h=\dim_{\F_2}\operatorname{Cl}(K_3)[2]\). Here are cases of equality.
+\begin{center}\small
+\begin{tabular}{@{}lcl@{}}
+\toprule
+Hypothesis & Generators & Proof\\\midrule
+Odd class number & 3 & \xref{th:primenormal}\\
+Class number twice an odd number & 4 & \xref{th:twice-odd}\\
+\(h=1\), transverse dyadic columns & 4 & \xref{th:transverse}\\
+\(h=1\), aligned columns with the extra bit & 4 & \xref{th:aligned}\\
+\bottomrule
+\end{tabular}
+\end{center}
+For \(h=1\) there is just one possible loss. The trace algebra
+has three generators, but the sign \(1+U_p\) might lie in the
+square of the full radical. In one remaining aligned case equality
+holds precisely when the number of local maps from the integral
+order to \(\Z/4\) differs from eight (Theorem~\xref{th:modfour}).
+The general question stays open.
+
+The two real cubics of discriminants \(4481\) and \(11321\)
+each give four generators (Theorem~\xref{th:real}). Even their
+radical layers agree. Their products will distinguish them.
+
+At negative composite discriminant the even twists grade the block.
+The even part
+controls both the generator count and the maximum length detected
+by a multiplication pairing. For the latter one must distinguish the
+ground field from its algebraic closure (Theorem~\xref{th:ci-length}).
+The elementary case gives equality in the generator count under
+the unit hypothesis of Theorem~\xref{th:elementary}.
+
+All 153 stored tables agree with the predicted generator counts
+when compared by level (Section~\xref{sec:slices}). Among the 66
+with four generators, 51 attain the socle bound on the length of
+a Gorenstein quotient. Thus even a correct generator count leaves
+a question about multiplication.
+
 \leaf{I.2 and I.3}{How far do the data determine the answer?}
 The first change of level already raises a question about the
 order of operations. We can select the forms new at an added

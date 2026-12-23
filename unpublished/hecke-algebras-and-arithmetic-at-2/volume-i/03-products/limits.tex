@@ -242,6 +242,45 @@ at the seven nonzero triples gives
 \]
 Both reach six. At the second level twice as many functionals do so.
 
+
+For quotients of type at most \(s\) write \(g_s(B;k)\) for
+the largest length over \(k\) and \(g_s(B)\) for the geometric
+maximum. In particular \(g_1\) is the maximum slice rank over
+an algebraic closure. Theorem~\xref{th:ci-length} multiplies
+\(g_s\) by the rank of a free extension with complete intersection
+fibre. Over the ground field we have only the lower bound in general.
+
+\paragraph{Why the field matters.} Over \(\mathbb F_2\) take \(B\) with basis
+\(1,x,y,z,a,b\) and only the products \(x^2=a,\ y^2=b,\ z^2=a+b\)
+nonzero among radical basis elements. The middle matrix is
+\(\operatorname{diag}(u,v,u+v)\) for \(u=\lambda(a),v=\lambda(b)\).
+Its maximum ranks are 2 rationally and 3 geometrically, so the maximum
+slice ranks are 4 and 5. For \(A=B[\epsilon]/(\epsilon^2)\) the
+geometric maximum is 10. The rational maximum is 9, strictly
+between 8 and 10. In fact for slice matrices \(P,Q\) on \(B\),
+\[
+ \operatorname{rank}\begin{pmatrix}P&Q\\Q&0\end{pmatrix}
+ =2\operatorname{rank}Q+\operatorname{rank}(P|_{\ker Q\times\ker Q})
+\]
+by eliminating a nonsingular complement of \(\ker Q\). If \(Q\)
+has rank at most two this gives at most eight. Otherwise \(Q\) has
+rank four and its radical lies in the maximal ideal with just one
+direction outside the socle. The last contribution is at most one,
+attained by detecting the square of this direction.
+
+\paragraph{Reduction to the even part.}
+At negative squarefree discriminant the twist grading of
+Section~\xref{sec:grading} makes \(A\) free of rank
+\(q=2^{\omega(N)-1}\) over its even part \(B\) with complete
+intersection fibre \(E_{\omega(N)-1}\). Hence
+\[
+  \dim A-g_s(A)=q\bigl(\dim B-g_s(B)\bigr).
+\]
+This reduces the geometric question to the same one as at prime
+level, where \(B=A\). The argument works without a tensor
+splitting. It makes no identification of \(B\) with a Hecke
+algebra of smaller level.
+
 \begin{proposition}[A deficit from the tensor factor]\label{prop:tensorslice}
 Let \(A=E_j\otimes B\) have type three, with \(B\) local
 of residue field \(k\) and \(E_j=k[e_1,\ldots,e_j]/(e_i^2)\).
@@ -251,24 +290,32 @@ is exactly \(2^{d+1}\), giving deficit \(2^{d+1}-2\) from
 the type bound.
 \end{proposition}
 \begin{proof}
-Put \(n=2^j\). The socle of \(E_j\) is the line spanned
-by the product of the variables. Taking annihilators of the
-two radicals in turn gives \(t(B)=t(A)=3\).
-On \(V_{\rm soc}=E_j\otimes\soc B\) the action of \(A\) factors through
-\(E_j\). Hence \(x\in V_{\rm soc}\) annihilates \(\lambda\) exactly when
-\(\lambda(ex)=0\) for the \(n\) squarefree monomials \(e\).
-These are at most \(n\) conditions on \(3n\) dimensions.
-In the elementary case killing two of the three radical
-generators of the second factor leaves \(E_{d+1}\). The
-functional reading the top monomial pairs complementary
-monomials perfectly, attaining the bound.
+Theorem~\xref{th:ci-length} gives \(t(B)=3\) and
+\(g_1(A)=2^jg_1(B)\le2^j(\dim B-2)\).
+In the elementary case killing two independent radical generators of
+the second factor leaves \(E_{d+1}\), already Gorenstein over \(k\).
 \end{proof}
 
 \paragraph{The 153 decoded tables.}
 For the characteristic-two records with residue field \(\F_2\)
 in the Kilford--Wiese data \cite{KW}, we use the companion tables
 decoded in descending lexicographic monomial order. Each has type
-three. Subtract the largest rank from \(\dim R-2\). The counts are
+three. The comparison with the stored field list gives
+\[
+ \begin{array}{c|rrr}
+  e(A)&3&4&5\\\hline
+  \text{tables}&80&66&7\\
+  \text{attaining the type bound}&80&51&0
+ \end{array}
+\]
+The predicted and observed generator counts in
+Conjecture~\xref{conj:cubic-cotangent} agree as multisets at
+each level. In particular at \(28279\) this comparison does
+not match the four fields individually. These are checks on the
+given files, independent of any claim that the field list is
+complete. Use \texttt{check\_arithmetic\_fingerprints.py}.
+
+Subtract the largest rank from \(\dim R-2\). The counts are
 \[
 \begin{array}{c|rrrr}
  \text{deficit}&0&2&4&6\\\hline
@@ -455,13 +502,8 @@ quotient.
 
 \subsection{Slice rank and the limits of the argument}\label{sec:limits}
 
-One can also ask how much of a block a single linear
-functional detects. For a finite local algebra \(R\), the slice
-attached to \(\ell\in R^\vee\) is the bilinear form
-\((a,b)\mapsto\ell(ab)\). For \(\ell\ne0\) its rank is the length of the
-Gorenstein quotient it detects. For type three the socle gives
-the bound \(\dim R-2\). The deficit is the difference between
-this bound and the largest rank (Section~\ref{app:slices}).
+For type three the deficit measures the gap between \(\dim R-2\)
+and the maximum slice rank (Section~\ref{sec:slices}).
 Here we calculate it from the presentation, then compare the
 calculation with two stored tables outside the hypotheses.
 
@@ -547,9 +589,8 @@ since \(h^2\in qI^2\) and the functional detects \(qhj\).
 Their coefficients therefore vanish. The same pure-word
 test finishes degrees \(5,6,7\). This proves rank at least 20.
 
-In \(A\) adjoining the \(Y\)-multiples doubles the zero-product
-space. Extending the functional to read only the coefficient
-of \(Y\) doubles its rank, proving the rank assertion.
+Thus \(g_1(B;\F_2)=g_1(B)=20\). The free quadratic extension
+gives \(g_1(A;\F_2)=g_1(A)=40\) by Theorem~\xref{th:ci-length}.
 
 \emph{The second socle.}
 Write \(\mathfrak b=\m_B\). The three independent elements

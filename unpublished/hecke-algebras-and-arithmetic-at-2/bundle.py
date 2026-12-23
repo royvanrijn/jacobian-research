@@ -46,6 +46,18 @@ def sources():
         if len(blocks) != count:
             raise ValueError(f"Expected {count} GP blocks in {path}")
         files[f"replay/check_kummer_{target}.gp"] = b"".join(blocks)
+    # Export the cotangent checks in proof order. The later field
+    # examples call the GP function defined in the transverse case.
+    note = "research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md"
+    text = git("show", f"{REV}:{note}")
+    for lang, count in (("gp", 4), ("py", 3)):
+        blocks = re.findall(rb"^~~~" + lang.encode() + rb"\n(.*?)^~~~$", text, re.M | re.S)
+        if len(blocks) != count:
+            raise ValueError(f"Expected {count} {lang} blocks in {note}")
+        code = b"\n".join(blocks)
+        if lang == "py":
+            code = code.replace((BASE + "/data").encode(), b"data")
+        files[f"replay/check_cotangent_rows.{lang}"] = code
     return files
 
 

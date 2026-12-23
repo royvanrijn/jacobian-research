@@ -29,6 +29,35 @@ this directory. Keep an untouched copy if regenerating data. Some scripts
 write tables or compile local helper programs. Allow separate scratch
 directories for the shell drivers.
 
+### Cotangent directions and determinants
+
+Run the following checks from the extracted archive.
+
+~~~sh
+python3 replay/check_genus_splitting.py
+python3 replay/check_cotangent_rows.py
+gp -fq -s 256M < replay/check_cotangent_rows.gp
+python3 replay/check_hecke_witt.py
+~~~
+
+The first program enumerates the binary slice ranks in the example
+where the rational maximum rises from 4 to 9. The next two programs
+come from the Python and GP blocks of HECKE_COTANGENT_DIRECTIONS.md
+at the recorded revision, with data paths relative to this directory.
+The Python assertions compare the total sign on 416 classes in 23
+stored fields, the linear possibilities once a map modulo four exists,
+and the row test on 140 prime-level tables. They compare multisets
+within each level. The GP program checks field hypotheses, including
+the two possible values of the last field bit. It does not construct
+Hecke maps. The final program tests the Witt projection and the
+regular determinants for the square above 67.
+
+For the comparison with the cubic Selmer prediction on all 153
+decoded tables, run `python3 check_arithmetic_fingerprints.py` without
+the write option. At 28279 this compares multisets, with no choice
+of a bijection between the four fields and tables. This replay
+reads the stored field list and does not certify its completeness.
+
 ## Environment
 
 The recorded research environment includes Python 3.12, PARI/GP 2.15.4
