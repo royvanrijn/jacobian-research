@@ -104563,7 +104563,7 @@ Tracked obligations from the catalogue:
 
 [Four fixed binary sums are necessary and sufficient](arithmetic/HECKE_SPLIT_READINGS.md)
 
-**Exact scope:** Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes. The lower bound does not concern adaptive queries.
+**Exact scope:** Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -104572,6 +104572,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written affine translation obstruction and four-dimensional example. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-READINGS-ADAPTIVE
+
+[Four binary queries remain optimal under adaptive choice](arithmetic/HECKE_SPLIT_READINGS.md)
+
+**Exact scope:** For every prescribed radius there is one cyclically four-edge-connected snark on which no deterministic algorithm using at most three adaptive binary sums of the six matching complements can distinguish no passing split from exactly one. All vertex names and balls with separately permuted slot names are available. Four fixed sums recover all ten witness counts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written adversary with a tree of copies of the restricted exchange construction. Internal replay of the permutation list and private split assignment for all two-query prefixes and the fifteen edge labels for every third query. No independent review or formal verification.
 
 ### ARITH-HECKE-SPLIT-READINGS-CENSUS
 

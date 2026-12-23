@@ -2,16 +2,16 @@
 
 A Berge–Fulkerson cover consists of six perfect matchings using
 every edge twice. Suppose the graph is given, but instead of the six
-matchings we see a fixed list of binary sums of their complements,
+matchings we can ask for binary sums of their complements,
 as edge sets. How much of the passage to a five-cycle cover can
 we recover?
 
 Four suitably chosen sums determine all ten split tests and the
-number of witnesses for each. No three fixed sums even decide
-whether **some** split passes. This remains true with the full graph
-and an arbitrarily large prescribed radius of locally named matching
-data. The lower bound concerns fixed linear observations. It makes
-no claim about adaptive queries.
+number of witnesses for each. Three sums cannot decide whether
+**some** split passes, even if a deterministic algorithm can choose
+each sum after seeing all earlier answers. The graph itself is given,
+together with every ball of any prescribed radius, with a separate
+choice of matching names on each ball.
 
 ## The exact criterion
 
@@ -203,6 +203,131 @@ The two faces then have different assignments, so no global
 permutation accounts for the change. All ten counts are nevertheless
 determined.
 
+## Choosing later sums after seeing earlier answers
+
+One might use a first reading to locate a promising split, then
+choose two further readings specifically for it. Even deciding
+whether any split passes still needs four queries.
+
+**Theorem (Optimal adaptive query complexity).**
+For every \(h\ge1\) there is one cyclically four-edge-connected
+snark on which no deterministic algorithm with three adaptive binary
+queries decides whether some split passes. Each query may ask for
+an arbitrary binary sum of the six matching complements and receives
+the entire edge vector. The algorithm may know the graph, all vertex
+names and every radius-\(h\) ball with locally named matchings.
+There are two covers giving identical answers along its run, one
+passing exactly one split and the other none. Four nonadaptive
+queries suffice on every graph.
+
+### Preparing the graph before the queries
+
+Use a central copy and fifteen satellite copies of the
+[restricted exchange construction](HECKE_SPLIT_UNIVERSAL.md#which-matchings-have-to-move).
+In each copy the initial cover passes every split. There is one
+private switch for each pair \((I,p)\) with \(p\) crossing \(I\).
+It interchanges the slots of \(p\) on one period and adds exactly
+\(I\) to the failure set. Failure sets combine by union.
+
+Index the satellites by the fifteen partitions of the slots into
+pairs. In satellite \(P\), globally name the slots so that one
+ring has spacer partition \(P\). Attach this ring to a central
+ring sharing one of its pairs. Such a ring exists since the central
+construction uses every pair. Use the same four-edge splice as
+in the restricted construction, with fresh selected spacers in the closing gaps. Separate
+the new sites from each other, other sites and periods by at least
+\(\lceil 2h/3\rceil\) untouched spacers. All choices of labels
+and attachments so far are fixed independently of the algorithm.
+The graph of rings remains a tree. The splice proof therefore
+gives the stated geometry, and the global failure set is the union
+of the failure sets of the copies.
+
+In addition to the private switches we can interchange all three
+pairs of \(P\) simultaneously throughout satellite \(P\). This
+leaves its attachment labels fixed and permutes its failure set.
+Every ball meeting both sides sees only fixed spacer labels on
+the satellite side. All private switches and all these satellite
+permutations preserve the initial observations. A satellite
+permutation is used only as a last change to an already specified
+cover.
+
+### Keeping the first answer
+
+After a query, give each slot its coefficient bit. If the two
+bit classes have size three each, forbid their split on the central
+copy, using just one private switch. Otherwise change nothing.
+Return the first edge vector of that cover. Denote the set of
+failures so far by \(F_0\), of size at most one.
+
+Every split outside \(F_0\) can still be forbidden separately on
+**any** copy while preserving this answer. Indeed it separates a
+pair of equal first bits. Otherwise both shores would be unions of
+bit classes, possible only for the split in \(F_0\). Use that
+pair's private switch. This freedom is available simultaneously
+for all the remaining splits.
+
+### Preparing for any third query
+
+The algorithm specifies the second query. The slots now have
+two-bit prefixes. Before returning its answer, make a list of
+permutations such that whatever the third query, at least one
+listed permutation will preserve the three readings on its region.
+
+* If a prefix occurs at least three times, list the three pairwise
+  transpositions on three such slots. Two of their last bits agree.
+* Otherwise the nonempty cell sizes are \(2,2,2\) or \(2,2,1,1\).
+  List each within-cell transposition. One works unless all final
+  columns are distinct. For that eventuality add the following
+  permutations to the list.
+* For \(2,2,2\) add the simultaneous swap of all three pairs.
+  On distinct columns it translates by the last coordinate vector.
+* For \(2,2,1,1\) add the two ways of pairing the two double
+  cells bijectively and swapping the singleton slots. When the
+  columns are distinct, translation by the sum of the two singleton
+  columns interchanges them and exchanges the two double cells.
+  Indeed the sum of all four prefixes is zero, and each double
+  cell has both final bits. One of the two listed permutations
+  effects exactly this translation.
+
+The list has at most four members. Assign to each a different split
+outside \(F_0\) moved by it. This is possible greedily. A transposition
+moves the six splits separating its two slots. A product of three
+disjoint transpositions fixes exactly its four transverse splits
+and moves the other six.
+
+Choose the following cover **before** answering the second query.
+For a listed transposition forbid its assigned split only on the
+central copy, using that very transposition's private switch. For a
+listed triple of swaps forbid its assigned split only on the
+corresponding satellite, using a private switch preserving the
+first answer. These satellites are distinct. Forbid all remaining
+splits only on the central copy, using the freedom after the first
+answer and keeping \(F_0\) as it was. Every split now fails in
+exactly one copy. Return the second edge vector of this cover.
+
+### Two covers with the same transcript
+
+Give the third answer on the same all-failing cover. Take a listed
+permutation preserving the three readings as above. If it is a
+transposition, undo its private switch. If it is a triple of swaps,
+apply it throughout its satellite. Translation preserves pair sums,
+so the entire transcript is unchanged. The satellite had just
+one failure and moves it to a split already forbidden elsewhere.
+In either case exactly the assigned split now passes. All choices
+of queries are the same in both runs by determinism. Algorithms
+stopping early can be padded with zero queries.
+
+The proof uses the earlier private-switch certificates. The short
+case analysis concerns coefficient bits and puts no restriction
+on how the algorithm processes the returned edge sets.
+
+As a consistency check the replay below runs through all
+\(32^3=32{,}768\) triples of queries modulo complementation. Every
+edge belongs to four matching complements, so a query and its
+complement agree. For each two-query prefix the checker assigns the
+private splits once, then checks every third query against the list
+on all fifteen possible edge labels.
+
 ## All dimensions
 
 **Proposition (Census of fixed linear observations).**
@@ -234,5 +359,6 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_split_readings.py
 ~~~
 
 Run from the repository root with Python 3.10 or later and assertions
-enabled. Only the census uses this enumeration. The necessity proof
-uses the finite period certificates of the four-ring construction.
+enabled. The census uses the enumeration. The adaptive argument above
+is a proof for arbitrary deterministic choices. Both lower bounds
+use the finite period certificates of the ring constructions.

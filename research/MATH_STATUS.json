@@ -151754,7 +151754,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
               "locator": "Theorem (Linear readings and the slot stabiliser)."
             }
           ]
@@ -151772,20 +151772,46 @@
           "evidence": [],
           "id": "ARITH-HECKE-SPLIT-READINGS-FOUR",
           "title": "Four fixed binary sums are necessary and sufficient",
-          "scope": "Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes. The lower bound does not concern adaptive queries.",
+          "scope": "Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes.",
           "proof_type": "written",
           "verification_note": "Written affine translation obstruction and four-dimensional example. No independent review or formal verification.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
               "locator": "Corollary (Four fixed binary sums are optimal)."
             }
           ]
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
-          "artifact_hash": "sha256:7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+          "artifact_hash": "sha256:26a45aad5fc80fa612a1ed4a7fb7788bec40d97def636b01bba2d0b05c2d7e88",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_readings.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-READINGS-ADAPTIVE",
+          "title": "Four binary queries remain optimal under adaptive choice",
+          "scope": "For every prescribed radius there is one cyclically four-edge-connected snark on which no deterministic algorithm using at most three adaptive binary sums of the six matching complements can distinguish no passing split from exactly one. All vertex names and balls with separately permuted slot names are available. Four fixed sums recover all ten witness counts.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written adversary with a tree of copies of the restricted exchange construction. Internal replay of the permutation list and private split assignment for all two-query prefixes and the fifteen edge labels for every third query. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+              "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
+              "locator": "Theorem (Optimal adaptive query complexity)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
+          "artifact_hash": "sha256:26a45aad5fc80fa612a1ed4a7fb7788bec40d97def636b01bba2d0b05c2d7e88",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -151804,7 +151830,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
               "locator": "Proposition (Census of fixed linear observations)."
             }
           ]
@@ -470636,7 +470662,7 @@
       {
         "id": "SRC-HECKE-SPLIT-READINGS",
         "title": "All linear observations of the six matching complements",
-        "scope": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split.",
+        "scope": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split. Check the adaptive proof on all 32,768 triples of queries modulo complementation.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -470645,7 +470671,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
-            "sha256": "7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+            "sha256": "26a45aad5fc80fa612a1ed4a7fb7788bec40d97def636b01bba2d0b05c2d7e88",
             "locator": "Python 3 checker"
           }
         ],
@@ -733394,7 +733420,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
           "locator": "Theorem (Linear readings and the slot stabiliser)."
         }
       },
@@ -733408,8 +733434,24 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
           "locator": "Corollary (Four fixed binary sums are optimal)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-READINGS-ADAPTIVE",
+        "premises": [
+          "ARITH-HECKE-SPLIT-READINGS-FOUR",
+          "ARITH-HECKE-SPLIT-UNIVERSAL-RESTRICTED",
+          "SRC-HECKE-SPLIT-READINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-READINGS-ADAPTIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
+          "locator": "Theorem (Optimal adaptive query complexity)."
         }
       },
       {
@@ -733423,7 +733465,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
           "locator": "Proposition (Census of fixed linear observations)."
         }
       }
@@ -1184109,32 +1184151,34 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
-          "sha256": "7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+          "sha256": "26a45aad5fc80fa612a1ed4a7fb7788bec40d97def636b01bba2d0b05c2d7e88",
           "role": "evidence",
           "claims": [],
           "dependencies": [
             "SRC-HECKE-SPLIT-READINGS"
           ],
           "gaps": [],
-          "explanation": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split.",
+          "explanation": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split. Check the adaptive proof on all 32,768 triples of queries modulo complementation.",
           "statements": []
         },
         {
           "path": "arithmetic/HECKE_SPLIT_READINGS.md",
-          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "sha256": "7ac4ad5091a2a3195a5765c91f5c0f016374b3e91923f80bb526ea3bcc7c99be",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPLIT-READINGS",
             "ARITH-HECKE-SPLIT-READINGS-FOUR",
+            "ARITH-HECKE-SPLIT-READINGS-ADAPTIVE",
             "ARITH-HECKE-SPLIT-READINGS-CENSUS"
           ],
           "dependencies": [
             "ARITH-HECKE-BF-SPLIT",
             "ARITH-HECKE-SPLIT-UNIVERSAL",
+            "ARITH-HECKE-SPLIT-UNIVERSAL-RESTRICTED",
             "SRC-HECKE-SPLIT-READINGS"
           ],
           "gaps": [],
-          "explanation": "Pointwise stabiliser criterion for linear readings of matchings, exact four-reading threshold and finite census of the possible kernels.",
+          "explanation": "Pointwise stabiliser criterion for linear readings of matchings, exact four-reading threshold even with adaptive choice and finite census of the possible kernels.",
           "statements": [
             {
               "locator": "Theorem (Linear readings and the slot stabiliser).",
@@ -1184157,9 +1184201,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Optimal adaptive query complexity).",
+              "kind": "theorem",
+              "line": 211,
+              "title": "Theorem (Optimal adaptive query complexity).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-READINGS-ADAPTIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Proposition (Census of fixed linear observations).",
               "kind": "proposition",
-              "line": 207,
+              "line": 332,
               "title": "Proposition (Census of fixed linear observations).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-READINGS-CENSUS"
