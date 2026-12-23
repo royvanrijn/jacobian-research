@@ -43,6 +43,18 @@ class HeckeOrderTests(unittest.TestCase):
                 homes.append(source)
         self.assertEqual(homes, build.SERIES["papers"])
 
+    def test_reference_positions_use_both_ends_on_one_page(self):
+        left = "series-pos th:test 3 65536 131072\n"
+        right = "series-pos th:test 3 196608 131072\n"
+        (key, page, rect), = build.reference_rectangles(left + "irrelevant log\n" + right)
+        self.assertEqual((key, page), ("th:test", 2))
+        self.assertAlmostEqual(rect[0], 72 / 72.27)
+        self.assertAlmostEqual(rect[2], 3 * rect[0])
+        self.assertLess(rect[1], rect[3])
+        for end in ("", left, right.replace("test", "other"), right.replace(" 3 ", " 4 ")):
+            with self.subTest(end=end), self.assertRaises(ValueError):
+                list(build.reference_rectangles(left + end))
+
     def test_only_the_trailer_identifier_can_vary(self):
         def pdf(body, tag):
             pair = b"/ID [<" + tag * 32 + b"> <" + tag * 32 + b">]"

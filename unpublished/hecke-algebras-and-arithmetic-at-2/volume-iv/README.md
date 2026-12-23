@@ -18,6 +18,7 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–13
   - [Reading two relaxed primes at arbitrary precision](relaxed.tex)
 - [6. Reciprocity with overlapping prime supports](overlap.tex)
 - [7. Growing Selmer graphs](growing.tex)
+  - [The twenty-ninth twist](growing.tex) gives a six-dimensional example of [partial survival](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md#what-the-other-36-twists-tell-us).
 - [8. Prime twists and octic spins](spin.tex)
 - [9. Saving a twisting prime](saving.tex)
 - [10. Hidden arithmetic in randomly labelled graphs](hidden.tex)
@@ -59,8 +60,9 @@ For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
-- [ ] **21. Verify the simultaneous first pairing and the count for a specified flag.**
+- [x] **21. Verify the simultaneous first pairing and the count for a specified flag.**
   In [Theorem G](pairings.tex), check the square primitives, shared exterior relations and minimality relative to the marked field. Derive the count for a specified flag in [Theorem H and its corollary](prescription.tex). Check independence of the exterior squares in the simultaneous prescription and the restriction to admissible products in the density. The twisting primes enter the conductor with exponent two. Compare the [squarefree examples](../volume-v/squarefree.tex) and [lifting results](../volume-v/lifting.tex) with the hypotheses of the prescription. General semistable prescription remains open.
+  **Internal check.** For Theorem G, the invariant quadratic refinement kills the square tensors. The remaining ambiguity factors through the quadratic field compositum and sums to zero on admissible products. The commutators span the dual of the sum of exterior squares, proving minimality over the marked field. The local hypotheses in [Morgan, Lemma 2.8 and Proposition 3.3](https://arxiv.org/pdf/2309.02374#page=10) hold at the fixed places by local squareness and at new primes by the three-cycle condition. The surjection to the finite abelian label group meets [Bellaïche–Soundararajan, Theorem 6](https://arxiv.org/pdf/1508.02095#page=6). Conductor grows by the square of the multiplier. The two opposite planes contribute the wedges \(13,24\), and the cycle contributes a third independent wedge \((e_1+e_3)\wedge(e_2+e_4)\). The flag count divides the number of nonsingular forms on the quotient by the number of alternating forms on the surviving space. Independence persists on subspaces. This checks the deduction from H. Its analytic estimates are still under review in item 20. The squarefree constructions in V use a different local problem.
 - [ ] **20. Audit the higher pairing comparison, gluing and uniformity in conductor order.**
   - In [Theorem H](prescription.tex), check the adjoint, ambiguity of the orthogonal lift and Morgan's local coboundary terms at every excluded prime. Verify that earlier forms on both twists omit the latest quadratic factor. Translation of the enlarged tuple must preserve these forms and reverse the selected sign on the restriction of scalars. Take each conductor limit before enlarging the prime set.
   - For zero wedges verify the self-dual code on the enlarged list of graph curves, the auxiliary lines, the local conditions at added vertices and the change to a fixed reference twist, including conditions at reference primes.

@@ -29,10 +29,11 @@ their points of order two. On each curve exactly one of the three
 nonzero points reduces to the identity at two. Does the identification
 match those two points?
 
-There is some reason to expect agreement. The traces at two are
-both \(-1\). All three points on either curve are defined over
-\(\Q_2\). Even the entire local action on the points of order two
-therefore agrees. Yet the answer is no.
+Both curves have trace \(-1\) at two. All three nonzero points on
+each curve are defined over \(\Q_2\), so even the full local action
+on the two-torsion agrees. Yet the identification sends the point
+reducing to the identity on \(E_0\) to a point with nonzero reduction
+on \(E_1\).
 
 This difference can be read in three places. In the first volume
 we find the missing information in an integral Hecke algebra.
@@ -368,19 +369,20 @@ the number of successful \(d\)-spaces tends to a Poisson variable
 of mean \(\mu\). With limiting probability \(e^{-\mu}\) there
 is no such space, and the maximum drops by one.
 
-The proof controls mixed averages of the arithmetic tests.
-Those estimates justify the probability calculation when the
-directions share primes.
+\paragraph{One more twist.}
+In the fixed six-dimensional family of Section~\xref{sec:twentyninth},
+assume (T) and its sampling hypotheses. Suppose \(28\) specified
+planes lift to \(32\)-Selmer. The sum of their fifth bits is
+asymptotically fair even given the Frobenius observations in any
+fixed field. Require any one further plane to lift and a field of
+degree \(6\cdot2^{119}\) determines the sum. This degree is sharp.
 
 \paragraph{Choosing a prime after seeing the data.}
-A perfect run of signs can be misleading. On the population
-with first bit zero, fix any finite list of primes \(q_i\).
-By Theorem~\xref{th:fixed-mark-force} we can choose a prime
-\(a\) outside that list so that the bits \(B_2(aq_i)+B_2(a)\)
-spell any prescribed word. Each word of length \(s\) occurs
-with relative density \(2^{-s}\) among eligible \(a\).
-A perfect run found by searching over \(a\) therefore tells us
-little about persistent bias for a prime fixed in advance.
+On the population with first bit zero, fix primes \(q_1,\ldots,q_s\).
+As \(a\) varies over eligible primes outside the list, the bits
+\(B_2(aq_i)+B_2(a)\) spell each word with relative density \(2^{-s}\)
+by Theorem~\xref{th:fixed-mark-force}. Searching over \(a\) can thus
+produce a perfect run even without persistent bias.
 
 \leaf{IV and V}{Counting vertices and changing the field}
 A different statistic counts individual vertices rather than
@@ -513,7 +515,7 @@ test. For the two towers read IV, Chapters 2--3 on successive
 prime choices, then V, Chapters 10--11.
 
 \medskip\noindent
-The computational index follows this introduction. Each entry
-identifies a finite input or test. The proofs of the uniform
-estimates and the infinite constructions are in the chapters.
+The computational index after the epilogue lists the finite inputs
+and tests. The chapters give the proofs of the uniform estimates
+and the infinite constructions.
 \end{document}

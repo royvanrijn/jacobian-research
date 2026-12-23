@@ -155,6 +155,9 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
   \renewcommand{\theHsection}{supp.\arabic{section}}%
   \renewcommand{\thesubsection}{\thesection.\alph{subsection}}}
 \newcommand{\serieslabel}[2]{\expandafter\def\csname series@#1\endcsname{#2}}
+% The binder uses these log positions to link references in the collected PDF.
+\newcommand{\seriespos}[1]{\ifdefined\pdfsavepos
+  \pdfsavepos\write-1{series-pos #1 \thepage\space\the\pdflastxpos\space\the\pdflastypos}\fi}
 \newcommand{\xref}[1]{\ifcsname series@#1\endcsname
-  \textup{\csname series@#1\endcsname}\else
+  \mbox{\seriespos{#1}\textup{\csname series@#1\endcsname}\seriespos{#1}}\else
   \textbf{??}\typeout{Missing cross-reference #1}\fi}

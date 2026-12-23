@@ -1,7 +1,5 @@
 \subsection{Rank-zero twists and Tate--Shafarevich groups}\label{ch:18}\label{sec:sha}
 
-For each newform we choose a twist with finite Mordell--Weil
-group. The five-prime bound uses the two analytic inputs below.
 \subsubsection{Central values with bounded extra ramification}
 
 A large Selmer group might consist entirely of rational points.
@@ -40,14 +38,11 @@ at exponent two. Here the prescribed primes can be chosen as any
 edgeless set of that size in Theorem~\ref{th:selmergraph}.
 \end{theorem}
 
-We give the analytic input explicitly since nonvanishing with
-unrestricted twist support would not suffice. The five-prime bound
-uses the twisted first moment of Hamdar and Leung
-\cite[Lemma 2.1]{HLmoment} and the weighting argument of Hua
-\cite[\S4]{HuaFive}. Both are preprints. We need only the
-unweighted central values in the first moment.
-An elliptic variant using only the earlier nonvanishing theorem
-of Hua and Huang follows below.
+The five-prime bound uses two preprints, the twisted first
+moment of Hamdar and Leung \cite[Lemma 2.1]{HLmoment} and the
+weighting argument of Hua \cite[\S4]{HuaFive}. For elliptic
+curves we give a variant using the earlier theorem of Hua and
+Huang below.
 
 \Needspace{10\baselineskip}
 \phantomsection
@@ -83,11 +78,11 @@ multiplicative, and, for \(p\nmid H\),
  g(p)=1-\frac{1+1/p}{1+1/p+B_p/p}
      =\frac{B_p}{p+1+B_p}.
 \]
-Indeed the squarefree part of \(u\) is one, and summing the
-errors \((Xh^2)^{1/2+\epsilon}\) over the divisors gives the
-bound above. Thus \(0<g(p)<1\) and \(g(p)=1/p+O(p^{-2})\)
-by the Ramanujan bound. With \(D=X^{0.249}\) we have
-\(\sum_{m\le D}|r_m|=o(X/\log X)\) over the allowed \(m\).
+The squarefree part of \(u\) is one. Summing
+\((Xh^2)^{1/2+\epsilon}\) over \(h\mid m\) gives the stated error.
+Ramanujan gives \(0<g(p)<1\) and \(g(p)=1/p+O(p^{-2})\).
+For \(D=X^{0.249}\) and \(0<\epsilon\le10^{-3}\) we have
+\(\sum_{m\le D}|r_m|\ll X^{0.998+1.747\epsilon}=o(X/\log X)\).
 
 Here are details of the sieve step adapted from
 \cite[\S4]{HuaFive}. Put \(z=D^{1/5}\), \(v=3.99\), \(y=z^v\).
@@ -173,13 +168,14 @@ gives finiteness also at \(2\). Kato credits Kolyvagin and
 Logachev for this \(J_0\) case over \(\Q\) (p.~236).
 
 \emph{Which classes survive?}
-View \(S^-(Q)\otimes k\) in the common residual cohomology.
-It satisfies the twisted Kummer conditions at \(2\) and \(Q\).
-At the primes of \(N\) the conductor remains minimal, so the
-condition remains unramified by the odd-prime argument of
-Theorem~\ref{th:selmerline}. At all remaining good odd primes
-it is unramified as well. At each \(p\mid d\) impose zero
-localisation. The cost is at most
+Start with the strict group \(S^-(Q)\otimes k\) of
+Theorem~\ref{th:selmerline} inside the common residual cohomology.
+The twist is locally trivial at \(2\) and \(Q\). At \(p\mid N\)
+it is unramified, so the torus still supplies the entire line of
+inertia invariants. By the local Kummer argument in
+Section~\xref{sec:connected}, the condition remains unramified,
+as it is at the other good odd primes. At each \(p\mid d\)
+impose zero localisation. The cost is at most
 \[
  \dim_k H^1_{\rm ur}(\Q_p,V_k)=
  \dim_k V_k/(\operatorname{Frob}_p-1)V_k\le2 .

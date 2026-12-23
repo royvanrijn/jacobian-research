@@ -24,7 +24,6 @@
   },
   "next_steps": [
     "Audit the integral transfer, the component corrections and the six directed minima separately.",
-    "Review 23. Check both projectors and the semistable Manin index argument. See README.md#review.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem."

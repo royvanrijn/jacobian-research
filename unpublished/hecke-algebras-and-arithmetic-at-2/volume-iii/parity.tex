@@ -164,8 +164,11 @@ In the last row use any inert cubic prime \(\ell\equiv3\bmod4\)
 with \((\ell/q)=1\). The first two differences are basis
 independent to this order since the residual matrices are
 identity. The old augmentation fixes the coefficient of \(2\)
-in every row. At a new point \(s=q+1-a_q(E)\) and
-\(d=\min(e,v_\pi(c))\). In particular
+in every row. At a new point \(u\in\{0,2\}\) and
+\(s=q+1-a_q(E)\) is even. Thus \(\mathfrak m_C\cO=(2,c)=(\pi^d)\)
+with \(d=\min(e,v_\pi(c))\). In the trace row the error has
+valuation at least \(2d>d\). If \(d<e\), only \(c\) contributes
+at order \(d\). If \(d=e\), every term is divisible by two. Hence
 \[
  d=\min(e,v_\pi(a_\ell(f)-a_\ell(E))).
 \]
@@ -233,8 +236,9 @@ We will use the criterion
  aX_\lambda=0\quad\Longleftrightarrow\quad
  \mathcal B_{at}\text{ has an invariant refinement for every }t\in\cO .
 \]
-For a generator \(g\), \(B(g,atg)=0\) for every \(t\) detects
-\(ag=0\) by balance and perfection.
+Indeed for a generator \(g\) we have \(B(g,atg)=B(ag,tg)\).
+As \(t\) varies, \(tg\) runs through \(X_\lambda\), so all these
+values vanish exactly when \(ag=0\).
 
 Here is the refinement test, including the nonunit scalars.
 For \(b\in\cO\) write \(\partial_b\) for the class of the
@@ -253,8 +257,9 @@ give
 Indeed splittings of their extension are precisely quadratic
 refinements. Their identification by \(\mathcal B_b\) gives
 \(b^{-1}z_b\), and their rescaled pairing is \(B(-,b\,{-})\).
-Every nonunit is a difference of units. Thus the same identity
-holds for all \(b\). Perfection and injectivity give the test.
+For a nonunit write \(b=(1+b)-1\) and use additivity. Thus
+\(B(y,by)=0\) for all \(y\) exactly when \(z_b=0\), equivalently
+when \(\partial_b=0\). Taking \(b=at\) gives the test.
 
 If \(ac=0\) in \(R\), the action on \(T/2T\) modulo the
 annihilator of \(a\) is binary by the trace generators.
@@ -366,7 +371,10 @@ The same substitution and division gives \(X^2+X+1\),
 unchanged by translation by one. The other three roots
 force a single cubic orbit since the ramification index
 is divisible by three. Thus \(e=3,d=1\) there. Apply the
-theorem to obtain \(X_\lambda\simeq\cO/\pi^2\).
+theorem to obtain \(X_\lambda\simeq\cO/\pi^2\). Its length is
+two, but its \(\pi\)-torsion is the single line \(\pi\cO/\pi^2\).
+This line contributes one to the finite Selmer dimension and
+nothing to the corank.
 \end{proof}
 
 \paragraph{From \(15947\) to a family.}

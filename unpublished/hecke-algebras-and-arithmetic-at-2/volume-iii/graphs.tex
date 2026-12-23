@@ -164,9 +164,9 @@ passing to coinvariants. The binary evaluations are conjugacy
 invariant, so Chebotarev gives the assertion.
 
 \emph{Removing the initial kernel.}
-Choose \(R\) successively so that the \(\ell_p\), \(p\in R\),
-give a dual basis on \(B^-\), and let \(a_p\) be the primal
-basis. Choose \(a_*\in B^+\) with dyadic coefficient \(d\),
+Prescribe the evaluations \(\ell_p\) on \(B^-\) one prime at
+a time, using the uniform law above. Choose \(R\) so that they
+form a basis of \((B^-)^\vee\), with dual basis \(a_p\) in \(B^-\). Choose \(a_*\in B^+\) with dyadic coefficient \(d\),
 subtracting the \(a_p\) as needed to make it zero locally at
 \(R\). Now \(H_{\langle c\rangle}(R)=0\). Indeed an element
 pairs globally with each \(a_p\) and the only possible local
@@ -175,9 +175,10 @@ vanishes on \(R\) and belongs to
 \(H_{\langle c\rangle}(\varnothing)=B^-\), where these
 localisations are injective.
 
-For each remaining transvection prime \(q\), relax this zero
-group at \(q\) to the full plane. The dual group stays zero,
-so \cite[Theorem 2.18]{DDT} gives a unique nonzero class \(a_q\).
+For each remaining transvection prime \(q\), enlarge the local
+condition at \(q\) from a line to the full plane. The dual group
+stays zero and the local factor doubles. Thus the Selmer size
+formula \cite[Theorem 2.18]{DDT} gives a unique nonzero class \(a_q\).
 Its localisation is \(t_q+M_{qq} f_q\). Define \(v_q\) by its
 dyadic coefficient \(v_q c\). Pairing with \(a_*\) gives
 \(v_q=\ell_q(a_*)\), since the pairing of the two \([-1]\)
@@ -346,18 +347,22 @@ group is \(3/2+(2^{b_0}-3/2)2^{-t}\).
 \end{theorem}
 
 \begin{proof}
-\emph{The three ranks at a fixed level.}
+\emph{Three nullities at a fixed level.}
 In the \hyperref[lem:selmermatrix]{matrix lemma} choose \(R\)
 disjoint from the prefix \(Q\). Write \(M=M_Q,\ v=v_Q\).
-For \(L=\langle c\rangle,\langle c+d\rangle,\langle d\rangle\)
-respectively, \(h_L=\dim H_L(Q)\) is the nullity of
+The three choices for the dyadic line \(L\) give the following
+matrices, each of nullity \(h_L=\dim H_L(Q)\).
 \[
-      M,\qquad M+vv^{\rm tr},\qquad
-             \begin{pmatrix}M&v\\v^{\rm tr}&0\end{pmatrix}.
+ \begin{array}{c|c|c}
+  L & \text{condition on }(x,t) & \text{matrix}\\ \hline
+  \langle c\rangle & t=0 & M\\
+  \langle c+d\rangle & t=v^{\rm tr}x & M+vv^{\rm tr}\\
+  \langle d\rangle & v^{\rm tr}x=0 &
+     \left(\begin{smallmatrix}M&v\\v^{\rm tr}&0\end{smallmatrix}\right)
+ \end{array}
 \]
-Indeed the respective conditions on \((x,t)\) are
-\(t=0,\ t=v^{\rm tr}x,\ v^{\rm tr}x=0\).
-Two ranks equal \(j\) and the one at \(D_Q\) equals \(j+1\).
+Two nullities equal \(j\). The unique maximum \(j+1\) identifies
+\(D_Q\).
 
 Write the new column of \(M\) as \((w,z)\), and let \(e\)
 be the new entry of \(v\). The three matrices acquire symmetric
@@ -377,23 +382,21 @@ fair diagonal bit, giving a hold or a rise equally often.
 In particular the probability of a rise is \(2^{-h-1}\).
 
 \emph{Combining the three tests.}
-On the strict kernel \(\ker M\cap v^\perp\) all three columns
-read \(w\), using \((x,0)\) for the third matrix. If this
-reading is nonzero all three ranks drop. Otherwise the two
-smaller ranks cannot drop since their entire kernels are strict.
-The strict dimension can therefore decrease only in the first
-case, of probability \(1-2^{-j}\).
+All three borders restrict to \(w\) on the strict kernel
+\(\ker M\cap v^\perp\), embedded by \(x\mapsto(x,0)\) for the
+third matrix. With probability \(1-2^{-j}\) this functional is
+nonzero. All three nullities then drop and the line stays fixed.
+Otherwise the two smaller nullities cannot drop, since their
+kernels are exactly the strict kernel.
 
-If the largest rank rises, both smaller ranks must rise and
-the line stays fixed. This has probability \(2^{-j-2}\).
-If the largest rank drops while the other two do not drop,
-exactly one of those two rises and becomes the new maximum.
-Each smaller rank rises with probability \(2^{-j-1}\), of
-which \(2^{-j-2}\) is the common rise. Thus each switch has
-probability \(2^{-j-2}\). The remaining probability \(2^{-j-2}\)
-is a hold with the same line. This proves the joint transition
-at every fixed prefix. Iterating the prime averages gives the
-Markov assertion.
+The new triple must again consist of two equal minima and a
+unique maximum one higher. Thus a rise of the maximum at its
+old line forces all three nullities to rise. This has probability
+\(2^{-j-2}\). Each smaller nullity rises with probability
+\(2^{-j-1}\). Subtract the common rise and we obtain \(2^{-j-2}\)
+for a switch to each of the other lines. This leaves \(2^{-j-2}\)
+for a hold with the same line. The calculation applies at every
+fixed prefix, so iterating the prime averages gives the chain.
 
 \emph{Limit and rate.}
 Detailed balance gives

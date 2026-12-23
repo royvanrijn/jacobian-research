@@ -8,14 +8,14 @@ Five volumes by Roy van Rijn. Working edition for mathematical review.
 
 ## Reading order
 
-The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on the final two pages.
+The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The five volumes close with the epilogue [Returning to 431](volume-v/epilogue.tex). The [computational index](computations-index.pdf) comes last. In the collected PDF, click a cross-volume reference number to reach its proof or statement. The separate papers print the same numbers and compile independently.
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 347 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 346 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 120 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 144 | How large a subspace of twists can survive a higher Selmer test? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 119 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 145 | How large a subspace of twists can survive a higher Selmer test? |
 | [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 75 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
@@ -48,7 +48,7 @@ Three distinctions matter when reading the first paper.
 
 1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 102 pages
 2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
-3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 137 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 136 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -56,7 +56,7 @@ The method in the first paper is **Sign–Equation Reconstruction**. Local Galoi
 
 [Volume III](volume-iii/) uses Volumes I and II. The [graph construction](volume-iii/graphs.tex) and [inverse Selmer argument](volume-iii/inverse-selmer.tex) are here. The rank transfer uses the December finiteness preprint and the split ordinary converse. At 5603 the limiting correlation is −6/7 in absolute discriminant order. Chapter 9 compares the rational Kummer lines. For the distinction between individual twists and limiting laws, see the [one-place alternative under review](../../research/arithmetic/HECKE_BSD.md#what-volume-iii-needs-without-general-finiteness).
 
-[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–14 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [choosing a mark](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](../../research/arithmetic/HECKE_FIXED_MARKS.md).
+[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare different families. In [Section 7.4.1](volume-iv/growing.tex), survival at one further twist makes the sum of 28 fifth bits readable. The [general support classification](../../research/arithmetic/HECKE_PAIRING_FIELDS.md) stays in the notes. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–14 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [choosing a mark](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](../../research/arithmetic/HECKE_FIXED_MARKS.md).
 
 [Volume V](volume-v/) starts the change of field with the [signed restriction and trace formula](volume-v/multiquadratic.tex). For the two closing theorems read IV §§2–3, then V §§10–11. The [prescribed tower](volume-v/characters.tex) determines every cyclic factor above the degree and carries one fixed curve for each Brauer multiplier. The [second tower](volume-v/paths.tex) attains the degree with all rational two-Selmer groups zero. Both statements include non-coordinate subfields.
 

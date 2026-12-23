@@ -116,11 +116,14 @@ by inverting \(a\) on \(P\). Consequently
 \[
  c_e(L)=c_e(PL)+v_2\det(a\mid eL^0).
 \]
-The determinant terms cancel by the same multiplicity two.
+Each determinant on the order occurs twice on cohomology.
+It therefore cancels in \(\tfrac12 c_e(H)-c_e(T)\).
+
 For the perfect Weil pairing modified by Fricke, \(T\) acts
 self-adjointly and the blocks are orthogonal
-\cite[proof of Corollary 3.16]{CesManin}. The dual of \(D\)
-in \(PH^0\) is \(H\cap PH^0=aD\). Thus
+\cite[proof of Corollary 3.16]{CesManin}. For \(x\in PH^0\) we have
+\(\langle x,Ph\rangle=\langle x,h\rangle\). Hence the dual of
+\(D=PH\) inside \(PH^0\) is \(H\cap PH^0=aD\). Thus
 \(\langle ax,y\rangle\) is perfect on \(D\), with the same
 self-adjointness and Galois equivariance up to twist.
 
@@ -341,10 +344,13 @@ on cusp forms. The polynomials \(p(X)\) and \(p(-X)\) are
 coprime and squarefree. Project onto the degree-\(24\) factor
 of \(p(X)\) downstairs and of \(p(-X)\) upstairs, using both
 polynomials upstairs since \((5/3)=-1\). Clearing the projector
-polynomial at \(2\) takes \(2^a\) with \(a=8,12\) respectively.
+polynomial takes \(2^a\) with \(a=8,12\) respectively.
 The image of \(2^ae\) modulo \(2^aH\) is isomorphic to
 \(eH/(H\cap eH^0)\) by scaling. Its Smith exponents are
-\((1,1,3,3)\) and \((2,2,4,4)\), as predicted.
+\((1,1,3,3)\) and \((2,2,4,4)\), as predicted. Their sums
+\(8,12\) measure \(c_e(H)\). Subtracting the order contribution
+from half these sums gives \(4-3=6-5=1\) for the Manin index
+valuation.
 
 For nonempty \(Q\) the ramified quadratic inertia at each new
 prime precludes semistability. All the twists belong to one geometric isogeny class.
@@ -369,10 +375,12 @@ newform orbit has projector \(e\) restricting on this block to
 the rank-two complement in \(P\) of the first line and a second
 \(\Q_2\)-line in the rank-three part. We claim \(i_T(g)=1\).
 
-The signed new row (Corollary~\xref{cor:signedcuts}) gives
-\(T\cap PT^0=b_q(1+\sigma U_q)T\), since \(\sigma\) is a unit.
-Thus the \hyperref[par:maninprojection]{projection argument}
-applies. In \(B\) the first line has \(2e_1=1+U_p\), so the
+In the twist family a scalar multiple of \(P\) generated the
+supported ideal. Here the signed new row
+(Corollary~\xref{cor:signedcuts}) gives
+\(T\cap PT^0=b_q(1+\sigma U_q)T\). The inertia factor \(b_q\)
+is essential. The \hyperref[par:maninprojection]{projection argument}
+only needs a generator. In \(B\) the first line has \(2e_1=1+U_p\), so the
 two-line criterion gives the claim.
 It remains essential to identify the complementary pair with
 the restriction of a single rational orbit.

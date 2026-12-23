@@ -1,49 +1,19 @@
 \section{Simultaneous Cassels--Tate pairings}\label{sec:jointpair}
 \subsection{Prescribing the surviving classes}\label{intro:flags}
-For one such curve write \(F_j\) for the image of its \(2^j\)-Selmer
-group in its \(2\)-Selmer space \(S\) under multiplication by
-\(2^{j-1}\). The \(j\)-th Cassels--Tate form on \(F_j\) has radical
-\(F_{j+1}\). Thus the first form asks which classes lift to
-\(4\)-Selmer, the second which of those lift to \(8\)-Selmer, and so on.
+For the cycle in Section~\ref{sec:arithmetic-graphs}, can one
+twist give the group \((\Z/8)^2\) on both opposite pairs and
+on the full cycle? On each of the three planes the successive
+pairings must give the bits \(0,0,1\). The planes share classes,
+but their exterior products are independent. In conductor order,
+among admissible twists with exactly three additional prime
+factors, the limiting proportion is therefore
+\(2^{-9}=1/512\).
 
-Fix \(S=R_1\supseteq\cdots\supseteq R_{h+1}=0\) with
-\(s_j=\dim R_j\) and \(s_j-s_{j+1}=2a_j\). Among admissible products
-with exactly \(s\ge h\) additional prime factors for fixed \(s\),
-in conductor order, Theorems G and H give a uniform alternating
-form on each surviving space conditional on its history. The
-proportion realising this flag is
-\[
- \prod_{j=1}^h
- \left[2^{\binom{2a_j}{2}-\binom{s_j}{2}}
- \prod_{i=1}^{a_j}(1-2^{1-2i})\right].
-\]
-Indeed a form with this radical is precisely a perfect alternating
-form on the quotient pulled back to \(R_j\). The fraction of
-nonsingular alternating forms in dimension \(2a\) is the displayed
-inner product, by counting symplectic bases. Dividing by the number
-of forms on \(R_j\) and multiplying the conditional probabilities
-gives the formula.
-
-At the terminal zero no rational class survives. The lifting rule
-therefore gives rank zero and
-\(\shae\simeq\bigoplus_j(\Z/2^j)^{2a_j}\). The original classes
-that lift are exactly the indicated subspaces, additional data
-beyond the isomorphism type.
-
-On a plane an alternating form is one bit. Two zeros
-followed by a one give \((\Z/8)^2\). The three independent exterior
-products on the cycle give nine prescribed bits. Hence one common
-twist with exactly three additional prime factors succeeds with
-relative frequency \(2^{-9}=1/512\).
-
-
-There is a way to retain \emph{every} strict class at \(431\)
-if the goal is algebraic rank zero and the full \(2\)-primary
-group. Instead of making a central value nonzero we prescribe
-which classes lift to \(4\)-Selmer. For the four-cycle of
-Section~\xref{sec:selmergraph}, one common prime will work for
-both opposite pairs and the full cycle. The three tests are
-independent even though the last space uses all four vertices.
+Theorem G supplies the first three bits. Theorem H gives the
+next three at each step, conditional on earlier survival.
+The \hyperref[cor:graphfour]{flag count} in the next section
+also specifies \emph{which} classes lift when the dimension
+drops. We begin with the compatibility needed at the first step.
 
 Morgan \cite[Theorem 5.8]{MorganTwist} varies the Cassels--Tate
 pairing while fixing one \(2\)-Selmer space. We use his local
@@ -193,11 +163,13 @@ The tensor \(\sum_j a_j\otimes b_j\) is a sum of squares
 \(x\otimes x\) in \(U\otimes U\), by polarisation in characteristic
 two. There is a canonical quadratic refinement \(q\) of \(e\)
 on \(V\), equal to one on the three nonzero vectors. It is
-Galois invariant. For a square the primitive is \(g\mapsto q(x(g))\),
+Galois invariant. The cocycle identity and
+\(q(v+w)+q(v)+q(w)=e(v,w)\) show that for a square the primitive is \(g\mapsto q(x(g))\),
 and
 \[
        e(P_x,x(\sigma))=q((\sigma-1)P_x)=q(x(\sigma)).
 \]
+Indeed \(q(\sigma P_x)=q(P_x)\) and \(q\) polarises to \(e\).
 By bilinearity the sum of the chosen primitives differs from the
 sum of these square primitives by a character of \(A_\Sigma\).
 Consequently the sum of the changes is zero. The same character
@@ -251,7 +223,8 @@ Every value of \(H\times\F_2^h\) has the same prime
 density by the preceding calculation and Chebotarev. The first
 coordinate of the product is trivial exactly for the local
 square conditions, by the tests modulo eight and quadratic
-reciprocity. This proves the prime assertion.
+reciprocity. Thus admissibility fixes the \(H\)-coordinate and leaves
+all \(2^h\) readings equally frequent.
 
 For squarefree products apply Bella\"iche--Soundararajan
 \cite[Theorem 6]{BScoeff} to this surjective Frobenian map

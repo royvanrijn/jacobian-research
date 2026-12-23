@@ -1091,3 +1091,104 @@ degree suffices by the quotient in (T3), projecting onto the face
 directions. It is necessary already on \(E_h\). Thus on the
 square at height three, losing even one vertex leaves no
 predictable bit among the survivors.
+
+\subsubsection{The twenty-ninth twist}\label{sec:twentyninth}
+
+What if we know that certain vertices survived, but learned
+nothing about the others? The information in the missing
+histories can amount to exactly one bit.
+
+Take \(d=6\) in Theorem~\ref{th:fieldcube}, with the full trace
+condition (T) and \(5\le k\le C\log\log X\). Write \(j(x)\) for
+the Hamming weight of \(x\), and take the \(28\) vertices
+\[
+             U=\{x:j(x)\in\{0,1,4,5\}\}.
+\]
+Condition on the planes at these vertices lifting to
+\(32\)-Selmer. This event has positive limiting probability,
+since it contains \(E_5\). With no restriction on the other
+vertices, the \(28\) fifth bits are asymptotically independent
+and fair, even retaining the ordered observations in any fixed
+field \(K\) of the theorem. If we require just one more vertex
+to survive to the same height, a fixed field determines their
+sum. Its least degree is \(6\cdot2^{119}\).
+
+\paragraph{The missing carry.}
+In (T1), survival on \(U\) means \(8\mid P(x)\) there and
+\(B_5(x)=P(x)/8\bmod2\). With \(f\bmod2=z(m)\) fixed,
+we may add \(8x_I\) for each \(|I|\le3\), including the constant.
+These translations give all even changes of the \(28\) bits.
+Indeed the indicator of \(U\) is \(1+\binom{j(x)}2\bmod2\).
+Its product with any cubic has degree at most five and hence
+sums to zero over the six-cube. A second relation would split
+\(U\) into two nonempty relations, each of size at least \(16\)
+by the argument following (T5).
+
+One more translation is available. Add
+\[
+              4\binom{j(x)}2=4\sum_{i<l}x_ix_l
+\]
+to \(P\), increasing each pair coefficient \(f_{\{i,l\}}\) by
+two. On \(U\) the increments are \(0,0,24,40\) in order of
+weight. They preserve survival and flip the bit at exactly
+\(\binom64+\binom65=21\) vertices. This odd change completes
+the space of translations. They preserve the uniform lift law
+of (T1), so the assertion holds in joint total variation.
+At the other weights the same translation changes a lower digit.
+
+\paragraph{Restoring the sum.}
+Take the extra vertex \(y=(1,\ldots,1)\). Any point outside
+\(U\) can be sent there by an affine permutation preserving
+\(Q(x)=1+\binom{j(x)}2\bmod2\). For two such points differing by
+\(v\), the involution \(x\mapsto x+(1+Q(x+v)+Q(x))v\)
+interchanges them. An affine change permutes the character
+columns up to sign.
+
+Write \(H_xf=\sum_g(-1)^{x\cdot g} f(g)=2P(x)\), where \(f(g)\)
+is the group basis coefficient. Put \(w(x)=(j(x)-2)(j(x)-3)/2\).
+The transform \(\sum_x w(x)(-1)^{x\cdot g}\), divided by \(16\),
+takes values \(3,-1,1,0\) at weights \(0,1,2,\ge3\), respectively,
+by expanding \(w=3-2j+\binom j2\). The weights \(w\) are odd on
+\(U\), vanish at weights two and three, and equal six at \(y\).
+Since \(16\mid H_xf\) on \(U\), the transform first gives
+\(8\mid H_yf\). Thus \(y\) has reached height four. Dividing
+the weighted sum by \(16\) and reducing modulo two gives
+\[
+ B_4(y)+\sum_{x\in U}B_5(x)
+      =\sum_{j(g)\le2}z(m)(g).
+\]
+Survival of \(y\) to height five sets \(B_4(y)=0\).
+This is precisely the bit that the translation above could change.
+
+\paragraph{The price of the sum.}
+The right side is the identity coefficient of \(b z(m)\) in
+\(R=\F_2[G]\), with
+\[
+ b=\sum_{j(g)\le2}g=\sum_{i<l}u_i u_l,\qquad u_i=1+g_i .
+\]
+Multiplication by \(b\) has rank \(28\). Indeed the alternating
+matrix with all off-diagonal entries one is nonsingular in
+dimension six. In a symplectic basis \(b\) is the sum of three
+disjoint pair products. Multiplication is the differential on
+the tensor product of three complexes, each sending \(1\) to
+the pair product and leaving the two singletons in homology.
+Splitting off the contractible pairs gives homology dimension
+\(2^3\), hence rank \((64-8)/2\). On degree one the map is
+injective, since each variable has a distinct product with a
+disjoint pair.
+
+On full survival \(E_5\), \(z(m)\in\mathfrak a^4\).
+The test pairs its degree-four part with \(b\) into the top
+degree. By perfect pairing of complementary degrees the ranks
+\(b_i\) in (T3) are the ranks of multiplication by \(b\) in
+each degree. Thus \(\sum b_i=28,\ b_1=6,\ b_4=1\).
+Already on this subevent the degree must be divisible by
+\(6\cdot2^{4\cdot28+6+1}\).
+For the upper bound keep the test on the entire ring.
+Its multiplication pairing has radical \(\operatorname{Ann}(b)\)
+since taking the identity coefficient gives a perfect pairing on
+the group algebra. In the quotient construction of (T3) retain
+all of \(G\), the four evaluations modulo this ideal and the
+one central test. The cup law descends, and normalising over a
+three-cycle recovers the test without requiring full survival.
+This gives the same degree on the stated event.

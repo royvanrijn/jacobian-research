@@ -14,6 +14,8 @@ Topic sources include [deformation comparison](../../../../research/arithmetic/H
 
 The [slice calculations](../../../../research/arithmetic/HECKE_SLICE_PROFILES.md) supply the tables at 4481 and 11321 and the larger database of tight ideals. See the [class groups and slices](../../../../research/arithmetic/HECKE_GENUS_AND_SLICES.md) and the reconstructions with [one](../../../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) and [two cyclic factors](../../../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). The full database classification and the auxiliary grading tests remain in the supporting notes.
 
+The rank certificate in [Section 3](units.tex) detects class characters. Two later results also detect both inertia directions. The [transverse criterion](../../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#both-inertia-directions-with-a-cyclic-cubic-class-group) uses a cyclic nontrivial Sylow \(2\)-subgroup and two independent local columns. The [class number \(2\bmod 4\) argument](../../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md#when-the-unramified-column-is-dependent) gives \(e(A)=4\) and \(C/\mathfrak f\simeq\mathbb F_2[v]/(v^3)\) without a condition on the dyadic Frobenius columns. Both require negative prime discriminant and complete splitting at two. These extensions remain in the research notes. Neither is used in Paper 1.
+
 ## Computations
 
 The [download](../../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.

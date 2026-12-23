@@ -199,6 +199,10 @@ def article(folder, meta, out, passes=3):
         issues = re.compile(r"Overfull|LaTeX Warning|Package .* Warning|Missing character|"
                             r"Missing cross-reference|pdfTeX warning")
         problems = [line for line in log.splitlines() if issues.search(line)]
+        printed = [key for key, _, _ in reference_rectangles(log)]
+        expected = re.findall(r"\\xref\{([^}]+)\}", (folder / source).read_text())
+        if sorted(printed) != sorted(expected):
+            problems.append("Cross-reference positions differ from the standalone source")
         if problems:
             raise RuntimeError(f"{pdf}\n" + "\n".join(problems))
     return out / pdf
@@ -228,21 +232,21 @@ def index(items, docs, folder, first):
     """Typeset the collection in the articles' fonts, recording the row positions."""
     from pypdf import PdfReader
 
-    pages, rows = [], []
-    page = 1
+    targets, rows = [], []
+    page = 1  # Page zero is this contents page.
     for (_, meta), doc in zip(items, docs, strict=True):
-        pages.append(page)
+        question = meta.get("question", "")
+        targets.append((page, 20 if question else 3))
         rows.append(r"\entry{%s}{%s}{%d}{%s}" % (
-            meta["number"], meta["short_title"].replace("–", "--"), page+1, meta.get("question", "")))
+            meta["number"], meta["short_title"].replace("–", "--"), page+1, question))
+        if meta["number"] == "V":
+            # The epilogue is part of V. The index is separate back matter.
+            closing, = [item for item in doc.outline
+                        if not isinstance(item, list) and item.title.startswith("Epilogue.")]
+            target = page + doc.get_destination_page_number(closing)
+            targets.append((target, 3))
+            rows.append(r"\entry{}{%s}{%d}{}" % (closing.title, target+1))
         page += len(doc.pages)
-    if not first:
-        # Keep the conclusion in the final volume and link to it from the series.
-        last = docs[-1]
-        closing, = [item for item in last.outline
-                    if not isinstance(item, list) and item.title.startswith("Epilogue.")]
-        target = pages[-1] + last.get_destination_page_number(closing)
-        pages.append(target)
-        rows.append(r"\entry{}{%s}{%d}{}" % (closing.title, target+1))
 
     source = r"""\documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
@@ -342,17 +346,43 @@ to the second, over every finite subfield of a single tower.
     width = float(cover.pages[0].mediabox.width)
     coords = (folder / "contents.pos").read_text().splitlines()
     links = []
-    for page, row in zip(pages, coords, strict=True):
+    for (page, depth), row in zip(targets, coords, strict=True):
         # pdfTeX reports scaled points measured from the lower left.
         x, y = (int(sp) / 65536 * 72 / 72.27 for sp in row.split())
-        depth = 20 if len(links) < len(items) and items[len(links)][1].get("question") else 3
         links.append((page, (x, y-depth, width-x, y+11)))
     return cover.pages[0], links
+
+
+def reference_targets(folder):
+    """Match the TeX label to the actual hyperref anchor, including starred results."""
+    needed = set(re.findall(r"\\serieslabel\{([^}]+)\}", (ROOT / "references.tex").read_text()))
+    targets = {}
+    for _, meta in ARTICLES:
+        aux = (folder / meta["pdf"]).with_suffix(".aux").read_text()
+        for key, anchor in re.findall(r"^\\newlabel\{([^}]+)\}.*\}\{([^{}]+)\}\{\}\}$", aux, re.M):
+            if key in needed:
+                targets[key] = meta["number"] + "." + anchor
+    if missing := needed - targets.keys():
+        raise ValueError(f"No hyperref destination for {sorted(missing)}")
+    return targets
+
+
+def reference_rectangles(log):
+    """Read both edges of each printed reference from the last pdfTeX pass."""
+    marks = re.findall(r"^series-pos (\S+) (\d+) (\d+) (\d+)$", log, re.M)
+    for left, right in zip(marks[::2], marks[1::2], strict=True):
+        key, page, x, y = left
+        if left[:2] != right[:2] or y != right[3] or int(x) >= int(right[2]):
+            raise ValueError(f"Unmatched reference positions {left}, {right}")
+        unit = 72 / (65536 * 72.27)
+        baseline = int(y) * unit
+        yield key, int(page)-1, (int(x)*unit, baseline-2, int(right[2])*unit, baseline+8)
 
 
 def bind(items, files, out, *, first=False):
     from pypdf import PdfReader, PdfWriter
     from pypdf.annotations import Link
+    from pypdf.generic import NameObject, TextStringObject
 
     docs = [PdfReader(path) for path in files]
     cover, links = index(items, docs, out.parent, first)
@@ -360,12 +390,24 @@ def bind(items, files, out, *, first=False):
     title = SERIES["title"] + (". Volume I. " + SERIES["volumes"][0]["title"] if first else "")
     writer.add_metadata({"/Title": title, "/Author": SERIES["author"]["name"]})
     writer.add_page(cover)
+    starts = []
+    targets = reference_targets(out.parent)
     for (_, meta), doc in zip(items, docs, strict=True):
+        starts.append(len(writer.pages))
         print(meta["number"], len(doc.pages), "pages  ", meta["short_title"])
         writer.append(doc, outline_item=(meta["number"] + ". " if meta["number"] else "")
                       + meta["short_title"])
     for page, rect in links:
         writer.add_annotation(0, Link(rect=rect, target_page_index=page))
+    # Volume I already contains the links between its three papers.
+    # Other units are linked here so their separate PDFs have no external dependencies.
+    for file, start in zip(files, starts, strict=True):
+        if file.name == "volume-i.pdf":
+            continue
+        log = file.with_suffix(".log").read_text(errors="replace")
+        for key, page, rect in reference_rectangles(log):
+            link = writer.add_annotation(start + page, Link(rect=rect, target_page_index=0))
+            link[NameObject("/Dest")] = TextStringObject(targets[key])
     writer.write(out)
     check = PdfReader(out)
     assert len(check.pages[0]["/Annots"]) == len(links)
@@ -373,13 +415,16 @@ def bind(items, files, out, *, first=False):
     destinations = check.named_destinations
     for i, current in enumerate(check.pages, 1):
         for link in current.get("/Annots", []):
+            target = link.get_object().get("/Dest")
+            if isinstance(target, str) and target not in destinations:
+                raise ValueError(f"Unknown cross-paper destination on page {i}: {target}")
             action = link.get_object().get("/A", {})
             if action.get("/S") == "/GoToR":
                 raise ValueError(f"{out.name} page {i} links to another PDF")
             if action.get("/S") == "/GoTo" and isinstance(action.get("/D"), str):
                 if action["/D"] not in destinations:
                     raise ValueError(f"Unknown destination on page {i}: {action['/D']}")
-    for doc, (page, _) in zip(docs, links):
+    for doc, page in zip(docs, starts, strict=True):
         for key, dest in doc.named_destinations.items():
             assert check.get_destination_page_number(destinations[key]) == (
                 page + doc.get_destination_page_number(dest)), key
@@ -483,11 +528,12 @@ def main():
                 "What laws govern arithmetic configurations as they grow?",
                 "How much arithmetic can remain hidden from every rational component?",
             ]
-            entries = [(ROOT, OPENING), (ROOT, INDEX)]
+            entries = [(ROOT, OPENING)]
             for vol, question in zip(SERIES["volumes"], questions, strict=True):
                 entries.append((ROOT, {"number": vol["number"], "short_title": vol["title"],
                                        "question": question}))
-            bind(entries, [intro, idx, first, *files[3:]], series)
+            entries.append((ROOT, INDEX))
+            bind(entries, [intro, first, *files[3:], idx], series)
             if not same_article(ROOT / OPENING["pdf"], intro):
                 intro.replace(ROOT / OPENING["pdf"])
             first.replace(volume_one)
