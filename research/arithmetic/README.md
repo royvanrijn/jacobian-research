@@ -2981,6 +2981,15 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Rational Kummer lines on arbitrarily many common twists | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | A common multiplier for binary quartic values at 431 | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | An exact Cassels–Tate test for simultaneous rational Kummer classes | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Brauer classes pairing different factors on a common twist | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| Matching evaluations on a simultaneous twist of odd Selmer dimensions | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| An algebraic Brauer test with common two-torsion | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| An obstruction independent of the common multiplier | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| A density of soluble Kummer varieties for fixed marks | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| One residue symbol for the 431 surface obstruction | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| A rational point on the 15193 surface without a converse | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| Everywhere locally soluble Kummer surfaces with opposite outcomes | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| Complementary existential tests for a first pairing bit | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

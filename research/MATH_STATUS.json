@@ -151224,6 +151224,232 @@
               "locator": "Theorem (A first pairing test for rational lines)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-CROSS",
+          "title": "Brauer classes pairing different factors on a common twist",
+          "scope": "For a product of marked two-coverings of twists of one full S3 elliptic curve over Q, a symmetric binary matrix with zero diagonal gives a class in the algebraic Brauer quotient. On an adelic lift its invariant sum is the sum of the cross pairings whenever the combined marks belong to the relevant Selmer spaces. With local points the representatives can be killed by two.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using affine differences of a quadratic function on the exceptional divisors. Check the divisor pullback and the pairing on the twisted product.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Lemma (The cross terms on the exceptional divisors)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-MATCH",
+          "title": "Matching evaluations on a simultaneous twist of odd Selmer dimensions",
+          "scope": "For full S3 and negative discriminant with ratios square at the real, dyadic and bad places, an adelic point on the smooth Kummer quotient can be replaced by one lifted from a common twist with odd Selmer dimensions preserving any finite list of local Brauer evaluations.",
+          "proof_type": "written",
+          "verification_note": "Internal proof. Real connectedness permits either sign. Changing the sign flips the transposition bit at the auxiliary prime.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Lemma (Matching a finite list of Brauer evaluations)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-BRAUER",
+          "title": "An algebraic Brauer test with common two-torsion",
+          "scope": "For the negative-discriminant full S3 setting with distinct ratios square at all old places and nonzero marks, the pair classes suffice for rational solubility and Zariski density. No weak approximation claim.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the first pairing test and the low-corank Selmer converse preprint for sufficiency. Verify the symmetric completion when the marks are dependent. No higher pairing distribution enters the argument.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Theorem (The algebraic Brauer test for a common residual module)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-CONSTANT",
+          "title": "An obstruction independent of the common multiplier",
+          "scope": "For distinct three-cycle labels square at all old places and nonzero marks in the original binary Selmer group, each cross class has constant adelic sum given by the two original paired readings. This includes multipliers sharing primes with the labels.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using a local coboundary lift in the intersection comparison even where the comparison starts with a bad curve. No rationality converse.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Proposition (A constant sum of invariants)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-FREQUENCY",
+          "title": "A density of soluble Kummer varieties for fixed marks",
+          "scope": "For l nonzero marks spanning dimension r and distinct admissible prime labels sampled separately up to the same bound, the relative density of Zariski dense rational points is 2^(binom(r,2)-l(r-1)). One label may be fixed at one.",
+          "proof_type": "written",
+          "verification_note": "Internal dimension count in the exterior square using the prime form distribution of G. No density by conductor of products.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Corollary (Frequency for a list of marks)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-ROOT",
+          "title": "One residue symbol for the 431 surface obstruction",
+          "scope": "On the opposite-pair plane for the twist by -17447 and primes admissible for this curve, evaluate one quadratic polynomial at the unique root of a fixed quartic. The symbol gives the first pairing. A minus sign obstructs rational points on the indicated surface.",
+          "proof_type": "written",
+          "verification_note": "Internal proof by the binary quartic formula. Replayed the embedded PARI/GP checks for the marks, invariants, square roots, resultant and four primes. No BSD or low-corank converse for this direction.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Proposition (A one-root test)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Exact replay"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-WITNESS",
+          "title": "A rational point on the 15193 surface without a converse",
+          "scope": "The given rational abscissae simultaneously make 15193 g1 and g3 squares. Their product gives a point in the free open and the two marked coverings have infinitely many points.",
+          "proof_type": "written",
+          "verification_note": "Internal proof by direct substitution replayed in GP. Neither a Selmer converse nor a leading-term formula is required.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Proposition (A rational point without a converse)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Exact replay"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SURFACES",
+          "title": "Everywhere locally soluble Kummer surfaces with opposite outcomes",
+          "scope": "The 431 quartic product family has an order-two Brauer obstruction at 937 and 3593 and dense rational points at 2393. Among admissible primes each alternative has relative density one half.",
+          "proof_type": "written",
+          "verification_note": "Internal deduction. The positive conclusion uses the low-corank converse preprint. The GP replay checks symbols, not rational points on the 2393 surface.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Corollary (A pair of surfaces)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-COMPLEMENT",
+          "title": "Complementary existential tests for a first pairing bit",
+          "scope": "On admissible squareclasses for the twist by -17447, rational solubility of a polynomial in three witnesses tests the first pairing. Multiplication by 937 exchanges the two tests. The same relation compares two inputs, and a connected graph of comparisons tests simultaneous points.",
+          "proof_type": "written",
+          "verification_note": "Internal proof including coincident squareclasses. The input restriction remains. This gives no individual second-pairing law or definition of the integers.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+              "locator": "Corollary (Complementary point predicates)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -471981,6 +472207,42 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-AFFINE",
+        "title": "Affine half-sums on Kummer varieties and the homogeneous-space pairing",
+        "scope": "Harpaz, Definition 3.9, Lemma 3.12 and Remark 3.13. Affine functions on the geometric fixed torsor give half-sums in the geometric Picard group. Their pullback on the open cover has the specified linear part. The adelic sum on a locally soluble torsor for a class from its dual computes the Cassels–Tate pairing.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+            "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+            "locator": "Lemma (The cross terms on the exceptional divisors)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-GEOMETRY",
+        "title": "The smooth Kummer construction and its geometric Picard group",
+        "scope": "Skorobogatov and Zarhin, Section 2 and Proposition 2.3. Over characteristic zero and in dimension at least two blow up the fixed scheme and divide by negation. The geometric Picard group is torsion-free.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+            "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+            "locator": "Lemma (The cross terms on the exceptional divisors)."
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -735470,6 +735732,157 @@
           "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "locator": "Theorem (A first pairing test for rational lines)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-CROSS",
+        "premises": [
+          "EXT-HECKE-KUMMER-GEOMETRY",
+          "EXT-HECKE-KUMMER-AFFINE",
+          "EXT-HECKE-HALVING-BRAUER"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-CROSS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Lemma (The cross terms on the exceptional divisors)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-MATCH",
+        "premises": [
+          "EXT-HECKE-KUMMER-GEOMETRY",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-MATCH",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Lemma (Matching a finite list of Brauer evaluations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-BRAUER",
+        "premises": [
+          "ARITH-HECKE-KUMMER-CROSS",
+          "ARITH-HECKE-KUMMER-MATCH",
+          "ARITH-HECKE-KUMMER-OBSTRUCTION",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Theorem (The algebraic Brauer test for a common residual module)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-CONSTANT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-CROSS",
+          "ARITH-HECKE-KUMMER-MATCH",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-HALVING-BRAUER"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-CONSTANT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Proposition (A constant sum of invariants)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-FREQUENCY",
+        "premises": [
+          "ARITH-HECKE-KUMMER-BRAUER",
+          "ARITH-HECKE-KUMMER-CONSTANT",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-FREQUENCY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Corollary (Frequency for a list of marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-ROOT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-CONSTANT",
+          "EXT-HECKE-FISHER-PAIRING",
+          "EXT-HECKE-QUARTIC-JACOBIAN",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-ROOT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Proposition (A one-root test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-WITNESS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-ROOT"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-WITNESS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Proposition (A rational point without a converse)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SURFACES",
+        "premises": [
+          "ARITH-HECKE-KUMMER-ROOT",
+          "ARITH-HECKE-KUMMER-FREQUENCY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SURFACES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Corollary (A pair of surfaces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-COMPLEMENT",
+        "premises": [
+          "ARITH-HECKE-KUMMER-BRAUER",
+          "ARITH-HECKE-KUMMER-CONSTANT",
+          "ARITH-HECKE-KUMMER-ROOT"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-COMPLEMENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "locator": "Corollary (Complementary point predicates)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -823916,6 +824329,15 @@
                 "ARITH-HECKE-SPECTRUM-NEAR",
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Lemma (Matching a finite list of Brauer evaluations).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+                "ARITH-HECKE-KUMMER-MATCH"
+              ]
             }
           ],
           "verification": "source_read",
@@ -826507,6 +826929,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-KUMMER-POINTS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Theorem (The algebraic Brauer test for a common residual module).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-KUMMER-BRAUER"
               ]
             }
           ],
@@ -849677,6 +850108,15 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-KUMMER-OBSTRUCTION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Proposition (A constant sum of invariants).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-KUMMER-CONSTANT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -850863,6 +851303,15 @@
                 "EXT-HECKE-FISHER-PAIRING",
                 "ARITH-HECKE-EXPLICIT-SUBFIELDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Proposition (A one-root test).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FISHER-PAIRING",
+                "ARITH-HECKE-KUMMER-ROOT"
+              ]
             }
           ]
         },
@@ -851763,6 +852212,15 @@
               "nodes": [
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "ARITH-HECKE-KUMMER-OBSTRUCTION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Proposition (A constant sum of invariants).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "ARITH-HECKE-KUMMER-CONSTANT"
               ]
             }
           ]
@@ -854783,6 +855241,112 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the sets of reduced traces, finite summand from 0 through 2309, integrality at the ramified primes and extraction of one prime."
+        },
+        {
+          "id": "REF-ARITH-HARPAZ-KUMMER-AFFINE",
+          "title": "Second descent and rational points on Kummer varieties",
+          "citation": "Yonatan Harpaz, Definition 3.9, Lemma 3.12 and Remark 3.13.",
+          "identifiers": {
+            "arxiv": "1703.04992"
+          },
+          "urls": [
+            "https://www.math.univ-paris13.fr/~harpaz/Kummer_second_descent.pdf#page=13",
+            "https://www.math.univ-paris13.fr/~harpaz/Kummer_second_descent.pdf#page=14",
+            "https://www.math.univ-paris13.fr/~harpaz/Kummer_second_descent.pdf#page=16"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Lemma (The cross terms on the exceptional divisors).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-AFFINE",
+                "ARITH-HECKE-KUMMER-CROSS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the homogeneous-space definition, the geometric residue sequence, the affine linear part under pullback and the Picard half-sum statement before the rational two-torsion assumption."
+        },
+        {
+          "id": "REF-ARITH-SKOROBOGATOV-ZARHIN-KUMMER-PICARD",
+          "title": "Kummer varieties and their Brauer groups",
+          "citation": "Alexei N. Skorobogatov and Yuri G. Zarhin, Section 2 and Proposition 2.3.",
+          "identifiers": {
+            "arxiv": "1612.05993"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1612.05993#page=5",
+            "https://arxiv.org/pdf/1612.05993#page=6"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Lemma (The cross terms on the exceptional divisors).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-GEOMETRY",
+                "ARITH-HECKE-KUMMER-CROSS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the construction and torsion-freeness of the geometric Picard group."
+        },
+        {
+          "id": "REF-ARITH-HARPAZ-SKOROBOGATOV-KUMMER",
+          "title": "Hasse principle for generalised Kummer varieties",
+          "citation": "Yonatan Harpaz and Alexei N. Skorobogatov, Theorem A.",
+          "identifiers": {
+            "arxiv": "1504.02343"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1504.02343#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Theorem (The algebraic Brauer test for a common residual module).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-BRAUER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the discriminant and Galois conditions on the quartic pair. Used for comparison only."
+        },
+        {
+          "id": "REF-ARITH-COLLIOT-THELENE-SKOROBOGATOV-SMALL-CORANK",
+          "title": "Hasse principles from BSD for small Selmer corank",
+          "citation": "Jean-Louis Colliot-Thélène and Alexei N. Skorobogatov, Theorem 2.1 and Remark 2.2.",
+          "identifiers": {
+            "arxiv": "2612.02859"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.02859#page=6",
+            "https://arxiv.org/pdf/2612.02859#page=7"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+              "locator": "Theorem (The algebraic Brauer test for a common residual module).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-BRAUER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the product setup and the disjointness consequence of the quartic discriminant conditions. The common-module case requires a different argument."
         }
       ],
       "internal_citations": [
@@ -1187112,6 +1187676,134 @@
           "gaps": [],
           "explanation": "Sources for the ordinary and Hilbert comparisons.",
           "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_VARIETIES.md",
+          "sha256": "dc2a6953feed6e802c867f8f5e730810dfb594e7d95c3d4b7b96e337c4776a5b",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KUMMER-CROSS",
+            "ARITH-HECKE-KUMMER-MATCH",
+            "ARITH-HECKE-KUMMER-BRAUER",
+            "ARITH-HECKE-KUMMER-CONSTANT",
+            "ARITH-HECKE-KUMMER-FREQUENCY",
+            "ARITH-HECKE-KUMMER-ROOT",
+            "ARITH-HECKE-KUMMER-WITNESS",
+            "ARITH-HECKE-KUMMER-SURFACES",
+            "ARITH-HECKE-KUMMER-COMPLEMENT"
+          ],
+          "dependencies": [
+            "EXT-HECKE-KUMMER-GEOMETRY",
+            "EXT-HECKE-KUMMER-AFFINE",
+            "EXT-HECKE-HALVING-BRAUER",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "ARITH-HECKE-KUMMER-OBSTRUCTION",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-FISHER-PAIRING",
+            "EXT-HECKE-QUARTIC-JACOBIAN",
+            "ARITH-HECKE-431-POINT-PLANE"
+          ],
+          "gaps": [],
+          "explanation": "A Brauer test for products with the same binary representation. Constant evaluation sums for three-cycle ratios, a quartic surface pair at 431 and exact existential predicates for the two values of the first pairing.",
+          "statements": [
+            {
+              "locator": "Lemma (The cross terms on the exceptional divisors).",
+              "kind": "lemma",
+              "line": 67,
+              "title": "Lemma (The cross terms on the exceptional divisors).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-CROSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Matching a finite list of Brauer evaluations).",
+              "kind": "lemma",
+              "line": 141,
+              "title": "Lemma (Matching a finite list of Brauer evaluations).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-MATCH"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The algebraic Brauer test for a common residual module).",
+              "kind": "theorem",
+              "line": 199,
+              "title": "Theorem (The algebraic Brauer test for a common residual module).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-BRAUER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A constant sum of invariants).",
+              "kind": "proposition",
+              "line": 264,
+              "title": "Proposition (A constant sum of invariants).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-CONSTANT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Frequency for a list of marks).",
+              "kind": "corollary",
+              "line": 309,
+              "title": "Corollary (Frequency for a list of marks).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-FREQUENCY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A one-root test).",
+              "kind": "proposition",
+              "line": 349,
+              "title": "Proposition (A one-root test).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-ROOT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A rational point without a converse).",
+              "kind": "proposition",
+              "line": 443,
+              "title": "Proposition (A rational point without a converse).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-WITNESS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A pair of surfaces).",
+              "kind": "corollary",
+              "line": 466,
+              "title": "Corollary (A pair of surfaces).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SURFACES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Complementary point predicates).",
+              "kind": "corollary",
+              "line": 484,
+              "title": "Corollary (Complementary point predicates).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-COMPLEMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

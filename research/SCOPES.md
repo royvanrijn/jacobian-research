@@ -104263,6 +104263,132 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof with the low-corank converse preprint for sufficiency. At fresh ramified primes use a coboundary lift on retained classes in the intersection comparison, not the fixed-point-free proposition as stated. Review the affine compatibility test and the odd free-coordinate count. Poonen is used only to encode square conditions. No independent review or formalisation.
 
+### ARITH-HECKE-KUMMER-CROSS
+
+[Brauer classes pairing different factors on a common twist](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** For a product of marked two-coverings of twists of one full S3 elliptic curve over Q, a symmetric binary matrix with zero diagonal gives a class in the algebraic Brauer quotient. On an adelic lift its invariant sum is the sum of the cross pairings whenever the combined marks belong to the relevant Selmer spaces. With local points the representatives can be killed by two.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using affine differences of a quadratic function on the exceptional divisors. Check the divisor pullback and the pairing on the twisted product.
+
+### ARITH-HECKE-KUMMER-MATCH
+
+[Matching evaluations on a simultaneous twist of odd Selmer dimensions](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** For full S3 and negative discriminant with ratios square at the real, dyadic and bad places, an adelic point on the smooth Kummer quotient can be replaced by one lifted from a common twist with odd Selmer dimensions preserving any finite list of local Brauer evaluations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Real connectedness permits either sign. Changing the sign flips the transposition bit at the auxiliary prime.
+
+### ARITH-HECKE-KUMMER-BRAUER
+
+[An algebraic Brauer test with common two-torsion](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** For the negative-discriminant full S3 setting with distinct ratios square at all old places and nonzero marks, the pair classes suffice for rational solubility and Zariski density. No weak approximation claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the first pairing test and the low-corank Selmer converse preprint for sufficiency. Verify the symmetric completion when the marks are dependent. No higher pairing distribution enters the argument.
+
+### ARITH-HECKE-KUMMER-CONSTANT
+
+[An obstruction independent of the common multiplier](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** For distinct three-cycle labels square at all old places and nonzero marks in the original binary Selmer group, each cross class has constant adelic sum given by the two original paired readings. This includes multipliers sharing primes with the labels.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using a local coboundary lift in the intersection comparison even where the comparison starts with a bad curve. No rationality converse.
+
+### ARITH-HECKE-KUMMER-FREQUENCY
+
+[A density of soluble Kummer varieties for fixed marks](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** For l nonzero marks spanning dimension r and distinct admissible prime labels sampled separately up to the same bound, the relative density of Zariski dense rational points is 2^(binom(r,2)-l(r-1)). One label may be fixed at one.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal dimension count in the exterior square using the prime form distribution of G. No density by conductor of products.
+
+### ARITH-HECKE-KUMMER-ROOT
+
+[One residue symbol for the 431 surface obstruction](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** On the opposite-pair plane for the twist by -17447 and primes admissible for this curve, evaluate one quadratic polynomial at the unique root of a fixed quartic. The symbol gives the first pairing. A minus sign obstructs rational points on the indicated surface.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by the binary quartic formula. Replayed the embedded PARI/GP checks for the marks, invariants, square roots, resultant and four primes. No BSD or low-corank converse for this direction.
+
+### ARITH-HECKE-KUMMER-WITNESS
+
+[A rational point on the 15193 surface without a converse](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** The given rational abscissae simultaneously make 15193 g1 and g3 squares. Their product gives a point in the free open and the two marked coverings have infinitely many points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by direct substitution replayed in GP. Neither a Selmer converse nor a leading-term formula is required.
+
+### ARITH-HECKE-KUMMER-SURFACES
+
+[Everywhere locally soluble Kummer surfaces with opposite outcomes](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** The 431 quartic product family has an order-two Brauer obstruction at 937 and 3593 and dense rational points at 2393. Among admissible primes each alternative has relative density one half.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction. The positive conclusion uses the low-corank converse preprint. The GP replay checks symbols, not rational points on the 2393 surface.
+
+### ARITH-HECKE-KUMMER-COMPLEMENT
+
+[Complementary existential tests for a first pairing bit](arithmetic/HECKE_KUMMER_VARIETIES.md)
+
+**Exact scope:** On admissible squareclasses for the twist by -17447, rational solubility of a polynomial in three witnesses tests the first pairing. Multiplication by 937 exchanges the two tests. The same relation compares two inputs, and a connected graph of comparisons tests simultaneous points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof including coincident squareclasses. The input restriction remains. This gives no individual second-pairing law or definition of the integers.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
