@@ -32,7 +32,7 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
   - [How long does a perfect row last?](mark-screen.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
-For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the law on surviving cubes and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 15, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728.
+For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the polynomial law including partial survival and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 15, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728. In (T4) the waiting times after simultaneous survival to height d+1 have independent geometric limits on every fixed d-dimensional cube satisfying the test.
 
 ## Proof sources
 

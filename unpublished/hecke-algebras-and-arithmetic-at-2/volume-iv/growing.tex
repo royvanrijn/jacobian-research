@@ -633,6 +633,31 @@ These minima divide every corresponding governing degree.
 They already hold with \(k=t-1\), when no distribution for the
 constant coefficient is asserted. In fact for \(k=t-1\) the
 law above still holds after deleting just the constant coefficient.
+
+There is a single law even when some vertices stop before the
+others. Identify \(G=C_2^d\) with the Galois group on the fixed
+square roots, with coordinate generators \(g_i\). Put
+\(v_I=\prod_{i\in I}(1-g_i)\). For \(k\ge t\) take
+\[
+   f=\sum_{I\subseteq[d]} f_I v_I\in(\Z/2^t)[G],
+   \qquad f_\varnothing\ \text{even}.
+\]
+Choose the coefficients independently and uniformly subject to this
+one condition. For each vertex \(x\in\F_2^d\) use the ordinary
+integer polynomial
+\[
+           P(x)=f_\varnothing/2+
+             \sum_{I\ne\varnothing}2^{|I|-1} f_I x_I
+             \pmod {2^{t-1}},\qquad x_I=\prod_{i\in I}x_i.       \tag{T1}
+\]
+The entire lifting history through \(t\) has this law up to
+\(o(1)\) in total variation. Read the digits of \(P(x)\) from
+the bottom, starting at height two and stopping at the first one.
+Equivalently the first failure is \(2+v_2(P(x))\), censored after
+\(t\). Even retaining the observations in \(K\), one uses the same
+law with the actual first pairing on the full restriction fixing
+\(f\bmod2\) as in the proof. Only this reduction can carry
+information from \(K\).
 \end{theorem}
 
 The proof gives the minimum for any statistic of the degree \(s\)
@@ -646,76 +671,38 @@ nonconstant linear combination. Conditional independence here
 is in total variation, with no relative error guarantee on rare events.
 
 \begin{proof}
-We arrange the coefficients by the height of the pairing needed
-to compute them. The first row uses a single finite Galois field.
-Each later row needs another moving prime for cancellation.
+First we determine the binary pairing on the entire restriction.
+Two auxiliary primes then put all the higher tests in a single
+matrix. A difference of integral matrices halves the order of
+a character, even on twists where lifting has already failed.
 
 \paragraph{A basis compatible with every trace.}
-Write \(G=C_2^d\) for the group of the full extension, \(g_i\)
-for its coordinate generators and \(G_I\) for the quotient
-retaining \(I\). Take \(\xi,\eta\in T_{[d]}\) tracing to a basis of \(S\)
-and trace them to \(\xi_I,\eta_I\in T_I\). The spaces and maps
-are unchanged by the admissible twists, as in the overlap proof.
-The two traced classes freely generate \(T_I\) over \(\F_2[G_I]\).
-Indeed their group norms are the restrictions of the basis
-classes, independent by the diagonal injection in (CU2).
-Any nonzero kernel in a free module of rank two would contain
-a nonzero invariant, a combination of these two norms in the
-source. The upper bound \(2\lvert G_I\rvert\) for the dimension
-follows by iterating the diagonal and sum sequence, which is
-exact at the first two terms even without survival.
+Take \(\xi,\eta\in T_{[d]}\) tracing to a basis of \(S\).
+The spaces and maps are unchanged by admissible twists, as in
+the overlap proof. These classes freely generate \(T_{[d]}\) over
+\(R=\F_2[G]\). Indeed their group norms are the restrictions
+of the basis classes, independent by the diagonal injection in
+(CU2). Any nonzero kernel in a free module of rank two would
+contain a nonzero invariant, a combination of these two norms
+in the source. The upper bound \(2\lvert G\rvert\) for the
+dimension follows by iterating the diagonal and sum sequence,
+which is exact at the first two terms even without survival.
 
-Write \(C_{j,I}\) for the height \(j\) form of \(R_I^{(m)}\)
-and set \(c_{j,I}=C_{j,I}(\xi_I,\eta_I)\) when the full space survives
-to that height. When all the forms for \(J\subseteq I\) are
-available in full, their vanishing is equivalent to
-\(c_{j,J}=0\) for all these \(J\). Indeed the forms are invariant
-under the group action. Also \(C_{j,I}(v,gv)=0\) for every \(g\).
+Write \(C\) for the first form of \(R_{[d]}^{(m)}\). For any
+\(v\in T_{[d]}\) and \(g\in G\) one has \(C(v,gv)=0\).
 For \(g\ne1\) use alternation to replace \(g\) by \(1+g\),
 then pair the trace of \(v\) with itself over the quotient by
-\(\langle g\rangle\). The traced lift is available by functoriality.
-Likewise
-\[
- c_{j,J}=C_{j,I}\left(\xi_I,\prod_{i\in I\setminus J}(1+g_i)\eta_I\right)
-\]
-by adjunction. The products form a basis, proving the equivalence.
-
-\paragraph{Reading the table.}
-On \(E_l\), the Boolean coefficient at \(I\) of the height \(l\)
-table is
-\[
-       \sum_{J\subseteq I} B_l(a_Jm)=c_{l-|I|,I}
-                  \qquad (|I|<l) .                              \tag{T1}
-\]
-This is (CU1). For \(|I|=l\), remove \(i\in I\) and apply (CU1)
-on the two parallel faces. The two first forms on the smaller
-restriction agree. Indeed trace from \(T_I\) is onto and is
-the same binary map for both signs. On traced inputs both first
-forms are \(C_{1,I}(v,(1+g_i)w)\) by adjunction. Larger coefficients
-vanish by overlap reciprocity. This proves the improvement by
-one in the degree bound.
-
-Consequently \(E_t\) is exactly the triangular list of zeros
-\[
-        c_{j,I}=0,\qquad j\ge1,\quad j+|I|<t .                \tag{T2}
-\]
-In increasing order of \(j+|I|\) this follows by (T1), starting
-at the first form. We may instead check in increasing rows \(j\).
-The subsets tested in a row are closed under taking subsets,
-so their zero entries give full survival to the next row by the
-basis argument. The same applies to the inputs of total height
-\(t\) once (T2) holds.
+\(\langle g\rangle\), by adjunction. Thus the \(R\)-valued
+pairing \(\sum_g C(v,gw)g\) is alternating. It is bilinear over
+\(R\) by invariance and \(g^{-1}=g\).
 
 \paragraph{The first row.}
-Set \(R=\F_2[G]\), with augmentation ideal \(\mathfrak a\).
-Encode the first pairing by
+With \(\mathfrak a\) the augmentation ideal, put
 \[
-             z(m)=\sum_{g\in G} C_{1,[d]}(\xi,g\eta)\,g\in R.
+             z(m)=\sum_{g\in G} C(\xi,g\eta)\,g\in R.
 \]
-Then \(c_{1,I}\) is the identity coefficient of its projection
-to \(\F_2[G_I]\). Writing \(u_i=1+g_i\), this sums the coefficients
-of \(u_J=\prod_{i\in J}u_i\) for \(J\subseteq I\).
-In particular \(z(m)\in\mathfrak a\), since \(c_{1,\varnothing}=0\).
+By adjunction its augmentation is the first form on the traced
+basis, hence zero. Write \(u_i=1+g_i\), \(u_I=\prod_{i\in I}u_i\).
 The change from \(z(1)\) adds prime by prime.
 
 We give the field for this assertion explicitly at the group level.
@@ -729,7 +716,7 @@ a quadratic character to each primitive. Here the local
 overlapping supports. This uses the calculation of
 \cite[(3.5)--(3.6)]{MorganTwist} at those places.
 Together these data, the residual action and the old
-quadratic labels together give a field \(M\) with group
+quadratic labels give a field \(M\) with group
 \[
  P\rtimes(S_3\times G\times H),\qquad
  W=(V\otimes R)^2,\quad Z=R,\quad P=W\times Z\ \text{as sets}.
@@ -783,96 +770,179 @@ the error per class is at most
 The sum of \(1/b\) is at most \((\delta L+O(1))^{k-1}/(k-1)!\).
 Thus (GR2) absorbs the errors even keeping the actual prefixes.
 
-\paragraph{All subsequent rows.}
-We need the following use of (GR8). For \(2\le j\le k\), impose
-the earlier rows of (T2), and take a nonempty character of the
-entries \(c_{j,I}\) with \(j+|I|\le t\). Its signed mean with
-those indicators, against any bounded test of the observation
-list and the whole first row, is \(o(1)\) with the original
-denominator. All dimensions and \(t\) are fixed.
+\paragraph{A common choice of test primes.}
+Use Lemma~\ref{lem:commonmatrix} at precision \(2^{t+2}\).
+Before averaging choose its two test primes to split in the
+field of \emph{all} square roots in this finite experiment,
+including the moving primes up to \(X\). The Chebotarev argument
+there works for any finite list. These primes need not be small.
+We use them only for the following pointwise identities.
 
-Choose an inclusion-maximal selected \(I_0\). We explain the
-cancellation since different restrictions in the same row
-share fixed directions. Take the last \(j\) primes active.
-To use (GR8), reveal the last
-prime's class in \(MK\) by a finite sum. Each term is a function
-of the other primes times an individual test at the last prime.
-The two weights each omit an active position.
+Use the same unramified and dual complementary generators at
+both tests throughout, transported on each split orbit. Fix the
+identifications coherently by using the torsion module tensored
+with the sign character for each twist. All those characters
+are trivial on the test decomposition groups. Write \(L(m)\)
+for the relaxed matrix over the fixed directions, and similarly
+after adjoining further directions. A signed projection in one
+direction gives exactly the smaller matrix with the corresponding
+twist. Indeed the inclusion into the larger restriction has
+signed diagonal coordinates at the tests, both for the input
+and the output. Comparing one component gives the assertion
+without dividing by two. This is the specialisation argument of
+the lemma with the other directions retained.
 
-Duplicate the first active prime by Cauchy--Schwarz, as in (GR8).
-On the two copies of the indicators every tested row-\(j\) form
-is available on its full binary space. Thus (CU2) replaces the
-product of the two signs for each selected \(I\) by a row-\((j-1)\)
-sign with one extra quadratic direction, the product of the
-duplicated primes. Its inputs trace to the original inputs.
-One can choose fixed preimages, since the binary space and traces
-are fixed as the remaining primes vary. If no preimages exist the
-term has empty support. Retain the lower indicators on both copies.
-We may insert full survival to row \(j-1\) on each new restriction,
-since (CU2) gives it on the support. Now expand the row-\((j-1)\)
-zero tests on the old factors in characters, keeping their earlier
-indicators. These extra characters omit the new direction.
+On any of these restrictions where binary trace is onto,
+\(L\) is even. The binary Selmer space already has the full
+dimension of the relaxed input. Conversely \(L\equiv0\bmod2\)
+makes every input Selmer and trace is onto, since in split
+coordinates trace sums the inputs. In this case
+\[
+           L/2\bmod2\quad\text{is the first pairing
+                     in the split input basis}.                \tag{T2}
+\]
+To see this use a relaxed four-Selmer lift of a binary input
+as the global cocycle in \cite[Definition 3.2]{MSct}.
+Its differential vanishes, so take the auxiliary cochain zero.
+Off the tests it already gives the local lifts. At the tests
+use the unramified lifts with the same input coordinates.
+The difference is the complementary output divided by two
+in binary coordinates. Pairing it with the second input gives
+(T2) by local duality. In cochain terms the lifts can be adjusted
+by coboundaries to reduce to the same representative. The local
+binary preimage at the tests is unique since the unipotent
+Frobenius fixes a primitive vector lifting its binary fixed line.
 
-Repeat until first forms remain. The only terms using \emph{all}
-\(j-1\) duplicated directions descend from the originally selected
-indices. Each occurs once with its original fixed directions,
-and its two inputs still trace to the plane basis. All other
-terms miss at least one duplicated direction. This induction
-uses full survival only where the corresponding indicator is
-present. To impose it on each restriction insert the vanishing
-of its earlier full forms, which is equivalent by the basis
-argument on the original list. The expansion stays bounded by
-the dimension estimate in P14.
+In particular \(L_{12}/2\bmod2\) is \(z(m)\) up to a fixed unit of
+\(R\). Indeed the binary test basis is independent of \(m\),
+by local squareness at the tests. In the group-ring pairing
+the two diagonal entries vanish by the trace argument above,
+so a basis change multiplies the cross entry by its determinant.
+Normalise \(L_{12}/2\) by the inverse of any fixed lift of that
+unit, obtaining \(f(m)\bmod 2^t\). Evaluating a character with
+\(g_i\mapsto(-1)^{x_i}\) gives twice (T1), and multiplying by an
+odd number preserves the first nonzero digit. Lemma~\ref{lem:commonmatrix}
+therefore gives the asserted reading rule, including on partial
+survival.
 
-Use the nested commutator of Theorem H with one interchange
-from each duplicated pair and one for each index of \(I_0\).
-For a fixed direction, a product of inertia elements at the
-fixed support primes gives just that interchange by squareclass
-independence. These elements fix \(V\). On the selected term
-for \(I_0\) the product of differences is the group norm, and
-on every other term a missing direction makes it zero. Thus
-the final commutator flips the sign by taking dual evaluations
-on the two traced inputs. It fixes all quadratic labels and the
-first-bit eligibility test. Killing inertia at the selected prime
-of \emph{any} duplicated pair kills the commutator.
+\paragraph{A difference halves the character order.}
+It remains to randomise \(f(m)\) within its reduction. Take an
+additive character of order \(2^j\), \(2\le j\le\min(k,t)\).
+Absorb the normalising unit in the character. It has the form
+\[
+        \exp\big(2\pi i\,\lambda(L_{12}/2)/2^j\big)
+\]
+for a linear functional \(\lambda\) primitive modulo two.
+We show that its mean is \(o(1)\) against any bounded test of the
+observation list and \(z(m)\). Take the last \(j\) primes active.
+As in (GR8), we allow factors each omitting one active position.
+Indeed reveal the last prime's class in \(MK\) by a finite sum,
+leaving an individual test and a function of the other primes.
 
-These are precisely the reversals required in (GR8). The fixed
-primes add a bounded factor to the discriminant estimate.
-Inactive primes remain in the common twist and contribute constants
-by first-form additivity. In particular every contributing faithful
-quotient still ramifies at the selected prime of the largest
-duplicated scale, as required for the exceptional-field estimate
-in (GR5). We obtain \(O_{C,t,d,\mathbf a}(k^j e^{-c\sqrt U})\)
-on the region with all active logarithms at least \(U\).
-Take \(U=k^{12}\) for growing \(k\), and \(U=L^2\) for bounded
+At each Cauchy--Schwarz step first partition the prime to be
+duplicated by its \emph{whole first-form increment on the current
+restriction}. This takes boundedly many values since the dimension
+is bounded. It depends only on that prime once previous pairs
+are fixed, by first-form additivity including the local corrections.
+Apply Cauchy--Schwarz separately to each part with the original
+denominator. Use no estimate on the size of a part.
+
+For distinct copies \(p,p'\) of the same colour, the two even
+matrices \(L_+,L_-\) agree modulo four by (T2), for every choice
+of the remaining primes. Adjoin the direction \(pp'\), twisting
+the enlarged restriction by \(p\) as well as the common factors.
+For its matrix \(L'=A_0+\sigma A_1\) in the new generator
+\(\sigma\), signed projection gives
+\[
+        L_+=A_0+A_1,\qquad L_-=A_0-A_1 .
+\]
+Thus \(A_1\) is even and so is \(A_0\). Binary trace is again
+onto. The character times its conjugate on the other copy now
+has denominator \(2^{j-1}\), applied to \(L'_{12}/2\) by first
+taking the coefficient of \(\sigma\) and then applying \(\lambda\).
+This functional is still primitive. The two spare digits in the
+original precision suffice throughout because all matrices are
+constructed anew at that same precision.
+After \(j-1\) duplications the phase is a sign on the first
+pairing by (T2). Its functional takes the coefficient at the
+product of the new generators and then applies \(\lambda\bmod2\).
+The reversing element is the commutator from Theorem H using
+one inertia interchange in each new pair. More explicitly take
+two elements fixing the enlarged direction fields, the residual
+field and old quadratic labels. In the first-row construction
+their two evaluations can be prescribed arbitrarily over the
+enlarged binary group ring, since binary trace is onto.
+Commute the first element successively with the interchanges,
+then with the second element. Each interchange multiplies
+its evaluation by \(1+\sigma\) in its own direction. Hence the
+final commutator can add
+\[
+             \prod_{\rm new}(1+\sigma)\,w,\qquad w\in R,
+\]
+to the cross pairing in the test basis. Choose
+\(\lambda(w)=1\bmod2\). The commutator fixes all eligibility
+conditions and is killed by killing the chosen inertia in
+\emph{any} duplicated pair.
+
+In particular the test primes do not enter the discriminant
+bound. After duplication the basis consists of genuine binary
+Selmer classes unramified outside the old and defining places.
+The basis may depend on \(X\) and the duplicated primes but is
+fixed before the final prime sum. The first-form calculation
+uses only those classes and their cup primitives, with extraneous
+odd inertia removed as in Theorem G. Inactive primes in the
+common twist contribute only constants by additivity. The colour
+partitions have already served their purpose and impose no new
+test on the last prime.
+
+Consequently (GR8) applies with the same proof. The final fields
+have bounded degree and discriminant polynomial in the largest
+duplicated scale, and each contributing faithful quotient ramifies
+at its selected prime by the reversal. Diagonals, collisions,
+exceptional fields and box summation cost in total
+\(O_{C,t,d,\mathbf a}(k^j e^{-c\sqrt U})\) when the active
+logarithms exceed \(U\). Take \(U=k^{12}\) for growing \(k\)
+and \(U=L_{\rm size}^2\), \(L_{\rm size}=\log\log X\), for bounded
 \(k\). The discarded mass is \(o(1)\) by (GR4).
 
-Expand the desired tests in descending row order. A nontrivial
-character on row \(j\ge2\) has mean \(o(1)\).
-Thus each zero required there costs \(1/2\), and every requested
-entry of total height \(t\) there is independently fair, even
-retaining the first row and all observations. There are finitely
-many entries. In row one, (T2) simply requires
-\(z(m)\in\mathfrak a^s\). Its unconditional cost is
-\(2^{1-n_{s-1}}\). Together the rows charge one fair bit for
-each proper test of total height \(l=2,\ldots,t-1\), namely
-\(n_{l-1}\) bits at \(l\). This proves the claimed probability.
-For \(k=t-1\) omit row \(t\), which would only test the constant.
-In particular \(k=1,\ t=2\) uses only the first row.
-On survival the visible coefficients of size \(s\) are the
-coordinates of \(z(m)\bmod\mathfrak a^{s+1}\) in degree \(s\).
-Their law given the labels is uniform up to the stated averaged
-error on a coset of the image of \(J_K\cap\mathfrak a^s\)
-in that degree. Indeed the earlier rows cost a fixed positive
-proportion in total, so the joint errors remain \(o(1)\).
+\paragraph{Reading the distribution.}
+For \(k\ge t\), Fourier inversion on this fixed finite ring
+now replaces \(f(m)\) by a uniform lift of \(z(m)\), retaining
+the observations, at total variation cost \(o(1)\).
+Indeed exactly the characters of order at most two factor through
+the reduction and the other estimates are uniform against tests
+of modulus at most one. For \(k=t-1\) use the same conclusion
+modulo \(2^{t-1}\), which suffices for earlier survival and all
+nonconstant coefficients of (T1).
+
+In the basis \(v_I\) reduction modulo two gives the basis \(u_I\).
+By the first row the unconditional model thus has precisely
+the independent coefficients in (T1). The event \(E_t\) means
+\(P\equiv0\bmod2^{t-2}\) everywhere. Subset summation is
+unitriangular over the integers, so this is coefficientwise
+divisibility. At digit \(l-2\), for \(2\le l<t\), we must set
+one fresh bit to zero for each \(|I|\le l-1\), including the
+constant. This costs \(n_{l-1}\) bits. With the earlier digits
+zero the next table is the ordinary polynomial divided by
+\(2^{t-2}\) and reduced modulo two, giving degree at most \(s\)
+and the stated uniformity. This degree bound holds pointwise.
+
+In particular the only test on \(z(m)\) for survival is
+\(z(m)\in\mathfrak a^s\), and its degree \(s\) coordinates are
+exactly the top coefficients. All lower coefficients come from
+independent higher digits. Given the observations the law of the
+top coefficients is uniform up to the stated averaged error on
+a coset of the image of \(J_K\cap\mathfrak a^s\) in degree \(s\).
+Indeed the other survival tests cost a fixed proportion independent
+of \(z(m)\), and \(E_t\) has positive limiting probability.
 
 \paragraph{Frequencies inside one sample.}
-For a uniform divisor, its first row is uniform on the linear span
+For a uniform divisor, its binary pairing is uniform on the span
 of the prime increments translated by \(z(1)\). With probability
 tending to one they span \(\mathfrak a\). Indeed for any proper
 hyperplane, (GR2) with the halved prime density bounds the chance
-that they all lie in it by \(O(2^{-k})\). For any later signed
-mean above, square the divisor average using independent subsets
+that they all lie in it by \(O(2^{-k})\). For any higher order
+character above, square the divisor average using independent subsets
 of positions. Except with probability \(o(1)\) the first has
 at least \(j\) private positions in the last half. Apply the same
 estimate there to the first subset, retaining the second as a
@@ -943,17 +1013,29 @@ value. On \(\mathfrak a^s\) the choice of grading does not affect
 the tests, which determine \(f\). This proves (T3).
 \end{proof}
 
-For example, at \(t=d+1\) the survival test requires
-\(\sum_{i=1}^{d-1}n_i=d2^{d-1}-1\) zero bits. Given \(k\ge d+1\) in the stated range,
-the limiting frequency that \emph{all} twists have rank zero and
-two-primary group \((\Z/2^{d+1})^2\) is therefore
+\paragraph{Independent exponents after height \(d\).}
+Condition on \(E_{d+1}\) and retain no prime labels. In (T1) every
+monomial now occurs. After dividing the coefficients by
+\(2^{d-1}\) they are independently uniform modulo \(2^{t-d}\),
+for \(t\ge d+1,\ k\ge t\). Subset summation preserves this law,
+so the remaining digits at different vertices are independent.
+For any prescribed \(h_x\ge d+1\), with \(k\ge\max_x h_x\) in
+the stated range, the limiting frequency \emph{before conditioning}
+of simultaneous rank zero and exact two-primary groups
+\((\Z/2^{h_x})^2\) is
 \[
-                       2^{\,1-(d+2)2^{d-1}}
+           2^{\,1-d2^{d-1}-\sum_x(h_x-d)} .                     \tag{T4}
 \]
-by (CU6). For a square this is \(1/128\), and for a three-dimensional
-cube it is \(1/524288\). At the next height even the sum of all bits
-is asymptotically fair given any fixed field, conditional on all
-vertices reaching that height and with \(k\ge d+2\).
+Indeed \(\sum_{i=1}^{d-1}n_i=d2^{d-1}-1\), and the first one
+at \(h_x\) costs \(h_x-d\) bits by (CU6). For every \(h_x=d+1\)
+this gives \(1/128\) on a square and \(1/524288\) in dimension
+three. For \(k\to\infty\), conditionally on \(E_{d+1}\), the
+whole vector of stopping heights converges in total variation
+to independent variables of masses \(2^{d-h}\), \(h\ge d+1\).
+Indeed the limiting upper bound for any vertex to pass height
+\(H\) is \(2^d 2^{d-H}\) by a union bound, and one can take
+\(H\) to infinity after \(X\). This also disposes of infinite
+survival. It requires no estimate uniform in the lifting height.
 
 The same number of faces can require very different fields.
 Take \(d=4,\ t=3\). Let \(b_{ij}\) be the sum of the four third

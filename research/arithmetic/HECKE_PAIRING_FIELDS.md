@@ -218,6 +218,21 @@ degree at most \(s=t-1\). Its \(n_s\) coefficients are jointly
 asymptotically uniform. Both statements also hold in probability
 for empirical frequencies over all divisors when \(k\to\infty\).
 
+The entire history, even when some vertices have already stopped,
+is obtained up to \(o(1)\) in total variation by drawing
+\[
+ P(x)=c+\sum_{\varnothing\ne I\subseteq[d]} 2^{|I|-1}f_Ix_I
+                    \pmod {2^{t-1}}
+\]
+with independent uniform \(c,f_I\) in this ring. Use integer sums
+and read the first failure at \(2+v_2(P(x))\), censored after \(t\).
+The same rule applies jointly with fixed Galois observations by
+keeping the actual group-ring first form as the parities of the
+\(f_I\) and drawing the other digits independently. The constant
+is entirely fresh. The fixed directions with full trace cost one
+more factor of two in degrees at least two than the
+[law with moving directions](HECKE_LIFTING_UNIVERSALITY.md#the-experiment-and-the-law).
+
 Given \(E_t\), retain the top coefficients of degree \(s\) and
 the entire list of prime conjugacy classes in any fixed finite
 Galois field, excluding ramified primes before sampling. The
@@ -234,24 +249,91 @@ and these results without the constant term hold even at \(k=t-1\).
 
 See [Volume IV, Theorem 7.4 and (T3)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
 for the proof and the minimum for any statistic of the top
-coefficients. The difference identity (CU1) turns a coefficient
-at \(I\) into a pairing at height \(t-|I|\) on the restriction
-for \(I\). The trace hypothesis removes the potential degree \(t\)
-terms by adjunction. Row one of the resulting array is a single
-group-ring valued first form. The other rows cancel by duplicating
-moving primes. Choosing an inclusion-maximal fixed set in the
-tested character isolates its sign even when the fixed supports
-overlap. The proof uses the exceptional-field estimate of
+coefficients. Use two split test primes common to every twist
+in the finite average. With full binary trace the relaxed matrix
+\(L\) is even and \(L/2\bmod 2\) is the first pairing, by
+[Morgan–Smith, Definition 3.2](https://arxiv.org/pdf/2103.08530v3#page=11)
+applied with a global relaxed lift. Duplicate a moving prime within
+a single first-pairing increment. The two matrices agree modulo
+four, so adjoining the direction given by the prime pair gives
+another even matrix. The two projections are its signed sums,
+and each difference halves the order of the Fourier character.
+The last sign uses genuine binary Selmer classes. The test
+primes have disappeared from its ramification bound.
+The proof uses the exceptional-field estimate of
 [Lemke Oliver and Smith, Definition 1.8 and Theorem 1.9](https://arxiv.org/pdf/2405.08383#page=3)
 only after passing to faithful quotients which must ramify at a
 duplicated prime. No spin estimate or BSD formula enters.
 
-At \(t=d+1\), simultaneous rank zero and exact two-primary
-groups \((\mathbb Z/2^{d+1})^2\) at all vertices have frequency
-\(2^{1-(d+2)2^{d-1}}\). This recovers \(1/128\) on the square.
-For \(d=3\) the frequency is \(1/524288\) and the one visible
-parity costs degree \(412316860416\). These frequencies refer to
-the original product population before conditioning on survival.
+Once every vertex has lifted to height \(d+1\), subset summation
+on all monomials is invertible. Given that event, with no labels
+retained and \(k\to\infty\), the stopping heights have independent
+geometric limits of masses \(2^{d-h}\) for \(h\ge d+1\). This
+follows by first taking a fixed cutoff and then bounding the tails.
+For any prescribed \(h_x\ge d+1\), \(k\ge\max h_x\) in the stated
+range, the limiting frequency of simultaneous rank zero with
+primary groups \((\mathbb Z/2^{h_x})^2\) is
+\[
+                  2^{1-d2^{d-1}-\sum_x(h_x-d)}.
+\]
+This is before conditioning on survival. On the square four
+eights cost \(1/128\), three eights and a specified sixteen
+cost \(1/256\). For \(d=3\) eight sixteens cost \(1/524288\)
+and the one visible parity costs degree \(412316860416\).
+
+### A finite check of (T1) and (T4)
+
+Through height four there are 136 distinct observed histories
+on a square and 4416 in dimension three. The following Python 3
+check compares the 32768 even-augmentation elements in the signed
+group basis on the square with subset summation, and checks the
+geometric masses on both cubes. This tests the finite model alone.
+The value 5 records survival beyond height four.
+
+~~~python
+from collections import Counter
+from itertools import product
+from fractions import Fraction
+
+for d in [2,3]:
+    vertices = range(2**d)
+    heights = [5,2,3,2,4,2,3,2]  # 5 means censored above 4
+    def tests(y):
+        return tuple(heights[z % 8] for z in y)
+    def outcomes(f):
+        return tests(sum(f[i] for i in vertices if i & x == i)
+                     for x in vertices)
+    # Subset evaluation of (T1), with effective coefficient ranges
+    counts = Counter(outcomes(f) for f in product(*(
+        range(0, 8, 2**max(0, i.bit_count()-1)) for i in vertices)))
+    N = counts.total()
+    if d == 2:
+        # Instead enumerate even-augmentation elements in the group basis
+        def signs(a):
+            y = [sum((-1)**((i & x).bit_count()) * a[i] for i in vertices)
+                 for x in vertices]
+            return tests(z//2 for z in y)
+        signed = Counter(signs(a) for a in product(range(16), repeat=4)
+                         if sum(a) % 2 == 0)
+        assert signed == Counter({key:16*n for key,n in counts.items()})
+        print('d = 2, checked', signed.total(), 'group elements')
+    print('d =',d,'histories', len(counts), 'polynomials',N)
+    for t in range(2, 6):
+        survival = sum(n for h,n in counts.items() if min(h) >= t)
+        cost = sum(sum(i.bit_count() <= j for i in vertices)
+                   for j in range(1,t-1))
+        assert survival * 2**cost == N
+        print(t,'all lift',Fraction(survival,N))
+    # Includes the censored tail in the geometric law
+    n = 0
+    for h in product(range(d+1, 6),repeat=len(vertices)):
+        cost = d*2**(d-1)-1 + sum(min(i,4)-d for i in h)
+        assert counts[h] * 2**cost == N
+        n += 1
+    print(n, 'surviving patterns')
+    for h in ([(3,)*4,(4,3,3,3)] if d==2 else [(4,)*8]):
+        print(h, Fraction(counts[h],N))
+~~~
 
 ### Checking the lower terms in (T3)
 

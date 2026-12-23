@@ -12,7 +12,7 @@
 hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \definecolor{ink}{gray}{0}
 \definecolor{copper}{gray}{.34}
-\pdfmapfile{=marcellus.map}
+\pdfmapfile{=Raleway.map}
 \DeclareFontFamily{U}{rsfs}{\skewchar\font127}
 \DeclareFontShape{U}{rsfs}{m}{n}{<-6.5> rsfs5 <6.5-8> rsfs7 <8-> rsfs10}{}
 \definecolor{accent}{HTML}{6C342A}
@@ -49,11 +49,11 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \newcommand{\runningtitle}[1]{\def\papermark{#1}}
 \makeatletter
 \newcommand{\classicface}{\normalfont\fontfamily{cmr}\selectfont}
-\newcommand{\marcellus}[1]{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{#1}{11}\selectfont}
+\newcommand{\raleway}[2][m]{\normalfont\fontfamily{Raleway-LF}\fontseries{#1}\fontsize{#2}{11}\selectfont}
 \newcommand{\caps}[2][95]{\textls[#1]{\MakeUppercase{#2}}}
 \newcommand{\Folio}{\classicface\fontsize{9}{11}\selectfont\thepage}
 \def\ps@papers{%
-  \def\@oddhead{\marcellus{7.8}%
+  \def\@oddhead{\raleway{7.8}%
     \ifodd\c@page
       \hfil\caps[112]{\papermark}\hfil\llap{\Folio}%
     \else
@@ -62,16 +62,34 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
   \let\@evenhead\@oddhead
   \let\@oddfoot\@empty\let\@evenfoot\@empty}
 \pagestyle{papers}
+% The optional paper number belongs on the volume line.
+\newcommand{\volumeheading}[2][]{%
+  \def\volumeinfo{\caps[120]{Volume #2}%
+    \ifstrempty{#1}{}{\kern5.5pt\raisebox{.15pt}{\normalfont\fontsize{7.9}{9}\selectfont\textperiodcentered}%
+      \kern5.5pt\caps[120]{Paper #1}}}}
+\newcommand{\openerline}[1]{\hbox to\linewidth{\hfil\smash{#1}\hfil}}
+\newcommand{\displaytitle}[1]{{\raleway[l]{14.15}\caps[93]{#1}}}
 \renewcommand{\maketitle}{%
   \thispagestyle{plain}
   \vspace*{1pt}%
   {\centering
-   {\marcellus{7.8}\caps[132]{\@title}\par}\vspace{15pt}
-   {\marcellus{14.55}\textls[85]{HECKE ALGEBRAS AND ARITHMETIC AT 2}\par}
-   \vspace{5pt}
-   {\classicface\itshape\fontsize{10.95}{13.5}\selectfont\papersubtitle\par}
-   \vspace{13pt}
-   {\marcellus{8.35}\caps[132]{\@author}\par}
+   % Centre one or two title lines between a fixed series line and byline.
+   \vbox{\offinterlineskip
+     \kern10.378pt
+     \ifdefined\volumeinfo
+       \kern-14.6pt\openerline{\raleway{7.8}\volumeinfo}\kern14.6pt
+     \fi
+     \openerline{\color[gray]{.265}\raleway{7.95}\caps[116]{Hecke Algebras and Arithmetic at 2}}%
+     \ifdefined\papersubtitle
+       \kern26.8pt\openerline{\displaytitle{\@title}}%
+       \kern19.3pt\openerline{\classicface\itshape\fontsize{10.95}{13.5}\selectfont\papersubtitle}%
+       \kern23.65pt
+     \else
+       \vbox to 64pt{\vfil\centering\raleway[l]{14.15}%
+         \baselineskip=19.7pt\lineskiplimit=0pt\caps[93]{\@title}\par\vfil}%
+       \kern5.75pt
+     \fi
+     \openerline{\raleway{8.3}\caps[132]{\@author}}}\par
    \vspace{3pt}\rule{26pt}{.40pt}\par}
   \vspace{16pt}}
 \renewenvironment{abstract}

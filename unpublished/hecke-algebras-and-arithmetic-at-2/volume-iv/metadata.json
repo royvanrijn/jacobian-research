@@ -24,7 +24,7 @@
   "next_steps": [
     "Review 21. Verify the simultaneous first pairing and the count for a specified flag. See README.md#review.",
     "Review 20. Audit the higher pairing comparison, gluing and uniformity in conductor order. See README.md#review.",
-    "Check the triangular survival tests in Theorem 7.4, the nested commutator with overlapping fixed directions, the conditional law with the observation list retained and the lower bound (T3).",
+    "Check the simultaneous choice and elimination of the two test primes in Theorem 7.4, the matrix difference for partial survival, the nested commutator with overlapping fixed directions, the conditional law with the observation list retained and the lower bound (T3).",
     "Check the mixed differences, the critical factorial moments and the passage to the conditional limit in the exact eight count.",
     "Verify the uniformity and short-sum hypotheses in the individual prime and shuffled graph laws.",
     "Review the conditional likelihood for a fixed mark, the change of measure for the sparse basis, the distinction between two fixed and two random marks, and the use of (BSD0) for the numerical cases.",

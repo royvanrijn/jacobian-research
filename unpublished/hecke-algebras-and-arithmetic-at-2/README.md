@@ -66,7 +66,7 @@ The [arithmetic notes](../../research/arithmetic/) and [dependency graph](../../
 
 ## Build and update
 
-Use Python 3.12 with pypdf (available in the repository virtual environment) and pdfLaTeX with the AMS packages, T1 fonts, Marcellus (including its Type 1 fonts and map), mathpazo, fix-cm, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
+Use Python 3.12 with pypdf (available in the repository virtual environment) and pdfLaTeX with the AMS packages, T1 fonts, Raleway (the TeX Live package `raleway`, including its Light and Regular Type 1 fonts and `Raleway.map`), mathpazo, fix-cm, microtype, geometry, TikZ, booktabs, needspace, etoolbox and hyperref. Run these commands in the series directory.
 
 ~~~sh
 python3 build.py --changes

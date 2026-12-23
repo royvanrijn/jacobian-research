@@ -245,9 +245,12 @@ def index(items, docs, folder, first):
 \usepackage[margin=30mm]{geometry}
 \usepackage{amsmath}
 \usepackage[sc]{mathpazo}
-\pdfmapfile{=marcellus.map}
-\usepackage{microtype,graphicx}
+\pdfmapfile{=Raleway.map}
+\usepackage{microtype,graphicx,xcolor}
 \linespread{1.035}
+\newcommand{\coverline}[4]{%
+  {\normalfont\fontfamily{Raleway-LF}\fontseries{#1}\fontsize{#2}{11}\selectfont
+   \textls[#3]{\MakeUppercase{#4}}\par}}
 \newcommand{\cmface}{\normalfont\fontfamily{cmr}\selectfont}
 \newcommand{\smallhead}[1]{{\centering\cmface\large\scshape #1\par}}
 \pagestyle{empty}
@@ -265,12 +268,8 @@ def index(items, docs, folder, first):
 \begin{document}
 \vspace*{6pt}
 {\centering
-  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{7.8}{11}\selectfont\textls[132]{\MakeUppercase{% SCOPE}}\par}
-  \vspace{15pt}
-  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{% TITLE SIZE}{21}\selectfont\textls[100]{HECKE ALGEBRAS AND}\par
-   \vspace{3pt}\textls[100]{ARITHMETIC AT 2}\par}
-  \vspace{15pt}
-  {\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}{11}\selectfont\textls[132]{ROY VAN RIJN}\par}
+  % COVER
+  \coverline{m}{8.3}{132}{Roy van Rijn}
   \vspace{3pt}\rule{26pt}{.40pt}\par}
 \vspace{26pt}
 \smallhead{Contents}
@@ -286,7 +285,12 @@ Page numbers here refer to this copy. Each text retains its own pagination.\par}
 \end{document}
 """
     if first:
-        scope = "Volume I. Reconstruction and Structure"
+        heading = r"""\coverline{m}{7.8}{120}{Volume I}
+  \vspace{3pt}
+  {\color[gray]{.265}\coverline{m}{7.95}{116}{Hecke Algebras and Arithmetic at 2}}
+  \vspace{23pt}
+  \coverline{l}{17.1}{100}{Reconstruction and Structure}
+  \vspace{26pt}"""
         route = r"""{\centering\cmface\large\scshape The example at 431\par}
 \[
   \begin{aligned}
@@ -303,11 +307,13 @@ Paper 3 asks which products can be read from fields and which
 relations survive an integral comparison.
 \end{quotation}"""
     else:
-        scope = "In five volumes"
-        source = source.replace(r"\vspace{15pt}" + "\n  " + r"{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}",
-                                r"\vspace{8pt}{\small\itshape " + SERIES["summary"].rstrip(".") +
-                                r"\par}\vspace{13pt}" + "\n  " +
-                                r"{\normalfont\fontfamily{Mrcls-LF}\fontseries{m}\fontsize{8.35}")
+        heading = r"""\coverline{m}{7.8}{132}{In five volumes}
+  \vspace{18pt}
+  \coverline{l}{16.2}{100}{Hecke Algebras and}
+  \vspace{10pt}
+  \coverline{l}{16.2}{100}{Arithmetic at 2}
+  \vspace{8pt}{\small\itshape % SUMMARY\par}\vspace{13pt}"""
+        heading = heading.replace("% SUMMARY", SERIES["summary"].rstrip("."))
         source = source.replace(r"\vspace{16pt}", r"\vspace{11pt}")
         source = source.replace(r"\hfill\enspace #3\par", r"\hfill\enspace #3\par\smallskip")
         route = r"""{\centering\cmface\large\scshape Two curves at 431\par}
@@ -318,8 +324,7 @@ primes. Do the same points of order two reduce to the identity?
 The opening calculation follows both curves. The epilogue returns
 to the second, over every finite subfield of a single tower.
 \end{quotation}"""
-    source = source.replace("% TITLE SIZE", "17.4" if first else "16.2")
-    source = source.replace("% SCOPE", scope).replace("% ROUTE", route)
+    source = source.replace("% COVER", heading).replace("% ROUTE", route)
     (folder / "contents.tex").write_text(source.replace("% ENTRIES", "\n".join(rows)))
     run = subprocess.run(
         ["pdflatex", "-halt-on-error", "-interaction=nonstopmode", "contents.tex"],
