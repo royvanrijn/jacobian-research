@@ -103773,6 +103773,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal replay with --deep uses exact cubic readings, PARI rank output and binary linear algebra. No reliance on a BSD rank prediction. No independent review or formal verification.
 
+### ARITH-HECKE-BF-COUNTS
+
+[Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions](arithmetic/HECKE_BERGE_FULKERSON.md)
+
+**Exact scope:** Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct vertex saturation, a reversible triple decomposition and subset inversion. No general existence assertion. No independent review or formal verification.
+
+### ARITH-HECKE-BF-SPLIT
+
+[One extra class tests a marked split into triples](arithmetic/HECKE_BERGE_FULKERSON.md)
+
+**Exact scope:** A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Component parity and the affine five-cycle identity. No independent review or formal verification.
+
+### ARITH-HECKE-BF-PETERSEN
+
+[Exhausting full-support three-dimensional transfer above Petersen](arithmetic/HECKE_BERGE_FULKERSON.md)
+
+**Exact scope:** After vertex replacements of Petersen every full-support three-dimensional subspace of a Berge–Fulkerson cover is spanned by a triple of its six even rows. Transfer into some five-cover is equivalent to passing one of the ten splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The row-space argument uses contraction across three-edge cuts and the seven-direction test on each of twenty Petersen triples. The replay also checks the stated Selmer masks. No independent review or formal verification.
+
+### ARITH-HECKE-BF-TWENTY-TWO
+
+[Zero or ten successful splits on a single 22-vertex graph](arithmetic/HECKE_BERGE_FULKERSON.md)
+
+**Exact scope:** Replacing two nonadjacent Petersen vertices by cubes gives 2304 six-covers up to slot permutation. Four have no full-support three-dimensional transfer and 256 pass all ten splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enumerated with prescribed boundary pairs and tested both extreme witnesses in all directions. No independent review or formal verification.
+
+### ARITH-HECKE-BF-TRANSFER
+
+[Exponential rarity of transfer from six matchings to five cycles](arithmetic/HECKE_BERGE_FULKERSON.md)
+
+**Exact scope:** In an explicit simple 3-vertex-connected cubic family on 10+12r vertices with both kinds of cover, the fraction of ordered Berge–Fulkerson covers sharing a full-support three-space with some five-cover is asymptotic to 4(23/24)^r, with an exact five-term formula. The same count applies within suitable rank-zero twists of 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The intersection rule is proved for every r. The local table and inclusion-exclusion coefficients use exhaustive finite checks. The optional arithmetic specialisation inherits the first pairing theorem assumptions. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

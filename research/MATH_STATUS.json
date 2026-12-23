@@ -150285,6 +150285,141 @@
               "locator": "Proposition (Twists for the triangle, tetrahedron and Petersen graph)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BF-COUNTS",
+          "title": "Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions",
+          "scope": "Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions.",
+          "proof_type": "written",
+          "verification_note": "Direct vertex saturation, a reversible triple decomposition and subset inversion. No general existence assertion. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "locator": "Theorem (Weight four and the two six-slot counts)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BF-SPLIT",
+          "title": "One extra class tests a marked split into triples",
+          "scope": "A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves.",
+          "proof_type": "written",
+          "verification_note": "Component parity and the affine five-cycle identity. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "locator": "Proposition (A restriction test for a marked split)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+          "artifact_hash": "sha256:7113d9a294cad6548a99bb5804ccae9de660d5ffb206a949ac4b493b8e45840b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-BF-PETERSEN",
+          "title": "Exhausting full-support three-dimensional transfer above Petersen",
+          "scope": "After vertex replacements of Petersen every full-support three-dimensional subspace of a Berge–Fulkerson cover is spanned by a triple of its six even rows. Transfer into some five-cover is equivalent to passing one of the ten splits.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The row-space argument uses contraction across three-edge cuts and the seven-direction test on each of twenty Petersen triples. The replay also checks the stated Selmer masks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "locator": "Lemma (Exhaustion over Petersen)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+          "artifact_hash": "sha256:7113d9a294cad6548a99bb5804ccae9de660d5ffb206a949ac4b493b8e45840b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-BF-TWENTY-TWO",
+          "title": "Zero or ten successful splits on a single 22-vertex graph",
+          "scope": "Replacing two nonadjacent Petersen vertices by cubes gives 2304 six-covers up to slot permutation. Four have no full-support three-dimensional transfer and 256 pass all ten splits.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Enumerated with prescribed boundary pairs and tested both extreme witnesses in all directions. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "locator": "Proposition (Zero and ten on the same graph)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+          "artifact_hash": "sha256:7113d9a294cad6548a99bb5804ccae9de660d5ffb206a949ac4b493b8e45840b",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-BF-TRANSFER",
+          "title": "Exponential rarity of transfer from six matchings to five cycles",
+          "scope": "In an explicit simple 3-vertex-connected cubic family on 10+12r vertices with both kinds of cover, the fraction of ordered Berge–Fulkerson covers sharing a full-support three-space with some five-cover is asymptotic to 4(23/24)^r, with an exact five-term formula. The same count applies within suitable rank-zero twists of 431.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The intersection rule is proved for every r. The local table and inclusion-exclusion coefficients use exhaustive finite checks. The optional arithmetic specialisation inherits the first pairing theorem assumptions. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -468377,6 +468512,39 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-BERGE-FULKERSON",
+        "title": "Cubic matching counts and marked transfers",
+        "scope": "Petersen ramification, all 140 directions on its triples, enumeration of 48 cube decorations at fixed boundary pairs, both 22-vertex witnesses, the histogram, inclusion-exclusion and global intersections on two assemblies.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+            "sha256": "7113d9a294cad6548a99bb5804ccae9de660d5ffb206a949ac4b493b8e45840b",
+            "locator": "Entire Python checker with arithmetic replay"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "sha256": "66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+            "locator": "PETERSEN, CUBE, TET, rank, columns, ranks, cycles, read_graph and selmer_dimension"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, SEARCH, gp and realize"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+            "sha256": "e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+            "locator": "kernel, span, cut and alternating"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730212,6 +730380,90 @@
           "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
           "locator": "Proposition (Twists for the triangle, tetrahedron and Petersen graph)."
         }
+      },
+      {
+        "id": "RULE-HECKE-BF-COUNTS",
+        "premises": [
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-CDC-SELMER",
+          "ARITH-HECKE-CDC-INVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-BF-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "locator": "Theorem (Weight four and the two six-slot counts)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BF-SPLIT",
+        "premises": [
+          "ARITH-HECKE-BF-COUNTS",
+          "ARITH-HECKE-CDC-AFFINE"
+        ],
+        "conclusion": "ARITH-HECKE-BF-SPLIT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "locator": "Proposition (A restriction test for a marked split)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BF-PETERSEN",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT",
+          "ARITH-HECKE-CDC-LIFT",
+          "ARITH-HECKE-CDC-431",
+          "SRC-HECKE-BERGE-FULKERSON",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "ARITH-HECKE-BF-PETERSEN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "locator": "Lemma (Exhaustion over Petersen)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BF-TWENTY-TWO",
+        "premises": [
+          "ARITH-HECKE-BF-PETERSEN",
+          "ARITH-HECKE-BF-SPLIT",
+          "SRC-HECKE-BERGE-FULKERSON"
+        ],
+        "conclusion": "ARITH-HECKE-BF-TWENTY-TWO",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "locator": "Proposition (Zero and ten on the same graph)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BF-TRANSFER",
+        "premises": [
+          "ARITH-HECKE-BF-PETERSEN",
+          "ARITH-HECKE-BF-SPLIT",
+          "SRC-HECKE-BERGE-FULKERSON",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-BF-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -823650,6 +823902,14 @@
               "nodes": [
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "locator": "Arithmetic scope and replay, the Petersen two-Selmer dimension",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
             }
           ]
         },
@@ -847986,7 +848246,8 @@
           "citation": "Delia Garijo, Andrew Goodall and Jaroslav Nešetřil, §§3.2 and 3.2.4.",
           "identifiers": {},
           "urls": [
-            "https://iti.mff.cuni.cz/series/2011/547.pdf#page=7"
+            "https://iti.mff.cuni.cz/series/2011/547.pdf#page=7",
+            "https://iti.mff.cuni.cz/series/2011/547.pdf#page=9"
           ],
           "local_sources": [],
           "resource_type": "paper",
@@ -847998,6 +848259,14 @@
               "nodes": [
                 "ARITH-HECKE-CDC-PENROSE",
                 "ARITH-HECKE-CDC-AFFINE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "locator": "Arithmetic scope and replay, section 3.3 on weight-four flows",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BF-COUNTS"
               ]
             }
           ],
@@ -848051,6 +848320,14 @@
               "nodes": [
                 "ARITH-HECKE-CDC-LIFT",
                 "ARITH-HECKE-CDC-AFFINE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "locator": "One additional class, fixed three-bit flow and the parity of the leaves",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BF-SPLIT"
               ]
             }
           ],
@@ -848132,6 +848409,59 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the verification record for finite loopless bridgeless multigraphs. No Lean replay or formal verification of this note is claimed."
+        },
+        {
+          "id": "REF-ARITH-HECKE-BF-HAO",
+          "title": "A note on Berge–Fulkerson coloring",
+          "title_status": "source_title",
+          "citation": "Rongxia Hao, Jianbing Niu, Xiaofeng Wang, Cun-Quan Zhang and Taoye Zhang, Discrete Mathematics 309 (2009), 4235–4240, Lemma 3.1 and Remark 1.",
+          "identifiers": {
+            "doi": "10.1016/j.disc.2008.12.024"
+          },
+          "urls": [
+            "https://math.wvu.edu/~cqzhang/Publication-files/my-paper/DM-2009-Fulkerson.pdf#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "locator": "The same Selmer data count three covers",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BF-COUNTS",
+                "ARITH-HECKE-BF-SPLIT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the matching decomposition, including suppression of degree-two vertices and the treatment of circuit components. The count here keeps all flow labellings."
+        },
+        {
+          "id": "REF-ARITH-HECKE-BF-MAGALHAES-SILVA",
+          "title": "On some perfect matching conjectures in infinite, cubic, bridgeless graphs",
+          "title_status": "source_title",
+          "citation": "Paulo Magalhães Júnior and Antonio Kelson Silva, arXiv:2607.29511, Conjecture 1.1.",
+          "identifiers": {
+            "arxiv": "2607.29511"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2607.29511#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+              "locator": "Arithmetic scope and replay",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-BF-COUNTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the stated six perfect matching conjecture. The infinite graph results are not used."
         }
       ],
       "internal_citations": [
@@ -1178777,6 +1179107,100 @@
               "title": "Proposition (Twists for the triangle, tetrahedron and Petersen graph).",
               "nodes": [
                 "ARITH-HECKE-CDC-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py",
+          "sha256": "7113d9a294cad6548a99bb5804ccae9de660d5ffb206a949ac4b493b8e45840b",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BERGE-FULKERSON",
+            "SRC-HECKE-SELMER-CYCLE",
+            "SRC-HECKE-SELMER-CUTS",
+            "SRC-HECKE-FIVE-COVERS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Petersen ramification, all 140 directions on its triples, enumeration of 48 cube decorations at fixed boundary pairs, both 22-vertex witnesses, the histogram, inclusion-exclusion and global intersections on two assemblies.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
+          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-BF-COUNTS",
+            "ARITH-HECKE-BF-SPLIT",
+            "ARITH-HECKE-BF-PETERSEN",
+            "ARITH-HECKE-BF-TWENTY-TWO",
+            "ARITH-HECKE-BF-TRANSFER"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-CDC-SELMER",
+            "ARITH-HECKE-CDC-INVERSE",
+            "ARITH-HECKE-CDC-AFFINE",
+            "ARITH-HECKE-CDC-LIFT",
+            "ARITH-HECKE-CDC-431",
+            "SRC-HECKE-BERGE-FULKERSON",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "Counts of six perfect matchings via marked Selmer groups at 431. Transfer to five even subgraphs retaining a full-support three-space can fail on the same graph and becomes exponentially rare along an explicit family. The general existence conjectures remain open here.",
+          "statements": [
+            {
+              "locator": "Theorem (Weight four and the two six-slot counts).",
+              "kind": "theorem",
+              "line": 27,
+              "title": "Theorem (Weight four and the two six-slot counts).",
+              "nodes": [
+                "ARITH-HECKE-BF-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A restriction test for a marked split).",
+              "kind": "proposition",
+              "line": 111,
+              "title": "Proposition (A restriction test for a marked split).",
+              "nodes": [
+                "ARITH-HECKE-BF-SPLIT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Exhaustion over Petersen).",
+              "kind": "lemma",
+              "line": 181,
+              "title": "Lemma (Exhaustion over Petersen).",
+              "nodes": [
+                "ARITH-HECKE-BF-PETERSEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Zero and ten on the same graph).",
+              "kind": "proposition",
+              "line": 230,
+              "title": "Proposition (Zero and ten on the same graph).",
+              "nodes": [
+                "ARITH-HECKE-BF-TWENTY-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exponential rarity of three-dimensional transfer).",
+              "kind": "theorem",
+              "line": 271,
+              "title": "Theorem (Exponential rarity of three-dimensional transfer).",
+              "nodes": [
+                "ARITH-HECKE-BF-TRANSFER"
               ],
               "mapping_kind": "exact-statement"
             }

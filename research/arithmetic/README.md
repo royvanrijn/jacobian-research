@@ -2960,6 +2960,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A common prime making every term elementary and rank zero | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
 | Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
 | A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
+| One extra class tests a marked split into triples | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
+| Exhausting full-support three-dimensional transfer above Petersen | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
+| Zero or ten successful splits on a single 22-vertex graph | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
+| Exponential rarity of transfer from six matchings to five cycles | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
