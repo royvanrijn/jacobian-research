@@ -275,7 +275,7 @@ proves both assertions. For an integral candidate \(G_0\) set
 \(D_k u=a\partial u-ku\partial a\). Compare \(aD_4 B\) and
 \(a^3D_2G_0\) modulo 2. They have trivial character and retain
 only the odd coefficients. Apply [Stein, Theorem 9.18](https://wstein.org/books/modform/modform/newforms.html)
-in weight eight. Theorem 2.11 proves descent to weight two under
+in weight eight. Theorem 2.12 proves descent to weight two under
 the field hypotheses. In particular a finite-flat deformation in the
 larger ring by itself does not prove that the prescription is
 modular in weight two.
@@ -530,7 +530,7 @@ index-two theorem, independently of the quaternary theta column,
 the length and the multiplication table at 14351. The original
 weight-one dihedral class series still enter the argument.
 
-**Proof.** See [the geometric part of Theorem I.1.2.11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
+**Proof.** See [the geometric part of Theorem I.1.2.12](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 for the reduction to residues. A weight-four cusp form with zero odd
 coefficients is a square. Divide by the fourth power of the
 Hasse invariant and take the square root in the function field.
@@ -823,7 +823,7 @@ has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 The refined integral comparison is an isomorphism. The proof uses
 no modular-form computation at the target level.
 
-The [proof of scalar descent in Theorem I.1.2.11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
+The [proof of scalar descent in Theorem I.1.2.12](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 uses the following reduction of the weight-four obstruction.
 We describe its cubic specialisation. For a character of any odd
 order \(n>1\) as in §2.5, the proof takes binary readings on the

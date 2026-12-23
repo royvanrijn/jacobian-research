@@ -896,6 +896,61 @@ The two-by-two action is cyclic with the indicated monic equation.
 This proves the surjections since their target is local with
 the specified residual system.
 
+\paragraph{How large can a single cotangent space be?}
+Specialise to the cubic systems of Section~\ref{sec:cubicsigns}
+with \(D=-N\). Write \(e(A)=\dim_{\F_2}\m_A/\m_A^2\).
+
+\begin{corollary}[Many level primes]\label{cor:growth}
+Every such block satisfies
+\[
+           \dim A\ge 2^{\omega(N)+1},\qquad e(A)\ge\omega(N).
+\]
+For every \(r\ge1\) infinitely many such fields have \(\omega(N)\ge r\).
+\end{corollary}
+\begin{proof}
+Take all but one level prime in Theorem~\ref{th:free}.
+Their involutions generate a group of order \(2^{\omega(N)-1}\)
+and \(M\ge2\), giving the length bound. For the second bound,
+pass to the dihedral quotient above. The augmentation ideal of
+\(k'[P]\) contributes \(\dim_{\F_2}P/P^2=\omega(N)-1\)
+cotangent directions by genus theory. Both factors of
+\((Y-c)(Y-c^{-1})\) lie in the maximal ideal before quotienting,
+so \(Y-1\) adds one more. Extending the residue field preserves
+embedding dimension.
+
+For existence take \(f_b=X^3-17X-2b\), \(b\equiv4\bmod56\).
+It has no root modulo \(7\) and a simple root at zero modulo \(2\).
+Its discriminant \(4\Delta(b)\), with \(\Delta(b)=17^3-27b^2\),
+is a square in \(\Q_2\) since \(\Delta(b)\equiv1\bmod8\).
+Hence the cubic splits completely there. For squarefree \(\Delta(b)\)
+the field discriminant is \(\Delta(b)\), since the index has no
+odd factor and the field is unramified at two.
+
+Choose \(r\) distinct primes \(q\nmid 2\cdot3\cdot7\cdot17\)
+with \(51\) a square modulo \(q\). A prime divisor of \(51m^2-1\)
+with \(m\) divisible by all primes to avoid supplies the next one.
+As \(17^3/27=51(17/9)^2\), choose a simple root of \(\Delta\)
+modulo each \(q\) and avoid its root lift modulo \(q^2\).
+Impose also \(b\equiv1\bmod17\). This gives a progression
+\(b=b_0+Ln\) with \(L=56\cdot17\prod q^2\).
+
+For the quadratic sieve (cf.\ \cite[\S1]{Xiao}), put
+\(F(n)=-\Delta(b_0+Ln)\). At the chosen primes its valuation is
+one and at \(2,3,7,17\) it is zero. Each other prime \(p\) gives
+at most two roots modulo \(p^2\) by simple lifting. Thus excluding
+prime squares for \(p\le B\) leaves a density
+\(\prod_{p\le B}(1-\rho(p^2)/p^2)\), with \(\rho\) the root count,
+bounded below by a positive constant independent of \(B\).
+For \(1\le n\le X\) any \(p^2\mid F(n)\) has \(p\le CX\)
+for a fixed \(C\). Larger primes than \(B\) therefore remove at most
+\[
+        2X\sum_{p>B}p^{-2}+2\pi(CX)
+\]
+values. Choose \(B\) large and then let \(X\) grow, using
+\(\pi(CX)=o(X)\). The surviving values are eventually positive
+and strictly increasing.
+\end{proof}
+
 \subsection{The geometry common to both Fricke arguments}\label{sec:fixed}
 
 For \(D<0\) the auxiliary-prime test fails at \(d=N\)

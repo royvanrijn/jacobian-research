@@ -1,6 +1,6 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See [Volume I, paper 1, §5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex), [Volume I, paper 3, §3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+See [Volume I, paper 1, §2.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex), [§5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex), [Volume I, paper 3, §3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 and [Volume I, paper 3, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex).
 The results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem I.3.6.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
+The [proof of Theorem I.3.6.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -323,7 +323,7 @@ Theorem 5.1 gives \(A\twoheadrightarrow(k\oplus V)[t]/t^2\)
 with \(V^2=0,\ \dim V=h\). Here \(P=1\), so the trace radical
 \(J\) maps onto \(V\). For any preimage \(x\) of \(0\ne v\in V\),
 \(T_2x\) maps to \(v+tv\) outside the image \(k\oplus V\)
-of \(C\). Thus the hypothesis of Theorem 2.11 fails. These
+of \(C\). Thus the hypothesis of Theorem 2.12 fails. These
 observations leave the actual rank of realised inertia open.
 
 ## Field checks
@@ -360,8 +360,8 @@ On basis points \(T_2\) is the squaring permutation and the
 Atkin–Lehner operators permute the markings. No action by all
 bad-prime Hecke operators on the old space is asserted.
 
-[Theorem I.1.2.9](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) uses
-Lemma 2.8 independently of scalar descent in Theorem 2.11.
+[Theorem I.1.2.10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) uses
+Lemma 2.9 independently of scalar descent in Theorem 2.12.
 At each fixed point the displacement has order two, so the lower
 jump is one. By [Köck, Corollary 2.3](sources/koeck-weak-ramification.pdf)
 the logarithmic space with any finite stable pole set containing
@@ -416,7 +416,7 @@ both forms and modular symbols, and saturates the sign spaces
 separately in coefficients through 19. The combined Smith factors
 are seven units and three twos. This accounts for the three
 conjugate systems over \(\mathbb F_2\). See the example after
-[Corollary I.1.2.10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) for the
+[Corollary I.1.2.11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) for the
 argument from the integral lattice to the order.
 
 ## A prime-level normal form

@@ -45,7 +45,7 @@ Exploratory work for the first edition is closed. The text and computation archi
 | Simultaneous rational images | [V §4](volume-v/kummer.tex) gives the parity and exterior-square test for zero spaces and lines with distinct labels. |
 | Two Kummer surfaces | [V §4](volume-v/surfaces.tex) gives the Brauer obstruction, the four outcomes on positive classes of even valuation at 431 and the prime and squarefree counts. Positive realisations in both parts of §4 use the cited low-corank converse preprint. |
 
-The [cotangent proofs](volume-i/03-products/cotangent.tex) use the [cubic Selmer bound and twist grading](volume-i/01-method/local-equations.tex). The [Witt calculation](volume-i/03-products/witt.tex) uses the square above 67. The full spectral packet comparisons at 431 stay in the [Witt notes](../../research/arithmetic/HECKE_WITT.md).
+For the embedding-dimension question, [I.1 §2.5](volume-i/01-method/fricke.tex) gives unbounded growth at squarefree levels. At negative prime discriminant with complete splitting at two, [I.1 §5.1](volume-i/01-method/prime-level.tex) reduces boundedness to bounding the cubic \(2\)-class rank. The [cotangent proofs](volume-i/03-products/cotangent.tex) use the [cubic Selmer bound and twist grading](volume-i/01-method/local-equations.tex). The [Witt calculation](volume-i/03-products/witt.tex) uses the square above 67. The full spectral packet comparisons at 431 stay in the [Witt notes](../../research/arithmetic/HECKE_WITT.md).
 
 Volume V keeps the paired surfaces and the distribution theorem together. The test for Brauer obstructions on the locally soluble surfaces for [all signed parameters](../../research/arithmetic/HECKE_KUMMER_SIGNS.md) and the [octic refinements](../../research/arithmetic/HECKE_KUMMER_OCTICS.md) remain in the research notes.
 
@@ -59,9 +59,9 @@ Three distinctions matter when reading the first paper.
 - The [integral order at norm 40289](volume-i/01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](volume-i/02-level-raising/ramification.tex) preserves it.
 - The [length-twelve proof](volume-i/01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](volume-i/02-level-raising/P1.tex) has different dyadic hypotheses.
 
-1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 106 pages
+1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 107 pages
 2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
-3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 158 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 157 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -98,11 +98,11 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 The review copy dated 23 December 2026 has 816 pages. Its SHA-256 is
 ~~~text
-917b0d6b25dd432966d58cfee141f6dba2fda23a28ef8c1d0eb7eef381724ac0
+c09db5de75c264acafa944d53be8225f4ac217c6974c0404190cbd0d4e8c7733
 ~~~
-All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 706 cross-paper references and the destinations of 2,880 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
+All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 706 cross-paper references and the destinations of 2,888 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
 
-Volume I has internal findings for the numbered checks in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
+Volume I has internal findings for the numbered checks in all three papers. The [free-extension review in I.1](volume-i/01-method/README.md#internal-review-of-the-section-3-proofs) and the [condensed cotangent proofs in I.3](volume-i/03-products/README.md#internal-review-of-the-cotangent-proofs) record the scope of the additional checks. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 

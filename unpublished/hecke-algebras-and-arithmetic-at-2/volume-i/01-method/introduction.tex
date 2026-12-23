@@ -85,6 +85,16 @@ of even valuation. Conjecture~\ref{conj:cubic-cotangent} asks if
 the same count works for every squarefree cubic system with \(2\)
 split completely. Section~\ref{sec:selmer} proves the upper bound.
 
+\paragraph{How many generators?}
+Write \(e(A)=\dim_k\m_A/\m_A^2\).
+The uniform bound on embedding dimension asked about by
+Kilford and Wiese \cite[\S5]{KW} fails if squarefree levels are
+allowed, since \(e(A)\ge\omega(N)\) is unbounded already at
+\(p=2\) (Corollary~\ref{cor:growth}), whereas for cubic fields of negative prime discriminant split
+completely at two, \(e(A)\) is bounded if and only if the cubic
+\(2\)-class rank is bounded (Theorem~\ref{th:oct}).
+This leaves their prime-level question open.
+
 \paragraph{What we mean by sign--equation reconstruction.}
 Retain the local choices when writing down the Galois equations.
 Use the equations to bound the possible products, then test the last
@@ -213,6 +223,26 @@ the endpoint of the trace chain.
 The same counting argument now reads in reverse. Each extra successful
 step adds two dimensions to the block and leaves its socle dimension
 unchanged. The full residual multiplicity remains two.
+
+\paragraph{What the integral comparison adds.}
+Allen's \(2\)-adic \(R=T\) theorem
+\cite[\S4, Theorem 4.3]{AllenWatkins} gives an isomorphism of
+complete intersections. It requires a tr\`es ramifi\'ee
+residual image of order two at \(2\). Here that image is trivial.
+His nearly ordinary lifting theorem
+\cite[Theorem 5.2.1(5)]{Allen5} requires a dyadic place
+nonsplit in the inducing CM field, whereas \(2\) splits in
+\(\Q(\sqrt{-N})\). Kilford computed the failure of Gorenstein
+duality at \(431\) \cite[Theorem 2]{Kil}, and Wiese's scalar
+Frobenius criterion \cite[Corollary 4.4]{Wmult} rules out
+multiplicity one in the presence of the Katz weight-one form.
+For the prime family above, we retain the ordinary unit in \(R\)
+and use the Fricke count to prove \(R\simeq\mathcal T\)
+integrally, including infinitesimal lifts. The presentation
+determines the type exactly, three at every depth, and gives
+multiplicity two at the full ideal on \(J_0(N)\)
+(Theorems~\ref{th:primenormal} and~\ref{th:fulltype}).
+This answers \cite[Question 1.9]{KW} for this family.
 
 \subsection{The next coefficient}\label{intro:contact}
 Here is the obstruction at \(431\) in two matrices. Write \(e_{ij}\)
