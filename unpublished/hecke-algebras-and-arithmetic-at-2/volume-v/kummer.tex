@@ -95,9 +95,11 @@ This proves the claim without any assertion about the variation
 on discarded classes.
 
 \emph{Necessity.}
-Finite primary \(\Sha\) has even binary dimension by perfect alternating
-duality, so parity follows from the parity calculation in simultaneous retention. Rational classes are in the
-radical. The variation claim then gives (K1).
+Perfect alternating duality gives even binary dimension for
+finite primary \(\Sha\). By Kummer the Selmer dimension therefore
+has the parity of the rational image. Simultaneous retention
+shows that twisting subject to the given local conditions
+preserves this parity. Rational classes are in the radical. The variation claim then gives (K1).
 
 \emph{Sufficiency.}
 Use simultaneous retention with \(\dim N_i=a_i\), possible since
@@ -147,9 +149,50 @@ orthogonal to the preceding construction. Give the plane for
 old survivors are the lines \(L_i\) or zero. Every surviving
 exterior product therefore involves an added coordinate peculiar
 to its own twist. The exterior squares inject jointly, even
-when several lines coincide. The successive primes of Theorem H
-of Volume IV implement these forms keeping all previous places
-square. The stable-image argument gives the assertion.
+when several lines coincide. The fixed-count assertion of
+Theorem H (Section~\xref{sec:secondpair}) therefore implements
+the prescription by a common twist. The stable-image argument
+gives the assertion.
+
+\paragraph{Retaining the local square conditions.}\label{par:successive-primes}
+We detail the existence argument with extra local conditions
+since it will also be used for the towers. The first forms
+must be jointly attainable under G. At every later step require
+joint injectivity on the exterior squares of the surviving spaces.
+Choose one three-cycle prime per step up to the greatest
+requested height, in
+successive doubling intervals. Take each prime locally square
+at all fixed finite places, including two, the original bad
+places and the support of the provisional twists. Require it to be
+a square also at each earlier prime of the tuple. These tuples have positive
+relative frequency in successive limits. For fixed earlier primes
+each extra square condition at one of them halves the next prime
+density, by the Chinese remainder theorem and the sign field.
+Here is the verification that the comparison in Theorem H still
+gives uniform forms in these limits. Use unnormalised indicators
+of the tuple restrictions on independent prime boxes. At step one,
+hold all but the last prime fixed. The commutator in the proof
+fixes every additional quadratic label, so the last-prime average
+of a nontrivial translation character is zero in the limit.
+For step \(l>1\) square the average by Cauchy--Schwarz in the
+remaining product. The diagonal costs the reciprocal of the number
+of first-prime choices. For distinct fixed first primes \(p,q\)
+both indicators require every remaining prime to be a square at
+\emph{both} places. Add them to the fixed list. The comparison
+\((*)\) in Section~\xref{sec:secondpair} turns the product into
+a function of forms through step \(l-1\) on the enlarged list of
+Weil restrictions. It changes sign under the translation \((**)\)
+there, and the two earlier histories are unchanged by this
+translation. The induction applies on each earlier history,
+since the additional square conditions affect only the prime
+labels. In particular the moving twist is trivial at every prime
+of a differencing pair, as required in Morgan's
+\cite[Proposition 3.3]{MorganTwist}. Take limits from last interval
+to first. Each off-diagonal term vanishes before the diagonal
+is sent to zero. Finite Fourier inversion at each step gives
+positive frequency for the prescribed history. This argument
+needs neither a uniform estimate for moving fields nor the
+conductor ordering.
 
 \paragraph{An application at 431.}
 On \(E=[1,-1,1,-9,-8]\) at 431 start with \(b\) independent

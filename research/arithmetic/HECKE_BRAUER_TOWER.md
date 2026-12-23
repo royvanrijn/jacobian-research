@@ -433,6 +433,6 @@ restriction lies in \(2^{h-1}n X(E^{a_h}/F)\) but not in
 Using an exponent bound on the entire upstairs group instead would fail
 when another summand is larger. The [full torsion test](#which-part-of-the-brauer-group-is-tested)
 and compactness give the result as in the
-[proof in V, Chapter 10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex).
+[proof in V on character prescriptions](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex).
 This is an existence theorem and does not specify the radicands of
 the earlier explicit example.

@@ -60,7 +60,7 @@ For [higher lifting](lifting.tex) distinguish vanishing of the Brauer class from
 
 For the fixed quartic, the constant prescription in [Chapter 11](characters.tex) identifies the restriction of its class in the trivial summand. The [explicit seed](brauer.tex) remains necessary to prescribe the first two fields.
 
-For the [prescribed tower](characters.tex), check the arbitrary matrix on distinct labels, independence on fresh inertia coordinates and the extra local tests on every remaining prime after differencing. Only the successive-prime portions of IV, G and H enter. Test the restriction of a specified Brauer class in its own summand when a different character has larger exponent.
+For the [prescribed tower](characters.tex), apply [simultaneous retention](../volume-iii/retention.tex) with zero retained space and check independence on fresh inertia coordinates. The [successive prime argument in Chapter 4](kummer.tex) retains extra local tests on every remaining prime after differencing. Only the successive-prime portions of IV, G and H enter. Test the restriction of a specified Brauer class in its own summand when a different character has larger exponent.
 
 **Internal check of the [zero-Selmer tower](paths.tex).** The modulus \(8\prod_{\ell\mid N_E,\ \ell\ne2}\ell\) includes the sign character even when it ramifies at two. Pair products are squares at the old bad places. Fresh ramification keeps the sign field out of the tower. [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9) permits arbitrary evaluations of the independent old classes at a transposition with the abelian action fixed.
 

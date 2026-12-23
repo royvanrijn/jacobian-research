@@ -542,7 +542,7 @@ compatible with the quotient pairing on the left and the pairing
 \[
                  |anX(B/F)|=\frac{|aY|}{|D_a|\,|\operatorname{rad}\beta_a|}.
 \]
-See the [proof in V, Chapter 4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex).
+See the [proof in V on integral change of field](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex).
 The adjoints use [Morgan–Smith, Corollary 4.9](https://arxiv.org/pdf/2206.13403#page=14)
 with Kummer conditions, preserved by restriction and the local norm.
 Finite descent first gives finiteness upstairs, without global finiteness
@@ -576,9 +576,9 @@ the relation space on the common binary Selmer classes by Kummer
 and inflation–restriction. The sign field cannot lie in the tower
 by private ramification, so the latter restriction is injective.
 Hence \(D=0\). The trace assertion follows by summing the signs.
-The [full construction in V, Chapter 10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
-includes a shorter argument for the even, distinct-label case of (3).
-It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
+The [full tower construction in V](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
+uses [simultaneous retention in III](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) with zero retained space
+and [successive primes in V](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/kummer.tex). It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
 
 ### Which part of the simultaneous pairing argument is needed?
 

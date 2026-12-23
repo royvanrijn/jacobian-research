@@ -57,92 +57,18 @@ is the next basis vector. The distinction between the twists will
 come from their unit parts at new split primes.
 
 Let \(\Sigma\) include infinity, two, the original bad primes
-and all earlier supports. Enlarge it so that classes unramified
-outside \(\Sigma\) and zero at \(\Sigma\) vanish. Indeed such
-classes before enlargement lie in the original Selmer group.
-Add good transposition primes detecting a basis by
-\cite[Lemma 3.5]{MRtwists} and Chebotarev. A strict class after
-enlargement is still unramified at the added primes.
-By the quadratic localisation theorem
-\cite[Theorem 3.9 and its proof, Propositions 5.8--5.9]{KMRsha}
-the old global image is a Lagrangian \(C\) in the sum of local
-spaces at \(\Sigma\). Write the latter as \(C\oplus C^*\) with
-quadratic form \((u,\xi)\mapsto\xi(u)\), choosing a singular
-complement. The Kummer conditions \(L_x\) of the old twists are
-Lagrangians for this same form. Each \(C\cap L_x\) has even
-dimension by induction.
-
-At a good odd prime split in \(\Q(V)\), use two inertia coordinates
-and their dual unramified coordinates. Of the two transverse
-ramified Kummer planes take one as the zero graph. The other
-has matrix \(J=\left(\begin{smallmatrix}0&1\\1&0\end{smallmatrix}\right)\).
-Indeed inertia acts by negation on the twisted two-power torsion,
-so local points modulo two are represented by \(P\in V\).
-In the Kummer cocycle of a half of \(P\), changing the ramified
-character by the unramified one adds \(P\) at Frobenius and
-nothing at inertia. The Weil pairing gives \(J\) in dual coordinates.
-
-Relax at finitely many such primes. Global localisation is a graph
-on \(C\) and the fresh inertia coordinates. Zero input would give
-an old class in the chosen complement, hence zero, and dimensions
-agree by duality. Total singularity makes the matrix alternating.
-Its old corner is zero. At each new prime the evaluations of all
-earlier input classes prescribe arbitrary entries between its
-two coordinates and every earlier one, including the old inputs.
-Those classes stay fixed since their new inertia is zero.
-Lemma 3.5 of \cite{MRtwists} gives the evaluations with abelian
-labels fixed. Reciprocity gives the transpose.
-
-The earlier products are independent of the quadratic sign field
-in the sense that their span misses its defining squareclass.
-Each generator ramifies at a private good prime. Thus at a split
-prime we may prescribe the character of \(t_x\) as any linear
-functional \(\ell(x)\), compatibly with the evaluations. Subtracting
-the local Kummer matrix changes the internal block of the equations
-to \((b+\ell(x))J\). We choose \(b\) after seeing the global block
-by choosing the local ramified class of \(d\).
-All choices are realised by the product of the fresh split primes
-times one fresh three-cycle prime. Prescribe its residue to give
-these unit parts and make \(d\) square throughout \(\Sigma\).
-The sign of this residue is positive since the other primes split
-and the sign conductor is supported at the original places.
-The Chinese remainder theorem and Chebotarev therefore apply,
-as the sign field is the maximal abelian subextension.
-The last prime has zero local cohomology on \(V\).
-
-\emph{Selecting one twist at a time.}
-Reserve a space \(P\) of fresh inertia coordinates in pairs.
-We can impose any alternating matrix \(H_x\) on \(C\oplus P\)
-independently for each \(x\), with equations
-\[
-       (\xi,0)=H_x(u,z),\qquad (u,\xi)\in L_x,\quad z\in P.
-\]
-To see this, start with zero and add one symmetric off-diagonal
-entry at positions \(a,b\) times
-\([x=y]=\prod_{\nu=1}^{j-1}(1+x_\nu+y_\nu)\).
-Take \(j\) auxiliary pairs in the order
-\((r_\nu,s_{\nu+1})\) for \(\nu<j\), then \((r_j,s_1)\).
-Give the \(r,s\) block the unit upper bidiagonal matrix \(T\)
-with those factors on its superdiagonal. All variable entries
-are inside prime pairs. Set the two like blocks to zero and
-join \(a\) to \(s_1\) and \(b\) to \(r_j\).
-The auxiliary block is invertible. Elimination adds precisely
-\((T^{-1})_{1j}=[x=y]\) and its transpose, with unique auxiliary
-coordinates. This also works for \(j=1\). Use separate pairs
-for each addition.
-
-On \(C\) choose a graph complementary to \(L_x\).
-Indeed if \(P_x\) is the projection of \(L_x\) to \(C\), then
-\(L_x\) imposes \(u\in P_x\) and \(\xi|_{P_x}=A_x(u,-)\)
-for an alternating form \(A_x\). Its radical is \(C\cap L_x\),
-so \(\dim P_x\) is even. Add a perfect alternating form on
-\(P_x\) to \(A_x\) and extend to \(C\). This gives the desired
-graph. Use no entries between \(C\) and \(P\). In \(P\) leave
-a separate block of the requested even dimension free for \(x\)
-and use exchange pairs on its complement. Projection to these
-inertia blocks proves independence, since all earlier spaces
-are unramified there. Even with no requested coordinates the
-three-cycle prime gives a private prime.
+and all earlier supports. The labels of the \(t_x\) are distinct
+even modulo the discriminant. Indeed every nonempty product
+ramifies at a prime of good reduction outside two used by
+just one generator, where the discriminant field is unramified.
+The old dimensions are even by induction. Apply simultaneous
+retention (Theorem~\xref{th:keepmarks}) with all retained
+subspaces zero and with the displayed even dimensions for the
+new coordinates. The multiplier is square throughout \(\Sigma\).
+The resulting spaces are independent even modulo the earlier
+spaces, since projection to fresh inertia detects their direct
+sum and annihilates all earlier classes. The ray class correction
+provides a fresh prime even if every requested space is zero.
 
 \emph{Controlling the exponents.}
 For each cyclic summand of order \(2^h\) in \(B_{x+e_j}\)
@@ -151,44 +77,10 @@ zero and its \(h\)-th form perfect, with zero cross terms.
 The spaces are independent, so their exterior squares remain
 independent upon restriction to any surviving subspaces. Thus
 every nontrivial test of the new entries has nonzero total wedge.
-The successive prime argument of Theorems G and H
-(Sections~\xref{sec:jointpair} and \xref{sec:secondpair}) realises
-these forms simultaneously on one further common twist.
-Only the existence argument is needed. The next paragraph details
-the local restrictions one can retain in it.
-
-Choose as many three-cycle primes as the greatest height, in
-successive doubling intervals. Take each prime locally square
-at two and the original bad places, all old and provisional supports, and
-all earlier primes in the tuple. These tuples have positive
-relative frequency in successive limits. For fixed earlier primes
-each extra square condition at one of them halves the next prime
-density, by the Chinese remainder theorem and the sign field.
-Here is the verification that the comparison in Theorem H still
-gives uniform forms in these limits. Use unnormalised indicators
-of the tuple restrictions on independent prime boxes. At step one,
-hold all but the last prime fixed. The commutator in the proof
-fixes every additional quadratic label, so the last-prime average
-of a nontrivial translation character is zero in the limit.
-For step \(l>1\) square the average by Cauchy--Schwarz in the
-remaining product. The diagonal costs the reciprocal of the number
-of first-prime choices. For distinct fixed first primes \(p,q\)
-both indicators require every remaining prime to be a square at
-\emph{both} places. Add them to the fixed list. The comparison
-\((*)\) in Section~\xref{sec:secondpair} turns the product into
-a function of forms through step \(l-1\) on the enlarged list of
-Weil restrictions. It changes sign under the translation \((**)\)
-there, and the two earlier histories are unchanged by this
-translation. The induction applies on each earlier history,
-since the additional square conditions affect only the prime
-labels. In particular the moving twist is trivial at every prime
-of a differencing pair, as required in Morgan's
-\cite[Proposition 3.3]{MorganTwist}. Take limits from last interval
-to first. Each off-diagonal term vanishes before the diagonal
-is sent to zero. Finite Fourier inversion at each step gives
-positive frequency for the prescribed history. This argument
-needs neither a uniform estimate for moving fields nor the
-conductor ordering.
+Use the \hyperref[par:successive-primes]{successive prime argument}
+of Section~\ref{sec:marked-kummer}, retaining squareness at
+\(\Sigma\) and on the provisional support. Here every plane
+disappears at a finite step, so no low-corank converse is needed.
 
 Multiply \(d\) by this adjustment, omitted for empty spaces.
 Local squareness and the vanishing at three-cycle primes preserve

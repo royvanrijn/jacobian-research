@@ -406,8 +406,12 @@ Take an edgeless graph in the construction at \(431\).
 Its vertices give independent Selmer classes. Join two vertices
 now if their Cassels--Tate pairing is \(1/2\). Given any graph
 on these marks, how small can the ambient two-primary group be?
-Theorem~\xref{th:marked-completion} gives the exact test for each
-group, and Corollary~\xref{cor:marked-minimum} gives the minimum.
+If the binary adjacency matrix on \(n\) vertices has nullity \(d\),
+the least order is \(2^{n+d}\) (Corollary~\xref{cor:marked-minimum}).
+For two isolated vertices the minimum is sixteen. Their classes
+can be doubles in \((\Z/4)^2\) or independent orthogonal vectors
+in \((\Z/2)^4\). Theorem~\xref{th:marked-completion} gives the
+frequency for each ambient group.
 
 \paragraph{Prescribing points.}
 Theorem~\xref{th:keepmarks} keeps selected classes on common
@@ -429,6 +433,16 @@ Theorem~\xref{th:quartic-frequencies} gives failure for \(11/100\)
 of locally soluble prime inputs in the limit. Among positive
 squarefree inputs prime to \(431\) the corresponding proportion
 decays like a constant times \((\log X)^{-5/16}\).
+
+\paragraph{Two different prime questions.}
+The surface test uses a fixed extension to read the first
+pairing. The next pairing for an individual twisting prime
+involves a spin. At field degree \(n\ge8\), for each fixed divisor,
+Theorem~\xref{th:spin-range} saves a power up to primitive
+conductor \(R^{2(n-1)/(3n-4)-\eta}\) for small fixed \(\eta>0\)
+at norm scale \(R\). Larger conductors outside the specified
+factorisation range still stand between this estimate and an
+unconditional half-density theorem.
 
 \leaf{IV and V}{Counting vertices and changing the field}
 A different statistic counts individual vertices rather than

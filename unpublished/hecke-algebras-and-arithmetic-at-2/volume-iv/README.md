@@ -83,7 +83,7 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 ### The part used in the prescribed tower
 
-[Volume V, Chapter 11](../volume-v/characters.tex) uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
+[Volume V, Chapter 4](../volume-v/kummer.tex) proves the successive prime assertion used in [Chapter 11](../volume-v/characters.tex). It uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
 
 ### The absolute degree calculation
 
