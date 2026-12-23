@@ -278,7 +278,7 @@ def independent(Y):
     )
 
 
-def operators():
+def operators(*, projected=False):
     rep, idx, sg, Y, s = symbols()
     ops = [
         K(3),
@@ -353,6 +353,9 @@ def operators():
     assert not (m[:, None] * U % mm).any() and not (mm[:, None] * V % m).any()
     assert all(not C[:-4, -4:].any() for C in A)
     assert gf(A[1] - A[2]).rank() == 18
+    if projected:
+        # Keep the actual localised symbol columns for further correspondences.
+        return A, mm, (rep, idx, sg, Y.astype(np.int64) @ U % mm)
     return (
         A,
         mm,
