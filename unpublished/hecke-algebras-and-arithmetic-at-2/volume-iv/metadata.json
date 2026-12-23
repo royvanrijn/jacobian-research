@@ -14,7 +14,7 @@
   "source": "main.tex",
   "pdf": "volume-iv.pdf",
   "build": "python3 ../build.py --article IV",
-  "abstract": "A fixed plane of two-Selmer classes can lift at every vertex of\na large space of twists. For the twist by \\(-17447\\) of a curve\nof conductor \\(431\\), we determine the largest dimension for\nlifting to \\(16\\)-Selmer in two families ordered by prime product.\nThe threshold in dimension \\(n\\) after the first test is\n\\(d^2+9d+8=6n\\). At equality the number of successful\n\\(d\\)-spaces has a Poisson limit. We also count twists of rank\nzero with two-primary group \\((\\Z/8)^2\\). The fluctuation\ncombines a discrete shift and an independent Gaussian.\nThe proofs use simultaneous Cassels--Tate pairings and higher\nreciprocity for directions with overlapping supports.",
+  "abstract": "A fixed plane of two-Selmer classes can lift at every vertex of\na large space of twists. For the twist by \\(-17447\\) of a curve\nof conductor \\(431\\), we determine the largest dimension for\nlifting to \\(16\\)-Selmer in two families ordered by prime product.\nThe threshold in dimension \\(n\\) after the first test is\n\\(d^2+9d+8=6n\\). At equality the number of successful\n\\(d\\)-spaces has a Poisson limit. We also count twists of rank\nzero with two-primary group \\((\\Z/8)^2\\). The fluctuation\ncombines a discrete shift and an independent Gaussian.\nAt each fixed height we give a joint law for the successive\nlifting tests on a subspace of logarithmic codimension and\ndetermine the threshold on the full cube.\nThe proofs use simultaneous Cassels--Tate pairings and higher\nreciprocity for directions with overlapping supports.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {

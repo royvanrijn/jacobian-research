@@ -132,3 +132,9 @@ sage -python replay/check_fixed_marks.py --controls
 sage -python replay/check_fixed_marks.py --replay --jobs 3
 python3 replay/check_sparse_basis.py
 OPENBLAS_NUM_THREADS=3 sage -python replay/check_bianchi_full.py
+python3 replay/check_selmer_spectrum.py
+python3 replay/check_graph_realisation.py
+python3 replay/check_lifting_universality.py
+python3 replay/check_spin_sieve.py
+gp -fq -s 256M < replay/check_kummer_quartics.gp
+gp -fq -s 256M < replay/check_kummer_norms.gp

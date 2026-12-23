@@ -1,0 +1,244 @@
+\subsection{Bounded differences over a number field}\label{sec:splitnear}
+
+At the first binary level the inverse question has a local answer
+over any number field. The key is to allow ramification at primes
+where all the points of order two are rational locally. There are
+then two transverse choices for the ramified Kummer plane. Which
+one a given twist selects records the action on four-torsion.
+
+For an elliptic curve over \(K\) put
+\(s_E(d)=\dim_{\F_2}\operatorname{Sel}_2(E^d/K)\), for a
+squareclass \(d\) of \(K\). Throughout, both curves use the same
+\(d\). In the binary case near-companionship is equivalent to a
+uniform bound on the dimension difference. Indeed both spaces
+map onto a space of the smaller dimension, and bounded kernels
+and cokernels give the converse.
+
+\begin{theorem}[Near-companionship over a number field]\label{th:splitnear}
+Let \(K\) be a number field, \(M=K(E[2])\) with
+\(\Gal(M/K)=S_3\), and \(A/K\) any elliptic curve. Then
+\[
+ \sup_d|s_E(d)-s_A(d)|<\infty
+ \quad\Longleftrightarrow\quad E[4]\simeq A[4]\quad
+                         \text{as }G_K\text{-modules}.
+\]
+Suppose the two-torsion modules agree and the four-torsion
+modules differ. Fix a finite set \(S\) containing infinity, the
+dyadic places and both bad sets. For each \(m\ge1\) infinitely
+many \(d\), square throughout \(S\), give
+\(s_E(d)=2m+O(1)\), \(s_A(d)=O(1)\), with bounds independent
+of \(m\). Outside \(S\) the twist ramifies at \(m\) split primes
+of \(M\) and one prime of three-cycle Frobenius.
+\end{theorem}
+
+\paragraph{The local calculation.}
+By \href{https://arxiv.org/pdf/1203.0620\#page=16}{Mazur--Rubin,
+Theorem 7.12} the module at four suffices. By
+\href{https://arxiv.org/pdf/1610.01195\#page=2}{Yu, Theorem 2}
+bounded differences imply agreement at two. We prove the
+quantitative assertion for a common \(V=E[2]=A[2]\).
+For a fixed curve the Kummer conditions are maximal totally
+singular spaces for the same local quadratic refinements
+throughout its twist family. We use \cite[Proposition 2.4,
+Lemma 3.7, Theorem 3.9 and Propositions 5.8--5.9]{KMRsha}.
+Localising the classes unramified outside \(S\) gives a maximal
+totally singular space \(U\) in \(\bigoplus_{v\in S}H^1(K_v,V)\).
+The kernel imposes zero at all places in \(S\). We call it the
+strict group.
+
+At a good odd split prime, take a Frobenius lift \(\sigma\).
+For a ramified quadratic character \(\chi\), inertia acts on
+the twisted two-power torsion by a sign, so its local two-primary
+subgroup is exactly \(V\). It maps bijectively to points modulo
+doubling. On choosing \(2Q=P\in V\), the cocycle
+\(\chi(g)\rho_4(g)Q-Q\) takes the following values at a tame
+inertia generator and at \(\sigma\), respectively.
+\[
+ P,\qquad
+ \left(\frac{\rho_4(\sigma)-1}{2}+
+             \frac{\chi(\sigma)-1}{2}I\right)P\pmod2.       \tag{N1}
+\]
+They determine the class. Changing the unit part toggles the
+second map by \(I\). Comparing curves cancels this term.
+
+\paragraph{Two choices of primes.}
+For independent global classes we may prescribe their evaluations
+in \(V/(\sigma-1)V\) while retaining the residual and abelian
+actions of \(\sigma\), by \cite[Lemma 3.5]{MRtwists} and Chebotarev.
+In particular we can enlarge \(S\) by transposition primes until
+the strict group vanishes. Choose evaluations detecting a basis of
+the original Selmer group. A new strict class would belong to
+that group and vanish under all these evaluations.
+
+At a finite list of fresh split primes we may prescribe one
+ramified squareclass each, keeping \(d\) square at \(S\).
+By weak approximation choose \(a\) with those values, valuation
+one at the listed primes and valuation zero at the finite places
+of \(S\). Write \((a)=IJ\), with \(I\) the product of the listed
+primes. Take the ray modulus on the list and \(S\) deep enough
+to force local squares, include real signs and the conductor of
+the quadratic subfield of \(M\). Choose a prime \(\mathfrak r\)
+in the ray class of \(J\), with three-cycle Frobenius in \(M\).
+Indeed the ray field meets \(M\) just in its quadratic subfield,
+and \(J\) has trivial sign since \(I\) splits and \(a\) is locally
+square on the conductor. Thus Chebotarev applies in the compositum
+\cite[Chapter V, Theorems 3.5--3.6]{MilneCFT}.
+Writing \(\mathfrak rJ^{-1}=(b)\) with \(b\) ray-trivial gives
+\(d=ab\). The extra prime has zero local cohomology and can
+vary infinitely often.
+
+\paragraph{Proof of the separation.}
+In compatible bases write
+\(\rho_{A,4}(g)\rho_{E,4}(g)^{-1}=1+2c(g)\).
+The determinants agree. Thus \(c\) is trace zero, and it is not
+a coboundary in \(\operatorname{End}V\), since a basis change
+\(1+2B\) removes a coboundary. Now
+\(H^1(S_3,\operatorname{End}V)=0\). Taking invariants by the
+order-three subgroup leaves \(\F_4\), with the involution acting
+by Frobenius, so additive norm and difference have the same
+image and kernel line. Hence \(c(G_M)\ne0\). This conjugation-stable
+additive subgroup contains an invertible matrix \(D\). The three
+nonzero singular trace-zero matrices form one orbit, and the sum
+of any two distinct ones is invertible.
+
+Choose a totally singular complement \(L\) to \(U\) for the
+quadratic structure of \(E\). Use \(L\) as one combined condition
+at \(S\). Relaxing at a fresh split prime \(p\) now gives a space
+mapping bijectively by inertia to \(V\). Indeed the enlarged
+global image has dimension \(\dim U+2\), still with zero strict
+kernel. Its old projection modulo \(L\) is onto already on \(U\).
+A vector in the remaining kernel with zero inertia is old and
+hence zero. Its local image at \(p\) is therefore a totally
+singular plane transverse to the unramified plane, one of the
+two ramified choices for \(E\).
+
+Choose \(m\) such primes with \(c(\sigma_p)=D\), imposing zero
+evaluation of all earlier pairs of basis classes at every new
+prime. To keep both four-division actions fixed, start with a
+lift in \(G_M\) giving \(D\). Earlier classes are homomorphisms
+on \(G_M\). At each earlier prime one inertia element gives a basis
+in its own two slots and zero elsewhere. Both four-division
+actions there are unramified. Conjugation supplies all ordered
+bases in those slots. They span \(V^2\), since invertible binary
+matrices span the matrix space by elementary shears and row
+permutation. Products of conjugates correct all evaluations
+before applying Chebotarev.
+
+Reciprocity gives zero cross evaluations also in reverse. The
+old contribution vanishes by isotropy of \(L\), and the two
+inertia vectors span the dual of the unramified plane. Hence
+the \(2m\) classes form a basis for the combined relaxation.
+Choose \(d\) matching their planes for \(E\). All survive on \(E\)
+and none on \(A\), by (N1) and invertibility of \(D\).
+Replacing \(L\) by the true old conditions costs at most
+\(\dim U\) dimensions on either side. We never identified the
+quadratic refinements for the two curves. \hfill\(\square\)
+
+\subsection{Keeping the classes themselves}\label{sec:keepmarks}
+
+For twists of a single curve we can choose which old global
+classes survive. Write \(K(\sqrt\Delta)\) for the quadratic
+subfield of \(M\). Take distinct squareclasses \(t_i\), include
+their ramification in \(S\), and put
+\(S_i=\operatorname{Sel}_2(E^{t_i}/K)\subset H^1(K,V)\).
+The label \(x_i\) is the class of \(t_i\) modulo
+\(\langle\Delta\rangle\).
+
+\begin{theorem}[Simultaneous retention]\label{th:keepmarks}
+Let \(L_i\subseteq S_i\) and \(D=\sum_iL_i\). Infinitely many
+\(d\), square at \(S\), give
+\(\operatorname{Sel}_2(E^{dt_i}/K)=L_i\) for all \(i\) exactly when
+\[
+       D\cap S_i=L_i,\qquad \dim S_i\equiv\dim L_i\pmod2
+                            \quad\text{for all }i.             \tag{N2}
+\]
+With distinct labels and (N2), one may also add disjoint spaces
+of new classes of arbitrary even dimensions.
+\end{theorem}
+
+We record the slightly more flexible form of the construction
+needed when some additional old classes must stay. With
+distinct labels, even without (N2), put \(M_i=D\cap S_i\).
+We may prescribe \(M_i\oplus N_i\) with
+\(\dim N_i\) any nonnegative integer congruent to
+\(\dim S_i-\dim M_i\bmod2\), and \(D\oplus\bigoplus_iN_i\)
+direct. The added coordinates are detected by inertia.
+
+\begin{proof}
+At any new ramified prime the retained unramified classes must
+vanish by transversality. Hence their entire span vanishes
+there and \(D\cap S_i\) survives. The parity change counts new
+ramified transpositions modulo two by \cite[Theorem 3.9]{KMRsha}.
+This count is even by Hilbert reciprocity for \((d,\Delta)\).
+
+Use the preceding enlargement of \(S\) and identify the old space
+with \(U\oplus U^*\), with quadratic form \(\xi(u)\).
+Let \(Y_i\) be the actual old Kummer condition, so
+\(U\cap Y_i=S_i\). At new split primes use two inertia inputs per
+prime, with dual outputs given by unramified coordinates relative
+to a chosen ramified plane. The relaxed global image is the graph
+of an alternating matrix. Indeed zero inputs give an old strict
+class, dimensions agree, and total singularity gives alternation.
+The old corner is zero. When adding a prime we may prescribe its
+links to all previous inputs by the evaluation lemma, retaining
+the abelian action. Reciprocity supplies the transpose.
+In the local equations the internal block can be any
+\[
+ (b+\ell(x_i))\begin{pmatrix}0&1\\1&0\end{pmatrix}.
+\]
+The linear form is arbitrary since the old multiquadratic field
+meets \(M\) in at most its sign field. The constant absorbs
+the unknown internal entry by (N1) and the ray choice.
+
+\emph{Separating labels.}
+On \(U\) and any even number of extra coordinates \(W\) we
+can thus implement an arbitrary alternating matrix \(H_x\)
+at each label, with equations
+\[
+       (\xi,\eta)=H_{x_i}(u,w),\qquad (u,\xi)\in Y_i,\qquad \eta=0 .
+\]
+Indeed, in coordinates on the label span of dimension \(k\), add
+a single off-diagonal entry between inputs \(a,b\), multiplied
+by \([x=y]=\prod_{\nu=1}^k(1+x_\nu+y_\nu)\).
+Use auxiliary coordinates \(r_1,\ldots,r_{k+1},s_1,\ldots,s_{k+1}\)
+with zero like blocks and cross block \(T\) unit upper bidiagonal,
+of superdiagonal \(1+x_\nu+y_\nu\). Pair \(r_\nu,s_{\nu+1}\)
+at actual primes, and \(r_{k+1},s_1\) at the last. Link \(a\)
+to \(s_1\), \(b\) to \(r_{k+1}\). Elimination adds precisely
+\((T^{-1})_{1,k+1}=[x=y]\) and its transpose, with unique
+auxiliary solution. Disjoint blocks add.
+
+\emph{Retaining marks.}
+In \(D^\perp/D\) choose a totally singular complement to
+\(((Y_i\cap D^\perp)+D)/D\) for each label. For a shared label
+there are at most two such spaces. Under (N2) their intersections
+with \(U/D\) have even dimensions, so their mutual distance is
+even by three-Lagrangian parity. In a hyperbolic basis adapted
+to the pair use dual vectors on the common part and the graph
+of an invertible alternating matrix on the differing pairs.
+This gives a common complement. The inverse image \(Z\)
+contains \(D\) and intersects \(Y_i\) in \(M_i\).
+
+Write \(P=\operatorname{pr}_U Z\). Then \(Z\) is given by
+\(u\in P,\ \xi|_P=B(u,-)\) with \(B\) alternating, since
+\(Z\cap U^*\) annihilates \(P\). Choose \(R\) onto with kernel
+\(P\), extend \(B\) keeping \(D\) radical, and use the matrix
+\[
+                 \begin{pmatrix}\widetilde B&R^t\\R&0\end{pmatrix}.
+\]
+Its multiplier coordinates impose \(Ru=0\) and parametrise
+\(\xi\) without repetition. Their number is
+\(\operatorname{codim}P\equiv\dim S_i-\dim M_i\bmod2\),
+by three-Lagrangian parity for \(U,Y_i,Z\) and even rank of \(B\).
+Leave the requested free coordinates in disjoint blocks for
+distinct labels and pair unused coordinates invertibly. A single
+sufficiently large even \(W\) works for all labels.
+
+In a basis starting with \(D\), omit every auxiliary block
+incident to these initial rows. The old classes in \(D\) then
+evaluate to zero before elimination. For \(u\in M_i\) with
+\(\xi=0\) the multipliers vanish by injectivity of \(R^t\).
+With zero new inertia we recover the original class. The free
+coordinates prove directness by projection. Varying the last
+three-cycle prime gives infinitely many choices.
+\end{proof}

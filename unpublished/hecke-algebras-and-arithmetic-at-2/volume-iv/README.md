@@ -12,6 +12,7 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–13
 - [1. Arithmetic graphs and Selmer kernels](kernels.tex)
 - [2. Simultaneous Cassels–Tate pairings](pairings.tex)
 - [3. Prescribing higher primary groups](prescription.tex)
+  - [Graphs on marked Tate–Shafarevich groups](marked-graphs.tex)
 - [4. Second pairings and shared Selmer planes](prime-pairings.tex)
   - [Higher pairings on shared Selmer planes](shared-planes.tex)
 - [5. Higher reciprocity on cubes](cubes.tex)
@@ -29,11 +30,15 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–13
   - [The first dependent space and the critical count](critical.tex)
 - [14. Counting exact primary groups in a cube](counting.tex)
   - [Two marked primes on the same cube](two-marks.tex)
+- [15. Every lifting history at fixed height](histories.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
 For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the polynomial law including partial survival and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 14, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728. In (T4) the waiting times after simultaneous survival to height d+1 have independent geometric limits on every fixed d-dimensional cube satisfying the test.
 
 ## Proof sources
+
+- [Marked isometries and graph completions](../../../research/arithmetic/HECKE_GRAPH_REALISATION.md)
+- [Every fixed height](../../../research/arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
 
 - [Prime-level depth from the cubic field](../../../research/arithmetic/HECKE_PRIME_DEPTH.md)
 - [Minimum Galois degrees for pairing differences and translated cubes](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md)
@@ -58,6 +63,10 @@ For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives
 
 ## Review
 
+Check the [two graph constructions](marked-graphs.tex) separately. The edgeless first graph supplies the basis. The second gives the leading alternating matrix. Command 136 checked 35,063 leading graph and ambient size pairs and 576 marked isometries for each of three pairs of plane orders.
+
+In [Chapter 15](histories.tex), check the carry on each surviving set, the tail restriction on the joint law, the small-displacement estimate on the whole cube and the fixed-height quantifier. Command 137 checks 129,024 binomial identities, 288 changes of carry and 72 fibre ranks. Its finite model moments are illustrations. In [Chapter 8](spin.tex), distinguish the fixed-divisor power saving from the still needed cancellation on the large conductors. Command 138 checks 15,263 ideal and cutoff triples and nine Selberg squares. Neither computation tests the asymptotic error estimates.
+
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
 - [x] **21. Verify the simultaneous first pairing and the count for a specified flag.**
@@ -74,7 +83,7 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 ### The part used in the prescribed tower
 
-[Volume V, Chapter 10](../volume-v/characters.tex) uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
+[Volume V, Chapter 11](../volume-v/characters.tex) uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
 
 ### The absolute degree calculation
 

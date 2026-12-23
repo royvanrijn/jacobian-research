@@ -38,6 +38,14 @@ def sources():
     assert before in decoder and after in decoder
     files[path] = decoder.replace(before, "'data/records.json'").replace(
         after, "'decoded_gf2_%s.json'").encode()
+    # Keep the identities next to their proof in the notes. Export their
+    # literal GP blocks so a reader can run them without the repository.
+    for note, target, count in (("VARIETIES", "quartics", 1), ("NORMS", "norms", 2)):
+        path = f"research/arithmetic/HECKE_KUMMER_{note}.md"
+        blocks = re.findall(rb"```gp\n(.*?)```", git("show", f"{REV}:{path}"), re.S)
+        if len(blocks) != count:
+            raise ValueError(f"Expected {count} GP blocks in {path}")
+        files[f"replay/check_kummer_{target}.gp"] = b"".join(blocks)
     return files
 
 
@@ -85,7 +93,7 @@ def package():
     packed = io.BytesIO()
     with zipfile.ZipFile(packed, "w") as archive:
         for path, data in sorted(files.items()):
-            item = zipfile.ZipInfo(PREFIX + path, (2026, 12, 22, 0, 0, 0))
+            item = zipfile.ZipInfo(PREFIX + path, (2026, 12, 23, 0, 0, 0))
             item.create_system = 3
             mode = 0o755 if path.endswith(".sh") else 0o644
             item.external_attr = (0o100000 | mode) << 16

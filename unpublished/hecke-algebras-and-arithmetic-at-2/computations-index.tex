@@ -285,6 +285,27 @@ checks the three coefficients. Use \texttt{trace\_pairings} for
 the two pairings above 2393 and the seven fields in
 Proposition~\xref{prop:explicitfields}.
 
+\paragraph{III--V. Marks, lifting and spins.}
+Use \texttt{selmer\_spectrum} for the local matrix and label
+calculations in Theorem~\xref{th:keepmarks}. For
+Theorem~\xref{th:marked-completion}, \texttt{graph\_realisation}
+counts graph completions and lifts marked isometries on two
+planes. The program \texttt{lifting\_universality} checks the
+carry and the first small fibres in Section~\xref{sec:histories}.
+For Theorem~\xref{th:spin-tail}, \texttt{spin\_sieve} checks the
+finite convolution identities. These checks do not estimate the
+error terms in the distribution theorems.
+
+\paragraph{V. Kummer surfaces.}
+The PARI/GP files \texttt{check\_kummer\_quartics.gp} and
+\texttt{check\_kummer\_norms.gp} verify the marked quartics,
+Fisher's coefficient, local residues and the sign at \(937\).
+The second script compares the sign with rank bounds and pairing
+data through \(3000\). It treats \(1969\) separately because the
+binary Selmer space there is larger than the marked plane.
+See Section~\xref{sec:twoquartics} and
+Theorem~\xref{th:quartic-outcomes}.
+
 \paragraph{V. From twists to field extensions.}
 Use \texttt{squarefree\_lifting}
 for~\xref{th:liftbit} and \texttt{equal\_four} for the examples

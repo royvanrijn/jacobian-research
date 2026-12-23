@@ -14,9 +14,9 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 |---|---:|---|
 | [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 350 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 119 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 145 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 75 | How much arithmetic can remain hidden from every rational character? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 122 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 166 | How large a subspace of twists can survive a higher Selmer test? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 85 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -28,13 +28,22 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 | What happens when we add the images of the two points labelled 3? | [II §2 and P4.b](volume-ii/P4.tex) give the missing differential. Follow the same block through §§3–6 to compare multiplicities 2, 8 and 18. |
 | Can a point on one factor give a class of order 32 on the other? | Take 431 · 31 in [III §§4, 9–10](volume-iii/reciprocal.tex). At 431 · 13, [§11](volume-iii/logarithms.tex) asks how the logarithms behave once the rational lines are fixed. |
 | Where does the first difference between two twisting primes appear? | Compare [IV §4](volume-iv/prime-pairings.tex) with [§11](volume-iv/origin.tex), then follow the plane through [§§12–14](volume-iv/extremes.tex). |
-| Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through V §§4–6 and [§9](volume-v/subfields.tex). [§10](volume-v/brauer.tex) doubles the torsor. [§11](volume-v/paths.tex) returns to the untwisted second curve. |
+| Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through V §§5–7 and [§10](volume-v/subfields.tex). [§11](volume-v/brauer.tex) doubles the torsor. [§12](volume-v/paths.tex) returns to the untwisted second curve. |
 
 ## Release scope
 
-**Volumes I and II are closed to new results for this edition.** The baseline is the four manuscript units at `101fcac3a`. Corrections to proofs, hypotheses, attributions, examples and exposition remain in scope. A gap may require a narrower statement. New results belong in the research notes and graph until a later edition.
+Exploratory work for the first edition is closed. The text and the computation archive use research revision `22e686b62`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
 
-The exception is the Bianchi comparison in [I.3, Appendices D–H](volume-i/03-products/README.md#review). Appendix H constructs the representation with the good traces and isolates the local tests still required for the marked map. Volumes III–V remain open to development.
+| Result | Location and scope |
+|---|---|
+| Near-companionship | [III §5](volume-iii/retention.tex) treats arbitrary number fields with one full binary image. It also proves the retention of classes needed in V. |
+| Graphs on marked groups | [IV §3](volume-iv/marked-graphs.tex) gives the ambient group test, the minimum and the relative frequencies with the vertices fixed. |
+| Individual prime spins | [IV §8](volume-iv/spin.tex) gives the unconditional conductor range for a fixed divisor. The short-sum hypothesis remains in the half-density theorem. |
+| Higher lifting | [IV §15](volume-iv/histories.tex) treats every fixed height. The joint history needs a subspace restriction. The maximum and fluctuation laws use the whole cube. |
+| Simultaneous rational images | [V §4](volume-v/kummer.tex) gives the parity and exterior-square test for zero spaces and lines with distinct labels. |
+| Two Kummer surfaces | [V §4](volume-v/surfaces.tex) gives the Brauer obstruction, the four outcomes on positive classes of even valuation at 431 and the prime and squarefree counts. Positive realisations in both parts of §4 use the cited low-corank converse preprint. |
+
+The broader [cotangent calculations](../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md), [Witt calculations](../../research/arithmetic/HECKE_WITT.md), [signed parameters](../../research/arithmetic/HECKE_KUMMER_SIGNS.md) and [octic refinements](../../research/arithmetic/HECKE_KUMMER_OCTICS.md) remain in the research notes. They are unnecessary for these statements. The paired-path, field and graph calculations already used elsewhere in the text keep their own proof locations.
 
 ## Where the proofs live
 
@@ -58,7 +67,7 @@ The method in the first paper is **Sign–Equation Reconstruction**. Local Galoi
 
 [Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare different families. In [Section 7.4.1](volume-iv/growing.tex), survival at one further twist makes the sum of 28 fifth bits readable. The [general support classification](../../research/arithmetic/HECKE_PAIRING_FIELDS.md) stays in the notes. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–14 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [choosing a mark](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](../../research/arithmetic/HECKE_FIXED_MARKS.md).
 
-[Volume V](volume-v/) starts the change of field with the [signed restriction and trace formula](volume-v/multiquadratic.tex). For the two closing theorems read IV §§2–3, then V §§10–11. The [prescribed tower](volume-v/characters.tex) determines every cyclic factor above the degree and carries one fixed curve for each Brauer multiplier. The [second tower](volume-v/paths.tex) attains the degree with all rational two-Selmer groups zero. Both statements include non-coordinate subfields.
+[Volume V](volume-v/) starts the change of field with the [signed restriction and trace formula](volume-v/multiquadratic.tex). For the two closing theorems read IV §§2–3, then V §§11–12. The [prescribed tower](volume-v/characters.tex) determines every cyclic factor above the degree and carries one fixed curve for each Brauer multiplier. The [second tower](volume-v/paths.tex) attains the degree with all rational two-Selmer groups zero. Both statements include non-coordinate subfields.
 
 The chapter guides link the supporting notes, including the slice tables in I.3 and the alternative dyadic converse in III. The [weighted comparison for squared Hecke eigenvalues](../../research/arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md) belongs to the separate fixed-shift problem.
 
@@ -83,7 +92,7 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `c5c696e50` for the full Bianchi image and includes the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
+Volume I has internal findings for the numbered checks in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
@@ -114,3 +123,5 @@ The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. Th
 All 34 inherited checks have an internal finding beside the relevant step. The additional review tasks in the volume guides are tracked separately. Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
 
 Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.
+
+Commands 135–140 were run internally from the extracted archive and their output compared with the research copies. They cover the local label and matrix calculations, graph completions and marked isometries, the carries and small lifting fibres, the spin sieve identities, the quartic invariants and the local and residue calculations. See the chapter reviews for the limits of these checks.

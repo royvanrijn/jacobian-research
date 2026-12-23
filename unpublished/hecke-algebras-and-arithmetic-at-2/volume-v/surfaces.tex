@@ -1,0 +1,606 @@
+\subsection{Two quartics at 431}\label{sec:twoquartics}
+For which \(t\in\Q^\times\) does the following equation have a
+rational solution? Denote this assertion by \(\Phi(t)\).
+\[
+ z^2=17447\,t F(x)G(y),                                      \tag{KS1}
+\]
+\[
+  \begin{aligned}
+  F(x)&=-55x^4+106x^3+1323x^2+1262x-1323,\\
+  G(y)&=-23y^4-537y^3-2274y^2+11435y-821 .
+  \end{aligned}
+\]
+The prime inputs already distinguish local solubility, global
+solubility and the effect of multiplying the parameter by 937.
+For instance \(\Phi(1)\) holds and \(\Phi(937)\) fails, although
+both surfaces have points everywhere locally. We shall see why
+the proportion of failures among locally soluble inputs is
+\(11/100\) for primes and tends to zero for squarefree integers.
+
+\paragraph{Identifying the two coverings.}
+Take as base curve \(A=E^{(-17447)}\) with \(E=[1,-1,1,-9,-8]\)
+and \(\Delta_E=-431\). Use \(K=\mathbb Q(u)\), \(u^3-u-8=0\),
+\(\alpha=(3u^2+7u)/8\). The marks
+\[
+           a=73(9-4u),\qquad b=239(2u^2+2u-13)
+\]
+are norm-square classes in \(K^\times/K^{\times2}\).
+They give the basis with ramified parities \(10,01\) of the
+plane of Lemma~\xref{lem:pointplane}.
+Indeed if \(P,Q\) are the two points there, the abscissae of
+\(P-Q,Q\) minus \((-17447)\alpha\) give \(a,b\) modulo squares,
+as checked in the certificate. Thus the original pairing is zero.
+Write \(D=-17447\) and put
+\[
+  A_2=-3D/4,\quad A_4=-17D^2/2,\quad A_6=-31D^3/4 .
+\]
+The monic model of \(A\) is \(Y^2=X^3+A_2X^2+A_4X+A_6\).
+For \(P=(h,k)\) on this model and \(c=3h+A_2\), use the three
+quartics
+\[
+ g_1=-239F,\quad
+ g_2=x^4-2cx^2+8kx+c^2-4(3h^2+2A_2h+A_4),\quad
+ g_3=-73G .
+\]
+Their invariants \(I,J\) are \(c_4(A),2c_6(A)\). The coordinates
+\(36X+12A_2,216Y\) identify the curve with Fisher's model.
+In \href{https://arxiv.org/pdf/2208.14977\#page=3}{Fisher, \S{}\S{}2--3, in particular Theorem 3.1}
+identify \(\phi\) with \(-12D\alpha-4A_2\). The cubic invariants
+\(z_i=z(g_i)\) give \(a,a+b,b\), respectively. Here the addition
+of classes is multiplication of representatives. To see the
+normalisation, for the quartic of a rational point as in \(g_2\)
+one gets \(z_2=16(h-D\alpha)\). Equivalently, setting \(x\) equal
+to the slope of a line through \(P\), the discriminant of the
+residual quadratic in \(X-h\) is \(g_2(x)\). Its involution
+interchanges the two remaining intersections whose sum is \(-P\).
+The same construction for \(P-Q,Q\) gives soluble representatives
+of the other two invariants.
+
+Here the invariant also identifies the fixed-point torsor before
+one knows solubility. For leading coefficient \(a_0\), quadratic
+coefficient \(c_0\) and a partition \(12|34\) of the roots \(r_i\),
+put \(\phi=3a_0(r_1r_2+r_3r_4)-c_0\). The three such values
+satisfy \(\phi^3-3I\phi+J=0\) by expansion, and
+\[
+           z(g)=a_0^2(r_1+r_2-r_3-r_4)^2 .
+\]
+An origin among the four roots chooses the pair containing it
+in each partition. Translation by a two-torsion element changes
+that choice precisely when it pairs nontrivially with the
+difference of the two roots in the pair. Thus the three signs of
+the square roots give the Weil image of the torsor cocycle. The
+cubic module identification is unique since the centraliser of
+the full binary image is trivial. This proves the claimed marking
+also for \(g_1,g_3\). Multiplying \(g_3\) by \(t\) twists the
+covering with its mark unchanged. Taking the product of the
+square roots gives the invariant coordinate in (KS1).
+
+Here \(P,Q\) are the points of Lemma~\xref{lem:pointplane}
+on the monic model with positive ordinates. For direct verification
+substitution gives
+\[
+  z_1/a=(2151u^2+5019u+10516)^2,\qquad
+  z_3/b=(292u^2+584u+1095)^2.
+\]
+The discriminants of \(F,G\) are \(-2^8\cdot431\) times
+\(73^6,239^6\), respectively.
+The two identities with \(P-Q,Q\), and the invariant calculations,
+are included in the quartic certificate in the computational index.
+
+Put \(S(d)=\operatorname{Sel}_2(A^d/\Q)\), and let \(X_t\) be
+the smooth Kummer surface of the two coverings
+\(Y_1^2=g_1(x),\ Y_3^2=tg_3(y)\). Blow up their product at the
+sixteen fixed points of simultaneous sign change, then take the
+quotient. The product \(Y_1Y_3\) is the coordinate \(z\) in (KS1).
+Neither branch set has a rational point since both marks are
+nonzero. Thus a rational point on \(X_t\) lies off the exceptional
+divisors and lifts to a simultaneous twist by some \(d\).
+Equivalently, \(a,b\) come from rational points on \(A^d,A^{dt}\),
+respectively. Conversely these nonzero Kummer images give positive
+rank on each factor since there is no rational two-torsion.
+The soluble coverings therefore have dense sets of rational
+points, giving Zariski density on \(X_t\) and a solution to (KS1).
+Locally one can likewise move into the free open by smoothness.
+
+Write \(S=\{2,73,239,431,\infty\}\). For \(p\notin S\) call the
+prime \emph{allowed} if at least one of \(F,G\) has a projective
+root over \(\mathbb F_p\), and \emph{common} if both do, with no
+requirement that the roots agree. These tests are respectively
+the union and intersection of the two conditions
+\(a_p=0,\ b_p=0\) in local cohomology. Indeed the four roots are
+the fixed torsor of the mark, and both forms have unit discriminant
+away from \(S\). Always use the signed squarefree representative
+of a nonzero squareclass in divisibility conditions.
+
+\begin{lemma}[Local choices and distances]\label{lem:quartic-local}
+At the finite places of \(S\) the following are exactly the local
+squareclasses \(d\) for which each mark belongs to the Kummer
+condition on \(A^d\).
+
+
+
+\begin{center}
+\begin{tabular}{@{}lcc@{}}\toprule
+Place & \(a\) & \(b\) \\\midrule
+2 & \(1,5\) & All units \\
+73 & All units & All classes \\
+239 & All classes & All units \\
+431 & \(1,-1,431\) & All classes \\
+\bottomrule\end{tabular}
+\end{center}
+At two the distances between the Kummer subspaces of any two
+unit twists are even. At 431 the condition for \(-431\) differs
+by distance one from that for \(431\).
+\end{lemma}
+
+\paragraph{Proof.} Use the local rules for twists
+and \href{https://arxiv.org/pdf/0904.3709\#page=7}{Mazur--Rubin, Lemmas 2.10 and 2.11}.
+At 73 the class \(b\) is locally zero and at 239 the class \(a\)
+is locally zero. In each case the other mark has odd valuation
+in the quadratic component. On the good curve \(E\) the unramified
+line and the unique ramified line are transverse, and \(A\) already
+uses the ramified line there. At 431 the class \(b\) vanishes
+and \(a\) does not. The form \(g_1\) has unit values of both
+characters at 0 and 1. Its only root modulo 431 is 191, of
+multiplicity two. Every lift gives \(g_1/431\equiv90\bmod431\),
+a nonzero square. The leading coefficient is a unit. This gives
+the stated three choices and distinguishes the two ramified lines
+of possible twist parameters. The local Kummer spaces here have
+dimension one since \(E(\mathbb Q_{431})[2]\) does.
+
+At two, \(g_1\) on primitive pairs takes only unit classes \(1,5\)
+by reduction modulo eight. The values of \(g_3\) on even affine
+arguments already give all unit classes. The valuations on
+primitive pairs are \(0,2,4,6,8\) by reduction modulo 512, with no
+zero residue. For the distance assertion note \(D\equiv1\bmod8\).
+Order the split cubic coordinates as in Lemma~\xref{lem:pointplane}.
+The initial local image has dimension three, all valuations even
+and the second odd part \(1\bmod4\). It stays fixed for \(d=5\)
+by good reduction. For \(d=3,7\) the point of abscissa 1 on the
+monic twist by \(d\) has odd valuations in the first and third
+coordinates. The point of abscissa 55 for \(d=3\), or 7 for \(d=7\),
+has even valuations and second odd part \(3\bmod4\). Thus both
+images have distance at least two from the initial one. Both
+contain the nonzero unramified class \(b_2\), so the distances
+are two. Three-Lagrangian parity finishes the proof.
+
+
+\paragraph{Local solubility.}
+For any nonzero rational \(t\), the surface is everywhere locally
+soluble precisely when its representative is odd and all its prime
+factors outside \(S\) are allowed.
+\paragraph{Proof.} The covering criterion is the existence at each place
+of a \(d_v\) meeting the first column for \(d_v\) and the second
+for \(d_vt\). At infinity both classes vanish. The table leaves
+just the condition at two. At a good odd prime dividing \(t\)
+exactly one twist must be ramified. The corresponding unramified
+mark must vanish by transversality. Conversely put the ramification
+on a side where the mark vanishes. Elsewhere away from \(S\) take
+both twists unramified.
+
+\subsection{An exact test for the two surfaces}
+
+Consider the following subgroups of positive squareclasses of
+even valuation at 431.
+
+\begin{itemize}
+\item \(\mathcal U\) consists of odd representatives supported outside
+  \(S\) only on allowed primes. The primes 73 and 239 are permitted.
+\item \(\mathcal R\) consists of representatives prime to \(2\cdot73\cdot239\cdot431\),
+  supported only on common primes, congruent to \(1\bmod4\) and
+  square modulo 431.
+\end{itemize}
+
+Thus \(\mathcal R\subset\mathcal U\). Both contain 937. For
+\(t\in\mathcal R\) both marks lie in \(S(t)\). Write
+\(\epsilon(t)=\beta_{A^t}(a,b)\) for their first binary
+Cassels--Tate pairing. On \(S(1)\) the pairing is zero, since
+both marks come from rational points.
+
+
+Put
+\[
+            B(x)=52603020x^2+499770936x+1001493943 .
+\]
+\begin{lemma}[The residue product]\label{lem:quartic-residue}
+Let \(d\) be any signed squareclass such that \(a,b\in S(d)\).
+Then its support avoids \(2,73,239\) and uses only common primes
+outside \(S\). For \(t\in\mathcal R\) both marks also lie in \(S(dt)\)
+and
+\[
+ (-1)^{\beta_{A^d}(a,b)+\beta_{A^{dt}}(a,b)}
+       =(-1)^{\epsilon(t)}
+       =\left(\frac{t}{239}\right)\prod_{p\mid t}\lambda_p . \tag{KS2}
+\]
+For \(p\ne5\) common, take \emph{any} projective root of \(F\bmod p\)
+and use the quadratic character of the homogenisation of \(B\)
+there for \(\lambda_p\). Put \(\lambda_5=1\).
+Thus \(\epsilon\) is a character in additive notation, and
+\(\epsilon(937)=1\).
+\end{lemma}
+
+\paragraph{Proof.}
+The support and survival assertions follow from transversality
+and the table. Use \cite[Theorem 3.1]{FisherQuartic} with all three
+\(s g_i\) for \(s=d,dt\). All three coverings are locally soluble.
+Take the square root of \(z_1z_2z_3\) before twisting given by
+\[
+ m=\frac{1298840}{133953}\phi^2-\frac{54231137005604}{3616731}\phi
+       -\frac{8381165415972700372}{1205577}.
+\]
+Direct reduction modulo \(\phi^3-3I\phi+J\) gives coefficient
+\(2B/10850193\) at \(\phi^2\) in Fisher's \(H_1 m/z_1\).
+Under twisting, \(\phi,z_i,H_1,m\) scale by \(s,s^2,s^2,s^3\)
+respectively. Hence this coefficient scales by \(s\) and the
+leading coefficient of \(sg_2\) is \(s\). By alternation we
+may pair \(a\) with \(a+b\). Discard the common rational
+factor \(2s/10850193\) by Hilbert reciprocity.
+Consequently the multiplicative pairing is the product over
+places of
+\[
+       (s,B(x_v,z_v))_v,\qquad s g_1(x_v,z_v)\text{ square},
+\]
+using homogeneous forms, with \(B(x_v,z_v)\ne0\).
+
+At 431 and infinity one can take the same local arguments for
+both twists, giving cancellation. At two, when \(s\) is a
+nonsquare unit use \(x=0\), since \(g_1(0)\equiv5\bmod8\) and
+\(B(0)\) is odd. At 73 the same argument works for nonsquare
+units. At 239 for a nonsquare unit take \(x=130\).
+Then \(g_1(130)/239^2\) is a nonsquare unit and \(B(130)\)
+has valuation one. The local sign is therefore \((s/239)\).
+At all these places a square first argument gives sign one.
+
+At \(p\notin S\) not dividing \(s\) one can take \(B\) a unit,
+as in the following count. For \(p\ge11\) use Hasse on
+the smooth double cover, which has more than four residue points.
+At three and seven lift the simple root zero and at five use
+zero for a nonsquare unit \(s\). If \(p\mid s\), take the lift
+of a projective root of \(F\) and perturb if necessary. Then
+\(B\) is a unit for every such choice except possibly at five.
+Indeed in $\operatorname{Res}(B,g_1)=(5\cdot73^2\cdot239^2\cdot2195879972119)^2$
+the only other candidate outside \(S\) is \(2195879972119\),
+where \(G\) factors as two irreducible quadratics. This prime
+is never common.
+
+At five the only projective root of \(F\) is at infinity.
+Here \(g_1(1,5j)/5\) and \(B(1,5j)/5\) are both \(4+j\bmod5\).
+Choose \(j\) so this is a unit with the character of \(s/5\).
+Then \(sg_1(1,5j)\) is square locally and the symbol is one
+since \(-1\) is square at five. This proves the claimed product
+by using matching choices at common prime factors of \(d,dt\),
+then setting \(d=1\). Independence of the root at a prime in
+the product follows by changing only that choice in Fisher's
+formula. Every common prime occurs in some such \(t\), as shown
+below. The value at 937 follows from the unique root \(303\) of \(F\bmod937\), with \(B(303)\equiv767\) a nonsquare and \((937/239)=1\).
+
+
+\subsection{The Brauer obstruction}\label{sec:crossclass}
+The equality of the two pairing changes can be tested on the
+surface itself. The following construction explains the negative
+answers even if we make no assumption on Selmer converses.
+
+\begin{lemma}[The cross term]\label{lem:quartic-brauer}
+There is a class in \(\operatorname{Br}_1(X_t)/\operatorname{Br}_0(X_t)\)
+killed by two. On an everywhere locally soluble surface choose a
+representative \(\mathcal B\) killed by two. If both marks lie in
+both \(S(d),S(dt)\), every adelic point lifted from the simultaneous
+twist by \(d\) satisfies
+\[
+ \sum_v\operatorname{inv}_v\mathcal B
+   =\tfrac12\bigl(\beta_{A^d}(a,b)+\beta_{A^{dt}}(a,b)\bigr)
+     \quad\text{in }\Q/\Z.                                  \tag{KS3}
+\]
+\end{lemma}
+
+\begin{proof}
+Write \(Y\) for the product of the coverings, \(Z\) for its fixed scheme and \(V=E[2]\). Choose geometric origins to write \(Z(\overline{\mathbb Q})=V^2\)
+with affine Galois action \(z\mapsto\sigma z+(a(\sigma),b(\sigma))\). Let \(D_z\)
+be the corresponding exceptional divisor on \(\bar X_t\). We use two
+facts about the geometric Picard group.
+
+\begin{itemize}
+\item It is torsion-free by \href{https://arxiv.org/pdf/1612.05993\#page=6}{Skorobogatov--Zarhin, Proposition 2.3}.
+\item For any affine binary function on \(Z\), half the sum of the
+  \(D_z\) on its support is integral in this Picard group. On the
+  free open its pullback to the product represents the linear part
+  in \(\operatorname{Pic}^0(\bar Y)[2]\) under Weil duality. This is
+  \href{https://www.math.univ-paris13.fr/~harpaz/Kummer\_second\_descent.pdf\#page=16}{Harpaz, Lemma 3.12 and Remark 3.13},
+  on geometric points, before the assumption of rational two-torsion.
+\end{itemize}
+
+Take \(Q(z)=e(z_1,z_2)\), lift its values to zero and one and set
+\(L=\tfrac12\sum_z Q(z)D_z\) in the rational Picard group. Then
+\(\sigma L-L\) is integral. Indeed \(\sigma Q+Q\) is affine with
+linear part
+\[
+           e(z_1,b(\sigma))+e(z_2,a(\sigma)).
+\]
+Whole exceptional divisors restrict to zero on the free open.
+Changing origins also changes \(L\) by an integral class. The
+cocycle \(\sigma L-L\) thus defines a canonical class killed by
+two in \(H^1(\mathbb Q,\operatorname{Pic}\bar X_t)\), hence in
+\(\operatorname{Br}_1(X_t)/\operatorname{Br}_0(X_t)\) by Hochschild--Serre
+and \(H^3(\mathbb Q,\overline{\mathbb Q}^{\,*})=0\).
+
+On a simultaneous twist the same fixed points and the same linear
+parts occur. Pullback on the free open therefore gives the tuple
+of cocycles \(b,a\) in the dual abelian variety under the product
+principal polarisation. Removing the fixed points changes
+neither Picard nor Brauer group of the smooth product by purity.
+The equality modulo constants holds on the blow-up as well by
+restriction to the generic point. For locally soluble coverings
+the adelic sum for this pullback pairs the product torsor with
+the image of \(b,a\), by the
+\href{https://www.math.univ-paris13.fr/~harpaz/Kummer_second_descent.pdf\#page=13}{homogeneous-space definition of the Cassels--Tate pairing}.
+Additivity and symmetry on binary classes give (KS3).
+
+Finally twice a representative is constant. Evaluation at local
+points gives local halves of that constant, zero almost everywhere.
+Their invariant sum is zero or one half. In the latter case change
+one finite-place half by the class of invariant one half.
+Brauer reciprocity now gives a global half to subtract.
+\end{proof}
+
+\paragraph{Matching evaluations.}
+Given an adelic point, choose a finite set \(T\) containing \(S\),
+the support of \(t\) and all places where the evaluation might
+be nonzero. Properness and spreading out give such a set. By
+local constancy move into the free open at these places. Take
+the local squareclasses \(d_v\) of the lifts there.
+Complex conjugation is a transposition on \(V\), so its fixed line
+is also the image of \(1+\mathrm{conj}\). Thus \(H^1(\mathbb R,V)=0\)
+and a real fixed tuple exists. For either sign all the covering
+curves have connected real loci, by the negative discriminant.
+Their product stays connected on blowing up the finite fixed set.
+Indeed the complement of the real centres is connected in dimension
+at least two and is dense in the real blow-up. Both images contain
+the exceptional projective space above our fixed tuple, since the
+involution acts by a scalar on the tangent space. Local constancy
+therefore gives the same evaluation for either sign.
+
+At the finite places of \(T\) match the classes by a signed
+product of the primes with odd prescribed valuation and one
+auxiliary prime. Prescribe this last prime modulo eight and the
+odd primes in \(T\) to match the unit parts. While retaining that
+cyclotomic action, arrange zero unramified evaluations for both
+marks there by
+\href{https://arxiv.org/pdf/0904.3709\#page=9}{Mazur--Rubin, Lemma 3.5}
+and Chebotarev. Elsewhere the unramified conditions suffice.
+Thus \(a\in S(d), b\in S(dt)\) and the twisted product has an
+adelic point giving all the original evaluations.
+
+\begin{theorem}[The four outcomes]\label{th:quartic-outcomes}
+For every positive rational \(t\) of even valuation at 431,
+the two assertions, in order, have the following truth values.
+\[
+ (\Phi(t),\Phi(937t))=
+ \begin{cases}
+ (0,0)& t\notin\mathcal U,\\
+ (1,1)& t\in\mathcal U\setminus\mathcal R,\\
+ (1-\epsilon(t),\epsilon(t))&t\in\mathcal R.
+ \end{cases}                                                       \tag{KS4}
+\]
+Every positive answer gives Zariski density on the corresponding
+smooth surface. In the last row each negative answer is explained
+by an algebraic Brauer class of order two.
+\end{theorem}
+
+\paragraph{Proof.} The first row is local. For the last row, whenever
+\(a\in S(d), b\in S(dt)\), both marks lie on both curves.
+At a prime of \(t\) outside \(S\) both marks are zero locally.
+At the other good odd primes the conditions agree on unramified
+marks, even if both twists are ramified. At 73 and 239 the line
+only depends on ramification. At two both twists are unramified
+and at 431 the ratio is square.
+
+If both marks are rational on their respective curves they
+annihilate the two pairings, forcing \(\epsilon(t)=0\) by (KS2).
+
+For every adelic point match evaluations as above. The same
+local argument puts both marks on both curves, so (KS3) and
+(KS2) give invariant sum \(\epsilon(t)/2\). In particular when
+\(\epsilon(t)=1\) the obstruction has exact order two.
+
+For sufficiency in the second and third rows we need simultaneous
+Selmer membership, \emph{odd dimensions on both sides} and the
+first pairing condition. We give the local choices explicitly.
+Include the primes of \(t\) with the old places. At the new
+support put ramification on a side with zero local mark, as in
+the local solubility test. At two take \(d=1\) locally. At 73 take \(d=1\),
+and at 239 take \(dt=1\). Here and below these equations refer
+to squareclasses.
+
+At 431 use the following choices.
+
+
+\begin{center}
+\begin{tabular}{@{}lccc@{}}\toprule
+Local unit class of \(t\) & \(d\) & \(dt\) & Distance \\\midrule
+Square & \(1\) & \(1\) & 0 \\
+Nonsquare & \(431\) & \(-431\) & 1 \\
+\bottomrule\end{tabular}
+\end{center}
+
+Match these choices by the same auxiliary-prime construction.
+At infinity either sign works.
+By quadratic distance parity (as in Theorem~\xref{th:keepmarks})
+the dimensions have equal parity. Indeed the distance at two
+is even. At odd primes other than 431, use the good base curve
+\(E\). Only a change of ramification at a transposition contributes
+odd distance. At a split prime the two ramified planes are
+transverse to one another as well as to the unramified plane.
+The sign from all these odd distances is
+\[
+             \prod_{p\mid t}\left(\frac{-431}p\right)
+                    =\left(\frac{t}{431}\right)
+\]
+by positivity and reciprocity. The 431 row cancels this sign.
+Changing the real sign of \(d\) while retaining the finite
+prescriptions negates the prescribed residue of the auxiliary
+prime at 431. This flips the transposition parity of that prime,
+hence both dimensions. Choose the odd alternative.
+
+Now apply the test in Theorem~\ref{th:marked-kummer}
+to \(A^d,A^{dt}\), including the auxiliary prime in the old set.
+If \(t=1\) in squareclasses we already have both points on \(A\).
+Otherwise the labels are distinct even modulo the negative
+discriminant. For two independent marks the only possible relation
+in that test is the equality of the two occurrences of \(a\wedge b\).
+It occurs exactly when both marks belong to both Selmer groups.
+In the last row of (KS4) it passes precisely for bit zero.
+
+In the middle row at least one of the following prevents this
+relation.
+
+\begin{itemize}
+\item At a prime of \(t\) outside \(S\) that is allowed but not common,
+  the nonzero local mark fails on the ramified side.
+\item At 73 or 239 dividing \(t\), the nonzero local mark fails on
+  the side unramified relative to \(E\).
+\item If \(t\equiv3\bmod4\), the first mark fails on the second
+  curve at two.
+\item For a nonsquare unit \(t\) at 431, the deliberate choice
+  \(dt=-431\) excludes the first mark on the second curve.
+\end{itemize}
+
+Thus the test passes there without a pairing condition. Its
+sufficiency proof gives a further common twist with both marks
+rational. Finally \(937\in\mathcal R\) changes just the bit in
+the last row by (KS2). This proves (KS4).
+
+Here sufficiency uses the low-corank preprint through the rational
+line criterion. We restrict the global assertion to the stated
+domain. For example, a negative ratio locally square at 431
+with odd representative makes the product of transposition signs
+negative while the 431 conditions agree. Two odd Selmer dimensions
+can no longer be imposed in this way.
+
+\subsection{Counting the exceptional parameters}
+
+\begin{lemma}[The sign above the common primes]\label{lem:quartic-sign}
+The splitting group of the two quartics together is
+\(\Gamma=V^2\rtimes S_3\) with \(V=E[2]\). The allowed primes
+have density \(25/32\) and the common primes density \(15/32\).
+Each common prime occurs in some \(t\in\mathcal R\). On these
+primes, up to finitely many exceptions, the signs
+\[
+                        \lambda_p(p/239)
+\]
+are Frobenian, with mean zero even on fixing the conjugacy class
+in \(\Gamma\) and the value of \((-1/p)\).
+\end{lemma}
+
+\paragraph{Proof.} Over the residual splitting field the two torsor
+cocycles become homomorphisms to \(V\). Restriction is injective
+on their span since \(H^1(S_3,V)=0\) by the normal three-cycle
+subgroup. Their joint image is \(V^2\), for a proper submodule
+would give a nonzero binary relation by simplicity and
+\(\operatorname{End}_{S_3}V=\mathbb F_2\). This proves the group
+claim. For fixed linear part \(\sigma\), each translation is
+independent and uniform. A fixed letter exists if the translation
+belongs to \((\sigma-1)V\). Thus the conditional proportions are
+
+
+\begin{center}
+\begin{tabular}{@{}lcccc@{}}\toprule
+Linear part & Weight & One specified root test & Union & Intersection \\\midrule
+Identity & \(1/6\) & \(1/4\) & \(7/16\) & \(1/16\) \\
+Transposition & \(1/2\) & \(1/2\) & \(3/4\) & \(1/4\) \\
+Three-cycle & \(1/3\) & \(1\) & \(1\) & \(1\) \\
+\bottomrule\end{tabular}
+\end{center}
+
+Chebotarev gives the asserted densities. The abelianisation
+of \(\Gamma\) has order two since the coinvariants of \(V\)
+vanish. It records \((-431/p)=(p/431)\), so adjoining \(i\)
+gives an independent bit. For each common \(p\) we may choose
+a different common prime with the same two bits. Their product
+belongs to \(\mathcal R\). In particular (KS2) proves that the
+quadratic character is the same at all projective roots in
+that formula.
+
+Adjoin \(i,\sqrt{-239}\) and the square roots of \(B(r)\) at
+all four affine roots \(r\) of \(F\) to the joint splitting field.
+Away from finitely many primes the action on the square root over
+a fixed letter gives \(\lambda_p\), and \(\sqrt{-239}\) records
+\((p/239)\). The sign over any fixed letter is independent of
+the choice for \emph{every} element above a common class, by the
+preceding root independence and Chebotarev.
+
+For the balance take Frobenius at 937. This prime is unramified
+in the enlarged field by the discriminants, leading coefficients
+and resultant. Its image in \(\Gamma\) has order three, since
+\(1+\sigma+\sigma^2=0\) on \(V\) for this linear part.
+It fixes \(i,\sqrt{-239}\), and changes the sign over the
+unique fixed letter by the calculation at 937.
+Its cube thus fixes both quartic splitting fields and the two
+added quadratic fields and reverses the sign over one letter.
+By independence at the identity of \(\Gamma\) it reverses all
+four. Multiplication by this cube pairs off the signs as claimed.
+
+\begin{theorem}[Prime and squarefree frequencies]\label{th:quartic-frequencies}
+For primes, the densities of the four rows
+\((0,0),(1,1),(1,0),(0,1)\) of the joint test are respectively
+\(28/128,78/128,11/128,11/128\). In particular \(\Phi(p)\)
+holds with density \(89/128\). For positive squarefree \(t\le X\)
+prime to 431, let \(U(X)\) count everywhere locally soluble
+surfaces and let \(H(X)\) count those among them with no rational
+points. Put
+\[
+ c(f,\mu)=\frac{1}{\Gamma(\mu)}
+       \prod_p(1+f(p)/p)(1-1/p)^\mu .
+\]
+Here \(\Gamma(\mu)\) denotes the gamma function. Use the prime
+indicators \(u\) of allowed primes outside \(S\) together with
+73 and 239, and \(v\) of common primes outside \(S\). Set
+\(\chi(p)=(p/431)\). Then
+\[
+\begin{aligned}
+ U(X)&=c(u,25/32)\frac{X}{(\log X)^{7/32}}
+             +O\left(\frac X{(\log X)^{39/32}}\right),\\
+ H(X)&=\frac{c(v,15/32)}8\frac{X}{(\log X)^{17/32}}
+      +\frac{c(v\chi,7/32)}8\frac{X}{(\log X)^{25/32}}
+             +O\left(\frac X{(\log X)^{49/32}}\right).
+\end{aligned}                                                       \tag{KS5}
+\]
+All three constants are positive. The counts for the two
+single-yes rows differ by \(O_A(X/(\log X)^A)\) for every fixed
+\(A>0\). Thus among locally soluble inputs the failure rate
+decays like a positive constant times \((\log X)^{-5/16}\).
+\end{theorem}
+
+\paragraph{Proof.} A prime in \(\mathcal R\) is common with even linear
+part and \(p\equiv1\bmod4\). Its density is
+\((1/3+1/96)/2=11/64\). The sign lemma halves this, and the
+union density gives the remaining two rows by (KS4).
+
+Extend the prime functions multiplicatively on squarefree
+integers, setting them to zero on higher prime powers.
+Write \(\chi_4\) for the nontrivial character modulo four and
+\(w(p)=v(p)\lambda_p(p/239)\) on common primes, zero elsewhere.
+The indicator of failure among the locally soluble inputs is
+\[
+              \tfrac18(v-w)(1+\chi_4)(1+\chi)
+\]
+on the integers. The prime means of \(v,v\chi\) are \(15/32\)
+and \(1/3+1/96-1/8=7/32\). All the other terms have prime
+mean zero by independence of \(\chi_4\) in the unsigned count
+and the sign lemma in the signed count.
+
+For clarity the analytic inputs are
+\href{https://arxiv.org/pdf/1904.12845\#page=9}{Loughran--Matthiesen, Lemma 2.4(3)}
+for the fixed-field prime sums and
+\href{https://arxiv.org/pdf/2010.12929\#page=3}{de la Bretèche--Tenenbaum, Theorem 1.2 and (1.10)}
+for summation over integers. In the zero-mean case add a constant
+to the prime function and subtract its prime sum. This gives
+the prime error with any fixed logarithmic saving. For the
+second theorem take \(r=1,\ \sigma=3/4\) in (1.11), valid by
+boundedness and squarefree support. The leading coefficient is
+\(c(f,\mu)\), with the product converging in prime order by
+partial summation. Its factors are positive in all three nonzero
+mean cases. At mean zero every expansion coefficient vanishes
+by \(1/\Gamma(-j)=0\), so any fixed logarithmic saving is
+available. This also applies to the signed difference of the
+two single-yes rows. Keeping the two nonzero means in the failure
+indicator gives (KS5).

@@ -66,5 +66,11 @@ python3 src/decode2.py lexdesc 6000
 cmp decoded_gf2_lexdesc.json data/decoded_gf2_lexdesc.json
 ~~~
 
-The other programs and input files are taken directly from the recorded revision.
+The two Kummer surface programs at the end of COMMANDS.md use PARI/GP.
+The quartic file is the GP block of HECKE_KUMMER_VARIETIES.md and the
+local and residue tests are the two consecutive blocks of
+HECKE_KUMMER_NORMS.md in research/arithmetic at the recorded revision.
+The latter must run in one session. PARI's ellrank comparison concerns
+the marked plane. At 1969 the ambient space has extra dimensions.
+The remaining programs and input files are taken directly from that revision.
 The checksums cover every file except SHA256SUMS itself.

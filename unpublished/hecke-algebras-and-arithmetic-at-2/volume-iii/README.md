@@ -18,6 +18,7 @@ Volume I supplies the Hecke calculations. Volume II supplies the local Kummer ca
   - [Finite Selmer parity and the depth of inertia](parity.tex)
 - [4. Congruence depth and Selmer companionship](companionship.tex)
 - [5. Reconstructing congruences from Selmer statistics](inverse-selmer.tex)
+  - [Near-companionship over number fields and simultaneous retention](retention.tex)
 - [6. Joint primary distributions](primary.tex)
 - [7. From Selmer corank to rational and analytic rank](dyadic-converse.tex)
 - [8. Large analytic ranks and joint moments](rank-tails.tex)
@@ -29,6 +30,8 @@ Volume I supplies the Hecke calculations. Volume II supplies the local Kummer ca
 - [P11 · Quadratic twists of a fixed newform](P11.tex)
 
 ## Proof sources
+
+- [Split primes and the simultaneous prescription](../../../research/arithmetic/HECKE_SELMER_SPECTRUM.md)
 
 - [Prime-level depth from the cubic field](../../../research/arithmetic/HECKE_PRIME_DEPTH.md)
 - [Scalar level raising and the Selmer ranks of individual forms](../../../research/arithmetic/HECKE_SCALAR_SELMER.md)
@@ -47,6 +50,8 @@ Chapter 7 uses the finiteness preprint and an auxiliary split ordinary prime. Th
 The squarefree branch in [P5](P5.tex) ends with the depth-ten example at 431 · 30253. The [prime-depth note](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) gives the further coefficient test and the field degrees for additive slopes.
 
 ## Review
+
+[Near-companionship](retention.tex) uses Mazur–Rubin 7.12 for sufficiency and Yu 2 for necessity at two. The separation with equal modules at two uses the invertible difference at a split prime. Review the conjugates of inertia fixing both actions at four and the single ray class correction. In retention check that all old classes in the span vanish at new primes and that a prescribed odd number of new coordinates is paired with an odd number of multipliers. Command 135 checks the finite matrix identities and 1,365 ordered label tests through five bits.
 
 The [local comparison](connected-lines.tex) states the hypotheses of the connected-line calculation from II before using it. In [companionship](companionship.tex) the dual ordinary quotient has Tate twist \((1)\). In the [grid argument](primary.tex) I and II denote Smith's papers. Check the use of Notation 8.4(5) and (7) for the two different counting conditions.
 

@@ -1,0 +1,112 @@
+\subsection{Which graphs occur on the marked group?}\label{sec:marked-graph}
+
+There are two graphs on the same vertices. The first determines
+which classes survive in Selmer. Choose \(s\) transposition primes
+with \emph{no} edges, by the construction of
+\hyperref[sec:arithmetic-graphs]{Section 1}. On twisting
+\(E=[1,-1,1,-9,-8]\) by their signed product \(\Delta\equiv1\bmod4\),
+the singleton classes \(a_i\) form a basis of the entire
+binary Selmer group by the \hyperref[cor:graphsha]{kernel calculation}.
+The second graph records which pairs of these classes pair to
+\(1/2\) under Cassels--Tate. This is the graph we prescribe.
+
+Twist further by a positive squarefree \(m\) supported on
+three-cycle primes, prime to \(2\cdot431\Delta\), and square
+locally at the excluded primes. Use relative proportions in
+conductor order with the vertices fixed. The same laws through
+height \(h\) hold with any fixed number \(b\ge h\) of added
+primes, including individually admissible primes, by
+\hyperref[sup:fixedcount]{P14}.
+
+\begin{lemma}[Extending the marks]\label{lem:marked-isometry}
+On a finite abelian two-group \(H\) with perfect alternating
+pairing \(\lambda\), put \(R_j=2^{j-1}H[2^j]\) and
+\[
+ C_j(x,y)=2^{j-1}\lambda(\widetilde x,\widetilde y),\qquad
+ 2^{j-1}\widetilde x=x,\quad 2^{j-1}\widetilde y=y.
+\]
+Every isomorphism of two such spaces \(H[2]\) preserving the
+flags and forms extends to an isometry of the paired groups.
+\end{lemma}
+
+\begin{proof}
+The form equals \(\lambda(x,\widetilde y)\), independent of
+division since \(x\) is a \(2^{j-1}\)-multiple. Its radical is
+\(R_{j+1}\) since \(H[2^j]^\perp=2^j H\).
+For \(H\ne0\) take the least \(j\) with \(C_j\ne0\). Then
+\(R_j=H[2]\). Lift a pair of value \(1/2\) and rescale one lift
+by an odd unit to make the value \(1/2^j\), preserving its mark.
+The two lifts split off a perfect plane of type \((2^j,2^j)\).
+Its orthogonal complement has two-torsion exactly the
+\(C_j\)-orthogonal complement of the marked pair, because the
+splitting respects every flag and form. Match the normalised
+planes on both sides and induct on the complements.
+\end{proof}
+
+Fix \(h\ge1\) with \(2^hH=0\). Write
+\(s_j=\dim R_j,\ s=s_1,\ k=s_2\), so \(s_{h+1}=0\).
+For a prescribed ordered basis of \(H[2]\), the probability
+of rank zero with exactly this marked isometry type is
+\(2^{-\sum_{j=1}^h\binom{s_j}2}\). Indeed each successive
+matrix is fixed, its radical gives the next space, and
+\hyperref[th:jointpair]{Theorem G} and
+\hyperref[th:secondpair]{Theorem H} give the successive uniform
+probabilities. The terminal zero gives rank zero and the exact
+group by the \hyperref[cor:graphfour]{flag calculation}.
+The lemma shows why no factor counting choices of lifts occurs.
+
+\begin{theorem}[Completing a prescribed graph]\label{th:marked-completion}
+Let \(G\) be a labelled simple graph on \(n\) vertices with
+binary adjacency matrix of nullity \(d\). There are rank-zero
+twists as above with two-primary group \(H\) and graph \(G\)
+on the first \(n\) independent marks exactly when
+\[
+                 s-k\ge n-d,\qquad s+k\ge n+d.
+\]
+For \(s\ge n\) the relative frequency is
+\[
+       2^{-\binom n2}(K^{s-n})_{d,k}
+                  \prod_{j=2}^h(K^{s_j})_{0,s_{j+1}},
+ \qquad K_{a,a+1}=2^{-a},\quad K_{a,a-1}=1-2^{-a},
+\]
+with other entries zero and the downward step omitted at zero.
+\end{theorem}
+
+\begin{proof}
+The first \(n\) rows and columns cost \(\binom n2\) bits.
+A uniform border of an alternating matrix of nullity \(a\)
+annihilates its radical with probability \(2^{-a}\).
+Then the column is in the image and clears by a basis change,
+increasing nullity by one. Otherwise it pairs with a radical
+vector, decreasing nullity by one. Thus \(|k-d|\le s-n\) is
+necessary and sufficient. Indeed \(d\equiv n\bmod2\) and each
+\(s_j\) is even, so one may take all needed up steps first.
+At every later stage start again with the empty matrix, on
+the actual radical left by the preceding form. The resulting
+counts give the formula. The successive even drops determine
+the unmarked type by splitting off perfect planes.
+\end{proof}
+
+\begin{corollary}[Least order]\label{cor:marked-minimum}
+The least possible order is \(2^{n+d}\). Its types are exactly
+\[
+       (\Z/2)^{n-d+2t}\oplus(\Z/4)^{d-t},
+       \qquad 0\le t\le d,\qquad t\equiv n\bmod2 .
+\]
+\end{corollary}
+
+\begin{proof}
+The marks span a subgroup of order \(2^n\) meeting its
+annihilator in order \(2^d\), giving the bound by perfection.
+Equality in \(\log_2|H|=\sum_j s_j\ge s+k\ge n+d\) forces
+\(s=n+t,\ k=d-t,\ s_3=0\). The completion criterion realises
+all these possibilities. When \(n\) is even take \(t=0\).
+For odd \(n\) one more mark suffices. Attach it to a single
+vertex on which a radical vector is nonzero. This reduces the
+nullity by one and attains the same bound.
+\end{proof}
+
+For instance an edgeless target on two vertices has least order
+sixteen. The two marks can span the two-torsion of \((\Z/4)^2\)
+or sit in a four-dimensional symplectic binary group. What
+changes is whether the marked classes themselves are doubles.

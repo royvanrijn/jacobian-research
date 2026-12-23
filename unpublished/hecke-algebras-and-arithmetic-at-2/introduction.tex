@@ -368,6 +368,15 @@ the number of successful \(d\)-spaces tends to a Poisson variable
 of mean \(\mu\). With limiting probability \(e^{-\mu}\) there
 is no such space, and the maximum drops by one.
 
+\paragraph{Beyond the third bit.}
+At any fixed height \(j\ge3\), the largest surviving dimension
+is asymptotic in probability to \((j!n)^{1/(j-1)}\).
+The same leading term holds if we ask for \emph{every} admissible
+lifting history to occur in a single sample, each on its own
+subspace (Theorems~\xref{th:history-threshold} and~\xref{th:history-all}).
+The law of the history itself retains integer carries
+(Theorem~\xref{th:history-law}).
+
 \paragraph{One more twist.}
 In the fixed six-dimensional family of Section~\xref{sec:twentyninth},
 assume (T) and its sampling hypotheses. Suppose \(28\) specified
@@ -382,6 +391,44 @@ As \(a\) varies over eligible primes outside the list, the bits
 \(B_2(aq_i)+B_2(a)\) spell each word with relative density \(2^{-s}\)
 by Theorem~\xref{th:fixed-mark-force}. Searching over \(a\) can thus
 produce a perfect run even without persistent bias.
+
+\leaf{III--V}{From dimensions to marked classes}
+Two curves over a number field have two-Selmer dimensions a
+bounded distance apart on every common quadratic twist. What
+does this tell us? If one curve has full \(S_3\) image at two,
+it determines the other's four-torsion as a Galois module
+(Theorem~\xref{th:splitnear}). The proof of the difficult
+direction chooses primes where the two-torsion splits and
+uses the two possible ramified local conditions there.
+
+\paragraph{Prescribing a graph.}
+Take an edgeless graph in the construction at \(431\).
+Its vertices give independent Selmer classes. Join two vertices
+now if their Cassels--Tate pairing is \(1/2\). Given any graph
+on these marks, how small can the ambient two-primary group be?
+Theorem~\xref{th:marked-completion} gives the exact test for each
+group, and Corollary~\xref{cor:marked-minimum} gives the minimum.
+
+\paragraph{Prescribing points.}
+Theorem~\xref{th:keepmarks} keeps selected classes on common
+twists. Their span can force further classes to survive. Can
+we still make precisely the chosen lines come from rational
+points? Theorem~\xref{th:marked-kummer} reduces the question
+to parity and a linear relation on exterior products. For
+sufficiency it uses the low-corank Selmer converse preprint.
+
+Two classes on the plane at \(-17447\) give two binary quartics
+\(F,G\) in Section~\xref{sec:twoquartics}. Ask for a rational point on
+\[
+                        z^2=17447\,t F(x)G(y).
+\]
+For \(t=1\) the answer is yes. At \(937\) an algebraic Brauer
+class obstructs a point despite solubility everywhere locally.
+The obstruction is independent of the converse. With the converse,
+Theorem~\xref{th:quartic-frequencies} gives failure for \(11/100\)
+of locally soluble prime inputs in the limit. Among positive
+squarefree inputs prime to \(431\) the corresponding proportion
+decays like a constant times \((\log X)^{-5/16}\).
 
 \leaf{IV and V}{Counting vertices and changing the field}
 A different statistic counts individual vertices rather than
@@ -479,7 +526,7 @@ The dependencies are one-way. The three papers of Volume I can
 be read in order. Volume II uses I.1 and I.2. Volume III uses
 the Hecke calculations and the local geometric comparison.
 Volume IV starts from the arithmetic graphs of III. Volume V
-uses particular inputs from I, III and IV. A common example
+draws directly on III and IV. A common example
 need not carry the logical weight of a proof.
 
 \paragraph{For the reconstruction method.}
@@ -488,30 +535,31 @@ in Section 2 for the lower bound and Section 3 for the local
 equations. Follow the old and new quotients in I.2. For the first
 failure of determination by a splitting field, turn to
 Theorem~\xref{th:orbit17}. For the limits of valuation tests read
-I.3, Appendices D--G, keeping the marked representation hypothesis
+I.3, Appendices D--H, keeping the marked representation hypothesis
 in view.
 
 \paragraph{For the two curves.}
 Read Section~\xref{intro:line}, II, Chapter 1 and P4, then
 Theorem~\xref{th:selmerline}. This short route ends with
 Selmer dimensions one and zero. To follow the second curve
-further, turn to V, Chapter 11. Its proof uses the trace
-calculation of V, Chapter 6 and the inverse matrices in
+further, turn to V, Chapter 12. Its proof uses the trace
+calculation of V, Chapter 7 and the inverse matrices in
 Theorem~\xref{th:pathinverse}.
 
 \paragraph{For the statistical results.}
 Begin with III's graph construction, then IV, Chapters 1--6
 and P14. For the sharp linear threshold add Chapters 7, 10--13.
-Chapter 14 counts exact groups. The individual prime problem in
-Chapters 8 and 9 has a short character sum hypothesis. The
-threshold and the exact eight count do not require it.
+Chapters 14--15 count exact groups and treat all fixed heights.
+For individual prime spins, compare the unconditional range in
+Theorem~\xref{th:spin-range} with the larger conductors in
+Theorem~\xref{th:spin-required}. Half-density remains conditional.
 
 \paragraph{For the limits of reconstruction.}
 Start with the opening example of V. Read IV, Chapters 4--6 for
 the common plane and the relaxed matrix. Return to V, Chapters
-4--8 for the integral action, the trace bound and the auxiliary
+5--9 for the integral action, the trace bound and the auxiliary
 test. For the two towers read IV, Chapters 2--3 on successive
-prime choices, then V, Chapters 10--11.
+prime choices, then V, Chapters 11--12.
 
 \medskip\noindent
 The computational index after the epilogue lists the finite inputs
