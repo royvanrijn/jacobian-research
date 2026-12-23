@@ -1176243,7 +1176243,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/main.tex",
-          "sha256": "541d11056e1f135b51bdffa69a1bea3541ea05c689dc61e7e84efdb6eae42b9a",
+          "sha256": "687c9c08e3300017c8aeb029659f798e392c40d4b78a22003c141b368333c939",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-BRANCHES"
@@ -1178309,7 +1178309,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "9358c87fa17c0fc6d410e68a8c708af6586a593b2f7a38194bb90d59c5cc2e7a",
+          "sha256": "741c45d3487204da92af9bd6a815505cd286bb0f6d6893e907735f1615f7efdb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
