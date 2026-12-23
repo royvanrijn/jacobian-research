@@ -149701,6 +149701,162 @@
               "locator": "Theorem (Simultaneous realization)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+          "artifact_hash": "sha256:201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py"
+          ],
+          "id": "ARITH-HECKE-WITT-PROJECTOR",
+          "title": "Keeping only the p-typical coefficients of a marked determinant system",
+          "scope": "For regular determinants of rank d the coefficients of the p-typical projection in degrees p^r at most d, tested on all marked expressions, recover all determinants integrally at every precision via the prime-to-p powers. A single projected determinant need not suffice.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Application of the classical idempotent decomposition. The checker uses reciprocal Artin–Hasse factors and binomial roots at two, three and five. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Proposition (Keeping just one idempotent on a marked system)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+          "artifact_hash": "sha256:201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py"
+          ],
+          "id": "ARITH-HECKE-WITT-PRECISION",
+          "title": "Precision of regular Witt determinants",
+          "scope": "For a finite free generically étale commutative order over an unramified p-adic DVR the invisible ideal for all marked polynomial expressions is given by the deep p-power trace tests. On pT it agrees with the trace kernel. The optimal uniform relation precision modulo p^m for m at least two is m plus the largest trace elementary divisor exponent.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The proof is algebraic. A finite control checks the exceptional benefit on a ramified quadratic special fibre. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Theorem (Precision of regular determinants)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-WITT-SIGNS",
+          "title": "Precision after elementary abelian scalar twists",
+          "scope": "Over a group ring with t independent order-p generators only the augmentation component benefits from Witt tests. The exact precision for every m at least one is m plus t plus the base trace exponent.",
+          "proof_type": "written",
+          "verification_note": "Universal powering argument, with no restriction on the base different beyond generic étaleness. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Theorem (Precision after adding elementary abelian twists)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+          "artifact_hash": "sha256:201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py"
+          ],
+          "id": "ARITH-HECKE-WITT-SQUARE-67",
+          "title": "Reading a cubic coefficient modulo sixteen above 67",
+          "scope": "In the scalar twists of the full 67 block the precision for binary multiplication is t+2. With the primes 7 and 23 regular determinant tests first recover the mixed term and its cubic correction at precision four. The precision loss is unbounded at fixed residual representation.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Uses the existing integral Hecke transport and its old signs. No extension of the Galois point-quotient comparison. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Corollary (A cubic coefficient above 67)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-WITT-SPECTRA",
+          "title": "Exact spectral congruence for twist projections",
+          "scope": "For equal-size sets of distinct 431 twists from common admissible prime squareclasses, agreement of all regular determinants on marked good expressions is equivalent at every binary precision to divisibility of all character sums of the signed difference.",
+          "proof_type": "written",
+          "verification_note": "The proof uses the common integral group ring and equal total degree. Projection can use different conductors. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Theorem (Exact spectral congruence for twist projections)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+          "artifact_hash": "sha256:201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_WITT.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py"
+          ],
+          "id": "ARITH-HECKE-WITT-PACKETS",
+          "title": "The smallest indistinguishable twist packets",
+          "scope": "At binary precision h the minimum number of lines per 431 good projection giving identical marked regular determinant data and different abstract special fibres is 2^(h-1)+3. For marked integral and marked binary distinctions the minima are 2^(h-1) and 2^(h-1)+1. Embedding dimension separation is unbounded at fixed precision.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Small-support Fourier argument with separate six-point classification. Finite controls test the constructions through precision seven. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+              "locator": "Theorem (Smallest indistinguishable twist packets)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467655,6 +467811,29 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-WITT",
+        "title": "Regular determinant controls at 67 and 431",
+        "scope": "Thirty-six p-typical inversions, three trace reconstructions, eight sign evaluations, the ramified quadratic group ring through precision three, small binary configurations, explicit twist packets through precision seven and five isolating primes at 431.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+            "sha256": "201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+            "locator": "Entire Python checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_inverse.py",
+            "sha256": "01fb95a11ac2a2941543d6fad1098ab29b604f61aeb07a908a7e807a81b77613",
+            "locator": "Q and witnesses"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -729115,6 +729294,98 @@
           "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
           "locator": "Theorem (Simultaneous realization)."
         }
+      },
+      {
+        "id": "RULE-HECKE-WITT-PROJECTOR",
+        "premises": [
+          "SRC-HECKE-WITT"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-PROJECTOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Proposition (Keeping just one idempotent on a marked system)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WITT-PRECISION",
+        "premises": [
+          "SRC-HECKE-WITT"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-PRECISION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Theorem (Precision of regular determinants)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WITT-SIGNS",
+        "premises": [
+          "ARITH-HECKE-WITT-PRECISION"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-SIGNS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Theorem (Precision after adding elementary abelian twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WITT-SQUARE-67",
+        "premises": [
+          "ARITH-HECKE-WITT-SIGNS",
+          "ARITH-HECKE-ONE-PRIME-TRANSPORT",
+          "ARITH-HECKE-TWIST-SQUARE-67",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "SRC-HECKE-WITT"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-SQUARE-67",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Corollary (A cubic coefficient above 67)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WITT-SPECTRA",
+        "premises": [
+          "ARITH-HECKE-WITT-PRECISION",
+          "ARITH-HECKE-WITT-SIGNS",
+          "ARITH-HECKE-INVERSE-TWIST-ORDERS"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-SPECTRA",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Theorem (Exact spectral congruence for twist projections)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-WITT-PACKETS",
+        "premises": [
+          "ARITH-HECKE-WITT-SPECTRA",
+          "ARITH-HECKE-INVERSE-TWIST-ORDERS",
+          "SRC-HECKE-WITT"
+        ],
+        "conclusion": "ARITH-HECKE-WITT-PACKETS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "locator": "Theorem (Smallest indistinguishable twist packets)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -846571,6 +846842,137 @@
           ],
           "verification": "source_read",
           "verification_basis": "The introduction assumes degree below field size and defines universality by affine maps. The random weighted integral model here uses linear injections and its proof does not invoke that theorem."
+        },
+        {
+          "id": "REF-ARITH-HECKE-LE-BLANC-ENE",
+          "title": "The eñe product and the Riemann hypothesis",
+          "title_status": "source_title",
+          "citation": "Antoine-Auguste Le Blanc, Hexagon 2612.02867v1, §§1.1 and 2.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.02867v1",
+            "https://hexagonmath.org/pdf/2612.02867v1#page=2",
+            "https://hexagonmath.org/pdf/2612.02867v1#page=6"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "locator": "Proposition (Keeping just one idempotent on a marked system).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PROJECTOR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the elementary factor and ghost conventions and the discussion of the missing carry. No analytic result enters the argument."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PEREZ-MARCO-ENE",
+          "title": "The eñe product over a commutative ring",
+          "title_status": "source_title",
+          "citation": "Ricardo Pérez-Marco, Theorem 7.1.",
+          "identifiers": {},
+          "urls": [
+            "https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/eneproduct4.pdf",
+            "https://webusers.imj-prg.fr/~ricardo.perez-marco/publications/articles/eneproduct4.pdf#page=14"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "locator": "Proposition (Keeping just one idempotent on a marked system).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PROJECTOR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Theorem 7.1 and the elementary factor rule for the eñe product give the tensor interpretation. The note directly diagonalises the regular action."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CHENEVIER-KERNEL",
+          "title": "The p-adic analytic space of pseudocharacters of a profinite group and pseudorepresentations over arbitrary rings",
+          "title_status": "source_title",
+          "citation": "Gaëtan Chenevier, Lemma 1.19.",
+          "identifiers": {
+            "arxiv": "0809.0415"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0809.0415",
+            "https://arxiv.org/pdf/0809.0415#page=17"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "locator": "Theorem (Precision of regular determinants).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PRECISION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Lemma 1.19 describes the kernel of a multiplicative law via its determinant tests, allowing scalar extension. The note proves the reduction to integral tests here."
+        },
+        {
+          "id": "REF-ARITH-HECKE-AGM-DEEP",
+          "title": "Deep congruences + the Brauer-Nesbitt theorem",
+          "title_status": "source_title",
+          "citation": "Samuele Anni, Alexandru Ghitza and Anna Medvedovsky, Theorem 8.",
+          "identifiers": {
+            "arxiv": "2207.07108"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2207.07108",
+            "https://arxiv.org/pdf/2207.07108#page=8"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "locator": "Theorem (Precision of regular determinants).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PRECISION",
+                "ARITH-HECKE-WITT-SPECTRA"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Theorem 8 gives the extra valuation needed for the higher power sums. The note includes an independent log and exp proof over the unramified DVR."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HESSELHOLT-WITT",
+          "title": "Lecture notes on Witt vectors",
+          "title_status": "source_title",
+          "citation": "Lars Hesselholt, Proposition 10.",
+          "identifiers": {},
+          "urls": [
+            "https://math.uchicago.edu/~drinfeld/Seminar-2019/Witt_vectors/Hesselholt%20on%20Witt%20vectors.pdf",
+            "https://math.uchicago.edu/~drinfeld/Seminar-2019/Witt_vectors/Hesselholt%20on%20Witt%20vectors.pdf#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_WITT.md",
+              "locator": "Proposition (Keeping just one idempotent on a marked system).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PROJECTOR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Proposition 10 gives the idempotent decomposition of big Witt vectors over a Z_(p)-algebra. Here the Frobenius components are supplied by powers in the marked test algebra."
         }
       ],
       "internal_citations": [
@@ -1176825,6 +1177227,103 @@
               "title": "Theorem (Simultaneous realization).",
               "nodes": [
                 "ARITH-HECKE-LIFTING-REALIZATION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_hecke_witt.py",
+          "sha256": "201e89d74e2071312f7ace61f1cdb95c47a61b90e7047a159ec3db8e07b7ff6a",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-WITT",
+            "SRC-HECKE-INVERSE-TRACES"
+          ],
+          "gaps": [],
+          "explanation": "Thirty-six p-typical inversions, three trace reconstructions, eight sign evaluations, the ramified quadratic group ring through precision three, small binary configurations, explicit twist packets through precision seven and five isolating primes at 431.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_WITT.md",
+          "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-WITT-PROJECTOR",
+            "ARITH-HECKE-WITT-PRECISION",
+            "ARITH-HECKE-WITT-SIGNS",
+            "ARITH-HECKE-WITT-SQUARE-67",
+            "ARITH-HECKE-WITT-SPECTRA",
+            "ARITH-HECKE-WITT-PACKETS"
+          ],
+          "dependencies": [
+            "SRC-HECKE-WITT",
+            "ARITH-HECKE-ONE-PRIME-TRANSPORT",
+            "ARITH-HECKE-TWIST-SQUARE-67",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-INVERSE-TWIST-ORDERS"
+          ],
+          "gaps": [],
+          "explanation": "The precision needed for regular determinants to recover integral Hecke multiplication, exact kernels after scalar twists and sharp failures of reconstruction on good-order projections.",
+          "statements": [
+            {
+              "locator": "Proposition (Keeping just one idempotent on a marked system).",
+              "kind": "proposition",
+              "line": 72,
+              "title": "Proposition (Keeping just one idempotent on a marked system).",
+              "nodes": [
+                "ARITH-HECKE-WITT-PROJECTOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Precision of regular determinants).",
+              "kind": "theorem",
+              "line": 120,
+              "title": "Theorem (Precision of regular determinants).",
+              "nodes": [
+                "ARITH-HECKE-WITT-PRECISION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Precision after adding elementary abelian twists).",
+              "kind": "theorem",
+              "line": 231,
+              "title": "Theorem (Precision after adding elementary abelian twists).",
+              "nodes": [
+                "ARITH-HECKE-WITT-SIGNS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A cubic coefficient above 67).",
+              "kind": "corollary",
+              "line": 277,
+              "title": "Corollary (A cubic coefficient above 67).",
+              "nodes": [
+                "ARITH-HECKE-WITT-SQUARE-67"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact spectral congruence for twist projections).",
+              "kind": "theorem",
+              "line": 352,
+              "title": "Theorem (Exact spectral congruence for twist projections).",
+              "nodes": [
+                "ARITH-HECKE-WITT-SPECTRA"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Smallest indistinguishable twist packets).",
+              "kind": "theorem",
+              "line": 390,
+              "title": "Theorem (Smallest indistinguishable twist packets).",
+              "nodes": [
+                "ARITH-HECKE-WITT-PACKETS"
               ],
               "mapping_kind": "exact-statement"
             }

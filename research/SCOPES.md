@@ -103451,6 +103451,90 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The model proof conditions on the entire quadratic and uses independent coefficient families for pairs of reserve blocks. Only the observable history transfers to arithmetic. The checker tests the two-graph digit ranks through dimension three. No independent review or formal verification.
 
+### ARITH-HECKE-WITT-PROJECTOR
+
+[Keeping only the p-typical coefficients of a marked determinant system](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** For regular determinants of rank d the coefficients of the p-typical projection in degrees p^r at most d, tested on all marked expressions, recover all determinants integrally at every precision via the prime-to-p powers. A single projected determinant need not suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Application of the classical idempotent decomposition. The checker uses reciprocal Artin–Hasse factors and binomial roots at two, three and five. No independent review or formal verification.
+
+### ARITH-HECKE-WITT-PRECISION
+
+[Precision of regular Witt determinants](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** For a finite free generically étale commutative order over an unramified p-adic DVR the invisible ideal for all marked polynomial expressions is given by the deep p-power trace tests. On pT it agrees with the trace kernel. The optimal uniform relation precision modulo p^m for m at least two is m plus the largest trace elementary divisor exponent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof is algebraic. A finite control checks the exceptional benefit on a ramified quadratic special fibre. No independent review or formal verification.
+
+### ARITH-HECKE-WITT-SIGNS
+
+[Precision after elementary abelian scalar twists](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** Over a group ring with t independent order-p generators only the augmentation component benefits from Witt tests. The exact precision for every m at least one is m plus t plus the base trace exponent.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Universal powering argument, with no restriction on the base different beyond generic étaleness. No independent review or formal verification.
+
+### ARITH-HECKE-WITT-SQUARE-67
+
+[Reading a cubic coefficient modulo sixteen above 67](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** In the scalar twists of the full 67 block the precision for binary multiplication is t+2. With the primes 7 and 23 regular determinant tests first recover the mixed term and its cubic correction at precision four. The precision loss is unbounded at fixed residual representation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the existing integral Hecke transport and its old signs. No extension of the Galois point-quotient comparison. No independent review or formal verification.
+
+### ARITH-HECKE-WITT-SPECTRA
+
+[Exact spectral congruence for twist projections](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** For equal-size sets of distinct 431 twists from common admissible prime squareclasses, agreement of all regular determinants on marked good expressions is equivalent at every binary precision to divisibility of all character sums of the signed difference.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof uses the common integral group ring and equal total degree. Projection can use different conductors. No independent review or formal verification.
+
+### ARITH-HECKE-WITT-PACKETS
+
+[The smallest indistinguishable twist packets](arithmetic/HECKE_WITT.md)
+
+**Exact scope:** At binary precision h the minimum number of lines per 431 good projection giving identical marked regular determinant data and different abstract special fibres is 2^(h-1)+3. For marked integral and marked binary distinctions the minima are 2^(h-1) and 2^(h-1)+1. Embedding dimension separation is unbounded at fixed precision.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Small-support Fourier argument with separate six-point classification. Finite controls test the constructions through precision seven. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

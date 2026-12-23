@@ -2937,6 +2937,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent normal fluctuations at successive lifting heights | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
 | The exact linear Selmer threshold at every fixed height | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
 | Every admissible lifting history in one typical 431 cube | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| Keeping only the p-typical coefficients of a marked determinant system | Internal result | proved | [Source](HECKE_WITT.md) |
+| Precision of regular Witt determinants | Internal result | proved | [Source](HECKE_WITT.md) |
+| Precision after elementary abelian scalar twists | Internal result | proved | [Source](HECKE_WITT.md) |
+| Reading a cubic coefficient modulo sixteen above 67 | Internal result | proved | [Source](HECKE_WITT.md) |
+| Exact spectral congruence for twist projections | Internal result | proved | [Source](HECKE_WITT.md) |
+| The smallest indistinguishable twist packets | Internal result | proved | [Source](HECKE_WITT.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
