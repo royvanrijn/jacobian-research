@@ -681,12 +681,12 @@ sign agreement on every interval would not prove exceptionality.
 ### Arithmetic and replay
 
 To prove the finite statement put \(C_m=C(17447m)\) as in the
-[two-mark calculation](HECKE_TWO_MARKS.md#a-numerical-pair-with-a-conditional-prediction).
+[coefficient calculation](HECKE_PRIME_SPIN.md#an-independent-coefficient-test).
 The same comparison with 19417 works for each of the 30 singletons
 and 185 products. In fact the negative discriminant is fundamental,
 one modulo eight and inert at 431. Each extra twist prime is a
 three-cycle with Tamagawa factor one. The two-Selmer plane survives
-the first pairing throughout. As in that calculation nonvanishing
+the first pairing throughout. The period scales as the inverse square root of the absolute discriminant and the embedding packets at 431 are unchanged. Thus (10) applies to these products. As in that calculation nonvanishing
 gives rank zero and finite Sha, and (BSD0) gives primary order
 \(2^{2(v_2(C_m)-1)}\). If the coefficient vanishes, a second bit
 one would force corank zero, contradicting (BSD0). Therefore

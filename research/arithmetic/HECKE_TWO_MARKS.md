@@ -587,50 +587,112 @@ gives the averaged assertion. Combining with the discrete
 calculation is legitimate since the imbalances are measurable
 from the history and mark positions. \(\square\)
 
-## A numerical pair with a conditional prediction
+## Computing the mixed bit over a quadratic field
 
-Use \(a=19417,\ b=2393\). The [ternary coefficient](HECKE_PRIME_SPIN.md#an-independent-coefficient-test)
-\(C_m=C(17447m)\) gives the following exact calculation.
+The comparison in the proof of [the quadratic law](HECKE_PRIME_PAIRING.md) also gives
+a test on a single field. It needs two classes with independent
+traces. There is no need to find rational four-coverings.
 
-| \(m\) | \(17447m\) | \(C_m\) | \(B_2(m)\) under (BSD0) |
-|---:|---:|---:|---:|
-| 19417 | 338768399 | 120 | 1 |
-| 2393 | 41750671 | 0 | 0 |
-| 46464881 | 810672778807 | 168 | 1 |
+**Lemma (A trace basis for a difference of second pairings).**
+Let \(K=\mathbb Q(\sqrt u)\), with involution \(\sigma\), and
+let \(B/\mathbb Q\) be an elliptic curve with \(B(K)[2]=0\).
+Suppose \(B,B^{(u)}\) have the same binary Selmer plane \(S\)
+under the identification of their two-torsion, and
+\(\operatorname{Sel}_2(B/K)^\sigma=\operatorname{res}S\).
+Suppose the first form for \(B\) vanishes. If \(X,Y\) in
+\(\operatorname{Sel}_2(B/K)\) trace to a basis of \(S\), the first
+form for \(B^{(u)}\) also vanishes and
+\[
+  B_{1,K}(X,Y)=B_{2,\mathbb Q}(B)+B_{2,\mathbb Q}(B^{(u)}).
+\]
+On the right the two entries are bits.
 
-**Corollary (Conditional four-way frequency at 19417 and 2393).**
-Assume [the rank-zero input (BSD0)](HECKE_PRIME_SPIN.md#reading-every-stage-under-the-rank-zero-bsd-input)
-for these three twists whenever the two-primary Selmer corank
-is zero. Then \(c=0\). For these fixed marks the limiting
-four-exact-eight proportion is \(1/128\).
+**Proof.**
+On two-torsion the two traces agree. For either twist the first
+pairing on the traced basis is \(B_{1,K}(X,(1+\sigma)Y)\)
+by adjunction [Morgan–Smith, Corollary 4.9](https://arxiv.org/pdf/2206.13403#page=14). Restriction and norm
+of points preserve the Kummer conditions. Thus both first forms vanish.
 
-**Proof.** The central ratio (10) in the coefficient calculation
-holds also for the product \(ab\). The negative discriminant
-\(-17447ab\) is still fundamental, one modulo eight and inert
-at 431. The embedding packets, maximal order and unit factor in
-that proof are unchanged, and the period still scales by
-\(1/\sqrt{17447ab}\). Each of the two new primes acts by a
-three-cycle and contributes Tamagawa number one, so the total
-Tamagawa number remains four. The checker uses the same primitive
-Brandt line, and all three arguments are below the enumerator's
-bound \(10^{12}\).
+Lift the trace of \(X\) to four-Selmer on each rational curve.
+Add their restrictions over \(K\), identifying the two curves there.
+The doubles agree, so the sum is killed by two. It comes from a
+unique binary Selmer class \(Z\) by the Kummer sequence and
+\(B(K)[2]=0\). Under ordinary trace the first summand gives
+its double and the second gives zero by anti-invariance.
+Thus \(\operatorname{Tr}Z=\operatorname{Tr}X\), first in
+four-Selmer and hence in binary Selmer. Now \(Z-X\) is invariant,
+so it pairs to zero by the invariant hypothesis and
+adjunction. Pair the sum with \(Y\) and apply adjunction to each
+summand with its own sign. This gives exactly the two second
+pairings by their definition. \(\square\)
 
-At \(a\) the [geometric obstruction](HECKE_PRIME_PAIRING.md#the-local-obstruction-at-19417)
-gives the exact group \((\mathbb Z/4)^2\) directly. At \(ab\)
-the nonzero coefficient gives rank zero and finite Sha by the
-same nonvanishing implication as in (10). The relative normalized
-central value is \((168/120)^2=49/25\), a dyadic unit. Thus
-(BSD0) gives the same primary order 16 at \(ab\), forcing the
-same group on the first-zero plane. At \(b\) a nonzero second
-bit would force corank zero, contradicting (BSD0) since \(C_b=0\).
-So \(B_2(ab)+B_2(a)+B_2(b)=1+1+0=0\). Apply the fixed-mark
-law. \(\square\)
+**Corollary (Four-way frequency at 19417 and 2393).**
+For \(a=19417,\ b=2393\) the mixed bit \(M_{ab}\) is zero.
+For \(3\le k\le C\log\log X\) in the fixed-mark sample
+the four twists by \(m,am,bm,abm\) simultaneously have rank zero
+and two-primary group \((\mathbb Z/8)^2\) with limiting frequency
+\(1/128\).
 
-Only this numerical assignment of the four-way frequency uses
-(BSD0). The coefficient calculation itself and the two-mark law
-are independent of it. To repeat the arithmetic control run
-`sage -python check_two_marks.py --theta` in the replay directory
-with PARI/GP and a C++17 compiler available.
+**Proof.**
+Use \(K=\mathbb Q(\sqrt b)\) with \(B=A,A_a\) in turn.
+The local verification for [the restriction sequence](HECKE_PRIME_PAIRING.md) applies. In particular the original
+places split, and at \(a,b\) the three-cycle or its square gives
+zero local cohomology on two-torsion. Both first bits vanish. We retain all places in both symbol
+products, including those above the other mark.
+The following calculation gives first bit zero on a trace basis
+over \(K\) in each case. Thus \(B_2(b)=B_2(1)=0\) and
+\(B_2(ab)=B_2(a)=1\) by the trace lemma and the [point and pencil calculations](HECKE_PRIME_PAIRING.md). Their sum is zero. The fixed-mark law
+gives \(2^{-3}2^{-4}=1/128\).
+
+Here is how to check the two bits, using the same conventions in higher degree.
+Put \(I=417,\ J=17118\) and \(\phi^3-3I\phi+J=0\).
+The model \(y^2=x^3-27Ix-27J\) is the curve of conductor 431
+after completing the square, translating and scaling by 6.
+Use Fisher's cubic invariants \(z_i=r_i+s_i\phi\)
+[§2 and Theorem 3.1](https://arxiv.org/pdf/2208.14977#page=3). The three rows
+\((r_i,s_i)\) in [check_trace_pairings.py](hecke-slice-profiles/replay/check_trace_pairings.py) give quartics
+\(g=kX^4+cX^2Z^2+lXZ^3+eZ^4\) by
+\[
+ k=3s_i/4,\quad c=-r_i/(2s_i),\quad
+ e=(I-c^2)/(12k),\quad l^2=(6cI-8c^3-J)/(27k).
+\]
+The program checks both invariants and \(z_1z_2z_3=M^2\ne0\)
+in \(K[\phi]\). For twist \(t\) use \(g(X,tZ)/t\).
+Replacing \(\phi\) by \(t\phi\) leaves \(z_i\) unchanged.
+The norms of the \(z_i\) to \(\mathbb Q(\phi)\) have valuation
+parities \(10,01,11\) at the quadratic primes above \(73,239\).
+These places split on adjoining \(K\), so the first two norm
+classes stay independent upstairs. Multiplication of the cubic
+invariants represents addition, hence restriction of trace gives
+these norm classes and proves the basis test.
+
+Write \(\gamma=[\phi^2](H_1z_2z_3/M)\) for Fisher's quadratic
+form in (4)--(5). Evaluate \((tk_2,\gamma(X,Z))_v\) where
+\(t g_1(X,Z)\) is a nonzero square. Indeed the twisted projection
+at \((X,Z/t)\) is \(\gamma(X,Z)/t^2\).
+Take \(M\) with positive constant coefficient at the first
+real embedding in increasing root order. Both real products are positive.
+The rational primes with negative product over the places above them are
+\[
+\begin{array}{c|l}
+t& p\\\hline
+-17447&7,17,179,239,311,467\\
+-17447a&7,23,179,239,311,467 .
+\end{array}
+\]
+The program checks local points on all three quartics at the real
+places, above \(2,3,5,7\) and at the supports of the respective
+nonzero coefficients and discriminants, including \(tk_2,\gamma\)
+for the first quartic. Elsewhere good reduction and the Hasse bound
+give a point avoiding the at most four points above the zeros of
+\(\gamma\). Hensel lifting gives unit symbol arguments
+[Remark 3.3](https://arxiv.org/pdf/2208.14977#page=4). Both products are \(+1\).
+\(\square\)
+
+The ternary coefficients \(C(17447m)\) at \(m=a,b,ab\) are
+\(120,0,168\), reproduced by the `--theta` option of
+[check_two_marks.py](hecke-slice-profiles/replay/check_two_marks.py). The proof above uses no
+leading-term formula.
 
 ## Reproduction and limits
 

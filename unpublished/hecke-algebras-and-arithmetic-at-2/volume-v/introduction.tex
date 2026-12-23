@@ -1,30 +1,30 @@
 \section*{Introduction}\label{intro:higher}
-\paragraph{Can seven quartic subfields detect an element of order eight?}
-Start with the curve \(E=[1,-1,1,-9,-8]\) of conductor \(431\).
+\paragraph{Which square root produces an element of order eight?}
+Start with \(E=[1,-1,1,-9,-8]\) of conductor \(431\).
 Put \(A=E^{(-17447)}\), \(T=A^{(19417)}\) and
-\(X(B/K)=\Sha(B/K)[2^\infty]\). At \(19417\) two independent
-classes lift once and fail at the next step. This gives
+\(X(B/K)=\Sha(B/K)[2^\infty]\). The pencil at 19417 gives
 \(X(T/\Q)=(\Z/4)^2\) (Theorem~\xref{th:primebits}).
-
-Adjoin three independent square roots. The resulting field has
-seven quadratic and seven quartic subfields. Suppose that over
-\emph{each} proper subfield \(K\) of degree \(m\) we find
+Over \(\Q(\sqrt{145})\) the group becomes \((\Z/4)^4\).
+Now adjoin one more square root.
 \[
-                       X(T/K)\simeq(\Z/4)^{2m}.
+\begin{array}{c|c}
+\text{Root adjoined}& X(T/F)\\\hline
+\sqrt{1793}&(\Z/4)^8\\
+\sqrt{785}&(\Z/2)^2\oplus(\Z/4)^4\oplus(\Z/8)^2
+\end{array}
 \]
-Suppose we are also given the actions, pairings, restrictions and
-traces between all these fields. Can we tell whether an element
-of order eight appears over the full field?
+Every quadratic subfield on either side gives \((\Z/4)^4\).
+Even the rational character twists give identical groups.
+A first Cassels--Tate pairing over each full field distinguishes
+the two answers (Proposition~\ref{prop:explicitfields}).
 
-Theorem~\ref{th:properfields} gives two possible answers with
-identical data. In one field the group is \((\Z/4)^{16}\).
-In the other it is
-\[
-                (\Z/2)^2\oplus(\Z/4)^{12}\oplus(\Z/8)^2 .
-\]
-The two groups even have the same order. A fourth Cassels--Tate
-pairing on auxiliary twists detects the difference. The theorem
-constructs such pairs in every degree \(2^r\) with \(r\ge2\).
+In degree eight we can match the groups, actions, pairings,
+restrictions and traces over all seven quadratic and seven quartic
+subfields. The full groups can still be \((\Z/4)^{16}\) and
+\((\Z/2)^2\oplus(\Z/4)^{12}\oplus(\Z/8)^2\).
+A fourth pairing on auxiliary twists detects the difference.
+Theorem~\ref{th:properfields} constructs pairs in every degree
+\(2^r\) with \(r\ge2\).
 
 \paragraph{How often do the two answers occur?}
 Choose three disjoint labelled blocks of \(s\ge2\) admissible

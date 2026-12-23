@@ -100937,7 +100937,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal calculation using a non-torsion point, the four halves of a pencil and a tangent-plane obstruction. Check the local exhaustion and the passage to the Selmer radical. No density conclusion.
+**Verification limits:** The local cubic proof gives the plane directly. The first prime uses a non-torsion point, the second the four halves of a pencil and a tangent-plane obstruction. Check the local exhaustion and the passage to the Selmer radical. No density conclusion.
 
 ### ARITH-HECKE-PRIME-BIAS
 
@@ -102201,7 +102201,7 @@ Tracked obligations from the catalogue:
 
 [A single relation for the integral action on the primary group](arithmetic/HECKE_EQUAL_FOUR.md)
 
-**Exact scope:** For T at 19417 over admissible multiquadratic F and finite first failures h at every rational character, the primary group is two copies of the group ring modulo one non-zero-divisor whose character valuations are h. Signed specialisations give the intermediate twists.
+**Exact scope:** For T at 19417 and a totally real multiquadratic field split at 2, 73, 239 and 431 and ramifying only at good odd three-cycle primes, every rational character has the same binary plane. At finite first failures h the primary group is two copies of the group ring modulo one non-zero-divisor whose character valuations are h. Signed specialisations give the intermediate twists.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -103405,19 +103405,17 @@ Tracked obligations from the catalogue:
 
 ### ARITH-HECKE-TWO-MARKS-PAIR
 
-[The polar bit at 19417 and 2393 under rank-zero BSD](arithmetic/HECKE_TWO_MARKS.md)
+[The polar bit at 19417 and 2393 from a quadratic field](arithmetic/HECKE_TWO_MARKS.md)
 
-**Exact scope:** The exact ternary coefficients at the two marks and their product are 120, 0 and 168. Under (BSD0) for these twists the polar bit is zero, giving limiting four-way frequency 1/128. No BSD premise is used in the distribution theorems.
+**Exact scope:** The two first pairings on trace bases over Q(sqrt(2393)) vanish. The second bits at 19417, 2393 and their product are 1, 0, 1, giving mixed bit zero. The fixed-mark theorem yields limiting four-way frequency 1/128 in its stated range.
 
-**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
 
 **Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
 
-**Current blockers:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD (open).
+**Current blockers:** none in declared routes.
 
-**Conditional assumptions:** HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD.
-
-**Verification limits:** Sage, PARI/GP and the existing integral C++ enumerator with --theta. The central-ratio proof extends to the fundamental product discriminant. The numerical bit assignment requires the separate rank-zero leading-term input. No independent review or formal verification.
+**Verification limits:** Direct PARI/GP certificates for the two symbols without (BSD0). The binary table and optional theta controls (120, 0, 168) are separate. The limiting argument is not checked by the numerical test. No independent proof review.
 
 ### ARITH-HECKE-FIXED-MARK-TEST
 
@@ -103970,6 +103968,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Projection inside nX to the reserved character excludes higher division even in the presence of larger summands. Full Brauer torsion uses the compactness argument. No explicit radicands, independent review or formal verification.
+
+### ARITH-HECKE-TRACE-SECOND
+
+[A trace basis computes a difference of second pairings](arithmetic/HECKE_TWO_MARKS.md)
+
+**Exact scope:** Over a quadratic field with no rational two-torsion upstairs, assume a common binary Selmer plane below and descent on the invariant subgroup. Two classes tracing to a basis and vanishing of the first form on one twist give vanishing on both. The first form upstairs on these classes is the sum of the two second bits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Restriction, signed trace and the Kummer sequences at two and four. No analytic input or requirement of rank zero.
+
+### ARITH-HECKE-EXPLICIT-SUBFIELDS
+
+[Two biquadratic fields sharing the root of 145 with different primary exponents](arithmetic/HECKE_PROPER_SUBFIELDS.md)
+
+**Exact scope:** Adjoin the root of 1793 or 785 to Q(sqrt(145)). For T at 19417, all rational character twists give C4^2 and the five distinct quadratic fields give the regular C4 module twice. The full rank-zero fields give C4^8 and C2^2 + C4^4 + C8^2, respectively, with the displayed integral actions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Seven first pairings in PARI/GP with the common trace certificate. The integral classification uses local descent on the radicands. This example does not need the higher-pairing distribution or prescribe an admissible prime population. No independent review.
+
+### ARITH-HECKE-431-POINT-PLANE
+
+[Two rational abscissae give the 431 Selmer plane](arithmetic/HECKE_PRIME_PAIRING.md)
+
+**Exact scope:** For E=[1,-1,1,-9,-8] the binary Selmer group is zero. On the twist by -17447 it is generated by two rational points with valuation parities 11 and 01 at 73 and 239. Further admissible twists preserve the binary plane.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Use the local cubic calculation and the certified norm-one unit. Substitution of both abscissae and their valuations was checked with exact rational arithmetic. No rank computation, higher pairing law or prime distribution is needed.
 
 ### Supporting statements and targets
 

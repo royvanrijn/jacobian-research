@@ -2920,7 +2920,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Joint second pairing on two marked prime faces | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | A four-way dependence among exact eight counts at the same subproduct | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | Joint fluctuations of all four exact-eight face counts | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
-| The polar bit at 19417 and 2393 under rank-zero BSD | Internal result | conditional | [Source](HECKE_TWO_MARKS.md) |
+| The polar bit at 19417 and 2393 from a quadratic field | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
 | An exact test for exceptional fixed twisting primes | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
 | Forcing perfect initial rows of increasing length | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
 | How many fixed marks can retain a bias? | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
@@ -2960,6 +2960,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | What signed restriction determines above the field degree | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | All prescribed character groups above the degree in one tower | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Every two-power Brauer multiplier in the same tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
+| A trace basis computes a difference of second pairings | Internal result | proved | [Source](HECKE_TWO_MARKS.md) |
+| Two biquadratic fields sharing the root of 145 with different primary exponents | Internal result | proved | [Source](HECKE_PROPER_SUBFIELDS.md) |
+| Two rational abscissae give the 431 Selmer plane | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

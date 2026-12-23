@@ -51,10 +51,11 @@ In each comparison the difference comes from a square class over
 \subsection{The local coordinates}
 \paragraph{The initial zero at 431.}
 
-For the example at 431 we recall the needed part of the cubic calculation of Proposition~\ref{prop:brauerseed}.
-Let \(K=\Q[y]/(y^3-y-8)\), and let
-\(\alpha=(3y^2+7y)/8\) be a root of the completed-square division
-cubic \(g=x^3-3x^2/4-17x/2-31/4\). The permutation module on the
+For \(E=[1,-1,1,-9,-8]\), Lemma~\xref{lem:pointplane}
+gives the initial zero. Retain \(K=\mathbb Q(y)\), \(y^3-y-8=0\),
+\(\alpha=(3y^2+7y)/8\) and \(u=13-6y\). With dyadic roots ordered
+by \(24,13,27\bmod32\), the second odd part must be \(1\bmod4\).
+The permutation module on the
 roots is \(\F_2\oplus V\), with norm giving the constant
 coordinate. Thus classes in \(H^1(\Q,V)\) are norm-square
 classes in \(K^\times/K^{\times2}\), and likewise over the real
@@ -62,26 +63,6 @@ multiquadratic fields here. The residual group is \(S_3\) and its
 unique quadratic field is imaginary, of discriminant \(-431\).
 Consequently there is no rational two-torsion over any of these
 fields, and residual restriction is injective.
-
-Here are the local tests specifically for \(E\). At two use the
-three roots of \(y^3-y-8\) in order \(24,13,27\bmod32\).
-The Kummer map \(x-\alpha\) at \(x=0,2,6\) gives the odd parts
-\((7,5,3),(1,5,5),(5,5,1)\) modulo eight, all valuations even.
-Their eight products exhaust the image by the local index formula
-\(|E(\Q_2)/2|=2|E[2](\Q_2)|\). Thus among norm-square
-classes exactly those of even valuations with second odd part
-\(1\bmod4\) qualify. At 431 both valuations must be even. In fact
-one has a linear and a ramified quadratic factor with distinct
-residual roots between factors. For integral \(x\) only one factor
-can have positive valuation and the norm forces even parity.
-For negative valuation use the monic cubic, and extend by continuity.
-Conversely the even-valuation norm-square subgroup is a line,
-since the norm from the ramified factor is square on residual units.
-The local image has dimension one by local torsion, so equality
-holds. The real condition is vacuous. At good odd primes the
-condition is unramified. Now \(K\) has class number one and
-norm-one unit generator \(u=13-6y\) with readings \((5,7,3)\).
-The unit fails the dyadic test, proving the initial zero.
 
 \paragraph{Choosing the pairs.} Return to the general curve. The sign field of \(V\) is quadratic
 and unramified outside two and the bad places. Take distinct good

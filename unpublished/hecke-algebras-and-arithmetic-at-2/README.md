@@ -4,7 +4,7 @@
 
 Five volumes by Roy van Rijn. Working edition for mathematical review.
 
-[Main edition, 629 pages](main-edition.pdf) · [Complete edition, 766 pages](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+[Main edition, 632 pages](main-edition.pdf) · [Complete edition, 769 pages](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
 
 Both editions use the same manuscripts. The main edition replaces the fourteen supplementary proofs and the four Bianchi appendices with guides to their locations in the complete PDF. Save both PDFs together under their original names to use the links. When a viewer blocks file links, use the printed PDF page numbers. Volume V is complete in both editions.
 
@@ -12,15 +12,15 @@ Both editions use the same manuscripts. The main edition replaces the fourteen s
 
 ## Reading order
 
-The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on pp. 762–763.
+The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on pp. 768–769.
 
 | Volume | Pages, main / complete | Main question |
 |---|---:|---|
 | [I. Reconstruction and Structure](volume-i.pdf) | 265 / 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 38 / 47 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 89 / 116 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 138 / 141 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 / 82 | How much arithmetic can remain hidden from every rational character? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 140 / 143 | How large a subspace of twists can survive a higher Selmer test? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 83 / 83 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -87,7 +87,7 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript snapshot includes the results through `827e2a79d`. The next reading should use the three standalone PDFs without access to the sources.
+**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `3efe61386` to include the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 

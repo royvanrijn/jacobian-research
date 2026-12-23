@@ -11,7 +11,7 @@ import zipfile
 ROOT = Path(__file__).resolve().parent
 REPO = ROOT.parent.parent
 META = json.loads((ROOT / "metadata.json").read_text())
-REV = META["mathematical_snapshot"]
+REV = META["computation_snapshot"]
 BASE = "research/arithmetic/hecke-slice-profiles"
 OUT = ROOT / "computations.zip"
 PREFIX = "hecke-algebras-and-arithmetic-at-2/"

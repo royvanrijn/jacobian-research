@@ -57,7 +57,10 @@ before forming the field in the theorem.
 ## One relation determines the integral action
 
 **Proposition (Equivariant pairing).**
-More generally suppose every character has finite first failure
+Let \(F/\mathbb Q\) be totally real and multiquadratic, split at \(2,73,239,431\), and ramified only at good odd
+primes of \(T\) acting by three-cycles on \(T[2]\).
+These conditions give the common binary Selmer plane.
+Suppose every character has finite first failure
 \(h_\chi\) on the common plane, so its rational group is
 \((\mathbb Z/2^{h_\chi})^2\) by [the lifting rule](HECKE_PAIRING_CUBES.md#the-family-and-the-meaning-of-probability).
 Then for a non-zero-divisor \(f\in\Lambda\),
@@ -70,18 +73,19 @@ smaller field for the indicated twist. In particular
 \(|X|=2^{2\sum_\chi h_\chi}\).
 
 **Proof.**
-The character isogeny gives rank zero and finiteness of \(X\), as in
-[the proof of (10)](HECKE_PAIRING_CUBES.md#an-exact-group-over-the-multiquadratic-field).
-We recall precisely what is used there. The residual \(S_3\) field
+Character decomposition gives rank zero. Finiteness of \(X\)
+follows from [the degree formula](HECKE_SELMER_SPECTRUM.md#what-survives-multiplication-by-the-field-degree). The residual \(S_3\) field
 has imaginary quadratic subfield and hence trivial intersection
-with \(F\). There is no two-torsion over \(F\). Away from admissible
-primes the initial bad places, two and infinity split, and at good
-odd unramified places the Kummer condition is detected on inertia.
-At an admissible prime the residue degree in every intermediate field
+with \(F\). There is no two-torsion over \(F\). At the specified split
+places the local conditions agree, and at good odd unramified
+places the Kummer condition is detected on inertia.
+At a ramified prime the residue degree in every intermediate field
 is one or two. The three-cycle or its square still has no invariants.
 Local duality and the local Euler characteristic give zero first
 cohomology on \(V=T[2]\), hence at all two-power precisions.
-This also covers the old twist prime 19417. Thus for **every**
+This also covers the old twist prime 19417. In particular every
+rational twist has the same binary local conditions as \(T\).
+Thus for **every**
 subgroup \(H\) and sign character \(\eta\) of \(H\), restriction
 from the corresponding twist over \(F^H\) identifies its primary
 group with \(X^{H,\eta}\) by inflation–restriction. The intermediate
