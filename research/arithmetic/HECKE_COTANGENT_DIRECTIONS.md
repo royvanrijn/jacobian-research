@@ -200,8 +200,9 @@ at residue characteristic two. Its unboundedness problem is equivalent
 to growth without bound of \(h\) in that very family. No such growth
 is claimed. With \(\delta\) the rank of the realised dyadic inertia
 bits we have \(e(A)=1+h+\delta\). The full Selmer formula asks
-for \(\delta=2\). It follows when \(h=0\) and in the
-[rank-one case with transverse dyadic rows](#both-inertia-directions-with-a-cyclic-cubic-class-group).
+for \(\delta=2\). It follows when \(h=0\). For \(h=1\) either of two sufficient tests works,
+[transversality across two classes](#both-inertia-directions-with-a-cyclic-cubic-class-group)
+or [independence on one class when the 2-class group has order two](#when-the-unramified-column-is-dependent).
 For general \(h\) the next step is to realise the missing ramified classes or find a
 constraint on their local images.
 
@@ -502,9 +503,9 @@ All dyadic inertia differences die in \(D_1\). The unramified
 row bound is attained by Theorem 5.1. The quadratic adds one
 cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
 This reduces the missing two directions to the image of the
-conductor. Its rank for arbitrary \(h>0\) is open. The
-[transverse case](#both-inertia-directions-with-a-cyclic-cubic-class-group)
-below gives rank two without determining the conductor itself.
+conductor. Its rank for arbitrary \(h>0\) is open. The two
+[rank-one results](#what-remains-at-prime-level)
+below give rank two without determining the conductor itself.
 
 At squarefree composite level put \(d=\omega(N)-1\). In the
 row injection let \(U_K\) denote the subspace of ordinary
@@ -1066,7 +1067,7 @@ eight. These are field checks. No modular symbols enter them.
 Run in PARI/GP 2.15.4 with `gp -fqs 256M`.
 
 ~~~gp
-check(p,f,n,s,unit,sign,sextic=0)={
+check(p,f,n,s,unit,sign,sextic=0,aligned=-1)={
   my(K=bnfinit(f,1),D=idealprimedec(K,2));
   if(!isprime(p)||p%8!=7||!polisirreducible(f)||K.disc!=-p||#D!=3||
      K.cyc!=[n]||!bnfcertify(K),error("field"));
@@ -1085,6 +1086,17 @@ check(p,f,n,s,unit,sign,sextic=0)={
     my(z=subst(lift(nfbasistoalg(K,U.gen[2])),y,F[2]));
     my(S=select(t->idealval(L,z,t)>0,idealprimedec(L,p)));
     if(#S!=1||bnfisprincipal(L,S[1],0)[1]%8!=2*(1-sign),error("Artin")));
+  if(aligned>=0,
+    my(R=select(t->t.e==2,idealprimedec(K,p))[1]);
+    if(n%4!=2,error("class number"));
+    forperm(3,P,
+      my(e=vector(3,i,i==P[3]),g=vector(3,i,i!=P[2]));
+      if(rows[J[1]]!=[[0,0,0],vector(3,i,aligned*(i!=P[3]))],next);
+      for(j=2,8,if(rows[j]==[e,g],
+        if(nfhilbert(K,el(j-1),R.gen[2],R)!=1,error("tame"));
+        if(unit&&j<=4,error("half ideal"));
+        print([p,n,aligned,1-unit]);return(1))));
+    error("dependent rows"));
   forperm(3,P,if(rows[J[1]]==[[0,0,0],vector(3,i,i!=P[2])]&&
     setsearch(Set(rows),[vector(3,i,i==P[3]),vector(3,i,s*(i!=P[3]))]),
     print([p,n,s,unit,sign,sextic]);return(1)));
@@ -1102,3 +1114,312 @@ For comparison, [Kilford–Wiese, Appendix B, pp. 43–44](https://arxiv.org/pdf
 report binary dihedral blocks at 20759 and 27647 of lengths
 18 and 26, both with embedding dimension four and Gorenstein
 defect two. The proof uses neither table nor a bound on length.
+
+## When the unramified column is dependent
+
+**Theorem (Four generators from a single Selmer class).**
+Suppose \(K\) has negative prime discriminant \(-p\), with 2
+split completely, and \(|\operatorname{Cl}(K)|\equiv2\bmod4\).
+If **one** class \(\eta\in\operatorname{Sel}_2(K)\) has
+\(\varepsilon(\eta),\gamma(\eta)\) independent modulo \(111\), then
+\[
+             e(A)=1+\dim\operatorname{Sel}_2(K)=4 .
+\]
+Thus the same test that gives multiplicity two gives both inertia
+directions in this family. The unique unramified class character
+may be trivial at every prime above two.
+
+**Proof.** The [transverse theorem](#both-inertia-directions-with-a-cyclic-cubic-class-group)
+already applies if \(\gamma(a)\) is independent of
+\(\varepsilon(\eta)\) modulo \(111\), where \(a\) defines that
+unramified character. Otherwise, change the sign of \(\eta\)
+and order the places to get
+\[
+  \begin{array}{c|cc}
+     &\varepsilon&\gamma\\ \hline
+ -1  &111&000\\
+ a   &000&\lambda\lambda0\\
+ \eta&001&101
+ \end{array}
+ \qquad(\lambda=0,1).
+\]
+In fact the \(\gamma\)-columns have even weight. For
+\((z)=\mathfrak b_z^2\) put \(q(z)=\chi_a(\mathfrak b_z)\).
+Since taking the half ideal maps onto \(\operatorname{Cl}(K)[2]\)
+and \(\chi_a\) detects its nonzero element,
+\[
+                 q(a)=0\quad\Longrightarrow\quad q(\eta)=1.          \tag{3}
+\]
+Here we used \(q(-1)=0\) and the displayed basis. This is the
+only step requiring the exact class-number valuation.
+
+The tame bit on \(\eta\) is zero. Indeed
+\(\operatorname{Tr}_{K/\mathbb Q}(\eta y^2)\) is isotropic
+at infinity and unimodular up to local squares at every odd
+prime except \(p\). At two the diagonal square classes are
+\(5,1,3\), so the binary part \(5,3\) is isotropic. By the
+[all-but-one test](sources/voight-quaternion-algebras-author.pdf)
+(Voight, Proposition 14.2.1 and §14.3) the form is isotropic at
+\(p\). There \(K\) gives a simple factor and
+\(\mathbb Q_p(\sqrt{-p})\). The norm of \(\eta\) is a negative
+square by its dyadic bits, so the simple factor has class \(-1\).
+Removing local squares, write \(b\) for the rational unit
+representing \(\eta\) on the ramified factor. The form is
+\(\langle-1,2b,-2pb\rangle\), so reduction of a primitive zero
+gives \(2b\) square modulo \(p\). Since \(p\equiv7\bmod8\), this
+gives the claimed bit.
+
+**What three generators would force.** Suppose \(e(A)=3\).
+Use the same normalised tame basis and the same weight-one pair
+as in the transverse proof, now with \(F_*=F\). Put
+\(H=\rho(\tau)-I,\ J=F-\alpha I,\ d=J_{11}\) in \(A\).
+Take a good trace combination \(V\) dual to \(a\), and an entry
+\(x\) of \(H\) dual to the remaining representation tangent
+\(\theta=-1,\eta,-\eta\), respectively. We may choose this
+tangent by subtracting \(a\) and the ordinary mark. The row
+formula, with places again matched to \(n_3,n_2,n_1\), gives
+in degree one
+\[
+ H=xB,\qquad J=dI+\lambda V e_{12}+c x e_{21},\qquad
+ (B,c)=(I,0),(E,1),(I+E,1),\qquad E=e_{12}.
+\]
+Indeed \(F-I=\lambda V(I+E)+c x(I+e_{21})\) to this order.
+The mark makes \(d\) independent of \(x,V\). The sign
+\(u=1+U_p\) has linear part zero for \(B=E\), and \(x\)
+otherwise, by the tame bit and the paired sign.
+
+On the pair \(H=0,\ u=q(a)v^2,\ V=v\bmod v^2\), and
+\(d=t+\lambda v\bmod(v^2)\). In particular \(V^2,Vd\)
+are independent in degree two and \(V^2d\) survives in degree
+three. All entries of \(F\) have images in \(k[v]/v^3\)
+by trace descent. If \(\lambda=0\) the matrix there is scalar.
+Indeed Frobenius fixes all three square roots in the projective
+octahedral extension, and the dihedral Frobenius is trivial.
+Scalarity transfers from the paired traces by the four-matrix
+pairing.
+
+In the associated graded ring, \(H^2=HJ=0,\ \det J=0\) give
+\[
+        x^2=xd=0,\qquad d^2=\lambda c xV,\qquad
+        xV=0\quad\text{if }\lambda=1\text{ and }B\ne E.
+\]
+For \(B=E\) the two entries of \(HJ\) give \(x^2,xd\)
+since \(c=1\). In particular \(\mathfrak m^2=V\mathfrak m\).
+Thus \(\dim\operatorname{Ann}V=\dim A/VA=3\). By the
+[dyadic multiplicity test](HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407)
+this means \(\operatorname{Ann}V=\operatorname{soc}A\).
+We use both consequences of the [Fricke quotient](#the-fricke-quotient)
+\[
+ \dim A=2+2\dim uA,\qquad V\operatorname{Ann}u\subset uA .       \tag{4}
+\]
+The second uses only good traces, whose radical acts trivially
+on the two class copies since the quadratic class number is odd.
+
+**A forced coefficient.** Work modulo \(\mathfrak m^4\).
+First suppose \(V^3\) is independent of \(xV^2,dV^2\).
+Use **every** binary functional \(L\) on
+\(\mathfrak m/\mathfrak m^4\) taking values \(1,0,0\)
+on those three monomials. With the notation of the transverse
+proof, put
+\[
+             z(g)=L\big(Z_g+(A_g-1)^2+V^2d_g\big).
+\]
+The [cubic calculation](HECKE_DEFORMATION_COMPARISON.md#a-minimal-comparison-with-one-unramified-plane-direction)
+gives \(\partial z=\chi_a\smile\chi_a\). Indeed in
+\(\partial(Z+(A-1)^2)\) only
+\(d_g^2c_h+p_gc_h^2+\chi_{-p}(g)c_h^3\) remains. The last
+term cancels after applying \(L\) and adding \(V^2d_g\),
+since \(\partial d(g,h)=\chi_{-p}(g)c_h\) to first order.
+Every mixed cubic in \(x,V\) is killed. The \(V\)-coefficients
+of \(d_g+p_g,c_g\) are both \(\chi_a(g)\), and none of these
+first variations sees the pure mark.
+
+Exactly as in the two evaluations in the transverse proof,
+\(\chi_a+2z\) is unramified at odd primes, kills the local
+\(1+4\mathbb Z_2\) by finite flatness and vanishes at real
+conjugation. For the last point the \(V^3\)-terms in
+\(d_g^2p_g+V^2d_g\) cancel there. Reciprocity on \(a,\eta\)
+and (3) give \(q(a)=0,\ z(\tau)=q(\eta)=1\).
+Here \(z(\tau)=L(H_{21})\). Indeed the degree-two part of
+\(H_{21}\) is a multiple of \(xV\) by projection to the pair,
+so multiplying it by \(H_{11}\) gives zero in degree three.
+Also \(H_{11}^2\) vanishes modulo \(\mathfrak m^4\) since
+\(H_{11}\) has linear part zero or \(x\), and in the latter
+case \(u^2=0\) with the same linear part. The \(V^2d_\tau\)
+term is killed by \(L\). Varying \(L\) and projecting to the
+pair to remove \(dV^2\) now gives
+\[
+                H_{21}\equiv V^3+\beta xV^2
+                         \pmod{\mathfrak m^4}.                     \tag{5}
+\]
+
+**If the cube was dependent.** Then \(V^3\) is a multiple
+of \(xV^2\) in degree three by the pair. Multiplication by
+\(x,d,V\) shows successively that \(xV^3,dV^3,V^4\) vanish
+in degree four, so \(\mathfrak m^4=0\). Write \(h_i\) for the
+graded dimensions. Now \(h_3<h_2\), because the surviving
+\(V^2,Vd\) leave at most \(dV^2\) and a possible \(xV^2\)
+in degree three, the latter requiring \(xV\ne0\) in degree
+two. If \(B=E\), (4) contradicts
+\(\dim uA\le1+h_3\) since \(u\in\mathfrak m^2\).
+For \(B\ne E,\lambda=1\) the length is seven, also impossible.
+
+For \(B\ne E,\lambda=0\), we have the exact equality
+\[
+           V^2(F-I)=H V^2 B^{-1}c(I+e_{21}).
+\]
+This violates the integral trace test, in the following
+slightly stronger form. If \(V^2(F-I)=HR\), lift the equation
+to the torsion-free order with \(P=\rho(\tau)+I\) in place
+of \(H\), allowing an error \(2Q\). Multiply on the left by
+\(P\), use \(P^2=2P,\ PF=\alpha P,\ \operatorname{Tr}P=2\),
+take traces and divide by two. Reduction gives
+\(V^2t=\operatorname{Tr}(H(R+Q))\), impossible on the pair.
+
+It remains to exclude (5). In particular \(q(a)=0\), so
+\(u\) is zero on the pair.
+
+**The nilpotent first variation \(B=E\).**
+In degree two \(H_{11}=H_{22}\) is a multiple of \(xV\)
+by the pair. A lower shear \(I+\alpha_0 V e_{21}\) removes
+it, changing (5) only by a multiple of \(xV^2\). Now
+\(\det H=0\) gives \(xV^3=0\) in degree four. In
+\((HJ)_{21}=0\) the contribution \(H_{22}J_{21}\) vanishes
+in that degree since \(J_{21}\) starts with \(x\) and \(x\)
+kills degree three there. Hence \(dV^3=0\) in degree four.
+It follows that \(\mathfrak m^4\) is spanned by pure powers
+of \(V\) starting at four.
+
+If \(\mathfrak m^4=0\), then \(\dim uA\le2\) since
+\(u\bmod\mathfrak m^3\) is a multiple of \(xV\), whereas
+the pair and the extra tangent require length at least seven.
+Otherwise let \(l\ge5\) be the nilpotence index of \(V\).
+Change \(x,d\) by polynomials of order at least two in \(V\)
+so that \(xV^3=dV^3=0\) exactly, using the description of
+\(\mathfrak m^5\). Both \(xV^2,dV^2\) are now in the socle.
+By the pair,
+\[
+           u=U(V)+xV f(V),\qquad U\in(V^3).
+\]
+Indeed \(x\) maps to a multiple of \(v^2\), while \(d,Vd,V^2d\)
+are independent modulo pure powers there. Since \(x^2 V^2=0\),
+we have \(U^2=0\), so \(U\) has order at least
+\(\lceil l/2\rceil\). Both \(ux,ud\) lie in \(\mathfrak m^4\)
+by the quadrics and are killed by \(V\) since \(xV^2\) is in
+the socle. Thus they lie on the last pure power. Counting
+\(u,uV\), then \(uV^2=UV^2\) and its multiples and that last
+power gives
+\[
+ \dim uA\le 2+\max(1,\lfloor l/2\rfloor-2).
+\]
+But \(\dim A\ge l+4\) from \(d,Vd,V^2d,x\) beyond the
+pure powers. This contradicts (4).
+
+**Invertible \(B\) and \(\lambda=1\).** Change \(x\) by an
+element of \(\mathfrak m^2\) so \(xV=0\) exactly, using
+\(\mathfrak m^3=V\mathfrak m^2\). Thus \(x\) is in the socle
+and maps to the socle of the pair. Modulo this linear summand
+all entries of \(H\) start in degree three, since \(V^2,Vd\)
+survive on the pair. In degree four \((HJ)_{21}=0\) now
+gives \(V^3d=0\) by (5), since the linear term of \(J_{21}\)
+lies in the socle. Then \((HJ)_{22}=0\) gives \(V^4=0\)
+since \(J_{12}\) starts with \(V\) and \(d^2=0\) in degree
+two. Again \(\mathfrak m^4=0\). As \(u\) has linear part
+\(x\) and vanishes on the pair it lies in \(kx+\mathfrak m^3\)
+and has rank at most one, contrary to (4).
+
+**Invertible \(B\) and \(\lambda=0\).** Here one must allow
+a long chain of \(uV^i\). Take \(x=u\) exactly. Both
+\(H_{22},J_{21}\) vanish on the pair, hence are multiples of
+\(u\) modulo \(\mathfrak m^3\) by the quadrics. Their product
+in degree four is a multiple of \(uV^3\).
+Thus (5) and \((HJ)_{21}=0\) put \(dV^3\) in the span of
+\(V^4,uV^3\) in degree four. Since
+\(\mathfrak m^4=V^3\mathfrak m\), Nakayama gives
+\(\mathfrak m^4=(V^4,uV^3)\). We can write
+\[
+           D=d+Vf_1(V)+uf_2(V),\qquad DV^3=0.
+\]
+Indeed the graded spanning list from degree four on gives
+the required polynomials by successive correction. The
+quadrics give a spanning list for \(A\) consisting of pure
+powers of \(V\), their multiples by \(u\), and \(D,DV,DV^2\).
+In particular \(uD\) has no component along the last three,
+by the pair.
+
+Let \(r\) be the nilpotence index of \(V\) in \(A/uA\).
+There \(1,\ldots,V^{r-1},D,DV,DV^2\) form a basis, since
+the last three remain independent modulo pure powers on
+the pair and \(r\ge3\). The kernel of
+\(u:A/uA\to uA\) has dimension two and is killed by \(V\)
+by (4). It must therefore be precisely
+\(\langle V^{r-1},DV^2\rangle\). Hence \(uA\) has basis
+\(u,\ldots,uV^{r-2},uD,uDV\).
+
+Now take the **vector space** quotient by \(uk[V]\). The
+images of \(uD,uDV\) are independent, with \(uDV^2=0\).
+The spanning list for \(A\) shows that the image of \(k[V]\)
+is \(k[V]/V^{r+2}\), since the three terms involving \(D\)
+are independent modulo \(k[V]+uk[V]\) and
+\(\dim A=2r+4\). Thus
+\[
+             uD\equiv V^r w(V)\pmod{uk[V]},\qquad w(0)=1.
+\]
+We have used stability under \(V\) only. We do not set \(u\)
+equal to zero in the ring.
+
+Write
+\[
+      H=H_0+uH_1,\qquad J=DI+J_0+uJ_1
+\]
+with polynomial matrices in \(V\). These decompositions
+exist by projection to the pair, where \(H\) vanishes and
+\(J-dI=F-F_{11}I\) vanishes. We have \(H_1(0)=B\),
+\(V^3\mid H_0\) and its lower left entry starts with \(V^3\)
+by (5). Indeed terms of degree at least four reduce using
+only \(V^i,uV^{i-1}\) for \(i\ge4\). The constant term
+of \(J_0\) is zero and its linear term is scalar. Expand
+\(\det H=0,\ HJ=0\) **before** projecting. Since \(H_0D=0\)
+and \(u^2=0\), the equations become
+\[
+       \det H_0=0,\qquad H_0J_0=V^r w H_1
+                           \quad\bmod V^{r+2}.                     \tag{6}
+\]
+Over \(k[[V]]\) the first elementary divisor of \(H_0\)
+has order three, so the second has order at least \(r-1\).
+If \(V^2\mid J_0\), the second row in Smith coordinates
+on the left of (6) vanishes modulo \(V^{r+1}\), impossible
+since \(wH_1\) is invertible. Otherwise \(J_0\) starts
+with \(VI\). The left side starts in degree four with a
+matrix whose lower left entry is one. Equality forces
+\(r=4\), but \(B_{21}=0\). This last contradiction proves
+the theorem.
+
+**Scope and field checks.** Neither a presentation nor
+integral equality is asserted. For class number divisible
+by four, (3) fails. Also, if no class has two independent
+columns, the \(B=E\) equation need no longer kill \(x^2\).
+
+The following four cases have the indicated class numbers
+and cover all pairs \((\lambda,q(a))\).
+\[
+\begin{array}{r|c|cc}
+ p & |\operatorname{Cl}(K)|&\lambda&q(a)\\\hline
+ 18127&2&1&1\\
+ 31159&2&1&0\\
+ 307423&2&0&1\\
+ 106783&10&0&0
+\end{array}
+\]
+In each example the old transverse test fails. The last two
+have completely invisible unramified dyadic column. Run these calls to the same PARI/GP function above.
+Its last argument selects the dependent case and specifies
+\(\lambda\). This checks the field inputs, including the
+tame bit, without computing Hecke operators.
+
+~~~gp
+check(18127,y^3-5*y+52,2,0,0,-1,0,1)
+check(31159,y^3+19*y+60,2,0,1,1,0,1)
+check(307423,y^3-53*y+260,2,0,0,-1,0,0)
+check(106783,y^3-y^2-6*y+128,10,0,1,1,0,0)
+~~~
