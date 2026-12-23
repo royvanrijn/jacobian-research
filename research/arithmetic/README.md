@@ -2968,8 +2968,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | The character matrix for partial Selmer histories and minimum governing degrees | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
 | Sharp support threshold for losing and restoring a higher Selmer parity | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
 | The octahedral tame sign from a cubic half ideal | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| The total sign as a dyadic and real row | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| The sign and the socle in a three-generator block | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Both prime-level inertia directions from transverse dyadic rows | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Odd weight-one dimension and the scalar tangent at every cubic class rank | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| All three trace directions and the sign test for cyclic cubic class groups | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Four generators at cubic class number twice an odd number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
