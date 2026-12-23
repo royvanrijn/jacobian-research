@@ -150883,7 +150883,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Proposition (The octahedral sign and the half ideal)."
             }
           ]
@@ -150907,7 +150907,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Proposition (A trace-form formula for the total sign)."
             },
             {
@@ -150936,7 +150936,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Lemma (The sign in a three-generator block)."
             }
           ]
@@ -150960,7 +150960,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Theorem (Four generators from transverse dyadic rows)."
             }
           ]
@@ -150984,7 +150984,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Theorem (Weight-one parity and scalar descent)."
             }
           ]
@@ -151008,7 +151008,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Theorem (All three trace directions and the sign test)."
             }
           ]
@@ -151032,8 +151032,32 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-              "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
               "locator": "Theorem (Four generators at class number twice an odd number)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-ALIGNED-CLASS-COTANGENT",
+          "title": "Four generators from the connected Tate lattice",
+          "scope": "Negative prime cubic discriminant, 2 split completely, cyclic nontrivial cubic 2-class group. In an ordering with inertia column 100 on eta and Frobenius column 011 on the unramified class, assume the first Frobenius bit of eta is one. Then the full block has embedding dimension four and multiplicity two, without a bound on the cyclic order. This does not claim existence at each order or compute length.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. Review the connected Tate lattice coordinates, the short chain modulo the square of the Frobenius entry and the integral division on the positive sign. Embedded PARI/GP 2.15.4 verifies the field hypotheses at 2056751, 2555159 and 314927, with class numbers 4, 8 and 64. No Hecke computation.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
+              "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
+              "locator": "Theorem (Four generators from the connected Tate lattice)."
             }
           ]
         }
@@ -455961,7 +455985,7 @@
       {
         "id": "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER",
         "title": "Embedding dimension of the mod 2 Hecke factor of an S_3 cubic field",
-        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent.",
+        "scope": "Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent. For h=1 the formula also holds when the class Frobenius column is nonzero and aligned with the inertia column modulo 111 and the Frobenius bit of the ramified class at the exceptional place is one, by ARITH-HECKE-ALIGNED-CLASS-COTANGENT.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -456107,51 +456131,56 @@
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "What remains at prime level"
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The inertia obstruction at prime level"
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Inertia and the conductor"
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Theorem (Four generators from transverse dyadic rows)."
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Theorem (Four generators at class number twice an odd number)."
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Theorem (Weight-one parity and scalar descent)."
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Proposition (A trace-form formula for the total sign)."
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Lemma (The sign in a three-generator block)."
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Theorem (All three trace directions and the sign test)."
+          },
+          {
+            "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
+            "locator": "Theorem (Four generators from the connected Tate lattice)."
           }
         ],
-        "next_action": "At h=1 with dependent dyadic columns and cubic class number divisible by four, prove or disprove that (T2-1)V^c lies in the good trace radical square. Here V is a class trace and c the odd weight-one dimension. The only possible nonzero reading is the class of 1+U_p. For arbitrary rank and composite levels the total sign row alone does not establish realisation."
+        "next_action": "At h=1 with cubic class number divisible by four and either zero class Frobenius or aligned columns and zero exceptional Frobenius bit, prove or disprove that (T2-1)V^c lies in the good trace radical square. Here V is a class trace and c the odd weight-one dimension. The only possible nonzero reading is the class of 1+U_p. For arbitrary rank and composite levels the total sign row alone does not establish realisation."
       },
       {
         "id": "GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL",
@@ -458215,7 +458244,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The cubic class group inside the prime-level tangent space"
           },
           {
@@ -458278,7 +458307,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Many level primes"
           }
         ]
@@ -458313,7 +458342,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The cubic class group inside the prime-level tangent space"
           }
         ]
@@ -458336,7 +458365,7 @@
           },
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Field checks"
           }
         ]
@@ -459924,7 +459953,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The inertia obstruction at prime level"
           }
         ]
@@ -460308,7 +460337,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The Fricke quotient"
           },
           {
@@ -460748,7 +460777,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "A non-dihedral block at 127"
           },
           {
@@ -460789,7 +460818,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Common reductions of opposite signs"
           },
           {
@@ -460829,7 +460858,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "The Fricke quotient"
           },
           {
@@ -460921,7 +460950,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "A prime-level normal form"
           },
           {
@@ -461067,7 +461096,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Inertia and the conductor"
           },
           {
@@ -462972,7 +463001,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Certifying large embedding dimension by residue symbols"
           },
           {
@@ -463047,7 +463076,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "An upper bound for the tail"
           },
           {
@@ -464293,7 +464322,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Statistics of the sign bound and the radical layers"
           },
           {
@@ -464321,7 +464350,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Statistics of the sign bound and the radical layers"
           },
           {
@@ -471724,7 +471753,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-            "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+            "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
             "locator": "Theorem (Weight-one parity and scalar descent)."
           }
         ],
@@ -722922,7 +722951,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Many level primes"
         }
       },
@@ -722959,7 +722988,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "The cubic class group inside the prime-level tangent space"
         }
       },
@@ -723986,7 +724015,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "The inertia obstruction at prime level"
         }
       },
@@ -724390,7 +724419,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "A non-dihedral block at 127"
         }
       },
@@ -724405,7 +724434,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Common reductions of opposite signs"
         }
       },
@@ -724454,7 +724483,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "The Fricke quotient"
         }
       },
@@ -724538,7 +724567,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "A prime-level normal form"
         }
       },
@@ -724580,7 +724609,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Inertia and the conductor"
         }
       },
@@ -725694,7 +725723,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Lemma (A common plane for the class characters)."
         }
       },
@@ -725725,7 +725754,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Corollary (Fourteen directions at one prime)."
         }
       },
@@ -725755,7 +725784,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Corollary (An upper bound for the tail)."
         }
       },
@@ -726595,7 +726624,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Theorem (Size and radical layers of cubic blocks)."
         }
       },
@@ -734961,7 +734990,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Theorem (Four generators from transverse dyadic rows)."
         }
       },
@@ -734980,7 +735009,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Proposition (The octahedral sign and the half ideal)."
         }
       },
@@ -735001,7 +735030,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Theorem (Four generators at class number twice an odd number)."
         }
       },
@@ -735028,7 +735057,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Theorem (Weight-one parity and scalar descent)."
         }
       },
@@ -735048,7 +735077,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Proposition (A trace-form formula for the total sign)."
         }
       },
@@ -735070,7 +735099,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Lemma (The sign in a three-generator block)."
         }
       },
@@ -735088,8 +735117,30 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "locator": "Theorem (All three trace directions and the sign test)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ALIGNED-CLASS-COTANGENT",
+        "premises": [
+          "ARITH-HECKE-CYCLIC-CLASS-COTANGENT",
+          "ARITH-HECKE-SIGN-GENERATOR",
+          "ARITH-HECKE-TOTAL-SIGN-ROW",
+          "ARITH-HECKE-PAIRED-OCTAHEDRAL-TRACES",
+          "SRC-HECKE-CUBIC-SQUARECLASS-ROWS",
+          "ARITH-HECKE-INTEGRAL-SIGN-LATTICE",
+          "ARITH-HECKE-CLASS-RANK-ONE-TYPE",
+          "ARITH-HECKE-MANIN-CONNECTED",
+          "ARITH-HECKE-MANIN-MULTIPLIER"
+        ],
+        "conclusion": "ARITH-HECKE-ALIGNED-CLASS-COTANGENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
+          "locator": "Theorem (Four generators from the connected Tate lattice)."
         }
       }
     ],
@@ -1170594,7 +1170645,7 @@
         },
         {
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
-          "sha256": "871a2bdbec96611363f352976cbace28013a4f84db60c8218e00326cee4eecd3",
+          "sha256": "8eeb2b0bfa1d83c420077959fe7eb63f750562db9c4bbce1a528b50628095589",
           "role": "proof",
           "claims": [
             "ARITH-HECKE-SQUAREFREE-BLOCK-GROWTH",
@@ -1170655,7 +1170706,7 @@
           "gaps": [
             "GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER"
           ],
-          "explanation": "The elementary quadratic sieve gives unbounded lengths at composite levels. Octahedral forms realise class group directions for negative prime discriminants. The inertia rank and prime-level growth remain separate questions. Two obstructions to the prime-level inertia strategy. Fricke defect, conductor and prime normal form. The fixed-point formula before localisation gives the opposite-sign corollary and the level-127 integral order. A normal-closure norm pair gives the fourth reading at 10487. The minimum octahedral conductor detects a subspace of cubic directions. The trace plane identifies the maximum residue rank. A separate integer certificate proves the prime-level lower bound of fourteen. The block statistics use two sampling measures, a short-divisor count with an antichain bound on the middle, and a quartic upper bound for the class character contribution to each radical layer. The octahedral sign is the class character on a half ideal. The transverse rank-one criterion detects both inertia directions by the integral positive sign without an upper bound on the cyclic class group order. Local weight-one parity and a supersingular pairing give the scalar tangent on odd traces at every cubic class rank. At cubic class number twice an odd number this tangent survives and the full block has four generators. The sum of the level rows is a dyadic and real trace-form invariant. For a nontrivial cyclic cubic 2-class group all three odd trace directions occur and adjoining the ordinary mark can lose only the total sign.",
+          "explanation": "The elementary quadratic sieve gives unbounded lengths at composite levels. Octahedral forms realise class group directions for negative prime discriminants. The inertia rank and prime-level growth remain separate questions. Two obstructions to the prime-level inertia strategy. Fricke defect, conductor and prime normal form. The fixed-point formula before localisation gives the opposite-sign corollary and the level-127 integral order. A normal-closure norm pair gives the fourth reading at 10487. The minimum octahedral conductor detects a subspace of cubic directions. The trace plane identifies the maximum residue rank. A separate integer certificate proves the prime-level lower bound of fourteen. The block statistics use two sampling measures, a short-divisor count with an antichain bound on the middle, and a quartic upper bound for the class character contribution to each radical layer. The octahedral sign is the class character on a half ideal. The transverse rank-one criterion detects both inertia directions by the integral positive sign without an upper bound on the cyclic class group order. Local weight-one parity and a supersingular pairing give the scalar tangent on odd traces at every cubic class rank. At cubic class number twice an odd number this tangent survives and the full block has four generators. The sum of the level rows is a dyadic and real trace-form invariant. For a nontrivial cyclic cubic 2-class group all three odd trace directions occur and adjoining the ordinary mark can lose only the total sign. The connected Tate lattice excludes that loss for nonzero aligned columns when the exceptional Frobenius bit is one.",
           "statements": [
             {
               "locator": "Corollary (Many level primes).",
@@ -1170690,7 +1170741,7 @@
             {
               "locator": "Lemma (A common plane for the class characters).",
               "kind": "lemma",
-              "line": 212,
+              "line": 213,
               "title": "Lemma (A common plane for the class characters).",
               "nodes": [
                 "ARITH-HECKE-NORM-PLANE"
@@ -1170700,7 +1170751,7 @@
             {
               "locator": "Corollary (Fourteen directions at one prime).",
               "kind": "corollary",
-              "line": 236,
+              "line": 237,
               "title": "Corollary (Fourteen directions at one prime).",
               "nodes": [
                 "ARITH-HECKE-PRIME-FOURTEEN"
@@ -1170710,7 +1170761,7 @@
             {
               "locator": "Corollary (An upper bound for the tail).",
               "kind": "corollary",
-              "line": 265,
+              "line": 266,
               "title": "Corollary (An upper bound for the tail).",
               "nodes": [
                 "ARITH-HECKE-PRIME-TAIL"
@@ -1170720,7 +1170771,7 @@
             {
               "locator": "Proposition (Two limits on realisation).",
               "kind": "proposition",
-              "line": 308,
+              "line": 309,
               "title": "Proposition (Two limits on realisation).",
               "nodes": [
                 "ARITH-HECKE-INERTIA-REALISATION-OBSTRUCTION"
@@ -1170730,7 +1170781,7 @@
             {
               "locator": "Theorem (Fricke quotient).",
               "kind": "theorem",
-              "line": 341,
+              "line": 342,
               "title": "Theorem (Fricke quotient).",
               "nodes": [
                 "ARITH-HECKE-FRICKE-QUOTIENT"
@@ -1170740,7 +1170791,7 @@
             {
               "locator": "Corollary (Congruences between opposite Fricke signs).",
               "kind": "corollary",
-              "line": 384,
+              "line": 385,
               "title": "Corollary (Congruences between opposite Fricke signs).",
               "nodes": [
                 "ARITH-HECKE-FRICKE-CONGRUENCES"
@@ -1170750,7 +1170801,7 @@
             {
               "locator": "Theorem (One sign at prime level).",
               "kind": "theorem",
-              "line": 418,
+              "line": 419,
               "title": "Theorem (One sign at prime level).",
               "nodes": [
                 "ARITH-HECKE-PRIME-NORMAL-FORM"
@@ -1170760,7 +1170811,7 @@
             {
               "locator": "Proposition (Inertia and the conductor).",
               "kind": "proposition",
-              "line": 491,
+              "line": 492,
               "title": "Proposition (Inertia and the conductor).",
               "nodes": [
                 "ARITH-HECKE-CONDUCTOR-INERTIA"
@@ -1170770,7 +1170821,7 @@
             {
               "locator": "Proposition (The octahedral sign and the half ideal).",
               "kind": "proposition",
-              "line": 562,
+              "line": 563,
               "title": "Proposition (The octahedral sign and the half ideal).",
               "nodes": [
                 "ARITH-HECKE-OCTAHEDRAL-SIGN"
@@ -1170780,7 +1170831,7 @@
             {
               "locator": "Proposition (A trace-form formula for the total sign).",
               "kind": "proposition",
-              "line": 650,
+              "line": 651,
               "title": "Proposition (A trace-form formula for the total sign).",
               "nodes": [
                 "ARITH-HECKE-TOTAL-SIGN-ROW"
@@ -1170790,7 +1170841,7 @@
             {
               "locator": "Lemma (The sign in a three-generator block).",
               "kind": "lemma",
-              "line": 759,
+              "line": 760,
               "title": "Lemma (The sign in a three-generator block).",
               "nodes": [
                 "ARITH-HECKE-SIGN-GENERATOR"
@@ -1170800,7 +1170851,7 @@
             {
               "locator": "Theorem (Four generators from transverse dyadic rows).",
               "kind": "theorem",
-              "line": 849,
+              "line": 850,
               "title": "Theorem (Four generators from transverse dyadic rows).",
               "nodes": [
                 "ARITH-HECKE-TRANSVERSE-COTANGENT"
@@ -1170834,6 +1170885,16 @@
               "title": "Theorem (Four generators at class number twice an odd number).",
               "nodes": [
                 "ARITH-HECKE-SINGLE-CLASS-COTANGENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Four generators from the connected Tate lattice).",
+              "kind": "theorem",
+              "line": 1691,
+              "title": "Theorem (Four generators from the connected Tate lattice).",
+              "nodes": [
+                "ARITH-HECKE-ALIGNED-CLASS-COTANGENT"
               ],
               "mapping_kind": "exact-statement"
             }

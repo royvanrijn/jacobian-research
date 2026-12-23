@@ -2974,6 +2974,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Odd weight-one dimension and the scalar tangent at every cubic class rank | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | All three trace directions and the sign test for cyclic cubic class groups | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Four generators at cubic class number twice an odd number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Four generators from the connected Tate lattice | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

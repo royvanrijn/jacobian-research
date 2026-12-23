@@ -201,8 +201,9 @@ to growth without bound of \(h\) in that very family. No such growth
 is claimed. With \(\delta\) the rank of the realised dyadic inertia
 bits we have \(e(A)=1+h+\delta\). The full Selmer formula asks
 for \(\delta=2\). It follows when \(h=0\). For \(h=1\) it follows under
-[transversality across two classes](#both-inertia-directions-with-a-cyclic-cubic-class-group)
-or [whenever the 2-class group has order two](#when-the-unramified-column-is-dependent).
+[transversality across two classes](#both-inertia-directions-with-a-cyclic-cubic-class-group),
+[whenever the 2-class group has order two](#when-the-unramified-column-is-dependent),
+or for [a nonzero aligned class column with one further bit](#a-nonzero-aligned-class-column).
 For every \(h\) the [scalar twist occurs on the odd traces](#the-scalar-direction-at-arbitrary-cubic-class-rank).
 For \(h=1\) [all three good trace directions occur](#the-only-possible-loss-for-a-cyclic-cubic-class-group).
 Adjoining \(T_2\) can lose only the tame sign. Realising both inertia bits in the full block
@@ -506,7 +507,7 @@ row bound is attained by Theorem 5.1. The quadratic adds one
 cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
 This reduces the missing two directions to the image of the
 conductor. Its rank for arbitrary \(h>0\) is open. The [scalar descent argument](#the-scalar-direction-at-arbitrary-cubic-class-rank)
-separates this question from the one for odd traces. The two
+separates this question from the one for odd traces. The
 [known cases with cyclic 2-class group](#what-remains-at-prime-level)
 give rank two. At class number twice an odd number the proof also
 identifies the conductor.
@@ -1221,7 +1222,6 @@ check(p,f,n,s,unit,sign,sextic=0,aligned=-1)={
     if(#S!=1||bnfisprincipal(L,S[1],0)[1]%8!=2*(1-sign),error("Artin")));
   if(aligned>=0,
     my(R=select(t->t.e==2,idealprimedec(K,p))[1]);
-    if(n%4!=2,error("class number"));
     forperm(3,P,
       my(e=vector(3,i,i==P[3]),g=if(s,vector(3,i,(s-1)*(i!=P[3])),vector(3,i,i!=P[2])));
       if(rows[J[1]]!=[[0,0,0],vector(3,i,aligned*(i!=P[3]))],next);
@@ -1689,3 +1689,166 @@ check(106783,y^3-y^2-6*y+128,10,0,1,1,0,0)
 check(110311,y^3-y^2+46*y+32,2,2,0,-1,0,0)
 check(418751,y^3+47*y+216,2,1,1,1,0,0)
 ~~~
+
+## A nonzero aligned class column
+
+**Theorem (Four generators from the connected Tate lattice).**
+Suppose the cubic discriminant is a negative prime discriminant,
+two splits completely and the cubic 2-class group is nontrivial
+cyclic. Let \(a\) be the nonzero ordinary unramified character.
+Assume, in some ordering of the dyadic places, that
+\[
+  \varepsilon(\eta)=100,\qquad
+  \gamma(a)=011,\qquad \gamma_1(\eta)=1
+\]
+for a squareclass \(\eta\) of even valuations. Then
+\[
+        e(A)=4=1+\dim\operatorname{Sel}_2(K)
+\]
+and the residual multiplicity is two. The last bit is unchanged
+on replacing \(\eta\) by \(a\eta\).
+
+Here the two columns \(100,011\) coincide modulo \(111\).
+The [transverse proof](#both-inertia-directions-with-a-cyclic-cubic-class-group)
+does not apply. The test on the single class \(\eta\) does give
+[multiplicity two](HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407),
+since \(\gamma(\eta)\) is \(110\) or \(101\). We use the connected
+part of the ordinary Tate module to find a trace direction that
+would disappear on the positive Fricke space if there were only
+three generators. This contradicts the integral ordinary equation.
+
+**The three-generator alternative.** Suppose \(e(A)=3\).
+Use the [sign test](#the-only-possible-loss-for-a-cyclic-cubic-class-group)
+and the notation of the [sign lemma](#dividing-the-ordinary-trace-on-one-sign).
+Both \(u\) and \(\operatorname{soc}A\) lie in \(\mathfrak m^2\).
+The two trace tangents are represented by
+\(a,\eta\), since they kill the repeated dyadic bit. Put
+\[
+ P=\rho(\tau)+I,\qquad H=P\bmod 2,\qquad J=F-\alpha I,
+ \qquad x=H_{12},\quad V=F_{12},\quad d=J_{22}.
+\]
+As before \(\tau,F\) denote inertia at \(-1\) and a Frobenius
+at reciprocity of 2, using \(F\) also for its matrix.
+Use \(x,V,d\) in the special fibre. The
+[row matrix](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+gives \(H=x e_{12}\) to first order. The upper right entry
+of \(F-I\) takes value one on \(a\), and the lower left entry
+is \(x\) to first order, since \(\gamma_2+\gamma_3=\gamma_1\).
+Thus the trace plane has basis \(V,x\). The mark gives the
+third independent coordinate \(d\), and to first order
+\[
+                J=\begin{pmatrix}d&V\\x&d\end{pmatrix}.
+\]
+From \(HJ=0\) and \(\det J=0\) we get
+\(x^2=xd=d^2+Vx=0\) in degree two. Hence
+\[
+ \mathfrak m^2=V\mathfrak m,\quad
+ \dim A/VA=3,\quad \dim A/V^2A\le5.
+\]
+Indeed the first equality follows by Nakayama, and modulo \(V^2\)
+only \(Vx,Vd\) can be needed beyond degree one.
+
+**A short chain in the Tate module.** Write the local Tate
+lattice as \(\mathcal L\oplus\mathcal L\) by matrix units and
+put \(L=\mathcal L/2\mathcal L\). We use the
+[connected lattice and multiplier arguments in Volume II](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/P4.tex)
+only for the following facts. The connected submodule is free
+of rank one over the integral order, by the Lie lattice at good
+reduction. The modified Weil pairing identifies the quotient
+with the dual of the connected submodule. Suppressing the twist
+and reducing the saturated sequence gives
+\[
+  0\longrightarrow A\xrightarrow{(l_1,l_2)}
+   L\oplus L\longrightarrow A^\vee\longrightarrow0 .
+\]
+Here \(A^\vee\) is the binary linear dual. In particular \(L\)
+is faithful. Its top and socle both have dimension two by
+duality and multiplicity two. The coordinates \(l_1,l_2\) must
+generate \(L\). Otherwise a basis change would send the
+three-dimensional socle of \(A\) injectively into the socle of
+a single copy of \(L\). The injection also gives
+\[
+             \operatorname{soc}L\subseteq\mathfrak m^2L\subseteq VL .
+\]
+Indeed the two coordinate projections of the image of
+\(\operatorname{soc}A\) span \(\operatorname{soc}L\) by dimension,
+and the sign lemma puts that image in \((\mathfrak m^2 L)^2\).
+
+For every column \((c_1,c_2)^t\) of \(H\) or \(J\) we have
+\(c_1l_2=c_2l_1\). Indeed before reduction the columns of
+\(\rho(\tau)-I\) and \(F-\alpha I\) lie on the connected line
+on every generic factor, since the quotient is unramified with
+Frobenius \(\alpha\). The cross products vanish in the lattice by
+torsion-freeness. In particular
+\[
+          V l_2=d l_1 \quad\text{exactly},\qquad
+          x l_2=d l_1=0,\quad d l_2=x l_1 \quad\bmod VL.
+\]
+Thus \(L/VL\) has radical spanned by \(x l_1\). We claim
+\[
+                     x l_1\in\ker(V|L)+VL .
+\]
+This is immediate if its image vanishes. Otherwise \(\dim L/VL=3\).
+Reducing the exact sequence modulo \(V^2\) gives
+\(\dim L/V^2L\le\dim A/V^2A\le5\), since a matrix and its
+transpose have equal rank. Thus multiplication by \(V\) from
+\(L/VL\) onto \(VL/V^2L\) has a kernel. Lifting a nonzero
+kernel vector and subtracting an element of \(VL\) gives a
+vector killed by \(V\) with nonzero image in \(L/VL\).
+For any vector killed by \(V\), its products by
+\(\mathfrak m\) are in \(\operatorname{soc}L\) by
+\(\mathfrak m^2=V\mathfrak m\). Its image therefore belongs to
+the socle of \(L/VL\), which is precisely the line of \(x l_1\)
+by the displayed actions of \(x,d\). This proves the claim.
+
+**Returning to the sign.** Write
+\(x l_1=z+V(r l_1+s l_2)\) with \(Vz=0\) and \(r,s\in A\).
+Then \(X=x-Vr-ds\) satisfies \(Xl_1=z\), so
+\[
+            VXl_1=0,\qquad VXl_2=dz\in\operatorname{soc}L .
+\]
+Faithfulness gives \(VX\in\operatorname{soc}A\).
+In particular \(V^2X=0\). On the
+[weight-one pair](HECKE_DEFORMATION_COMPARISON.md#a-joint-weight-one-quotient)
+we have \(x=0\), \(V=v\bmod v^2\), and \(d=t\bmod v\).
+Thus \(V^2d=v^2t\ne0\) there, forcing \(s\in\mathfrak m\).
+Consequently \(V,X\) still span the good trace plane in the full
+cotangent space. More importantly,
+\[
+                 X\mathfrak m^2=XV\mathfrak m=0 .
+\]
+
+Lift \(V,X\) to the integral order. As in the sign lemma expand
+\[
+        2(\alpha-1)=\operatorname{Tr}(P(F-I))
+                   =VQ+cX^2+2R,\qquad R\in(2,V,X).
+\]
+Here \(X^2\) need not vanish modulo two. But it is in the
+socle after reduction, so \(V\bar Q\) is also in the socle.
+Hence \(\bar Q\mathfrak m^2=0\). Both \(X,\bar Q\) in the special
+fibre annihilate \(u\in\mathfrak m^2\), so their lifts are even
+on the positive sign by (1). Cancel two there. This would put
+\(\alpha-1\) in \((2,V,X)S\), impossible on the quotient
+\(B/vB\) of the sign lemma, where it maps to \(t\ne0\).
+This finishes the proof.
+
+**Field checks.** The following three calls to the same PARI/GP
+function give cyclic class groups of orders \(4,8,64\). In the
+function's ordering the columns are \(001,110,101\) for
+\(\varepsilon(\eta),\gamma(a),\gamma(\eta)\). None is covered
+by transversality across two classes or by the unramified
+quartic exclusion. These are checks of the hypotheses only.
+
+~~~gp
+check(2056751,y^3-y+552,4,0,0,1,0,1)
+check(2555159,y^3-y^2-2*y+616,8,0,0,1,0,1)
+check(314927,y^3-y+216,64,0,0,1,0,1)
+~~~
+
+For cyclic 2-class groups of order divisible by four this
+leaves two possibilities unaccounted for by these proofs.
+Either \(\gamma(a)=0\), or it is aligned and
+\(\gamma_1(\eta)=0\) in the ordering of the theorem.
+In the first case \(F_{12}\) no longer supplies the class
+coordinate needed in \(V l_2=d l_1\). In the second the
+quadratic equations no longer force \(x^2=0\) in degree two.
