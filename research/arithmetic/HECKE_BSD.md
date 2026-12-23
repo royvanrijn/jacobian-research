@@ -292,6 +292,33 @@ uniform bound on the search.
   a finite group. No comparison of integral Hecke orders, Manin
   lattices or Jacquet–Langlands kernels follows from these imports.
 
+### How much finiteness enters the individual proof?
+
+The application over \(K\) above can be replaced by two projections
+over \(\mathbb Q\). For the auxiliary odd place \(\wp\), let
+\(t_\wp(m)\) be the dimension of rational finite Selmer for the
+\(\wp\)-representation of \(A_f^{(m)}\). The rank called for in
+Sweeting's corollary is exactly
+\[
+                        t_\wp(d)+t_\wp(dD).
+\]
+Indeed restriction and trace on the rational representation identify
+the plus space over \(K\) with the space over \(\mathbb Q\). Apply
+the same argument to the quadratic twist for the minus space.
+This works for the local finite conditions by the local Kummer maps,
+including at nonsplit places, since the averaging idempotents act
+after inverting \(p\). These identifications precede any finiteness input.
+
+For the direction starting from \(s_d\le1\), it therefore suffices
+to kill the rational Tate modules of the two projected primary
+groups at \(\lambda\) and \(\wp\) over \(\mathbb Q\) for \(d\) and its
+chosen companion. This gives \(s_m=r_m=t_\wp(m)\) for these two
+twists. The reverse direction applies the forward assertion to the
+companion, so it may require a further auxiliary twist. In particular
+the original uniform argument works with finiteness over
+\(\mathbb Q\) alone for these modular twists. This does not remove
+its dependence on the finiteness preprint.
+
 ## What Volume III needs without general finiteness
 
 There are three different questions here. Which signs can be handled

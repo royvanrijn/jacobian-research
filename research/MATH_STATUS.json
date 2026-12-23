@@ -146665,7 +146665,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Theorem (Ranks of individual twists)."
             },
             {
@@ -146694,7 +146694,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Corollary (Joint ranks and two periods)."
             },
             {
@@ -146723,7 +146723,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Corollary (Coincidence of rational lines)."
             },
             {
@@ -146856,7 +146856,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Theorem (A uniform analytic tail)."
             }
           ]
@@ -146885,7 +146885,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -146914,7 +146914,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -150458,7 +150458,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Proposition (The exact loss in passing to rational points)."
             }
           ]
@@ -150482,7 +150482,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
               "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
             },
             {
@@ -467055,7 +467055,7 @@
           },
           {
             "path": "arithmetic/HECKE_BSD.md",
-            "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+            "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
             "locator": "Passing from Selmer to rational and analytic ranks"
           }
         ],
@@ -730224,7 +730224,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Theorem (Ranks of individual twists)."
         }
       },
@@ -730241,7 +730241,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Corollary (Joint ranks and two periods)."
         }
       },
@@ -730258,7 +730258,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Corollary (Coincidence of rational lines)."
         }
       },
@@ -730280,7 +730280,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Corollary (A rank-one lower bound)."
         }
       },
@@ -730295,7 +730295,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Corollary (Stopping or two rational points)."
         }
       },
@@ -730376,7 +730376,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Ranks of individual twists, first paragraph and density on the negative sign"
         }
       },
@@ -733866,7 +733866,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Proposition (The exact loss in passing to rational points)."
         }
       },
@@ -733886,7 +733886,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
         }
       }
@@ -1172736,7 +1172736,7 @@
         },
         {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
@@ -1172857,7 +1172857,7 @@
             {
               "locator": "Proposition (The exact loss in passing to rational points).",
               "kind": "proposition",
-              "line": 304,
+              "line": 331,
               "title": "Proposition (The exact loss in passing to rational points).",
               "nodes": [
                 "ARITH-HECKE-TWIST-KUMMER-LOSS"
@@ -1172867,7 +1172867,7 @@
             {
               "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
               "kind": "theorem",
-              "line": 356,
+              "line": 383,
               "title": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
               "nodes": [
                 "ARITH-HECKE-TWIST-STRICT-PLACE"
@@ -1178070,7 +1178070,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "a85c4140edca0abe0c78eed281fa81a9a0e0628b42f506fd95d6cbcfa9985e24",
+          "sha256": "6ebb319832060bd64d820b96d06f91db64a533957d573b8fa759e2eb4817eb60",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178663,7 +1178663,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/metadata.json",
-          "sha256": "2617b7c518d1b681122c7e72469d9b157d4913e4169bdaa3a568e18fa5bfdc2a",
+          "sha256": "868831bd3971f87a9966bf7482fa0950c280885d7c4c3bbdfda52a0b404f7cbb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
