@@ -261,9 +261,9 @@ above. The search is finite and very large.
 
 For \(k=4\), [Table 3 of García-Soriano–Miyauchi](https://arxiv.org/pdf/2609.35453)
 encloses \(\alpha_4\) between \(0.857487\) and \(0.857488\). Together
-with the [four-cell interpolation](FOUR_CUT_INTERPOLATION.md) this gives
+with the [parity and conditional-variance estimate](FOUR_CUT_PARITY.md) this gives
 \[
- 0.857487\le\alpha_4\le B_4<0.873769 .
+ 0.857487\le\alpha_4\le B_4<0.868564 .
 \]
 The equality \(B_4=\alpha_4\) is equivalent to global tetrahedral
 minimality at \(-1/3\). Any strict Gaussian counterexample gives a
