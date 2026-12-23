@@ -104431,11 +104431,25 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Open parity and direction certificates, a written construction for all lengths and an internal full graph check of the 1024 covers at order 1844. No independent review or formal verification.
 
+### ARITH-HECKE-SPLIT-UNIVERSAL-RESTRICTED
+
+[Any two of the six matchings can be held fixed](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For each positive observation radius one larger snark supports an initially all-passing cover with 90 switches. Under any specified graph of allowed transpositions the attainable failure sets are exactly subsets of the splits crossing at least one allowed pair. Products of local counts give the exact number of settings. Two arbitrary matchings may be fixed while realising every pattern, but three cannot.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written construction using the three shifts on each of ten balanced cuts and connectivity by equal red degrees. The internal checker exercises the full graph at order 16016 on the individual switches, both extreme settings and all choices of two fixed matchings. No independent review or formal verification.
+
 ### ARITH-HECKE-SPLIT-UNIVERSAL-431
 
 [All triple transfer patterns on one marked twist at 431](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
 
-**Exact scope:** For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist.
+**Exact scope:** For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist. The larger construction allows the same conclusion with any two of the six classes fixed.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

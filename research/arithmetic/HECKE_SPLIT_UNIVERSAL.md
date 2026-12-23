@@ -4,7 +4,8 @@ Ten independent binary choices can control exactly which triples
 of a six-matching cover a five-cycle cover can retain. One graph
 suffices for all \(2^{10}\) patterns. Even giving every vertex its
 entire labelled neighbourhood can hide the choices if the matching
-names are local.
+names are local. On a larger graph **any two matchings can be held
+fixed** while retaining all 1,024 choices. Three cannot.
 
 ## From ten tests to twenty subspaces
 
@@ -210,6 +211,89 @@ exhaustive test. A global witness would restrict to a local one.
 This proves both directions, including after arbitrary changes
 of basis.
 
+## Which matchings have to move?
+
+The controls can be chosen **after** specifying which transpositions
+are allowed. This needs a larger graph, but just one initial labelling.
+
+**Theorem (Exact control with restricted slot exchanges).**
+For every \(h\ge1\) there is one cyclically four-edge-connected snark
+with an all-passing cover and 90 disjoint regions. Given any graph
+\(Q\) on the six slots, permit exchanges only of pairs in \(E(Q)\).
+Write \(c_Q(I)\) for the number of these pairs separated by the
+split \(I\). The attainable failure sets are exactly
+\[
+          F\subseteq\{I:c_Q(I)>0\}.
+\]
+Within the specified independent binary switches, exactly
+\(\prod_{I\in F}(2^{c_Q(I)}-1)\) settings give \(F\). They are
+distinct even up to global slot permutation on the named graph.
+All have the same radius-\(h\) observations, and the same equivalence
+between passing and retaining the two full-support triple spans
+holds as before. Each switch can also be implemented by a sequence
+of exchanges along alternating circuits of the two matchings. The
+assertions concern the completed switches.
+
+**Proof.**
+If no allowed pair crosses \(I\), all exchanges preserve the three
+types of edge labels relative to \(I\). Thus the split test cannot
+change even under arbitrary sequences of allowed exchanges that
+leave valid covers.
+
+For sufficiency, take each of the ten splits in turn as anchor \(K\).
+Partition the nine pairs crossing \(K\) into three perfect matchings
+of the complete bipartite graph on its shores. For example, order
+each triple cyclically and use the three shifts. For each of these
+three pair partitions make one ring with anchor \(K\) and three O
+periods, one per pair. Its switch at the period for \(p\) swaps \(p\)
+and forbids exactly the split \(I\) obtained from \(K\) by that
+transposition. Consequently each \((I,p)\) with \(p\) crossing \(I\)
+occurs exactly once. Indeed swapping \(p\) back in \(I\) recovers
+\(K\), and precisely one of the three matchings for \(K\) contains
+\(p\).
+
+To splice the 30 rings it suffices that the graph joining partitions
+with a common pair is connected. Suppose otherwise and colour the
+pairs in one component red, all others blue. Each pair appears, and
+its colour is well defined since all occurrences are adjacent.
+Across every split the red edges form a union of perfect matchings,
+so their degrees across that cut are equal at all six vertices.
+Fix two slots \(i,j\). Take them on the same shore. The differences
+of their red adjacency indicators to the other four slots sum to
+zero on **each** three-subset of those four. Subtracting these
+integer equations makes the four differences equal, hence all zero.
+Varying \(i,j\) makes the colouring constant, a contradiction.
+
+Splice along a spanning tree, choosing any common pair on each tree
+edge. A ring of tree degree \(d\) reserves \(2d\) distinct spacers
+in the closing gap, spaced as before. The proof for four rings
+applies at every splice, including the independent corrections on
+the selected edges. There are 120 periods, 90 internal gaps and
+30 closing gaps. The latter use \(2s+4d-1\) spacers apiece. Thus
+the order is \(120\cdot110+8(150s+202)\).
+
+For each \(I\) one has \(c_Q(I)\) allowed switches. Any nonempty
+selection of these forbids \(I\), while all other tests are unaffected
+by this selection. The choices use disjoint regions, giving the
+product formula. Every O contains all fifteen labels, so each
+switch changes some edge, and an untouched D fixes the naming.
+On the boundary of the switched period the two exchanged slots
+occur together or both are absent. Their symmetric difference there
+has no dangling ends. Inside it is a union of even alternating
+circuits, on each of which the exchange preserves the two perfect
+matchings.
+
+In particular, full control is possible exactly when no union of
+components of \(Q\) has size three. One can choose **any two
+matchings to leave fixed** and take the complete graph on the
+other four slots. Fixing three makes full control impossible, even
+without the switch restriction, since their incidences determine
+the split with those three on one shore. Alternatively, just three
+allowed pairs suffice if they partition the six slots. This keeps
+the number of memberships in each pair fixed on every edge.
+Two allowed pairs cannot suffice, since some union of components
+then has size three.
+
 ## Marked Selmer interpretation
 
 **Corollary (All transfer patterns on one marked twist).**
@@ -218,6 +302,9 @@ the conductor-431 curve on which one fixed marked hyperplane of
 the two-Selmer space supports all 1,024 transfer patterns. The
 two-primary Tate–Shafarevich group is elementary. The edge primes
 do not change between the different covers on a given twist.
+On the larger construction the same conclusion holds with the
+restrictions on slot exchanges just proved, including the option
+of fixing any two of the six classes.
 
 **Proof.**
 The graph has cycle dimension \(851+72s\) and codimension
@@ -228,7 +315,9 @@ free coordinate, and prescribe a nonsingular first pairing on
 the even-dimensional space. Restrict to the hyperplane with the
 free coordinate zero. Its marked cycles, addition and support
 are exactly the data used in the proof. Only the six named
-complements change.
+complements change. The larger graph has order
+\(14816+1200s\), so again its cycle dimension and codimension
+are both odd. The identical argument applies.
 
 ## Replay
 
@@ -247,4 +336,8 @@ and checks that every component receives an even number of
 endpoints of the forced one-edges. This separate calculation
 gives exactly the prescribed failure set in every case. The
 proof for arbitrary lengths uses the parity and splicing arguments.
-There is no new arithmetic computation in this replay.
+For the 16,016-vertex construction the replay checks all 90
+single switches, the all-on and all-off choices and the 15 cases
+using every switch avoiding a fixed pair of slots. The count for
+arbitrary switch sets follows by the proof, without enumerating
+\(2^{90}\) covers. There is no new arithmetic computation in this replay.

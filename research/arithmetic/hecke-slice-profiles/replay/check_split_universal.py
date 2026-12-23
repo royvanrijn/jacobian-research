@@ -63,20 +63,54 @@ def permutation(pairs, anchor):
     raise AssertionError("no slot permutation")
 
 
-def assemble(edges, words, gap):
+def all_pairs_plan():
+    plan = []
+    for anchor in SPLITS:
+        a = [1 << i for i in range(6) if anchor >> i & 1]
+        b = [1 << i for i in range(6) if not (anchor >> i & 1)]
+        for k in range(3):
+            pairs = tuple(a[i] | b[(i+k) % 3] for i in range(3))
+            targets = tuple(min(anchor ^ p, 63 ^ anchor ^ p) for p in pairs)
+            plan.append((pairs, anchor, targets))
+    return plan
+
+
+def splice_tree(plan):
+    # For each tree edge, reserve two spacers on each side.
+    cuts = [[] for _ in plan]
+    links = []
+    done = {0}
+    while len(done) < len(plan):
+        for j, (pairs, _, _) in enumerate(plan):
+            if j in done:
+                continue
+            for i in sorted(done):
+                common = set(plan[i][0]) & set(pairs)
+                if common:
+                    for _ in range(2):
+                        links.append((i, len(cuts[i]), j, len(cuts[j])))
+                        cuts[i].append(min(common))
+                        cuts[j].append(min(common))
+                    done.add(j)
+                    break
+            if j in done:
+                break
+        else:
+            raise AssertionError("disconnected partitions")
+    return cuts, links
+
+
+def assemble(edges, words, gap, plan):
     assert gap >= 1
-    assert sorted(s for _, _, targets in PLAN for s in targets) == SPLITS
+    reserved, links = splice_tree(plan)
     output, changes, sites = [], {}, []
     size = 0
-    for index, (pairs, anchor, targets) in enumerate(PLAN):
+    for index, (pairs, anchor, targets) in enumerate(plan):
         assert transverse(anchor, pairs)
         image = permutation(pairs, anchor)
         seam = image[5]
-        if index:
-            common, = set(PLAN[0][0]) & set(pairs)
-            cuts = [common]*2
-        else:
-            cuts = [next(iter(set(pairs) & set(p))) for p, _, _ in PLAN[1:] for _ in range(2)]
+        cuts = reserved[index]
+
         sites.append([])
         # Piece order D, gap, O, gap, ..., O, longer gap back to D.
         # Each partition specifies two edges at each join, both with label seam.
@@ -102,7 +136,8 @@ def assemble(edges, words, gap):
                 es, labels = edges[:159]+edges[161:], words[name][:159]+words[name][161:]
                 inp, out = (2, 34), (110, 93)
             if s:
-                changes[s] = (range(len(output), len(output)+len(es)), toggles[s])
+                assert (s, toggles[s]) not in changes
+                changes[s, toggles[s]] = range(len(output), len(output)+len(es))
             vertices = sorted({v for edge in es for v in edge})
             relabel = dict(zip(vertices, range(size, size+len(vertices))))
             size += len(vertices)
@@ -116,12 +151,13 @@ def assemble(edges, words, gap):
         for a, b in zip(right, left[1:]+left[:1], strict=True):
             output.extend((u, v, seam) for u, v in zip(a, b, strict=True))
 
-    for i, j in zip(sites[0], sum(sites[1:], []), strict=True):
+    for k, u_id, l, v_id in links:
+        i, j = sites[k][u_id], sites[l][v_id]
         u, v, p = output[i]
         a, b, q = output[j]
         assert p == q
         output[i], output[j] = (u, a, p), (v, b, p)
-    assert size == 1700 + 144*gap and len(output)*2 == size*3
+    assert len(output)*2 == size*3
     graph = [(u, v) for u, v, _ in output]
     assert len(set(map(frozenset, graph))) == len(graph)
     assert all(u != v for u, v in graph)
@@ -154,24 +190,44 @@ def possible(size, graph, labels, s):
     return not any(charge)
 
 
+def verify(settings, size, graph, initial, changes):
+    labels = initial.copy()
+    for key in settings:
+        p = key[1]
+        for j in changes[key]:
+            if (labels[j] & p).bit_count() == 1:
+                labels[j] ^= p
+    check_stars(graph, labels)
+    failures = {s for s in SPLITS if not possible(size, graph, labels, s)}
+    assert failures == {s for s, p in settings}, (settings, failures)
+
+
 def main():
     edges = ring()
     words = dictionary(edges)
     check_local(edges, words)
-    size, graph, initial, changes = assemble(edges, words, 1)
+    small = assemble(edges, words, 1, PLAN)
+    assert small[0] == 1844
+    switches = sorted(small[-1])
+    assert [s for s, p in switches] == SPLITS
     for mask in range(1024):
-        labels = initial.copy()
-        for i, s in enumerate(SPLITS):
-            if mask >> i & 1:
-                positions, p = changes[s]
-                for j in positions:
-                    if (labels[j] & p).bit_count() == 1:
-                        labels[j] ^= p
-        check_stars(graph, labels)
-        failures = sum(1 << i for i, s in enumerate(SPLITS)
-                       if not possible(size, graph, labels, s))
-        assert failures == mask, (mask, failures)
-    print(size, "vertices,", len(graph), "edges, all 1024 prescribed failure sets verified")
+        verify([key for i, key in enumerate(switches) if mask >> i & 1], *small)
+    print("1844 vertices, all 1024 prescribed failure sets verified")
+
+    large = assemble(edges, words, 1, all_pairs_plan())
+    assert large[0] == 16016
+    switches = sorted(large[-1])
+    pairs = [p for p in range(64) if p.bit_count() == 2]
+    assert switches == [(s, p) for s in SPLITS for p in pairs if (s & p).bit_count() == 1]
+    verify([], *large)
+    for key in switches:
+        verify([key], *large)
+    verify(switches, *large)
+    for fixed in pairs:
+        allowed = [(s, p) for s, p in switches if not fixed & p]
+        assert {s for s, p in allowed} == set(SPLITS)
+        verify(allowed, *large)
+    print("16016 vertices, all 90 single switches, all on, all off and 15 fixed pairs verified")
 
 
 if __name__ == "__main__":
