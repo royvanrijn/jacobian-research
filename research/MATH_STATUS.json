@@ -151970,6 +151970,107 @@
               "locator": "Exact sign and point checks"
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-NEGATIVE",
+          "title": "Negative parameters with a single transposition",
+          "scope": "With the low-corank converse, the two 431 quartics give rational points at negative parameters supported on three-cycles and one transposition outside the old set when just one mark vanishes there. For common transpositions one exceptional prime set of upper density at most (3/8)(3/4)^640 suffices for all such ratios passing Brauer. On all negative prime inputs add 2^(-255)/192 to the bound.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using fixed lifts and a varying ramified third class. Replayed the dyadic planes and three lists of 641 witnesses in PARI/GP. No assertion of density zero from finite witnesses.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+              "locator": "Theorem (Negative parameters with one transposition)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+              "locator": "Exact checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+          "title": "Reduction of three-cycle support to one binary octic",
+          "scope": "Implication only. For either quartic, weak approximation on a Châtelet surface removes transposition valuations outside the prescribed set modulo two. Assuming homogeneous Schinzel (HH1) for the resulting octic, all extra odd valuations can be made three-cycles.",
+          "proof_type": "written",
+          "verification_note": "Internal reduction. The octic prime-value hypothesis H8 remains open. Check the conic at surplus split primes and the inverse Artin symbols at the two lifts.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+              "locator": "Lemma (A quartic with only three-cycle changes)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+          "title": "Separating the two marks under an octic hypothesis",
+          "scope": "Reduction only. H8 and the low-corank converse imply sufficiency of Brauer outside common support with tau=1, h=-1 and positive pairing sign. They also imply zero exceptional density in all four signed prime families.",
+          "proof_type": "written",
+          "verification_note": "Internal implication with H8 unproved. Each Chebotarev step for the density bound has fixed finite dimension before taking the limit.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+              "locator": "Proposition (Separating the two marks)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION",
+          "title": "A single further Frobenius bit suffices for the Kummer point test",
+          "scope": "Reduction only. H8, a one-bit refinement H8-prime for the designated octics, and the low-corank converse imply sufficiency of Brauer for every nonzero rational input. In the last case the second curve can have rank one and binary primary group of order four.",
+          "proof_type": "written",
+          "verification_note": "Internal conditional argument. Quartic-field reciprocity fixes one reading. The commutator checks compatibility of the other with abelian data but does not prove the prime-value refinement or the unrestricted point theorem.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+              "locator": "Proposition (A one-bit refinement suffices)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -152926,6 +153027,12 @@
           "kind": "mathematical",
           "question": "Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.",
           "source": "arithmetic/HECKE_SHUFFLED_GRAPH.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KUMMER-ALL",
+          "kind": "mathematical",
+          "question": "For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.",
+          "source": "arithmetic/HECKE_KUMMER_OCTICS.md"
         }
       ],
       "scope_notes": [
@@ -153451,7 +153558,8 @@
         "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
         "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
         "GAP-ARITH-HECKE-TWIST-LOG-CENTRE",
-        "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS"
+        "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS",
+        "GAP-ARITH-HECKE-KUMMER-ALL"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -472907,6 +473015,67 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-INDUCED-LIFT",
+        "title": "The lift and local difference in an induced module",
+        "scope": "Morgan–Smith, Field change §8.2, Theorem 8.4 and The Cassels–Tate pairing for finite Galois modules, Definition 3.2. Radical membership for the sum pairing gives a global induced Selmer lift. With a global cocycle lift the pairing is a sum of local discrepancies against the dual class.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+            "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+            "locator": "Theorem (Negative parameters with one transposition)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-CHATELET-IRREDUCIBLE",
+        "title": "Weak approximation for irreducible quartic Châtelet surfaces",
+        "scope": "Colliot-Thélène, Sansuc and Swinnerton-Dyer, Theorem 8.11, in the formulation following Skorobogatov Theorem 3.5. For a separable irreducible quartic over Q and nonsquare constant quadratic norm extension, everywhere local solubility implies existence and weak approximation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+            "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+            "locator": "Lemma (A quartic with only three-cycle changes)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KUMMER-ALL",
+        "title": "Rational points across the opposite-parity Kummer families",
+        "scope": "For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "evidence_type": "mathematical_obligation",
+        "gap_kind": "mathematical",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+            "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+            "locator": "Reduction for all parameters"
+          },
+          {
+            "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+            "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+            "locator": "The last Frobenius bit"
+          }
+        ],
+        "next_action": "Find quartic values with no uncontrolled split primes after the Châtelet step. For common support of negative transposition parity vary the remaining nonabelian pairing sum while preserving the first reading."
       }
     ],
     "implications": [
@@ -736924,6 +737093,102 @@
           "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
           "locator": "Proposition (512 rank-one twists without the converse)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-NEGATIVE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-KUMMER-INDUCED-LIFT",
+          "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-OPPOSITE",
+          "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+          "ARITH-HECKE-KUMMER-SPLIT-BOUND",
+          "ARITH-HECKE-KUMMER-JOINT-SIGN",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-NEGATIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+          "locator": "Theorem (Negative parameters with one transposition)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-OCTIC-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-KUMMER-BR-GROUP",
+          "EXT-HECKE-CHATELET-IRREDUCIBLE",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+          "locator": "Lemma (A quartic with only three-cycle changes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SEPARATION-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "ARITH-HECKE-KUMMER-NEGATIVE",
+          "ARITH-HECKE-KUMMER-OPPOSITE",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+          "locator": "Proposition (Separating the two marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-REFINEMENT-REDUCTION",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+          "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+          "EXT-ABC-HASSE-WEIL-SMOOTH-CURVE-POINT-BOUND",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+          "locator": "Proposition (A one-bit refinement suffices)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -769499,6 +769764,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-TOTAL-SIGN-ROW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Lemma (A quartic with only three-cycle changes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-RAY-NORM-RECIPROCITY",
+                "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+                "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
               ]
             }
           ],
@@ -825416,6 +825691,15 @@
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS",
                 "ARITH-HECKE-KUMMER-FOUR-OUTCOMES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Proposition (Separating the two marks).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+                "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -828056,6 +828340,17 @@
               "nodes": [
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-KUMMER-COMMON-PRIMES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Theorem (Negative parameters with one transposition).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-KUMMER-NEGATIVE",
+                "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+                "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
               ]
             }
           ],
@@ -850505,6 +850800,15 @@
                 "EXT-HECKE-FOUR-SELMER-RADICAL",
                 "ARITH-HECKE-TRANSLATED-CUBE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Theorem (Negative parameters with one transposition).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-INDUCED-LIFT",
+                "ARITH-HECKE-KUMMER-NEGATIVE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -851234,6 +851538,15 @@
               "nodes": [
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-KUMMER-CONSTANT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Proposition (A one-bit refinement suffices).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
               ]
             }
           ],
@@ -853348,6 +853661,16 @@
               "nodes": [
                 "EXT-HECKE-CT-SUM-INTERSECTION",
                 "ARITH-HECKE-KUMMER-CONSTANT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Theorem (Negative parameters with one transposition).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-INDUCED-LIFT",
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "ARITH-HECKE-KUMMER-NEGATIVE"
               ]
             }
           ]
@@ -856610,6 +856933,58 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the inertia transvection including the case of equal residue and torsion primes and the nonintegral j criterion for geometric endomorphisms."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CHATELET-WA",
+          "title": "Arithmetic geometry: rational points",
+          "citation": "Alexei N. Skorobogatov, Theorem 3.5 and following discussion of Colliot-Thélène, Sansuc and Swinnerton-Dyer, Intersections of two quadrics and Châtelet surfaces II, Theorem 8.11.",
+          "identifiers": {},
+          "urls": [
+            "https://wwwf.imperial.ac.uk/~anskor/arith_geom_files/TCCnotes.pdf#page=20",
+            "https://geodesic.mathdoc.fr/item/JRAM_1987__374_152896/"
+          ],
+          "resource_type": "lecture_notes",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Lemma (A quartic with only three-cycle changes).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CHATELET-IRREDUCIBLE",
+                "ARITH-HECKE-KUMMER-OCTIC-REDUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the irreducible degree-four case in Skorobogatov after Theorem 3.5, including existence and weak approximation. This is a secondary source for the classical theorem."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HOMOGENEOUS-SCHINZEL",
+          "title": "On the fibration method for zero-cycles and rational points",
+          "citation": "Yonatan Harpaz and Olivier Wittenberg, §9.2.1, Hypothesis (HH1).",
+          "identifiers": {
+            "arxiv": "1409.0993"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1409.0993#page=34"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+              "locator": "Lemma (A quartic with only three-cycle changes).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+                "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+                "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked approximation at finite and infinite places and the single uniformiser requirement. This is a hypothesis, with no deduction of the nonabelian refinement."
         }
       ],
       "internal_citations": [
@@ -1189354,6 +1189729,87 @@
               "title": "Proposition (512 rank-one twists without the converse).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-512-POINTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
+          "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KUMMER-NEGATIVE",
+            "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
+            "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION",
+            "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-KUMMER-INDUCED-LIFT",
+            "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+            "ARITH-HECKE-KUMMER-SIGNED-LINES",
+            "ARITH-HECKE-KUMMER-OPPOSITE",
+            "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+            "ARITH-HECKE-KUMMER-SPLIT-BOUND",
+            "ARITH-HECKE-KUMMER-JOINT-SIGN",
+            "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "ARITH-HECKE-KUMMER-BR-GROUP",
+            "EXT-HECKE-CHATELET-IRREDUCIBLE",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "EXT-ABC-HASSE-WEIL-SMOOTH-CURVE-POINT-BOUND"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KUMMER-ALL"
+          ],
+          "explanation": "Fixed-field comparisons bound the exceptional negative primes. Two explicit prime-value assumptions suffice for all inputs. Neither assumption is established here.",
+          "statements": [
+            {
+              "locator": "Theorem (Negative parameters with one transposition).",
+              "kind": "theorem",
+              "line": 32,
+              "title": "Theorem (Negative parameters with one transposition).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-NEGATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (A quartic with only three-cycle changes).",
+              "kind": "lemma",
+              "line": 226,
+              "title": "Lemma (A quartic with only three-cycle changes).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OCTIC-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Separating the two marks).",
+              "kind": "proposition",
+              "line": 312,
+              "title": "Proposition (Separating the two marks).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SEPARATION-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A one-bit refinement suffices).",
+              "kind": "proposition",
+              "line": 415,
+              "title": "Proposition (A one-bit refinement suffices).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
               ],
               "mapping_kind": "exact-statement"
             }

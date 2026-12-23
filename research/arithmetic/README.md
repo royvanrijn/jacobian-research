@@ -3010,8 +3010,12 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Independent rows of local conditions from whole prime sets | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
 | One positive-density set preserving all prescribed lines | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
 | Explicit rational marks on 512 rank-one twists | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Negative parameters with a single transposition | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
+| Reduction of three-cycle support to one binary octic | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
+| Separating the two marks under an octic hypothesis | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
+| A single further Frobenius bit suffices for the Kummer point test | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
 
-**Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
 
 Scope limits:
@@ -3376,5 +3380,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 - **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
+- **mathematical / open:** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](HECKE_KUMMER_OCTICS.md) — GAP-ARITH-HECKE-KUMMER-ALL
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

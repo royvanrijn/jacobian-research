@@ -4220,7 +4220,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7226,6 +7226,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Independent rows of local conditions from whole prime sets](arithmetic/HECKE_KUMMER_SIGNS.md) | proved | proved | For a signed transposition product at 431 congruent to one modulo four and binary Selmer dimension g, each row occurs at a prime set of density 2^(-g-1). Any selection with independent rows cuts out the intersection of kernels. Arbitrary additional signed three-cycles preserve it. |
 | [One positive-density set preserving all prescribed lines](arithmetic/HECKE_KUMMER_SIGNS.md) | proved | proved | Choose prime rows cutting out each desired old line. The same positive common prime multipliers of density 1/6 and all their finite products give rational generators, rank one and finite odd Sha for the entire array. The initial dimension can be arbitrarily large. |
 | [Explicit rational marks on 512 rank-one twists](arithmetic/HECKE_KUMMER_SIGNS.md) | proved | proved | Two disjoint sets of 256 positive prime twists of the opposite-pair curve each have a specified rational point class, rank one and zero two-primary Sha. They give 65536 distinct ratios with points. |
+| [Negative parameters with a single transposition](arithmetic/HECKE_KUMMER_OCTICS.md) | proved | proved | With the low-corank converse, the two 431 quartics give rational points at negative parameters supported on three-cycles and one transposition outside the old set when just one mark vanishes there. For common transpositions one exceptional prime set of upper density at most (3/8)(3/4)^640 suffices for all such ratios passing Brauer. On all negative prime inputs add 2^(-255)/192 to the bound. |
+| [Reduction of three-cycle support to one binary octic](arithmetic/HECKE_KUMMER_OCTICS.md) | proved | proved | Implication only. For either quartic, weak approximation on a Châtelet surface removes transposition valuations outside the prescribed set modulo two. Assuming homogeneous Schinzel (HH1) for the resulting octic, all extra odd valuations can be made three-cycles. |
+| [Separating the two marks under an octic hypothesis](arithmetic/HECKE_KUMMER_OCTICS.md) | proved | proved | Reduction only. H8 and the low-corank converse imply sufficiency of Brauer outside common support with tau=1, h=-1 and positive pairing sign. They also imply zero exceptional density in all four signed prime families. |
+| [A single further Frobenius bit suffices for the Kummer point test](arithmetic/HECKE_KUMMER_OCTICS.md) | proved | proved | Reduction only. H8, a one-bit refinement H8-prime for the designated octics, and the low-corank converse imply sufficiency of Brauer for every nonzero rational input. In the last case the second curve can have rank one and binary primary group of order four. |
 
 Tracked obligations (computed states):
 
@@ -7388,6 +7392,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 - **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
+- **mathematical / open:** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](arithmetic/HECKE_KUMMER_OCTICS.md) — GAP-ARITH-HECKE-KUMMER-ALL
 
 ## Combinatorics
 

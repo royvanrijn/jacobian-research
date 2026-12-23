@@ -62199,7 +62199,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 234 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 235 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -104669,6 +104669,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using the single-row specialisation. Replayed the deterministic PARI/GP search with primality, opposite-root exclusion and exact rational squares. No rank converse, no claim of odd-part finiteness.
 
+### ARITH-HECKE-KUMMER-NEGATIVE
+
+[Negative parameters with a single transposition](arithmetic/HECKE_KUMMER_OCTICS.md)
+
+**Exact scope:** With the low-corank converse, the two 431 quartics give rational points at negative parameters supported on three-cycles and one transposition outside the old set when just one mark vanishes there. For common transpositions one exceptional prime set of upper density at most (3/8)(3/4)^640 suffices for all such ratios passing Brauer. On all negative prime inputs add 2^(-255)/192 to the bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using fixed lifts and a varying ramified third class. Replayed the dyadic planes and three lists of 641 witnesses in PARI/GP. No assertion of density zero from finite witnesses.
+
+### ARITH-HECKE-KUMMER-OCTIC-REDUCTION
+
+[Reduction of three-cycle support to one binary octic](arithmetic/HECKE_KUMMER_OCTICS.md)
+
+**Exact scope:** Implication only. For either quartic, weak approximation on a Châtelet surface removes transposition valuations outside the prescribed set modulo two. Assuming homogeneous Schinzel (HH1) for the resulting octic, all extra odd valuations can be made three-cycles.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal reduction. The octic prime-value hypothesis H8 remains open. Check the conic at surplus split primes and the inverse Artin symbols at the two lifts.
+
+### ARITH-HECKE-KUMMER-SEPARATION-REDUCTION
+
+[Separating the two marks under an octic hypothesis](arithmetic/HECKE_KUMMER_OCTICS.md)
+
+**Exact scope:** Reduction only. H8 and the low-corank converse imply sufficiency of Brauer outside common support with tau=1, h=-1 and positive pairing sign. They also imply zero exceptional density in all four signed prime families.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal implication with H8 unproved. Each Chebotarev step for the density bound has fixed finite dimension before taking the limit.
+
+### ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION
+
+[A single further Frobenius bit suffices for the Kummer point test](arithmetic/HECKE_KUMMER_OCTICS.md)
+
+**Exact scope:** Reduction only. H8, a one-bit refinement H8-prime for the designated octics, and the low-corank converse imply sufficiency of Brauer for every nonzero rational input. In the last case the second curve can have rank one and binary primary group of order four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal conditional argument. Quartic-field reciprocity fixes one reading. The commutator checks compatibility of the other with abelian data but does not prove the prime-value refinement or the unrestricted point theorem.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -107860,6 +107916,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE** (mathematical; open): Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS** (mathematical; open): Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.
+- **GAP-ARITH-HECKE-KUMMER-ALL** (mathematical; open): For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.
 
 Tracked obligations from the catalogue:
 
@@ -108022,6 +108079,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS — mathematical; open.** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md)
+- **GAP-ARITH-HECKE-KUMMER-ALL — mathematical; open.** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](arithmetic/HECKE_KUMMER_OCTICS.md)
 
 ## Combinatorics
 
