@@ -151461,6 +151461,56 @@
               "locator": "Corollary (Full spectrum on a single marked Selmer space)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_universal.py",
+          "artifact_hash": "sha256:7b1274379af67805f27b15fd3c3178132218494c0e2a9cf08dcfa8699f9afe6e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_universal.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-UNIVERSAL",
+          "title": "Prescribing all ten splits independently on one snark",
+          "scope": "For every h at least one, a snark of order 1700+144 ceil(2h/3), girth five and cyclic edge connectivity four supports all 1024 prescribed success sets for the ten triple splits, with identical locally named radius-h matching data. The twenty full-support triple spans are retained by some five-cover exactly in the passing complementary pairs. The five-cover may vary with the triple.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Open parity and direction certificates, a written construction for all lengths and an internal full graph check of the 1024 covers at order 1844. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+              "sha256": "48248b5fcc00594d49ad24b66ac923ceeee2ce46e7da4fb1b0f777a6a828c4b0",
+              "locator": "Theorem (Ten independent choices on one snark)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-UNIVERSAL-431",
+          "title": "All triple transfer patterns on one marked twist at 431",
+          "scope": "For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist.",
+          "proof_type": "written",
+          "verification_note": "Written consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic computation. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+              "sha256": "48248b5fcc00594d49ad24b66ac923ceeee2ce46e7da4fb1b0f777a6a828c4b0",
+              "locator": "Corollary (All transfer patterns on one marked twist)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -470130,6 +470180,54 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-UNIVERSAL",
+        "title": "Ten independent changes on four joined rings",
+        "scope": "Solve the two local parity tables and exclude all 120 other triple directions. Construct the four joined rings at order 1844 and verify every star and all 1024 prescribed failure sets by crossing components.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_universal.py",
+            "sha256": "7b1274379af67805f27b15fd3c3178132218494c0e2a9cf08dcfa8699f9afe6e",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+            "sha256": "40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+            "locator": "Dictionary, open ports and spacer convention"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_three.py",
+            "sha256": "f7dd4bdf2e510050fc92d9eb4f6eb1df8c6e230fbee0417db6617ba4811f65b8",
+            "locator": "The 110-vertex period, slot labels and alternative words"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+            "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+            "locator": "Witness equations, binary elimination and joint relation test"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+            "sha256": "d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+            "locator": "X_PORTS and geometry"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "graph and SEPARATE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "PAIRS, P and covers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -732711,6 +732809,41 @@
           "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
           "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
           "locator": "Corollary (Full spectrum on a single marked Selmer space)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-UNIVERSAL",
+        "premises": [
+          "SRC-HECKE-SPLIT-UNIVERSAL",
+          "ARITH-HECKE-BF-SPLIT",
+          "ARITH-HECKE-CDC-LIFT",
+          "ARITH-HECKE-SNARK-TRANSFER",
+          "ARITH-HECKE-SPLIT-SPECTRUM"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-UNIVERSAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+          "sha256": "48248b5fcc00594d49ad24b66ac923ceeee2ce46e7da4fb1b0f777a6a828c4b0",
+          "locator": "Theorem (Ten independent choices on one snark)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-UNIVERSAL-431",
+        "premises": [
+          "ARITH-HECKE-SPLIT-UNIVERSAL",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-UNIVERSAL-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+          "sha256": "48248b5fcc00594d49ad24b66ac923ceeee2ce46e7da4fb1b0f777a6a828c4b0",
+          "locator": "Corollary (All transfer patterns on one marked twist)."
         }
       }
     ],
@@ -1183065,6 +1183198,61 @@
               "title": "Corollary (Full spectrum on a single marked Selmer space).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-SPECTRUM-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_universal.py",
+          "sha256": "7b1274379af67805f27b15fd3c3178132218494c0e2a9cf08dcfa8699f9afe6e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-UNIVERSAL"
+          ],
+          "gaps": [],
+          "explanation": "Solve the two local parity tables and exclude all 120 other triple directions. Construct the four joined rings at order 1844 and verify every star and all 1024 prescribed failure sets by crossing components.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SPLIT_UNIVERSAL.md",
+          "sha256": "48248b5fcc00594d49ad24b66ac923ceeee2ce46e7da4fb1b0f777a6a828c4b0",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPLIT-UNIVERSAL",
+            "ARITH-HECKE-SPLIT-UNIVERSAL-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-UNIVERSAL",
+            "ARITH-HECKE-BF-SPLIT",
+            "ARITH-HECKE-CDC-LIFT",
+            "ARITH-HECKE-SNARK-TRANSFER",
+            "ARITH-HECKE-SPLIT-SPECTRUM",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "Four joined rings with an independent parity obstruction for each split, exhaustive transfer tests and realisation on the same marked Selmer space.",
+          "statements": [
+            {
+              "locator": "Theorem (Ten independent choices on one snark).",
+              "kind": "theorem",
+              "line": 26,
+              "title": "Theorem (Ten independent choices on one snark).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-UNIVERSAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (All transfer patterns on one marked twist).",
+              "kind": "corollary",
+              "line": 214,
+              "title": "Corollary (All transfer patterns on one marked twist).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-UNIVERSAL-431"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -104417,6 +104417,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic descent calculation. No independent review or formal verification.
 
+### ARITH-HECKE-SPLIT-UNIVERSAL
+
+[Prescribing all ten splits independently on one snark](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For every h at least one, a snark of order 1700+144 ceil(2h/3), girth five and cyclic edge connectivity four supports all 1024 prescribed success sets for the ten triple splits, with identical locally named radius-h matching data. The twenty full-support triple spans are retained by some five-cover exactly in the passing complementary pairs. The five-cover may vary with the triple.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Open parity and direction certificates, a written construction for all lengths and an internal full graph check of the 1024 covers at order 1844. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-UNIVERSAL-431
+
+[All triple transfer patterns on one marked twist at 431](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic computation. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

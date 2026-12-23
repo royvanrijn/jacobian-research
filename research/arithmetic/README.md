@@ -3006,6 +3006,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | All alignments for a fixed list of local matching data | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
 | Linear radius is insufficient with locally named matchings | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
 | Eight dimensions on the same marked Selmer space | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
+| Prescribing all ten splits independently on one snark | Internal result | proved | [Source](HECKE_SPLIT_UNIVERSAL.md) |
+| All triple transfer patterns on one marked twist at 431 | Internal result | proved | [Source](HECKE_SPLIT_UNIVERSAL.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
