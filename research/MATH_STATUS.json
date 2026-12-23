@@ -149008,7 +149008,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Theorem (One marked prime in conductor order)."
             },
             {
@@ -149037,7 +149037,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Theorem (The original polar matrix)."
             },
             {
@@ -149066,7 +149066,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Theorem (Exceptional arithmetic translations)."
             },
             {
@@ -149097,7 +149097,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
             },
             {
@@ -149128,7 +149128,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Corollary (Fluctuations of the maximum)."
             },
             {
@@ -149159,7 +149159,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Theorem (All first colours)."
             },
             {
@@ -149190,7 +149190,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Corollary (Imbalance across the whole cube)."
             },
             {
@@ -150473,7 +150473,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Proposition (Distance at the original origin)."
             },
             {
@@ -150496,19 +150496,19 @@
           "evidence": [],
           "id": "ARITH-HECKE-ORIGIN-SMALL-DIVISORS",
           "title": "Small divisors in the original-origin test",
-          "scope": "Without (C), (14) replaces all the required harmonic prime numerators by signed sums over ideals of fixed fields using sieve divisors of polylogarithmic norm. At scale R/sqrt(log log R), a uniform bound for nonempty rows and little-o for the empty row would imply convergence. The estimates (15) remain open.",
+          "scope": "Without (C), all the original-origin means can be computed to additive error O(1/(sqrt(k) log^3 k)) using signed sums over all ideals with one Möbius cutoff k log^A k. For the unweighted sums T in (15) the bound O(R/log R) is unconditional. A sufficient gain for nonempty rows is sqrt(log log R) divided by (log log log R)^alpha with 2 alpha + (limsup k/L) log 2 < 1 and alpha nonnegative. The empty row needs little-o at the scale in (15) for this test. Both estimates remain open.",
           "proof_type": "written",
-          "verification_note": "Uses only the embedding and bilinear parts of the spin argument and the ray character calculation. Mean-square divisor bounds allow a polylogarithmic endpoint. No power-saving linear estimate imported. No independent review or formal verification.",
+          "verification_note": "Applies (8a) to the specific ray characters, with harmonic partial summation, shared Gaussian shifts and uniform control of crossing probabilities. No independent review or formal verification.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
               "locator": "Proposition (Small divisors suffice at the original origin)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
-              "locator": "The relation on embeddings, formula (6), and bilinear kernel in (8) only"
+              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "locator": "A fixed-divisor test for prime spins, especially (8a)"
             },
             {
               "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
@@ -150567,6 +150567,35 @@
               "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
               "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
               "locator": "Theorems 1.1–1.3, Corollaries 1.7 and 31.1, Proposition 32.1, §§33 and 93, weight two, pp. 1–8, 69–74 and 193"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+          "title": "Prime spin isolation with a summable divisor tail",
+          "scope": "For the fixed directed spin sequences from (6) with arbitrary bounded completely multiplicative phase, (8a) bounds the absolute mass of divisor sums on scale D by R times a log power of 2D divided by sqrt(D). The prime sum has a Möbius expansion with the same tail saving and a power error. An unconditional O(R/log R) holds on each fixed divisor. Improving this to little-o on each fixed squarefree divisor for the original weights would give individual balance. The improvement remains open.",
+          "proof_type": "written",
+          "verification_note": "Internal proof by squarefull-pair counting, an upper Selberg square on long generators, binary interval subdivision and (8) in the balanced range. The finite replay checks (8d) and the sieve weight only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "locator": "Theorem (Prime isolation with a summable divisor tail)."
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "locator": "The relation on embeddings, (6), and the unconditional bilinear estimate (8)"
             }
           ]
         }
@@ -468998,7 +469027,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+            "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
             "locator": "A conditional distribution theorem, assumption (C)"
           }
         ],
@@ -469018,8 +469047,8 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
-            "locator": "The octic residue formula, linear sums (7) and the conditional higher filtration"
+            "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+            "locator": "The octic residue formula, fixed-divisor test (8a)–(8e), and conditional higher filtration"
           },
           {
             "path": "arithmetic/HECKE_PRIME_SHORTER.md",
@@ -469027,7 +469056,7 @@
             "locator": "Two fixed multipliers, conditional law modulo simultaneous reversal"
           }
         ],
-        "next_action": "Obtain cancellation on average over the complement coordinates in the spin linear sums (7). For individual third pairings one common sign remains even under (C). The shorter product law uses successive prime limits and does not determine that sign."
+        "next_action": "Improve (8e) from O(R/log R) to little-o for the untwisted spin on multiples of each fixed squarefree ideal. No rate uniform in the divisor is needed. A single fixed divisor with nonzero normalised limsup is necessary if prime balance fails. The moving higher-pairing sign is a separate question."
       },
       {
         "id": "SRC-HECKE-SHORTER-TESTS",
@@ -469956,11 +469985,11 @@
           },
           {
             "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-            "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+            "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
             "locator": "A reduction to signed sums over all ideals, (14)–(16)"
           }
         ],
-        "next_action": "Bound the signed small-divisor sum T_J(R,t) in (15) on odd rows of product at most k. A uniform O(R/sqrt(log log R)) would suffice for the graph. The original full table also needs even nonempty rows and little-o on the empty row."
+        "next_action": "Improve the bound O(R/log R) on the Möbius-weighted T_J(R,t;U) by sqrt(log log R) up to the allowed log log log loss for the actual odd ray rows. The cutoff is k log^A k across all scales. The full table also needs even nonempty rows and the stronger little-o in (15) on the empty row. See (14)–(16)."
       },
       {
         "id": "SRC-HECKE-SELMER-ORIGIN",
@@ -471096,6 +471125,24 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-SPIN-DIVISOR-CHECK",
+        "title": "Finite divisor and Selberg identities for the spin sieve",
+        "scope": "Exact coefficients in the ideal convolution (8d) on 15,263 ideal and cutoff triples in a five-prime free ideal monoid. The two primes of norm three are distinguished. Exact Selberg main coefficient for nine cutoffs. The tests do not establish spin cancellation.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_spin_sieve.py",
+            "sha256": "0f749c9aa5f1b7979e795b584159f467251555b27ad35a8bb6e4c17a3cf4f2ee",
+            "locator": "Convolution in formal prime logs, weights and exact second moment in rational arithmetic"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730074,7 +730121,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Lemma (One central evaluation)."
         }
       },
@@ -730090,7 +730137,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Theorem (Octic residue formula)."
         }
       },
@@ -730109,7 +730156,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Theorem (Individual second bits under short character sums)."
         },
         "assumptions": [
@@ -730132,7 +730179,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Theorem (Central ratios and the finite prime calculation)."
         }
       },
@@ -730149,7 +730196,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Corollary (Vanishing and indefinite survival)."
         }
       },
@@ -730165,7 +730212,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Corollary (Conditional higher filtration from one coefficient)."
         },
         "assumptions": [
@@ -731806,7 +731853,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Theorem (One marked prime in conductor order)."
         }
       },
@@ -731825,7 +731872,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Theorem (The original polar matrix)."
         }
       },
@@ -731842,7 +731889,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Theorem (Exceptional arithmetic translations)."
         }
       },
@@ -731859,7 +731906,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
         }
       },
@@ -731874,7 +731921,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Corollary (Fluctuations of the maximum)."
         }
       },
@@ -731896,7 +731943,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Theorem (All first colours)."
         }
       },
@@ -731913,7 +731960,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Corollary (Imbalance across the whole cube)."
         }
       },
@@ -733989,7 +734036,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Proposition (Distance at the original origin)."
         }
       },
@@ -733997,22 +734044,17 @@
         "id": "RULE-HECKE-ORIGIN-SMALL-DIVISORS",
         "premises": [
           "ARITH-HECKE-ORIGIN-DISTANCE",
-          "ARITH-HECKE-PRIME-OCTIC-SPIN",
-          "EXT-HECKE-SQUAREFREE-BRAUER",
-          "ARITH-HECKE-PAIRING-GRAPH",
-          "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
           "EXT-HECKE-MORGAN-PRIME-TWIST",
           "EXT-HECKE-RAY-NORM-RECIPROCITY",
-          "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+          "ARITH-HECKE-SPIN-DIVISOR-TAIL"
         ],
         "conclusion": "ARITH-HECKE-ORIGIN-SMALL-DIVISORS",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "locator": "Proposition (Small divisors suffice at the original origin)."
         }
       },
@@ -734049,6 +734091,25 @@
           "path": "arithmetic/HECKE_BSD.md",
           "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
           "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPIN-DIVISOR-TAIL",
+        "premises": [
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "locator": "Theorem (Prime isolation with a summable divisor tail)."
         }
       }
     ],
@@ -848296,13 +848357,14 @@
           },
           "urls": [
             "https://arxiv.org/abs/1110.6331",
-            "https://www.math.uci.edu/~krubin/preprints/spin.pdf"
+            "https://www.math.uci.edu/~krubin/preprints/spin.pdf",
+            "https://arxiv.org/pdf/1110.6331#page=24"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Section 7 uses a high power in one variable and multiplicativity in ideal products. Its spin estimate for a totally real Galois field is not applied. The needed cubic ideal character estimate is proved directly in P6.1.",
+          "verification_basis": "Section 7 uses a high power in one variable and multiplicativity in ideal products. Its spin estimate for a totally real Galois field is not applied. The needed cubic ideal character estimate is proved directly in P6.1. Inspected Proposition 5.2 and its power-saving congruence and bilinear hypotheses for comparison with the fixed-divisor sieve.",
           "uses": [
             {
               "path": "arithmetic/HECKE_PRIME_DEPTH.md",
@@ -848342,6 +848404,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "A fixed-divisor test for prime spins, comparison with Proposition 5.2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPIN-DIVISOR-TAIL"
               ]
             }
           ]
@@ -1172574,7 +1172644,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-CENTRAL-LIFT",
@@ -1172582,7 +1172652,8 @@
             "ARITH-HECKE-PRIME-SPIN-LAW",
             "ARITH-HECKE-PRIME-THETA-RATIO",
             "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
-            "ARITH-HECKE-PRIME-THETA-FILTRATION"
+            "ARITH-HECKE-PRIME-THETA-FILTRATION",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
           ],
           "dependencies": [
             "ARITH-HECKE-PAIRING-SUBPRODUCTS",
@@ -1172603,19 +1172674,20 @@
             "SRC-HECKE-PRIME-THETA",
             "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
-            "EXT-ARITH-OPENAI-ELLIPTIC-RANK"
+            "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
+            "SRC-HECKE-SPIN-DIVISOR-CHECK"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
             "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
           ],
-          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration.",
+          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration. The fixed-divisor sieve gives an unconditional logarithmic bound and isolates the qualitative gain still needed.",
           "statements": [
             {
               "locator": "Lemma (One central evaluation).",
               "kind": "lemma",
-              "line": 85,
+              "line": 91,
               "title": "Lemma (One central evaluation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-CENTRAL-LIFT"
@@ -1172625,7 +1172697,7 @@
             {
               "locator": "Theorem (Octic residue formula).",
               "kind": "theorem",
-              "line": 187,
+              "line": 193,
               "title": "Theorem (Octic residue formula).",
               "nodes": [
                 "ARITH-HECKE-PRIME-OCTIC-SPIN"
@@ -1172635,7 +1172707,7 @@
             {
               "locator": "Theorem (Individual second bits under short character sums).",
               "kind": "theorem",
-              "line": 244,
+              "line": 250,
               "title": "Theorem (Individual second bits under short character sums).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
@@ -1172643,9 +1172715,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Prime isolation with a summable divisor tail).",
+              "kind": "theorem",
+              "line": 579,
+              "title": "Theorem (Prime isolation with a summable divisor tail).",
+              "nodes": [
+                "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Central ratios and the finite prime calculation).",
               "kind": "theorem",
-              "line": 575,
+              "line": 872,
               "title": "Theorem (Central ratios and the finite prime calculation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-RATIO"
@@ -1172655,7 +1172737,7 @@
             {
               "locator": "Corollary (Vanishing and indefinite survival).",
               "kind": "corollary",
-              "line": 703,
+              "line": 1000,
               "title": "Corollary (Vanishing and indefinite survival).",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
@@ -1172665,7 +1172747,7 @@
             {
               "locator": "Corollary (Conditional higher filtration from one coefficient).",
               "kind": "corollary",
-              "line": 737,
+              "line": 1034,
               "title": "Corollary (Conditional higher filtration from one coefficient).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"
@@ -1179303,7 +1179385,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "e7fcc535bcd17d6fd0d1339859b2464dbc079ce308c168a047751b4bebb1e698",
+          "sha256": "980395ae3cf9a0a6f63f90f4e27149ec13f23afe50db563ae2100e41c8f09b9c",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180896,7 +1180978,7 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "sha256": "c61f97a512981e15cab9c7c2eb8c5afa899e519a51492c9513a69ae80c5f4f93",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SELMER-MARKED-FACE",
@@ -1180930,7 +1181012,8 @@
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
             "EXT-HECKE-MORGAN-PRIME-TWIST",
-            "EXT-HECKE-RAY-NORM-RECIPROCITY"
+            "EXT-HECKE-RAY-NORM-RECIPROCITY",
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS"
@@ -1180940,7 +1181023,7 @@
             {
               "locator": "Theorem (One marked prime in conductor order).",
               "kind": "theorem",
-              "line": 78,
+              "line": 79,
               "title": "Theorem (One marked prime in conductor order).",
               "nodes": [
                 "ARITH-HECKE-SELMER-MARKED-FACE"
@@ -1180950,7 +1181033,7 @@
             {
               "locator": "Theorem (The original polar matrix).",
               "kind": "theorem",
-              "line": 97,
+              "line": 98,
               "title": "Theorem (The original polar matrix).",
               "nodes": [
                 "ARITH-HECKE-SELMER-POLAR-LAW"
@@ -1180960,7 +1181043,7 @@
             {
               "locator": "Theorem (Exceptional arithmetic translations).",
               "kind": "theorem",
-              "line": 279,
+              "line": 280,
               "title": "Theorem (Exceptional arithmetic translations).",
               "nodes": [
                 "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS"
@@ -1180970,7 +1181053,7 @@
             {
               "locator": "Theorem (Uniform quadratic table in sparse coordinates).",
               "kind": "theorem",
-              "line": 412,
+              "line": 413,
               "title": "Theorem (Uniform quadratic table in sparse coordinates).",
               "nodes": [
                 "ARITH-HECKE-SELMER-SPARSE-BASIS"
@@ -1180980,7 +1181063,7 @@
             {
               "locator": "Corollary (Fluctuations of the maximum).",
               "kind": "corollary",
-              "line": 549,
+              "line": 550,
               "title": "Corollary (Fluctuations of the maximum).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS"
@@ -1180990,7 +1181073,7 @@
             {
               "locator": "Theorem (All first colours).",
               "kind": "theorem",
-              "line": 623,
+              "line": 624,
               "title": "Theorem (All first colours).",
               "nodes": [
                 "ARITH-HECKE-SELMER-PIVOT-LAW"
@@ -1181000,7 +1181083,7 @@
             {
               "locator": "Corollary (Imbalance across the whole cube).",
               "kind": "corollary",
-              "line": 754,
+              "line": 755,
               "title": "Corollary (Imbalance across the whole cube).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
@@ -1181010,7 +1181093,7 @@
             {
               "locator": "Proposition (Distance at the original origin).",
               "kind": "proposition",
-              "line": 814,
+              "line": 815,
               "title": "Proposition (Distance at the original origin).",
               "nodes": [
                 "ARITH-HECKE-ORIGIN-DISTANCE"
@@ -1181020,7 +1181103,7 @@
             {
               "locator": "Proposition (Small divisors suffice at the original origin).",
               "kind": "proposition",
-              "line": 924,
+              "line": 923,
               "title": "Proposition (Small divisors suffice at the original origin).",
               "nodes": [
                 "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
@@ -1185190,6 +1185273,18 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_spin_sieve.py",
+          "sha256": "0f749c9aa5f1b7979e795b584159f467251555b27ad35a8bb6e4c17a3cf4f2ee",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPIN-DIVISOR-CHECK"
+          ],
+          "gaps": [],
+          "explanation": "Exact coefficients in the ideal convolution (8d) on 15,263 ideal and cutoff triples in a five-prime free ideal monoid. The two primes of norm three are distinguished. Exact Selberg main coefficient for nine cutoffs. The tests do not establish spin cancellation.",
+          "statements": []
         }
       ]
     },

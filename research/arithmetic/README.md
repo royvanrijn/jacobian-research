@@ -2956,6 +2956,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Small divisors in the original-origin test | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
 | Kummer transfer and its exceptional event | Internal result | proved | [Source](HECKE_BSD.md) |
 | One strict place suffices for the distributional transfer under Martin v2 | Internal result | proved | [Source](HECKE_BSD.md) |
+| Prime spin isolation with a summable divisor tail | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

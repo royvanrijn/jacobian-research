@@ -69,7 +69,7 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 ### Scope of the checks
 
-At the [original origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin), check the arbitrary singleton label in the completion step and the truncation for both parities of the row set. In (14)–(16) check the fixed fields, the degree-one multiplicities, the mean square of the generator weights and the order of choice of the logarithmic cutoff. Estimate (15) is open. It distinguishes the singleton mean needed for the full table from the odd rows needed for the graph.
+At the [original origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin), check the arbitrary singleton label in the completion step and the truncation for both parities of the row set. For [prime isolation](../../../research/arithmetic/HECKE_PRIME_SPIN.md#a-fixed-divisor-test-for-prime-spins) check complete means at unique prime factors, coprimality in the Selberg square, the product interval and the cutoff identity (8d). In (14)–(16) check the fixed fields, the degree-one multiplicities and the uniform error for all retained rows. The fixed-divisor little-oh improvement for individual primes and the quantitative bound (15) for the table remain open.
 
 For [Chapter 11](fixed-marks.tex) check the replacement of the completion prime and the likelihood estimate conditional on the singleton signs. The prescription of a finite row allows the mark to change. Excluding a persistent discrepancy uniformly for all eligible marks up to the cutoff uses the short character sum hypothesis (C).
 

@@ -25,7 +25,8 @@ in that problem remain unevaluated. The
 [original-coordinate test](#what-remains-at-the-original-origin)
 separates the marginal from the row correlations. The
 [small-divisor reduction](#a-reduction-to-signed-sums-over-all-ideals)
-isolates the cancellation needed for each.
+uses one Möbius cutoff \(k(\log k)^A\) throughout the sample
+and isolates the cancellation needed for each.
 
 ## One quadratic polynomial
 
@@ -906,137 +907,136 @@ weights in \(s\) count just the required stratum. The conductor norm
 of \(\xi_J\) is \(O_F(k^{[F:\mathbb Q]})\). No compositum depending
 on \(J\) is needed.
 
-For \(R=W,2W,4W,\ldots<X\) put \(I_R=(R,\min(2R,X)]\).
-On ideals of each fixed field write \(*\) for convolution,
-\(1\) for the constant function and \(\Lambda=\mu*\log N\).
-Truncate at \(U=(\log R)^A\), denoting restrictions to norms
-at most \(U\) by a subscript \(s\) and the remainder by \(l\).
-These subscripts refer only to the cutoff. The function \(s\) in
-the outer sum still runs over the fixed spin sequences.
-Define
+Put \(H_X=\sum_{W<q\le X,\ q\in\mathcal P}1/q
+=L/384+O(1+\lambda^2)\). In each field write
 \[
- v_R=\mu_s*\log N-\mu_s*1*\Lambda_s,\qquad
- T_J(R,t)=\sum_s c_{s,J}
- \sum_{R<N\mathfrak a\le t}s(\mathfrak a)\xi_J(\mathfrak a)v_R(\mathfrak a).
+  w_U(\mathfrak a)=\sum_{\substack{\mathfrak d\mid\mathfrak a\\
+                                  N\mathfrak d\le U}}\mu(\mathfrak d),
+  \qquad
+  T_J(R,t;U)=\sum_s c_{s,J}\!
+       \sum_{R<N\mathfrak a\le t}
+       s(\mathfrak a)\xi_J(\mathfrak a)w_U(\mathfrak a).
 \]
-In computing \(v_R\), besides the norm itself only divisors of
-norm at most \(U^2\) are used.
+The inner sum runs over all ideals in the field of the corresponding
+sequence. The sieve weight needs only squarefree divisors of norm
+at most \(U\).
 
 **Proposition (Small divisors suffice at the original origin).**
-For any fixed \(B>0\) choose a sufficiently large fixed \(A\). Uniformly
-for all retained \(J\), including the empty set,
+For sufficiently large fixed \(A\) take **one cutoff**
+\(U=k(\log k)^A\) throughout \((W,X]\). Uniformly for all retained
+\(J\), including the empty set,
 \[
- b_J\sum_{\substack{W<q\le X\\q\in\mathcal P}}\frac1q
-  =\sum_R\int_{I_R}\frac{dT_J(R,t)}{t\log t}
-          +O_B((\log W)^{-B}).
- \tag{14}
+ b_J=\frac1{H_X}\sum_s c_{s,J}
+     \sum_{W<N\mathfrak a\le X}
+          \frac{s(\mathfrak a)\xi_J(\mathfrak a)w_U(\mathfrak a)}
+               {N\mathfrak a}
+         +O\!\left(\frac1{\sqrt k\,(\log k)^3}\right).            \tag{14}
 \]
-The right hand sums can replace the numerators in both distance tests.
-In particular the following estimates would suffice, uniformly in the
-indicated indices and \(R<t\le2R\), for the original table to be uniform
-in the limit.
+The right hand means can replace the shifts in both distance tests.
+In particular throughout the typical range the maximum required
+divisor norm is \((\log\log X)^{1+o(1)}\).
+
+Unconditionally \(T_J(R,t;U)\ll R/\log R\) for \(R\ge W\) and
+\(R<t\le2R\). Write \(L_R=\log\log R\). The following improvements,
+uniform in these endpoints and indices, would imply convergence at
+the original origin.
 \[
  \begin{split}
- T_\varnothing(R,t)&=o(R/\sqrt{\log\log R}),\\
- |T_J(R,t)|&\ll R/\sqrt{\log\log R}\qquad(J\ne\varnothing).
+ T_\varnothing(R,t;U)&=o(R/(\log R\sqrt{L_R})),\\
+ |T_J(R,t;U)|&\ll R/(\log R\sqrt{L_R})\qquad(J\ne\varnothing).
  \end{split}                                                     \tag{15}
 \]
 The graph alone needs just the second estimate for odd \(J\).
-For (15) one can sum the signed contributions of all strata before
-taking absolute values.
+One can sum the signed contributions of all strata before taking
+absolute values.
 
-**Proof.** The point is to reach a polylogarithmic lower endpoint for
-the bilinear estimate. The power saving in
-[(8)](HECKE_PRIME_SPIN.md#bilinear-sums-and-prime-isolation) was stated
-with a power-sized endpoint. We give the loss here explicitly up to a
-fixed power of the logarithm. In a dyadic rectangle of ideal norms
-\(M_1\le M_2,\ M_1 M_2\asymp R\), split \(\xi_J\) multiplicatively
-between the coefficients. Its absolute value is at most one. All
-partitions by ideal class, generators and local residues in the proof
-of (8) are therefore fixed. Take \(n=[F:\mathbb Q]\), an integer
-\(r>4n\), and \(H=M_2^{r/n}\). For coefficients bounded by fixed powers
-of divisor functions and logarithms the rectangular bilinear sum \(S\)
-satisfies
+**Proof.** Apply [prime isolation (8a)](HECKE_PRIME_SPIN.md#a-fixed-divisor-test-for-prime-spins)
+with \(\xi=\xi_J\). We have \(U\le R^\eta\) for all the finitely
+many fields once \(k\) is large. Removing prime ideals of higher
+residue degree costs \(O(\sqrt R(\log R)^2)\) in the log-weighted
+sum. On \((R,\min(2R,X)]\), partial summation against
+\(1/(t\log t)\) gives a harmonic error
 \[
- |S|^{2r}\ll (\log R)^C M_1^{2r-2} M_2^r H^n
-                       (M_1^{3/2}+M_1^4/H).                    \tag{16}
+ \ll\frac1{\log R}\left(\frac{(\log(2U))^C}{\sqrt U}
+                                    + R^{-\epsilon}\right)
 \]
+with a possible decrease in \(\epsilon>0\). Sum over
+\(R=W,2W,4W,\ldots<X\) and use \(\sum_R1/\log R=O(L)\).
+Taking \(A>2C+6\) gives (14). The first bound of (8a), summed
+on dyadic divisor ranges and partially summed to remove the
+logarithm, gives the unconditional bound on \(T_J\).
 
-Here are the changes needed to avoid a factor \(R^{o(1)}\).
-After separating the kernel \(K_{\mathfrak a}(\beta)\) as in (8),
-apply Hölder in \(\mathfrak a\) with exponents \(r/(r-1),r\).
-The \(r/(r-1)\) moment of the outer coefficients is
-\(O(M_1(\log R)^C)\). Expand the inner \(r\)-th power, absorbing
-its phase in a scalar of absolute value one for each \(\mathfrak a\).
-Combine the products \(z=\beta_1\cdots\beta_r\) of balanced
-generators. Their coefficients have sum of squares
-\(O(M_2^r(\log R)^C)\). Indeed the number of ordered ideal
-factorisations is bounded by a fixed divisor function of
-\(|N_{F/\mathbb Q}z|\), allowing the fixed inverse representatives.
-Each ideal has just one chosen generator in the partition. All
-archimedean absolute values of \(z\) are comparable to \(H\), so
-each principal ideal gives boundedly many such \(z\) by discreteness
-of the units in this bounded ratio box. The two moment bounds follow
-from the Euler factor bound by the \(n\)-fold divisor function for
-ideal counts and the elementary integer estimate
-\(\sum_{j\le Z}\tau_d(j)^a\ll_{d,a} Z(1+\log Z)^{d^a-1}\)
-for positive integers \(a,d\). For the latter, at a prime power
-encode \(a\) ordered decompositions of its exponent by a common
-refinement with \(d^a\) cells, then sum by convolution.
+The empty shift changes by \(O(\lambda^{-3})\) after scaling by
+\(\sqrt k\). For a core of size at most \(h\) the scaled nonempty
+shift vector changes by \(O(2^{h/2}\lambda^{-3})\) in norm.
+If either norm exceeds \(4\sqrt{h\lambda}\), the whole core crosses
+for both choices with probability tending to one. Otherwise, using
+the same normal variables, every score changes by at most
+\(O(2^{h/2}\lambda^{-3}(\sqrt{h\lambda}+\|G\|))\).
+With probability tending to one \(\|G\|\le\lambda\).
+At a barrier \(s\lambda\), \(s\ge1\), a nonconstant score has
+law \(v^2/2+vZ\) for a standard normal \(Z\) and \(v>0\).
+Its density within distance one of the barrier is \(O(\lambda^{-1/2})\)
+uniformly in \(v\), by the normal density for \(v\ge\sqrt\lambda/2\)
+and its tail otherwise. A zero score cannot cross. Sum over
+\(2^h\) barriers. The same proof works with only odd coordinates.
 
-Cauchy–Schwarz in \(z\) leaves the unweighted box moment of the
-kernels. For \(N(\mathfrak a\mathfrak a')\) squarefull there are
-\(O(M_1^{3/2})\) pairs, since there are \(O(M_1)\) squarefull norms
-and a divisor bound of exponent \(1/4\) suffices. Otherwise the
-asymmetric embedding relation gives a nontrivial local character at a
-prime of exponent one. The complete average is zero and completion
-costs \(O(H^n M_1^2/H)\) per pair by (8). This proves (16).
+Finally \(\sum_R1/(\log R\sqrt{L_R})=O(\sqrt L)\).
+Partial summation in (14) under (15) gives \(\theta=o(1)\)
+and uniformly bounded nonempty shifts \(\sqrt k\,b_J\). The
+expected sum of positive parts of all the nonempty score terms
+conditional on a core of size at most \(h\) is \(O(2^h)=o(\lambda)\).
+Every barrier is at least \(\lambda\), so the crossing probability
+tends to zero.
 
-Since \(H^n=M_2^r\), after division by \((M_1 M_2)^{2r}\) the bound
-is \(O((\log R)^C(M_1^{-1/2}+M_1^2/H))\).
-The second term inside the parentheses is \(O(M_1^{-2})\).
-The product interval via half-integer Perron cutoffs in (8) and the
-dyadic partition cost only fixed powers of \(\log R\). Hence taking
-\(A\) large **after** these exponents gives \(O_B(R(\log R)^{-B})\)
-in total whenever both variables exceed \(U\), uniformly in the
-endpoint.
-
-Now use
+**How much cancellation do the rows need?** The nonempty rows in
+(15) may even lose a factor \((\log L_R)^\alpha\) for any
 \[
- \Lambda=\Lambda_s+v_R+(\mu_l*1)*\Lambda_l .
+  0\le\alpha<\frac{1-\gamma\log 2}{2},\qquad
+  \gamma=\limsup k/L .
 \]
-The first term vanishes here. The last has the two long variables
-just treated and its coefficients meet the divisor bounds. Prime
-powers and primes of higher residue degree cost
-\(O_F(\sqrt R\log^2 R)\). Partial summation costs
-\(O(1/(R\log R))\), so the total errors sum as in (14).
-The normalising mass is \(L/384+O(1+\lambda^2)\).
-The change to the vector of normal shifts is consequently
-\(O_B(2^{h/2}\sqrt{k}(\log W)^{-B}/L)\) in norm, negligible by
-the same boundary estimate as in the product truncation.
+In the typical range \(\gamma=1/384\). This allowance applies to
+the graph as well. There is no such allowance here for the empty row.
 
-Finally \(\sum_R1/(\log R\sqrt{\log\log R})=O(\sqrt L)\).
-Thus (15) gives \(\theta=o(1)\) and uniformly bounded nonempty
-shifts \(\sqrt k\, b_J\). The expected sum of the positive parts
-of all the nonempty score terms conditional on a core of size at
-most \(h\) is \(O(2^h)=o(\lambda)\). Every barrier is at least
-\(\lambda\), so the crossing probability tends to zero.
-
-For a concrete next estimate, (15) would follow for any fixed
-\(\eta>0\) from
+Indeed the mean size of the retained core \(C\) is
+\((k/L)\log\lambda+O(1)\) by summing \(\rho/(p+\rho)\) over
+eligible primes up to \(k\). Its variance is at most its mean.
+Choose \(\gamma<c<1/8\) with \(c\log 2+2\alpha<1\). With high
+probability \(|C|\le c\log\lambda\). Partial summation now gives
 \[
- \sum_{N\mathfrak d\le U^2}
- \sup_{R<t\le 2R}
- \left|\sum_{\substack{\mathfrak d\mid\mathfrak a\\R<N\mathfrak a\le t}}
-                   s(\mathfrak a)\xi_J(\mathfrak a)\right|
- \ll \frac{R}{\log R\,(\log\log R)^{1/2+\eta}}
+  \sqrt k\,|b_J|\ll\sqrt{k/L}\,(\log L)^\alpha+\lambda^{-3}
+                  \ll\lambda^\alpha\qquad(J\ne\varnothing)
 \]
-for the fixed sequences and indicated characters. This follows by
-partial summation in the first convolution and
-\(|(\mu_s*\Lambda_s)(\mathfrak d)|\le\log N\mathfrak d\) in the
-second. This stronger sufficient estimate sacrifices the signs in
-the sieve. Even (15) is open. Formula (14) also permits cancellation
-between scales. A failure of uniformity would force either a sequence
-of empty-row sums of size at least a constant times
-\(R/\sqrt{\log\log R}\), or unbounded ratios to that scale among
-nonempty rows. No individual prime density follows from this reduction.
+since \((\log x)^{2\alpha}/x\) decreases for large \(x\).
+On these cores the expected sum of positive parts is therefore
+\(O(\lambda^{c\log 2+2\alpha})=o(\lambda)\), as required.
+
+### A sufficient estimate at each scale
+
+Even when \(k\) is large compared with \(L_R\), it suffices to
+control divisors through \(V_R=L_R(\log L_R)^A\) on this scale.
+Indeed the first bound of (8a) and partial summation give
+\[
+ |T_J(R,t;U)-T_J(R,t;\min(U,V_R))|
+ \ll \frac{R}{\log R}\frac{(\log(2V_R))^C}{\sqrt{V_R}}
+       =o\!\left(\frac{R}{\log R\sqrt{L_R}}\right).
+\]
+For example, (15) follows from the following bound on the actual
+sequences for any fixed \(\delta>0\).
+\[
+ \left|\sum_{\substack{R<N\mathfrak a\le t\\\mathfrak d\mid\mathfrak a}}
+                 s(\mathfrak a)\xi_J(\mathfrak a)\right|
+ \ll\frac{R}{N\mathfrak d\,\log R\sqrt{L_R}
+                          (\log L_R)^{1+\delta}},
+ \qquad N\mathfrak d\le\min(U,V_R),\quad\mathfrak d\text{ squarefree}.
+                                                                  \tag{16}
+\]
+Sum \(1/N\mathfrak d\) up to \(V_R\), at cost \(O(\log L_R)\).
+This stronger sufficient estimate sacrifices the sieve signs.
+Both (15) and (16) remain open. At fixed divisor the
+[qualitative improvement](HECKE_PRIME_SPIN.md#the-remaining-boundary-for-individual-primes)
+would already settle the corresponding individual-prime law.
+That qualitative improvement by itself supplies neither the rate
+nor the uniformity in \(J\) needed here. Conversely (14) permits
+cancellation between scales and does not imply a natural density
+of the individual bits.

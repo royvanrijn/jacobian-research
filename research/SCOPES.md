@@ -103849,7 +103849,7 @@ Tracked obligations from the catalogue:
 
 [Small divisors in the original-origin test](arithmetic/HECKE_SELMER_ORIGIN.md)
 
-**Exact scope:** Without (C), (14) replaces all the required harmonic prime numerators by signed sums over ideals of fixed fields using sieve divisors of polylogarithmic norm. At scale R/sqrt(log log R), a uniform bound for nonempty rows and little-o for the empty row would imply convergence. The estimates (15) remain open.
+**Exact scope:** Without (C), all the original-origin means can be computed to additive error O(1/(sqrt(k) log^3 k)) using signed sums over all ideals with one Möbius cutoff k log^A k. For the unweighted sums T in (15) the bound O(R/log R) is unconditional. A sufficient gain for nonempty rows is sqrt(log log R) divided by (log log log R)^alpha with 2 alpha + (limsup k/L) log 2 < 1 and alpha nonnegative. The empty row needs little-o at the scale in (15) for this test. Both estimates remain open.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -103857,7 +103857,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses only the embedding and bilinear parts of the spin argument and the ray character calculation. Mean-square divisor bounds allow a polylogarithmic endpoint. No power-saving linear estimate imported. No independent review or formal verification.
+**Verification limits:** Applies (8a) to the specific ray characters, with harmonic partial summation, shared Gaussian shifts and uniform control of crossing probabilities. No independent review or formal verification.
 
 ### ARITH-HECKE-TWIST-KUMMER-LOSS
 
@@ -103886,6 +103886,20 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Conditional on Martin v2, Theorem 1.2 and Proposition 32.1 with §33. Checked the scope of the single-place argument, auxiliary choices and trace. The analytic-only alternative uses Theorem 1.1. No preprint proof replay. No independent review or formal verification.
+
+### ARITH-HECKE-SPIN-DIVISOR-TAIL
+
+[Prime spin isolation with a summable divisor tail](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** For the fixed directed spin sequences from (6) with arbitrary bounded completely multiplicative phase, (8a) bounds the absolute mass of divisor sums on scale D by R times a log power of 2D divided by sqrt(D). The prime sum has a Möbius expansion with the same tail saving and a power error. An unconditional O(R/log R) holds on each fixed divisor. Improving this to little-o on each fixed squarefree divisor for the original weights would give individual balance. The improvement remains open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by squarefull-pair counting, an upper Selberg square on long generators, binary interval subdivision and (8) in the balanced range. The finite replay checks (8d) and the sieve weight only. No independent review or formal verification.
 
 ### Supporting statements and targets
 

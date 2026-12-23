@@ -21,6 +21,12 @@ There are two ways to get rid of a field varying with \(r\).
   BSD input, its valuation reads every lifting stage. This does not
   imply a prime distribution for the higher stages.
 
+The [fixed-divisor test](#a-fixed-divisor-test-for-prime-spins)
+isolates a weaker sufficient condition for the first of these laws.
+It leaves one qualitative cancellation problem on multiples of each
+fixed squarefree ideal. The power saving in (7) would be more than
+is needed for that purpose.
+
 The spin identity, the bilinear estimate, and the central-value ratio
 do not assume either conjectural input. In particular the conditional
 density argument does not use BSD. The [distribution of differences](HECKE_PRIME_PAIRING.md#the-remaining-moving-evaluation)
@@ -549,6 +555,297 @@ is needed. Ruling out **all** proposed governing fields by this
 argument uses (C) for arbitrarily large fixed exponents. The
 square sieve and bilinear estimate do not remove the need for
 short sums in (7).
+
+## A fixed-divisor test for prime spins
+
+The prime law needs much less than the power saving in (7).
+For each **fixed** divisor it suffices to improve a bound
+\(O(R/\log R)\) to little-oh. The implied rate may depend on the
+divisor. For the [whole Selmer table](HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin)
+the same argument gives a quantitative cutoff.
+
+Fix one field and one sequence \(s\) from
+[the construction of (6)](#the-relation-on-embeddings), including the
+class and residue restrictions. Denote the field by \(F\), its degree
+by \(n\), and ideal norm by \(N\). Put \(a=s\xi\) for **any**
+completely multiplicative ideal weight \(|\xi|\le1\). Write
+\[
+ S_{\mathfrak d}(R,t)=
+ \sum_{\substack{R<N\mathfrak n\le t\\\mathfrak d\mid\mathfrak n}}
+        a(\mathfrak n)\log N\mathfrak n,\qquad
+ P(R,t)=\sum_{R<N\mathfrak p\le t}a(\mathfrak p)\log N\mathfrak p ,
+\]
+where \(\mathfrak p\) runs over prime ideals.
+
+**Theorem (Prime isolation with a summable divisor tail).**
+There are constants \(C,\eta,\epsilon>0\) depending only on the fixed
+data such that for \(R\) sufficiently large, \(R<t\le2R\) and
+\(1\le U,D\le R^\eta\),
+\[
+ \begin{split}
+ \sum_{D\le N\mathfrak d<2D}|S_{\mathfrak d}(R,t)|
+    &\ll R\,(\log(2D))^C/\sqrt D,\\
+ P(R,t)&=\sum_{N\mathfrak d\le U}\mu(\mathfrak d) S_{\mathfrak d}(R,t)
+     +O\left(R\,\frac{(\log(2U))^C}{\sqrt U}+R^{1-\epsilon}\right).
+ \end{split}                                                     \tag{8a}
+\]
+The first bound uses a common endpoint \(t\). Both are uniform in
+\(\xi\). The theorem uses neither (7) nor (C).
+
+To compare, [Friedlander–Iwaniec–Mazur–Rubin, Proposition 5.2](https://arxiv.org/pdf/1110.6331#page=24)
+takes power estimates on congruence sums and bilinear sums and gives
+a power estimate on primes. Here the aim is to leave just the small
+divisors in the main term. When the short factor has norm \(M\),
+a loss of \(\log R\) instead of \(\log(2M)\) would prevent us from
+taking \(U\) fixed. We pay for the prime weight by an upper-bound
+sieve on the **long** generators after squaring.
+
+### The short factor
+
+Take \(V_0=R^{1/(200n)}\). For dyadic norms
+\(N\mathfrak a\asymp M,\ N\mathfrak b\asymp B\), with
+\(1\le M\le 4V_0^2\), \(MB\asymp R\), consider
+\[
+ \sum_{R<N(\mathfrak a\mathfrak b)\le t}
+     u_{\mathfrak a} v_{\mathfrak b}\, a(\mathfrak a\mathfrak b).
+\]
+Here the dyadic ranges are contained in \([M,2M)\) and
+\([B,2B)\) respectively and may be shortened.
+Allow \(u_{\mathfrak a}\) bounded by a fixed power of the ideal
+divisor function times a fixed power of \(\log(2M)\), and either
+\(|v_{\mathfrak b}|\le1\) or \(|v_{\mathfrak b}|\le\Lambda(\mathfrak b)\).
+We claim a bound
+\[
+                  \ll R\,(\log(2M))^C/\sqrt M .                 \tag{8b}
+\]
+In this estimate \(C\) can also depend on the fixed coefficient powers.
+
+Use the class and local partitions and reciprocity of
+[the bilinear calculation](#bilinear-sums-and-prime-isolation).
+All factors except \(K_{\mathfrak a}(\beta)\) enter one or the other
+coefficient, including the two factors of \(\xi\).
+Here \((\beta)=\mathfrak c\mathfrak b\) with a fixed inverse class
+representative supported over the fixed set of primes. The chosen
+generators for different \(\mathfrak b\) are distinct lattice points
+in an integral coordinate box of side \(O(B^{1/n})\).
+Two properties are essential. The kernel is bounded by one and
+periodic modulo \(N\mathfrak a\) in each coordinate. The product
+\(K_{\mathfrak a}\overline{K_{\mathfrak a'}}\) has complete mean
+zero modulo \(H=N(\mathfrak a\mathfrak a')\) unless \(H\) is
+squarefull. In fact at a rational prime of exponent one the asymmetric
+edge gives a nontrivial quadratic character in one residue-field
+coordinate, and the other kernel is constant at that prime.
+
+The number of squarefull pairs, counted with
+\(|u_{\mathfrak a}u_{\mathfrak a'}|\), is
+\(O(M(\log(2M))^C)\). For fixed norm product \(j\) the weight is
+at most \((\log(2M))^C\tau_c(j)\) for some fixed \(c\), by ideal
+factorisation above each rational prime. Write \(j=u^2v^3\)
+and use \(\tau_c(u^2v^3)\le\tau_{c'}(u)\tau_{c'}(v)\)
+with a larger fixed index. Indeed one can divide an ordered
+decomposition of twice an exponent into two ordered decompositions
+of that exponent, and likewise for three. Fixed powers of divisor
+functions are also bounded by a higher divisor function, by common
+refinement. Now use \(\sum_{u\le Y}\tau_{c'}(u)\ll Y(1+\log Y)^{c'-1}\)
+and \(\sum_v\tau_{c'}(v)v^{-3/2}<\infty\).
+
+### Keeping the logarithm on prime ideals
+
+For the unweighted case use the entire box with weight one.
+For the prime case discard powers of exponent at least two at a
+cost \(O(M(\log(2M))^C\sqrt B(\log B)^2)\), within (8b).
+We need a nonnegative weight \(w(\beta)\) on the box, at least
+one on the selected prime generators, with
+\[
+ \sum_\beta w(\beta)\ll B\,\frac{(\log(2M))^C}{\log R},\qquad
+ \left|\sum_\beta w(\beta) K_{\mathfrak a}(\beta)
+                   \overline{K_{\mathfrak a'}(\beta)}\right|
+       \ll B^{1-1/n} M^2 Z^6                                    \tag{8c}
+\]
+for nonsquarefull \(H\), where \(Z=R^{1/(25n)}\).
+For weight one the corresponding bounds are \(O(B)\) and
+\(O(B^{1-1/n} M^2)\), by tiling with complete periods.
+
+Take the divisor-closed set \(\mathcal D\) of squarefree ideals of
+norm at most \(Z\), supported outside the fixed primes and above
+rational primes greater than the upper endpoint of the short range.
+Write \(\phi(\mathfrak l)=|(\mathcal O_F/\mathfrak l)^\times|\)
+with value one at the unit ideal. Put
+\[
+ G=\sum_{\mathfrak l\in\mathcal D}1/\phi(\mathfrak l),\qquad
+ \sum_{\substack{\mathfrak d\in\mathcal D\\\mathfrak l\mid\mathfrak d}}
+       \frac{\lambda_{\mathfrak d}}{N\mathfrak d}
+        =\frac{\mu(\mathfrak l)}{\phi(\mathfrak l)G}
+       \quad(\mathfrak l\in\mathcal D).
+\]
+Möbius inversion gives \(\lambda_1=1\) and
+\(|\lambda_{\mathfrak d}|\le N\mathfrak d\). The Selberg square
+\[
+          w(\beta)=\left(\sum_{\mathfrak d\in\mathcal D,\ \beta\in\mathfrak d}
+                                \lambda_{\mathfrak d}\right)^2
+\]
+equals one on the required generators since \(N\mathfrak b>Z\)
+and we excluded the support of \(\mathfrak c\).
+
+For completeness \(G\gg\log Z/(\log(2M))^C\).
+The reciprocal norm sum up to \(Z\) is \(\gg\log Z\).
+Already principal ideals give this by counting generators in dilates
+of a fixed archimedean box away from the coordinate hyperplanes.
+Choose geometrically separated scales so the norm ranges are disjoint.
+The unit ratios in each box belong to a fixed finite set. Removing
+all prime ideals above the excluded primes costs at most their Euler
+product, \(O((\log(2M))^C)\) by the rational Mertens bound and the
+fixed degree. Group the remaining ideals by their radical and sum
+all powers of its primes. The weight of one radical \(\mathfrak l\)
+is then at most \(1/\phi(\mathfrak l)\).
+
+On expanding the square, membership in
+\(\mathfrak j=[\mathfrak d,\mathfrak e]\) has density \(1/N\mathfrak j\)
+and period \(N\mathfrak j\le Z^2\) in each integral coordinate.
+The main coefficient for the first sum of (8c) is
+\[
+ \sum_{\mathfrak d,\mathfrak e}
+    \frac{\lambda_{\mathfrak d}\lambda_{\mathfrak e}}
+         {N[\mathfrak d,\mathfrak e]}
+ =\sum_{\mathfrak l\in\mathcal D}\phi(\mathfrak l)
+      \left(\sum_{\mathfrak l\mid\mathfrak d}
+                \frac{\lambda_{\mathfrak d}}{N\mathfrak d}\right)^2
+ =1/G
+\]
+by expanding the norm of the gcd. In the second sum the main
+coefficient is zero term by term since \(N\mathfrak j\) is coprime
+to \(H\). Tile the box with periods of side at most \(O(M^2 Z^2)\).
+The boundary costs \(O(B^{1-1/n}M^2 Z^2)\) per pair of divisors.
+There are \(O_F(Z)\) ideals up to norm \(Z\), by the same balanced
+generator boxes in finitely many classes. Summing the absolute
+weights costs at most \(O_F(Z^4)\). This proves (8c).
+
+To impose the product interval without a loss in \(R\), order the
+short ideals by norm, breaking ties arbitrarily. Each long generator
+selects an interval in this list. Pad the list to a power of two and
+write any interval as at most two binary blocks at each depth. Its
+squared sum is bounded by \(O(\log(2M))\) times the sum of squared
+sums over **all** blocks of this tree. At each depth every ordered
+pair of short ideals occurs together at most once. Apply (8c)
+after expanding these block squares. With the prime weight,
+\[
+ \sum_\beta w(\beta)
+     \max_{\mathcal I}
+     \left|\sum_{\mathfrak a\in\mathcal I}
+                  u_{\mathfrak a} K_{\mathfrak a}(\beta)\right|^2
+       \ll \frac{BM(\log(2M))^C}{\log R}.
+\]
+Indeed the squarefull pairs use the first bound of (8c). All other
+pairs cost at most \(O(B^{1-1/n}M^4 Z^6(\log(2M))^C)\), absorbed
+since \(M\le4R^{1/(100n)}\) and \(B\asymp R/M\). With weight one
+the bound is \(BM(\log(2M))^C\). Cauchy–Schwarz over the long ideals
+now gives (8b). In the prime case use
+\(\sum_{N\mathfrak b\asymp B}\Lambda(\mathfrak b)\ll_F B\)
+by the rational Chebyshev bound and pay at most \(\log(2R)\)
+in the second moment. This is precisely the factor saved in (8c).
+
+### Two uses of the short-factor estimate
+
+**Proof of (8a).** In the first sum choose phases on the divisors
+of norm in \([D,2D)\) to turn the sum of absolute values into
+one sum. Call these coefficients \(u\), zero elsewhere. The weight
+on \(\mathfrak n\) is
+\[
+           (u*1)\log N=(u\log N)*1+u*1*\Lambda .
+\]
+Here \(*\) denotes ideal convolution and plain products are pointwise.
+Apply (8b) to the first term. In the second, for
+\(N\mathfrak l\le V_0\) in the \(\Lambda\)-variable combine
+\(\mathfrak d\mathfrak l\) as the short factor. Its coefficient
+is bounded by the logarithm of its norm since \(1*\Lambda=\log N\).
+Its norm lies between \(D\) and \(2DV_0\). For \(N\mathfrak l>V_0\),
+use \(u*1\) as the short coefficient when its argument has norm at
+most \(V_0\). It is divisor bounded and the long weight is now
+\(\Lambda\). In both uses of (8b) sum the geometric tail
+\[
+ \sum_{j\ge0}\frac{(\log(2^{j+1}D))^C}{\sqrt{2^jD}}
+                    \ll \frac{(\log(2D))^C}{\sqrt D}.
+\]
+When both variables exceed \(V_0\), (8) saves a fixed power after
+dyadic partition and the product cutoff. Its proof works for a
+lower endpoint \(R^{1/(200n)}\) since the exponent of the inner
+moment can be any fixed integer greater than \(4n\). This last cost
+is \(O(R^{1-\epsilon})\) for some fixed \(\epsilon>0\). Take
+\(0<\eta<\min(1/(200n),\epsilon)\) to absorb it in the first
+bound of (8a).
+
+For the second assertion put \(\mu_U=\mu\,\mathbf1_{N\le U}\) and
+\(\Lambda_V=\Lambda\,\mathbf1_{N\le V_0}\). On norms above \(R\)
+there is an exact identity
+\[
+ \Lambda-(\mu_U*1)\log N
+   = ((\mu-\mu_U)*1)*(\Lambda-\Lambda_V)
+                       - (\mu_U*\Lambda_V)_{>U}*1 .            \tag{8d}
+\]
+Indeed distribute \(\log N\) over convolution as before and use
+\(\mu*\Lambda=-\mu\log N\), obtained by differentiating
+\(\mu*1=\mathbf1_{\mathfrak n=1}\) in this sense. The term
+\(\Lambda_V\) alone vanishes here. Below or at \(U\) the two
+truncated factors of \(\mu_U*\Lambda_V\) give the full convolution,
+so these terms cancel.
+
+In the first convolution on the right, the first factor vanishes
+up to \(U\) and is divisor bounded. The second vanishes up to
+\(V_0\). Apply (8b) up to \(V_0\) in the first variable, then (8).
+In the last convolution the first variable lies in \((U,UV_0]\)
+and its coefficient is at most its log norm in absolute value.
+Apply (8b) again. The same geometric sum starting at \(U\)
+gives the second bound of (8a) after removing higher prime powers.
+
+### The remaining boundary for individual primes
+
+For the unweighted sum on multiples of each fixed \(\mathfrak d\)
+partial summation in (8a) gives, uniformly in \(t\),
+\[
+ \sum_{\substack{R<N\mathfrak n\le t\\\mathfrak d\mid\mathfrak n}}
+                  s(\mathfrak n)\xi(\mathfrak n)
+                     = O_{\mathfrak d}(R/\log R).                \tag{8e}
+\]
+Suppose for \(\xi=1\) this is little-oh for every **fixed squarefree**
+\(\mathfrak d\) in the finitely many sequences for the desired
+Frobenius strata. Then the two bits have equal relative natural
+density on those strata. Indeed take \(U\) fixed first. By partial
+summation each term on the right of (8a) before the error is \(o(R)\).
+Take the limsup after division by \(R\), then let \(U\) tend to
+infinity. This proves \(P(R,t)=o(R)\). Discard the higher residue
+degrees, undo the constant fibre count of (6), and sum dyadically
+before removing the log weight. Chebotarev gives the positive
+denominator on each occurring stratum. To exclude every finite
+governing field by this test one needs the improvement separately
+after each fixed refinement. For the unrefined density one only
+needs the original fields. Failure of balance forces a nonvanishing
+normalised limsup in (8e) for a single fixed squarefree divisor in at
+least one of those sequences.
+
+It matters that \(\xi\) is specified. The order of (8e) is sharp
+in the larger class of completely multiplicative signs, even for
+\(\mathfrak d=1\) and a single fixed sign function. For a sequence
+supporting a positive-density stratum of degree-one primes with
+\(|s(\mathfrak p)|=1\), assign the signs on prime ideals in
+\((2^j,2^{j+1}]\) successively in \(j\). The composite contribution
+on that interval is already determined, because every proper factor
+has norm at most \(2^j\). Choose each prime sign to make its term
+agree in sign with that contribution. Such a sequence exists by
+(5)–(6) and Chebotarev, fixing an occurring ray and ideal class.
+The absolute sum is then at least a constant times \(2^j/j\) for
+all large \(j\). The construction need not be a ray character.
+In particular it gives no lower bound for the actual Selmer bias.
+
+### Finite checks of the sieve identities
+
+Run [check_spin_sieve.py](hecke-slice-profiles/replay/check_spin_sieve.py)
+with Python 3.10 or later and assertions enabled. It checks (8d)
+coefficient by coefficient on 15,263 triples of an ideal and two
+cutoffs in a free monoid with prime norms \(2,3,3,5,49\).
+In particular it distinguishes the two primes of norm three and
+uses \(\log N\mathfrak p\) at every power of \(\mathfrak p\).
+It also checks the Selberg weights and main coefficient exactly at
+nine cutoffs. The analytic estimates use the proofs above.
 
 ## An independent coefficient test
 
