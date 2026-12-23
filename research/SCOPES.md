@@ -104487,6 +104487,188 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof using fixed-field Chebotarev and Gamma-normalised Selberg–Delange. These are counts of parameters, not isomorphism classes. Uses the earlier conditional input for the existence of rational points.
 
+### ARITH-HECKE-KUMMER-BR-GROUP
+
+[The Brauer group of independently marked 431 products](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For independent marks the algebraic quotient has a cyclic factor per pair, of order one, four or two for equal labels, discriminant ratio or other ratio respectively. Without discriminant ratios there is no transcendental quotient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument. Check the gluing on the blown-up product, doubling of the exceptional sign cocycle and arithmetic restriction to pairs over the origin field. The latter uses actual equivariant endomorphisms, not invariant residue classes.
+
+### ARITH-HECKE-KUMMER-PARAMETERS
+
+[Local multipliers for simultaneous rank-one points](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For independent 431 marks with labels distinct modulo the discriminant, the vanishing wedge tests compute adelic feasibility on prescribed old lift classes. Equal Selmer parity additionally characterises simultaneous rank-one rational marks with finite primary Sha.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using translations and comparison through a common completion. Only sufficiency for rational points needs the low-corank converse preprint.
+
+### ARITH-HECKE-KUMMER-CONDUCTOR-SIGN
+
+[Signed residue product including 431](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** Whenever the two marks coexist on a twist the multiplicative pairing is the signed residue product with one extra minus sign for ramification at 431. Ratios inherit this product.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact local values at infinity and 431. The sign at 239 uses the signed representative.
+
+### ARITH-HECKE-KUMMER-SIGNED-BRAUER
+
+[Full Brauer obstruction for every signed 431 input](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For every locally soluble surface of the two fixed quartics the full Brauer–Manin set is empty exactly for common support with ratio square at 431 and negative residue product. Includes the discriminant ratio by a divisible torsor.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with the exceptional ratio handled separately. No low-corank converse and no assertion of sufficiency for rational points throughout.
+
+### ARITH-HECKE-KUMMER-SIGNED-LINES
+
+[Two exceptions to simultaneous rank-one marks](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** On locally soluble signed inputs distinct from one and minus 431, incompatible parities or an obstructed pairing on the equal-parity choices are exactly the failures of simultaneous rank one with the two rational marks and finite primary Sha.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with the low-corank converse for sufficiency. Failure need not exclude points of different ranks.
+
+### ARITH-HECKE-KUMMER-OPPOSITE
+
+[Rational points beyond the equal-parity test](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** With common support away from 431 entirely of three-cycle type and ratio nonsquare at 431 one can fix the first point and force the second by corank one. Three explicit witnesses need no converse. One has ranks two and one with both primary groups trivial.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Replayed all coordinates in PARI/GP with the local signs and three-cycle tests. Existence for arbitrary members uses the low-corank converse preprint.
+
+### ARITH-HECKE-KUMMER-SIGNED-DENSITIES
+
+[Signed prime densities for the two 431 questions](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For t equal to q, minus q, 431q or minus 431q with q prime, the full Brauer–Manin sets are nonempty with densities 89,96,100,100 divided by 128. Simultaneous rank-one marks with finite primary Sha have densities 89,41,89,89 divided by 128.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal count by splitting type, sign modulo four and balanced residue bit. Rank-one sufficiency uses the low-corank converse.
+
+### ARITH-HECKE-KUMMER-SPLIT-BOUND
+
+[Bounding the residual Hasse failures at odd conductor valuation](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For either sign at 431q the upper prime density of local solubility without rational points is at most 2^(-255)/192. A sufficient test for several split primes uses sign vectors of a finite list of first points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof and exact PARI/GP enumeration of 256 distinct prime factors per local class. Uses a fixed-field Chebotarev argument and the low-corank converse. Does not prove density zero.
+
+### ARITH-HECKE-KUMMER-MINIMUM-PRIMARY
+
+[The exact cost of the other mark in primary Sha](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** On the signed rank-one locus for two independent marks away from exceptional ratios, two relative quadratic norms over the cubic field and fixed local conditions give the two individual lower bounds. Infinitely many solutions attain them simultaneously with elementary groups. The odd-order pair has density 18/128 for positive prime ratios and 2/128 for negative prime ratios.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument. Sufficiency uses the low-corank converse. The prime counts concern minimal attainable groups over all common multipliers, not a random choice of a multiplier.
+
+### ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS
+
+[Polynomial witnesses for both signed tests and their complements](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** Over the rationals the full Brauer–Manin feasibility locus for the two quartics and the simultaneous rank-one locus away from equal and discriminant ratios and the four minimum primary patterns are each Diophantine with Diophantine complement. A fixed parameter change reduces the pairing branch to a positive point predicate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the low-corank converse for the positive-parameter predicate, even though the arithmetic description of the Brauer obstruction itself is independent of it. Exact root and residue signs replayed at 11, 71 and 937. No test of unrestricted rational points in all cases.
+
+### ARITH-HECKE-KUMMER-PRIME-ROWS
+
+[Independent rows of local conditions from whole prime sets](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** For a signed transposition product at 431 congruent to one modulo four and binary Selmer dimension g, each row occurs at a prime set of density 2^(-g-1). Any selection with independent rows cuts out the intersection of kernels. Arbitrary additional signed three-cycles preserve it.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the affine translation group and a strict kernel at each step. No rank converse or higher pairings.
+
+### ARITH-HECKE-KUMMER-COMMON-PRIMES
+
+[One positive-density set preserving all prescribed lines](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** Choose prime rows cutting out each desired old line. The same positive common prime multipliers of density 1/6 and all their finite products give rational generators, rank one and finite odd Sha for the entire array. The initial dimension can be arbitrarily large.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the low-corank converse. The graph supplies the starting space, not a prime-density result for general fixed lists of ratios.
+
+### ARITH-HECKE-KUMMER-512-POINTS
+
+[Explicit rational marks on 512 rank-one twists](arithmetic/HECKE_KUMMER_SIGNS.md)
+
+**Exact scope:** Two disjoint sets of 256 positive prime twists of the opposite-pair curve each have a specified rational point class, rank one and zero two-primary Sha. They give 65536 distinct ratios with points.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the single-row specialisation. Replayed the deterministic PARI/GP search with primality, opposite-root exclusion and exact rational squares. No rank converse, no claim of odd-part finiteness.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

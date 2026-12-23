@@ -151628,6 +151628,348 @@
               "locator": "Theorem (Prime and squarefree frequencies)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-BR-GROUP",
+          "title": "The Brauer group of independently marked 431 products",
+          "scope": "For independent marks the algebraic quotient has a cyclic factor per pair, of order one, four or two for equal labels, discriminant ratio or other ratio respectively. Without discriminant ratios there is no transcendental quotient.",
+          "proof_type": "written",
+          "verification_note": "Internal argument. Check the gluing on the blown-up product, doubling of the exceptional sign cocycle and arithmetic restriction to pairs over the origin field. The latter uses actual equivariant endomorphisms, not invariant residue classes.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (The full Brauer group for distinct labels)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-PARAMETERS",
+          "title": "Local multipliers for simultaneous rank-one points",
+          "scope": "For independent 431 marks with labels distinct modulo the discriminant, the vanishing wedge tests compute adelic feasibility on prescribed old lift classes. Equal Selmer parity additionally characterises simultaneous rank-one rational marks with finite primary Sha.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using translations and comparison through a common completion. Only sufficiency for rational points needs the low-corank converse preprint.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Proposition (Adelic and rank-one tests)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "title": "Signed residue product including 431",
+          "scope": "Whenever the two marks coexist on a twist the multiplicative pairing is the signed residue product with one extra minus sign for ramification at 431. Ratios inherit this product.",
+          "proof_type": "written",
+          "verification_note": "Internal proof and exact local values at infinity and 431. The sign at 239 uses the signed representative.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Lemma (The factor at the conductor)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "title": "Full Brauer obstruction for every signed 431 input",
+          "scope": "For every locally soluble surface of the two fixed quartics the full Brauer–Manin set is empty exactly for common support with ratio square at 431 and negative residue product. Includes the discriminant ratio by a divisible torsor.",
+          "proof_type": "written",
+          "verification_note": "Internal proof with the exceptional ratio handled separately. No low-corank converse and no assertion of sufficiency for rational points throughout.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (All signed Brauer obstructions)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "title": "Two exceptions to simultaneous rank-one marks",
+          "scope": "On locally soluble signed inputs distinct from one and minus 431, incompatible parities or an obstructed pairing on the equal-parity choices are exactly the failures of simultaneous rank one with the two rational marks and finite primary Sha.",
+          "proof_type": "written",
+          "verification_note": "Internal proof with the low-corank converse for sufficiency. Failure need not exclude points of different ranks.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (The rank-one obstruction)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-OPPOSITE",
+          "title": "Rational points beyond the equal-parity test",
+          "scope": "With common support away from 431 entirely of three-cycle type and ratio nonsquare at 431 one can fix the first point and force the second by corank one. Three explicit witnesses need no converse. One has ranks two and one with both primary groups trivial.",
+          "proof_type": "written",
+          "verification_note": "Internal proof. Replayed all coordinates in PARI/GP with the local signs and three-cycle tests. Existence for arbitrary members uses the low-corank converse preprint.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (A rank-two starting curve and two further witnesses)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+          "title": "Signed prime densities for the two 431 questions",
+          "scope": "For t equal to q, minus q, 431q or minus 431q with q prime, the full Brauer–Manin sets are nonempty with densities 89,96,100,100 divided by 128. Simultaneous rank-one marks with finite primary Sha have densities 89,41,89,89 divided by 128.",
+          "proof_type": "written",
+          "verification_note": "Internal count by splitting type, sign modulo four and balanced residue bit. Rank-one sufficiency uses the low-corank converse.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Corollary (Signed prime families)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SPLIT-BOUND",
+          "title": "Bounding the residual Hasse failures at odd conductor valuation",
+          "scope": "For either sign at 431q the upper prime density of local solubility without rational points is at most 2^(-255)/192. A sufficient test for several split primes uses sign vectors of a finite list of first points.",
+          "proof_type": "written",
+          "verification_note": "Internal proof and exact PARI/GP enumeration of 256 distinct prime factors per local class. Uses a fixed-field Chebotarev argument and the low-corank converse. Does not prove density zero.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Proposition (A bound for the unsolved part at odd conductor valuation)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY",
+          "title": "The exact cost of the other mark in primary Sha",
+          "scope": "On the signed rank-one locus for two independent marks away from exceptional ratios, two relative quadratic norms over the cubic field and fixed local conditions give the two individual lower bounds. Infinitely many solutions attain them simultaneously with elementary groups. The odd-order pair has density 18/128 for positive prime ratios and 2/128 for negative prime ratios.",
+          "proof_type": "written",
+          "verification_note": "Internal argument. Sufficiency uses the low-corank converse. The prime counts concern minimal attainable groups over all common multipliers, not a random choice of a multiplier.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (The least primary groups on the two twists)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS",
+          "title": "Polynomial witnesses for both signed tests and their complements",
+          "scope": "Over the rationals the full Brauer–Manin feasibility locus for the two quartics and the simultaneous rank-one locus away from equal and discriminant ratios and the four minimum primary patterns are each Diophantine with Diophantine complement. A fixed parameter change reduces the pairing branch to a positive point predicate.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the low-corank converse for the positive-parameter predicate, even though the arithmetic description of the Brauer obstruction itself is independent of it. Exact root and residue signs replayed at 11, 71 and 937. No test of unrestricted rational points in all cases.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Corollary (A change of parameter)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-PRIME-ROWS",
+          "title": "Independent rows of local conditions from whole prime sets",
+          "scope": "For a signed transposition product at 431 congruent to one modulo four and binary Selmer dimension g, each row occurs at a prime set of density 2^(-g-1). Any selection with independent rows cuts out the intersection of kernels. Arbitrary additional signed three-cycles preserve it.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the affine translation group and a strict kernel at each step. No rank converse or higher pairings.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Theorem (Prime sets selecting the rational lines)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-COMMON-PRIMES",
+          "title": "One positive-density set preserving all prescribed lines",
+          "scope": "Choose prime rows cutting out each desired old line. The same positive common prime multipliers of density 1/6 and all their finite products give rational generators, rank one and finite odd Sha for the entire array. The initial dimension can be arbitrarily large.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the low-corank converse. The graph supplies the starting space, not a prime-density result for general fixed lists of ratios.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Corollary (A common set for every line)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-512-POINTS",
+          "title": "Explicit rational marks on 512 rank-one twists",
+          "scope": "Two disjoint sets of 256 positive prime twists of the opposite-pair curve each have a specified rational point class, rank one and zero two-primary Sha. They give 65536 distinct ratios with points.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the single-row specialisation. Replayed the deterministic PARI/GP search with primality, opposite-root exclusion and exact rational squares. No rank converse, no claim of odd-part finiteness.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Proposition (512 rank-one twists without the converse)."
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+              "locator": "Exact sign and point checks"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -472457,6 +472799,114 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-BR-PULLBACK",
+        "title": "Exceptional lattice and geometric Brauer pullback",
+        "scope": "Skorobogatov–Zarhin, (7), (8), Propositions 2.3 and 2.7. For a Kummer variety of dimension l at least two in characteristic zero the saturation of the exceptional lattice has index 2^(2l+1) over that lattice, the quotient of Pic by the saturation is geometric NS of the product and pullback identifies geometric Brauer groups.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Theorem (The full Brauer group for distinct labels)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-BR-PAIR",
+        "title": "Geometric and arithmetic Brauer classes on pairs of elliptic curves",
+        "scope": "Skorobogatov–Zarhin, Proposition 3.3. On a product of two elliptic curves in characteristic zero the geometric n-torsion is Hom on division modules modulo geometric homomorphisms mod n. The image of arithmetic n-torsion comes from actual equivariant homomorphisms on the division modules.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Theorem (The full Brauer group for distinct labels)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-INERTIA",
+        "title": "An odd transvection at a valuation of minus one",
+        "scope": "Kedlaya, Proposition 3 and Theorem 4. A nonintegral j rules out complex multiplication and valuation minus one gives a transvection on torsion at every odd prime, including the residue characteristic.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Theorem (The full Brauer group for distinct labels)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-EVALUATION",
+        "title": "Tate evaluation of Brauer classes from the dual",
+        "scope": "Creutz, diagram (4.1) and Corollaries 16 and 17. On a locally pointed torsor under an abelian variety the changes of evaluation under translations for classes from the dual are the local Tate pairings, constant exactly for a zero dual class.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Proposition (Adelic and rank-one tests)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-KUMMER-DIVISIBLE",
+        "title": "A divisible torsor passes the Brauer test",
+        "scope": "Creutz, Theorem 6. For a locally soluble torsor under an abelian variety over a number field a finite obstructing group killed by n precludes divisibility by a suitable power of n in Sha.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Theorem (All signed Brauer obstructions)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-GLOBAL-NONSQUARES",
+        "title": "Diophantine nonsquares over global fields",
+        "scope": "Eisenträger–Morrison, Theorem 1.4. The complement of squares in the multiplicative group of a global field of characteristic different from two is Diophantine. Here apply only to Q.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+            "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+            "locator": "Corollary (A change of parameter)."
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -736222,6 +736672,258 @@
           "sha256": "c9c02e370330e539d29a68f73429b93fb43a7b4ba711187deaa88fb72db6d580",
           "locator": "Theorem (Prime and squarefree frequencies)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-BR-GROUP",
+        "premises": [
+          "EXT-HECKE-KUMMER-GEOMETRY",
+          "EXT-HECKE-KUMMER-AFFINE",
+          "ARITH-HECKE-KUMMER-CROSS",
+          "EXT-HECKE-KUMMER-BR-PULLBACK",
+          "EXT-HECKE-KUMMER-BR-PAIR",
+          "EXT-HECKE-KUMMER-INERTIA"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-BR-GROUP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (The full Brauer group for distinct labels)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-PARAMETERS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-BR-GROUP",
+          "ARITH-HECKE-KUMMER-MATCH",
+          "ARITH-HECKE-KUMMER-CROSS",
+          "EXT-HECKE-KUMMER-EVALUATION",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "ARITH-HECKE-KUMMER-OBSTRUCTION",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-PARAMETERS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Proposition (Adelic and rank-one tests)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-CONDUCTOR-SIGN",
+        "premises": [
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-KUMMER-RESIDUE-PRODUCT",
+          "ARITH-HECKE-KUMMER-JOINT-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Lemma (The factor at the conductor)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SIGNED-BRAUER",
+        "premises": [
+          "ARITH-HECKE-KUMMER-BR-GROUP",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-KUMMER-SEXTIC",
+          "ARITH-HECKE-KUMMER-CROSS",
+          "ARITH-HECKE-KUMMER-MATCH",
+          "EXT-HECKE-KUMMER-EVALUATION",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-HECKE-KUMMER-DIVISIBLE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (All signed Brauer obstructions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SIGNED-LINES",
+        "premises": [
+          "ARITH-HECKE-KUMMER-PARAMETERS",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SIGNED-LINES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (The rank-one obstruction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-OPPOSITE",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-OPPOSITE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (A rank-two starting curve and two further witnesses)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SIGNED-DENSITIES",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "ARITH-HECKE-KUMMER-JOINT-SIGN"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Corollary (Signed prime families)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SPLIT-BOUND",
+        "premises": [
+          "ARITH-HECKE-KUMMER-OPPOSITE",
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "ARITH-HECKE-KUMMER-JOINT-SIGN",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SPLIT-BOUND",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Proposition (A bound for the unsolved part at odd conductor valuation)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-MINIMUM-PRIMARY",
+        "premises": [
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-KUMMER-NEGATION",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-HECKE-DESCENT-RECIPROCITY",
+          "ARITH-HECKE-KUMMER-JOINT-SIGN",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "ARITH-HECKE-KUMMER-OBSTRUCTION"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (The least primary groups on the two twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-SIGNED-POLYNOMIALS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY",
+          "ARITH-HECKE-KUMMER-SIGNED-LINES",
+          "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+          "ARITH-HECKE-KUMMER-SEXTIC",
+          "ARITH-HECKE-KUMMER-FOUR-OUTCOMES",
+          "ARITH-HECKE-KUMMER-NEGATION",
+          "EXT-HECKE-QUADRATIC-NONNORMS",
+          "EXT-HECKE-GLOBAL-NONSQUARES",
+          "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Corollary (A change of parameter)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-PRIME-ROWS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-PRIME-ROWS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Theorem (Prime sets selecting the rational lines)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-COMMON-PRIMES",
+        "premises": [
+          "ARITH-HECKE-KUMMER-PRIME-ROWS",
+          "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "ARITH-HECKE-GRAPH-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-COMMON-PRIMES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Corollary (A common set for every line)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-512-POINTS",
+        "premises": [
+          "ARITH-HECKE-KUMMER-PRIME-ROWS",
+          "ARITH-HECKE-431-POINT-PLANE",
+          "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+          "ARITH-HECKE-KUMMER-ROOT"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-512-POINTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "locator": "Proposition (512 rank-one twists without the converse)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -827333,6 +828035,28 @@
                 "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
                 "ARITH-HECKE-KUMMER-FOUR-OUTCOMES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Proposition (Adelic and rank-one tests).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-KUMMER-PARAMETERS",
+                "ARITH-HECKE-KUMMER-SIGNED-LINES",
+                "ARITH-HECKE-KUMMER-OPPOSITE",
+                "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+                "ARITH-HECKE-KUMMER-SPLIT-BOUND"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Corollary (A common set for every line).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+                "ARITH-HECKE-KUMMER-COMMON-PRIMES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -853384,12 +854108,14 @@
           "urls": [
             "https://arxiv.org/abs/1711.01541",
             "https://arxiv.org/pdf/1711.01541#page=2",
-            "https://arxiv.org/pdf/1711.01541#page=9"
+            "https://arxiv.org/pdf/1711.01541#page=9",
+            "https://arxiv.org/pdf/1711.01541#page=8",
+            "https://arxiv.org/pdf/1711.01541#page=3"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
           "verification": "source_read",
-          "verification_basis": "Checked Theorem 4 for subgroups and Proposition 18 for the descent subgroup and the final locally constant class killed by m. The converse for full torsion in genus one uses alternation separately.",
+          "verification_basis": "Checked Theorem 4 for subgroups and Proposition 18 for the descent subgroup and the final locally constant class killed by m. The converse for full torsion in genus one uses alternation separately. Checked (4.1) and Corollaries 16 and 17 on local translations and the Tate pairing. Checked Theorem 6 on divisibility and finite obstructing subgroups.",
           "local_sources": [],
           "uses": [
             {
@@ -853408,6 +854134,24 @@
               "nodes": [
                 "EXT-HECKE-CREUTZ-DESCENT",
                 "ARITH-HECKE-BRAUER-TORSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Proposition (Adelic and rank-one tests).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-EVALUATION",
+                "ARITH-HECKE-KUMMER-PARAMETERS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (All signed Brauer obstructions).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-DIVISIBLE",
+                "ARITH-HECKE-KUMMER-SIGNED-BRAUER"
               ]
             }
           ]
@@ -855567,6 +856311,14 @@
               "nodes": [
                 "ARITH-HECKE-KUMMER-QUARTIC"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (The least primary groups on the two twists).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY"
+              ]
             }
           ],
           "verification": "source_read",
@@ -855668,6 +856420,15 @@
                 "EXT-HECKE-KUMMER-AFFINE",
                 "ARITH-HECKE-KUMMER-CROSS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (The full Brauer group for distinct labels).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-AFFINE",
+                "ARITH-HECKE-KUMMER-BR-GROUP"
+              ]
             }
           ],
           "verification": "source_read",
@@ -855682,7 +856443,8 @@
           },
           "urls": [
             "https://arxiv.org/pdf/1612.05993#page=5",
-            "https://arxiv.org/pdf/1612.05993#page=6"
+            "https://arxiv.org/pdf/1612.05993#page=6",
+            "https://arxiv.org/pdf/1612.05993#page=9"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -855695,10 +856457,20 @@
                 "EXT-HECKE-KUMMER-GEOMETRY",
                 "ARITH-HECKE-KUMMER-CROSS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (The full Brauer group for distinct labels).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-BR-PULLBACK",
+                "EXT-HECKE-KUMMER-GEOMETRY",
+                "ARITH-HECKE-KUMMER-BR-GROUP"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the construction and torsion-freeness of the geometric Picard group."
+          "verification_basis": "Read the construction and torsion-freeness of the geometric Picard group. Checked also (7), (8), the exceptional saturation index in Proposition 2.3 and the geometric Brauer isomorphism in Proposition 2.7."
         },
         {
           "id": "REF-ARITH-HARPAZ-SKOROBOGATOV-KUMMER",
@@ -855760,7 +856532,8 @@
           },
           "urls": [
             "https://arxiv.org/pdf/1609.09787#page=2",
-            "https://arxiv.org/pdf/1609.09787#page=20"
+            "https://arxiv.org/pdf/1609.09787#page=20",
+            "https://arxiv.org/pdf/1609.09787#page=3"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -855773,10 +856546,70 @@
                 "EXT-HECKE-QUADRATIC-NONNORMS",
                 "ARITH-HECKE-KUMMER-NEGATION"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Corollary (A change of parameter).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-GLOBAL-NONSQUARES",
+                "EXT-HECKE-QUADRATIC-NONNORMS",
+                "ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the quadratic nonnorm statement over global fields of characteristic different from two and its reduction to a local Hilbert-symbol obstruction with existentially defined local conditions."
+          "verification_basis": "Read the quadratic nonnorm statement over global fields of characteristic different from two and its reduction to a local Hilbert-symbol obstruction with existentially defined local conditions. Checked Theorem 1.4 on nonsquares for the two exceptional label exclusions."
+        },
+        {
+          "id": "REF-ARITH-SKOROBOGATOV-ZARHIN-KUMMER-PAIRS",
+          "title": "The Brauer group of Kummer surfaces and torsion of elliptic curves",
+          "citation": "Alexei N. Skorobogatov and Yuri G. Zarhin, Proposition 3.3.",
+          "identifiers": {
+            "arxiv": "0911.2261"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0911.2261#page=14"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (The full Brauer group for distinct labels).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-BR-PAIR",
+                "ARITH-HECKE-KUMMER-BR-GROUP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Proposition 3.3 for both the geometric n-torsion and its subgroup coming from arithmetic n-torsion. The arithmetic assertion is applied over a field where the torsors have origins."
+        },
+        {
+          "id": "REF-ARITH-KEDLAYA-TATE-CURVE",
+          "title": "Introduction: the Tate curve",
+          "citation": "Kiran S. Kedlaya, 18.727, fall 2004, Proposition 3 and Theorem 4.",
+          "identifiers": {},
+          "urls": [
+            "https://kskedlaya.org/18.727/tate-curve.pdf#page=5"
+          ],
+          "resource_type": "lecture_notes",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+              "locator": "Theorem (The full Brauer group for distinct labels).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KUMMER-INERTIA",
+                "ARITH-HECKE-KUMMER-BR-GROUP"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the inertia transvection including the case of equal residue and torsion primes and the nonintegral j criterion for geometric endomorphisms."
         }
       ],
       "internal_citations": [
@@ -1188338,6 +1189171,189 @@
               "title": "Theorem (Prime and squarefree frequencies).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-TWO-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/HECKE_KUMMER_SIGNS.md",
+          "sha256": "dc2e1873989688e4d7873128fda0f7cd6bdd1ce453c73753a6e59c90a47d85f3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KUMMER-BR-GROUP",
+            "ARITH-HECKE-KUMMER-PARAMETERS",
+            "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN",
+            "ARITH-HECKE-KUMMER-SIGNED-BRAUER",
+            "ARITH-HECKE-KUMMER-SIGNED-LINES",
+            "ARITH-HECKE-KUMMER-OPPOSITE",
+            "ARITH-HECKE-KUMMER-SIGNED-DENSITIES",
+            "ARITH-HECKE-KUMMER-SPLIT-BOUND",
+            "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY",
+            "ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS",
+            "ARITH-HECKE-KUMMER-PRIME-ROWS",
+            "ARITH-HECKE-KUMMER-COMMON-PRIMES",
+            "ARITH-HECKE-KUMMER-512-POINTS"
+          ],
+          "dependencies": [
+            "EXT-HECKE-KUMMER-GEOMETRY",
+            "EXT-HECKE-KUMMER-AFFINE",
+            "ARITH-HECKE-KUMMER-CROSS",
+            "EXT-HECKE-KUMMER-BR-PULLBACK",
+            "EXT-HECKE-KUMMER-BR-PAIR",
+            "EXT-HECKE-KUMMER-INERTIA",
+            "ARITH-HECKE-KUMMER-MATCH",
+            "EXT-HECKE-KUMMER-EVALUATION",
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "ARITH-HECKE-KUMMER-OBSTRUCTION",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "ARITH-HECKE-KUMMER-LOCAL-TABLE",
+            "ARITH-HECKE-KUMMER-RESIDUE-PRODUCT",
+            "ARITH-HECKE-KUMMER-JOINT-SIGN",
+            "ARITH-HECKE-KUMMER-SEXTIC",
+            "ARITH-HECKE-431-POINT-PLANE",
+            "EXT-ELLIPTIC-CASSELS-TATE-DIVISIBLE-RADICAL",
+            "EXT-HECKE-KUMMER-DIVISIBLE",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-KUMMER-NEGATION",
+            "EXT-HECKE-DESCENT-RECIPROCITY",
+            "ARITH-HECKE-KUMMER-FOUR-OUTCOMES",
+            "EXT-HECKE-QUADRATIC-NONNORMS",
+            "EXT-HECKE-GLOBAL-NONSQUARES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-KUMMER-ROOT"
+          ],
+          "gaps": [],
+          "explanation": "Pair classes compute the full Brauer quotient for independently marked 431 products away from discriminant ratios. Signed inputs separate rational points from simultaneous rank-one points.",
+          "statements": [
+            {
+              "locator": "Theorem (The full Brauer group for distinct labels).",
+              "kind": "theorem",
+              "line": 38,
+              "title": "Theorem (The full Brauer group for distinct labels).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-BR-GROUP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Adelic and rank-one tests).",
+              "kind": "proposition",
+              "line": 200,
+              "title": "Proposition (Adelic and rank-one tests).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-PARAMETERS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (The factor at the conductor).",
+              "kind": "lemma",
+              "line": 311,
+              "title": "Lemma (The factor at the conductor).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-CONDUCTOR-SIGN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (All signed Brauer obstructions).",
+              "kind": "theorem",
+              "line": 327,
+              "title": "Theorem (All signed Brauer obstructions).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-BRAUER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The rank-one obstruction).",
+              "kind": "theorem",
+              "line": 380,
+              "title": "Theorem (The rank-one obstruction).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A rank-two starting curve and two further witnesses).",
+              "kind": "theorem",
+              "line": 415,
+              "title": "Theorem (A rank-two starting curve and two further witnesses).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OPPOSITE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Signed prime families).",
+              "kind": "corollary",
+              "line": 467,
+              "title": "Corollary (Signed prime families).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-DENSITIES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A bound for the unsolved part at odd conductor valuation).",
+              "kind": "proposition",
+              "line": 490,
+              "title": "Proposition (A bound for the unsolved part at odd conductor valuation).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SPLIT-BOUND"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (The least primary groups on the two twists).",
+              "kind": "theorem",
+              "line": 564,
+              "title": "Theorem (The least primary groups on the two twists).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-MINIMUM-PRIMARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A change of parameter).",
+              "kind": "corollary",
+              "line": 636,
+              "title": "Corollary (A change of parameter).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-SIGNED-POLYNOMIALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Prime sets selecting the rational lines).",
+              "kind": "theorem",
+              "line": 705,
+              "title": "Theorem (Prime sets selecting the rational lines).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-PRIME-ROWS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A common set for every line).",
+              "kind": "corollary",
+              "line": 749,
+              "title": "Corollary (A common set for every line).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-COMMON-PRIMES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (512 rank-one twists without the converse).",
+              "kind": "proposition",
+              "line": 767,
+              "title": "Proposition (512 rank-one twists without the converse).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-512-POINTS"
               ],
               "mapping_kind": "exact-statement"
             }

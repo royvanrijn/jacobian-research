@@ -2997,6 +2997,19 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | An existential certificate for failure of a point test | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
 | A balanced sign over the common projective roots | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
 | A different Hasse failure law for primes and squarefree integers | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| The Brauer group of independently marked 431 products | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Local multipliers for simultaneous rank-one points | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Signed residue product including 431 | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Full Brauer obstruction for every signed 431 input | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Two exceptions to simultaneous rank-one marks | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Rational points beyond the equal-parity test | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Signed prime densities for the two 431 questions | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Bounding the residual Hasse failures at odd conductor valuation | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| The exact cost of the other mark in primary Sha | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Polynomial witnesses for both signed tests and their complements | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Independent rows of local conditions from whole prime sets | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| One positive-density set preserving all prescribed lines | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
+| Explicit rational marks on 512 rank-one twists | Internal result | proved | [Source](HECKE_KUMMER_SIGNS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
