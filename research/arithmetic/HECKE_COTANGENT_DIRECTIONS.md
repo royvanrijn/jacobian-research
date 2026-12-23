@@ -204,6 +204,7 @@ for \(\delta=2\). It follows when \(h=0\). For \(h=1\) it follows under
 [transversality across two classes](#both-inertia-directions-with-a-cyclic-cubic-class-group),
 [whenever the 2-class group has order two](#when-the-unramified-column-is-dependent),
 or for [a nonzero aligned class column with one further bit](#a-nonzero-aligned-class-column).
+In the remaining nonzero aligned case a [test modulo four](#a-modulo-four-test-in-the-remaining-aligned-case) counts homomorphisms and determines when their ordinary marks admit a line.
 For every \(h\) the [scalar twist occurs on the odd traces](#the-scalar-direction-at-arbitrary-cubic-class-rank).
 For \(h=1\) [all three good trace directions occur](#the-only-possible-loss-for-a-cyclic-cubic-class-group).
 Adjoining \(T_2\) can lose only the tame sign. Realising both inertia bits in the full block
@@ -1852,3 +1853,220 @@ Either \(\gamma(a)=0\), or it is aligned and
 In the first case \(F_{12}\) no longer supplies the class
 coordinate needed in \(V l_2=d l_1\). In the second the
 quadratic equations no longer force \(x^2=0\) in degree two.
+
+## A modulo four test in the remaining aligned case
+
+**Theorem (Ordinary lines and homomorphisms modulo four).**
+Let \(K\) have discriminant \(-p\), \(p\) prime, with two split
+completely and cyclic cubic 2-class group of order divisible by four.
+Write \(p\mathcal O_K=\mathfrak s\mathfrak r^2\). Assume the
+remaining nonzero aligned pattern, in the indicated order of
+the three dyadic places,
+\[
+\begin{array}{c|cc}
+     &\varepsilon&\gamma\\ \hline
+ -1  &111&000\\
+ a   &000&011\\
+ \eta&100&000 .
+\end{array}
+\]
+Here \(a\) is the ordinary unramified class, and these three
+classes form a basis of \(\operatorname{Sel}_2(K)\). The last
+column on \(\eta\) can be normalised by multiplication by \(a\).
+Choose \(\Delta\) with
+\[
+  (\Delta)=\mathfrak r\mathfrak b^2,\qquad
+                   \beta=\gamma_1(\Delta).
+\]
+The bit is independent of both choices.
+
+Let \(N_4\) count local maps from the integral Hecke order
+\(\mathcal T\) to \(\mathbb Z/4\). Count a map in \(L_4\)
+if its representation at two admits a free direct summand line
+with quotient character unramified of Frobenius the specified
+ordinary unit \(\alpha\). Count the map just once. Then
+\[
+\begin{array}{c|r|rr}
+  &N_4& L_4\ (\beta=0)& L_4\ (\beta=1)\\ \hline
+ e(A)=3&8&2&2\\
+ e(A)=4,\ N_4=0&0&0&0\\
+ e(A)=4,\ N_4>0&16&4&2
+\end{array}
+\]
+In particular \(e(A)=4\) if and only if \(N_4\ne8\). There is
+also a test involving only classical eigenforms. If \(\beta=1\),
+all eigenforms in the block with **unramified** dyadic coefficient
+completion have the same \(U_p\) sign, even if \(e(A)=4\).
+The statement concerns their local completions at the specified
+places. It does not assert their existence.
+
+**The field bit.** The [different calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+gives \([\mathfrak r]\in2\operatorname{Cl}(K)\). Any two choices
+of \(\Delta\) differ by an even-valuation class, so the first
+\(\gamma\) row in the table proves independence.
+
+Fix the residual basis of the [trace rows](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex).
+Thus \(G_K\) fixes the first vector and the first dyadic place
+corresponds to \(e_{12}\). Write \(\rho_4\) for the representation
+on any of the maps counted by \(N_4\). The function
+\[
+              c(g)=\rho_4(g)_{21}/2\bmod 2,\qquad g\in G_K,
+\]
+is an additive character since both diagonal entries are odd.
+Its Kummer class is positive at the real place and has valuation
+parity exactly \(\mathfrak r\). Here are the local checks.
+
+* Complex conjugation has residual upper transvection and squares
+  to one. The upper left entry of its square forces the lower
+  left entry to vanish modulo four.
+* At \(\mathfrak s\) write a tame generator as \(I+P\). Then
+  \(P^2=0\) and \(P_{12}\) is odd, so again \(P_{21}=0\).
+  At \(\mathfrak r\) take the square of a conjugate whose
+  residual transvection moves the first vector. The square is
+  \(I+2P'\) with \(P'_{21}\) odd. These are the only possible
+  odd-prime contributions by minimality.
+* At two write \(\rho_4=I+2M\), with additive binary entries.
+  In any lifted basis every entry of \(M\) is a unit character.
+  Indeed the [finite flat lattice argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+  applies to this finite quotient of the integral trace
+  representation. For an entry in column \(i\) take the preimage
+  of the line of \(e_i\) under reduction, then quotient the
+  doubled subgroup by the kernel of the selected coordinate.
+  This extension of two trivial binary modules is finite flat
+  by closure and quotient. Its underlying group can be cyclic
+  of order four. The order-two factors are constant or
+  multiplicative. Equal types give unramified action by étaleness
+  or duality, a constant subgroup with multiplicative quotient
+  splits by the henselian section, and in the remaining case
+  the fibre above one is a \(\mu_2\)-torsor over \(\mathbb Z_2\).
+  This last argument needs no exponent-two assumption.
+  In particular the three conjugate lower entries give even
+  valuations at all three places.
+
+Consequently \(M_{21}(F)=\beta\), with \(F\) at reciprocity of
+2. Also \(M_{21}(\tau)=0\), with \(\tau\) at reciprocity of
+\(-1\). Indeed pair the Kummer class of \(c\) with \(\eta\)
+by Hilbert reciprocity. The real term vanishes by positivity,
+and the only possible odd term is the ramified-prime bit of
+\(\eta\), zero by the [total sign formula](#the-total-sign-from-the-dyadic-and-real-rows).
+The sum at two is precisely the first inertia bit, since
+\(\varepsilon(\eta)=100\).
+
+**Why three generators force a lift.** Work in the integral
+order with \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\).
+Suppose \(e(A)=3\). By the [sign test](#the-only-possible-loss-for-a-cyclic-cubic-class-group)
+the two trace tangents are \(a,\eta\). With \(x=H_{12}\),
+\(V=J_{12}\), \(d=J_{22}\), the first orders in \(A\) are
+\[
+           H=x e_{12},\qquad J=\begin{pmatrix}d&V\\0&d\end{pmatrix}.
+\]
+Indeed \(a\) gives \(I+e_{12}\) on \(F-I\) in the row
+calculation, and the independent mark varies \(d\).
+Thus \(x,V,d\) form a cotangent basis.
+
+On the generic fibre all columns of \(H,J\) lie on the connected
+ordinary line in each field factor. Choose an even integer \(s\)
+such that the functional \(c_1+s c_2\) is nonzero on each line.
+Only finitely many slopes are forbidden. Let
+\(r=c_2/(c_1+s c_2)\in\mathcal T[1/2]\) on these lines. For
+each column \(c\), including a zero column,
+\[
+       (c_1+s c_2)r=c_2,\qquad
+       I_r=\{z\in\mathcal T:zr\in\mathcal T\}.
+\]
+The three columns giving \(x,V,-d\) in first order show that
+\(I_r\) contains lifts of generators of the special-fibre radical.
+
+The slope cannot belong even to the positive Fricke image \(S\)
+after projection. By the [half-ideal formula](#the-tame-sign-on-all-paired-weight-one-quotients)
+the sign \(u\) is zero on the paired weight-one quotient
+\(B\), since the cyclic 2-class group has order divisible by four.
+Thus (1) of the [sign lemma](#dividing-the-ordinary-trace-on-one-sign)
+sends \(\operatorname{Ann}_A u\) into \(v^2B\), as multiplication
+by \(V\) on \(B\) is \(v\) times a unit. Consequently \(S/2S\)
+maps onto \(B/v^2B=k[v,t]/(v^2,t^2)\).
+There \(V=v,\ d=t+v\) are independent in degree one, whereas
+the second column of \(J\) would give \(d=Vr\) there.
+
+Nor can \(2r\) be integral in \(\mathcal T\). Its reduction
+would be killed by the radical, since \(I_r\) surjects onto
+that radical. It would therefore annihilate \(u\), so would
+vanish in \(S/2S\). Cancelling two in \(S\) would make the
+projected slope integral. We have proved \(2\notin I_r\).
+Since \(I_r\) contains a power of two and the quotient modulo
+two is \(k\), Nakayama gives
+\[
+          \mathcal T/I_r\simeq \mathbb Z/2^i,\qquad i\ge2.
+\]
+At the resulting point modulo four, \(H_{11}+sH_{21}=0\)
+gives \(H_{11}=0\), so \(H_{22}=2\) by the trace.
+This is the only use of the choice of slope.
+
+**Counting and signs.** When nonempty the set of maps modulo
+four is a torsor under the binary tangent space. One adds twice
+a derivation at the residual point. Thus there are \(2^{e(A)}\)
+maps. By the field calculation and the two traces, write
+\[
+  H/2=\begin{pmatrix}1+z&X\\0&z\end{pmatrix},\qquad
+  J/2=\begin{pmatrix}D&Y\\\beta&D\end{pmatrix}
+  \quad\bmod 2 .
+\]
+Here the trace of \(J\) is \(\alpha^{-1}-\alpha=0\bmod4\).
+The coordinates \(X,Y,D\) vary freely by the same three
+tangents. For \(e(A)=3\), \(z=1\) throughout by the slope
+calculation and the zero variation of \(H_{22}\). For
+\(e(A)=4\) the extra tangent \(-1\) varies \(z\) independently.
+Moreover \(z+(1+U_p)/2\bmod2\) is constant across the maps
+by the repeated inertia row of the total sign.
+
+All the local entries are unit characters, hence determined
+by reciprocity on \(-1,2\). The unramified mark also factors
+through these two readings modulo four. Thus a line exists
+exactly when the columns of \(J/2\) belong to the image of
+\(H/2\), which has rank one. Any lift of this binary line
+works, since the columns before division are doubled. For
+\(z=1\) the line is \((X,1)\), requiring
+\(D=\beta X,\ Y=XD\). For \(z=0\) the line is \((1,0)\),
+requiring \(\beta=D=0\). This proves the counts.
+
+Finally a point over an unramified integer ring with residue
+field \(k'\) gives, modulo four, a point over \(\mathbb Z/4\)
+by applying to the doubled terms any binary functional
+\(k'\to k\) taking one to one. Indeed the subring reducing
+into \(k\) is the sum of \(\mathbb Z/4\) and a square-zero
+complement in the doubled ideal. The difference from the
+resulting binary point is twice a \(k'\)-valued derivation.
+Thus the same matrices and constant sign relation hold over
+\(k'\). A classical ordinary line saturates over the DVR and
+reduces to a line at this precision. Since \(H/2\) has trace
+one and rank one we have \(z(1+z)=0\), and \(\beta=1\)
+excludes \(z=0\). This forces the same sign in characteristic
+zero since \(1,-1\) are distinct modulo four.
+
+**Field checks.** The two values of \(\beta\) both occur in
+the hypothesised pattern. The following PARI/GP check certifies
+the cyclic class groups, the dyadic rows and the representative
+of the ramified-prime class. If \([\mathfrak r]=j[A]\) in a
+cyclic class group, it principalises \(\mathfrak r A^{-j}\),
+with \(j\) even. The examples test the input bit only.
+They do not count Hecke maps or exhibit a three-generator block.
+
+~~~gp
+alignedbit(p,f,n,unit,bit)={
+  if(!check(p,f,n,1,unit,1,0,1),error("rows"));
+  my(K=bnfinit(f,1),D=idealprimedec(K,2));
+  my(R=select(t->t.e==2,idealprimedec(K,p))[1],j=bnfisprincipal(K,R,0)[1]);
+  if(j%2,error("different"));
+  my(A=K.gen[1],I=idealmul(K,R,idealpow(K,A,-j)));
+  my(delta=nfbasistoalg(K,bnfisprincipal(K,I,3)[2]));
+  if(idealhnf(K,delta)!=I,error("principalisation"));
+  my(c=nfbasistoalg(K,bnfisprincipal(K,idealpow(K,A,n),3)[2]));
+  my(U=[-1,K.fu[1],c]);
+  my(Z=select(t->vector(3,i,nfhilbert(K,U[i],2,t))==[1,1,1],D));
+  if(#Z!=1||(1-nfhilbert(K,delta,2,Z[1]))/2!=bit,error("field bit"));
+  print([p,j,bit]);
+}
+alignedbit(18047,y^3+3*y^2+44*y+64,4,0,0)
+alignedbit(63079,y^3+3*y^2-140*y+544,12,1,0)
+alignedbit(1253887,y^3+3*y^2+4*y+864,4,1,1)
+~~~
