@@ -149530,6 +149530,177 @@
               "locator": "cor:sparse-spin"
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-UNIVERSALITY",
+          "title": "Universality of the visible Selmer history at every fixed height",
+          "scope": "On the first opposite 431 plane in either product-ordered prime population, k growing up to any fixed multiple of log log X, the full history through fixed J on any initial-data-selected subspace of codimension o(n) with nonzero tail weight at least J approaches the uniform weighted integral polynomial law in total variation. Logarithmic codimension suffices. Typical whole earlier histories give the next coset law (2), even retaining available short words.",
+          "proof_type": "written",
+          "verification_note": "Carry rigidity and fibre deletion reduce each character to one face average. The adversarial prime-coordinate distribution is outside this conclusion. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Theorem (Universality at fixed height)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_lifting_universality.py",
+          "artifact_hash": "sha256:79e5bae050717dba01ec4fcc8fb134d7b5b4003748682d1e9d693826c9bc642f",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_lifting_universality.py",
+            "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py"
+          ],
+          "id": "ARITH-HECKE-LIFTING-CARRY",
+          "title": "How the earlier zeros determine the carry",
+          "scope": "In the weighted integral cube through fixed J with quadratic polar rank at least 8(2^J+J), all lifts of a visible history give the same coset for the next table modulo restricted degree-t polynomials. Fibre-supported restrictions factor with the expected degree loss.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written proof using divided powers and a subset basis. The checker verifies finite controls, including two odd cosets, without testing the arithmetic distribution. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Lemma (Carry and fibre)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-DISPLACEMENT",
+          "title": "One small displacement at higher pairings",
+          "scope": "At fixed height t from three through J in the same 431 sample the pair sign across a nonzero small word has the weighted exponential saving with t-1 late active primes on the stated tail inputs.",
+          "proof_type": "written",
+          "verification_note": "An initial comparison before averaging reduces to the box estimate. Local vanishing, the bound on dimension with a growing excluded set and the faithful quotient are essential. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Lemma (One small displacement)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-RESERVES",
+          "title": "Pairs of survivors after imposing restriction tests",
+          "scope": "In the fixed-height 431 population, forcing survival on bounded direct lists with total dimension o(n) and nonzero tail weight at least J has the relative probability (4) with the regular cuts, including the reserves needed for the mixed character test.",
+          "proof_type": "written",
+          "verification_note": "Successive second moments under the restriction tests. Atom exclusions are charged in the original measure. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Proposition (Pair reserves on live lists)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-COUNTS",
+          "title": "Independent normal fluctuations at successive lifting heights",
+          "scope": "On the entire first-colour kernel of either 431 sample through any fixed height J, the rank-zero counts with exact primary groups (2^t,2^t) have limiting proportions 2^(1-t) for t at least two. Conditional centring and scaling give independent standard normal limits at steps three through J.",
+          "proof_type": "written",
+          "verification_note": "The mixed test prevents rows paired only on the tail from contributing. Counts use the finite Selmer radical rule, without BSD. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Theorem (Successive exact counts)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-THRESHOLD",
+          "title": "The exact linear Selmer threshold at every fixed height",
+          "scope": "For the entire 431 cube in either population at fixed j at least three, the largest dimension lifting to 2^(j+1)-Selmer is the last d with d+g(d)/d at most n with high probability except at equality. There the number at d has a Poisson limit of mean 3.4627466... and the maximum drops one on an empty count.",
+          "proof_type": "written",
+          "verification_note": "Relative restriction counts and exceptional orientation losses followed by the first dependent extension method. Finite critical ratios concern the polynomial model only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Theorem (Largest surviving spaces)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-LIFTING-REALIZATION",
+          "title": "Every admissible lifting history in one typical 431 cube",
+          "scope": "For the two product-ordered 431 populations and each fixed j, every history allowed by the weighted integral congruences occurs simultaneously by linear injections into one typical first-colour kernel. The maximum universal dimension is asymptotic to n/2 at j=2 and (j! n)^(1/(j-1)) thereafter. It is within one of the first-moment cutoff for j at least four.",
+          "proof_type": "written",
+          "verification_note": "The model proof conditions on the entire quadratic and uses independent coefficient families for pairs of reserve blocks. Only the observable history transfers to arithmetic. The checker tests the two-graph digit ranks through dimension three. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+              "locator": "Theorem (Simultaneous realization)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467461,6 +467632,29 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-LIFTING-UNIVERSALITY",
+        "title": "Integral lifting law controls at 431",
+        "scope": "Finite two-graph rank, Bier inclusion, weighted binomial, carry and fibre tests, counts on six and fourteen variables and critical first and second factorial moments in the uniform weighted model. No prime sampling or verification of asymptotic laws.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_lifting_universality.py",
+            "sha256": "79e5bae050717dba01ec4fcc8fb134d7b5b4003748682d1e9d693826c9bc642f",
+            "locator": "Entire Python checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_exact_sixteen.py",
+            "sha256": "6a14533d3526c675b33a6f724a9b74d2a48d9850ce7d3a6889d593d7a856c55b",
+            "locator": "rank, masks and gaussian"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -728787,6 +728981,140 @@
         "assumptions": [
           "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
         ]
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-UNIVERSALITY",
+        "premises": [
+          "ARITH-HECKE-LIFTING-CARRY",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "ARITH-HECKE-CUBE-COEFFICIENTS",
+          "ARITH-HECKE-EIGHT-DIGIT"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-UNIVERSALITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Theorem (Universality at fixed height)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-CARRY",
+        "premises": [
+          "ARITH-HECKE-EIGHT-DIGIT",
+          "ARITH-HECKE-SIXTEEN-FIBRE",
+          "SRC-HECKE-LIFTING-UNIVERSALITY"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-CARRY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Lemma (Carry and fibre)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-DISPLACEMENT",
+        "premises": [
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-GROWING-HYPERGRAPH",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-OVERLAP-RECIPROCITY",
+          "ARITH-HECKE-PRIME-LABELS",
+          "EXT-HECKE-FAITHFUL-ARTIN",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SEL-PRIME-BOXES"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-DISPLACEMENT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Lemma (One small displacement)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-RESERVES",
+        "premises": [
+          "ARITH-HECKE-LIFTING-UNIVERSALITY",
+          "ARITH-HECKE-LIFTING-CARRY",
+          "ARITH-HECKE-LIFTING-DISPLACEMENT",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SELMER-PIVOT-LAW",
+          "ARITH-HECKE-SIXTEEN-JOINT"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-RESERVES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Proposition (Pair reserves on live lists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-COUNTS",
+        "premises": [
+          "ARITH-HECKE-LIFTING-UNIVERSALITY",
+          "ARITH-HECKE-LIFTING-RESERVES",
+          "ARITH-HECKE-EIGHT-COUNT",
+          "ARITH-HECKE-EIGHT-MOMENTS",
+          "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Theorem (Successive exact counts)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-THRESHOLD",
+        "premises": [
+          "ARITH-HECKE-LIFTING-UNIVERSALITY",
+          "ARITH-HECKE-LIFTING-RESERVES",
+          "ARITH-HECKE-SIXTEEN-THRESHOLD",
+          "ARITH-HECKE-SIXTEEN-JOINT",
+          "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+          "SRC-HECKE-LIFTING-UNIVERSALITY"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Theorem (Largest surviving spaces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-LIFTING-REALIZATION",
+        "premises": [
+          "ARITH-HECKE-LIFTING-UNIVERSALITY",
+          "ARITH-HECKE-LIFTING-THRESHOLD",
+          "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
+          "SRC-HECKE-LIFTING-UNIVERSALITY"
+        ],
+        "conclusion": "ARITH-HECKE-LIFTING-REALIZATION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "locator": "Theorem (Simultaneous realization)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -842052,6 +842380,14 @@
               "nodes": [
                 "EXT-HECKE-SHA-LOCAL-LIFTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "locator": "One small displacement, Theorem 1.3(ii) and Example 1.4 for the sum-and-difference isogeny",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL"
+              ]
             }
           ],
           "verification": "source_read",
@@ -845397,6 +845733,14 @@
               "nodes": [
                 "ARITH-HECKE-SIXTEEN-JOINT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "locator": "One small displacement, Definition 1.8 and Theorem 1.9 after passing to each faithful quotient",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FAITHFUL-ARTIN"
+              ]
             }
           ]
         },
@@ -846010,6 +846354,14 @@
               "nodes": [
                 "ARITH-HECKE-EIGHT-MOMENTS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "locator": "Successive exact counts, Appendix C Theorem 8 as comparison for the column argument",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-COUNTS"
+              ]
             }
           ]
         },
@@ -846165,6 +846517,60 @@
           ],
           "verification": "source_read",
           "verification_basis": "Section 2 identifies the transpose dual action. The rank and even type representatives in Proposition 2.2 apply over the binary field, where the scalar action is trivial. They give the finite orbit interpretation. The profile proof uses a direct character bound."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PLAZA-XIANG",
+          "title": "Resilience of ranks of higher inclusion matrices",
+          "title_status": "source_title",
+          "citation": "Rafael Plaza and Qing Xiang, Journal of Algebraic Combinatorics, DOI 10.1007/s10801-017-0791-1, Theorem 8 and §2.2.",
+          "identifiers": {
+            "doi": "10.1007/s10801-017-0791-1"
+          },
+          "urls": [
+            "https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/a/6387/files/2017/09/10.1007_s10801-017-0791-1-187zi2i.pdf",
+            "https://bpb-us-w2.wpmucdn.com/sites.udel.edu/dist/a/6387/files/2017/09/10.1007_s10801-017-0791-1-187zi2i.pdf#page=7"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "locator": "How much of the carry is determined? Bier bases on subset levels at or below half the number of available pairs",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-CARRY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Theorem 8 gives the subset basis over arbitrary fields for r at most n/2. Section 2.2 gives the inclusion multipliers. Both calculations are also proved in the note over the binary field."
+        },
+        {
+          "id": "REF-ARITH-HECKE-KAZHDAN-ZIEGLER",
+          "title": "Properties of high rank subvarieties of affine spaces",
+          "title_status": "source_title",
+          "citation": "David Kazhdan and Tamar Ziegler, arXiv:1902.00767, Definition 1.1(4) and Theorem 1.4.",
+          "identifiers": {
+            "arxiv": "1902.00767"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1902.00767",
+            "https://arxiv.org/pdf/1902.00767#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+              "locator": "Every allowed history in one arithmetic sample, comparison with field-valued universality by affine restriction",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-REALIZATION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The introduction assumes degree below field size and defines universality by affine maps. The random weighted integral model here uses linear injections and its proof does not invoke that theorem."
         }
       ],
       "internal_citations": [
@@ -1176293,6 +1176699,132 @@
               "title": "Arithmetic labels under short character sums",
               "nodes": [
                 "ARITH-HECKE-SPARSE-SPIN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_lifting_universality.py",
+          "sha256": "79e5bae050717dba01ec4fcc8fb134d7b5b4003748682d1e9d693826c9bc642f",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-LIFTING-UNIVERSALITY",
+            "SRC-HECKE-EXACT-SIXTEEN"
+          ],
+          "gaps": [],
+          "explanation": "Finite two-graph rank, Bier inclusion, weighted binomial, carry and fibre tests, counts on six and fourteen variables and critical first and second factorial moments in the uniform weighted model. No prime sampling or verification of asymptotic laws.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_LIFTING_UNIVERSALITY.md",
+          "sha256": "082b1afc08061b5322c6d66e0c872009660b3172f6f005b664e8170b553e2fd3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-LIFTING-UNIVERSALITY",
+            "ARITH-HECKE-LIFTING-CARRY",
+            "ARITH-HECKE-LIFTING-DISPLACEMENT",
+            "ARITH-HECKE-LIFTING-RESERVES",
+            "ARITH-HECKE-LIFTING-COUNTS",
+            "ARITH-HECKE-LIFTING-THRESHOLD",
+            "ARITH-HECKE-LIFTING-REALIZATION"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-GROWING-HYPERGRAPH",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-SELMER-PIVOT-LAW",
+            "ARITH-HECKE-CUBE-COEFFICIENTS",
+            "ARITH-HECKE-EIGHT-DIGIT",
+            "ARITH-HECKE-SIXTEEN-FIBRE",
+            "SRC-HECKE-LIFTING-UNIVERSALITY",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SIXTEEN-JOINT",
+            "ARITH-HECKE-PRIME-LABELS",
+            "EXT-HECKE-FAITHFUL-ARTIN",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "ARITH-HECKE-EIGHT-COUNT",
+            "ARITH-HECKE-EIGHT-MOMENTS",
+            "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+            "ARITH-HECKE-SIXTEEN-THRESHOLD",
+            "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
+            "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS"
+          ],
+          "gaps": [],
+          "explanation": "All admissible histories in a single 431 cube up to the sharp leading dimension, the history law in logarithmic codimension and two full-cube laws. The history is read from one weighted integer polynomial with carries. Height stays fixed and the marked singleton distribution remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Universality at fixed height).",
+              "kind": "theorem",
+              "line": 51,
+              "title": "Theorem (Universality at fixed height).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-UNIVERSALITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Carry and fibre).",
+              "kind": "lemma",
+              "line": 110,
+              "title": "Lemma (Carry and fibre).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-CARRY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (One small displacement).",
+              "kind": "lemma",
+              "line": 320,
+              "title": "Lemma (One small displacement).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-DISPLACEMENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Pair reserves on live lists).",
+              "kind": "proposition",
+              "line": 436,
+              "title": "Proposition (Pair reserves on live lists).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-RESERVES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Successive exact counts).",
+              "kind": "theorem",
+              "line": 518,
+              "title": "Theorem (Successive exact counts).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Largest surviving spaces).",
+              "kind": "theorem",
+              "line": 587,
+              "title": "Theorem (Largest surviving spaces).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous realization).",
+              "kind": "theorem",
+              "line": 752,
+              "title": "Theorem (Simultaneous realization).",
+              "nodes": [
+                "ARITH-HECKE-LIFTING-REALIZATION"
               ],
               "mapping_kind": "exact-statement"
             }

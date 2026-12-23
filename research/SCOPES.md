@@ -103353,6 +103353,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Applies one spin with arbitrary core polar characters, including the empty set. No independent review or formal verification.
 
+### ARITH-HECKE-LIFTING-UNIVERSALITY
+
+[Universality of the visible Selmer history at every fixed height](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** On the first opposite 431 plane in either product-ordered prime population, k growing up to any fixed multiple of log log X, the full history through fixed J on any initial-data-selected subspace of codimension o(n) with nonzero tail weight at least J approaches the uniform weighted integral polynomial law in total variation. Logarithmic codimension suffices. Typical whole earlier histories give the next coset law (2), even retaining available short words.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Carry rigidity and fibre deletion reduce each character to one face average. The adversarial prime-coordinate distribution is outside this conclusion. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-CARRY
+
+[How the earlier zeros determine the carry](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** In the weighted integral cube through fixed J with quadratic polar rank at least 8(2^J+J), all lifts of a visible history give the same coset for the next table modulo restricted degree-t polynomials. Fibre-supported restrictions factor with the expected degree loss.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using divided powers and a subset basis. The checker verifies finite controls, including two odd cosets, without testing the arithmetic distribution. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-DISPLACEMENT
+
+[One small displacement at higher pairings](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** At fixed height t from three through J in the same 431 sample the pair sign across a nonzero small word has the weighted exponential saving with t-1 late active primes on the stated tail inputs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** An initial comparison before averaging reduces to the box estimate. Local vanishing, the bound on dimension with a growing excluded set and the faithful quotient are essential. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-RESERVES
+
+[Pairs of survivors after imposing restriction tests](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** In the fixed-height 431 population, forcing survival on bounded direct lists with total dimension o(n) and nonzero tail weight at least J has the relative probability (4) with the regular cuts, including the reserves needed for the mixed character test.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Successive second moments under the restriction tests. Atom exclusions are charged in the original measure. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-COUNTS
+
+[Independent normal fluctuations at successive lifting heights](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** On the entire first-colour kernel of either 431 sample through any fixed height J, the rank-zero counts with exact primary groups (2^t,2^t) have limiting proportions 2^(1-t) for t at least two. Conditional centring and scaling give independent standard normal limits at steps three through J.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The mixed test prevents rows paired only on the tail from contributing. Counts use the finite Selmer radical rule, without BSD. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-THRESHOLD
+
+[The exact linear Selmer threshold at every fixed height](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** For the entire 431 cube in either population at fixed j at least three, the largest dimension lifting to 2^(j+1)-Selmer is the last d with d+g(d)/d at most n with high probability except at equality. There the number at d has a Poisson limit of mean 3.4627466... and the maximum drops one on an empty count.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Relative restriction counts and exceptional orientation losses followed by the first dependent extension method. Finite critical ratios concern the polynomial model only. No independent review or formal verification.
+
+### ARITH-HECKE-LIFTING-REALIZATION
+
+[Every admissible lifting history in one typical 431 cube](arithmetic/HECKE_LIFTING_UNIVERSALITY.md)
+
+**Exact scope:** For the two product-ordered 431 populations and each fixed j, every history allowed by the weighted integral congruences occurs simultaneously by linear injections into one typical first-colour kernel. The maximum universal dimension is asymptotic to n/2 at j=2 and (j! n)^(1/(j-1)) thereafter. It is within one of the first-moment cutoff for j at least four.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The model proof conditions on the entire quadratic and uses independent coefficient families for pairs of reserve blocks. Only the observable history transfers to arithmetic. The checker tests the two-graph digit ranks through dimension three. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

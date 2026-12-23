@@ -2930,6 +2930,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A second transition at four times log k | Internal result | proved | [Source](HECKE_SPARSE_BASIS.md) |
 | A count and a hidden vector test for the full quadratic table | Internal result | proved | [Source](HECKE_SPARSE_BASIS.md) |
 | Conditional uniformity at every logarithmic block width | Internal result | conditional | [Source](HECKE_SPARSE_BASIS.md) |
+| Universality of the visible Selmer history at every fixed height | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| How the earlier zeros determine the carry | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| One small displacement at higher pairings | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| Pairs of survivors after imposing restriction tests | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| Independent normal fluctuations at successive lifting heights | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| The exact linear Selmer threshold at every fixed height | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
+| Every admissible lifting history in one typical 431 cube | Internal result | proved | [Source](HECKE_LIFTING_UNIVERSALITY.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
