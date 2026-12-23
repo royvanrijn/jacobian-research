@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2583 cited resources; 887 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2585 cited resources; 887 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7298 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7300 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1486,6 +1486,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Links covering knots with two bridges](https://da.lib.kobe-u.ac.jp/da/kernel/E0034692/E0034692.pdf) | paper | application_pending | not retained; citation/application boundary recorded | 1 uses;  |
 | [Linnik's ergodic method and the distribution of integer points on spheres](https://www.math.ias.edu/~akshay/research/gg.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-EISENSTEIN-SPECTRAL |
 | [Liouville's theorem on functions with elementary integrals](https://msp.org/pjm/1968/24-1/pjm-v24-n1-p16-p.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FUNCTION-FIELD-EXACT-LOGARITHMIC-SEPARATION, FUNCTION-FIELD-RATIONAL-POLE-COMPENSATION, HOPF-ALL-START-HEIGHT-SHARP-UNSAFE-DEGREE, HOPF-ALL-START-RATIONAL-PRIMITIVE-MAP-DEGREE-BALANCE, HOPF-MIXED-CENTER-EXACT-LOG-SEPARATION |
+| [List-Decoding Reed-Muller Codes over Small Fields](https://www.cs.utexas.edu/~klivans/rm.pdf#page=6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-PARITY-THRESHOLD, EXT-HECKE-KASAMI-TOKURA |
 | [Li–Liu paper cited in the Goldbach transfer](https://mrc.sdu.edu.cn/__local/6/14/8E/28753731EE31D7635BAF60732C2_0C644604_2CE958.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [LLL & ABC](https://arxiv.org/abs/math/0307322) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-SPLIT-QUARTIC-DIVISOR-RECONSTRUCTION |
 | [LMFDB Hecke data for 3.3.1849.1-1.1-c](https://www.lmfdb.org/ModularForm/GL2/TotallyReal/3.3.1849.1/holomorphic/3.3.1849.1-1.1-c/download/sage) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-CUBIC-FIXED-EXAMPLE-SPLIT-SYMMETRY |
@@ -1941,6 +1942,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the Variation in the Cohomology of the Symplectic Form of the Reduced Phase Space](https://gdz.sub.uni-goettingen.de/download/pdf/PPN356556735_0069/LOG_0035.pdf) | paper | source_read | [foundations/extended-geometry/sources/duistermaat-heckman-1982-original.pdf](foundations/extended-geometry/sources/duistermaat-heckman-1982-original.pdf) :: Section3 Lemma3.1/Prop3.2/Cor3.3 printed264--266;Theorem1.1 and complete Sections1--2 proof;printed268 correction excludes global4.6. | 5 uses; COMPACT-COADJOINT-AND-CHEVALLEY-Q-PRODUCT-COUNTEREXAMPLES, CTN-DH-ACTUAL-TORUS-ABSOLUTELY-CONTINUOUS-POLYNOMIAL-LAW, CTN-FINITE-BOUNDED-CELL-ANALYTIC-DENSITY-HYPOTHESES, NSZ-DH-ACTUAL-ABELIAN-POLYNOMIAL-LAW, SRC-PWC-DUISTERMAAT-HECKMAN-POLYNOMIAL-DENSITY, UCQ-DH-REAL-CIRCLE-APPROXIMATE-POLYNOMIAL-LAWS, UCQ-WEAK-LIMIT-PIECEWISE-POLYNOMIAL-DENSITY, WOLF-SCALAR-COADJOINT-DH-LAW |
 | On the variety of automorphisms of the affine plane | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [On the volume elements on a manifold](https://people.math.harvard.edu/~dafr/M392C-2018-MorseTheory/Readings/Moser.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-RANK-ROUNDING |
+| [On the weight structure of Reed-Muller codes](https://doi.org/10.1109/TIT.1970.1054545) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-PARITY-THRESHOLD, EXT-HECKE-KASAMI-TOKURA |
 | [On the zeros of generalized Bessel polynomials. I](https://www.math.kent.edu/~varga/pub/paper_127.pdf) | paper | source_read | [factorial/image-rigidity/sources/varga-generalized-bessel-1981-I-II.pdf](factorial/image-rigidity/sources/varga-generalized-bessel-1981-I-II.pdf) :: Actual scanned paper I printed2--3; the PDF also contains paper II | 2 uses; FACT-EVENTUAL-SQUARE-INNER, FACTORIAL-MULTIVARIATE-PROFILE-UNIFORM-ROOT-ANNULUS, FACTORIAL-SHARP-GAMMA-PRODUCT-ANNULUS |
 | [On the zeros of the Pearcey integral and a Rayleigh-type equation](https://arxiv.org/pdf/1506.02502) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-MULTIVARIATE-CRITICAL-QUARTIC-ROOT-SPEED |
 | [On the zeros of the Scorer functions](https://ir.cwi.nl/pub/10698/10698D.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-MULTIVARIATE-MOVING-PRIVATE-CUBIC-ZERO-COMPARISON, FACTORIAL-MULTIVARIATE-HALF-LINE-CUBIC-ZERO-SEPARATION |

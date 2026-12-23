@@ -150852,7 +150852,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-              "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
+              "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
               "locator": "Proposition (Minimum degree and conditional law)."
             },
             {
@@ -150881,13 +150881,61 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-              "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
+              "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
               "locator": "Theorem (Fixed translated cubes)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
               "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
               "locator": "th:fieldcube"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_FIELDS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PARTIAL-SURVIVAL",
+          "title": "The character matrix for partial Selmer histories and minimum governing degrees",
+          "scope": "On fixed translated cubes with full binary trace and h<=k<=C log log X, require just U nonempty to reach height h=s+1. Elementary divisor valuations a of the integral character rows give survival probability 2^(1-sum max(s-a,0))+o(1), next-table dimension #a<=s, and #a=s bits detectable by fixed fields. Arbitrary specified earlier outcomes give a lattice and an exact degree minimisation (2) for every readable statistic.",
+          "proof_type": "written",
+          "verification_note": "Written deduction from the fixed-cube theorem including the first-row coset law and ordered cup quotient. Independent review of the analytic comparison is outstanding. No claim for individual primes.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+              "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
+              "locator": "Theorem (Partial survival and the information in a field)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIRING_FIELDS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PARITY-THRESHOLD",
+          "title": "Sharp support threshold for losing and restoring a higher Selmer parity",
+          "scope": "In the same full-trace product family, below twice D=2^(h-1) a binary relation on the surviving vertices is readable by a fixed field on survival of its support alone for a flat or a symmetric difference of two flats, and disappears for the other low-weight supports of quadratic rank at least six. First loss at 7D/4 for h>=5 and d>=h+1. In its span exactly 2^(h-5) extra survivors are necessary and sufficient, with minimum sets classified. At h=5 any one of the other 36 vertices restores the 28-vertex parity at minimum degree 6 times 2^119. Simultaneous rank zero with primary group (Z/32)^2 on those 28 has limiting probability 2^(-84).",
+          "proof_type": "written",
+          "verification_note": "Internal proof with a direct low-weight argument up to the sharp threshold. The range beyond it uses the published classification. Embedded Python 3.12.3 checks the signed matrices on both 28-point shapes, all 36 extra vertices at height five, and 1296 two-slice selections at height six. Finite algebra only. The underlying translated-cube comparison still requires independent review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+              "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
+              "locator": "Theorem (Sharp threshold for loss of a parity)."
             }
           ]
         }
@@ -471499,6 +471547,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-KASAMI-TOKURA",
+        "title": "Reed–Muller supports below twice minimum weight",
+        "scope": "For binary polynomials of exact degree r>=2 in d variables and weight strictly below 2^(d-r+1), the support is a symmetric difference of two flats or the nonzero locus of a split quadratic inside a flat, in the coordinates of Kasami and Tokura as restated in Gopalan, Klivans and Zuckerman, Theorem 9.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+            "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
+            "locator": "Theorem (Sharp threshold for loss of a parity)."
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -734679,6 +734745,38 @@
           "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
           "locator": "th:fieldcube"
         }
+      },
+      {
+        "id": "RULE-HECKE-PARTIAL-SURVIVAL",
+        "premises": [
+          "ARITH-HECKE-TRANSLATED-CUBE",
+          "ARITH-HECKE-PAIRING-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-PARTIAL-SURVIVAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+          "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
+          "locator": "Theorem (Partial survival and the information in a field)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PARITY-THRESHOLD",
+        "premises": [
+          "ARITH-HECKE-PARTIAL-SURVIVAL",
+          "ARITH-HECKE-TRANSLATED-CUBE",
+          "ARITH-HECKE-CUBE-PRIMARY",
+          "EXT-HECKE-KASAMI-TOKURA"
+        ],
+        "conclusion": "ARITH-HECKE-PARITY-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+          "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
+          "locator": "Theorem (Sharp threshold for loss of a parity)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -853887,6 +853985,58 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TRANSLATED-CUBE"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-KASAMI-TOKURA",
+          "title": "On the weight structure of Reed-Muller codes",
+          "citation": "T. Kasami and N. Tokura, On the weight structure of Reed-Muller codes, IEEE Trans. Inform. Theory 16 (1970), 752–759. Low-weight classification, as restated in Gopalan, Klivans and Zuckerman, Theorem 9.",
+          "identifiers": {
+            "doi": "10.1109/tit.1970.1054545"
+          },
+          "urls": [
+            "https://doi.org/10.1109/TIT.1970.1054545"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "citation_only",
+          "verification_basis": "The binary normal forms and strict weight cutoff were checked in Gopalan, Klivans and Zuckerman, Theorem 9, with original statement also reproduced in bibliographic metadata. The proof in the original article was not audited. The note independently proves the classification through weight 7/4 times the minimum.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+              "locator": "Theorem (Sharp threshold for loss of a parity).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KASAMI-TOKURA",
+                "ARITH-HECKE-PARITY-THRESHOLD"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-HECKE-GKZ-LOW-WEIGHT",
+          "title": "List-Decoding Reed-Muller Codes over Small Fields",
+          "citation": "P. Gopalan, A. R. Klivans and D. Zuckerman, List-Decoding Reed-Muller Codes over Small Fields, Theorem 9 (Kasami–Tokura), p. 6 of author PDF.",
+          "identifiers": {},
+          "urls": [
+            "https://www.cs.utexas.edu/~klivans/rm.pdf#page=6"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 9 in the author PDF, including both affine normal forms for order r>=2 and relative weight strictly below 2^(1-r). We take r=d-s. Lower degree cannot occur below the cutoff and orders zero and one are treated directly.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+              "locator": "Theorem (Sharp threshold for loss of a parity).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-KASAMI-TOKURA",
+                "ARITH-HECKE-PARITY-THRESHOLD"
               ]
             }
           ]
@@ -1186392,11 +1186542,13 @@
         },
         {
           "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-          "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
+          "sha256": "6baee1ab441b87e582f61709a63fbb51631a53c76bfe023b7259cff7ffa1ad11",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PAIRING-FIELDS",
-            "ARITH-HECKE-TRANSLATED-CUBE"
+            "ARITH-HECKE-TRANSLATED-CUBE",
+            "ARITH-HECKE-PARTIAL-SURVIVAL",
+            "ARITH-HECKE-PARITY-THRESHOLD"
           ],
           "dependencies": [
             "ARITH-HECKE-JOINT-PAIRINGS",
@@ -1186420,15 +1186572,16 @@
             "EXT-HECKE-FAITHFUL-ARTIN",
             "ARITH-HECKE-TWO-MARKS-PAIR",
             "ARITH-HECKE-CUBE-RELAXED-READING",
-            "EXT-HECKE-SHA-LOCAL-GLOBAL"
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "EXT-HECKE-KASAMI-TOKURA"
           ],
           "gaps": [],
-          "explanation": "Minimum degrees for first forms and conditional second differences. Fixed translated cubes, partial survival and independent geometric limits after full survival to d+1. Includes normal quotient, group algebra and finite distribution checks.",
+          "explanation": "Minimum degrees for first forms and conditional second differences, and the full-trace criterion and conditional laws on fixed translated cubes. Includes the integer character matrix for partial histories, sharp loss of a visible parity, normal quotient and finite algebra checks.",
           "statements": [
             {
               "locator": "Proposition (Minimum degree and conditional law).",
               "kind": "proposition",
-              "line": 95,
+              "line": 40,
               "title": "Proposition (Minimum degree and conditional law).",
               "nodes": [
                 "ARITH-HECKE-PAIRING-FIELDS"
@@ -1186438,10 +1186591,30 @@
             {
               "locator": "Theorem (Fixed translated cubes).",
               "kind": "theorem",
-              "line": 250,
+              "line": 195,
               "title": "Theorem (Fixed translated cubes).",
               "nodes": [
                 "ARITH-HECKE-TRANSLATED-CUBE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Partial survival and the information in a field).",
+              "kind": "theorem",
+              "line": 509,
+              "title": "Theorem (Partial survival and the information in a field).",
+              "nodes": [
+                "ARITH-HECKE-PARTIAL-SURVIVAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp threshold for loss of a parity).",
+              "kind": "theorem",
+              "line": 638,
+              "title": "Theorem (Sharp threshold for loss of a parity).",
+              "nodes": [
+                "ARITH-HECKE-PARITY-THRESHOLD"
               ],
               "mapping_kind": "exact-statement"
             }

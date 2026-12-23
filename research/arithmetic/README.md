@@ -2965,6 +2965,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two rational abscissae give the 431 Selmer plane | Internal result | proved | [Source](HECKE_PRIME_PAIRING.md) |
 | Minimum absolute governing degrees for first pairings and second differences | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
 | A trace criterion, conditional laws and exact governing degrees for translated Selmer cubes | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
+| The character matrix for partial Selmer histories and minimum governing degrees | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
+| Sharp support threshold for losing and restoring a higher Selmer parity | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

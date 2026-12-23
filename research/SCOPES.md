@@ -104039,6 +104039,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof by signed traces, a common relaxed matrix and a colour partition before each moving-prime duplication. Embedded Python 3.12.3 checks through height four of 32768 group elements on a square and the censored geometric masses in dimensions two and three, plus 6262 lower-term lifts for the minimum degree. Finite algebra only. The elimination of the auxiliary primes, the comparison and uniform analytic estimates need independent review. The elementary minimum-weight argument is included. Exhaustive checks of the first possible evaluation dependencies through dimension four only test the finite algebra.
 
+### ARITH-HECKE-PARTIAL-SURVIVAL
+
+[The character matrix for partial Selmer histories and minimum governing degrees](arithmetic/HECKE_PAIRING_FIELDS.md)
+
+**Exact scope:** On fixed translated cubes with full binary trace and h<=k<=C log log X, require just U nonempty to reach height h=s+1. Elementary divisor valuations a of the integral character rows give survival probability 2^(1-sum max(s-a,0))+o(1), next-table dimension #a<=s, and #a=s bits detectable by fixed fields. Arbitrary specified earlier outcomes give a lattice and an exact degree minimisation (2) for every readable statistic.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the fixed-cube theorem including the first-row coset law and ordered cup quotient. Independent review of the analytic comparison is outstanding. No claim for individual primes.
+
+### ARITH-HECKE-PARITY-THRESHOLD
+
+[Sharp support threshold for losing and restoring a higher Selmer parity](arithmetic/HECKE_PAIRING_FIELDS.md)
+
+**Exact scope:** In the same full-trace product family, below twice D=2^(h-1) a binary relation on the surviving vertices is readable by a fixed field on survival of its support alone for a flat or a symmetric difference of two flats, and disappears for the other low-weight supports of quadratic rank at least six. First loss at 7D/4 for h>=5 and d>=h+1. In its span exactly 2^(h-5) extra survivors are necessary and sufficient, with minimum sets classified. At h=5 any one of the other 36 vertices restores the 28-vertex parity at minimum degree 6 times 2^119. Simultaneous rank zero with primary group (Z/32)^2 on those 28 has limiting probability 2^(-84).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with a direct low-weight argument up to the sharp threshold. The range beyond it uses the published classification. Embedded Python 3.12.3 checks the signed matrices on both 28-point shapes, all 36 extra vertices at height five, and 1296 two-slice selections at height six. Finite algebra only. The underlying translated-cube comparison still requires independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
