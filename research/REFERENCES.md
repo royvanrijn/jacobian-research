@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2563 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2565 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7239 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7243 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1073,7 +1073,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | Exponential Sums and Differential Equations | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Exponential Sums and Differential Equations](https://web.math.princeton.edu/~nmk/wholebookcorrms.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-POLYNOMIAL-WEYL-INDICIAL-CLASS-REFINEMENT |
 | [Exponential sums over finite fields: elementary methods](https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS675-POLYNOMIAL-LINEAR-PRIME-RANGE, EXT-ERDOS675-WEIL-ADDITIVE-POLYNOMIAL-SUMS |
-| [Exponentially Many Circuit Double Covers](https://arxiv.org/pdf/2607.24724#page=12) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-BF-SPLIT, ARITH-HECKE-CDC-AFFINE, ARITH-HECKE-CDC-LIFT |
+| [Exponentially Many Circuit Double Covers](https://arxiv.org/pdf/2607.24724#page=12) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-BF-SPLIT, ARITH-HECKE-CDC-AFFINE, ARITH-HECKE-CDC-LIFT, ARITH-HECKE-FLOWER-OVERLAP, ARITH-HECKE-FLOWER-THRESHOLD |
 | [Exponentiation of coefficient systems and exponential motives](https://arxiv.org/abs/2211.17247) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Extended formulations, non-negative factorizations, and randomized communication protocols](https://arxiv.org/abs/1105.4127) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-RANDOMIZED-EQUALITY-TEST-SEPARATION-RANK-NOISE-LOWER, ARITH-ABC-THREE-LETTER-RANDOMIZED-GATE-SEPARATED-MASS-LOWER |
 | [ExtendedRiemannHypothesis.Statement](https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/logs/ExtendedRiemannHypothesis.lean) | formal_statement | source_read | [arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean](arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean) :: Statement, lines 8–12, entire continuation and the zero condition for Re s>0 | 1 uses; CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH, EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT |
@@ -1221,6 +1221,8 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Gordan--Noether/singular-Hessian classification](https://arxiv.org/abs/1501.05168) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Gorodski and Podestà](https://www.emis.de/journals/JLT/vol.15_no.1/gorodla2e.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Graded Keller maps and the Jacobian conjecture](https://arxiv.org/abs/2607.20210) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
+| [Graph Puzzles I.1: Oriented Berge-Fulkerson Conjecture](https://arxiv.org/pdf/2501.05348#page=7) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-FLOWER-OVERLAP, ARITH-HECKE-FLOWER-THRESHOLD |
+| [Graph Puzzles III.2-preview: Strong five-cycle double covers](https://hexagonmath.org/pdf/2612.04261v1#page=2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-FLOWER-TWO |
 | [Graphs on Surfaces and Their Applications](https://www-users.cse.umn.edu/~reiner/Classes/Math8680Fall2014Papers/LandoZvonkin.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; HOPF-CONSTANT-ENDPOINT-DAVENPORT-ZANNIER-CLASSIFICATION, HOPF-CONSTANT-ENDPOINT-DZ-IFF, HOPF-CONSTANT-ENDPOINT-STRUCTURE |
 | [Graphs, determinants of knots and hyperbolic volume](https://doi.org/10.2140/pjm.2007.232.423) | paper | source_read | [meridional-rank/representations/sources/stoimenow-graphs-2007.pdf](meridional-rank/representations/sources/stoimenow-graphs-2007.pdf) :: Published PDF pp431,433: Lemmas3.14,3.21; pp446-447: Proposition6.3 and Remark6.4 | 8 uses; JONES-FOX-BRANCHED-COVER-PRESENTATION |
 | [Green–Soundararajan, §3.2 and Lemma 3.1](https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/covering-integers-by-x2-dy2/D767FC91FA688562345709324C5FD592) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |

@@ -428,5 +428,6 @@ The finite checks concern graphs only. The arithmetic assertion
 uses the existing twist existence theorems. Neither the general
 six-matching conjecture nor the five-cycle double cover conjecture
 follows. In particular a rare successful transfer can still exist
-on every graph. What happens when even cyclic cuts of size four
-are excluded remains open here.
+on every graph. The [flower snark calculation](HECKE_FLOWER_TRANSFER.md)
+gives exponential rarity even at cyclic connectivity six and
+classifies the lower-dimensional overlaps.

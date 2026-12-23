@@ -150647,7 +150647,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
               "locator": "Theorem (Transfer on cyclically four-edge-connected snarks)."
             }
           ]
@@ -150673,7 +150673,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
               "locator": "Theorem (Linear distance on marked edges)."
             }
           ]
@@ -150699,7 +150699,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
               "locator": "Proposition (First failure on the alternating rings)."
             }
           ]
@@ -150723,7 +150723,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
               "locator": "Corollary (Distance in elementary primary groups)."
             }
           ]
@@ -150825,6 +150825,108 @@
               "path": "arithmetic/HECKE_KEMPE_CUTS.md",
               "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
               "locator": "Corollary (A positive contribution at 431)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py",
+          "artifact_hash": "sha256:afa1c55c69964a4b745cc347d34c0cccf5f87227230fdd8aff0b5450f8d098bf",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py"
+          ],
+          "id": "ARITH-HECKE-FLOWER-TWO",
+          "title": "Two prescribed perfect matching complements on any flower snark",
+          "scope": "For odd n at least five, any two distinct perfect matchings of J_n have complements simultaneously contained in the span of some five-cycle double cover. The matchings need not come from a common six-matching cover.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Finite successor closure of two 828-state systems checked with Python 3.12.3. The conclusion concerns the span, without prescribing either row as a member. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "locator": "Theorem (Two prescribed complements)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py",
+          "artifact_hash": "sha256:afa1c55c69964a4b745cc347d34c0cccf5f87227230fdd8aff0b5450f8d098bf",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py"
+          ],
+          "id": "ARITH-HECKE-FLOWER-THRESHOLD",
+          "title": "First failure at 44 vertices and linear distance without full support",
+          "scope": "For J_n every ordered six-matching double cover admits full-support transfer at n=5,7,9. At every odd n≥11 some have maximum common dimension exactly two. Typically every independent triple differs on linearly many edges from every triple in any five-cover span.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Short split obstructions, 760 open projection tests after the label restriction and uniform occurrence of the eleven-step word. Internal Python 3.12.3 check. No minimality claim outside this family. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "locator": "Theorem (First failure and linear distance)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py",
+          "artifact_hash": "sha256:afa1c55c69964a4b745cc347d34c0cccf5f87227230fdd8aff0b5450f8d098bf",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py"
+          ],
+          "id": "ARITH-HECKE-FLOWER-OVERLAP",
+          "title": "Exactly 75 of 155 planes typically survive on a flower snark",
+          "scope": "For uniform ordered Berge–Fulkerson covers on J_n as odd n grows, the probability of retaining any three-space is asymptotic to 10(ρ/10)^n, ρ the largest root of t³−10t²+16t−64. Typically all lines and exactly the listed 75 planes are retained. Conditional on retaining a three-space there are typically exactly 77 planes and two three-spaces. Different subspaces can require different five-covers.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Projection classification, finite row bounds and the split matrix with a simple positive dominant eigenvalue. Local checks run under Python 3.12.3. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "locator": "Theorem (Overlap law on flower snarks)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-FLOWER-431",
+          "title": "Flower snark transfer on marked twists of 431",
+          "scope": "The graph statements hold on infinitely many marked Selmer spaces of twists of the curve at 431. At rank zero they hold on a specified hyperplane of an elementary two-primary Tate–Shafarevich group of dimension 2n+2.",
+          "proof_type": "written",
+          "verification_note": "Applies the marked binary code construction and the existing rank-zero theorem with one extra binary coordinate. No arithmetic search. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "locator": "Corollary (Odd cycle dimension at 431)."
             }
           ]
         }
@@ -469107,6 +469209,24 @@
           }
         ],
         "next_action": "In a trapped class exclude triples with three different missed edges on any triangle. Control longer odd cycles and the two lifts at the deleted vertex, or exhibit a trapped class with no successful triple to test the stronger version."
+      },
+      {
+        "id": "SRC-HECKE-FLOWER-TRANSFER",
+        "title": "Projection and split checks on Isaacs flower snarks",
+        "scope": "Enumerate the 90 joins and check the parity transitions, orbit matrix, row bounds, two 828-state closures for prescribed matchings, incidence in dimension five and the 760 admissible open projection tests on the 44-vertex word.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py",
+            "sha256": "afa1c55c69964a4b745cc347d34c0cccf5f87227230fdd8aff0b5450f8d098bf",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -731175,7 +731295,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
           "locator": "Theorem (Transfer on cyclically four-edge-connected snarks)."
         }
       },
@@ -731191,7 +731311,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
           "locator": "Theorem (Linear distance on marked edges)."
         }
       },
@@ -731207,7 +731327,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
           "locator": "Proposition (First failure on the alternating rings)."
         }
       },
@@ -731226,7 +731346,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
           "locator": "Corollary (Distance in elementary primary groups)."
         }
       },
@@ -731288,6 +731408,72 @@
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
           "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
           "locator": "Corollary (A positive contribution at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FLOWER-TWO",
+        "premises": [
+          "SRC-HECKE-FLOWER-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-FLOWER-TWO",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "locator": "Theorem (Two prescribed complements)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FLOWER-THRESHOLD",
+        "premises": [
+          "SRC-HECKE-FLOWER-TRANSFER",
+          "ARITH-HECKE-FLOWER-TWO",
+          "ARITH-HECKE-BF-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-FLOWER-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "locator": "Theorem (First failure and linear distance)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FLOWER-OVERLAP",
+        "premises": [
+          "SRC-HECKE-FLOWER-TRANSFER",
+          "ARITH-HECKE-FLOWER-TWO",
+          "ARITH-HECKE-FLOWER-THRESHOLD",
+          "ARITH-HECKE-BF-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-FLOWER-OVERLAP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "locator": "Theorem (Overlap law on flower snarks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-FLOWER-431",
+        "premises": [
+          "ARITH-HECKE-FLOWER-TWO",
+          "ARITH-HECKE-FLOWER-THRESHOLD",
+          "ARITH-HECKE-FLOWER-OVERLAP",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-FLOWER-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "locator": "Corollary (Odd cycle dimension at 431)."
         }
       }
     ],
@@ -849226,6 +849412,15 @@
               "nodes": [
                 "ARITH-HECKE-BF-SPLIT"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "locator": "The split test in two steps",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-OVERLAP",
+                "ARITH-HECKE-FLOWER-THRESHOLD"
+              ]
             }
           ],
           "verification": "source_read",
@@ -849594,6 +849789,57 @@
           ],
           "verification": "source_read",
           "verification_basis": "The six edge and seed lists are re-encoded in the checker with paths, licence and a pinned checker digest. Their required properties are verified from the data."
+        },
+        {
+          "id": "REF-ARITH-HECKE-FLOWER-ORIENTED",
+          "title": "Graph Puzzles I.1: Oriented Berge-Fulkerson Conjecture",
+          "title_status": "source_title",
+          "citation": "Nikolay Ulyanov, arXiv:2501.05348v3, §2.4 and Theorem 2.1.",
+          "identifiers": {
+            "arxiv": "2501.05348"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2501.05348#page=7"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "locator": "The law and its first exception",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-OVERLAP",
+                "ARITH-HECKE-FLOWER-THRESHOLD"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the claw construction of J(2k+1), the three joins and the oriented six-cycle four-cover statement. No oriented existence result is required for the transfer proof."
+        },
+        {
+          "id": "REF-ARITH-HECKE-FLOWER-PRESCRIBED",
+          "title": "Graph Puzzles III.2-preview: Strong five-cycle double covers",
+          "title_status": "source_title",
+          "citation": "Nikolay Ulyanov, Hexagon 2612.04261v1, Theorem 1.1.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.04261v1#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+              "locator": "Two arbitrary prescribed matchings",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-TWO"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the statement for a single connected circuit as a member. The local proof of simultaneous containment of complements in a span is separate."
         }
       ],
       "internal_citations": [
@@ -1180509,7 +1180755,7 @@
         },
         {
           "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
-          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "sha256": "9955880a3da7eb64b45a8e9002c253d40a564c6266a875953991ea646ed9ba58",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SNARK-TRANSFER",
@@ -1180640,6 +1180886,80 @@
               "title": "Corollary (A positive contribution at 431).",
               "nodes": [
                 "ARITH-HECKE-KEMPE-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py",
+          "sha256": "afa1c55c69964a4b745cc347d34c0cccf5f87227230fdd8aff0b5450f8d098bf",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-FLOWER-TRANSFER"
+          ],
+          "gaps": [],
+          "explanation": "Enumerate the 90 joins and check the parity transitions, orbit matrix, row bounds, two 828-state closures for prescribed matchings, incidence in dimension five and the 760 admissible open projection tests on the 44-vertex word.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
+          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-FLOWER-OVERLAP",
+            "ARITH-HECKE-FLOWER-THRESHOLD",
+            "ARITH-HECKE-FLOWER-TWO",
+            "ARITH-HECKE-FLOWER-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-FLOWER-TRANSFER",
+            "ARITH-HECKE-BF-SPLIT",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "Two prescribed perfect matching complements always fit in a common five-cover span. Three independent rows can fail at 44 vertices. An exact asymptotic and a list of the retained subspaces describe the typical and exceptional covers.",
+          "statements": [
+            {
+              "locator": "Theorem (Overlap law on flower snarks).",
+              "kind": "theorem",
+              "line": 39,
+              "title": "Theorem (Overlap law on flower snarks).",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-OVERLAP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (First failure and linear distance).",
+              "kind": "theorem",
+              "line": 67,
+              "title": "Theorem (First failure and linear distance).",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two prescribed complements).",
+              "kind": "theorem",
+              "line": 241,
+              "title": "Theorem (Two prescribed complements).",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-TWO"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Odd cycle dimension at 431).",
+              "kind": "corollary",
+              "line": 468,
+              "title": "Corollary (Odd cycle dimension at 431).",
+              "nodes": [
+                "ARITH-HECKE-FLOWER-431"
               ],
               "mapping_kind": "exact-statement"
             }

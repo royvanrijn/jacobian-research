@@ -2981,6 +2981,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Three cuts suffice on six obstructions to Kempe changes | Internal result | proved | [Source](HECKE_KEMPE_CUTS.md) |
 | Forty colourings retaining a cut throughout a family of trapped classes | Internal result | proved | [Source](HECKE_KEMPE_CUTS.md) |
 | Ordered Selmer pairs from a trapped class at 431 | Internal result | proved | [Source](HECKE_KEMPE_CUTS.md) |
+| Two prescribed perfect matching complements on any flower snark | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
+| First failure at 44 vertices and linear distance without full support | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
+| Exactly 75 of 155 planes typically survive on a flower snark | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
+| Flower snark transfer on marked twists of 431 | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

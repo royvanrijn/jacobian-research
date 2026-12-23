@@ -104067,6 +104067,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Existence application of the cut-space and rank-zero constructions. No primes computed on these large graphs. The arithmetic steps inherit their source obligations. Internal only.
 
+### ARITH-HECKE-FLOWER-TWO
+
+[Two prescribed perfect matching complements on any flower snark](arithmetic/HECKE_FLOWER_TRANSFER.md)
+
+**Exact scope:** For odd n at least five, any two distinct perfect matchings of J_n have complements simultaneously contained in the span of some five-cycle double cover. The matchings need not come from a common six-matching cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite successor closure of two 828-state systems checked with Python 3.12.3. The conclusion concerns the span, without prescribing either row as a member. No independent review or formal verification.
+
+### ARITH-HECKE-FLOWER-THRESHOLD
+
+[First failure at 44 vertices and linear distance without full support](arithmetic/HECKE_FLOWER_TRANSFER.md)
+
+**Exact scope:** For J_n every ordered six-matching double cover admits full-support transfer at n=5,7,9. At every odd n≥11 some have maximum common dimension exactly two. Typically every independent triple differs on linearly many edges from every triple in any five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short split obstructions, 760 open projection tests after the label restriction and uniform occurrence of the eleven-step word. Internal Python 3.12.3 check. No minimality claim outside this family. No independent review or formal verification.
+
+### ARITH-HECKE-FLOWER-OVERLAP
+
+[Exactly 75 of 155 planes typically survive on a flower snark](arithmetic/HECKE_FLOWER_TRANSFER.md)
+
+**Exact scope:** For uniform ordered Berge–Fulkerson covers on J_n as odd n grows, the probability of retaining any three-space is asymptotic to 10(ρ/10)^n, ρ the largest root of t³−10t²+16t−64. Typically all lines and exactly the listed 75 planes are retained. Conditional on retaining a three-space there are typically exactly 77 planes and two three-spaces. Different subspaces can require different five-covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Projection classification, finite row bounds and the split matrix with a simple positive dominant eigenvalue. Local checks run under Python 3.12.3. No independent review or formal verification.
+
+### ARITH-HECKE-FLOWER-431
+
+[Flower snark transfer on marked twists of 431](arithmetic/HECKE_FLOWER_TRANSFER.md)
+
+**Exact scope:** The graph statements hold on infinitely many marked Selmer spaces of twists of the curve at 431. At rank zero they hold on a specified hyperplane of an elementary two-primary Tate–Shafarevich group of dimension 2n+2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applies the marked binary code construction and the existing rank-zero theorem with one extra binary coordinate. No arithmetic search. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
