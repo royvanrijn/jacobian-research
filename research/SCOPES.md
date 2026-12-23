@@ -104305,6 +104305,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.
 
+### ARITH-HECKE-KEMPE-INTERVALS
+
+[Boundary intervals available with a fixed first cut](arithmetic/HECKE_KEMPE_RINGS.md)
+
+**Exact scope:** For a proper four-colouring of a plane exterior and a first bit nonconstant on a facial walk, a noncrossing perfect matching of the transition edges permits simultaneous flips of any subset of the corresponding second-bit intervals in the same exterior Kempe class. Repeated vertices are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by successive removal of singleton runs. Internal only.
+
+### ARITH-HECKE-KEMPE-RINGS
+
+[Two intervals suffice on every Steinberger ring](arithmetic/HECKE_KEMPE_RINGS.md)
+
+**Exact scope:** For each of 2822 free completions every ring state has rank at most 29 with at most two paired flips per round. The maximum is 29. Budget one leaves 5640 states unranked on disk 97. Optimality refers to the matching game, not to actual exterior graphs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Full C++20 replay with g++ 13.3. Direct CPython 3.12.3 checks on two controls. Compared every input record with the pinned original blob. Internal only.
+
+### ARITH-HECKE-KEMPE-CHOICE
+
+[Existence of a successful cut when the Kempe class may be chosen](arithmetic/HECKE_KEMPE_RINGS.md)
+
+**Exact scope:** Every finite simple sphere triangulation with a degree-five vertex has some Kempe class on the deletion with one first cut lifting to a bipartite equal-bit graph. Uses Steinberger unavoidability and a separate two-interval reducibility computation. The class is obtained by restricting a full colouring. No assertion for each prescribed class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -107659,7 +107701,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS — mathematical; open.** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md)
-- **GAP-ARITH-HECKE-KEMPE-TRIPLE — mathematical; open.** [Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.](arithmetic/HECKE_KEMPE_CUTS.md)
+- **GAP-ARITH-HECKE-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](arithmetic/HECKE_KEMPE_RINGS.md)
 
 ## Formal verification
 

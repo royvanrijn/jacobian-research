@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2573 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2576 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7256 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7259 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -549,6 +549,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [An isomorphism of motivic Galois groups](https://arxiv.org/abs/1410.6104) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [An on-average Maeda-type conjecture in the level aspect](https://doi.org/10.1090/proc/15328) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-MS-PAIR-DEGREES |
 | [An optimal Poincare-Wirtinger inequality in Gauss space](https://arxiv.org/pdf/1209.6469v2) | paper | source_read | [plurality-stability/sources/brandolini-chiacchio-henrot-trombetti-poincare-12096469v2.pdf](plurality-stability/sources/brandolini-chiacchio-henrot-trombetti-poincare-12096469v2.pdf) :: Theorem1.1 and mean-zero Rayleigh characterization, pp1-2 | 2 uses; EXT-PIS-CONVEX-GAUSSIAN-POINCARE-ONE, PIS-ALL-CELL-CONVEX-COVARIANCE-FIRST-MOMENT-GAP, PIS-ALL-CELL-STANDARD-INITIAL-SPECTRAL-MINIMUM |
+| [An unavoidable set of D-reducible configurations](https://arxiv.org/pdf/0905.0043v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HECKE-STEINBERGER-UNAVOIDABILITY |
 | [An unexpected encounter with Cauchy and Lévy](https://arxiv.org/abs/1505.01957) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; MATHIEU-GROUND-FIELDS-COMPACT-ARRANGEMENT-RATIONAL-HEIGHT |
 | [Analytic Combinatorics](https://algo.inria.fr/flajolet/Publications/book061023.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; GAUSSIAN-W-AFFINE-POSITIVE-MULTIROOT-DIVERGENCE |
 | [Analytic Continuation of Chern-Simons Theory](https://arxiv.org/abs/1001.2933) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-EVENTUAL-SQUARE-BASIS, FACT-EVENTUAL-SQUARE-HANDLES, FACT-EVENTUAL-SQUARE-STOKES |
@@ -1165,6 +1166,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Fractional moments of L-functions and sums of two squares in short intervals](https://doi.org/10.1112/mtk.70047) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HEIMRATH-GENUS-AND-CLASS-POISSON-VARIANCE |
 | [Fractional multi-phase transitions and nonlocal minimal partitions](https://arxiv.org/abs/2506.20226) | paper | citation_only | not retained; citation/application boundary recorded | 4 uses; EXT-PIS-GABARD-MILLOT-MINIMIZING-BLOWUPS-AND-NON-INFILTRATION, EXT-PIS-GABARD-MILLOT-PLANAR-PARTITION-REGULARITY, PIS-NONLOCAL-JUNCTION-RADIAL-KERNELS, PIS-PLANAR-FRACTIONAL-ANNULAR-TRIPODS, PIS-PLANAR-FRACTIONAL-CONE-CLASSIFICATION, PIS-PLANAR-FRACTIONAL-INTERIOR-REGULARITY, PIS-PLANAR-FRACTIONAL-JUNCTION-ENERGY-DECAY |
 | [Franel integrals of order four](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/936912084FB88C78A5610F0EB2478E34/S1446788700037599a.pdf/franel-integrals-of-order-four.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-FRANEL-SEGMENT |
+| [Free completions of the 2822 configurations](https://github.com/danromik/4ct/blob/8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469/configurations/U_2822.conf) | dataset | source_read | not retained; citation/application boundary recorded | 1 uses; SRC-HECKE-KEMPE-RINGS |
 | [Free Extensions and Jordan type](https://arxiv.org/pdf/1806.02767) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; SRC-SLICE-LENGTHS-COMPLETE-INTERSECTION-EXTENSIONS |
 | [Freiman's theorem in an arbitrary abelian group](https://arxiv.org/pdf/math/0505198v2) | paper | source_read | [arithmetic/sources/green-ruzsa-freiman-math0505198v2.pdf](arithmetic/sources/green-ruzsa-freiman-math0505198v2.pdf) :: Theorem 1.1 and the definition of a proper coset progression | 6 uses; ARITH-ABC-AFFORDABLE-RECORD-ALL-PROFILE-ADDITIVE-DOUBLING-OBSTRUCTION, ARITH-ABC-BOUNDED-DOUBLING-DEEP-REGISTER-CHART-SAVING, ARITH-ABC-COMPLETE-LETTER-DOUBLING-OBSTRUCTION, ARITH-ABC-FIXED-COMPLETE-FIBRE-BOUNDED-RANK-SMALL-FEATURE-SAVING, ARITH-ABC-GLOBAL-COMPLETE-LETTER-BOUNDED-DOUBLING-EXCLUSION, ARITH-ABC-WHOLLY-DIFFUSE-TARGET-GROWING-ADDITIVE-DOUBLING, EXT-ABC-GREEN-RUZSA-FREIMAN |
 | [Friable values of binary forms](https://ems.press/content/serial-article-files/43293) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-BINARY-FORM-RAY-HALF-RADICAL-COUNT-WITH-AMPLIFIED-MOMENTS |
@@ -2546,6 +2548,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [The factorial function and generalizations, extended](https://arxiv.org/pdf/2310.12949) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-NEWTON-BOUNDARY-CLASSES |
 | [The Fast Gauss Transform](https://doi.org/10.1137/0912004) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-RAY-TENSOR-KERNEL-COMPRESSION |
 | [The first meeting with a smaller Collatz orbit](https://rstation.ai/problems/collatz/papers/178) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ESCAPE-FIBER, ARITH-COLLATZ-LINEAR-DEADLINE, ARITH-COLLATZ-LINEAR-DELAY-WINDOW, ARITH-COLLATZ-MEETING-FLOOR, ARITH-COLLATZ-MERGER-DIMENSION, EXT-ARITH-COLLATZ-WINNING-GAIN |
+| [The Four Color Theorem with Linearly Many Reducible Configurations and Near-Linear Time Coloring](https://arxiv.org/pdf/2603.24880v4) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-KEMPE-RINGS |
 | [The four operations on perverse motives](https://doi.org/10.4171/JEMS/1402) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [The Four-Colour Theorem](https://thomas.math.gatech.edu/PAP/fc.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-CUTS-FOUR-COLOUR |
 | [The four-dimensional Hessian conjecture for quintic potentials with a ternary cone top](https://hexagonmath.org/2611.00134) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; EXT-GIRAUDIN-HC4-DEGREE-5, GAP-HC4-GIRAUDIN-QUINTIC-REPRODUCTION |

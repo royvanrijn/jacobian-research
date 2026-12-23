@@ -150747,7 +150747,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
               "locator": "Theorem (Two cuts cannot escape)."
             }
           ]
@@ -150773,7 +150773,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
               "locator": "Proposition (Cuts retained on six examples)."
             }
           ]
@@ -150799,7 +150799,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
               "locator": "Theorem (Forty colourings throughout the family)."
             }
           ]
@@ -150823,7 +150823,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
               "locator": "Corollary (A positive contribution at 431)."
             }
           ]
@@ -151257,6 +151257,82 @@
               "path": "arithmetic/HECKE_SPLIT_RANK.md",
               "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
               "locator": "Corollary (Two choices of matchings on one marked Selmer space)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KEMPE-INTERVALS",
+          "title": "Boundary intervals available with a fixed first cut",
+          "scope": "For a proper four-colouring of a plane exterior and a first bit nonconstant on a facial walk, a noncrossing perfect matching of the transition edges permits simultaneous flips of any subset of the corresponding second-bit intervals in the same exterior Kempe class. Repeated vertices are allowed.",
+          "proof_type": "written",
+          "verification_note": "Written proof by successive removal of singleton runs. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+              "locator": "Lemma (Intervals available in an exterior)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kempe_rings.cpp",
+          "artifact_hash": "sha256:59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kempe_rings.cpp",
+            "arithmetic/hecke-slice-profiles/replay/check_kempe_ring_controls.py",
+            "arithmetic/hecke-slice-profiles/data/steinberger_rings.txt"
+          ],
+          "id": "ARITH-HECKE-KEMPE-RINGS",
+          "title": "Two intervals suffice on every Steinberger ring",
+          "scope": "For each of 2822 free completions every ring state has rank at most 29 with at most two paired flips per round. The maximum is 29. Budget one leaves 5640 states unranked on disk 97. Optimality refers to the matching game, not to actual exterior graphs.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Full C++20 replay with g++ 13.3. Direct CPython 3.12.3 checks on two controls. Compared every input record with the pinned original blob. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+              "locator": "Theorem (Two intervals on 2,822 rings)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KEMPE-CHOICE",
+          "title": "Existence of a successful cut when the Kempe class may be chosen",
+          "scope": "Every finite simple sphere triangulation with a degree-five vertex has some Kempe class on the deletion with one first cut lifting to a bipartite equal-bit graph. Uses Steinberger unavoidability and a separate two-interval reducibility computation. The class is obtained by restricting a full colouring. No assertion for each prescribed class.",
+          "proof_type": "written",
+          "verification_note": "Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+              "locator": "Theorem (Existence with a choice of class)."
             }
           ]
         }
@@ -152219,8 +152295,8 @@
         {
           "node": "GAP-ARITH-HECKE-KEMPE-TRIPLE",
           "kind": "mathematical",
-          "question": "Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.",
-          "source": "arithmetic/HECKE_KEMPE_CUTS.md"
+          "question": "Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.",
+          "source": "arithmetic/HECKE_KEMPE_RINGS.md"
         }
       ],
       "scope_notes": [
@@ -469496,7 +469572,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-            "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+            "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
             "locator": "Keeping one coordinate"
           }
         ],
@@ -469534,16 +469610,22 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-            "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
-            "locator": "The unproved step"
+            "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
+            "locator": "The direct three-cut question"
           },
           {
             "path": "arithmetic/HECKE_KEMPE_WINDING.md",
             "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
             "locator": "Scope and replay"
+          },
+          {
+            "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+            "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+            "locator": "What is still missing at a prescribed class"
           }
         ],
-        "next_action": "Extend the two-vertex recolouring beyond consecutive short cuts. For a long difference set, control how flipping it changes the parity of boundary paths, or find a trapped class with no successful triple. A general disk need not have the specified twenty-state cycle."
+        "next_action": "Prove three-cut escape from each prescribed trapped class on the original deletion or exhibit a counterexample. In particular control long boundaries without passing to a different exterior. The universal matching test on the pentagon alone has five surviving states.",
+        "assessment": "The existential statement follows from ARITH-HECKE-KEMPE-CHOICE via the structural catalogue. The direct approach and the prescribed-class question are still open."
       },
       {
         "id": "SRC-HECKE-FLOWER-TRANSFER",
@@ -469815,6 +469897,70 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-KEMPE-RINGS",
+        "title": "Bounded interval calculation on the free completions",
+        "scope": "Generate ring states from binary differences, enumerate free completion colourings and descend under every noncrossing matching with at most two paired flips. Check all 2822 configurations, the pentagon control and the obstruction at budget one on disk 97.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_rings.cpp",
+            "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+            "locator": "C++20 ring tables and rank descent"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_ring_controls.py",
+            "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+            "locator": "Direct vertex-colour controls and source comparison"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/data/steinberger_rings.txt",
+            "sha256": "4311e288831ae1c65da1b3c2d945c10b9d1f6096e9a4b43ea1efc46ce7d42f49",
+            "locator": "All 2822 free completions"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-STEINBERGER-UNAVOIDABILITY",
+        "title": "Steinberger unavoidability and free ring interpretation",
+        "scope": "Every internally 6-connected sphere triangulation contains one of the indicated 2822 configurations. Its free completion tests extension across the exposed face, allowing identifications on the ring. Uses the structural and embedding parts of Steinberger, without importing his reducibility or four-colouring conclusion.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+            "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+            "locator": "The structural input"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-KEMPE-INTERVALS",
+        "title": "Noncrossing components of the equal-bit graph",
+        "scope": "Removing a singleton block and merging its neighbours constructs matched intervals that separate whole components.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+            "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+            "locator": "The boundary operation"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -731948,7 +732094,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
           "locator": "Theorem (Two cuts cannot escape)."
         }
       },
@@ -731963,7 +732109,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
           "locator": "Proposition (Cuts retained on six examples)."
         }
       },
@@ -731978,7 +732124,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
           "locator": "Theorem (Forty colourings throughout the family)."
         }
       },
@@ -731994,7 +732140,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
           "locator": "Corollary (A positive contribution at 431)."
         }
       },
@@ -732273,6 +732419,50 @@
           "path": "arithmetic/HECKE_SPLIT_RANK.md",
           "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
           "locator": "Corollary (Two choices of matchings on one marked Selmer space)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-INTERVALS",
+        "premises": [
+          "SRC-HECKE-KEMPE-INTERVALS"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-INTERVALS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+          "locator": "Lemma (Intervals available in an exterior)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-RINGS",
+        "premises": [
+          "ARITH-HECKE-KEMPE-INTERVALS",
+          "SRC-HECKE-KEMPE-RINGS"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-RINGS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+          "locator": "Theorem (Two intervals on 2,822 rings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-CHOICE",
+        "premises": [
+          "ARITH-HECKE-KEMPE-RINGS",
+          "EXT-HECKE-STEINBERGER-UNAVOIDABILITY"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-CHOICE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+          "locator": "Theorem (Existence with a choice of class)."
         }
       }
     ],
@@ -850891,6 +851081,83 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the order 102t bound in Theorem 1.2, the connector conservation argument and the two restorations in Lemma 4.2. The restoration proof here uses an extra Petersen piece between the two openings."
+        },
+        {
+          "id": "REF-ARITH-HECKE-STEINBERGER",
+          "title": "An unavoidable set of D-reducible configurations",
+          "title_status": "source_title",
+          "citation": "John Steinberger, arXiv:0905.0043v3, 4 May 2009, Sections 2–4, Definitions 2.1, 2.5, 3.3 and Lemmas 4.1–4.3 with equation (5).",
+          "identifiers": {
+            "arxiv": "0905.0043"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0905.0043v3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "locator": "The structural input",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-STEINBERGER-UNAVOIDABILITY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the internal connectivity hypotheses, occurrence, repeated ring interpretation, total charge and the positive cartwheel lemma. The discharging scripts have not been independently replayed. The small-separator argument is restated locally."
+        },
+        {
+          "id": "REF-ARITH-HECKE-STEINBERGER-DATA",
+          "title": "Free completions of the 2822 configurations",
+          "title_status": "descriptive",
+          "citation": "John Steinberger, U_2822.conf and README, mirrored by Dan Romik at commit 8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/danromik/4ct/blob/8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469/configurations/U_2822.conf",
+            "https://github.com/danromik/4ct/blob/8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469/steinberger-code/README"
+          ],
+          "local_sources": [],
+          "resource_type": "dataset",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "locator": "Data, comparison and replay",
+              "role": "mathematical_input",
+              "nodes": [
+                "SRC-HECKE-KEMPE-RINGS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the file specification, checked the original Git blob and compared all 2822 re-encoded graphs and rank-zero counts. Reducibility flags are not used."
+        },
+        {
+          "id": "REF-ARITH-HECKE-INOUE-LEVELS",
+          "title": "The Four Color Theorem with Linearly Many Reducible Configurations and Near-Linear Time Coloring",
+          "title_status": "source_title",
+          "citation": "Y. Inoue, K. Kawarabayashi, A. Miyashita, B. Mohar, C. Thomassen and M. Thorup, arXiv:2603.24880v4, Section 2.1.",
+          "identifiers": {
+            "arxiv": "2603.24880"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2603.24880v4"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+              "locator": "Data, comparison and replay",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-RINGS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition of extension levels, decreasing changes and the discussion of repeated ring vertices. Our budget counts intervals in a fixed-bit round."
         }
       ],
       "internal_citations": [
@@ -1181881,7 +1182148,7 @@
         },
         {
           "path": "arithmetic/HECKE_KEMPE_CUTS.md",
-          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "sha256": "36a8abdc53102b00491cef0d2c46fda28fd7b3125aa53c34d63f1ea37c051fb1",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-KEMPE-LOWER",
@@ -1181893,12 +1182160,13 @@
             "SRC-HECKE-KEMPE-COMMON-CUT",
             "SRC-HECKE-KEMPE-CUTS",
             "ARITH-HECKE-CUTS-CODES",
-            "ARITH-HECKE-CUTS-UNIVERSAL"
+            "ARITH-HECKE-CUTS-UNIVERSAL",
+            "ARITH-HECKE-KEMPE-CHOICE"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-KEMPE-TRIPLE"
           ],
-          "explanation": "Sharp lower bound for sums of cuts from one Kempe class, six exact enumerations, an all-length disk replacement argument and its ordered-pair consequence at 431. Universal existence remains a proof goal.",
+          "explanation": "Sharp lower bound for sums of cuts from one Kempe class, six exact enumerations, an all-length disk replacement argument and its ordered-pair consequence at 431. Prescribed-class existence remains open.",
           "statements": [
             {
               "locator": "Theorem (Two cuts cannot escape).",
@@ -1182366,6 +1182634,95 @@
               "title": "Corollary (Two choices of matchings on one marked Selmer space).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-SNARKS-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_rings.cpp",
+          "sha256": "59d4b7374c2d2bd1d770a88adf78514755adc7daa83b846a3218aa2823b40e81",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Generate ring states from binary differences, enumerate free completion colourings and descend under every noncrossing matching with at most two paired flips. Check all 2822 configurations, the pentagon control and the obstruction at budget one on disk 97.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_ring_controls.py",
+          "sha256": "d6aed286434a13c0f174fd2eb2f0b078a649aba126242ccc172ba9d4d65e7575",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Rebuild the input from the original adjacency lists and check the small cases with normalized vertex words and explicit interval flips.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/data/steinberger_rings.txt",
+          "sha256": "4311e288831ae1c65da1b3c2d945c10b9d1f6096e9a4b43ea1efc46ce7d42f49",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-RINGS"
+          ],
+          "gaps": [],
+          "explanation": "Ordered ring sizes and all graph edges from Steinberger’s free completions with earlier rank-zero counts for comparison.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KEMPE_RINGS.md",
+          "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KEMPE-INTERVALS",
+            "ARITH-HECKE-KEMPE-RINGS",
+            "ARITH-HECKE-KEMPE-CHOICE"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-INTERVALS",
+            "EXT-HECKE-STEINBERGER-UNAVOIDABILITY",
+            "SRC-HECKE-KEMPE-RINGS",
+            "ARITH-HECKE-KEMPE-LOWER",
+            "ARITH-HECKE-KEMPE-WINDING"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KEMPE-TRIPLE"
+          ],
+          "explanation": "Sharp two-interval budget for this family in the matching game. Induction using imported unavoidability proves existence with a free choice of class. No prescribed-class conclusion.",
+          "statements": [
+            {
+              "locator": "Lemma (Intervals available in an exterior).",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (Intervals available in an exterior).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-INTERVALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Two intervals on 2,822 rings).",
+              "kind": "theorem",
+              "line": 112,
+              "title": "Theorem (Two intervals on 2,822 rings).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-RINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Existence with a choice of class).",
+              "kind": "theorem",
+              "line": 250,
+              "title": "Theorem (Existence with a choice of class).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-CHOICE"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -2998,6 +2998,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Ten independent split witnesses with exact distance one in 27 | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
 | Three or ten independent cycles on the same graph | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
 | Two extremal systems of matching complements on one marked Selmer space | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
+| Boundary intervals available with a fixed first cut | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
+| Two intervals suffice on every Steinberger ring | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
+| Existence of a successful cut when the Kempe class may be chosen | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
@@ -3364,6 +3367,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 - **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
-- **mathematical / open:** [Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.](HECKE_KEMPE_CUTS.md) — GAP-ARITH-HECKE-KEMPE-TRIPLE
+- **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](HECKE_KEMPE_RINGS.md) — GAP-ARITH-HECKE-KEMPE-TRIPLE
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

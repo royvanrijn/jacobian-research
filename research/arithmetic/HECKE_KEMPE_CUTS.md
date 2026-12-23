@@ -11,9 +11,9 @@ coordinate. **Three is best possible.** Fewer never suffice for a trapped
 class on a triangulated disk containing a triangle. Three work on each of the six specified
 examples below and on the whole family of order \(81+6k\). In this
 family even the full linear span of the class cannot supply both
-coordinates. The argument uses no Four Colour Theorem. Whether a first
-coordinate of this kind always exists in the degree-five step is open
-in this research.
+coordinates. The argument uses no Four Colour Theorem. The [ring argument](HECKE_KEMPE_RINGS.md)
+settles existence with a free choice of class using unavoidability.
+The question for a prescribed trapped class remains open here.
 
 ## Keeping one coordinate
 
@@ -276,16 +276,18 @@ bound are multiplied by \(4^s\). Here the classes are in
 \(\mathrm{Sha}[2]\). These existence applications inherit the project's
 arithmetic proof dependencies. No large twist was computed. \(\square\)
 
-## The unproved step
+## The direct three-cut question
 
 An independent proof of the following condition would suffice.
 For **every** simple sphere triangulation with a degree-five vertex
 whose deletion is four-colourable, find **some** Kempe class of the
 deletion and a sum of at most three of its cuts for which (1) is
 solvable on the full graph, with some choice of bit at the deleted
-vertex. Only the case where all classes are trapped needs a new
-argument. The stronger demand that every trapped class admit such
-a triple is a separate question.
+vertex. The [two-interval argument](HECKE_KEMPE_RINGS.md) proves this
+existence using Steinberger’s structural theorem. It selects a class
+by restricting a full colouring. A direct argument at the given
+deleted vertex and the stronger demand that every trapped class
+supply such a triple remain open here.
 
 Indeed, augment a simple plane graph on at least four vertices to a
 triangulation and induct on the number of vertices. Euler's formula
