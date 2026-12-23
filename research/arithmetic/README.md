@@ -2926,6 +2926,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | How many fixed marks can retain a bias? | Internal result | proved | [Source](HECKE_FIXED_MARKS.md) |
 | Conditional uniformity for every small fixed mark | Internal result | conditional | [Source](HECKE_FIXED_MARKS.md) |
 | Successive tests at the first ten fixed twisting primes | Internal result | conditional | [Source](HECKE_FIXED_MARKS.md) |
+| The exact critical sparse basis transition | Internal result | proved | [Source](HECKE_SPARSE_BASIS.md) |
+| A second transition at four times log k | Internal result | proved | [Source](HECKE_SPARSE_BASIS.md) |
+| A count and a hidden vector test for the full quadratic table | Internal result | proved | [Source](HECKE_SPARSE_BASIS.md) |
+| Conditional uniformity at every logarithmic block width | Internal result | conditional | [Source](HECKE_SPARSE_BASIS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

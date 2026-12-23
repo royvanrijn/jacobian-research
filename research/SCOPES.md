@@ -103295,6 +103295,64 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Computed 215 integral coefficients using PARI/GP orbit enumeration. Rechecked the 30 singletons by the existing C++ code. The BSD input is needed for the interpretation as second bits, not for the coefficients. No independent review or formal verification.
 
+### ARITH-HECKE-SPARSE-CRITICAL
+
+[The exact critical sparse basis transition](arithmetic/HECKE_SPARSE_BASIS.md)
+
+**Exact scope:** For k first-zero 431 primes in product order with k growing up to any fixed multiple of log log X, hidden independent logarithmic block changes and V at most (4-epsilon) log k, the distance from a uniform quadratic table equals twice the normal distribution function at half the absolute harmonic singleton bias times sqrt(V), minus one, up to o(1). V is asymptotic to k times the width divided by two to that width.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof treats arbitrary deterministic singleton labels. The finite control computes exact distances with uniform polar matrices and zero singleton bits. It does not evaluate the arithmetic bias. No independent review or formal verification.
+
+### ARITH-HECKE-SPARSE-BALANCED
+
+[A second transition at four times log k](arithmetic/HECKE_SPARSE_BASIS.md)
+
+**Exact scope:** For labels with negligible scaled mean at V=4 log k+x sqrt(log k)+o(sqrt(log k)), the largest limiting discrepancy up to o(1) is the sampling probability of 2393 times Phi(x/4). Its polar row attains the bound.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the sharp vector search threshold and the two-character Gram bound. The prime list is checked by the fixed-mark eligibility calculation. The label attaining the bound is a control. No independent review or formal verification.
+
+### ARITH-HECKE-SPARSE-SCAN
+
+[A count and a hidden vector test for the full quadratic table](arithmetic/HECKE_SPARSE_BASIS.md)
+
+**Exact scope:** With k growing up to (log log X)/20, every logarithmic block width on the 431 plane has the total variation formula (4), a Gaussian overlap with a loss from the hidden vectors. For k bounded by any constant times log log X this holds at V=O(log k).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Block orbit projection, harmonic column coupling, exponential likelihood approximation and trimmed second moment with distinct hidden vectors. The estimates use the arithmetic outside replacement and the fixed-mark completion estimate. No independent review or formal verification.
+
+### ARITH-HECKE-SPARSE-SPIN
+
+[Conditional uniformity at every logarithmic block width](arithmetic/HECKE_SPARSE_BASIS.md)
+
+**Exact scope:** Under the short real character sum hypothesis, the original 431 second pairing in sparse coordinates converges in total variation to the fair quadratic law for k growing up to (log log X)/20 at any width comparable to log k.
+
+**Authored state:** proved. **Graph state:** conditional. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** HYP-ARITH-HECKE-SHORT-REAL-SUMS (open).
+
+**Conditional assumptions:** HYP-ARITH-HECKE-SHORT-REAL-SUMS.
+
+**Verification limits:** Applies one spin with arbitrary core polar characters, including the empty set. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

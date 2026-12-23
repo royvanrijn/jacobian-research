@@ -149362,6 +149362,104 @@
               "locator": "Corollary (Conditional finite screen)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_sparse_basis.py",
+          "artifact_hash": "sha256:ca83cc4f525cb07b104ae816a5e17ff97c3aac2e966fd3082d8ea072dc66baa7",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_sparse_basis.py"
+          ],
+          "id": "ARITH-HECKE-SPARSE-CRITICAL",
+          "title": "The exact critical sparse basis transition",
+          "scope": "For k first-zero 431 primes in product order with k growing up to any fixed multiple of log log X, hidden independent logarithmic block changes and V at most (4-epsilon) log k, the distance from a uniform quadratic table equals twice the normal distribution function at half the absolute harmonic singleton bias times sqrt(V), minus one, up to o(1). V is asymptotic to k times the width divided by two to that width.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The proof treats arbitrary deterministic singleton labels. The finite control computes exact distances with uniform polar matrices and zero singleton bits. It does not evaluate the arithmetic bias. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+              "locator": "Theorem (Critical sparse basis)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPARSE-BALANCED",
+          "title": "A second transition at four times log k",
+          "scope": "For labels with negligible scaled mean at V=4 log k+x sqrt(log k)+o(sqrt(log k)), the largest limiting discrepancy up to o(1) is the sampling probability of 2393 times Phi(x/4). Its polar row attains the bound.",
+          "proof_type": "written",
+          "verification_note": "Uses the sharp vector search threshold and the two-character Gram bound. The prime list is checked by the fixed-mark eligibility calculation. The label attaining the bound is a control. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+              "locator": "Corollary (A second window for balanced labels)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPARSE-SCAN",
+          "title": "A count and a hidden vector test for the full quadratic table",
+          "scope": "With k growing up to (log log X)/20, every logarithmic block width on the 431 plane has the total variation formula (4), a Gaussian overlap with a loss from the hidden vectors. For k bounded by any constant times log log X this holds at V=O(log k).",
+          "proof_type": "written",
+          "verification_note": "Block orbit projection, harmonic column coupling, exponential likelihood approximation and trimmed second moment with distinct hidden vectors. The estimates use the arithmetic outside replacement and the fixed-mark completion estimate. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+              "locator": "Theorem (Distance for logarithmic blocks)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "canonical_source": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPARSE-SPIN",
+          "title": "Conditional uniformity at every logarithmic block width",
+          "scope": "Under the short real character sum hypothesis, the original 431 second pairing in sparse coordinates converges in total variation to the fair quadratic law for k growing up to (log log X)/20 at any width comparable to log k.",
+          "proof_type": "written",
+          "verification_note": "Applies one spin with arbitrary core polar characters, including the empty set. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+              "locator": "Corollary (Arithmetic labels under short character sums)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467260,7 +467358,7 @@
       },
       {
         "id": "SRC-HECKE-FIXED-MARKS",
-        "title": "Screening 431 twist rows with 195 ternary coefficients",
+        "title": "Screening 431 twist rows with 215 ternary coefficients",
         "scope": "Thirty singletons, 45 internal pairs, 100 first follow-up pairs and 40 second follow-up pairs. Exact rational harmonic scores and comparison with all 1024 sign lists. Optional PARI and Sage regeneration with binary quadratic form orbits. No proof of asymptotic cancellation.",
         "topic": "arithmetic",
         "kind": "source",
@@ -467271,6 +467369,24 @@
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_fixed_marks.py",
             "sha256": "33eb0025ca6a3c380e30a819a4427443f86eae66f03470142fb20a6d8f2c9d1d",
+            "locator": "Entire Python checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SPARSE-BASIS",
+        "title": "Exact finite sparse basis controls",
+        "scope": "Direct enumeration by singleton assignment through dimension five, shifted block scores and covariance in dimension three, integer total variation calculation through ten blocks of width ten, and Hellinger affinity enclosures through width 64. Uniform polar control only.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_sparse_basis.py",
+            "sha256": "ca83cc4f525cb07b104ae816a5e17ff97c3aac2e966fd3082d8ea072dc66baa7",
             "locator": "Entire Python checker"
           }
         ],
@@ -728463,6 +728579,79 @@
         "assumptions": [
           "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
         ]
+      },
+      {
+        "id": "RULE-HECKE-SPARSE-CRITICAL",
+        "premises": [
+          "ARITH-HECKE-SPARSE-SCAN",
+          "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "SRC-HECKE-SPARSE-BASIS",
+          "SRC-HECKE-SELMER-ORIGIN"
+        ],
+        "conclusion": "ARITH-HECKE-SPARSE-CRITICAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+          "locator": "Theorem (Critical sparse basis)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPARSE-BALANCED",
+        "premises": [
+          "ARITH-HECKE-SPARSE-SCAN",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "SRC-HECKE-FIXED-MARKS",
+          "SRC-HECKE-PRIME-THETA"
+        ],
+        "conclusion": "ARITH-HECKE-SPARSE-BALANCED",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+          "locator": "Corollary (A second window for balanced labels)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPARSE-SCAN",
+        "premises": [
+          "ARITH-HECKE-SELMER-SPARSE-BASIS",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SHUFFLED-TEST",
+          "ARITH-HECKE-FIXED-MARK-TEST",
+          "ARITH-HECKE-GROWING-GRAPH",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+        ],
+        "conclusion": "ARITH-HECKE-SPARSE-SCAN",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+          "locator": "Theorem (Distance for logarithmic blocks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPARSE-SPIN",
+        "premises": [
+          "ARITH-HECKE-SPARSE-SCAN",
+          "ARITH-HECKE-SHUFFLED-SPIN",
+          "ARITH-HECKE-FIXED-MARK-SPIN",
+          "ARITH-HECKE-PRIME-SPIN-LAW"
+        ],
+        "conclusion": "ARITH-HECKE-SPARSE-SPIN",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+          "locator": "Corollary (Arithmetic labels under short character sums)."
+        },
+        "assumptions": [
+          "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+        ]
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -845765,6 +845954,42 @@
           ],
           "verification": "source_read",
           "verification_basis": "The qfbsolve entry specifies a single representative per proper automorphism orbit, all orbits with flag bit 1 and inclusion of imprimitive solutions with flag bit 2."
+        },
+        {
+          "id": "REF-ARITH-HECKE-SCHMIDT-QUADRATIC",
+          "title": "Quadratic and symmetric bilinear forms over finite fields and their association schemes",
+          "title_status": "source_title",
+          "citation": "Kai-Uwe Schmidt, arXiv:1803.04274, Propositions 2.1 and 2.2.",
+          "identifiers": {
+            "arxiv": "1803.04274"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1803.04274",
+            "https://arxiv.org/pdf/1803.04274#page=4",
+            "https://arxiv.org/pdf/1803.04274#page=5"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "locator": "The likelihood in a block, Proposition 2.1 and the evaluation characters",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPARSE-SCAN"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+              "locator": "Checking the window without simulating primes, Proposition 2.2 on orbits over the binary field",
+              "role": "mathematical_input",
+              "nodes": [
+                "SRC-HECKE-SPARSE-BASIS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Section 2 identifies the transpose dual action. The rank and even type representatives in Proposition 2.2 apply over the binary field, where the scalar action is trivial. They give the finite orbit interpretation. The profile proof uses a direct character bound."
         }
       ],
       "internal_citations": [
@@ -1175535,6 +1175760,89 @@
               "title": "Corollary (Conditional finite screen).",
               "nodes": [
                 "ARITH-HECKE-FIXED-MARK-SCREEN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_sparse_basis.py",
+          "sha256": "ca83cc4f525cb07b104ae816a5e17ff97c3aac2e966fd3082d8ea072dc66baa7",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPARSE-BASIS"
+          ],
+          "gaps": [],
+          "explanation": "Direct enumeration by singleton assignment through dimension five, shifted block scores and covariance in dimension three, integer total variation calculation through ten blocks of width ten, and Hellinger affinity enclosures through width 64. Uniform polar control only.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SPARSE_BASIS.md",
+          "sha256": "3a06936df0871a5f7ce5b3bcbfbfd9601f1618b51675689b0be97697865fb7d0",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPARSE-CRITICAL",
+            "ARITH-HECKE-SPARSE-BALANCED",
+            "ARITH-HECKE-SPARSE-SCAN",
+            "ARITH-HECKE-SPARSE-SPIN"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-SPARSE-BASIS",
+            "SRC-HECKE-SPARSE-BASIS",
+            "SRC-HECKE-SELMER-ORIGIN",
+            "ARITH-HECKE-SELMER-POLAR-LAW",
+            "SRC-HECKE-FIXED-MARKS",
+            "SRC-HECKE-PRIME-THETA",
+            "ARITH-HECKE-SHUFFLED-TEST",
+            "ARITH-HECKE-FIXED-MARK-TEST",
+            "ARITH-HECKE-GROWING-GRAPH",
+            "ARITH-HECKE-PAIRING-SUBPRODUCTS",
+            "ARITH-HECKE-SHUFFLED-SPIN",
+            "ARITH-HECKE-FIXED-MARK-SPIN",
+            "ARITH-HECKE-PRIME-SPIN-LAW",
+            "HYP-ARITH-HECKE-SHORT-REAL-SUMS"
+          ],
+          "gaps": [],
+          "explanation": "Gaussian profiles for the sparse basis transition on the first 431 plane. The full law retains a signed count and a scan of hidden vectors. An exact finite orbit calculation checks the controls.",
+          "statements": [
+            {
+              "locator": "Theorem (Critical sparse basis).",
+              "kind": "theorem",
+              "line": 48,
+              "title": "Theorem (Critical sparse basis).",
+              "nodes": [
+                "ARITH-HECKE-SPARSE-CRITICAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A second window for balanced labels).",
+              "kind": "corollary",
+              "line": 75,
+              "title": "Corollary (A second window for balanced labels).",
+              "nodes": [
+                "ARITH-HECKE-SPARSE-BALANCED"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Distance for logarithmic blocks).",
+              "kind": "theorem",
+              "line": 118,
+              "title": "Theorem (Distance for logarithmic blocks).",
+              "nodes": [
+                "ARITH-HECKE-SPARSE-SCAN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Arithmetic labels under short character sums).",
+              "kind": "corollary",
+              "line": 604,
+              "title": "Corollary (Arithmetic labels under short character sums).",
+              "nodes": [
+                "ARITH-HECKE-SPARSE-SPIN"
               ],
               "mapping_kind": "exact-statement"
             }
