@@ -429,5 +429,6 @@ possibility of retaining specified classes when passing between
 covers. Neither the conjecture for all bridgeless cubic graphs
 nor a general implication between the two existence problems
 is established here. The constructed graphs have nontrivial
-three-edge cuts. The same quantitative question for cyclically
-four-edge-connected cubic graphs remains separate.
+three-edge cuts. On [cyclically four-edge-connected snarks](HECKE_SNARK_TRANSFER.md)
+the fraction also decays exponentially. There a typical cover
+requires changing a positive fraction of the edge labels.

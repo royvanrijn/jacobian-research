@@ -150305,7 +150305,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
               "locator": "Theorem (Weight four and the two six-slot counts)."
             }
           ]
@@ -150329,7 +150329,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
               "locator": "Proposition (A restriction test for a marked split)."
             }
           ]
@@ -150358,7 +150358,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
               "locator": "Lemma (Exhaustion over Petersen)."
             }
           ]
@@ -150387,7 +150387,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
               "locator": "Proposition (Zero and ten on the same graph)."
             }
           ]
@@ -150416,7 +150416,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-              "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+              "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
               "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
             }
           ]
@@ -150623,6 +150623,108 @@
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
               "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
               "locator": "Corollary (Independent prescription on all finite products)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+          "artifact_hash": "sha256:09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py"
+          ],
+          "id": "ARITH-HECKE-SNARK-TRANSFER",
+          "title": "Exponential rarity of transfer on cyclically four-edge-connected snarks",
+          "scope": "On the specified Petersen rings with 1 ≤ b ≤ a, both kinds of cover exist. The fraction of ordered Berge–Fulkerson covers retaining a full-support three-space in some five-cover has a uniform four-state asymptotic. For the 18r-vertex XY ring it is asymptotic to ten times (ρ/5472)^r for the specified cubic root ρ.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written counting argument and internal Python 3.12.3 enumeration of the local tables and checks on two 18-vertex graphs. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "locator": "Theorem (Transfer on cyclically four-edge-connected snarks)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+          "artifact_hash": "sha256:09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py"
+          ],
+          "id": "ARITH-HECKE-SNARK-DISTANCE",
+          "title": "Every transfer of a typical cover requires linearly many edge changes",
+          "scope": "In the same rings, except for an exponentially small fraction of ordered covers, every basis of every full-support three-space in the complement span differs on a positive fraction of the edges from every triple in any five-cover span.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Local blocking counts checked in both join orders with Python 3.12.3. Uniform probability estimate by successive conditioning. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "locator": "Theorem (Linear distance on marked edges)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+          "artifact_hash": "sha256:09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py"
+          ],
+          "id": "ARITH-HECKE-SNARK-THRESHOLD",
+          "title": "A 36-vertex obstruction with four free ends",
+          "scope": "For straight joins on the alternating XY rings all 15,840 covers transfer at r=1. For r≥2 a cover forces at least floor(r/2) changed edge labels against every attempted transfer. The 52 internal edges of one four-piece labelling force failure in every completion.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Replayed with Python 3.12.3, checking all 140 tests with unconstrained exterior bits. No minimality assertion beyond this family. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "locator": "Proposition (First failure on the alternating rings)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SNARK-431",
+          "title": "Linear separation of marked triples on twists of 431",
+          "scope": "The graph statements hold in the marked Selmer group on infinitely many twists for each word. With b odd, infinitely many may be taken of rank zero with elementary two-primary Tate–Shafarevich group of dimension 4a+5b+1.",
+          "proof_type": "written",
+          "verification_note": "Uses the existing arithmetic existence and first-pairing results. No search for new twists. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+              "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+              "locator": "Corollary (Distance in elementary primary groups)."
             }
           ]
         }
@@ -468824,6 +468926,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SNARK-TRANSFER",
+        "title": "Local tables for transfers on Petersen necklaces",
+        "scope": "Count completions on three pieces, solve the two parity systems by boundary reduction, check all two-piece obstructions including swapped joins, positivity and the orbit matrices. Cross-check two rings by simultaneous vertex equations. Test every cover at 18 vertices and the obstruction at 36 vertices with free external bits.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730672,7 +730792,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "locator": "Theorem (Weight four and the two six-slot counts)."
         }
       },
@@ -730687,7 +730807,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "locator": "Proposition (A restriction test for a marked split)."
         }
       },
@@ -730705,7 +730825,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "locator": "Lemma (Exhaustion over Petersen)."
         }
       },
@@ -730721,7 +730841,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "locator": "Proposition (Zero and ten on the same graph)."
         }
       },
@@ -730740,7 +730860,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
         }
       },
@@ -730878,6 +730998,73 @@
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
           "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
           "locator": "Corollary (Independent prescription on all finite products)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SNARK-TRANSFER",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT",
+          "ARITH-HECKE-CDC-LIFT",
+          "SRC-HECKE-SNARK-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-SNARK-TRANSFER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "locator": "Theorem (Transfer on cyclically four-edge-connected snarks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SNARK-DISTANCE",
+        "premises": [
+          "ARITH-HECKE-SNARK-TRANSFER",
+          "ARITH-HECKE-CDC-LIFT",
+          "SRC-HECKE-SNARK-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-SNARK-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "locator": "Theorem (Linear distance on marked edges)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SNARK-THRESHOLD",
+        "premises": [
+          "ARITH-HECKE-SNARK-TRANSFER",
+          "ARITH-HECKE-SNARK-DISTANCE",
+          "SRC-HECKE-SNARK-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-SNARK-THRESHOLD",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "locator": "Proposition (First failure on the alternating rings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SNARK-431",
+        "premises": [
+          "ARITH-HECKE-SNARK-TRANSFER",
+          "ARITH-HECKE-SNARK-DISTANCE",
+          "ARITH-HECKE-SNARK-THRESHOLD",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SNARK-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "locator": "Corollary (Distance in elementary primary groups)."
         }
       }
     ],
@@ -849104,6 +849291,32 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the definition of the first pairing rank and Theorem 2 for a single elliptic curve over a number field. Comparison only."
+        },
+        {
+          "id": "REF-ARITH-HECKE-SNARK-ODDNESS",
+          "title": "Small snarks with large oddness",
+          "title_status": "source_title",
+          "citation": "Robert Lukoťka, Edita Máčajová, Ján Mazák and Martin Škoviera, arXiv:1212.3641, §§5 and 7.",
+          "identifiers": {
+            "arxiv": "1212.3641"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1212.3641#page=14"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+              "locator": "The graphs and the count",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SNARK-TRANSFER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the two Petersen terminal constructions, the network N1 and N2 rings and the resistance argument. The transfer estimates and the verification of connectivity are given locally."
         }
       ],
       "internal_citations": [
@@ -1179772,7 +1179985,7 @@
         },
         {
           "path": "arithmetic/HECKE_BERGE_FULKERSON.md",
-          "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
+          "sha256": "5be9d891861fe1523ca392982a129a383bfefbf5abb1bf190a6aafd5f36d058c",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BF-COUNTS",
@@ -1180000,6 +1180213,81 @@
               "title": "Corollary (Independent prescription on all finite products).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+          "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SNARK-TRANSFER"
+          ],
+          "gaps": [],
+          "explanation": "Count completions on three pieces, solve the two parity systems by boundary reduction, check all two-piece obstructions including swapped joins, positivity and the orbit matrices. Cross-check two rings by simultaneous vertex equations. Test every cover at 18 vertices and the obstruction at 36 vertices with free external bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SNARK_TRANSFER.md",
+          "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SNARK-TRANSFER",
+            "ARITH-HECKE-SNARK-DISTANCE",
+            "ARITH-HECKE-SNARK-THRESHOLD",
+            "ARITH-HECKE-SNARK-431"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BF-SPLIT",
+            "ARITH-HECKE-CDC-LIFT",
+            "SRC-HECKE-SNARK-TRANSFER",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "The transfer probability is exponentially small on cyclically four-edge-connected rings of Petersen pieces. The typical obstruction needs linearly many edge changes. The rank-zero application requires an even cycle dimension.",
+          "statements": [
+            {
+              "locator": "Theorem (Transfer on cyclically four-edge-connected snarks).",
+              "kind": "theorem",
+              "line": 45,
+              "title": "Theorem (Transfer on cyclically four-edge-connected snarks).",
+              "nodes": [
+                "ARITH-HECKE-SNARK-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Linear distance on marked edges).",
+              "kind": "theorem",
+              "line": 296,
+              "title": "Theorem (Linear distance on marked edges).",
+              "nodes": [
+                "ARITH-HECKE-SNARK-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (First failure on the alternating rings).",
+              "kind": "proposition",
+              "line": 347,
+              "title": "Proposition (First failure on the alternating rings).",
+              "nodes": [
+                "ARITH-HECKE-SNARK-THRESHOLD"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Distance in elementary primary groups).",
+              "kind": "corollary",
+              "line": 382,
+              "title": "Corollary (Distance in elementary primary groups).",
+              "nodes": [
+                "ARITH-HECKE-SNARK-431"
               ],
               "mapping_kind": "exact-statement"
             }

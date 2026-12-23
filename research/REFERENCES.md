@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2560 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2561 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7231 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7235 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2304,6 +2304,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Slices étales](https://numdam.org/articles/10.24033/msmf.110/) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; MATHIEU-GROUND-FIELDS-ACTIVE-SPLIT-RANK-ONE |
 | [Small Counterexamples to the Gaussian Moments Conjecture](https://arxiv.org/abs/2607.18186) | paper | citation_only | not retained; citation/application boundary recorded | 19 uses; GLT-EXACT-LONG-P3-MOMENT-INTERTWINER, GLT-NGE3-ALLFIELD-UNIT-COUNTERPAIR, GMC3-FIVE-TERM-QUARTIC-CLASSIFICATION |
 | [Small doubling and the Freiman-Ruzsa theorem](https://people.maths.ox.ac.uk/greenbj/papers/addcomb2009-3.pdf) | reference_work | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-QUADRATIC-PRINCIPAL-DIVISOR-LOG-HEIGHT |
+| [Small snarks with large oddness](https://arxiv.org/pdf/1212.3641#page=14) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-SNARK-TRANSFER |
 | [Smaller Collatz visitors at the original deadline](https://rstation.ai/problems/collatz/papers/207) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-COLLATZ-ESCAPE-DEADLINES, ARITH-COLLATZ-ESCAPE-FIBER, ARITH-COLLATZ-MEETING-FLOOR, ARITH-COLLATZ-MERGER-TEST, ARITH-COLLATZ-SEPARATED-WINDOWS, ARITH-COLLATZ-SIX-STEPS, ARITH-COLLATZ-TERNARY-DELAY |
 | [Smooth finite normalization in the one-dicritical degree-six passports](https://github.com/alok/jacobian-two/blob/ded8e67fb47c155f83ec9bd68af6014499fc2d61/docs/one-dicritical-source-smoothness.md) | source | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-KELLER-INDEX-TWO-THREE-ENDPOINT-TYPES |
 | [Smooth numbers in simultaneous arithmetic progressions](https://arxiv.org/html/2611.01522v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-POSITIVE-COMPLETE-PRODUCT-IMAGE-ALL-PRIME-POWER-DEPTHS |

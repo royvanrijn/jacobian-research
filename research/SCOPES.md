@@ -103955,6 +103955,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.
 
+### ARITH-HECKE-SNARK-TRANSFER
+
+[Exponential rarity of transfer on cyclically four-edge-connected snarks](arithmetic/HECKE_SNARK_TRANSFER.md)
+
+**Exact scope:** On the specified Petersen rings with 1 ≤ b ≤ a, both kinds of cover exist. The fraction of ordered Berge–Fulkerson covers retaining a full-support three-space in some five-cover has a uniform four-state asymptotic. For the 18r-vertex XY ring it is asymptotic to ten times (ρ/5472)^r for the specified cubic root ρ.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written counting argument and internal Python 3.12.3 enumeration of the local tables and checks on two 18-vertex graphs. No independent review or formal verification.
+
+### ARITH-HECKE-SNARK-DISTANCE
+
+[Every transfer of a typical cover requires linearly many edge changes](arithmetic/HECKE_SNARK_TRANSFER.md)
+
+**Exact scope:** In the same rings, except for an exponentially small fraction of ordered covers, every basis of every full-support three-space in the complement span differs on a positive fraction of the edges from every triple in any five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local blocking counts checked in both join orders with Python 3.12.3. Uniform probability estimate by successive conditioning. No independent review or formal verification.
+
+### ARITH-HECKE-SNARK-THRESHOLD
+
+[A 36-vertex obstruction with four free ends](arithmetic/HECKE_SNARK_TRANSFER.md)
+
+**Exact scope:** For straight joins on the alternating XY rings all 15,840 covers transfer at r=1. For r≥2 a cover forces at least floor(r/2) changed edge labels against every attempted transfer. The 52 internal edges of one four-piece labelling force failure in every completion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed with Python 3.12.3, checking all 140 tests with unconstrained exterior bits. No minimality assertion beyond this family. No independent review or formal verification.
+
+### ARITH-HECKE-SNARK-431
+
+[Linear separation of marked triples on twists of 431](arithmetic/HECKE_SNARK_TRANSFER.md)
+
+**Exact scope:** The graph statements hold in the marked Selmer group on infinitely many twists for each word. With b odd, infinitely many may be taken of rank zero with elementary two-primary Tate–Shafarevich group of dimension 4a+5b+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the existing arithmetic existence and first-pairing results. No search for new twists. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

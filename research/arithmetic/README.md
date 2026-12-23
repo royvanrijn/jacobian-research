@@ -2973,6 +2973,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact simultaneous two-Selmer spectrum on a quadratic twist family | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | One common twist at 431 gives a six-dimensional range on eight curves | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Prescribing two-primary groups on every nonempty finite product | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Exponential rarity of transfer on cyclically four-edge-connected snarks | Internal result | proved | [Source](HECKE_SNARK_TRANSFER.md) |
+| Every transfer of a typical cover requires linearly many edge changes | Internal result | proved | [Source](HECKE_SNARK_TRANSFER.md) |
+| A 36-vertex obstruction with four free ends | Internal result | proved | [Source](HECKE_SNARK_TRANSFER.md) |
+| Linear separation of marked triples on twists of 431 | Internal result | proved | [Source](HECKE_SNARK_TRANSFER.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
