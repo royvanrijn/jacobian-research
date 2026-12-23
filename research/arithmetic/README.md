@@ -2965,6 +2965,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exhausting full-support three-dimensional transfer above Petersen | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
 | Zero or ten successful splits on a single 22-vertex graph | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
 | Exponential rarity of transfer from six matchings to five cycles | Internal result | proved | [Source](HECKE_BERGE_FULKERSON.md) |
+| Complete minors from products of local ramification readings | Internal result | proved | [Source](HECKE_HADWIGER.md) |
+| A nonnegative count at dimension six for six-colourability | Internal result | proved | [Source](HECKE_HADWIGER.md) |
+| One unramified prime detects a complete contraction at 431 | Internal result | proved | [Source](HECKE_HADWIGER.md) |
+| Exchanging one prime preserves all subset counts and changes the complete minor | Internal result | proved | [Source](HECKE_HADWIGER.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

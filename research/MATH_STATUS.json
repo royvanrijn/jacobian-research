@@ -150420,6 +150420,112 @@
               "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_HADWIGER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-HADWIGER-MINOR",
+          "title": "Complete minors from products of local ramification readings",
+          "scope": "For a connected simple graph on at least t vertices the maximum Schur square dimension on (t−1)-dimensional unramified intersections is binomial(t,2) exactly for a K_t minor. The analogous threshold one lower detects K_t minus an edge for t at least three. Indexed unramified dimensions suffice.",
+          "proof_type": "written",
+          "verification_note": "Product indicators of adjacent pairs of blocks, contraction and extension of the branch sets. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+              "locator": "Theorem (Complete minors from unramified subspaces)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_HADWIGER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-HADWIGER-POSITIVE",
+          "title": "A nonnegative count at dimension six for six-colourability",
+          "scope": "For connected simple graphs on at least seven vertices the sum of product kernel dimensions on full-support seven-block partition spaces counts stable six-block partitions with one unordered split. Its positivity is equivalent to six-colourability. The implication from the minor exclusion is open here.",
+          "proof_type": "written",
+          "verification_note": "Reversible merge and split. The two recent seven-vertex preprints are context for the open case only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+              "locator": "Theorem (A nonnegative count for six-colourability)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+          "artifact_hash": "sha256:e47aabc7f43807aca475cc64d8813bf7c21c0759a2b4336bf3265b31fb93c86a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_HADWIGER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-HADWIGER-431",
+          "title": "One unramified prime detects a complete contraction at 431",
+          "scope": "On the specified 37-prime twist the 22 marks give a seven-dimensional cut space. The unramified subspace at 121067 has product rank 21. Omitting mark 2017 lowers the maximum to 20 without changing the curve.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Replayed with Python 3.12.3 and PARI/GP 2.15.4, checking the local matrix, seven basis covers, product ranks and exact colouring counts. No Mordell–Weil rank assertion. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+              "locator": "Proposition (One prime detecting a complete contraction)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+          "artifact_hash": "sha256:e47aabc7f43807aca475cc64d8813bf7c21c0759a2b4336bf3265b31fb93c86a",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_HADWIGER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-HADWIGER-EXCHANGE",
+          "title": "Exchanging one prime preserves all subset counts and changes the complete minor",
+          "scope": "For each t at least six two (t−2)-vertex-connected graphs of order t+6 and chromatic number t−1 have the same counts by subset size and unramified dimension but lie on opposite sides of the K_t minor test. At t=7 use two selections of 45 marks sharing 44 on a common rank-zero twist of 431.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Explicit contraction isomorphism, finite 12-vertex partition certificate and join proof. The rank-zero interpretation uses the earlier twist existence theorem, without computing 78 primes. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+              "locator": "Theorem (Identical subset counts on opposite sides of the minor test)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -468545,6 +468651,39 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-HADWIGER",
+        "title": "Connected and stable partitions and an explicit cut space at 431",
+        "scope": "Check the two 12-vertex graphs by unordered partitions, deletion sets and contraction with multiplicities. Reconstruct the 37-prime matrix, compare the kernel with all 128 cuts, test all single-edge kernels twice, evaluate the signed sums and check the number of PARI basis covers.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+            "sha256": "e47aabc7f43807aca475cc64d8813bf7c21c0759a2b4336bf3265b31fb93c86a",
+            "locator": "Python and PARI/GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "sha256": "66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+            "locator": "rank and columns"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON and gp"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+            "sha256": "e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+            "locator": "kernel, span and cut"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730464,6 +730603,69 @@
           "sha256": "735af4a7c8e54728cbe24fed4f76fa9535d08fa2b46be3399e23e11fe5a9c69d",
           "locator": "Theorem (Exponential rarity of three-dimensional transfer)."
         }
+      },
+      {
+        "id": "RULE-HECKE-HADWIGER-MINOR",
+        "premises": [
+          "ARITH-HECKE-CUTS-CHROMATIC"
+        ],
+        "conclusion": "ARITH-HECKE-HADWIGER-MINOR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_HADWIGER.md",
+          "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+          "locator": "Theorem (Complete minors from unramified subspaces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-HADWIGER-POSITIVE",
+        "premises": [
+          "ARITH-HECKE-HADWIGER-MINOR",
+          "ARITH-HECKE-CUTS-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-HADWIGER-POSITIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_HADWIGER.md",
+          "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+          "locator": "Theorem (A nonnegative count for six-colourability)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-HADWIGER-431",
+        "premises": [
+          "ARITH-HECKE-HADWIGER-MINOR",
+          "SRC-HECKE-HADWIGER",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-SELMER-GRAPHS"
+        ],
+        "conclusion": "ARITH-HECKE-HADWIGER-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_HADWIGER.md",
+          "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+          "locator": "Proposition (One prime detecting a complete contraction)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-HADWIGER-EXCHANGE",
+        "premises": [
+          "ARITH-HECKE-HADWIGER-MINOR",
+          "ARITH-HECKE-HADWIGER-POSITIVE",
+          "SRC-HECKE-HADWIGER",
+          "ARITH-HECKE-CUTS-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-HADWIGER-EXCHANGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_HADWIGER.md",
+          "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+          "locator": "Theorem (Identical subset counts on opposite sides of the minor test)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -819910,7 +820112,8 @@
           "citation": "PARI/GP, ellrank documentation.",
           "identifiers": {},
           "urls": [
-            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html"
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html",
+            "https://pari.math.u-bordeaux.fr/dochtml/html/Elliptic_curves.html#ell2cover"
           ],
           "local_sources": [],
           "resource_type": "documentation",
@@ -819930,10 +820133,18 @@
               "nodes": [
                 "ARITH-ABC-CUBIC-TANGENT-COMPANION-EXACT-SHA-EXAMPLES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "One prime detecting a complete contraction, ell2cover count",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-431"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Read the unconditional descent interpretation of equal rank bounds, separate from optional analytic guessing."
+          "verification_basis": "Read the unconditional descent interpretation of equal rank bounds, separate from optional analytic guessing. For the 431 minor test also checked the ell2cover basis convention for the supplementary dimension check."
         },
         {
           "id": "REF-ARITH-KOYMANS-SMITH-CUBIC-TWIST-PAIRING-2405.09311V1",
@@ -848462,6 +848673,135 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked the stated six perfect matching conjecture. The infinite graph results are not used."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HADWIGER-SOKAL",
+          "title": "The multivariate Tutte polynomial (alias Potts model) for graphs and matroids",
+          "title_status": "source_title",
+          "citation": "Alan D. Sokal, arXiv:math/0503607, (2.1) and §2.2.",
+          "identifiers": {
+            "arxiv": "math/0503607"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0503607#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "The minor from the dimensions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-MINOR",
+                "ARITH-HECKE-HADWIGER-EXCHANGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the edge-subset expansion and the Potts specialization. The counting argument is supplied locally."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HADWIGER-RUBIO",
+          "title": "The Hadwiger number, chordal graphs and ab-perfection",
+          "title_status": "source_title",
+          "citation": "Christian Rubio-Montiel, arXiv:1701.08417, p. 2.",
+          "identifiers": {
+            "arxiv": "1701.08417"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1701.08417#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "The minor from the dimensions",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-MINOR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition for connected graphs in terms of connected complete colourings. Both directions are proved here."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HADWIGER-DUNCAN-PEELE",
+          "title": "Bell and Stirling Numbers for Graphs",
+          "title_status": "source_title",
+          "citation": "Bryce Duncan and Rhodes Peele, Journal of Integer Sequences 12 (2009), Article 09.7.1, pp. 1–2.",
+          "identifiers": {},
+          "urls": [
+            "https://cs.uwaterloo.ca/journals/JIS/VOL12/Peele/peele5.pdf#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "The two tests at dimension six",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-POSITIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked their definition of stable partitions counted by the graphical Stirling number."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HADWIGER-DNT",
+          "title": "Every graph with no K7 minor is 7-colorable",
+          "title_status": "source_title",
+          "citation": "Zdeněk Dvořák, Sergey Norin and Jérémie Turcotte, arXiv:2612.22338v1, Theorem 1.1.",
+          "identifiers": {
+            "arxiv": "2612.22338"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.22338v1#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "Where the preprints leave the problem",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-POSITIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the finite simple graph convention, Theorem 1.1 and the distinction between seven and six colours. A preprint comparison only, outside the self-contained counting result."
+        },
+        {
+          "id": "REF-ARITH-HECKE-HADWIGER-ERGIN",
+          "title": "Every graph with no K7 minus one edge minor is six-colourable",
+          "title_status": "source_title",
+          "citation": "Cavit Erginsoy, arXiv:2612.04223v2, Theorem 1.1.",
+          "identifiers": {
+            "arxiv": "2612.04223"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.04223v2#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_HADWIGER.md",
+              "locator": "Where the preprints leave the problem",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-POSITIVE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked Theorem 1.1 and the definition of the excluded graph. Only the discussion of the remaining case invokes the preprint."
         }
       ],
       "internal_citations": [
@@ -1179201,6 +1179541,83 @@
               "title": "Theorem (Exponential rarity of three-dimensional transfer).",
               "nodes": [
                 "ARITH-HECKE-BF-TRANSFER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_hadwiger.py",
+          "sha256": "e47aabc7f43807aca475cc64d8813bf7c21c0759a2b4336bf3265b31fb93c86a",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-HADWIGER",
+            "SRC-HECKE-SELMER-CYCLE",
+            "SRC-HECKE-SELMER-CUTS",
+            "SRC-HECKE-FIVE-COVERS"
+          ],
+          "gaps": [],
+          "explanation": "Check the two 12-vertex graphs by unordered partitions, deletion sets and contraction with multiplicities. Reconstruct the 37-prime matrix, compare the kernel with all 128 cuts, test all single-edge kernels twice, evaluate the signed sums and check the number of PARI basis covers.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_HADWIGER.md",
+          "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-HADWIGER-MINOR",
+            "ARITH-HECKE-HADWIGER-POSITIVE",
+            "ARITH-HECKE-HADWIGER-431",
+            "ARITH-HECKE-HADWIGER-EXCHANGE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-CUTS-CHROMATIC",
+            "ARITH-HECKE-CUTS-UNIVERSAL",
+            "SRC-HECKE-HADWIGER",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-SELMER-GRAPHS"
+          ],
+          "gaps": [],
+          "explanation": "The Schur square of a marked unramified subspace detects complete minors. A nonnegative count at dimension six, a 431 twist and a pair with equal unlabelled Tutte data isolate the unresolved implication for seven vertices.",
+          "statements": [
+            {
+              "locator": "Theorem (Complete minors from unramified subspaces).",
+              "kind": "theorem",
+              "line": 55,
+              "title": "Theorem (Complete minors from unramified subspaces).",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-MINOR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A nonnegative count for six-colourability).",
+              "kind": "theorem",
+              "line": 113,
+              "title": "Theorem (A nonnegative count for six-colourability).",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-POSITIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (One prime detecting a complete contraction).",
+              "kind": "proposition",
+              "line": 165,
+              "title": "Proposition (One prime detecting a complete contraction).",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-431"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Identical subset counts on opposite sides of the minor test).",
+              "kind": "theorem",
+              "line": 218,
+              "title": "Theorem (Identical subset counts on opposite sides of the minor test).",
+              "nodes": [
+                "ARITH-HECKE-HADWIGER-EXCHANGE"
               ],
               "mapping_kind": "exact-statement"
             }

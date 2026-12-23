@@ -103843,6 +103843,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The intersection rule is proved for every r. The local table and inclusion-exclusion coefficients use exhaustive finite checks. The optional arithmetic specialisation inherits the first pairing theorem assumptions. No independent review or formal verification.
 
+### ARITH-HECKE-HADWIGER-MINOR
+
+[Complete minors from products of local ramification readings](arithmetic/HECKE_HADWIGER.md)
+
+**Exact scope:** For a connected simple graph on at least t vertices the maximum Schur square dimension on (t−1)-dimensional unramified intersections is binomial(t,2) exactly for a K_t minor. The analogous threshold one lower detects K_t minus an edge for t at least three. Indexed unramified dimensions suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Product indicators of adjacent pairs of blocks, contraction and extension of the branch sets. No independent review or formal verification.
+
+### ARITH-HECKE-HADWIGER-POSITIVE
+
+[A nonnegative count at dimension six for six-colourability](arithmetic/HECKE_HADWIGER.md)
+
+**Exact scope:** For connected simple graphs on at least seven vertices the sum of product kernel dimensions on full-support seven-block partition spaces counts stable six-block partitions with one unordered split. Its positivity is equivalent to six-colourability. The implication from the minor exclusion is open here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reversible merge and split. The two recent seven-vertex preprints are context for the open case only. No independent review or formal verification.
+
+### ARITH-HECKE-HADWIGER-431
+
+[One unramified prime detects a complete contraction at 431](arithmetic/HECKE_HADWIGER.md)
+
+**Exact scope:** On the specified 37-prime twist the 22 marks give a seven-dimensional cut space. The unramified subspace at 121067 has product rank 21. Omitting mark 2017 lowers the maximum to 20 without changing the curve.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed with Python 3.12.3 and PARI/GP 2.15.4, checking the local matrix, seven basis covers, product ranks and exact colouring counts. No Mordell–Weil rank assertion. No independent review or formal verification.
+
+### ARITH-HECKE-HADWIGER-EXCHANGE
+
+[Exchanging one prime preserves all subset counts and changes the complete minor](arithmetic/HECKE_HADWIGER.md)
+
+**Exact scope:** For each t at least six two (t−2)-vertex-connected graphs of order t+6 and chromatic number t−1 have the same counts by subset size and unramified dimension but lie on opposite sides of the K_t minor test. At t=7 use two selections of 45 marks sharing 44 on a common rank-zero twist of 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit contraction isomorphism, finite 12-vertex partition certificate and join proof. The rank-zero interpretation uses the earlier twist existence theorem, without computing 78 primes. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
