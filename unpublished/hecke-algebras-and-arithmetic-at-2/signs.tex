@@ -1,7 +1,13 @@
 \usepackage[T1]{fontenc}
-\usepackage[hmargin=27.5mm,top=28mm,bottom=26mm,headsep=7mm]{geometry}
+\usepackage[hmargin=34.5mm,top=28mm,bottom=26mm,headsep=7mm]{geometry}
 \usepackage{amsmath,amssymb,amsthm}
-\usepackage[sc]{mathpazo}
+% Palatino text and math throughout; the standard calligraphic alphabet.
+\usepackage{pxfonts}
+\renewcommand{\rmdefault}{pplx}
+\DeclareMathAlphabet{\mathcal}{OMS}{cmsy}{m}{n}
+% Keep binary and relation spaces visible on the shorter lines.
+\AtBeginDocument{\medmuskip=4mu plus 2mu minus 1.5mu
+  \thickmuskip=5mu plus 4mu minus 1mu}
 \usepackage{microtype,booktabs,xcolor,mathrsfs}
 \linespread{1.035}
 \usepackage{needspace}
@@ -16,7 +22,7 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \DeclareFontFamily{U}{rsfs}{\skewchar\font127}
 \DeclareFontShape{U}{rsfs}{m}{n}{<-6.5> rsfs5 <6.5-8> rsfs7 <8-> rsfs10}{}
 \definecolor{accent}{HTML}{6C342A}
-\newtheoremstyle{book}{10pt plus 2pt minus 1pt}{9pt plus 2pt minus 1pt}{\itshape}{}{\normalfont\scshape\color{accent}}{.}{.66em}{}
+\newtheoremstyle{book}{10pt plus 2pt minus 1pt}{9pt plus 2pt minus 1pt}{\itshape}{}{\normalfont\scshape}{.}{.66em}{\textcolor{accent}{\thmname{#1}\thmnumber{ #2}}\thmnote{ {\normalfont(#3)}}}
 \theoremstyle{book}
 \newtheorem{theorem}{Theorem}[section]
 \newtheorem{lemma}[theorem]{Lemma}
@@ -48,7 +54,8 @@ hidelinks,pdfauthor={Roy van Rijn}]{hyperref}
 \newcommand{\subtitle}[1]{\def\papersubtitle{#1}}
 \newcommand{\runningtitle}[1]{\def\papermark{#1}}
 \makeatletter
-\newcommand{\classicface}{\normalfont\fontfamily{cmr}\selectfont}
+% Headings and folios use the text face.
+\newcommand{\classicface}{\normalfont}
 \newcommand{\raleway}[2][m]{\normalfont\fontfamily{Raleway-LF}\fontseries{#1}\fontsize{#2}{11}\selectfont}
 \newcommand{\caps}[2][95]{\textls[#1]{\MakeUppercase{#2}}}
 \newcommand{\Folio}{\classicface\fontsize{9}{11}\selectfont\thepage}
