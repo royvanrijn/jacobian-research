@@ -200,7 +200,9 @@ at residue characteristic two. Its unboundedness problem is equivalent
 to growth without bound of \(h\) in that very family. No such growth
 is claimed. With \(\delta\) the rank of the realised dyadic inertia
 bits we have \(e(A)=1+h+\delta\). The full Selmer formula asks
-for \(\delta=2\). It follows when \(h=0\). For general \(h\) the
+for \(\delta=2\). It follows when \(h=0\) and in the
+[rank-one case with transverse dyadic rows](#both-inertia-directions-with-a-cyclic-cubic-class-group)
+under the half-ideal condition there. For general \(h\) the
 next step is to realise the missing ramified classes or find a
 constraint on their local images.
 
@@ -501,7 +503,9 @@ All dyadic inertia differences die in \(D_1\). The unramified
 row bound is attained by Theorem 5.1. The quadratic adds one
 cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
 This reduces the missing two directions to the image of the
-conductor. Its rank for arbitrary \(h>0\) is open.
+conductor. Its rank for arbitrary \(h>0\) is open. The
+[transverse case](#both-inertia-directions-with-a-cyclic-cubic-class-group)
+below gives rank two without determining the conductor itself.
 
 At squarefree composite level put \(d=\omega(N)-1\). In the
 row injection let \(U_K\) denote the subspace of ordinary
@@ -552,3 +556,363 @@ the other reading at 7. The [table calculation](HECKE_DYADIC_CLASS.md#comparison
 checks the full quotient and Fricke ranks. The identity
 \(b^2=y^4\ne0\) concerns this quotient. The proof does not
 reconstruct length 52 from arithmetic alone.
+
+## Both inertia directions with a cyclic cubic class group
+
+**Theorem (Four generators from transverse dyadic rows).**
+Keep the negative prime-discriminant hypotheses above and assume
+\(h=1\). Let \(a\) represent the nontrivial ordinary unramified
+quadratic character of \(K\). Write \(\varepsilon,\gamma\) for the
+three Hilbert bits against \(-1,2\), respectively. Suppose that
+for some \(\eta\in\operatorname{Sel}_2(K)\) the columns
+\(\varepsilon(\eta),\gamma(a)\) are independent modulo \(111\).
+If the Sylow 2-subgroup has order two, require also that \(a\)
+has no unit representative, or equivalently that the half ideal
+of \(a\) is nonprincipal. Here the half ideal of \(a\) is
+\(\mathfrak b\) with \((a)=\mathfrak b^2\), well defined up
+to a principal factor.
+Then
+\[
+             \delta=2,\qquad e(A)=4=1+\dim\operatorname{Sel}_2(K).
+\]
+The residual multiplicity is two. There is no upper bound on the
+order of the cyclic Sylow 2-subgroup in the hypotheses. We do not
+assert existence at every order.
+
+The key is an integral obstruction. If one inertia direction were
+missing, the ordinary determinant would leave a truncated plane
+curve with initial equation \(d^2=V^3\) for weights \(3,2\).
+Fricke determines the truncation on the positive sign. There the
+trace of the ordered equation, divided by two, would kill a
+parameter that must survive.
+
+**Inputs and coordinates.** The product of the three local unit
+parts is a signed square. Hence \(\gamma\) has even weight.
+Permute the places, replace \(\eta\) by \(-\eta\) if necessary
+and multiply it by \(a\) if necessary. The rows on a basis are
+\[
+ \begin{array}{c|cc}
+     &\varepsilon&\gamma\\ \hline
+ -1  &111&000\\
+ a   &000&101\\
+ \eta&001&\sigma\sigma0
+ \end{array}
+ \qquad(\sigma=0,1).
+\]
+The multiplicity assertion already follows from the
+[dyadic test](HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407)
+applied to one of \(\eta,a\eta\). In particular the socle has
+dimension three. Put \(u=1+W_p\) in \(A\). By the
+[Fricke quotient](#the-fricke-quotient) and genus theory,
+\[
+ u^2=0,\qquad \dim uA=(\dim A-2)/2.
+\]
+Let \(S\) be the image of the **integral** order on the
+\(W_p=+1\) space. Then
+\[
+                         S/2S=A/\operatorname{Ann}_A(u).            \tag{1}
+\]
+Indeed its rank equals \(\dim uA\) by the Hurwitz count and
+the rank inequality on each summand in the
+[integral sign proof](HECKE_DEFORMATION_COMPARISON.md#the-integral-sign-lattice),
+using coefficient duality. If an operator projects into \(2S\),
+subtract twice a lift to make it vanish there. Multiplication by
+\(1+W_p\) then kills it integrally. This gives containment of
+the reduction kernel in the annihilator, hence equality by rank.
+
+Suppose \(e(A)=3\), the only alternative by the class quotient.
+Write \(\mathfrak m\) for its radical. Besides the pure ordinary
+mark and \(a\), the last tangent can be chosen from
+\(-1,\eta,-\eta\), by subtracting the first two tangents.
+This argument uses the tangent of the full block. It requires
+no equality between the cotangent of the trace algebra and its
+image. Use the [ordered equations](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+with \(\tau,F\) the matrices at reciprocity of \(-1,2\). Put
+\[
+ P=\tau+I,\quad H=P\bmod 2,\quad F_*=F\tau^\sigma,\quad
+ J=F_*-\alpha I=\begin{pmatrix}d&b\\ V&d+L\end{pmatrix},
+\]
+where \(\alpha\) is the ordinary unit. Integrally
+\(\operatorname{Tr}P=2,\ PJ=0,\ \det J=0\).
+Indeed \(P\tau=P,\ PF=\alpha P\) and the quotient character
+takes value \(\alpha\) on \(F_*\). We use the same letters
+after reduction. Write \(E=e_{12}\) and \(G=I+e_{21}\).
+Match the places to \(n_3,n_2,n_1\) in the row formula.
+In degree one, with \(x\) dual to the last tangent,
+\[
+ H=xB,\quad B=I,E,I+E\ \text{respectively},\qquad
+ F_*-I=VG+\ell x I,\qquad d=V+\ell x+t,\quad t=T_2-1 .
+\]
+Here \(\ell\) is a bit. The change to \(F_*\) cancels the
+\(E\) term. Thus \(x,V,d\) are independent and \(b,L\)
+belong to \(\mathfrak m^2\).
+
+Choose the initial lift of \(x\) to be an entry of \(H\).
+In degree two \(HJ=0\) gives \(xV=xd=0\), since \(B,Be_{21}\)
+are independent. Also \(d^2=0\) by the determinant of \(J\)
+and \(x^2=0\) if \(B\) is invertible by the determinant of \(P\).
+
+Use the [joint weight-one quotient](HECKE_DEFORMATION_COMPARISON.md#a-joint-weight-one-quotient)
+for \(a\). On that quotient \(H=0,\ V=v\bmod v^2\), and
+\(d=t+v\bmod v^2\). The algebra is free on \(1,t\) over
+\(k[v]/v^3\), where \(k=\mathbb F_2\). Thus \(V^2,Vd\)
+are independent even in degree two, and \(V^2d\ne0\).
+Moreover \(b=v^2\) there. We recall why this last coefficient
+in the [length-twelve calculation](HECKE_DEFORMATION_COMPARISON.md#a-minimal-comparison-with-one-unramified-plane-direction)
+uses only the paired forms. In the joint trace order the dihedral
+Frobenius is \(I\) and the octahedral one has projective order
+two by its nonscalar linear coefficient \(G\). In a compatible
+basis its diagonal entries are \(A_0+A_1\pi\) and the negative
+of this, and its off-diagonals \(B_0+B_1\pi,C_0+C_1\pi\)
+with \(\pi^2=-2\). The four-matrix trace pairing identifies
+the reduced representation up to conjugacy, which lifts by
+lifting the basis change. Thus \(A_0,A_1,C_1\) are odd and
+\(B_0,B_1,C_0\) even. The determinant gives
+\(B_0C_1+B_1C_0=-2A_0A_1\), so \(B_0=2\bmod4\).
+The joint upper entry reduces to \(v^2\). Inertia is trivial
+on this pair.
+
+**Bounding the extra powers of \(x\).** We claim
+\[
+             \mathfrak m^3/\mathfrak m^4
+                    =\langle V^3,dV^2\rangle.                      \tag{2}
+\]
+Only \(B=E\) with \(x^2\) surviving in degree two needs proof.
+The last tangent is then \(\eta\). The sign \(u\) has zero
+coefficient on \(a\) by the paired quotient and on the pure mark
+by trace descent. Since \(u^2=0\) while \(x^2\) survives,
+\(u\in\mathfrak m^2\).
+
+Here are the precise uses of the
+[cubic cochain calculation](HECKE_DEFORMATION_COMPARISON.md#a-minimal-comparison-with-one-unramified-plane-direction).
+On \(G_K\) normalise inertia at the simple prime to \(I+E\).
+Write \(Z_g=\rho(g)_{21}/\rho(g)_{11}\), and \(d_g\)
+for the first diagonal variation after factoring out the
+residual matrix on the right. Modulo \(\mathfrak m^4\),
+\[
+ \partial\big[Z+(\rho_{11}-1)^2+(x^2+V^2)d_\bullet\big]
+  =(\chi_a\smile\chi_a)V^3+(\chi_\eta\smile\chi_{-\eta})x^3.
+\]
+Indeed the fixed permutation coordinate reads
+\(\chi_a V+\chi_\eta x\), the lower entry reads
+\(\chi_a V+\chi_{-\eta}x\) by the norm and the mixed products
+vanish in degree two. These are exactly the inputs to the
+expansion there. The square term cancels the entire
+\(\chi_{-p}(g) Z_h^2\) term. A functional on the third layer
+extends linearly to the radical modulo its fourth power.
+If it selects just one cube, it gives a primitive of that
+cup vanishing on odd inertia and giving unit characters
+after suitable unramified extension at two. Indeed the tame
+matrix and its square give the odd assertion. Kill the
+unramified dyadic characters first, including the class of
+\(5\) for \(\sigma=1\). The resulting character factors
+through the finite flat matrix image, so the finite flat test
+applies. These arguments do not require \(\eta\) to be a unit.
+
+If \(4\mid|\operatorname{Cl}(K)|\), a functional selecting
+\(x^3\) and killing \(V^3\) is impossible. The parity divisor
+of a primitive for \(\chi_\eta\smile\chi_{-\eta}\) is the
+half ideal of \(\eta\) plus the third dyadic prime modulo
+principal divisors and squares. This is the fourth-root
+calculation in the [parity lemma](HECKE_DEFORMATION_COMPARISON.md#two-nonscalar-directions-at-3407)
+after unramified dyadic extension. At the first two places
+one takes a root of a square root of \(\eta\), at the third
+a root of \(2\sqrt{-\eta}\). Unramified extension preserves
+valuation parity. The half ideal has class killed by two,
+hence zero modulo two by cyclicity. The third prime has
+nonzero class by \(\gamma(a)\). Thus \(x^3\in\langle V^3\rangle\)
+in degree three, which proves (2).
+
+If the Sylow 2-subgroup has order two, a functional selecting
+\(V^3\) and killing \(x^3\) is impossible instead. Its primitive
+would give a cyclic quartic lift of \(\chi_a\) unramified at
+odd primes, killing \(1+4\mathbb Z_2\) at each dyadic place
+by subtracting a local unramified lift and using the unit test.
+Choose \((a)=\mathfrak b^2\) prime to two by changing squares.
+By hypothesis \([\mathfrak b]\ne0\bmod2\). The quartic
+character must take value two on \(\mathfrak b^2\), whereas
+reciprocity gives zero since \(a\) is positive at the real
+place and \(1\bmod4\) at two. Thus \(V^3\) lies in the span
+of \(x^3\) in degree three.
+
+In this latter case we give the extra argument needed for (2).
+Suppose \(x^3\) survives. Make changes to \(x,V\) by radical
+squares until \(xV=0\) exactly. Indeed in degree \(j\ge3\)
+the error is a sum of multiples of \(x^j,V^j,dV^{j-1}\).
+Subtract the first by changing \(V\), the other two by changing
+\(x\). The process stops by nilpotence. In \(A/VA\) one may
+also change \(d\) by powers of \(x\) starting at degree two so
+that \(xd=0\) there. Write \(l\) for the nilpotence index of
+\(x\) there. The quotient has basis \(1,d,x,\ldots,x^{l-1}\)
+since \(d^2\in(x^3)\) there and \(d,x\) are independent
+to first order. Here \(l\ge3\) by independence of \(x^2\)
+from \(V^2,Vd\) in degree two, seen by the paired quotient
+(choose the initial \(x\) from \(H\)).
+
+The ideal \(VA\) is generated by \(V,Vd\) over \(k[V]\).
+Indeed \(A\) is generated over \(k[V]\) by lifts of the above
+basis, by Nakayama. Thus multiplication by \(V\) on \(VA\)
+has cokernel, hence kernel, of dimension at most two. A socle class outside it cannot have a linear \(d\)
+term since multiplication by \(V\) would give \(Vd\) modulo
+\(V^2,\mathfrak m^3\). Consequently some \(x^{l-1}+Vc\) is
+in the socle, forcing \(x^l=0\) in \(A\). Now
+\(V^3\in(x^3)+\mathfrak m^4\) implies \(V^3\in(x^3)\)
+by reduction modulo \(x^3\) and Nakayama, since there the
+third layer is spanned by \(dV^2\) and the fourth is zero.
+The higher powers \(x^i,\ i\ge l\), are zero and
+\(1,x,\ldots,x^{l-1},d\) are independent modulo
+\(V\), so \(V^3=0\). Then \(V^2(F_*-I)=0\), since \(xV=0\),
+the linear terms involve only \(x,V\), and \(V^2\mathfrak m^2=0\).
+This contradicts the integral trace test on the pair. Explicitly,
+lift \(V^2(F_*-I)=2Q\) to the integral order, multiply by \(P\),
+trace and cancel two. Reduction gives \(V^2t=\operatorname{Tr}(HQ)\),
+impossible on the pair. The changed \(V^2\) still maps to
+\(v^2\) there. This proves (2). In the rest of the proof \(V,d\)
+again denote the original entries of \(J\).
+
+**The plane quotient.** By (2), every radical power from the
+third on is spanned by \(V^j,dV^{j-1}\) and the higher such
+terms. Indeed multiplication by \(x\) and a second \(d\)
+give zero in the associated graded. Replace \(x\) by itself
+plus terms in \((V,d)^2\) to make \(xV=0\). Put \(B'=k[V,d]\)
+inside \(A\). Thus \(xd\in\mathfrak m^3\subset VB'\) and
+\(x^2d=0\). There are two possibilities.
+
+* If \(x^2=0\) in degree two, \(A/VA\) has length three.
+  Thus \(\operatorname{Ann}(V)\) equals the socle, \(x\) is in
+  the socle, and \(A=B'\oplus kx\) as vector spaces.
+* Otherwise \(A=B'\oplus kx\oplus kx^2\) as vector spaces by
+  (2) and the paired quotient. A socle vector has no linear
+  \(x\) term by multiplication by \(x\). Its \(B'\) component
+  must be in \(\operatorname{soc} B'\), since \(x^2\) kills
+  \(V,d\). This last socle has dimension at most two because
+  \(B'/VB'\) has length two. Hence equality holds and
+  \(x^2\) itself is in the socle by the dimension three bound.
+
+In both cases \(B'\) has type two and length at least six since
+\(V,d\) generate the pair. In \(A\), the entries \(b,L\)
+belong to \((V,d)^2 B'\) up to possible multiples of the socle
+element \(x^2\). Choose series \(b_0,L_0\) in \((V,d)^2\)
+for these components. The coefficient of \(V^2\) in \(b_0\)
+is one by the calculation on the pair, where \(x\) has image
+in the radical square and the fourth power vanishes. Thus
+\(B'\) is a quotient of
+\[
+ R=k[[V,d]]/(D),\qquad D=d^2+dL_0+Vb_0.
+\]
+With weights \(2,3\) the initial equation is \(d^2+V^3\).
+Reduction by the equation gives unique normal monomials
+\(V^i,dV^i\) of weights \(0,2,3,4,\ldots\), one of each
+indicated weight. Indeed the associated graded is the domain
+\(k[s^2,s^3]\), since initial forms multiply in the ambient
+weighted polynomial ring. Hence orders add.
+
+A finite-colength ideal of least order \(N\ge4\) contains all
+terms of order at least \(N+2\), by successive cancellation.
+If order \(N+1\) is missing, the ideal is principal by the same
+argument. Its quotient then has type one (only order \(N+1\)
+can be in the socle, by multiplication by \(V,d\)).
+So \(B'\) is precisely the truncation killing all orders
+\(\ge N\), with length \(N-1\), \(N\ge7\).
+
+**Fricke selects one truncation.** Write \(u=h_0+c\) with
+\(h_0\in B'\) and \(c\) in the extra summands. In the case
+of two extra summands \(u\in\mathfrak m^2\), as seen above.
+Thus \(c\) is always in the socle. The square-zero condition
+forces \(h_0\) to have order \(a_0\ge\lceil N/2\rceil\)
+(order infinity for zero), so \(u\) kills \(x\) in both cases.
+Multiplication by \(u\) has rank
+\[
+                   1+\max(0,N-a_0-2),
+\]
+counting \(u\ne0\) and the products by positive orders
+\(2,3,\ldots\). With two extra summands \(N\) would be odd
+and the rank at most \((N-3)/2\), short of the required
+\((N-1)/2\). We are left with just \(kx\), \(N=2a_0\)
+and \(a_0\ge4\). By (1), \(S/2S\) is the same plane quotient
+truncated at \(a_0\), with \(x=0\). In particular \(V,d\)
+remain independent to first order.
+
+**The integral contradiction.** Let \(\mathfrak q\) be the
+maximal ideal of \(S\) and \(I=(2,V,d^2)S\). We have \(d\notin I\)
+and \(\mathfrak q^2\subset I\). Lift \(b_0,L_0\) with coefficients
+in \(\mathbb Z_2\) and lift \(D\) with the determinant sign,
+\(d^2+dL_0-Vb_0\). Its value in \(S\) belongs to \(2\mathfrak q\),
+by \(\det J=0\) and the equality of entries modulo two there.
+
+For \(P_{12},P_{21},P_{22}\) choose polynomial lifts
+\(p_{12},p_{21},p_{22}\) in \((V,d)^2\) of their \(B'\)
+components modulo two. This is possible because their only
+linear term in \(A\) is along \(x\). In \(S\) these lifts
+agree with the entries modulo two. Now
+\[
+  0=\operatorname{Tr}(PJ)
+   =2d+P_{12}V+P_{21}b+P_{22}L
+   \equiv 2d+Q \pmod{2I},\qquad
+  Q=p_{12}V+p_{21}b_0+p_{22}L_0.
+\]
+Indeed \(V\in I\) and the remaining factors of the products
+belong to \(I\). Modulo two \(Q\) vanishes already in \(B'\):
+the omitted \(x\) terms there vanish in the products in the
+full \(A\), as \(x\) is in its socle.
+
+Consequently as a formal series modulo two, \(Q\) is a
+multiple of \(D\) plus normal terms of weights at least
+\(2a_0\). The multiplier has no constant since \(Q\) starts
+in ordinary degree three and \(D\) in degree two. Each high
+normal monomial is, modulo \(D\), a sum of products of two
+terms of orders at least \(a_0\). Indeed split each weight
+\(w\ge2a_0\) into \(a_0+(w-a_0)\), multiply the two normal
+monomials and correct successively higher weights. Equivalently
+one can run this cancellation before lifting any multipliers.
+All products have ordinary degree at least four.
+On lifting to \(S\), each product belongs to \(4S\) by (1)
+and the multiple of \(D\) belongs to \(2\mathfrak q^2\).
+The remaining coefficient errors are even series of ordinary
+degree at least two. Thus \(Q\in2I\), forcing \(2d\in2I\).
+Torsion-freeness gives the contradiction \(d\in I\).
+
+This proves the full inertia rank without a presentation,
+a patching argument or a modular-symbol length. The integral step
+uses both signs through (1). Working just inside the reduced
+positive sign would lose the term \(2d\).
+
+**Field checks.** The following PARI/GP 2.15.4 input, run with
+`gp -fq`, certifies the tuples \((p,|\operatorname{Cl}(K)|,\sigma)\)
+\((139967,2,0),(20759,2,0),(147727,4,1),(27647,8,0),(110647,32,1)\).
+It rejects \(154423\) at the unit test, with no conclusion on
+its embedding dimension. Here each class group is cyclic and
+the classes of even finite valuation are generated by \(-1\), a fundamental
+unit and a generator of the principal power of a class-group
+generator. The first four combinations are exactly the units
+modulo squares. These are checks of the hypotheses only.
+
+~~~gp
+check(p,f,n,s)={
+  my(K=bnfinit(f,1),D=idealprimedec(K,2));
+  if(!isprime(p)||p%8!=7||!polisirreducible(f)||K.disc!=-p||#D!=3||
+     K.cyc!=[n]||!bnfcertify(K),error("field"));
+  my(A=K.gen[1],b=K.fu[1],I=idealpow(K,A,n));
+  my(c=nfbasistoalg(K,bnfisprincipal(K,I,3)[2]));
+  if(idealhnf(K,c)!=I,error("generator"));
+  my(bits=(z,t)->vector(3,i,(1-nfhilbert(K,z,t,D[i]))/2));
+  my(rows=vector(8,i,my(j=i-1,z=(-1)^(j%2)*b^((j\2)%2)*c^(j\4));
+     [bits(z,-1),bits(z,2)]));
+  forperm(3,P,if(setsearch(Set(rows),[[0,0,0],vector(3,i,i!=P[2])])&&
+    setsearch(Set(rows),[vector(3,i,i==P[3]),vector(3,i,s*(i!=P[3]))]),
+    if(n==2&&sum(i=2,4,rows[i][1]==[0,0,0]),print([p,"unit"]);return(0));
+    print([p,n,s]);return(1)));
+  error("rows");
+}
+check(139967,y^3-y+144,2,0)
+check(20759,y^3-y^2-14*y+64,2,0)
+check(154423,y^3-y^2-2*y+152,2,1)
+check(147727,y^3-5*y+148,4,1)
+check(27647,y^3-y+64,8,0)
+check(110647,y^3+19*y+124,32,1)
+~~~
+
+For comparison, [Kilford–Wiese, Appendix B, pp. 43–44](https://arxiv.org/pdf/math/0612317#page=43)
+report binary dihedral blocks at 20759 and 27647 of lengths
+18 and 26, both with embedding dimension four and Gorenstein
+defect two. The proof uses neither table nor a bound on length.
