@@ -13,7 +13,7 @@
   "summary": "Class groups and local readings control some products. At 431 one excess integral relation obstructs the minimal marked comparison over the imaginary quadratic fields of discriminants −7 and −31.",
   "source": "main.tex",
   "pdf": "products.pdf",
-  "build": "python3 ../build.py --article I.3",
+  "build": "python3 ../../build.py --article I.3",
   "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. We also compare two actions at the real place. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe selected integral Hecke images at \\(431\\) exceed the respective\nGalois upper bounds by one. The finer description of the kernel at\ndiscriminant \\(-31\\) assumes a marked representation.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",

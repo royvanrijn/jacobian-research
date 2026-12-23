@@ -4,7 +4,7 @@
 
 One tower realises prescribed character groups and determines all cyclic factors above the field degree. A second tower has zero two-Selmer on every rational twist and primary exponent equal to the degree over every finite subfield.
 
-Volume III supplies the squarefree level results. Volume IV supplies the pairings, cube reciprocity and the general calculation with two relaxed primes. Follow the [twist by 19417](../volume-iv/prime-pairings.tex) through Chapters 4–6 and 9–10. Chapter 6 ends with the auxiliary pairing used in the distribution in Chapter 8 and the construction in Chapter 9. Chapter 11 and the epilogue return to the untwisted second curve in [I.1](../01-method/introduction.tex).
+Volume III supplies the squarefree level results. Volume IV supplies the pairings, cube reciprocity and the general calculation with two relaxed primes. Follow the [twist by 19417](../volume-iv/prime-pairings.tex) through Chapters 4–6 and 9–10. Chapter 6 ends with the auxiliary pairing used in the distribution in Chapter 8 and the construction in Chapter 9. Chapter 11 and the epilogue return to the untwisted second curve in [I.1](../volume-i/01-method/introduction.tex).
 
 ## Contents
 

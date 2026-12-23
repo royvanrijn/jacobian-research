@@ -13,7 +13,7 @@
   "summary": "The integral comparison at 431 leads to a prime-level normal form. Paired weight-one forms also give a length-twelve block with even class number.",
   "source": "main.tex",
   "pdf": "reconstruction.pdf",
-  "build": "python3 ../build.py --article I.1",
+  "build": "python3 ../../build.py --article I.1",
   "abstract": "We reconstruct ordinary weight-two Hecke blocks at two by combining\nlocal Galois equations with the action of Fricke signs on modular\nforms. At \\(431\\) the good odd traces span three dimensions modulo\ntwo. The ordinary unit supplies the fourth. For a cubic field of\nnegative prime discriminant and odd class number in which \\(2\\)\nsplits completely, let \\(r\\) be the last successful marked lifting\ndepth with fixed sign. We prove integral comparison and give a\npresentation of the full block modulo two of length \\(2r\\) and\nsocle dimension three. For a family with \\(2\\)-class group \\(C_2\\),\npaired weight-one forms give an integral comparison without patching\nand a length-twelve algebra with a cubic correction to a quadratic relation.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",

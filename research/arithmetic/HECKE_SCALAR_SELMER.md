@@ -172,7 +172,7 @@ two give \(I,n_1\) on dyadic inertia and the third is read by the
 mark. Thus the framed dyadic coordinates already surject, and any
 extra ambient variables in the parameter construction can be
 eliminated by their graph equations. Equivalently use the
-[three-class presentation](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex)
+[three-class presentation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex)
 at 431. After eliminating traces the ambient regular ring has
 \(7+6l\) variables over \(\mathbb Z_2\) for fixed added signs.
 Its local equations are the indicated minors. The new local
@@ -195,7 +195,7 @@ elimination leaves \(3+3l\) variables over \(\mathbb Z_2\) and
 only the local minors, now in power series.
 
 To see the coordinates on this regular ambient ring, use the
-[trace-zero row argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex).
+[trace-zero row argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex).
 Conjugation permutes the \(n_i\). Shapiro and Kummer give square
 classes in \(K\) modulo the discriminant, the ambiguity of an
 infinitesimal change of basis. The level trace removes the

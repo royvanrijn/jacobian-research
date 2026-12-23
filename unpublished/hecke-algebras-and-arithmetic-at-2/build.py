@@ -33,7 +33,7 @@ def check_proof_order(status):
         nodes.update((node["id"], node) for node in topic["results"])
 
     prefix = "../unpublished/" + ROOT.name + "/"
-    folders = {d.name: i for i, (d, _) in enumerate(ARTICLES)}
+    folders = {prefix + folder + "/": i for i, folder in enumerate(SERIES["papers"])}
     roots = [dict() for _ in ARTICLES]
     locations = defaultdict(set)
     edges = defaultdict(set)
@@ -41,7 +41,7 @@ def check_proof_order(status):
     def index(path):
         if not path.startswith(prefix):
             return None
-        return folders.get(path[len(prefix):].split("/")[0])
+        return next((i for folder, i in folders.items() if path.startswith(folder)), None)
 
     def record(key, path, *, start=False):
         i = index(path)
@@ -452,7 +452,10 @@ def main():
     check_order()
     if args.order:
         return
-    with tempfile.TemporaryDirectory(dir=ROOT) as temp, ThreadPoolExecutor(5) as pool:
+    # Keep intermediate PDFs and TeX outside the manuscript inventory.
+    scratch = REPO / ".scratch"
+    scratch.mkdir(exist_ok=True)
+    with tempfile.TemporaryDirectory(dir=scratch, prefix="hecke-build-") as temp, ThreadPoolExecutor(5) as pool:
         out = Path(temp)
         selected = [(d, m) for d, m in ARTICLES if not args.article or args.article == m["number"]]
         refs = ROOT / "references.tex"
@@ -466,7 +469,8 @@ def main():
             idx = article(ROOT, INDEX, out)
             intro = article(ROOT, OPENING, out)
             series = out / SERIES["pdf"]
-            first = out / SERIES["volumes"][0]["pdf"]
+            volume_one = ROOT / SERIES["volumes"][0]["pdf"]
+            first = out / volume_one.name
             bind(ARTICLES[:3], files[:3], first, first=True)
             questions = [
                 "How can arithmetic information reconstruct a Hecke algebra?",
@@ -482,7 +486,7 @@ def main():
             bind(entries, [intro, idx, first, *files[3:]], series)
             if not same_article(ROOT / OPENING["pdf"], intro):
                 intro.replace(ROOT / OPENING["pdf"])
-            first.replace(ROOT / first.name)
+            first.replace(volume_one)
             export_sources(out)
             if not same_article(ROOT / INDEX["pdf"], idx):
                 idx.replace(ROOT / INDEX["pdf"])

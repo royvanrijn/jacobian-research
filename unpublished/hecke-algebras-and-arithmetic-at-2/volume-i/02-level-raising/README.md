@@ -1,6 +1,6 @@
 # Hecke Algebras and Arithmetic at 2. Volume I. Paper 2. Integral Level Raising and Multiplicity
 
-[Paper 2](level-raising.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
+[Paper 2](level-raising.pdf) · [TeX](main.tex) · [Volume I](../README.md) · [Series](../../README.md) · [Metadata](metadata.json)
 
 Mixed old and new quotients have a type formula at scalar primes. A sextic class group certifies at least six generators at one prime level with multiplicity two.
 
@@ -8,30 +8,30 @@ Mixed old and new quotients have a type formula at scalar primes. A sextic class
 
 Section 2 describes simultaneous level raising. Section 4 determines the sign lattice. Section 5 treats growth at fixed multiplicity. Appendix A applies the sextic class-group test to the prime 1628697788147. P1 and P10 explain why the multiplicity at all seventeen earlier levels is two. Section 7 treats mixed quotients under the base comparison and parameter hypotheses. Appendix B gives the six-generator lower bound. Appendix C treats descent, including a nonzero example for the upper triangular subgroup. The corresponding full-image question remains open.
 
-Paper 2 uses the comparison, real cubics, ray counts and integral input of paper 1. The supplementary sections cover P1, P3, P8, P10, P12 and P13. See the [guide to the proofs](../README.md#where-the-proofs-live).
+Paper 2 uses the comparison, real cubics, ray counts and integral input of paper 1. The supplementary sections cover P1, P3, P8, P10, P12 and P13. See the [guide to the proofs](../../README.md#where-the-proofs-live).
 
-Topic sources include [deformation comparison](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) · [Atkin–Lehner freeness](../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [sextic test](../../../research/arithmetic/HECKE_ICOSAHEDRAL_FIVE.md) · [scalar raising](../../../research/arithmetic/HECKE_SCALAR_RAISES.md) · [six generators](../../../research/arithmetic/HECKE_ICOSAHEDRAL_SIX.md) · [descent](../../../research/arithmetic/HECKE_DESCENT_CORRECTION.md).
+Topic sources include [deformation comparison](../../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) · [Atkin–Lehner freeness](../../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [sextic test](../../../../research/arithmetic/HECKE_ICOSAHEDRAL_FIVE.md) · [scalar raising](../../../../research/arithmetic/HECKE_SCALAR_RAISES.md) · [six generators](../../../../research/arithmetic/HECKE_ICOSAHEDRAL_SIX.md) · [descent](../../../../research/arithmetic/HECKE_DESCENT_CORRECTION.md).
 
 ## Computations
 
-The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
+The [download](../../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
 
-- [check_squarefree_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py)
-- [check_a5_transvection.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py)
-- [check_a5_readings.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py)
-- [check_a5_sextic.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_sextic.py)
-- [check_scalar_raises.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_scalar_raises.py)
-- [check_a5_six.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_six.py)
-- [check_sl28_symbols.gp](../../../research/arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp)
-- [check_sl28_descent.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py)
+- [check_squarefree_431.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_squarefree_431.py)
+- [check_a5_transvection.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_transvection.py)
+- [check_a5_readings.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_readings.py)
+- [check_a5_sextic.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_sextic.py)
+- [check_scalar_raises.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_scalar_raises.py)
+- [check_a5_six.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_a5_six.py)
+- [check_sl28_symbols.gp](../../../../research/arithmetic/hecke-slice-profiles/replay/check_sl28_symbols.gp)
+- [check_sl28_descent.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_sl28_descent.py)
 
 ## Review
 
 In the [icosahedral calculation](icosahedral.tex) the regulator estimate bounds the denominator of \(h_E/i\). The interval estimate then gives equality. In the [newform comparison](newforms.tex) the density \(1/8\) concerns \(q\) after fixing \(p\). The assertion about \(\mathbb Q_2\) is local at a place of each coefficient field.
 
-[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+[Release scope](../../README.md#release-scope) · Internal mathematical review in progress.
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../../README.md#review).
 
 ### Findings on this edition
 
@@ -88,7 +88,7 @@ The transvection argument of Theorem C allows at most one scalar prime. The scal
   In [P12.a–b](P12.tex), verify the degeneracy basis at the old cut. Test whether the minimum index on the group algebra quotient is attained on the lattice. Separate the Shimura quotient from the boundary and look for additional compact Eisenstein classes. The compact estimate counts only Shimura classes and gives a lower bound.
   **Internal check.** The first degeneracy column and its translate have determinant \(-1\). Equality of integral and reduced ranks gives both saturated kernels. Multiplication by the partner identifies the dual after each cut. The index is attained over the group algebra, with a possible extra kernel term on the lattice. Compact sharpness already fails at level 15. The index 24, four cusps and absence of elliptic points give genus one. The Hecke action is scalar there and the nonzero Shimura quotient fixes its binary system, so compact cohomology gives two dimensions against the single Shimura generator. This uses no cusp residue classes.
 - [x] **22. Check the common quotient and the two congruence depths.**
-  In [the two-depth theorem](newforms.tex), fix both signs, retain both torsion summands before evaluation and check the cotangent lengths, trace derivation and half-integral valuation on the quadratic embeddings at elliptic depth two. At [13361](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) compare the old and raised calculations separately. Both raised lines give \((11,55,35)\) modulo 64 at \(2,3,19\). The weak lift at level 431 matching the first two gives 3 at 19. Check joint Chebotarev after fixing ray classes. A single orbit on each entire sign space remains open.
+  In [the two-depth theorem](newforms.tex), fix both signs, retain both torsion summands before evaluation and check the cotangent lengths, trace derivation and half-integral valuation on the quadratic embeddings at elliptic depth two. At [13361](../../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md#large-coefficient-fields-on-two-prescribed-lines) compare the old and raised calculations separately. Both raised lines give \((11,55,35)\) modulo 64 at \(2,3,19\). The weak lift at level 431 matching the first two gives 3 at 19. Check joint Chebotarev after fixing ray classes. A single orbit on each entire sign space remains open.
   **Internal check.** The augmentation splits and \(2J\subset J^2\) in the cotangent calculation, giving lengths four and three. Keeping both torsion summands in the common quotient gives length \(t+2\). At \(d=2\) the translated polynomial gives two valuations \(5/2\), hence \(t=5\). The two maps differ by the pure ordinary tangent. The signed replay at 13361 gave \(a_{19}=163,227\bmod256\), both 35 modulo 64. Substitution of \(x=52,y'=28\) gives 3 at the base level. Over a fixed ray class the elementary square changes the first free trace bit and \(I+8M_2\) gives independent higher trace and determinant digits.
 
-Build from this directory with `python3 ../build.py --article I.2` or compile `level-raising.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../../build.py --article I.2` or compile `level-raising.tex` from the [standalone export](../../sources.zip) with three passes of pdfLaTeX.

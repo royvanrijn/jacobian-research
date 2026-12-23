@@ -287,7 +287,7 @@ This loss grows without bound with the residual representation fixed.
 
 **Proof.**
 The order in the cited theorem is exactly \(B[C_2^t]\) via
-\(g_q=1+v_q\). For the [level-67 square](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/ramification.tex)
+\(g_q=1+v_q\). For the [level-67 square](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/ramification.tex)
 take \(O=W(\mathbb F_4)\). The old rank-two order has opposite
 \(g_0=U_{67}^0\) signs with \(g_0-1\ne0\bmod 2B\).
 Thus \(1,g_0\) are a basis by reduction and Nakayama, so

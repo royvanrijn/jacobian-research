@@ -3,7 +3,7 @@
 Here \(K\) is cubic of discriminant \(-N\), \(N\) prime, with odd class
 number and complete splitting at 2. Use the norm \(-1\) fundamental
 unit \(\eta\) and the notation \(u=1+U_N,\ r=\dim C/uC\) of
-[Volume I, paper 1, Theorem B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex).
+[Volume I, paper 1, Theorem B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex).
 
 For the general field formula see [the Frobenius word](#prime-depth-from-a-frobenius-word). The [two small fields](#two-small-fields-for-pattern-117) determine whether pattern 117 has depth four, five or at least six. The [tail model](#a-model-for-the-tail) separates the compact group law from the arithmetic heuristic.
 
@@ -35,7 +35,7 @@ The comparison below proves maximality among refined lifts.
 
 ## Arithmetic conclusions
 
-The [structure proof in Volume I, paper 1, §5.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+The [structure proof in Volume I, paper 1, §5.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 starts with the Fricke count. The socle lift gives \(uA=uC\),
 so \(r+\dim uC+1=2+2\dim uC\) and \(\dim A=2r\).
 This also embeds \(C/uC\) into \(A/uA\). The Hecke input to the
@@ -64,7 +64,7 @@ for 117. For 117 the [Hilbert symbol](#two-small-fields-for-pattern-117)
 decides equality.
 
 **Integral comparison at all depths.** For the fixed determinant
-finite flat ordinary problem of [Volume I, paper 1, §3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex)
+finite flat ordinary problem of [Volume I, paper 1, §3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 with a chosen dyadic unit and trace two on tame inertia, the natural
 map \(\mathcal R\to\mathcal T\) is an isomorphism under the hypotheses
 at the top of this note. Pattern 135 is the elementary case. For
@@ -151,7 +151,7 @@ for the present irreducible system at 2.
 
 ## Dyadic contact
 
-[Theorem I.1.3.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex) is local.
+[Theorem I.1.3.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex) is local.
 Let \(B\) be complete Noetherian local over its finite residue
 field of characteristic two. Let \(\rho\) over \(B\) have determinant
 one, trivial residual action and finite flat Artinian reductions
@@ -200,7 +200,7 @@ truncation relation on the shift.
 
 ## Scalar local obstructions
 
-The scalar obstruction lemma used in [Theorem I.1.5.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+The scalar obstruction lemma used in [Theorem I.1.5.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 works for an odd-degree extension \(K/F\), permutation coefficients
 on its embeddings over \(\mathbb F_2\), and a finite set \(\Sigma\)
 including the ramified, infinite and dyadic places. Classes in
@@ -220,7 +220,7 @@ boundary examples in Volume I, paper 3, §5.6 do not exhibit a nonzero obstructi
 
 ## One further finite flat lift
 
-[Theorem I.1.5.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex) applies after
+[Theorem I.1.5.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex) applies after
 setting the tame marks to one in Theorems B.1 and 5.3. Write
 \(h=r,j\) respectively, \(X=x,c\) and \(D_n=\mathbb F_2[t]/t^n\).
 Keep the determinant, ramification, tame equations and finite
@@ -261,7 +261,7 @@ Frobenius reading. Neither example is a fresh blind prediction.
 
 ## One field calculation for both depths
 
-[Volume I, paper 1, §5.4.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex) computes
+[Volume I, paper 1, §5.4.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex) computes
 \(L=\dim R_{\rm fl}\) with the tame marks fixed. The first failed
 flat length is \(L+1\). The last ordinary length is \(h=L-1\),
 so the prime and raised blocks have lengths \(2(L-1)\) and
@@ -305,7 +305,7 @@ nonzero first and last indices and distinct neighbours. Then
   \qquad \min\varnothing=\infty .
 \]
 
-The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 uses the prime row of the flat contact theorem and the three-involution
 calculation. Odd class number of \(\Omega\) follows as in trace parity,
 also in pattern 135 because each of \(-1,\eta,-\eta\) is nontrivial
@@ -357,7 +357,7 @@ If the symbol is \(+1\), take a dihedral quotient of order eight of
 \(r=5\) for nontrivial central Frobenius and \(r\ge6\) for trivial
 Frobenius.
 
-The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 uses the [dyadic symbol formula, Theorem 10.9](https://math.mit.edu/classes/18.782/2023sp/LectureNotes10.pdf).
 For odd units \(v\), \((v,2)_2=(-1)^{(v^2-1)/8}\).
 All global units are \(\pm\eta^j\) and pair trivially with 2. Hence
@@ -399,7 +399,7 @@ With the matrices above, take Haar probability on the closure of
 even words over \(\mathbb F_2[[X]]\). Then \(R=1+\operatorname{ord}_X g_{21}\)
 satisfies \(\Pr(R\ge k)=2^{2-k}\) for \(k\ge2\).
 
-The [index calculation in Volume I, paper 3, §6.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/distributions.tex)
+The [index calculation in Volume I, paper 3, §6.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 gives an element of each lower-entry order. The subgroups defined
 by divisibility by \(X^j\) need only be normal in their immediate
 predecessors. Hence one gets the tail by successive index two,
@@ -456,7 +456,7 @@ The fourth is used only after proving \(r>4\). Conjugating by a
 lift of the residual coordinate swap identifies the second upper
 slope coefficient with \(d\) as well, since the commutator error
 is scalar. This removes the unknown coefficient in the fourth
-equation. The full calculation is in [Volume I, paper 1, §5.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex).
+equation. The full calculation is in [Volume I, paper 1, §5.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex).
 
 The [certificate](hecke-slice-profiles/replay/check_10487_field.py)
 checks the three conjugate units and the explicit integral
@@ -554,7 +554,7 @@ ones coprime to \(2N\). Then for both counts
   \frac{W_\star(f,X)(\log X)^{2/3}}{X(\log\log X)^{r-1}}
   =\frac{B_\star a_d(f)}{4^{r-1}(r-1)!}.
 \]
-The constants are positive. See the [proof and absolutely convergent products in Volume I, paper 3, §6.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/distributions.tex).
+The constants are positive. See the [proof and absolutely convergent products in Volume I, paper 3, §6.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex).
 In particular \(B_{\rm sf}\) contains the cube root of
 \(h(k_0)/(2h(K)R_K)\), where \(R_K\) is the absolute logarithm of
 the absolute real value of the fundamental unit. Exactly half the
@@ -578,7 +578,7 @@ An arbitrary presentation parameter can give a different socle line
 when \(r\) is even.
 
 For nonzero \(f\) the exponent on all indices is exactly the largest
-\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/distributions.tex)
+\(j\) with \(a_1((I^j A)f)\ne0\). The [formula for each form](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 accounts for the sign and for the one form supported on even
 indices. On the squarefree restriction this form has empty support.
 The analytic input is [Bellaïche and Soundararajan, Definition 2 and Theorems 6–7](https://msp.org/ant/2015/9-8/ant-v9-n8-p03-s.pdf#page=8).
@@ -635,7 +635,7 @@ python3 research/arithmetic/hecke-slice-profiles/replay/check_dyadic_position.py
   fundamental units from these twelve polynomials, principalises the
   exceptional prime to the power \(h(K)\) and checks the symbol for
   both signs of the root and a unit multiple of the generator.
-  The [twelve individual comparisons](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+  The [twelve individual comparisons](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
   give \(-1\) at all eight depth-four levels and \(+1\) at 10487, 10567,
   10799 and 38959. This retrospective check tests only the first
   decision. It does not compute the order-eight quotient.
@@ -658,7 +658,7 @@ argument above, independently of these individual checks.
 
 ## Full type and multiplicity
 
-The proof of [Theorem I.1.5.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+The proof of [Theorem I.1.5.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 keeps the tame operators. For prime level the two socle generators
 of the trace algebra are \(ux^{r-2},x^{r-1}\), and \(z\) adds a third.
 The full special fibre has embedding dimension three. The integral
@@ -684,7 +684,7 @@ There is no assertion of infinitely many prime conductors here.
 ## Integral cohomology and the full ideal
 
 **Theorem (Integral cohomology under transvection raises).**
-Use the hypotheses of [Volume I, paper 2, Theorem C](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex)
+Use the hypotheses of [Volume I, paper 2, Theorem C](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/old-and-new.tex)
 with all \(t\) added Frobenius elements transvections. Put \(H_Q\)
 for full localised integral cohomology, \(h\) for twice the base
 multiplicity. For any assignment of old, new or unrestricted at each
@@ -693,7 +693,7 @@ with vanishing higher Tor. All the projected lattices have the
 base module Betti numbers. Both the top and the socle modulo two
 have dimension \(h\).
 
-The crucial module input in [P12.a](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P12.tex)
+The crucial module input in [P12.a](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P12.tex)
 is that both complementary multiplications on the Tate lattice have
 the same rank rationally and modulo two. Hence both images are
 saturated. The exact-pair argument applies to the lattice, and at
@@ -745,7 +745,7 @@ give the Shimura characters and the full Hecke action. Killing all
 square roots of minus one kills each local sign when these roots
 exist. Then killing the remaining diagonal involution shortens one
 smallest factor. Dualise and use [Česnavičius, Corollary 3.16](https://arxiv.org/abs/1703.02951v3).
-See [P12.b](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P12.tex)
+See [P12.b](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P12.tex)
 for the index bound and the order of growth along odd primorials.
 This furnishes unbounded full socles with reducible residual system.
 The question for absolutely irreducible residual representations
@@ -781,7 +781,7 @@ for t in range(2, 6):
 
 ## Wiles defect at every prime depth
 
-[Volume I, paper 1, Theorem B.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+[Volume I, paper 1, Theorem B.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 uses the hypotheses at the top of this note. With \(v_2(2)=1\),
 the full refined order has
 \[
@@ -795,7 +795,7 @@ Galois orbit. At depth two it equals two. This uses the finite flat
 normalisation of Böckle–Khare–Manning, §2. Their Theorem 1.1 at odd
 coefficient primes concerns different local conditions.
 
-For review, the argument in the [proof in Volume I, paper 1, §5.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+For review, the argument in the [proof in Volume I, paper 1, §5.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 has three steps.
 
 * Put \(w=1-U_N,\ d=r-1\). With the integral trace order \(C_0\),
@@ -876,7 +876,7 @@ integral order.
 ## The Wiles defect on group cohomology
 
 **Theorem (A derived Hecke index for the Wiles defect).**
-Assume [Volume I, paper 1, Theorem B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex)
+Assume [Volume I, paper 1, Theorem B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
 with cubic discriminant \(-N\) for \(N\) prime, complete splitting at
 two and odd cubic class number. At an eigenpoint of [Theorem B.2](#wiles-defect-at-every-prime-depth)
 take the saturated rank-two lattice \(L_\lambda\) in the characteristic-zero
@@ -910,7 +910,7 @@ is necessary among good primes of residual trace zero. For these
 generating primes the nonzero image first occurs with \(j=s\) among
 Bocksteins of degree-one labels local at \(q\) over \(\mathcal O/2^j\).
 
-[Volume I, paper 2, Theorem P3.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex)
+[Volume I, paper 2, Theorem P3.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
 uses [the group cochain correspondence](HECKE_DYADIC_CLASS.md#the-full-derived-hecke-image-on-group-cohomology)
 and [Venkatesh, Lemma 2.11](https://arxiv.org/pdf/1608.07234v3).
 Here are the steps that involve integral coefficients.
@@ -1028,8 +1028,8 @@ shift. They satisfy
 \]
 The action cannot factor through \(R_{\rm glob}\).
 
-**Proof.** [Volume I, paper 2, Theorem P3.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex)
-and its [full argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex)
+**Proof.** [Volume I, paper 2, Theorem P3.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
+and its [full argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
 give the framed functors, excision, the base change and both actions.
 
 * For \(q\nmid2N\) let \(I_q\) be the two-primary quotient of
@@ -1134,8 +1134,8 @@ prime depth in B.1 and to P10.2 when complex conjugation is a
 transvection. It does not assert finiteness for general dihedral
 systems or identify \(R_{\rm glob}\) with \(R_*\).
 
-**Proof.** See [Volume I, paper 2, Theorem P3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex)
-and [Volume I, paper 2, §P3.d](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex).
+**Proof.** See [Volume I, paper 2, Theorem P3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
+and [Volume I, paper 2, §P3.d](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex).
 The framed real lift before fixing determinant is smooth since
 \((cv,v)\) is a basis and the full adjoint is regular in two copies.
 Its determinant ratio is constant. This gives the factor
@@ -1227,7 +1227,7 @@ plus lattice by the exchanged basis. Duality preserves the ranks
 via the norm from coinvariants to invariants. On this space the
 four operators are linearly independent and the nine radical
 products vanish. This checks the coefficient calculation in
-[Volume I, paper 2, §P3.d](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P3.tex).
+[Volume I, paper 2, §P3.d](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex).
 The derived comparison is a written argument.
 
 ~~~sh
@@ -1327,7 +1327,7 @@ normalisation. The Lie lattice on the quotient enlarges this order
 by the single generator \((T_2-1)/2\).
 
 Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py`
-with PARI/GP. The [calculation in Volume I, paper 1, Appendix A](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/integral-data.tex)
+with PARI/GP. The [calculation in Volume I, paper 1, Appendix A](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/integral-data.tex)
 uses the first 72 operators on the lower space. It checks the
 projector denominators and both the quadratic and full coefficient
 orders at 2. It takes neither
@@ -1987,13 +1987,13 @@ does not introduce extra terms.
   archimedean sign fair and independent of the odd local symbols.
   For any fixed finite list the corank formula holds simultaneously.
 
-On the two [raised lines in Volume I, paper 2, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
+On the two [raised lines in Volume I, paper 2, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
 at \(431q\) with \(j=2\), the joint coranks \((0,0),(0,1),(1,0),(1,1)\)
 have densities \((1,q,q,1)/(2(q+1))\).
 The signs agree exactly for \(q\mid d\). On the joint positive sign
 one may prescribe \(B\oplus B\) on either one line while retaining
 rank zero on both on a set of positive density. For \(q=13\) this gives
-[the pair of dimensions 108 and 87](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex).
+[the pair of dimensions 108 and 87](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex).
 Both dimensions can grow in the family, with no uniformity in the
 twist estimate as \(q\) varies.
 
@@ -3172,7 +3172,7 @@ is \(1+O(c)\). Use an inertia lift of the reciprocity image there
 of \(1+4t\) for integral \(t\) with residue trace one. Its norm is
 \(5\bmod8\). Its square root generates the unramified quadratic
 extension by the equation \(z^2+z=t\), so it pairs trivially with
-all units. The [finite flat test](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex)
+all units. The [finite flat test](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 therefore kills its action. The pure representation here is the
 one with both tame marks one, so the scalar untwisting at \(q\)
 has disappeared. The same choice works up to any prescribed
@@ -3225,7 +3225,7 @@ the images of \(h_i\), obtaining \(P\).
 
 Choose a determinant-one lift \(F\) of \(R_{<n}(\sigma\tau)\)
 whose sheared lower entry vanishes through degree \(n\).
-The shear is that of the [repeated-root theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/prime-level.tex),
+The shear is that of the [repeated-root theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex),
 with lower parameter \((R(\tau)-1)_{11}/(R(\tau)-1)_{12}\).
 It is known modulo \(c^{n-1}\), which suffices. Changing its last
 bit changes the lower entry by zero in this precision, since the
@@ -3233,7 +3233,7 @@ shear adds the parameter times the trace and its square times
 the upper entry, and the trace starts in degree at least two.
 In this frame \(R(\tau)\) is upper unipotent through degree \(n\)
 by the pure inertia calculation \( \kappa=0\bmod c^j\) in
-[P2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/P2.tex).
+[P2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P2.tex).
 Thus replacing \(\sigma_*=\sigma\tau^\nu\) by \(\sigma\tau\)
 preserves the lower entry. It vanishes below \(n\) by the stopping
 theorem. The remaining bit can be set to zero by adding \(c^ne_{21}\)
@@ -4024,7 +4024,7 @@ At even level the good-reduction argument at two needs replacing.
 
 Run `python3 hecke-slice-profiles/replay/check_prime_boundaries.py` from
 this directory. The script certifies the two cubic fields with PARI/GP.
-The proof of [Proposition I.3.5.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/limits.tex)
+The proof of [Proposition I.3.5.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex)
 uses two different arguments.
 
 * At 3407 the cubic \(x^3-x^2+10x+16\) has class group \(C_4\)

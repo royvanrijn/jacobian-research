@@ -4,6 +4,7 @@ from contextlib import redirect_stdout
 from importlib.util import module_from_spec, spec_from_file_location
 from io import StringIO
 import json
+import os
 from pathlib import Path
 from tempfile import TemporaryDirectory
 import unittest
@@ -23,9 +24,24 @@ class HeckeOrderTests(unittest.TestCase):
         self.assertEqual(build.PAPERS[:len(scope)], scope)
         for folder, meta in build.ARTICLES[:len(scope)]:
             with self.subTest(source=folder.name):
-                command = f"python3 ../build.py --article {meta['number']}"
+                script = os.path.relpath(SERIES / "build.py", folder)
+                command = f"python3 {script} --article {meta['number']}"
                 self.assertEqual(meta["build"], command)
                 self.assertIn(command, (folder / "README.md").read_text())
+
+    def test_paper_homes_match_their_volumes(self):
+        homes = []
+        for volume in build.SERIES["volumes"]:
+            folder = SERIES / ("volume-" + volume["number"].lower())
+            pdf = SERIES / volume["pdf"]
+            self.assertEqual(pdf.parent, folder)
+            self.assertTrue(pdf.is_file())
+            for source in volume["sources"]:
+                paper = SERIES / source
+                self.assertTrue(paper.is_relative_to(folder))
+                self.assertTrue((paper / "main.tex").is_file())
+                homes.append(source)
+        self.assertEqual(homes, build.SERIES["papers"])
 
     def test_only_the_trailer_identifier_can_vary(self):
         def pdf(body, tag):
@@ -87,8 +103,8 @@ class HeckeOrderTests(unittest.TestCase):
         # only in I.2, so the first paper cannot use it, even indirectly.
         node = {"id": "early"}
         evidence = {"id": "late", "kind": "source", "sources": [
-            {"path": "../unpublished/" + SERIES.name + "/02-level-raising/P1.tex"}]}
-        doc = {"path": "../unpublished/" + SERIES.name + "/01-method/prime-level.tex",
+            {"path": "../unpublished/" + SERIES.name + "/volume-i/02-level-raising/P1.tex"}]}
+        doc = {"path": "../unpublished/" + SERIES.name + "/volume-i/01-method/prime-level.tex",
                "role": "manuscript", "statements": [{"nodes": ["early"]}],
                "claims": ["early"], "dependencies": []}
         graph = {"nodes": [node, evidence, {"id": "note"}],

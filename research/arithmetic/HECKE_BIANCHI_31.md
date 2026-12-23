@@ -46,7 +46,7 @@ Neither column assumes a Galois representation with Hecke coefficients.
 
 **Theorem (Relation obstruction).**
 Suppose the two split dyadic local
-rings are as in [the three-socle-class theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex)
+rings are as in [the three-socle-class theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex)
 and the [one-excess-equation hypotheses](HECKE_BIANCHI_COMPARISON.md#the-galois-calculation)
 hold. For \(n\ge1\), put \(V=U/2^n\), where \(U\) is a finite local
 \(W\)-algebra of residue field \(k\) acting in a commutative image \(T\)

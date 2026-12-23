@@ -378,7 +378,7 @@ diamonds by injectivity of \(F\). With \(H\) the Hasse invariant,
 If \(b\ne1\), first \(g\) and then \(f\) are Hasse multiples.
 Hence \(h\) is one too, contrary to the vanishing of every
 odd coefficient of \(h\) and the weight-one injectivity on those
-coefficients. Now the [one-dimensional sign space](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/newforms.tex)
+coefficients. Now the [one-dimensional sign space](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
 at the original level leaves only the marked embedding. Hence the
 corresponding local summand of the good order on \(B_i\) is
 \(\mathbb Z_2\). Its projector and all its reductions preserve

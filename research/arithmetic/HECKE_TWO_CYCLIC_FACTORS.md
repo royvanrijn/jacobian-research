@@ -1,6 +1,6 @@
 # Reconstruction with two cyclic factors
 
-[Series guide](../../unpublished/hecke-algebras-and-arithmetic-at-2/README.md) · [Volume I, paper 3, §§2–4 and Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/products.pdf) · [Field checker](hecke-slice-profiles/replay/check_two_factors.py)
+[Series guide](../../unpublished/hecke-algebras-and-arithmetic-at-2/README.md) · [Volume I, paper 3, §§2–4 and Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf) · [Field checker](hecke-slice-profiles/replay/check_two_factors.py)
 
 At [26855](HECKE_MIXED_PRODUCT.md#multiplication-on-the-dihedral-kernel)
 the first cyclic parameter squared annihilates the dihedral kernel.
@@ -290,7 +290,7 @@ calculation give the same answer. After scalar projection the
 normalised local readings in fixed coordinates are independent
 of both norm choices.
 
-*Proof.* See [Theorem I.3.C.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex)
+*Proof.* See [Theorem I.3.C.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex)
 for the full argument and the [exact unit inputs and both calculations](hecke-slice-profiles/replay/check_lift_231519.py).
 Put \(S=\mathbb F_2[q]/q^4\) and
 \[
@@ -453,7 +453,7 @@ vanishes by the zero sum. This handles the fixed pairs as well.
 Wild inertia is trivial. All these conditions also hold after
 multiplying the cocycle by \(q\).
 
-The [argument in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex) uses the single element constructed in [the search below](#solving-for-the-two-rows-at-231519). The following [separate certificate](hecke-slice-profiles/replay/check_reciprocity_231519.py) gives an alternative test of the same two constraints.
+The [argument in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex) uses the single element constructed in [the search below](#solving-for-the-two-rows-at-231519). The following [separate certificate](hecke-slice-profiles/replay/check_reciprocity_231519.py) gives an alternative test of the same two constraints.
 The test element \(\omega\) was found by pairing short algebraic
 integers with matching valuation parities away from 2 and
 screening the resulting rows on the unknown coefficients.
@@ -631,7 +631,7 @@ system has rank six. In search order starting at zero, for vertices
 of elements, counting the shift as free. A single element works
 in all eight orders. Its PARI/GP 2.15.4 vector is
 \((2,0,0,1,0,0,0,1,1,0,-1,0)\).
-The [worked example in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/reciprocity.tex) gives the two restricted rows for the first order of vertices. The checker supplies the exact polynomial in a fixed power basis.
+The [worked example in Volume I, paper 3, Appendix C](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/reciprocity.tex) gives the two restricted rows for the first order of vertices. The checker supplies the exact polynomial in a fixed power basis.
 It is integral of absolute norm \(2^{29}3^2\), with valuation
 two at one prime over 3 and zero at all other odd primes.
 
@@ -647,7 +647,7 @@ The search never solves for any of the six higher readings.
 ## The presentation at 231519
 
 **Theorem (Complete presentation at 231519).**
-Take the coordinates of [Volume I, paper 3, §4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/higher-products.tex),
+Take the coordinates of [Volume I, paper 3, §4.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex),
 with \(Y=T_{11}+1,\ q=Y^2\) and vertex zero at 129. Put
 \(K_1=q+q^3,\ L_1=q^2+q^3,\ G_1=q+q^2\).
 Use \(J=(h,j)\). The trace algebra of length 192 on \(X,Y,h,j\)
@@ -739,7 +739,7 @@ multiplication by \(X^2\) on the first layer. Choose \(v=71,11\)
 respectively. Both primes read \(c^{\pm1}\), so
 \((T_v+1)^2(U_r+T_\ell^2)\) is nonzero in the first block and
 zero in the second, since the level shift reads \(h\) and
-\(X^4J=J^3=0\). See [Theorem I.3.3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/03-products/units.tex).
+\(X^4J=J^3=0\). See [Theorem I.3.3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex).
 This distinguishes dyadic data of a marked extension with possible
 ramification at 2 and infinity. It does not reconstruct the unramified tower.
 

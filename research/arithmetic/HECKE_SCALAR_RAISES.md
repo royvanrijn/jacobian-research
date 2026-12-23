@@ -39,7 +39,7 @@ We need two inputs at the **base level**.
 The proof of P10.1 gives both inputs when its three-class test
 passes, in particular at 431. The proof of P10.2 gives them for
 its nonsolvable systems by including the other local hypersurface
-equations in the parameter sequence. See the [proofs of P10](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/P10.tex).
+equations in the parameter sequence. See the [proofs of P10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex).
 The argument uses the parameter presentation when lifting equations.
 
 **Theorem (Type under scalar level raising).**
@@ -96,7 +96,7 @@ reduces to the pro-two tame quotient, and in
 \((1+P)^i F^j\) the extra term \(iU^jP\) has zero trace and
 vanishes in the required ordered products. Frobenius powers alone
 satisfy them by the characteristic polynomial. This is the marked
-local problem of [the old quotient theorem in Volume I, paper 1, §4.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/comparison.tex)
+local problem of [the old quotient theorem in Volume I, paper 1, §4.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/comparison.tex)
 at a repeated scalar root.
 
 Write \(O_q=L/(P)\) and \(S_q=L/(\delta)\), with \((P)\)
@@ -203,7 +203,7 @@ is exactly \(B/2\). The composite is (4). In particular no
 independence of different level-raising congruences was assumed.
 
 The saturation needed here is the one in [the proof of the integral
-new quotient lemma](../../unpublished/hecke-algebras-and-arithmetic-at-2/02-level-raising/old-and-new.tex).
+new quotient lemma](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/old-and-new.tex).
 At each odd lower level the [old–new intersection of Ribet, §2](sources/ribet-raising-levels.pdf)
 loses its Shimura terms by absolute irreducibility.
 [Agashe–Ribet–Stein, Proposition 5.10](sources/agashe-ribet-stein-modular-degree-congruences.pdf#page=12)

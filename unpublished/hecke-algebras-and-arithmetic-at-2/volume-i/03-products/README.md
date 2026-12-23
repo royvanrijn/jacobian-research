@@ -1,6 +1,6 @@
 # Hecke Algebras and Arithmetic at 2. Volume I. Paper 3. What Determines a Hecke Product?
 
-[Paper 3](products.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
+[Paper 3](products.pdf) · [TeX](main.tex) · [Volume I](../README.md) · [Series](../../README.md) · [Metadata](metadata.json)
 
 Class groups and local readings control some products. At 431 one excess integral relation obstructs the minimal marked comparison over the imaginary quadratic fields of discriminants −7 and −31.
 
@@ -8,37 +8,37 @@ Class groups and local readings control some products. At 431 one excess integra
 
 Section 2 reconstructs dihedral products and compares the two characters at 354871. Sections 3 and 4 treat units and governing fields. The limits and distribution results follow. Appendices A–C contain the field certificate, the derived action at 17831 and the calculation at 231519. Section 7 treats filtered powers of individual operators. Appendices D and E compare the two real actions and locate an integral obstruction over the field of discriminant −7. Appendix F counts relations in both fields and explains the four dimensions lost on binary cohomology at discriminant −31. Appendix G compares the two ordinary units over the rational trace algebra. The last two kernel statements assume the marked representation exists.
 
-Paper 3 uses the real cubic examples and local equations of paper 1 and the transvection theorem and cohomology of paper 2. P9 treats minimal dihedral comparison. Appendix B applies the derived action to 17831. See the [guide to the proofs](../README.md#where-the-proofs-live).
+Paper 3 uses the real cubic examples and local equations of paper 1 and the transvection theorem and cohomology of paper 2. P9 treats minimal dihedral comparison. Appendix B applies the derived action to 17831. See the [guide to the proofs](../../README.md#where-the-proofs-live).
 
-Topic sources include [deformation comparison](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) · [mixed product](../../../research/arithmetic/HECKE_MIXED_PRODUCT.md) · [dyadic class](../../../research/arithmetic/HECKE_DYADIC_CLASS.md) · [marked powers](../../../research/arithmetic/HECKE_FILTERED_SQUARES.md) · [real actions](../../../research/arithmetic/HECKE_REAL_BAR.md) · [split comparison](../../../research/arithmetic/HECKE_BIANCHI_COMPARISON.md) · [two-field comparison](../../../research/arithmetic/HECKE_BIANCHI_31.md) · [ordinary marks](../../../research/arithmetic/HECKE_BIANCHI_MARKS.md).
+Topic sources include [deformation comparison](../../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) · [mixed product](../../../../research/arithmetic/HECKE_MIXED_PRODUCT.md) · [dyadic class](../../../../research/arithmetic/HECKE_DYADIC_CLASS.md) · [marked powers](../../../../research/arithmetic/HECKE_FILTERED_SQUARES.md) · [real actions](../../../../research/arithmetic/HECKE_REAL_BAR.md) · [split comparison](../../../../research/arithmetic/HECKE_BIANCHI_COMPARISON.md) · [two-field comparison](../../../../research/arithmetic/HECKE_BIANCHI_31.md) · [ordinary marks](../../../../research/arithmetic/HECKE_BIANCHI_MARKS.md).
 
-The [slice calculations](../../../research/arithmetic/HECKE_SLICE_PROFILES.md) supply the tables at 4481 and 11321 and the larger database of tight ideals. See the [class groups and slices](../../../research/arithmetic/HECKE_GENUS_AND_SLICES.md) and the reconstructions with [one](../../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) and [two cyclic factors](../../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). The full database classification and the auxiliary grading tests remain in the supporting notes.
+The [slice calculations](../../../../research/arithmetic/HECKE_SLICE_PROFILES.md) supply the tables at 4481 and 11321 and the larger database of tight ideals. See the [class groups and slices](../../../../research/arithmetic/HECKE_GENUS_AND_SLICES.md) and the reconstructions with [one](../../../../research/arithmetic/HECKE_ONE_CYCLIC_FACTOR.md) and [two cyclic factors](../../../../research/arithmetic/HECKE_TWO_CYCLIC_FACTORS.md). The full database classification and the auxiliary grading tests remain in the supporting notes.
 
 ## Computations
 
-The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
+The [download](../../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
 
-- [check_order17_orbits.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py)
-- [check_marked_tower.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_marked_tower.py)
-- [check_17831_symbols.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py)
-- [check_filtered_squares.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py)
-- [check_real_bar.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_real_bar.py)
-- [check_bianchi_31.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py)
-- [check_bianchi_431_galois.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py)
-- [check_bianchi_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
-- [check_bianchi_coefficients.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
-- [check_bianchi_marks.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
-- [check_bianchi_points.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py)
+- [check_order17_orbits.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_order17_orbits.py)
+- [check_marked_tower.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_marked_tower.py)
+- [check_17831_symbols.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_17831_symbols.py)
+- [check_filtered_squares.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_filtered_squares.py)
+- [check_real_bar.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_real_bar.py)
+- [check_bianchi_31.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py)
+- [check_bianchi_431_galois.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431_galois.py)
+- [check_bianchi_431.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
+- [check_bianchi_coefficients.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
+- [check_bianchi_marks.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
+- [check_bianchi_points.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py)
 
-[Appendix H](bianchi-points.tex) uses the [marked points argument](../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) to select the cyclic alternative of Appendix G at discriminant \(-7\) and to distinguish reduction of the ring map from testing it on valuation rings at \(-31\). The conclusions for the comparison map require a global marked representation over the full image.
+[Appendix H](bianchi-points.tex) uses the [marked points argument](../../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) to select the cyclic alternative of Appendix G at discriminant \(-7\) and to distinguish reduction of the ring map from testing it on valuation rings at \(-31\). The conclusions for the comparison map require a global marked representation over the full image.
 
 ## Review
 
 The [filtered powers](filtered-powers.tex) at 3407 and 83591 use the multiplication tables in I.2, P1. The [dihedral proof](dihedral.tex) distinguishes the sign isomorphism of the two layers from the independence of their generators. The [Bianchi calculation](bianchi-points.tex) leaves existence of the global marked representation open.
 
-[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+[Release scope](../../README.md#release-scope) · Internal mathematical review in progress.
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../../README.md#review).
 
 ### Findings on this edition
 
@@ -66,9 +66,9 @@ At 354871 the two polynomial rows refer to dimensions over the residue field of 
 
 - In [the distribution arguments](distributions.tex) the antichain estimate first fixes the cutoff \(H\), then sends \(\eta\) to zero. The two error terms are \(O(H^{-1/2})\) and \(O(2^H\eta)\) after normalisation. The quartic count bounds the moment of \(2^{\rho_K}\) under both measures, giving the radical-layer bounds. The second measure weights by guaranteed dimension. The distribution of the remaining length is open. Retain the uniformity of the imported estimates in the next source review.
 - The [nonunit prime ideal calculation](distributions.tex) uses the sign quotient \(C/I\). A positive power of \(y\) kills the extra ordinary socle class. At exponent zero the parity of the dyadic exponent still matters. The field replay gave squarefree indices 13, 377, 663 and 214555 using the stated depths as inputs.
-- The decoder reproduced all 153 tables byte for byte from the parsed records with the [documented command](../computations.md). The default profile run leaves eight large profiles unrecomputed. Independent confirmation of the original encoding and modular origin remains open. Review precision over the split field separately from the symbol certificates.
-- The internal replay of [command 115](../replay-commands.txt) from the supplied archive reproduced the relation counts in [Appendix F](bianchi-relations.tex). At discriminant \(-31\) it gave 15 relations modulo \(2^7\). At \(-7\) it gave 16 modulo \(2^8\). The selected operators agreed on the quotients of lengths 17 and 24, respectively, and the marked special fibre at \(-31\) had dimension 18. The nonprincipal cusp incidences and stabilisers still need a separate reading. In [Appendix G](bianchi-marks.tex) check the passage from the finite calculations to the integral two-mark quotient. The replay does not establish the existence of a representation over the full image.
+- The decoder reproduced all 153 tables byte for byte from the parsed records with the [documented command](../../computations.md). The default profile run leaves eight large profiles unrecomputed. Independent confirmation of the original encoding and modular origin remains open. Review precision over the split field separately from the symbol certificates.
+- The internal replay of [command 115](../../replay-commands.txt) from the supplied archive reproduced the relation counts in [Appendix F](bianchi-relations.tex). At discriminant \(-31\) it gave 15 relations modulo \(2^7\). At \(-7\) it gave 16 modulo \(2^8\). The selected operators agreed on the quotients of lengths 17 and 24, respectively, and the marked special fibre at \(-31\) had dimension 18. The nonprincipal cusp incidences and stabilisers still need a separate reading. In [Appendix G](bianchi-marks.tex) check the passage from the finite calculations to the integral two-mark quotient. The replay does not establish the existence of a representation over the full image.
 
-Build from this directory with `python3 ../build.py --article I.3` or compile `products.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../../build.py --article I.3` or compile `products.tex` from the [standalone export](../../sources.zip) with three passes of pdfLaTeX.
 
 - [Appendix H](bianchi-points.tex) has its own check. The internal Sage run of command 120 reproduced the tame correction and weighted identity at \(-7\), affine dimension 24 and the witness of image length 32 at \(-31\), and the free order of rank four. Review the passage from the finite obstruction to the cyclic alternative, the minimality argument and the hypotheses on the global representation separately. The calculation does not establish existence of that representation.

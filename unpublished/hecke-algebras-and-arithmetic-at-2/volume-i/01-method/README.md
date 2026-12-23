@@ -1,6 +1,6 @@
 # Hecke Algebras and Arithmetic at 2. Volume I. Paper 1. Reconstruction from Sign Actions and Local Galois Equations
 
-[Paper 1](reconstruction.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
+[Paper 1](reconstruction.pdf) · [TeX](main.tex) · [Volume I](../README.md) · [Series](../../README.md) · [Metadata](metadata.json)
 
 The integral comparison at 431 leads to a prime-level normal form. Paired weight-one forms also give a length-twelve block with even class number.
 
@@ -8,25 +8,25 @@ The integral comparison at 431 leads to a prime-level normal form. Paired weight
 
 The sign and Galois arguments lead to Theorem A. Section 3 gives the real cubic examples. The prime normal form and the defect are in Section 5. Appendices A and B provide the integral calculation at 431 and the modular-symbol certificates. Section 6 treats the missing tame equation and the paired forms giving the length-twelve comparison.
 
-Paper 1 is independent of the other articles. The supplementary sections cover P2 and P7. See the [guide to the proofs](../README.md#where-the-proofs-live).
+Paper 1 is independent of the other articles. The supplementary sections cover P2 and P7. See the [guide to the proofs](../../README.md#where-the-proofs-live).
 
-Topic sources include [prime depth](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
+Topic sources include [prime depth](../../../../research/arithmetic/HECKE_PRIME_DEPTH.md) · [Atkin–Lehner freeness](../../../../research/arithmetic/HECKE_ATKIN_LEHNER_FREENESS.md) · [paired forms](../../../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md).
 
-The [cotangent calculations](../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) compare prime-level directions with squarefree length bounds.
+The [cotangent calculations](../../../../research/arithmetic/HECKE_COTANGENT_DIRECTIONS.md) compare prime-level directions with squarefree length bounds.
 
 ## Computations
 
-The [download](../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
+The [download](../../computations.zip) includes the data, a script index and replay commands. Selected checks for this paper follow.
 
-- [check_prime_depth.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py)
-- [check_sign_freeness.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py)
-- [check_opening_operators.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py)
-- [check_manin_431.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py)
-- [check_minimal_cubic_twelve.py](../../../research/arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py)
+- [check_prime_depth.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_prime_depth.py)
+- [check_sign_freeness.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_sign_freeness.py)
+- [check_opening_operators.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_opening_operators.py)
+- [check_manin_431.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_manin_431.py)
+- [check_minimal_cubic_twelve.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_minimal_cubic_twelve.py)
 
 ### Rebuilding the two real cubic examples
 
-From the [profile directory](../../../research/arithmetic/hecke-slice-profiles/) or a fresh extraction of the computations, regenerate the actions at 4481 and 11321 in a temporary directory. The comparisons test the stored tables byte for byte.
+From the [profile directory](../../../../research/arithmetic/hecke-slice-profiles/) or a fresh extraction of the computations, regenerate the actions at 4481 and 11321 in a temporary directory. The comparisons test the stored tables byte for byte.
 
 ~~~sh
 work=$(mktemp -d)
@@ -46,9 +46,9 @@ done
 
 In the [Fricke calculation](fricke.tex) distinguish the projector killing the odd part, averaging over the diamond group of odd order and the separation of the two weight-one images. The [balanced sign argument](balanced-signs.tex) uses (BS) both for the primitive and for the lift of the cubic relation.
 
-[Release scope](../README.md#release-scope) · Internal mathematical review in progress.
+[Release scope](../../README.md#release-scope) · Internal mathematical review in progress.
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../../README.md#review).
 
 ### Findings on this edition
 
@@ -73,4 +73,4 @@ For [integral comparison](comparison.tex) with no free sign, the empty product i
 
 In the [even class number argument](balanced-signs.tex) the paired order must be reduced as a single lattice. Reducing the factors separately loses \(v^2=(0,-2)\). The replay at 10079 and 36791 checked the field rows, the homogeneous bound and square ranks two and three. The integral trace argument producing the extra cubic class in the full block still merits a separate reading, as do the hypotheses of the Hilbert comparison.
 
-Build from this directory with `python3 ../build.py --article I.1` or compile `reconstruction.tex` from the [standalone export](../sources.zip) with three passes of pdfLaTeX.
+Build from this directory with `python3 ../../build.py --article I.1` or compile `reconstruction.tex` from the [standalone export](../../sources.zip) with three passes of pdfLaTeX.

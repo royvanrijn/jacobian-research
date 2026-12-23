@@ -14,9 +14,9 @@
   "mathematical_snapshot": "827e2a79d31fefd4fa013abdf862a27277c7b8f6",
   "computation_snapshot": "3efe61386b97d6f1005d89d5ed27c631b130a37e",
   "papers": [
-    "01-method",
-    "02-level-raising",
-    "03-products",
+    "volume-i/01-method",
+    "volume-i/02-level-raising",
+    "volume-i/03-products",
     "volume-ii",
     "volume-iii",
     "volume-iv",
@@ -36,11 +36,11 @@
     {
       "number": "I",
       "title": "Reconstruction and Structure",
-      "pdf": "volume-i.pdf",
+      "pdf": "volume-i/volume-i.pdf",
       "sources": [
-        "01-method",
-        "02-level-raising",
-        "03-products"
+        "volume-i/01-method",
+        "volume-i/02-level-raising",
+        "volume-i/03-products"
       ]
     },
     {

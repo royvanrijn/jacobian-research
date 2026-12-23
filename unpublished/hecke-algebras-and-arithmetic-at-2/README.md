@@ -12,7 +12,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 150 | How large a subspace of twists can survive a higher Selmer test? |
@@ -20,7 +20,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 ## Following the curve of conductor 431
 
-Start with the two curves in [I.1](01-method/introduction.tex). Their point counts have the same parity at the good odd primes. Tracking the three nonzero points of order two gives a short way into each volume.
+Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their point counts have the same parity at the good odd primes. Tracking the three nonzero points of order two gives a short way into each volume.
 
 | Question | Route |
 |---|---|
@@ -34,21 +34,21 @@ Start with the two curves in [I.1](01-method/introduction.tex). Their point coun
 
 **Volumes I and II are closed to new results for this edition.** The baseline is the four manuscript units at `101fcac3a`. Corrections to proofs, hypotheses, attributions, examples and exposition remain in scope. A gap may require a narrower statement. New results belong in the research notes and graph until a later edition.
 
-The exception is the Bianchi comparison in [I.3, Appendices E–H](03-products/README.md#review). Appendix H distinguishes the finite tests from the consequences of a global marked representation over the full image. Existence of that representation remains an assumption. Volumes III–V remain open to development.
+The exception is the Bianchi comparison in [I.3, Appendices E–H](volume-i/03-products/README.md#review). Appendix H distinguishes the finite tests from the consequences of a global marked representation over the full image. Existence of that representation remains an assumption. Volumes III–V remain open to development.
 
 ## Where the proofs live
 
-Volume I contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III, IV or V identifies a volume. The numbers P1–P14 identify supplementary proofs. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
+[Volume I](volume-i/) contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III, IV or V identifies a volume. The numbers P1–P14 identify supplementary proofs. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
 
 Three distinctions matter when reading the first paper.
 
-- The type-three calculation and multiplicity two at prime level use the [socle and sign formula](01-method/prime-level.tex). [Theorem C](02-level-raising/old-and-new.tex) gives persistence at raised levels.
-- The [integral order at norm 40289](01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](02-level-raising/ramification.tex) preserves it.
-- The [length-twelve proof](01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](02-level-raising/P1.tex) has different dyadic hypotheses.
+- The type-three calculation and multiplicity two at prime level use the [socle and sign formula](volume-i/01-method/prime-level.tex). [Theorem C](volume-i/02-level-raising/old-and-new.tex) gives persistence at raised levels.
+- The [integral order at norm 40289](volume-i/01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](volume-i/02-level-raising/ramification.tex) preserves it.
+- The [length-twelve proof](volume-i/01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](volume-i/02-level-raising/P1.tex) has different dyadic hypotheses.
 
-1. [Reconstruction from Sign Actions and Local Galois Equations](01-method/reconstruction.pdf) · [Sources](01-method/) · 102 pages
-2. [Integral Level Raising and Multiplicity](02-level-raising/level-raising.pdf) · [Sources](02-level-raising/) · 125 pages
-3. [What Determines a Hecke Product?](03-products/products.pdf) · [Sources](03-products/) · 135 pages
+1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 102 pages
+2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 125 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 135 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices E–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -83,7 +83,7 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `3efe61386` to include the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
+**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `3efe61386` to include the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
@@ -101,9 +101,9 @@ The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. Th
 
 | Source | Review items |
 |---|---|
-| [I.1 · Reconstruction](01-method/README.md#review) | 14, 19a, 30 |
-| [I.2 · Level raising](02-level-raising/README.md#review) | 01a, 02, 03, 04, 07, 08, 09, 11, 12, 13, 18, 22, 27, 28, 31a |
-| [I.3 · Products](03-products/README.md#review) | 01b, 10, 19b, 29, 31b |
+| [I.1 · Reconstruction](volume-i/01-method/README.md#review) | 14, 19a, 30 |
+| [I.2 · Level raising](volume-i/02-level-raising/README.md#review) | 01a, 02, 03, 04, 07, 08, 09, 11, 12, 13, 18, 22, 27, 28, 31a |
+| [I.3 · Products](volume-i/03-products/README.md#review) | 01b, 10, 19b, 29, 31b |
 | [II · Integral geometry](volume-ii/README.md#review) | 05, 17, 23 |
 | [III · Selmer groups](volume-iii/README.md#review) | 06, 15, 16, 24, 25, 26 |
 | [IV · Randomness and extremes](volume-iv/README.md#review) | 20, 21 |

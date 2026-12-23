@@ -13,7 +13,7 @@
   "summary": "Mixed old and new quotients have a type formula at scalar primes. A sextic class group certifies at least six generators at one prime level with multiplicity two.",
   "source": "main.tex",
   "pdf": "level-raising.pdf",
-  "build": "python3 ../build.py --article I.2",
+  "build": "python3 ../../build.py --article I.2",
   "abstract": "We determine how old and new conditions interact in integral\nweight-two Hecke orders at two. At transvection primes the two\nconditions give exact pairs under the hypotheses of Theorem C.\nFor minimal systems trivial at two, assume integral comparison and\na parameter presentation at the base level. The mixed quotient then\nhas type \\(3^{1+s}\\), where \\(s\\) counts scalar primes at which\nnewness is imposed. For a fixed icosahedral representation, \\(t\\)\nsuitably chosen transvection primes give \\(4+2t\\) generators with\nmultiplicity two. At one prime level, four quadratic characters of\na sextic field certify at least six generators with multiplicity two.\nWe also give local obstructions and a norm test for the class group\ndescent correction.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
