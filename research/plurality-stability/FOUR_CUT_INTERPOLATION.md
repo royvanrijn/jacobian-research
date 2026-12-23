@@ -13,7 +13,7 @@ finite dimension, with \(p=\int f\,d\gamma_d\),
 \]
 Thus the [MAX-4-CUT threshold](MAX_K_CUT_THRESHOLD.md) is below
 \(0.873769\). The scalar four-halfspace bound alone gives about
-\(0.8745231\). A [separate moment argument](FOUR_CUT_PARITY.md) gives the stronger ceiling \(0.868564\).
+\(0.8745231\). The [spherical cap argument](FOUR_CUT_CAPS.md) gives the stronger ceiling \(0.859695\).
 
 ## A pointwise bound on four posterior moments
 

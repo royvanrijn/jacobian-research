@@ -206,7 +206,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Authored scope assessment:** The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.
 
-**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.868564) and global tetrahedral optimality remains open.
+**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open.
 
 **Authored scope assessment:** The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.
 
@@ -30308,11 +30308,11 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Verification limits:** The only non-elementary moment bound imported is the three-dimensional propeller theorem. The conditional variance estimate follows from scalar relative entropy. Internal only.
 
-### PIS-MAX-4-CUT-BOUNDS
+### PIS-FOUR-CUT-CAP-COMPARISON
 
-[An interval for the MAX-4-CUT threshold](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+[Spherical caps bound four-label Gaussian disagreement below 0.86](plurality-stability/FOUR_CUT_CAPS.md)
 
-**Exact scope:** The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<0.868564. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.
+**Exact scope:** In any finite dimension for all measurable four-label fractional assignments of unrestricted masses, S_{-1/3} >= 0.140305. A second correlation controls all odd degrees above one. Quadratic and fourth-degree tests use only the span of the first moments padded to dimension three.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -30320,7 +30320,35 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** The global comparison with the tetrahedron remains open. Internal only.
+**Verification limits:** The numerical verification certifies scalar estimates after a written all-dimension reduction using the stated equal-cap and Borell results. Internal replay only.
+
+### PIS-FOUR-CUT-PLANAR-EXCLUSION
+
+[Four-label competitors require three-dimensional first moments away from a plane](plurality-stability/FOUR_CUT_CAPS.md)
+
+**Exact scope:** With the four normalized centroid directions in a three-space, if any plane through the origin has all directions within distance 0.1 then S_{-1/3} > 0.14270. Hence any assignment tying or beating the tetrahedron has nonzero first moments of rank three outside these bands. No dimension bound on the assignment is inferred.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The numerical verification certifies scalar estimates after a written all-dimension reduction using the stated equal-cap and Borell results. Internal replay only.
+
+### PIS-MAX-4-CUT-BOUNDS
+
+[An interval for the MAX-4-CUT threshold](plurality-stability/MAX_K_CUT_THRESHOLD.md)
+
+**Exact scope:** The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<=0.859695. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The analytic reduction uses a certified upper bound on Gaussian disagreement. The global tetrahedron comparison remains open. Internal only.
 
 ### Supporting statements and targets
 

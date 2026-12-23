@@ -50046,7 +50046,7 @@
           "sources": [
             {
               "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
-              "sha256": "1bc3acc82d8b944df5dd7025ce5b2dc5adcf5a03b3170e886caf936c18eda7ed",
+              "sha256": "f083386f3fb652517439dcc2d23bd6f762f1d0d806c0d623a7d105cb9956744d",
               "locator": "FC1–FC5 and rational bounds"
             }
           ]
@@ -50070,7 +50070,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
               "locator": "K1, K3, algorithm, verifier and simple graph conversion"
             }
           ]
@@ -50094,7 +50094,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
               "locator": "K2 and audit of the inputs"
             }
           ]
@@ -50118,7 +50118,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
               "locator": "K4 and the random projection proof"
             }
           ]
@@ -50142,8 +50142,72 @@
           "sources": [
             {
               "path": "plurality-stability/FOUR_CUT_PARITY.md",
-              "sha256": "373b86f1efd9056511bce7b5d5d43bbcbbdaac8269f24fb6d8d52d4b46baee02",
+              "sha256": "b799ddc8cde944821ef69282917741e81c0d6eaae9aab9403c042e2b3464e88a",
               "locator": "FP1–FP4 and the four-label propeller input"
+            }
+          ]
+        },
+        {
+          "checker": "plurality-stability/check_four_cut_caps.py",
+          "artifact_hash": "sha256:7ba3c52a5d394e05da8f768050e821f75402d33bf07cddf3bf7a987b1909d37e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_CAPS.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/check_four_cut_caps.py"
+          ],
+          "id": "PIS-FOUR-CUT-CAP-COMPARISON",
+          "title": "Spherical caps bound four-label Gaussian disagreement below 0.86",
+          "scope": "In any finite dimension for all measurable four-label fractional assignments of unrestricted masses, S_{-1/3} >= 0.140305. A second correlation controls all odd degrees above one. Quadratic and fourth-degree tests use only the span of the first moments padded to dimension three.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The numerical verification certifies scalar estimates after a written all-dimension reduction using the stated equal-cap and Borell results. Internal replay only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+              "locator": "SC1, SC3–SC6 and the uniform interpolation bounds"
+            }
+          ],
+          "bounds": [
+            {
+              "sense": "lower",
+              "quantity": "Four-label Gaussian collision probability",
+              "value": 0.140305,
+              "domain": "Measurable fractional assignments with free masses in all finite dimensions",
+              "parameters": {
+                "rho": "-1/3"
+              },
+              "units": "probability"
+            }
+          ]
+        },
+        {
+          "checker": "plurality-stability/check_four_cut_caps.py",
+          "artifact_hash": "sha256:7ba3c52a5d394e05da8f768050e821f75402d33bf07cddf3bf7a987b1909d37e",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_CAPS.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/check_four_cut_caps.py"
+          ],
+          "id": "PIS-FOUR-CUT-PLANAR-EXCLUSION",
+          "title": "Four-label competitors require three-dimensional first moments away from a plane",
+          "scope": "With the four normalized centroid directions in a three-space, if any plane through the origin has all directions within distance 0.1 then S_{-1/3} > 0.14270. Hence any assignment tying or beating the tetrahedron has nonzero first moments of rank three outside these bands. No dimension bound on the assignment is inferred.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The numerical verification certifies scalar estimates after a written all-dimension reduction using the stated equal-cap and Borell results. Internal replay only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+              "locator": "SC2 and exclusion of nearly planar directions"
             }
           ]
         },
@@ -50160,19 +50224,19 @@
           "evidence": [],
           "id": "PIS-MAX-4-CUT-BOUNDS",
           "title": "An interval for the MAX-4-CUT threshold",
-          "scope": "The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<0.868564. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.",
+          "scope": "The tetrahedral ratio lies between 0.857487 and 0.857488 and is achievable up to arbitrary fixed errors. The sharp threshold B_4 satisfies alpha_4<=B_4<=0.859695. Equality on the left is equivalent to global free-mass tetrahedral minimality at -1/3.",
           "proof_type": "written",
-          "verification_note": "The global comparison with the tetrahedron remains open. Internal only.",
+          "verification_note": "The analytic reduction uses a certified upper bound on Gaussian disagreement. The global tetrahedron comparison remains open. Internal only.",
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
               "locator": "The four-colour question"
             },
             {
-              "path": "plurality-stability/FOUR_CUT_PARITY.md",
-              "sha256": "373b86f1efd9056511bce7b5d5d43bbcbbdaac8269f24fb6d8d52d4b46baee02",
-              "locator": "FP1 and restrictions on possible improvements"
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+              "locator": "SC1–SC2 and the remaining gap"
             }
           ],
           "bounds": [
@@ -50186,7 +50250,7 @@
             {
               "sense": "upper",
               "quantity": "MAX-4-CUT approximation threshold",
-              "value": 0.868564,
+              "value": 0.859695,
               "domain": "Simple unweighted graphs",
               "units": "ratio"
             }
@@ -50400,7 +50464,7 @@
         "At rho=-1/3 the four-cell matched-mass tetrahedral pair has a certified weighted Hessian gap modulo common rotations. The gap upgrades to nearby measurable fractional pairs in a dimension-independent neighborhood of the pair orbit and the correlation. The common mass vector is free.",
         "GAC1-GAC9 retain global angular compatibility across radii at every feasible amplitude. The exact rank-one loss is a2D disk optimization; three half-mass types have a sharp positive loss despite zero pairwise penalties. GAC10-GAC13 approximate the true prescribed-profile optimum with an explicit uniform finite-angular-order error. Neither a positive correction nor an approximation error proves the remaining global sign; this bound alone supplies no new cutoff; the separate current all-mass scalar proof reaches53/100.",
         "The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.",
-        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.868564) and global tetrahedral optimality remains open.",
+        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open.",
         "The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.",
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
@@ -408611,7 +408675,7 @@
           },
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
             "locator": "Large-alphabet consequence K2"
           }
         ],
@@ -470765,7 +470829,7 @@
         "sources": [
           {
             "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
-            "sha256": "1bc3acc82d8b944df5dd7025ce5b2dc5adcf5a03b3170e886caf936c18eda7ed",
+            "sha256": "f083386f3fb652517439dcc2d23bd6f762f1d0d806c0d623a7d105cb9956744d",
             "locator": "A pointwise bound on four posterior moments"
           }
         ],
@@ -470783,7 +470847,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
             "locator": "The four-colour question"
           }
         ],
@@ -470801,7 +470865,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
             "locator": "A finite approximation to the remaining optimizer"
           }
         ],
@@ -470819,23 +470883,28 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
             "locator": "The four-colour question"
           },
           {
             "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
-            "sha256": "1bc3acc82d8b944df5dd7025ce5b2dc5adcf5a03b3170e886caf936c18eda7ed",
+            "sha256": "f083386f3fb652517439dcc2d23bd6f762f1d0d806c0d623a7d105cb9956744d",
             "locator": "Global bound FC1"
           },
           {
             "path": "plurality-stability/FOUR_CUT_PARITY.md",
-            "sha256": "373b86f1efd9056511bce7b5d5d43bbcbbdaac8269f24fb6d8d52d4b46baee02",
+            "sha256": "b799ddc8cde944821ef69282917741e81c0d6eaae9aab9403c042e2b3464e88a",
             "locator": "FP1 and the remaining comparison"
+          },
+          {
+            "path": "plurality-stability/FOUR_CUT_CAPS.md",
+            "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+            "locator": "SC1–SC2 and the remaining gap"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Use FP1 to constrain masses and first moments jointly. Bound the exact odd and even slack in FP2 and the quadratic-test error in FP3 away from the local N1 neighbourhood, or construct a strict Gaussian improvement."
+        "next_action": "Close the gap from 0.140305 to the tetrahedral collision outside the local N1 neighbourhood. SC2 restricts competitors to nonzero centroid directions spanning three dimensions outside every band of width 0.1 about a plane through zero. Control the discarded odd degrees and the separate angular excesses or produce a strict improvement."
       },
       {
         "id": "SRC-COMB-SPLIT-READINGS",
@@ -470869,6 +470938,42 @@
             "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
             "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
             "locator": "Theorems 1.1–1.3, Corollaries 1.7 and 31.1, Proposition 32.1, §§33 and 93, weight two, pp. 1–8, 69–74 and 193"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-PIS-FOUR-CUT-CAP-CERTIFICATE",
+        "title": "Numerical inequalities for the four-cap score bound",
+        "scope": "Directed Arb checks for the odd spectral estimate, three angular intervals, 81 centroid lengths and 1025 radial nodes, both interpolation losses, the omitted tail and the additional thin-band terms. Witness parameters are included. Python 3.12 with python-flint 0.9.0.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/check_four_cut_caps.py",
+            "sha256": "7ba3c52a5d394e05da8f768050e821f75402d33bf07cddf3bf7a987b1909d37e",
+            "locator": "odd_bound, quad_positive, hats, support, grid_value and verify"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-PIS-TETRAHEDRAL-SPHERICAL-CAPS",
+        "title": "Four equal caps on the two-sphere",
+        "scope": "Jin, Li, Tan and Wang, Theorem 1.1 at N=4, D=3. In every direction threshold the maximum of the four scores on a uniform sphere is stochastically dominated by the regular tetrahedral maximum. Only equal angular radii are used.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/FOUR_CUT_CAPS.md",
+            "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+            "locator": "A common increasing score on each sphere, SC6"
           }
         ],
         "evidence_type": "external_theorem"
@@ -733541,7 +733646,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
-          "sha256": "1bc3acc82d8b944df5dd7025ce5b2dc5adcf5a03b3170e886caf936c18eda7ed",
+          "sha256": "f083386f3fb652517439dcc2d23bd6f762f1d0d806c0d623a7d105cb9956744d",
           "locator": "FC1–FC5 and rational bounds"
         }
       },
@@ -733556,7 +733661,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
           "locator": "K1, K3, algorithm, verifier and simple graph conversion"
         }
       },
@@ -733571,7 +733676,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
           "locator": "K2 and audit of the inputs"
         }
       },
@@ -733585,7 +733690,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
           "locator": "K4 and the random projection proof"
         }
       },
@@ -733599,15 +733704,47 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/FOUR_CUT_PARITY.md",
-          "sha256": "373b86f1efd9056511bce7b5d5d43bbcbbdaac8269f24fb6d8d52d4b46baee02",
+          "sha256": "b799ddc8cde944821ef69282917741e81c0d6eaae9aab9403c042e2b3464e88a",
           "locator": "FP1–FP4 and the four-label propeller input"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-CAP-COMPARISON",
+        "premises": [
+          "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
+          "EXT-PIS-TETRAHEDRAL-SPHERICAL-CAPS",
+          "SRC-PIS-FOUR-CUT-CAP-CERTIFICATE"
+        ],
+        "conclusion": "PIS-FOUR-CUT-CAP-COMPARISON",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_CAPS.md",
+          "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+          "locator": "SC1, SC3–SC6 and the uniform interpolation bounds"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-PLANAR-EXCLUSION",
+        "premises": [
+          "PIS-FOUR-CUT-CAP-COMPARISON",
+          "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+          "SRC-PIS-FOUR-CUT-CAP-CERTIFICATE"
+        ],
+        "conclusion": "PIS-FOUR-CUT-PLANAR-EXCLUSION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_CAPS.md",
+          "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+          "locator": "SC2 and exclusion of nearly planar directions"
         }
       },
       {
         "id": "RULE-PIS-MAX-4-CUT-BOUNDS",
         "premises": [
           "PIS-MAX-K-CUT-ENDPOINT",
-          "PIS-FOUR-CUT-PARITY-MOMENTS",
+          "PIS-FOUR-CUT-CAP-COMPARISON",
           "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO"
         ],
         "conclusion": "PIS-MAX-4-CUT-BOUNDS",
@@ -733615,7 +733752,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
           "locator": "The four-colour question"
         }
       },
@@ -828113,6 +828250,15 @@
                 "GAP-PIS-MANY-SAMPLE-FIXED-RIGIDITY",
                 "GAP-PIS-MANY-SAMPLE-MOVING-QUANTILES"
               ]
+            },
+            {
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "locator": "Controlling the odd degrees, Theorem 1.2 on both signs",
+              "role": "mathematical_input",
+              "nodes": [
+                "PIS-FOUR-CUT-CAP-COMPARISON",
+                "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON"
+              ]
             }
           ],
           "verification": "source_read",
@@ -852569,6 +852715,15 @@
                 "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
                 "PIS-MAX-4-CUT-BOUNDS"
               ]
+            },
+            {
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "locator": "Theorem SC2 comparison with Table 3",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+                "PIS-FOUR-CUT-PLANAR-EXCLUSION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -852657,6 +852812,34 @@
               ]
             }
           ]
+        },
+        {
+          "id": "REF-PIS-JLTW-SPHERICAL-CAPS",
+          "title": "A proof and some consequences of the spherical cap conjecture",
+          "title_status": "source_title",
+          "citation": "Jiashun Jin, Jiaming Li, Hu Tan and Jingming Wang, arXiv:2612.06442, Theorem 1.1.",
+          "identifiers": {
+            "arxiv": "2612.06442"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.06442"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/FOUR_CUT_CAPS.md",
+              "locator": "SC6 comparison of the common nondecreasing score, D=3 and N=4",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-PIS-TETRAHEDRAL-SPHERICAL-CAPS",
+                "PIS-FOUR-CUT-CAP-COMPARISON",
+                "PIS-FOUR-CUT-PLANAR-EXCLUSION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition of the uniform spherical CDF, Theorem 1.1 and the proof in Section 3.5. The comparison covers all centres and every threshold in [-1,1]. No rigidity assertion or formal proof is imported."
         }
       ],
       "internal_citations": [
@@ -1184489,7 +1184672,7 @@
         },
         {
           "path": "plurality-stability/FOUR_CUT_INTERPOLATION.md",
-          "sha256": "1bc3acc82d8b944df5dd7025ce5b2dc5adcf5a03b3170e886caf936c18eda7ed",
+          "sha256": "f083386f3fb652517439dcc2d23bd6f762f1d0d806c0d623a7d105cb9956744d",
           "role": "evidence",
           "claims": [
             "PIS-FOUR-CUT-POSTERIOR-DEFICIT"
@@ -1184517,7 +1184700,7 @@
         },
         {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "a54ca5a0594143d3c0ea17e76e88862874259c3630467b0ba92411735be50892",
+          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
           "role": "evidence",
           "claims": [
             "PIS-MAX-K-CUT-ENDPOINT",
@@ -1184531,7 +1184714,8 @@
             "PIS-MAX-K-CUT-ENDPOINT",
             "PIS-NEGATIVE-VOTING-REDUCED-CUTOFF",
             "SRC-PIS-MAX-K-CUT-PROJECTION",
-            "PIS-FOUR-CUT-PARITY-MOMENTS",
+            "PIS-FOUR-CUT-CAP-COMPARISON",
+            "PIS-FOUR-CUT-PLANAR-EXCLUSION",
             "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
             "PIS-TETRAHEDRAL-NEGATIVE-PAIRED-MEASURABLE-MINIMUM",
             "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS"
@@ -1184648,7 +1184832,7 @@
         },
         {
           "path": "plurality-stability/FOUR_CUT_PARITY.md",
-          "sha256": "373b86f1efd9056511bce7b5d5d43bbcbbdaac8269f24fb6d8d52d4b46baee02",
+          "sha256": "b799ddc8cde944821ef69282917741e81c0d6eaae9aab9403c042e2b3464e88a",
           "role": "evidence",
           "claims": [
             "PIS-FOUR-CUT-PARITY-MOMENTS"
@@ -1184698,6 +1184882,60 @@
           "gaps": [],
           "explanation": "Jamie Martin, Hexagon 2612.05682v2, preprint of 22 December 2026. For fixed primitive forms of weight two and trivial character, the one-place strict exceptional set is O(X/log log X). The CM nonvanishing assertion at a single place with (31.1) and the irreducibility condition gives a nontorsion Heegner trace. Theorem 1.3 itself requires every dyadic place. Theorem 1.1 supplies the alternative qualitative argument.",
           "statements": []
+        },
+        {
+          "path": "plurality-stability/check_four_cut_caps.py",
+          "sha256": "7ba3c52a5d394e05da8f768050e821f75402d33bf07cddf3bf7a987b1909d37e",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-PIS-FOUR-CUT-CAP-CERTIFICATE"
+          ],
+          "gaps": [],
+          "explanation": "Directed Arb checks for the odd spectral estimate, three angular intervals, 81 centroid lengths and 1025 radial nodes, both interpolation losses, the omitted tail and the additional thin-band terms. Witness parameters are included. Python 3.12 with python-flint 0.9.0.",
+          "statements": []
+        },
+        {
+          "path": "plurality-stability/FOUR_CUT_CAPS.md",
+          "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
+          "role": "evidence",
+          "claims": [
+            "PIS-FOUR-CUT-CAP-COMPARISON",
+            "PIS-FOUR-CUT-PLANAR-EXCLUSION"
+          ],
+          "dependencies": [
+            "EXT-PIS-TETRAHEDRAL-SPHERICAL-CAPS",
+            "SRC-PIS-FOUR-CUT-CAP-CERTIFICATE",
+            "EXT-PIS-BORELL-FUNCTIONAL-COMPARISON",
+            "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
+            "PIS-TETRAHEDRAL-NEGATIVE-PAIRED-MEASURABLE-MINIMUM"
+          ],
+          "gaps": [
+            "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+          ],
+          "explanation": "All-dimensional Gaussian comparison from odd-degree interpolation, quadratic and quartic tests, a common increasing spherical score and certified radial and length interpolation. Quantitative exclusion of centroid directions near a plane.",
+          "statements": [
+            {
+              "locator": "Theorem (global four-label bound).** With unrestricted masses,",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem (global four-label bound).** With unrestricted masses,",
+              "nodes": [
+                "PIS-FOUR-CUT-CAP-COMPARISON"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (exclusion near a plane).** If there is a unit vector \\(n\\)",
+              "kind": "theorem",
+              "line": 22,
+              "title": "Theorem (exclusion near a plane).** If there is a unit vector \\(n\\)",
+              "nodes": [
+                "PIS-FOUR-CUT-PLANAR-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

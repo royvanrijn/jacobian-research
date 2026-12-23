@@ -152,6 +152,8 @@ gives \(W_1<177/500,\ W_2=1/\pi^2,\ W_3<1/15\), so
 Thus there is room for the proposed inequality even with the tail
 discarded. By contrast, substituting the tetrahedron in (FP2)
 gives a right side of about \(0.138086\), below the target.
+A [second correlation and the spherical cap comparison](FOUR_CUT_CAPS.md)
+give the stronger ceiling \(0.859695\) without the proposed inequality.
 The bound on \(R\) is open here. A violation would refute this
 sufficient condition alone, since the omitted tail in (FP5) can
 be positive.
