@@ -103761,6 +103761,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.
 
+### ARITH-HECKE-ORIGIN-DISTANCE
+
+[The full pairing table at the original origin](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** In the first 431 plane, with k first-zero eligible primes tending to infinity and k at most (log log X)/20, the full permuted table has distance given up to o(1) by a singleton shift and a scan of all nonempty labelled rows of product at most k. Odd rows suffice for the graph alone. No assertion that these biases vanish.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applies the single-prime completion and likelihood arguments without excluding any mark, then truncates by the polar Gram estimate. No independent review or formal verification.
+
+### ARITH-HECKE-ORIGIN-SMALL-DIVISORS
+
+[Small divisors in the original-origin test](arithmetic/HECKE_SELMER_ORIGIN.md)
+
+**Exact scope:** Without (C), (14) replaces all the required harmonic prime numerators by signed sums over ideals of fixed fields using sieve divisors of polylogarithmic norm. At scale R/sqrt(log log R), a uniform bound for nonempty rows and little-o for the empty row would imply convergence. The estimates (15) remain open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses only the embedding and bilinear parts of the spin argument and the ray character calculation. Mean-square divisor bounds allow a polylogarithmic endpoint. No power-saving linear estimate imported. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-KUMMER-LOSS
+
+[Kummer transfer and its exceptional event](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** For the degree-one twist systems the error in transferring any joint event from finite quotients and divisible subgroups to the primary groups and Kummer images is bounded by the probability of some corank exceeding coefficient rank. P11 alone suffices on the all-positive family, of mass 1/28 for the pair at 5603.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Kummer and the cofinite structure of Selmer groups. The all-positive claim concerns algebraic data. No independent review or formal verification.
+
+### ARITH-HECKE-TWIST-STRICT-PLACE
+
+[One strict place suffices for the distributional transfer under Martin v2](arithmetic/HECKE_BSD.md)
+
+**Exact scope:** Under the specified preprint inputs for the P11 forms, zero strict kernel at the chosen dyadic place forces the minimal coefficient rank, corank and analytic order, with finite projected primary group. Simultaneous exceptions for any fixed list number O(X/log log X). No all-twist conclusion or general finiteness theorem.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Conditional on Martin v2, Theorem 1.2 and Proposition 32.1 with §33. Checked the scope of the single-place argument, auxiliary choices and trace. The analytic-only alternative uses Theorem 1.1. No preprint proof replay. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

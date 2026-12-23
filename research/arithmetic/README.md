@@ -2952,6 +2952,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exact simultaneous two-Selmer spectrum on a quadratic twist family | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | One common twist at 431 gives a six-dimensional range on eight curves | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 | Prescribing two-primary groups on every nonempty finite product | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| The full pairing table at the original origin | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Small divisors in the original-origin test | Internal result | proved | [Source](HECKE_SELMER_ORIGIN.md) |
+| Kummer transfer and its exceptional event | Internal result | proved | [Source](HECKE_BSD.md) |
+| One strict place suffices for the distributional transfer under Martin v2 | Internal result | proved | [Source](HECKE_BSD.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

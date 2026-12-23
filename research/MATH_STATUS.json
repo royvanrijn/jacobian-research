@@ -146601,7 +146601,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Theorem (Ranks of individual twists)."
             },
             {
@@ -146630,7 +146630,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Corollary (Joint ranks and two periods)."
             },
             {
@@ -146659,7 +146659,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Corollary (Coincidence of rational lines)."
             },
             {
@@ -146792,7 +146792,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Theorem (A uniform analytic tail)."
             }
           ]
@@ -146821,7 +146821,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -146850,7 +146850,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -148866,7 +148866,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Theorem (One marked prime in conductor order)."
             },
             {
@@ -148895,7 +148895,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Theorem (The original polar matrix)."
             },
             {
@@ -148924,7 +148924,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Theorem (Exceptional arithmetic translations)."
             },
             {
@@ -148955,7 +148955,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
             },
             {
@@ -148986,7 +148986,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Corollary (Fluctuations of the maximum)."
             },
             {
@@ -149017,7 +149017,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Theorem (All first colours)."
             },
             {
@@ -149048,7 +149048,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-              "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
               "locator": "Corollary (Imbalance across the whole cube)."
             },
             {
@@ -150309,6 +150309,122 @@
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
               "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
               "locator": "Corollary (Independent prescription on all finite products)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-ORIGIN-DISTANCE",
+          "title": "The full pairing table at the original origin",
+          "scope": "In the first 431 plane, with k first-zero eligible primes tending to infinity and k at most (log log X)/20, the full permuted table has distance given up to o(1) by a singleton shift and a scan of all nonempty labelled rows of product at most k. Odd rows suffice for the graph alone. No assertion that these biases vanish.",
+          "proof_type": "written",
+          "verification_note": "Applies the single-prime completion and likelihood arguments without excluding any mark, then truncates by the polar Gram estimate. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "locator": "Proposition (Distance at the original origin)."
+            },
+            {
+              "path": "arithmetic/HECKE_FIXED_MARKS.md",
+              "sha256": "d9aad78052dfec06ece9420b70ed3049f0695324450fda17361bcf646df73df8",
+              "locator": "Why the product constraint does not introduce another test, Proof of the criterion and How far to search"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-ORIGIN-SMALL-DIVISORS",
+          "title": "Small divisors in the original-origin test",
+          "scope": "Without (C), (14) replaces all the required harmonic prime numerators by signed sums over ideals of fixed fields using sieve divisors of polylogarithmic norm. At scale R/sqrt(log log R), a uniform bound for nonempty rows and little-o for the empty row would imply convergence. The estimates (15) remain open.",
+          "proof_type": "written",
+          "verification_note": "Uses only the embedding and bilinear parts of the spin argument and the ray character calculation. Mean-square divisor bounds allow a polylogarithmic endpoint. No power-saving linear estimate imported. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+              "locator": "Proposition (Small divisors suffice at the original origin)."
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "f6c789d677caa415aae70deadb4f8a27da959bc0ecbd2f8067285d0c427e6b12",
+              "locator": "The relation on embeddings, formula (6), and bilinear kernel in (8) only"
+            },
+            {
+              "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
+              "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
+              "locator": "The variable characters"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BSD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-KUMMER-LOSS",
+          "title": "Kummer transfer and its exceptional event",
+          "scope": "For the degree-one twist systems the error in transferring any joint event from finite quotients and divisible subgroups to the primary groups and Kummer images is bounded by the probability of some corank exceeding coefficient rank. P11 alone suffices on the all-positive family, of mass 1/28 for the pair at 5603.",
+          "proof_type": "written",
+          "verification_note": "Kummer and the cofinite structure of Selmer groups. The all-positive claim concerns algebraic data. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "locator": "Proposition (The exact loss in passing to rational points)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BSD.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-TWIST-STRICT-PLACE",
+          "title": "One strict place suffices for the distributional transfer under Martin v2",
+          "scope": "Under the specified preprint inputs for the P11 forms, zero strict kernel at the chosen dyadic place forces the minimal coefficient rank, corank and analytic order, with finite projected primary group. Simultaneous exceptions for any fixed list number O(X/log log X). No all-twist conclusion or general finiteness theorem.",
+          "proof_type": "written",
+          "verification_note": "Conditional on Martin v2, Theorem 1.2 and Proposition 32.1 with §33. Checked the scope of the single-place argument, auxiliary choices and trace. The analytic-only alternative uses Theorem 1.1. No preprint proof replay. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+              "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
+            },
+            {
+              "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
+              "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
+              "locator": "Theorems 1.1–1.3, Corollaries 1.7 and 31.1, Proposition 32.1, §§33 and 93, weight two, pp. 1–8, 69–74 and 193"
             }
           ]
         }
@@ -466875,7 +466991,7 @@
           },
           {
             "path": "arithmetic/HECKE_BSD.md",
-            "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+            "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
             "locator": "Passing from Selmer to rational and analytic ranks"
           }
         ],
@@ -469695,9 +469811,14 @@
             "path": "arithmetic/HECKE_SHUFFLED_GRAPH.md",
             "sha256": "0fb2945d3752cc0f20acc9a5b62ff416bb250003141bc1f6c9dc9f30c5d636dc",
             "locator": "What information is missing?"
+          },
+          {
+            "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+            "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+            "locator": "A reduction to signed sums over all ideals, (14)–(16)"
           }
         ],
-        "next_action": "Estimate logarithmically weighted spin on fixed fields twisted by the small quadratic ray characters. Even correlation bounds and the law of differences alone do not control singleton or odd row sums."
+        "next_action": "Bound the signed small-divisor sum T_J(R,t) in (15) on odd rows of product at most k. A uniform O(R/sqrt(log log R)) would suffice for the graph. The original full table also needs even nonempty rows and little-o on the empty row."
       },
       {
         "id": "SRC-HECKE-SELMER-ORIGIN",
@@ -470733,6 +470854,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-MARTIN-STRICT",
+        "title": "Central orders of quadratic twists and the generalised Goldfeld conjecture",
+        "scope": "Jamie Martin, Hexagon 2612.05682v2, preprint of 22 December 2026. For fixed primitive forms of weight two and trivial character, the one-place strict exceptional set is O(X/log log X). The CM nonvanishing assertion at a single place with (31.1) and the irreducibility condition gives a nontorsion Heegner trace. Theorem 1.3 itself requires every dyadic place. Theorem 1.1 supplies the alternative qualitative argument.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
+            "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
+            "locator": "Theorems 1.1–1.3, Corollaries 1.7 and 31.1, Proposition 32.1, §§33 and 93, weight two, pp. 1–8, 69–74 and 193"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -729980,7 +730119,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Theorem (Ranks of individual twists)."
         }
       },
@@ -729997,7 +730136,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Corollary (Joint ranks and two periods)."
         }
       },
@@ -730014,7 +730153,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Corollary (Coincidence of rational lines)."
         }
       },
@@ -730036,7 +730175,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Corollary (A rank-one lower bound)."
         }
       },
@@ -730051,7 +730190,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Corollary (Stopping or two rational points)."
         }
       },
@@ -730132,7 +730271,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "locator": "Ranks of individual twists, first paragraph and density on the negative sign"
         }
       },
@@ -731443,7 +731582,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Theorem (One marked prime in conductor order)."
         }
       },
@@ -731462,7 +731601,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Theorem (The original polar matrix)."
         }
       },
@@ -731479,7 +731618,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Theorem (Exceptional arithmetic translations)."
         }
       },
@@ -731496,7 +731635,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Theorem (Uniform quadratic table in sparse coordinates)."
         }
       },
@@ -731511,7 +731650,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Corollary (Fluctuations of the maximum)."
         }
       },
@@ -731533,7 +731672,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Theorem (All first colours)."
         }
       },
@@ -731550,7 +731689,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "locator": "Corollary (Imbalance across the whole cube)."
         }
       },
@@ -733538,6 +733677,80 @@
           "path": "combinatorics/SPLIT_READINGS.md",
           "sha256": "a30024288ce3e7db6283e2e1c395258f388601b4e31f2ecbc1a06a073e0fbc15",
           "locator": "Proposition (Census of fixed linear observations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ORIGIN-DISTANCE",
+        "premises": [
+          "ARITH-HECKE-FIXED-MARK-TEST",
+          "ARITH-HECKE-SELMER-POLAR-LAW",
+          "ARITH-HECKE-SHUFFLED-TEST"
+        ],
+        "conclusion": "ARITH-HECKE-ORIGIN-DISTANCE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "locator": "Proposition (Distance at the original origin)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-ORIGIN-SMALL-DIVISORS",
+        "premises": [
+          "ARITH-HECKE-ORIGIN-DISTANCE",
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-RAY-NORM-RECIPROCITY",
+          "ARITH-HECKE-PAIRING-SUBPRODUCTS"
+        ],
+        "conclusion": "ARITH-HECKE-ORIGIN-SMALL-DIVISORS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
+          "locator": "Proposition (Small divisors suffice at the original origin)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-KUMMER-LOSS",
+        "premises": [
+          "ARITH-HECKE-TWIST-RANK-LAW",
+          "ARITH-HECKE-DYADIC-PROJECTED-KUMMER"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-KUMMER-LOSS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BSD.md",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "locator": "Proposition (The exact loss in passing to rational points)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-TWIST-STRICT-PLACE",
+        "premises": [
+          "ARITH-HECKE-TWIST-KUMMER-LOSS",
+          "EXT-HECKE-MARTIN-STRICT",
+          "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+          "EXT-HECKE-NEKOVAR-TWIST-PARITY",
+          "EXT-HECKE-KUMMER-DUALITY",
+          "EXT-FALTINGS-TATE-SEMISIMPLICITY-ENDOMORPHISMS",
+          "ARITH-HECKE-JOINT-PRIMARY-5603"
+        ],
+        "conclusion": "ARITH-HECKE-TWIST-STRICT-PLACE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_BSD.md",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
+          "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
         }
       }
     ],
@@ -820958,6 +821171,14 @@
                 "EXT-HECKE-LOG-POSITIVITY",
                 "ARITH-HECKE-TWIST-LOG-UPPER"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "locator": "One-place transfer, split Gross–Zagier formula, Theorem 1.1",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-TWIST-STRICT-PLACE"
+              ]
             }
           ]
         },
@@ -847617,6 +847838,14 @@
               "nodes": [
                 "ARITH-HECKE-GRAPH-FULL-PAIRING"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "locator": "Ray character from the variable-prime comparison, via HECKE_SHUFFLED_GRAPH.md",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -847798,6 +848027,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "locator": "Bilinear spin method and scope, via HECKE_PRIME_SPIN.md",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
               ]
             }
           ]
@@ -849802,6 +850039,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-FIXED-MARK-SPIN"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
+              "locator": "Bilinear spin method and scope, via HECKE_PRIME_SPIN.md",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
               ]
             }
           ]
@@ -852381,6 +852626,37 @@
           ],
           "verification": "source_read",
           "verification_basis": "Compared the noise stability objective and normalized correlated Gaussian projection approach. No quantitative theorem is imported."
+        },
+        {
+          "id": "REF-HECKE-MARTIN-STRICT",
+          "title": "Central orders of quadratic twists and the generalised Goldfeld conjecture",
+          "citation": "Jamie Martin, Hexagon 2612.05682v2 (22 December 2026), preprint.",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.05682v2"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
+              "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
+              "locator": "Theorems 1.1–1.3, Corollaries 1.7 and 31.1, Proposition 32.1, §§33 and 93, weight two, pp. 1–8, 69–74 and 193"
+            }
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read the pinned statements, the local requirements for the auxiliary fields, the weight-two passage to an infinite-order trace, and the one-place discussion. The strict estimate and CM nonvanishing are preprint inputs without independent proof review.",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_BSD.md",
+              "locator": "What Volume III needs without general finiteness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MARTIN-STRICT",
+                "ARITH-HECKE-TWIST-STRICT-PLACE"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1172277,7 +1172553,7 @@
         },
         {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "319856f18869e0a6a4faf436debec97262593deb7681255d0583870c1fb9d030",
+          "sha256": "ffb3c8ad7bc005263f5c25ab8172ecfb078d310e40c1c8f2d819f7f011730385",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
@@ -1172287,7 +1172563,9 @@
             "ARITH-HECKE-SQUAREFREE-DECISION",
             "ARITH-HECKE-TWIST-ANALYTIC-TAIL",
             "ARITH-HECKE-JOINT-TWIST-MOMENTS",
-            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR"
+            "ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR",
+            "ARITH-HECKE-TWIST-KUMMER-LOSS",
+            "ARITH-HECKE-TWIST-STRICT-PLACE"
           ],
           "dependencies": [
             "ARITH-HECKE-TWIST-RANK-LAW",
@@ -1172313,7 +1172591,11 @@
             "EXT-HECKE-SHA-KATO",
             "ARITH-HECKE-MS-TWIST-RANK-LAW",
             "EXT-ARITH-OPENAI-TWIST-MEAN-SQUARES",
-            "ARITH-HECKE-RANK-SIGN-TRANSFORM"
+            "ARITH-HECKE-RANK-SIGN-TRANSFORM",
+            "ARITH-HECKE-DYADIC-PROJECTED-KUMMER",
+            "EXT-HECKE-MARTIN-STRICT",
+            "EXT-HECKE-CHARACTER-POINT-HEIGHT",
+            "EXT-HECKE-KUMMER-DUALITY"
           ],
           "gaps": [],
           "explanation": "Application of the December OpenAI preprints and the split ordinary Sweeting converse. Rank transfer, rational Kummer lines, two periods, negative-sign levels and squarefree stopping. Independent review outstanding. The analytic tail and two moment laws are proved in Volume III, Chapter 8.",
@@ -1172321,7 +1172603,7 @@
             {
               "locator": "Theorem (Ranks of individual twists).",
               "kind": "theorem",
-              "line": 39,
+              "line": 41,
               "title": "Theorem (Ranks of individual twists).",
               "nodes": [
                 "ARITH-HECKE-TWIST-RANK-TRANSFER"
@@ -1172331,7 +1172613,7 @@
             {
               "locator": "Corollary (Joint ranks and two periods).",
               "kind": "corollary",
-              "line": 101,
+              "line": 103,
               "title": "Corollary (Joint ranks and two periods).",
               "nodes": [
                 "ARITH-HECKE-TWIST-TWO-PERIODS"
@@ -1172341,7 +1172623,7 @@
             {
               "locator": "Corollary (Coincidence of rational lines).",
               "kind": "corollary",
-              "line": 129,
+              "line": 131,
               "title": "Corollary (Coincidence of rational lines).",
               "nodes": [
                 "ARITH-HECKE-RATIONAL-LINES"
@@ -1172351,7 +1172633,7 @@
             {
               "locator": "Theorem (A uniform analytic tail).",
               "kind": "theorem",
-              "line": 167,
+              "line": 169,
               "title": "Theorem (A uniform analytic tail).",
               "nodes": [
                 "ARITH-HECKE-TWIST-ANALYTIC-TAIL"
@@ -1172361,7 +1172643,7 @@
             {
               "locator": "Corollary (Moments and the choice of height).",
               "kind": "corollary",
-              "line": 196,
+              "line": 198,
               "title": "Corollary (Moments and the choice of height).",
               "nodes": [
                 "ARITH-HECKE-JOINT-TWIST-MOMENTS",
@@ -1172372,7 +1172654,7 @@
             {
               "locator": "Corollary (A rank-one lower bound).",
               "kind": "corollary",
-              "line": 213,
+              "line": 215,
               "title": "Corollary (A rank-one lower bound).",
               "nodes": [
                 "ARITH-HECKE-CONDUCTOR-RANK-ONE"
@@ -1172382,10 +1172664,30 @@
             {
               "locator": "Corollary (Stopping or two rational points).",
               "kind": "corollary",
-              "line": 250,
+              "line": 252,
               "title": "Corollary (Stopping or two rational points).",
               "nodes": [
                 "ARITH-HECKE-SQUAREFREE-DECISION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (The exact loss in passing to rational points).",
+              "kind": "proposition",
+              "line": 304,
+              "title": "Proposition (The exact loss in passing to rational points).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-KUMMER-LOSS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
+              "kind": "theorem",
+              "line": 356,
+              "title": "Theorem (Transfer at a single strict place, subject to the two preprint inputs).",
+              "nodes": [
+                "ARITH-HECKE-TWIST-STRICT-PLACE"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1176550,7 +1176852,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "56685f8e04273c7888d7c4089a1c15eced5c6ff773ce3c94f568142ba78f71cc",
+          "sha256": "87d597fb6046283c4d39a3fdde79283d6706410d25cddef433cd8fbe2bd98f25",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177585,7 +1177887,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "3955b6c2404e75d800182c755ac9b14e9eed9277ea3e972483f5a01cb47b666f",
+          "sha256": "a85c4140edca0abe0c78eed281fa81a9a0e0628b42f506fd95d6cbcfa9985e24",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178632,7 +1178934,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "eab229a16570b1031c6e92a21022dc48377ca28d69a8abcc681037c96f2ae668",
+          "sha256": "e7fcc535bcd17d6fd0d1339859b2464dbc079ce308c168a047751b4bebb1e698",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180225,7 +1180527,7 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_ORIGIN.md",
-          "sha256": "7618b87b1bdc92ad97d93812b793af76fae3ad2e5b6c081ebc302b22b220a4b3",
+          "sha256": "fb27db3bb28dee036a399ce6bdaca7595984c15fd89e225195a27fa7fabf641f",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SELMER-MARKED-FACE",
@@ -1180234,7 +1180536,9 @@
             "ARITH-HECKE-SELMER-SPARSE-BASIS",
             "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS",
             "ARITH-HECKE-SELMER-PIVOT-LAW",
-            "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
+            "ARITH-HECKE-SELMER-CUBE-IMBALANCE",
+            "ARITH-HECKE-ORIGIN-DISTANCE",
+            "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
           ],
           "dependencies": [
             "ARITH-HECKE-PAIRING-SUBPRODUCTS",
@@ -1180248,15 +1180552,26 @@
             "ARITH-HECKE-GROWING-HYPERGRAPH",
             "ARITH-HECKE-PRIME-LABELS",
             "ARITH-HECKE-MAXIMAL-LINEAR-CUBES",
-            "ARITH-HECKE-GRAPH-SHA"
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-FIXED-MARK-TEST",
+            "ARITH-HECKE-PRIME-OCTIC-SPIN",
+            "EXT-HECKE-SQUAREFREE-BRAUER",
+            "ARITH-HECKE-PAIRING-GRAPH",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-RAY-NORM-RECIPROCITY"
           ],
-          "gaps": [],
+          "gaps": [
+            "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS"
+          ],
           "explanation": "The whole second pairing on the translated face of a marked prime, the original polar matrix, sparse changes of basis and maximum dimensions of surviving squareclass spaces.",
           "statements": [
             {
               "locator": "Theorem (One marked prime in conductor order).",
               "kind": "theorem",
-              "line": 74,
+              "line": 78,
               "title": "Theorem (One marked prime in conductor order).",
               "nodes": [
                 "ARITH-HECKE-SELMER-MARKED-FACE"
@@ -1180266,7 +1180581,7 @@
             {
               "locator": "Theorem (The original polar matrix).",
               "kind": "theorem",
-              "line": 93,
+              "line": 97,
               "title": "Theorem (The original polar matrix).",
               "nodes": [
                 "ARITH-HECKE-SELMER-POLAR-LAW"
@@ -1180276,7 +1180591,7 @@
             {
               "locator": "Theorem (Exceptional arithmetic translations).",
               "kind": "theorem",
-              "line": 275,
+              "line": 279,
               "title": "Theorem (Exceptional arithmetic translations).",
               "nodes": [
                 "ARITH-HECKE-SELMER-EXCEPTIONAL-MARKS"
@@ -1180286,7 +1180601,7 @@
             {
               "locator": "Theorem (Uniform quadratic table in sparse coordinates).",
               "kind": "theorem",
-              "line": 408,
+              "line": 412,
               "title": "Theorem (Uniform quadratic table in sparse coordinates).",
               "nodes": [
                 "ARITH-HECKE-SELMER-SPARSE-BASIS"
@@ -1180296,7 +1180611,7 @@
             {
               "locator": "Corollary (Fluctuations of the maximum).",
               "kind": "corollary",
-              "line": 545,
+              "line": 549,
               "title": "Corollary (Fluctuations of the maximum).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CUBE-FLUCTUATIONS"
@@ -1180306,7 +1180621,7 @@
             {
               "locator": "Theorem (All first colours).",
               "kind": "theorem",
-              "line": 619,
+              "line": 623,
               "title": "Theorem (All first colours).",
               "nodes": [
                 "ARITH-HECKE-SELMER-PIVOT-LAW"
@@ -1180316,10 +1180631,30 @@
             {
               "locator": "Corollary (Imbalance across the whole cube).",
               "kind": "corollary",
-              "line": 750,
+              "line": 754,
               "title": "Corollary (Imbalance across the whole cube).",
               "nodes": [
                 "ARITH-HECKE-SELMER-CUBE-IMBALANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Distance at the original origin).",
+              "kind": "proposition",
+              "line": 814,
+              "title": "Proposition (Distance at the original origin).",
+              "nodes": [
+                "ARITH-HECKE-ORIGIN-DISTANCE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Small divisors suffice at the original origin).",
+              "kind": "proposition",
+              "line": 924,
+              "title": "Proposition (Small divisors suffice at the original origin).",
+              "nodes": [
+                "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1184350,6 +1184685,18 @@
           ],
           "gaps": [],
           "explanation": "Second enumeration on the same reduction, using a fixed order of vertices and restricted growth words. Compare all switch masks, counts and the three exact partitions.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/sources/martin-central-orders-2612.05682v2.pdf",
+          "sha256": "317d2810a9dcda24fc88b56cdf234cb6cdab82b73929ae9eef72a04b639720e8",
+          "role": "imported-source",
+          "claims": [
+            "EXT-HECKE-MARTIN-STRICT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Jamie Martin, Hexagon 2612.05682v2, preprint of 22 December 2026. For fixed primitive forms of weight two and trivial character, the one-place strict exceptional set is O(X/log log X). The CM nonvanishing assertion at a single place with (31.1) and the irreducibility condition gives a nontorsion Heegner trace. Theorem 1.3 itself requires every dyadic place. Theorem 1.1 supplies the alternative qualitative argument.",
           "statements": []
         }
       ]

@@ -69,6 +69,8 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 ### Scope of the checks
 
+At the [original origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin), check the arbitrary singleton label in the completion step and the truncation for both parities of the row set. In (14)–(16) check the fixed fields, the degree-one multiplicities, the mean square of the generator weights and the order of choice of the logarithmic cutoff. Estimate (15) is open. It distinguishes the singleton mean needed for the full table from the odd rows needed for the graph.
+
 For [Chapter 11](fixed-marks.tex) check the replacement of the completion prime and the likelihood estimate conditional on the singleton signs. The prescription of a finite row allows the mark to change. Excluding a persistent discrepancy uniformly for all eligible marks up to the cutoff uses the short character sum hypothesis (C).
 
 For [the critical width](sparse.tex) the first transition concerns the weighted count of zeros. The second test searches over both a block and a nonzero vector in it. The bound attained by the row for 2393 uses synthetic singleton labels. It does not establish that the arithmetic labels have this bias.

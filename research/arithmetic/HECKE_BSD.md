@@ -1,9 +1,11 @@
 # What finiteness changes in the Selmer results
 
-The decisive input for the factors of dimensions 108 and 87 is
-**finiteness over number fields**. Rank BSD for elliptic curves alone
-would leave both factors out of reach. The distinction matters a second
-time when passing to an auxiliary imaginary quadratic field.
+The all-twist argument for the factors of dimensions 108 and 87 uses
+**finiteness over number fields** twice, over the rationals and over
+an auxiliary imaginary quadratic field. For the limiting laws,
+[one strict dyadic place](#what-volume-iii-needs-without-general-finiteness)
+offers a route through a different preprint. The positive-positive
+family already follows from Kummer and P11 for the algebraic claims.
 
 ## External inputs and their scope
 
@@ -289,3 +291,189 @@ uniform bound on the search.
   input. Neither rank equality nor finiteness alone gives the order of
   a finite group. No comparison of integral Hecke orders, Manin
   lattices or Jacquet–Langlands kernels follows from these imports.
+
+## What Volume III needs without general finiteness
+
+There are three different questions here. Which signs can be handled
+by Kummer alone? What suffices for the limiting joint laws? What
+suffices at a specified twist? The answers use progressively more
+information. Throughout, take the hypotheses, order by \(|d|\) and
+full integer model of [P11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex).
+Write \(b_d=(1-w_d)/2\) and \(S_d\) for the projected divisible-coefficient
+Selmer group. Write \(S_d^{\rm div}\) for its maximal divisible subgroup.
+
+**Proposition (The exact loss in passing to rational points).**
+For any finite list of these systems and any sampling measure on
+common twists, the error in probability when replacing the finite
+groups \(S_d/S_d^{\rm div}\) by the actual primary groups, and the
+divisible subgroups by the rational Kummer images, is at most
+\[
+             \Pr\{\text{some }s_d>r_d\}.                         \tag{1}
+\]
+This holds for arbitrary joint events in these data on the same
+marked modules. In particular P11 alone suffices on any fixed
+positive-density all-positive sign family, up to \(o(1)\). For
+the two selected places at 5603 that family has mass \(1/28\).
+
+**Proof.** The Kummer image in \(S_d\) is divisible of corank \(r_d\).
+When \(s_d=r_d\) it is the entire divisible subgroup. Indeed the
+image splits as an abelian subgroup by injectivity, and the quotient
+is cofinitely generated of corank zero, hence finite. The identification
+of the quotient with the primary group uses the canonical Kummer map,
+independently of the splitting. On this event the subgroups coincide
+inside the given modules, so intersecting, transporting or marking
+their finite layers costs nothing. Off it charge the whole event.
+For rational reductions use \(A^{(d)}(\mathbb Q)[\lambda]=0\),
+from irreducibility, to identify the Kummer images in the finite
+layers. P11 gives \(s_d=0\) almost always on the indicated family.
+The common signs agree exactly at \(13\mid d\) and the two common
+values are equiprobable in the limit. No analytic rank assertion
+is needed here.
+
+For the other signs there is a second route. It replaces the
+general finiteness input with narrower **preprint** inputs. Use
+Jamie Martin, [Central orders of quadratic twists and the generalised
+Goldfeld conjecture, v2](sources/martin-central-orders-2612.05682v2.pdf),
+22 December 2026, [public version](https://hexagonmath.org/pdf/2612.05682v2).
+The source already gives simultaneous analytic orders in Corollary
+1.7. The issue for this series is the identification of the rational
+subgroups in (1). We use the following two inputs in weight two
+with trivial character.
+
+* [Theorem 1.2](sources/martin-central-orders-2612.05682v2.pdf#page=4)
+  bounds the count of twists with nonzero strict kernel by
+  \(O_{f,\lambda}(X/\log\log X)\) at a **single** dyadic place of a
+  fixed primitive form. The same input is needed for fixed auxiliary
+  twists of that form.
+* [Proposition 32.1 and §33](sources/martin-central-orders-2612.05682v2.pdf#page=72)
+  give a nonzero CM sum under (31.1) and the irreducibility there,
+  and turn it into a Heegner trace of infinite order. We use the
+  single-place application described after Proposition 32.2 and in
+  [§93](sources/martin-central-orders-2612.05682v2.pdf#page=193).
+  Theorem 1.3 as stated requires every dyadic place. We do not apply
+  that statement with one place omitted. No result on algebraic
+  independence of derivatives or comparison of periods is used.
+
+**Theorem (Transfer at a single strict place, subject to the two preprint inputs).**
+Let \(V_d=V_\lambda(A_f^{(d)})\) and define
+\[
+ Z_d=\ker\left(H^1_f(\mathbb Q,V_d)\longrightarrow
+                           H^1(\mathbb Q_2,V_d)\right).
+\]
+If \(Z_d=0\), then \(r_d=s_d=\nu_d=b_d\) at every complex embedding
+and the selected primary group is finite. For any fixed finite list
+all conclusions hold simultaneously except on
+\(O(X/\log\log X)\) fundamental discriminants of size at most \(X\).
+Thus the replacement in (1) costs \(O(1/\log\log X)\), also after
+conditioning on any event of probability bounded below measured
+before replacement.
+
+**Proof.** We spell out the dependence on one place in
+[Corollary 31.1](sources/martin-central-orders-2612.05682v2.pdf#page=69).
+The rational finite conditions are the rational Kummer conditions
+by the abelian variety comparison. Thus the global dimension is
+\(s_d\). The finite condition at two has dimension one. Indeed
+the local logarithm after inverting two gives the Lie algebra,
+which has rank one over \(L\otimes\mathbb Q_2\) by the newform
+differentials. Take its \(\lambda\)-projection. Hence \(Z_d=0\)
+gives \(s_d\le1\), and the parity calculation in P11 gives
+\(s_d=b_d\). This applies to every twist with strict kernel zero.
+Ordinarity in that parity calculation belongs to the original form,
+even for \(2\mid d\).
+
+Fix \(d\) first. Use the primitive form \(g=f\otimes\chi_d\)
+and write \(N_g\) for its conductor. Its coefficient field is the
+same, since twisting back recovers \(f\) away from finitely many
+primes. Choose negative odd fundamental \(D,D'<-4\), coprime to one
+another and locally square at every prime of \(2Md\). Require \(D'\)
+to lie in the squareclass of \(-1\) at the primes of \(D\).
+These choices have positive density successively by squarefree
+progressions. Reciprocity gives \((D/|D'|)=1\). First apply strict
+density to \(g\) to choose \(D\) with \(Z_{dD}=0\). Then apply it to
+\(g\) and its **fixed** primitive twist by \(D\) to obtain
+\(Z_{dD'}=Z_{dDD'}=0\). No estimate uniform in a moving level has
+been used. The four coranks in order \(d,dD,dD',dDD'\) are
+\[
+                   b_d,\quad 1-b_d,\quad 1-b_d,\quad b_d
+\]
+by splitting at \(N_g\) and the archimedean signs.
+
+Put \(K=\mathbb Q(\sqrt D)\), \(H=K(\sqrt{D'})\).
+Over \(K\) the finite Selmer spaces of \(V_d\) and \(V_{dD'}\)
+are each lines. The rational idempotents give the two pairs of
+summands above. The finite conditions split by Kummer and
+restriction and trace after inverting two. Each line is nonzero
+locally at **both** dyadic primes, since its generating summand over
+\(\mathbb Q\) has strict kernel zero and two splits.
+
+For either representation over \(K\), take a class zero at one
+dyadic place, arbitrary at the other and finite elsewhere. Pair
+it by global reciprocity against that Selmer line, using the
+self-duality from the determinant. All terms except possibly the
+second dyadic one vanish. There the finite line is its own
+annihilator by local Kummer duality. Thus the class is finite
+there too, hence belongs to the line and is zero by its first
+localisation. Splitting over \(H/K\) gives exactly the vanishing
+in (31.1), with either orientation and after finite scalar extension.
+At an odd place the rational local \(H^1\) vanishes. Indeed \(H^0=0\)
+by finiteness of local two-power torsion, \(H^2=0\) by duality,
+and the local Euler characteristic is zero. Thus allowing extra
+odd places in the ramification set does not enlarge this kernel. Every nontrivial character of
+\(H/\mathbb Q\) ramifies at a new odd prime where \(V_d\) is
+unramified. There is no such self-twist. Frobenius reciprocity
+therefore gives scalar geometric endomorphisms on restriction to
+\(H\), and semisimplicity under finite-index normal restriction gives
+absolute irreducibility. The extension over \(\mathbb Q(\sqrt{DD'})\)
+is CM, unramified at finite places by the biquadratic discriminant
+formula and split over \(2N_g\).
+
+Now apply the second preprint input to \(g\), using the connected
+dyadic orientation when \(2\mid N_g\). Its Heegner trace has infinite
+order in \(A_g(K)\). The primitive twist quotient is isogenous over
+\(\mathbb Q\) to \(A_f^{(d)}\) by comparison of the good Euler factors.
+Taking ranks and splitting over \(K\) gives
+\[
+              1\le r_d+r_{dD}\le s_d+s_{dD}=1 .
+\]
+This proves equality term by term and finiteness at the selected
+place by Kummer. In particular no vanishing of a Tate module of
+a Tate–Shafarevich group over \(K\) was assumed.
+
+The point stays nonzero on extension of scalars from the coefficient
+field by each embedding. Its projected height is positive. Apply
+[Cai–Shu–Tian, Theorem 1.1](sources/cai-shu-tian-explicit-waldspurger.pdf#page=3)
+with class character trivial, conductor one, \(D<-4\), all level
+primes split and no common level prime. This gives
+\(L'(g/K,1)\ne0\). The two factors have opposite signs, so their
+orders are \(b_d,1-b_d\). Finally apply strict density to each
+**original** form and take a finite union. For conditioning divide
+the exceptional probability by the probability of the event.
+
+### Consequences and the remaining dependency
+
+* At 5603 the four probabilities for triples of ranks
+  \((s_d,r_d,\nu_d)\) equal to the respective sign minima on both
+  factors are \((1,13,13,1)/28+O(1/\log\log X)\), in the order
+  \(00,01,10,11\). Counting signs uses just squarefree progressions
+  at the fixed primes, with error \(O(\sqrt X)\) in counts by
+  Möbius inversion. The same exceptional-set estimate transfers
+  the joint **finite** quotient and last-line events at 5603 and
+  13361 to actual primary groups and rational lines. It gives no
+  rate for convergence of the Selmer chains to their limiting law.
+* For limiting probabilities alone one can use still less of the
+  preprint. Assume just minimal analytic order almost always for
+  these forms and their fixed twists, as in Martin's Theorem 1.1.
+  On the density-one set where P11 also gives \(s_d=b_d\), the
+  positive sign needs no point. On the negative sign fix \(d\)
+  and choose a negative \(D\) split as above with nonzero companion
+  central value and \(s_{dD}=0\). Indeed \(dD\) runs through a
+  positive-density subfamily for fixed \(d\). Gross–Zagier gives a
+  nonzero trace from the simple base-change zero. The same rank
+  inequality proves the claim without any assertion about the
+  localisation of a Selmer generator. This qualitative argument
+  by itself gives no rate for the exceptional coranks.
+* At a specified negative twist, \(s_d=1\) still permits
+  \(Z_d\ne0\). Neither argument recovers the all-twist assertion
+  about \(s_d\) from this alone. Prescribed Brauer evaluations and
+  finiteness at unrelated places are separate inputs. No proof of
+  either December preprint has been independently verified here.

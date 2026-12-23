@@ -21,7 +21,11 @@ twists with exact two-primary group of type \((4,4)\) in one cube.
 
 Neither operation is a permutation alone at the original origin.
 The [odd prime averages](HECKE_SHUFFLED_GRAPH.md#what-information-is-missing)
-in that problem remain unevaluated.
+in that problem remain unevaluated. The
+[original-coordinate test](#what-remains-at-the-original-origin)
+separates the marginal from the row correlations. The
+[small-divisor reduction](#a-reduction-to-signed-sums-over-all-ideals)
+isolates the cancellation needed for each.
 
 ## One quadratic polynomial
 
@@ -800,3 +804,239 @@ These are exact checks of finite algebra, with
 no assertion of numerical prime equidistribution. None of the
 arguments here evaluates a fixed odd row mean or establishes the
 prime distribution of \(t_p\).
+
+## What remains at the original origin
+
+Keep the prime coordinates and the original empty product. There is
+a real difference between observing the two-prime graph and observing
+the entire table. For the latter one must control the mean of the
+singleton signs on a finer scale than any of the row tests below.
+
+**Proposition (Distance at the original origin).**
+Take \(k\to\infty,\ k\le L/20\) and put
+\[
+ \lambda=\log k,\qquad h=\lceil(\log\lambda)/8\rceil,\qquad
+ Y=\exp(D\lambda^2),\qquad W=\exp(\exp(\lambda^2))
+\]
+for sufficiently large fixed \(D\). Put \(\tau(q)=(-1)^{t_q}\),
+\(m(p,q)=(-1)^{M_{pq}}\). Use the shifts
+\[
+ b_J=\frac{\sum_{W<q\le X}\tau(q)\prod_{p\in J}m(p,q)/q}
+              {\sum_{W<q\le X}1/q},\qquad \theta=\sqrt k\, b_\varnothing
+\]
+with sums over eligible primes. Retain all sets \(J\) of at most
+\(h\) eligible primes of product at most \(k\), including the empty
+set. Set the other shifts to zero.
+
+Form \(C\) by including eligible \(p\le k\) independently with
+probability \(\rho/(p+\rho)\), where
+\(\rho=(k-1)/\sum_{q\le X,\ q\in\mathcal P}1/q\). For independent
+standard normals \(G_J\), one per nonempty subset of \(C\), put
+\[
+ p_*=\Pr\left\{|C|\le h,\quad
+  \exists\,\varnothing\ne I\subseteq C:\quad
+  \sum_{\varnothing\ne J\subseteq I}
+  (k b_J^2/2+\sqrt{k}\, b_J G_J)>|I|\lambda\right\}.
+\]
+The distance in total variation of the full permuted table from a
+uniform quadratic polynomial with zero constant term is
+\[
+ 1-\int_{\mathbb R}\min\{\phi(u),(1-p_*)\phi(u-\theta)\}\,du+o(1),
+\]
+where \(\phi\) is the standard normal density. In particular convergence
+holds exactly when \(\theta\to0\) and \(p_*\to0\).
+For the graph of \(e_{pq}\) alone the distance is the crossing
+probability restricted to odd \(J\), up to \(o(1)\).
+
+**Proof.** Start with all eligible core primes up to \(Y\) and harmonic
+averages above \(Y\). Apply the
+[completion estimate and likelihood calculation](HECKE_FIXED_MARKS.md#why-the-product-constraint-does-not-introduce-another-test)
+with the single-prime label \(z(q)=\tau(q)\) and **no excluded prime**.
+Here is why this substitution is legitimate. In replacing edges between
+outside primes, the two extra vertex signs may be exposed as arbitrary
+individual labels in the bilinear estimate. The core probabilities are
+those before conditioning on exclusion. The completion estimate permits
+arbitrary single-prime letters. The nonconstant column characters
+omitting the label have negligible means by the
+[polar calculation](#why-the-core-does-not-select-a-polar-graph).
+Those containing the label have exactly the displayed means. These
+are all the arithmetic inputs to the likelihood calculation. Large
+shifts are detected before invoking its lower bound on cell masses.
+Neither an artificial prime representing 1 nor a splitting condition
+at such a prime is needed.
+
+The [product truncation](HECKE_FIXED_MARKS.md#how-far-to-search)
+still applies since the labels cancel in every inner product of two
+labelled characters. Moving the cutoff to \(W\) costs
+\(O(2^{h/2}\sqrt{k}(1+\lambda^2)/L)\) in shift norm, including
+the empty coordinate. Omitted vertices only raise the scan barrier,
+and the original core has size at most \(h\) with probability
+\(1-o(1)\). The integral criterion follows by bounding the distance
+below by each of \(p_*\) and the distance between the two normal
+translates, and above by their sum. Finally for odd \(J\) the labelled
+character equals \(\prod_{p\in J}(-1)^{e_{pq}+t_p}\).
+The fixed signs do not affect the joint Gaussian scores. Apply the
+[graph criterion](HECKE_SHUFFLED_GRAPH.md#the-arithmetic-parameter).
+
+## A reduction to signed sums over all ideals
+
+One can now remove primality from the unknown estimates. Only small
+divisors enter the sieve weight. The resulting cancellation problem
+is still open. In particular the following reduction does not use or
+prove the short character sum hypothesis.
+
+Use the finitely many fields \(F=M^{\langle g\rangle}\) and ideal
+sequences \(s\) in
+[the construction of (6)](HECKE_PRIME_SPIN.md#the-relation-on-embeddings)
+with no extra Frobenius refinement. The index of a sequence includes
+the stratum and the ordinary ideal class. For each such sequence let
+\(\xi_J\) be the product of the
+[quadratic ray characters](HECKE_SHUFFLED_GRAPH.md#the-variable-characters)
+for \(D_p(q)\), \(p\in J\), extended by zero off the modulus, and
+\(\xi_\varnothing=1\). On eligible degree-one primes the identity
+\(M_{pq}=D_p(q)+t_p\) gives the coefficient
+\[
+ c_{s,J}=\frac{|\langle g\rangle|}{|C_{\mathrm{Gal}(M/\mathbb Q)}(g)|}
+              \prod_{p\in J}(-1)^{t_p}c_{p,g}.
+\]
+Here \(c_{p,g}\) is the constant in the ray character calculation.
+The prefactor divides out the number of degree-one primes **before**
+partitioning by ideal class. On summing over the classes the ray
+weights in \(s\) count just the required stratum. The conductor norm
+of \(\xi_J\) is \(O_F(k^{[F:\mathbb Q]})\). No compositum depending
+on \(J\) is needed.
+
+For \(R=W,2W,4W,\ldots<X\) put \(I_R=(R,\min(2R,X)]\).
+On ideals of each fixed field write \(*\) for convolution,
+\(1\) for the constant function and \(\Lambda=\mu*\log N\).
+Truncate at \(U=(\log R)^A\), denoting restrictions to norms
+at most \(U\) by a subscript \(s\) and the remainder by \(l\).
+These subscripts refer only to the cutoff. The function \(s\) in
+the outer sum still runs over the fixed spin sequences.
+Define
+\[
+ v_R=\mu_s*\log N-\mu_s*1*\Lambda_s,\qquad
+ T_J(R,t)=\sum_s c_{s,J}
+ \sum_{R<N\mathfrak a\le t}s(\mathfrak a)\xi_J(\mathfrak a)v_R(\mathfrak a).
+\]
+In computing \(v_R\), besides the norm itself only divisors of
+norm at most \(U^2\) are used.
+
+**Proposition (Small divisors suffice at the original origin).**
+For any fixed \(B>0\) choose a sufficiently large fixed \(A\). Uniformly
+for all retained \(J\), including the empty set,
+\[
+ b_J\sum_{\substack{W<q\le X\\q\in\mathcal P}}\frac1q
+  =\sum_R\int_{I_R}\frac{dT_J(R,t)}{t\log t}
+          +O_B((\log W)^{-B}).
+ \tag{14}
+\]
+The right hand sums can replace the numerators in both distance tests.
+In particular the following estimates would suffice, uniformly in the
+indicated indices and \(R<t\le2R\), for the original table to be uniform
+in the limit.
+\[
+ \begin{split}
+ T_\varnothing(R,t)&=o(R/\sqrt{\log\log R}),\\
+ |T_J(R,t)|&\ll R/\sqrt{\log\log R}\qquad(J\ne\varnothing).
+ \end{split}                                                     \tag{15}
+\]
+The graph alone needs just the second estimate for odd \(J\).
+For (15) one can sum the signed contributions of all strata before
+taking absolute values.
+
+**Proof.** The point is to reach a polylogarithmic lower endpoint for
+the bilinear estimate. The power saving in
+[(8)](HECKE_PRIME_SPIN.md#bilinear-sums-and-prime-isolation) was stated
+with a power-sized endpoint. We give the loss here explicitly up to a
+fixed power of the logarithm. In a dyadic rectangle of ideal norms
+\(M_1\le M_2,\ M_1 M_2\asymp R\), split \(\xi_J\) multiplicatively
+between the coefficients. Its absolute value is at most one. All
+partitions by ideal class, generators and local residues in the proof
+of (8) are therefore fixed. Take \(n=[F:\mathbb Q]\), an integer
+\(r>4n\), and \(H=M_2^{r/n}\). For coefficients bounded by fixed powers
+of divisor functions and logarithms the rectangular bilinear sum \(S\)
+satisfies
+\[
+ |S|^{2r}\ll (\log R)^C M_1^{2r-2} M_2^r H^n
+                       (M_1^{3/2}+M_1^4/H).                    \tag{16}
+\]
+
+Here are the changes needed to avoid a factor \(R^{o(1)}\).
+After separating the kernel \(K_{\mathfrak a}(\beta)\) as in (8),
+apply Hölder in \(\mathfrak a\) with exponents \(r/(r-1),r\).
+The \(r/(r-1)\) moment of the outer coefficients is
+\(O(M_1(\log R)^C)\). Expand the inner \(r\)-th power, absorbing
+its phase in a scalar of absolute value one for each \(\mathfrak a\).
+Combine the products \(z=\beta_1\cdots\beta_r\) of balanced
+generators. Their coefficients have sum of squares
+\(O(M_2^r(\log R)^C)\). Indeed the number of ordered ideal
+factorisations is bounded by a fixed divisor function of
+\(|N_{F/\mathbb Q}z|\), allowing the fixed inverse representatives.
+Each ideal has just one chosen generator in the partition. All
+archimedean absolute values of \(z\) are comparable to \(H\), so
+each principal ideal gives boundedly many such \(z\) by discreteness
+of the units in this bounded ratio box. The two moment bounds follow
+from the Euler factor bound by the \(n\)-fold divisor function for
+ideal counts and the elementary integer estimate
+\(\sum_{j\le Z}\tau_d(j)^a\ll_{d,a} Z(1+\log Z)^{d^a-1}\)
+for positive integers \(a,d\). For the latter, at a prime power
+encode \(a\) ordered decompositions of its exponent by a common
+refinement with \(d^a\) cells, then sum by convolution.
+
+Cauchy–Schwarz in \(z\) leaves the unweighted box moment of the
+kernels. For \(N(\mathfrak a\mathfrak a')\) squarefull there are
+\(O(M_1^{3/2})\) pairs, since there are \(O(M_1)\) squarefull norms
+and a divisor bound of exponent \(1/4\) suffices. Otherwise the
+asymmetric embedding relation gives a nontrivial local character at a
+prime of exponent one. The complete average is zero and completion
+costs \(O(H^n M_1^2/H)\) per pair by (8). This proves (16).
+
+Since \(H^n=M_2^r\), after division by \((M_1 M_2)^{2r}\) the bound
+is \(O((\log R)^C(M_1^{-1/2}+M_1^2/H))\).
+The second term inside the parentheses is \(O(M_1^{-2})\).
+The product interval via half-integer Perron cutoffs in (8) and the
+dyadic partition cost only fixed powers of \(\log R\). Hence taking
+\(A\) large **after** these exponents gives \(O_B(R(\log R)^{-B})\)
+in total whenever both variables exceed \(U\), uniformly in the
+endpoint.
+
+Now use
+\[
+ \Lambda=\Lambda_s+v_R+(\mu_l*1)*\Lambda_l .
+\]
+The first term vanishes here. The last has the two long variables
+just treated and its coefficients meet the divisor bounds. Prime
+powers and primes of higher residue degree cost
+\(O_F(\sqrt R\log^2 R)\). Partial summation costs
+\(O(1/(R\log R))\), so the total errors sum as in (14).
+The normalising mass is \(L/384+O(1+\lambda^2)\).
+The change to the vector of normal shifts is consequently
+\(O_B(2^{h/2}\sqrt{k}(\log W)^{-B}/L)\) in norm, negligible by
+the same boundary estimate as in the product truncation.
+
+Finally \(\sum_R1/(\log R\sqrt{\log\log R})=O(\sqrt L)\).
+Thus (15) gives \(\theta=o(1)\) and uniformly bounded nonempty
+shifts \(\sqrt k\, b_J\). The expected sum of the positive parts
+of all the nonempty score terms conditional on a core of size at
+most \(h\) is \(O(2^h)=o(\lambda)\). Every barrier is at least
+\(\lambda\), so the crossing probability tends to zero.
+
+For a concrete next estimate, (15) would follow for any fixed
+\(\eta>0\) from
+\[
+ \sum_{N\mathfrak d\le U^2}
+ \sup_{R<t\le 2R}
+ \left|\sum_{\substack{\mathfrak d\mid\mathfrak a\\R<N\mathfrak a\le t}}
+                   s(\mathfrak a)\xi_J(\mathfrak a)\right|
+ \ll \frac{R}{\log R\,(\log\log R)^{1/2+\eta}}
+\]
+for the fixed sequences and indicated characters. This follows by
+partial summation in the first convolution and
+\(|(\mu_s*\Lambda_s)(\mathfrak d)|\le\log N\mathfrak d\) in the
+second. This stronger sufficient estimate sacrifices the signs in
+the sieve. Even (15) is open. Formula (14) also permits cancellation
+between scales. A failure of uniformity would force either a sequence
+of empty-row sums of size at least a constant times
+\(R/\sqrt{\log\log R}\), or unbounded ratios to that scale among
+nonempty rows. No individual prime density follows from this reduction.
