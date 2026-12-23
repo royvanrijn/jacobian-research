@@ -1890,7 +1890,7 @@ ordinary unit \(\alpha\). Count the map just once. Then
   &N_4& L_4\ (\beta=0)& L_4\ (\beta=1)\\ \hline
  e(A)=3&8&2&2\\
  e(A)=4,\ N_4=0&0&0&0\\
- e(A)=4,\ N_4>0&16&4&2
+ e(A)=4,\ N_4>0&16&6&2
 \end{array}
 \]
 In particular \(e(A)=4\) if and only if \(N_4\ne8\). There is
@@ -2027,7 +2027,27 @@ exactly when the columns of \(J/2\) belong to the image of
 works, since the columns before division are doubled. For
 \(z=1\) the line is \((X,1)\), requiring
 \(D=\beta X,\ Y=XD\). For \(z=0\) the line is \((1,0)\),
-requiring \(\beta=D=0\). This proves the counts.
+requiring \(\beta=D=0\) with **both** \(X,Y\) free. Thus
+\(z=1\) contributes two maps for either bit, while \(z=0\)
+adds four for \(\beta=0\) and none for \(\beta=1\).
+
+One can check the count directly. The four halved columns
+below must have exactly one distinct nonzero value. This
+enumerates the linear possibilities once there is a point.
+It does not test existence.
+
+~~~py
+from itertools import product
+for e, beta, answer in [(3,0,2), (3,1,2), (4,0,6), (4,1,2)]:
+    total = lines = 0
+    for X, Y, D, z in product(range(2), repeat=4):
+        if e == 3 and z == 0:
+            continue
+        total += 1
+        columns = {(1-z, 0), (X, z), (D, beta), (Y, D)}
+        lines += len(columns - {(0,0)}) == 1
+    assert (total, lines) == (2**e, answer)
+~~~
 
 Finally a point over an unramified integer ring with residue
 field \(k'\) gives, modulo four, a point over \(\mathbb Z/4\)
@@ -2069,4 +2089,194 @@ alignedbit(p,f,n,unit,bit)={
 alignedbit(18047,y^3+3*y^2+44*y+64,4,0,0)
 alignedbit(63079,y^3+3*y^2-140*y+544,12,1,0)
 alignedbit(1253887,y^3+3*y^2+4*y+864,4,1,1)
+~~~
+
+## A row test for the largest Gorenstein quotient
+
+**Theorem (Sharp slice rank from one dyadic row).**
+Let \(K\) be a cubic field of discriminant \(D=\pm p\) with
+\(p\) an odd prime and two split completely. Let \(A\) be the
+corresponding full local weight-two Hecke algebra modulo two
+at level \(p\), over \(k=\mathbb F_2\), with radical \(\mathfrak m\)
+and type \(t_A=\dim_k\operatorname{soc} A\). Order the dyadic
+places in any way. For some \(i\), with \(\{i,j,l\}=\{1,2,3\}\),
+suppose that the following map is injective.
+\[
+    \operatorname{Sel}_2(K)\longrightarrow k^3,\qquad
+    z\longmapsto
+      \big(\varepsilon_j(z),\varepsilon_l(z),\gamma_i(z)\big).
+\]
+Here the domain consists of squareclasses of even valuations.
+The first two bits are Hilbert symbols against \(-1\), the
+last against 2. Thus the test uses two inertia readings and
+one Frobenius reading, at three **different** places.
+
+Then there is a binary functional \(\lambda\in A^\vee\) with
+\[
+  \mathfrak m A^\vee=\mathfrak m\lambda,\qquad
+  \max_{\mu\in A^\vee}\operatorname{rank}(\mu(xy))
+       =\dim_k A-t_A+1.
+\]
+Thus a largest Gorenstein quotient loses just a hyperplane
+of the socle. The proof does not require the embedding-dimension
+formula or the multiplicity-two prediction.
+
+The first equality implies that \(A\) is weakly almost
+Gorenstein in the sense of
+[Dao, Kobayashi and Takahashi, Definition 5.2 and Theorem 5.10](https://www.math.nagoya-u.ac.jp/~takahashi/trace15.pdf#page=16).
+Their equivalence of conditions (1) and (2) works over a finite
+field. We give the direct argument to retain the functional
+and its field of definition.
+
+**The criterion.** Write \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\)
+at reciprocity of \(-1,2\) respectively. Here \(\alpha\) is the
+ordinary unit and we use the reductions of both matrices in \(A\).
+It suffices that for a single residual row \(f\) the entries
+of \(fH,fJ\) span \(\mathfrak m/\mathfrak m^2\).
+In fact the following argument uses only the connected Tate
+sequence, self-duality and columns with image in its connected
+term. It needs no presentation of \(A\).
+
+Use \(f\) as first row of a basis change. As in the
+[connected lattice argument](#a-nonzero-aligned-class-column),
+reducing the saturated inclusion gives
+\[
+              A\hookrightarrow L^2,\qquad 1\mapsto (b,c),
+                     \qquad L^2\simeq (L^\vee)^2.
+\]
+The duality is \(A\)-linear by the modified Weil pairing.
+In particular \(L\simeq L^\vee\) by Krull–Schmidt. Equivalently,
+for every finite \(A\)-module \(B\) the two counts of maps from
+\(L,L^\vee\) to \(B\) agree since their squares agree. Subtract
+the counts onto proper submodules inductively to get equality
+for surjections, then take \(B=L^\vee\).
+
+For every column \((y,z)\) of the conjugated matrices,
+\((y\ell,z\ell)\in A(b,c)\) for every \(\ell\in L\).
+Indeed the corresponding integral operator lands in the connected
+part generically by ordinarity, hence integrally by saturation.
+The first entries still generate \(\mathfrak m\), since right
+multiplication by the inverse basis change preserves their span.
+It follows that \(\mathfrak m L\subseteq Ab\). For multiplicity
+above one we claim
+\[
+                         \mathfrak m L=\mathfrak m b.
+\]
+Indeed let \(M=\dim_k\operatorname{soc}L\), also the dimension
+of the top of \(L\) by duality. On passing to tops in the
+connected sequence \(0\to A\to L^2\to A^\vee\to0\), at most
+one dimension is lost from the middle term. Thus
+\(t_A\ge2M-1\). For \(M>1\) we must have
+\(b\notin\mathfrak mL\), since otherwise the inclusion would
+embed \(\operatorname{soc}A\) into just one copy of
+\(\operatorname{soc} L\). Consequently every element of
+\(\mathfrak m L\) has coefficient in \(\mathfrak m\) on \(b\).
+For \(M=1\) we can conclude directly without the refinement,
+since \(L\) is cyclic and faithful, so \(L\simeq A\) and
+\(A^\vee\simeq A\).
+
+For \(M>1\) choose \(\varphi\in L^\vee\) corresponding to \(b\)
+by any self-duality of \(L\). Dualise the injection to obtain
+a surjection from \((L^\vee)^2\) onto \(A^\vee\). On the
+radical the image is generated by the functionals
+\[
+      z\mapsto\varphi(zr b),\qquad z\mapsto\varphi(zr c),
+                        \qquad r\in\mathfrak m .
+\]
+As \(\mathfrak m c\subseteq\mathfrak m b\), only the first
+family is needed. This is the asserted equality for
+\(\lambda(z)=\varphi(zb)\).
+
+The annihilator of \(\mathfrak m A^\vee\) in \(A\) is the socle. Thus
+\(\operatorname{Ann}_A\lambda\subseteq\operatorname{soc}A\).
+Since \(A\) is not a field, \(\mathfrak m A^\vee\ne0\) and
+\(\lambda\notin\mathfrak m A^\vee\) by Nakayama. Its annihilator
+is the hyperplane on which it vanishes in the socle. Every other
+functional loses at least that many dimensions on the socle.
+The [slice correspondence](HECKE_SLICE_PROFILES.md#slices-and-gorenstein-quotients)
+now gives the quotient assertion.
+
+**Finding the row.** By the
+[trace rows of Volume I](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+a tangent of \(A\) restricts on the good traces to a class
+\(z\in\operatorname{Sel}_2(K)\). Indeed the only extra allowed
+valuation, at the simple prime above \(p\), is removed by
+multiplication by \(D\). This normalisation is unique and does
+not change the dyadic bits. Write \(n_s\) for the three nonzero
+binary square-zero matrices, numbered by the three places.
+On this tangent the two matrices read
+\[
+          H=\sum_s \varepsilon_s(z)n_s,\qquad
+          J=\sum_s \gamma_s(z)n_s+tI
+\]
+to first order, with \(t\) the variation of the ordinary mark.
+Choose the nonzero row \(f\) killing \(n_i\). Then \(fn_j,fn_l\)
+are independent, since the nonzero row spaces of the two rank-one
+matrices are distinct, and \(fn_j+fn_l=f\) since
+\(\sum n_s=I\). Hence \(fH=0\) kills the first two readings
+in the test. The equation \(fJ=0\) forces
+\(\gamma_j(z)=\gamma_l(z)=t\). The norm of \(z\) is a signed
+square, so \(\sum\gamma_s(z)=0\), giving \(\gamma_i(z)=0\).
+By injectivity \(z=0\), then \(t=0\). This kills the whole
+tangent because \(A=C[T_2]\). No realisation of the formal
+rows is presumed.
+
+For negative discriminant this covers every odd cubic class
+number and every cyclic nontrivial cubic 2-class group with
+\(\gamma(a)\ne0\) on the ordinary unramified class \(a\).
+Indeed the [total sign ordering](#the-total-sign-from-the-dyadic-and-real-rows)
+has \(\varepsilon_2=\varepsilon_3\). Take \(i=2\) or 3, with
+\(\gamma_i(a)=1\) in the cyclic case, possible by even weight.
+Vanishing of the two retained inertia bits kills the entire
+inertia column, leaving at most \(a\) by the
+[class quotient argument](#the-cubic-class-group-inside-the-prime-level-tangent-space).
+The last bit removes it.
+
+This argument controls \(\mathfrak m L\), leaving the number
+of generators of \(L\) undetermined. In particular sharpness
+alone does not prove multiplicity two.
+
+**Test against the stored tables.** On the prime-level portion
+of the [slice survey](HECKE_SLICE_PROFILES.md#slices-and-gorenstein-quotients)
+the test selects precisely the 131 tables attaining the bound,
+109 of negative and 22 of positive discriminant. It selects none
+of the nine deficient ones. This is a finite comparison, with
+no converse claimed. In particular at 15641 the inertia map
+has full rank three but \(\gamma_i\) vanishes on the class
+with inertia vector supported at \(i\), for each \(i\). At
+37087 a nonzero class vanishes at all three places. These are
+different ways the criterion can fail.
+
+Run from the repository root. Compare multisets at each level
+to avoid identifying the four fields at 28279 with individual
+tables. This reads the stored class-field and slice data, with
+the same qualifications on the field list and the database
+as in the survey. It does not recompute the Hecke algebras.
+
+~~~py
+import json
+from collections import Counter
+from pathlib import Path
+data = Path('research/arithmetic/hecke-slice-profiles/data')
+def read(name):
+    return json.loads((data / (name + '.json')).read_text())
+def passes(basis):
+    # For each i retain gamma at i and epsilon at both other places.
+    for i in range(3):
+        span = {0}
+        for bits, real, tame in basis:
+            col = sum(bits[j][int(i == j)] << j for j in range(3))
+            span |= {x ^ col for x in span}
+        if len(span) == 1 << len(basis):
+            return True
+    return False
+observed = Counter((r['level'], r['deficit'] == 0)
+                   for r in read('arithmetic_fingerprint')['records']
+                   if len(r['factorisation']) == 1)
+levels = {n for n, ok in observed}
+tested = [(r['level'], r['disc'] < 0, passes(r['cubic']['selmer']))
+          for r in read('class_field_fingerprint')['fields'] if r['level'] in levels]
+assert Counter((n, ok) for n, neg, ok in tested) == observed
+assert Counter((neg, ok) for n, neg, ok in tested) == {
+    (True, True): 109, (False, True): 22, (True, False): 3, (False, False): 6}
 ~~~

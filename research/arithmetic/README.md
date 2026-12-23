@@ -2976,6 +2976,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Four generators at cubic class number twice an odd number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Four generators from the connected Tate lattice | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Ordinary lines and homomorphisms modulo four | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Sharp slice rank from one dyadic row | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

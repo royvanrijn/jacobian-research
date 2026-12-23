@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2586 cited resources; 893 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2587 cited resources; 893 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7309 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7310 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -2753,6 +2753,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Torsion homology growth for noncongruence subgroups of Bianchi groups](https://eprints.whiterose.ac.uk/id/eprint/135164/1/kizilaslan_sengun_revised.pdf#page=8) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-BIANCHI-COMPLEX-431, EXT-HECKE-BIANCHI-431-INPUTS |
 | [Total positivity of some polynomial matrices that enumerate labeled trees and forests, I. Forests of rooted labeled trees](https://arxiv.org/pdf/2105.05583) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-FIXED-SHAPE-AUXILIARY-EXACT-TN-ORDER |
 | [Total Positivity: Tests and Parametrizations](https://www.math.kth.se/math/GRU/2011.2012/SF2741/FZ.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-SIX-CELL-MIXED-321-ALL-CORRELATION-GAP |
+| [Trace of canonical modules, annihilator of Ext, and classes of rings close to being Gorenstein](https://www.math.nagoya-u.ac.jp/~takahashi/trace15.pdf#page=16) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-DYADIC-ROW-SLICE |
 | [Traces and Cumulants of Quadratic Forms in Normal Variables](https://doi.org/10.1111/j.2517-6161.1954.tb00167.x) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; GAUSSIAN-CONSTANT-W-SQUARE-ACTUAL-SCALAR-CRITERION, GAUSSIAN-CONSTANT-W-SQUARE-FINITE-CLASSIFICATION, GAUSSIAN-QUADRATIC-W-COMPLETE-FINITE-IMAGE-CLASSIFICATION, GAUSSIAN-THREE-VARIABLE-SAFE-QUADRATIC-CUTOFF-ONE, MOM-GAUSSIAN-QUADRATIC-FIBRE-JORDAN-CANCELLATION-LEM-POLYNOMIALUNIT, MOM-GAUSSIAN-QUADRATIC-FIBRE-JORDAN-CANCELLATION-THM-FULLFIBRE, QCD-QUADRATIC-NUMERATOR-PURITY-AND-SHARP-DEGREE |
 | [Transcendence and Linear Relations of 1-Periods](https://doi.org/10.1017/9781009019729) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Transcendence and linear relations of 1-periods](https://arxiv.org/pdf/1805.10104v8) | paper | source_read | not retained; citation/application boundary recorded | 1 uses;  |

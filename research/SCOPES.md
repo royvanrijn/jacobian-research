@@ -104183,7 +104183,7 @@ Tracked obligations from the catalogue:
 
 [Ordinary lines and homomorphisms modulo four](arithmetic/HECKE_COTANGENT_DIRECTIONS.md)
 
-**Exact scope:** Negative prime cubic discriminant, 2 split, cyclic cubic 2-class group of order divisible by four, columns 100/000 on eta and 000/011 on a. Three generators force eight maps of the full order to Z/4, two with the marked ordinary line. Four generators give zero or sixteen maps. In the latter case four or two have a line according to the ramified-ideal bit beta. If beta is one, all unramified dyadic eigenpoints have the same tame sign. No existence of such eigenpoints or of a three-generator example is claimed.
+**Exact scope:** Negative prime cubic discriminant, 2 split, cyclic cubic 2-class group of order divisible by four, columns 100/000 on eta and 000/011 on a. Three generators force eight maps of the full order to Z/4, two with the marked ordinary line. Four generators give zero or sixteen maps. In the latter case six or two have a line according to the ramified-ideal bit beta. If beta is one, all unramified dyadic eigenpoints have the same tame sign. No existence of such eigenpoints or of a three-generator example is claimed.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -104191,7 +104191,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal written proof. Check the slope denominator in the positive Fricke image, cyclic order-four finite flat subquotients and linearisation over an unramified base. Embedded PARI/GP checks only the field inputs, including beta at 18047, 63079 and 1253887.
+**Verification limits:** Internal written proof. Check the slope denominator in the positive Fricke image, cyclic order-four finite flat subquotients and linearisation over an unramified base. Embedded PARI/GP checks only the field inputs, including beta at 18047, 63079 and 1253887. The binary column enumeration includes both free off-diagonal entries when z and beta vanish.
+
+### ARITH-HECKE-DYADIC-ROW-SLICE
+
+[Sharp slice rank from one dyadic row](arithmetic/HECKE_COTANGENT_DIRECTIONS.md)
+
+**Exact scope:** At either sign of prime cubic discriminant with two split, suppose the two inertia bits away from one dyadic place together with the Frobenius bit there separate the even-valuation squareclasses. The full binary block A is weakly almost Gorenstein, with maximum slice rank dim A minus type plus one. No presentation, multiplicity-two hypothesis or realisation of the formal rows is required. The converse is not proved.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. Review saturation on the connected lattice, the passage from one coordinate on its radical to one functional on the dual radical, and the two forbidden dyadic rows. Dao, Kobayashi and Takahashi give the ring-theoretic terminology and equivalence. The Hecke argument is supplied here. The embedded Python check compares the stored class-field and slice inputs at prime levels as multisets. All 131 sharp cases pass and nine deficient cases fail. These data are not used in the proof.
 
 ### Supporting statements and targets
 
