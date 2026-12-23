@@ -2969,6 +2969,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A nonnegative count at dimension six for six-colourability | Internal result | proved | [Source](HECKE_HADWIGER.md) |
 | One unramified prime detects a complete contraction at 431 | Internal result | proved | [Source](HECKE_HADWIGER.md) |
 | Exchanging one prime preserves all subset counts and changes the complete minor | Internal result | proved | [Source](HECKE_HADWIGER.md) |
+| Bounded two-Selmer differences detect four-torsion for full S3 image | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Exact simultaneous two-Selmer spectrum on a quadratic twist family | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| One common twist at 431 gives a six-dimensional range on eight curves | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Prescribing two-primary groups on every nonempty finite product | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

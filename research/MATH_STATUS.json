@@ -150526,6 +150526,105 @@
               "locator": "Theorem (Identical subset counts on opposite sides of the minor test)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPECTRUM-NEAR",
+          "title": "Bounded two-Selmer differences detect four-torsion for full S3 image",
+          "scope": "Over any number field with one full S3 two-torsion image, the differences of two-Selmer dimensions under all common quadratic twists are bounded exactly for isomorphic four-torsion modules. With equal two-torsion but distinct four-torsion, m split primes and one three-cycle prime give 2m+O(1) versus O(1) in either direction with fixed local squareness.",
+          "proof_type": "written",
+          "verification_note": "Direct proof, using conjugates of inertia at earlier primes to keep both four-division actions fixed. No growth conclusion for Mordell–Weil ranks. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "locator": "Theorem (Two-Selmer near-companionship)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+          "title": "Exact simultaneous two-Selmer spectrum on a quadratic twist family",
+          "scope": "For any finite list of distinct quadratic twists of a full S3 elliptic curve over a number field and any fixed old local specifications, all nonnegative dimension vectors with the given parities and the local distance bounds for discriminant pairs occur infinitely often. Without such pairs the even spaces can be made independent and avoid any fixed finite subspace.",
+          "proof_type": "written",
+          "verification_note": "Alternating Schur complements varying with the old characters, then Lagrangian intersections and common free variables. Pure existence without a density statement. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "locator": "Theorem (Exact simultaneous dimensions)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_spectrum.py",
+          "artifact_hash": "sha256:76696bfdeb1239198e9e554535260f04ecf45b6b439acb17f8607dc990ba68cd",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_spectrum.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-SPECTRUM-431",
+          "title": "One common twist at 431 gives a six-dimensional range on eight curves",
+          "scope": "For the eight products of 1657,353,569 on [1,-1,1,-9,-8], all initial two-Selmer dimensions vanish. After the same twist by 140359756249 the dimension is six minus twice the number selected.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Python 3.12.3 and PARI/GP 2.15.4 cubic certificate and finite binary checks. No analytic input. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "locator": "Proposition (A common twist at 431)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPECTRUM-TOWER",
+          "title": "Prescribing two-primary groups on every nonempty finite product",
+          "scope": "For any full S3 elliptic curve over Q of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent positive coprime squareclasses give rank zero and B_I plus B_I for primary Sha on every nonempty finite product indexed by I. Binary spaces form a direct sum together with the original. The 431 seed also gives rank zero over every finite subfield.",
+          "proof_type": "written",
+          "verification_note": "Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "locator": "Corollary (Independent prescription on all finite products)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -468684,6 +468783,47 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+        "title": "Global localisation and quadratic parity on a twist family",
+        "scope": "Klagsbrun, Mazur and Rubin, Proposition 2.4, Theorem 3.9 and its proof, Lemmas 5.2 and 5.4. At coefficient prime two all quadratic twists of the same elliptic curve over a number field have the same quadratic refinements, singular Kummer Lagrangians, and Lagrangian global localisation on the finite set containing infinity, two and bad places for classes unramified outside. Three Lagrangian distances sum to even parity.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+            "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+            "locator": "The two local choices, KMR"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-SELMER-SPECTRUM",
+        "title": "Cubic classes and binary tests for the common twist spectrum",
+        "scope": "Certified cubic class number, norm and local tests for the six classes at 431. Supplementary small checks of nilpotents, ordered bases, Boolean indicators and simultaneous intersections.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_spectrum.py",
+            "sha256": "76696bfdeb1239198e9e554535260f04ecf45b6b439acb17f8607dc990ba68cd",
+            "locator": "Python and PARI/GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON and gp"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730666,6 +730806,79 @@
           "sha256": "4374eda075be182f994f0d177541e9febc151bd3aef7577121f9e9e9be9a39a9",
           "locator": "Theorem (Identical subset counts on opposite sides of the minor test)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SPECTRUM-NEAR",
+        "premises": [
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT"
+        ],
+        "conclusion": "ARITH-HECKE-SPECTRUM-NEAR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "locator": "Theorem (Two-Selmer near-companionship)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPECTRUM-SIMULTANEOUS",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-NEAR",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-ISOTROPIC-SWITCH",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "locator": "Theorem (Exact simultaneous dimensions)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPECTRUM-431",
+        "premises": [
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "SRC-HECKE-SELMER-SPECTRUM"
+        ],
+        "conclusion": "ARITH-HECKE-SPECTRUM-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "locator": "Proposition (A common twist at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPECTRUM-TOWER",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+          "ARITH-HECKE-SPECTRUM-431",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPECTRUM-TOWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "locator": "Corollary (Independent prescription on all finite products)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -762685,7 +762898,8 @@
           "identifiers": {},
           "urls": [
             "https://www.jmilne.org/math/CourseNotes/CFT.pdf",
-            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=250"
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=250",
+            "https://www.jmilne.org/math/CourseNotes/CFT.pdf#page=167"
           ],
           "local_sources": [
             {
@@ -763217,10 +763431,21 @@
                 "ARITH-HECKE-SQUAREFREE-STOPPING",
                 "ARITH-HECKE-SQUAREFREE-RAY-SIGN"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Two ways to choose primes and necessity of (3), ray fields and quadratic reciprocity",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR",
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+                "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+                "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10. For the Sylow field auxiliary prime, V, Theorems 3.5, 3.6 and 3.23 give primes in a specified ray class.",
+          "verification_basis": "Exact primary unramified classfield statement and canonical prime-to-Frobenius reciprocity read, theorem pages rendered and inspected. IG3 additionally inspected and visually read V Theorem 3.27 on printed p.165/PDF p.174; the author omits the product-formula proof on that page. No whole-book proof audit is asserted. For the projected class at 231519 checked V Example 5.4, the product formula over a number field containing the required roots of unity, here of order two. Read V Theorems 3.5 and 3.6 on ray class fields and VIII Theorem 4.2 on the Brauer sum for the two-prime adjoint construction. For the prime-level tangent calculation the retained text was checked at Theorems 0.4 and 0.8, II, Proposition 1.11, VIII, Theorem 4.2. In P13 checked II, Corollary 1.33 on Sylow restriction, Shapiro, ordinary class characters and VIII, Theorem 4.2 on Brauer injectivity. Read VIII Theorem 4.2 for both exactness assertions over number fields. For descent checked II Proposition 1.39(d), III (30), V Theorems 5.3 and 5.5, VIII Theorem 3.1 and 5.6–5.10. For the Sylow field auxiliary prime, V, Theorems 3.5, 3.6 and 3.23 give primes in a specified ray class. Checked Chapter V, Theorem 3.6 through Remark 3.8 on ray class fields, including the conductor criterion for the intersection.",
           "retained_review_scope": "Previously recorded Artin/prime-pool applications; additionally the explicitly inspected localHilbert/cyclicHassenorm/dyadicformula statements andnorm-oneideal argument for maximal-order primitive genera. No whole-book or deep-proof verification."
         },
         {
@@ -766209,6 +766434,16 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Two ways to choose primes and proof of (1)",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR",
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+                "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
               ]
             }
           ],
@@ -819077,6 +819312,16 @@
               "nodes": [
                 "EXT-HECKE-TRANSPOSE-EVALUATIONS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Two ways to choose primes, Lemma 3.5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+                "ARITH-HECKE-SPECTRUM-NEAR",
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -843257,10 +843502,23 @@
                 "EXT-HECKE-SPLIT-KUMMER",
                 "EXT-HECKE-ISOTROPIC-SWITCH"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "The two local choices and solving the old intersection conditions",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+                "EXT-HECKE-SPLIT-KUMMER",
+                "EXT-HECKE-ISOTROPIC-SWITCH",
+                "ARITH-HECKE-SPECTRUM-NEAR",
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+                "ARITH-HECKE-SPECTRUM-431"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked Lemma 5.2 on the theta group and Lemma 5.4 on isotropic images, at p=2 for local quadratic twists. Checked the parity formula on abstract Selmer structures and the unique ramified line in the published text.",
+          "verification_basis": "Checked Lemma 5.2 on the theta group and Lemma 5.4 on isotropic images, at p=2 for local quadratic twists. Checked the parity formula on abstract Selmer structures and the unique ramified line in the published text. Checked the published Proposition 2.4 and Theorem 3.9 including the localisation image in its proof, Lemma 5.2 and the ramified-class bijection in Proposition 5.8 for coefficient prime two.",
           "local_sources": []
         },
         {
@@ -846282,7 +846540,8 @@
             "arxiv": "1203.0620"
           },
           "urls": [
-            "https://arxiv.org/pdf/1203.0620"
+            "https://arxiv.org/pdf/1203.0620",
+            "https://arxiv.org/pdf/1203.0620#page=16"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -846336,6 +846595,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Bounded differences detect the fourth division module, Definition 7.11 and Theorem 7.12",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
               ]
             }
           ]
@@ -846518,7 +846785,8 @@
             "arxiv": "1610.01195"
           },
           "urls": [
-            "https://arxiv.org/pdf/1610.01195"
+            "https://arxiv.org/pdf/1610.01195",
+            "https://arxiv.org/pdf/1610.01195#page=2"
           ],
           "local_sources": [],
           "verification": "source_read",
@@ -846540,6 +846808,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Bounded differences detect the fourth division module, Theorem 2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
               ]
             }
           ]
@@ -848802,6 +849078,32 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked Theorem 1.1 and the definition of the excluded graph. Only the discussion of the remaining case invokes the preprint."
+        },
+        {
+          "id": "REF-HECKE-KIM-YU-SHA-GROWTH",
+          "title": "Growth of Tate–Shafarevich groups under quadratic twists",
+          "title_status": "source_title",
+          "citation": "Minseok Kim and Myungjun Yu, arXiv:2612.30264, Theorem 2.",
+          "identifiers": {
+            "arxiv": "2612.30264"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2612.30264#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Exact primary groups on an infinite character group",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-TOWER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition of the first pairing rank and Theorem 2 for a single elliptic curve over a number field. Comparison only."
         }
       ],
       "internal_citations": [
@@ -1179618,6 +1179920,86 @@
               "title": "Theorem (Identical subset counts on opposite sides of the minor test).",
               "nodes": [
                 "ARITH-HECKE-HADWIGER-EXCHANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_spectrum.py",
+          "sha256": "76696bfdeb1239198e9e554535260f04ecf45b6b439acb17f8607dc990ba68cd",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SELMER-SPECTRUM",
+            "SRC-HECKE-SELMER-CYCLE"
+          ],
+          "gaps": [],
+          "explanation": "Certified cubic class number, norm and local tests for the six classes at 431. Supplementary small checks of nilpotents, ordered bases, Boolean indicators and simultaneous intersections.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPECTRUM-NEAR",
+            "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+            "ARITH-HECKE-SPECTRUM-431",
+            "ARITH-HECKE-SPECTRUM-TOWER"
+          ],
+          "dependencies": [
+            "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+            "EXT-HECKE-SPLIT-KUMMER",
+            "EXT-HECKE-ISOTROPIC-SWITCH",
+            "EXT-HECKE-TRANSPOSE-EVALUATIONS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "EXT-ARITH-MILNE-RAY-CLASS-AND-CONDUCTOR-DISCRIMINANT",
+            "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
+            "SRC-HECKE-SELMER-SPECTRUM",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The primary-group application uses the separate higher lifting theorem.",
+          "statements": [
+            {
+              "locator": "Theorem (Two-Selmer near-companionship).",
+              "kind": "theorem",
+              "line": 18,
+              "title": "Theorem (Two-Selmer near-companionship).",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact simultaneous dimensions).",
+              "kind": "theorem",
+              "line": 243,
+              "title": "Theorem (Exact simultaneous dimensions).",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A common twist at 431).",
+              "kind": "proposition",
+              "line": 387,
+              "title": "Proposition (A common twist at 431).",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-431"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Independent prescription on all finite products).",
+              "kind": "corollary",
+              "line": 450,
+              "title": "Corollary (Independent prescription on all finite products).",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-TOWER"
               ],
               "mapping_kind": "exact-statement"
             }

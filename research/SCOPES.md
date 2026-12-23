@@ -103899,6 +103899,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Explicit contraction isomorphism, finite 12-vertex partition certificate and join proof. The rank-zero interpretation uses the earlier twist existence theorem, without computing 78 primes. No independent review or formal verification.
 
+### ARITH-HECKE-SPECTRUM-NEAR
+
+[Bounded two-Selmer differences detect four-torsion for full S3 image](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** Over any number field with one full S3 two-torsion image, the differences of two-Selmer dimensions under all common quadratic twists are bounded exactly for isomorphic four-torsion modules. With equal two-torsion but distinct four-torsion, m split primes and one three-cycle prime give 2m+O(1) versus O(1) in either direction with fixed local squareness.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct proof, using conjugates of inertia at earlier primes to keep both four-division actions fixed. No growth conclusion for Mordell–Weil ranks. No independent review or formal verification.
+
+### ARITH-HECKE-SPECTRUM-SIMULTANEOUS
+
+[Exact simultaneous two-Selmer spectrum on a quadratic twist family](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For any finite list of distinct quadratic twists of a full S3 elliptic curve over a number field and any fixed old local specifications, all nonnegative dimension vectors with the given parities and the local distance bounds for discriminant pairs occur infinitely often. Without such pairs the even spaces can be made independent and avoid any fixed finite subspace.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Alternating Schur complements varying with the old characters, then Lagrangian intersections and common free variables. Pure existence without a density statement. No independent review or formal verification.
+
+### ARITH-HECKE-SPECTRUM-431
+
+[One common twist at 431 gives a six-dimensional range on eight curves](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For the eight products of 1657,353,569 on [1,-1,1,-9,-8], all initial two-Selmer dimensions vanish. After the same twist by 140359756249 the dimension is six minus twice the number selected.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Python 3.12.3 and PARI/GP 2.15.4 cubic certificate and finite binary checks. No analytic input. No independent review or formal verification.
+
+### ARITH-HECKE-SPECTRUM-TOWER
+
+[Prescribing two-primary groups on every nonempty finite product](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For any full S3 elliptic curve over Q of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent positive coprime squareclasses give rank zero and B_I plus B_I for primary Sha on every nonempty finite product indexed by I. Binary spaces form a direct sum together with the original. The 431 seed also gives rank zero over every finite subfield.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
