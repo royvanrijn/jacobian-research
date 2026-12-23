@@ -10,7 +10,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7259 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7264 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1080,7 +1080,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | Exponential Sums and Differential Equations | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Exponential Sums and Differential Equations](https://web.math.princeton.edu/~nmk/wholebookcorrms.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; DIX-POLYNOMIAL-WEYL-INDICIAL-CLASS-REFINEMENT |
 | [Exponential sums over finite fields: elementary methods](https://people.math.ethz.ch/~kowalski/exponential-sums-elementary.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS675-POLYNOMIAL-LINEAR-PRIME-RANGE, EXT-ERDOS675-WEIL-ADDITIVE-POLYNOMIAL-SUMS |
-| [Exponentially Many Circuit Double Covers](https://arxiv.org/pdf/2607.24724#page=12) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-HECKE-BF-SPLIT, ARITH-HECKE-CDC-AFFINE, ARITH-HECKE-CDC-LIFT, ARITH-HECKE-FLOWER-OVERLAP, ARITH-HECKE-FLOWER-THRESHOLD, ARITH-HECKE-PETERSEN-SPLITS |
+| [Exponentially Many Circuit Double Covers](https://arxiv.org/pdf/2607.24724#page=12) | paper | source_read | not retained; citation/application boundary recorded | 5 uses; ARITH-HECKE-BF-SPLIT, ARITH-HECKE-CDC-AFFINE, ARITH-HECKE-CDC-LIFT, ARITH-HECKE-FLOWER-OVERLAP, ARITH-HECKE-FLOWER-THRESHOLD, ARITH-HECKE-PETERSEN-SPLITS, ARITH-HECKE-SPLIT-SPECTRUM |
 | [Exponentiation of coefficient systems and exponential motives](https://arxiv.org/abs/2211.17247) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Extended formulations, non-negative factorizations, and randomized communication protocols](https://arxiv.org/abs/1105.4127) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-RANDOMIZED-EQUALITY-TEST-SEPARATION-RANK-NOISE-LOWER, ARITH-ABC-THREE-LETTER-RANDOMIZED-GATE-SEPARATED-MASS-LOWER |
 | [ExtendedRiemannHypothesis.Statement](https://math.mit.edu/~drew/alpoge-anon-claude/project-zeros/logs/ExtendedRiemannHypothesis.lean) | formal_statement | source_read | [arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean](arithmetic/sources/alpoge-statements/ExtendedRiemannHypothesis.lean) :: Statement, lines 8–12, entire continuation and the zero condition for Re s>0 | 1 uses; CM-RM-SPLIT-SQRT-PROFILE-POWER-GRH, EXT-CM-TORSION-FIELD-ENTIRE-ZETA-STATEMENT |

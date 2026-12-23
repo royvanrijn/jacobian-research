@@ -151335,6 +151335,132 @@
               "locator": "Theorem (Existence with a choice of class)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-SPECTRUM-GLUING",
+          "title": "Two bounds for gluing split witnesses",
+          "scope": "For pieces with common ordered join labels, restriction to open copies gives a lower bound for the minimum dimension modulo matching complements. Closed copies with synchronised join bits give an upper bound. Both use common coefficients on the six rows.",
+          "proof_type": "written",
+          "verification_note": "Written restriction and replication argument. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+              "locator": "Lemma (Two bounds from one copy of each labelling)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+          "artifact_hash": "sha256:40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-SPECTRUM",
+          "title": "Every dimension from three to ten on one snark",
+          "scope": "At order 110r for every r at least two the same snark realises all eight dimensions for covers passing every split. Five labellings have an exact rule depending only on the letters present, even with arbitrary spacer lengths. For r at least three the full interval persists with spacers.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal binary elimination on 31 sets and a separate two-period certificate, with a written proof for all orders. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+              "locator": "Theorem (Exact spectrum and dependence on the letters present)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+          "artifact_hash": "sha256:40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-SPECTRUM-COUNTS",
+          "title": "All alignments for a fixed list of local matching data",
+          "scope": "With r periods separated by at least ceil(2h/3) spacers per gap, h positive, the eight flips give 8^(r-1) covers up to global slot permutation on the named graph, identical on locally named radius-h balls. The differences of flips determine the exact dimension and counts. For h at least 11 these covers exhaust the fibre. For r at least three every dimension from three to eight occurs.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal rank checks on 22 affine bases and 16 spans, terminal values and two ball radii. Written spacer correction, propagation and count. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+              "locator": "Theorem (Exact counts for one list of local observations)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+          "artifact_hash": "sha256:40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-SPECTRUM-LOCAL",
+          "title": "Linear radius is insufficient with locally named matchings",
+          "scope": "For every h, on one snark of order 330+24 ceil(2h/3) no nonconstant function of the minimum dimension for all ten successful splits is determined by the list of all vertex-indexed radius-h balls when matching names can be permuted independently in each ball.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "A further slot permutation giving nine and a written chain of overlapping dimension sets. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+              "locator": "Corollary (Linear radius with locally named matchings)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-SPECTRUM-431",
+          "title": "Eight dimensions on the same marked Selmer space",
+          "scope": "For each graph in the full interval construction, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support all eight dimensions on fixed edge markings. Use a hyperplane for even r. Only the matching covers change.",
+          "proof_type": "written",
+          "verification_note": "Consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic descent calculation. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+              "locator": "Corollary (Full spectrum on a single marked Selmer space)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -469961,6 +470087,49 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-SPECTRUM",
+        "title": "Open and closed tests for the full split spectrum",
+        "scope": "Check all 31 nonempty sets of five labellings, a pair with a different join label, a local change giving nine and the alignment counts on all eight flips. Test simultaneous relations with common row coefficients on open pieces and on closed pieces with equal join bits.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+            "sha256": "40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_three.py",
+            "sha256": "f7dd4bdf2e510050fc92d9eb4f6eb1df8c6e230fbee0417db6617ba4811f65b8",
+            "locator": "The 110-vertex period, slot labels and alternative words"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+            "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+            "locator": "Witness equations, binary elimination and joint relation test"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+            "sha256": "d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+            "locator": "X_PORTS and geometry"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "graph and SEPARATE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "PAIRS, P and covers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -732464,6 +732633,85 @@
           "sha256": "a5c38c52c719bc8939442258df243fe2597b47d3af1cec79a541a358deed74cb",
           "locator": "Theorem (Existence with a choice of class)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SPECTRUM-GLUING",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SPECTRUM-GLUING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "locator": "Lemma (Two bounds from one copy of each labelling)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SPECTRUM",
+        "premises": [
+          "ARITH-HECKE-SPLIT-SPECTRUM-GLUING",
+          "SRC-HECKE-SPLIT-SPECTRUM",
+          "ARITH-HECKE-SPLIT-THREE"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SPECTRUM",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "locator": "Theorem (Exact spectrum and dependence on the letters present)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SPECTRUM-COUNTS",
+        "premises": [
+          "ARITH-HECKE-SPLIT-SPECTRUM",
+          "ARITH-HECKE-SPLIT-SPECTRUM-GLUING",
+          "SRC-HECKE-SPLIT-SPECTRUM"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SPECTRUM-COUNTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "locator": "Theorem (Exact counts for one list of local observations)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SPECTRUM-LOCAL",
+        "premises": [
+          "ARITH-HECKE-SPLIT-SPECTRUM",
+          "ARITH-HECKE-SPLIT-SPECTRUM-COUNTS",
+          "SRC-HECKE-SPLIT-SPECTRUM"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SPECTRUM-LOCAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "locator": "Corollary (Linear radius with locally named matchings)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SPECTRUM-431",
+        "premises": [
+          "ARITH-HECKE-SPLIT-SPECTRUM",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SPECTRUM-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "locator": "Corollary (Full spectrum on a single marked Selmer space)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -850417,6 +850665,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-PETERSEN-SPLITS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+              "locator": "The invariant",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM"
               ]
             }
           ],
@@ -1182723,6 +1182979,92 @@
               "title": "Theorem (Existence with a choice of class).",
               "nodes": [
                 "ARITH-HECKE-KEMPE-CHOICE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py",
+          "sha256": "40d45f1033aba5c94cd0a9bec04c99aaec508a1180d6672d14e0505156890dca",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-SPECTRUM"
+          ],
+          "gaps": [],
+          "explanation": "Check all 31 nonempty sets of five labellings, a pair with a different join label, a local change giving nine and the alignment counts on all eight flips. Test simultaneous relations with common row coefficients on open pieces and on closed pieces with equal join bits.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SPLIT_SPECTRUM.md",
+          "sha256": "40a2ecc93ccb4b7069bde4c61111e470837ba7532e68e2ba97033a907a2c6d6a",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPLIT-SPECTRUM-GLUING",
+            "ARITH-HECKE-SPLIT-SPECTRUM",
+            "ARITH-HECKE-SPLIT-SPECTRUM-COUNTS",
+            "ARITH-HECKE-SPLIT-SPECTRUM-LOCAL",
+            "ARITH-HECKE-SPLIT-SPECTRUM-431"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BF-SPLIT",
+            "SRC-HECKE-SPLIT-SPECTRUM",
+            "ARITH-HECKE-SPLIT-THREE",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "Sharp spectrum of additional cycles for all ten splits, the loss from local renaming of the matchings and realisation on a single marked Selmer space.",
+          "statements": [
+            {
+              "locator": "Lemma (Two bounds from one copy of each labelling).",
+              "kind": "lemma",
+              "line": 52,
+              "title": "Lemma (Two bounds from one copy of each labelling).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM-GLUING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact spectrum and dependence on the letters present).",
+              "kind": "theorem",
+              "line": 83,
+              "title": "Theorem (Exact spectrum and dependence on the letters present).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Exact counts for one list of local observations).",
+              "kind": "theorem",
+              "line": 184,
+              "title": "Theorem (Exact counts for one list of local observations).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM-COUNTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Linear radius with locally named matchings).",
+              "kind": "corollary",
+              "line": 297,
+              "title": "Corollary (Linear radius with locally named matchings).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM-LOCAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Full spectrum on a single marked Selmer space).",
+              "kind": "corollary",
+              "line": 315,
+              "title": "Corollary (Full spectrum on a single marked Selmer space).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SPECTRUM-431"
               ],
               "mapping_kind": "exact-statement"
             }

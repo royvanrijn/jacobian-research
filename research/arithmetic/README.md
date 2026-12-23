@@ -3001,6 +3001,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Boundary intervals available with a fixed first cut | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
 | Two intervals suffice on every Steinberger ring | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
 | Existence of a successful cut when the Kempe class may be chosen | Internal result | proved | [Source](HECKE_KEMPE_RINGS.md) |
+| Two bounds for gluing split witnesses | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
+| Every dimension from three to ten on one snark | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
+| All alignments for a fixed list of local matching data | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
+| Linear radius is insufficient with locally named matchings | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
+| Eight dimensions on the same marked Selmer space | Internal result | proved | [Source](HECKE_SPLIT_SPECTRUM.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

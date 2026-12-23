@@ -104347,6 +104347,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.
 
+### ARITH-HECKE-SPLIT-SPECTRUM-GLUING
+
+[Two bounds for gluing split witnesses](arithmetic/HECKE_SPLIT_SPECTRUM.md)
+
+**Exact scope:** For pieces with common ordered join labels, restriction to open copies gives a lower bound for the minimum dimension modulo matching complements. Closed copies with synchronised join bits give an upper bound. Both use common coefficients on the six rows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written restriction and replication argument. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SPECTRUM
+
+[Every dimension from three to ten on one snark](arithmetic/HECKE_SPLIT_SPECTRUM.md)
+
+**Exact scope:** At order 110r for every r at least two the same snark realises all eight dimensions for covers passing every split. Five labellings have an exact rule depending only on the letters present, even with arbitrary spacer lengths. For r at least three the full interval persists with spacers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal binary elimination on 31 sets and a separate two-period certificate, with a written proof for all orders. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SPECTRUM-COUNTS
+
+[All alignments for a fixed list of local matching data](arithmetic/HECKE_SPLIT_SPECTRUM.md)
+
+**Exact scope:** With r periods separated by at least ceil(2h/3) spacers per gap, h positive, the eight flips give 8^(r-1) covers up to global slot permutation on the named graph, identical on locally named radius-h balls. The differences of flips determine the exact dimension and counts. For h at least 11 these covers exhaust the fibre. For r at least three every dimension from three to eight occurs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal rank checks on 22 affine bases and 16 spans, terminal values and two ball radii. Written spacer correction, propagation and count. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SPECTRUM-LOCAL
+
+[Linear radius is insufficient with locally named matchings](arithmetic/HECKE_SPLIT_SPECTRUM.md)
+
+**Exact scope:** For every h, on one snark of order 330+24 ceil(2h/3) no nonconstant function of the minimum dimension for all ten successful splits is determined by the list of all vertex-indexed radius-h balls when matching names can be permuted independently in each ball.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A further slot permutation giving nine and a written chain of overlapping dimension sets. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SPECTRUM-431
+
+[Eight dimensions on the same marked Selmer space](arithmetic/HECKE_SPLIT_SPECTRUM.md)
+
+**Exact scope:** For each graph in the full interval construction, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support all eight dimensions on fixed edge markings. Use a hyperplane for even r. Only the matching covers change.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic descent calculation. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
