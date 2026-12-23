@@ -13,6 +13,10 @@ unit parts of old twists switch the planes at fresh primes. This
 gives the exact range of the dimensions on any finite list of twists
 of one curve. We combine this with successive lifting to prescribe rational primary
 groups and all cyclic factors above the field degree in one tower.
+Finally we keep [specified global classes](#prescribing-classes-on-twists-with-fixed-ratios)
+and use the resulting rational points to [test ratios of quartic values](#a-polynomial-test-at-431).
+For overlapping spaces the [first pairing test](#the-obstruction-when-other-old-classes-must-stay)
+lets us fix twist ratios before assigning the point classes.
 
 ## Bounded differences detect the fourth division module
 
@@ -607,3 +611,538 @@ the algebraic inputs to the successive Cauchy–Schwarz argument.
 No conductor-ordered error estimate, nontrivial local correction
 at an excluded prime, BSD assertion or uniformity over unbounded
 height is required. This argument does not audit those stronger claims.
+
+## Prescribing classes on twists with fixed ratios
+
+Dimension one alone does not specify a point modulo doubling. We
+can keep the *same global class* while changing the other local
+conditions. This also lets several curves use the same class.
+
+**Theorem (Keeping the old Selmer classes).**
+Use the hypotheses and old set \(S\) of (3), taking the common
+multiplier locally square there. Put \(S_i=\operatorname{Sel}_2(E^{t_i}/K)\)
+inside \(H^1(K,V)\). Choose subspaces \(L_i\subseteq S_i\) and put
+\(D=\sum_i L_i\). Infinitely many common multipliers \(d\) give
+\(\operatorname{Sel}_2(E^{dt_i}/K)=L_i\) for every \(i\) if and only if
+\[
+             D\cap S_i=L_i,\qquad
+             \dim S_i\equiv\dim L_i\pmod 2\qquad\text{for all }i.       \tag{7}
+\]
+Under (7), if the labels \(t_i\bmod\langle\Delta\rangle\) are distinct, we may
+instead obtain \(L_i\oplus N_i\) with **any prescribed even**
+\(\dim N_i\), with \(D\oplus\bigoplus_i N_i\) direct. In both
+constructions one can use only fresh split primes and a three-cycle
+prime outside \(S\).
+
+Indeed parity follows from (3). At a new ramified prime the retained
+classes were unramified and now satisfy a transverse condition. They
+localise to zero. This holds for their whole span, so every class of
+\(D\cap S_i\) must survive on curve \(i\).
+
+For sufficiency use the [coordinates of (5)](#varying-an-alternating-matrix-with-the-old-twist).
+After killing the strict group identify \(D\) with its image in \(U\).
+In the split quadratic space \(D^\perp/D\) put
+\[
+      \overline Y_i=((Y_i\cap D^\perp)+D)/D,\qquad \overline U=U/D .
+\]
+These are Lagrangians by dimension, and
+\(\dim(\overline U\cap\overline Y_i)=\dim S_i-\dim L_i\) is even.
+For each label choose a singular Lagrangian complementary to all
+\(\overline Y_i\) with that label. For two, their mutual distance is
+even by three-Lagrangian parity with \(\overline U\). In the pair
+coordinates of (6), use the duals on the common part and the graph
+of an invertible alternating form on the differing pairs. There are
+at most two curves per label. The chosen complement lifts to a Lagrangian \(Z\) in \(D^\perp\) that
+contains \(D\) and meets \(Y_i\) exactly in \(L_i\).
+
+Implement \(Z\) as in (6). The multiplier count \(b\) is even by
+(7). The map \(R\) kills \(D\), and \(B\) has \(D\) in its radical
+because \((D,0)\subset Z\). Extend \(B\) retaining this radical
+inclusion. In a basis starting with \(D\), every target matrix has
+zero rows there. **Omit all auxiliary blocks incident to these
+rows** in the indicator construction. Thus the original global
+classes in \(D\) have zero evaluation at every new split prime,
+even before elimination. For an intersection vector \((u,0)\) with
+\(u\in L_i\), the multipliers are zero by injectivity of \(R^t\),
+and all auxiliary coordinates are zero. With zero new inertia and
+the same old inputs this is the original class, by strict injectivity.
+
+For distinct labels leave the requested free coordinates in disjoint
+blocks of \(W\), separate from the multipliers, pairing unused
+coordinates invertibly at each label. Their solutions span \(N_i\).
+Projection onto these inertia coordinates proves the claimed
+independence. The final ray-class choice can vary the three-cycle
+prime infinitely often.
+
+### When a surviving line comes from points
+
+**Corollary (Simultaneous rational Kummer images).**
+Over \(\mathbb Q\) assume (7), with each \(L_i\) zero or a line.
+There are infinitely many common positive \(d\), square at \(S\),
+for which the Kummer images of \(E^{dt_i}(\mathbb Q)/2\) are
+exactly \(L_i\). Both the algebraic and analytic ranks are
+\(\dim L_i\) and the two-primary Tate–Shafarevich groups vanish.
+For distinct labels we can also replace vanishing by
+\[
+          \Sha(E^{dt_i}/\mathbb Q)[2^\infty]\simeq B_i\oplus B_i
+\]
+for arbitrary finite abelian two-groups \(B_i\). In particular one
+nonzero class common to any number of odd-dimensional \(S_i\) can
+be made the generator modulo doubling on **all** the twists.
+
+Here we use the project's external input
+[OpenAI, Theorem 1.1](https://raw.githubusercontent.com/openai/math/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf#page=3),
+a preprint. The Selmer assertion (7) uses no converse. The case
+\(B_i=0\) needs no simultaneous pairing theorem either.
+
+Take \(\dim N_i=2\dim B_i[2]\), omitting the extra spaces for
+the vanishing assertion. In the exterior square of the sum,
+\[
+ \bigwedge^2(L_i\oplus N_i)=(L_i\otimes N_i)\oplus\bigwedge^2 N_i
+\]
+uses a separate summand for each \(i\), even if the lines coincide.
+Thus the exterior squares inject jointly at every subsequent stage.
+Use [the successive-prime argument of G and H](#which-part-of-the-simultaneous-pairing-argument-is-needed)
+on these finitely many twists, keeping all old places square. As for
+[the tower](#exact-primary-groups-on-an-infinite-character-group),
+use one plane per cyclic summand of \(B_i\) of order \(2^h\),
+zero until the perfect pairing at step \(h\), with all cross terms
+and all entries on \(L_i\) zero. The adjustment multiplies \(d\)
+alone and preserves the marked binary spaces.
+
+After the last plane disappears the radical stays \(L_i\) forever
+by alternation. There is no rational two-torsion. Hence the image
+of \(2^j\)-Selmer in binary Selmer is
+\(2^{j-1}\operatorname{Sel}_{2^\infty}[2^j]\) by the multiplication
+sequence. Its stable value is the two-torsion of the divisible part,
+and each drop counts the cyclic factors of that exact length in the
+finite quotient. Thus the full Selmer corank is \(\dim L_i\le1\).
+The cited converse gives equality of ranks and finiteness of Sha.
+Kummer now identifies the stable line, when present, with rational
+points modulo doubling, and the finite quotient with primary Sha.
+Infinite liftability alone would leave a possible divisible Sha class.
+
+### A graph for any list of binary vectors
+
+On \(E=[1,-1,1,-9,-8]\) at 431 start with \(b\) independent
+vertices, meaning an edgeless graph. Fix any finite list of vectors
+\(x_i\in\mathbb F_2^b\), repetitions allowed. We can prescribe these
+as the rational point classes on the original vertex coordinates,
+with zero meaning rank zero. For vector \(i\) attach its own new
+vertices with incidence columns a basis of \(x_i^\perp\) for the
+dot product. Use no edges within this new set. On the old vertices
+and this set the adjacency kernel is exactly \(\langle(x_i,0)\rangle\),
+since the columns are independent. Include a separate isolated edge
+per set to ensure distinct supports. Choose all primes by
+[the graph theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex)
+and take the signed products congruent to one modulo four. By
+[the whole-space calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+these are precisely the binary Selmer spaces on the same vertex
+classes. Their labels are distinct even modulo \(-431\), so the
+corollary applies with any \(B_i\). One may also attach the requisite
+even numbers of private isolated vertices before applying G and H.
+This prescribes arbitrary linear dependencies **across** curves.
+It gives no prescription of two independent points on one curve.
+
+## A polynomial test at 431
+
+Fix the vertex at \(73\). Write \(K_3=\mathbb Q[y]/(y^3-y-8)\),
+\(\alpha=(3y^2+7y)/8\), \(\xi=73(9-4y)\). This is the vertex
+class in the [four-cycle calculation](HECKE_PRIME_DEPTH.md#the-cycle-at-431).
+Its norm is \(73^4\), and the valuations over \(73\) are \(2,1\)
+in residue degrees \(1,2\). The singleton calculation gives
+\(\operatorname{Sel}_2(E^{73})=\langle\xi\rangle\).
+
+Write \(V_\xi\) for the nonzero rational squareclasses \(t\) for
+which \(\xi\) comes from a rational point on \(E^t\). Put
+\[
+ F(u,v)=-55u^4+106u^3v+1323u^2v^2+1262uv^3-1323v^4.
+\]
+Let \(H\subset\mathbb Q^\times/\mathbb Q^{\times2}\) consist of
+the classes \(k\) for which every prime outside \(2,73,431\) of
+odd valuation in \(k\) admits a projective zero of \(F\) modulo that
+prime. Let \(C\) be the subgroup of classes represented by signed
+squarefree integers \(k\) prime to \(2\cdot73\cdot431\), with
+\(k\equiv1\bmod4\) and an even number of prime factors of
+transposition type in \(K_3\). Both conditions are multiplicative
+on these representatives modulo squares.
+
+**Theorem (Common ratios of a binary quartic).**
+The set \(V_\xi\) consists exactly of the squareclasses of the
+nonzero values \(73F(u,v)\) over \(\mathbb Q\). For any finite list
+\(1=k_0,k_1,\ldots,k_s\) in \(C\),
+\[
+ \exists t\quad tk_i\in V_\xi\ \ (0\le i\le s)
+       \quad\Longleftrightarrow\quad k_i\in H\ \ (0\le i\le s).        \tag{8}
+\]
+In the reverse direction there are infinitely many such \(t\) with
+\(t/73\in C\cap H\). We can impose rank one and assign any doubled
+finite primary group to each distinct squareclass in the list.
+The point assertion uses the low-corank converse above. The necessity
+of the prime test holds without the restriction to \(C\).
+
+Start on the monic twist \(Y^2=t^3g(X/t)\), where
+\(g(X)=X^3-3X^2/4-17X/2-31/4\). By [cubic descent](#eight-dimensions-from-six-cubic-classes)
+the required equation is \(X-t\alpha=\xi z^2\) in \(K_3\).
+For \(z=a+by+cy^2\) write \(c_j=[y^j](\xi z^2)\) in the power basis.
+We need just
+\[
+                 8c_1+7t=8c_2+3t=0.                                   \tag{9}
+\]
+Indeed \(X=c_0\) and \(Y=73^2 N(z)\) work by taking norms.
+The same two equations work with any specified nonzero cohomology
+class represented by a nonsquare of square norm, changing the
+norm square root accordingly.
+
+Eliminating \(t\) gives the conic \(3c_1=7c_2\). It is parametrised by
+\[
+ 4(a,b,c)^t=
+ \begin{pmatrix}44&48&-152\\21&3&-119\\9&-1&-59\end{pmatrix}
+                    (u^2,uv,v^2)^t .
+\]
+Substitution gives \(t=73F(u,v)\). The determinant is \(2336\),
+so this is a projective isomorphism from the standard conic onto
+the displayed one. Scaling \(z\) accounts for all square multiples.
+For example \(u=1,3,4\) with \(v=1\) give the following three
+rational witnesses with the same Kummer class.
+
+| \(t\) | \(X\) | \(2Y\) |
+|---:|---:|---:|
+| 95849 | 740074 | −1097917883 |
+| 932721 | 4051354 | 8664309191 |
+| 1284581 | 8704885 | 42335963392 |
+
+The table checks points only. The rank prescription in (8) may
+choose another common multiplier.
+
+At \(t=0\) the four geometric points of (9) in projective \(z\)
+are the choices of square roots of the three conjugates of \(\xi\),
+up to simultaneous sign (one can use the reciprocals). Taking the
+product of the roots equal to \(73^2\) chooses representatives.
+This is the affine \(V\)-torsor of \(\xi\). It has full \(S_4\)
+action. Indeed \(H^1(S_3,V)=0\) by the normal three-cycle group,
+so restriction of the nonzero class to the splitting field of \(g\)
+is nonzero. Its image is all translations by irreducibility. The
+linear part is \(S_3\). Since \(\operatorname{disc} F=-2^8 73^6 431\),
+at every prime under test Frobenius fixes a letter exactly when
+\(F\) has a projective zero modulo that prime, equivalently when
+\(\xi\) is locally zero. Here the Kummer class is unramified, so
+a fixed point for Frobenius suffices. The allowed primes have
+density \((1+6+8)/24=5/8\). For any primitive integral pair, a
+prime of odd valuation in \(F(u,v)\) divides the value and hence
+is allowed outside the three exceptions. Taking ratios proves
+necessity in (8).
+
+Conversely start on \(E^{73k_i}\). At the new support of \(k_i\)
+the class \(\xi\) is locally zero. At \(73\) both twists have the
+unique ramified line. At \(431\) the condition remains unramified
+and at two an unramified twist preserves the finite flat group
+scheme on two-torsion. The real cohomology is zero since complex
+conjugation acts as a transposition. Thus \(\xi\) survives by
+the same [local argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+as for the graph kernels. The change in Selmer parity is zero by
+the transposition condition and KMR. After deleting repetitions
+the labels are distinct modulo \(-431\) by valuation at \(431\).
+Apply the corollary with every line equal to \(\langle\xi\rangle\).
+The multiplier \(t/73\) is square at the old places and uses only
+split and three-cycle primes. It lies in \(H\) by survival of the
+class at its new ramification. This proves (8).
+
+For a negative test, \(79\cdot239\) lies in \(C\) but fails at
+\(79\), where \(F\) is irreducible. At \(239\) the factor degrees
+are \(1,1,2\). Both primes are transpositions in the cubic field.
+
+The construction even gives a single infinite list of independent
+positive classes \(d_j\) such that **every** twist \(73d_I\), for
+\(I\) finite and \(d_I=\prod_{j\in I}d_j\), has rational Kummer
+image \(\langle\xi\rangle\) and rank one. At each step use (8)
+on all previous products, taking \(d_j=t/73\) with fresh support.
+One can prescribe arbitrary doubled primary groups on the new
+products. The empty product is fixed, with trivial primary group.
+Independence follows by avoiding the finite old span.
+
+### An existential definition without a local promise
+
+Equation (9) already tests common point witnesses. With variables
+\(k_i\), take one triple per twist, put \(t_i=tk_i\) in (9) and
+require \(t\ne0\) by an inverse. For nonzero inputs these are
+quadratics, so summing their squares gives one integer polynomial
+of degree four. Such a witness asserts membership of the marked
+classes. It does not certify that they exhaust the Mordell–Weil
+spaces, or impose a Sha group on a given witness.
+
+For **all** \(k\in\mathbb Q\) the following polynomial defines the
+inverse image of \(H\) in \(\mathbb Q^\times\). Take
+\((r_1,\ldots,r_5)=(2,73,431,239,-1)\). Use the equations
+\[
+ e_j(e_j-1)=0,\quad h_0=tk,\quad
+ h_j=h_{j-1}(1+(r_j-1)e_j),\qquad tU=h_5W=1
+\]
+and (9) for \(t,h_5\) with separate triples. The sum of the squares
+of these 17 residuals has degree four and 20 existential rational
+variables besides \(k\). Necessity follows from the unrestricted
+direction of (8), as each \(r_j\) belongs to \(H\). Conversely adjust
+the valuations at the first three primes to even, then correct the
+transposition count with \(239\) and finally the sign for the residue
+modulo four. The adjusted ratio is in \(H\cap C\), so (8) applies.
+The same \(t\) works for any finite list with separate adjustments.
+
+There is a useful independent check on the definability claim.
+The support group alone has a smaller norm description, with
+**no Selmer converse**. Let \(L\) be generated by a root of
+\(X^4-X^3-28X^2+5X+171\), the reduced field of \(F(X,1)\). Then
+\[
+     k\in H\quad\Longleftrightarrow\quad
+     k=2^e s^2 N_{L/\mathbb Q}(w),\quad e\in\{0,1\},\
+             s\in\mathbb Q^\times,\ w\in L^\times .                    \tag{10}
+\]
+Indeed an odd norm valuation requires a prime of odd residue
+degree, which in degree four implies a degree-one prime. Conversely
+remove squares and the factor at two. Choose a degree-one prime over
+each remaining factor, possible also at \(73,431\). The field has
+class group of order two. The quotient of the two primes over \(73\)
+has norm one and nontrivial class, so it corrects any ideal-class
+obstruction. A unit of norm \(-1\) corrects the sign. This proves
+(10), an existential equation on writing out the norm, imposing
+nonvanishing and imposing \(e(e-1)=0\) with \(2^e=1+e\).
+What (8) adds is simultaneous representation by a common translate
+of a **binary** form, with control of rational points on the twists.
+
+### Checks and comparison
+
+Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_selmer_line.py`
+for the vertex and the four-cycle. This PARI/GP check reproduces the
+polynomial identities and the number-field inputs of (10). The
+class group uses `bnfcertify` without a GRH assumption.
+
+```gp
+test(b)=if(!b,error("431 Kummer check"))
+f=y^3-y-8; a=Mod(y,f); t=(3*a^2+7*a)/8; u=73*(9-4*a);
+test(t^3-3*t^2/4-17*t/2-31/4==0 && norm(u)==73^4)
+F=-55*x^4+106*x^3+1323*x^2+1262*x-1323;
+Z=(44*x^2+48*x-152)+(21*x^2+3*x-119)*a+(9*x^2-x-59)*a^2;
+test(matdet([44,48,-152;21,3,-119;9,-1,-59])==2336)
+D=73*F; X=lift(u*(Z/4)^2+D*t); Y=73^2*polresultant(f,liftall(Z/4),y);
+test(X==11826*x^4+48326*x^3+80519*x^2+232286*x+367117)
+test(Y^2==X^3-3*D*X^2/4-17*D^2*X/2-31*D^3/4)
+for(i=1,3,print(subst([D,X,2*Y],x,[1,3,4][i])))
+test(poldisc(F)==-2^8*73^6*431 && polisirreducible(Mod(1,79)*F))
+test(kronecker(-431,79)==-1 && kronecker(-431,239)==-1)
+test(Vec(apply(poldegree,factor(Mod(1,239)*F)[,1]))==[1,1,2])
+R=polredabs(F); test(R==x^4-x^3-28*x^2+5*x+171)
+b=bnfinit(R); test(bnfcertify(b) && b.cyc==[2] && b.disc==-431*73^2)
+test(vecmin(apply(norm,b.fu))==-1)
+P=idealprimedec(b,73); test(#P==2 && P[1].f==1 && P[2].f==1)
+test(bnfisprincipal(b,P[1],0)!=bnfisprincipal(b,P[2],0))
+test(vecmin(apply(z->z.f,idealprimedec(b,431)))==1)
+```
+
+[Bhargava and Burungale, Theorem 2.3](https://arxiv.org/pdf/2611.16130v2#page=5)
+take coprime positive squarefree \(j,k\), respectively \(7,1\bmod8\),
+each square at the primes of the other. On the split two-torsion
+curves \(Y^2=X^3-D^2X\), for \(D=n,nk\), they prescribe
+\(X\in j\mathbb Q^{\times2}\) with \(Y\ne0\), rank one and odd
+Sha order for infinitely many positive squarefree \(n\equiv5\bmod8\)
+divisible by \(j\) and prime to \(k\). They use a genus-point
+criterion for positivity. The earlier
+[OpenAI parity construction, Section 3](https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026/build/sections/03-parity.tex)
+uses two twists of \(Y^2=X(X-1)(X+3)\), simultaneous descent
+matrices and a converse. Here the module is irreducible, the mark
+is a full cubic squareclass and the number of ratios is arbitrary.
+Neither calculation gives the other's local conditions.
+
+The [comparator](https://github.com/elliotglazer/diophantine-z-q/tree/975b4ad3172a5ecda36576447bbfb19f696e8a47/comparator)
+concerns the final logical statements. Its repository's
+[version 23, Section 2](https://github.com/elliotglazer/diophantine-z-q/blob/975b4ad3172a5ecda36576447bbfb19f696e8a47/manuscripts/quartic_v23.tex)
+explains the use of the two points in a pole restriction. Our
+predicate only sees squareclasses. It ignores even changes of
+valuation, so it cannot by itself distinguish \(1\) from \(1/p^2\).
+A replacement for their denominator argument would require a
+separate encoding. We do not obtain a definition of the integers
+from this predicate alone.
+
+## The obstruction when other old classes must stay
+
+The condition \(D\cap S_i=L_i\) in (7) is necessary for the
+**whole Selmer space** to be \(L_i\). For rational images we
+can leave extra classes in Selmer and pair them off. The remaining
+obstruction can be read on the original curves, before choosing
+the common twist.
+
+**Theorem (A first pairing test for rational lines).**
+Let \(E/\mathbb Q\) have full \(S_3\) image at two. Fix \(S,t_i,S_i\)
+as in (7), with the labels distinct modulo \(\langle\Delta\rangle\).
+Fix lines or zero spaces \(L_i\subseteq S_i\), put \(D=\sum_i L_i\),
+\(M_i=D\cap S_i\), and write \(\beta_i\) for the initial binary
+Cassels–Tate form on \(S_i\). The following test is necessary and
+sufficient for a common multiplier square at \(S\) to give exactly
+these rational Kummer images with finite primary Sha.
+\[
+ \begin{split}
+ \dim S_i&\equiv\dim L_i\pmod2\quad\text{for each }i,\\
+ \sum_i\beta_i(w_i)&=0\quad\text{whenever }w_i\in L_i\wedge M_i,\
+                         \sum_i w_i=0\text{ in }\bigwedge^2 D.        \tag{11}
+ \end{split}
+\]
+When it passes there are infinitely many such multipliers. With
+\(a_i=\dim M_i-\dim L_i\) we can arrange
+\(\Sha[2^\infty]\simeq(\mathbb Z/2)^{2a_i}\) on twist \(i\).
+These sizes are sufficient. We make no minimality claim.
+Sufficiency uses Theorem G and the low-corank converse. It needs
+no higher pairing distribution.
+
+**Variation on the retained spaces.**
+Let \(d\) be square at \(S\), and assume all \(L_i\) survive in
+binary Selmer. At each new ramified prime the whole of \(D\)
+localises to zero, as in (7), so \(M_i\) survives on curve \(i\).
+We claim the changes on \(\bigwedge^2 M_i\) are restrictions of
+one functional on \(\bigwedge^2 D\).
+
+Here the new primes can even split completely.
+[Morgan, Proposition 3.3](https://arxiv.org/pdf/2309.02374#page=10)
+assumes fixed-point-free Frobenius. Instead use
+[Morgan–Smith, §8.2, (8.2)–(8.4)](https://arxiv.org/pdf/2206.13403#page=35)
+on the intersection of the two Selmer groups and compute the sum
+of their pairings as in Morgan (3.5)–(3.6). Choose cocycles linearly
+on \(D\). For \(a,b\in M_i\) take a primitive \(\gamma_{ab}\) of
+their Weil cup product unramified outside \(S\), as in
+[Theorem G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
+At each new ramified \(p\), choose \(P_a\in V\) linearly in \(a\in D\)
+with \(a(g)=(g-1)P_a\) on the decomposition group. Such a section
+exists by local vanishing. In the induced-module sequence (8.4)
+the local lift of \(a\) can be the coboundary of \(1\otimes P_a\),
+which projects to \(a\) and belongs to the local condition. Thus
+the summand in (3.6) is the local invariant of the twisting
+character cupped with the unramified character
+\[
+           g\longmapsto\gamma_{ab}(g)+e(P_a,b(g)),
+\]
+where \(e\) is the additive Weil pairing. Indeed the difference
+from the cochain \(1\otimes a\) in the kernel is the twisting
+character cupped with \(P_a\). The local invariant is the displayed
+character evaluated at Frobenius. It is independent of the choice
+of \(P_a\) since \(b\) too is locally a coboundary. At \(S\) the
+twist is trivial and at other unramified good primes the cochains
+and local lifts are unramified, giving zero in either case.
+
+For a zero sum of wedges, the sum of the corresponding tensors
+is a sum of squares \(x\otimes x\) in \(D\otimes D\). For each
+square use the primitive \(g\mapsto q(x(g))\), where \(q\) is
+one off zero and zero at zero on \(V\). It polarises to \(e\)
+and is invariant. Since \(x(g)=(g-1)P_x\) locally,
+\(q(x(g))=e(P_x,x(g))\). Linearity of the chosen sections therefore
+cancels the local corrections with the square primitives. The sum
+of the original primitives differs from their replacements by a
+global quadratic character unramified outside \(S\). Its sum on
+the new Frobenius elements vanishes by reciprocity with \(d\).
+This proves the claim without any assertion about the variation
+on discarded classes.
+
+**Necessity.**
+Finite primary Sha has even binary dimension by perfect alternating
+duality, so parity follows from (3). Rational classes are in the
+radical. The variation claim then gives (11).
+
+**Sufficiency.**
+Repeat the construction of (7) with \(D\) retained and intersections
+\(M_i\). For each label separately choose a complement in
+\(D^\perp/D\). Now the multiplier count has parity
+\(\dim S_i-\dim M_i\). Allocate \(a_i\) free inertia coordinates
+for this label, disjoint from all other free blocks and multipliers.
+Their number plus the multiplier count is even by (11), so unused
+coordinates can still be paired. This gives
+\(S_i'=M_i\oplus N_i\), with \(\dim N_i=a_i\) and
+\(D\oplus\bigoplus_i N_i\) direct. In particular an odd number of
+free coordinates causes no problem.
+
+By the variation claim, (11) still holds with the new forms
+\(\beta'_i\). Hence their values on \(L_i\wedge M_i\) define a
+single functional on the sum of these subspaces. Extend it to
+\(\bigwedge^2 D\). Adding it makes every \(L_i\) radical on \(M_i\).
+The changes on \(M_i\otimes N_i\) and \(\bigwedge^2 N_i\) are
+independently available because of the direct sum. Set the resulting
+forms to pair \(M_i/L_i\) perfectly with \(N_i\), with zero entries
+on \(L_i\otimes N_i\) and on \(\bigwedge^2 N_i\). This gives
+radical exactly \(L_i\) whatever the form on \(M_i/L_i\). Testing
+against \(N_i\) first forces the old component into \(L_i\), then
+testing against \(M_i\) kills the new component. Theorem G realises
+this single change by a common three-cycle prime. Include \(S\) and
+the intermediate ramification among its square conditions as in the
+[successive-prime argument](#which-part-of-the-simultaneous-pairing-argument-is-needed).
+All subsequent forms on \(L_i\) vanish. The lifting and converse
+argument above proves the assertion.
+
+If desired add another private even-dimensional block to each
+\(N_i\) before the first pairing. Use the extra planes exactly as in
+the rational Kummer corollary, orthogonal to the construction above.
+From the second stage onwards every surviving wedge has a private
+coordinate. Thus H applies after fixing the compatible first forms
+and appends any \(B_i\oplus B_i\) to the displayed primary groups.
+
+### Fix the twist ratios before choosing the vectors
+
+At 431 choose an odd number \(b\) of edgeless vertices, let \(T\)
+be their signed product and \(U\) their common coordinate space.
+There are independent positive squareclasses \(q_1,q_2,\ldots\)
+such that all \(E^{Tq_I}\) for finite products, including \(I=\varnothing\),
+have binary Selmer space \(U\) and **the same first pairing**.
+Indeed at each step apply G to the old finite list with zero
+change and choose a fresh admissible prime.
+
+Now fix any finite number of these ratios. Only **afterwards**
+assign each one any nonzero vector in \(U\). One common positive
+multiplier makes every assigned vector the unique nonzero rational
+class modulo doubling on its twist. To see this take \(D=U\)
+throughout the sufficiency proof (it only has to contain the chosen
+lines). The first forms agree, so (11) holds automatically. All
+ranks are one and each primary group can be taken to be
+\((\mathbb Z/2)^{2(b-1)}\). Thus every labelling of a finite cube
+by \(2^b-1\) nonzero marks is possible with ratios fixed in advance.
+The multiplier can depend on the labelling and on the finite cube.
+
+There is also a sharp negative test on the same initial graph.
+For \(b\ge3\), instead choose one admissible prime giving a change
+of one on \(e_1\wedge e_2\), possible by G. Asking for \(e_1\)
+on the original twist and \(e_2\) on this second twist fails (11)
+on that very wedge. No common multiplier square at the old places
+can even put both classes in the respective rational images.
+
+### An exact point predicate under the parity hypothesis
+
+Assume the first line of (11). The second line now tests even
+the **existence of points representing the requested nonzero
+classes**, without putting any rank or finiteness condition in
+the query. Necessity above used only that these points pair
+trivially with all of \(M_i\). Sufficiency produces witnesses
+with the stronger rank and group conclusions.
+
+At 431 use (9) for each nonzero mark with its own cubic
+representative, omitting zero marks. For the graph vectors these
+representatives are \(\prod_j \xi_j^{x_{ij}}\), using the vertex
+classes \(\xi_j\). With \(l\) nonzero marks this takes \(2l+1\)
+quadratics in \(3l+2\) rational unknowns, including the inverse
+of \(d\), before imposing the local conditions. The twist parameters
+are \(dt_i\) with \(t_i\) fixed.
+
+For completeness the old square conditions are polynomial as well.
+Take \(d\) a sum of four rational squares and for each finite \(p\in S\)
+write
+\[
+        d=z_p^2(1+c_p u_p),\qquad u_p\in\mathbb Z_{(p)},\quad
+        c_2=8,\quad c_p=p\quad(p\ne2).
+\]
+These are equivalent to the local conditions by Hensel's lemma and
+approximating a local square root by \(z_p\in\mathbb Q\).
+Use [Poonen, Lemma 2.4 and Remark 2.5](https://arxiv.org/pdf/math/0703907#page=3)
+to encode \(\mathbb Z_{(p)}\). For two distinct positive primes
+\(a\equiv1\bmod4\) nonsquare at \(p\) (take \(a\equiv5\bmod8\)
+at two), the two quaternion algebras \((a,p)\) ramify at \(p,a\)
+by reciprocity. Sum their two sets \(T_{a,p}\) to get
+\(\mathbb Z_{(p)}\). Each \(T_{a,p}\) consists of two traces \(2x\)
+added to an integer from \(0\) to \(2309\), where each trace has
+its own witnesses for \(x^2-a y^2-p z^2+ap w^2=1\).
+The finite choice is encoded by a vanishing product. Introducing
+variables for intermediate products and summing squared residuals
+again gives one quartic after clearing denominators. In particular
+the negative example concerns a polynomial system with the local
+constraints included.

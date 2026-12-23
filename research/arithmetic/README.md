@@ -2977,6 +2977,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Four generators from the connected Tate lattice | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Ordinary lines and homomorphisms modulo four | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Sharp slice rank from one dyadic row | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Exact simultaneous retention of marked Selmer subspaces | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Rational Kummer lines on arbitrarily many common twists | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| A common multiplier for binary quartic values at 431 | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| An exact Cassels–Tate test for simultaneous rational Kummer classes | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

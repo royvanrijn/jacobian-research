@@ -150352,7 +150352,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Theorem (Two-Selmer near-companionship)."
             }
           ]
@@ -150376,7 +150376,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Theorem (Exact simultaneous dimensions)."
             }
           ]
@@ -150403,7 +150403,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Proposition (A common twist at 431)."
             }
           ]
@@ -150427,12 +150427,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Corollary (Independent prescription on all finite products)."
             },
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Which part of the simultaneous pairing argument is needed?"
             }
           ]
@@ -150601,7 +150601,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Proposition (Character relations at arbitrary degree)."
             },
             {
@@ -150630,7 +150630,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
               "locator": "Theorem (Simultaneous prescription above the degree)."
             },
             {
@@ -151116,6 +151116,112 @@
               "path": "arithmetic/hecke-slice-profiles/data/arithmetic_fingerprint.json",
               "sha256": "7f933bf1ccbf187743db9e09e17251549a8c3aed4e76519c468d1c3f57f1ef95",
               "locator": "records"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPECTRUM-MARKS",
+          "title": "Exact simultaneous retention of marked Selmer subspaces",
+          "scope": "For a full S3 curve and finitely many distinct twist ratios, a common twist locally square at the old places reduces each binary Selmer group to a prescribed old subspace exactly when the span intersects each old space there and the parities agree. Distinct labels modulo the sign character also allow disjoint new complements of any even dimensions.",
+          "proof_type": "written",
+          "verification_note": "Internal proof by singular reduction and alternating matrices. Check that the retained rows are zero before eliminating the new coordinates. No rank converse is used.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+              "locator": "Theorem (Keeping the old Selmer classes)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-POINTS",
+          "title": "Rational Kummer lines on arbitrarily many common twists",
+          "scope": "Over Q under the retention test for lines or zero, infinitely many common multipliers give exactly those rational Kummer images, ranks zero or one and trivial primary groups. At distinct labels arbitrary doubled finite two-groups can replace triviality by the successive-prime pairing argument. At 431 arbitrary binary vectors on a fixed edgeless graph are possible by adjoining vertices.",
+          "proof_type": "written",
+          "verification_note": "Internal proof. The external low-corank converse preprint is required for rationality on a surviving line. Additional primary-group prescription uses the finite successive-prime input of G and H with jointly independent wedges even for repeated lines. No high-rank prescription on one curve.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+              "locator": "Corollary (Simultaneous rational Kummer images)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-QUARTIC",
+          "title": "A common multiplier for binary quartic values at 431",
+          "scope": "Within the specified sign, support and parity subgroup, a finite list including one translates into the marked quartic squareclasses exactly when each odd-valuation prime outside 2,73,431 fixes a letter in a specific S4 field. Includes an infinite affine cube, an existential quartic with 20 rational witnesses for the unrestricted support test and a separate norm description.",
+          "proof_type": "written",
+          "verification_note": "Internal proof using the preceding rationality input. The norm description is independent of the Selmer converse. PARI/GP checks embedded in the note include the conic parametrisation, three rational witnesses, two prime tests and unconditional certification of the quartic class group. Only the support and point predicates are encoded. No definition of the integers or encoding of full ranks is claimed.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+              "locator": "Theorem (Common ratios of a binary quartic)."
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+              "locator": "Checks and comparison"
+            },
+            {
+              "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+              "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+              "locator": "GP four-cycle block, SEARCH, realize and EXPECTED"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KUMMER-OBSTRUCTION",
+          "title": "An exact Cassels–Tate test for simultaneous rational Kummer classes",
+          "scope": "Full S3 over Q with distinct ratios modulo the sign character and common multiplier locally square at the old places. Given parity, rational membership of all requested lines is equivalent to compatibility of the initial pairings on wedges with the forced old spaces. One may achieve exactly those rational images with finite primary groups. At 431 fix ratios on a cube first, then realise every assignment of nonzero graph vectors on any finite subcube. A change of one first pairing can also prohibit simultaneous membership.",
+          "proof_type": "written",
+          "verification_note": "Internal proof with the low-corank converse preprint for sufficiency. At fresh ramified primes use a coboundary lift on retained classes in the intersection comparison, not the fixed-point-free proposition as stated. Review the affine compatibility test and the odd free-coordinate count. Poonen is used only to encode square conditions. No independent review or formalisation.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+              "locator": "Theorem (A first pairing test for rational lines)."
             }
           ]
         }
@@ -469348,7 +469454,7 @@
           },
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+            "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
             "locator": "Character relations at arbitrary degree, Corollary 4.9 on signed restriction and trace"
           }
         ],
@@ -470926,7 +471032,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+            "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
             "locator": "The two local choices, KMR"
           }
         ],
@@ -471839,6 +471945,42 @@
           }
         ],
         "evidence_type": "written_proof"
+      },
+      {
+        "id": "EXT-HECKE-CT-SUM-INTERSECTION",
+        "title": "Sum of the two Cassels–Tate forms on common classes",
+        "scope": "Morgan and Smith, Section 8.2, equations (8.2) through (8.4). The sum of the forms on the common Selmer classes of quadratic twists is the pairing for the induced module with the intersection local condition on the quotient and the sum condition on the kernel.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+            "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+            "locator": "Theorem (A first pairing test for rational lines)."
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-POONEN-LOCAL-SQUARES",
+        "title": "Existential definition of each fixed local integer ring",
+        "scope": "Poonen, Lemma 2.4 and Remark 2.5. For two positive rational quaternion parameters the sum of two norm-one traces and an integer from 0 to 2309 defines the rationals integral at all ramified primes. Summing two such predicates with sole common ramified place p gives Z_(p).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+            "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+            "locator": "An exact point predicate under the parity hypothesis"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -733823,7 +733965,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "locator": "Theorem (Two-Selmer near-companionship)."
         }
       },
@@ -733844,7 +733986,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "locator": "Theorem (Exact simultaneous dimensions)."
         }
       },
@@ -733860,7 +734002,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "locator": "Proposition (A common twist at 431)."
         }
       },
@@ -733881,7 +734023,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "locator": "Corollary (Independent prescription on all finite products)."
         }
       },
@@ -735245,6 +735387,88 @@
           "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
           "sha256": "357e325fff1102f104dc36dec7dee8ba23492a800fb9b04a5069721cd4234867",
           "locator": "Theorem (Sharp slice rank from one dyadic row)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPECTRUM-MARKS",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN",
+          "EXT-HECKE-SPLIT-KUMMER",
+          "EXT-HECKE-TRANSPOSE-EVALUATIONS"
+        ],
+        "conclusion": "ARITH-HECKE-SPECTRUM-MARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+          "locator": "Theorem (Keeping the old Selmer classes)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-POINTS",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-MARKS",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-POINTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+          "locator": "Corollary (Simultaneous rational Kummer images)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-QUARTIC",
+        "premises": [
+          "ARITH-HECKE-KUMMER-POINTS",
+          "SRC-HECKE-SELMER-CYCLE",
+          "ARITH-HECKE-SPECTRUM-431",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-HECKE-LOCALISATION-LAGRANGIAN"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-QUARTIC",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+          "locator": "Theorem (Common ratios of a binary quartic)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KUMMER-OBSTRUCTION",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-MARKS",
+          "ARITH-HECKE-KUMMER-POINTS",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-SEL-WEDGE-RELATIONS",
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-CT-SUM-INTERSECTION",
+          "EXT-HECKE-POONEN-LOCAL-SQUARES",
+          "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-KUMMER-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
+          "locator": "Theorem (A first pairing test for rational lines)."
         }
       }
     ],
@@ -826244,7 +826468,8 @@
           },
           "urls": [
             "https://github.com/openai/math/tree/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026",
-            "https://raw.githubusercontent.com/openai/math/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf"
+            "https://raw.githubusercontent.com/openai/math/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf",
+            "https://raw.githubusercontent.com/openai/math/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026/main.pdf#page=3"
           ],
           "local_sources": [
             {
@@ -826274,6 +826499,14 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Corollary (Simultaneous rational Kummer images).",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-POINTS"
               ]
             }
           ],
@@ -849435,10 +849668,19 @@
                 "EXT-HECKE-MORGAN-PRIME-TWIST",
                 "ARITH-HECKE-TRANSLATED-CUBE"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Theorem (A first pairing test for rational lines).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-KUMMER-OBSTRUCTION"
+              ]
             }
           ],
           "verification": "source_read",
-          "verification_basis": "Checked Lemma 2.8, Definition 3.1, Remarks 3.2 and 3.4, Proposition 3.3 and the proof of Theorem 5.8. The first variation formula needs local triviality at the ramification of the chosen primitives. The single variety prescription does not identify the simultaneous image for overlapping spaces. Checked (3.5)–(3.6) in the published proof before using a local coboundary at each of the two comparison primes. The local adjustment is proved in Volume III. In P14 the reference prime can ramify in the comparison. The proof uses the coboundary lift in (3.5)–(3.6), not the local triviality hypothesis of Proposition 3.3 there. Reviewed (3.5) and (3.6) for the local coboundary lift when inputs are locally trivial at transvections. The graph application proves this modification separately.",
+          "verification_basis": "Checked Lemma 2.8, Definition 3.1, Remarks 3.2 and 3.4, Proposition 3.3 and the proof of Theorem 5.8. The first variation formula needs local triviality at the ramification of the chosen primitives. The single variety prescription does not identify the simultaneous image for overlapping spaces. Checked (3.5)–(3.6) in the published proof before using a local coboundary at each of the two comparison primes. The local adjustment is proved in Volume III. In P14 the reference prime can ramify in the comparison. The proof uses the coboundary lift in (3.5)–(3.6), not the local triviality hypothesis of Proposition 3.3 there. Reviewed (3.5) and (3.6) for the local coboundary lift when inputs are locally trivial at transvections. The graph application proves this modification separately. The note extends the calculation of (3.6) on a subspace locally zero at every new ramified prime.",
           "local_sources": []
         },
         {
@@ -851341,13 +851583,14 @@
             "https://arxiv.org/pdf/2206.13403",
             "https://doi.org/10.1007/s40993-024-00545-2",
             "https://arxiv.org/pdf/2206.13403#page=13",
-            "https://arxiv.org/pdf/2206.13403#page=14"
+            "https://arxiv.org/pdf/2206.13403#page=14",
+            "https://arxiv.org/pdf/2206.13403#page=35"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the Shapiro pairing identity (4.7) and the multiplication-by-n local conditions (4.8). The signed descent and integral character-table argument are separate. Inspected Corollary 4.9(1)–(3) with restriction and corestriction preserving local Kummer images.",
+          "verification_basis": "Read the Shapiro pairing identity (4.7) and the multiplication-by-n local conditions (4.8). The signed descent and integral character-table argument are separate. Inspected Corollary 4.9(1)–(3) with restriction and corestriction preserving local Kummer images. Inspected Section 8.2, (8.2)–(8.4) and the pairing equality immediately following (8.4).",
           "uses": [
             {
               "path": "arithmetic/HECKE_PAIRING_CUBES.md",
@@ -851511,6 +851754,15 @@
               "nodes": [
                 "EXT-HECKE-SHAPIRO-PAIRING",
                 "ARITH-HECKE-TRACE-SECOND"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Theorem (A first pairing test for rational lines).",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CT-SUM-INTERSECTION",
+                "ARITH-HECKE-KUMMER-OBSTRUCTION"
               ]
             }
           ]
@@ -854433,6 +854685,104 @@
           ],
           "verification": "source_read",
           "verification_basis": "Definition 5.2 and Theorem 5.10, pp. 13 and 16 of the author PDF. Equivalence of (1) and (2) holds over finite residue fields. The note constructs the functional and proves the rank directly."
+        },
+        {
+          "id": "REF-ARITH-BHARGAVA-BURUNGALE-SIMULTANEOUS-POINTS",
+          "title": "A Diophantine definition of ℤ in ℚ",
+          "citation": "Manjul Bhargava and Ashay Burungale, arXiv:2611.16130v2, Theorem 2.3.",
+          "identifiers": {
+            "arxiv": "2611.16130"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2611.16130v2#page=5"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Theorem (Common ratios of a binary quartic).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-QUARTIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Theorem 2.3 and the descent and genus-point argument in Section 2. Two congruent-number twists with a prescribed x-coordinate squareclass."
+        },
+        {
+          "id": "REF-ARITH-OPENAI-HILBERT-TENTH-PARITY",
+          "title": "Hilbert’s tenth problem over the rational numbers",
+          "citation": "OpenAI, 24 September 2026, Section 3.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/main/preprints/Hilberts-tenth-problem-over-the-rational-numbers-September-24-2026/build/sections/03-parity.tex"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Theorem (Common ratios of a binary quartic).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-QUARTIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Section 3 source, simultaneous matrices, global point and pole parity arguments for split two-torsion twists."
+        },
+        {
+          "id": "REF-ARITH-DIOPHANTINE-Z-Q-QUARTIC-V23",
+          "title": "ℤ is Diophantine in ℚ",
+          "citation": "diophantine-z-q, quartic_v23.tex, Section 2, commit 975b4ad3172a5ecda36576447bbfb19f696e8a47.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/elliotglazer/diophantine-z-q/blob/975b4ad3172a5ecda36576447bbfb19f696e8a47/manuscripts/quartic_v23.tex",
+            "https://github.com/elliotglazer/diophantine-z-q/tree/975b4ad3172a5ecda36576447bbfb19f696e8a47/comparator"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Theorem (Common ratios of a binary quartic).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-QUARTIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Version 23 Section 2 and the comparator README. The two-point input and its application are separate from the final comparator statements. No Lean replay."
+        },
+        {
+          "id": "REF-ARITH-POONEN-LOCAL-TRACE-SETS",
+          "title": "Characterizing integers among rational numbers with a universal-existential formula",
+          "citation": "Bjorn Poonen, arXiv:math/0703907, Lemma 2.4 and Remark 2.5.",
+          "identifiers": {
+            "arxiv": "math/0703907"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0703907#page=3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "An exact point predicate under the parity hypothesis",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-POONEN-LOCAL-SQUARES",
+                "ARITH-HECKE-KUMMER-OBSTRUCTION"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the sets of reduced traces, finite summand from 0 through 2309, integrality at the ramified primes and extraction of one prime."
         }
       ],
       "internal_citations": [
@@ -1185190,7 +1185540,7 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+          "sha256": "099a0897113ebf7ff53de646901d8b38155234d6c73a32baa938a6153cc78da0",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPECTRUM-NEAR",
@@ -1185198,7 +1185548,11 @@
             "ARITH-HECKE-SPECTRUM-431",
             "ARITH-HECKE-SPECTRUM-TOWER",
             "ARITH-HECKE-SHA-DEGREE-IMAGE",
-            "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-SPECTRUM-MARKS",
+            "ARITH-HECKE-KUMMER-POINTS",
+            "ARITH-HECKE-KUMMER-QUARTIC",
+            "ARITH-HECKE-KUMMER-OBSTRUCTION"
           ],
           "dependencies": [
             "EXT-HECKE-LOCALISATION-LAGRANGIAN",
@@ -1185217,15 +1185571,22 @@
             "SRC-HECKE-SEL-WEIL-PAIR",
             "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
             "EXT-HECKE-SHAPIRO-PAIRING",
-            "EXT-HECKE-ELLIPTIC-ALTERNATION"
+            "EXT-HECKE-ELLIPTIC-ALTERNATION",
+            "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
+            "ARITH-HECKE-SELMER-GRAPHS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "SRC-HECKE-SELMER-CYCLE",
+            "SRC-HECKE-SEL-WEDGE-RELATIONS",
+            "EXT-HECKE-CT-SUM-INTERSECTION",
+            "EXT-HECKE-POONEN-LOCAL-SQUARES"
           ],
           "gaps": [],
-          "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The primary-group application uses the separate higher lifting theorem.",
+          "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The primary-group application uses the separate higher lifting theorem. The first pairing obstruction gives a criterion even when other old classes must remain in binary Selmer. The marked construction keeps old classes, uses a low-corank converse for rational points and gives a polynomial support test.",
           "statements": [
             {
               "locator": "Theorem (Two-Selmer near-companionship).",
               "kind": "theorem",
-              "line": 18,
+              "line": 22,
               "title": "Theorem (Two-Selmer near-companionship).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
@@ -1185235,7 +1185596,7 @@
             {
               "locator": "Theorem (Exact simultaneous dimensions).",
               "kind": "theorem",
-              "line": 243,
+              "line": 247,
               "title": "Theorem (Exact simultaneous dimensions).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-SIMULTANEOUS"
@@ -1185245,7 +1185606,7 @@
             {
               "locator": "Proposition (A common twist at 431).",
               "kind": "proposition",
-              "line": 387,
+              "line": 391,
               "title": "Proposition (A common twist at 431).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-431"
@@ -1185255,7 +1185616,7 @@
             {
               "locator": "Corollary (Independent prescription on all finite products).",
               "kind": "corollary",
-              "line": 450,
+              "line": 454,
               "title": "Corollary (Independent prescription on all finite products).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-TOWER"
@@ -1185265,7 +1185626,7 @@
             {
               "locator": "Proposition (Character relations at arbitrary degree).",
               "kind": "proposition",
-              "line": 528,
+              "line": 532,
               "title": "Proposition (Character relations at arbitrary degree).",
               "nodes": [
                 "ARITH-HECKE-SHA-DEGREE-IMAGE"
@@ -1185275,10 +1185636,50 @@
             {
               "locator": "Theorem (Simultaneous prescription above the degree).",
               "kind": "theorem",
-              "line": 548,
+              "line": 552,
               "title": "Theorem (Simultaneous prescription above the degree).",
               "nodes": [
                 "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Keeping the old Selmer classes).",
+              "kind": "theorem",
+              "line": 620,
+              "title": "Theorem (Keeping the old Selmer classes).",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-MARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Simultaneous rational Kummer images).",
+              "kind": "corollary",
+              "line": 678,
+              "title": "Corollary (Simultaneous rational Kummer images).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-POINTS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Common ratios of a binary quartic).",
+              "kind": "theorem",
+              "line": 769,
+              "title": "Theorem (Common ratios of a binary quartic).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-QUARTIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A first pairing test for rational lines).",
+              "kind": "theorem",
+              "line": 950,
+              "title": "Theorem (A first pairing test for rational lines).",
+              "nodes": [
+                "ARITH-HECKE-KUMMER-OBSTRUCTION"
               ],
               "mapping_kind": "exact-statement"
             }

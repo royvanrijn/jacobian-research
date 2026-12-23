@@ -104207,6 +104207,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof. Review saturation on the connected lattice, the passage from one coordinate on its radical to one functional on the dual radical, and the two forbidden dyadic rows. Dao, Kobayashi and Takahashi give the ring-theoretic terminology and equivalence. The Hecke argument is supplied here. The embedded Python check compares the stored class-field and slice inputs at prime levels as multisets. All 131 sharp cases pass and nine deficient cases fail. These data are not used in the proof.
 
+### ARITH-HECKE-SPECTRUM-MARKS
+
+[Exact simultaneous retention of marked Selmer subspaces](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For a full S3 curve and finitely many distinct twist ratios, a common twist locally square at the old places reduces each binary Selmer group to a prescribed old subspace exactly when the span intersects each old space there and the parities agree. Distinct labels modulo the sign character also allow disjoint new complements of any even dimensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by singular reduction and alternating matrices. Check that the retained rows are zero before eliminating the new coordinates. No rank converse is used.
+
+### ARITH-HECKE-KUMMER-POINTS
+
+[Rational Kummer lines on arbitrarily many common twists](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** Over Q under the retention test for lines or zero, infinitely many common multipliers give exactly those rational Kummer images, ranks zero or one and trivial primary groups. At distinct labels arbitrary doubled finite two-groups can replace triviality by the successive-prime pairing argument. At 431 arbitrary binary vectors on a fixed edgeless graph are possible by adjoining vertices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. The external low-corank converse preprint is required for rationality on a surviving line. Additional primary-group prescription uses the finite successive-prime input of G and H with jointly independent wedges even for repeated lines. No high-rank prescription on one curve.
+
+### ARITH-HECKE-KUMMER-QUARTIC
+
+[A common multiplier for binary quartic values at 431](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** Within the specified sign, support and parity subgroup, a finite list including one translates into the marked quartic squareclasses exactly when each odd-valuation prime outside 2,73,431 fixes a letter in a specific S4 field. Includes an infinite affine cube, an existential quartic with 20 rational witnesses for the unrestricted support test and a separate norm description.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using the preceding rationality input. The norm description is independent of the Selmer converse. PARI/GP checks embedded in the note include the conic parametrisation, three rational witnesses, two prime tests and unconditional certification of the quartic class group. Only the support and point predicates are encoded. No definition of the integers or encoding of full ranks is claimed.
+
+### ARITH-HECKE-KUMMER-OBSTRUCTION
+
+[An exact Cassels–Tate test for simultaneous rational Kummer classes](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** Full S3 over Q with distinct ratios modulo the sign character and common multiplier locally square at the old places. Given parity, rational membership of all requested lines is equivalent to compatibility of the initial pairings on wedges with the forced old spaces. One may achieve exactly those rational images with finite primary groups. At 431 fix ratios on a cube first, then realise every assignment of nonzero graph vectors on any finite subcube. A change of one first pairing can also prohibit simultaneous membership.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with the low-corank converse preprint for sufficiency. At fresh ramified primes use a coboundary lift on retained classes in the intersection comparison, not the fixed-point-free proposition as stated. Review the affine compatibility test and the odd free-coordinate count. Poonen is used only to encode square conditions. No independent review or formalisation.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
