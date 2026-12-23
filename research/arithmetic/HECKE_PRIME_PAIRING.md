@@ -381,6 +381,12 @@ quadratic labels. But off their union the sign product is fixed,
 and that product is balanced on the intersection. This contradiction
 also proves the infinitude assertion. No individual limit was used.
 
+On the common sample without the tests \(I_a\), one may replace
+each mean in the sum of squares by a [correlation with a Frobenius
+predictor](HECKE_PAIRING_FIELDS.md#how-well-can-a-smaller-field-predict-a-whole-row)
+from a common Galois field of degree below 6144, or separate
+fields of degree at most 78. The same Gram calculation applies.
+
 ## The graph of two-prime twists
 
 Use \(\mathcal P\) as above, including the square tests at 79 and

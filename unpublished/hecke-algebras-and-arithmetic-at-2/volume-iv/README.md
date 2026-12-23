@@ -35,6 +35,7 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
 ## Proof sources
 
 - [Prime-level depth from the cubic field](../../../research/arithmetic/HECKE_PRIME_DEPTH.md)
+- [Minimum Galois degrees for first forms and second differences](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md)
 - [Second Cassels–Tate pairings on primes and their products](../../../research/arithmetic/HECKE_PRIME_PAIRING.md)
 - [Shared Selmer planes at higher lifting steps](../../../research/arithmetic/HECKE_SHARED_PLANES.md)
 - [Higher reciprocity on a cube of quadratic twists](../../../research/arithmetic/HECKE_PAIRING_CUBES.md)
@@ -64,12 +65,16 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
   - In [Theorem H](prescription.tex), check the adjoint, ambiguity of the orthogonal lift and Morgan's local coboundary terms at every excluded prime. Verify that earlier forms on both twists omit the latest quadratic factor. Translation of the enlarged tuple must preserve these forms and reverse the selected sign on the restriction of scalars. Take each conductor limit before enlarging the prime set.
   - For zero wedges verify the self-dual code on the enlarged list of graph curves, the auxiliary lines, the local conditions at added vertices and the change to a fixed reference twist, including conditions at reference primes.
   - In [P14](P14.tex), check the restriction \(s\ge j\) for exactly \(s\) twisting primes at pairing order \(j\), uniformity as the pairs move, the common abelian subgroup for the two Frobenius classes, the local comparison at the reference prime and cancellation of the exceptional character at the central commutator across paired classes.
-  - In P14.a check inertia at nonshared primes despite the shared reference prime, the passage to a quotient of a subgroup of the proposed field group and the variable omitted from each weight after every Cauchy–Schwarz reduction.
+  - In P14.a check inertia at nonshared primes despite the shared reference prime, the normalisation in the compositum with an arbitrary observation field, the lower bound with arbitrary old forms in the top left block, and the equivariant splitting for attainment and the variable omitted from each weight after every Cauchy–Schwarz reduction.
   - Compare the [shared-plane relations](shared-planes.tex) and [cube identities](cubes.tex) with the hypotheses on survival before inferring higher zero-sum dependencies. Distinguish the [prime-pair law](prime-pairings.tex) from the conditional individual laws in [octic spins](spin.tex) and [the shorter construction](saving.tex). The unconditional individual prime-twist distribution remains open.
 
 ### The part used in the prescribed tower
 
 [Volume V, Chapter 10](../volume-v/characters.tex) uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
+
+### The absolute degree calculation
+
+[Proposition P14.1](P14.tex) distinguishes the two problems of reading a first form and reading a difference of two second forms. On a plane the minimum degrees are 192 and 6144. The proof uses fixed lifts because the coordinate-sum kernel is the isotropic diagonal. Its use of Morgan's local formula includes the quadratic correction at each fixed prime. The [finite group calculation](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md#finite-control-on-one-plane) tests all 35 normal quotients before adding the old auxiliary quadratic labels. This internal check does not address the distribution of an individual second bit. The degree argument needs only the algebraic comparison at step two and fixed-field Chebotarev.
 
 ### Scope of the checks
 

@@ -343,38 +343,18 @@ independent fair signs in relative prime density, even after fixing the Frobeniu
 \(M\) and all the \(I_a\) on a nonempty Chebotarev set.
 \end{proposition}
 
-\paragraph{Proof.} The \hyperref[sup:primelabels]{independent differences argument}
-in P14.a works with reference multiplier 1. We detail this change
-because the fixed-count argument for products would not
-justify a marginal law. For \(a>1\) use the restriction of scalars
-of \(A\) from \(\mathbb Q(\sqrt a)\). The sum-and-difference
-isogeny now starts at \(A\times A_a\). The two twists agree locally
-at the original places. At \(a\) the composition factors on
-two-torsion are copies of \(E[2]\), with local \(H^1=0\) by the
-three-cycle condition. Thus the same orthogonal comparison at
-step two applies, including when \((r/a)=-1\). The first form on
-the restriction, with that local label, determines
-\[
- D_a(r)=B_2(ar)+B_2(r).
-\]
-In particular each \(D_a\) is Frobenian in \(r\).
-
-For each \(a\) inertia at \(a\) swaps just its two coordinates.
-The double commutator of P14.a with two residual evaluations
-therefore translates just \(D_a\) by one, fixing the old first
-form and all quadratic labels. Indeed the evaluations on the
-two independent plane classes can be chosen to be \((v,0)\) and
-\((0,w)\) with \(e(v,w)=1\). Adjoining the quadratic fields does
-not shrink their span since the evaluation module has no trivial
-quotient. No inertia at a reference prime is needed. If \(M\) is
-unramified at \(a\), the same commutator fixes \(M\) in the joint
-compositum because its first entry acts trivially there. This proves
-conditional uniformity of the differences by Chebotarev. The
-quadratic labels alone are independent fair bits on \(\mathcal P\).
-The old first form uses a fixed field unramified at these primes
-by the unramified primitive in Theorem G, and inertia at each
-new prime changes just its own label. The field assertions follow
-by multiplying \(s_1\) by \((-1)^{D_a}\).
+\paragraph{Proof.}
+Apply the comparison in \hyperref[sup:primelabels]{P14.a} with
+\(p_0=1\). Each \(D_a(r)=B_2(ar)+B_2(r)\) is Frobenian, including
+when \((r/a)=-1\). Inertia at \(a\) supplies just the \(a\)-th
+shear. Its double commutator with two evaluations translates
+\(D_a\) alone. It fixes the old form, every quadratic label and
+every field unramified at \(a\), even in their compositum.
+Thus the differences are conditionally uniform as asserted.
+The quadratic labels themselves are independent fair bits on
+\(\mathcal P\), since that inertia fixes the old first field
+and changes just its own label. Multiply \(s_1\) by
+\((-1)^{D_a}\) to get the field assertions.
 
 Average over \(\mathcal P\) up to \(X\). The Gram matrix of
 \(I_as_a/\sqrt{d_a}\) tends to the identity. Its diagonal follows
@@ -391,6 +371,20 @@ upper frequency less than \(1/4+1/4\), by independence of the
 quadratic labels. But off their union the sign product is fixed,
 and that product is balanced on the intersection. This contradiction
 also proves the infinitude assertion. No individual limit was used.
+
+On the common sample \(\mathcal P\) without the tests \(I_a\),
+one can replace each mean by the correlation with a sign predictor
+from a common Galois field of degree below \(6144\):
+\[
+ \limsup_{X\to\infty}\sum_a
+  \left(\mathbb E_{r\le X,\ r\in\mathcal P}
+               h_a(\operatorname{Frob}_r)s_a(r)\right)^2\le1 .
+\]
+Indeed the product for distinct indices has mean tending to zero by
+Proposition~\ref{prop:paircost}, so the same projection works.
+Even separate Galois fields of degree at most \(78\) work, since
+\(78^2<6144\). If one predictor is eventually correct, the others
+have limiting success probability \(1/2\).
 
 \subsection{The graph of two-prime twists}
 

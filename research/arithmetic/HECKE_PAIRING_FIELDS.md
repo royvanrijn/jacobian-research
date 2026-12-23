@@ -1,0 +1,250 @@
+# How large a field does a Selmer pairing need?
+
+On the first opposite-pair curve of the 431 four-cycle, detecting
+the first pairing at a varying admissible prime costs degree **192**
+over \(\mathbb Q\). After fixing that pairing at zero, detecting
+whether multiplication of the twist by \(19417\) **changes** the
+second bit costs degree **6144**. Even a predictor with a smaller
+Galois field has success probability exactly one half in the second
+test. The distribution of the individual second bit is still [open](HECKE_PRIME_PAIRING.md#what-the-difference-law-implies-for-one-moving-prime).
+
+Here a field is finite Galois over \(\mathbb Q\). Its observation is
+the conjugacy class of Frobenius at the moving prime. It governs
+a function if that observation determines the value on the specified
+population outside finitely many exceptions. All probabilities below
+are relative natural prime densities for **fixed** fields and fixed
+lists. The fields need not contain the residual, evaluation or local
+square fields. We minimise degree, without asserting a unique smallest
+field by inclusion.
+
+## Two degree formulas
+
+Use the [simultaneous first pairing theorem](HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings)
+for a finite list of elliptic curves over \(\mathbb Q\) with common
+marked \(V=E[2]\) of image \(S_3\). All linear algebra is binary.
+An admissible prime \(r\) acts by a three-cycle on \(V\), lies outside
+\(\Sigma\) and is locally square at \(\Sigma\), containing infinity,
+two and all bad primes. Write \(S_i\) for the marked two-Selmer spaces,
+\(S=\sum S_i\), and \(L=\sum\bigwedge^2 S_i\subseteq\bigwedge^2 S\).
+We identify \(\operatorname{Alt}(S)\) with \((\bigwedge^2 S)^\vee\).
+
+For any function \(f\) of a binary vector \(z\) define
+\[
+ P_f=\{u:f(z+u)=f(z)\text{ for every }z\},\qquad
+ \Lambda=P_f^\perp,\qquad k=\dim\Lambda .
+\]
+Thus \(f\) factors through \(k\) independent linear tests. We allow
+arbitrary functions, including the radical, its dimension, or an
+indicator of a particular tuple. A constant costs degree one.
+The following formulas concern nonconstant functions.
+
+**Proposition (Minimum degree and conditional law).**
+
+**First forms.** Take \(z\in L^\vee\)
+to be the joint change of first forms from the untwisted curves.
+For \(\Lambda\subseteq L\) put \(d=\dim\sum_{\lambda\in\Lambda}
+\operatorname{im}\lambda\), using contraction
+\(\lambda:S^\vee\to S\). The minimum governing degree for \(f(z)\) is
+\[
+                         6\,2^{2d+k}.                       \tag{1}
+\]
+Every governing degree is a multiple of this one. On one space of
+dimension \(s\ge2\) the radical dimension alone costs as much as the
+whole pairing, \(6\,2^{2s+\binom{s}{2}}\). Indeed the zero form is
+the unique one of radical dimension \(s\), so there are no nonzero
+periods. On the [four-cycle](HECKE_PRIME_DEPTH.md#three-simultaneous-descent-tests)
+all three first bits together cost \(6\cdot2^{8+3}=12288\).
+The same is true of the single event that all three vanish. One
+plane alone costs \(6\cdot 2^5=192\).
+
+**Second differences.** Now use a single
+curve and \(S=\operatorname{Sel}_2(E)\). Fix distinct admissible primes
+\(p_0,\ldots,p_t\) with equal first forms \(B_1(p_i)\). One may replace
+\(p_0\) by 1 if that first form is \(B_1(1)\). On further admissible
+primes \(r\), prescribe \(B_1(r)\). Put
+\[
+ F=\operatorname{rad}(B_1(p_0)+B_1(r)+B_1(1)),\quad m=\dim F,
+ \qquad D_i(r)=B_2(p_i r)+B_2(p_0 r),\quad 1\le i\le t .
+\]
+The two entries have domain \(F\) by first-form additivity. The
+vector \(D\) fills \(\operatorname{Alt}(F)^t\) uniformly. If \(m\ge2\)
+and \(t\ge1\), its exact minimum governing degree is
+\[
+                 6\,2^{\,2m(t+1)+t+t\binom m2}.              \tag{2}
+\]
+More generally take \(z=D\) in the definition of \(\Lambda\). For
+\(\beta=(\beta_i)\in\Lambda\subseteq(\bigwedge^2 F)^t\) define
+\[
+\begin{aligned}
+ a&=\operatorname{codim}_{\mathbb F_2^t}
+       \{c:\textstyle\sum_i c_i\beta_i=0\text{ for every }\beta\in\Lambda\},\\
+ d&=\dim\sum_{\beta\in\Lambda,\,i}\operatorname{im}\beta_i,\qquad
+ b=\dim\sum_{\beta\in\Lambda}
+       \operatorname{im}\big(F^\vee\xrightarrow{(\beta_i)_i}F^t\big).
+\end{aligned}
+\]
+The minimum for \(f(D)\), again dividing every governing degree, is
+\[
+                        6\,2^{\,2(d+b)+a+k}.                \tag{3}
+\]
+For the whole tuple take \(a=t,\ d=m,\ b=tm,\ k=t\binom m2\).
+This sharpens the [translation lower bound](HECKE_PRIME_DEPTH.md#the-limits-of-prime-labels).
+The cost includes the coordinates needed to produce the central
+translations, even when only their action on the answers is observed.
+
+**Conditional law.** Given the Frobenius class in *any* field \(K\)
+on either population, the vector \(z\) is uniform on a coset of a
+subspace \(J_K\) independent of the observed class. This assertion
+is for classes of positive relative density. The degree formulas
+for \(\Lambda=J_K^\perp\) divide \([K:\mathbb Q]\) if this space is
+nonzero. Conversely, for any prescribed \(\Lambda\) there is a field
+of the indicated degree revealing exactly those linear tests. In
+particular fields with solvable Galois group of derived length at
+most three leave the whole vector uniform.
+
+## Why conditioning does not lower the price
+
+The [complete proof in Volume IV, P14.a](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+uses [the comparison at step two](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+Each \(D_i\) is a first form on fixed lifts in a restriction of scalars.
+The trace kernel is the diagonal Selmer group, hence isotropic.
+The orthogonal lifts supplied by the adjoint calculation can therefore
+be replaced by any fixed lifts. At each prime dividing \(p_0p_i\)
+the extra local term in
+[Morgan (3.5)–(3.6)](https://arxiv.org/pdf/2309.02374#page=11)
+is a binary Legendre character, even when the primes do not split at
+one another. It can be incorporated into the cup primitive.
+
+The conditional law comes from normalising a Frobenius by conjugation
+to set its evaluation vector to zero. The central shifts invisible over
+an observation field give the same coset size on every fibre. When a
+tested combination \(\beta\) is known only after prescribing the old
+pairing, the corresponding central functional can include an arbitrary
+old term \(\alpha\). On the scalar coordinates its commutator matrix is
+\[
+  \begin{pmatrix}
+  \alpha+\sum\beta_i & \beta_1&\cdots&\beta_t\\
+  \beta_1&0&\cdots&0\\
+  \vdots&\vdots&&\vdots\\
+  \beta_t&0&\cdots&0
+  \end{pmatrix}.
+\]
+Whatever the old terms, the lower rows impose \(d\) independent
+conditions on the first coordinate and the top rows impose \(b\)
+on the others. Equality holds when all old terms vanish. Tensoring
+with \(V\) doubles this cost. The shear directions cost \(a\)
+bits, the tested central vector \(k\) and the residual group a
+factor six. P14.a constructs the matching quotient by splitting
+off the common radical with the residual order-three action.
+The use of an arbitrary observation, including its intersection with
+the joint field, is essential to **absolute** minimality.
+
+## How well can a smaller field predict a whole row?
+
+On a plane \(m=2\), for every \(k>0\) one has
+\(d=2,\ b=2k,\ a=k\). Hence for **any** \(k\) independent
+combinations of the \(t\) second differences the minimum degree is
+\[
+                           96\cdot64^k .
+\]
+Let \(q\) be the largest \(k\in\{1,\ldots,t\}\) with
+\(96\cdot64^k\le B\), or zero if none. For degree at most \(B\ge1\)
+the best limiting success probability of predicting the entire
+tuple from the observed conjugacy class is exactly \(2^{q-t}\).
+Indeed the conditional cosets have at least \(2^{t-q}\) points.
+A minimum field for \(q\) tests attains the bound, using the
+trivial field for \(q=0\).
+
+For example, write \(A=[1,-1,1,-9,-8]^{(-17447)}\).
+The [four-cycle calculations](HECKE_PRIME_DEPTH.md#three-simultaneous-descent-tests)
+give first bit zero on \(A,A_{19417},A_{2393}\).
+Take \(p_0=1,\ p_1=19417,\ p_2=2393\). On admissible primes
+with first bit zero, the minimum degree for both differences is
+393216. The single test \(B_2(19417r)+B_2(2393r)\) costs 6144.
+
+There is also a restriction on predicting **individual** signs.
+For any finite list of distinct bases \(p\) from 1 and the
+first-zero primes, use a sign predictor \(h_p\) from a fixed field
+of degree below 6144 shared by all predictors. Alternatively use
+a separate field of degree at most 78 for each predictor. Average
+over the same first-zero primes \(r\), without new splitting tests.
+Then
+\[
+ \limsup_{X\to\infty}\sum_p
+  \left(\mathbb E_{r\le X} h_p(r)(-1)^{B_2(pr)}\right)^2\le 1.
+\]
+Indeed each pair of predictors factors through a field of degree
+below 6144, since \(78^2=6084\). The sign product involves one
+difference, fair conditional on that observation. The predicted
+signs times the actual signs thus have Gram matrix tending to the
+identity. Project the constant function onto their span. If one
+predictor is eventually correct, all the other correlations tend
+to zero. This argument leaves open both the possible exceptional
+base and the existence of a governing field for its individual bit.
+
+## Finite control on one plane
+
+Here is a separate group calculation for \(m=2,t=1,S=F\), after
+discarding the old extra quadratic labels. In GAP 4.15.1 run the
+following block with `gap -q -b -T`. It represents the two-step group
+by left translations on itself and adds the residual action and
+one shear. For each of its 35 normal subgroups, test conjugacy in
+the quotient of the four normalised representatives at each old
+bit. In order they have new bits \(0,0,1,1\) and shear bits
+\(0,1,0,1\). This checks the fibres directly, without using the
+radical formula. For **both** old bits 32 quotients are balanced,
+two separate the bit at degree 6144 and one at degree 12288.
+The two degree-6144 fields differ by whether one keeps the new
+bit or adds the prescribed old one. Their intersection forgets
+both. This internal check illustrates the proof and does not
+compute arithmetic Frobenius elements.
+
+```gap
+# Enumerate normal quotients for one plane and one difference, no auxiliary H.
+V:=GF(2)^2;; n:=AsList(V);;
+SpaceP:=Cartesian(n,n,n,n,[0,1],[0,1]);;
+sp:=function(x,y) return Int(x[1]*y[2]+x[2]*y[1]); end;;
+prod:=function(w,u)
+ local v,j;
+ v:=sp(w[1],u[2]);
+ j:=v+sp(w[1],u[4])+sp(w[3],u[2]);
+ return [w[1]+u[1],w[2]+u[2],w[3]+u[3],w[4]+u[4],(v+w[5]+u[5]) mod 2,(j+w[6]+u[6]) mod 2];
+end;;
+SpaceP:=Set(SpaceP);;
+perm:=f->PermList(List(SpaceP,w->PositionSorted(SpaceP,f(w))));;
+RegP:=x->perm(w->prod(x,w));;
+T:=List(Filtered(SpaceP,w->Sum(w{[5,6]})+Sum(w{[1..4]},x->Number(x,IsOne))=1),RegP);;
+Z0:=RegP([Zero(V),Zero(V),Zero(V),Zero(V),1,0]);;
+Z1:=RegP([Zero(V),Zero(V),Zero(V),Zero(V),0,1]);;
+act:=a->perm(x->Concatenation(List(x{[1..4]},u->u*a),x{[5,6]}));;
+R:=act([[0,1],[1,1]]*One(GF(2)));;
+S:=act([[0,1],[1,0]]*One(GF(2)));;
+Shear:=perm(w->[w[1],w[2],w[1]+w[3],w[2]+w[4],w[5],w[6]]);;
+G:=Group(Concatenation(T,[R,S,Shear]));;
+if List(DerivedSeriesOfGroup(G),Size) <> [12288,3072,1024,4,1] then
+  Error("derived series");
+fi;
+ns:=NormalSubgroups(G);;
+if Length(ns)<>35 then Error("normal subgroups"); fi;
+verify:=function(bit,U)
+  local h,K,z,v,o,samples,part;
+  h:=NaturalHomomorphismByNormalSubgroup(G,U);
+  K:=Image(h);
+  z:=Image(h,R*Z0^bit); v:=Image(h,Z1); o:=Image(h,Shear);
+  samples:=[z,z*o,z*v,z*o*v];
+  part:=List(samples,t->Filtered([1..4],j->IsConjugate(K,t,samples[j])));
+  if ForAll(part,p->Maximum(p)<=2 or Minimum(p)>2) then
+    return Index(G,U);
+  fi;
+  if ForAny(part,p->Number(p,j->j<=2)*2<>Length(p)) then
+    Error("a partially biased quotient");
+  fi;
+  return 0;
+end;;
+for bit in [0,1] do
+  result:=Collected(List(ns,U->verify(bit,U)));
+  if result<>[[0,32],[6144,2],[12288,1]] then Error("degree"); fi;
+  Print(bit,"  ",result,"\n");
+od;
+QUIT;
+```

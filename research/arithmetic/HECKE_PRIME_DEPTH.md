@@ -2495,10 +2495,16 @@ The \(t\) differences
 \]
 
 are jointly uniform on \(\operatorname{Alt}(F)^t\) in relative
-prime density. If \(\dim F\ge2\), every finite Galois extension
-of \(\mathbb Q\) governing these differences by Frobenius at \(r\)
-ramifies at all \(p_i\), and its degree is divisible by
-\(2^{t\binom{\dim F}2}\).
+prime density. One may take \(p_0=1\) if the first forms equal
+\(B_1(1)\). For \(m=\dim F\ge2\) every finite Galois field governing
+these differences by Frobenius at \(r\) ramifies at every prime in
+the list and has degree divisible by the attainable minimum
+\[
+                         6\,2^{2m(t+1)+t+t\binom m2}.
+\]
+The [minimum degree calculation](HECKE_PAIRING_FIELDS.md) also
+treats individual tests, nonlinear observations and the success
+probability of a predictor using a smaller field.
 
 On the first four-cycle plane the untwisted bit and the bits at
 19417 and 2393 are zero. Among admissible \(r\) with first bit
@@ -2525,19 +2531,15 @@ The resulting first form on further twisting by \(r\) determines
 form pulled back by coordinate sum adds its restriction to \(F\).
 The lift condition is unchanged.
 
-The fields share \(p_0\). Inertia \(g_i\) at \(p_i\), \(i>0\),
-swaps the \(i\)-th pair alone. For \(h,h'\) fixing all these
-quadratic fields and the residual field, the commutator
-\([[g_i,h],h']\) fixes all cocycles, quadratic labels and old
-first forms. Its primitive change on the selected pair is the
-pullback of \(e(x(h),y(h'))+e(x(h'),y(h))\). The evaluations
-span all required alternating translations by Theorem G. Thus
-Chebotarev gives equal frequencies on the conditioning. In the
-compositum with a proposed governing field, the translation group
-is a quotient of a subgroup of its Galois group. Otherwise an
-element fixing the field could change the answer. Inertia must
-survive at \(p_i\) for every \(i>0\), and switching the reference
-index also forces ramification at \(p_0\).
+The diagonal in each restriction is isotropic and is exactly
+the trace kernel, so fixed lifts suffice. Inertia at \(p_i\)
+for \(i>0\) swaps just its own coordinates. Commuting with
+two evaluations produces all translations on that component
+while preserving the old labels. Change reference index for
+ramification at \(p_0\) when prime. The absolute bound follows from
+[Proposition P14.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+by taking all \(t\binom m2\) independent tests. This part uses
+only fixed fields.
 
 **Higher steps.** Fix \(s\ge j\ge2\) and a positive-density history
 as in Theorem H on products of \(s\) primes in conductor order.

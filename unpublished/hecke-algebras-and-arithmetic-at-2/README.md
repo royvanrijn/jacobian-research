@@ -15,7 +15,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 | [I. Reconstruction and Structure](volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 142 | How large a subspace of twists can survive a higher Selmer test? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 144 | How large a subspace of twists can survive a higher Selmer test? |
 | [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431

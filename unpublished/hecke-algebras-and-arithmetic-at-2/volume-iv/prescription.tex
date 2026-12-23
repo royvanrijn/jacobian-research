@@ -399,68 +399,42 @@ Fix \(B_1(r)\) as the admissible prime \(r\) varies.
 On the common radical \(F\) of the first forms at \(p_i r\),
 the differences \(B_2(p_i r)+B_2(p_0 r)\), \(1\le i\le t\),
 are independent uniform alternating forms in prime density.
-If \(\dim F\ge2\), any finite Galois extension of \(\Q\)
-governing this tuple by Frobenius at \(r\) ramifies at every
-\(p_i\) and has degree divisible by \(2^{t\binom{\dim F}2}\).
+One may also take \(p_0=1\) if the first forms equal \(B_1(1)\).
+If \(m=\dim F\ge2\), every finite Galois field governing the tuple
+by Frobenius at \(r\) ramifies at every prime in the list. Its
+degree is a multiple of the following attainable minimum over \(\Q\):
+\[
+                    6\cdot 2^{\,2m(t+1)+t+t\binom m2}.
+\]
 \end{corollary*}
 
-\begin{proof}
-Apply \((*)\) of \hyperref[th:secondpair]{Theorem H} to the
-restrictions from \(\Q(\sqrt{p_0p_i})\). Inertia at \(p_i\),
-\(i>0\), swaps only the \(i\)-th pair. Its double commutator
-translates just that form, leaving the first forms fixed.
-P14.a proves the assertions and the extension below.
-\end{proof}
+The proof in \hyperref[sup:primelabels]{P14.a} counts the two
+kinds of information required. The field must retain enough
+cocycle evaluations to produce every change of pairing, as well
+as the changes themselves. The degree includes both, even if the
+residual field was never requested.
 
+\subsection{What prime labels miss}\label{intro:labels}
 The first coordinate \(\epsilon\) of the table has
 \(\epsilon(1)=\epsilon(19417)=\epsilon(2393)=0\).
-For \(\epsilon(r)=0\) the two products disagree on lifting to
-\(8\)-Selmer half the time. Any finite labelling identifies two
-primes with first bit zero. For infinitely many larger \(r\)
-their products with \(r\) have identical labels and opposite answers.
-
-On products of \(j\ge2\) primes where this plane survives to
-step \(j\), every binary prediction from finite labels on all
-proper subproducts has accuracy \(1/2+o(1)\) in conductor order.
-For a single prime, Theorem~\ref{th:primebits} exhibits both
-outcomes. Theorem~\ref{th:spinsums} gives their frequencies
-assuming a short character sum estimate. On two-prime twists
-Theorem~\ref{th:pairgraph} gives the graph law in product order.
-\subsection{What prime labels miss}\label{intro:labels}
-The distribution theorem has to move higher pairings without losing
-the names of the classes whose survival was prescribed. Its basic
-operation compares the twists of a curve \(B\) by two admissible
-primes \(p,q\). Over \(\Q(\sqrt{pq})\) the twists are isomorphic.
-The sum and difference map
-\[
- (P,Q)\longmapsto(P+Q,P-Q)
-\]
-descends to an isogeny from their product to the restriction of
-scalars of one twist. Composing with its adjoint doubles points.
-Consequently a sum of two step-\(j\) readings can be expressed by a
-step-\((j-1)\) pairing on that restriction of scalars. The comparison
-requires lifts orthogonal to the kernel of coordinate sum. This is
-why the earlier forms can be held fixed in Theorem H.
-
-\paragraph{A consequence already visible on two primes.}
-On the first plane of the cycle the initial bit and the bits at
-\(19417\) and \(2393\) are zero. For admissible primes \(r\)
-with zero first bit, the products
-\[
-                     19417r \quad\text{and}\quad 2393r
-\]
-disagree on lifting to \(8\)-Selmer half the time in prime density.
-The uniformity assertion is about the difference of two readings.
+For admissible \(r\) with \(\epsilon(r)=0\) compare the twists by
+\(19417r\) and \(2393r\). A Galois field of degree \(6144\) can
+decide whether their \(8\)-Selmer images differ.
+For \emph{every} smaller Galois field,
+even after fixing a Frobenius class that occurs in this sample,
+the probability of disagreement is exactly \(1/2\) in the limit.
+To compare both with the twist by \(r\) costs \(393216\).
+These are the cases \(t=1,2\) of Proposition~\ref{prop:paircost}.
+The law of the individual bit at \(r\) remains open.
 
 Here is why no finite labelling of individual primes suffices. Infinitely
 many admissible primes have zero first bit. Two distinct such primes
 \(p,q\) must share a label. The first forms at \(pr,qr\) agree and
 vanish for \(r\) as above, by Theorem G. The difference theorem P14.a
 applies to any such pair \(p,q\). Infinitely many larger \(r\) therefore
-give opposite answers despite equal ordered labels.\proofend
+give opposite answers despite equal ordered labels.
 
-The stronger estimate of P14.a gives success rate \(1/2+o(1)\) for
+The omitted-coordinate estimate of P14.a gives success rate \(1/2+o(1)\) for
 binary prediction from bounded finite labels on all proper subproducts
 of a product of \(j\) primes, for the step-\(j\) bit on a surviving
-plane, \(j\ge2\). The individual second pairing on prime twists is a
-separate question.
+plane, \(j\ge2\). See Theorems~\ref{th:primebits} and~\ref{th:spinsums} for examples and the conditional law, and Theorem~\ref{th:pairgraph} for the graph on two-prime products.
