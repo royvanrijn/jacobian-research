@@ -8,6 +8,8 @@ Start with the difference of one in the two Selmer dimensions at 431. Chapter 2 
 
 Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma.
 
+Build this volume from this directory with `python3 ../build.py --article III`.
+
 ## Contents
 
 - [Introduction](introduction.tex)

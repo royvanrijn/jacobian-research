@@ -6,6 +6,8 @@ One tower realises prescribed character groups and determines all cyclic factors
 
 Volume III supplies the squarefree level results. Volume IV supplies the pairings, cube reciprocity and the general calculation with two relaxed primes. Follow the [twist by 19417](../volume-iv/prime-pairings.tex) through Chapters 5–7 and 10–11. Chapter 7 ends with the auxiliary pairing used in the distribution in Chapter 9 and the construction in Chapter 10. Chapter 12 and the epilogue return to the untwisted second curve in [I.1](../volume-i/01-method/introduction.tex).
 
+Build this volume from this directory with `python3 ../build.py --article V`.
+
 ## Contents
 
 - [Introduction](introduction.tex)

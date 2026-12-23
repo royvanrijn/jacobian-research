@@ -32,7 +32,7 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 
 ## Release scope
 
-Exploratory work for the first edition is closed. The text and the computation archive use research revision `22e686b62`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
+Exploratory work for the first edition is closed. The text follows research revision `0c0eab6bf`. The computation archive uses `22e686b62`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
 
 | Result | Location and scope |
 |---|---|
@@ -91,6 +91,12 @@ The first command reports changes to the notes and computation inputs, including
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
 ## Review
+
+The review copy dated 23 December 2026 has 791 pages. Its SHA-256 is
+~~~text
+abae63e51789c532db0668fd036857e13047552433a4cbb42da7d9c09e2555b8
+~~~
+All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 639 cross-paper references and the destinations of 2,765 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
 
 Volume I has internal findings for the numbered checks in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 

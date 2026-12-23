@@ -6,6 +6,8 @@ Two twisting primes agree at the first pairing. At the second, the same plane su
 
 For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–13. Chapter 14 studies exact groups of type (8,8). The individual prime law and the one-prime saving in Chapters 8–9 use a short character sum hypothesis. Volume III supplies the graph construction. Chapter 5 proves the general calculation with two relaxed primes before overlapping supports are introduced.
 
+Build this volume from this directory with `python3 ../build.py --article IV`.
+
 ## Contents
 
 - [Introduction](introduction.tex)

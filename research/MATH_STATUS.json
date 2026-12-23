@@ -1181677,7 +1181677,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "e3ed146c9ba7b3a3c92d9cb4a73c0f78c4d9e51dca8685e61db764d926a2b436",
+          "sha256": "4d18ad0564eb6bb36206a70f671f96eb2576c44c75ffb3208438e549747bf8e4",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181838,7 +1181838,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "0be72680897543728d663a3e77198c6c95ca1bc587da911ba6f76a13b08d7d01",
+          "sha256": "bb67f00b3a50b04c5eb1e426d9a88a78316e7997015ceff2281fb3c8c65df625",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182707,7 +1182707,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "a259e65373a0c9e0f50c1ce7cdd2a9c35c4f07ccde9db38614e3570660935555",
+          "sha256": "242fb67121e2036f1664d3a30717852012430f6dc3dc16cb1bc089b9af568841",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1183812,7 +1183812,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "335c7fb6c4bb4b5f2585266cfe12df35a17a0890471dd0bbb6f263b7d55c74cb",
+          "sha256": "687212d5f32de7d959a4de60723c14e3a2ec1fff17db27d6d028837ef2b90eb9",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1187134,7 +1187134,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/README.md",
-          "sha256": "fa3ba5a1d53f29dd24c388629aab268842a699e3a64370ad11eb06471ad168a0",
+          "sha256": "8173d0f06bdb62b1bbe6e6d2d343cf137aeba51b3ad96cc4740ce52ddcd6e772",
           "role": "documentation",
           "claims": [],
           "dependencies": [],

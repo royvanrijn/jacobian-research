@@ -11,7 +11,7 @@
   "source": "build.py",
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "22e686b6232697be422739c848ba431e08563d59",
+  "mathematical_snapshot": "0c0eab6bfa3e7f0a2f14ca202eebfccdde8b2477",
   "computation_snapshot": "22e686b6232697be422739c848ba431e08563d59",
   "papers": [
     "volume-i/01-method",
@@ -24,7 +24,7 @@
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "The collection binds the seven standalone texts, the general introduction and the computational index. It includes twelve supplementary proofs (P1–P6 and P9–P14) and all five Bianchi appendices. The build checks volume order and internal destinations."
+    "compilation": "All seven papers, the introduction and the computational index were rebuilt from the standalone archive. Page text matches the collection. All 639 cross-paper links reach the expected pages. The epilogue closes Volume V before the computational index."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
@@ -77,14 +77,9 @@
     }
   ],
   "release_scope": {
-    "baseline": "101fcac3a82c9fc3a3be0286818b138a4f654434",
-    "frozen": [
-      "I.1",
-      "I.2",
-      "I.3",
-      "II"
-    ],
-    "possible_extension": "I.3, Appendix H, constructs the underlying Bianchi representation. The marked quotient still requires three local tests in each field.",
-    "policy": "Correct and review the existing results. Keep additional research in the notes and graph for a later edition."
+    "baseline": "0c0eab6bfa3e7f0a2f14ca202eebfccdde8b2477",
+    "frozen": [],
+    "policy": "Exploration for the first edition is closed. Review, corrections, essential proofs and simplification may touch any of the five volumes.",
+    "open_conditions": "I.3, Appendix H gives the good traces. The marked comparison requires the three local tests in each field. IV, Chapter 8 gives a partial unconditional range. The individual prime half-density remains conditional. V, Chapter 4 uses the low-corank converse preprint for rational realisation."
   }
 }

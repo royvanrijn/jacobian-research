@@ -18,11 +18,9 @@ spec.loader.exec_module(build)
 
 
 class HeckeOrderTests(unittest.TestCase):
-    def test_frozen_article_commands(self):
-        scope = build.SERIES["release_scope"]["frozen"]
-        self.assertEqual(scope, ["I.1", "I.2", "I.3", "II"])
-        self.assertEqual(build.PAPERS[:len(scope)], scope)
-        for folder, meta in build.ARTICLES[:len(scope)]:
+    def test_all_article_commands(self):
+        self.assertEqual(build.PAPERS, ["I.1", "I.2", "I.3", "II", "III", "IV", "V"])
+        for folder, meta in build.ARTICLES:
             with self.subTest(source=folder.name):
                 script = os.path.relpath(SERIES / "build.py", folder)
                 command = f"python3 {script} --article {meta['number']}"
@@ -97,6 +95,8 @@ class HeckeOrderTests(unittest.TestCase):
             ("TWIST-LOG-HISTORIES", "JOINT-PAIRINGS", "III -> IV"),
             ("OVERLAP-RECIPROCITY", "CUBE-RELAXED-MATRIX", "IV -> V"),
             ("SIXTEEN-THRESHOLD", "SHA-PATH-TOWER", "IV -> V"),
+            ("SPECTRUM-MARKS", "KUMMER-OBSTRUCTION", "III -> V"),
+            ("LIFTING-THRESHOLD", "KUMMER-FOUR-OUTCOMES", "IV -> V"),
         ):
             with self.subTest(conclusion=conclusion), redirect_stdout(StringIO()):
                 rule = rules["ARITH-HECKE-" + conclusion]
