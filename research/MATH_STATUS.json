@@ -150490,7 +150490,7 @@
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
               "locator": "A fixed-divisor test for prime spins, especially (8a)"
             },
             {
@@ -150572,12 +150572,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
               "locator": "Theorem (Prime isolation with a summable divisor tail)."
             },
             {
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
-              "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
               "locator": "The relation on embeddings, (6), and the unconditional bilinear estimate (8)"
             }
           ]
@@ -152069,6 +152069,64 @@
               "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
               "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
               "locator": "Proposition (A one-bit refinement suffices)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
+          "title": "A conductor range for individual spins without short-sum assumptions",
+          "scope": "For the fixed directed sequences (6) in degree n at least eight, with xi=1 and a fixed squarefree divisor, the sum of absolute line sums over primitive conductors up to R^(2(n-1)/(3n-4)-eta) has a power saving for every fixed small positive loss eta. Larger conductors are also covered when at most one prime exceeds B^(1-eta) and none exceeds B^(2-2eta), with B=R^(1/n).",
+          "proof_type": "written",
+          "verification_note": "Internal proof using packing at two conjugates, rational denominator amplification and a complete moment. The cutoff is in terms of the norm scale, not the line length. No claim for the full divisor sum.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "locator": "Theorem (Conductor range without short sums)."
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PRIME_SPIN.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPIN-LARGE-VALUES",
+          "title": "Large shifted quadratic sums required by an individual prime bias",
+          "scope": "Failure of balance in a specified positive-density fixed Frobenius test forces at least B^(n+rho-epsilon) distinct large conductor and shift pairs on arbitrarily large scales in one dyadic range, involving at least B^(n/2-epsilon) conductors outside the smooth range, for every small fixed epsilon. Here rho=n/(3n-4), H=floor(B^(1-rho)), and large means above c H/log H.",
+          "proof_type": "written",
+          "verification_note": "Internal proof via nonzero conjugate minors, progressions with summable exclusion weights and the fixed-divisor sieve. The exceptional counts are necessary for failure, with no unconditional upper bound of the required strength.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "locator": "Theorem (Necessary large values for a prime bias)."
+            },
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+              "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             }
           ]
         }
@@ -470552,7 +470610,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
             "locator": "A conditional distribution theorem, assumption (C)"
           }
         ],
@@ -470572,7 +470630,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PRIME_SPIN.md",
-            "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
             "locator": "The octic residue formula, fixed-divisor test (8a)–(8e), and conditional higher filtration"
           },
           {
@@ -470581,7 +470639,7 @@
             "locator": "Two fixed multipliers, conditional law modulo simultaneous reversal"
           }
         ],
-        "next_action": "Improve (8e) from O(R/log R) to little-o for the untwisted spin on multiples of each fixed squarefree ideal. No rate uniform in the divisor is needed. A single fixed divisor with nonzero normalised limsup is necessary if prime balance fails. The moving higher-pairing sign is a separate question."
+        "next_action": "Improve (8e) to little-oh for each fixed divisor on the remaining lines of conductor above R^(2(n-1)/(3n-4)-eta). It would suffice to rule out either large-value count (8f) for each fixed field. The moving higher-pairing sign is separate."
       },
       {
         "id": "SRC-HECKE-SHORTER-TESTS",
@@ -473076,6 +473134,42 @@
           }
         ],
         "next_action": "Find quartic values with no uncontrolled split primes after the Châtelet step. For common support of negative transposition parity vary the remaining nonabelian pairing sum while preserving the first reading."
+      },
+      {
+        "id": "EXT-HECKE-SPIN-COMPLETE-MOMENT",
+        "title": "Complete even moments for primitive characters of cubefree modulus",
+        "scope": "Hasanalizade, Lin, Luna Martínez, Martin and Treviño, Theorem 1.3. For fixed l at least two, an odd squarefree modulus q and primitive character, the 2l-th moment over all shifts of the interval of length H is bounded by q^(o(1)) times (q H^l + sqrt(q) H^(2l)).",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_SPIN.md",
+            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "locator": "The unconditional range, complete moment inequality"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-SPIN-SMOOTH-MODULI",
+        "title": "Character sums for moduli with at most one moderately large prime",
+        "scope": "Cochrane, Granville and Zheng, Corollary 2 with §1.1. For fixed delta and epsilon, q coprime to a fixed M(delta), q in N(y) with y=q^delta, and y^(1+epsilon) <= N <= q, a nonprincipal character on an interval of length N has a power saving.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PRIME_SPIN.md",
+            "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+            "locator": "The unconditional range, application of Corollary 2"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -732058,7 +732152,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Lemma (One central evaluation)."
         }
       },
@@ -732074,7 +732168,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Theorem (Octic residue formula)."
         }
       },
@@ -732093,7 +732187,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Theorem (Individual second bits under short character sums)."
         },
         "assumptions": [
@@ -732116,7 +732210,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Theorem (Central ratios and the finite prime calculation)."
         }
       },
@@ -732133,7 +732227,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Corollary (Vanishing and indefinite survival)."
         }
       },
@@ -732149,7 +732243,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Corollary (Conditional higher filtration from one coefficient)."
         },
         "assumptions": [
@@ -736061,7 +736155,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Theorem (Prime isolation with a summable divisor tail)."
         }
       },
@@ -737188,6 +737282,43 @@
           "path": "arithmetic/HECKE_KUMMER_OCTICS.md",
           "sha256": "0b52471e4d6fb679f306d3b084dc5e8ad1971af8225fc3ee690a349fdf4ecada",
           "locator": "Proposition (A one-bit refinement suffices)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPIN-CONDUCTOR-RANGE",
+        "premises": [
+          "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+          "EXT-HECKE-SPIN-COMPLETE-MOMENT",
+          "EXT-HECKE-SPIN-SMOOTH-MODULI",
+          "ARITH-HECKE-PRIME-OCTIC-SPIN",
+          "EXT-HECKE-SQUAREFREE-BRAUER",
+          "ARITH-HECKE-PAIRING-GRAPH",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+          "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
+        ],
+        "conclusion": "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "locator": "Theorem (Conductor range without short sums)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPIN-LARGE-VALUES",
+        "premises": [
+          "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
+          "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+        ],
+        "conclusion": "ARITH-HECKE-SPIN-LARGE-VALUES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PRIME_SPIN.md",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
+          "locator": "Theorem (Necessary large values for a prime bias)."
         }
       }
     ],
@@ -856985,6 +857116,59 @@
           ],
           "verification": "source_read",
           "verification_basis": "Checked approximation at finite and infinite places and the single uniformiser requirement. This is a hypothesis, with no deduction of the nonabelian refinement."
+        },
+        {
+          "id": "REF-ARITH-HECKE-SPIN-COMPLETE-MOMENT",
+          "title": "Explicit Burgess inequalities for cubefree moduli",
+          "citation": "Elchin Hasanalizade, Hua Lin, Andradis Luna Martínez, Greg Martin and Enrique Treviño, Theorem 1.3.",
+          "identifiers": {
+            "arxiv": "2511.17778"
+          },
+          "urls": [
+            "https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf#page=3",
+            "https://arxiv.org/abs/2511.17778"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "The unconditional range, complete moment inequality",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SPIN-COMPLETE-MOMENT",
+                "ARITH-HECKE-SPIN-CONDUCTOR-RANGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Theorem 1.3 and the definition of m_r(q) in (1). The conductor is odd squarefree and the character primitive. Only the complete moment with fixed order enters."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CGZ-SMOOTH",
+          "title": "Mixed incomplete character sums of rational functions with smooth moduli",
+          "citation": "Todd Cochrane, Andrew Granville and Junren Zheng, §1.1 and Corollary 2.",
+          "identifiers": {
+            "arxiv": "2601.10927"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2601.10927#page=3"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PRIME_SPIN.md",
+              "locator": "The unconditional range, application of Corollary 2",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SPIN-SMOOTH-MODULI",
+                "ARITH-HECKE-SPIN-CONDUCTOR-RANGE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition of N(y) and Corollary 2 in the preprint. The application uses a finite mesh of fixed exponents and removes only bounded factors of the squarefree conductor."
         }
       ],
       "internal_citations": [
@@ -1176656,7 +1176840,7 @@
         },
         {
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
-          "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
+          "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PRIME-CENTRAL-LIFT",
@@ -1176665,7 +1176849,9 @@
             "ARITH-HECKE-PRIME-THETA-RATIO",
             "ARITH-HECKE-PRIME-ZERO-COEFFICIENT",
             "ARITH-HECKE-PRIME-THETA-FILTRATION",
-            "ARITH-HECKE-SPIN-DIVISOR-TAIL"
+            "ARITH-HECKE-SPIN-DIVISOR-TAIL",
+            "ARITH-HECKE-SPIN-CONDUCTOR-RANGE",
+            "ARITH-HECKE-SPIN-LARGE-VALUES"
           ],
           "dependencies": [
             "ARITH-HECKE-PAIRING-SUBPRODUCTS",
@@ -1176687,19 +1176873,21 @@
             "EXT-ARITH-OPENAI-ALL-PRIME-SELMER-CONVERSE",
             "EXT-ARITH-OPENAI-SHA-FINITENESS",
             "EXT-ARITH-OPENAI-ELLIPTIC-RANK",
-            "SRC-HECKE-SPIN-DIVISOR-CHECK"
+            "SRC-HECKE-SPIN-DIVISOR-CHECK",
+            "EXT-HECKE-SPIN-COMPLETE-MOMENT",
+            "EXT-HECKE-SPIN-SMOOTH-MODULI"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
             "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
             "HYP-ARITH-MORDELL-LOW-CORANK-EXACT-BSD"
           ],
-          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration. The fixed-divisor sieve gives an unconditional logarithmic bound and isolates the qualitative gain still needed.",
+          "explanation": "Cochain calculation and directed spin for one prime, conditional half-density and non-governability, independent Waldspurger ratios and the conditional higher filtration. The fixed-divisor sieve gives an unconditional logarithmic bound and isolates the qualitative gain still needed. The conductor and shift counts give unconditional cancellation below a cutoff and necessary large values above it. The individual law remains conditional.",
           "statements": [
             {
               "locator": "Lemma (One central evaluation).",
               "kind": "lemma",
-              "line": 91,
+              "line": 94,
               "title": "Lemma (One central evaluation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-CENTRAL-LIFT"
@@ -1176709,7 +1176897,7 @@
             {
               "locator": "Theorem (Octic residue formula).",
               "kind": "theorem",
-              "line": 193,
+              "line": 196,
               "title": "Theorem (Octic residue formula).",
               "nodes": [
                 "ARITH-HECKE-PRIME-OCTIC-SPIN"
@@ -1176719,7 +1176907,7 @@
             {
               "locator": "Theorem (Individual second bits under short character sums).",
               "kind": "theorem",
-              "line": 250,
+              "line": 253,
               "title": "Theorem (Individual second bits under short character sums).",
               "nodes": [
                 "ARITH-HECKE-PRIME-SPIN-LAW"
@@ -1176729,7 +1176917,7 @@
             {
               "locator": "Theorem (Prime isolation with a summable divisor tail).",
               "kind": "theorem",
-              "line": 579,
+              "line": 582,
               "title": "Theorem (Prime isolation with a summable divisor tail).",
               "nodes": [
                 "ARITH-HECKE-SPIN-DIVISOR-TAIL"
@@ -1176737,9 +1176925,29 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "Theorem (Conductor range without short sums).",
+              "kind": "theorem",
+              "line": 882,
+              "title": "Theorem (Conductor range without short sums).",
+              "nodes": [
+                "ARITH-HECKE-SPIN-CONDUCTOR-RANGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Necessary large values for a prime bias).",
+              "kind": "theorem",
+              "line": 894,
+              "title": "Theorem (Necessary large values for a prime bias).",
+              "nodes": [
+                "ARITH-HECKE-SPIN-LARGE-VALUES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "Theorem (Central ratios and the finite prime calculation).",
               "kind": "theorem",
-              "line": 872,
+              "line": 1185,
               "title": "Theorem (Central ratios and the finite prime calculation).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-RATIO"
@@ -1176749,7 +1176957,7 @@
             {
               "locator": "Corollary (Vanishing and indefinite survival).",
               "kind": "corollary",
-              "line": 1000,
+              "line": 1313,
               "title": "Corollary (Vanishing and indefinite survival).",
               "nodes": [
                 "ARITH-HECKE-PRIME-ZERO-COEFFICIENT"
@@ -1176759,7 +1176967,7 @@
             {
               "locator": "Corollary (Conditional higher filtration from one coefficient).",
               "kind": "corollary",
-              "line": 1034,
+              "line": 1347,
               "title": "Corollary (Conditional higher filtration from one coefficient).",
               "nodes": [
                 "ARITH-HECKE-PRIME-THETA-FILTRATION"

@@ -104725,6 +104725,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal conditional argument. Quartic-field reciprocity fixes one reading. The commutator checks compatibility of the other with abelian data but does not prove the prime-value refinement or the unrestricted point theorem.
 
+### ARITH-HECKE-SPIN-CONDUCTOR-RANGE
+
+[A conductor range for individual spins without short-sum assumptions](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** For the fixed directed sequences (6) in degree n at least eight, with xi=1 and a fixed squarefree divisor, the sum of absolute line sums over primitive conductors up to R^(2(n-1)/(3n-4)-eta) has a power saving for every fixed small positive loss eta. Larger conductors are also covered when at most one prime exceeds B^(1-eta) and none exceeds B^(2-2eta), with B=R^(1/n).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using packing at two conjugates, rational denominator amplification and a complete moment. The cutoff is in terms of the norm scale, not the line length. No claim for the full divisor sum.
+
+### ARITH-HECKE-SPIN-LARGE-VALUES
+
+[Large shifted quadratic sums required by an individual prime bias](arithmetic/HECKE_PRIME_SPIN.md)
+
+**Exact scope:** Failure of balance in a specified positive-density fixed Frobenius test forces at least B^(n+rho-epsilon) distinct large conductor and shift pairs on arbitrarily large scales in one dyadic range, involving at least B^(n/2-epsilon) conductors outside the smooth range, for every small fixed epsilon. Here rho=n/(3n-4), H=floor(B^(1-rho)), and large means above c H/log H.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof via nonzero conjugate minors, progressions with summable exclusion weights and the fixed-divisor sieve. The exceptional counts are necessary for failure, with no unconditional upper bound of the required strength.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

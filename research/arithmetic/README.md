@@ -3014,6 +3014,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reduction of three-cycle support to one binary octic | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
 | Separating the two marks under an octic hypothesis | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
 | A single further Frobenius bit suffices for the Kummer point test | Internal result | proved | [Source](HECKE_KUMMER_OCTICS.md) |
+| A conductor range for individual spins without short-sum assumptions | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| Large shifted quadratic sums required by an individual prime bias | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

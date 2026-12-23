@@ -25,7 +25,10 @@ The [fixed-divisor test](#a-fixed-divisor-test-for-prime-spins)
 isolates a weaker sufficient condition for the first of these laws.
 It leaves one qualitative cancellation problem on multiples of each
 fixed squarefree ideal. The power saving in (7) would be more than
-is needed for that purpose.
+is needed for that purpose. The [conductor and shift counts](#how-many-large-character-sums-would-a-prime-bias-require)
+below give a power saving on lines with primitive conductor up to
+\(R^{2(n-1)/(3n-4)-\eta}\) for every fixed \(\eta>0\). Any surviving prime bias must involve at
+least \(R^{1/2-o(1)}\) distinct larger conductors on some scales.
 
 The spin identity, the bilinear estimate, and the central-value ratio
 do not assume either conjectural input. In particular the conditional
@@ -846,6 +849,316 @@ In particular it distinguishes the two primes of norm three and
 uses \(\log N\mathfrak p\) at every power of \(\mathfrak p\).
 It also checks the Selberg weights and main coefficient exactly at
 nine cutoffs. The analytic estimates use the proofs above.
+
+## How many large character sums would a prime bias require?
+
+A long character sum on one generator line is harmless. The shift in
+[the linear sums](#linear-sums) records the value of **two** conjugates
+at every prime of the primitive conductor. We use both congruences to
+bound repetitions of a shift, and their difference to bound repetitions
+of a conductor. This gives an unconditional range and a necessary
+condition for failure of the prime law.
+
+Use one field \(J\) and one sequence (6), with \(n=[J:\mathbb Q]\ge8\),
+\(R=B^n\), \(\xi=1\), and a fixed squarefree ideal \(\mathfrak d\).
+Remove the fixed rational primes in \(S\) and those under \(\mathfrak d\).
+For a line \(\pi=a+\beta\) with distinct conjugates of \(\beta\), let
+\(q=q_\beta\) be the product of the remaining good primes of odd exponent
+in \(D(\beta)\). At each \(\ell\mid q\) let \(z_\beta\bmod\ell\) be the
+common value of the colliding conjugates. Put
+\[
+ \chi_q(x)=\prod_{\ell\mid q}\left(\frac{x}{\ell}\right),\qquad
+ \rho=\frac{n}{3n-4},\qquad
+ \theta=\frac{n(1+\rho)}2=\frac{2(n+\rho)}3,\qquad
+ H=\lfloor B^{1-\rho}\rfloor .
+\]
+Thus the character on the line is \(\chi_q(a+z_\beta)\), before
+the remaining residue tests. All conductors are \(\le C_J B^k\),
+where \(k\) can be taken to be the number of unordered pairs with
+just one directed edge. Indeed a good odd collision uses such a
+pair. The product of its conjugate differences over **all** such
+pairs, oriented by their edges, is a nonzero rational integer
+divisible by \(q\). In particular \(k\le n(n-1)/2\).
+
+**Theorem (Conductor range without short sums).**
+For any sufficiently small fixed \(\varepsilon>0\), the part of (8e)
+on lines with \(q_\beta\le B^{\theta-\varepsilon}\) is
+\(O(R^{1-\delta})\) for some \(\delta>0\), uniformly in \(t\).
+One can sum absolute values across lines in the balanced generator box of (7).
+Lines with coincident conjugates can be included at trivial cost.
+The cutoff in terms of the ideal norm scale is
+\(R^{2(n-1)/(3n-4)-\varepsilon/n}\). It exceeds \(B^4\) for small
+\(\varepsilon\), even at \(n=8\). The same saving holds at larger conductors
+with at most one prime factor above \(B^{1-\varepsilon}\) and
+none above \(B^{2(1-\varepsilon)}\).
+
+**Theorem (Necessary large values for a prime bias).**
+If the relative half-density fails on the original stratum or on a
+specified fixed positive-density Frobenius refinement, there is a
+single sequence and fixed divisor as above and a constant \(c>0\)
+with the following property. For every sufficiently small fixed
+\(\varepsilon>0\) there are arbitrarily large \(B\) and one dyadic
+range \(Q\le q<2Q\) in
+\[
+                 B^{\theta-\varepsilon}\le q\le C_J B^k
+\]
+(allow truncated end ranges) for which
+\[
+ \left|\sum_{h=1}^H\chi_q(z+h)\right|> c\,H/\log H                 \tag{8f}
+\]
+holds for at least \(B^{n+\rho-\varepsilon}\) distinct pairs
+\((q,z\bmod q)\), involving at least \(B^{n/2-\varepsilon}\)
+distinct odd squarefree \(q\). All these moduli occur on the actual
+lines and each has a prime factor exceeding \(B^{2(1-\varepsilon)}\)
+or two exceeding \(B^{1-\varepsilon}\). Each counted shift has the form
+\((a+z_\beta)/(m u)\bmod q\) with \(|a|\ll B\),
+\(m\le(\log B)^{O(1)}\), \(1\le u\le B^\rho\), and \(m u\) a unit
+modulo \(q\).
+
+Consequently, for the desired fixed fields, it would suffice to
+bound **either** exceptional count by a power less than its indicated
+limiting exponent, for every fixed \(c>0\) and a sufficiently small
+cutoff loss. This test permits exceptional conductors and asks for
+one interval length. It remains open. The count of shifts is an
+absolute count in a very sparse family, so a small exceptional
+*proportion* among all shifts would not by itself suffice.
+
+### Passing to progressions without losing a logarithm
+
+We prove both assertions. Write \(T\) for the upper cutoff on products
+of bad primes. It will be a small power of \(B\) for the first
+assertion and \((\log B)^{10}\) for the second. The first
+[exceptional-set estimate](#linear-sums) with \(B^\tau=T\) costs
+\(O(B^n T^{-1/2})\) in the sum. This holds also for the logarithmic
+choice, by summing \(C^{\omega(d)}/d^2\) above \(T\) and using the
+same resultant bound for primes bigger than \(B\). The second
+exceptional-set estimate discards \(q=1\) at power cost, using any
+small fixed power cutoff majorising \(T\).
+
+For each remaining line write \(E_\beta\) for the squarefree product
+of good primes of positive even exponent outside the fixed support.
+In inclusion-exclusion keep \(e\mid E_\beta\) up to \(T\).
+For a given \(e\) only one residue modulo \(e\) is excluded at all
+its prime factors simultaneously. Its term therefore costs
+\(O(B/e+1)\) before cancellation. For squarefree \(e\le B\),
+\[
+ \#\{\beta:e\mid E_\beta\}
+   \ll B^{n-1} C^{\omega(e)}/e .
+\]
+Indeed the nonzero index form has bounded degree and at most
+\(C\ell^{n-2}\) zeros modulo \(\ell\) outside fixed primes. Use
+the Chinese remainder theorem and count full or partial boxes.
+The terms \(e>B\) and all the \(+1\)'s cost \(B^{n-1+o(1)}\)
+by the divisor bound on \(D(\beta)\). Thus truncation costs
+\(O(B^n T^{-1/2}+B^{n-1+o(1)})\), and importantly
+\[
+             \sum_\beta\sum_{e\mid E_\beta,\ e\le T}1/e
+                         \ll B^{n-1}.                          \tag{8g}
+\]
+
+Let \(L_\beta\ll_{\mathfrak d} T\) be the product of the bad
+primes outside the fixed support times a fixed modulus for the
+remaining local conditions. For each retained \(e\) the sum splits
+into \(O(L_\beta)\) boundedly weighted progressions of step
+\(m=eL_\beta\), prime to \(q\), over intervals inside \([-CB,CB]\).
+This includes the bounded number of intervals from the archimedean
+conditions. If all the progression sums on a line are at most
+\(\Delta B/m\) in absolute value, the retained contribution is
+\(\ll\Delta B\sum_{e\mid E_\beta,e\le T}1/e\). On any exceptional
+line we may bound the original sum by \(O(B)\). Hence the total
+over any set of lines is bounded in absolute value, even with
+independent phases on the lines, by
+\[
+ \ll B^n(T^{-1/2}+\Delta)+B^{n-1+o(1)}
+       +B\,\#\{\beta:\text{some progression exceeds }\Delta B/m\}.
+                                                                  \tag{8h}
+\]
+The mean in (8g) lets us take \(\Delta\) a small constant times
+\(1/\log B\) when testing a persistent bias.
+
+### Repetitions of a conductor
+
+Fix an odd squarefree \(q\) in the range and specify the colliding
+pair at a chosen place over each \(\ell\mid q\). There are
+\(B^{o(1)}\) specifications. In the integral basis, consider the
+lattice of \(x\in\mathcal O_J\) satisfying the prescribed equalities
+between the two conjugates at each of those places. Let the lattice
+points in a box of radius \(CB\) span a space of dimension \(r\).
+Intersect the lattice with that space and write \(V\) for its
+covolume in the space. We have
+\[
+                V\gg q^{\max(0,2r/n-1)}.                       \tag{8i}
+\]
+
+Indeed form the \(n\)-by-\(r\) matrix of conjugates of a basis of
+this intersection. Every maximal minor is \(O_J(V)\) by the fixed
+linear map on exterior powers. The nonzero minors form a
+Galois-stable collection up to signs, so the square of their product
+is a nonzero rational integer. By transitivity each row occurs
+in a proportion \(r/n\) of the nonzero minors. At least a proportion
+\(2r/n-1\) of them contain **both** colliding rows,
+so vanish at the chosen place. The primes are unramified. Comparing
+divisibility of the squared product at every \(\ell\mid q\) with
+its size proves (8i).
+
+The number of lattice points in the box is \(O(B^r/V)\). To see
+this, take \(r\) independent points in it and pack translates of
+their fundamental parallelepiped in an enlarged box, one coset at
+a time. The number of cosets is its volume divided by \(V\).
+For \(q\ge B^{n/2}\), (8i) gives \(O(B^{n/2})\) points, including
+the case \(r\le n/2\). Each line gives \(\gg B\) such points by
+varying the first coordinate in a sufficiently large box. Thus
+\[
+       \#\{\beta:q_\beta=q\}\le B^{n/2-1+o(1)}
+                       \qquad(q\ge B^{n/2}).                   \tag{8j}
+\]
+
+### Repetitions of a shift
+
+Take \(Q\le q<2Q\), with \(Q\ge B^{1/2}\). Fix \(m\) and select one
+offending progression of that step on each offending line. Choose
+an amplification bound \(U\ge1\) with \(mUH=o(\Delta B)\).
+Use \(u=1\) for bounded \(U\), or \(1\le u\le U\) coprime to \(q\)
+when \(U\) grows. There are at least \(U B^{-o(1)}\) such integers
+uniformly, by inclusion-exclusion with error \(O(2^{\omega(q)})\)
+and the choice 1 if that error dominates.
+
+Translating the summation variable by \(muh\) changes the sum
+by at most \(2uh\) endpoint terms. Average over \(1\le h\le H\)
+and factor out \(\chi_q(mu)\). For each \(u\) at least
+\(\gg\Delta B/m\) of the integers \(a\) on the progression give
+\[
+ z=(a+z_\beta)/(mu)\pmod q,\qquad
+           \left|\sum_{h=1}^H\chi_q(z+h)\right|> c_0\Delta H       \tag{8k}
+\]
+for a fixed small \(c_0>0\). This follows by the triangle inequality
+since the progression has at most \(C'B/m\) terms.
+
+For a fixed \(q,z,m\) and a specification of pairs, two contributing
+fractions \(x=(a+\beta)/u\), \(x'=(a'+\beta')/u'\) have
+\[
+       q^2\mid N_{J/\mathbb Q}\big(u'(a+\beta)-u(a'+\beta')\big).
+\]
+In fact both conjugates defining the pair reduce to \(mz\) for each
+fraction, giving two vanishing factors in the norm at a single
+unramified place. Thus distinct fractions are separated by
+\(\gg Q^{2/n}/U^2\) in the largest archimedean coordinate.
+On \(u\asymp U'\le U\) use \(U'\) in place of \(U\). Packing in a
+box of radius \(O(B/U')\) gives \(O((1+BU'/Q^{2/n})^n)\) fractions.
+
+Require additionally that \(u\) be coprime to one chosen nonzero
+integral coordinate of \(\beta\) after the first. The same count of
+\(u\)'s holds with \(q\) multiplied by this coordinate in the coprimality
+test, since the product remains polynomially bounded. Now \(u\) is
+the reduced denominator of the fraction in the integral basis, so
+each fraction accounts for at most one triple \((\beta,a,u)\).
+In particular, when \(Q\ge B^{n/2}\) and \(U\le Q^{2/n}/B\), the
+multiplicity of (8k) at a fixed pair \((q,z)\) is \(B^{o(1)}\)
+after summing the dyadic denominator ranges and specifications.
+When \(Q<B^{n/2}\) use just \(u=1\), giving multiplicity at most
+\(B^{o(1)} B^n/Q^2\).
+
+### The unconditional range
+
+For fixed \(l\ge2\) the complete moment bound of
+[Hasanalizade, Lin, Luna Martínez, Martin and Treviño, Theorem 1.3](https://campus.lakeforest.edu/trevino/Explicit_Burgess_for_composite_moduli.pdf#page=3)
+gives
+\[
+ \sum_{z\bmod q}\left|\sum_{h=1}^H\chi_q(z+h)\right|^{2l}
+ \ll_l B^{o(1)}(qH^l+\sqrt q\,H^{2l}).
+\]
+Here \(q>1\) is odd squarefree, so the character is primitive and
+the modulus cubefree. Their factor involving divisor functions is
+\(B^{o(1)}\) for fixed \(l\). Take \(l\) large enough that
+\(H^l\ge\sqrt q\) throughout. The number of pairs satisfying (8k)
+in the dyadic range is at most
+\(B^{o(1)}\Delta^{-2l} Q^{3/2}\).
+
+Take \(T=B^\nu\), \(\Delta=B^{-\nu}\), with \(\nu>0\) sufficiently
+small in terms of \(n,l,\varepsilon\). For \(1<q<B^{1/2}\) the
+sum on a progression is at most \(q\) by periodicity, below the
+threshold. For the other ranges use
+\[
+ U=\max(1,Q^{2/n}/B).
+\]
+Since \(Q\le B^{\theta-\varepsilon}\) and \(m\ll B^{2\nu}\),
+the endpoint requirement holds if \(3\nu<2\varepsilon/n\)
+and \(3\nu<\rho\). Divide the number of large pairs times their
+multiplicity by the contribution \(\gg U B^{-o(1)}\Delta B/m\)
+per offending line. Summing over the possible \(m\), the fraction
+of offending lines relative to \(B^{n-1}\) is at most
+\[
+ B^{(2l+5)\nu+o(1)}
+ \begin{cases}
+ Q^{-1/2}, & B^{1/2}\le Q\le B^{n/2},\\
+ Q^{3/2-2/n}/B^{n-1}, & B^{n/2}<Q\le B^{\theta-\varepsilon}.
+ \end{cases}
+\]
+Split the dyadic ranges at the boundaries. The identity
+\(\theta(3/2-2/n)=n-1\) gives a power saving in both cases on
+decreasing \(\nu\). Summing the ranges and using (8h) proves the
+first conductor range.
+
+We can also discard a class of conductors of **arbitrary** size up
+to \(C_J B^k\). Write \(P_1(q)\ge P_2(q)\) for the largest two
+prime factors, padding with 1. Consider the remaining \(q\) with
+\[
+       P_2(q)\le B^{1-\varepsilon},\qquad
+       P_1(q)\le B^{2(1-\varepsilon)} .
+\]
+We use [Cochrane, Granville and Zheng, Corollary 2](https://arxiv.org/pdf/2601.10927#page=3)
+with their definition of \(\mathcal N(y)\) in §1.1. Here are the
+uniformity details. For each of finitely many fixed exponents
+\(\delta'>0\) the corollary has a fixed exceptional integer
+\(M(\delta')\). Remove those prime divisors from \(q\) and call the
+remainder \(q'\). More precisely choose a finite mesh of exponents
+such that for every
+\(v=\log q/\log B\in[\theta-\varepsilon,k+1]\) some mesh point has
+\[
+          1-3\varepsilon/4 < v\delta' < 1-\varepsilon/2 .
+\]
+This is possible by compactness. Use that point's exceptional
+integer. Since \(q\) is squarefree, \(q/q'=O(1)\). For large \(B\)
+we have
+\[
+       B^{1-\varepsilon}\le y=(q')^{\delta'}
+                                \le B^{1-\varepsilon/2}.
+\]
+Thus \(q'\in\mathcal N(y)\), with at most one prime above \(y\),
+of size at most \(y^2\). Split the progression variable modulo
+\(q/q'\). Each resulting sum is, up to a constant of modulus at
+most one, a shifted interval sum of the primitive character modulo
+\(q'\), since the new step is coprime to \(q'\). Lengths below
+\(B^{1-\varepsilon/4}\) save a power trivially. All other lengths
+are at most \(CB<q'\) and at least \(y^{1+\varepsilon/8}\), so
+Corollary 2 saves a fixed power. On decreasing \(\nu\) once more,
+every sum is below \(\Delta B/m\). This proves the additional
+range with the same truncation argument.
+
+### What a persistent bias forces
+
+By [the fixed-divisor test](#the-remaining-boundary-for-individual-primes),
+failure of half-density gives a fixed divisor and a sequence of
+scales on which (8e) has magnitude at least \(c_1B^n/\log B\)
+for some \(c_1>0\). By the first assertion the same holds, with half
+the constant, on the remaining conductors above \(B^{\theta-\varepsilon}\)
+outside the smooth range. In (8h) choose
+\(T=(\log B)^{10}\) and \(\Delta=c_2/\log B\) with \(c_2>0\)
+sufficiently small independently of \(\varepsilon\). There must be
+\(\gg B^{n-1}/\log B\) offending lines. One dyadic conductor range
+and one step \(m\) retain \(B^{n-1-o(1)}\) such lines. By (8j) they
+use at least \(B^{n/2-o(1)}\) different conductors.
+
+Now take \(U=B^{\rho-2\varepsilon/n}\). We have \(mUH=o(\Delta B)\)
+and \(U\le Q^{2/n}/B\). The shift count gives at least
+\(B^{n+\rho-2\varepsilon/n-o(1)}\) different pairs satisfying (8k),
+and every selected conductor contributes. As \(\log H\sim
+(1-\rho)\log B\), this proves (8f) with a fixed positive \(c\).
+The gain in this argument comes from the two congruences, which
+permit amplification up to \(Q^{2/n}/B\). It does not bound the
+number of large shifts above the cutoff. Neither infinitude of both
+individual outcomes nor exclusion of a finite governing field is
+deduced unconditionally here.
 
 ## An independent coefficient test
 
