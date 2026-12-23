@@ -2990,6 +2990,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A rational point on the 15193 surface without a converse | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
 | Everywhere locally soluble Kummer surfaces with opposite outcomes | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
 | Complementary existential tests for a first pairing bit | Internal result | proved | [Source](HECKE_KUMMER_VARIETIES.md) |
+| All local twist choices at the four old primes | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| A single sextic norm detects all local obstructions | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| A multiplicative residue test for common prime supports | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| Four outcomes for the two 431 point predicates | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| An existential certificate for failure of a point test | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| A balanced sign over the common projective roots | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
+| A different Hasse failure law for primes and squarefree integers | Internal result | proved | [Source](HECKE_KUMMER_NORMS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

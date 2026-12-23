@@ -104389,6 +104389,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof including coincident squareclasses. The input restriction remains. This gives no individual second-pairing law or definition of the integers.
 
+### ARITH-HECKE-KUMMER-LOCAL-TABLE
+
+[All local twist choices at the four old primes](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** The two 431 marks on the opposite pair have the given local twist squareclasses, even distances at two for unit twists and a switch between the two ramified parameters at 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof with exhaustive dyadic reduction modulo 512 and exact PARI/GP checks of valuations, local squareclasses and the lower bounds for the distances.
+
+### ARITH-HECKE-KUMMER-SEXTIC
+
+[A single sextic norm detects all local obstructions](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** For the two fixed quartics at 431 and every nonzero rational parameter t, local solubility everywhere is equivalent to t being a relative quadratic norm over the specified sextic field. Equivalently require even valuation at two and at primes outside the old set where neither quartic has a projective root.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof by local Kummer conditions and cubic splitting types. The norm is relative over the sextic, with the input in the rational subfield. No rank converse.
+
+### ARITH-HECKE-KUMMER-RESIDUE-PRODUCT
+
+[A multiplicative residue test for common prime supports](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** On positive squareclasses supported on common primes outside the old set, congruent to one modulo four and square at 431, the first pairing on the two marks is a product of projective-root characters with a factor at 239 and a separate evaluation at five. The formula compares any two twists retaining the plane.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Replayed local identities and point at five. Among 148 inputs through 3000 all 147 plane cases agree with the PARI pairing rank. The rank on a four-dimensional space at 1969 does not identify the marked pairing and is excluded from that check.
+
+### ARITH-HECKE-KUMMER-FOUR-OUTCOMES
+
+[Four outcomes for the two 431 point predicates](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** On all positive rational squareclasses with even valuation at 431 the paired predicates at t and 937t both fail outside the allowed support, both hold in the separable case and give opposite answers exactly in the constrained common-support subgroup. There the negative verdict is a Brauer obstruction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof. Check the prescribed ramified class at 431 for a nonsquare ratio, the sign change for parity and the first pairing argument. Global sufficiency uses the low-corank converse preprint. No classification of all negative ratios.
+
+### ARITH-HECKE-KUMMER-NEGATION
+
+[An existential certificate for failure of a point test](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** Both the positive even-at-431 domain intersected with the quartic point predicate and its complement in Q are Diophantine. On locally soluble inputs in the domain, failure is equivalent to positive cubic-field norm tests, fixed local conditions and a point at 937 times the input.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using a quadratic nonnorm only to encode the failure of local solubility. Both tests are squareclass invariant on nonzero rationals.
+
+### ARITH-HECKE-KUMMER-JOINT-SIGN
+
+[A balanced sign over the common projective roots](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** The joint affine image has order 96. Prime densities of the union and intersection of the projective root conditions are 25/32 and 15/32. The residue sign is balanced on each common conjugacy class with the bit modulo four fixed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using independence of the projective root and the cube of Frobenius at 937. No Selmer converse.
+
+### ARITH-HECKE-KUMMER-TWO-COUNTS
+
+[A different Hasse failure law for primes and squarefree integers](arithmetic/HECKE_KUMMER_NORMS.md)
+
+**Exact scope:** At primes the joint densities of no/no, yes/yes, yes/no and no/yes are 28,78,11,11 divided by 128. For positive squarefree integers prime to 431, counts of locally soluble surfaces and Hasse failures have logarithmic exponents -7/32 and -17/32, with an explicit second term for the failures and cancellation of the signed difference to every logarithmic order.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof using fixed-field Chebotarev and Gamma-normalised Selberg–Delange. These are counts of parameters, not isomorphism classes. Uses the earlier conditional input for the existence of rational points.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
