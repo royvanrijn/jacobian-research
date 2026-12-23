@@ -5,13 +5,19 @@ A cycle witnessing one split produces a five-cycle double cover. If
 all ten tests succeed, how large a space of extra cycles is needed
 to witness them together?
 
+On graphs without a Petersen colouring the **sharp bounds are
+three and ten**. Both extremes occur on **the same graph** for
+infinitely many snarks with cyclic edge connectivity four and
+linearly growing Petersen defect. Only the six matchings change.
+At the lower extreme all ten witnesses have the same nonzero image
+once we allow changes belonging to other splits. They still require
+three independent cycles when we respect the individual tests.
+
 On the two graphs of order 52 in the
 [construction of Goedgebeur et al.](https://arxiv.org/pdf/2608.10028v4#page=8)
-the answer is usually five and once four. On a family of snarks
-the answer reaches **ten**, the absolute maximum. On the latter
-graphs even the shortest nontrivial sum, allowing all changes of
-witnesses and of the original rows, occupies exactly \(1/27\) of
-the edges.
+the answer is usually five and once four. In the family reaching ten,
+even the shortest nontrivial sum, allowing all changes of witnesses
+and of the original rows, occupies exactly \(1/27\) of the edges.
 
 ## The space of choices
 
@@ -289,27 +295,150 @@ remaining matching. Each untouched stretch would inherit a colouring,
 filling any dangling ports with the missing colours. Hence at least
 \(2r\) odd circuits were necessary. This finishes the proof.
 
+## Why three is the sharp lower bound
+
+**Theorem (Both extremes on the same snarks).**
+On a connected loopless cubic graph without a Petersen colouring,
+any choice of witnesses for all ten splits spans at least three
+dimensions modulo \(L\). For every \(r\ge1\) a snark of order \(110r\),
+girth five, cyclic edge connectivity four and Petersen defect at
+least \(r\) attains three with just three distinct cosets. For this
+cover all ten images in \(C/E\) coincide and are nonzero.
+Whenever \(r\ge5\), the same graph admits another cover with all
+ten tests successful and all ten images linearly independent in
+its corresponding quotient. Every nonempty sum in the second
+case has weight at least \(5\lfloor r/5\rfloor\) modulo \(E\).
+
+**Proof of the lower bound.**
+Use two facts from the
+[four-split criterion](HECKE_PETERSEN_SPLITS.md#the-common-cycle).
+One coset works for at most six splits. It cannot work for all
+four splits keeping any prescribed pair together.
+
+Every pair occurs, since disjoint perfect matchings would give a
+three-edge-colouring. The zero coset never works. Indeed, on the
+six internal pairs of a split each row has even weight and the
+prescription has weight three. In fact the restrictions of the rows
+give the whole even subspace. A coefficient vector vanishing there
+is constant on each triple by subtraction, and its two constants
+must agree. This gives rank five.
+
+Suppose a plane in \(C/L\) meets all ten tests. If some vector
+varies on two occurrences of a pair, their difference in value
+is a nonzero linear functional on the plane, since the rows in
+\(L\) agree there. The four tests keeping that pair together can
+only use its kernel. The one nonzero vector in that kernel would
+have to pass all four.
+
+Otherwise every vector is constant on occurrences of each pair.
+For each split the sum of those values over its six internal
+pairs is a linear functional on the plane. By the restriction
+calculation the successful cosets are exactly its fibre at one.
+Each split must therefore work for two of the three nonzero
+vectors. This requires twenty successes and there are at most
+eighteen. Both cases are impossible. A line is already excluded
+by the six-success bound.
+
+**Construction attaining three.**
+Repeat the stretch \(R',X,S'\) cyclically. In \(G_0\) open the
+edges \((34,2),(45,12)\) for \(R'\) and remove adjacent vertices
+\(16,51\) for \(S'\). The two ends of \(S'\) are \((3,8)\) and
+\((33,50)\). Join \((12,45)\) of \(R'\) to \((2,3)\) of \(X\),
+then \((0,4)\) of \(X\) to \((3,8)\) of \(S'\), in order.
+From \(S'\) to the next \(R'\) join \(50\) to \(2\)
+and \(33\) to \(34\). All six joining edges have slot mask 5.
+The [three-cycle checker](hecke-slice-profiles/replay/check_split_three.py)
+gives the labels and verifies the same internal and exterior cut
+tests as above. The proof of girth and connectivity applies unchanged.
+The restoration argument inside each stretch again forces at
+least one incorrect star, independently of the adjacent periods.
+
+The certificate consists of three cycles \(a,b,c\). Each entry
+below gives a cycle and the mask on \(m_1,\ldots,m_5\) to add.
+
+| Shore | 123 | 124 | 134 | 234 | 125 | 135 | 235 | 145 | 245 | 345 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Cycle | \(a\) | \(a\) | \(a\) | \(b\) | \(a\) | \(a\) | \(b\) | \(a\) | \(c\) | \(c\) |
+| Mask | 1 | 2 | 23 | 2 | 15 | 4 | 4 | 30 | 8 | 16 |
+
+The checker verifies the vertex equations and every prescribed
+bit directly. Copy the cycles and shifts around the ring. Thus the
+dimension and number of distinct cosets are both exactly three.
+
+Finally the ten images agree modulo \(E\) on one period by binary
+elimination. Every such relation repeats, including the individual
+crossing cycles that express it. To see that the common image stays
+nonzero, open the two edges from \(S'\) to \(R'\) and keep their
+four ends as independent dangling bits. Impose parity at every
+internal vertex. The checker verifies a nonzero common image even
+in this open problem. A global witness becoming zero modulo \(E\)
+would restrict to a witness becoming zero there, since rows and
+directions restrict. In particular the
+simultaneous lift at the start of the note can genuinely fail.
+
+**Changing only the matchings.**
+Use five different labellings of the same open period. The key is
+to match the boundary bits for each split while making the linear
+relations on the five pieces incompatible. The checker gives the
+five words in the same edge order. Each uses slot mask 3 on both
+edges from \(S'\) to the next \(R'\). In the shore order of the table
+the following two-bit integers can be used on those edges on every
+period, with the low bit on the edge from 50 to 2.
+\[
+                 0,\ 0,\ 3,\ 1,\ 0,\ 0,\ 0,\ 3,\ 3,\ 3.
+\]
+To check this, close one period, solve each split and project the
+affine solution space to the two bits. Cutting the two edges gives
+the same values at either end. Thus any sequence of the words works
+on closing the ring.
+
+Now let the four boundary bits vary freely subject only to the
+open vertex and split equations, as in the preceding restriction
+argument. Compute \(K\) on each open period separately. The sizes of
+the successive intersections, taking the words in the given order,
+are \(32,8,4,2,1\). Any global relation would restrict to a member
+of each local kernel, even though we allow separate coefficients
+on the five sets of complement rows. Hence including all five
+words forces independence.
+
+Cycle through the words, truncating after \(r\) periods. For each
+nonempty sum of witnesses, even after adding any element of \(E\),
+each complete group of five periods contains one with nonzero
+restriction. An even subgraph with ports either contains an
+internal cycle or joins two distinct ports. Internal cycles have
+length at least five. The checker verifies that no path of at most
+four internal edges joins distinct ports. Thus each group contributes
+at least five internal edges, proving the bound.
+
 ## Marked Selmer spaces and scope
 
-**Corollary (Ten independent marked classes).**
-The same dimension and distance occur in marked binary Selmer
-coordinates on infinitely many rank-zero twists of the curve
-\([1,-1,1,-9,-8]\) at 431 for each \(r\). Use a hyperplane when
+**Corollary (Two choices of matchings on one marked Selmer space).**
+For every \(r\ge5\), on infinitely many rank-zero twists of the
+curve \([1,-1,1,-9,-8]\) at 431 one can realise both extremes on
+the same marked two-Selmer space. The \(110r\)-vertex graph and
+its designated edge primes stay fixed on each twist. Only the six
+marked matchings change. Separately, for every \(r\ge1\) the
+\(162r\)-vertex construction gives ten independent images with
+exact minimum weight \(9r\). In each family use a hyperplane when
 \(r\) is even.
 
 **Proof.**
-The graph has cycle dimension \(81r+1\). Apply the
+The two graphs have respective cycle dimensions \(55r+1\) and
+\(81r+1\). Apply the
 [marked code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
 and the [rank-zero realisation](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 as in [the two-row construction](HECKE_PAIR_TRANSFER.md#girth-and-arithmetic-realisation).
-The codimension in edge coordinates is \(162r-1\), so use the
+The codimension in edge coordinates is \(110r-1\) or \(162r-1\), so use the
 construction with one extra prime at which all classes are unramified.
 If the dimension is odd add a further isolated vertex giving a free
 coordinate and take its zero hyperplane. Prescribe a nonsingular
-alternating first pairing on
-the even-dimensional space. This identifies the indicated cycles
+alternating first pairing on the even-dimensional space. This
+identifies the indicated cycles
 with classes in elementary two-primary Tate–Shafarevich groups.
-Weight counts the designated edge primes only.
+Weight counts the designated edge primes only. The identification
+uses the cycle space alone, so it carries both systems of matching
+complements at once. For each cover take the quotient by its own
+complement rows when measuring the dimension of the witnesses.
 
 All obstructions here concern a **specified** six-matching cover.
 The ten tests actually produce five-cycle double covers. There
@@ -322,7 +451,8 @@ Run with Python 3.10 or later and assertions enabled.
 
     python3 research/arithmetic/hecke-slice-profiles/replay/check_split_rank.py
     python3 research/arithmetic/hecke-slice-profiles/replay/check_split_snarks.py
+    python3 research/arithmetic/hecke-slice-profiles/replay/check_split_three.py
 
-Both computations use just binary elimination, local enumeration
+The computations use just binary elimination, local enumeration
 and the indicated graph data. The arithmetic conclusion invokes
 the marked realisation results and entails no numerical descent.

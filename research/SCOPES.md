@@ -104277,11 +104277,25 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python verification of the period, six local bounds and the attaining four splits. The proof for all lengths uses equal boundary bits and sums the charges over pieces. No independent review or formal verification.
 
+### ARITH-HECKE-SPLIT-THREE
+
+[Three or ten independent cycles on the same graph](arithmetic/HECKE_SPLIT_RANK.md)
+
+**Exact scope:** If all ten splits of a Berge–Fulkerson cover work on a connected loopless cubic graph without a Petersen colouring then their witnesses span at least three dimensions modulo the matching complements. A family of snarks of order 110r with cyclic connectivity four and Petersen defect at least r attains three with three distinct cosets despite a common nonzero residue after pooling directions. For r at least five the same graph admits a second cover requiring the maximum ten with weight at least five times floor(r/5) modulo all directions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written plane obstruction and an internal Python check on a 110-vertex period, including the open boundary test and the intersection of five relation spaces. The construction uses the preceding restoration argument. No independent review or formal verification.
+
 ### ARITH-HECKE-SPLIT-SNARKS-431
 
-[Ten independent marked classes at rank zero](arithmetic/HECKE_SPLIT_RANK.md)
+[Two extremal systems of matching complements on one marked Selmer space](arithmetic/HECKE_SPLIT_RANK.md)
 
-**Exact scope:** For each r the ten split classes and minimum distance 9r in marked edge coordinates occur on infinitely many rank-zero twists of the curve at 431 in elementary two-primary Sha, using a hyperplane when r is even.
+**Exact scope:** At order 110r for r at least five, both extremes occur on identical edge markings of the same rank-zero twist at 431. At order 162r ten independent images have exact minimum weight 9r. Both occur for infinitely many twists for each allowed r, using a hyperplane of elementary two-primary Sha when r is even.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 

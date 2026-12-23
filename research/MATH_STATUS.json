@@ -151179,7 +151179,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_RANK.md",
-              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+              "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
               "locator": "Proposition (A census of simultaneous witnesses)."
             }
           ]
@@ -151205,8 +151205,34 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_RANK.md",
-              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+              "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
               "locator": "Theorem (Sharp dimension and distance on snarks)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_three.py",
+          "artifact_hash": "sha256:f7dd4bdf2e510050fc92d9eb4f6eb1df8c6e230fbee0417db6617ba4811f65b8",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_RANK.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_three.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-THREE",
+          "title": "Three or ten independent cycles on the same graph",
+          "scope": "If all ten splits of a Berge–Fulkerson cover work on a connected loopless cubic graph without a Petersen colouring then their witnesses span at least three dimensions modulo the matching complements. A family of snarks of order 110r with cyclic connectivity four and Petersen defect at least r attains three with three distinct cosets despite a common nonzero residue after pooling directions. For r at least five the same graph admits a second cover requiring the maximum ten with weight at least five times floor(r/5) modulo all directions.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Written plane obstruction and an internal Python check on a 110-vertex period, including the open boundary test and the intersection of five relation spaces. The construction uses the preceding restoration argument. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
+              "locator": "Theorem (Both extremes on the same snarks)."
             }
           ]
         },
@@ -151222,15 +151248,15 @@
           "state": "proved",
           "evidence": [],
           "id": "ARITH-HECKE-SPLIT-SNARKS-431",
-          "title": "Ten independent marked classes at rank zero",
-          "scope": "For each r the ten split classes and minimum distance 9r in marked edge coordinates occur on infinitely many rank-zero twists of the curve at 431 in elementary two-primary Sha, using a hyperplane when r is even.",
+          "title": "Two extremal systems of matching complements on one marked Selmer space",
+          "scope": "At order 110r for r at least five, both extremes occur on identical edge markings of the same rank-zero twist at 431. At order 162r ten independent images have exact minimum weight 9r. Both occur for infinitely many twists for each allowed r, using a hyperplane of elementary two-primary Sha when r is even.",
           "proof_type": "written",
           "verification_note": "Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SPLIT_RANK.md",
-              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
-              "locator": "Corollary (Ten independent marked classes)."
+              "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
+              "locator": "Corollary (Two choices of matchings on one marked Selmer space)."
             }
           ]
         }
@@ -469751,6 +469777,44 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-THREE",
+        "title": "Two extremal covers on the same ring of snarks",
+        "scope": "Verify all ten shifts of three cycles, connectivity and the nonzero common image after allowing directions across splits. Check five other labellings with compatible seam bits, their open relation kernels and the port distances.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_three.py",
+            "sha256": "f7dd4bdf2e510050fc92d9eb4f6eb1df8c6e230fbee0417db6617ba4811f65b8",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+            "sha256": "d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+            "locator": "X_PORTS, geometry and check_petersen_boundary"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+            "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+            "locator": "Witness equations and binary elimination"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "graph and SEPARATE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "PAIRS, P and covers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -732156,7 +732220,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_RANK.md",
-          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
           "locator": "Proposition (A census of simultaneous witnesses)."
         }
       },
@@ -732172,14 +732236,32 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_RANK.md",
-          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
           "locator": "Theorem (Sharp dimension and distance on snarks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-THREE",
+        "premises": [
+          "SRC-HECKE-SPLIT-THREE",
+          "ARITH-HECKE-SPLIT-SNARKS",
+          "EXT-HECKE-PETERSEN-EXAMPLES",
+          "ARITH-HECKE-PETERSEN-SPLITS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-THREE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_RANK.md",
+          "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
+          "locator": "Theorem (Both extremes on the same snarks)."
         }
       },
       {
         "id": "RULE-HECKE-SPLIT-SNARKS-431",
         "premises": [
           "ARITH-HECKE-SPLIT-SNARKS",
+          "ARITH-HECKE-SPLIT-THREE",
           "ARITH-HECKE-CUTS-CODES",
           "ARITH-HECKE-GRAPH-SHA",
           "ARITH-HECKE-JOINT-PAIRINGS"
@@ -732189,8 +732271,8 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SPLIT_RANK.md",
-          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
-          "locator": "Corollary (Ten independent marked classes)."
+          "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
+          "locator": "Corollary (Two choices of matchings on one marked Selmer space)."
         }
       }
     ],
@@ -1182211,12 +1182293,25 @@
           "statements": []
         },
         {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_three.py",
+          "sha256": "f7dd4bdf2e510050fc92d9eb4f6eb1df8c6e230fbee0417db6617ba4811f65b8",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-THREE"
+          ],
+          "gaps": [],
+          "explanation": "Verify all ten shifts of three cycles, connectivity and the nonzero common image after allowing directions across splits. Check five other labellings with compatible seam bits, their open relation kernels and the port distances.",
+          "statements": []
+        },
+        {
           "path": "arithmetic/HECKE_SPLIT_RANK.md",
-          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "sha256": "da25a18b9374ff786cd6150491371d68e3936f880d1f33ad7bfd837e0ad29987",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPLIT-RANK",
             "ARITH-HECKE-SPLIT-SNARKS",
+            "ARITH-HECKE-SPLIT-THREE",
             "ARITH-HECKE-SPLIT-SNARKS-431"
           ],
           "dependencies": [
@@ -1182224,17 +1182319,20 @@
             "SRC-HECKE-SPLIT-RANK",
             "EXT-HECKE-PETERSEN-EXAMPLES",
             "SRC-HECKE-SPLIT-SNARKS",
+            "SRC-HECKE-SPLIT-THREE",
+            "ARITH-HECKE-PETERSEN-SPLITS",
+            "ARITH-HECKE-SPLIT-THREE",
             "ARITH-HECKE-CUTS-CODES",
             "ARITH-HECKE-GRAPH-SHA",
             "ARITH-HECKE-JOINT-PAIRINGS"
           ],
           "gaps": [],
-          "explanation": "The dimension needed for ten successful triple splits. A complete census on two graphs and a ring of snarks attaining dimension ten with exact positive relative distance.",
+          "explanation": "The dimension needed for ten successful triple splits. A complete census on two graphs and two rings of snarks attaining the sharp bounds of three and ten without Petersen colourability.",
           "statements": [
             {
               "locator": "Proposition (A census of simultaneous witnesses).",
               "kind": "proposition",
-              "line": 63,
+              "line": 69,
               "title": "Proposition (A census of simultaneous witnesses).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-RANK"
@@ -1182244,7 +1182342,7 @@
             {
               "locator": "Theorem (Sharp dimension and distance on snarks).",
               "kind": "theorem",
-              "line": 134,
+              "line": 140,
               "title": "Theorem (Sharp dimension and distance on snarks).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-SNARKS"
@@ -1182252,10 +1182350,20 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "Corollary (Ten independent marked classes).",
+              "locator": "Theorem (Both extremes on the same snarks).",
+              "kind": "theorem",
+              "line": 299,
+              "title": "Theorem (Both extremes on the same snarks).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-THREE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Two choices of matchings on one marked Selmer space).",
               "kind": "corollary",
-              "line": 293,
-              "title": "Corollary (Ten independent marked classes).",
+              "line": 414,
+              "title": "Corollary (Two choices of matchings on one marked Selmer space).",
               "nodes": [
                 "ARITH-HECKE-SPLIT-SNARKS-431"
               ],
