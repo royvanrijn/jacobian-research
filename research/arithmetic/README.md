@@ -2969,7 +2969,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Sharp support threshold for losing and restoring a higher Selmer parity | Internal result | proved | [Source](HECKE_PAIRING_FIELDS.md) |
 | The octahedral tame sign from a cubic half ideal | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 | Both prime-level inertia directions from transverse dyadic rows | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
-| Four generators from a single cubic Selmer class | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
+| Four generators at cubic class number twice an odd number | Internal result | proved | [Source](HECKE_COTANGENT_DIRECTIONS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
