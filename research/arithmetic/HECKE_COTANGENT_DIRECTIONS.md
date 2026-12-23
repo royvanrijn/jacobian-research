@@ -203,8 +203,10 @@ bits we have \(e(A)=1+h+\delta\). The full Selmer formula asks
 for \(\delta=2\). It follows when \(h=0\). For \(h=1\) it follows under
 [transversality across two classes](#both-inertia-directions-with-a-cyclic-cubic-class-group)
 or [whenever the 2-class group has order two](#when-the-unramified-column-is-dependent).
-For general \(h\) the next step is to realise the missing ramified classes or find a
-constraint on their local images.
+For every \(h\) the [scalar twist occurs on the odd traces](#the-scalar-direction-at-arbitrary-cubic-class-rank).
+The conductor test there measures what can be lost on adjoining
+\(T_2\). Realising both inertia bits in the full block for
+arbitrary \(h\) remains open.
 
 ## Certifying large embedding dimension by residue symbols
 
@@ -503,7 +505,8 @@ All dyadic inertia differences die in \(D_1\). The unramified
 row bound is attained by Theorem 5.1. The quadratic adds one
 cotangent direction. Compare [Taylor, Theorem 1.1](sources/taylor-anemic-index.pdf).
 This reduces the missing two directions to the image of the
-conductor. Its rank for arbitrary \(h>0\) is open. The two
+conductor. Its rank for arbitrary \(h>0\) is open. The [scalar descent argument](#the-scalar-direction-at-arbitrary-cubic-class-rank)
+separates this question from the one for odd traces. The two
 [rank-one results](#what-remains-at-prime-level)
 below give rank two. The second also identifies the conductor.
 
@@ -1115,6 +1118,291 @@ report binary dihedral blocks at 20759 and 27647 of lengths
 18 and 26, both with embedding dimension four and Gorenstein
 defect two. The proof uses neither table nor a bound on length.
 
+## The scalar direction at arbitrary cubic class rank
+
+**Theorem (Weight-one parity and scalar descent).**
+Let \(K\) have prime discriminant \(-p\) and split completely at 2.
+Let \(C\subset A\) be the good odd trace algebra in the associated
+weight-two block, and let \(W\) be the binary Katz weight-one cusp
+space at the same good maximal ideal. With \(k=\mathbb F_2\) and
+\(\xi(n)=(n-1)/2\bmod 2\) on odd integers, we have
+\[
+  \dim_k W=\dim_k(A/C)\equiv1\bmod2,\qquad
+  C\twoheadrightarrow k[\delta]/\delta^2,\quad
+  T_\ell\longmapsto (1+\delta\xi(\ell))\operatorname{Tr}\bar\rho
+                         (\operatorname{Frob}_\ell)
+                  \quad(\ell\nmid2p).
+\]
+In particular \(e(C)\ge h+1\) for **every** cubic 2-class rank \(h\).
+This concerns \(C\). Below we give the test for extending its
+tangents to \(A\).
+
+The difficulty is that weight lowering must pass *all* weight-one
+tests, even those with no characteristic-zero lift. We count the
+additional tests modulo two and construct a Hecke-balanced form on
+their whole space. Fricke forces this form to have a radical. The
+residual eigenform then belongs to that radical.
+
+**The test space.** Use the [Fricke proof in Volume I](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex),
+from “Corrections on the doubled supersingular divisor” onwards,
+for the curve \(X'\), its odd diamond group \(\Delta\), the bundle
+\(\mathcal L\) twisted by \(\chi_{-p}\), cusp divisor \(Z\), and
+\(\mathcal L^2=\Omega^1(Z)\). Take \(\Delta\)-invariants, including
+the indicated twist integrally. Here the effective Sylow 2-subgroup
+is trivial. Write \(M=\mathcal L(-Z)\).
+
+We recall the local form of the coefficient argument in
+[Taylor, Theorem 1.1 and §4](sources/taylor-anemic-index.pdf).
+The dual of \(A\) is the local weight-two cusp space. The
+annihilator of \(C\) consists of forms with all odd coefficients
+zero, since \(U_p\in C\) by tame recovery. Such forms are exactly
+\(g^2\) for \(g\in W\). Divide by the square of the Hasse invariant
+\(A_1\) and take a square root in the function field as in the
+Fricke proof. The poles of the root at supersingular points are
+at most simple, so multiplying by \(A_1\) gives the assertion.
+Squaring commutes with the good operators. There is only one possible
+residual mark since the Frobenius at 2 is trivial. Writing \(t=T_2-1\)
+and \(\mathfrak f=\{b\in C:tb\in C\}\), we have
+\[
+     W\simeq(A/C)^\vee\simeq(C/\mathfrak f)^\vee,\qquad
+                      b\bmod\mathfrak f\longmapsto tb\bmod C
+\]
+where the displayed map gives the identification before dualising.
+Indeed \(A=C+Ct\) by the ordinary equation. In particular every
+nonzero good Hecke submodule of \(W\) contains the same eigenline,
+spanned by the residual cubic theta form \(g_0\).
+
+**Parity of the tests.** Take the good local summand throughout.
+The inclusion \(M\subset\mathcal L\) induces isomorphisms on its
+cohomology. On the cusp quotient in characteristic two a good
+odd \(T_\ell\) sums \(\ell+1\) equal values on each of the two
+diamond orbits, by the Tate curve formula. Choose \(\ell\) of
+residual trace one. This also eliminates the cusp quotient at
+higher precision by reduction. The local summands are compatible
+under reduction and connecting maps. Indeed the commuting good
+operators act on the integral and reduced cohomology by the same
+prime-to-level correspondences. On each finite diagram one can
+project by the local idempotent of their joint finite algebra
+over the complete base. In characteristic two Serre duality pairs
+\(H^1(M_k)\) perfectly with \(W=H^0(\mathcal L_k)\) on these
+summands. Reversing an isogeny gives the adjoint, since the two
+pullbacks in the product give the degree factor by Kodaira–Spencer.
+The degree and the normalising factor reduce to one and the
+diamond from reversing twice acts trivially.
+
+Let \(W_i\subset W\) consist of reductions of sections of \(M\)
+modulo \(2^i\), \(i\ge1\). Their stable value is the image of
+integral sections, by the exact sequence
+\[
+  0\to H^0(M)/2^i\to H^0(M/2^i)\to H^1(M)[2^i]\to0 .
+\]
+In this sequence reduction to precision one acts on the last
+term by \(2^{i-1}\). Thus the codimension of \(W_i\) is the
+number of torsion elementary divisors in \(H^1(M)\) of length
+less than \(i\).
+
+For \(f,g\in W_i\) take local integral lifts \(f_j\) of a section
+modulo \(2^i\). Pair the connecting cocycle
+\(z_{jk}=(f_k-f_j)/2^i\), reduced modulo two, with \(g\) by Serre
+duality. This defines a form on \(W_i\) with radical \(W_{i+1}\).
+Here are the details. Reductions of \(H^1(M)[2^{i-1}]\) annihilate
+\(W_i\), since their products with a lift of \(g\) modulo \(2^i\)
+are killed by \(2^{i-1}\) in \(H^1(\Omega^1)/2^i=\mathbb Z/2^i\).
+Their dimension is exactly the codimension just computed, so
+these are the full annihilator. They are also exactly the changes
+in the reduced cocycle class when changing the lift by twice a
+section modulo \(2^{i-1}\). Hence zero pairing with \(W_i\)
+means that one can kill the obstruction to lifting one more step.
+
+The form is alternating. Work on a two-affine cover, using the
+map \(M^2\to\Omega^1\). The integral differential cocycle
+\[
+ \frac{f_k^2-f_j^2}{2^{i+1}}
+       = f_j z_{jk}+2^{i-1}z_{jk}^2
+\]
+has zero class since \(H^1(\Omega^1)\) is torsion-free. For
+\(i=1\) the extra square has trace zero too. In fact for a
+cohomology class \(z\) in \(H^1(M_k)\),
+\[
+             \operatorname{tr}(z^2)=\operatorname{tr}(A_1 z)^2 .
+\]
+Use principal parts and write the two differentials as
+\((z/A_1)^2\Omega\) and \((z/A_1)\Omega\), with
+\(\Omega=\operatorname{KS}(A_1^2)\). Cartier fixes \(\Omega\)
+by the Tate expansion \(dq/q\) and takes square roots of
+residues. For the connecting class, \(A_1\) lifts to the principal
+norm theta series \(a_0\), so its product with the integral torsion
+class vanishes in \(H^1(\Omega^1)\). This proves alternation,
+including the first step. Each drop in dimension is even.
+
+It remains to count the characteristic-zero space modulo two.
+The character \(\chi_{-p}\) is primitive, so every eigenform is
+new. Count normalised eigenforms after fixing an embedding into
+\(\overline{\mathbb Q}_2\). We use classical multiplicity one and
+[Deligne–Serre, §§1.7–1.9 and Theorems 4.1 and 4.6](https://www.numdam.org/article/ASENS_1974_4_7_4_507_0.pdf#page=9)
+for irreducibility, conductor equality and the Euler factors.
+Conjugation of complex coefficients multiplies each good eigenvalue
+by \(\chi_{-p}(\ell)\), by the determinant and finite image.
+It preserves the good residual system. A fixed eigenform has a
+quadratic self-twist. An intertwiner has scalar square and two
+eigenlines interchanged outside \(G_{\mathbb Q(\sqrt{-p})}\),
+so its representation is induced from a character. This character
+is unramified. At \(p\) the inertia invariants have dimension one
+and determinant on the complementary line is \(\chi_{-p}\).
+Elsewhere use conductor \(p\). The quadratic class number is odd,
+so reduction determines the character up to inversion by the
+residual induction. There is exactly one such pair, supplied by
+the cubic theta series. This proves odd parity.
+
+**A pairing on all the tests.** On the supersingular divisor
+\(\Sigma\) use the frames of the Fricke proof, in which
+\(K_x=\upsilon(0)\) is a common nonzero binary constant, hence one.
+Every value \(f(x)\) for \(f\in W\) satisfies \(f(x)^4=f(x)\),
+since fourth-power Frobenius on the supersingular model is
+\([-2]\) and the marking changes by a diamond. Put
+\[
+  B(f,g)= e_2\big((f(x)^2 g(x))_{x\in\Sigma}\big)
+  \qquad(f,g\in W),
+\]
+where \(e_2\) is the second elementary symmetric function.
+The result is binary by Frobenius and symmetric by squaring.
+For any three such forms the sum of their pointwise products
+vanishes, by residues after dividing their product by \(A_1\).
+Thus the lists have sum zero and the cross term on adding
+\(g,g'\) is \(\sum_x f(x)^4g(x)g'(x)=0\). This proves bilinearity.
+
+For good \(\ell\), form one list over all marked \(\ell\)-isogenies
+\(e:x\to y\) at \(\Sigma\), with entries
+\[
+                         (m_e f(y))^2 g(x)
+\]
+where \(m_e\) is the differential multiplier. Group by source.
+The row sums give the list for \(B(T_\ell f,g)\). The sum of
+the within-row \(e_2\)'s is
+\[
+               \sum_x g(x)^2 E_\ell(f)(x)^2=0 .
+\]
+Indeed \(E_\ell(f)\) is the weight-two section obtained by taking
+\(e_2\) of the \(\ell+1\) pullbacks of \(f\) along the isogenies.
+The symmetric expression descends and is regular at the cusps
+by Tate expansions after adjoining the \(\ell\)-th roots. Use
+residues of \(g E_\ell(f)/A_1\). Consequently the second symmetric
+function of the entire list is \(B(T_\ell f,g)\).
+
+Group instead by target. Duality reverses the isogenies with
+multiplicity, up to the harmless diamond on the source, as in
+the supersingular test. The dual multiplier is \(m_e^{-1}=m_e^2\)
+since the isogenies are defined over \(\mathbb F_4\). Column sums
+therefore give the list for \(B(f,T_\ell g)\). This time the
+within-column contribution is \(\sum_y f(y)^4 E_\ell(g)(y)=0\),
+by the same residues and \(f^4=f\) on the points. This proves
+Hecke balance.
+
+**Why the radical is nonzero.** On \(W\) let \(w\) act by Fricke
+on the ratios \(f/A_1\). This is the action of \(U_p\) under
+\(f\mapsto A_1f\) in weight two, since the isogeny preserves the
+Hasse invariant and \(W_p=-U_p\) in characteristic zero at prime
+level. Thus \(w\) preserves the summand. It preserves \(B\), also
+seen by permuting the residues of
+\((f/A_1)^2(g/A_1)\Omega\).
+
+For \(wf=f\) the supersingular residues occur in equal pairs.
+The Fricke half sum in Volume I gives
+\[
+      B(f,f)=\langle P v_f,v_f\rangle^2,\qquad
+           v_f=(f/A_1)|_{\mathcal F},
+\]
+where \(\mathcal F\) is the set of ordinary fixed pairs and \(P\)
+is pullback by squaring. Only invariance of the ratio is used
+for this residue calculation. At a good split prime the induced
+operator on the evaluations is \(S+S^{-1}\) for its ideal
+translation \(S\). These translations commute with \(P\) and
+have odd order. Take a prime in the class of a dyadic prime.
+Then \(S=P^{\pm1}\), and the residual eigenvalue is zero. Since
+\(T_\ell\) is nilpotent on \(W\) for this choice and \(P+P^{-1}\)
+is semisimple, \(Pv_f=P^{-1}v_f\). Taking instead a split prime
+of residual trace one gives \(v_f=(S+S^{-1})v_f\) by the same
+argument with \(T_\ell-1\). Hence
+\(\langle P(S+S^{-1})v_f,v_f\rangle=0\) by transposition.
+
+If \(B\) were nondegenerate then \(\ker(1+w)^\perp=(1+w)W\),
+so \(\ker(1+w)/(1+w)W\) would have a nondegenerate alternating
+form. Its dimension is odd by the parity calculation. Thus the
+radical is nonzero. Hecke balance puts \(g_0\) in the radical.
+
+**Returning to the obstruction.** Let \(f_0\) be the integral
+cubic theta lift of \(g_0\). Its reduction has even part \(g_0^4\)
+by splitting at 2. Use the divided bracket of Volume I
+\[
+  Q_0=\tfrac12(a_0\partial f_0-f_0\partial a_0-a_0^3 f_0+f_0^4),
+                   \qquad\partial=q\,d/dq .
+\]
+Its reduction has odd coefficients \(\xi(n)(g_0)_n\), zero first
+derivatives in the supersingular frames and the prescribed good
+system modulo squares by the twisted recursion. Hence the weight-two
+descent test is exactly the vanishing for \(g\in W\) of
+\(\sum_x\bar Q_0(x)g(x)^2/K_x^2\). The good projector and odd
+diamond average suffice by adjointness, and the cusp calculation
+above removes noncuspidal tests.
+
+For this test one needs to lift only \(g^2\) modulo four.
+Square local lifts of \(g\) in \(M\). They glue modulo four
+since the differences before squaring are even. As a differential
+this square lifts integrally by base change. At the simple lifted
+zeros \(\tilde x\) of \(a_0\) take the values of these local lifts
+\(\tilde g\) and put
+\[
+ R_x=f_0(\tilde x)^2\tilde g(\tilde x)/\tilde K_x,\qquad
+                   \tilde K_x=(\upsilon a_0')(\tilde x).
+\]
+In the integral residue calculation of Volume I the first sum
+\(\sum f_0(\tilde x)\tilde g(\tilde x)^2/\tilde K_x\) vanishes
+modulo four by the lifted differential times \(f_0/a_0\).
+The second sum \(\sum R_x\) vanishes modulo two by residues.
+Thus \(\sum R_x^2\equiv-2e_2((R_x))\bmod4\). Evaluating
+\(2Q_0\) at these zeros, summing and cancelling two now gives
+\[
+          \sum_x\bar Q_0(x)g(x)^2/K_x^2=B(g_0,g)=0 .
+\]
+No lift of \(g\) as a global weight-one form has been assumed.
+
+The descended odd coefficients and those of \(A_1g_0\) give the
+claimed homomorphism by the good Hecke recursions. Indeed polynomials
+in good operators reduce to sums of good \(T_n\), whose relations
+are respected by these two coefficient functionals. By Chebotarev
+and the four-matrix trace pairing the representation is
+\((1+\delta\xi)\bar\rho\). The tangent reads one on \(u=1+U_p\)
+by tame recovery since \(\xi(p)=1\), and has scalar dyadic inertia
+at reciprocity of \(-1\). This separates it from the \(h\) unramified
+directions of the class group quotient.
+
+**Exactly what adjoining the mark can lose.** Let \(I\) be
+the ideal in \(C\) generated by the entries of all dyadic inertia
+differences, and let \(\mathfrak n,\mathfrak m\) be the radicals
+of \(C,A\). The ordered equations give \(tI\subset\mathfrak n I\)
+and \(t^2=(1+t)\operatorname{Tr}F\) with \(\operatorname{Tr}F\in
+\mathfrak n^2\). Thus \(I\subset\mathfrak f\subset\mathfrak n\)
+and there is a well-defined linear map
+\[
+  \kappa:\mathfrak f/(I+\mathfrak n\mathfrak f)
+      \longrightarrow\mathfrak n/\mathfrak n^2,\qquad
+                  b\longmapsto tb\bmod\mathfrak n^2.
+\]
+Indeed \(t\mathfrak f\subset\mathfrak n\), and
+\(\mathfrak m^2=\mathfrak n^2+t\mathfrak n\) by the same
+quadratic equation. Consequently
+\[
+ C\cap\mathfrak m^2=\mathfrak n^2+t\mathfrak f,\qquad
+          e(A)=1+e(C)-\operatorname{rank}\kappa .
+\]
+The extra one is independent since \(A/\mathfrak n A=k[t]/t^2\)
+by the class quotient. The scalar tangent extends exactly when
+it kills the image of \(\kappa\). In particular \(\mathfrak f=I\)
+suffices. If \(h=1\), \(C/I\) is generated by a single trace \(V\)
+by the unramified row bound and the class quotient. Then
+\(\mathfrak f/I=(V^{\dim W})\) in that ring. There is at most
+one test, the scalar reading on \(tV^{\dim W}\).
+
 ## When the unramified column is dependent
 
 **Theorem (Four generators at class number twice an odd number).**
@@ -1130,10 +1418,9 @@ conductor \(\mathfrak f\) is generated by the entries of all
 dyadic inertia differences. The local binary weight-one space
 has dimension three.
 
-The argument first descends the **scalar** tangent. Its extra
-weight-one obstruction reduces to a diagonal pairing, even when
-the unramified character is trivial at every dyadic place. We then
-show that the scalar tangent cannot be the only ramified one.
+The preceding theorem supplies the scalar tangent on \(C\).
+We show that it survives in \(A\) and cannot be the only
+ramified tangent.
 
 **The unramified quotient.** Write \(k=\mathbb F_2\),
 \(t=T_2-1\), \(u=1+U_p\), and \(\mathfrak n,\mathfrak m\) for
@@ -1192,87 +1479,10 @@ it would also be unramified at two, contradicting
 and the class number. Hence \(C/I=D\). The free quadratic
 quotient already exhibited is all of \(A/I\) by the monic
 equation. Comparing coefficients of \(t\) gives \(\mathfrak f=I\).
-It also gives \(C\cap\mathfrak m^2=\mathfrak n^2\). Indeed
-reduce products by the monic equation. For a result in \(C\)
-the remaining coefficient of \(t\) lies in \(I\) and its
-product with \(t\) belongs to \(\mathfrak n I\).
-
-**Three tests for scalar descent.** Write \(g_0,g_1,g_2\) for
-the binary reductions of the three coordinate forms of the
-integral weight-one pair on the basis \(1,v,v^2\). These have
-integral lifts of the same character \(\chi_{-p}\) by coefficient
-descent and the expansion principle. They are independent by
-the readings of \(1,V,V^2\), with \(Vg_j=g_{j-1}\) and
-\(Vg_0=0\).
-
-Use the [geometric proof of scalar descent](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
-from the doubled supersingular divisor through the two
-orientations. Its hypothesis on the dihedral kernel is
-unavailable here. Instead, for each local weight-one test
-form \(g\) and \(b\in I\) we have
-\[
-            (T_2 b)g^2=A_1(bg)
-\]
-where \(A_1\) is the Hasse invariant. The left side is a
-square since \(T_2b\in C\). The two copies meet trivially
-by cuspidality, so \(Ig=0\). Odd coefficients determine \(g\)
-and the odd operators belong to \(C\). Hence these three
-forms exhaust the tests.
-
-Let \(Q_j\), \(j=0,1\), be the reduced divided brackets
-\[
-  \tfrac12\bigl(a_0\partial f_j-f_j\partial a_0-a_0^3 f_j+f_j^4\bigr)
-\]
-for those lifts \(f_j\), the principal theta series \(a_0\)
-and \(\partial=q\,d/dq\). The weight-one trace at 2 lies in
-\((v^2)\), so both \(g_j\) have even part \(g_j^4\).
-The bracket and derivative computations therefore apply
-unchanged. The odd coefficients are \(\xi(n)(g_j)_n\) for
-\(\xi(n)=(n-1)/2\bmod2\). Modulo squares the brackets are in
-the given good system by the odd recursion twisted by
-\(1+\delta\xi\), \(\delta^2=0\). That same recursion gives
-\[
-             VQ_0=0,\qquad VQ_1=Q_0+\xi(\ell) A_1^3g_0
-                                  \quad\bmod\text{ squares}.
-\]
-The supersingular pairing \(\mathcal E_\Sigma\) kills squares
-and Hasse multiples and moves \(V\) across. Thus \(Q_0\)
-pairs to zero with \(g_0,g_1\) and
-\[
-        \mathcal E_\Sigma(Q_0,g_2)=\mathcal E_\Sigma(Q_1,g_1).
-\]
-
-For this diagonal test \(g_1/A_1\) is Fricke invariant.
-Indeed \(A_1g_1\) is fixed by \(W_p=U_p\) modulo two since
-\(u\) acts through \((v^2)\). Now use the integral residue
-identity and the Fricke half sum of the cited proof with
-both lifts equal to \(f_1\). The test is the square of
-\(\langle Pv_1,v_1\rangle\), where \(v_1\) evaluates \(g_1/A_1\)
-on the ordinary fixed pairs and \(P\) permutes them by squaring.
-Choose a split good prime in \(\mathbb Q(\sqrt{-p})\) giving
-a residual three-cycle, and a second representing the class
-of a dyadic prime. Their operators on \(g_1\) are respectively
-one and zero. Indeed neither octahedral trace has a \(\pi\)
-coefficient, since the residual permutations are even. By
-the fixed-point correspondence formula
-\[
-          v_1=(S+S^{-1})v_1,\qquad Pv_1=P^{-1}v_1
-\]
-for an ideal translation \(S\) commuting with \(P\).
-The two terms in \(\langle P(S+S^{-1})v_1,v_1\rangle\)
-are equal by transposition and cancel.
-
-The supersingular test now descends the odd part of \(Q_0\)
-to weight two. Its coefficients together with those of
-\(A_1g_0\) read the scalar twist
-\((1+\delta\xi)\bar\rho\) on the good algebra. Indeed
-polynomials in good operators reduce to sums of good
-\(T_n\), whose relations are respected by these two
-coefficient functionals by the recursion. The
-four-matrix trace pairing and Chebotarev identify the
-tangent, which survives in \(A\) by the intersection
-calculation above. It reads one on \(u\) by the tame
-coinvariant line, since \(\xi(p)=1\), and zero on \(V\).
+In particular \(\kappa=0\) in the preceding theorem, so
+\(C\cap\mathfrak m^2=\mathfrak n^2\). The scalar tangent
+extends to \(A\), reading one on \(u\) and zero on \(V\)
+since its residual four-cycle trace is zero.
 
 **Can the scalar be the only ramified tangent?** Suppose
 \(e(A)=3\). Then \(C=k[u,V]\), \(u^2=0\). Order the dyadic
