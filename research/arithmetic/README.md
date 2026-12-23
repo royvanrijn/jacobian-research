@@ -2948,6 +2948,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribing a paired group with all order-two marks | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
 | Which primary groups can carry a specified induced graph at 431 | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
 | The minimum order for a marked graph in the Tate–Shafarevich group | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
+| Every binary code as a marked Selmer ramification space | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
+| The chromatic polynomial from Selmer supports | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
+| One rank-zero twist for all edge subsets | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
+| An elliptic-curve equivalent of the Four Colour Theorem | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
+| A sharp ten-prime covering obstruction in elementary Sha | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

@@ -149986,6 +149986,129 @@
               "locator": "Corollary (Sharp order and every minimiser)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUTS-CODES",
+          "title": "Every binary code as a marked Selmer ramification space",
+          "scope": "Any binary subspace on m coordinates is the entire two-Selmer space of a twist of the conductor-431 curve in designated ramification coordinates. Odd codimension needs one additional zero coordinate within the alternating graph-kernel construction.",
+          "proof_type": "written",
+          "verification_note": "The proof factors a full check matrix through a symplectic form. The marked kernel uses the elliptic twist calculation at 431. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+              "locator": "Theorem (Realising any binary space of ramification vectors)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUTS-CHROMATIC",
+          "title": "The chromatic polynomial from Selmer supports",
+          "scope": "For the cut space of a finite simple graph with c components, the number of ordered t-tuples of Selmer classes covering all designated edge primes equals P_G(2^t)/2^(tc).",
+          "proof_type": "written",
+          "verification_note": "Direct count of labels by component translations. No planarity hypothesis or four-colour assertion is used. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+              "locator": "Corollary (A chromatic polynomial from ramification)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUTS-UNIVERSAL",
+          "title": "One rank-zero twist for all edge subsets",
+          "scope": "For k at least five congruent to one modulo four, infinitely many twists of 431 with elementary two-primary Sha of dimension k-1 realise the complete cut space. For every spanning subgraph G the count of covering t-tuples on its primes is P_G(2^t)/2^t.",
+          "proof_type": "written",
+          "verification_note": "The rank-zero step uses the existing first pairing result on one fixed kernel and inherits its review obligations. No higher lifting distribution is required. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+              "locator": "Corollary (A single rank-zero twist tests all edge subsets)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CUTS-FOUR-COLOUR",
+          "title": "An elliptic-curve equivalent of the Four Colour Theorem",
+          "scope": "For twists of 431 test transvection primes with distinct nonzero ramification functionals. Suppose both the support image and its space of relations admit a basis using each prime at most twice. The assertion that two classes always cover the primes is equivalent to the Four Colour Theorem, even restricted to rank-zero twists with elementary two-primary Sha.",
+          "proof_type": "written",
+          "verification_note": "The two directions use Mac Lane’s criterion and cut-space realisation. This is a reformulation. There is no independent proof of the Four Colour Theorem. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+              "locator": "Theorem (An arithmetic equivalent of the Four Colour Theorem)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+          "artifact_hash": "sha256:e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_CUTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-CUTS-FIVE",
+          "title": "A sharp ten-prime covering obstruction in elementary Sha",
+          "scope": "The twist by -359879347169017745078927247342203 has rank zero and elementary two-primary Sha of dimension four. Its ten marked ramification bits are the cuts of K5. No pair covers ten, while every deletion of one prime leaves six ordered covers.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+              "locator": "Proposition (A sharp obstruction on one curve)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467986,6 +468109,47 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SELMER-CUTS",
+        "title": "Ramification codes and all graphs on five vertices",
+        "scope": "The code checks 1,100 cut kernels, replays three prime sets including two odd codimensions with a zero coordinate, computes ranks and local masks, and checks all 1,024 subgraphs on the five-vertex twist. No exhaustive planarity theorem is inferred.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+            "sha256": "e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+            "locator": "Entire Python checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, SEARCH, gp and realize"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-MAC-LANE-PLANARITY",
+        "title": "Mac Lane’s algebraic planarity criterion",
+        "scope": "For a finite simple graph, planarity is equivalent to the binary cycle space having a cycle basis using each edge at most twice. Disconnected graphs are treated componentwise. Kelmans, statement 1.3 and §3.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_SELMER_CUTS.md",
+            "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+            "locator": "Equivalence and the rank-zero version, cycle basis criterion"
+          }
+        ],
+        "evidence_type": "external_theorem"
       }
     ],
     "implications": [
@@ -729624,6 +729788,88 @@
           "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
           "locator": "Corollary (Sharp order and every minimiser)."
         }
+      },
+      {
+        "id": "RULE-HECKE-CUTS-CODES",
+        "premises": [
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-SELMER-BORDER",
+          "ARITH-HECKE-GRAPH-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-CUTS-CODES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "locator": "Theorem (Realising any binary space of ramification vectors)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUTS-CHROMATIC",
+        "premises": [
+          "ARITH-HECKE-CUTS-CODES"
+        ],
+        "conclusion": "ARITH-HECKE-CUTS-CHROMATIC",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "locator": "Corollary (A chromatic polynomial from ramification)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUTS-UNIVERSAL",
+        "premises": [
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-CUTS-CHROMATIC",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-CUTS-UNIVERSAL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "locator": "Corollary (A single rank-zero twist tests all edge subsets)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUTS-FOUR-COLOUR",
+        "premises": [
+          "EXT-HECKE-MAC-LANE-PLANARITY",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-CUTS-CHROMATIC",
+          "ARITH-HECKE-CUTS-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-CUTS-FOUR-COLOUR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "locator": "Theorem (An arithmetic equivalent of the Four Colour Theorem)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CUTS-FIVE",
+        "premises": [
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-CUTS-CHROMATIC",
+          "SRC-HECKE-SELMER-CUTS",
+          "SRC-HECKE-SELMER-CYCLE",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "ARITH-HECKE-CUTS-FIVE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "locator": "Proposition (A sharp obstruction on one curve)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -823046,6 +823292,14 @@
               "nodes": [
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "locator": "A ten-prime example, rank bounds and dimension from ellrank",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
             }
           ]
         },
@@ -847272,6 +847526,82 @@
           ],
           "verification": "source_read",
           "verification_basis": "The definition immediately preceding the theorem on page four gives ambient order equal to the order times the radical order. The note derives the binary bound directly and classifies and realises all the equality types."
+        },
+        {
+          "id": "REF-ARITH-HECKE-KELMANS-PLANARITY",
+          "title": "Simple and direct proof of MacLane’s graph planarity criterion",
+          "title_status": "source_title",
+          "citation": "Alexander Kelmans, arXiv:math/0607172, 1.3 and §3.",
+          "identifiers": {
+            "arxiv": "math/0607172"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/math/0607172#page=1"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "locator": "Equivalence and the rank-zero version",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MAC-LANE-PLANARITY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read statement 1.3, the simple basis definition and proof. Cycle-space vectors are expanded into edge-disjoint circuits in the application."
+        },
+        {
+          "id": "REF-ARITH-HECKE-FOUR-COLOUR",
+          "title": "The Four-Colour Theorem",
+          "title_status": "source_title",
+          "citation": "Neil Robertson, Daniel Sanders, Paul Seymour and Robin Thomas, J. Combin. Theory Ser. B 70 (1997), 2–44.",
+          "identifiers": {
+            "doi": "10.1006/jctb.1997.1750"
+          },
+          "urls": [
+            "https://thomas.math.gatech.edu/PAP/fc.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "locator": "Equivalence and the rank-zero version",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUTS-FOUR-COLOUR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The formulation is for vertex-colouring a loopless planar graph. It gives the known truth of one side of the equivalence. The proof of equivalence uses no four-colouring theorem as input."
+        },
+        {
+          "id": "REF-ARITH-HECKE-SHIROMOTO-CRITICAL",
+          "title": "On Critical Exponents of Matroids and Linear Codes",
+          "title_status": "source_title",
+          "citation": "Keisuke Shiromoto, On Critical Exponents of Matroids and Linear Codes, Lemma 1 (the Crapo–Rota critical theorem).",
+          "identifiers": {},
+          "urls": [
+            "https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/1889-02.pdf#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SELMER_CUTS.md",
+              "locator": "Counting colourings",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CUTS-CHROMATIC"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Lemma 1 counts ordered codeword tuples by their support union. The graphic count in the note follows directly from vertex labels and independent translations."
         }
       ],
       "internal_citations": [
@@ -1177713,6 +1178043,96 @@
               "title": "Corollary (Sharp order and every minimiser).",
               "nodes": [
                 "ARITH-HECKE-GRAPH-MINIMUM-ORDER"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+          "sha256": "e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SELMER-CUTS",
+            "SRC-HECKE-SELMER-CYCLE",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "The code checks 1,100 cut kernels, replays three prime sets including two odd codimensions with a zero coordinate, computes ranks and local masks, and checks all 1,024 subgraphs on the five-vertex twist. No exhaustive planarity theorem is inferred.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SELMER_CUTS.md",
+          "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-CUTS-CHROMATIC",
+            "ARITH-HECKE-CUTS-UNIVERSAL",
+            "ARITH-HECKE-CUTS-FOUR-COLOUR",
+            "ARITH-HECKE-CUTS-FIVE"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-GRAPHS",
+            "ARITH-HECKE-SELMER-BORDER",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-MAC-LANE-PLANARITY",
+            "SRC-HECKE-SELMER-CUTS",
+            "SRC-HECKE-SELMER-CYCLE",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Every binary space as the ramification vectors of an entire marked Selmer group, recovery of the chromatic polynomial by counting covering tuples, an arithmetic equivalent of four colours and a rank-zero twist testing all labelled graphs on five vertices.",
+          "statements": [
+            {
+              "locator": "Theorem (Realising any binary space of ramification vectors).",
+              "kind": "theorem",
+              "line": 62,
+              "title": "Theorem (Realising any binary space of ramification vectors).",
+              "nodes": [
+                "ARITH-HECKE-CUTS-CODES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A chromatic polynomial from ramification).",
+              "kind": "corollary",
+              "line": 124,
+              "title": "Corollary (A chromatic polynomial from ramification).",
+              "nodes": [
+                "ARITH-HECKE-CUTS-CHROMATIC"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A single rank-zero twist tests all edge subsets).",
+              "kind": "corollary",
+              "line": 153,
+              "title": "Corollary (A single rank-zero twist tests all edge subsets).",
+              "nodes": [
+                "ARITH-HECKE-CUTS-UNIVERSAL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (An arithmetic equivalent of the Four Colour Theorem).",
+              "kind": "theorem",
+              "line": 193,
+              "title": "Theorem (An arithmetic equivalent of the Four Colour Theorem).",
+              "nodes": [
+                "ARITH-HECKE-CUTS-FOUR-COLOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A sharp obstruction on one curve).",
+              "kind": "proposition",
+              "line": 251,
+              "title": "Proposition (A sharp obstruction on one curve).",
+              "nodes": [
+                "ARITH-HECKE-CUTS-FIVE"
               ],
               "mapping_kind": "exact-statement"
             }

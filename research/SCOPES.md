@@ -103605,6 +103605,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The abstract order bound is classical. Equality and frequencies use the completion theorem. Auxiliary primes enter the conductor squared. No independent review or formal verification.
 
+### ARITH-HECKE-CUTS-CODES
+
+[Every binary code as a marked Selmer ramification space](arithmetic/HECKE_SELMER_CUTS.md)
+
+**Exact scope:** Any binary subspace on m coordinates is the entire two-Selmer space of a twist of the conductor-431 curve in designated ramification coordinates. Odd codimension needs one additional zero coordinate within the alternating graph-kernel construction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof factors a full check matrix through a symplectic form. The marked kernel uses the elliptic twist calculation at 431. No independent review or formal verification.
+
+### ARITH-HECKE-CUTS-CHROMATIC
+
+[The chromatic polynomial from Selmer supports](arithmetic/HECKE_SELMER_CUTS.md)
+
+**Exact scope:** For the cut space of a finite simple graph with c components, the number of ordered t-tuples of Selmer classes covering all designated edge primes equals P_G(2^t)/2^(tc).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct count of labels by component translations. No planarity hypothesis or four-colour assertion is used. No independent review or formal verification.
+
+### ARITH-HECKE-CUTS-UNIVERSAL
+
+[One rank-zero twist for all edge subsets](arithmetic/HECKE_SELMER_CUTS.md)
+
+**Exact scope:** For k at least five congruent to one modulo four, infinitely many twists of 431 with elementary two-primary Sha of dimension k-1 realise the complete cut space. For every spanning subgraph G the count of covering t-tuples on its primes is P_G(2^t)/2^t.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rank-zero step uses the existing first pairing result on one fixed kernel and inherits its review obligations. No higher lifting distribution is required. No independent review or formal verification.
+
+### ARITH-HECKE-CUTS-FOUR-COLOUR
+
+[An elliptic-curve equivalent of the Four Colour Theorem](arithmetic/HECKE_SELMER_CUTS.md)
+
+**Exact scope:** For twists of 431 test transvection primes with distinct nonzero ramification functionals. Suppose both the support image and its space of relations admit a basis using each prime at most twice. The assertion that two classes always cover the primes is equivalent to the Four Colour Theorem, even restricted to rank-zero twists with elementary two-primary Sha.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two directions use Mac Lane’s criterion and cut-space realisation. This is a reformulation. There is no independent proof of the Four Colour Theorem. No independent review or formal verification.
+
+### ARITH-HECKE-CUTS-FIVE
+
+[A sharp ten-prime covering obstruction in elementary Sha](arithmetic/HECKE_SELMER_CUTS.md)
+
+**Exact scope:** The twist by -359879347169017745078927247342203 has rank zero and elementary two-primary Sha of dimension four. Its ten marked ramification bits are the cuts of K5. No pair covers ten, while every deletion of one prime leaves six ordered covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
