@@ -150951,7 +150951,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
               "locator": "Theorem (Two slots can be incompatible)."
             }
           ]
@@ -150977,7 +150977,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
               "locator": "Theorem (All lines and no plane)."
             }
           ]
@@ -151001,8 +151001,58 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
               "locator": "Corollary (Girth and marked rows)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_pair_snarks.py",
+          "artifact_hash": "sha256:ee687b00e72db7a453d83da036005bd73d38d75ed8642598045ea2301400953d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIR_SNARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_pair_snarks.py"
+          ],
+          "id": "ARITH-HECKE-PAIR-SNARKS",
+          "title": "Linear oddness and all 31 lines without a single plane",
+          "scope": "For each r at least one, a snark of order 1616r, cyclic connectivity four and oddness at least r admits both covers. For an explicit ordered Berge–Fulkerson cover and except with exponentially small probability for a uniform one, all 31 individual combinations survive and every independent pair has linear distance from every pair in every five-cover span.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal Python 3.12.3 enumeration on four open pieces, a count of the repeated-label sector and a proof of simultaneous obstruction with independent boundary choices. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIR_SNARKS.md",
+              "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
+              "locator": "Theorem (One row at cyclic connectivity four)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIR_SNARKS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PAIR-SNARKS-431",
+          "title": "Cyclic connectivity four on marked hyperplanes at 431",
+          "scope": "The one-row separation and exponential estimate hold on a prescribed hyperplane of an elementary two-primary Tate–Shafarevich group for infinitely many rank-zero twists of the curve at 431 at every r. The law samples ordered covers.",
+          "proof_type": "written",
+          "verification_note": "Applies the binary cycle-space construction with an extra coordinate and the existing rank-zero theorem. No new arithmetic search. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIR_SNARKS.md",
+              "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
+              "locator": "Corollary (Odd cycle dimension at cyclic connectivity four)."
             }
           ]
         }
@@ -469321,6 +469371,34 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-PAIR-SNARKS",
+        "title": "Open four-poles for simultaneous pair obstruction",
+        "scope": "Check the cuts and girth, boundary counts by slot symmetry, the two Petersen ports together, and all 155 planes against seven targets on 45 open pieces by vertex triangles.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pair_snarks.py",
+            "sha256": "ee687b00e72db7a453d83da036005bd73d38d75ed8642598045ea2301400953d",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py",
+            "sha256": "c2c5ebd3837d910dd89324aa014c9a086f87af48c92b98535c582c0fe7bfa0d1",
+            "locator": "K, L, colour functions and planes"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "Petersen ports and label enumeration"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -731580,7 +731658,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
           "locator": "Theorem (Two slots can be incompatible)."
         }
       },
@@ -731595,7 +731673,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
           "locator": "Theorem (All lines and no plane)."
         }
       },
@@ -731612,8 +731690,45 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
           "locator": "Corollary (Girth and marked rows)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIR-SNARKS",
+        "premises": [
+          "SRC-HECKE-PAIR-SNARKS",
+          "SRC-HECKE-PAIR-TRANSFER",
+          "SRC-HECKE-SNARK-TRANSFER",
+          "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+          "ARITH-HECKE-PAIR-TRANSFER-LINES",
+          "ARITH-HECKE-SNARK-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-PAIR-SNARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIR_SNARKS.md",
+          "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
+          "locator": "Theorem (One row at cyclic connectivity four)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIR-SNARKS-431",
+        "premises": [
+          "ARITH-HECKE-PAIR-SNARKS",
+          "ARITH-HECKE-PAIR-TRANSFER-431",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-PAIR-SNARKS-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIR_SNARKS.md",
+          "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
+          "locator": "Corollary (Odd cycle dimension at cyclic connectivity four)."
         }
       }
     ],
@@ -1181177,7 +1181292,7 @@
         },
         {
           "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
-          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "sha256": "dee6c452d83471515ecc17eb6570f995d0e7d2d6e0c740d71b4d26e0f8d2afd2",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
@@ -1181220,6 +1181335,63 @@
               "title": "Corollary (Girth and marked rows).",
               "nodes": [
                 "ARITH-HECKE-PAIR-TRANSFER-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_pair_snarks.py",
+          "sha256": "ee687b00e72db7a453d83da036005bd73d38d75ed8642598045ea2301400953d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PAIR-SNARKS"
+          ],
+          "gaps": [],
+          "explanation": "Check the cuts and girth, boundary counts by slot symmetry, the two Petersen ports together, and all 155 planes against seven targets on 45 open pieces by vertex triangles.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PAIR_SNARKS.md",
+          "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PAIR-SNARKS",
+            "ARITH-HECKE-PAIR-SNARKS-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PAIR-SNARKS",
+            "SRC-HECKE-PAIR-TRANSFER",
+            "SRC-HECKE-SNARK-TRANSFER",
+            "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+            "ARITH-HECKE-PAIR-TRANSFER-LINES",
+            "ARITH-HECKE-SNARK-TRANSFER",
+            "ARITH-HECKE-PAIR-TRANSFER-431",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "At cyclic connectivity four and linear oddness, all 31 lines can survive with no common plane. This holds for explicit and typical covers, and on marked Selmer hyperplanes.",
+          "statements": [
+            {
+              "locator": "Theorem (One row at cyclic connectivity four).",
+              "kind": "theorem",
+              "line": 9,
+              "title": "Theorem (One row at cyclic connectivity four).",
+              "nodes": [
+                "ARITH-HECKE-PAIR-SNARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Odd cycle dimension at cyclic connectivity four).",
+              "kind": "corollary",
+              "line": 254,
+              "title": "Corollary (Odd cycle dimension at cyclic connectivity four).",
+              "nodes": [
+                "ARITH-HECKE-PAIR-SNARKS-431"
               ],
               "mapping_kind": "exact-statement"
             }

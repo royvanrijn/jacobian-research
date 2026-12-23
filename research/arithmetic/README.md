@@ -2988,6 +2988,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Two prescribed slots can be incompatible on thirty vertices | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
 | All 31 lines can survive with none of the 155 planes | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
 | Girth five and simultaneous transfer failure on marked twists of 431 | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
+| Linear oddness and all 31 lines without a single plane | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
+| Cyclic connectivity four on marked hyperplanes at 431 | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

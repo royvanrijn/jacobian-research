@@ -104165,6 +104165,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Constant extension counts under Fano incidence graph substitution, and application of the existing arithmetic existence results. No arithmetic search. No independent review or formal verification.
 
+### ARITH-HECKE-PAIR-SNARKS
+
+[Linear oddness and all 31 lines without a single plane](arithmetic/HECKE_PAIR_SNARKS.md)
+
+**Exact scope:** For each r at least one, a snark of order 1616r, cyclic connectivity four and oddness at least r admits both covers. For an explicit ordered Berge–Fulkerson cover and except with exponentially small probability for a uniform one, all 31 individual combinations survive and every independent pair has linear distance from every pair in every five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 enumeration on four open pieces, a count of the repeated-label sector and a proof of simultaneous obstruction with independent boundary choices. No independent review or formal verification.
+
+### ARITH-HECKE-PAIR-SNARKS-431
+
+[Cyclic connectivity four on marked hyperplanes at 431](arithmetic/HECKE_PAIR_SNARKS.md)
+
+**Exact scope:** The one-row separation and exponential estimate hold on a prescribed hyperplane of an elementary two-primary Tate–Shafarevich group for infinitely many rank-zero twists of the curve at 431 at every r. The law samples ordered covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applies the binary cycle-space construction with an extra coordinate and the existing rank-zero theorem. No new arithmetic search. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

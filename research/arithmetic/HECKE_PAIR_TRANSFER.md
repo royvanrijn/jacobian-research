@@ -384,6 +384,7 @@ The example rules out preserving even two independent combinations
 of an *arbitrarily supplied* cover. The graphs have five-covers, and
 the argument says nothing against changing the six matchings first.
 It leaves open whether every graph admitting a Berge–Fulkerson cover
-has **some** such cover with a two-dimensional transfer. The long
-chains also leave open how far the one-row obstruction extends under
-cyclic edge-connectivity at least four.
+has **some** such cover with a two-dimensional transfer. A
+[separate construction with free ends](HECKE_PAIR_SNARKS.md)
+gives the one-row obstruction at cyclic edge-connectivity four
+and linear oddness.
