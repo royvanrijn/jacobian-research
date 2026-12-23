@@ -1,4 +1,4 @@
-"""Build five volumes, the constituent papers of Volume I and a combined reading copy."""
+"""Build five volumes, the constituent papers of Volume I and two collected editions."""
 import argparse
 from concurrent.futures import ThreadPoolExecutor
 import json
@@ -174,14 +174,14 @@ def changes():
                    cwd=REPO, check=True)
 
 
-def article(folder, meta, out, passes=3):
+def article(folder, meta, out, passes=3, *, text=None):
     env = dict(os.environ, SOURCE_DATE_EPOCH="1797897600", FORCE_SOURCE_DATE="1")
     pdf = Path(meta["pdf"])
     source = meta["source"]
     if passes > 1:
         # Use the same TeX bytes for the distributed PDF and the standalone source.
         source = pdf.with_suffix(".tex").name
-        (out / source).write_text(standalone(folder, meta))
+        (out / source).write_text(text or standalone(folder, meta))
         folder = out
     cmd = ["pdflatex", "-halt-on-error", "-interaction=nonstopmode", "-file-line-error",
            "-jobname=" + pdf.stem, "-output-directory=" + str(out), source]
@@ -220,7 +220,7 @@ def labels(out):
     return "\n".join(lines) + "\n"
 
 
-def index(items, docs, folder, first):
+def index(items, docs, folder, first, reading):
     """Typeset the collection in the articles' fonts, recording the row positions."""
     from pypdf import PdfReader
 
@@ -318,6 +318,13 @@ primes. Do the same points of order two reduce to the identity?
 The opening calculation follows both curves. The epilogue returns
 to the second, over every finite subfield of a single tower.
 \end{quotation}"""
+    if reading and not first:
+        scope = "Main edition in five volumes"
+        route += r"""\begin{quotation}\small
+\noindent Keep the complete edition beside this file. The proof guides
+link to P1--P14 and the four Bianchi appendices and give their PDF
+page numbers in the complete edition.
+\end{quotation}"""
     source = source.replace("% TITLE SIZE", "17.4" if first else "16.2")
     source = source.replace("% SCOPE", scope).replace("% ROUTE", route)
     (folder / "contents.tex").write_text(source.replace("% ENTRIES", "\n".join(rows)))
@@ -341,14 +348,16 @@ to the second, over every finite subfield of a single tower.
     return cover.pages[0], links
 
 
-def bind(items, files, out, *, first=False):
+def bind(items, files, out, *, first=False, reading=False):
     from pypdf import PdfReader, PdfWriter
     from pypdf.annotations import Link
 
     docs = [PdfReader(path) for path in files]
-    cover, links = index(items, docs, out.parent, first)
+    cover, links = index(items, docs, out.parent, first, reading)
     writer = PdfWriter()
     title = SERIES["title"] + (". Volume I. " + SERIES["volumes"][0]["title"] if first else "")
+    if reading:
+        title += ". Main edition"
     writer.add_metadata({"/Title": title, "/Author": SERIES["author"]["name"]})
     writer.add_page(cover)
     for (_, meta), doc in zip(items, docs, strict=True):
@@ -392,12 +401,104 @@ def standalone(folder, meta):
     return source
 
 
-def export_sources(out):
+def reading_source(folder, meta, out, pages):
+    """Replace the proof inputs by a local guide with the full edition's numbering."""
+    main = (folder / meta["source"]).read_text()
+    if r"\supplements" not in main:
+        return None
+    bianchi = folder.name == "03-products"
+    marker = r"\input{split-comparison.tex}" if bianchi else r"\supplements"
+    start = main.index(marker)
+    tail = r"\paragraph{AI assistance and review.}"
+    end = main.index(tail, start)
+    # Fail if the stretch to be replaced ever includes anything else.
+    inputs = re.findall(r"\\input\{([^}]+)\}", main[start:end])
+    if re.sub(r"\\input\{[^}]+\}|\\supplements", "", main[start:end]).strip():
+        raise ValueError(f"Unrecognised material before the bibliography of {folder}")
+    aux = (out / meta["pdf"]).with_suffix(".aux").read_text()
+    labels = {key: (num, anchor) for key, num, anchor in
+              re.findall(r"\\newlabel\{([^}]+)\}\{\{([^}]*)\}\{\d+\}\{.*\}\{([^{}]+)\}\{\}\}", aux)}
+    guide = [r"""\Needspace{10\baselineskip}
+\section*{Proofs in the complete edition}
+\addcontentsline{toc}{section}{Proofs in the complete edition}
+\noindent The links below open the complete collection. The printed
+references count PDF pages from its cover, including the opening material.
+\par\smallskip\begingroup\small"""]
+    redirects = []
+    for name in inputs:
+        if not re.fullmatch(r"P\d+\.tex|split-comparison\.tex|bianchi-(marks|relations|points)\.tex", name):
+            raise ValueError(f"Unexpected proof file {name}")
+        chapter = (folder / name).read_text()
+        title, key = re.findall(r"\\section\{([^{}]+)\}\s*\\label\{([^}]+)\}", chapter)[0]
+        code, anchor = labels[key]
+        page = pages[meta["number"] + "." + anchor]
+        # In a remote PDF action the page index starts at zero.
+        guide.append(r"""\par\smallskip\noindent\hypertarget{guide.%s}{}\textbf{%s}\enspace %s
+\nobreak\hfill\mbox{\pdfstartlink attr{/Border [0 0 0]} user{
+/Subtype /Link /A << /S /GoToR /F (%s) /D [%d /Fit] >>}
+\textcolor{accent}{PDF p.~%d}\pdfendlink}\par""" %
+                     (code, code, title, SERIES["pdf"], page, page+1))
+        for label in re.findall(r"\\label\{([^}]+)\}", chapter):
+            number, original = labels[label]
+            redirects.append(r"\newlabel{%s}{{%s}{%d}{}{guide.%s}{}}" %
+                             (label, number, pages[meta["number"] + "." + original]+1, code))
+    guide.append(r"\endgroup")
+    source = standalone(folder, meta)
+    begin = (folder / inputs[0]).read_text() if bianchi else "\n\\supplements\n"
+    cut = source.index(begin)
+    source = source[:cut] + "\n".join(guide) + "\n\n" + source[source.index(tail, cut):]
+    return source.replace(r"\begin{document}", "\n".join(redirects) + "\n" + r"\begin{document}", 1)
+
+
+def reading_edition(out, pool, entries, files, intro, idx, series):
+    """Reuse the complete build and reflow just the texts that have supplements."""
+    from pypdf import PdfReader
+
+    full = PdfReader(series)
+    pages = {k: full.get_destination_page_number(v) for k, v in full.named_destinations.items()}
+    sub = out / "main"
+    sub.mkdir()
+    sources = {d: reading_source(d, m, out, pages) for d, m in ARTICLES}
+
+    def compile_text(i):
+        d, m = ARTICLES[i]
+        if sources[d] is None:
+            return files[i]
+        return article(d, m, sub, text=sources[d])
+
+    texts = list(pool.map(compile_text, range(len(files))))
+    first = sub / SERIES["volumes"][0]["pdf"]
+    edition = sub / SERIES["main_edition"]
+    bind(ARTICLES[:3], texts[:3], first, first=True, reading=True)
+    bind(entries, [intro, idx, first, *texts[3:]], edition, reading=True)
+    check = PdfReader(edition)
+    targets = check.named_destinations
+    external = set()
+    for page in check.pages:
+        for link in page.get("/Annots", []):
+            action = link.get_object().get("/A", {})
+            if action.get("/S") == "/GoToR":
+                if action["/F"] != SERIES["pdf"]:
+                    raise ValueError(f"Unexpected external file {action}")
+                external.add(action["/D"][0])
+            if action.get("/S") == "/GoTo" and isinstance(action["/D"], str):
+                if action["/D"] not in targets:
+                    raise ValueError(f"Broken internal link {action}")
+    expected = {p for k, p in pages.items() if re.search(
+        r"\.(?:section|appendix)\.supp\.\d+$|^I\.3\.appendix\.[E-H]$", k)}
+    if external != expected or len(expected) != 18:
+        raise ValueError(f"Wrong set of proof links {external} vs {expected}")
+    print(f"Main edition, {len(check.pages)} pages and {len(external)} linked proofs")
+    export_sources(out, sources)
+    edition.replace(ROOT / edition.name)
+
+
+def export_sources(out, overrides=None):
     """Make each article a single compilable file with only the labels it cites."""
-    source_zip = out / "sources.zip"
+    source_zip = out / SERIES["main_sources" if overrides else "source_bundle"]
     with zipfile.ZipFile(source_zip, "w") as archive:
         for folder, meta in ARTICLES + [(ROOT, OPENING), (ROOT, INDEX)]:
-            source = standalone(folder, meta)
+            source = (overrides or {}).get(folder) or standalone(folder, meta)
             name = Path(meta["pdf"]).with_suffix(".tex").name
             item = zipfile.ZipInfo(name, (2026, 12, 22, 0, 0, 0))
             item.create_system = 3
@@ -467,6 +568,7 @@ def main():
                 entries.append((ROOT, {"number": vol["number"], "short_title": vol["title"],
                                        "question": question}))
             bind(entries, [intro, idx, first, *files[3:]], series)
+            reading_edition(out, pool, entries, files, intro, idx, series)
             if not same_article(ROOT / OPENING["pdf"], intro):
                 intro.replace(ROOT / OPENING["pdf"])
             first.replace(ROOT / first.name)

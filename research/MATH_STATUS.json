@@ -1177599,7 +1177599,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "89dbaaceebae9b176a0df20b7ed06b9b13d69a28a81ae8845f6402823118d908",
+          "sha256": "cf60f0015a4bdd78aaeabcb0f219022a5b473cc5b348d3e3120f894c4b64a780",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177609,7 +1177609,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/build.py",
-          "sha256": "ed782c582f500f046546a50541e621d41ca5cc3041f71ea97da7e4d9b60eb3a0",
+          "sha256": "0373e30e5ac862afb005d543531881ddd83bcf580392afe916c13d896247383e",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177634,7 +1177634,7 @@
           "claims": [],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Reading copy or downloadable export of the four-volume series. Exact inputs and assurance remain with the source records.",
+          "explanation": "Reading copy or downloadable export of the five-volume series. Exact inputs and assurance remain with the source records.",
           "statements": []
         },
         {
@@ -1177738,7 +1177738,7 @@
           "claims": [],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Reading copy or downloadable export of the four-volume series. Exact inputs and assurance remain with the source records.",
+          "explanation": "Reading copy or downloadable export of the five-volume series. Exact inputs and assurance remain with the source records.",
           "statements": []
         },
         {
@@ -1177748,12 +1177748,12 @@
           "claims": [],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Reading copy or downloadable export of the four-volume series. Exact inputs and assurance remain with the source records.",
+          "explanation": "Reading copy or downloadable export of the five-volume series. Exact inputs and assurance remain with the source records.",
           "statements": []
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "462cdbe2dd5480f199ae8d4ecef6d34e61b0d870c6aba10b48baf4f0ac75cd4e",
+          "sha256": "dd895481f8b650ebb3123cbdb52c3a1e9b820234262b9befa36318189c20e331",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177798,7 +1177798,7 @@
           "claims": [],
           "dependencies": [],
           "gaps": [],
-          "explanation": "Reading copy or downloadable export of the four-volume series. Exact inputs and assurance remain with the source records.",
+          "explanation": "Reading copy or downloadable export of the five-volume series. Exact inputs and assurance remain with the source records.",
           "statements": []
         },
         {
@@ -1185730,6 +1185730,26 @@
               "mapping_kind": "exact-statement"
             }
           ]
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/main-edition.pdf",
+          "sha256": "069414516e28d85baceae49b0dc7754e26f57f731863383f773658e551360e54",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Main edition with linked proof guides. The complete edition retains P1–P14 and the four Bianchi appendices.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/main-sources.zip",
+          "sha256": "5447f67d5399ee06aab10a5a4e8084c02708af24f88167782672ccc74bc6bfc9",
+          "role": "documentation",
+          "claims": [],
+          "dependencies": [],
+          "gaps": [],
+          "explanation": "Main edition with linked proof guides. The complete edition retains P1–P14 and the four Bianchi appendices.",
+          "statements": []
         }
       ]
     },

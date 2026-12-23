@@ -23,12 +23,14 @@
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "Seven standalone texts, the general introduction and the computational index. Label and proof checks enforce the order of the three papers in Volume I and the volumes that follow."
+    "compilation": "Seven standalone texts, the general introduction and the computational index. Both collected editions share these inputs. The main edition links to the fourteen supplements and four Bianchi appendices in the complete edition. Label and proof checks enforce the order of the three papers in Volume I and the volumes that follow."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
     "Recheck proof dependencies and complete a separate blind reading of each paper before release."
   ],
+  "main_edition": "main-edition.pdf",
+  "main_sources": "main-sources.zip",
   "source_bundle": "sources.zip",
   "computations": "computations.zip",
   "volumes": [

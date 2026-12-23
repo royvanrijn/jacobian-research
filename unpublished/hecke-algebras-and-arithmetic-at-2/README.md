@@ -4,19 +4,23 @@
 
 Five volumes by Roy van Rijn. Working edition for mathematical review.
 
-[Read the collection](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Standalone TeX](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+[Main edition, 629 pages](main-edition.pdf) · [Complete edition, 766 pages](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+
+Both editions use the same manuscripts. The main edition replaces the fourteen supplementary proofs and the four Bianchi appendices with guides to their locations in the complete PDF. Save both PDFs together under their original names to use the links. When a viewer blocks file links, use the printed PDF page numbers. Volume V is complete in both editions.
+
+[Main edition TeX](main-sources.zip) · [Complete edition TeX](sources.zip)
 
 ## Reading order
 
 The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on pp. 762–763.
 
-| Volume | Pages | Main question |
+| Volume | Pages, main / complete | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
-| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 141 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 | How much arithmetic can remain hidden from every rational character? |
+| [I. Reconstruction and Structure](volume-i.pdf) | 265 / 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 38 / 47 | How does one rational packet give three different multiplicities? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 89 / 116 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 138 / 141 | How large a subspace of twists can survive a higher Selmer test? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 / 82 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -77,7 +81,7 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
-The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds all volumes, the combined copy and the source archive. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
+The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, both collected editions and both source archives. The main edition takes theorem numbers from the complete TeX run and proof locations from the bound PDF. The build checks that all eighteen proof links reach the complete edition and that internal PDF destinations resolve. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
