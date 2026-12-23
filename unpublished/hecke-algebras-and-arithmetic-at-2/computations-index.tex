@@ -140,7 +140,6 @@ Level & Defining polynomial or system & Claim or input & Script stem & Data\\
 38519 & \(x^3-x^2+18x+64\) & field, length 72 & \texttt{one\_cyclic\_factor} & P\\
 40289 & norm over \(\Q(\sqrt5)\) & units, comparison & \texttt{hilbert\_40289} & S\\
  & same system & divided products & \texttt{hilbert\_defect} & S\\
-P8 & five Hilbert primes & ends and defects & \texttt{hilbert\_primes} & S\\
 59471 & \(x^3-x^2+26x-88\) & Hilbert symbol & \texttt{59471\_field} & S\\
       & same system & symbols, cubics & \texttt{59471\_symbols} & S\\
 83591 & \(x^3-x^2-4x+224\) & cubic, chains & \texttt{cubic\_parity}, \texttt{cubic\_chains} & S\\
@@ -212,16 +211,15 @@ calculation in Section~\xref{sec:balanced-signs}.
 Use \texttt{scalar\_raises} for the local rings and the single-prime
 checks. For the lower bound of six at \(1884598182272715599\),
 \texttt{a5\_six} tests the characters in the sextic field.
-For the descent problem run \texttt{check\_sl28\_symbols.gp}
-and \texttt{sl28\_descent}. The upper triangular example
-in~\xref{th:borel} has smaller image than the full group.
+It checks ramification at the finite and real places and
+the identity matrix on the four probe primes. The probes certify
+independence even if there are further characters.
 
 \paragraph{I.3. Powers and comparison maps.}
 For the shifts in~\xref{th:powers} and~\xref{th:fourth}
 use \texttt{filtered\_squares} with \texttt{-{}-shared},
 \texttt{cubic\_parity} and \texttt{cubic\_chains}.
-For~\xref{th:realbar} use \texttt{real\_sign\_431} and
-\texttt{real\_bar}. The calculation over \(\mathbf Q(\sqrt{-7})\)
+The calculation over \(\mathbf Q(\sqrt{-7})\)
 in~\xref{th:obstruction431} uses \texttt{bianchi\_431\_galois},
 \texttt{bianchi\_431} and \texttt{bianchi\_coefficients}.
 For both discriminants in~\xref{th:persist431} run
@@ -284,15 +282,7 @@ For the two marks in Theorem~\xref{th:two-marks-fixed} use
 \texttt{two\_marks}. The Sage run with \texttt{--theta} also
 checks the three coefficients. Use \texttt{trace\_pairings} for
 the two pairings above 2393 and the seven fields in
-Proposition~\xref{prop:explicitfields}. For the finite test in
-Corollary~\xref{cor:fixed-mark-screen}, \texttt{fixed\_marks}
-reads the table. The option \texttt{--controls} checks the 30
-singletons and one product, while \texttt{--replay} also
-regenerates all 185 products. For the transition in
-Theorem~\xref{th:sparse-critical}, \texttt{sparse\_basis}
-computes exact finite distances through width ten for the
-zero-label model with a uniform polar matrix. The estimates for averages over
-primes are separate arguments.
+Proposition~\xref{prop:explicitfields}.
 
 \paragraph{V. From twists to field extensions.}
 Use \texttt{squarefree\_lifting}
@@ -306,14 +296,8 @@ For~\xref{th:octiclaw}, \texttt{equal\_four\_law} checks the Smith
 forms in all \(32\) cases. The tensor tests use formal inputs.
 For~\xref{th:brauertower}, \texttt{brauer\_tower} verifies the
 quartic and the first two radicands \(721,14017\).
-For~\xref{prop:pathoctic}, \texttt{paired\_paths} distinguishes
-the two sextic square classes over \(\Q(\sqrt{329})\) and checks
-the matrix identities on up to six pairs.
-
-\paragraph{V. The last layer.}
-Use \texttt{check\_sha\_multiplicity.py} with \texttt{--exhaust}
-for the small graph minima of Theorem~\xref{th:sha-budget-tables}.
-The finite search concerns binary graphs. The realisation of those
-graphs by primes uses the pairing arguments.
+For Theorem~\xref{th:pathtower}, \texttt{paired\_paths} checks
+the matrix identities on up to six pairs. The argument for
+arbitrary subspaces is in Section~\xref{sec:pairedpaths}.
 \par\endgroup
 \end{document}

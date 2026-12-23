@@ -12,11 +12,11 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
-| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 150 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 | How much arithmetic can remain hidden from every rational character? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 347 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 120 | Which congruences and rational lines can Selmer statistics recover? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 144 | How large a subspace of twists can survive a higher Selmer test? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 75 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -27,18 +27,18 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 | Which point reduces to the identity on each curve? | I.1 §§1, 4–5 and [II §1](volume-ii/connected.tex) |
 | What happens when we add the images of the two points labelled 3? | [II §2 and P4.b](volume-ii/P4.tex) give the missing differential. Follow the same block through §§3–6 to compare multiplicities 2, 8 and 18. |
 | Can a point on one factor give a class of order 32 on the other? | Take 431 · 31 in [III §§4, 9–10](volume-iii/reciprocal.tex). At 431 · 13, [§11](volume-iii/logarithms.tex) asks how the logarithms behave once the rational lines are fixed. |
-| Where does the first difference between two twisting primes appear? | Compare [IV §4](volume-iv/prime-pairings.tex) with [§11](volume-iv/origin.tex), then follow the plane through [§§12–15](volume-iv/extremes.tex). |
+| Where does the first difference between two twisting primes appear? | Compare [IV §4](volume-iv/prime-pairings.tex) with [§11](volume-iv/origin.tex), then follow the plane through [§§12–14](volume-iv/extremes.tex). |
 | Can seven quartic subfields tell us whether an element of order eight appears? | Follow the [twist by 19417](volume-iv/prime-pairings.tex) through V §§4–6 and [§9](volume-v/subfields.tex). [§10](volume-v/brauer.tex) doubles the torsor. [§11](volume-v/paths.tex) returns to the untwisted second curve. |
 
 ## Release scope
 
 **Volumes I and II are closed to new results for this edition.** The baseline is the four manuscript units at `101fcac3a`. Corrections to proofs, hypotheses, attributions, examples and exposition remain in scope. A gap may require a narrower statement. New results belong in the research notes and graph until a later edition.
 
-The exception is the Bianchi comparison in [I.3, Appendices E–H](volume-i/03-products/README.md#review). Appendix H distinguishes the finite tests from the consequences of a global marked representation over the full image. Existence of that representation remains an assumption. Volumes III–V remain open to development.
+The exception is the Bianchi comparison in [I.3, Appendices D–G](volume-i/03-products/README.md#review). Appendix G distinguishes the finite tests from the consequences of a global marked representation over the full image. Existence of that representation remains an assumption. Volumes III–V remain open to development.
 
 ## Where the proofs live
 
-[Volume I](volume-i/) contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III, IV or V identifies a volume. The numbers P1–P14 identify supplementary proofs. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
+[Volume I](volume-i/) contains three separately compilable papers. The prefix I.2 in a reference means the second paper of Volume I. A prefix II, III, IV or V identifies a volume. The twelve supplementary proofs retain their original numbers P1–P6 and P9–P14. The [deformation comparison](../../research/arithmetic/HECKE_DEFORMATION_COMPARISON.md) contains the [proofs of P7 and P8](../../research/arithmetic/hecke-comparison/proofs.tex) on the ordinary unit in odd characteristic and on two chains at Hilbert prime level. Each result has one proof location in the series. The build checks citations and follows every registered proof route through the research graph, including intermediate results in the notes. Imported theorems can be cited independently in several texts.
 
 Three distinctions matter when reading the first paper.
 
@@ -47,16 +47,16 @@ Three distinctions matter when reading the first paper.
 - The [length-twelve proof](volume-i/01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](volume-i/02-level-raising/P1.tex) has different dyadic hypotheses.
 
 1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 102 pages
-2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 125 pages
-3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 135 pages
+2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 137 pages
 
-The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices E–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
+The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
 [Volume II](volume-ii/) uses only the first two papers of Volume I. Chapter 1 contains the [local calculation and squarefree quotient lemma](volume-ii/connected.tex). Chapters 2–3 compare the Manin index, the optimal quotient and its embedded dual. Chapters 4–6 treat integral transfer, component groups, polarisations and isogeny minima. At level 431 · 41 · 61 the embedded dual, Shimura Jacobian and optimal quotient have multiplicities 2, 8 and 18.
 
 [Volume III](volume-iii/) uses Volumes I and II. The [graph construction](volume-iii/graphs.tex) and [inverse Selmer argument](volume-iii/inverse-selmer.tex) are here. The rank transfer uses the December finiteness preprint and the split ordinary converse. At 5603 the limiting correlation is −6/7 in absolute discriminant order. Chapter 9 compares the rational Kummer lines. For the distinction between individual twists and limiting laws, see the [one-place alternative under review](../../research/arithmetic/HECKE_BSD.md#what-volume-iii-needs-without-general-finiteness).
 
-[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–15 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [one fixed prime](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](volume-iv/mark-screen.tex).
+[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–14 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [choosing a mark](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](../../research/arithmetic/HECKE_FIXED_MARKS.md).
 
 [Volume V](volume-v/) starts the change of field with the [signed restriction and trace formula](volume-v/multiquadratic.tex). For the two closing theorems read IV §§2–3, then V §§10–11. The [prescribed tower](volume-v/characters.tex) determines every cyclic factor above the degree and carries one fixed curve for each Brauer multiplier. The [second tower](volume-v/paths.tex) attains the degree with all rational two-Selmer groups zero. Both statements include non-coordinate subfields.
 
@@ -77,7 +77,7 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
-The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, collection and source archive. The collection contains all the proofs, including P1–P14 and the four Bianchi appendices. The build checks internal destinations and rejects links to a separate PDF. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
+The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, collection and source archive. The collection includes the twelve supplements and all four Bianchi appendices. The build checks internal destinations and rejects links to a separate PDF. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 

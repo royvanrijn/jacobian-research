@@ -317,7 +317,9 @@ two on \(J_1(Np)\). If \(\det H\) has two distinct linear factors then,
 over their splitting field, \(C=k'[X,Y]/(XY,X^a,Y^b)\) for \(a,b\ge2\).
 A quadratic self-twist interchanging the null lines forces \(a=b\).
 
-[Volume I, paper 1, Theorem P7.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P7.tex)
+The two [comparison proofs](hecke-comparison/proofs.tex) use the numbering P7 and P8. From the directory containing the source, run `pdflatex proofs.tex` twice. The prime-level examples and their computational inputs are given below.
+
+[Comparison proofs, Theorem P7.1](hecke-comparison/P7.tex)
 uses [Wiese, Corollary 4.4](https://arxiv.org/pdf/math/0612318)
 and [Kilford–Wiese, Theorem 1.3 and Corollary 2.5](https://arxiv.org/pdf/math/0612317)
 for the lower bound of three on the socle. At \(p=3\) induction from
@@ -376,7 +378,7 @@ since both factors vanish residually and the fixed determinant kills
 the first trace variation. The quadrics are the initial equations
 already upstairs. The radical square vanishes by Nakayama. The socle
 bound gives equality downstairs and torsion freeness gives integral
-equality by the special fibre lemma. See [P7.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P7.tex).
+equality by the special fibre lemma. See [P7.2](hecke-comparison/P7.tex).
 
 **Proposition (Two weight-three blocks).**
 For \(p=3,\ k=\mathbb F_9,\ N=1031,8699\), induce an order-five class
@@ -389,7 +391,7 @@ At 1031 the six quadrics span, giving \(r=2,\ z=T_3-1\) and the
 integral comparison. At 8699 they have rank four. A separate plus-symbol
 calculation gives \(r=3\) and \((T_3-1)^2\ne0\), so a correction is required.
 
-[P7.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P7.tex)
+[P7.3](hecke-comparison/P7.tex)
 gives the input polynomials and the two linear maps. The split-at-three
 dihedral fields \(E\) of degree ten have discriminant \((-N)^5\).
 Their quadratic and quintic subfields have certified class numbers
@@ -437,7 +439,7 @@ list dimensions four and six. To recover the second depth separately run
 sage -python research/arithmetic/hecke-slice-profiles/replay/check_odd_mark.py --symbols
 ~~~
 
-The [plus-symbol calculation in Volume I, paper 1, P7](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/P7.tex)
+The [plus-symbol calculation in P7](hecke-comparison/P7.tex)
 uses Lemma 3.1, Proposition 3.2(iii), (b), Theorem 3.3(c) and
 Corollary 3.4 of Kilford–Wiese. The integral weight-three
 symbols for the quadratic character have no 3-torsion since
@@ -2162,7 +2164,7 @@ hypotheses \(A\) has length \(2r+2\), type five and presentation
  \qquad P\in(s^3),\quad Q\in(s^2).
 \]
 The common eigenspace on \(M\) has dimension three. The proof in
-[Volume I, paper 2, Theorem P8.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex)
+[Comparison proofs, Theorem P8.1](hecke-comparison/P8.tex)
 uses a good prime inert in \(F(i)\) with residual trace one to kill
 the radical of the weighted orbit pairing. This uses the
 [definite correspondence](https://arxiv.org/abs/1010.5727v2)
@@ -2178,7 +2180,7 @@ minimal relations of \(A\), they present the full integral
 is \(4t_\lambda/e_\lambda\), where \(t_\lambda\) measures triviality
 at the dyadic place on the stable lattice. For 222 the test is
 automatic and all defects are four. The proof in
-[Volume I, paper 2, Theorem P8.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex)
+[Comparison proofs, Theorem P8.2](hecke-comparison/P8.tex)
 uses [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
 Proposition 4.2 on the generic matrix, and Theorem 2.28 and
 Lemma 2.29 on cutting by a regular sequence. Regularity at each
@@ -2214,23 +2216,23 @@ Then at every eigenpoint
 \]
 Here \(t^*\) measures agreement with the marked scalar on the full
 dyadic group and \(t_\lambda\) measures triviality. They agree if
-the mark difference belongs to the entry ideal. This holds for B.1
-by the inertia calculation in B.2 and for P8.2 by cotangent generation.
+the mark difference belongs to the entry ideal. This holds for [Theorem I.1.B.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex)
+by the inertia calculation in I.1.B.2 and for P8.2 by cotangent generation.
 
-[Volume I, paper 2, Theorem P8.3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex)
-and [its proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex)
+[Comparison proofs, Theorem P8.3](hecke-comparison/P8.tex)
+and [its proof](hecke-comparison/P8.tex)
 apply [Iyengar–Khare–Manning](https://arxiv.org/abs/2510.05418v2),
 Proposition 4.2 with \(2d+2\) columns, and Theorem 2.28 and Lemma 2.29
 to the regular cuts. Finite flatness detects the first difference from
-the mark. For B.1 the regular presentation follows from the parameter
-count of P3.4 and the framed ring of P10.1. B.2 still gives a direct
-proof and the integral order. The parameter count in P10.2 gives the
+the mark. For I.1.B.1 the regular presentation follows from the parameter
+count in [I.2.P3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex) and the framed ring of [I.2.P10.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex). I.1.B.2 also gives a direct
+proof and the integral order. The parameter count in I.2.P10.2 gives the
 marked formula there too. No general Hilbert modular comparison or
 unconditional identification of the two depths is assumed.
 
 ### Five Hilbert prime ideals
 
-[Volume I, paper 2, §P8.c](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P8.tex)
+[Comparison proofs, §P8.c](hecke-comparison/P8.tex)
 gives the equations and proof. Run the
 [checker](hecke-slice-profiles/replay/check_hilbert_primes.py) with
 SageMath 10.9 and PARI/GP.

@@ -6,6 +6,24 @@ Write \(\nu_d=\operatorname{ord}_{s=1}L(g_d,s)\),
 \(b_d=(1-w(g_d))/2\), and retain the Selmer corank \(s_d\)
 and coefficient rank \(r_d\) of that theorem.
 
+A density-one law can supply a companion for any given \(d\).
+It cannot decide whether \(d\) itself is exceptional. The proof
+uses the following inputs at different stages.
+\begin{center}\small
+\begin{tabular}{@{}ll@{}}
+\toprule
+Input & Conclusion\\
+\midrule
+Projected Kummer sequence & \(s_d-r_d=\operatorname{corank}_{\Z_2}\Sha_d\)\\
+Finiteness over \(\Q\) & \(r_d=s_d\) for each \(d\)\\
+Corank law of Theorem~\ref{th:twistlaw} & \(s_d=b_d\) on a set of density one\\
+Finiteness over \(K\) and ordinary converse & Rank-one test for the pair \(d,dD\)\\
+\bottomrule
+\end{tabular}
+\end{center}
+Here \(\Sha_d\) is the projected primary group of
+Theorem~\ref{th:twistlaw} and \(K=\Q(\sqrt D)\) is chosen below.
+
 \begin{theorem}[Ranks of individual twists]\label{th:individualrank}
 For every fundamental discriminant \(d\), including \(1\),
 \[
@@ -18,14 +36,12 @@ ranks zero and one, in order of \(|d|\) with both signs.
 \end{theorem}
 
 \begin{proof}
-The new input is finiteness of the Tate--Shafarevich group for
-abelian varieties over number fields \cite[Theorem 1.1]{OAIsha}.
-Applied over \(\Q\), it gives \(r_d=s_d\) by the projected Kummer
+Finiteness of the Tate--Shafarevich group over number fields
+\cite[Theorem 1.1]{OAIsha} gives \(r_d=s_d\) by the projected Kummer
 sequence in Theorem~\ref{th:twistlaw}. The parity argument there
-gives \(s_d\equiv b_d\bmod 2\) for each twist. To reach the analytic
-order we will apply an odd-prime converse over an imaginary quadratic
-field. The point is to choose a companion twist of the right
-\emph{algebraic} rank before knowing any of the analytic orders.
+gives \(s_d\equiv b_d\bmod 2\) for each twist. To apply the ordinary
+converse we choose a companion of complementary algebraic rank
+before determining either analytic order.
 
 \emph{An ordinary auxiliary place.}
 Put \(g=g_d\) and write \(N\) for its level. Twisting preserves

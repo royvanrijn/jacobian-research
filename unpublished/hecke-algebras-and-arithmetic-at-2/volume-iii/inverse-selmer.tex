@@ -1,25 +1,29 @@
 \section{Reconstructing congruences from Selmer statistics}\label{sec:inverse-selmer}
 
-Four congruent eigenforms give two different answers to the inverse
-problem. If they agree modulo four and satisfy (L), the first
-pairing at which they can separate detects \emph{every} affine relation among the leading
-Galois differences. If they agree only modulo two in every pair,
-even their complete limiting histories can miss the difference
-between a square of four characters and four affinely independent
-characters. In one case a mixed product survives and in the other the
+Suppose we know only the sizes of the Selmer groups of a list of
+forms as we twist them together. Can we recover the congruences
+among the forms? In the degree-one setting below,
+Theorem~\ref{th:sizes} recovers every pairwise depth. For a pair of forms,
+take the first \(h\) for which the difference of the base-two
+logarithms of their \(2^h\)-Selmer sizes is unbounded across twists.
+That \(h\) is the depth. Within each
+cluster agreeing modulo four it also recovers the affine relations
+among the leading Galois differences. Neither conclusion requires
+matching local conditions.
+
+The change at four is visible on a list of four forms. Two common
+digits give a shared Selmer space up to bounded codimension.
+Under the local conditions (L) we can compute the probabilities
+of the distinguishing pairings explicitly. With only one common
+digit in every pair, the spaces themselves move apart. Even the
+complete limiting histories can then fail to distinguish a square
+of characters from four affinely independent characters. A mixed
+product survives in the square. In the other configuration the
 radical squares to zero.
 
-In fact \hyperref[th:sizes]{the size test}
-recovers all pairwise depths, and the leading affine relations
-within every cluster agreeing modulo four, from Selmer sizes alone. It works without matching the local
-conditions in the degree-one setting below. For depth at least
-three the pairings on the common intersection also detect which
-relations lift one more digit. This \hyperref[sec:inverse-second]{second test}
-needs no local information. Under local restrictions (L) we
-give exact pairing probabilities.
-The distinction comes from where we can compare the pairings.
-Two common digits give a shared Selmer space up to bounded
-codimension. With only one digit, the spaces themselves move apart.
+At depth at least three, pairings on the common intersection
+detect which relations lift one more digit. This
+\hyperref[sec:inverse-second]{second test} needs no local information.
 
 One \hyperref[th:oppseveral]{squarefree family}
 realises both four-point configurations at every common depth
@@ -27,12 +31,10 @@ realises both four-point configurations at every common depth
 distinguishing pairing stages together recover the entire integral
 order on the list.
 
-For example, write \(m_{i,h}\) for the base-two logarithm of the
-order of the \(2^h\)-Selmer group of the \(i\)-th system on the
-variable twist. At 5603 the first \(h\) with unbounded support of
-\(m_{0,h}-m_{1,h}\) is two. At 13361 it is six. These conclusions
-use the \hyperref[th:mutual]{mutual depths}
-and hold even if one does not sort the twists by local character.
+For example, the first unbounded difference occurs at \(h=2\)
+for the pair at \(5603\) and at \(h=6\) for the pair at \(13361\),
+by the \hyperref[th:mutual]{mutual depths}. Both conclusions hold
+without sorting the twists by local character.
 
 \subsection{Data retained}\label{sec:inverse-data}
 

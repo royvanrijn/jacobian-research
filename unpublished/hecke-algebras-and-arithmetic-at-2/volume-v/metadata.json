@@ -26,7 +26,7 @@
     "Review all Brauer multipliers in the common tower and the sign-character prime selection for general full S3 curves with zero initial two-Selmer.",
     "Check the three auxiliary faces and the simultaneous compatibility of traces, pairings and restrictions on all proper fields.",
     "Check the passage from divisibility to full Brauer torsion, and the two tower inductions including non-coordinate subfields.",
-    "Audit the signed descent, quadratic pairing formula and the extra bit in the octic elementary divisors.",
+    "Audit the signed descent, the quadratic pairing formula and the exponent calculation on arbitrary subspaces of the tower.",
     "Audit conditional fairness on the exceptional octic stratum, the two relaxed primes and the order of limits in the fluctuation theorem.",
     "Audit the contraction formula and the ramification minima, including the distinction between transposition and split primes.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."

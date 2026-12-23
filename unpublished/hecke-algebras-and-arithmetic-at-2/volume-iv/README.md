@@ -4,7 +4,7 @@
 
 Two twisting primes agree at the first pairing. At the second, the same plane survives for one and disappears for the other. How often can an entire subspace survive? Chapters 1–6 construct the pairings, Chapters 7–11 study how their labels vary and Chapters 12–15 count the surviving subspaces and exact groups.
 
-For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14. Chapter 15 studies exact groups of type (8,8). The individual prime law and the one-prime saving in Chapters 8–9 use a short character sum hypothesis. Volume III supplies the graph construction. Chapter 5 proves the general calculation with two relaxed primes before overlapping supports are introduced.
+For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–13. Chapter 14 studies exact groups of type (8,8). The individual prime law and the one-prime saving in Chapters 8–9 use a short character sum hypothesis. Volume III supplies the graph construction. Chapter 5 proves the general calculation with two relaxed primes before overlapping supports are introduced.
 
 ## Contents
 
@@ -22,17 +22,15 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
 - [9. Saving a twisting prime](saving.tex)
 - [10. Hidden arithmetic in randomly labelled graphs](hidden.tex)
 - [11. Changing the origin of a Selmer pairing](origin.tex)
-  - [Testing a fixed prime and prescribing a finite row](fixed-marks.tex)
-  - [The critical width for a sparse basis](sparse.tex)
+  - [Choosing a mark after observing a row](fixed-marks.tex)
 - [12. The largest surviving Selmer subspaces](extremes.tex)
-- [13. The exact 16-Selmer threshold](sixteen.tex)
-- [14. Poisson laws at the critical dimension](critical.tex)
-- [15. Counting exact primary groups in a cube](counting.tex)
+- [13. The 16-Selmer threshold and its Poisson law](sixteen.tex)
+  - [The first dependent space and the critical count](critical.tex)
+- [14. Counting exact primary groups in a cube](counting.tex)
   - [Two marked primes on the same cube](two-marks.tex)
-  - [How long does a perfect row last?](mark-screen.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
-For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the polynomial law including partial survival and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 15, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728. In (T4) the waiting times after simultaneous survival to height d+1 have independent geometric limits on every fixed d-dimensional cube satisfying the test.
+For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the polynomial law including partial survival and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 14, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728. In (T4) the waiting times after simultaneous survival to height d+1 have independent geometric limits on every fixed d-dimensional cube satisfying the test.
 
 ## Proof sources
 
@@ -82,14 +80,14 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
 
 At the [original origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin), check the arbitrary singleton label in the completion step and the truncation for both parities of the row set. For [prime isolation](../../../research/arithmetic/HECKE_PRIME_SPIN.md#a-fixed-divisor-test-for-prime-spins) check complete means at unique prime factors, coprimality in the Selberg square, the product interval and the cutoff identity (8d). In (14)–(16) check the fixed fields, the degree-one multiplicities and the uniform error for all retained rows. The fixed-divisor little-oh improvement for individual primes and the quantitative bound (15) for the table remain open.
 
-For [Chapter 11](fixed-marks.tex) check the replacement of the completion prime and the likelihood estimate conditional on the singleton signs. The prescription of a finite row allows the mark to change. Excluding a persistent discrepancy uniformly for all eligible marks up to the cutoff uses the short character sum hypothesis (C).
+For [Chapter 11](fixed-marks.tex) check uniformity in the number of probes and conditioning on their quadratic symbols. In the [fixed-mark note](../../../research/arithmetic/HECKE_FIXED_MARKS.md), check the replacement of the completion prime and the likelihood estimate conditional on the singleton signs. The prescription of a finite row allows the mark to change. Excluding a persistent discrepancy uniformly for all eligible marks up to the cutoff uses the short character sum hypothesis (C).
 
-For [the critical width](sparse.tex) the first transition concerns the weighted count of zeros. The second test searches over both a block and a nonzero vector in it. The bound attained by the row for 2393 uses synthetic singleton labels. It does not establish that the arithmetic labels have this bias.
+For [the critical width](../../../research/arithmetic/HECKE_SPARSE_BASIS.md) the first transition concerns the weighted count of zeros. The second test searches over both a block and a nonzero vector in it. The bound attained by the row for 2393 uses synthetic singleton labels. It does not establish that the arithmetic labels have this bias.
 
-For [Chapter 15](two-marks.tex) distinguish the law for a common product with two fixed primes from the law of a whole table after choosing marks at random. The two fixed twists both give type \((8,8)\) with limiting frequency \(1/16\) once at least three primes move in the stated range. The four-way answer depends on the mixed bit. For \(19417,2393\) the value \(1/128\) follows from two first pairings over the quadratic field of discriminant 2393. The rank-zero leading term hypothesis (BSD0) still enters the interpretation of the [finite test](mark-screen.tex). A perfect run on a selected sample gives no conclusion about persistent bias.
+For [Chapter 14](two-marks.tex) distinguish the law for a common product with two fixed primes from the law of a whole table after choosing marks at random. The two fixed twists both give type \((8,8)\) with limiting frequency \(1/16\) once at least three primes move in the stated range. The four-way answer depends on the mixed bit. For \(19417,2393\) the value \(1/128\) follows from two first pairings over the quadratic field of discriminant 2393. The rank-zero leading term hypothesis (BSD0) still enters the interpretation of the [finite test](../../../research/arithmetic/HECKE_FIXED_MARKS.md). A perfect run on a selected sample gives no conclusion about persistent bias.
 
 The 111 internal descents test the four-cycle table through the first pairing. Check separately the marked radicals, the isogeny on four-torsion, orthogonal reduction on 64 forms, inertia differences through five pairs and graph gluing through five vertices. The higher pairings on curves and their conductor distribution need a proof review beyond these finite checks.
 
 Review [uniformity in growing dimensions](growing.tex), the short-sum hypotheses and the transition from finite graphs to arithmetic densities separately.
 
-The new finite checks cover the overlap calculation, shuffled labels, quadratic tables, small threshold examples and the exact count (2,592 surviving small columns out of 10,368). Review the growth range, factorial moments, the order of the prime and dimension limits and the discrete and Gaussian terms in Chapter 15 separately.
+The new finite checks cover the overlap calculation, shuffled labels, quadratic tables, small threshold examples and the exact count (2,592 surviving small columns out of 10,368). Review the growth range, factorial moments, the order of the prime and dimension limits and the discrete and Gaussian terms in Chapter 14 separately.

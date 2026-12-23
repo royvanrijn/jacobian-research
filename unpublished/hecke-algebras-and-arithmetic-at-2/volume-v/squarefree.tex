@@ -1,5 +1,5 @@
 \section{Exact Tate--Shafarevich groups at squarefree conductor}\label{sec:exact}
-\subsection{Order four at squarefree conductor}\label{intro:squarefree}
+\label{intro:squarefree}
 Return to squarefree level. Under the hypotheses of
 Theorem~\xref{th:semimulti}, strict dimension zero forces the relevant
 primary group to be killed by two. At \(431q\), the branch in
@@ -11,62 +11,10 @@ are primary components of higher-dimensional varieties. At
 one contributing local orbit of totally ramified degree nine and
 primary group \((\Z/2)^8\) (Theorem~\xref{th:depthten}).
 
-For a different example, take the elliptic curve
-\[
- A=[1,-112,1,-218274,-33716537],\qquad
- N=431\cdot31\cdot211\cdot1741.
-\]
-This time \(N\) is its squarefree conductor. The curve has the original
-two-torsion representation, strict dimension one and coincident
-connected and global lines. Its finite \(2\)-Selmer dimension is two.
-
-The abscissae of the nonzero two-torsion are the conjugates of
-\((447y^2+1189y)/8\) in the old cubic. In the ordering of Volume I, paper~1
-their valuations are \(0,0,-2\). The connected line is the third
-one, represented by \((1,1,0)\).
-
-The odd and dyadic matrices of the squarefree calculation are
-\[
- M=\begin{pmatrix}1&1&1&1\\0&1&1&1\\0&1&1&1\end{pmatrix},
- \qquad U=\begin{pmatrix}0&1&0&0\\1&1&0&0\\1&0&0&0\end{pmatrix}.
-\]
-Over \(\F_2\) a vector in \(\ker M\) has the form
-\((0,s,t,s+t)\). Its image under \(U\) is \((s,s,0)\). Hence
-the strict kernel is a line and the image is exactly the connected
-line computed above. The Selmer dimension is \(1+1=2\).
-
-Knowing this dimension leaves the exponent undetermined. We now use a higher descent.
-
-\subsection{Why the group stops at four}\label{intro:four-obstruction}
-
-We give the local certificate in Section~\ref{app:four}. An
-everywhere locally soluble intersection \(C\) of two quadrics has
-Jacobian \(A\). Its class is killed by four, and the double is the
-class of a double cover of the line with irreducible branch quartic.
-A tangent-plane calculation gives Hilbert symbol product \(-1\)
-for every choice of local images, whereas a half of \([C]\) in
-\(\Sha\) would force \(+1\). Thus \([C]\notin2\Sha\).
-
-\paragraph{The obstruction in local signs.}
-For the test element of square norm and the tangent plane in the
-certificate, the signs at \(2,3,5\) are negative. Those at
-\(11,31,211,431,1741\) and all remaining places are positive.
-At two the certificate tests all 32 primitive residues modulo eight.
-At 1741 two distinct images exhaust the quotient by doubling.
-For a global half, the tangent values would agree with one global
-square class up to rational scalars and local squares. Square norm
-removes the scalars and Hilbert reciprocity forces product \(+1\).
-The three negative signs contradict this necessary condition.
-
-\paragraph{From one class to a group.}
-
-The image of \([C]\) modulo the divisible subgroup is nonzero. The perfect
-alternating pairing on the finite quotient requires at least two
-generators. Kummer's sequence leaves room for exactly two, no
-divisible part and rank zero. Hence \(\Sha(A/\Q)[2^\infty]\) has
-the form \((\Z/2^m)^2\). If the double of \([C]\) were zero, the
-double cover would have a rational point. Since \(A(\Q)/2=0\),
-its degree-two pencil would admit a rational half of degree one,
-giving a rational branch point. Irreducibility excludes this.
-Thus \([C]\) has order four. A class outside the doubles has maximal
-order in this group, so \(m=2\).
+What changes when the strict dimension rises to one?
+At \(431\cdot31\cdot211\cdot1741\) the connected and global
+lines coincide. The resulting Selmer plane belongs to a single
+elliptic curve. To determine the exponent we need a class of
+order four and an obstruction to dividing it by two.
+Theorem~\ref{th:exponentfour} supplies both from one intersection
+of quadrics.

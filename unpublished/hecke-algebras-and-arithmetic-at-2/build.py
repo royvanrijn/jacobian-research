@@ -146,8 +146,12 @@ def check_order():
             groups[group] = number
         for group in re.findall(r"\\input\{P(\d+)\.tex\}", main):
             groups[group] = number
-    if set(groups) != {str(j) for j in range(1, 15)}:
-        raise ValueError("Check the locations of P1 through P14")
+    # P7 and P8 live with the research notes on deformation comparison.
+    expected = {"1": "I.2", "2": "I.1", "3": "I.2", "4": "II",
+                "5": "III", "6": "III", "9": "I.3", "10": "I.2",
+                "11": "III", "12": "I.2", "13": "I.2", "14": "IV"}
+    if groups != expected:
+        raise ValueError(f"Unexpected supplementary proof locations: {groups}")
     for number, source in zip(PAPERS, texts):
         targets = {labels[k] for k in re.findall(r"\\xref\{([^}]+)\}", source)}
         targets.update("I." + n for n in re.findall(r"\b[Pp]aper[ ~]+([1-3])\b", source) if "I." + n != number)

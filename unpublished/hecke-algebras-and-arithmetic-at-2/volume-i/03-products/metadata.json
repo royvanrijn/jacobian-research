@@ -14,7 +14,7 @@
   "source": "main.tex",
   "pdf": "products.pdf",
   "build": "python3 ../../build.py --article I.3",
-  "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. We also compare two actions at the real place. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe selected integral Hecke images at \\(431\\) exceed the respective\nGalois upper bounds by one. The finer description of the kernel at\ndiscriminant \\(-31\\) assumes a marked representation.",
+  "abstract": "We distinguish two Hecke algebras with the same residual\nsplitting field at \\(354871\\), and two with the same Hilbert\nfunction at \\(4481\\) and \\(11321\\). In a tower of \\(t\\) transvection\nraises above \\(431\\), the least field determining a cubic product\nhas degree \\(2^{t(t+1)/2}\\) over the field of the first readings.\nAt \\(4799\\) an ordinary mark detects a cubic square missed by good\nodd traces. Over\n\\(\\Q(\\sqrt{-7})\\) and \\(\\Q(\\sqrt{-31})\\) the relation counts for\nthe selected integral Hecke images at \\(431\\) exceed the respective\nGalois upper bounds by one. The finer description of the kernel at\ndiscriminant \\(-31\\) assumes a marked representation.",
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
@@ -23,8 +23,8 @@
     "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
   "next_steps": [
-    "Check the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in Appendix G.",
-    "Check the two relation counts, nonprincipal cusp incidences and stabilisers in Appendix F.",
+    "Check the two-mark quotient, the presentation at discriminant −31 and the representation hypothesis in Appendix F.",
+    "Check the two relation counts, nonprincipal cusp incidences and stabilisers in Appendix E.",
     "Check field and symbol certificates separately, including the precision argument over the split field. The modular origin of the stored tables needs independent confirmation.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],

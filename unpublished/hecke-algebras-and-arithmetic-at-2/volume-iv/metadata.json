@@ -27,7 +27,7 @@
     "Check the simultaneous choice and elimination of the two test primes in Theorem 7.4, the matrix difference for partial survival, the nested commutator with overlapping fixed directions, the conditional law with the observation list retained and the lower bound (T3).",
     "Check the mixed differences, the critical factorial moments and the passage to the conditional limit in the exact eight count.",
     "Verify the uniformity and short-sum hypotheses in the individual prime and shuffled graph laws.",
-    "Review the conditional likelihood for a fixed mark, the change of measure for the sparse basis, the distinction between two fixed and two random marks, and the use of (BSD0) for the numerical cases.",
+    "Review the uniform estimate for a prescribed row, the distinction between two fixed and two random marks, and the use of (BSD0) for the numerical cases.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
   "dependencies": "Volume III supplies the graph construction and the local conditions. The first six chapters develop the pairing tests used throughout this volume."

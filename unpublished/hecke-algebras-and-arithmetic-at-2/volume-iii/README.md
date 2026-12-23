@@ -44,6 +44,8 @@ Chapter 7 uses the finiteness preprint and an auxiliary split ordinary prime. Th
 
 [Computational index](../computations-index.pdf) · [Replay package](../computations.zip) · [References](bibliography.tex)
 
+The squarefree branch in [P5](P5.tex) ends with the depth-ten example at 431 · 30253. The [prime-depth note](../../../research/arithmetic/HECKE_PRIME_DEPTH.md) gives the further coefficient test and the field degrees for additive slopes.
+
 ## Review
 
 The [local comparison](connected-lines.tex) states the hypotheses of the connected-line calculation from II before using it. In [companionship](companionship.tex) the dual ordinary quotient has Tate twist \((1)\). In the [grid argument](primary.tex) I and II denote Smith's papers. Check the use of Notation 8.4(5) and (7) for the two different counting conditions.
