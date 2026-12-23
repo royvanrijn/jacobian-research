@@ -50070,7 +50070,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+              "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
               "locator": "K1, K3, algorithm, verifier and simple graph conversion"
             }
           ]
@@ -50094,7 +50094,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+              "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
               "locator": "K2 and audit of the inputs"
             }
           ]
@@ -50118,7 +50118,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+              "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
               "locator": "K4 and the random projection proof"
             }
           ]
@@ -50297,6 +50297,58 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_CONVEX.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/FOUR_CUT_CONVEX.md"
+          ],
+          "id": "PIS-FOUR-CUT-CONVEX-RIGIDITY",
+          "title": "Convex Gaussian partitions at full centroid rank are rigid under the stationary equations",
+          "scope": "For k>=3, 0<|rho|<1 and k convex cells of positive Gaussian measure, if the first moments span dimension k-1 and each adjacent score difference is constant on its facet, then the partition is a centred regular simplex up to labels, orthogonal coordinates and unused dimensions. No incidence or affine fan hypothesis.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. The four-label consequence uses SC2 and the fixed-dimensional existence, purity and pointwise condition, without the asymptotic mass estimates.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+              "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+              "locator": "FC1, common apex, centring and reflection of the extreme rays"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_CONVEX.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/FOUR_CUT_CONVEX.md"
+          ],
+          "id": "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION",
+          "title": "A better four-colour minimizer must be nonconvex and break every central dilation",
+          "scope": "For d>=3 every global free-mass minimizer at rho=-1/3 is tetrahedral if all its cells admit convex representatives or if any one fixed contraction toward zero preserves the labels almost everywhere. A strict improvement would give a fixed-dimensional minimizer with neither property. No rigidity conclusion for nonstationary competitors.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof. The four-label consequence uses SC2 and the fixed-dimensional existence, purity and pointwise condition, without the asymptotic mass estimates.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+              "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+              "locator": "FC2 and consequences at negative one third"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
           "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
           "state": "proved",
           "evidence": [],
@@ -50308,7 +50360,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+              "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
               "locator": "The four-colour question"
             },
             {
@@ -50542,7 +50594,7 @@
         "At rho=-1/3 the four-cell matched-mass tetrahedral pair has a certified weighted Hessian gap modulo common rotations. The gap upgrades to nearby measurable fractional pairs in a dimension-independent neighborhood of the pair orbit and the correlation. The common mass vector is free.",
         "GAC1-GAC9 retain global angular compatibility across radii at every feasible amplitude. The exact rank-one loss is a2D disk optimization; three half-mass types have a sharp positive loss despite zero pairwise penalties. GAC10-GAC13 approximate the true prescribed-profile optimum with an explicit uniform finite-angular-order error. Neither a positive correction nor an approximation error proves the remaining global sign; this bound alone supplies no new cutoff; the separate current all-mass scalar proof reaches53/100.",
         "The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.",
-        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame.",
+        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame. Any strict improvement would yield a fixed-dimensional minimizer with a nonconvex cell and no dilation symmetry about zero.",
         "The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.",
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
@@ -408782,7 +408834,7 @@
           },
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+            "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
             "locator": "Large-alphabet consequence K2"
           }
         ],
@@ -470954,7 +471006,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+            "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
             "locator": "The four-colour question"
           }
         ],
@@ -470972,7 +471024,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+            "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
             "locator": "A finite approximation to the remaining optimizer"
           }
         ],
@@ -470990,7 +471042,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+            "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
             "locator": "The four-colour question"
           },
           {
@@ -471012,11 +471064,16 @@
             "path": "plurality-stability/FOUR_CUT_ORBITS.md",
             "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
             "locator": "FO1–FO4 and the remaining asymmetric case"
+          },
+          {
+            "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+            "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+            "locator": "FC2 and consequences at negative one third"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Close the gap from 0.140305 to tetrahedral collision outside the local N1 neighbourhood. SC2 requires full-rank centroids away from every planar band of width 0.1. FO1 excludes balanced homogeneous linear winners. In an adapted frame bound the weighted odd excess of the asymmetric residual by the collision gain of its permutation average (FO4), or find an improvement."
+        "next_action": "Close the gap from 0.140305 to tetrahedral collision outside the local N1 neighbourhood. SC2 requires full-rank centroids away from every planar band of width 0.1. FC2 requires a nonconvex cell and failure of every central contraction symmetry at an improving fixed-dimensional minimizer. In an adapted frame bound the weighted odd excess of the asymmetric residual by the collision gain of its permutation average (FO4), or find an improvement."
       },
       {
         "id": "SRC-COMB-SPLIT-READINGS",
@@ -471143,6 +471200,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-PIS-GAUSSIAN-COMMON-LINEALITY",
+        "title": "Common translation directions of convex cells",
+        "scope": "In a finite Gaussian partition into convex cells of positive measure, if pairwise score differences at a nonzero correlation of absolute value below one are constant on each shared facet, all cells have the same space of translation invariance. Its codimension is at most the number of cells minus one.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+            "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+            "locator": "Common directions of translation"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -733827,7 +733902,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+          "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
           "locator": "K1, K3, algorithm, verifier and simple graph conversion"
         }
       },
@@ -733842,7 +733917,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+          "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
           "locator": "K2 and audit of the inputs"
         }
       },
@@ -733856,7 +733931,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+          "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
           "locator": "K4 and the random projection proof"
         }
       },
@@ -733949,6 +734024,36 @@
         }
       },
       {
+        "id": "RULE-PIS-FOUR-CUT-CONVEX-RIGIDITY",
+        "premises": [
+          "SRC-PIS-GAUSSIAN-COMMON-LINEALITY"
+        ],
+        "conclusion": "PIS-FOUR-CUT-CONVEX-RIGIDITY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+          "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+          "locator": "FC1, common apex, centring and reflection of the extreme rays"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION",
+        "premises": [
+          "PIS-FOUR-CUT-CONVEX-RIGIDITY",
+          "PIS-FOUR-CUT-PLANAR-EXCLUSION",
+          "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS"
+        ],
+        "conclusion": "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+          "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+          "locator": "FC2 and consequences at negative one third"
+        }
+      },
+      {
         "id": "RULE-PIS-MAX-4-CUT-BOUNDS",
         "premises": [
           "PIS-MAX-K-CUT-ENDPOINT",
@@ -733960,7 +734065,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+          "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
           "locator": "The four-colour question"
         }
       },
@@ -801825,6 +801930,14 @@
               "role": "context",
               "nodes": [
                 "PIS-MANY-SAMPLE-CONVEX-RIGIDITY"
+              ]
+            },
+            {
+              "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+              "locator": "A common apex and centring, opposite-ray argument adapted from Lemma 4.1 and Corollaries 5.1–5.2",
+              "role": "context",
+              "nodes": [
+                "PIS-FOUR-CUT-CONVEX-RIGIDITY"
               ]
             }
           ],
@@ -1184969,7 +1185082,7 @@
         },
         {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
+          "sha256": "a02379b5a5a6cec0cc98d1eb5c95ce748773f7f5d8edc1c2372f04f1aa84761d",
           "role": "evidence",
           "claims": [
             "PIS-MAX-K-CUT-ENDPOINT",
@@ -1184990,7 +1185103,8 @@
             "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS",
             "PIS-FOUR-CUT-BALANCED-LINEAR",
             "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
-            "PIS-FOUR-CUT-ROTATION-PROJECTION"
+            "PIS-FOUR-CUT-ROTATION-PROJECTION",
+            "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION"
           ],
           "gaps": [
             "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
@@ -1185285,6 +1185399,50 @@
           "gaps": [],
           "explanation": "Exact coefficients in the ideal convolution (8d) on 15,263 ideal and cutoff triples in a five-prime free ideal monoid. The two primes of norm three are distinguished. Exact Selberg main coefficient for nine cutoffs. The tests do not establish spin cancellation.",
           "statements": []
+        },
+        {
+          "path": "plurality-stability/FOUR_CUT_CONVEX.md",
+          "sha256": "b74e226cee0760de460da45f5d6e05cf2278aa464902d0cec42866921d52d98f",
+          "role": "proof",
+          "claims": [
+            "PIS-FOUR-CUT-CONVEX-RIGIDITY",
+            "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "SRC-PIS-GAUSSIAN-COMMON-LINEALITY",
+            "PIS-FOUR-CUT-CONVEX-RIGIDITY",
+            "PIS-FOUR-CUT-PLANAR-EXCLUSION",
+            "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS",
+            "PIS-FULL-RANK-STATIONARY-AFFINE-FAN-RIGIDITY",
+            "PIS-FOUR-CUT-BALANCED-LINEAR",
+            "PIS-MAX-4-CUT-BOUNDS"
+          ],
+          "gaps": [
+            "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+          ],
+          "explanation": "Translation invariance propagates through the contact graph. Full rank forces common simplicial cones. Analytic continuation, reflection and a ray argument exclude convex or dilation-invariant improving minimizers.",
+          "statements": [
+            {
+              "locator": "Theorem (convex rigidity, FC1).** Let \\(k\\ge3,\\ 0<|\\rho|<1\\). Suppose",
+              "kind": "theorem",
+              "line": 8,
+              "title": "Theorem (convex rigidity, FC1).** Let \\(k\\ge3,\\ 0<|\\rho|<1\\). Suppose",
+              "nodes": [
+                "PIS-FOUR-CUT-CONVEX-RIGIDITY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (four-colour minimizers, FC2).** For \\(d\\ge3\\), any global",
+              "kind": "corollary",
+              "line": 17,
+              "title": "Corollary (four-colour minimizers, FC2).** For \\(d\\ge3\\), any global",
+              "nodes": [
+                "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
         }
       ]
     },

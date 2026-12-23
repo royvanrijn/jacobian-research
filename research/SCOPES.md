@@ -206,7 +206,7 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 
 **Authored scope assessment:** The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.
 
-**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame.
+**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame. Any strict improvement would yield a fixed-dimensional minimizer with a nonconvex cell and no dilation symmetry about zero.
 
 **Authored scope assessment:** The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.
 
@@ -30377,6 +30377,34 @@ Assurance flags retain their recorded scope. A formal certificate for a componen
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Written argument with internal review only.
+
+### PIS-FOUR-CUT-CONVEX-RIGIDITY
+
+[Convex Gaussian partitions at full centroid rank are rigid under the stationary equations](plurality-stability/FOUR_CUT_CONVEX.md)
+
+**Exact scope:** For k>=3, 0<|rho|<1 and k convex cells of positive Gaussian measure, if the first moments span dimension k-1 and each adjacent score difference is constant on its facet, then the partition is a centred regular simplex up to labels, orthogonal coordinates and unused dimensions. No incidence or affine fan hypothesis.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The four-label consequence uses SC2 and the fixed-dimensional existence, purity and pointwise condition, without the asymptotic mass estimates.
+
+### PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION
+
+[A better four-colour minimizer must be nonconvex and break every central dilation](plurality-stability/FOUR_CUT_CONVEX.md)
+
+**Exact scope:** For d>=3 every global free-mass minimizer at rho=-1/3 is tetrahedral if all its cells admit convex representatives or if any one fixed contraction toward zero preserves the labels almost everywhere. A strict improvement would give a fixed-dimensional minimizer with neither property. No rigidity conclusion for nonstationary competitors.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. The four-label consequence uses SC2 and the fixed-dimensional existence, purity and pointwise condition, without the asymptotic mass estimates.
 
 ### PIS-MAX-4-CUT-BOUNDS
 

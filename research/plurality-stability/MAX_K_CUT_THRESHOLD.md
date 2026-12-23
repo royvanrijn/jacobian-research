@@ -281,5 +281,8 @@ rounding schemes. By [the local theorem (N1)](TETRAHEDRAL_NEGATIVE_PAIRED_LOCAL.
 every such counterexample stays a dimension-independent positive
 distance from the tetrahedron. The [fixed-dimensional minimizer
 argument](NEGATIVE_VOTING_MINIMIZERS.md) permits restricting a search
-for counterexamples to ordinary minimizing partitions. Neither local
-minimality nor a finite evaluation of (K4) proves global equality.
+for counterexamples to ordinary minimizing partitions. By
+[convex rigidity (FC2)](FOUR_CUT_CONVEX.md), any such improving
+minimizer must have a nonconvex cell and change labels on a set
+of positive measure under every fixed contraction toward zero.
+Neither local minimality nor a finite evaluation of (K4) proves global equality.

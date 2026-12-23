@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20535 claim/source nodes, 16707 implication rules and 150 documented equivalence components. conditional: 182; falsified: 46; open: 717; proved: 19590.
+The graph contains 20538 claim/source nodes, 16709 implication rules and 150 documented equivalence components. conditional: 182; falsified: 46; open: 717; proved: 19593.
 
 The complete endpoint inventory contains 883 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -397,7 +397,7 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 
 **Authored scope assessment:** The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.
 
-**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame.
+**Authored scope assessment:** The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame. Any strict improvement would yield a fixed-dimensional minimizer with a nonconvex cell and no dilation symmetry about zero.
 
 **Authored scope assessment:** The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.
 
@@ -2580,6 +2580,8 @@ Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have
 | [PIS-FOUR-CUT-BALANCED-LINEAR](plurality-stability/FOUR_CUT_ORBITS.md) | proved | complete | none in declared routes |
 | [PIS-FOUR-CUT-EQUIVARIANT-PAIR](plurality-stability/FOUR_CUT_ORBITS.md) | proved | complete | none in declared routes |
 | [PIS-FOUR-CUT-ROTATION-PROJECTION](plurality-stability/FOUR_CUT_ORBITS.md) | proved | complete | none in declared routes |
+| [PIS-FOUR-CUT-CONVEX-RIGIDITY](plurality-stability/FOUR_CUT_CONVEX.md) | proved | complete | none in declared routes |
+| [PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION](plurality-stability/FOUR_CUT_CONVEX.md) | proved | complete | none in declared routes |
 | [PIS-MAX-4-CUT-BOUNDS](plurality-stability/MAX_K_CUT_THRESHOLD.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
@@ -3142,7 +3144,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 83 routes (5710 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 83 routes (5713 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
