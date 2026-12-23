@@ -14,7 +14,10 @@ Smith \cite[Theorems 1.5, 4.18 and 8.12]{SmithSha},
 \cite[Theorem 2.14 and Example 3.3]{SmithII} treats rank sequences
 for unrestricted \(S_3\) twists. Our three-cycles cannot supply
 the active indices of \cite[Definition 4.19]{SmithSha}.
-Instead a Weil restriction lowers the step by one.
+Here we compare two twists chosen at the same step. A Weil
+restriction expresses their pairing difference one step lower.
+Repeating this comparison reduces the question to a first
+pairing, where a commutator can change the required bit.
 
 \Needspace{11\baselineskip}\phantomsection
 \renewcommand{\mainletter}{H}
@@ -72,10 +75,11 @@ With \(v\) lifting \(y\) similarly, the right side is
 \(2^{j-2}\langle\phi u,\phi v\rangle_{\rm CT}
 =2^{j-1}\langle u,v\rangle_{\rm CT}\) by naturality
 \cite[Theorem 1.3(ii) and Example 1.4]{MSct}.
-This proves existence and the identity. Two orthogonal choices
-differ in \(K_0\cap K_0^\perp\), so the answer is intrinsic.
-Adding a form pulled back by \(\pi\) to \(C\) leaves the choices
-unchanged and adds exactly its value on \(x,y\) to the answer.
+Two orthogonal choices of \(X\) differ by an element of
+\(K_0\cap K_0^\perp\), which pairs trivially with \(Y\).
+The same holds with the variables reversed. Moreover adding
+\(\pi^*\beta\) to \(C\) leaves every test against \(K_0\)
+unchanged and adds exactly \(\beta(x,y)\) to the answer.
 
 \emph{What the induction keeps.}
 Fix a finite set \(D\subset\mathcal U\) of excluded primes and
@@ -133,9 +137,12 @@ the extra term is
 \[
      \operatorname{inv}_v\big(\chi_n\cup(P_v\cup b+\gamma_{ab})\big).
 \]
-The inner expression is a fixed character since its differential
-vanishes. Thus this term is additive in the prime factors of \(n\)
-and uses only quadratic residue bits at \(D\).
+Indeed the difference between \(1\otimes a\) and this lift
+is the diagonal image of \(\chi_n\cup P_v\).
+Both \(P_v\cup b\) and \(\gamma_{ab}\) have differential
+\(a\cup b\), so their sum is a fixed character. The local term
+is therefore additive in the prime factors of \(n\) and uses
+only quadratic residue bits at \(D\).
 
 Choose \(h,h'\) fixing \(V\) and all the quadratic fields of the
 pairs. Their evaluations on the coordinate sums still fill the
@@ -187,8 +194,10 @@ Where both hold, compute the product of characters by \((*)\)
 on the remaining factors. This defines a function of the step
 \(j-1\) tuple alone. Extend it to formal tuples by zero if either
 indicator fails or an orthogonal lift does not exist.
-These tests are invariant under \((**)\) for the enlarged list,
-since each added form factors through \(\pi\).
+The translation \((**)\) fixes both indicators because
+\(B_p,B_q\) omit the new index. On each enlarged restriction
+it preserves the lift test because the added form factors
+through \(\pi\).
 By the last assertion of \((*)\) the function transforms by the
 original nontrivial character of translations. Explicitly, let
 \(t_i\) index the original character and sum
@@ -231,19 +240,14 @@ Let \(P\) grow now, using positive prime density. This proves
 the induction for unrestricted products.
 
 \emph{One new prime per step.}
-Choose one individually admissible prime from each of \(s\ge j\)
-disjoint doubling intervals. With \(R\) choices in the first,
-Cauchy--Schwarz in the remaining product \(n\) gives for \(j>1\)
-\[
- |\mathbb E_m g(m)f(m)|^2\le R^{-1}
- +R^{-2}\sum_{p\ne q}|\mathbb E_n f(pn)f(qn)|.
-\]
-Each cross term reduces to step \(j-1\) on \(s-1\) intervals.
-At step one use unweighted Chebotarev in the last interval.
-Taking successive limsups from last to first kills every cross term
-and then the diagonal. This proves existence by Fourier inversion.
-P14 makes the last estimate uniform in the moving pairs and
-sums the boxes in conductor order with either label condition.
+For a fixed count of \(s\) primes the variance argument is
+unavailable. Instead use \(j-1\) different small primes for the
+successive comparisons, leaving one large prime for the first
+pairing. This explains the condition \(s\ge j\).
+The \hyperref[sup:fixedcount]{proof in P14} gives the uniform
+estimate for the moving pairs and sums it in conductor order,
+both for a prescribed product label and for individually
+admissible primes.
 \end{proof}
 \Needspace{14\baselineskip}\phantomsection
 \begin{corollary*}[Prescribed flags in the primary group]\label{cor:graphfour}
@@ -328,12 +332,15 @@ space exactly \(\langle z\rangle\). Adjoin \(s-1\) independent
 vertices with incidence columns a basis of \(z^\perp\) on its
 support (Theorem~\xref{th:selmergraph}). The new rows force the
 old coordinates into \(\langle z\rangle\), then the old rows force
-the new coordinates to vanish. This remains true under all our
-twists, unramified at these transvection primes, by the split-line
-argument above. The line lifts by alternation. Append \((z,z)\),
-contributing zero to the test. Now \(M=0\). Append also
-\((x_i,0),(0,y_i)\) for every current pair. The rows of the two
-coordinate matrices together are totally isotropic. Pad to even
+the new coordinates to vanish. The twisting primes act by three-cycles, so none can be an
+added vertex. At each added vertex the twist is unramified and
+the local line remains split by the argument of
+\hyperref[cor:graphsha]{the graph-kernel corollary}. The line lifts by alternation. Append \((z,z)\),
+contributing zero to the test. Now \(M=0\). Append
+\((x_i,0),(0,y_i)\) for each current pair. This doubles both
+diagonal blocks in the Gram matrix of the coordinate rows and
+leaves the cross block \(M\) unchanged. All three blocks are
+therefore zero. Pad to even
 length with a zero pair and extend to \(L\) by adjoining the
 all-ones vector and completing in its symplectic perpendicular
 quotient.
@@ -437,7 +444,9 @@ even after fixing a Frobenius class that occurs in this sample,
 the probability of disagreement is exactly \(1/2\) in the limit.
 To compare both with the twist by \(r\) costs \(393216\).
 These are the cases \(t=1,2\) of Proposition~\ref{prop:paircost}.
-The law of the individual bit at \(r\) remains open.
+The unconditional law of the individual bit at \(r\) remains
+open. The short character sum hypothesis in
+Theorem~\ref{th:spinsums} gives a conditional law.
 
 Here is why no finite labelling of individual primes suffices. Infinitely
 many admissible primes have zero first bit. Two distinct such primes

@@ -140,18 +140,10 @@ some inertia element, whereas Steinberg inertia fixes a primitive
 vector. We change the primes and use the connected line instead.
 
 \paragraph{Several primes at once.}
-Take a nonempty finite set \(Q\) of transvection primes for
-\(E=[1,0,0,0,-1]\) of conductor \(431\). Work at squarefree
-level \(431\prod_{q\in Q}q\), always new with \(U_q=1\) for
-\(q\in Q\), above \(E[2]\). Use the model with full coefficient
-ring as in Section~\ref{ch:16}. At a place \(\lambda\) over two
-write \(\cO,\pi,e\) for the local integers, uniformiser and
-ramification index, and \(T=T_\lambda A_f\). Put
-\[
- d_Q=\max\{0\le a\le e:\ I_q\text{ acts trivially on }T/\pi^aT
-                  \text{ for every }q\in Q\}.
-\]
-This is the minimum of the individual truncated inertia depths.
+Write \(T=T_\lambda A_f\). Two primes play different roles in
+the proof. One eligible prime makes the traces binary up to
+depth \(d_Q\). Any prime attaining this minimum detects the
+first failure beyond it. The same prime may do both.
 
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:semimulti}
 \begin{proof}[\textbf{\ref{th:semimulti}\quad Simultaneous rank zero at squarefree levels}]
@@ -166,8 +158,10 @@ and the entire primary group \(X_\lambda\) is finite cyclic over
 We verify the two inputs to the quadratic refinement argument
 of Theorem~\ref{th:finiteparity}. First, modulo \(\pi^{d_Q}\)
 the representation is the binary one extended to this ring.
-Indeed Theorem C (Volume I, paper~2) makes the system old
-at all added primes simultaneously. The old quadratic at an
+Indeed every added inertia ideal vanishes in this quotient.
+The simultaneous old quotient of Theorem C (Volume I, paper~2)
+therefore applies at all the added primes, including the
+ineligible ones. The old quadratic at an
 eligible \(q_0\in Q\) forces \(T_{q_0}^{(0)}=q_0+1=0\) there.
 At \(431\) the sign reduces to one. In the base special fibre
 the good trace radical is spanned by \(1+U_{431},T_{q_0}^{(0)}\)
@@ -199,25 +193,10 @@ Under the other hypotheses, exponent four in this component
 therefore requires \(b_Q>0\).
 \end{proof}
 
-Corollary~\ref{cor:semigraph} below gives an infinite sequence
-satisfying the hypotheses on every nonempty finite subset.
-
 \paragraph{One prime and a positive-density conclusion.}
-
-Return to a single eligible prime \(q\). Keep \(U_q=1\)
-and \(U_{431}=-1\). Count once per \(\Q_2\)-orbit, with local
-integers \(\cO_\lambda\), uniformiser \(\pi_\lambda\), ramification
-index \(e_\lambda\) and residue degree \(f_\lambda\). Write
-\[
- X_\lambda=\Sha(A_f/\Q)[\lambda^\infty],\qquad
- s(q)=\sum_\lambda\dim_{\F_2}X_\lambda .
-\]
-These groups are finite and killed by two by
-Theorem~\ref{th:finiteparity}. Other residual blocks at two are
-outside the sum. In \(K=\Q(y)\), \(y^3-y-8=0\), use the embeddings
-\(y\equiv24,13,27\bmod32\). Take the normalised generator \(x\)
-of the degree-one prime over \(q\) from Theorem~\xref{th:raised431}
-and delete its unique entry \(3\bmod4\).
+Return to the single raise with \(U_q=1,\ U_{431}=-1\).
+In the sum \(s(q)\) write \(f_\lambda\) for the residue
+degree of each local orbit. We count only the specified block.
 
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:semisha}
 \begin{proof}[\textbf{\ref{th:semisha}\quad Primary groups at squarefree raises}]
@@ -251,8 +230,9 @@ the two signs in either order gives
 \]
 Indeed the new equation \(U_q^2=1\) is automatic at \(U_q=1\),
 and the old quadratic specialises to the displayed relation.
-The element on the right kills the torsion and projects to
-\(\Delta\ne0\). Its ideal therefore meets the torsion trivially.
+The relation on the right kills the torsion and projects to
+\(\Delta\ne0\). A multiple in the torsion must therefore have
+torsion multiplier, so the intersection is zero.
 For the characteristic polynomial \(P(X)\) of \(c\) on \(R\),
 \[
              v_2(P(0))=\ell_{\Z_2}(R/cR)=a+2.             \tag{FP1}
@@ -389,9 +369,11 @@ in descending order and the winding determinant valuation.
  47&3&1&437\to4&148,222,204,168&10
 \end{array}
 \]
-At \(17\) the first two probes \(T_3,T_5\) leave ten dimensions.
-Include \(Y\) in the same primary cut to reach the required six.
-Both final ranks are \(j+1\). The slopes for roots of valuation
+At \(17\) the generalised kernel for \(T_3-1,T_5-1\) still
+has rank ten. The desired block has rank \(j+1=6\) and lies in
+the generalised kernel of \(T_{19}-5\) as well. Intersecting with
+this third kernel removes exactly the four excess dimensions.
+At \(47\) the first two probes already give \(j+1=4\). The slopes for roots of valuation
 below one give three roots of valuation \(1/3\) and two of
 valuation \(1/2\), respectively. These valuations agree with
 those of \(c\) by the probe formula of Theorem~\ref{th:finiteparity}.
@@ -427,13 +409,6 @@ conjugacy invariant. Chebotarev gives density \(2^{-n}\) times
 Choose successively. On every subset \(M=I+\Gamma[S]\), and
 \(Mx=0\) gives \(\mathbf1^t x=x^tMx=0\), as required.
 \end{proof}
-
-For example \(37,47\) give two and one binary dimensions and no edge.
-Indeed \(a_{37}=-37(-7y^2+11y+9)(13-6y)\) adds the old class to
-the split class to give dyadic vector \(P_2\). At the simple root
-\(y=17\bmod47\) this gives \(18=21^2\bmod47\), so the evaluation
-vanishes. On this sign at \(749509\) all primary groups vanish
-by the calculation in P6.3.
 
 \subsection{Depth and primary groups on one orbit}
 
@@ -530,7 +505,9 @@ The lower entry in the original frame is
        (B')^2 M_{12}+(D')^2 M_{21}+B'D'\Tr M .
 \]
 The denominator of the slope is \(1+O(c^2)\) and its numerator
-has order at least four. Hence the fifth reading is
+has order at least four. The squares have no linear terms.
+Thus only \((B'_1)^2 b_3\) and \(B'_1a\) can modify \(l_5\).
+Since \(B'_1\) is binary, the fifth reading is
 \(l_5+B'_1(b_3+a)\), where \(l_5\) now refers to the flat lift.
 Changing one radical sign adds one to \(B'_1\) by the tangent
 matrix of P2. The change of frame reduces to the identity and its linear
@@ -543,6 +520,8 @@ On each split fibre the sums of both the fifth and sixth inertia
 bits are one. Indeed the polynomials \(bd+t(b+d)\) and
 \((b+d)(d+u')\) in P2 both have mixed coefficient one.
 The two fibres cancel because \(I(A)\) is constant across them.
+On the ramified fibres the terms \(b_{n-2}\) in P2 vanish
+for both degrees, since \(b_3=b_4=0\).
 Write \(a_3=[c^3]M_{11}\). The determinant gives
 \(\Tr M=a_3c^6+O(c^7)\) to the precision available.
 For \(n=5,6\) in succession the Frobenius readings are
@@ -643,7 +622,6 @@ The bounds \(j\ge4,4,7,8,8\) exhaust the first three columns and
 leave at most one dimension in each of the last two. A one-dimensional
 complement would require a size-one block. Thus \(j=4,4,7,9,9\).
 Apply Theorems~\ref{th:semimulti} and~\ref{th:semisha}.
-\end{proof}
 
 \emph{The fixed quadratic data.}
 The controls \(991,1801\) match \(8447,38921\), respectively,
@@ -657,7 +635,10 @@ Complex conjugation lifts \(\tau\) with order two, so each
 It factors through that ray group since local squares contain
 \(1+8\Z_2\) and odd principal units. Thus matching Frobenii
 differ by an element of \((1+\tau)V\), the annihilator of the
-invariant characters. This is precisely conjugacy by \(V\).
+invariant characters. Conjugation by \(v\in V\) changes a lift
+by \((1+\tau)v\). Hence each matched pair gives a single
+conjugacy class at two different depths.
+\end{proof}
 
 \subsection{Eight binary classes on one orbit}\label{sec:depth-ten}
 

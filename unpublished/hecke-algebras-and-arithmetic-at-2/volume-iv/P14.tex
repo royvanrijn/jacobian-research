@@ -175,7 +175,9 @@ the fixed-prime proof.
 \subsection{What prime labels cannot recover}\label{sup:primelabels}
 
 \paragraph{The price of a governing field.}
-We calculate the absolute degree in the corollary of Section~\ref{sec:secondpair}.
+We prove the \hyperref[cor:primelabels]{corollary on prime
+labels} and compute the least degree for any statistic of the
+observed pairings.
 A field observes the conjugacy class of Frobenius at \(r\).
 All fields used for observation are finite Galois over \(\Q\).
 None of the data in Theorem G is supplied to the observer beyond
@@ -185,8 +187,9 @@ many exceptional primes. A minimum degree need not give a least field by inclusi
 We treat two vectors \(z\) in parallel. In the first problem take
 the joint change of first forms in \(L^\vee\) from Theorem G, with
 \(S=U\) there. In the second take a single curve,
-\(S=\operatorname{Sel}_2(E)\), \(L=\bigwedge^2 S\), and use
-\(p_0,\ldots,p_t\) as in the corollary. On prescribing \(B_1(r)\) put
+\(S=\operatorname{Sel}_2(E)\), \(L=\bigwedge^2 S\), and fix distinct admissible primes
+\(p_0,\ldots,p_t\) with the same first form. Prescribe \(B_1(r)\)
+as the admissible prime \(r\) varies and put
 \[
  F=\operatorname{rad}(B_1(p_0)+B_1(r)+B_1(1)),\quad
  z=(B_2(p_i r)+B_2(p_0r))_{i=1}^t\in\operatorname{Alt}(F)^t .
@@ -303,9 +306,11 @@ dual wedges on just the \(i\)-th summand by choosing values
 along vectors pairing to one. These span the new translations.
 Commuting two \(x\)'s gives all old ones modulo the new ones.
 Hence \([P,P]=Z\). This double commutator with inertia proves
-the ramification assertion for each \(p_i\), \(i>0\), since it fixes all old entries and all
-quadratic labels and acts trivially on any field unramified there. Change
-reference index for \(p_0\) when it is prime.
+the ramification assertion for each \(p_i\), \(i>0\), since it changes only the \(i\)-th difference and lies in the
+normal closure of inertia at \(p_i\). It therefore fixes every
+Galois field unramified there. When \(p_0\) is prime, choose
+another reference index. This is an invertible linear change
+of the tuple of differences.
 
 Above a three-cycle, one minus the action on \(W\) is invertible
 even with a shear, by the filtration. Conjugate by \(P\) to put the
@@ -331,10 +336,13 @@ For trivial residual projection of \(N\) put
 \[
  J=\{z'\in Z:(0,z';1,c,0)\in N\text{ for some }c\in C\}.
 \]
-These shifts preserve the observation and admissibility at
-normalised representatives. They give bijections on their lifts
-in \(MK\). The normalising conjugations lift too and preserve the
-observed class, so the counts have the correct Chebotarev weights.
+A shift in \(J\) has a lift to \(MK\) acting trivially on \(K\).
+Multiplication by this lift preserves admissibility and the
+observation at normalised representatives. It permutes their
+lifts without changing the fibre sizes. Each normalised
+representative has the same number \(|W|\) of conjugates under
+\(P\), and the conjugations lift to \(MK\) preserving the
+observed class. Thus the bijections preserve Chebotarev weights.
 
 Conversely, align two observations by conjugating in \(MK\) to
 agree on \(K\). Normalise the first by conjugating both.

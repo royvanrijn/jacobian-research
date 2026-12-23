@@ -33,21 +33,16 @@ calculation work on every such subspace.
 
 \subsection{The local coordinates}
 \paragraph{The initial zero at 431.}
+Lemma~\xref{lem:pointplane} gives \(\Sel_2(E_1/\Q)=0\).
+The three roots of \(y^3-y-8\) label the nonzero points of
+\(E_1[2]\). Their splitting field has group \(S_3\) and unique
+quadratic subfield \(\Q(\sqrt{-431})\). Thus every totally real
+multiquadratic field retains the full residual image. For a general
+curve the quadratic subfield might be real. We keep it out of the
+tower by our choice of ramification.
 
-For \(E=[1,-1,1,-9,-8]\), Lemma~\xref{lem:pointplane}
-gives the initial zero. Retain \(K=\mathbb Q(y)\), \(y^3-y-8=0\),
-\(\alpha=(3y^2+7y)/8\) and \(u=13-6y\). With dyadic roots ordered
-by \(24,13,27\bmod32\), the second odd part must be \(1\bmod4\).
-The permutation module on the
-roots is \(\F_2\oplus V\), with norm giving the constant
-coordinate. Thus classes in \(H^1(\Q,V)\) are norm-square
-classes in \(K^\times/K^{\times2}\), and likewise over the real
-multiquadratic fields here. The residual group is \(S_3\) and its
-unique quadratic field is imaginary, of discriminant \(-431\).
-Consequently there is no rational two-torsion over any of these
-fields, and residual restriction is injective.
-
-\paragraph{Choosing the pairs.} Return to the general curve. The sign field of \(V\) is quadratic
+\paragraph{Choosing the pairs.}
+For the general curve \(E\) the sign field of \(V\) is quadratic
 and unramified outside two and the bad places. Take distinct good
 odd transposition primes in pairs \((p_i,q_i)\), with \(d_i=p_iq_i\).
 Require each \(d_i\) to be square at two, infinity, all the bad
@@ -56,9 +51,11 @@ occur in this tower since every nonempty product ramifies at a
 fresh good place. Thus \(V\) retains full image over every subfield.
 In particular residual restriction stays injective.
 Write the two local Kummer lines, unramified and ramified respectively,
-as \(L_v,M_v\). By Klagsbrun, Mazur and Rubin \cite[Lemmas 3.7, 5.2, 5.4 and Proposition 5.9]{KMRsha}
-these are precisely the two isotropic lines of the common quadratic
-plane. The ramified line is independent of the unit part of the twist.
+as \(L_v,M_v\). At a transposition \(\dim V^{\mathrm{Frob}_v}=1\).
+Thus the common quadratic plane has exactly one isotropic line
+transverse to \(L_v\). Every ramified twist gives this same \(M_v\),
+regardless of its unit part \cite[Lemmas 3.7, 5.2, 5.4 and
+Proposition 5.9]{KMRsha}.
 
 Switching just one line gives a unique nonzero class \(c_v\).
 Indeed the dimension increases by at most one by localisation and
@@ -116,8 +113,9 @@ some element of \(W\) is nonzero. Then
  2^{r-1} X=\operatorname{res}\operatorname{im}
                  \left(\sum_{I\in v+W}Q_I\right).                 \tag{D1}
 \]
-The rightmost equality uses the classes \(c_v\) and residual
-restriction into \(H^1(F_W,V)\), identifying \(X[2]\) by Kummer.
+In the last equality a vertex vector \(z\) represents
+\(\sum_u z_u c_u\). Restrict this class to \(H^1(F_W,V)\)
+and identify the two-Selmer group with \(X[2]\) by Kummer.
 In particular the rank of this binary matrix counts exactly the
 factors of order \(2^r\).
 \end{theorem}
@@ -140,8 +138,9 @@ These are the signed maps of Proposition~\ref{prop:degreeimage}
 over the intermediate field.
 Each restriction is injective on two-torsion by residual restriction
 and the odd Mordell--Weil torsion, hence on the full primary group.
-Each trace separately is surjective. Joint surjectivity would be
-a much stronger assertion and is not used.
+By perfectness each trace separately is surjective. We will
+need to keep track of the relation between their values on
+the same class.
 
 For the length, at each step
 \[
@@ -213,11 +212,16 @@ diagonal of \(Z[2]\) sends classes to restriction. Its pairing
 against the dual left-hand \(V\) uses the ordinary Weil pairing,
 as follows by pairing a lift \((x,0)\) against \((y,y)\).
 See Morgan and Paterson \cite[Lemma 4.17 and Remark 4.18]{MP}.
-By Morgan and Smith \cite[\S\S6.1--6.3, especially (6.5)]{MSct}
-the classical pairing on \(Z\) is therefore the local pairing of
-the second component of \(x\) against the first of \(y\).
-At \(A\) those lines are \(L,M\), at \(B\) they are \(M,L\).
-Common lines contribute zero. This proves (D4).
+
+The middle variety of the two isogenies is \(Z\), so the pairing
+of this sequence is the classical pairing on \(Z\)
+\cite[\S6.1]{MSct}. Under restriction of scalars it is the
+pairing over the quadratic field \cite[Example 4.6]{MSfield}.
+Now apply \cite[(6.4)--(6.5)]{MSct} with the local conditions
+in the order \(I,J\). Pair the \(J\)-component of \(x\) against
+the \(I\)-component of \(y\). On \(A\) these lie in \(L,M\),
+respectively, giving \((Mx)_a y_a\). On \(B\) the lines reverse,
+giving \(x_b(My)_b\). Common lines contribute zero. This proves (D4).
 
 The inverse bivector on \(R\), viewed in the ambient coordinates,
 is \(Q_I+Q_J\). To check this put \(z=Q_I l+Q_J l\) for a
@@ -315,16 +319,25 @@ lower planes can be taken as \((a_1,b_1)\) and
 This explains the surviving endpoint without a disjointness
 assumption.
 
-For a nonzero finite subspace \(W\), write \(e_i\in W^*\) for
-the coordinate readings. They span \(W^*\). In the second graph
-take a shortest interval whose readings span. For dimension one
-a nonzero diagonal entry suffices. Otherwise both endpoints are
-indispensable, so their images are independent modulo the interior
-span, which has codimension two. There is exactly one member of
-\(W\) with both endpoint bits one and all interior bits zero.
-Its entry in the sum proves \(\Omega(W)\ne0\). This need not
-work for a path. Taking only pairs one and three on a six-vertex
-path gives zero in (D1).
+\emph{Arbitrary subfields.}
+A path already fails on the subspace generated by pairs one
+and three of a six-vertex path. The middle pair is absent, so
+the inverse for the union is the sum of the two separate
+inverses and \(\Omega(W)=0\).
+
+For the second graph let \(e_i\in W^*\) read the \(i\)-th bit
+of a nonzero finite character space \(W\). Choose a shortest
+interval \([i,j]\) whose readings span \(W^*\). If \(i=j\)
+the sole nonzero selection contributes at \(a_i,b_i\).
+Otherwise deleting either endpoint destroys spanning. Thus
+\(e_i,e_j\) form a basis modulo the span of the interior
+readings. There is exactly one \(w\in W\) with
+\[
+           e_i(w)=e_j(w)=1,\qquad e_k(w)=0\quad(i<k<j).
+\]
+These are precisely the conditions for \(i,j\) to be consecutive
+in the selected list. Hence the \(a_i,b_j\) entry of
+\(\Omega(W)\) is one.
 
 Construct the second graph indefinitely by the successive prime
 choice above. The supports are disjoint and every finite subfield

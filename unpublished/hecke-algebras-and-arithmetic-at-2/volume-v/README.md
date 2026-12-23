@@ -38,7 +38,6 @@ Volume III supplies the squarefree level results. Volume IV supplies the pairing
 - [Simultaneous Selmer dimensions and all finite products](../../../research/arithmetic/HECKE_SELMER_SPECTRUM.md)
 - [One genus-one curve and two towers](../../../research/arithmetic/HECKE_BRAUER_TOWER.md)
 - [Paired primes and elementary divisors in degree eight](../../../research/arithmetic/HECKE_PAIRED_PATHS.md)
-
 - [Multiplicity and the cost of ramification](../../../research/arithmetic/HECKE_SHA_MULTIPLICITY.md)
 
 ## Computations
@@ -51,7 +50,11 @@ For [higher lifting](lifting.tex) distinguish vanishing of the Brauer class from
 
 For the fixed quartic, the constant prescription in [Chapter 10](characters.tex) identifies the restriction of its class in the trivial summand. The [explicit seed](brauer.tex) remains necessary to prescribe the first two fields.
 
-For the [prescribed tower](characters.tex), check the arbitrary matrix on distinct labels, independence on fresh inertia coordinates and the extra local tests on every remaining prime after differencing. Only the successive-prime portions of IV, G and H enter. Test the restriction of a specified Brauer class in its own summand when a different character has larger exponent. For the [zero-Selmer tower](paths.tex), check adjacency prescription with a general sign field, including ramification at two.
+For the [prescribed tower](characters.tex), check the arbitrary matrix on distinct labels, independence on fresh inertia coordinates and the extra local tests on every remaining prime after differencing. Only the successive-prime portions of IV, G and H enter. Test the restriction of a specified Brauer class in its own summand when a different character has larger exponent.
+
+**Internal check of the [zero-Selmer tower](paths.tex).** The modulus \(8\prod_{\ell\mid N_E,\ \ell\ne2}\ell\) includes the sign character even when it ramifies at two. Pair products are squares at the old bad places. Fresh ramification keeps the sign field out of the tower. [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9) permits arbitrary evaluations of the independent old classes at a transposition with the abelian action fixed.
+
+Each signed restriction is injective, so each adjoint trace is onto. In (D3) a pair first occurring at step \(k\) contributes \(2^k\) local binary coordinates at each of \(2^{r-k}\) nodes. In (D4) the middle variety is the Weil restriction. The two local summands are ordered by the characters, as in [Morgan–Smith, (6.4)–(6.5)](https://arxiv.org/pdf/2103.08530v3#page=42). The same functional acts on both inverse matrices. For any nonzero character space a shortest spanning interval forces one surviving entry in the second graph. In the archived test through six pairs this entry criterion succeeds on all 2,824 nonzero subspaces in dimension six. The path alone fails on 393. The arbitrary-dimensional conclusion uses the interval argument.
 
 For the [explicit fields](subfields.tex) sharing \(\mathbb Q(\sqrt{145})\), [the trace calculation](../../../research/arithmetic/hecke-slice-profiles/replay/check_trace_pairings.py) tests five quadratic and two biquadratic pairings. The separate proper-subfield check evaluates formal modules in ranks two through five. The Brauer calculation verifies the quartic and all 31 nonempty products through degree 32. The paired-prime calculation verifies four sextic readings, both graph families through six pairs and the finite doubling calculation on 2825 subspaces. The distribution calculation tests Smith forms and tensor identities on finite inputs. The prime selections, the order of limits in the exponent law and the infinite tower arguments require mathematical review.
 

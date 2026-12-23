@@ -145006,7 +145006,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-              "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+              "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
               "locator": "th:depthten"
             }
           ]
@@ -148181,7 +148181,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "d91fc4c5eba18b98bec577d449a638635a15344b44485f933ea5fa375e56dcd0",
+              "sha256": "37f16e02a4ad3137d58519c9f7d2528d1e6bb63397eb5200c61e555edf38c9f3",
               "locator": "th:pathinverse"
             }
           ]
@@ -148210,7 +148210,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "d91fc4c5eba18b98bec577d449a638635a15344b44485f933ea5fa375e56dcd0",
+              "sha256": "37f16e02a4ad3137d58519c9f7d2528d1e6bb63397eb5200c61e555edf38c9f3",
               "locator": "th:pathtower"
             }
           ]
@@ -149522,7 +149522,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "th:two-marks-fixed"
             }
           ]
@@ -149553,7 +149553,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "th:two-marks-tables"
             }
           ]
@@ -149584,7 +149584,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "cor:two-marks-four"
             }
           ]
@@ -149615,7 +149615,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "th:two-marks-counts"
             }
           ]
@@ -149647,7 +149647,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "cor:two-marks-pair"
             }
           ]
@@ -150693,7 +150693,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-              "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+              "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
               "locator": "lem:tracebit"
             }
           ]
@@ -150782,7 +150782,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-              "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+              "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
               "locator": "prop:paircost"
             }
           ]
@@ -457815,7 +457815,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:mixed"
           }
         ]
@@ -458197,7 +458197,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "sec:mixed"
           }
         ]
@@ -458353,7 +458353,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:kernel"
           }
         ]
@@ -458376,7 +458376,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:kernel"
           }
         ]
@@ -458439,7 +458439,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:norm"
           }
         ]
@@ -458462,7 +458462,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:norm"
           }
         ]
@@ -459729,7 +459729,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:markedD4"
           }
         ]
@@ -459752,7 +459752,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "th:markedD4"
           }
         ]
@@ -461146,7 +461146,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "cor:twofactorlimit"
           }
         ]
@@ -462977,7 +462977,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "lem:normplane"
           }
         ],
@@ -462995,7 +462995,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "lem:normplane"
           }
         ]
@@ -463012,7 +463012,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "cor:fourteen"
           }
         ]
@@ -463052,7 +463052,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "cor:primetail"
           }
         ],
@@ -463070,7 +463070,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "cor:primetail"
           }
         ]
@@ -463972,7 +463972,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-            "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+            "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
             "locator": "cor:rankbit"
           }
         ]
@@ -465775,7 +465775,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair, First forms, extra terms at excluded primes"
           }
         ],
@@ -465875,7 +465875,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "par:cyclepair, the prime table and product check"
           }
         ],
@@ -465927,7 +465927,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair, The comparison through First forms, also When the total wedge vanishes"
           }
         ],
@@ -465945,7 +465945,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair, First forms and Reducing the step"
           }
         ],
@@ -465963,7 +465963,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair, Averaging with the conductor cutoff"
           }
         ],
@@ -465981,12 +465981,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:fixedcount, proof for a fixed number of primes"
           }
         ]
@@ -466003,7 +466003,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "cor:graphfour"
           }
         ]
@@ -466030,12 +466030,12 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "cor:graphfour"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair"
           }
         ],
@@ -466375,7 +466375,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "prop:semicheck"
           }
         ],
@@ -466393,7 +466393,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "th:semimulti"
           }
         ]
@@ -466410,7 +466410,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "th:semisha"
           }
         ]
@@ -466427,7 +466427,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "prop:semicheck"
           }
         ]
@@ -466444,7 +466444,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "cor:semigraph"
           }
         ]
@@ -466466,7 +466466,7 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-            "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+            "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
             "locator": "th:conductorlaw"
           },
           {
@@ -466489,7 +466489,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-            "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+            "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
             "locator": "th:conductorlaw"
           }
         ]
@@ -466506,7 +466506,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-            "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+            "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
             "locator": "cor:actualranks"
           }
         ]
@@ -467122,7 +467122,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-            "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+            "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
             "locator": "th:parityfrequency"
           }
         ]
@@ -467162,7 +467162,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-            "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+            "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
             "locator": "th:singleorbit"
           }
         ]
@@ -468039,12 +468039,12 @@
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:fixedcount"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "th:secondpair"
           }
         ],
@@ -468062,7 +468062,7 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:primelabels, Several comparisons with a common prime and The price of a governing field"
           }
         ],
@@ -468080,12 +468080,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:fixedcount"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:primelabels"
           }
         ],
@@ -468103,12 +468103,12 @@
         "sources": [
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-            "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+            "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
             "locator": "cor:primelabels"
           },
           {
             "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-            "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+            "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
             "locator": "sup:primelabels, proof and higher-step extension"
           }
         ]
@@ -722621,7 +722621,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "th:mixed"
         }
       },
@@ -723026,7 +723026,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "th:kernel"
         }
       },
@@ -723089,7 +723089,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "th:norm"
         }
       },
@@ -723846,7 +723846,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "th:markedD4"
         }
       },
@@ -724649,7 +724649,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "cor:twofactorlimit"
         }
       },
@@ -725680,7 +725680,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "lem:normplane"
         }
       },
@@ -725710,7 +725710,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "cor:fourteen"
         }
       },
@@ -725741,7 +725741,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "cor:primetail"
         }
       },
@@ -726425,7 +726425,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "locator": "cor:rankbit"
         }
       },
@@ -727371,7 +727371,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-          "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+          "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
           "locator": "th:secondpair"
         }
       },
@@ -727402,7 +727402,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-          "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+          "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
           "locator": "cor:graphfour"
         }
       },
@@ -727853,7 +727853,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "locator": "pf:th:semimulti"
         }
       },
@@ -727892,7 +727892,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "locator": "pf:th:semisha"
         }
       },
@@ -727927,7 +727927,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "locator": "pf:prop:semicheck"
         }
       },
@@ -727959,7 +727959,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "locator": "pf:cor:semigraph"
         }
       },
@@ -727991,7 +727991,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+          "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
           "locator": "pf:th:conductorlaw"
         }
       },
@@ -728034,7 +728034,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+          "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
           "locator": "pf:cor:actualranks"
         }
       },
@@ -728430,7 +728430,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+          "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
           "locator": "pf:th:parityfrequency"
         }
       },
@@ -728471,7 +728471,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "locator": "pf:th:singleorbit"
         }
       },
@@ -728963,7 +728963,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-          "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+          "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
           "locator": "sup:primelabels"
         }
       },
@@ -732890,7 +732890,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-          "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+          "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
           "locator": "cor:two-marks-pair"
         }
       },
@@ -734797,7 +734797,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-          "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+          "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
           "locator": "lem:tracebit"
         }
       },
@@ -734870,7 +734870,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-          "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+          "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
           "locator": "prop:paircost"
         }
       },
@@ -1177078,7 +1177078,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/README.md",
-          "sha256": "11a7b8218d7b12a1c469ab0f5f1bcf6a0918c60934963c1c819ca272798955ba",
+          "sha256": "e50506444da1e75e9eadd786206804eebdca86c19298671f659f6cdef1ddf057",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178066,7 +1178066,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf",
-          "sha256": "e11cfec2d30488a623c1825425fe2de0715d1734c7cfca4312d25e68b26c4732",
+          "sha256": "f0a4481e21f341b6ae156fe317728697def378d7755374b7dd87b493891ac025",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178214,7 +1178214,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "sha256": "eb5235b0f51b013b2ca2f8ac952f1fd1c205f5c24dea33cf59046b4be066b5ae",
+          "sha256": "ce903addea83d6dc8af1a6305dbc66de8c956d6614218bbfe82e5d6a7726ab06",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-NORM-PLANE",
@@ -1178279,7 +1178279,7 @@
             {
               "locator": "lem:normplane",
               "kind": "lemma",
-              "line": 25,
+              "line": 26,
               "title": "A common plane for the class characters",
               "nodes": [
                 "ARITH-HECKE-MS-NORM-PLANE"
@@ -1178289,7 +1178289,7 @@
             {
               "locator": "cor:fourteen",
               "kind": "corollary",
-              "line": 84,
+              "line": 85,
               "title": "Fourteen directions at one prime",
               "nodes": [
                 "ARITH-HECKE-MS-PRIME-FOURTEEN"
@@ -1178299,7 +1178299,7 @@
             {
               "locator": "cor:primetail",
               "kind": "corollary",
-              "line": 153,
+              "line": 154,
               "title": "An upper bound for the tail",
               "nodes": [
                 "ARITH-HECKE-MS-PRIME-TAIL"
@@ -1178309,7 +1178309,7 @@
             {
               "locator": "th:mixed",
               "kind": "theorem",
-              "line": 232,
+              "line": 233,
               "title": "A mixed power",
               "nodes": [
                 "ARITH-HECKE-THM-MIXED-POWER"
@@ -1178319,7 +1178319,7 @@
             {
               "locator": "th:kernel",
               "kind": "theorem",
-              "line": 467,
+              "line": 468,
               "title": "th:kernel",
               "nodes": [
                 "ARITH-HECKE-MS-KERNEL-MAP-26855"
@@ -1178329,7 +1178329,7 @@
             {
               "locator": "th:norm",
               "kind": "theorem",
-              "line": 753,
+              "line": 754,
               "title": "Relative norm formula",
               "nodes": [
                 "ARITH-HECKE-MS-RELATIVE-NORM"
@@ -1178339,7 +1178339,7 @@
             {
               "locator": "th:markedD4",
               "kind": "theorem",
-              "line": 1001,
+              "line": 1002,
               "title": "Recovering the dyadic restrictions",
               "nodes": [
                 "ARITH-HECKE-MS-MARKED-D4"
@@ -1178349,7 +1178349,7 @@
             {
               "locator": "cor:rankbit",
               "kind": "corollary",
-              "line": 1105,
+              "line": 1106,
               "title": "A norm bit from a density",
               "nodes": [
                 "ARITH-HECKE-MS-RANK-NORM-BIT"
@@ -1178359,7 +1178359,7 @@
             {
               "locator": "cor:twofactorlimit",
               "kind": "corollary",
-              "line": 1126,
+              "line": 1127,
               "title": "Two factors with the same abelian marks",
               "nodes": [
                 "ARITH-HECKE-MS-TWO-FACTOR-RANK-MINIMUM"
@@ -1178370,7 +1178370,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "a6be64d4e4968646ceff27f1c194a8db66d70db069008696e38880e6df3f03af",
+          "sha256": "0db67cd87c955ac62ccc5c15b98cbe303a4cb0e0b088d1786f5b682ea845cc9b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178512,7 +1178512,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "fae9de7f2674d71a1295a60a948aea4d294d62f5b7da221233192734e19e0b14",
+          "sha256": "d3edd2e92e595b9540dd1b9deec2bbb50b3050595df0b2c13152836dc06e60f0",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178562,7 +1178562,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "79a8a4cbe1b87ef2bc7587ebc65a219f78592638f5dc926f82ac7ceaa298fe2c",
+          "sha256": "8fc74346a606f9e0aeb2bf97259db5c33a2cc8b0c84c5b43f182e218c9a7c8a7",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178582,7 +1178582,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/volume-i.pdf",
-          "sha256": "ca00de53b967ab8c1f7d5943dccda49cac51e936fffcb48722d5df77cb29dac6",
+          "sha256": "6e1156c646bcc71f1477373c15c7d4c8688416b018983af53a01d454cd0c563d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178799,7 +1178799,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/introduction.tex",
-          "sha256": "486c179f11f8c3c895a5cadd546838217577007801e1bb9975158f6ded005cbe",
+          "sha256": "1d737a058c1aa2bfdcad1af9e163d738c97491ceb94612186d05ca1015bdebc8",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-MANIN-TWISTS",
@@ -1179148,7 +1179148,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-ii/volume-ii.pdf",
-          "sha256": "f0bc2f7a66638ffcb0a78ac49837a746e4e7a912e509f6274200b371f4057ef1",
+          "sha256": "54b8ad014f5c77682c383a08b49d09cb760382903905d50e51f6071c4f55cdb1",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1179191,7 +1179191,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "sha256": "fb6c7b6e753318db6efb4e7f9bf35e3b532896651687a6f8b7225fb5b6670815",
+          "sha256": "4582603dfd524cf0c6faa016084a926ed325cf286db8db425cd1098788758de6",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SEMISTABLE-MULTI",
@@ -1179297,7 +1179297,7 @@
             {
               "locator": "th:depthten",
               "kind": "theorem",
-              "line": 664,
+              "line": 645,
               "title": "Depth ten at 13039043",
               "nodes": [
                 "ARITH-HECKE-SINGLE-ORBIT-TEN"
@@ -1179308,7 +1179308,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "sha256": "3831c0b0dc135e78528e3fd15b903d4ed4868a78c81c7b125d1db63180dfaee8",
+          "sha256": "15ae23c423dbd43615de5e983e4ee3a0028b8830c723665bf3b872fa2bd02e7c",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-CONDUCTOR-LAW",
@@ -1179380,7 +1179380,7 @@
             {
               "locator": "th:parityfrequency",
               "kind": "theorem",
-              "line": 88,
+              "line": 89,
               "title": "Finite parity on a family selected by dyadic readings",
               "nodes": [
                 "ARITH-HECKE-MS-PARITY-FREQUENCY"
@@ -1179391,7 +1179391,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "37421b998e088aae7771dea1819382e251510070fb528f29a8c8ba5f93074f6f",
+          "sha256": "d86f9cfc33cbe43579f84972e58827a4d9cdb6e5c979a4dae7bb8198be892395",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1179984,7 +1179984,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/metadata.json",
-          "sha256": "5b978d4f03528f48de96e3e050373a71b204f98403c9551d78519fbc738743bb",
+          "sha256": "bd13d471959fe1b3adb05e637f7bf925b1dc775c7e7bb7db73a1abc98b796f00",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180399,7 +1180399,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/volume-iii.pdf",
-          "sha256": "53473fe18be1a42e913a616ccd7dca16c3c5ccc56bf0f005ae064628d5033bba",
+          "sha256": "0138abda90262ca68a36cb2e11aaf00825ccc5a36f5484a0ca7e55f75be58070",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180409,7 +1180409,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex",
-          "sha256": "60c05f2987f4dd1c71c5934fa16e452bd728fd9e9130882af8c739113ec0b85b",
+          "sha256": "db19433ee2e84f8a84e9e137903843e033dce7f9461cde20f367d0561a635990",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SECOND-PAIRINGS",
@@ -1180440,7 +1180440,7 @@
             {
               "locator": "prop:paircost",
               "kind": "proposition",
-              "line": 197,
+              "line": 200,
               "title": "Minimum degree and conditional law",
               "nodes": [
                 "ARITH-HECKE-PAIRING-FIELDS"
@@ -1180451,7 +1180451,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "74f49c55e23cfa5ea7780e63cabd2071144c82d260ad3e1c336988f08cb12895",
+          "sha256": "3b97a7350b2837de9694644320894face153ab8119b39196e56a7995bd3407dc",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180689,7 +1180689,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/metadata.json",
-          "sha256": "72341609e03b933d06e01c4a175b42fdb6b2a1251e6ddf900cd63a22d9ab0d5d",
+          "sha256": "4d295bf0642ca1266ec58f5da83429936dd9e5fb5600cbc5bd5e36a1b1847b95",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180729,7 +1180729,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex",
-          "sha256": "12453a2702e2df42bf163a36dcdb03f92a378c99031c4305847901c9df2ac767",
+          "sha256": "f96b21db28b3fd4574ca07a4adc09b0201531b6a0c5d4e3b5aa7e68cc7585a63",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SECOND-PAIRINGS",
@@ -1180762,7 +1180762,7 @@
             {
               "locator": "th:secondpair",
               "kind": "theorem",
-              "line": 21,
+              "line": 24,
               "title": "Marked higher pairings in conductor order",
               "nodes": [
                 "ARITH-HECKE-MS-SECOND-PAIRINGS"
@@ -1180772,7 +1180772,7 @@
             {
               "locator": "cor:graphfour",
               "kind": "corollary",
-              "line": 249,
+              "line": 253,
               "title": "Prescribed flags in the primary group",
               "nodes": [
                 "ARITH-HECKE-MS-GRAPH-FOUR"
@@ -1180782,7 +1180782,7 @@
             {
               "locator": "cor:primelabels",
               "kind": "corollary",
-              "line": 406,
+              "line": 413,
               "title": "The limits of prime labels",
               "nodes": [
                 "ARITH-HECKE-MS-PRIME-LABELS"
@@ -1181170,7 +1181170,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/volume-iv.pdf",
-          "sha256": "d5bbe65feb02de227e9c2ac860a75717075332e427432a7539f8372a2aea137b",
+          "sha256": "49e2e59e3efbaa0092cadd093d137265624aced55987c2d852b63cf083d1ac72",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182998,7 +1182998,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "sha256": "d91fc4c5eba18b98bec577d449a638635a15344b44485f933ea5fa375e56dcd0",
+          "sha256": "37f16e02a4ad3137d58519c9f7d2528d1e6bb63397eb5200c61e555edf38c9f3",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-PATH-TOWER",
@@ -1183035,7 +1183035,7 @@
             {
               "locator": "th:pathinverse",
               "kind": "theorem",
-              "line": 110,
+              "line": 107,
               "title": "Inverse matrices for the top layer",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
@@ -1183716,7 +1183716,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/README.md",
-          "sha256": "798cf8e16a840844dca586c2aa3109acc2d494548dbbae1e7170f411458fb22d",
+          "sha256": "e0678a9ed183456110118524d6f3cceab158bab932521c59e4fd416dbb7dc66f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1183859,7 +1183859,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/introduction.tex",
-          "sha256": "4195e0e3b3ba58ad0dd35c4bf86ce881bf96ba2651e65b87d167f2bbf17eb242",
+          "sha256": "43d55b530c3d3dbe8302108750b5dc1b24336d6c26d1fe6c557a849f3906c55a",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1183902,7 +1183902,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/metadata.json",
-          "sha256": "30f3251fa83ffa5f7ffc4ad8ac51bf72108947e80cd5b31cf5203a8508e2d2c9",
+          "sha256": "bfd1d9f97923844a74dec306f9c4c0af141aff9e4577ac3e971d3d3958b5a1da",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1183947,7 +1183947,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/volume-v.pdf",
-          "sha256": "10b47cd8b9ce65e18dc0487df392f2a13b00ad997188248398ce2f6a73ade9e2",
+          "sha256": "2d0725ac1db6c3435ed9dde19a1fbb70a76624f9b9b0aaed33639526637ddd62",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1183957,7 +1183957,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/two-marks.tex",
-          "sha256": "c4f69cc26e47107945b5fd66341894c21c6e079dd499a2ae5ed18ed3b9e22da6",
+          "sha256": "d054373a44a2184ffcc467ae1b91073bda6bdd6f5a7f64205ab1d6badc61d216",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-TWO-MARKS-FIXED",
@@ -1199130,13 +1199130,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:conductorlaw at line 388",
+          "locator": "proof of cor:actualranks; reference th:conductorlaw at line 390",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-CONDUCTOR-LAW",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "reference": "th:conductorlaw",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199144,13 +1199144,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:finiteparity at line 438",
+          "locator": "proof of cor:actualranks; reference th:finiteparity at line 442",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199158,13 +1199158,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:finiteparity at line 471",
+          "locator": "proof of cor:actualranks; reference th:finiteparity at line 474",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199172,13 +1199172,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:selmerlaw at line 428",
+          "locator": "proof of cor:actualranks; reference th:selmerlaw at line 430",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SELMER-LAW",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex",
           "reference": "th:selmerlaw",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199186,13 +1199186,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:selmerline at line 377",
+          "locator": "proof of cor:actualranks; reference th:selmerline at line 379",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SELMER-LINE",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex",
           "reference": "th:selmerline",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199200,13 +1199200,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:semimulti at line 421",
+          "locator": "proof of cor:actualranks; reference th:semimulti at line 423",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semimulti",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199214,13 +1199214,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:semimulti at line 433",
+          "locator": "proof of cor:actualranks; reference th:semimulti at line 435",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semimulti",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199228,13 +1199228,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:semisha at line 457",
+          "locator": "proof of cor:actualranks; reference th:semisha at line 460",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199242,13 +1199242,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:semisha at line 467",
+          "locator": "proof of cor:actualranks; reference th:semisha at line 470",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199256,13 +1199256,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of cor:actualranks; reference th:individualrank at line 408",
+          "locator": "proof of cor:actualranks; reference th:individualrank at line 410",
           "conclusion": "ARITH-HECKE-MS-ACTUAL-RANKS",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-TWIST-RANK-TRANSFER",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex",
           "reference": "th:individualrank",
-          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:375",
+          "proof_locator": "proof of cor:actualranks beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:377",
           "routes": [
             "RULE-HECKE-MS-ACTUAL-RANKS"
           ]
@@ -1199354,13 +1199354,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:conductorlaw; reference th:selmerlaw at line 317",
+          "locator": "proof of th:conductorlaw; reference th:selmerlaw at line 319",
           "conclusion": "ARITH-HECKE-MS-CONDUCTOR-LAW",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SELMER-LAW",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex",
           "reference": "th:selmerlaw",
-          "proof_locator": "proof of th:conductorlaw beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:131",
+          "proof_locator": "proof of th:conductorlaw beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:132",
           "routes": [
             "RULE-HECKE-MS-CONDUCTOR-LAW"
           ]
@@ -1199942,13 +1199942,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:kernel; reference th:mixed at line 613",
+          "locator": "proof of th:kernel; reference th:mixed at line 614",
           "conclusion": "ARITH-HECKE-MS-KERNEL-MAP-26855",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:501",
+          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:502",
           "routes": [
             "RULE-HECKE-MS-KERNEL-MAP-26855"
           ]
@@ -1199956,13 +1199956,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:kernel; reference th:mixed at line 640",
+          "locator": "proof of th:kernel; reference th:mixed at line 641",
           "conclusion": "ARITH-HECKE-MS-KERNEL-MAP-26855",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:501",
+          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:502",
           "routes": [
             "RULE-HECKE-MS-KERNEL-MAP-26855"
           ]
@@ -1199970,13 +1199970,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:kernel; reference th:mixed at line 673",
+          "locator": "proof of th:kernel; reference th:mixed at line 674",
           "conclusion": "ARITH-HECKE-MS-KERNEL-MAP-26855",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:501",
+          "proof_locator": "proof of th:kernel beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:502",
           "routes": [
             "RULE-HECKE-MS-KERNEL-MAP-26855"
           ]
@@ -1200194,13 +1200194,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:markedD4; reference th:norm at line 1020",
+          "locator": "proof of th:markedD4; reference th:norm at line 1021",
           "conclusion": "ARITH-HECKE-MS-MARKED-D4",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:markedD4 beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1014",
+          "proof_locator": "proof of th:markedD4 beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1015",
           "routes": [
             "RULE-HECKE-MS-MARKED-D4"
           ]
@@ -1200208,13 +1200208,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:markedD4; reference th:norm at line 1039",
+          "locator": "proof of th:markedD4; reference th:norm at line 1040",
           "conclusion": "ARITH-HECKE-MS-MARKED-D4",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of th:markedD4 beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1014",
+          "proof_locator": "proof of th:markedD4 beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1015",
           "routes": [
             "RULE-HECKE-MS-MARKED-D4"
           ]
@@ -1200460,13 +1200460,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:conductorlaw at line 894",
+          "locator": "proof of th:parityfrequency; reference th:conductorlaw at line 899",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-CONDUCTOR-LAW",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "reference": "th:conductorlaw",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200474,13 +1200474,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:conductorlaw at line 921",
+          "locator": "proof of th:parityfrequency; reference th:conductorlaw at line 926",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-CONDUCTOR-LAW",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "reference": "th:conductorlaw",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200488,13 +1200488,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 546",
+          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 549",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200502,13 +1200502,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 603",
+          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 606",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200516,13 +1200516,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 614",
+          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 617",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200530,13 +1200530,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 646",
+          "locator": "proof of th:parityfrequency; reference th:finiteparity at line 649",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200544,13 +1200544,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:selmerline at line 879",
+          "locator": "proof of th:parityfrequency; reference th:selmerline at line 884",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SELMER-LINE",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex",
           "reference": "th:selmerline",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200558,13 +1200558,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference prop:semicheck at line 874",
+          "locator": "proof of th:parityfrequency; reference prop:semicheck at line 879",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-CHECK",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "prop:semicheck",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200572,13 +1200572,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference cor:semigraph at line 891",
+          "locator": "proof of th:parityfrequency; reference cor:semigraph at line 896",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-GRAPH",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "cor:semigraph",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200586,13 +1200586,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:semimulti at line 779",
+          "locator": "proof of th:parityfrequency; reference th:semimulti at line 784",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semimulti",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200600,13 +1200600,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:semisha at line 648",
+          "locator": "proof of th:parityfrequency; reference th:semisha at line 651",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1200614,13 +1200614,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
-          "locator": "proof of th:parityfrequency; reference th:semisha at line 770",
+          "locator": "proof of th:parityfrequency; reference th:semisha at line 775",
           "conclusion": "ARITH-HECKE-MS-PARITY-FREQUENCY",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:542",
+          "proof_locator": "proof of th:parityfrequency beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex:545",
           "routes": [
             "RULE-HECKE-MS-PARITY-FREQUENCY"
           ]
@@ -1201132,13 +1201132,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:norm; reference th:position at line 873",
+          "locator": "proof of th:norm; reference th:position at line 874",
           "conclusion": "ARITH-HECKE-MS-RELATIVE-NORM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:780",
+          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:781",
           "routes": [
             "RULE-HECKE-MS-RELATIVE-NORM"
           ]
@@ -1201146,13 +1201146,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:norm; reference th:kernel at line 784",
+          "locator": "proof of th:norm; reference th:kernel at line 785",
           "conclusion": "ARITH-HECKE-MS-RELATIVE-NORM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-KERNEL-MAP-26855",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:kernel",
-          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:780",
+          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:781",
           "routes": [
             "RULE-HECKE-MS-RELATIVE-NORM"
           ]
@@ -1201160,13 +1201160,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:norm; reference th:mixed at line 890",
+          "locator": "proof of th:norm; reference th:mixed at line 891",
           "conclusion": "ARITH-HECKE-MS-RELATIVE-NORM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-THM-MIXED-POWER",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:mixed",
-          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:780",
+          "proof_locator": "proof of th:norm beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:781",
           "routes": [
             "RULE-HECKE-MS-RELATIVE-NORM"
           ]
@@ -1201202,13 +1201202,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of prop:semicheck; reference th:finiteparity at line 397",
+          "locator": "proof of prop:semicheck; reference th:finiteparity at line 379",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-CHECK",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:374",
+          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:354",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-CHECK"
           ]
@@ -1201216,13 +1201216,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of prop:semicheck; reference prop:paritycheck at line 381",
+          "locator": "proof of prop:semicheck; reference prop:paritycheck at line 361",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-CHECK",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-PARITY-SIGNS",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "prop:paritycheck",
-          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:374",
+          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:354",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-CHECK"
           ]
@@ -1201230,13 +1201230,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of prop:semicheck; reference prop:paritycheck at line 400",
+          "locator": "proof of prop:semicheck; reference prop:paritycheck at line 382",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-CHECK",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-PARITY-SIGNS",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "prop:paritycheck",
-          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:374",
+          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:354",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-CHECK"
           ]
@@ -1201244,13 +1201244,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of prop:semicheck; reference th:semisha at line 379",
+          "locator": "proof of prop:semicheck; reference th:semisha at line 359",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-CHECK",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:374",
+          "proof_locator": "proof of prop:semicheck beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:354",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-CHECK"
           ]
@@ -1201258,13 +1201258,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of cor:semigraph; reference th:finiteparity at line 407",
+          "locator": "proof of cor:semigraph; reference th:finiteparity at line 389",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-GRAPH",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:405",
+          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:387",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-GRAPH"
           ]
@@ -1201272,13 +1201272,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of cor:semigraph; reference th:finiteparity at line 413",
+          "locator": "proof of cor:semigraph; reference th:finiteparity at line 395",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-GRAPH",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:405",
+          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:387",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-GRAPH"
           ]
@@ -1201286,13 +1201286,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of cor:semigraph; reference th:semisha at line 408",
+          "locator": "proof of cor:semigraph; reference th:semisha at line 390",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-GRAPH",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:405",
+          "proof_locator": "proof of cor:semigraph beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:387",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-GRAPH"
           ]
@@ -1201314,13 +1201314,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semimulti; reference th:finiteparity at line 167",
+          "locator": "proof of th:semimulti; reference th:finiteparity at line 159",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:157",
+          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:149",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-MULTI"
           ]
@@ -1201328,13 +1201328,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semimulti; reference th:finiteparity at line 188",
+          "locator": "proof of th:semimulti; reference th:finiteparity at line 182",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:157",
+          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:149",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-MULTI"
           ]
@@ -1201342,27 +1201342,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semimulti; reference th:selmerline at line 160",
-          "conclusion": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "dependency": "ARITH-HECKE-MS-SELMER-LINE",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex",
-          "reference": "th:selmerline",
-          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:157",
-          "routes": [
-            "RULE-HECKE-MS-SEMISTABLE-MULTI"
-          ]
-        },
-        {
-          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semimulti; reference th:selmerline at line 197",
+          "locator": "proof of th:semimulti; reference th:selmerline at line 152",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-SELMER-LINE",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex",
           "reference": "th:selmerline",
-          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:157",
+          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:149",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-MULTI"
           ]
@@ -1201370,13 +1201356,27 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semisha; reference th:finiteparity at line 228",
+          "locator": "proof of th:semimulti; reference th:selmerline at line 191",
+          "conclusion": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
+          "dependency": "ARITH-HECKE-MS-SELMER-LINE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/connected-lines.tex",
+          "reference": "th:selmerline",
+          "proof_locator": "proof of th:semimulti beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:149",
+          "routes": [
+            "RULE-HECKE-MS-SEMISTABLE-MULTI"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
+          "locator": "proof of th:semisha; reference th:finiteparity at line 207",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:223",
+          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:202",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-SHA"
           ]
@@ -1201384,13 +1201384,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semisha; reference th:finiteparity at line 232",
+          "locator": "proof of th:semisha; reference th:finiteparity at line 211",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:223",
+          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:202",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-SHA"
           ]
@@ -1201398,13 +1201398,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semisha; reference th:finiteparity at line 263",
+          "locator": "proof of th:semisha; reference th:finiteparity at line 243",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:223",
+          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:202",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-SHA"
           ]
@@ -1201412,13 +1201412,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semisha; reference th:finiteparity at line 286",
+          "locator": "proof of th:semisha; reference th:finiteparity at line 266",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:223",
+          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:202",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-SHA"
           ]
@@ -1201426,13 +1201426,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:semisha; reference th:finiteparity at line 339",
+          "locator": "proof of th:semisha; reference th:finiteparity at line 319",
           "conclusion": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-FINITE-PARITY",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/parity.tex",
           "reference": "th:finiteparity",
-          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:223",
+          "proof_locator": "proof of th:semisha beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:202",
           "routes": [
             "RULE-HECKE-MS-SEMISTABLE-SHA"
           ]
@@ -1201524,13 +1201524,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:singleorbit; reference th:semimulti at line 645",
+          "locator": "proof of th:singleorbit; reference th:semimulti at line 624",
           "conclusion": "ARITH-HECKE-MS-SINGLE-ORBIT-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-MULTI",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semimulti",
-          "proof_locator": "proof of th:singleorbit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:441",
+          "proof_locator": "proof of th:singleorbit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:416",
           "routes": [
             "RULE-HECKE-MS-SINGLE-ORBIT-SHA"
           ]
@@ -1201538,13 +1201538,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
-          "locator": "proof of th:singleorbit; reference th:semisha at line 645",
+          "locator": "proof of th:singleorbit; reference th:semisha at line 624",
           "conclusion": "ARITH-HECKE-MS-SINGLE-ORBIT-SHA",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "dependency": "ARITH-HECKE-MS-SEMISTABLE-SHA",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex",
           "reference": "th:semisha",
-          "proof_locator": "proof of th:singleorbit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:441",
+          "proof_locator": "proof of th:singleorbit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P5.tex:416",
           "routes": [
             "RULE-HECKE-MS-SINGLE-ORBIT-SHA"
           ]
@@ -1201650,13 +1201650,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of cor:twofactorlimit; reference th:position at line 1140",
+          "locator": "proof of cor:twofactorlimit; reference th:position at line 1141",
           "conclusion": "ARITH-HECKE-MS-TWO-FACTOR-RANK-MINIMUM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex",
           "reference": "th:position",
-          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1136",
+          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1137",
           "routes": [
             "RULE-HECKE-MS-TWO-FACTOR-RANK-MINIMUM"
           ]
@@ -1201664,13 +1201664,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of cor:twofactorlimit; reference th:markedD4 at line 1146",
+          "locator": "proof of cor:twofactorlimit; reference th:markedD4 at line 1147",
           "conclusion": "ARITH-HECKE-MS-TWO-FACTOR-RANK-MINIMUM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-MARKED-D4",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:markedD4",
-          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1136",
+          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1137",
           "routes": [
             "RULE-HECKE-MS-TWO-FACTOR-RANK-MINIMUM"
           ]
@@ -1201678,13 +1201678,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of cor:twofactorlimit; reference th:norm at line 1141",
+          "locator": "proof of cor:twofactorlimit; reference th:norm at line 1142",
           "conclusion": "ARITH-HECKE-MS-TWO-FACTOR-RANK-MINIMUM",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-RELATIVE-NORM",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "reference": "th:norm",
-          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1136",
+          "proof_locator": "proof of cor:twofactorlimit beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:1137",
           "routes": [
             "RULE-HECKE-MS-TWO-FACTOR-RANK-MINIMUM"
           ]
@@ -1201846,13 +1201846,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:mixed; reference th:position at line 344",
+          "locator": "proof of th:mixed; reference th:position at line 345",
           "conclusion": "ARITH-HECKE-THM-MIXED-POWER",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:mixed beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:304",
+          "proof_locator": "proof of th:mixed beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:305",
           "routes": [
             "RULE-HECKE-THM-MIXED-POWER"
           ]
@@ -1201860,13 +1201860,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
-          "locator": "proof of th:mixed; reference th:position at line 369",
+          "locator": "proof of th:mixed; reference th:position at line 370",
           "conclusion": "ARITH-HECKE-THM-MIXED-POWER",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex",
           "dependency": "ARITH-HECKE-MS-DYADIC-POSITION",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex",
           "reference": "th:position",
-          "proof_locator": "proof of th:mixed beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:304",
+          "proof_locator": "proof of th:mixed beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex:305",
           "routes": [
             "RULE-HECKE-THM-MIXED-POWER"
           ]
@@ -1202056,13 +1202056,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 129",
+          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 127",
           "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
           "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
           "reference": "prop:degreeimage",
-          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:127",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:125",
           "routes": [
             "RULE-HECKE-SHA-PATH-INVERSE"
           ]
@@ -1202070,13 +1202070,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 139",
+          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 137",
           "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
           "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
           "reference": "prop:degreeimage",
-          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:127",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:125",
           "routes": [
             "RULE-HECKE-SHA-PATH-INVERSE"
           ]
@@ -1202084,13 +1202084,13 @@
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "locator": "proof of th:pathinverse; reference th:signedfield at line 154",
+          "locator": "proof of th:pathinverse; reference th:signedfield at line 153",
           "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
           "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
           "dependency": "ARITH-HECKE-SHA-SIGNED-DESCENT",
           "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
           "reference": "th:signedfield",
-          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:127",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:125",
           "routes": [
             "RULE-HECKE-SHA-PATH-INVERSE"
           ]

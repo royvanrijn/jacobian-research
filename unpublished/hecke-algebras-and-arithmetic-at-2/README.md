@@ -109,6 +109,6 @@ The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. Th
 | [IV · Randomness and extremes](volume-iv/README.md#review) | 20, 21 |
 | [V · Limits of reconstruction](volume-v/README.md#review) |  |
 
-A tick records an internal check of the specified step, with the finding beside it. Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
+All 34 inherited checks have an internal finding beside the relevant step. The additional review tasks in the volume guides are tracked separately. Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
 
 Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.

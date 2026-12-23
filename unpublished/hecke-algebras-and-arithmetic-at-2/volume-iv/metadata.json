@@ -22,7 +22,6 @@
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
-    "Review 20. Audit the higher pairing comparison, gluing and uniformity in conductor order. See README.md#review.",
     "Check the simultaneous choice and elimination of the two test primes in Theorem 7.4, the matrix difference for partial survival, the nested commutator with overlapping fixed directions, the conditional law with the observation list retained and the lower bound (T3).",
     "Check the mixed differences, the critical factorial moments and the passage to the conditional limit in the exact eight count.",
     "Verify the uniformity and short-sum hypotheses in the individual prime and shuffled graph laws.",

@@ -23,8 +23,6 @@
   },
   "next_steps": [
     "Check the moment estimates, degree-one projections, preprint hypotheses and rational-line comparison.",
-    "Review 15. Check the conductor average, parity frequencies and joint dimension count. See README.md#review.",
-    "Review 16. Verify the squarefree construction and the single-orbit depth test. See README.md#review.",
     "Review Martin v2 as an alternative for distributions. Check the single-place CM input, connected orientation and quantitative exceptional set separately from the pointwise argument. See README.md#review.",
     "Audit the passage to the embedded duals at the primitive twisted level, including twists ramified at two.",
     "Check the history comparison, the mean-square extension and the distinction between shifted and central logarithms.",

@@ -83,7 +83,8 @@ Keep the levels where
   \Phi(S^-(Q))\subseteq L,\quad
   \ker(\Phi|_{S^-(Q)})=0,\quad 0\notin\Phi(\mathcal A_Q).                            \tag{*}
 \]
-These are tests on the cubic field and level. The first implies \(b_Q\le1\).
+The first two conditions embed \(S^-(Q)\) in the line \(L\),
+so \(b_Q\le1\). All three tests use only the cubic field and level.
 
 \begin{theorem}[Finite parity on a family selected by dyadic readings]\label{th:parityfrequency}
 In the level count of Theorem~\ref{th:conductorlaw}, the test
@@ -121,11 +122,11 @@ one of binary dimension at least two for odd cardinality.
 
 \subsection*{Proofs}
 
-Choose a level once, irrespective of how many newforms it carries.
-A small prime may occur with appreciable probability in this sample.
-We leave a short initial part of the Selmer matrix untouched and
-prove that the last columns act like independent symmetric borders.
-This also gives a test of the proposed independence of the two lines.
+A fixed small prime divides a positive proportion of the levels.
+We keep the initial part of the Selmer matrix and replace only
+the last columns by independent symmetric borders. The mixing
+estimate of Theorem~\ref{th:selmerlaw} then removes the dependence
+on that initial part.
 
 \Needspace{4\baselineskip}\phantomsection\label{pf:th:conductorlaw}
 \begin{proof}[\textbf{\ref{th:conductorlaw}\quad Selmer matrices in conductor order}]
@@ -288,9 +289,10 @@ Its variable sign satisfies (DS2) with \(V'\le X/d'\).
 In either case the sorted remaining primes are unique for
 each \(d'\), so summing costs only \(\sum_{d'\le X}1/d'\).
 There are \(\exp(O_A(L_X^2))\) characters and polynomially
-many strata in \(L_X\). Fourier inversion bounds the sum of
-absolute probability differences by the sum of absolute
-normalised character errors. Both savings absorb these costs.
+many strata in \(L_X\). Normalise by the entire sample size,
+keeping the mass of each stratum in its Fourier coefficients.
+The sum of absolute probability differences is bounded by the
+sum of the absolute coefficient errors. Both savings absorb these costs.
 
 \paragraph{Size and mixing.}
 For clarity, the normalising count is asymptotic to
@@ -435,13 +437,14 @@ added signs alone to give binary matrices modulo \(\pi^{d_Q}\).
 Thus for \(d_Q=e\) the binary invariant \(v^2+vw+w^2\) gives
 an invariant quadratic refinement modulo two for every unit
 rescaling of the determinant pairing after applying the reduced
-integral dual generator. As in Theorem~\ref{th:finiteparity},
+integral dual generator. Work first on the full Selmer group
+and then quotient by its divisible subgroup.
+As in Theorem~\ref{th:finiteparity},
 Morgan and Smith \cite[Proposition 4.11 and Theorem 1.7]{MSct}
 give a perfect balanced pairing \(B\) on \(X_\lambda\) with
 \(B(x,ax)=0\) for every \(a\in\cO\). Indeed the refinement
 class is zero already on the full Selmer group for units,
-and every nonunit is a difference of units. Here we retain
-the divisible kernel before passing to the perfect quotient.
+and every nonunit is a difference of units.
 
 Consequently the elementary divisors of \(X_\lambda\) occur
 in pairs. Choose \(x\) of maximal order as an \(\cO\)-element,
@@ -754,9 +757,11 @@ by Theorem D (Volume I, paper~2). Membership would imply
 \(T_2=\alpha+2/\alpha\in C_+\), a contradiction.
 
 Consequently \(\Tr(JB)\) is nonzero modulo \(2C_+\).
-It is killed there by \(w=J_{12}=Z+O(Z^2)\bmod2\), by the
-first identity. Indeed (D) gives linear inertia \(n_L\).
-Thus its reduction is \(Z^{n-1}\). For traceless \(J\) in
+By (D), \(w=J_{12}=Z+O(Z^2)\bmod2\). The two identities give
+\(w\Tr(JB)=-2(BJ)_{12}\in2C_+\), although the ordinary unit
+lies outside \(C_+\). The annihilator of \(w\) modulo two
+is the line spanned by \(Z^{n-1}\), so \(\Tr(JB)\) reduces to
+\(Z^{n-1}\). For traceless \(J\) in
 characteristic two, expansion gives
 \[
            D=w\Tr(JB)+\det(J)B_{12}.
@@ -993,13 +998,19 @@ Put \(x_0=M^{-1}\mathbf1\),
  G=(1+h)(n_1+n_3)+RI+Sn_3 .
 \]
 If \(h=S=0\) then \(g\notin L\), hence \(m=n=3\).
-All primary groups vanish by Theorem~\ref{th:semimulti}.
-In particular the generators \(-7y_K^2+11y_K+9,\ y_K^2+3y_K-11\)
-at \(37,47\) read \(113,557\), so \(M=I\) and \(S=1+1=0\)
-(the checker \texttt{check\_parity\_frequency.py} also checks the edge).
-The two single raises contribute two and one dimensions, respectively.
+All primary groups in the specified block vanish by
+Theorem~\ref{th:semimulti}.
 
-Otherwise \(g\in L,\ g_0\notin L\) and \(\kappa=R\).
+At \(37,47\) the generators \(-7y_K^2+11y_K+9,\ y_K^2+3y_K-11\)
+read \(113,557\). The single raises contribute two and one
+binary dimensions. To combine them, evaluate
+\(a_{37}=-37(-7y_K^2+11y_K+9)(13-6y_K)\) at the simple root
+\(y_K=17\bmod47\). The result is \(18=21^2\bmod47\).
+There is no edge. Thus \(M=I,\ h=0,\ S=1+1=0\), and at
+\(431\cdot37\cdot47=749509\) both contributions disappear.
+
+For the other three pairs \((h,S)\), we have
+\(g\in L,\ g_0\notin L\) and \(\kappa=R\).
 Thus \(m=3\), with \(n=4\) if \(R=1\) and \(n\ge5\) otherwise.
 The reduction of \(D(2Y)/8\) has degree two, giving exactly two
 full-depth geometric points. The remaining \(n-2\) points
@@ -1007,10 +1018,12 @@ contribute just one to \(\sum f_\lambda d_Q\). Since each term
 is a positive integer there is one orbit, with residue degree
 and depth one and ramification index \(n-2\). Its group is
 \((\Z/2)^{n-3}\) by Theorem~\ref{th:semimulti}.
-Choose an edgeless countable graph with pair \(11\) at every
-vertex by P5.4. Pass to an infinite subset with constant third
-residue. Then \(R=0\) always and \(S=0\) for even cardinality,
-which proves the assertion.
+
+By P5.4 choose an edgeless countable graph with pair \(11\) at
+every vertex. Pass to an infinite subset with constant third
+residue. Now \(R=0\) always. Even subsets have \(h=S=0\).
+Odd subsets have \(h=1\), so the unique contributing orbit has
+binary dimension \(n-3\ge2\).
 
 \paragraph{Bounds without the field test.}
 Keep the positive sign and minimise \(d_Q/e\) at every nonempty
