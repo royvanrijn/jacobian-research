@@ -150727,6 +150727,106 @@
               "locator": "Corollary (Distance in elementary primary groups)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KEMPE-LOWER",
+          "title": "Two binary cuts cannot leave a trapped Kempe class",
+          "scope": "On a connected deletion with at least one edge and every edge on a triangle, a first cut of a full four-colouring cannot restrict to a sum of at most two cuts from a trapped class.",
+          "proof_type": "written",
+          "verification_note": "Written argument by common first bits and triangles. No existence of a successful triple in general is asserted. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "locator": "Theorem (Two cuts cannot escape)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py",
+          "artifact_hash": "sha256:ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py"
+          ],
+          "id": "ARITH-HECKE-KEMPE-SIX",
+          "title": "Three cuts suffice on six obstructions to Kempe changes",
+          "scope": "On the specified classes at 67, 81, 87, 99, 137 and 142 vertices the minimum successful length is three. The numbers of distinct full colourings up to permutation with at least one cut in the class span after restriction are 44, 40, 40, 160, 100 and 40. Only the first example retains any whole planes.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Exact CPython 3.12.3 replay on six specified graphs with embedded edge and seed data. Counts only planes meeting the indicated span. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "locator": "Proposition (Cuts retained on six examples)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py",
+          "artifact_hash": "sha256:ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py"
+          ],
+          "id": "ARITH-HECKE-KEMPE-FAMILY",
+          "title": "Forty colourings retaining a cut throughout a family of trapped classes",
+          "scope": "For every k ≥ 0 in the 81+6k vertex family, the lifted class is trapped. Exactly 40 colourings up to permutation have a cut restricting to its span. Each has exactly one such cut, of minimum length three in 20 cases and five in 20 cases.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The disk relation and uniqueness argument give the induction. The finite replay supports the base and the local contact calculation. No use of the Four Colour Theorem. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "locator": "Theorem (Forty colourings throughout the family)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-KEMPE-431",
+          "title": "Ordered Selmer pairs from a trapped class at 431",
+          "scope": "For the injective cut marking of this family, exactly 80 ordered covering pairs have first cut restricting to the class span, 40 of length three. All covering pairs number at least 240. The padded rank-zero marking multiplies those figures by four per isolated vertex.",
+          "proof_type": "written",
+          "verification_note": "Existence application of the cut-space and rank-zero constructions. No primes computed on these large graphs. The arithmetic steps inherit their source obligations. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+              "locator": "Corollary (A positive contribution at 431)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -151683,6 +151783,12 @@
           "kind": "mathematical",
           "question": "Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.",
           "source": "arithmetic/HECKE_SHUFFLED_GRAPH.md"
+        },
+        {
+          "node": "GAP-ARITH-HECKE-KEMPE-TRIPLE",
+          "kind": "mathematical",
+          "question": "Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.",
+          "source": "arithmetic/HECKE_KEMPE_CUTS.md"
         }
       ],
       "scope_notes": [
@@ -152208,7 +152314,8 @@
         "HYP-ARITH-HECKE-SHORT-REAL-SUMS",
         "GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS",
         "GAP-ARITH-HECKE-TWIST-LOG-CENTRE",
-        "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS"
+        "GAP-ARITH-HECKE-HIDDEN-ODD-ROWS",
+        "GAP-ARITH-HECKE-KEMPE-TRIPLE"
       ],
       "scope_note": "This family bound allows all integer degrees but excludes arbitrary alternative fraction witnesses and transformed Pade sequences. Its uniform height and reduced-congruence gates eventually force d<=6; no bound for the full K_N(T) follows."
     },
@@ -468944,6 +469051,62 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-KEMPE-COMMON-CUT",
+        "title": "Sharing a binary cut permits Kempe changes",
+        "scope": "For a fixed first cut, solving the edge differences gives one free flip per equal-bit component. These flips are switches of colour pairs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+            "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+            "locator": "Keeping one coordinate"
+          }
+        ],
+        "evidence_type": "written_proof"
+      },
+      {
+        "id": "SRC-HECKE-KEMPE-CUTS",
+        "title": "Six planar triangulations and the two local contact tables",
+        "scope": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py",
+            "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "GAP-ARITH-HECKE-KEMPE-TRIPLE",
+        "title": "A direct three-cut argument at a degree-five vertex",
+        "scope": "Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.",
+        "topic": "arithmetic",
+        "kind": "gap",
+        "status": "open",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "gap_kind": "mathematical",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+            "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+            "locator": "The unproved step"
+          }
+        ],
+        "next_action": "In a trapped class exclude triples with three different missed edges on any triangle. Control longer odd cycles and the two lifts at the deleted vertex, or exhibit a trapped class with no successful triple to test the stronger version."
       }
     ],
     "implications": [
@@ -731066,6 +731229,66 @@
           "sha256": "b52a3955b61433ae881e71d099d2481a223ddb34312943b63cde1eeb1f5178a1",
           "locator": "Corollary (Distance in elementary primary groups)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-LOWER",
+        "premises": [
+          "SRC-HECKE-KEMPE-COMMON-CUT"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-LOWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "locator": "Theorem (Two cuts cannot escape)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-SIX",
+        "premises": [
+          "ARITH-HECKE-KEMPE-LOWER",
+          "SRC-HECKE-KEMPE-CUTS"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-SIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "locator": "Proposition (Cuts retained on six examples)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-FAMILY",
+        "premises": [
+          "ARITH-HECKE-KEMPE-SIX",
+          "SRC-HECKE-KEMPE-CUTS"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-FAMILY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "locator": "Theorem (Forty colourings throughout the family)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-431",
+        "premises": [
+          "ARITH-HECKE-KEMPE-FAMILY",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-CUTS-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "locator": "Corollary (A positive contribution at 431)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -849317,6 +849540,60 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the two Petersen terminal constructions, the network N1 and N2 rings and the resistance argument. The transfer estimates and the verification of connectivity are given locally."
+        },
+        {
+          "id": "REF-ARITH-HECKE-KEMPE-RIGHI",
+          "title": "A planar triangulation in which Kempe changes cannot always free a vertex of degree five",
+          "title_status": "source_title",
+          "citation": "Michael Amor Righi, version 2, 16 December 2026, Theorems 1.1 and 5.1, Appendices B, C and F.",
+          "identifiers": {
+            "doi": "10.5281/zenodo.25299597"
+          },
+          "urls": [
+            "https://hexagonmath.org/2612.02983v1",
+            "https://hexagonmath.org/pdf/2612.02983v1#page=30",
+            "https://hexagonmath.org/pdf/2612.02983v1#page=34"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "locator": "Why the count persists",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-SIX",
+                "ARITH-HECKE-KEMPE-FAMILY"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the trapped-class statements, vertex lists, family, disk lift and contact proof. The data checks and the proof for arbitrary sums of cuts are given locally. The stronger connectivity conclusions are not used."
+        },
+        {
+          "id": "REF-ARITH-HECKE-KEMPE-INPUTS",
+          "title": "Kempe degree-five graph and colouring data",
+          "title_status": "descriptive",
+          "citation": "Michael Amor Righi, kempe-degree-five, tag v2. First seeds and edge sets for the six specified graphs, MIT licence.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/righi/kempe-degree-five/tree/v2"
+          ],
+          "local_sources": [],
+          "resource_type": "dataset",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+              "locator": "The entire span",
+              "role": "context",
+              "nodes": [
+                "SRC-HECKE-KEMPE-CUTS",
+                "ARITH-HECKE-KEMPE-SIX"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The six edge and seed lists are re-encoded in the checker with paths, licence and a pinned checker digest. Their required properties are verified from the data."
         }
       ],
       "internal_citations": [
@@ -1180288,6 +1180565,81 @@
               "title": "Corollary (Distance in elementary primary groups).",
               "nodes": [
                 "ARITH-HECKE-SNARK-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py",
+          "sha256": "ad7dd5cf45cc2d34e2159ea5f4c453290ddd0bb9ec401c5e7fa0a691ef83c8b6",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-CUTS"
+          ],
+          "gaps": [],
+          "explanation": "Generate each trapped Kempe class from one seed, enumerate all sums by minimum length, solve both first-bit lifts and all second bits, verify every edge and count distinct planes. Check both local replacements and the initial disk and class.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KEMPE_CUTS.md",
+          "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KEMPE-LOWER",
+            "ARITH-HECKE-KEMPE-SIX",
+            "ARITH-HECKE-KEMPE-FAMILY",
+            "ARITH-HECKE-KEMPE-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-COMMON-CUT",
+            "SRC-HECKE-KEMPE-CUTS",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-CUTS-UNIVERSAL"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KEMPE-TRIPLE"
+          ],
+          "explanation": "Sharp lower bound for sums of cuts from one Kempe class, six exact enumerations, an all-length disk replacement argument and its ordered-pair consequence at 431. Universal existence remains a proof goal.",
+          "statements": [
+            {
+              "locator": "Theorem (Two cuts cannot escape).",
+              "kind": "theorem",
+              "line": 49,
+              "title": "Theorem (Two cuts cannot escape).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-LOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Cuts retained on six examples).",
+              "kind": "proposition",
+              "line": 110,
+              "title": "Proposition (Cuts retained on six examples).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Forty colourings throughout the family).",
+              "kind": "theorem",
+              "line": 166,
+              "title": "Theorem (Forty colourings throughout the family).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-FAMILY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A positive contribution at 431).",
+              "kind": "corollary",
+              "line": 252,
+              "title": "Corollary (A positive contribution at 431).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-431"
               ],
               "mapping_kind": "exact-statement"
             }

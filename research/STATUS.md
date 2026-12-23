@@ -4205,7 +4205,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 
 [Topic guide](arithmetic/README.md)
 
-**Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -7178,6 +7178,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [Every transfer of a typical cover requires linearly many edge changes](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | proved | In the same rings, except for an exponentially small fraction of ordered covers, every basis of every full-support three-space in the complement span differs on a positive fraction of the edges from every triple in any five-cover span. |
 | [A 36-vertex obstruction with four free ends](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | proved | For straight joins on the alternating XY rings all 15,840 covers transfer at r=1. For r≥2 a cover forces at least floor(r/2) changed edge labels against every attempted transfer. The 52 internal edges of one four-piece labelling force failure in every completion. |
 | [Linear separation of marked triples on twists of 431](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | proved | The graph statements hold in the marked Selmer group on infinitely many twists for each word. With b odd, infinitely many may be taken of rank zero with elementary two-primary Tate–Shafarevich group of dimension 4a+5b+1. |
+| [Two binary cuts cannot leave a trapped Kempe class](arithmetic/HECKE_KEMPE_CUTS.md) | proved | proved | On a connected deletion with at least one edge and every edge on a triangle, a first cut of a full four-colouring cannot restrict to a sum of at most two cuts from a trapped class. |
+| [Three cuts suffice on six obstructions to Kempe changes](arithmetic/HECKE_KEMPE_CUTS.md) | proved | proved | On the specified classes at 67, 81, 87, 99, 137 and 142 vertices the minimum successful length is three. The numbers of distinct full colourings up to permutation with at least one cut in the class span after restriction are 44, 40, 40, 160, 100 and 40. Only the first example retains any whole planes. |
+| [Forty colourings retaining a cut throughout a family of trapped classes](arithmetic/HECKE_KEMPE_CUTS.md) | proved | proved | For every k ≥ 0 in the 81+6k vertex family, the lifted class is trapped. Exactly 40 colourings up to permutation have a cut restricting to its span. Each has exactly one such cut, of minimum length three in 20 cases and five in 20 cases. |
+| [Ordered Selmer pairs from a trapped class at 431](arithmetic/HECKE_KEMPE_CUTS.md) | proved | proved | For the injective cut marking of this family, exactly 80 ordered covering pairs have first cut restricting to the class span, 40 of length three. All covering pairs number at least 240. The padded rank-zero marking multiplies those figures by four per isolated vertex. |
 
 Tracked obligations (computed states):
 
@@ -7340,6 +7344,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md) — GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 - **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
+- **mathematical / open:** [Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.](arithmetic/HECKE_KEMPE_CUTS.md) — GAP-ARITH-HECKE-KEMPE-TRIPLE
 
 ## Formal verification
 
