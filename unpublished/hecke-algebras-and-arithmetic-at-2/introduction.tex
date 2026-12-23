@@ -342,6 +342,65 @@ in both directions. The order assertion and the passage to the
 primitive modular Jacobian are separate steps. See
 Theorems~\xref{th:visibleorder} and~\xref{th:visjac}.
 
+\leaf{III}{Two-Selmer ranks detect four-torsion}
+How much can we recover from the dimensions alone? Take two elliptic
+curves \(E,A\) over a number field \(K\). Twist both by the same
+\(d\in K^\times/K^{\times2}\) and write
+\(s_E(d)=\dim_{\F_2}\operatorname{Sel}_2(E^d/K)\).
+We need only know whether the two numbers stay a bounded distance
+apart as \(d\) varies.
+
+\paragraph{Theorem~\xref{th:splitnear}.}
+Suppose \(\Gal(K(E[2])/K)=S_3\). Then
+\[
+ \boxed{\quad\sup_d |s_E(d)-s_A(d)|<\infty
+      \quad\Longleftrightarrow\quad E[4]\simeq A[4]
+          \ \text{as }G_K\text{-modules}.\quad}
+\]
+The forward implication is the converse of
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Theorem 7.13} (\href{https://arxiv.org/pdf/1203.0620\#page=16}{arXiv 7.12})
+at \(p=2,\ k=1\) under this image hypothesis.
+Their \href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Conjecture 7.15}
+(\href{https://arxiv.org/pdf/1203.0620\#page=17}{arXiv 7.14})
+asks at \(n=2\) for \(E[2]\simeq A[2]\), which
+\href{https://doi.org/10.1090/tran/7563}{Yu, Theorem 2.1}
+(\href{https://arxiv.org/pdf/1610.01195\#page=2}{arXiv Theorem 2})
+proved without the image hypothesis.
+
+\paragraph{Where does the extra digit enter?}
+At a good odd prime where all the two-torsion is rational,
+a ramified twist selects one of two local Kummer planes.
+To locate a point of order two in that plane we must take a half.
+Frobenius acts on this half through the four-torsion.
+Changing the unit part of the twist switches the two planes.
+It makes the same switch on both curves, so the difference
+between their Frobenius actions remains visible.
+
+\paragraph{From one prime to an unbounded gap.}
+Suppose the modules agree at two and differ at four. For every
+\(m\ge1\) there are infinitely many common twists with
+\[
+        s_E(d)=2m+O(1),\qquad s_A(d)=O(1).
+\]
+We can require \(d\) to be a square at any fixed finite set
+containing the bad, dyadic and infinite places. The construction
+uses \(m\) split primes, each contributing two independent
+directions on \(E\), and one more prime to realise the local
+choices globally. The bounds are independent of \(m\).
+The same construction lets us ask which individual classes
+survive (Theorem~\xref{th:keepmarks}).
+
+\paragraph{The two curves at \(431\).}
+The gap on the previous page was one. On common twists of
+these very curves it is unbounded. Indeed the common two-torsion
+has image \(S_3\), so its equivariant identification is unique.
+Section~\xref{sec:connected} recovers \(W_i\) from \(E_i[4]\)
+as the image of \(P\mapsto(\tau-1)B\), where \(2B=P\) and
+\(\tau\) is inertia at two corresponding to \(-1\).
+An isomorphism at four would therefore identify \(W_0\) and
+\(W_1\). Their distinct positions rule this out.
+
 \leaf{III}{Ranks and the information in a distribution}
 At \(5603=431\cdot13\) the coefficient fields of the two
 factors have degrees \(108\) and \(87\). These degrees explain
@@ -449,13 +508,9 @@ by Theorem~\xref{th:fixed-mark-force}. Searching over \(a\) can thus
 produce a perfect run even without persistent bias.
 
 \leaf{III--V}{From dimensions to marked classes}
-Two curves over a number field have two-Selmer dimensions a
-bounded distance apart on every common quadratic twist. What
-does this tell us? If one curve has full \(S_3\) image at two,
-it determines the other's four-torsion as a Galois module
-(Theorem~\xref{th:splitnear}). The proof of the difficult
-direction chooses primes where the two-torsion splits and
-uses the two possible ramified local conditions there.
+A dimension tells us how many independent classes survive.
+Once we name the classes we can ask which of them pair with
+one another, and which come from points.
 
 \paragraph{Prescribing a graph.}
 Take an edgeless graph in the construction at \(431\).
@@ -610,8 +665,9 @@ in view.
 
 \paragraph{For the two curves.}
 Read Section~\xref{intro:line}, II, Chapter 1 and P4, then
-Theorem~\xref{th:selmerline}. This short route ends with
-Selmer dimensions one and zero. To follow the second curve
+Theorem~\xref{th:selmerline}. The Selmer dimensions are
+one and zero. Theorem~\xref{th:splitnear} explains how large the
+gap can become on common twists. To follow the second curve
 further, turn to V, Chapter 12. Its proof uses the trace
 calculation of V, Chapter 7 and the inverse matrices in
 Theorem~\xref{th:pathinverse}.

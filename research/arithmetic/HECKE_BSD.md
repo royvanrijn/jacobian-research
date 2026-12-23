@@ -66,7 +66,7 @@ applies to the original ordinary form and the twisting character,
 including at even \(d\). This already settles the rational rank question.
 
 For clarity, the additional analytic argument in
-[Volume III, Chapter 7](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex)
+[Volume III, Chapter 8](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex)
 works as follows. Fix \(d\) first. Take a large \(p>5\) outside \(2Md\)
 and the discriminant of \(L\), with binary Frobenius of order three.
 The coefficient at \(p\) is nonzero and has some ordinary place above
@@ -176,7 +176,7 @@ least R is at most
                   C_f Y\exp(-c_f\sqrt R)\qquad(Y\ge2,\ R\ge1).
 \]
 The same estimate holds in signed squarefree parameters.
-The [proof in Volume III, Chapter 8](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex)
+The [proof in Volume III, Chapter 9](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex)
 is analytic and does not use finiteness of Sha or a zero hypothesis.
 
 The analytic input is the proof of §§2–5 of OpenAI's

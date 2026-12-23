@@ -1,20 +1,21 @@
-\subsection{Bounded differences over a number field}\label{sec:splitnear}
+\section{Recovering four-torsion from two-Selmer ranks}\label{sec:splitnear}
 
-At the first binary level the inverse question has a local answer
-over any number field. The key is to allow ramification at primes
-where all the points of order two are rational locally. There are
-then two transverse choices for the ramified Kummer plane. Which
-one a given twist selects records the action on four-torsion.
+The preceding chapter recovers congruence depths in a family of
+modular forms. At the first step we can dispense with the modular
+family entirely. For an elliptic curve over a number field \(K\) set
+\[
+ s_E(d)=\dim_{\F_2}\operatorname{Sel}_2(E^d/K),\qquad
+                   d\in K^\times/K^{\times2}.
+\]
+Always twist both curves by the same \(d\). They are
+\emph{two-Selmer near-companions} when the difference of these
+dimensions is uniformly bounded. This is equivalent to
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Definition 7.12} (\href{https://arxiv.org/pdf/1203.0620\#page=16}{arXiv 7.11}).
+Both spaces surject onto a space of the smaller dimension,
+and bounded kernels and cokernels give the converse.
 
-For an elliptic curve over \(K\) put
-\(s_E(d)=\dim_{\F_2}\operatorname{Sel}_2(E^d/K)\), for a
-squareclass \(d\) of \(K\). Throughout, both curves use the same
-\(d\). In the binary case near-companionship is equivalent to a
-uniform bound on the dimension difference. Indeed both spaces
-map onto a space of the smaller dimension, and bounded kernels
-and cokernels give the converse.
-
-\begin{theorem}[Near-companionship over a number field]\label{th:splitnear}
+\begin{theorem}[Four-torsion and two-Selmer near-companionship]\label{th:splitnear}
 Let \(K\) be a number field, \(M=K(E[2])\) with
 \(\Gal(M/K)=S_3\), and \(A/K\) any elliptic curve. Then
 \[
@@ -31,12 +32,23 @@ of \(m\). Outside \(S\) the twist ramifies at \(m\) split primes
 of \(M\) and one prime of three-cycle Frobenius.
 \end{theorem}
 
-\paragraph{The local calculation.}
-By \href{https://arxiv.org/pdf/1203.0620\#page=16}{Mazur--Rubin,
-Theorem 7.12} the module at four suffices. By
-\href{https://arxiv.org/pdf/1610.01195\#page=2}{Yu, Theorem 2}
-bounded differences imply agreement at two. We prove the
-quantitative assertion for a common \(V=E[2]=A[2]\).
+With \(S_3\) image on \(E[2]\), the forward implication is the
+converse of \href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Theorem 7.13} (\href{https://arxiv.org/pdf/1203.0620\#page=16}{arXiv 7.12})
+at \(p=2,\ k=1\). It strengthens the conclusion of
+\href{https://doi.org/10.1090/tran/7563}{Yu, Theorem 2.1}
+(\href{https://arxiv.org/pdf/1610.01195\#page=2}{arXiv Theorem 2}),
+which gives \(E[2]\simeq A[2]\) without the image hypothesis,
+as predicted by
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Conjecture 7.15} (\href{https://arxiv.org/pdf/1203.0620\#page=17}{arXiv 7.14})
+at \(n=2\).
+
+\paragraph{Proof. The local calculation.}
+Mazur--Rubin give sufficiency over every finite extension of \(K\).
+For necessity we assume the bound only over \(K\). By Yu we may
+identify \(V=E[2]=A[2]\). We prove the quantitative separation
+when the four-torsion modules differ.
 For a fixed curve the Kummer conditions are maximal totally
 singular spaces for the same local quadratic refinements
 throughout its twist family. We use \cite[Proposition 2.4,
@@ -131,8 +143,14 @@ the \(2m\) classes form a basis for the combined relaxation.
 Choose \(d\) matching their planes for \(E\). All survive on \(E\)
 and none on \(A\), by (N1) and invertibility of \(D\).
 Replacing \(L\) by the true old conditions costs at most
-\(\dim U\) dimensions on either side. We never identified the
-quadratic refinements for the two curves. \hfill\(\square\)
+\(\dim U\) dimensions on either side. The argument uses the quadratic refinement of \(E\) alone.
+\hfill\(\square\)
+
+At \(431\) the gap of one in Section~\ref{sec:selmerline} thus
+becomes unbounded on common twists. The two-torsion identification
+is unique since \(S_3=\mathrm{GL}_2(\F_2)\) has trivial centre.
+It cannot lift to the four-torsion, which recovers the distinct
+connected lines by Section~\xref{sec:connected}.
 
 \subsection{Keeping the classes themselves}\label{sec:keepmarks}
 

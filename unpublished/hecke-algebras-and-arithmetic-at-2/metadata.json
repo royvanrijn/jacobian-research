@@ -24,7 +24,7 @@
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "All seven papers, the introduction and the computational index were rebuilt from the standalone archive. Page text matches the collection. All 703 cross-paper links reach the expected pages. The epilogue closes Volume V before the computational index."
+    "compilation": "All seven papers, the introduction and the computational index were rebuilt from the standalone archive. Page text matches the collection. All 706 cross-paper links reach the expected pages. The epilogue closes Volume V before the computational index."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",

@@ -1,27 +1,9 @@
 \subsection{Which cotangent directions survive?}\label{sec:cotangent}
 
-For negative prime discriminant \(D=-p\) with 2 completely split,
-Conjecture~\xref{conj:cubic-cotangent} asks whether \(e(A)=h+3\),
-where \(h=\dim_{\F_2}\operatorname{Cl}(K)[2]\). Use \(k=\F_2\),
-write \(\mathfrak n,\mathfrak m\) for the radicals of the good odd
-trace algebra \(C\) and full block \(A=C[t]\), and set
-\(t=T_2-1,\ u=1+U_p=1+W_p\) modulo two.
-Theorem~\xref{th:oct} and Proposition~\ref{prop:conductor} give
-\[
-  \max(3,h+1)\le e(A)=1+h+\delta\le h+3 .
-\]
-The class quotient supplies the mark and \(h\) unramified directions.
-Equality requires two more from the conductor. When \(h=1\) only
-the sign \(u\) can be lost (Theorem~\ref{th:cyclic-loss}).
-
-\paragraph{Which test to use.}
-Let \(n=|\operatorname{Cl}(K)|\). Write \(\varepsilon,\gamma\)
-for the three dyadic Hilbert bits on \(\operatorname{Sel}_2(K)\)
-against \(-1,2\), respectively. When \(h=1\), let \(a\) give the
-unique nontrivial ordinary unramified quadratic character. Order
-the places so that \(\varepsilon(\eta)=100\) for some \(\eta\)
-(Proposition~\ref{prop:total-sign}). Put \(b=\gamma(a)\),
-\(\lambda=\gamma_1(\eta)\). The norm forces \(b\) to have even weight.
+For cubic discriminant \(-p\), \(p\) prime and 2 completely split,
+Conjecture~\xref{conj:cubic-cotangent} predicts \(e(A)=h+3\).
+Put \(n=|\operatorname{Cl}(K)|,\ h=\dim_{\F_2}\operatorname{Cl}(K)[2]\).
+For \(h=1\) use the dyadic columns defined below.
 
 \begin{center}
 \renewcommand{\arraystretch}{1.08}
@@ -38,109 +20,91 @@ Hypothesis & \(e(A)\) & Proof or test\\\hline
 Here \(N_4\) counts local maps of the integral order to \(\mathbb Z/4\).
 The last row and the general case \(h\ge2\) remain open here.
 
-\subsubsection{Two readings of the sign}
+For \(z\in\operatorname{Sel}_2(K)\) let \(\varepsilon(z),\gamma(z)\)
+be its three Hilbert bits against \(-1,2\), respectively.
+When \(h=1\), let \(a\) give the nonzero ordinary unramified
+quadratic character. Order the places so that
+\(\varepsilon(\eta)=100\) for some \(\eta\)
+(Proposition~\ref{prop:total-sign}). Put \(b=\gamma(a)\),
+\(\lambda=\gamma_1(\eta)\). Since the norm is a signed square,
+\(b\) has even weight.
+
+\paragraph{The common reduction.}
+Write \(k=\F_2\), \(t=T_2-1\), \(u=1+U_p=1+W_p\) modulo two,
+and \(\mathfrak n,\mathfrak m\) for the radicals of the good odd
+trace algebra \(C\) and full block \(A=C[t]\).
+By Theorem~\xref{th:oct} and Proposition~\ref{prop:conductor},
+\[
+  \max(3,h+1)\le e(A)=1+h+\delta\le h+3 .
+\]
+Thus the mark and \(h\) class directions leave two inertia
+directions to account for. For \(h=0\) the bounds coincide.
+For \(h=1\) we show that only \(u\) can be lost.
 
 \begin{proposition}[The octahedral sign and the half ideal]\label{prop:half-sign}
-Let \(a\) give any nontrivial ordinary unramified character
-\(\chi_a\) of order two, written additively. Write
-\((a)=\mathfrak b_a^2\), so the class of the half ideal is
-well defined. For the octahedral form \(f_a\) (\xref{th:oct})
-and the joint order (\xref{th:pairedforms}) with
-\(v=(0,\sqrt{-2})\) reduced modulo two,
+Let \(a\) give a nontrivial ordinary unramified quadratic character
+\(\chi_a\), written additively, with \((a)=\mathfrak b_a^2\).
+For \(f_a\) of Theorem~\xref{th:oct} and
+\(v=(0,\sqrt{-2})\) in the reduced joint order (\xref{th:pairedforms}),
 \[
  a_p(f_a)=(-1)^{\chi_a(\mathfrak b_a)},\qquad
-                   u=1+U_p\longmapsto\chi_a(\mathfrak b_a)v^2 .
+                   u\longmapsto\chi_a(\mathfrak b_a)v^2 .
 \]
-In particular the sign bit across the nonzero class characters
-is the restriction of a quadratic function. If it vanishes
-identically and \(h>0\), then
-\[
-         \dim A\ \ge\ 4\big(h+h(h+1)/2\big)+2 .
-\]
-In particular this applies if the 2-class group has no direct
-factor of order two.
+The bit is quadratic. If identically zero with \(h>0\), then
+\(\dim A\ge4(h+h(h+1)/2)+2\). This applies if the 2-class group
+has no direct factor of order two.
 \end{proposition}
-\begin{proof} Write \(p\mathcal O_K=\mathfrak s\mathfrak r^2\).
-Over \(K\) the projective octahedral image fixes one coordinate
-in the even-sign model of \(S_4\). In this dihedral group of
-order eight the four-cycles are exactly the elements with
-\(\chi_a=\chi_{-p}=1\), since squaring then changes the exchanged
-signs. Thus \(L=K(\sqrt{-pa})\) cuts out the rotations.
+\begin{proof}
+Write \(p\mathcal O_K=\mathfrak s\mathfrak r^2\). Over \(K\)
+the projective group fixes one coordinate in the even-sign model
+of \(S_4\). Its four-cycles have precisely
+\(\chi_a=\chi_{-p}=1\) (square the exchanged signs), so
+\(L=K(\sqrt{-pa})\) cuts out the rotations. In the conductor-\(p\)
+lift a generating rotation \(R\) has determinant \(-1\) and
+\(R^4=-I\). Scalars have determinant one, so the image over \(L\)
+is cyclic of order eight. Inertia \(W\) at \(\mathfrak s\) fixes
+\(\sqrt a\), is involutory and inverts projectively. Preserving
+the trace forces \(WRW^{-1}=R^3\).
 
-In the conductor-\(p\) lift a generating rotation \(R\) has
-determinant \(-1\), projective order four and \(R^4=-I\).
-All scalars have determinant one. Hence the image over \(L\)
-is \(\langle R\rangle\) of order eight. Inertia \(W\) at
-\(\mathfrak s\) fixes \(\sqrt a\), is an involution and inverts
-projectively. Preserving the nonzero trace forces
-\(WRW^{-1}=-R^{-1}=R^3\).
+The extension is unramified since \(L\) is totally imaginary
+and the determinant detects all inertia at \(p\), killed over
+\(K\) at \(\mathfrak r\) and over \(L\) at \(\mathfrak s\).
+By \cite[V, Theorem 3.5]{MilneCFT},
+\(\operatorname{Art}_L(\mathfrak c\mathcal O_L)=(-I)^{\chi_a(\mathfrak c)}\).
+Indeed the split product \(R^jR^{3j}\) and inert square
+\((R^jW)^2\) both give \(R^{4j}\) away from \(p\).
+At \(\mathfrak S\mid\mathfrak s\), Frobenius commutes with \(W\)
+by tameness, hence is the scalar \(a_p(f_a)\) by residue degree
+one. Now \((\sqrt{-pa})=\mathfrak S(\mathfrak r\mathfrak b_a)\mathcal O_L\)
+and \(\chi_a(\mathfrak r)=0\) by the
+\hyperref[sec:normplane]{different calculation}. The dihedral
+sign is positive by principality of the quadratic ramified ideal.
+On the pair \(U_p\) extracts coefficients at multiples of \(p\),
+and \((0,-2)=v^2\).
 
-This cyclic extension is unramified. Positivity of \(a\) makes
-\(L\) totally imaginary. The determinant detects all inertia
-at \(p\), killed over \(K\) at \(\mathfrak r\) and over \(L\)
-at \(\mathfrak s\). Thus by \cite[V, Theorem 3.5]{MilneCFT}
-\[
- \operatorname{Art}_L(\mathfrak c\mathcal O_L)=(-I)^{\chi_a(\mathfrak c)}.
-\]
-Indeed away from \(p\) the split product \(R^jR^{3j}\) and
-the inert square \((R^jW)^2\) both give \(R^{4j}\), with bit
-\(j\bmod2\). Such primes generate the class group.
-
-At the prime \(\mathfrak S\) over \(\mathfrak s\), Frobenius
-commutes with \(W\) by tameness, hence is scalar
-(\(3j=j\bmod8\)). Its residue degree is one, so this scalar
-gives \(a_p(f_a)\). Now
-\[
- (\sqrt{-pa})=\mathfrak S(\mathfrak r\mathfrak b_a)\mathcal O_L
-\]
-and the \hyperref[sec:normplane]{different calculation} gives
-\(\chi_a(\mathfrak r)=0\). The dihedral partner has value one
-since the quadratic ramified ideal is principal. On the weight-two
-pair \(U_p\) extracts coefficients at multiples of \(p\), and
-\((0,-2)=v^2\) in the joint order.
-
-Finally \(a\mapsto[\mathfrak b_a]\) is linear into
-\(\operatorname{Cl}(K)[2]\), which proves the quadratic assertion.
-If every such value pairs to zero with its character, the paired
-forms detect \(1+h+h(h+1)/2\) independent trace monomials and
-their ordinary multiples already modulo \(uA\). The
-Fricke quotient (\xref{th:frickequot}) gives the bound.
-In the stated sufficient case all order-two classes are doubles.
-
+The half-ideal class depends linearly on \(a\) and is killed by
+two, hence is a double under the sufficient hypothesis. When all
+bits vanish, the paired forms detect \(1+h+h(h+1)/2\) trace
+monomials and their ordinary multiples modulo \(uA\).
+The Fricke quotient (\xref{th:frickequot}) gives the bound.
 \end{proof}
 
 \begin{proposition}[A trace-form formula for the total sign]\label{prop:total-sign}
-Allow either sign of the odd squarefree cubic discriminant
-\(D=\pm N\equiv1\bmod8\), still with 2 split completely.
-For a row class (\xref{sec:rows})
-\(z\), valuations may be odd only at the simple primes over
-\(p\mid N\). Write \(\varepsilon(z)\) for its three dyadic
-unit bits against \(-1\), \(r(z)\) for its negative real signs
-and \(s_p(z)\) for its nonsquare bit at the ramified prime over
-\(p\), after removing an even uniformiser power. Put
-\(e_2(v)=\sum_{i<j}v_iv_j\). Then
+For either sign of \(D=\pm N\) as in Section~\xref{sec:rows},
+let \(r\) be the real sign bits of a row class and \(s_p\) its
+nonsquare bit at the ramified prime over \(p\mid N\) after removing
+an even uniformiser power. With \(e_2(v)=\sum_{i<j}v_iv_j\),
 \[
-             \sum_{p\mid N}s_p(z)=e_2(\varepsilon(z))+e_2(r(z)).
+ [1+W_N]=\sum_{p\mid N}s_p=e_2(\varepsilon)+e_2(r).
 \]
-Thus the right side, despite its quadratic expression, is a
-linear functional. It gives the row of \(1+W_N\), since the
-level signs multiply and products of shifts vanish to first order.
-
-For \(D<0\) the real term is zero. Two of the three dyadic
-rows coincide and their common value is the total sign.
-In particular, order the places with the exceptional row first.
-In the row basis of Paper 1 the linear part of dyadic inertia
-at reciprocity of \(-1\) is
-\[
-          \mathsf M(\varepsilon)=
-           \begin{pmatrix}u&x\\0&u\end{pmatrix},\qquad
-           u=[1+W_N],\quad x=\varepsilon_1+\varepsilon_2 .
-\]
-This holds before assuming that every row is realised.
+For \(D<0\) two dyadic rows coincide. With the exceptional row
+first, the inertia matrix at \(-1\) to first order is
+\(\left(\begin{smallmatrix}u&\varepsilon_1+\varepsilon_2\\0&u\end{smallmatrix}\right)\)
+with \(u=[1+W_N]=\varepsilon_2=\varepsilon_3\).
 \end{proposition}
-\begin{proof} First take even valuations everywhere. As in the
-\hyperref[sec:normplane]{trace-form argument} compare
-\(\operatorname{Tr}_{K/\mathbb Q}(z y^2)\) with \(z=1\).
+\begin{proof} Signs multiply, giving the first equality to first order.
+For even valuations compare \(\operatorname{Tr}_{K/\mathbb Q}(z y^2)\)
+at \(z\) and \(1\) as in the \hyperref[sec:normplane]{trace-form argument}.
 For a diagonalisation \(\langle a,b,c\rangle\) the changes in
 the negative bits of \((-ab,-ac)_v\) sum to zero by reciprocity
 \cite{MilneCFT}. Put \(\nu=\mathbf1_{D<0}\) and
@@ -172,26 +136,17 @@ product of the residue symbols is
 by quadratic reciprocity and \(D\equiv1\bmod4\). This finishes
 the extension, and the formula descends modulo the class of \(D\).
 
-For \(D<0\) the dyadic image of the classes of even valuations
-has dimension two. Its kernel is the ordinary unramified
-characters by the norm and the real place, and the unit and ideal
-class sequence gives dimension \(h+2\) before taking the kernel.
-The image contains \(111\) from \(-1\), so the added rational
-classes do not enlarge it. Such a plane has two equal coordinates
-and \(e_2\) is their common value. Apply the matrix formula for
-\(\mathsf M\) in the row calculation.
-
+For \(D<0\), \(\ker\varepsilon\) on the Selmer group consists of
+ordinary unramified characters by the norm and the real place.
+Thus the image is a plane containing \(111\) by the unit and ideal
+class sequence and \(-1\). Rational classes add nothing. Two
+coordinates coincide, so \(e_2\) gives their common value.
+Apply the row matrix \(\mathsf M\).
 \end{proof}
 
-\subsubsection{What division by two on one sign detects}
-
 \begin{lemma}[The sign in a three-generator block]\label{lem:signloss}
-Let \(h=1\). If \(e(A)=3\), then
-\[
-           u=1+U_p\in\mathfrak m^2,\qquad
-           \operatorname{soc}A\subseteq\mathfrak m^2 ,
-\]
-so neither the sign nor a socle element can supply a generator.
+If \(h=1\) and \(e(A)=3\), then \(u\in\mathfrak m^2\) and
+\(\operatorname{soc}A\subseteq\mathfrak m^2\).
 \end{lemma}
 \begin{proof} Let \(S\) be
 the image of the integral Hecke order on the \(W_p=+1\) space.
@@ -203,81 +158,51 @@ We use two consequences of Fricke geometry (\xref{th:frickequot})
 Indeed the Hurwitz count and summand rank inequalities of
 Section~\xref{ch:13} give \(\operatorname{rank}S=\dim uA\)
 by coefficient duality. An operator projecting into \(2S\)
-can be changed by twice a lift to vanish there, so \(1+W_p\)
+can be adjusted by twice a lift to vanish there, so \(1+W_p\)
 kills the difference. This gives containment of the kernel in
-\(\operatorname{Ann}_A u\), hence equality by rank.
-For the second assertion dualise the vanishing of the good
-radical on the two class lines, using odd quadratic class number.
+\(\operatorname{Ann}_A u\), hence equality by rank. Dualise the
+vanishing of the good radical on the two class lines (odd quadratic
+class number) for the other assertion.
 
-Take the weight-one pair (\xref{th:pairedforms})
-for the unique nonzero class character. It gives a quotient
-\[
-   B=D[t]/(t^2+(1+t)a_2),\qquad D=k[v]/v^3,\quad a_2\in(v^2),
-\]
-with \(C\) mapping to \(D\), \(u\) into \((v^2)\), and a good
-trace \(V\) mapping to \(v\). In particular \(\operatorname{Ann}_A u\)
-maps into \(vB\), since multiplication by \(v\) takes its image
-into \(v^2B\) by (C1) and \(B\) is free over \(D\). So the map
-to \(B/vB=k[t]/t^2\) factors through \(S/2S\).
+On the weight-one pair (\xref{th:pairedforms}) the quotient is
+\(B=D[t]/(t^2+(1+t)a_2)\) with \(D=k[v]/v^3,\ a_2\in(v^2)\).
+The traces map onto \(D\), say \(V\mapsto v\), and \(u\in(v^2)\)
+there. By (C1), \(V\operatorname{Ann}_A u\) maps into \(v^2B\),
+so \(S/2S\) maps onto \(B/vB=k[t]/t^2\).
 
-Suppose \(X=u\) or \(X\in\operatorname{soc}A\) survives modulo
-\(\mathfrak m^2\). Its image in \(B\) lies in \(v^2B\), in the
-second case because \(V X=0\). Thus \(V,X,t\) are independent
-and form a cotangent basis. The trace radical \(\mathfrak n\)
-maps onto the plane spanned by \(V,X\), by \(A=C[t]\) and
-the map to \(B/vB\). Some dyadic inertia entry spans the \(X\)
-line. Indeed all inertia entries vanish on the pair, and if
-all vanished to first order the unramified row bound (\xref{th:oct})
-would give at most one trace direction.
-
-For an inertia difference \(H_s\) and Frobenius \(F\) at
-reciprocity of 2 the ordered equations (\xref{sec:rows})
-give \(tH_s=H_s(F-1)\) and \(t^2=(1+t)\operatorname{Tr}F\),
-with \(\operatorname{Tr}F\in\mathfrak n^2\) by the determinant.
-Thus \(tX,t^2\) in degree two come from products in the trace
-plane. Since \(X^2=0\), Nakayama gives
-\[
-                \mathfrak m^2=V\mathfrak m,\qquad
-                \ker(V:A\to A)=\operatorname{soc}A .
-\]
-Indeed \(A/VA\) has length three, and the socle already has
-dimension at least three by the multiplicity bound.
+Suppose \(X=u\) or a socle element survives to first order.
+Its image lies in \(v^2B\) (use \(VX=0\) for the socle).
+Thus \(V,X,t\) form a cotangent basis and the trace image is
+the plane \(V,X\), by the quotient modulo \(v\). Inertia entries
+span \(X\) since they vanish on the pair and the unramified trace
+bound is one (\xref{th:oct}). In degree two \(tX,t^2\) are trace
+products by \(tH_s=H_s(F-1)\) for inertia differences and
+\(t^2=(1+t)\Tr F\) with \(\Tr F\in\mathfrak n^2\)
+(\xref{sec:rows}). Thus \(X^2=0\) gives
+\(\mathfrak m^2=V\mathfrak m\) by Nakayama. Then \(\ker V\)
+is the socle since \(\dim A/VA=3\) and the type is at least three.
 
 \emph{Division on the positive sign.}
-We give the last step also for later use. It requires only
-\(\mathfrak m^2=V\mathfrak m\) and a basis \(V,X\) of the trace
-image in the full cotangent space, with either \(X=u\) or
-\(X\) in the socle as above, or with
-\(u\in\mathfrak m^2,\ X\mathfrak m^2=0\).
-Lift to the integral order \(\mathcal T\).
-Let \(\mathfrak l=(2,V,X)\mathcal T\). Every lift of a trace
-radical element is of the form \(Vr+\epsilon X+2s\) for
-\(r,s\in\mathcal T,\ \epsilon\in\{0,1\}\), by the plane
-description and \(\mathfrak m^2=V\mathfrak m\).
-For inertia \(\tau\) at reciprocity of \(-1\), put
-\(P=\rho(\tau)+1\). Integrally \(\operatorname{Tr}P=2\) and
-\(PF=\alpha P\) for the ordinary unit \(\alpha\). Since the
-entries of \(P,F-1\) reduce into the trace radical, expansion gives
+Given this trace plane and \(\mathfrak m^2=V\mathfrak m\),
+we also allow the alternative \(u\in\mathfrak m^2,\ X\mathfrak m^2=0\).
+In the integral order \(\mathcal T\) every lift of a trace radical
+element has form \(Vr+\epsilon X+2s\) with \(\epsilon=0,1\).
+At reciprocity of \(-1,2\) write \(P=\rho(\tau)+I,F=\rho(\sigma)\).
+Since \(\Tr P=2,\ PF=\alpha P\) for the ordinary unit \(\alpha\),
+expanding in these lifts gives
 \[
-  2(\alpha-1)=\operatorname{Tr}(P(F-1))
-           =VQ+cX^2+2R,\qquad R\in\mathfrak l
+ 2(\alpha-1)=\Tr(P(F-I))=VQ+cX^2+2R,\qquad
+ R\in\mathfrak l=(2,V,X)\mathcal T .
 \]
-for some \(Q\in\mathcal T,\ c\in\mathbb Z_2\).
-If \(X=u\) or \(X\) is in the socle then \(X^2=0\) modulo two
-and \(\bar Q\in\ker V=\operatorname{soc}A\).
-In the last alternative \(X^2\) is in the socle, so
-\(V\bar Q\) is too, whence \(\bar Q\mathfrak m^2=0\).
-In either case \(X,\bar Q\) annihilate \(u\) modulo two.
-By (C1) both lifts are even in \(S\), so
-\(VQ+cX^2\in2\mathfrak l S\).
-Cancel two in the torsion-free order \(S\). This gives
-\(\alpha-1\in\mathfrak l S\), impossible since the map to
-\(B/vB\) kills \(\mathfrak l\) and sends \(\alpha-1\) to \(t\).
-
+If \(X=u\) or a socle element, \(\bar Q\in\ker V\).
+In the alternative \(X^2\) and \(V\bar Q\) lie in the socle, so
+\(\bar Q\mathfrak m^2=0\). Either way \(X,\bar Q\) annihilate
+\(u\), so both lifts are even in \(S\) by (C1). Dividing there by
+two gives \(\alpha-1\in\mathfrak l S\), impossible since on \(B/vB\)
+the ideal vanishes and \(\alpha-1\) maps to \(t\).
 \end{proof}
 
-\subsubsection{The scalar direction at arbitrary class rank}
-
+\paragraph{The scalar direction at arbitrary class rank.}
 \begin{theorem}[Weight-one parity and scalar descent]\label{th:scalar-all}
 Let \(W\) be the binary Katz weight-one cusp space at the same
 good maximal ideal. With \(\xi(n)=(n-1)/2\bmod2\) on odd integers,
@@ -294,326 +219,200 @@ and there is a surjection
 In particular \(e(C)\ge h+1\) for \emph{every} cubic 2-class rank \(h\).
 
 \end{theorem}
-The scalar tangent must pass every weight-one test, including
-those without a characteristic-zero lift.
-
-\paragraph{Proof. The test space.}
-Use \(X',\Delta,\mathcal L,Z,\mathcal L^2=\Omega^1(Z)\)
-from the Fricke descent (\xref{sec:descent}) and put
-\(M=\mathcal L(-Z)\). Write \(A_1\) for the Hasse invariant. Take invariants for the odd diamond
-group \(\Delta\), retaining the integral \(\chi_{-p}\)-twist.
-The effective Sylow 2-subgroup is trivial.
-
-For the conductor \(\mathfrak f\) of Proposition~\ref{prop:conductor},
+\paragraph{Proof. The tests.}
+Use the curve and bundles of Section~\xref{sec:descent} with the
+integral \(\chi_{-p}\)-twist, taking odd diamond invariants.
+Write \(M=\mathcal L(-Z)\), \(A_1\) for the Hasse invariant
+and \(\mathfrak f\) for the conductor of Proposition~\ref{prop:conductor}.
+Then
 \[
  W\simeq(A/C)^\vee\simeq(C/\mathfrak f)^\vee .
 \]
-The second identification is the conductor isomorphism.
-For the first use coefficient duality as in
-\cite[Theorem 1.1 and \S4]{NTindex}. Since \(U_p\in C\), the
-annihilator consists of forms with odd coefficients zero, exactly
-the squares \(g^2\) for \(g\in W\) by the Hasse-invariant argument
-of Section~\xref{sec:descent}. Squaring commutes with good operators
-and the trivial dyadic Frobenius leaves a unique residual mark.
-Thus every nonzero good submodule contains the same eigenline,
-spanned by the residual cubic theta form \(g_0\).
+Indeed \(U_p\in C\), so the annihilator of \(C\) consists of forms
+with odd coefficients zero, exactly the \(g^2\) for \(g\in W\)
+by Hasse division (\cite[Theorem 1.1 and \S4]{NTindex}).
+Squaring respects the good operators and the mark is unique
+residually. The conductor isomorphism gives the second equality.
+Every nonzero good submodule thus contains the residual theta
+eigenline \(kg_0\).
 
-\paragraph{Parity of the tests.} Take the good local summand throughout.
-The inclusion \(M\subset\mathcal L\) induces isomorphisms on
-the localised cohomology. Choose a good odd \(\ell\) of residual
-trace one. On each diamond orbit of cusps \(T_\ell\) sums
-\(\ell+1\) equal values by the Tate curve formula, killing the
-cusp quotient modulo two. Localisation therefore removes it at
-all precisions. The commuting good correspondences give a common
-local projector on each finite diagram, compatible with connecting
-maps. On these summands Serre duality pairs \(H^1(M_k)\) perfectly
-with \(W=H^0(\mathcal L_k)\). Reversing an isogeny gives the
-adjoint by Kodaira--Spencer, since the degree and normalisation
-reduce to one and the diamond acts trivially.
+\paragraph{Parity.}
+Localise throughout. A good odd \(T_\ell\) of residual trace one
+kills the cusp quotient modulo two since the Tate formula sums
+\(\ell+1\) equal values on each diamond orbit. Thus \(M\subset
+\mathcal L\) induces cohomology isomorphisms at every precision.
+The good correspondences give a common projector on each finite
+diagram. Serre duality pairs \(H^1(M_k)\) with \(W\) perfectly,
+reversing isogenies by Kodaira--Spencer (the degree, normalisation
+and diamond all act as one modulo two).
 
-Let \(W_i\subset W\) consist of reductions of sections of \(M\)
-modulo \(2^i\), \(i\ge1\). Their stable value is the image of
-integral sections, by the exact sequence
+Let \(W_i\) be the reductions of sections modulo \(2^i\). In
 \[
-  0\to H^0(M)/2^i\to H^0(M/2^i)\to H^1(M)[2^i]\to0 .
+ 0\to H^0(M)/2^i\to H^0(M/2^i)\to H^1(M)[2^i]\to0
 \]
-In this sequence reduction to precision one acts on the last
-term by \(2^{i-1}\). Thus the codimension of \(W_i\) is the
-number of torsion elementary divisors in \(H^1(M)\) of length
-less than \(i\).
+reduction acts on the last term by \(2^{i-1}\), so
+\(\operatorname{codim}W_i\) counts torsion divisors of length
+less than \(i\). The reductions of \(H^1(M)[2^{i-1}]\) are
+therefore exactly \(W_i^\perp\). Indeed their pairings with lifts
+are killed by \(2^{i-1}\) in \(\Z/2^i\), hence even.
+For \(f\in W_i\) pair the reduced connecting cocycle
+\(z_{jk}=(f_k-f_j)/2^i\) of local lifts with \(W_i\).
+Changing the lift by twice a section modulo \(2^{i-1}\) changes
+its class by precisely \(W_i^\perp\). Thus the radical consists
+of those lifting one step further, namely \(W_{i+1}\).
 
-For \(f,g\in W_i\) take local integral lifts \(f_j\) of a section
-modulo \(2^i\). Pair the connecting cocycle
-\(z_{jk}=(f_k-f_j)/2^i\), reduced modulo two, with \(g\) by Serre
-duality. This defines a form on \(W_i\) with radical \(W_{i+1}\).
-Here are the details. Reductions of \(H^1(M)[2^{i-1}]\) annihilate
-\(W_i\), since their products with a lift of \(g\) modulo \(2^i\)
-are killed by \(2^{i-1}\) in \(H^1(\Omega^1)/2^i=\mathbb Z/2^i\).
-Their dimension is exactly the codimension just computed, so
-these are the full annihilator. They are also exactly the changes
-in the reduced cocycle class when changing the lift by twice a
-section modulo \(2^{i-1}\). Hence zero pairing with \(W_i\)
-means that one can kill the obstruction to lifting one more step.
-
-The form is alternating. Work on a two-affine cover, using the
-map \(M^2\to\Omega^1\). The integral differential cocycle
+On a two-affine cover the differential cocycle
 \[
- \frac{f_k^2-f_j^2}{2^{i+1}}
-       = f_j z_{jk}+2^{i-1}z_{jk}^2
+ (f_k^2-f_j^2)/2^{i+1}=f_jz_{jk}+2^{i-1}z_{jk}^2
 \]
-has zero class since \(H^1(\Omega^1)\) is torsion-free. For
-\(i=1\) the extra square has trace zero too. In fact for a
-cohomology class \(z\) in \(H^1(M_k)\),
-\[
-             \operatorname{tr}(z^2)=\operatorname{tr}(A_1 z)^2 .
-\]
-Use principal parts and write the two differentials as
-\((z/A_1)^2\Omega\) and \((z/A_1)\Omega\), with
-\(\Omega=\operatorname{KS}(A_1^2)\). Cartier fixes \(\Omega\)
-by the Tate expansion \(dq/q\) and takes square roots of
-residues. For the connecting class, \(A_1\) lifts to the principal
-norm theta series \(a_0\), so its product with the integral torsion
-class vanishes in \(H^1(\Omega^1)\). This proves alternation,
-including the first step. Each drop in dimension is even.
+vanishes in the torsion-free \(H^1(\Omega^1)\). Even at \(i=1\)
+the square term has zero trace. Indeed
+\(\operatorname{tr}(z^2)=\operatorname{tr}(A_1z)^2\) by applying
+Cartier to the principal parts \((z/A_1)^2\Omega\), where
+\(\Omega=\operatorname{KS}(A_1^2)\) is fixed by its expansion
+\(dq/q\). The lift \(a_0\) of \(A_1\) by the principal theta
+series pairs trivially with the integral torsion class.
+Thus the form is alternating and each drop is even.
 
-Finally count normalised eigenforms in characteristic zero for
-a fixed dyadic embedding. All are new since \(\chi_{-p}\) is
-primitive. Use multiplicity one and
+The stable dimension counts characteristic-zero eigenforms by
+primitivity and multiplicity one
 \cite[\S\S1.7--1.9 and Theorems 4.1 and 4.6]{DSforms}.
-Complex conjugation multiplies each good eigenvalue by
-\(\chi_{-p}(\ell)\) and preserves the residual system.
-A fixed form has a self-twist. Its intertwiner has scalar square
-and eigenlines exchanged outside \(G_{\mathbb Q(\sqrt{-p})}\),
-giving induction from a character. This character is unramified
-by conductor \(p\), since the inertia invariants at \(p\) have
-dimension one and the complementary character is \(\chi_{-p}\).
-Odd quadratic class number makes reduction injective on these
-characters. The residual induction thus determines one inverse
-pair, realised by the cubic theta series. This proves odd parity.
+Complex conjugation multiplies good eigenvalues by \(\chi_{-p}\)
+and preserves the residual system. A fixed form is induced from
+\(\Q(\sqrt{-p})\) since a self-twist intertwiner has scalar
+square and two exchanged eigenlines. Conductor \(p\) forces
+the inducing character to be unramified. Odd quadratic class
+number makes reduction injective on these characters, leaving
+exactly the inverse pair of the cubic theta series. Hence
+\(\dim W\) is odd.
 
-\paragraph{A pairing on all the tests.} On the supersingular divisor
-\(\Sigma\) use the frames of the Fricke proof, in which
-\(K_x=\upsilon(0)\) is a common nonzero binary constant, hence one.
-Every value \(f(x)\) for \(f\in W\) satisfies \(f(x)^4=f(x)\),
-since fourth-power Frobenius on the supersingular model is
-\([-2]\) and the marking changes by a diamond. Put
+\paragraph{A balanced form.}
+On the supersingular divisor \(\Sigma\) use the frames of the
+Fricke proof, with \(K_x=1\). Fourth-power Frobenius is \([-2]\)
+up to a diamond, so \(f(x)^4=f(x)\). Set
 \[
-  B(f,g)= e_2\big((f(x)^2 g(x))_{x\in\Sigma}\big)
-  \qquad(f,g\in W),
+ B(f,g)=e_2\big((f(x)^2g(x))_{x\in\Sigma}\big).
 \]
-where \(e_2\) is the second elementary symmetric function.
-The result is binary by Frobenius and symmetric by squaring.
-For any three such forms the sum of their pointwise products
-vanishes, by residues after dividing their product by \(A_1\).
-Thus the lists have sum zero and the cross term on adding
-\(g,g'\) is \(\sum_x f(x)^4g(x)g'(x)=0\). This proves bilinearity.
+Frobenius makes this binary and squaring gives symmetry.
+All triple products sum to zero by residues after division by
+\(A_1\). Thus the lists sum to zero, and so does the cross term
+\(\sum_x f(x)^4g(x)g'(x)\), proving bilinearity.
 
-For good \(\ell\), form one list over all marked \(\ell\)-isogenies
-\(e:x\to y\) at \(\Sigma\), with entries
+For good \(\ell\) take \(e_2\) of the list \((m_e f(y))^2g(x)\)
+over marked isogenies \(e:x\to y\) with differential multiplier
+\(m_e\). Group by source. Row sums give \(B(T_\ell f,g)\) after
+applying \(e_2\). The within-row correction
+\(\sum_x g(x)^2 E_\ell(f)(x)^2\) vanishes by residues of
+\(g E_\ell(f)/A_1\), where \(E_\ell(f)\) is \(e_2\) of the
+\(\ell+1\) pullbacks. This symmetric weight-two section descends
+and is regular at the cusps by Tate expansion after adjoining
+\(\ell\)-th roots. Grouping by target gives \(B(f,T_\ell g)\)
+since the dual multiplier is \(m_e^{-1}=m_e^2\) over \(\F_4\)
+and diamonds act trivially. Again the correction
+\(\sum_y f(y)^4 E_\ell(g)(y)\) vanishes by residues.
+
+Fricke \(w\) permutes the residues of \((f/A_1)^2(g/A_1)\Omega\)
+and acts as \(U_p\) under multiplication by \(A_1\).
+For \(wf=f\) the half sum of Section~\xref{sec:descent} gives
+\(B(f,f)=\langle Pv_f,v_f\rangle^2\) on the ordinary fixed pairs,
+with \(v_f\) the values of \(f/A_1\) and \(P\) pullback by squaring.
+Split-prime translations \(S\) commute with \(P\) and have odd
+order. A prime in the dyadic class gives \(S=P^{\pm1}\) and
+residual eigenvalue zero, hence \(Pv_f=P^{-1}v_f\) by semisimplicity
+of \(P+P^{-1}\). A split prime of residual trace one similarly
+gives \(v_f=(S+S^{-1})v_f\). By transposition the pairing is zero.
+If \(B\) were nondegenerate, \(\ker(1+w)^\perp=(1+w)W\) would
+give a nondegenerate alternating form on the odd-dimensional
+quotient \(\ker(1+w)/(1+w)W\). Thus the radical is nonzero and
+by balance contains \(g_0\).
+
+\paragraph{Descent.}
+Apply the divided bracket of Section~\xref{sec:descent} to the
+theta lift \(f_0\) of \(g_0\), whose reduction has even part
+\(g_0^4\) by splitting. Its reduction \(\bar Q_0\) has the required
+odd coefficients \(\xi(n)(g_0)_n\), zero first derivatives in
+the supersingular frames and the prescribed good system modulo
+squares. The good projector, diamond average and cusp calculation
+leave the tests \(g\in W\). Here \(g\) need not lift globally.
+Only \(g^2\) must lift modulo four. Squares of local lifts
+\(\tilde g\) glue at this precision since the differences are even,
+and the resulting differential lifts integrally by base change.
+
+At the lifted zeros of \(a_0\) put \(R_x=f_0^2\tilde g/\tilde K_x\)
+with \(\tilde K_x=\upsilon a_0'\) there. In the residue argument
+the sum of \(f_0\tilde g^2/\tilde K_x\) vanishes modulo four by
+the lifted differential times \(f_0/a_0\), and \(\sum R_x=0\)
+modulo two by residues. Thus \(\sum R_x^2=-2e_2((R_x))\) modulo
+four. Summing the doubled bracket before division now gives
 \[
-                         (m_e f(y))^2 g(x)
+ \sum_x\bar Q_0(x)g(x)^2/K_x^2=B(g_0,g)=0 .
 \]
-where \(m_e\) is the differential multiplier. Group by source.
-The row sums give the list for \(B(T_\ell f,g)\). The sum of
-the within-row \(e_2\)'s is
+The descended coefficients and those of \(A_1g_0\) define the
+claimed map since good Hecke polynomials reduce to sums of good
+\(T_n\). Trace descent identifies \((1+\delta\xi)\bar\rho\).
+Tame recovery gives value \(\xi(p)=1\) on \(u\). Scalar inertia
+at \(-1\) separates this tangent from the \(h\) class directions.
+\hfill\(\square\)
+
+\paragraph{Adjoining the mark.}
+Let \(I\) be the ideal of dyadic inertia entries in \(C\).
+The ordered equations give \(tI\subset\mathfrak n I\),
+\(I\subseteq\mathfrak f\) and \(\mathfrak m^2=\mathfrak n^2+t\mathfrak n\).
+Hence \(C\cap\mathfrak m^2=\mathfrak n^2+t\mathfrak f\).
+Since \(A/\mathfrak nA=k[t]/t^2\) by the class quotient,
 \[
-               \sum_x g(x)^2 E_\ell(f)(x)^2=0 .
+ e(A)=1+e(C)-\operatorname{rank}\kappa,\qquad
+ \kappa:\frac{\mathfrak f}{I+\mathfrak n\mathfrak f}
+ \longrightarrow\frac{\mathfrak n}{\mathfrak n^2},\quad b\longmapsto tb .
 \]
-Indeed \(E_\ell(f)\) is the weight-two section obtained by taking
-\(e_2\) of the \(\ell+1\) pullbacks of \(f\) along the isogenies.
-The symmetric expression descends and is regular at the cusps
-by Tate expansions after adjoining the \(\ell\)-th roots. Use
-residues of \(g E_\ell(f)/A_1\). Consequently the second symmetric
-function of the entire list is \(B(T_\ell f,g)\).
-
-Group instead by target. Duality reverses the isogenies with
-multiplicity, up to the harmless diamond on the source, as in
-the supersingular test. The dual multiplier is \(m_e^{-1}=m_e^2\)
-since the isogenies are defined over \(\mathbb F_4\). Column sums
-therefore give the list for \(B(f,T_\ell g)\). This time the
-within-column contribution is \(\sum_y f(y)^4 E_\ell(g)(y)=0\),
-by the same residues and \(f^4=f\) on the points. This proves
-Hecke balance.
-
-\paragraph{The radical.} Fricke \(w\) on the ratios \(f/A_1\)
-preserves \(B\) by permutation of the residues of
-\((f/A_1)^2(g/A_1)\Omega\). It preserves the summand since
-\(f\mapsto A_1f\) intertwines \(w\) with \(U_p\) modulo two.
-For \(wf=f\) the supersingular residues occur in equal pairs.
-The Fricke half sum of Section~\xref{sec:descent} gives
-\[
-      B(f,f)=\langle P v_f,v_f\rangle^2,\qquad
-           v_f=(f/A_1)|_{\mathcal F},
-\]
-where \(\mathcal F\) is the set of ordinary fixed pairs and \(P\)
-is pullback by squaring. Only invariance of the ratio is used
-for this residue calculation. At a good split prime the induced
-operator on the evaluations is \(S+S^{-1}\) for its ideal
-translation \(S\). These translations commute with \(P\) and
-have odd order. Take a prime in the class of a dyadic prime.
-Then \(S=P^{\pm1}\), and the residual eigenvalue is zero. Since
-\(T_\ell\) is nilpotent on \(W\) for this choice and \(P+P^{-1}\)
-is semisimple, \(Pv_f=P^{-1}v_f\). Taking instead a split prime
-of residual trace one gives \(v_f=(S+S^{-1})v_f\) by the same
-argument with \(T_\ell-1\). Hence
-\(\langle P(S+S^{-1})v_f,v_f\rangle=0\) by transposition.
-
-If \(B\) were nondegenerate then \(\ker(1+w)^\perp=(1+w)W\),
-so \(\ker(1+w)/(1+w)W\) would have a nondegenerate alternating
-form. Its dimension is odd by the parity calculation. Thus the
-radical is nonzero. Hecke balance puts \(g_0\) in the radical.
-
-\paragraph{Returning to the obstruction.} Let \(f_0\) be the integral
-cubic theta lift of \(g_0\). Its reduction has even part \(g_0^4\)
-by splitting at 2. Use the divided bracket of Paper 1
-\[
-  Q_0=\tfrac12(a_0\partial f_0-f_0\partial a_0-a_0^3 f_0+f_0^4),
-                   \qquad\partial=q\,d/dq .
-\]
-Its reduction has odd coefficients \(\xi(n)(g_0)_n\), zero first
-derivatives in the supersingular frames and the prescribed good
-system modulo squares by the twisted recursion. Hence the weight-two
-descent test is exactly the vanishing for \(g\in W\) of
-\(\sum_x\bar Q_0(x)g(x)^2/K_x^2\). The good projector and odd
-diamond average suffice by adjointness, and the cusp calculation
-above removes noncuspidal tests.
-
-For this test one needs to lift only \(g^2\) modulo four.
-Square local lifts of \(g\) in \(M\). They glue modulo four
-since the differences before squaring are even. As a differential
-this square lifts integrally by base change. At the simple lifted
-zeros \(\tilde x\) of \(a_0\) take the values of these local lifts
-\(\tilde g\) and put
-\[
- R_x=f_0(\tilde x)^2\tilde g(\tilde x)/\tilde K_x,\qquad
-                   \tilde K_x=(\upsilon a_0')(\tilde x).
-\]
-In the integral residue calculation of Paper 1 the first sum
-\(\sum f_0(\tilde x)\tilde g(\tilde x)^2/\tilde K_x\) vanishes
-modulo four by the lifted differential times \(f_0/a_0\).
-The second sum \(\sum R_x\) vanishes modulo two by residues.
-Thus \(\sum R_x^2\equiv-2e_2((R_x))\bmod4\). Evaluating
-\(2Q_0\) at these zeros, summing and cancelling two now gives
-\[
-          \sum_x\bar Q_0(x)g(x)^2/K_x^2=B(g_0,g)=0 .
-\]
-No lift of \(g\) as a global weight-one form has been assumed.
-
-The descended odd coefficients and those of \(A_1g_0\) give the
-claimed homomorphism by the good Hecke recursions. Indeed polynomials
-in good operators reduce to sums of good \(T_n\), whose relations
-are respected by these two coefficient functionals. By Chebotarev
-and the four-matrix trace pairing the representation is
-\((1+\delta\xi)\bar\rho\). The tangent reads one on \(u=1+U_p\)
-by tame recovery since \(\xi(p)=1\), and has scalar dyadic inertia
-at reciprocity of \(-1\). This separates it from the \(h\) unramified
-directions of the class group quotient.
-
-\paragraph{What adjoining the mark can lose.}
-Let \(I\subset C\) be generated by the entries of all dyadic inertia
-differences.
-As in the sign lemma, \(tI\subset\mathfrak n I\) and
-\(t^2=(1+t)\operatorname{Tr}F\) with \(\operatorname{Tr}F\in\mathfrak n^2\).
-Thus \(I\subset\mathfrak f\subset\mathfrak n\), and we have
-\[
-  \kappa:\mathfrak f/(I+\mathfrak n\mathfrak f)
-      \longrightarrow\mathfrak n/\mathfrak n^2,\qquad
-                  b\longmapsto tb\bmod\mathfrak n^2.
-\]
-Indeed \(t\mathfrak f\subset\mathfrak n\), and
-\(\mathfrak m^2=\mathfrak n^2+t\mathfrak n\) by the same
-quadratic equation. Consequently
-\[
- C\cap\mathfrak m^2=\mathfrak n^2+t\mathfrak f,\qquad
-          e(A)=1+e(C)-\operatorname{rank}\kappa .
-\]
-The extra one is independent since \(A/\mathfrak n A=k[t]/t^2\)
-by the class quotient. The scalar tangent extends exactly when
-it kills the image of \(\kappa\). In particular \(\mathfrak f=I\)
-suffices. If \(h=1\), \(C/I\) is generated by a single trace \(V\)
-by the unramified row bound and the class quotient. Then
-\(\mathfrak f/I=(V^{\dim W})\) in that ring. There is at most
-one test, the scalar reading on \(tV^{\dim W}\).
-
-\subsubsection{The only possible loss for a cyclic cubic class group}
+A trace tangent extends to \(A\) precisely when it kills this image.
 
 \begin{theorem}[All three trace directions and the sign test]\label{th:cyclic-loss}
-Suppose \(h=1\). Then
+For \(h=1\), \(e(C)=3\) and the kernel of the trace cotangent
+map is \(\operatorname{im}\kappa\subseteq k\cdot[u]\). In particular
 \[
- e(C)=3,\qquad
- \ker\big(\mathfrak n/\mathfrak n^2\longrightarrow
-                   \mathfrak m/\mathfrak m^2\big)
-  =\operatorname{im}\kappa\ \subseteq\ k\cdot [u],
+ e(A)=3+\mathbf1_{u\notin\mathfrak m^2}.
 \]
-where \([u]\) denotes the cotangent class of \(u=1+U_p\). In particular
-\[
-                  e(A)=3+\mathbf1_{u\notin\mathfrak m^2}.
-\]
-Thus the full four-generator formula is equivalent to extension
-of the scalar tangent from \(C\) to \(A\). If it fails, one still
-has a nonscalar ramified tangent in \(A\).
+Thus equality in the conjecture is equivalent to extension of
+the scalar tangent.
 \end{theorem}
-\begin{proof} By the row calculation (\xref{sec:rows})
-\(e(C)\le3\). The \hyperref[th:scalar-all]{scalar tangent}
-takes value one on \(u\). If \(e(A)=4\), the formula for
-\(\kappa\) gives equality in the row bound and no loss.
-Otherwise \(e(A)=3\) by the class quotient (\xref{th:oct}).
-The \hyperref[lem:signloss]{sign lemma}
-puts the nonzero class of \(u\) in the kernel. Since the trace
-image in the full cotangent space already has dimension two,
-\(e(C)=3\) again and the kernel is exactly that line. In this
-case the \hyperref[prop:total-sign]{total sign formula}
-identifies the surviving inertia direction. In the indicated
-ordering its bits are \(100\), so its matrix is nonzero
-square-zero.
+\begin{proof}
+The row bound (\xref{sec:rows}) gives \(e(C)\le3\).
+If \(e(A)=4\) there is no loss. Otherwise \(e(A)=3\) by the
+class quotient (\xref{th:oct}). The \hyperref[th:scalar-all]{scalar tangent}
+detects \(u\), which dies by the \hyperref[lem:signloss]{sign lemma}.
+The trace image has dimension two, proving the assertion.
+The \hyperref[prop:total-sign]{repeated bit} then vanishes, leaving
+the nonscalar inertia direction \(100\).
 
-Equivalently, test the single class of \(tV^{\dim W}\) above.
-It is zero in \(\mathfrak n/\mathfrak n^2\) exactly when \(e(A)=4\).
+By the unramified row bound and the pair, \(C/I\) is generated by
+one trace \(V\). Thus \(\mathfrak f/I=(V^{\dim W})\), so there
+is just one test, whether \(tV^{\dim W}\in\mathfrak n^2\).
 \end{proof}
 
 \subsection{When both inertia directions survive}\label{sec:inertia}
 
-Assume \(h=1\), so the 2-class group is nontrivial cyclic. The sign test reduces
-Conjecture~\xref{conj:cubic-cotangent} to a single question.
-Can \(u\) vanish to first order? If so, \(e(A)=3\), and the
-surviving tangents are the pure ordinary mark and the two trace
-directions \(a,\eta\). Indeed \(-1,a,\eta\) form a Selmer basis,
-and the repeated inertia bit cuts out exactly the plane of
-\(a,\eta\). We use two consequences of this reduction.
-
-\paragraph{The ordinary equation.}
-Write \(\tau,F\) for the integral matrices at reciprocity of
-\(-1,2\), and \(\alpha\) for the ordinary unit. Set
+Suppose \(h=1\). If the conjecture fails, \(e(A)=3\) and
+the surviving tangents are the pure mark and \(a,\eta\).
+Indeed the repeated inertia bit on the basis \(-1,a,\eta\)
+cuts out exactly this trace plane. For the matrices \(\tau,F\)
+at reciprocity of \(-1,2\), use
 \[
- P=\tau+I,\quad H=P\bmod2,\quad J=F_*-\alpha I,\qquad
- F_*=F\tau^\sigma\quad(\sigma=0,1).
+ P=\tau+I,\quad H=P\bmod2,\quad J=F\tau^\sigma-\alpha I
+ \quad(\sigma=0,1).
 \]
-Then \(\operatorname{Tr}P=2,\ PJ=0,\ \det J=0\) integrally,
-since \(P\tau=P,\ PF=\alpha P\) and the quotient character
-takes value \(\alpha\) on \(F_*\) (Section~\xref{sec:rows}).
-We use the same letters after reduction.
+Integrally \(\Tr P=2,\ PJ=0,\ \det J=0\) by the ordinary
+equations of Section~\xref{sec:rows}. Write \(F_*=F\tau^\sigma\).
 
-\paragraph{One quartic character.}
-The first two proofs use the same cubic equation (BS) from
-Theorem~\xref{th:twelve}. Here are its precise inputs.
-Work to degree three, either with trace directions \(V,x\)
-dual to \(a,\eta\) and \(xV=0\) in degree two, or in the
-unramified trace quotient \(C/I\) with \(x=0\). On the copy of
-\(G_K\) fixing \(E=e_{12}\), normalise tame inertia at the simple
-prime to \(I+E\) as in Section~\xref{sec:orders}. Write
-\(A_g=\rho_{11}(g), B_g=\rho_{12}(g), Z_g=\rho_{21}(g)/A_g\).
-To first order
-\[
- \rho(g)=\left(I+\begin{pmatrix}d_g&p_g\\ c_g&d_g\end{pmatrix}\right)
-              (I+\chi_{-p}(g)E),\qquad
- \begin{aligned}
- d_g+p_g&=\chi_a(g)V+\chi_\eta(g)x,\\
- c_g&=\chi_a(g)V+\chi_{-\eta}(g)x.
- \end{aligned}
-\]
-These are the fixed coordinate and the sum of the other two.
-No mark enters \(d_g\), since a basis change along a pure mark
-centralises \(I+E\), hence \(\bar\rho(G_K)\). Thus (BS) gives
+\paragraph{One quartic character for two cases.}
+Use (BS) of Theorem~\xref{th:twelve} to degree three, either
+in \(C/I\) with \(x=0\), or with \(V,x\) dual to \(a,\eta\)
+and \(xV=0\) in degree two. Normalise simple tame inertia to
+\(I+E\), \(E=e_{12}\), as in Section~\xref{sec:orders}.
+On \(G_K\) fixing \(E\), put \(A_g=\rho_{11}(g)\),
+\(B_g=\rho_{12}(g)\), \(Z_g=\rho_{21}(g)/A_g\) and
+\(d_g=A_g-1\) to first order. With the sign coordinate zero,
+(BS) reads
 \[
  \begin{aligned}
  Z'_g&=Z_g+(A_g-1)^2+(x^2+V^2)d_g,\\
@@ -621,245 +420,27 @@ centralises \(I+E\), hence \(\bar\rho(G_K)\). Thus (BS) gives
                     (\chi_\eta\smile\chi_{-\eta})x^3.
  \end{aligned}
 \]
-Indeed the two corrections cancel the terms
-\(\chi_{-p}(g)Z_h^2,\chi_{-p}(g)c_h^3\), and the mixed cubics vanish.
+Indeed the fixed coordinate and the sum of the others are
+\(\chi_a V+\chi_\eta x,\ \chi_a V+\chi_{-\eta}x\).
+A pure mark changes no entry since its basis change centralises
+\(I+E\), hence \(\bar\rho(G_K)\). Mixed cubics vanish.
 
-If a functional extracts \(V^3\) and kills \(x^3\), its
-reading \(z\) on \(Z'\) makes \(\psi=\chi_a+2z\) a quartic
-character. Both cubic readings vanish on odd inertia by the tame
-normalisation and its square. At real conjugation \(c\), trace
-and determinant give \(Z_c=(A_c-1)^2/(A_c B_c)\), with
-\(A_cB_c=1+p_c\) to first order. Thus
-\[
- Z'_c=d_c^2p_c+(x^2+V^2)d_c
-\]
-to degree three. Its \(V^3\) coefficient vanishes since
-\(\chi_a(c)=0\) gives equal \(V\) coefficients in \(d_c,p_c\).
-Hence \(\psi\) kills real conjugation.
+Extracting \(V^3\) and killing \(x^3\), when possible, gives
+\(z\) with \(\psi=\chi_a+2z\) quartic. Both readings vanish on
+odd inertia by the tame normalisation and its square.
+At real conjugation \(c\), trace and determinant give
+\(Z_c=(A_c-1)^2/(A_cB_c)\).
+Writing \(A_cB_c=1+p_c\) to first order gives
+\(Z'_c=d_c^2p_c+(x^2+V^2)d_c\). Its \(V^3\) term vanishes
+since \(d_c+p_c\) reads \(\chi_a(c)=0\) on \(V\).
 
-In \(C/I\) this character is also unramified at two. In the full
-block it kills \(1+4\mathbb Z_2\) at each dyadic place. Indeed
-after unramified extension killing the class of 5 the two cups
-vanish as cochains, so the readings are characters of the finite
-flat matrix image and hence unit characters by the finite flat test.
-For the quartic reading subtract an unramified lift of its low bit
-locally and divide by two. The unit test can be made after a further
-unramified extension killing that lift.
-
-\subsubsection{Transverse columns}
-
-\begin{theorem}[Four generators from transverse dyadic rows]\label{th:transverse}
-If \(h=1\) and \(\varepsilon(\eta),\gamma(a)\) are independent modulo \(111\),
-then \(\delta=2,\ e(A)=4\) and the residual multiplicity is two.
-There is no bound on the order of the cyclic Sylow 2-subgroup
-in this hypothesis.
-\end{theorem}
-\paragraph{Proof. The trace coordinates.}
-Permute the places and multiply \(\eta\) by \(a\) if necessary.
-Since \(\gamma\) has even weight, we can arrange
-\[
- \begin{array}{c|cc}
-     &\varepsilon&\gamma\\ \hline
- -1  &111&000\\
- a   &000&101\\
- \eta&001&\sigma\sigma0
- \end{array}
- \qquad(\sigma=0,1).
-\]
-The dyadic test (\xref{cor:dyadictype}) on \(\eta\) or \(a\eta\)
-gives multiplicity two, hence socle dimension three.
-By the Fricke quotient (\xref{th:frickequot}) and genus theory,
-\(u^2=0,\ \dim uA=(\dim A-2)/2\).
-
-Suppose \(e(A)=3\). Take \(F_*=F\tau^\sigma\), write
-\(J=\left(\begin{smallmatrix}d&b\\ V&d+L\end{smallmatrix}\right)\)
-and put \(G=I+e_{21}\). Match the places to \(n_3,n_2,n_1\) in
-the row formula and take \(x=H_{12}\). To first order
-\[
- H=xE,\qquad
- F_*-I=VG+\beta x I,\qquad d=V+\beta x+t,\quad t=T_2-1 .
-\]
-Here \(\beta\) is a bit. The change to \(F_*\) cancels the
-\(E\) term. Thus \(x,V,d\) are independent and \(b,L\)
-belong to \(\mathfrak m^2\).
-
-In degree two \(HJ=0\) gives \(xV=xd=0\), since \(E,Ee_{21}\)
-are independent. Also \(d^2=0\) in degree two by \(\det J=0\).
-
-On the weight-one pair of the sign lemma, \(H=0,\ V=v\bmod v^2\)
-and \(d=t+v\bmod v^2\). Thus \(V^2,Vd\) are independent in degree
-two and \(V^2d\ne0\). We also need \(b=v^2\) there. As in
-Theorem~\xref{th:twelve}, the dihedral Frobenius is \(I\) and
-the octahedral one has projective order two by its linear term
-\(G\). Lift the basis change from trace descent and write its
-diagonal entries as \(\pm(A_0+A_1\pi)\), off-diagonals as
-\(B_0+B_1\pi,C_0+C_1\pi\), with \(\pi^2=-2\).
-Then \(A_0,A_1,C_1\) are odd and \(B_0,B_1,C_0\) even.
-The determinant gives \(B_0C_1+B_1C_0=-2A_0A_1\), hence
-\(B_0=2\bmod4\), proving the claim.
-
-\paragraph{Two parameters and one possible extra chain.}
-Keep \(V_0,d_0\) for the actual entries of \(J\). Change \(x,V\)
-by radical squares to get \(xV=0\) exactly. Indeed in each
-degree \(j\ge3\) the error is a combination of \(x^j,V^j,dV^{j-1}\)
-by the mixed quadrics and \(d^2=0\) in degree two. Subtract the
-first term by changing \(V\), the others by changing \(x\).
-These choices can use the original \(x\) in the changes to \(V\)
-and the original \(V_0,d_0\) in the changes to \(x\). In \(A/VA\)
-further change \(d\) by powers of \(x\) of degree at least two
-so that \(xd=0\) there. This uses the same reduction degree by
-degree. All processes stop by nilpotence.
-
-Let \(l\) be the nilpotence index of \(x\) in \(A/VA\).
-There \(1,d,x,\ldots,x^{l-1}\) form a basis, since \(d^2\in(x^3)\)
-and \(x,d\) are independent to first order. Put \(M=VA\).
-Nakayama over \(k[V]\) and \(xV=0\) show that \(V,Vd\)
-generate \(M\) over \(k[V]\). Hence \(\dim\ker(V|M)\le2\).
-A socle vector outside \(M\) cannot have a linear \(d\)
-term since \(Vd\) is independent of \(V^2\) in degree two.
-Its image must therefore be \(x^{l-1}\). Since the socle has
-dimension three, such a vector exists and \(\dim(M\cap\operatorname{soc}A)=2\).
-Multiplying the vector by \(x\) gives \(x^l=0\) already in \(A\).
-We have a vector space decomposition
-\[
-           A=k\oplus kd\oplus\langle x,\ldots,x^{l-1}\rangle\oplus M.
-\]
-Also \(xd\in M\) is killed by \(V\). It is therefore in
-the socle since \(\ker(V|M)=M\cap\operatorname{soc} A\).
-In particular \(x^2d=0\). The powers of \(x\) starting at
-\(x^2\) are thus a separate ideal.
-
-If \(l=2\), the adjusted \(x\) is in the socle since
-\(\operatorname{Ann}(V)\) has dimension three. This contradicts
-the \hyperref[lem:signloss]{sign lemma}.
-Thus \(l\ge3\).
-
-\paragraph{The plane curve acting on \(M\).} Keep the determinant in
-the original entries. The image of \(A\) acting on \(M\)
-is generated by \(V_0,d_0\), since \(xM=0\) and the changes
-start in degree two. Express \(b,L\) as series of degree
-at least two in \(x,V_0,d_0\) and set \(x=0\) to obtain
-\(b_0,L_0\). The coefficient of \(V_0^2\) in \(b_0\) is one.
-Indeed on the weight-one pair the adjusted \(x\) has order
-at least two, \(d_0^2\) has order at least three, and
-\(V_0^2,V_0d_0\) are independent in degree two. It follows
-that \(M\), with generator \(V\), is a cyclic module over
-\[
- R=k[[V_0,d_0]]/(D),\qquad D=d_0^2+d_0L_0+V_0b_0.
-\]
-At weights \(2,3\) the initial equation is \(d_0^2+V_0^3\).
-Thus the associated graded is the domain \(k[s^2,s^3]\),
-since initial forms multiply in the ambient weighted polynomial
-ring. Orders add, with normal monomials \(V_0^i,d_0V_0^i\)
-of weights \(0,2,3,\ldots\).
-
-The quotient \(R/\operatorname{Ann}_R(M)\) has type two by
-the socle calculation and length at least four by projection
-of \(M\) onto the ideal \((v)\) of the pair. An ideal of
-least order \(r\) contains all terms of order at least \(r+2\),
-by successive cancellation. If order \(r+1\) is missing,
-the same cancellation makes the ideal principal, giving a
-quotient of type one. Hence the annihilator kills exactly
-the terms of order at least \(r\).
-
-Give the generator \(V\) of \(M\) weight two and set \(m=r+2\).
-A basis of \(M\) is now
-\[
-     V^i,\ dV^i\quad(i\ge1)
-     \quad\text{of weights }2,4,5,6,\ldots,m-1 .
-\]
-Indeed \(V,d\) act with the same leading terms as \(V_0,d_0\).
-The product of two elements of \(M\) has the sum of their
-weights until it reaches \(m\), when it vanishes. We have
-\(m\ge8\) since \(V^2d\ne0\) on the pair. In particular
-\(\dim A=m+l-2\).
-
-\paragraph{Fricke selects the cutoffs.} Write \(u=h_0+g(x)\) with
-\(h_0\in M\), since there is no linear \(d\) term. Let \(a_0\)
-be the weight of \(h_0\) and \(b_1\) the least power in \(g\),
-taking infinity for zero. Squaring separately gives
-\(2a_0\ge m,\ 2b_1\ge l\). The product \(dg\) vanishes. The rank
-of multiplication by \(u\) is therefore
-\[
-  1+\max(0,m-a_0-2)+\max(0,l-b_1-1)
-   \ \le\ \lfloor m/2\rfloor+\lfloor l/2\rfloor-2 .
-\]
-The three terms count \(u\) itself, multiplication of \(h_0\)
-by positive orders \(2,3,\ldots\), and the multiples \(x^ig\)
-for \(i\ge1\). These last two spaces are disjoint.
-Fricke requires \((m+l-4)/2\). Thus both \(m,l\) are even,
-\(a_0=m/2\), and \(b_1=l/2\).
-
-\paragraph{Two readings of the cubic equation.} We now have \(l\ge4\).
-The classes \(x^3,V^3\) are independent modulo \(\mathfrak m^4\).
-Indeed the first survives modulo \(M\) in degree three, and
-the second has weight six in \(M\). In degree \(i\ge4\) the
-quadrics give the spanning list \(x^i,V^i,dV^{i-1}\), so all
-components in \(M\) from \(\mathfrak m^4\) have weight at least
-eight. Let the two functionals on \(\mathfrak m/\mathfrak m^4\)
-take the coefficient of \(x^3\) in the displayed decomposition
-and the coefficient of \(V^3\) in the indicated basis of \(M\),
-respectively.
-
-Apply these functionals to \(Z'\) above. They give primitives
-of the individual cups with the stated local conditions.
-
-Take \((a)=\mathfrak b_a^2,\ (\eta)=\mathfrak b_\eta^2\)
-prime to two by changing squares. The \(x^3\) reading forces
-\[
-                     \chi_a(\mathfrak b_\eta)=1.                    \tag{C2}
-\]
-Indeed the fourth-root primitive in the proof of Theorem~\xref{th:twelve}
-for the second cup has valuation parity divisor \(\mathfrak b_\eta\)
-plus the third dyadic prime, in additive notation modulo two.
-Away from two the valuation of \(\sqrt\eta\) is half that of
-\(\eta\). At the first two dyadic places one takes a root of
-\(\sqrt\eta\) after unramified extension, at the third a root
-of \(2\sqrt{-\eta}\). The difference from our primitive is
-a global quadratic character, so that divisor is zero in
-\(\operatorname{Cl}(K)/2\). The third prime has bit one by
-\(\gamma(a)\).
-
-For the quartic reading \(\psi\), positivity of \(a\) and
-\(a\equiv1\bmod4\) at two give by reciprocity
-\(0=\psi((a))=2\chi_a(\mathfrak b_a)\). The
-\hyperref[prop:half-sign]{sign proposition}
-now gives \(u=0\) on the pair. There \(g(x)=0\) as well,
-since \(x\) maps to the radical square and \(b_1\ge2\).
-Consequently \(h_0\) cannot start in weight four or five by
-independence of \(V^2,Vd\) there. Thus \(m=2a_0\ge12\).
-
-\paragraph{The same quartic character on \(\eta\).}
-Now \(\eta\) is \(1\bmod4\) at the first two dyadic places and
-\(-1\bmod4\) at the third. Reciprocity on \((\eta)\) and (C2) give
-\[
-                   2z(\tau)=2\chi_a(\mathfrak b_\eta)=2
-                       \quad\text{in }\mathbb Z/4 .
-\]
-Here the third place is precisely the embedding used for
-\(H\). As \(H=xE\) to first order, \(Z'_\tau=H_{21}\)
-modulo \(\mathfrak m^4\).
-
-We can now read the contrary bit in one entry of \(HJ=0\).
-Both \(H_{21},H_{22}\) lie in \(\mathfrak m^2\) and vanish
-on the pair. Their \(M\) components have weight at least six
-and zero coefficient of weight seven. Indeed the pure powers
-starting with \(x^2\) vanish on the pair, as do \(V^3\) and
-all weights at least eight, whereas \(V^2,Vd,dV^2\) have
-independent images. In
-\[
-                       H_{21}d_0+H_{22}V_0=0
-\]
-the pure powers contribute nothing to \(M\), and replacing
-\(d_0,V_0\) by \(d,V\) affects only weights at least ten in
-\(M\). Weight eight kills the coefficient of \(V^3\) in
-\(H_{22}\). Weight nine then kills that coefficient in
-\(H_{21}\), since \(dV^3\) survives and \(H_{22}\) has no
-weight-seven term. This contradicts \(z(\tau)=1\).
-
-At \(p=154423\), \(a\) has a unit representative while the half ideal of \(\eta\)
-is nonprincipal. This illustrates why we needed the second reading.
-The test also applies at \(p=110647\), of class number 32.
+In \(C/I\) the character is unramified at two. In the full block
+it kills \(1+4\Z_2\) there. After unramified extension killing
+the class of 5 both cups vanish as cochains, so the readings
+are characters of the finite flat matrix image and hence unit
+characters. For \(\psi\) subtract a local unramified lift of its
+low bit and divide by two, testing the resulting unit character
+after a further unramified extension killing the lift.
 
 \subsubsection{Class number twice an odd number}
 
@@ -889,7 +470,174 @@ For \(x^3+47x+216\) of field discriminant \(-418751\) the class
 number is two and all Frobenius columns vanish. The proof here
 gives no general multiplicity conclusion.
 
-\subsubsection{A nonzero aligned column}
+\subsubsection{Transverse columns without a class-number bound}
+
+\begin{theorem}[Four generators from transverse dyadic rows]\label{th:transverse}
+If \(h=1\) and \(\varepsilon(\eta),\gamma(a)\) are independent modulo \(111\),
+then \(\delta=2,\ e(A)=4\) and the residual multiplicity is two.
+\end{theorem}
+\paragraph{Proof. The trace coordinates.}
+Permute the places and multiply \(\eta\) by \(a\) if necessary.
+Since \(\gamma\) has even weight, we can arrange
+\[
+ \begin{array}{c|cc}
+     &\varepsilon&\gamma\\ \hline
+ -1  &111&000\\
+ a   &000&101\\
+ \eta&001&\sigma\sigma0
+ \end{array}
+ \qquad(\sigma=0,1).
+\]
+The dyadic test (\xref{cor:dyadictype}) on \(\eta\) or \(a\eta\)
+gives multiplicity two, hence socle dimension three.
+By the Fricke quotient (\xref{th:frickequot}) and genus theory,
+\(u^2=0,\ \dim uA=(\dim A-2)/2\).
+
+Suppose \(e(A)=3\). Take \(F_*=F\tau^\sigma\), write
+\(J=\left(\begin{smallmatrix}d&b\\ V&d+L\end{smallmatrix}\right)\)
+and put \(G=I+e_{21}\). Match the places to \(n_3,n_2,n_1\) in
+the row formula and take \(x=H_{12}\). To first order
+\[
+ H=xE,\qquad
+ F_*-I=VG+\beta x I,\qquad d=V+\beta x+t,\quad t=T_2-1 .
+\]
+The change to \(F_*\) cancels the \(E\) term. Thus \(x,V,d\)
+are independent, \(b,L\in\mathfrak m^2\), and \(HJ=\det J=0\)
+gives \(xV=xd=d^2=0\) in degree two.
+
+On the weight-one pair of the sign lemma, \(H=0,\ V=v\bmod v^2\)
+and \(d=t+v\bmod v^2\). Thus \(V^2,Vd\) are independent in degree
+two and \(V^2d\ne0\). We also need \(b=v^2\) there. As in
+Theorem~\xref{th:twelve}, the dihedral Frobenius is \(I\) and
+the octahedral one has projective order two by its linear term
+\(G\). Lift the basis change from trace descent and write its
+diagonal entries as \(\pm(A_0+A_1\pi)\), off-diagonals as
+\(B_0+B_1\pi,C_0+C_1\pi\), with \(\pi^2=-2\).
+Then \(A_0,A_1,C_1\) are odd and \(B_0,B_1,C_0\) even.
+The determinant gives \(B_0C_1+B_1C_0=-2A_0A_1\), hence
+\(B_0=2\bmod4\), proving the claim.
+
+\paragraph{The two chains.}
+Keep \(V_0,d_0\) for the actual entries of \(J\).
+The quadrics leave only \(x^j,V^j,dV^{j-1}\) in degree \(j\ge3\).
+Thus we may achieve \(xV=0\) exactly by successive corrections,
+changing \(V\) by powers of the original \(x\) to cancel the first
+term and \(x\) by terms in \(V_0,d_0\) to cancel the other two.
+Modulo \(M=VA\) similarly change \(d\) by higher powers of \(x\)
+to make \(xd=0\). Nilpotence terminates both procedures.
+
+Let \(l\) be the nilpotence index of \(x\) modulo \(M\).
+Then \(1,d,x,\ldots,x^{l-1}\) form a basis there since
+\(d^2\in(x^3)\). Thus \(V,Vd\) generate \(M\) over \(k[V]\)
+by Nakayama and \(xV=0\), so \(\dim\ker(V|M)\le2\).
+A socle vector outside \(M\) maps to \(x^{l-1}\) by the sign
+lemma and multiplication by \(x\). Since the socle has dimension
+three, such a vector exists and \(\ker(V|M)=M\cap\operatorname{soc}A\)
+has dimension two. Multiplying the vector by \(x\) gives \(x^l=0\)
+in \(A\). Also \(xd\in\ker(V|M)\), so \(x^2d=0\).
+If \(l=2\), \(\dim\ker V=\dim A/M=3\) puts \(x\) in the socle,
+contradicting the \hyperref[lem:signloss]{sign lemma}. Thus \(l\ge3\) and
+\[
+ A=k\oplus kd\oplus\langle x,\ldots,x^{l-1}\rangle\oplus M.
+\]
+
+\paragraph{The plane curve on \(M\).}
+Since \(xM=0\) and the changes start in degree two,
+\(V_0,d_0\) generate the action on \(M\).
+Set \(x=0\) in quadratic and higher expansions of \(b,L\) in
+\(x,V_0,d_0\), obtaining \(b_0,L_0\). The coefficient of \(V_0^2\)
+in \(b_0\) is one by the pair, where the adjusted \(x\) has order
+at least two and \(d_0^2\) order at least three. By the determinant
+\(M\) is cyclic on \(V\) over
+\[
+ R=k[[V_0,d_0]]/(d_0^2+d_0L_0+V_0b_0).
+\]
+With weights \(2,3\) the initial equation \(d_0^2+V_0^3\)
+gives graded ring \(k[s^2,s^3]\), since initial forms multiply.
+An ideal of least order \(r\) contains all terms of order
+at least \(r+2\) by successive cancellation. If order \(r+1\)
+is missing the ideal is principal by the same cancellation,
+giving type one. Since \(R/\operatorname{Ann}_R M\) has type
+two, its defining ideal consists of all terms of order at least \(r\).
+
+Give \(V\) weight two and set \(m=r+2\). The basis of \(M\)
+is \(V^i,dV^i\) for \(i\ge1\) of weights \(2,4,5,\ldots,m-1\),
+since \(V,d\) have the same leading terms as \(V_0,d_0\).
+Weights add up to the cutoff \(m\). Thus \(\dim A=m+l-2\)
+and \(m\ge8\) by \(V^2d\ne0\).
+
+\paragraph{Fricke selects the cutoffs.} Write \(u=h_0+g(x)\) with
+\(h_0\in M\), since there is no linear \(d\) term. Let \(a_0\)
+be the weight of \(h_0\) and \(b_1\) the least power in \(g\),
+taking infinity for zero. Squaring separately gives
+\(2a_0\ge m,\ 2b_1\ge l\). The product \(dg\) vanishes. The rank
+of multiplication by \(u\) is therefore
+\[
+  1+\max(0,m-a_0-2)+\max(0,l-b_1-1)
+   \ \le\ \lfloor m/2\rfloor+\lfloor l/2\rfloor-2 .
+\]
+The three terms count \(u\) itself, multiplication of \(h_0\)
+by positive orders \(2,3,\ldots\), and the multiples \(x^ig\)
+for \(i\ge1\). These last two spaces are disjoint.
+Fricke requires \((m+l-4)/2\). Thus both \(m,l\) are even,
+\(a_0=m/2\), and \(b_1=l/2\).
+
+\paragraph{The two cubic readings.}
+Now \(l\ge4\), so \(x^3\) survives modulo \(M\) in degree three.
+Also \(V^3\) has weight six whereas the \(M\)-component of
+\(\mathfrak m^4\) has weight at least eight by the spanning
+monomials above. Thus their two coefficients on
+\(\mathfrak m/\mathfrak m^4\) extract the separate cups from \(Z'\).
+
+Choose \((a)=\mathfrak b_a^2,(\eta)=\mathfrak b_\eta^2\)
+prime to two. The \(x^3\) reading forces
+\(\chi_a(\mathfrak b_\eta)=1\). Indeed the fourth-root primitive
+of Theorem~\xref{th:twelve} has parity divisor \(\mathfrak b_\eta\)
+plus the third dyadic prime. Away from two the valuation of
+\(\sqrt\eta\) is half that of \(\eta\). After unramified extension
+one takes a root of \(\sqrt\eta\) at the first two dyadic places
+and of \(2\sqrt{-\eta}\) at the third. The primitives differ by
+a global quadratic character, so the divisor vanishes in
+\(\operatorname{Cl}(K)/2\). The third prime has bit one by
+\(\gamma(a)\).
+
+For the quartic reading \(\psi\), positivity of \(a\) and
+\(a\equiv1\bmod4\) at two give by reciprocity
+\(0=\psi((a))=2\chi_a(\mathfrak b_a)\). The
+\hyperref[prop:half-sign]{sign proposition}
+now gives \(u=0\) on the pair. There \(g(x)=0\) as well,
+since \(x\) maps to the radical square and \(b_1\ge2\).
+Consequently \(h_0\) cannot start in weight four or five by
+independence of \(V^2,Vd\) there. Thus \(m=2a_0\ge12\).
+
+Now \(\eta\) is \(1\bmod4\) at the first two dyadic places and
+\(-1\bmod4\) at the third. Reciprocity on \((\eta)\) gives
+\[
+                   2z(\tau)=2\chi_a(\mathfrak b_\eta)=2
+                       \quad\text{in }\mathbb Z/4 .
+\]
+Here the third place is precisely the embedding used for
+\(H\). As \(H=xE\) to first order, \(Z'_\tau=H_{21}\)
+modulo \(\mathfrak m^4\).
+
+We can now read the contrary bit in one entry of \(HJ=0\).
+Both \(H_{21},H_{22}\) lie in \(\mathfrak m^2\) and vanish
+on the pair. Their \(M\) components have weight at least six
+and zero coefficient of weight seven. Indeed the pure powers
+starting with \(x^2\) vanish on the pair, as do \(V^3\) and
+all weights at least eight, whereas \(V^2,Vd,dV^2\) have
+independent images. In
+\[
+                       H_{21}d_0+H_{22}V_0=0
+\]
+the pure powers contribute nothing to \(M\), and replacing
+\(d_0,V_0\) by \(d,V\) affects only weights at least ten in
+\(M\). Weight eight kills the coefficient of \(V^3\) in
+\(H_{22}\). Weight nine then kills that coefficient in
+\(H_{21}\), since \(dV^3\) survives and \(H_{22}\) has no
+weight-seven term. This contradicts \(z(\tau)=1\).
+
+\subsubsection{Aligned columns with a nonzero first bit}
 
 \begin{theorem}[Four generators from the connected Tate lattice]\label{th:aligned}
 Suppose \(h=1\) and \(\gamma(a)=011\) in the ordering
@@ -922,16 +670,13 @@ Now take \(\lambda=1\). From \(HJ=0\) and \(\det J=0\) we get
 Indeed the first equality follows by Nakayama, and modulo \(V^2\)
 only \(Vx,Vd\) can be needed beyond degree one.
 
-\paragraph{A short chain in the Tate module.} The four matrices in
-Section~\xref{sec:orders} span the full matrix algebra over
-the integral order after extending scalars to it. On each generic
-constituent the Tate representation agrees with this representation.
-Thus the matrix units, being integral combinations of group
-elements, act on the local Tate lattice and express it as
-\(\mathcal L\oplus\mathcal L\). Put \(L=\mathcal L/2\mathcal L\).
-Apply the ordinary lattice lemma in Section~\xref{sec:local}.
-Suppressing the twist
-and reducing the saturated sequence gives
+\paragraph{A short chain in the Tate module.}
+The integral matrix units of Section~\xref{sec:orders} are
+combinations of group elements. They act on the local Tate
+lattice by agreement on each generic constituent, splitting it
+as \(\mathcal L^2\). Put \(L=\mathcal L/2\mathcal L\).
+Reduce the saturated ordinary sequence of Section~\xref{sec:local},
+suppressing the twist,
 \[
   0\longrightarrow A\xrightarrow{(l_1,l_2)}
    L\oplus L\longrightarrow A^\vee\longrightarrow0 .
@@ -992,12 +737,11 @@ Hence \(V,X\) still span the good trace plane, and
 division on the positive sign in the \hyperref[lem:signloss]{sign lemma}
 gives the contradiction.
 
-This applies at \(p=314927\), with cyclic class group of order 64.
-If \(\gamma(a)=0\), \(V\) loses the class coordinate. If instead
-\(\lambda=0\) in the aligned case, the quadrics no longer force
-\(x^2=0\). The latter case admits a different test.
+For \(\gamma(a)=0\) we lose the coordinate \(V\).
+For \(\lambda=0\) the quadrics no longer force \(x^2=0\),
+but the same first orders yield a test modulo four.
 
-\subsubsection{Counting maps modulo four}
+\subsubsection{Aligned columns with zero first bit}
 
 \begin{theorem}[Ordinary lines and homomorphisms modulo four]\label{th:modfour}
 Suppose \(h=1,\ 4\mid|\operatorname{Cl}(K)|\),
@@ -1033,8 +777,8 @@ places. It does not assert their existence.
 \end{theorem}
 \paragraph{Proof. The field bit.} The \hyperref[sec:normplane]{different calculation}
 gives \([\mathfrak r]\in2\operatorname{Cl}(K)\). Any two choices
-of \(\Delta\) differ by an even-valuation class, so the first
-\(\gamma\) row in the table proves independence.
+of \(\Delta\) differ by an even-valuation class and
+\(\gamma_1\) vanishes on the basis \(-1,a,\eta\).
 
 Fix the residual basis of the trace rows (\xref{sec:rows}).
 Thus \(G_K\) fixes the first vector and the first dyadic place
@@ -1157,25 +901,19 @@ requiring \(\beta=D=0\) with \emph{both} \(X,Y\) free. Thus
 \(z=1\) contributes two maps for either bit, while \(z=0\)
 adds four for \(\beta=0\) and none for \(\beta=1\).
 
-Finally a point over an unramified integer ring with residue
-field \(k'\) gives, modulo four, a point over \(\mathbb Z/4\)
-by applying to the doubled terms any binary functional
-\(k'\to k\) taking one to one. Indeed the subring reducing
-into \(k\) is the sum of \(\mathbb Z/4\) and a square-zero
-complement in the doubled ideal. The difference from the
-resulting binary point is twice a \(k'\)-valued derivation.
-Thus the same matrices and constant sign relation hold over
-\(k'\). A classical ordinary line saturates over the DVR and
-reduces to a line at this precision. Since \(H/2\) has trace
-one and rank one we have \(z(1+z)=0\), and \(\beta=1\)
-excludes \(z=0\). This forces the same sign in characteristic
-zero since \(1,-1\) are distinct modulo four.
+Over an unramified coefficient ring with residue field \(k'\)
+project the doubled terms modulo four by a binary functional
+\(k'\to k\) taking one to one. This gives a ring map on elements
+reducing into \(k\), since the doubled ideal is square-zero.
+The difference from the resulting binary point is twice a
+\(k'\)-valued derivation, so the matrices and sign relation persist.
+The classical ordinary line saturates over the DVR. Thus \(H/2\)
+has rank and trace one, forcing \(z(1+z)=0\). For \(\beta=1\)
+this leaves only \(z=1\), determining the sign since \(1,-1\)
+differ modulo four.
 
-For \(x^3+3x^2+44x+64\) and \(x^3+3x^2+4x+864\) the field
-discriminants are \(-18047,-1253887\) and the bits \(\beta\)
-are \(0,1\), respectively. These checks concern the field inputs.
-Counting the linear possibilities once there is a lift does not
-establish that a lift exists.
+The field bits at \(18047,1253887\) are \(0,1\), respectively.
+A count conditional on one lift does not prove existence.
 
 \subsection{A row test for the largest Gorenstein quotient}\label{sec:row-test}
 
@@ -1205,12 +943,9 @@ Thus a largest Gorenstein quotient loses just a hyperplane
 of the socle. The proof does not require the embedding-dimension
 formula or the multiplicity-two prediction.
 \end{theorem}
-The first equality implies that \(A\) is weakly almost
-Gorenstein in the sense of
-\cite[Definition 5.2 and Theorem 5.10]{DKT}.
-Their equivalence of conditions (1) and (2) works over a finite
-field. We give the direct argument to retain the functional
-and its field of definition.
+The first equality gives the weakly almost Gorenstein criterion
+of \cite[Definition 5.2 and Theorem 5.10]{DKT}. We give a direct
+proof to retain the binary functional.
 
 \paragraph{Proof. The criterion.}
 Take \(H=\rho(\tau)-I,\ J=\rho(F)-\alpha I\) at reciprocity of
@@ -1233,84 +968,48 @@ Indeed the corresponding integral operator lands in the connected
 part generically by ordinarity, hence integrally by saturation.
 The first entries still generate \(\mathfrak m\), since right
 multiplication by the inverse basis change preserves their span.
-It follows that \(\mathfrak m L\subseteq Ab\). For multiplicity
-above one we claim
-\[
-                         \mathfrak m L=\mathfrak m b.
-\]
-Indeed let \(M=\dim_k\operatorname{soc}L\), also the dimension
-of the top of \(L\) by duality. On passing to tops in the
-connected sequence \(0\to A\to L^2\to A^\vee\to0\), at most
-one dimension is lost from the middle term. Thus
-\(t_A\ge2M-1\). For \(M>1\) we must have
-\(b\notin\mathfrak mL\), since otherwise the inclusion would
-embed \(\operatorname{soc}A\) into just one copy of
-\(\operatorname{soc} L\). Consequently every element of
-\(\mathfrak m L\) has coefficient in \(\mathfrak m\) on \(b\).
-For \(M=1\) we can conclude directly without the refinement,
-since \(L\) is cyclic and faithful, so \(L\simeq A\) and
-\(A^\vee\simeq A\).
+Thus \(\mathfrak m L\subseteq Ab\).
+Let \(M=\dim_k\operatorname{soc}L=\dim_k L/\mathfrak mL\)
+by duality. If \(M=1\), faithfulness gives \(L\simeq A\simeq A^\vee\).
+Otherwise passing to tops gives \(t_A\ge2M-1>M\).
+Hence \(b\notin\mathfrak m L\), since the connected inclusion
+would embed \(\operatorname{soc}A\) in a single copy of
+\(\operatorname{soc}L\). Thus \(\mathfrak m L=\mathfrak m b\).
 
-For \(M>1\) choose \(\varphi\in L^\vee\) corresponding to \(b\)
-by any self-duality of \(L\). Dualise the injection to obtain
-a surjection from \((L^\vee)^2\) onto \(A^\vee\). On the
-radical the image is generated by the functionals
-\[
-      z\mapsto\varphi(zr b),\qquad z\mapsto\varphi(zr c),
-                        \qquad r\in\mathfrak m .
-\]
-As \(\mathfrak m c\subseteq\mathfrak m b\), only the first
-family is needed. This is the asserted equality for
-\(\lambda(z)=\varphi(zb)\).
+Choose \(\varphi\in L^\vee\) corresponding to \(b\) under
+self-duality. Dualising the inclusion gives a surjection
+\((L^\vee)^2\to A^\vee\), hence \(\mathfrak m A^\vee\)
+is spanned by \(z\mapsto\varphi(zrb),\varphi(zrc)\)
+for \(r\in\mathfrak m\). Since \(\mathfrak m c\subseteq\mathfrak m b\),
+we obtain \(\mathfrak m A^\vee=\mathfrak m\lambda\) with
+\(\lambda(z)=\varphi(zb)\). Its annihilator lies in
+\(\operatorname{Ann}_A(\mathfrak m A^\vee)=\operatorname{soc}A\).
+By Nakayama \(\lambda\notin\mathfrak m A^\vee\) since
+\(\mathfrak m A^\vee\ne0\). It therefore loses just a hyperplane
+of the socle, the minimum possible by the
+\hyperref[sec:slices]{slice correspondence}.
 
-The annihilator of \(\mathfrak m A^\vee\) in \(A\) is the socle. Thus
-\(\operatorname{Ann}_A\lambda\subseteq\operatorname{soc}A\).
-Since \(A\) is not a field, \(\mathfrak m A^\vee\ne0\) and
-\(\lambda\notin\mathfrak m A^\vee\) by Nakayama. Its annihilator
-is the hyperplane on which it vanishes in the socle. Every other
-functional loses at least that many dimensions on the socle.
-The \hyperref[sec:slices]{slice correspondence}
-now gives the quotient assertion.
-
-\paragraph{Finding the row.} By the
-trace rows (\xref{sec:rows})
-a tangent of \(A\) restricts on the good traces to a class
-\(z\in\operatorname{Sel}_2(K)\). Indeed the only extra allowed
-valuation, at the simple prime above \(p\), is removed by
-multiplication by \(D\). This normalisation is unique and does
-not change the dyadic bits. Write \(n_s\) for the three nonzero
-binary square-zero matrices, numbered by the three places.
-On this tangent the two matrices read
+\paragraph{Finding the row.}
+In the trace rows (\xref{sec:rows}) multiply by \(D\) if needed
+to remove the simple valuation, without changing dyadic bits.
+Thus a tangent has \(z\in\operatorname{Sel}_2(K)\) and mark
+variation \(t\), with
 \[
-          H=\sum_s \varepsilon_s(z)n_s,\qquad
-          J=\sum_s \gamma_s(z)n_s+tI
+ H=\sum_s\varepsilon_s(z)n_s,\qquad J=\sum_s\gamma_s(z)n_s+tI .
 \]
-to first order, with \(t\) the variation of the ordinary mark.
 Choose the nonzero row \(f\) killing \(n_i\). Then \(fn_j,fn_l\)
-are independent, since the nonzero row spaces of the two rank-one
-matrices are distinct, and \(fn_j+fn_l=f\) since
-\(\sum n_s=I\). Hence \(fH=0\) kills the first two readings
-in the test. The equation \(fJ=0\) forces
-\(\gamma_j(z)=\gamma_l(z)=t\). The norm of \(z\) is a signed
-square, so \(\sum\gamma_s(z)=0\), giving \(\gamma_i(z)=0\).
-By injectivity \(z=0\), then \(t=0\). This kills the whole
-tangent because \(A=C[T_2]\). No realisation of the formal
-rows is presumed.
+are independent by their distinct row spaces and sum to \(f\).
+So \(fH=fJ=0\) gives \(\varepsilon_j=\varepsilon_l=0\)
+and \(\gamma_j=\gamma_l=t\). The signed square norm gives
+\(\gamma_i=0\), hence \(z=0\) by injectivity and then \(t=0\).
+This suffices since \(A=C[T_2]\).
 
-For negative discriminant this covers every odd cubic class
-number and every cyclic nontrivial cubic 2-class group with
-\(\gamma(a)\ne0\) on the ordinary unramified class \(a\).
-Indeed the \hyperref[prop:total-sign]{total sign ordering}
-has \(\varepsilon_2=\varepsilon_3\). Take \(i=2\) or 3, with
-\(\gamma_i(a)=1\) in the cyclic case, possible by even weight.
-Vanishing of the two retained inertia bits kills the entire
-inertia column, leaving at most \(a\) by the
-class quotient argument (\xref{th:oct}).
-The last bit removes it.
-
-This argument controls \(\mathfrak m L\), leaving the number
-of generators of \(L\) undetermined. In particular sharpness
-alone does not prove multiplicity two.
+For negative discriminant the \hyperref[prop:total-sign]{repeated rows}
+give \(\varepsilon_2=\varepsilon_3\). Take \(i=2\) or 3.
+The two retained bits leave only unramified classes
+(\xref{th:oct}). This suffices when \(h=0\), and when \(h=1\)
+and \(\gamma(a)\ne0\) we can choose \(\gamma_i(a)=1\).
+Sharpness alone does not determine the multiplicity.
 
 \paragraph{Test against the stored tables.}
 Among the 140 prime records of Section~\ref{sec:slices} the test

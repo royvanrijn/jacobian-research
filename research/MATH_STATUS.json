@@ -146063,7 +146063,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:firstinverse"
             }
           ]
@@ -146087,7 +146087,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:depthone"
             }
           ]
@@ -146111,7 +146111,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:sizes"
             }
           ]
@@ -146137,7 +146137,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:squareframe"
             }
           ]
@@ -146161,7 +146161,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:nextdigit"
             }
           ]
@@ -146185,7 +146185,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+              "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
               "locator": "th:oppseveral"
             }
           ]
@@ -146809,7 +146809,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Theorem (Ranks of individual twists)."
             },
             {
@@ -146838,7 +146838,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Corollary (Joint ranks and two periods)."
             },
             {
@@ -146867,7 +146867,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Corollary (Coincidence of rational lines)."
             },
             {
@@ -147000,7 +147000,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Theorem (A uniform analytic tail)."
             }
           ]
@@ -147029,7 +147029,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -147058,7 +147058,7 @@
             },
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Corollary (Moments and the choice of height)."
             }
           ]
@@ -150441,7 +150441,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
-              "sha256": "dea16e379e3f8d7f65d74a916c10866960e436e0b290329ec2ec212a2e3c3ea8",
+              "sha256": "195301635a46de28971f9823f5caad5f0fcf9060d10401b145ea47523e0d57d5",
               "locator": "th:splitnear"
             }
           ]
@@ -150608,7 +150608,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Proposition (The exact loss in passing to rational points)."
             }
           ]
@@ -150632,7 +150632,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BSD.md",
-              "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+              "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
               "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
             },
             {
@@ -150982,7 +150982,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "prop:half-sign"
             }
           ]
@@ -151016,7 +151016,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "prop:total-sign"
             }
           ]
@@ -151045,7 +151045,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "lem:signloss"
             }
           ]
@@ -151074,7 +151074,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:transverse"
             }
           ]
@@ -151103,7 +151103,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:scalar-all"
             }
           ]
@@ -151132,7 +151132,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:cyclic-loss"
             }
           ]
@@ -151161,7 +151161,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:twice-odd"
             }
           ]
@@ -151190,7 +151190,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:aligned"
             }
           ]
@@ -151219,7 +151219,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:modfour"
             }
           ]
@@ -151258,7 +151258,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-              "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+              "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
               "locator": "th:row-slice"
             }
           ]
@@ -151287,7 +151287,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
-              "sha256": "dea16e379e3f8d7f65d74a916c10866960e436e0b290329ec2ec212a2e3c3ea8",
+              "sha256": "195301635a46de28971f9823f5caad5f0fcf9060d10401b145ea47523e0d57d5",
               "locator": "th:keepmarks"
             }
           ]
@@ -469007,7 +469007,7 @@
           },
           {
             "path": "arithmetic/HECKE_BSD.md",
-            "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+            "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
             "locator": "Passing from Selmer to rational and analytic ranks"
           }
         ],
@@ -732771,7 +732771,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Theorem (Ranks of individual twists)."
         }
       },
@@ -732788,7 +732788,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Corollary (Joint ranks and two periods)."
         }
       },
@@ -732805,7 +732805,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Corollary (Coincidence of rational lines)."
         }
       },
@@ -732827,7 +732827,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Corollary (A rank-one lower bound)."
         }
       },
@@ -732842,7 +732842,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Corollary (Stopping or two rational points)."
         }
       },
@@ -732923,7 +732923,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Ranks of individual twists, first paragraph and density on the negative sign"
         }
       },
@@ -736466,7 +736466,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Proposition (The exact loss in passing to rational points)."
         }
       },
@@ -736486,7 +736486,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "locator": "Theorem (Transfer at a single strict place, subject to the two preprint inputs)."
         }
       },
@@ -853755,19 +853755,22 @@
         {
           "id": "REF-HECKE-MAZUR-RUBIN-COMPANIONS",
           "title": "Selmer companion curves",
-          "citation": "Barry Mazur and Karl Rubin, Theorem 3.1, Remark 3.2 and §7.3 (Definition 7.11, Theorem 7.12 and Conjecture 7.14 in this arXiv text), arXiv:1203.0620.",
+          "citation": "Barry Mazur and Karl Rubin, Selmer companion curves, Trans. Amer. Math. Soc. 367 (2015), 401–421, Definition 7.12, Theorem 7.13 and Conjecture 7.15. See also arXiv:1203.0620, Theorem 3.1, Remark 3.2 and §7.3 (Definition 7.11, Theorem 7.12 and Conjecture 7.14).",
           "identifiers": {
-            "arxiv": "1203.0620"
+            "arxiv": "1203.0620",
+            "doi": "10.1090/S0002-9947-2014-06114-X"
           },
           "urls": [
             "https://arxiv.org/pdf/1203.0620",
-            "https://arxiv.org/pdf/1203.0620#page=16"
+            "https://arxiv.org/pdf/1203.0620#page=16",
+            "https://doi.org/10.1090/S0002-9947-2014-06114-X",
+            "https://arxiv.org/pdf/1203.0620#page=17"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the cited companion theorem for its local and residual hypotheses. This comparison uses the Kummer conditions directly.",
+          "verification_basis": "Read the companion theorem for its local and residual hypotheses and §7.3 in the arXiv text for near-companionship over every finite extension. At p = 2 and k = 1 the sufficient modulus is four. The published numbering follows Yu, arXiv:1610.01195, p. 1.",
           "uses": [
             {
               "path": "arithmetic/HECKE_JOINT_PRIMARY.md",
@@ -853811,7 +853814,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "locator": "Seeing a missing relation",
+              "locator": "Removing the local matching assumptions",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-INVERSE-SIZE-TEST"
@@ -853820,6 +853823,22 @@
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
               "locator": "Bounded differences detect the fourth division module, Definition 7.11 and Theorem 7.12",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
+              "locator": "th:splitnear, sufficiency from the four-torsion",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.tex",
+              "locator": "Two-Selmer ranks detect four-torsion",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
@@ -854000,19 +854019,22 @@
         {
           "id": "REF-HECKE-YU-NEAR-COMPANIONS",
           "title": "2-Selmer near-companion curves",
-          "citation": "Myungjun Yu, Theorem 2, arXiv:1610.01195.",
+          "citation": "Myungjun Yu, 2-Selmer near-companion curves, Trans. Amer. Math. Soc. 372 (2019), 425–440, Theorem 2.1 (arXiv:1610.01195, Theorem 2).",
           "identifiers": {
-            "arxiv": "1610.01195"
+            "arxiv": "1610.01195",
+            "doi": "10.1090/tran/7563"
           },
           "urls": [
             "https://arxiv.org/pdf/1610.01195",
-            "https://arxiv.org/pdf/1610.01195#page=2"
+            "https://arxiv.org/pdf/1610.01195#page=2",
+            "https://doi.org/10.1090/tran/7563",
+            "https://arxiv.org/pdf/1610.01195#page=1"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read Definition 1 and Theorem 2 on bounded differences for quadratic twists of elliptic curves and recovery of E[2]. This is a comparison only.",
+          "verification_basis": "Read Definition 1 and Theorem 2 in the arXiv text. Bounded differences for quadratic twists give isomorphic two-torsion over a number field without an image hypothesis. Volume III uses this implication. The published theorem number follows Minseok Kim, arXiv:2504.10896, p. 2, reference [11].",
           "uses": [
             {
               "path": "arithmetic/HECKE_SELMER_INVERSE.md",
@@ -854023,16 +854045,24 @@
               ]
             },
             {
-              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-              "locator": "Seeing a missing relation",
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Bounded differences detect the fourth division module, Theorem 2",
               "role": "context",
               "nodes": [
-                "ARITH-HECKE-INVERSE-SIZE-TEST"
+                "ARITH-HECKE-SPECTRUM-NEAR"
               ]
             },
             {
-              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "locator": "Bounded differences detect the fourth division module, Theorem 2",
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
+              "locator": "th:splitnear, necessity of isomorphic two-torsion",
+              "role": "mathematical_input",
+              "nodes": [
+                "ARITH-HECKE-SPECTRUM-NEAR"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.tex",
+              "locator": "Two-Selmer ranks detect four-torsion",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
@@ -893173,7 +893203,7 @@
             "GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION",
             "GAP-ARITH-HECKE-MANIN-EIGHT"
           ],
-          "explanation": "Prime-level prediction and retained evidence. Includes the comparison of distinct integral lifts with the same special fibre as a limit on inferring Wiles defects. A normal-closure norm pair gives the fourth reading at 10487. Two further measured depths and correction tests. The trace parity argument eliminates the correction for every depth. The dyadic trace ideal, several independent marks over one parameter and the exact scalar obstruction space explain both stopping rules. The dyadic depth at an eigenpoint determines its Wiles defect, with both values at 2351 checked by sign polynomials and maximal minors. The Fourier asymptotic uses the intrinsic nonunit ideal and the Frobenian product count. Four computations check the indices detecting maximal growth. The Manin index calculation compares the order and cohomology on one twist branch via two rational projectors. Order calculations use level 431, with separate cohomology checks at 431 and 3879. The Selmer comparison uses the connected line at two and two dual binary groups. Chebotarev raises or lowers their common minimum. The field checks concern only the given curves. The new split conditions give a symmetric matrix on relaxed classes, with a quadratic character controlling its diagonal. The 431 cycle is tested in the cubic field. Arbitrary split sets use an extra dyadic row. Three fixed lines give a transition law for the strict dimension and global line under iterated prime averages. Bounded-support twists retain strict classes in Sha. Five-prime, elliptic and explicit routes have separate analytic dependencies. Finite parity uses the inertia depth, ordinary corank parity and quadratic refinements. The four sign computations use winding symbols. The new sign projector, a cubic prime theorem and a divided ordinary equation give the semistable Manin family. The 5603 orbit has a separate sign computation. See HECKE_BSD.md for consequences using the December finiteness theorem. See Volume III, Chapter 8 for the separate analytic tail bound.",
+          "explanation": "Prime-level prediction and retained evidence. Includes the comparison of distinct integral lifts with the same special fibre as a limit on inferring Wiles defects. A normal-closure norm pair gives the fourth reading at 10487. Two further measured depths and correction tests. The trace parity argument eliminates the correction for every depth. The dyadic trace ideal, several independent marks over one parameter and the exact scalar obstruction space explain both stopping rules. The dyadic depth at an eigenpoint determines its Wiles defect, with both values at 2351 checked by sign polynomials and maximal minors. The Fourier asymptotic uses the intrinsic nonunit ideal and the Frobenian product count. Four computations check the indices detecting maximal growth. The Manin index calculation compares the order and cohomology on one twist branch via two rational projectors. Order calculations use level 431, with separate cohomology checks at 431 and 3879. The Selmer comparison uses the connected line at two and two dual binary groups. Chebotarev raises or lowers their common minimum. The field checks concern only the given curves. The new split conditions give a symmetric matrix on relaxed classes, with a quadratic character controlling its diagonal. The 431 cycle is tested in the cubic field. Arbitrary split sets use an extra dyadic row. Three fixed lines give a transition law for the strict dimension and global line under iterated prime averages. Bounded-support twists retain strict classes in Sha. Five-prime, elliptic and explicit routes have separate analytic dependencies. Finite parity uses the inertia depth, ordinary corank parity and quadratic refinements. The four sign computations use winding symbols. The new sign projector, a cubic prime theorem and a divided ordinary equation give the semistable Manin family. The 5603 orbit has a separate sign computation. See HECKE_BSD.md for consequences using the December finiteness theorem. See Volume III, Chapter 9 for the separate analytic tail bound.",
           "statements": [
             {
               "locator": "Corollary (A finite formula for prime depth).",
@@ -1176845,7 +1176875,7 @@
           "gaps": [
             "GAP-ARITH-HECKE-TWIST-RANK-ONE"
           ],
-          "explanation": "Projected Kummer and derivative calculations, one-place length comparison, determinant switch and conditional low-corank reduction. The transfer proof proposal remains to be audited. Joint sign moments are unconditional on the Selmer side within P11.1. See HECKE_BSD.md for consequences using the December finiteness theorem. See Volume III, Chapter 8 for the separate analytic tail bound.",
+          "explanation": "Projected Kummer and derivative calculations, one-place length comparison, determinant switch and conditional low-corank reduction. The transfer proof proposal remains to be audited. Joint sign moments are unconditional on the Selmer side within P11.1. See HECKE_BSD.md for consequences using the December finiteness theorem. See Volume III, Chapter 9 for the separate analytic tail bound.",
           "statements": [
             {
               "locator": "Lemma (Projected Kummer conditions).",
@@ -1177739,7 +1177769,7 @@
         },
         {
           "path": "arithmetic/HECKE_BSD.md",
-          "sha256": "6f52fa2453baaaee4f6048cd06a05b9edce20a9e460095cac602b80e04274f30",
+          "sha256": "8e12973a87e951eaae286f30bd19f10bc21ff2969044fee91dc2b2afbad71b91",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-TWIST-RANK-TRANSFER",
@@ -1177784,7 +1177814,7 @@
             "EXT-HECKE-KUMMER-DUALITY"
           ],
           "gaps": [],
-          "explanation": "Application of the December OpenAI preprints and the split ordinary Sweeting converse. Rank transfer, rational Kummer lines, two periods, negative-sign levels and squarefree stopping. Independent review outstanding. The analytic tail and two moment laws are proved in Volume III, Chapter 8.",
+          "explanation": "Application of the December OpenAI preprints and the split ordinary Sweeting converse. Rank transfer, rational Kummer lines, two periods, negative-sign levels and squarefree stopping. Independent review outstanding. The analytic tail and two moment laws are proved in Volume III, Chapter 9.",
           "statements": [
             {
               "locator": "Theorem (Ranks of individual twists).",
@@ -1180643,7 +1180673,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/README.md",
-          "sha256": "19fe38f29a388c6a026d9e9d907fd4c7edd5345e6642e4234cca3619431447a2",
+          "sha256": "872300849d6ab35bb468d0138594619832e7067d67d9a3653bcd60606e39c729",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181644,7 +1181674,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf",
-          "sha256": "e5e1a4d2fa7aa82984d98746babb2d8ff9945282c2a42c2e8b55f7ab792ea9f1",
+          "sha256": "d2456372a931832cdd60e3f64d1c1dedecd865d8ed98ddecac5b0dfb1c286d24",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181948,7 +1181978,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "ba02867879893c7e8c27ed2a0104bc22dd014e2733b6656e56f914fd284e3f53",
+          "sha256": "fef65884888e78e0bc1da0d81096ccfca54a1f939e7cc08e987535ac5cc539c5",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181978,7 +1182008,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.pdf",
-          "sha256": "b9a102a8cc9ffaa428b33825dc91926fe08ce2849b11f2f1e3e88de5a5a30855",
+          "sha256": "f9982635ed8eea1565df56aadfb0f3d78123e7015707a720638dc45a1ef1c64d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181988,7 +1182018,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.tex",
-          "sha256": "6d84f35ddcf296fa24f8363bdb90ace961a4fc0c4c9363772a2f813cdc801e1c",
+          "sha256": "30efb1888a114180b97d81dc48a695d43a501fe938038cdecdb1872e001312c4",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1182089,7 +1182119,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "022dfecc6a6c5cc68f090f6b17ce2252d1662fe6da423dd3e60dea7b82734d30",
+          "sha256": "65530f655bb9af2c0de777e6a8aa44a88e08b0f2825b63a5c7e1b54252f2d104",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182099,7 +1182129,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "3e842332c5c369732a0a9aded6aecdc051465a6525ddd48189866cad9eb0f23d",
+          "sha256": "917b0d6b25dd432966d58cfee141f6dba2fda23a28ef8c1d0eb7eef381724ac0",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182109,7 +1182139,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "b762579c505f942e3be4e3a138eb01d5fdeb31f5bf43d602066e17bfe415beec",
+          "sha256": "a0064bfd29d23feb32055f25201bb544c5a0baeab64a974f2bd3cc1e542fd2c6",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182119,7 +1182149,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/references.tex",
-          "sha256": "8350ce55243bf0fed4085a88317be71e48c37344fe1cc6b6944c808479a00fb3",
+          "sha256": "645a97914ef14538d5530fa86a796e2d7db0ded39f29f0b823447b129bdad880",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182149,7 +1182179,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "1aa34a3a0bb1d17f0a3b616af97618d61eee891aad85b2fe27bce1e520e1e44f",
+          "sha256": "cc3c4922d9129f2e72989a5be3fc46a33deaa585753f312e9fe964747fe69291",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182169,7 +1182199,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/volume-i.pdf",
-          "sha256": "c7df29f1be76d16f82e3d327c74195442dc0c883afba239d315892891316070a",
+          "sha256": "306ada93927088eeb462d80f6f62e08bd0cd664dced609278172a72b1b01fb3a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182979,7 +1183009,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md",
-          "sha256": "242fb67121e2036f1664d3a30717852012430f6dc3dc16cb1bc089b9af568841",
+          "sha256": "90938a7b12942f892979e0691252d00bda8e8a220f909fa98f20654590cb7939",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1183283,7 +1183313,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/introduction.tex",
-          "sha256": "18227b9c9d33fdc5cb1b330dd90301341b74a569ee0e34c5ff43da898658c8b7",
+          "sha256": "2d710519a461d8fa52906e7c08d8a2757e76288aebd809baf09651f839047c18",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-SELMER-LINE",
@@ -1183354,7 +1183384,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/inverse-selmer.tex",
-          "sha256": "9b2894248f623977d55b8cc699507bea2b536db196fb94165ce4fc3e0e81fd33",
+          "sha256": "13e8f941828fb8cdaf9c67e8a20e51bd82520c10fdc11ff0be6aa8fa7c9ec8f8",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-INVERSE-LEADING-TRACES",
@@ -1183990,7 +1184020,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/volume-iii.pdf",
-          "sha256": "924b305ad4fdb69ac5f87fc6b769f2e66c9a0ddfb82ecc1329d4ed84a06a4190",
+          "sha256": "cf7640ddecdd89cf10c965f13df34367907771d365b6da852c2b3a4f9828b50d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1184000,7 +1184030,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex",
-          "sha256": "dea16e379e3f8d7f65d74a916c10866960e436e0b290329ec2ec212a2e3c3ea8",
+          "sha256": "195301635a46de28971f9823f5caad5f0fcf9060d10401b145ea47523e0d57d5",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SPECTRUM-NEAR",
@@ -1184021,8 +1184051,8 @@
             {
               "locator": "th:splitnear",
               "kind": "theorem",
-              "line": 17,
-              "title": "Near-companionship over a number field",
+              "line": 18,
+              "title": "Four-torsion and two-Selmer near-companionship",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-NEAR"
               ],
@@ -1184031,7 +1184061,7 @@
             {
               "locator": "th:keepmarks",
               "kind": "theorem",
-              "line": 147,
+              "line": 165,
               "title": "Simultaneous retention",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-MARKS"
@@ -1186880,7 +1186910,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.pdf",
-          "sha256": "3c2d1fdb90b3311181e50f8103f61f079e9567366b951d7c1b39f39cf3622fbf",
+          "sha256": "d14a3230d96246fa16c8f6c5478f636448dd5dffc3ccb28d858067c445d7ba0a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1186890,7 +1186920,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.tex",
-          "sha256": "68b90ce9978574f7c70c115ae5770ae13e0ce5491f56ac3bf7c66155cee83ca6",
+          "sha256": "06e0abbb7ed1319c0d20b824ed449c481ce8ba657fd18c58f297ba19d08c0c0a",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
@@ -1187644,7 +1187674,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/volume-v.pdf",
-          "sha256": "32e327d11b147ff6dac4a46acffc500fde561e34d0b9edefd6354d7abcc3bb0f",
+          "sha256": "e101d9a18c918535249450ece30f52878b78130a89f753c8dfa32f45442654e1",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1191129,7 +1191159,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
-          "sha256": "07e6b15dd8127a0b0ada928dfd9b856005ca5c54e0806c70304da2c28d16c1ec",
+          "sha256": "e6d974accc4836f193e7ab750f930beea71b650016a7c92db58f78db292aac1e",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-OCTAHEDRAL-SIGN",
@@ -1191189,7 +1191219,7 @@
             {
               "locator": "prop:half-sign",
               "kind": "proposition",
-              "line": 43,
+              "line": 44,
               "title": "The octahedral sign and the half ideal",
               "nodes": [
                 "ARITH-HECKE-OCTAHEDRAL-SIGN"
@@ -1191199,7 +1191229,7 @@
             {
               "locator": "prop:total-sign",
               "kind": "proposition",
-              "line": 112,
+              "line": 92,
               "title": "A trace-form formula for the total sign",
               "nodes": [
                 "ARITH-HECKE-TOTAL-SIGN-ROW"
@@ -1191209,7 +1191239,7 @@
             {
               "locator": "lem:signloss",
               "kind": "lemma",
-              "line": 188,
+              "line": 147,
               "title": "The sign in a three-generator block",
               "nodes": [
                 "ARITH-HECKE-SIGN-GENERATOR"
@@ -1191219,7 +1191249,7 @@
             {
               "locator": "th:scalar-all",
               "kind": "theorem",
-              "line": 281,
+              "line": 206,
               "title": "Weight-one parity and scalar descent",
               "nodes": [
                 "ARITH-HECKE-ODD-SCALAR-DESCENT"
@@ -1191229,7 +1191259,7 @@
             {
               "locator": "th:cyclic-loss",
               "kind": "theorem",
-              "line": 540,
+              "line": 370,
               "title": "All three trace directions and the sign test",
               "nodes": [
                 "ARITH-HECKE-CYCLIC-CLASS-COTANGENT"
@@ -1191237,19 +1191267,9 @@
               "mapping_kind": "exact-statement"
             },
             {
-              "locator": "th:transverse",
-              "kind": "theorem",
-              "line": 651,
-              "title": "Four generators from transverse dyadic rows",
-              "nodes": [
-                "ARITH-HECKE-TRANSVERSE-COTANGENT"
-              ],
-              "mapping_kind": "exact-statement"
-            },
-            {
               "locator": "th:twice-odd",
               "kind": "theorem",
-              "line": 866,
+              "line": 447,
               "title": "Four generators at class number twice an odd number",
               "nodes": [
                 "ARITH-HECKE-SINGLE-CLASS-COTANGENT"
@@ -1191257,9 +1191277,19 @@
               "mapping_kind": "exact-statement"
             },
             {
+              "locator": "th:transverse",
+              "kind": "theorem",
+              "line": 475,
+              "title": "Four generators from transverse dyadic rows",
+              "nodes": [
+                "ARITH-HECKE-TRANSVERSE-COTANGENT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "th:aligned",
               "kind": "theorem",
-              "line": 894,
+              "line": 642,
               "title": "Four generators from the connected Tate lattice",
               "nodes": [
                 "ARITH-HECKE-ALIGNED-CLASS-COTANGENT"
@@ -1191269,7 +1191299,7 @@
             {
               "locator": "th:modfour",
               "kind": "theorem",
-              "line": 1002,
+              "line": 746,
               "title": "Ordinary lines and homomorphisms modulo four",
               "nodes": [
                 "ARITH-HECKE-ALIGNED-MOD-FOUR"
@@ -1191279,7 +1191309,7 @@
             {
               "locator": "th:row-slice",
               "kind": "theorem",
-              "line": 1186,
+              "line": 924,
               "title": "Sharp slice rank from one dyadic row",
               "nodes": [
                 "ARITH-HECKE-DYADIC-ROW-SLICE"

@@ -4,7 +4,7 @@
 
 The pair at 5603 has limiting rank correlation −6/7. At 13361 rational points give reciprocal visible classes of order 32. The shifted logarithm law retains prescribed Selmer data.
 
-Start with the difference of one in the two Selmer dimensions at 431. Chapter 2 shows how large the difference can become. Chapters 4–6 ask how to recover congruences from joint distributions. Chapters 7–9 locate rational lines. At 13361 follow the sixteenth multiple of a transported Kummer class through Chapter 10. Chapter 11 returns to the pair at 5603 and asks how the two logarithms behave once the Selmer groups and lines are specified.
+Start with the difference of one in the two Selmer dimensions at 431. Chapter 2 shows how large the difference can become. Chapters 4–5 ask how to recover congruences from joint distributions. Chapter 6 recovers four-torsion over an arbitrary number field under the \(S_3\) hypothesis. Chapters 7–10 lead from joint primary laws to rational lines. At 13361 follow the sixteenth multiple of a transported Kummer class through Chapter 11. Chapter 12 returns to the pair at 5603 and asks how the two logarithms behave once the Selmer groups and lines are specified.
 
 Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma.
 
@@ -20,13 +20,13 @@ Build this volume from this directory with `python3 ../build.py --article III`.
   - [Finite Selmer parity and the depth of inertia](parity.tex)
 - [4. Congruence depth and Selmer companionship](companionship.tex)
 - [5. Reconstructing congruences from Selmer statistics](inverse-selmer.tex)
-  - [Near-companionship over number fields and simultaneous retention](retention.tex)
-- [6. Joint primary distributions](primary.tex)
-- [7. From Selmer corank to rational and analytic rank](dyadic-converse.tex)
-- [8. Large analytic ranks and joint moments](rank-tails.tex)
-- [9. Rational Kummer lines and visibility](visibility.tex)
-- [10. Reciprocal visibility in modular Jacobians](reciprocal.tex)
-- [11. Logarithms of twists with prescribed Selmer data](logarithms.tex)
+- [6. Recovering four-torsion from two-Selmer ranks](retention.tex)
+- [7. Joint primary distributions](primary.tex)
+- [8. From Selmer corank to rational and analytic rank](dyadic-converse.tex)
+- [9. Large analytic ranks and joint moments](rank-tails.tex)
+- [10. Rational Kummer lines and visibility](visibility.tex)
+- [11. Reciprocal visibility in modular Jacobians](reciprocal.tex)
+- [12. Logarithms of twists with prescribed Selmer data](logarithms.tex)
 - [P5 · Rank zero at squarefree levels](P5.tex)
 - [P6 · Counting levels by conductor](P6.tex)
 - [P11 · Quadratic twists of a fixed newform](P11.tex)
@@ -43,7 +43,7 @@ Build this volume from this directory with `python3 ../build.py --article III`.
 - [Reciprocal visibility](../../../research/arithmetic/HECKE_RECIPROCAL_VISIBILITY.md)
 - [Twist logarithms and finite Selmer data](../../../research/arithmetic/HECKE_TWIST_LOGARITHMS.md)
 
-Chapter 7 uses the finiteness preprint and an auxiliary split ordinary prime. The [separate dyadic converse](../../../research/arithmetic/HECKE_DYADIC_CONVERSE.md) proposes another route with three estimates still to audit. It is not a premise of the rank table. Chapter 11 uses the adjoint calculation (J4) of Chapter 6 and proves the difference identity on the induced module.
+Chapter 8 uses the finiteness preprint and an auxiliary split ordinary prime. The [separate dyadic converse](../../../research/arithmetic/HECKE_DYADIC_CONVERSE.md) proposes another route with three estimates still to audit. It is not a premise of the rank table. Chapter 12 uses the adjoint calculation (J4) of Chapter 7 and proves the difference identity on the induced module.
 
 ## Computations
 
@@ -53,7 +53,7 @@ The squarefree branch in [P5](P5.tex) ends with the depth-ten example at 431 · 
 
 ## Review
 
-[Near-companionship](retention.tex) uses Mazur–Rubin 7.12 for sufficiency and Yu 2 for necessity at two. The separation with equal modules at two uses the invertible difference at a split prime. Review the conjugates of inertia fixing both actions at four and the single ray class correction. In retention check that all old classes in the span vanish at new primes and that a prescribed odd number of new coordinates is paired with an odd number of multipliers. Command 135 checks the finite matrix identities and 1,365 ordered label tests through five bits.
+[Theorem III.6.1](retention.tex) uses [Mazur–Rubin, Theorem 7.13](https://doi.org/10.1090/S0002-9947-2014-06114-X) ([arXiv 7.12](https://arxiv.org/pdf/1203.0620#page=16)) for sufficiency and [Yu, Theorem 2.1](https://doi.org/10.1090/tran/7563) ([arXiv Theorem 2](https://arxiv.org/pdf/1610.01195#page=2)) for necessity at two. Yu proves the case \(n=2\) of Mazur–Rubin’s Conjecture 7.15 ([arXiv 7.14](https://arxiv.org/pdf/1203.0620#page=17)). The additional conclusion here recovers the module at four under the full image hypothesis. The theorem statements were checked in the arXiv texts. The published numbering follows [Yu’s introduction](https://arxiv.org/pdf/1610.01195#page=1) for Mazur–Rubin and [Kim’s citation of Yu](https://arxiv.org/pdf/2504.10896#page=2) for Yu. The separation with equal modules at two uses the invertible difference at a split prime. Review the conjugates of inertia fixing both actions at four and the single ray class correction. In retention check that all old classes in the span vanish at new primes and that a prescribed odd number of new coordinates is paired with an odd number of multipliers. Command 135 checks the finite matrix identities and 1,365 ordered label tests through five bits.
 
 The [local comparison](connected-lines.tex) states the hypotheses of the connected-line calculation from II before using it. In [companionship](companionship.tex) the dual ordinary quotient has Tate twist \((1)\). In the [grid argument](primary.tex) I and II denote Smith's papers. Check the use of Notation 8.4(5) and (7) for the two different counting conditions.
 
@@ -84,7 +84,7 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
   **Internal check.** In [Hamdar–Leung, Lemma 2.1](https://arxiv.org/pdf/2609.26786v1#page=4), the class is admissible, the sign is positive, \(r=0\) is allowed and \(u=h^2\) is prime to the modulus. The even local factor gives \(g(p)\) after inversion. The summed error has exponent \(0.998+1.747\epsilon\). The manuscript uses the weighting in [Hua, §4](https://arxiv.org/pdf/2611.17848v1#page=4) with [Hua–Huang, Lemma 2.4](https://arxiv.org/pdf/2212.13360v2#page=5). Shortening the upper sift when necessary keeps its parameter at least two. Each remainder has a unique prime at or above \(z\), and the integral bound excludes six prime factors. The two preprint inputs remain external. At old primes dividing \(N\) the twist preserves inertia and the toric line. At each new ramified prime the zero condition costs at most two dimensions. [Kato, §14.1 and Corollary 14.3](https://www.numdam.org/article/AST_2004__295__117_0.pdf#page=119) with trivial extension and character covers all primes and credits Kolyvagin and Logachev for the rational \(J_0\) case on p. 236. The 79 and 113 distinction above is retained.
 - [x] **06. Check projected Kummer conditions and parity for ramified twists.**
   In [P11](P11.tex), verify projection to one degree-one place, parity for characters ramified at two and local signs at primes dividing both conductor and discriminant. At 5603 corank one alone allows a divisible primary group. The [individual-twist theorem](dyadic-converse.tex) now gives the rank-one conclusion for a positive proportion of negative-sign twists using the cited finiteness preprint. Verify that input and its application at each of the two places.
-  - **Internal check.** The full integer model gives a direct summand under the integral idempotent at each selected place. The Mordell–Weil term has corank equal to the coefficient rank there. Nekovář (12.1.4.2) and 12.5.6.2 identify the rational dimension and dual local condition. In 12.2.2 take the quadratic character, including a ramified dyadic one. In 12.2.3(1) take all three fields equal to \(\mathbb Q\). Its degree is odd and ordinarity is imposed on the starting form. At a shared level prime the two ramified Weil characters have no inertia invariants. Their normalised Gauss product is the local character at \(-1\), so the Steinberg sign disappears. This gives agreement exactly at \(13\mid d\) for the two 5603 factors. The pinned finiteness Theorem 1.1 covers each factor over both fields used in Chapter 7. The [rational splitting](../../../research/arithmetic/HECKE_BSD.md#how-much-finiteness-enters-the-individual-proof) even avoids a separate application over the quadratic field. This checks applicability, leaving the proof of the external theorem to its authors.
+  - **Internal check.** The full integer model gives a direct summand under the integral idempotent at each selected place. The Mordell–Weil term has corank equal to the coefficient rank there. Nekovář (12.1.4.2) and 12.5.6.2 identify the rational dimension and dual local condition. In 12.2.2 take the quadratic character, including a ramified dyadic one. In 12.2.3(1) take all three fields equal to \(\mathbb Q\). Its degree is odd and ordinarity is imposed on the starting form. At a shared level prime the two ramified Weil characters have no inertia invariants. Their normalised Gauss product is the local character at \(-1\), so the Steinberg sign disappears. This gives agreement exactly at \(13\mid d\) for the two 5603 factors. The pinned finiteness Theorem 1.1 covers each factor over both fields used in Chapter 8. The [rational splitting](../../../research/arithmetic/HECKE_BSD.md#how-much-finiteness-enters-the-individual-proof) even avoids a separate application over the quadratic field. This checks applicability, leaving the proof of the external theorem to its authors.
   - [One-place alternative for the limiting laws](../../../research/arithmetic/HECKE_BSD.md#what-volume-iii-needs-without-general-finiteness). Check the two inputs from Martin v2, especially (31.1) after scalar extension, the connected orientation at even twisted level and the projection of the trace in §33. Check the exceptional set separately from the limit of the Selmer chains. The positive-positive algebraic conclusion needs neither December preprint. The pointwise claim when the strict kernel survives still uses the original argument.
 
 ### Further checks
