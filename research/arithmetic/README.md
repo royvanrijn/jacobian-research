@@ -3009,6 +3009,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Prescribing all ten splits independently on one snark | Internal result | proved | [Source](HECKE_SPLIT_UNIVERSAL.md) |
 | Any two of the six matchings can be held fixed | Internal result | proved | [Source](HECKE_SPLIT_UNIVERSAL.md) |
 | All triple transfer patterns on one marked twist at 431 | Internal result | proved | [Source](HECKE_SPLIT_UNIVERSAL.md) |
+| Which split tests are determined by linear readings? | Internal result | proved | [Source](HECKE_SPLIT_READINGS.md) |
+| Four fixed binary sums are necessary and sufficient | Internal result | proved | [Source](HECKE_SPLIT_READINGS.md) |
+| Census of the 374 binary observation kernels | Internal result | proved | [Source](HECKE_SPLIT_READINGS.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

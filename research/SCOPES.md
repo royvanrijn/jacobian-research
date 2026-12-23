@@ -104545,6 +104545,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Written consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic computation. No independent review or formal verification.
 
+### ARITH-HECKE-SPLIT-READINGS
+
+[Which split tests are determined by linear readings?](arithmetic/HECKE_SPLIT_READINGS.md)
+
+**Exact scope:** Uniformly over connected loopless cubic graphs with an ordered Berge–Fulkerson cover, a fixed list of binary sums determines a specified split test exactly when its slot stabiliser fixes that unordered split. Then one can count all witnesses. Otherwise even the disjunction is lost on two covers of the same snark with equal edge readings and identical locally named balls of any prescribed radius.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written star argument and splicing of two copies of the ten-switch construction. The latter uses the earlier finite period certificates. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-READINGS-FOUR
+
+[Four fixed binary sums are necessary and sufficient](arithmetic/HECKE_SPLIT_READINGS.md)
+
+**Exact scope:** Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes. The lower bound does not concern adaptive queries.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written affine translation obstruction and four-dimensional example. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-READINGS-CENSUS
+
+[Census of the 374 binary observation kernels](arithmetic/HECKE_SPLIT_READINGS.md)
+
+**Exact scope:** The maximum numbers of individually recoverable split tests in ranks zero through five are 0, 1, 2, 4, 10 and 10. The full census counts kernels, not matrices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

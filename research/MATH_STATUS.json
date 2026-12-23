@@ -151734,6 +151734,80 @@
               "locator": "Corollary (All transfer patterns on one marked twist)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-READINGS",
+          "title": "Which split tests are determined by linear readings?",
+          "scope": "Uniformly over connected loopless cubic graphs with an ordered Berge–Fulkerson cover, a fixed list of binary sums determines a specified split test exactly when its slot stabiliser fixes that unordered split. Then one can count all witnesses. Otherwise even the disjunction is lost on two covers of the same snark with equal edge readings and identical locally named balls of any prescribed radius.",
+          "proof_type": "written",
+          "verification_note": "Written star argument and splicing of two copies of the ten-switch construction. The latter uses the earlier finite period certificates. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "locator": "Theorem (Linear readings and the slot stabiliser)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-READINGS-FOUR",
+          "title": "Four fixed binary sums are necessary and sufficient",
+          "scope": "Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes. The lower bound does not concern adaptive queries.",
+          "proof_type": "written",
+          "verification_note": "Written affine translation obstruction and four-dimensional example. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "locator": "Corollary (Four fixed binary sums are optimal)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
+          "artifact_hash": "sha256:7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_readings.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-READINGS-CENSUS",
+          "title": "Census of the 374 binary observation kernels",
+          "scope": "The maximum numbers of individually recoverable split tests in ranks zero through five are 0, 1, 2, 4, 10 and 10. The full census counts kernels, not matrices.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+              "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+              "locator": "Proposition (Census of fixed linear observations)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -470558,6 +470632,24 @@
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
         "next_action": "Close the deficit between FC1 and the tetrahedral value outside the local N1 neighbourhood, or construct a strict Gaussian improvement. The finite approximation K4 has a nonzero error."
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-READINGS",
+        "title": "All linear observations of the six matching complements",
+        "scope": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
+            "sha256": "7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -733290,6 +733382,50 @@
           "sha256": "cb96f2a7f15ed0244a05decdde74f9c9d20899eb86bbf1d8300812ac66ee1dc0",
           "locator": "The four-colour question"
         }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-READINGS",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT",
+          "ARITH-HECKE-SPLIT-UNIVERSAL"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-READINGS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "locator": "Theorem (Linear readings and the slot stabiliser)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-READINGS-FOUR",
+        "premises": [
+          "ARITH-HECKE-SPLIT-READINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-READINGS-FOUR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "locator": "Corollary (Four fixed binary sums are optimal)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-READINGS-CENSUS",
+        "premises": [
+          "SRC-HECKE-SPLIT-READINGS",
+          "ARITH-HECKE-SPLIT-READINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-READINGS-CENSUS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "locator": "Proposition (Census of fixed linear observations)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -851284,6 +851420,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-SPLIT-SPECTRUM"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+              "locator": "Recovering the count",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-READINGS"
               ]
             }
           ],
@@ -1183958,6 +1184102,67 @@
               "title": "Proposition.** In dimension \\(d\\ge 100\\), choose a finite Euclidean",
               "nodes": [
                 "PIS-MAX-K-CUT-FINITE-CONES"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_readings.py",
+          "sha256": "7b61a968a7cfef42ac0f582323032138fa5a4cd4340189da17c8b86a64e457aa",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-READINGS"
+          ],
+          "gaps": [],
+          "explanation": "Generate all 374 kernels of linear observations on even six-bit vectors, test all 720 permutations and compare the two types of stars for every split.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SPLIT_READINGS.md",
+          "sha256": "b91e8c758b672e0d7784a2aadb3bb6bcc800f323f8b5728d2ca97e47174a0569",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPLIT-READINGS",
+            "ARITH-HECKE-SPLIT-READINGS-FOUR",
+            "ARITH-HECKE-SPLIT-READINGS-CENSUS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BF-SPLIT",
+            "ARITH-HECKE-SPLIT-UNIVERSAL",
+            "SRC-HECKE-SPLIT-READINGS"
+          ],
+          "gaps": [],
+          "explanation": "Pointwise stabiliser criterion for linear readings of matchings, exact four-reading threshold and finite census of the possible kernels.",
+          "statements": [
+            {
+              "locator": "Theorem (Linear readings and the slot stabiliser).",
+              "kind": "theorem",
+              "line": 42,
+              "title": "Theorem (Linear readings and the slot stabiliser).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-READINGS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Four fixed binary sums are optimal).",
+              "kind": "corollary",
+              "line": 168,
+              "title": "Corollary (Four fixed binary sums are optimal).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-READINGS-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Census of fixed linear observations).",
+              "kind": "proposition",
+              "line": 207,
+              "title": "Proposition (Census of fixed linear observations).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-READINGS-CENSUS"
               ],
               "mapping_kind": "exact-statement"
             }
