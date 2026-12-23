@@ -150849,7 +150849,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
               "locator": "Theorem (Two prescribed complements)."
             }
           ]
@@ -150875,7 +150875,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
               "locator": "Theorem (First failure and linear distance)."
             }
           ]
@@ -150901,7 +150901,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
               "locator": "Theorem (Overlap law on flower snarks)."
             }
           ]
@@ -150925,8 +150925,84 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-              "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+              "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
               "locator": "Corollary (Odd cycle dimension at 431)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py",
+          "artifact_hash": "sha256:c2c5ebd3837d910dd89324aa014c9a086f87af48c92b98535c582c0fe7bfa0d1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py"
+          ],
+          "id": "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+          "title": "Two prescribed slots can be incompatible on thirty vertices",
+          "scope": "A 3-connected 3-edge-colourable cubic graph has two perfect matching complements from the same Berge–Fulkerson cover, each a member of some five-cycle double cover, which cannot occur together even as linear combinations in any such cover.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Double Petersen obstruction by the three colour multiplicity cases, with an internal Python 3.12.3 check. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "locator": "Theorem (Two slots can be incompatible)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py",
+          "artifact_hash": "sha256:c2c5ebd3837d910dd89324aa014c9a086f87af48c92b98535c582c0fe7bfa0d1",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py"
+          ],
+          "id": "ARITH-HECKE-PAIR-TRANSFER-LINES",
+          "title": "All 31 lines can survive with none of the 155 planes",
+          "scope": "For each r at least one, on a simple 3-connected cubic non-3-edge-colourable graph of order 636r+10 admitting both kinds of cover, every single complementary combination survives separately. No plane survives for an explicit cover. Outside exponentially small probability on uniform ordered six-matching covers every independent pair has linear distance from every pair in every five-cover span. Also a 3-edge-colourable version.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The 33-piece obstruction is checked for all 155 source planes using common target coordinates. The probabilistic result uses conditional counting across three-edge cuts. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "locator": "Theorem (All lines and no plane)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PAIR-TRANSFER-431",
+          "title": "Girth five and simultaneous transfer failure on marked twists of 431",
+          "scope": "The one-row separation and exponential estimate persist after increasing the girth to at least five and hold on marked cycle spaces realised by infinitely many twists of the curve at 431. At rank zero restrict to a specified hyperplane if the graph cycle dimension is odd.",
+          "proof_type": "written",
+          "verification_note": "Constant extension counts under Fano incidence graph substitution, and application of the existing arithmetic existence results. No arithmetic search. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+              "locator": "Corollary (Girth and marked rows)."
             }
           ]
         }
@@ -469227,6 +469303,24 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-PAIR-TRANSFER",
+        "title": "Five-cover tests on the two pieces and the repeated word",
+        "scope": "Vertex and cover checks on K and L, six rows of seven target tests, the single-row tests on Petersen, the 33-piece joins and the intersection of seven target sets across the word for all 155 planes.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py",
+            "sha256": "c2c5ebd3837d910dd89324aa014c9a086f87af48c92b98535c582c0fe7bfa0d1",
+            "locator": "Python 3 checker"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -731420,7 +731514,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
           "locator": "Theorem (Two prescribed complements)."
         }
       },
@@ -731436,7 +731530,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
           "locator": "Theorem (First failure and linear distance)."
         }
       },
@@ -731453,7 +731547,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
           "locator": "Theorem (Overlap law on flower snarks)."
         }
       },
@@ -731472,8 +731566,54 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
           "locator": "Corollary (Odd cycle dimension at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+        "premises": [
+          "SRC-HECKE-PAIR-TRANSFER"
+        ],
+        "conclusion": "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "locator": "Theorem (Two slots can be incompatible)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIR-TRANSFER-LINES",
+        "premises": [
+          "SRC-HECKE-PAIR-TRANSFER",
+          "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE"
+        ],
+        "conclusion": "ARITH-HECKE-PAIR-TRANSFER-LINES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "locator": "Theorem (All lines and no plane)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PAIR-TRANSFER-431",
+        "premises": [
+          "ARITH-HECKE-PAIR-TRANSFER-LINES",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-PAIR-TRANSFER-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "locator": "Corollary (Girth and marked rows)."
         }
       }
     ],
@@ -849836,10 +849976,68 @@
               "nodes": [
                 "ARITH-HECKE-FLOWER-TWO"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "locator": "Why there is no common five-cover",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE"
+              ]
             }
           ],
           "verification": "source_read",
           "verification_basis": "Checked the statement for a single connected circuit as a member. The local proof of simultaneous containment of complements in a span is separate."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PAIR-S4",
+          "title": "Disjoint odd circuits in a bridgeless cubic graph can be quelled by a single perfect matching",
+          "title_status": "source_title",
+          "citation": "František Kardoš, Edita Máčajová and Jean Paul Zerafa, arXiv:2204.10021v2, §1 and Corollary 2.5.",
+          "identifiers": {
+            "arxiv": "2204.10021"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2204.10021#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "locator": "Why there is no common five-cover",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the definition using deletion of two perfect matchings and the existence statement. The counterexample here even has a residual union of two-edge paths."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PAIR-EULER",
+          "title": "Berge–Fulkerson conjecture: Prescribed pair",
+          "title_status": "source_title",
+          "citation": "Cinna Davis, prescribed-pair construction, Euler circuit reduction.",
+          "identifiers": {},
+          "urls": [
+            "https://itsdavis.com/solved-conjectures/results/berge-fulkerson/prescribed-pair/"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+              "locator": "Why there is no common five-cover",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the construction with two positions per letter and four distinct indices at their incident edges. No complexity theorem is assumed. The two parity subgraphs used here are explicitly verified."
         }
       ],
       "internal_citations": [
@@ -1180905,7 +1181103,7 @@
         },
         {
           "path": "arithmetic/HECKE_FLOWER_TRANSFER.md",
-          "sha256": "16fc9031d397ee1cc84d1625b392e3c76da628db1244191fdcb30318e942109f",
+          "sha256": "82f485cae5cf2de8dcec4946a4c74f0afbbc86c8cb7fa5dacad3342d5102e104",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-FLOWER-OVERLAP",
@@ -1180960,6 +1181158,68 @@
               "title": "Corollary (Odd cycle dimension at 431).",
               "nodes": [
                 "ARITH-HECKE-FLOWER-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py",
+          "sha256": "c2c5ebd3837d910dd89324aa014c9a086f87af48c92b98535c582c0fe7bfa0d1",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PAIR-TRANSFER"
+          ],
+          "gaps": [],
+          "explanation": "Vertex and cover checks on K and L, six rows of seven target tests, the single-row tests on Petersen, the 33-piece joins and the intersection of seven target sets across the word for all 155 planes.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PAIR_TRANSFER.md",
+          "sha256": "421185d01a4aa900ac2615211f4aa15f56b59ba1f9cfc3b72c13b730e7dd75f5",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE",
+            "ARITH-HECKE-PAIR-TRANSFER-LINES",
+            "ARITH-HECKE-PAIR-TRANSFER-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PAIR-TRANSFER",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "A first pair in an actual Berge–Fulkerson cover can fail to survive in a common five-cover span. In a three-connected family all 31 lines survive separately but typically no plane does.",
+          "statements": [
+            {
+              "locator": "Theorem (Two slots can be incompatible).",
+              "kind": "theorem",
+              "line": 24,
+              "title": "Theorem (Two slots can be incompatible).",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (All lines and no plane).",
+              "kind": "theorem",
+              "line": 143,
+              "title": "Theorem (All lines and no plane).",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-LINES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Girth and marked rows).",
+              "kind": "corollary",
+              "line": 332,
+              "title": "Corollary (Girth and marked rows).",
+              "nodes": [
+                "ARITH-HECKE-PAIR-TRANSFER-431"
               ],
               "mapping_kind": "exact-statement"
             }

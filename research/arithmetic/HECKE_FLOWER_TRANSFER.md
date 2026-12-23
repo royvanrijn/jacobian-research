@@ -505,6 +505,11 @@ open paths, so the terminal swap is not imposed on the five-cover.
 The arithmetic application uses the existing existence theorem,
 without a search for primes.
 
+The two-row conclusion has a
+[sharp limitation outside the flower family](HECKE_PAIR_TRANSFER.md).
+Even two matching slots of one cover can be incompatible. In a
+three-connected family all 31 lines can survive with no common plane.
+
 These results address the choice of covers on a family admitting
 both. They leave open whether the existence of six matchings as
 above on a general bridgeless cubic graph guarantees **some**

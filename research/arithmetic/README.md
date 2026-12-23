@@ -2985,6 +2985,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | First failure at 44 vertices and linear distance without full support | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
 | Exactly 75 of 155 planes typically survive on a flower snark | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
 | Flower snark transfer on marked twists of 431 | Internal result | proved | [Source](HECKE_FLOWER_TRANSFER.md) |
+| Two prescribed slots can be incompatible on thirty vertices | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
+| All 31 lines can survive with none of the 155 planes | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
+| Girth five and simultaneous transfer failure on marked twists of 431 | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

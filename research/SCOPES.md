@@ -104123,6 +104123,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Applies the marked binary code construction and the existing rank-zero theorem with one extra binary coordinate. No arithmetic search. No independent review or formal verification.
 
+### ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE
+
+[Two prescribed slots can be incompatible on thirty vertices](arithmetic/HECKE_PAIR_TRANSFER.md)
+
+**Exact scope:** A 3-connected 3-edge-colourable cubic graph has two perfect matching complements from the same Berge–Fulkerson cover, each a member of some five-cycle double cover, which cannot occur together even as linear combinations in any such cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Double Petersen obstruction by the three colour multiplicity cases, with an internal Python 3.12.3 check. No independent review or formal verification.
+
+### ARITH-HECKE-PAIR-TRANSFER-LINES
+
+[All 31 lines can survive with none of the 155 planes](arithmetic/HECKE_PAIR_TRANSFER.md)
+
+**Exact scope:** For each r at least one, on a simple 3-connected cubic non-3-edge-colourable graph of order 636r+10 admitting both kinds of cover, every single complementary combination survives separately. No plane survives for an explicit cover. Outside exponentially small probability on uniform ordered six-matching covers every independent pair has linear distance from every pair in every five-cover span. Also a 3-edge-colourable version.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The 33-piece obstruction is checked for all 155 source planes using common target coordinates. The probabilistic result uses conditional counting across three-edge cuts. No independent review or formal verification.
+
+### ARITH-HECKE-PAIR-TRANSFER-431
+
+[Girth five and simultaneous transfer failure on marked twists of 431](arithmetic/HECKE_PAIR_TRANSFER.md)
+
+**Exact scope:** The one-row separation and exponential estimate persist after increasing the girth to at least five and hold on marked cycle spaces realised by infinitely many twists of the curve at 431. At rank zero restrict to a specified hyperplane if the graph cycle dimension is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Constant extension counts under Fano incidence graph substitution, and application of the existing arithmetic existence results. No arithmetic search. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
