@@ -207,6 +207,38 @@ stated trace after restriction back up. This restriction is
 injective by Kummer, odd torsion and inflation--restriction.
 \end{proof}
 
+We can now return to the quartic \(C\) at the start of this
+chapter. In Theorem~\ref{th:brauertower} we prescribed the first
+two fields. Here we prescribe the groups.
+
+\begin{corollary}[A tower with all character groups fixed]\label{cor:brauerfour}
+There is an infinite totally real multiquadratic tower in which every
+rational character twist of \(T=\operatorname{Jac}(C)\) has
+rank zero and two-primary group \((\Z/4)^2\). For every finite
+subfield \(F\) of degree \(n\), the same curve \(C_F\) satisfies
+the divisibility and Brauer conclusions of Theorem~\ref{th:brauertower}.
+\end{corollary}
+
+\begin{proof}
+Twisting preserves the full \(S_3\) action on the two-torsion.
+At \(19417\), Theorem~\xref{th:primebits} gives rank zero and
+\(X(T/\Q)=(\Z/4)^2\). Apply Theorem~\ref{th:prescribetower}
+to \(T\) with \(B_w=\Z/4\) for every \(w\ne0\).
+In \(nX(T/F)\) the trivial summand is the restriction of
+\(X(T/\Q)\), and every summand has exponent four. Thus
+\[
+  0\ne [C_F]=2\operatorname{res}_{F/\Q}[Y]\in 2nX(T/F),
+  \qquad 4nX(T/F)=0,
+\]
+since \([Y]\) has order four. Projection to the two-primary
+part excludes a \(4n\)-division even in the full group.
+The descent and compactness argument in the proof of
+Theorem~\ref{th:brauertower} now applies unchanged. Indeed
+Proposition~\ref{prop:brdescent} tests only divisibility of \(c_F\),
+and the integers \(m\) with \(4n\nmid m\) are closed under
+least common multiples.
+\end{proof}
+
 \begin{corollary}[All Brauer multipliers in the same tower]\label{cor:allmultipliers}
 In Theorem~\ref{th:prescribetower} one can in addition choose,
 for every \(h\ge1\), a fixed locally soluble genus-one curve

@@ -874,19 +874,14 @@ using \(W=X^2+X^4+\cdots\) and \(X^mZ=0\). Tensoring with
 \(E_{d-1}\) gives the asserted Hilbert series.
 \end{proof}
 
-\paragraph{Finite examples.}
-The field checks in \texttt{check\_one\_cyclic\_factor.py} give
-the following instances. They include certification of the class
-groups, the order of \(c\), the unit residues and the level rows.
-The last column follows from the corollary.
-\[
- \begin{array}{c|l|r|c|c|r}
- N&\text{polynomial}&h(K)&P&m&\dim A\\\hline
- 12599& x^3+23x-8&1&C_{16}&16&40\\
- 23991& x^3-x^2+28x+96&13&C_{16}\times C_2&16&80\\
- 38519& x^3-x^2+18x+64&7&C_{32}&32&72
- \end{array}
-\]
+At \(12599\) and \(23991\) the order \(m=16\) is the same,
+but the extra \(C_2\) in \(P\) at \(23991\) doubles the
+dimension from \(40\) to \(80\). At \(38519\) the cyclic group
+\(P=C_{32}\) instead gives dimension \(72\). The computational
+index lists the cubics. The program
+\texttt{check\_one\_cyclic\_factor.py} verifies the class groups,
+the order of \(c\), the unit residues and the level rows.
+
 For \(m=4\) the two independent classes above are \(X^5,Xab\).
 The proof uses no modular-symbol dimension or theta witness for
 this independence.

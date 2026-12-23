@@ -34,8 +34,9 @@ each degree \(2^r\) for \(r\ge1\).
 The proof uses the trace from the multiquadratic exponent calculation in Theorem~\ref{th:maxsha}. To control a \emph{specified}
 class it suffices to kill the other character groups. This gives
 a short construction with just two new primes per generator.
-We also give the consequence when all rational groups are required
-to stay \((\Z/4)^2\).
+We return to this same curve after the general prescription
+theorem, this time keeping every rational group equal to
+\((\Z/4)^2\).
 
 \subsection{The double of the intersection of quadrics}
 
@@ -336,67 +337,6 @@ among these products and the trivial character. Applying the
 trace lemma and the full torsion proposition proves the theorem.
 In fact no point exists even over the union, since a point would
 already be defined over a finite stage.
-\end{proof}
-
-\subsection{A second tower keeping all rational primary groups equal}
-
-\begin{corollary}[A tower with all character groups fixed]\label{cor:brauerfour}
-There is also a totally real multiquadratic tower satisfying the
-same divisibility and Brauer conclusions over \emph{every} finite
-subfield, in which every rational character twist has rank zero
-and two-primary group \((\Z/4)^2\). This is separate from
-the explicit seed above.
-\end{corollary}
-
-\begin{proof}
-Use the two trees and the adjustment of orders in Section~\ref{sec:sha-actions}
-with the following order of choices. Fix the two auxiliary roots
-once. At stage \(i\) append only the pairs indexed by
-\(\max D=i\) in each tree. Their edges involve just those pairs
-and their prescribed parents. In particular the matrix on all
-previous vertices does not change. Require the new graph primes
-to avoid every earlier adjustment prime and, if desired, to be
-squares there. These are finitely many abelian labels, compatible
-with the same transposition evaluations. The reference Selmer
-structure and every single-switch class are defined independently
-of how many later vertices are added.
-
-Before starting stage \(i+1\), apply the two-prime adjustment to
-the new radicand only. Indeed for any subset \(I\subseteq[i]\)
-the two marked generators of its plane have coordinates
-\(\sum_{D\subseteq I}a_{v_{j,D}}\), \(j=1,2\), by the tree
-calculation. This holds before the new adjustment since all
-earlier adjustments are locally square at the original places,
-have zero local cohomology at their three-cycle primes and do
-not affect the choice between the two lines at a graph prime.
-The subset incidence matrix has diagonal one and is triangular
-in inclusion order. Hence the planes are in direct sum, and their
-exterior squares are independent.
-
-Apply simultaneous lifting theorem (Theorem~H) at exactly two primes
-with the fixed-count argument of Section~\xref{sup:fixedcount}
-to the finite list with \(i\in I\). The common module is \(V\)
-with its Weil pairing. Use individually admissible primes, with
-the old bad, graph and adjustment places in the fixed set. The
-first and second bits can be set to zero and one respectively
-on every new plane, with positive relative proportion
-\(4^{-2^{i-1}}\). This uses a fresh finite problem at each step,
-with no uniform estimate in \(i\). Multiplying just the new
-radicand by that product fixes the new groups and changes none
-of the completed twists. All supports remain disjoint. Thus the
-induction continues indefinitely.
-
-For a finite subfield of degree \(n\), its characters are a
-sublist of those in a sufficiently long prefix. Their planes
-are still in direct sum. Consequently the sum of the signed
-restrictions is injective on elements killed by two, hence
-injective, and the joint trace is onto by duality as in
-the proof of Theorem~\ref{th:maxsha}.
-Lift the tuple \(([Y],0,\ldots,0)\), with the first entry on
-the trivial character. Character orthogonality gives \(n\) times
-the lift equal to \(i[Y]\), and kills the primary group by
-\(4n\). This proves the claimed divisibility, and the full
-torsion proposition gives the same minimum \(4n\).
 \end{proof}
 
 \subsection{The finite calculation}

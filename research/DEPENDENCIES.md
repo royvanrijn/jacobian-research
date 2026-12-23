@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20546 claim/source nodes, 16715 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 717; proved: 19602.
+The graph contains 20546 claim/source nodes, 16716 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 717; proved: 19602.
 
 The complete endpoint inventory contains 883 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 

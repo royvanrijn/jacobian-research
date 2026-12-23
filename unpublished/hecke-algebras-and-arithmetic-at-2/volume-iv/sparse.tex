@@ -639,34 +639,10 @@ the zero-bit model gives equal mass to the zero form and the split
 orbit, with uniform masses \(1/8,3/8\) respectively. The distance
 is \(1/2\).
 
-For equal widths \(d\), use \(n\) nearest to \((2^d-1)/d^2\).
-The finite calculation sums the positive part of the difference
-of the two product laws, splitting at the middle block and
-sorting exact likelihood ratios in one half. Values are rounded.
-
-\begin{center}\small\setlength{\tabcolsep}{4pt}
-\begin{tabular}{@{}ccccc@{}}\toprule
-Width  &  Blocks  &  \(V\)  &  Exact distance  &  Formula (SB1)\\\midrule
-4  &  1  &  1.066667  &  0.451172  &  0.394423\\
-6  &  2  &  1.142857  &  0.408870  &  0.407020\\
-8  &  4  &  1.003922  &  0.386805  &  0.383614\\
-9  &  6  &  0.951076  &  0.368207  &  0.374178\\
-10  &  10  &  0.977517  &  0.378988  &  0.378939\\
-\bottomrule\end{tabular}\end{center}
-
-For larger widths the checker instead encloses the Hellinger
-affinity by integer square roots and repeated squaring with outward
-rounding. The Gaussian prediction is \(\exp(-V/8)\), by integrating
-the geometric mean of the two normal densities. For widths 16,
-32 and 64 the product affinities round to \(0.882480909\),
-\(0.882496902\) and \(0.882496903\). Affinity is a different
-statistic from total variation.
-
-Run \texttt{check\_sparse\_basis.py} with Python 3.10 or later and assertions enabled.
-
-The same program enumerates the forms directly through dimension
-five for every singleton assignment, checks the product calculation
-against direct products at three sizes, and tests the hidden shifts
-from an external plane to a three-dimensional block. In particular
-two distinct nonzero shifts from the same external block have zero
-covariance. These checks concern finite binary forms. The harmonic bias of the arithmetic labels remains undetermined.
+For ten blocks of width ten, \(V=1000/1023\). The exact
+distance rounds to \(0.378988\), while (SB1) gives \(0.378939\).
+The program \texttt{check\_sparse\_basis.py} computes the
+positive part of the difference of the two product laws by
+splitting the blocks into two halves and sorting the likelihood
+ratios in one half. This agreement tests the finite model.
+The harmonic bias of the arithmetic labels remains undetermined.
