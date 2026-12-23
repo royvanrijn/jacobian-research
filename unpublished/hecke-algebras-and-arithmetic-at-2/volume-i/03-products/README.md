@@ -6,7 +6,7 @@ Class groups and local readings control some products. At 431 one excess integra
 
 ## Reading guide
 
-Section 2 reconstructs dihedral products and compares the two characters at 354871. Sections 3 and 4 treat units and governing fields. The limits and distribution results follow. Appendices A–C contain the field certificate, the derived action at 17831 and the calculation at 231519. Section 7 treats filtered powers of individual operators. Appendix D locates an integral obstruction over the field of discriminant −7. Appendix E counts relations in both fields and explains the four dimensions lost on binary cohomology at discriminant −31. Appendix F compares the two ordinary units over the rational trace algebra. The last two kernel statements assume the marked representation exists.
+Section 2 reconstructs dihedral products and compares the two characters at 354871. Sections 3 and 4 treat units and governing fields. The limits and distribution results follow. Appendices A–C contain the field certificate, the derived action at 17831 and the calculation at 231519. Section 7 treats filtered powers of individual operators. Appendix D locates an integral obstruction over the field of discriminant −7. Appendix E counts relations in both fields and explains the four dimensions lost on binary cohomology at discriminant −31. Appendix F compares the two ordinary units over the rational trace algebra. The kernel calculations in Appendices F and G assume the marks. [Appendix H](bianchi-full.tex) constructs the underlying representation and reduces that assumption to three local tests.
 
 Paper 3 uses the real cubic examples and local equations of paper 1 and the transvection theorem and cohomology of paper 2. P9 treats minimal dihedral comparison. Appendix B applies the derived action to 17831. See the [guide to the proofs](../../README.md#where-the-proofs-live).
 
@@ -32,6 +32,7 @@ The [download](../../computations.zip) includes the data, a script index and rep
 - [check_bianchi_431.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py)
 - [check_bianchi_coefficients.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_coefficients.py)
 - [check_bianchi_marks.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py)
+- [check_bianchi_full.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py)
 - [check_bianchi_points.py](../../../../research/arithmetic/hecke-slice-profiles/replay/check_bianchi_points.py)
 
 [Appendix G](bianchi-points.tex) uses the [marked points argument](../../../../research/arithmetic/HECKE_BIANCHI_POINTS.md) to select the cyclic alternative of Appendix F at discriminant \(-7\) and to distinguish reduction of the ring map from testing it on valuation rings at \(-31\). The conclusions for the comparison map require a global marked representation over the full image.
@@ -76,3 +77,5 @@ At 354871 the two polynomial rows refer to dimensions over the residue field of 
 Build from this directory with `python3 ../../build.py --article I.3` or compile `products.tex` from the [standalone export](../../sources.zip) with three passes of pdfLaTeX.
 
 - [Appendix G](bianchi-points.tex) has its own check. The internal Sage run of command 120 reproduced the tame correction and weighted identity at \(-7\), affine dimension 24 and the witness of image length 32 at \(-31\), and the free order of rank four. Review the passage from the finite obstruction to the cyclic alternative, the minimality argument and the hypotheses on the global representation separately. The calculation does not establish existence of that representation.
+
+- In [Appendix H](bianchi-full.tex) the internal calculation for command 134 found both ranks 14 and closure lengths 71, 86 and 53, 58. Independently check the descent from principal level on degree one with torsion coefficients, central translation, the permutation-module readings and the two normalisers. The last three local tests are open, including the finite flat condition on the actual dyadic restriction.

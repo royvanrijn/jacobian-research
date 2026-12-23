@@ -12,7 +12,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 346 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 350 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 119 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 145 | How large a subspace of twists can survive a higher Selmer test? |
@@ -34,7 +34,7 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 
 **Volumes I and II are closed to new results for this edition.** The baseline is the four manuscript units at `101fcac3a`. Corrections to proofs, hypotheses, attributions, examples and exposition remain in scope. A gap may require a narrower statement. New results belong in the research notes and graph until a later edition.
 
-The exception is the Bianchi comparison in [I.3, Appendices D–G](volume-i/03-products/README.md#review). Appendix G distinguishes the finite tests from the consequences of a global marked representation over the full image. Existence of that representation remains an assumption. Volumes III–V remain open to development.
+The exception is the Bianchi comparison in [I.3, Appendices D–H](volume-i/03-products/README.md#review). Appendix H constructs the representation with the good traces and isolates the local tests still required for the marked map. Volumes III–V remain open to development.
 
 ## Where the proofs live
 
@@ -50,7 +50,7 @@ Three distinctions matter when reading the first paper.
 2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
 3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 136 pages
 
-The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–G follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
+The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
 [Volume II](volume-ii/) uses only the first two papers of Volume I. Chapter 1 contains the [local calculation and squarefree quotient lemma](volume-ii/connected.tex). Chapters 2–3 compare the Manin index, the optimal quotient and its embedded dual. Chapters 4–6 treat integral transfer, component groups, polarisations and isogeny minima. At level 431 · 41 · 61 the embedded dual, Shimura Jacobian and optimal quotient have multiplicities 2, 8 and 18.
 
@@ -77,13 +77,13 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
-The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, collection and source archive. The collection includes the twelve supplements and all four Bianchi appendices. The build checks internal destinations and rejects links to a separate PDF. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
+The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, collection and source archive. The collection includes the twelve supplements and all five Bianchi appendices. The build checks internal destinations and rejects links to a separate PDF. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
 ## Review
 
-**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `3efe61386` to include the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
+**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript baseline is `827e2a79d`. The computation archive uses `c5c696e50` for the full Bianchi image and includes the trace pairing certificates in Volumes IV and V. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
@@ -93,9 +93,11 @@ The expanded archive adds commands 116–119 for the proper-subfield, Brauer, pa
 
 Commands 120–126 check the new Bianchi, multiplicity, overlapping support, graph, origin, threshold and exact count examples. Each was run on its research source and compared with the archived program. These finite checks leave the general proof reviews open.
 
-Commands 127–128 check the two marked tables and recover the coefficients \(120,0,168\) at \(19417,2393,19417\cdot2393\). Commands 129–131 cover the fixed-prime example. The first uses stored coefficients, the second regenerates the 30 singletons and a control product, and the last regenerates all 185 products. The full internal rerun from the archive reproduced the table. Interpreting the coefficients as second pairing bits uses (BSD0).
+Commands 128–129 check the two marked tables and recover the coefficients \(120,0,168\) at \(19417,2393,19417\cdot2393\). Commands 130–132 cover the fixed-prime example. The first uses stored coefficients, the second regenerates the 30 singletons and a control product, and the last regenerates all 185 products. The full internal rerun from the archive reproduced the table. Interpreting the coefficients as second pairing bits uses (BSD0).
 
-Command 132 computes exact finite distances for the sparse basis model through width ten and enclosures for the Hellinger affinity through width 64. The polar matrix in this check is uniform. Transferring the result to primes is a separate limiting argument.
+Command 133 computes exact finite distances for the sparse basis model through width ten and enclosures for the Hellinger affinity through width 64. The polar matrix in this check is uniform. Transferring the result to primes is a separate limiting argument.
+
+Command 134 regenerates the Bianchi trace ranks and integral operator spans for I.3, Appendix H. It uses no table of Hecke values.
 
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The original six checklists contain 34 checks for those entries. Items 20 and 21 stay with the general pairing arguments in IV. Volume V has its own additional review tasks. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 

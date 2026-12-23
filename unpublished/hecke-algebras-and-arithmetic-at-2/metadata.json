@@ -12,7 +12,7 @@
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
   "build": "python3 build.py",
   "mathematical_snapshot": "827e2a79d31fefd4fa013abdf862a27277c7b8f6",
-  "computation_snapshot": "3efe61386b97d6f1005d89d5ed27c631b130a37e",
+  "computation_snapshot": "c5c696e50cd9927a6eaa054498bbd539424979cd",
   "papers": [
     "volume-i/01-method",
     "volume-i/02-level-raising",
@@ -24,7 +24,7 @@
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "The collection binds the seven standalone texts, the general introduction and the computational index. It includes twelve supplementary proofs (P1–P6 and P9–P14) and all four Bianchi appendices. The build checks volume order and internal destinations."
+    "compilation": "The collection binds the seven standalone texts, the general introduction and the computational index. It includes twelve supplementary proofs (P1–P6 and P9–P14) and all five Bianchi appendices. The build checks volume order and internal destinations."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
@@ -84,7 +84,7 @@
       "I.3",
       "II"
     ],
-    "possible_extension": "I.3, Appendix G, treats the two Bianchi tests. Its assertions about the comparison map require a marked representation over the full image.",
+    "possible_extension": "I.3, Appendix H, constructs the underlying Bianchi representation. The marked quotient still requires three local tests in each field.",
     "policy": "Correct and review the existing results. Keep additional research in the notes and graph for a later edition."
   }
 }

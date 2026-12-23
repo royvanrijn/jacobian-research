@@ -571,7 +571,8 @@ whether the image violates this bound. The change of cubic class
 number eliminates the earlier cyclicity test but preserves the excess
 of one relation. This is a sufficient obstruction. Passing the test
 does not construct a comparison. The computations give exact counts
-for \(U\), without asserting \(T=U\) unconditionally. A marked map
+for \(U\). The [good traces](HECKE_BIANCHI_MARKS.md#the-full-image-and-the-local-tests)
+give \(T=U\) independently of the marked conditions. A marked map
 through a proper quotient, or a derived action through such a map,
 remains a separate question.
 

@@ -30,6 +30,8 @@ where the representation for small level and a non-Eisenstein system
 over a CM field, under their unramifiedness hypotheses, is given modulo a
 nilpotent ideal in the stated setting. We do not obtain a marked
 representation into the full image from this.
+For the stronger input at split two and the descent to the effective
+level see [the full image argument](HECKE_BIANCHI_MARKS.md#the-full-image-and-the-local-tests).
 [Cai, Theorem 3.32](https://arxiv.org/pdf/2108.13135v1)
 gives a graded freeness comparison at an odd prime with residual,
 Galois and vanishing hypotheses. Here the local input at each of

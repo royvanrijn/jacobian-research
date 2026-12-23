@@ -10,7 +10,7 @@ an integral comparison with torsion on the locus of rational underlying
 representations, and a full special-fibre presentation of the Galois
 ring at discriminant \(-31\).
 
-\hyperref[th:alloperators]{Every computed operator}
+\hyperref[th:alloperators]{Each operator in the original lists}
 matches on explicit binary quotients of dimensions 24 and 17.
 At minus thirty-one this last check loses only one line.
 
@@ -77,8 +77,8 @@ Thus the comparison retains a length-two binary ideal killed
 by two, including a nonzero product of the old unit shift with the
 difference of the marks. Equating the marks recovers the free
 quotient \(B\). There is a genuine marked representation over
-\(P\). Its away traces are restricted rational traces. We do not
-assert that the map \(U\to P\) extends to all of \(T\).
+\(P\). Its away traces are restricted rational traces. Appendix~\ref{sec:bianchi-full}
+extends this assertion to \(T\) by proving \(U=T\).
 \end{theorem}
 
 \subsubsection{Separating marks}
@@ -518,10 +518,9 @@ For reproducibility, the test in
 \texttt{compare\_lists} \texttt{check\_bianchi\_marks.py}
 uses regular matrices for the \emph{algebra} modulo two. The row
 space spanned by the products of two nonscalar parameters and
-their multiples by the shifted operators has dimensions 1 and
-\begin{enumerate}
-\item These span the ideal since the fourth radical powers vanish.
-\end{enumerate}
+their multiples by the shifted operators has dimension \(1\) at
+\(-31\) and \(8\) at \(-7\). These span the ideal since the
+fourth radical powers vanish.
 A zero test below means membership in that row space. For each
 odd prime \(\mathfrak q\) on the list the trace tested is
 \[
@@ -841,12 +840,10 @@ maximal order of the latter is contained in every candidate Hopf
 order, and each candidate lies in the maximal order of the former.
 Test the structure maps and the prescribed coefficient actions.
 
-For a \emph{full} comparison one must additionally check \(T=U\)
-and match every remaining prescribed operator over \(V\). On the
-free quotient this compatibility is already given by base change.
-The last matching condition is not established by agreement at a
-set of algebra generators. In particular (BM8) alone cannot be used
-to deduce (BM11) unconditionally.
+The original lists generate the algebra, but agreement on
+algebra generators alone need not force agreement on every
+Frobenius. Appendix~\ref{sec:bianchi-full} gives lists detecting
+all lifts even with relaxed ramification.
 
 The procedure extends to other split imaginary quadratic fields
 under explicit tests. Use the same local functors, absolute
@@ -879,7 +876,7 @@ At minus thirty-one (BM11) locates the possible discrepancy on
 the square of an odd trace difference. Neither the global count
 nor the mark factorisation explains why automorphic torsion
 would kill that class. A classification by discriminant, the
-full integral Frobenius compatibility, and a comparison of
+local compatibility at the exceptional places, and a comparison of
 derived actions remain open.
 
 \subsection{Presentations and replay}
@@ -911,5 +908,5 @@ cmp tables/minus31.json data/bianchi-marks/minus31.json
 
 The checker starts from the field and symbol algorithms and uses
 neither table as input. The written arguments supply the deformation
-and lifting implications. The calculation does not construct an
-integral Galois representation over either full derived Hecke image.
+and lifting implications. The calculation does not construct a
+marked integral Galois representation over either full image.

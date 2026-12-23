@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20620 claim/source nodes, 16768 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 718; proved: 19675.
+The graph contains 20624 claim/source nodes, 16770 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 718; proved: 19679.
 
 The complete endpoint inventory contains 884 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -11897,6 +11897,8 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION](arithmetic/HECKE_KUMMER_OCTICS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPIN-CONDUCTOR-RANGE](arithmetic/HECKE_PRIME_SPIN.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPIN-LARGE-VALUES](arithmetic/HECKE_PRIME_SPIN.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-FULL](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
+| [ARITH-HECKE-BIANCHI-LOCAL-TESTS](arithmetic/HECKE_BIANCHI_MARKS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11975,7 +11977,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT | mathematical | open | partial | Find a squarefree reducible polynomial f over Q of degree seven with three independent rational classes of order three on the Jacobian of y²=f(t). The rational two-torsion is useful for the field count and incompatible with exact C3³ on this example. | GAP-ARITH-GENUS-THREE-REDUCIBLE-SEPTIC-THREE-INDEPENDENT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT | mathematical | open | partial | Find a rational solution of HG23e equations9, on v!=+/-1,w!=0, giving a smooth genus-three curve, three independent marked order3classes, geometric simplicity and exact full torsion C3^3. Duplicate rows, sign variants and dependent third norms do not suffice. The residual locus has no established dimension, genus or rational nonemptiness. This optional route is separate from the HG21 coefficient congruences. | GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT (open) |
 | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES | mathematical | open | partial | Find infinitely many rational HG23e tuples on the smooth marked ML1 locus with three independent classes. It suffices to find a rational or positive-rank elliptic parameter curve with nonconstant tuple there. | GAP-ARITH-GENUS-THREE-THIRD-NORM-INFINITE-RATIONAL-TUPLES (open) |
-| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At the restriction of 431 to Q(sqrt(-7)) and Q(sqrt(-31)), does a marked representation exist over the full effective derived Hecke image, with all prescribed Frobenius values and a compatible nonfree derived action? Integral equality fails at both levels. The common rational-trace quotient and the conditional kernel calculations do not give existence. | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
+| GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action? | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
 | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS | mathematical | open | partial | Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis. | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS (open) |
 | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS | mathematical | open | partial | Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights. | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS (open) |
 | GAP-ARITH-HECKE-KUMMER-ALL | mathematical | open | partial | For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample. | GAP-ARITH-HECKE-KUMMER-ALL (open) |
@@ -12761,7 +12763,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7101 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7105 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -104753,6 +104753,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof via nonzero conjugate minors, progressions with summable exclusion weights and the fixed-divisor sieve. The exceptional counts are necessary for failure, with no unconditional upper bound of the required strength.
 
+### ARITH-HECKE-BIANCHI-FULL
+
+[A representation with the good traces on the full effective Bianchi image](arithmetic/HECKE_BIANCHI_MARKS.md)
+
+**Exact scope:** For the level-431 restriction to discriminants −7 and −31 the full derived image equals the selected algebra. The spherical image away from 2, 431 and the discriminant equals the selected odd algebra and carries the unique strict class with the corresponding Frobenius values and cyclotomic determinant, allowing ramification at those three rational primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite computation. No verification of the remaining exceptional local equations or higher derived action.
+
+### ARITH-HECKE-BIANCHI-LOCAL-TESTS
+
+[Three exceptional local tests and the largest marked quotient](arithmetic/HECKE_BIANCHI_MARKS.md)
+
+**Exact scope:** At discriminants −7 and −31 the full marked map exists exactly if the fixed good-trace class passes the discriminant, one tame and one dyadic test modulo 128 and 64 respectively. The ideal cutting out the largest marked quotient lies in torsion, is detected at that precision, and uses both places in each split pair for nonsymmetric quotients. Its vanishing is open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument and finite computation. No verification of the remaining exceptional local equations or higher derived action.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -107938,7 +107966,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure?
 - **GAP-ARITH-HECKE-REAL-GEOMETRIC-ACTION** (mathematical; proved / discharged): Can the strict real contribution in P3.4 be detected on an automorphic complex without imposing the plus sign twice, compatibly with the higher tangent classes of the real character ring?
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING** (mathematical; open): Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?
-- **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): At the restriction of 431 to Q(sqrt(-7)) and Q(sqrt(-31)), does a marked representation exist over the full effective derived Hecke image, with all prescribed Frobenius values and a compatible nonfree derived action? Integral equality fails at both levels. The common rational-trace quotient and the conditional kernel calculations do not give existence.
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON** (mathematical; open): For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action?
 - **GAP-ARITH-HECKE-MANIN-EIGHT** (mathematical; open): Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?
 - **HYP-ARITH-HECKE-SHORT-REAL-SUMS** (mathematical; open): For every fixed integer k at least three, uniformly in intervals of length at most B and nonprincipal real characters of modulus at most B^k, save a fixed positive power of B depending only on k. This is the short-sum conjecture of the spin literature.
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
@@ -108102,7 +108130,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL — mathematical; open.** [Does the mod 2 Hecke factor at squarefree level N carry, for every d \| N, a derivation acting on T_p as multiplication by \[chi_d(p) = -1\]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH — mathematical; open.** [Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING — mathematical; open.** [Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families?](arithmetic/HECKE_DEFORMATION_COMPARISON.md)
-- **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.](arithmetic/HECKE_BIANCHI_COMPARISON.md)
+- **GAP-ARITH-HECKE-BIANCHI-COMPARISON — mathematical; open.** [For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action?](arithmetic/HECKE_BIANCHI_MARKS.md)
 - **GAP-ARITH-HECKE-MANIN-EIGHT — mathematical; open.** [Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large?](arithmetic/HECKE_PRIME_DEPTH.md)
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)

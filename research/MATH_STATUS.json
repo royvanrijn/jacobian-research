@@ -144169,7 +144169,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:excess"
             }
           ]
@@ -144195,7 +144195,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:precision"
             }
           ]
@@ -144219,7 +144219,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:dualgen"
             }
           ]
@@ -145130,14 +145130,14 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:finite431"
             }
           ]
         },
         {
           "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
-          "artifact_hash": "sha256:ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+          "artifact_hash": "sha256:9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
           "independent_replay": false,
           "formal_verification": false,
           "external_review": false,
@@ -145157,7 +145157,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:twodegree"
             }
           ]
@@ -145181,7 +145181,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-              "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+              "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
               "locator": "th:obstruction431"
             }
           ]
@@ -145698,7 +145698,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-              "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+              "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
               "locator": "th:relationtest"
             }
           ]
@@ -145722,7 +145722,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-              "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+              "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
               "locator": "th:varybase"
             }
           ]
@@ -145748,7 +145748,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-              "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+              "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
               "locator": "th:sixtangent"
             }
           ]
@@ -145775,7 +145775,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-              "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+              "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
               "locator": "th:effective31"
             }
           ]
@@ -145802,7 +145802,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-              "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+              "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
               "locator": "th:persist431"
             }
           ]
@@ -147386,12 +147386,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Theorem (Comparison on rational traces)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:marktrace"
             }
           ]
@@ -147419,12 +147419,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Proposition (Trace kernel and annihilator)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:markkernel"
             }
           ]
@@ -147452,12 +147452,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Theorem (Normalised special fibre)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:fibre31"
             }
           ]
@@ -147485,12 +147485,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Theorem (Keeping the linear nonscalar directions)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:alloperators"
             }
           ]
@@ -147518,12 +147518,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Proposition (Trace criterion for a marked quotient)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:tracecriterion"
             }
           ]
@@ -147551,12 +147551,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Theorem (The missing relation at minus thirty-one)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:missing31"
             }
           ]
@@ -147584,12 +147584,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-              "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
               "locator": "Proposition (Small or large integral kernel)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-              "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+              "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
               "locator": "th:markseven"
             }
           ]
@@ -152129,6 +152129,74 @@
               "locator": "Passing to progressions without losing a logarithm through What a persistent bias forces"
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+          "artifact_hash": "sha256:4040ee99c89a993b302ecf176c9815cc39d6963453680456337b4c5f2d8aa843",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-FULL",
+          "title": "A representation with the good traces on the full effective Bianchi image",
+          "scope": "For the level-431 restriction to discriminants −7 and −31 the full derived image equals the selected algebra. The spherical image away from 2, 431 and the discriminant equals the selected odd algebra and carries the unique strict class with the corresponding Frobenius values and cyclotomic determinant, allowing ramification at those three rational primes.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written argument and finite computation. No verification of the remaining exceptional local equations or higher derived action.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
+              "locator": "Theorem (Full Bianchi image)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+              "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+              "locator": "th:bianchi-full"
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+          "artifact_hash": "sha256:4040ee99c89a993b302ecf176c9815cc39d6963453680456337b4c5f2d8aa843",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BIANCHI_MARKS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py"
+          ],
+          "id": "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+          "title": "Three exceptional local tests and the largest marked quotient",
+          "scope": "At discriminants −7 and −31 the full marked map exists exactly if the fixed good-trace class passes the discriminant, one tame and one dyadic test modulo 128 and 64 respectively. The ideal cutting out the largest marked quotient lies in torsion, is detected at that precision, and uses both places in each split pair for nonsymmetric quotients. Its vanishing is open.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal written argument and finite computation. No verification of the remaining exceptional local equations or higher derived action.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
+              "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
+              "locator": "Corollary (Three local tests)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+              "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+              "locator": "th:bianchi-local"
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -153059,8 +153127,8 @@
         {
           "node": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
           "kind": "mathematical",
-          "question": "At the restriction of 431 to Q(sqrt(-7)), can one construct the marked representation into the effective derived Hecke image through a proper quotient and a compatible nonfree derived action? The asserted integral isomorphism fails at this level.",
-          "source": "arithmetic/HECKE_BIANCHI_COMPARISON.md"
+          "question": "For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action?",
+          "source": "arithmetic/HECKE_BIANCHI_MARKS.md"
         },
         {
           "node": "GAP-ARITH-HECKE-MANIN-EIGHT",
@@ -469286,7 +469354,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+            "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
             "locator": "The Galois calculation, relative tangent count"
           }
         ],
@@ -469304,7 +469372,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+            "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
             "locator": "The integral action at finite precision, elementary divisors"
           }
         ],
@@ -469322,7 +469390,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+            "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
             "locator": "Why ordinary graded freeness cannot transfer, successive cones"
           }
         ],
@@ -469331,7 +469399,7 @@
       {
         "id": "GAP-ARITH-HECKE-BIANCHI-COMPARISON",
         "title": "A marked quotient after the Bianchi obstruction",
-        "scope": "At the restriction of 431 to Q(sqrt(-7)) and Q(sqrt(-31)), does a marked representation exist over the full effective derived Hecke image, with all prescribed Frobenius values and a compatible nonfree derived action? Integral equality fails at both levels. The common rational-trace quotient and the conditional kernel calculations do not give existence.",
+        "scope": "For the level-431 restriction at discriminants −7 and −31, does the unique representation with the good traces on the full effective image pass the three exceptional local tests? Integral equality fails at both levels. Is there a compatible nonfree derived action?",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -469342,16 +469410,26 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+            "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
             "locator": "The integral obstruction"
           },
           {
             "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-            "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+            "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
             "locator": "A finite precision test and its limits"
+          },
+          {
+            "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
+            "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
+            "locator": "The full image and the local tests"
+          },
+          {
+            "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+            "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+            "locator": "th:bianchi-local"
           }
         ],
-        "next_action": "Test the prescribed generators over the finite images modulo 256 and 128 and check full trace compatibility separately. At minus thirty-one test the predicted loss of exactly one binary socle class at modulus 64. At minus seven distinguish the two kernel cases."
+        "next_action": "Evaluate the restricted class at the discriminant prime, one prime at 431 and one at two over the finite images modulo 128 and 64 respectively. Include the third dyadic generator above 5. Determine the local obstruction ideal before inferring the conditional kernels or studying higher actions."
       },
       {
         "id": "SRC-HECKE-BIANCHI-COEFFICIENT-TEST",
@@ -469977,7 +470055,7 @@
         "sources": [
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
-            "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
             "locator": "Entire checker"
           }
         ],
@@ -469995,7 +470073,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-            "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+            "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
             "locator": "The automorphic calculation at 431, Relative symbols and Localisation and free rank"
           }
         ],
@@ -470184,7 +470262,7 @@
           },
           {
             "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
-            "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
             "locator": "PLUQ wrapper and operators"
           }
         ],
@@ -470202,7 +470280,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BIANCHI_31.md",
-            "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+            "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
             "locator": "The integral calculation with three cusp classes, Projection and action"
           }
         ],
@@ -473170,6 +473248,57 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-BIANCHI-CGHJ",
+        "title": "Representation over the small-level derived Hecke image",
+        "scope": "Caraiani et al., Theorem 6.1.4 and §§6.5–6.7. For the completely split coefficient prime at small level and an absolutely irreducible residual system over a CM field, the derived spherical image itself carries the representation with the good polynomials. No marked compatibility at exceptional places.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+            "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+            "locator": "Descent from principal level"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-BIANCHI-FULL",
+        "title": "Fourteen unramified readings at each split Bianchi level",
+        "scope": "Certified S-class groups and rank fourteen on the relaxed fixed-determinant tangent at both fields. The new lists and both signs leave the two computed odd and full closures unchanged at precisions 256 and 128. No local compatibility test is inferred.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+            "sha256": "4040ee99c89a993b302ecf176c9815cc39d6963453680456337b4c5f2d8aa843",
+            "locator": "Entire Sage and GP checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
+            "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
+            "locator": "Projected symbol columns and edge action"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_31.py",
+            "sha256": "0891e8ef089f9aed63db2739fb2f5f805a04d9195e7d03c4202883055e323141",
+            "locator": "Integral projected operator algorithm"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_marks.py",
+            "sha256": "29ec9efb99fc66075509cd7e7f7df0fa35528fd87cad99906e15c52d719ced4a",
+            "locator": "Smith multiplication closure"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -730420,7 +730549,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (One excess equation over an imaginary quadratic field)."
         }
       },
@@ -730434,7 +730563,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (A finite precision test with torsion)."
         }
       },
@@ -730449,7 +730578,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (The dual generator obstruction)."
         }
       },
@@ -731117,7 +731246,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (A finite upper bound and one remaining equation)."
         }
       },
@@ -731135,7 +731264,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (The two-degree calculation at the split level)."
         }
       },
@@ -731150,7 +731279,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "locator": "Theorem (Failure of the split marked comparison at 431)."
         }
       },
@@ -731557,7 +731686,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "locator": "Theorem (Relation obstruction)."
         }
       },
@@ -731574,7 +731703,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "locator": "Proposition (Varying the base)."
         }
       },
@@ -731592,7 +731721,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "locator": "Proposition (Six tangent directions)."
         }
       },
@@ -731611,7 +731740,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "locator": "Proposition (The effective 431 complex at discriminant minus 31)."
         }
       },
@@ -731630,7 +731759,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "locator": "Theorem (Persistence at the split level)."
         }
       },
@@ -732851,7 +732980,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Theorem (Comparison on rational traces)."
         }
       },
@@ -732866,7 +732995,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Proposition (Trace kernel and annihilator)."
         }
       },
@@ -732885,7 +733014,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Theorem (Normalised special fibre)."
         }
       },
@@ -732906,7 +733035,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Theorem (Keeping the linear nonscalar directions)."
         }
       },
@@ -732924,7 +733053,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Proposition (Trace criterion for a marked quotient)."
         }
       },
@@ -732942,7 +733071,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Theorem (The missing relation at minus thirty-one)."
         }
       },
@@ -732960,7 +733089,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "locator": "Proposition (Small or large integral kernel)."
         }
       },
@@ -737319,6 +737448,48 @@
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
           "sha256": "1c4ffcd6cdacca2e9ac02567594cd316b4e28678d289d5db951ffda5549f2045",
           "locator": "Theorem (Necessary large values for a prime bias)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-FULL",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-PRECISION",
+          "ARITH-HECKE-BIANCHI-FINITE-431",
+          "ARITH-HECKE-BIANCHI-FIELD-31",
+          "ARITH-HECKE-BIANCHI-COMPLEX-431",
+          "ARITH-HECKE-BIANCHI-COMPLEX-31",
+          "ARITH-HECKE-BIANCHI-MARKS",
+          "EXT-HECKE-BIANCHI-CGHJ",
+          "SRC-HECKE-BIANCHI-FULL",
+          "SRC-HECKE-BIANCHI-431-SYMBOLS",
+          "SRC-HECKE-BIANCHI-31",
+          "SRC-HECKE-BIANCHI-MARKS",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-FULL",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+          "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+          "locator": "th:bianchi-full"
+        }
+      },
+      {
+        "id": "RULE-HECKE-BIANCHI-LOCAL-TESTS",
+        "premises": [
+          "ARITH-HECKE-BIANCHI-FULL",
+          "ARITH-HECKE-BIANCHI-MARKS",
+          "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+          "ARITH-HECKE-MS-TAME-MARK"
+        ],
+        "conclusion": "ARITH-HECKE-BIANCHI-LOCAL-TESTS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+          "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+          "locator": "th:bianchi-local"
         }
       }
     ],
@@ -857169,6 +857340,32 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the definition of N(y) and Corollary 2 in the preprint. The application uses a finite mesh of fixed exponents and removes only bounded factors of the squarefree conductor."
+        },
+        {
+          "id": "REF-ARITH-HECKE-BIANCHI-CGHJ",
+          "title": "Shimura varieties at level Γ₁(p^∞) and Galois representations",
+          "citation": "Ana Caraiani, Daniel R. Gulotta, Chi-Yun Hsu, Christian Johansson, Lucia Mocz, Emanuel Reinecke and Sheng-Chi Shih, Theorem 6.1.4.",
+          "identifiers": {
+            "arxiv": "1804.00136"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1804.00136#page=49"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "uses": [
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+              "locator": "Descent from principal level",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-BIANCHI-CGHJ",
+                "ARITH-HECKE-BIANCHI-FULL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read §6.1 on smallness, the set S and Assumption 6.1.3, Theorem 6.1.4 and the unramified Galois group in §6.5. Apply at principal level (431) before passing to the effective group."
         }
       ],
       "internal_citations": [
@@ -1175041,7 +1175238,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_COMPARISON.md",
-          "sha256": "9e0b201f762acab251d2cb8a03fe0ca78c6d9c16f023b90ad1642bc44b0b2c5b",
+          "sha256": "df8f3fa5a3bb82fe9d83f33156d93d90cf8a698346d40d89b37372c779aa7dbd",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-EXCESS",
@@ -1175075,7 +1175272,7 @@
             {
               "locator": "Theorem (One excess equation over an imaginary quadratic field).",
               "kind": "theorem",
-              "line": 76,
+              "line": 78,
               "title": "Theorem (One excess equation over an imaginary quadratic field).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-EXCESS"
@@ -1175085,7 +1175282,7 @@
             {
               "locator": "Theorem (A finite precision test with torsion).",
               "kind": "theorem",
-              "line": 325,
+              "line": 327,
               "title": "Theorem (A finite precision test with torsion).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-PRECISION"
@@ -1175095,7 +1175292,7 @@
             {
               "locator": "Theorem (The dual generator obstruction).",
               "kind": "theorem",
-              "line": 415,
+              "line": 417,
               "title": "Theorem (The dual generator obstruction).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-DUAL"
@@ -1175105,7 +1175302,7 @@
             {
               "locator": "Theorem (A finite upper bound and one remaining equation).",
               "kind": "theorem",
-              "line": 204,
+              "line": 206,
               "title": "Theorem (A finite upper bound and one remaining equation).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FINITE-431"
@@ -1175115,7 +1175312,7 @@
             {
               "locator": "Theorem (The two-degree calculation at the split level).",
               "kind": "theorem",
-              "line": 499,
+              "line": 501,
               "title": "Theorem (The two-degree calculation at the split level).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-COMPLEX-431"
@@ -1175125,7 +1175322,7 @@
             {
               "locator": "Theorem (Failure of the split marked comparison at 431).",
               "kind": "theorem",
-              "line": 775,
+              "line": 777,
               "title": "Theorem (Failure of the split marked comparison at 431).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-OBSTRUCTION-431"
@@ -1175982,7 +1176179,7 @@
         },
         {
           "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_431.py",
-          "sha256": "ee2a383db162edbee531f2e57225227ef6714babab906b1456421ce87fd4da65",
+          "sha256": "9470fd43d69f1950aea20b6032ef9b0accab2f24c2dcc737e38e47c452b009cd",
           "role": "evidence",
           "claims": [],
           "dependencies": [
@@ -1176221,7 +1176418,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_31.md",
-          "sha256": "c402396a8493c9615ce9590f609194857d7370d4207aaaef99b10f0a795e94a2",
+          "sha256": "6255c59fce6c6c858c5010339ec0349b75fd0d81c5df90d218c1cf682386aeb5",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-RELATION-TEST",
@@ -1177644,7 +1177841,7 @@
         },
         {
           "path": "arithmetic/HECKE_BIANCHI_MARKS.md",
-          "sha256": "bb29be951dba988335cc979e359f3ab481b47303811b41f7d5bd05435f7be783",
+          "sha256": "4a9a38c24e82afcec82bbda117657c105c4d5c6310ed5ab47d50cb6c2272845d",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BIANCHI-MARKS",
@@ -1177653,7 +1177850,9 @@
             "ARITH-HECKE-BIANCHI-ALL-READINGS",
             "ARITH-HECKE-BIANCHI-TRACE-CRITERION",
             "ARITH-HECKE-BIANCHI-KERNEL-31",
-            "ARITH-HECKE-BIANCHI-KERNEL-7"
+            "ARITH-HECKE-BIANCHI-KERNEL-7",
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
           ],
           "dependencies": [
             "ARITH-HECKE-BIANCHI-PRECISION",
@@ -1177672,12 +1177871,16 @@
             "SRC-HECKE-BIANCHI-431-CLASS",
             "ARITH-HECKE-BIANCHI-PERSISTENCE",
             "ARITH-HECKE-BIANCHI-RELATION-TEST",
-            "ARITH-HECKE-BIANCHI-EXCESS"
+            "ARITH-HECKE-BIANCHI-EXCESS",
+            "EXT-HECKE-BIANCHI-CGHJ",
+            "SRC-HECKE-BIANCHI-FULL",
+            "SRC-HECKE-BIANCHI-431-SYMBOLS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
           ],
           "gaps": [
             "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
           ],
-          "explanation": "Integral mark comparison on rational traces and new tests for a proper quotient. Statements on kernels into the full derived image are conditional on the existence of the marked representation.",
+          "explanation": "Integral mark comparison on rational traces and new tests for a proper quotient. Statements on kernels into the full derived image are conditional on the existence of the marked representation. The good traces determine the underlying representation unconditionally and reduce the marked question to local restrictions.",
           "statements": [
             {
               "locator": "Theorem (Comparison on rational traces).",
@@ -1177746,6 +1177949,26 @@
               "title": "Proposition (Small or large integral kernel).",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-KERNEL-7"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Full Bianchi image).",
+              "kind": "theorem",
+              "line": 856,
+              "title": "Theorem (Full Bianchi image).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-FULL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Three local tests).",
+              "kind": "corollary",
+              "line": 864,
+              "title": "Corollary (Three local tests).",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1180048,7 +1180271,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/README.md",
-          "sha256": "e50506444da1e75e9eadd786206804eebdca86c19298671f659f6cdef1ddf057",
+          "sha256": "d21cfdcf3a3ae50ad1106e1cef0d459310947658ef46d2703fcd40da4cae4c1a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180058,7 +1180281,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-marks.tex",
-          "sha256": "5aa070c2ad8984ab5ff5ad4875fb7950547e90dfcf9b49aef6d142e376d08b94",
+          "sha256": "cb37fcd3487bfbaccfbb24098b2512c449d0bba033817f24b891a952c9fe250c",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-BIANCHI-MARKS",
@@ -1180136,7 +1180359,7 @@
             {
               "locator": "th:tracecriterion",
               "kind": "proposition",
-              "line": 609,
+              "line": 608,
               "title": "Trace criterion for a marked quotient",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-TRACE-CRITERION"
@@ -1180146,7 +1180369,7 @@
             {
               "locator": "th:missing31",
               "kind": "theorem",
-              "line": 671,
+              "line": 670,
               "title": "The missing relation at minus thirty-one",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-KERNEL-31"
@@ -1180156,7 +1180379,7 @@
             {
               "locator": "th:markseven",
               "kind": "proposition",
-              "line": 771,
+              "line": 770,
               "title": "Small or large integral kernel",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-KERNEL-7"
@@ -1180167,7 +1180390,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-relations.tex",
-          "sha256": "8777c7d3de66c2cecc11bc3124d208ffdc87e23c55de6b28aa2d18b1bbd978a4",
+          "sha256": "7e1ad517b4ebd39eec89251b972519759048b183f7d512178a259b2d6b7dc801",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-BIANCHI-RELATION-TEST",
@@ -1180786,7 +1181009,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/introduction.tex",
-          "sha256": "4dbd6383540c349007f31b578c0dfc31693cbf16789a7b3e10bf2823df7451e1",
+          "sha256": "1f7ceeed3843e24d5e02314fe2706e8b6b5b43d747e1e722e5220326d8894aa8",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-TWO-ORBITS-354871",
@@ -1180821,7 +1181044,9 @@
             "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
             "SRC-HECKE-TWO-ORBITS-354871",
             "SRC-HECKE-TWO-PRIME-COMPLETENESS",
-            "SRC-HECKE-WHOLE-PRODUCT"
+            "SRC-HECKE-WHOLE-PRODUCT",
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Statements, proofs and inputs are indexed under the corresponding Hecke results.",
@@ -1180946,7 +1181171,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/main.tex",
-          "sha256": "94370621e2402537f768d199d0b0e31d1b3cd3ca29b278f198f480af7d652890",
+          "sha256": "17d13b3f7d2f0e1c5b4a8378a5f234403c51f2d7d24e85dd1f92e36e2a8c66f1",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-ODD-ORDER-RECONSTRUCTION"
@@ -1180966,7 +1181191,9 @@
             "EXT-HECKE-TWO-PRIME-MODULAR-INPUTS",
             "EXT-HECKE-UNIT-LOG-LATTICE",
             "SRC-HECKE-ODD-ORDER-RECONSTRUCTION",
-            "SRC-HECKE-TWO-PRIME-COMPLETENESS"
+            "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Statements, proofs and inputs are indexed under the corresponding Hecke results.",
@@ -1180974,7 +1181201,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/metadata.json",
-          "sha256": "e8f5b636e4172ac1f855654399cc87b5a82ea524972f3c948a26f60d2a8bb521",
+          "sha256": "0075e84913a0248c7924264475b52985360cb3a646ff1797f0b63f80f93fa150",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181036,7 +1181263,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf",
-          "sha256": "f0a4481e21f341b6ae156fe317728697def378d7755374b7dd87b493891ac025",
+          "sha256": "d4c5bb36b38cf7447b83d32b23ca7bc126a3a3a38c19669fb65af2c32aedbd60",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181106,7 +1181333,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/split-comparison.tex",
-          "sha256": "995909a2fd3a6f09d17d1281784c1dd95a368f2cc0fce58162bbb2f31190424d",
+          "sha256": "f1a7916edcb70de87d97e39e0d9b77a7afcf506f3a05e1c5cc71d757b48cfc3b",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-BIANCHI-EXCESS",
@@ -1181123,7 +1181350,7 @@
             {
               "locator": "th:excess",
               "kind": "theorem",
-              "line": 72,
+              "line": 74,
               "title": "One excess equation over an imaginary quadratic field",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-EXCESS"
@@ -1181133,7 +1181360,7 @@
             {
               "locator": "th:finite431",
               "kind": "theorem",
-              "line": 201,
+              "line": 203,
               "title": "A finite upper bound and one remaining equation",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-FINITE-431"
@@ -1181143,7 +1181370,7 @@
             {
               "locator": "th:precision",
               "kind": "theorem",
-              "line": 330,
+              "line": 332,
               "title": "A finite precision test with torsion",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-PRECISION"
@@ -1181153,7 +1181380,7 @@
             {
               "locator": "th:dualgen",
               "kind": "theorem",
-              "line": 423,
+              "line": 425,
               "title": "The dual generator obstruction",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-DUAL"
@@ -1181163,7 +1181390,7 @@
             {
               "locator": "th:twodegree",
               "kind": "theorem",
-              "line": 508,
+              "line": 510,
               "title": "The two-degree calculation at the split level",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-COMPLEX-431"
@@ -1181173,7 +1181400,7 @@
             {
               "locator": "th:obstruction431",
               "kind": "theorem",
-              "line": 792,
+              "line": 794,
               "title": "Failure of the split marked comparison at 431",
               "nodes": [
                 "ARITH-HECKE-BIANCHI-OBSTRUCTION-431"
@@ -1181340,7 +1181567,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "0db67cd87c955ac62ccc5c15b98cbe303a4cb0e0b088d1786f5b682ea845cc9b",
+          "sha256": "cb31f09841973ecd9be54276c4abf871f70af347a4ce86998365d67a41387a15",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181370,7 +1181597,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.pdf",
-          "sha256": "55f68155048aa1c27067a4f990c640f147a27b1a0718d408ac47091d733f012f",
+          "sha256": "7a58b69ab5a39c3ed3b5cec1423793defb8daaddf2f090eeda2bb6d4000ea597",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181380,7 +1181607,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations-index.tex",
-          "sha256": "c78a84fe8f7c3b62f6a7db31f1a9fe941c570aa22a50c8415e6a2e3ef2707219",
+          "sha256": "d357a3b125de92c6efdf21ad913cf9685461fb0e8bf855b2651e1262ecfc0305",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-THM-LOCAL-FREENESS",
@@ -1181454,7 +1181681,9 @@
             "SRC-HECKE-REAL-CUBIC-RECONSTRUCTIONS",
             "SRC-HECKE-REFINED-DEFORMATION-COMPARISON",
             "SRC-HECKE-SIGN-BALANCE-67",
-            "SRC-HECKE-TWO-PRIME-COMPLETENESS"
+            "SRC-HECKE-TWO-PRIME-COMPLETENESS",
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Statements, proofs and inputs are indexed under the corresponding Hecke results.",
@@ -1181472,7 +1181701,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "4e94f2e207bc0f25ef1c635fb1e89fb70a7cef7c3ba6c0e514827aca68107e08",
+          "sha256": "1667f7aced3920275df2803c775ef4df5311bd0f3f26b724f985f6b4d3c9f31a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181482,7 +1181711,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "d3edd2e92e595b9540dd1b9deec2bbb50b3050595df0b2c13152836dc06e60f0",
+          "sha256": "c9868309a139abca36988b5bb1464473c59c42a71093ae9b93ebd10727c58ee5",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181492,7 +1181721,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "743ffccf45266d7f8468067b18e87fa7a069330bbab965d7516ae5fdbddae09a",
+          "sha256": "6386275ab9e58617b2388d9538bfbfb46cea657b2c1618ebb2f38b5d89fd373a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181502,7 +1181731,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/references.tex",
-          "sha256": "5c762f0cc1a56cacc1f9e065118b5a5cf6f4ba84c7577dbf78783c8545a683f2",
+          "sha256": "e4f335da69d1a83049056bd1aa9075c305cf6f95245cc1d48643faf0ae6508eb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181512,7 +1181741,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/replay-commands.txt",
-          "sha256": "ae96e8976d7a9869efa810609fe9afb263efcb3889b4375639cc5eea3e1a0ad2",
+          "sha256": "bc4c0b80c4be84abccb50725a694d857df9d2fc0847b3fa6986e99142c8f011d",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181532,7 +1181761,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "8fc74346a606f9e0aeb2bf97259db5c33a2cc8b0c84c5b43f182e218c9a7c8a7",
+          "sha256": "4a90f75cf6f794d1c0d883b90f520fae4ebc6d3aa165d1b3cf582ac5ffe16089",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1181552,7 +1181781,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/volume-i.pdf",
-          "sha256": "6e1156c646bcc71f1477373c15c7d4c8688416b018983af53a01d454cd0c563d",
+          "sha256": "45bf745dac295706e55ff50d25f71d70412d2211f425c14f4aec18535b56c0e4",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1186175,7 +1186404,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.pdf",
-          "sha256": "a7c91dc15768b78d6d1b7f8376b6835ddfc294da6f4ee4719cb17b69253161b4",
+          "sha256": "80a1e87436ed2ccd7cd6f2895eb423968440890ad5a14653c73d5438507d51fb",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1186185,7 +1186414,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.tex",
-          "sha256": "ffd27100d51b01bd6e9b6001718b1fbc407e4e264e9e81923ecdcc30c841edac",
+          "sha256": "166351c1fda94225b67a1f2fc3f7b42980d043fd4082d245303bce4f1fe51c27",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
@@ -1186200,7 +1186429,10 @@
             "ARITH-HECKE-BRAUER-MULTIPLIERS",
             "ARITH-HECKE-EXPLICIT-SUBFIELDS"
           ],
-          "dependencies": [],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
+          ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. Statement and reading guide. Proofs are cited at their chapter locations.",
           "statements": []
@@ -1190018,6 +1190250,69 @@
               "title": "Proposition (A one-bit refinement suffices).",
               "nodes": [
                 "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_bianchi_full.py",
+          "sha256": "4040ee99c89a993b302ecf176c9815cc39d6963453680456337b4c5f2d8aa843",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-BIANCHI-FULL"
+          ],
+          "gaps": [],
+          "explanation": "Certified S-class groups and rank fourteen on the relaxed fixed-determinant tangent at both fields. The new lists and both signs leave the two computed odd and full closures unchanged at precisions 256 and 128. No local compatibility test is inferred.",
+          "statements": []
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bianchi-full.tex",
+          "sha256": "0b5fa38dc73f713c36b0600b0f7bdf527590639286cd7529c6f561d3cbe069aa",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-BIANCHI-FULL",
+            "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BIANCHI-PRECISION",
+            "ARITH-HECKE-BIANCHI-FINITE-431",
+            "ARITH-HECKE-BIANCHI-FIELD-31",
+            "ARITH-HECKE-BIANCHI-COMPLEX-431",
+            "ARITH-HECKE-BIANCHI-COMPLEX-31",
+            "ARITH-HECKE-BIANCHI-MARKS",
+            "EXT-HECKE-BIANCHI-CGHJ",
+            "SRC-HECKE-BIANCHI-FULL",
+            "SRC-HECKE-BIANCHI-431-SYMBOLS",
+            "SRC-HECKE-BIANCHI-31",
+            "SRC-HECKE-BIANCHI-MARKS",
+            "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
+            "ARITH-HECKE-MS-THREE-SOCLE-CLASSES",
+            "ARITH-HECKE-MS-TAME-MARK"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-BIANCHI-COMPARISON"
+          ],
+          "explanation": "Descent from principal level, full integral image, unique underlying representation and three remaining tests. The marked quotient is open.",
+          "statements": [
+            {
+              "locator": "th:bianchi-full",
+              "kind": "theorem",
+              "line": 16,
+              "title": "The full image and its underlying representation",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-FULL"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "th:bianchi-local",
+              "kind": "corollary",
+              "line": 192,
+              "title": "The remaining obstruction",
+              "nodes": [
+                "ARITH-HECKE-BIANCHI-LOCAL-TESTS"
               ],
               "mapping_kind": "exact-statement"
             }

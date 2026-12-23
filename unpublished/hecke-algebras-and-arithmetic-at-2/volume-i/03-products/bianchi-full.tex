@@ -1,0 +1,296 @@
+\section{From good traces to three local tests}\label{sec:bianchi-full}
+
+There is a global representation to test. We first construct it
+without imposing any local equations at the exceptional places.
+The key is to descend an away Hecke algebra from a smaller level
+using degree one at \emph{all} finite precisions. Integral degree
+one alone would lose the torsion calculation.
+
+Keep the notation \(R,T,U,C,B,P\) of Appendix~\ref{sec:bianchi-marks}.
+Let \(S=\{2,431,d\}\) for \(F=\Q(\sqrt{-d})\), \(d=7,31\), and
+write \(T^S\subset T\) for the algebra generated over \(W=\mathbb Z_2\)
+by the spherical operators away from \(S\). In particular we omit
+the prime \(\mathfrak d\) above the discriminant, even though its
+Hecke operator is spherical.
+
+\begin{theorem}[The full image and its underlying representation]\label{th:bianchi-full}
+At both fields
+\[
+             T^S=C,\qquad T=U=C[\beta_1,\beta_2].
+\]
+There is a continuous representation
+\(\rho^S:G_{F,S}\longrightarrow\mathrm{GL}_2(C)\) lifting the
+restricted level-431 representation with cyclotomic determinant
+and arithmetic Frobenius traces \(T_w\) for all \(w\nmid 2\cdot431d\).
+It is unique up to strict equivalence in a fixed residual frame.
+Even after extension to \(T\), any solution of the marked problem
+with these traces must have this underlying representation.
+\end{theorem}
+
+\paragraph{Descent from principal level.}
+We use \href{https://arxiv.org/pdf/1804.00136\#page=49}{Caraiani, Gulotta,
+Hsu, Johansson, Mocz, Reinecke and Shih, Theorem 6.1.4}
+and the construction on \(G_{F,S}\) in \S\S{}6.5--6.7.
+It gives a representation into the localised \emph{derived}
+spherical image itself at small level for a non-Eisenstein system
+when the coefficient prime splits completely in the CM field.
+Take \(\mathrm{GL}_2/F\), weight zero coefficients, and principal
+level \(K'\) modulo \((431)\) at both primes, maximal elsewhere.
+This meets the smallness condition of \S6.1 at the odd prime 431.
+Two splits, and \(S\) includes all required primes.
+
+We explain why that image maps onto \(T^S\).
+With constant coefficients \(W/2^j\), absolute cohomology in
+degree one on each component is the character group of the
+arithmetic group with these additive values. At the original
+level use group cohomology, retaining stabilisers. Start on the
+effective principal component. Inflate across the scalar kernel
+and extend by central translation to the adelic level \(K_0((431))\).
+Inflation is injective on characters. Translation works because
+the class group has order one or three and acts on determinant
+components by squaring, simply transitively. Now restrict to
+\(K'\), where ordinary cohomology of the locally symmetric
+space computes group cohomology.
+
+These maps intertwine the Hecke correspondences away from \(S\).
+For inflation, the central kernel belongs to both correspondence
+subgroups, so the coset sums in transfer are unchanged. Central
+translation commutes with the correspondences. For restriction
+the map from the flag correspondence to the base is pulled back
+under the level change, on both legs. Indeed the cosets for the
+flag are local at \(w\), and passage to \(K'\) changes only the
+431-components. This is the restriction--transfer formula on
+the disjoint union of the component groups. It uses no division
+by the degree. The central double cosets act as one on the
+translated classes.
+
+If a character dies on restriction, it vanishes in particular on
+the principal congruence subgroup of the original component.
+It factors through the image modulo 431 in the two Borels.
+The kernel of diagonal projection has odd order, so only the
+diagonals matter. On the subgroup for \(T_{(3)}\), conjugation
+by \(\operatorname{diag}(3,1)\) preserves both diagonals.
+Transfer after restriction therefore acts on this character by
+\(1+9=10\). On our localisation \(T_{(3)}\) is a unit. Thus
+restriction is injective there at every \(j\).
+
+Any relation in the small-level derived action is consequently
+zero on the localised finite-coefficient degree one for every
+\(j\). By Theorem~\ref{th:twodegree} and
+Proposition~\ref{th:effective31} it is zero in degree two as well,
+by adjointness and perfect duality over the self-injective ring
+\(W/2^j\). By the proof of Theorem~\ref{th:precision} it lies in
+\(2^j\operatorname{End}_{D(W)}\) for every \(j\), hence is zero.
+This proves the claimed quotient even on the extension term.
+Localise the small-level algebra at the inverse image of the
+maximal ideal. The residual polynomials are those of the
+absolutely irreducible restriction, so the ideal is non-Eisenstein.
+Pass the cited representation to \(T^S\), using the dual if
+converting geometric to arithmetic Frobenius. The polynomial is
+\(X^2-T_wX+Nw\), and Chebotarev gives the determinant everywhere.
+
+\paragraph{Fourteen traces.}
+There is a useful safeguard against circularity here. Use the
+tangent space allowing \emph{all} ramification at \(S\) with
+fixed determinant. Write \(K=F(r)\), \(r^3-r-8=0\). The space
+of strict classes is
+\[
+  H^1(G_{F,S},\operatorname{ad}^0\bar\rho)/
+         \langle\chi_{-431} I\rangle
+   \simeq K(S_K,2)/\langle-431\rangle ,
+\]
+where the squareclasses have even valuations away from \(S_K\).
+Indeed the three matrices \(E_{12},E_{21},I+E_{12}+E_{21}\)
+form a permutation basis. Conjugation by an infinitesimal
+change of frame of trace one quotients by the displayed class,
+as one sees using an order-three residual matrix for that
+change. Shapiro and Kummer theory give the identification.
+
+For a three-cycle the derivative of trace sums the three
+coefficients of the cocycle. For a transposition it sums the
+two exchanged ones, by multiplying the basis matrices by a
+representative of each cycle type and taking traces. The sum
+around the orbit is the Kummer bit on the corresponding power
+of Frobenius, hence the reading at the unique relative degree
+three or two prime of \(K\), respectively.
+Put \(o=(1+\sqrt{-d})/2\) and denote \((p,o-a)\) by \(p_a\).
+Use the following lists \(\mathcal L_d\), with parentheses for
+inert primes.
+\[
+\begin{array}{c|l}
+7 &(3),(5),11_5,11_7,23_{10},37_9,37_{29},43_{19},43_{25},\\
+  &67_{12},67_{56},71_{32},71_{40},79_{13}\\
+31&(3),5_2,5_4,7_3,7_5,19_6,19_{14},47_{22},47_{26},\\
+  &67_{31},67_{37},71_{27},101_{38},101_{64}
+\end{array}
+\]
+
+Here and below the replay is \texttt{check\_bianchi\_full.py}.
+The certified class numbers are two and three, respectively,
+and both \(S_K\)-class groups are trivial. The twelve places in
+\(S_K\), two fundamental units and \(-1\) give fifteen independent
+bits before quotienting. The script uses \texttt{bnfcertify}
+and \texttt{bnfsunit}, checks the residue degrees, and raises
+the fifteen representatives to half the order of each residue
+multiplicative group. The resulting binary matrices both have
+rank fourteen. Replacing the embedding of \(F\) by its conjugate
+permutes the squareclasses by an automorphism and preserves rank.
+
+Consequently two lifts to any complete Noetherian local
+\(W\)-algebra with residue field \(k\), unramified outside \(S\)
+with this determinant, are strictly equivalent if they agree
+on these fourteen traces. Induct on the powers of the maximal
+ideal. Once aligned at the preceding power, their difference
+has components in the tangent space just computed, and all
+fourteen derivatives vanish. Correct the frame at this power
+and pass to the limit. In particular these traces generate
+\(T^S\). A relative tangent functional killing them would
+induce the constant representation up to conjugacy, hence kill
+every away trace. Those generate \(T^S\) by definition, so
+Nakayama applies.
+
+\paragraph{Recovering the full integral algebra.}
+Let \(s=7,6\), respectively, so \(2^s\) kills the torsion of
+the derived endomorphism space. The saturation on the four free
+columns in Appendix~\ref{sec:bianchi-marks} shows that every
+intermediate algebra \(U\subseteq T'\subseteq T\) has free
+image \(B\). For \(j\ge s\) its image at precision \(2^j\)
+is \(T'/2^jT'\). Indeed, if \(2^je\in T'\) for a derived
+endomorphism \(e\), its free part before multiplication lies
+in the saturated image. Subtract a lift in \(U\) from \(e\).
+The torsion remainder dies under \(2^j\).
+
+At \(j=s+1\) the following entries are additive lengths of
+the unital algebras generated by the indicated operators on
+degree one. Write \(L\) for the fourteen and \(W_*\) for the
+two involutions.
+\[
+\begin{array}{c|rrrrr}
+ d & C & L & C,L,W_* & U & U,L,W_*\\ \hline
+ 7 &71&71&71&86&86\\
+31 &53&53&53&58&58
+\end{array}
+\]
+The replay applies the additional correspondences to the
+projected symbol columns of Appendices~\ref{sec:split-comparison}
+and~\ref{sec:bianchi-relations}, then closes under multiplication
+by Smith reduction with the column moduli. For \(d=7\) the
+normaliser rule of Appendix~\ref{sec:bianchi-relations} applies
+with \(\pi=11+10o\) and its conjugate. For a finite row \((1,x)\)
+subdivide the edge from infinity to \(x/\pi\) after reindexing
+the frame. For the infinite row the endpoint is zero.
+
+By the last two columns, each added operator differs from an
+element of \(U\) by an element of \(2^jT=2^jU\), the equality
+following from the common free image. This proves \(T=U\),
+since the prime over \(d\) and both dyadic operators were in
+the original list. The first three columns and
+\(2^jU\subseteq 2C\) from Appendix~\ref{sec:bianchi-marks}
+now give \(T^S=C\) by Nakayama and put both signs in \(C\).
+This proves the theorem. \(\square\)
+
+\begin{corollary}[The remaining obstruction]\label{th:bianchi-local}
+Put \(V_s=T/2^sT\) and let \(C_s\) be the image of \(C\)
+in \(V_s\). In order \(d=7,31\) the lengths of \(V_s\) are
+\(82,54\), and those of \(C_s\) are \(67,49\).
+Take the unique strict class over \(C_s\) with cyclotomic
+determinant, unramified outside \(S\), matching just
+\(\mathcal L_d\). Over \(V_s\) perform the following three
+tests on that class.
+\begin{enumerate}
+\item At \(\mathfrak d\) require trivial inertia and trace
+\(T_{\mathfrak d}\) on Frobenius.
+\item At one prime over 431 require tame inertia trace two
+and the prescribed Frobenius sign on coinvariants.
+\item At one prime over two require the finite flat ordered
+problem with the specified unit \(\beta_i\).
+\end{enumerate}
+A marked representation over \(T\) with all the prescribed
+operators exists if and only if all three tests pass.
+Equivalently it suffices to find a marked lift over \(V_s\)
+matching the fourteen traces, \(T_{\mathfrak d}\), both
+signs and both ordinary units.
+\end{corollary}
+
+\paragraph{Proof.}
+Existence and uniqueness before the tests follow from
+Theorem~\ref{th:bianchi-full} and its fourteen-trace argument.
+The drop in each length from \(s+1\) to \(s\) is four since
+\(2^sT\subset C\) is free of rank four. Conjugation of the
+base field acts on the complex and its image, preserving
+the localisation by rational restriction. It exchanges the
+two signs and the two units. Applying it on coefficients or
+conjugating the Galois argument gives equivalent lifts after
+identifying the residual frames, by the away traces and
+absolute irreducibility. Thus one test in each split pair
+suffices for vanishing on the whole ring.
+
+On the free image \(B\) the representation is rational base
+change by the good traces. All tests pass there, with signs
+normalised as the coinvariant Frobenius values. Now use
+\[
+             T=B\times_{B/2^sB}V_s ,
+\]
+as in (BM5) with \(2^sT\) meeting torsion trivially. The
+local conditions are closed equations. At 431 wild inertia
+and the odd tame factors die in the pro-two congruence kernel,
+since their residual action is trivial.
+For a tame generator \(\tau\) write \(N=\rho^S(\tau)-I\).
+Trace two gives \(N^2=0\). In the basis \((Ny,y)\) of
+Lemma~\xref{lem:tamemark}, test the lower right Frobenius entry.
+At two one must test factorisation of the \emph{actual framed
+restriction with its unit} through Theorem~\xref{th:threeclasses}.
+In particular testing only the two matrices in (BM3) would
+omit a check. One may use the finite flat test by Hopf orders
+at the end of Appendix~\ref{sec:bianchi-marks}, together with
+both ordinary identities. Thus vanishing on the two projections
+suffices. For the last formulation any proposed finite solution
+is already equivalent to the reduction of \(\rho^S\) by the
+fourteen traces. This removes the infinite list of matching
+conditions. \(\square\)
+
+\paragraph{What to evaluate at two.}
+The residual restriction is trivial, so the local map factors
+through the maximal pro-two quotient. Choose a third reciprocity
+lift over \(5\) in addition to \(\tau,F_v\) over \(-1,2\).
+They generate by local class field theory and the Frattini
+criterion. First test the traces and minors of the two matrices
+in Theorem~\xref{th:threeclasses}. If these pass, their entries
+and \(\beta_i\) specify a unique point of that framed ring.
+The remaining matrix, on the lift over \(5\), must equal the
+value of the universal representation at this point. Equality
+suffices because it makes the two representations agree on
+generators. This last value is part of the local test.
+
+\paragraph{The largest marked quotient.}
+More generally, for a quotient of \(T\) keep \emph{both} places
+in each split pair. Let \(\mathfrak o\subset T\) be generated by
+the inertia differences and Frobenius trace discrepancy at
+\(\mathfrak d\), the tame trace and sign discrepancies, and the
+images of the two defining ideals in the unrestricted framed
+dyadic rings with their unit variables. Use the representation
+of Theorem~\ref{th:bianchi-full} and the given operators throughout.
+Then a quotient \(T/I\) admits the marked representation if and
+only if \(\mathfrak o\subseteq I\). Indeed the underlying lift
+is forced even over \(T/I\), and the tests are equations in
+that lift invariant under change of frame. This also proves
+independence of the choices in defining the ideal.
+
+By (BM1) the rational-trace projection is now defined on all
+of \(T\). The representation there is the rational one with
+two independent units. Indeed all underlying traces and both
+signs belong to \(C\) and project to \(A\), where they agree
+by base change. Hence
+\[
+  \mathfrak o\subseteq\ker(T\to P)\subseteq T_{\rm tors},
+  \qquad
+  \mathfrak o\ \hookrightarrow\ V_s .
+\]
+Thus the obstruction itself survives at the stated precision.
+The remaining problem is to evaluate these local restrictions
+of a specified representation. Neither the Smith calculations
+nor the existence theorem away from \(S\) proves
+\(\mathfrak o=0\). The conditional kernels of Appendices
+\ref{sec:bianchi-marks} and~\ref{sec:detectors} concern
+\(R\to T\) if this ideal vanishes. A compatible action of
+the derived deformation ring would require a further argument.
