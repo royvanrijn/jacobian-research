@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2581 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2582 cited resources; 885 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7284 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7287 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -558,6 +558,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Analytic Number Theory, chapters 11-12 author extract](https://people.math.ethz.ch/~kowalski/ik-ant-exp-sums.pdf) | paper | source_read | [arithmetic/sources/iwaniec-kowalski-exponential-sums-author.pdf](arithmetic/sources/iwaniec-kowalski-exponential-sums-author.pdf) :: Corollary 11.12, printed p.280/PDF p.14, equation (11.16): ordinary Kloosterman Weil bound for all positive moduli and arbitrary integer arguments, with their gcd factor. | 1 uses; ARITH-PAIR-PRIMITIVE-FIXED-CHARACTER-COEFFICIENT, EXT-PAIR-PRIMITIVE-PETERSSON-TRACE-WEIL |
 | [Andre, Annals151(2000),705-740,Section3](https://annals.math.princeton.edu/2000/151-2/p05) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Angle ranks of abelian varieties](https://doi.org/10.1007/s00208-023-02633-7) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-DEGREE-ONE-SINGLE-FAILURE-FROBENIUS-WEYL |
+| [Angles of Isosceles Tetrahedra](https://heldermann-verlag.de/jgg/jgg25/j25h2kat2.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-FOUR-CUT-BALANCED-LINEAR, SRC-PIS-FOUR-CUT-DISPHENOID |
 | [announced-map audit](https://github.com/shadybrook/jacobian-counterexample-research/blob/main/paper/main.md) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Announcement of errors in The Eichler Commutation Relation for theta series with spherical harmonics](https://matwbn.icm.edu.pl/ksiazki/aa/aa66/aa6647.pdf) | paper | source_read | [arithmetic/sources/walling-eichler-harmonics-correction-1994.pdf](arithmetic/sources/walling-eichler-harmonics-correction-1994.pdf) :: Correction withdraws the corollary to Theorem 3 and Section 4, neither used here. | 2 uses;  |
 | [Another generalization of Mason’s ABC-theorem](https://arxiv.org/abs/0707.0434v3) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; ARITH-ABC-POLYNOMIAL-DISCREPANCY-DEGREE-WITH-EXCESS-SUPPORT-CONTACT, ARITH-ABC-POLYNOMIAL-DISCREPANCY-WRONSKIAN-DEGREE, EXT-ABC-DE-BONDT-POLYNOMIAL-SUM-DEGREE-BOUND |

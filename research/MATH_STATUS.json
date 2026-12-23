@@ -50070,7 +50070,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
               "locator": "K1, K3, algorithm, verifier and simple graph conversion"
             }
           ]
@@ -50094,7 +50094,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
               "locator": "K2 and audit of the inputs"
             }
           ]
@@ -50118,7 +50118,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
               "locator": "K4 and the random projection proof"
             }
           ]
@@ -50219,6 +50219,84 @@
           "external_review": false,
           "review_status": "internal_only",
           "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/FOUR_CUT_ORBITS.md"
+          ],
+          "id": "PIS-FOUR-CUT-BALANCED-LINEAR",
+          "title": "Balanced homogeneous four-score winners at all Gaussian correlations",
+          "scope": "For four homogeneous linear scores of equal winning probabilities with almost surely unique winner, the regular tetrahedron uniquely minimizes collision at each correlation in (-1,0) and maximizes it at each correlation in (0,1), up to orthogonal maps, unused coordinates and labels. No affine offsets.",
+          "proof_type": "written",
+          "verification_note": "Written argument with internal review only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+              "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+              "locator": "FO1 and the deformation of the four linear scores"
+            }
+          ]
+        },
+        {
+          "checker": "plurality-stability/check_four_cut_orbits.py",
+          "artifact_hash": "sha256:f4451d2c2332f33a24884e9971ad76b84d1b219de0ddc1aee92af93a7204ac18",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/check_four_cut_orbits.py"
+          ],
+          "id": "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+          "title": "Global tetrahedral comparison for permutation-equivariant pairs",
+          "scope": "For -1/3 <= rho < 0 and any two measurable fractional rules equivariant for the same permutation action on the standard three-space and labels, with all additional coordinates held fixed, paired collision is at least P_4(rho). Equality requires both maximum or both minimum in that frame.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "The finite checks support the written orbit and radial arguments. Internal replay only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+              "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+              "locator": "FO2, FO5–FO9 and equality for fractional rules and extra inputs"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "state": "proved",
+          "evidence": [
+            "plurality-stability/FOUR_CUT_ORBITS.md"
+          ],
+          "id": "PIS-FOUR-CUT-ROTATION-PROJECTION",
+          "title": "An odd asymmetry is necessary in every tetrahedral frame",
+          "scope": "For -1/3 <= rho < 0 the gap above tetrahedral collision is at least the signed Hermite sum of the residual after averaging over simultaneous score and label permutations. A rule with equivariant odd part cannot improve, even with unequal masses. Strict improvement forces more weighted odd than even residual energy in every frame.",
+          "proof_type": "written",
+          "verification_note": "Written argument with internal review only.",
+          "sources": [
+            {
+              "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+              "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+              "locator": "FO3–FO4 and the residual"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
           "canonical_source": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
           "state": "proved",
           "evidence": [],
@@ -50230,7 +50308,7 @@
           "sources": [
             {
               "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-              "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+              "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
               "locator": "The four-colour question"
             },
             {
@@ -50464,7 +50542,7 @@
         "At rho=-1/3 the four-cell matched-mass tetrahedral pair has a certified weighted Hessian gap modulo common rotations. The gap upgrades to nearby measurable fractional pairs in a dimension-independent neighborhood of the pair orbit and the correlation. The common mass vector is free.",
         "GAC1-GAC9 retain global angular compatibility across radii at every feasible amplitude. The exact rank-one loss is a2D disk optimization; three half-mass types have a sharp positive loss despite zero pairwise penalties. GAC10-GAC13 approximate the true prescribed-profile optimum with an explicit uniform finite-angular-order error. Neither a positive correction nor an approximation error proves the remaining global sign; this bound alone supplies no new cutoff; the separate current all-mass scalar proof reaches53/100.",
         "The full five-cell interface gap holds at every positive correlation by the A3 comparison and the initial certificate. The exact near-one standard-sector rescaled limit is one in four, five and six cells.",
-        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open.",
+        "The full negative voting interval is proved for all k>=ceil(exp(160)) and all d>=k-1. Actual same-partition Gaussian noise stability is minimized uniquely by the simplex up to its symmetries, over measurable fractions with free masses. The negative discrete low-influence corollary includes the voting endpoint. The common matched-mass pair result is local on the voting scale. This gives the sharp MAX-k-CUT threshold 1-P_k(-1/(k-1)) for these fixed alphabets using the imported Unique Games theorem. For k=4 the current interval is [0.857487,0.859695] and global tetrahedral optimality remains open. Exact four-colour comparisons hold for balanced homogeneous linear winners and for rules with equivariant odd part in a tetrahedral frame.",
         "The sharp two-mode theorem computes the exact weighted first/second Fourier energy at every circular mass. A complete4D mass-cube cover supports an explicit finite-amplitude gap epsilon^2/500 at3/5 on the bounded DG5 radial family, for all centered unit label directions and arbitrary angular shapes. This is restricted-profile domination, not all-partition optimality at3/5. Shared first moments alone leave the positive DG39 witness unchanged; the two-mode or higher shared loss must be compared with the full adverse radial coefficient region.",
         "A connected transposition-reflection graph forces a regular simplex at any balanced global maximizer. Two reflection components impose parallel halfspace fibers. In active dimension three nonsimplex actual maximizers have a positive spanning-tree reflection defect on compact positive correlation bands.",
         "Positive global maximality gives a uniform Gaussian perimeter and an O(N^-1/2) Hermite tail for actual maximizers on compact bands. In four and five cells this yields the finite reflection certificate FR4, whose global comparison is open. Transverse second variation excludes bipartite interface adjacency.",
@@ -408675,7 +408753,7 @@
           },
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
             "locator": "Large-alphabet consequence K2"
           }
         ],
@@ -470847,7 +470925,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
             "locator": "The four-colour question"
           }
         ],
@@ -470865,7 +470943,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
             "locator": "A finite approximation to the remaining optimizer"
           }
         ],
@@ -470883,7 +470961,7 @@
         "sources": [
           {
             "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-            "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+            "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
             "locator": "The four-colour question"
           },
           {
@@ -470900,11 +470978,16 @@
             "path": "plurality-stability/FOUR_CUT_CAPS.md",
             "sha256": "74387fd9a8e96401506c3772d195578298f6a9c4dab3a06974bcd65408da5e26",
             "locator": "SC1–SC2 and the remaining gap"
+          },
+          {
+            "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+            "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+            "locator": "FO1–FO4 and the remaining asymmetric case"
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "active_goal",
-        "next_action": "Close the gap from 0.140305 to the tetrahedral collision outside the local N1 neighbourhood. SC2 restricts competitors to nonzero centroid directions spanning three dimensions outside every band of width 0.1 about a plane through zero. Control the discarded odd degrees and the separate angular excesses or produce a strict improvement."
+        "next_action": "Close the gap from 0.140305 to tetrahedral collision outside the local N1 neighbourhood. SC2 requires full-rank centroids away from every planar band of width 0.1. FO1 excludes balanced homogeneous linear winners. In an adapted frame bound the weighted odd excess of the asymmetric residual by the collision gain of its permutation average (FO4), or find an improvement."
       },
       {
         "id": "SRC-COMB-SPLIT-READINGS",
@@ -470977,6 +471060,42 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-PIS-FOUR-CUT-ORBIT-CERTIFICATE",
+        "title": "Finite bounds for the tetrahedral orbit comparison",
+        "scope": "Direct integer matrix comparisons for 238 patterns, a pair and 22 direct matches in two more patterns, and exact rational exponential bounds on 320 intervals and a tail for the integrated comparison covering double repetitions. Python 3.12 standard library.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/check_four_cut_orbits.py",
+            "sha256": "f4451d2c2332f33a24884e9971ad76b84d1b219de0ddc1aee92af93a7204ac18",
+            "locator": "check_orbits, exp_neg and check_radial"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-PIS-FOUR-CUT-DISPHENOID",
+        "title": "Balanced homogeneous scores in three dimensions give a disphenoid",
+        "scope": "Three-dimensional balanced four-score fans have angle sum pi at each vertex of the coefficient tetrahedron. Unfolding gives equality of opposite edge lengths, hence the three sign coefficients are orthogonal.",
+        "topic": "moments",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+            "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+            "locator": "A deformation of the four linear scores, sign probabilities and planar unfolding"
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -733661,7 +733780,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
           "locator": "K1, K3, algorithm, verifier and simple graph conversion"
         }
       },
@@ -733676,7 +733795,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
           "locator": "K2 and audit of the inputs"
         }
       },
@@ -733690,7 +733809,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
           "locator": "K4 and the random projection proof"
         }
       },
@@ -733741,6 +733860,48 @@
         }
       },
       {
+        "id": "RULE-PIS-FOUR-CUT-BALANCED-LINEAR",
+        "premises": [
+          "SRC-PIS-FOUR-CUT-DISPHENOID"
+        ],
+        "conclusion": "PIS-FOUR-CUT-BALANCED-LINEAR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+          "locator": "FO1 and the deformation of the four linear scores"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+        "premises": [
+          "SRC-PIS-FOUR-CUT-ORBIT-CERTIFICATE"
+        ],
+        "conclusion": "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+          "locator": "FO2, FO5–FO9 and equality for fractional rules and extra inputs"
+        }
+      },
+      {
+        "id": "RULE-PIS-FOUR-CUT-ROTATION-PROJECTION",
+        "premises": [
+          "PIS-FOUR-CUT-EQUIVARIANT-PAIR"
+        ],
+        "conclusion": "PIS-FOUR-CUT-ROTATION-PROJECTION",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+          "locator": "FO3–FO4 and the residual"
+        }
+      },
+      {
         "id": "RULE-PIS-MAX-4-CUT-BOUNDS",
         "premises": [
           "PIS-MAX-K-CUT-ENDPOINT",
@@ -733752,7 +733913,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
           "locator": "The four-colour question"
         }
       },
@@ -852840,6 +853001,31 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the definition of the uniform spherical CDF, Theorem 1.1 and the proof in Section 3.5. The comparison covers all centres and every threshold in [-1,1]. No rigidity assertion or formal proof is imported."
+        },
+        {
+          "id": "REF-PIS-KATSUURA-ANGLES",
+          "title": "Angles of Isosceles Tetrahedra",
+          "title_status": "source_title",
+          "citation": "Hidefumi Katsuura, Journal for Geometry and Graphics 25 (2021), 243–251, Lemma 5.",
+          "identifiers": {},
+          "urls": [
+            "https://heldermann-verlag.de/jgg/jgg25/j25h2kat2.pdf"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+              "locator": "A deformation of the four linear scores, angle sum characterization",
+              "role": "context",
+              "nodes": [
+                "SRC-PIS-FOUR-CUT-DISPHENOID",
+                "PIS-FOUR-CUT-BALANCED-LINEAR"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Lemma 5 on page 247. The cited converse refers to a geometry problem. The note proves it directly by unfolding the faces."
         }
       ],
       "internal_citations": [
@@ -1184700,7 +1184886,7 @@
         },
         {
           "path": "plurality-stability/MAX_K_CUT_THRESHOLD.md",
-          "sha256": "b35e9f7d42c15c258ca532dd1a23b76b7ac6b2ab584442de3b706bcfc5333f71",
+          "sha256": "ebe960c62132f695549be7ee8115cd564b520e9f877d75941102eb929bc1754e",
           "role": "evidence",
           "claims": [
             "PIS-MAX-K-CUT-ENDPOINT",
@@ -1184718,7 +1184904,10 @@
             "PIS-FOUR-CUT-PLANAR-EXCLUSION",
             "EXT-PIS-GARCIA-MIYAUCHI-FOUR-CUT-RATIO",
             "PIS-TETRAHEDRAL-NEGATIVE-PAIRED-MEASURABLE-MINIMUM",
-            "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS"
+            "PIS-NEGATIVE-VOTING-MASS-AND-MINIMIZER-BOUNDS",
+            "PIS-FOUR-CUT-BALANCED-LINEAR",
+            "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+            "PIS-FOUR-CUT-ROTATION-PROJECTION"
           ],
           "gaps": [
             "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
@@ -1184932,6 +1185121,71 @@
               "title": "Theorem (exclusion near a plane).** If there is a unit vector \\(n\\)",
               "nodes": [
                 "PIS-FOUR-CUT-PLANAR-EXCLUSION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "plurality-stability/check_four_cut_orbits.py",
+          "sha256": "f4451d2c2332f33a24884e9971ad76b84d1b219de0ddc1aee92af93a7204ac18",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-PIS-FOUR-CUT-ORBIT-CERTIFICATE"
+          ],
+          "gaps": [],
+          "explanation": "Direct integer matrix comparisons for 238 patterns, a pair and 22 direct matches in two more patterns, and exact rational exponential bounds on 320 intervals and a tail for the integrated comparison covering double repetitions. Python 3.12 standard library.",
+          "statements": []
+        },
+        {
+          "path": "plurality-stability/FOUR_CUT_ORBITS.md",
+          "sha256": "a3800c9d352e8ac722c85d7456366023dd0d805cfeeb50ac2854e4dccabf38df",
+          "role": "evidence",
+          "claims": [
+            "PIS-FOUR-CUT-BALANCED-LINEAR",
+            "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+            "PIS-FOUR-CUT-ROTATION-PROJECTION"
+          ],
+          "dependencies": [
+            "SRC-PIS-FOUR-CUT-DISPHENOID",
+            "SRC-PIS-FOUR-CUT-ORBIT-CERTIFICATE",
+            "PIS-FOUR-CUT-EQUIVARIANT-PAIR",
+            "PIS-FOUR-CUT-PLANAR-EXCLUSION",
+            "PIS-MAX-4-CUT-BOUNDS"
+          ],
+          "gaps": [
+            "GAP-PIS-MAX-4-CUT-GLOBAL-TETRAHEDRON"
+          ],
+          "explanation": "Linear winner deformation, global comparison on signed permutation orbits and necessary odd asymmetry in every frame.",
+          "statements": [
+            {
+              "locator": "Theorem (balanced linear scores, FO1).** In any finite dimension let",
+              "kind": "theorem",
+              "line": 10,
+              "title": "Theorem (balanced linear scores, FO1).** In any finite dimension let",
+              "nodes": [
+                "PIS-FOUR-CUT-BALANCED-LINEAR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (permutation symmetry, FO2).** Let \\(f,g:E\\to\\Delta_4\\) be",
+              "kind": "theorem",
+              "line": 20,
+              "title": "Theorem (permutation symmetry, FO2).** Let \\(f,g:E\\to\\Delta_4\\) be",
+              "nodes": [
+                "PIS-FOUR-CUT-EQUIVARIANT-PAIR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (asymmetry required for improvement, FO3).** In any isometric",
+              "kind": "corollary",
+              "line": 31,
+              "title": "Corollary (asymmetry required for improvement, FO3).** In any isometric",
+              "nodes": [
+                "PIS-FOUR-CUT-ROTATION-PROJECTION"
               ],
               "mapping_kind": "exact-statement"
             }

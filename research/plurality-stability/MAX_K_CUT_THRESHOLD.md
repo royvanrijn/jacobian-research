@@ -269,6 +269,11 @@ The same comparison excludes all possible improvements with
 centroid rank at most two and even a band of width 0.1 about
 any plane in the three-dimensional span of the normalized centroids.
 This restriction does not bound the number of input coordinates.
+The [two exact comparisons (FO1–FO3)](FOUR_CUT_ORBITS.md) exclude
+balanced winners of homogeneous linear scores and every rule whose
+odd part is equivariant under permutations of four tetrahedral scores
+in some frame, with any additional inputs fixed by the permutations.
+A general competitor can still have an asymmetric odd part.
 The equality \(B_4=\alpha_4\) is equivalent to global tetrahedral
 minimality at \(-1/3\). Any strict Gaussian counterexample gives a
 strictly better polynomial approximation by (K3), without mixing
