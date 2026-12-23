@@ -278,7 +278,17 @@ Use \texttt{overlapping\_cubes} for the character sum,
 \texttt{selmer\_origin} for binary quadratic tables.
 For Theorems~\xref{th:sixteen-threshold} and~\xref{th:eight-count}
 use \texttt{check\_exact\_sixteen.py} and \texttt{check\_eight\_count.py}.
-The estimates for averages over primes are separate arguments.
+For the two marks in Theorem~\xref{th:two-marks-fixed} use
+\texttt{two\_marks}. The Sage run with \texttt{--theta} also
+checks the three coefficients. For the finite test in
+Corollary~\xref{cor:fixed-mark-screen}, \texttt{fixed\_marks}
+reads the table. The option \texttt{--controls} checks the 30
+singletons and one product, while \texttt{--replay} also
+regenerates all 185 products. For the transition in
+Theorem~\xref{th:sparse-critical}, \texttt{sparse\_basis}
+computes exact finite distances through width ten for the
+zero-label model with a uniform polar matrix. The estimates for averages over
+primes are separate arguments.
 
 \paragraph{V. From twists to field extensions.}
 Use \texttt{squarefree\_lifting}

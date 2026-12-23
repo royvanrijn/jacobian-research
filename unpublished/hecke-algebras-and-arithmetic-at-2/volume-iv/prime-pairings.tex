@@ -4,7 +4,8 @@ On the first opposite pair of the 431 cycle, the second bits on
 two-prime twists give \hyperref[th:pairgraph]{a uniform random graph in product order}.
 The \hyperref[th:pairlaw]{quadratic law} then determines
 the bits on all subproducts from this graph and the individual bits.
-The individual prime distribution remains open here.
+For a single prime the distribution is known under the short
+character sum hypothesis of Theorem~\ref{th:spinsums}.
 
 Put \(E=[1,-1,1,-9,-8]\), \(A=E^{(-17447)}\) and \(A_m=A^{(m)}\).
 The opposite vertices \(73,239\) of the
@@ -475,7 +476,7 @@ For distinct \(p,p'\) in the interval, put
 \[
  \left|\sum_{\substack{\sqrt Y<r\le x\\r\in\mathcal P}}
  s(p,r)s(p',r)(pp'/r)^b\right|
-     \ll \frac{R}{\log Y} H(P,Y).                             \tag{C}
+     \ll \frac{R}{\log Y} H(P,Y).                             \tag{PC}
 \]
 Here and below the harmless lower endpoint \(\sqrt Y\) can be
 subtracted trivially. We give the uniformity argument because
@@ -518,7 +519,7 @@ using just a density for each fixed \(p,p'\) would not prove (P).
   function inside the factorisation for \(\langle g,z\rangle\)
   forces its exceptional character to kill \(z\) too. Thus
   both the principal and exceptional terms cancel. The two
-  exponential errors of Theorem 1.4 give (C).
+  exponential errors of Theorem 1.4 give (PC).
 
 \end{itemize}
 For \(a=0,b=1\), absorb the restriction \(r\in\mathcal P\) into
@@ -732,7 +733,7 @@ a pair carrying a nontrivial character, as in (G). In (P)
 replace the second bit by any nonempty sum of available bits
 on the edge. Restrict \(p,p'\) to the same specified first triple
 and \(r\) to its specified triple. Use the joint fields for their
-restrictions of scalars as in (C). The double commutator still
+restrictions of scalars as in (PC). The double commutator still
 fixes all three original first forms. It adds a common alternating
 form on the span of the coordinate sums, pulled back to each
 restriction. Each selected plane lies in those sums by the
@@ -767,6 +768,8 @@ to a hypothetical bit at each squarefree \(m\) of zero first form,
 for any binary function \(c\) on the eligible primes. This changes
 each \(D_a\) by the constant \(c(a)\) and preserves its joint
 uniform law. This is a statement about what the statistics determine,
-without changing any actual arithmetic pairing. The examples
-settle existence. Infinitude of both outcomes for \(A\), half
-density, and a fixed governing field for \(A\) remain open here.
+without changing any actual arithmetic pairing. The examples give both outcomes for \(A\).
+Under the short character sum hypothesis (C),
+Theorem~\ref{th:spinsums} gives each outcome relative density
+\(1/2\) and excludes every fixed governing field. The
+unconditional questions remain open.

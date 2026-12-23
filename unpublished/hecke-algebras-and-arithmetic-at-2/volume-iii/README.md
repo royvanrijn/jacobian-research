@@ -46,6 +46,8 @@ Chapter 7 uses the finiteness preprint and an auxiliary split ordinary prime. Th
 
 ## Review
 
+The [local comparison](connected-lines.tex) states the hypotheses of the connected-line calculation from II before using it. In [companionship](companionship.tex) the dual ordinary quotient has Tate twist \((1)\). In the [grid argument](primary.tex) I and II denote Smith's papers. Check the use of Notation 8.4(5) and (7) for the two different counting conditions.
+
 The modular-symbol replay at 13361 gives the two coefficients 163 and 227 modulo 256 at 19. This checks an upper bound on the depth. The visibility theorem also needs the integral comparison of the two models and the local conditions after twisting. The central joint Gaussian limit remains conditional on individual marginal laws.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).

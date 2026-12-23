@@ -89,11 +89,11 @@ only on the zeros of the second. We give the counting proof below.
 
 \subsection{Reading the cubic on a quadric}
 
-Write \(Q=B_2|_K\). By \hyperref[sec:overlap]{overlap reciprocity, (1)}
+Write \(Q=B_2|_K\). By \hyperref[sec:overlap]{overlap reciprocity, (OC1)}
 this is a zero-constant quadratic. There is a zero-constant Boolean
 cubic \(P\) (degree at most three) such that on \(Z=\{Q=0\}\)
 \[
-                 B_3(x)=P(x)+\widetilde Q(x)/2\bmod2,           \tag{1}
+                 B_3(x)=P(x)+\widetilde Q(x)/2\bmod2,           \tag{ST1}
 \]
 where \(\widetilde Q\) lifts the squarefree coefficients of \(Q\)
 to zero and one. Indeed \(a/4\bmod4\) exists on \(K\), reduces to
@@ -188,14 +188,14 @@ All constants can be decreased to give error \(\exp(-c k^6)\).
 \par\smallskip\noindent\(\bullet\)\enspace A second sign on two active tail positions in its support,
   or a third sign on three active tail positions in its support,
   extended by zero when unavailable, has this saving. This is
-  \hyperref[sec:growing]{the uniform face estimate (8)}
+  \hyperref[sec:growing]{the uniform face estimate (GR8)}
   with one block, since the minimum active log size exceeds
   \(e^\eta\ge k^{12}\). The pivot, even if present, is inactive.
 \par\smallskip\noindent\(\bullet\)\enspace For \emph{two late} positions \(i,j\), take \(x\) supported on the
   tail with \(x_i=x_j=1\), and \(0\ne u\in H\). The same saving
   holds for
   \[
-       {\bf1}_{Q(x)=Q(x+u)=0}(-1)^{B_3(x)+B_3(x+u)}.           \tag{2}
+       {\bf1}_{Q(x)=Q(x+u)=0}(-1)^{B_3(x)+B_3(x+u)}.           \tag{ST2}
   \]
   The second estimate is proved next. All claims about signs
   with indicators mean zero extension.
@@ -216,18 +216,18 @@ Each twist lies in the first kernel. Write \(z=apq\) and
 Let \(R_D\) be the restriction from \(\mathbb Q(\sqrt D)\).
 On the twist by \(z\) its first form is the pullback by coordinate
 sum of \(Q(z)+Q(Dz)\), in plane-bit notation. This is
-\hyperref[sec:cubes]{(2) of higher reciprocity}
+\hyperref[sec:cubes]{(CU2) of higher reciprocity}
 at height two. The coordinate sum is onto. On equality of the bits
 the whole two-Selmer space of \(R_D\) lifts, and we may evaluate
 its second form on two fixed preimages of the plane basis. Write
 this bit as \(C(z)\). The spaces and preimages are common by
 local vanishing. If both bits are zero then \(C(z)\) is precisely
-the exponent in (2), by the same identity at height three.
+the exponent in (ST2), by the same identity at height three.
 
-Expand the last zero test \emph{before Cauchy--Schwarz}. Formula (2)
+Expand the last zero test \emph{before Cauchy--Schwarz}. Formula (ST2)
 is the average over \(\epsilon=0,1\) of
 \[
-             {\bf1}_{Q(z)=Q(Dz)}(-1)^{C(z)+\epsilon Q(z)}.      \tag{3}
+             {\bf1}_{Q(z)=Q(Dz)}(-1)^{C(z)+\epsilon Q(z)}.      \tag{ST3}
 \]
 The two terms cancel when both bits are one. Apply Cauchy--Schwarz
 separately for each \(\epsilon\), dropping the \(q\)-only weight and
@@ -235,7 +235,7 @@ duplicating \(p\). Off the diagonal the same \(\epsilon\) occurs
 on both copies. Both indicators are first-form tests on \(R_D\).
 On these indicators, \(C(z)+C(z')\) is a first form on the double
 restriction with directions \(D,pp'\), evaluated on preimages
-of the two chosen inputs. This is (2) of higher reciprocity again,
+of the two chosen inputs. This is (CU2) of higher reciprocity again,
 now applied to the two twists of \(R_D\) at height two. Likewise
 \(Q(z)+Q(z')\) is a first form on the single restriction for \(pp'\).
 If the two indicators can never hold the term is zero. Otherwise
@@ -243,9 +243,12 @@ surjectivity follows at one such twist, and fixed lifts work
 throughout the sum. No first-form test for \(Q(z)=0\) alone
 was asserted.
 
-Here are the uniformity details for this reduction.
+Three uniform bounds finish the reduction. The field degree must
+stay bounded even when \(D\) has many factors. The sign change
+must preserve the two indicators. Finally the exceptional fields
+must account for few enough primes.
 
-\par\smallskip\noindent\(\bullet\)\enspace The relevant first forms, with twists by \(p\) or \(p'\) absorbed
+\paragraph{Bounding the field.} The relevant first forms, with twists by \(p\) or \(p'\) absorbed
   into the base, depend on \(q\) through bounded-degree fields
   ramified only at the original places, \(D,p,p'\) and possibly
   the pivot. Keep the inactive multiplier in the moving twist
@@ -264,7 +267,7 @@ Here are the uniformity details for this reduction.
   the class of the unit \(q\). Only the product need be adjoined.
   The log discriminant is \(O(1+\log D+\log P_0+e^\eta)=O(\log P_0)\)
   by tameness and the fixed degree.
-\par\smallskip\noindent\(\bullet\)\enspace For inertia \(g_D\) at any nonpivot prime of \(D\) and inertia
+\paragraph{Changing one sign.} For inertia \(g_D\) at any nonpivot prime of \(D\) and inertia
   \(g_p\) at \(p\), use the translation
   \([ [g_p,[g_D,h]],h']\) of Theorem H. Here \(h,h'\) fix the
   residual and quadratic fields and evaluate dually on the two
@@ -281,7 +284,7 @@ Here are the uniformity details for this reduction.
   the first colour of \(q\). This is the calculation of
   \((\ast\ast)\) in Theorem H, requiring only one private inertia in
   each direction. It works also when \(a\) and \(D\) share the pivot.
-\par\smallskip\noindent\(\bullet\)\enspace The reversing element is central in the simultaneous governing
+\paragraph{Averaging over the last prime.} The reversing element is central in the simultaneous governing
   field since it fixes actions and cocycles and translates the
   primitives. Every contributing irreducible character sees
   inertia at \(p\), as killing that inertia kills the commutator.
@@ -320,14 +323,14 @@ On each such stratum \(S_0\) satisfying the size and pivot cuts,
 the probability of joint success and \(\mathcal G\cap S_0\) is at most
 \[
  \Pr(S_0)\,2^{-r_2-r_3+O_C(D_0 l^2+l b^2+l^3)}
-                         +O(\exp(-c' k^6)).                    \tag{4}
+                         +O(\exp(-c' k^6)).                    \tag{ST4}
 \]
-For \(b=0\) omit the loss in (4). For a direct sum with \(b=0\)
+For \(b=0\) omit the loss in (ST4). For a direct sum with \(b=0\)
 one has the sharper equality
 \[
   2^{-r_2-r_3}\big(\Pr(\mathcal G\cap S_0)
                     +O(2^{-\Omega(n^2)}\Pr(S_0))\big)
-           +O(\exp(-c' k^6)).                                  \tag{5}
+           +O(\exp(-c' k^6)).                                  \tag{ST5}
 \]
 Constants may depend on the fixed number of spaces. Errors are
 absolute, with the original denominator.
@@ -337,7 +340,7 @@ absolute, with the original denominator.
 \(\mathcal G\) and zero on each \(W_i\). Take a Fourier character
 of the tuple of third bits on the spaces. Represent it by a linear
 combination of point evaluations. Write \(\lambda\) for its induced
-functional on ambient zero-constant cubics. By (1), changing the
+functional on ambient zero-constant cubics. By (ST1), changing the
 point expression while preserving its functional on cubics
 restricted to \(Z\) introduces only a known sign depending on \(Q\).
 
@@ -359,7 +362,7 @@ with \(\lambda(x_i x_j)=0\), put
         u=(\lambda(x_i x_j x_s))_{s\ {\rm small}}\in H.
 \]
 If \(u\ne0\), the character can be represented by the two inside
-evaluations in (2) and outside evaluations. In fact choose \(x\)
+evaluations in (ST2) and outside evaluations. In fact choose \(x\)
 on the tail with \(x_i=x_j=1\) and
 \[
                   Q(x)=0,\qquad {\rm pol}_Q(x,u)=Q(u).
@@ -371,9 +374,9 @@ linear form the sum of evaluations at \(x,x+u\) is precisely
 \(\lambda\), since the tail triple values and the pair value
 vanish. Apply the fibre lemma again. In testing the prescribed
 \(Q\) omit the \(ij\) coefficient, the only one involving both
-active primes. The condition \(Q(x)=0\) in (2) forces its prescribed
+active primes. The condition \(Q(x)=0\) in (ST2) forces its prescribed
 value once the others agree. Hence all remaining weights are
-legal in (2). This proves cancellation in this case too.
+legal in (ST2). This proves cancellation in this case too.
 
 We count the functionals left over. A functional from the list
 is a sum of evaluations on \(U\). For distinct tail \(i,j\) the
@@ -384,7 +387,7 @@ supports of all words of tail weight at most two in \(U\) has
 size at most \(2b\), by taking a basis. Consequently the tail
 pair values vanish outside pairs inside \(E\). For a late pair
 outside those pairs the mixed cubic values with one small
-coordinate vanish by (2). Thus only the following data are needed.
+coordinate vanish by (ST2). Thus only the following data are needed.
 
 \par\smallskip\noindent\(\bullet\)\enspace Pure tail triples vanish, and tail pairs and their mixed
   values with one small position inside the exceptional list
@@ -405,7 +408,7 @@ distinct tail triples.
 
 Fourier inversion gives the upper factor \(2^{-r_3}\) times
 the stated loss since the fraction of characters inducing zero
-is \(2^{-r_3}\). To obtain (5) we need that every character
+is \(2^{-r_3}\). To obtain (ST5) we need that every character
 inducing zero contributes with \emph{positive} sign. We need no compatibility of the
 carry on arbitrary lists. For direct sums there is no issue, since \(r_3\)
 is then the full sum of dimensions.
@@ -425,5 +428,5 @@ tail rank cut costs \(2^{-\Omega(n^2)}\) even after the
 \(O(n)\) restriction conditions. Indeed on a tail of size \(N\)
 a fixed \(s\)-dimensional subspace of the radical costs
 \(s(N-s)+\binom s2\) bits, against at most \(\mu 2^{s(N-s)}\)
-choices. Take \(s=\lfloor n/2\rfloor\). This proves (4) and (5)
+choices. Take \(s=\lfloor n/2\rfloor\). This proves (ST4) and (ST5)
 after summing the third-bit estimates over \(Q\). \(\square\)

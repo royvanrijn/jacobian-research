@@ -264,10 +264,11 @@ is \(o(1)\) uniformly. Our one remaining plane has nonzero
 exterior square, and the indicator in \(f_{I,t}\) prescribes
 exactly the zero earlier history.
 
-For clarity, the following are the steps in applying that estimate.
+We apply the estimate first on boxes of primes, lowering the
+height one step at a time, and then sum over boxes.
 
 \begin{enumerate}
-\item For the unweighted first step with no frozen primes use
+\item \emph{Height one.} For the unweighted first step with no frozen primes use
    \hyperref[th:jointpair]{Theorem G}.
    In the uniform box argument there can also be frozen primes,
    paired comparison primes and auxiliary restrictions. These
@@ -281,7 +282,7 @@ For clarity, the following are the steps in applying that estimate.
    the input cocycles. P14 checks cancellation of a possible
    exceptional term. Its bounded-degree fields have log discriminant
    \(O_b(1+\log Z)\), \(Z=X^{1/\log\log X}\).
-\item At height \(t>1\), Cauchy--Schwarz in the other positions removes
+\item \emph{Induction.} At height \(t>1\), Cauchy--Schwarz in the other positions removes
    the first weight. Expanding in the first position gives a diagonal
    of cost at most the reciprocal of its prime count. Off the
    diagonal replace the two values by one comparison pair.
@@ -292,7 +293,7 @@ For clarity, the following are the steps in applying that estimate.
    comparison of H, with its zero extension when lifts fail.
    Each surviving weight still omits its assigned position. Thus
    the induction costs no division by a history probability.
-\item To pass to the product cutoff let the \(b-1\) small primes run
+\item \emph{The product cutoff.} Let the \(b-1\) small primes run
    in disjoint geometric intervals of ratio \(1+\epsilon\)
    between \(\log X\) and \(Z\), taking the large prime last.
    The omitted tuples have negligible relative mass by the

@@ -27,6 +27,8 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
+In the [icosahedral calculation](icosahedral.tex) the regulator estimate bounds the denominator of \(h_E/i\). The interval estimate then gives equality. In the [newform comparison](newforms.tex) the density \(1/8\) concerns \(q\) after fixing \(p\). The assertion about \(\mathbb Q_2\) is local at a place of each coefficient field.
+
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).

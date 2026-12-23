@@ -309,7 +309,7 @@ must pass all the tests through the specified height.
 Fix \(j\ge2\). Any \(d\)-space in \(K\) passing through \(j\) extends by one dimension if
 \[
   \dim K-d>\sum_{i=0}^{j-1}(2^{j-i}-1)\binom di .
-                                                               \tag{2}
+                                                               \tag{LS2}
 \]
 For fixed height this gives
 \(M_j\ge ((j-1)!\,k)^{1/(j-1)}-O_j(1)\) when \(j\ge3\),
@@ -333,7 +333,7 @@ representatives for the coefficients. For this sum \(s\) and
 \([Z^{2^m-1}](1+Z)^{2^m-1+s}\bmod2\), by binary factorisation
 of the power. Its Boolean degree is at most \(2^m-1\), since each
 factor \((1+Z)^{c_g g(x)}\) equals
-\(1+g(x)((1+Z)^{c_g}-1)\) over the binary field. Under (2) the
+\(1+g(x)((1+Z)^{c_g}-1)\) over the binary field. Under (LS2) the
 product of the indicators has degree below the dimension of the
 complement. Its sum there is even by summing monomials. Zero
 contributes one, so another solution exists. The leading term of
@@ -341,7 +341,7 @@ the cost for \(j\ge3\) is \(d^{j-1}/(j-1)!\). \(\square\)
 
 This parallels the extension argument for ordinary polynomials in
 \href{https://drops.dagstuhl.de/storage/00lipics/lipics-vol040-approx-random2015/LIPIcs.APPROX-RANDOM.2015.680/LIPIcs.APPROX-RANDOM.2015.680.pdf\#page=2}{Cohen--Tal, Theorems 1 and 19}.
-Here extension must handle the carries in (1). Applying an ordinary
+Here extension must handle the carries in (OC1). Applying an ordinary
 constant-subspace bound successively on smaller spaces would lose
 the desired power of \(k\).
 
@@ -355,7 +355,7 @@ With probability tending to one,
 \[
  (j!k)^{1/(j-1)}-O_{C,j}(1)
  \ \le M_j\le\
- (j!k)^{1/(j-1)}+O_{C,j}(\log k).                              \tag{3}
+ (j!k)^{1/(j-1)}+O_{C,j}(\log k).                              \tag{LS3}
 \]
 At height two \(M_2=k/2+O_{\Pr,C}(\log k)\) in either population.
 For a uniform squarefree product up to \(X\) on the same prime set,
@@ -375,7 +375,7 @@ The disjoint-support maximum at the same height is only
 Take \(t_0=2\) on \(\mathcal P\) and \(1\) on \(\mathcal U_0\).
 Drop the first \(h=\lceil H_{C,j}\log(k+1)\rceil\) positions and
 put \(n=k-h\). Condition on \(\log p_{h+1}\ge k^{2j+4}\). By
-\hyperref[sec:growing]{(4) in the product count}
+\hyperref[sec:growing]{(GR4) in the product count}
 this has probability \(1-o(1)\) for \(H_{C,j}\) large. Write
 \(\mathbb E\) for expectation in this conditional population. In
 the tail space \(\mathbb F_2^n\) write
@@ -383,13 +383,13 @@ the tail space \(\mathbb F_2^n\) write
 The only cancellation input is
 \[
  \left|\mathbb E f_t(x)\prod_{i\in J}w_i\right|
- \le \epsilon_k=\exp(-c_{C,j} k^{j+2}),                        \tag{4}
+ \le \epsilon_k=\exp(-c_{C,j} k^{j+2}),                        \tag{LS4}
 \]
 for \(t_0\le t\le j\), \(J\) any \(t\) distinct positions in the
 support of \(x\), and \(|w_i|\le1\) independent of the \emph{value}
 of prime \(i\) when the other primes are fixed. Indeed take the
 entire support as one block in
-\hyperref[sec:growing]{the uniform face estimate (8)}
+\hyperref[sec:growing]{the uniform face estimate (GR8)}
 and those positions as the active primes. The size cut is an
 individual interval. Absorb polynomial factors and the conditioning
 denominator into the exponential. Any number of factors each
@@ -405,7 +405,7 @@ by row reduction. For each \(j\)-subset of rows take their sum
 Passing everywhere implies every one of these tests is defined
 and zero. Bound its indicator by \((1+f_j(x))/2\), including at
 undefined inputs. On expanding the product, every nonconstant
-term costs (4) by choosing one of its tests. The probability is
+term costs (LS4) by choosing one of its tests. The probability is
 at most \(2^{-\binom dj}+\epsilon_k\). There are at most \(2^{dn}\)
 spaces. For \(d=\lceil(j!n)^{1/(j-1)}\rceil+j+1\),
 \(\binom dj/d\ge(d-j+1)^{j-1}/j!\), proving the tail upper
@@ -433,7 +433,7 @@ sum above. For any linear functional \(\lambda\) on that sum which
 does not kill all the indicated vectors,
 \[
  \left|\mathbb E\,{\bf1}_{E_{t-1}}(-1)^{\lambda((B_t|_{W_i})_i)}
-       \right|\le\epsilon_k.                                  \tag{5}
+       \right|\le\epsilon_k.                                  \tag{LS5}
 \]
 Consequently \(\Pr(E_t)\le 2^{-r_t}\Pr(E_{t-1})+\epsilon_k\).
 When the vectors span the whole sum, the bound is an equality
@@ -461,7 +461,7 @@ evaluation was used, because there are at most two summands and
 the sum of the bits is one. All other evaluations and all earlier
 conditions omit a selected prime. Extend individual outside signs by
 one where undefined and include the outside survival indicators.
-For the one inside evaluation use \(f_t\). Now (4) gives (5).
+For the one inside evaluation use \(f_t\). Now (LS4) gives (LS5).
 Fourier inversion leaves at most a fraction \(2^{-r_t}\) of
 characters without this saving. Only the trivial character remains
 when the rank is full. \(\square\)
@@ -502,7 +502,7 @@ two spaces in \(U/Z\). Indeed \(Z\) lives on at most
 \(b(j-1)\le2d(j-1)\) positions by choosing a basis of short words.
 Thus both spaces inject, and \(0\le a\le d\). Furthermore
 \[
-                    r_t\ \ge\ 2m_t(d)-m_t(a).                 \tag{6}
+                    r_t\ \ge\ 2m_t(d)-m_t(a).                 \tag{LS6}
 \]
 To see this, every linear form on \(U/Z\) pulled back to \(U\)
 is in the span of coordinates outside *any* deletion of fewer
@@ -512,12 +512,12 @@ on \(U/Z\). The restrictions of such polynomials give all pairs
 agreeing on the intersection. Extend a basis of the intersection
 separately on the two sides and use the union as a basis of the
 sum. Add the two coordinate polynomials and subtract their common
-part. This proves (6).
+part. This proves (LS6).
 
 For independent uniform good spaces and \(1\le l\le d\),
 \[
  \Pr(a\ge l)\ \le\ 2\big(2^{2d-n}\textstyle\sum_{i<j}
-                                \binom ni\big)^l .             \tag{7}
+                                \binom ni\big)^l .             \tag{LS7}
 \]
 Stack the two independent random matrices before conditioning.
 The span of row combinations whose images have weight less than
@@ -531,7 +531,7 @@ intersection but almost coincident directions.
 \subsubsection{Closing the lower bound}
 
 Write \(g(d)=\sum_{t=t_0}^j m_t(d)\).
-For a single good space (5) gives passage probability
+For a single good space (LS5) gives passage probability
 \(2^{-g(d)}+O_j(\epsilon_k)\), uniformly. At any height \(t\)
 conditioned on previous passage on this space its coefficient
 vector is therefore uniform up to total variation
@@ -539,13 +539,13 @@ vector is therefore uniform up to total variation
 size-conditioned sample. We do not divide the discarded
 \(o(1)\) probability by a rare survival probability.
 
-For a pair, (5) and (6) give the upper bound
+For a pair, (LS5) and (LS6) give the upper bound
 \(2^{-2g(d)+g(a)}+O_j(\epsilon_k)\). Average the passing indicator
-over all good spaces to get \(Y\). Using (7),
+over all good spaces to get \(Y\). Using (LS7),
 \[
  \frac{\mathbb E Y^2}{(\mathbb E Y)^2}
  \le 1+o(1)+O_j(1)
-     \sum_{l=1}^d 2^{-l(n-2d-O_j(\log n))+g(l)} .              \tag{8}
+     \sum_{l=1}^d 2^{-l(n-2d-O_j(\log n))+g(l)} .              \tag{LS8}
 \]
 All additive errors are negligible even after multiplication
 by \(2^{2g(d)}\). Now \(g(l)/l\) is nondecreasing, since
@@ -559,7 +559,7 @@ a sufficiently large fixed \(D_j\) leaves
 The sum tends to zero. Hence \(\Pr(Y>0)\to1\).
 Since \(n=k-O_{C,j}(\log k)\), replacing \(n\) by \(k\) in
 the centre changes it by \(o(1)\). Removing the size conditioning
-costs \(o(1)\) on this existence event. This proves (3).
+costs \(o(1)\) on this existence event. This proves (LS3).
 
 \subsubsection{Heights one and two}
 
@@ -576,8 +576,8 @@ off-diagonal entry is
 In any nontrivial Fourier test of the entries choose one requested
 pair \(i,l\). Only its first term sees both primes, and on the
 colour event it is available. The pattern indicator factors over
-single positions. Apply (4) with these two active indices, using
-the same extension convention as in (5). Summing over at most
+single positions. Apply (LS4) with these two active indices, using
+the same extension convention as in (LS5). Summing over at most
 \(2^{O(k^2)}\) patterns, characters and outputs, the joint law is
 within \(o(1)\) in total variation of the actual first colours
 followed by a uniform alternating matrix in the corresponding

@@ -255,9 +255,9 @@ The element on the right kills the torsion and projects to
 \(\Delta\ne0\). Its ideal therefore meets the torsion trivially.
 For the characteristic polynomial \(P(X)\) of \(c\) on \(R\),
 \[
-             v_2(P(0))=\ell_{\Z_2}(R/cR)=a+2.             \tag{1}
+             v_2(P(0))=\ell_{\Z_2}(R/cR)=a+2.             \tag{FP1}
 \]
-Omitting the torsion would change (1) by two.
+Omitting the torsion would change (FP1) by two.
 
 \emph{A determinant with exactly this constant term.}
 In the proof of Theorem~\ref{th:finiteparity} the joint trace
@@ -309,7 +309,7 @@ Now \(v_E=H_Ee_1\) satisfies \(v_E/2\equiv e_1\bmod2\), and
       \det(e_1,(n_1+n_3)e_1)=1\pmod2 .
 \]
 Indeed replacing \(v_E\) costs a multiple of \(8\Delta\)
-since \(M(0)\) is even. By (1), \(U\) is a unit.
+since \(M(0)\) is even. By (FP1), \(U\) is a unit.
 
 \emph{Counting the valuations.}
 Set \(\mu=\Delta/2\bmod2=[i=3]\) by the
@@ -321,7 +321,7 @@ divisibility test (\S\xref{par:both431}). At \(X=2Y\), modulo two,
  \begin{cases}
   1+\nu Y+Y^2 & i=3,\\
   \nu Y & i=2
- \end{cases}\pmod2 .                                      \tag{2}
+ \end{cases}\pmod2 .                                      \tag{FP2}
 \]
 The determinant supplies divisibility by eight coefficientwise,
 and \(U(2Y)\equiv1\). For \(i=3\) the off-diagonal entries of
@@ -341,15 +341,15 @@ In \(2^{-m}P(2Y)\bmod2\) the degree counts roots of valuation
 at least one and the order at zero counts those strictly above
 one, both with multiplicity.
 
-For \(i=3\), (2) gives \(m=3\) and two roots of valuation one.
-The other \(j-1\) roots have total valuation one by (1).
+For \(i=3\), (FP2) gives \(m=3\) and two roots of valuation one.
+The other \(j-1\) roots have total valuation one by (FP1).
 Each local orbit contributes the positive integer
 \(f_\lambda v_{\pi_\lambda}(c)\), so they form a single orbit,
 with \(f_\lambda=d_\lambda=1\). For \(i=2,\nu=1\) there is one
 root above one and none at one. Thus the remaining roots have
 total valuation two after truncation, allowing at most two
 contributing orbits. In the last row \(m\ge4\), with equality if \(a=2\)
-by the constant term (1).
+by the constant term (FP1).
 
 Finally the ray count (\S\xref{par:raycounts}) makes \(i\)
 uniform on \(2,3\) and the three \(\gamma\)-bits independent
@@ -367,7 +367,8 @@ By Kummer and rank zero, \(\lambda^a\)-Selmer maps onto
 nonzero exactly for \(1\le a\le h\). For a generator \(g\),
 balance and perfection give \(B(g,\pi_\lambda^{h-1}g)\ne0\).
 Yet \(2X_\lambda=0\), so this component receives zero from
-\(4\)-Selmer in \(2\)-Selmer. Joint higher pairings remain open.
+\(4\)-Selmer in \(2\)-Selmer. This calculation does not determine
+the joint higher pairings as the squarefree level varies.
 
 \Needspace{4\baselineskip}\phantomsection\label{pf:prop:semicheck}
 \begin{proof}[\textbf{\ref{prop:semicheck}\quad Two squarefree sign checks}]

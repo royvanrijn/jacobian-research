@@ -161,7 +161,7 @@ For \(p\asymp P,\ q\asymp H,\ P\le H\), in dyadic intervals
 and with coefficients bounded by one, we claim
 \[
  \left|\sum_{p,q}\alpha_p\beta_q\chi_p(\mathfrak q)\right|
-                      \ll P^{1-1/18}H .                        \tag{1}
+                      \ll P^{1-1/18}H .                        \tag{DS1}
 \]
 Use zero for \(p=q\) by excluding all ideals over \(p\) in
 \(\chi_p\), and similarly at the fixed primes. We take \(P\)
@@ -203,7 +203,7 @@ For \(p\ne p'\) the product of the two residue characters has
 zero sum over a complete cube of period \(Cpp'\) by ramification
 over \(p\) and the Chinese remainder theorem. The boundary has
 \(O(P^2H^6)\) lattice points. The diagonal costs \(O(H^9)\) per
-prime. Thus the ninth power is \(O(P^{8+1/2}H^9)\), proving (1).
+prime. Thus the ninth power is \(O(P^{8+1/2}H^9)\), proving (DS1).
 An interval restriction on \(q\) depending on \(p\) costs at most
 \(O(\log(2H))\). Expand the interval in additive characters modulo
 an integer above \(2H\). At frequency \(r\) of least absolute
@@ -222,7 +222,7 @@ any of the following bits, each at most once.
 For \(Z\le U\le V'\le X\), summing the corresponding signs on
 \(U<q\le V'\) gives
 \[
-               O_A\big(V'\exp(-c L_X^6)\big) .                \tag{2}
+               O_A\big(V'\exp(-c L_X^6)\big) .                \tag{DS2}
 \]
 To see this, the diagonal formula of the matrix lemma writes
 the sum of bits as \(\ell_q(a)+\epsilon\chi_B(q)\), with
@@ -262,7 +262,7 @@ is bounded away from the pole in its exponent. Their range
 \(n=[F_a:\Q]\) holds for \(x\ge Z\). Both
 \(\log x/\log(|\operatorname{disc}F_a|\,n^n)\) and
 \(\sqrt{\log x/n}\) are then \(\gg_A L_X^6\).
-Summing their class estimates at the endpoints gives (2).
+Summing their class estimates at the endpoints gives (DS2).
 
 \paragraph{Replacing the last columns.}
 Fix the counts of primes in \([2,Y],(Y,Z],(Z,X]\), with
@@ -279,12 +279,12 @@ character has model sum zero. If any selected off-diagonal edge
 has both endpoints above \(Y\), fix the primes other than those
 two, with product \(d'\). All other factors of the character
 now separate into weights in the two variables. The sorted
-positions and the cutoff \(m\le X\) impose intervals as in (1).
+positions and the cutoff \(m\le X\) impose intervals as in (DS1).
 On each contributing dyadic box \(PH\le X/d'\), giving a bound
 \(\ll (X/d')Y^{-1/18}\log(2X)\). There are \(O(\log^2 X)\)
 boxes. If there is no such edge, choose a selected index
 above \(Z\). Fix the other primes, again of product \(d'\).
-Its variable sign satisfies (2) with \(V'\le X/d'\).
+Its variable sign satisfies (DS2) with \(V'\le X/d'\).
 In either case the sorted remaining primes are unique for
 each \(d'\), so summing costs only \(\sum_{d'\le X}1/d'\).
 There are \(\exp(O_A(L_X^2))\) characters and polynomially
@@ -301,7 +301,7 @@ Write \(s=\#\{q\mid m:q\le Z\}\), \(h=t-s\). For fixed
 \(u,v>0\) we have
 \[
              \mathbb E\,u^s v^h
-          \ll_{u,v,R}(\log X)^{(v-1)/2}(\log Z)^{(u-v)/2}.     \tag{3}
+          \ll_{u,v,R}(\log X)^{(v-1)/2}(\log Z)^{(u-v)/2}.     \tag{DS3}
 \]
 Indeed write \(f(m)=u^s v^h\) on this squarefree support and
 zero elsewhere. Summing \(f(m)\log m\) by a prime divisor and
@@ -319,7 +319,7 @@ from this state. Indeed every finite sequence of borders occurs
 by the positive densities in the matrix lemma, and the transition
 depends just on the current strict dimension and line.
 The total variation estimate has expectation
-\(o(1)\) by (3) with \(u=2,v=1/2\).
+\(o(1)\) by (DS3) with \(u=2,v=1/2\).
 For the moments, one step from \(j\) sends \(2^{kj}\) to
 \[
         2^{-k}2^{kj}+
@@ -327,10 +327,10 @@ For the moments, one step from \(j\) sends \(2^{kj}\) to
 \]
 Subtract the stationary moments and induct on \(k\), summing the
 geometric progression for \(k>1\). After \(h\) steps the error
-is \(O_k(2^{-h}(1+2^{k(b+s)}))\), again negligible by (3).
+is \(O_k(2^{-h}(1+2^{k(b+s)}))\), again negligible by (DS3).
 The replacement error absorbs \(2^{k(b+t)}\) on the retained strata.
 For larger \(t\) bound the tail by
-\(2^{kb-A L_X}\mathbb E\,2^{(k+1)t}\) and take \(A\) large in (3).
+\(2^{kb-A L_X}\mathbb E\,2^{(k+1)t}\) and take \(A\) large in (DS3).
 
 For fixed \(t\), the normalising count is
 \(\asymp_t X L_X^{t-1}/\log X\). For the lower bound choose
@@ -917,7 +917,7 @@ to the \(h'\) fresh coordinates of \(x\) is injective.
 For any nonzero \((x,y,\lambda)\) supported on the old coordinates
 of \(x\), each fresh row gives an independent fair condition,
 using the cross entries, vector bit or diagonal. Take a union bound.
-The expected bound tends to zero by (3) in the proof of
+The expected bound tends to zero by (DS3) in the proof of
 Theorem~\ref{th:conductorlaw}, with weights \(2,1/2\).
 In successive selection take \(s=0\). Thus even after fixing
 the matrix, vector and retained data outside this negligible event,

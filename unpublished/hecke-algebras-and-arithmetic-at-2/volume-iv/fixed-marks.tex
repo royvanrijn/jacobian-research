@@ -1,0 +1,590 @@
+\subsection{Testing a fixed prime}\label{sec:fixed-marks}
+Fix the mark \(a\) \emph{before} drawing the conductor.
+Theorem~\ref{th:selmer-exceptional-marks} bounds the number
+of exceptions. How could we recognise one? Two statistics suffice.
+The first counts singleton signs on the translated face. The
+second tests their correlations with small sets of polar rows.
+The latter test can detect a discrepancy even when the singleton
+count has the usual binomial law.
+
+Keep the set \(\mathcal P\) and the 431 plane of (OR1).
+For this test we take a smaller range of \(k\) and a new cutoff
+on the number of small primes.
+Let \(L=\log\log X,\ \lambda=\log k,\ h=\lceil(\log\lambda)/8\rceil\)
+and \(Y=\exp(D\lambda^2)\) for sufficiently large fixed \(D\). Take
+\(k\to\infty,\ k\le L/20\). This includes \(k\sim L/384\).
+
+Take any \(a\in\mathcal P,\ a\le Y\). Draw \(n\) uniformly among
+squarefree \(n\le X\) with exactly \(k\) prime factors, all in
+\(\mathcal P\setminus\{a\}\). Label them in random order. A common
+conductor bound for these translated twists is \(N(A)a^2X^2\).
+There is no extra splitting condition at \(a\). Put
+\[
+ t_p=B_2(p),\quad z(q)=(-1)^{B_2(aq)+t_a},\quad
+ m(p,q)=(-1)^{B_2(pq)+t_p+t_q}.
+\]
+The observed data are the \(k\) signs \(z_i=z(p_i)\) and
+\(\binom k2\) signs \(m_{ij}=m(p_i,p_j)\). By quadratic reciprocity
+on the cube these are exactly the nonconstant coefficients, in sign
+notation, of the second pairing on the face containing \(a\).
+Let \(d_a\) be the total variation distance to independent fair signs.
+This asks about the \emph{whole table} and includes the singleton tests
+that would be lost by keeping just a graph.
+
+For \(J\subseteq\mathcal P\cap[2,Y]\) omitting \(a\), set
+\[
+ b_J=\mathbb E_q z(q)\prod_{p\in J}m(p,q),\qquad
+ \theta=\sqrt{k}\, b_\varnothing ,
+\]
+where \(q\) has weights \(1/q\) on \(\mathcal P\cap(Y,X]\).
+Generate \(C\) by including each eligible \(p\le Y,\ p\ne a\)
+independently with probability \(\rho/(p+\rho)\), where
+\(\rho=(k-1)/\sum_{p\in\mathcal P,\,p\le X}p^{-1}\).
+One may remove \(a\) in the denominator at \(o(1)\) total cost
+by summing the differences in the probabilities.
+Use independent standard normals \(G_J\), one per nonempty
+subset of \(C\), shared across the following tests. Define
+\[
+ p_a=\Pr\left\{
+ |C|\le h,\quad
+ \exists\ \varnothing\ne I\subseteq C:\quad
+ \sum_{\varnothing\ne J\subseteq I}
+ \left(\tfrac{k}{2} b_J^2+\sqrt{k}\,b_J G_J\right)
+ >|I|\lambda
+ \right\}.                                                     \tag{FM1}
+\]
+Both even and odd sizes of \(J\) occur.
+
+\begin{theorem}[Exact criterion for an exceptional mark]\label{th:fixed-mark-test}
+Uniformly in the stated range, with \(\phi,\Phi\) the standard
+normal density and distribution function,
+\[
+ \boxed{\displaystyle
+ d_a=1-\int_{\mathbb R}
+      \min\{\phi(u),(1-p_a)\phi(u-\theta)\}\,du+o(1).}           \tag{FM2}
+\]
+In particular \(d_a\to0\) exactly when \(\theta\to0\) and
+\(p_a\to0\). For \(k/L\) bounded below, a necessary condition is
+that the signed harmonic sum of \(B_2(aq)\) over \(Y<q\le X\)
+be \(o(\sqrt L)\). The existence of a limiting density of \(1/2\) alone gives no such rate.
+\end{theorem}
+
+To implement the two tests put \(T=k^{-1/2}\sum_i z_i\). For a
+nonempty set \(I\) of at most \(h\) vertices use
+\[
+ R(I)=\frac{1}{2(k-|I|)}
+  \sum_{\varnothing\ne J\subseteq I}\sum_{e=0}^1
+   \left(\sum_{v\notin I}z_v^e\prod_{i\in J}m_{iv}\right)^2 .
+\]
+Reject uniformity if any \(R(I)>|I|\lambda+\lambda^{1/3}\).
+On the remaining data use the likelihood ratio
+\((1-p_a)\exp(\theta T-\theta^2/2)\) for bounded \(\theta\).
+For \(|\theta|\to\infty\) the singleton count alone separates
+the laws. No prime identities are used by these statistics.
+
+\subsubsection{Prescribing every sign in a finite row}
+
+Write \(z_a(q)=z(q)\) to display the dependence on the mark.
+We can reverse the two variables. To test a \emph{given}
+mark one needs an individual second bit. To \emph{choose} a mark
+one can use differences alone.
+
+\begin{theorem}[Prescribing the initial row]\label{th:fixed-mark-force}
+Given any distinct \(q_1,\ldots,q_s\in\mathcal P\) and signs
+\(\epsilon_i\), the marks \(a\in\mathcal P\) outside that list
+satisfying
+\[
+                        z_a(q_i)=\epsilon_i\quad(1\le i\le s)
+\]
+have relative density \(2^{-s}\) within \(\mathcal P\).
+This also holds within each prescription of the \(s\) symbols
+\((a/q_i)\). No rank-zero leading term or short-sum assumption
+is needed.
+
+There is an absolute \(c>0\) for this family with the following
+uniform version. For \(a\in(R,2R]\), \(s\le c\log\log R\) and
+the first \(s\) primes of \(\mathcal P\), the relative frequency
+of \emph{each} word is
+\[
+           2^{-s}\left(1+O\left(e^{-(\log R)^{1/4}}\right)\right)
+\]
+among the eligible marks, also conditional on any one prescription
+of those symbols. In particular there are arbitrarily long initial
+segments of maximum possible signed bias. The mark is chosen
+afresh for each segment.
+\end{theorem}
+
+\paragraph{Proof.} By symmetry of the twist parameter,
+\[
+           z_a(q_i)=(-1)^{B_2(q_i a)+B_2(a)}=(-1)^{D_{q_i}(a)}.
+\]
+Use the \hyperref[sec:prime-pairings]{comparison with 1}
+at each \emph{fixed} \(q_i\). Its double commutator flips that
+difference, fixes eligibility and all the quadratic labels, and is
+trivial on every other comparison field by unramifiedness at
+\(q_i\). The corresponding central translations preserve the sizes
+of conjugacy classes. Chebotarev gives the first assertion. In
+particular, making all the signs positive forces every \(B_2(aq_i)\)
+to equal the *unknown* \(B_2(a)\). The construction does not
+choose this common value.
+
+For uniformity take the compositum \(E\) of these bounded-degree
+Galois fields, the fixed eligibility field and the label fields.
+Its degree \(d\) and
+\(H=\log(|\operatorname{disc}E|d^d)\) satisfy
+\[
+             d+H\le \exp(O(s+1)).
+\]
+Indeed the fixed prime theorem gives \(q_s\ll s\log(2s)\). Each
+factor has log discriminant \(O(1+\log q_s)\) by the ramification
+bound in the comparison. Multiply degrees and use submultiplicativity
+of root discriminants. Choose \(c\) small enough that
+\(d+H\le(\log R)^{1/4}\) eventually.
+
+To change one specified bit, pair conjugacy classes by the
+corresponding central translation
+\(z\), retaining the quadratic labels. We detail why this gives an
+error smaller than even the mass of one word. Use
+\href{https://msp.org/ant/2019/13-5/ant-v13-n5-p02-p.pdf\#page=6}{Thorner--Zaman, Theorems 1.4 and 3.1}
+with the abelian subgroup \(\langle g,z\rangle\) for the classes of
+\(g,zg\). The log conductor parameter is \(O(H)\) by
+conductor--discriminant and the intermediate field degree is at
+most \(d\). As in the
+\hyperref[sec:growing]{paired class estimate},
+a real zero at distance \(\gg 1/H\) costs
+\(O(\exp(-c_1\log R/H))\) relatively to the trivial main term.
+Any closer exceptional zero is simple and contributes equally to
+the two classes. Indeed write \(z=[b,h']\). In the factorisation
+for \(\langle b,z\rangle\) the unique vanishing character is
+invariant under \(h'\) and therefore kills \(z\). Thus the zero is
+already in the zeta function of \(E^{\langle z\rangle}\), so the
+vanishing character in the factorisation for \(\langle g,z\rangle\)
+kills \(z\) as well. This works with the same small constant in
+the simple-zero region for both subgroups.
+
+The two class counts agree to \emph{relative} error
+\(O(\exp(-c_2(\log R)^{3/8}))\) even on the interval \((R,2R]\).
+This follows from the multiplicative errors in Theorem 1.4 since
+\(\sqrt{\log R/d}\ge(\log R)^{3/8}\). In the only delicate case
+the common main term apart from the class proportion is
+\(M(x)=\operatorname{Li}(x)-\operatorname{Li}(x^\beta)\),
+\(\beta>1/2\). The error at the endpoints is harmless because
+\[
+ M(R)\le\frac{2R}{\log R}(1-R^{\beta-1}),\qquad
+ M(2R)-M(R)=\int_R^{2R}\frac{1-t^{\beta-1}}{\log t}\,dt
+ \ge\frac{R}{\log(2R)}(1-R^{\beta-1}).
+\]
+Thus we need no prime theorem giving the expected mass of each
+moving prescription of quadratic symbols. That prescription
+is nonempty by inertia at the \(q_i\) in the label compositum
+over the eligibility field. Summing paired classes preserves the
+relative estimate. The two counts for words differing in one
+bit therefore have ratio \(1+O(\exp(-c_2(\log R)^{3/8}))\).
+At most \(s\) flips connect any two words. Normalising these
+counts proves the assertion. \(\square\)
+
+For fixed \(p\) outside the probes the same conclusion applies
+to the mixed scores \(z_a(q_i)m(p,q_i)\), by changing the target
+word. In the growing statement one can take any \(p\) outside the
+probes and the sampling interval. In particular a candidate selected
+for maximum bias on a finite sample has a different interpretation
+from a single prime with nonvanishing discrepancy in (FM2).
+
+
+\subsubsection{Why the product constraint does not introduce another test}
+
+Weak convergence of the column sums could hide a parity restriction.
+We need a bound in total variation.
+In particular the prime used to complete the product may depend
+on \emph{every} preceding prime.
+
+Use the \hyperref[sec:hidden]{distinguished-prime model}.
+Replace the polar entries between primes above \(Y\) by fresh
+fair signs, keeping all other entries, the \(z_i\) and the set of
+small prime identities. The replacement follows from the
+\hyperref[sec:origin]{marked row estimate}
+with one extra individual bit. It holds after exclusion of \(a\)
+since that event has probability bounded below. The actual set
+of small primes has the law of \(C\) up to \(o(1)\) in total
+variation, with \(|C|\le h\) with high probability. Conditional
+on its identities the outside columns have letters
+\[
+                 \left(z(q),(m(p,q))_{p\in C}\right).
+\]
+Write \(B=2^{|C|+1}\) and \(\nu\) for the harmonic letter law on
+\((Y,X]\).
+
+\paragraph{Completion estimate.} On cores with \(\min_j\nu_j\ge 1/(2B)\),
+after permutation of the outside positions one can replace the
+entire array of outside letters by independent draws from \(\nu\)
+at \(o(1)\) total variation cost averaged over the cores. The
+letters can be arbitrary functions of a single prime and the core.
+An estimate conditional on the values of the large primes is
+unnecessary.
+
+\paragraph{Proof of the estimate.} Draw \(k-1\) harmonic primes, imposing distinctness
+and sum of logarithms below \(\log X\), then complete by a
+log-weighted eligible prime up to \(X\) divided by their product.
+This change costs \(o(1)\) by the cited model. Use the original
+unconditioned denominator throughout, since the conditioning has
+mass bounded below. Ignore collisions above \(Y\) at cost
+\(O(k^2/Y)\). Up to \(o(1)\) the last prime is outside, and its
+probability of a given letter is a function \(g_j(u)\) of the
+remaining log budget \(u\). In defining \(g_j\) drop the exclusion
+of previously used primes. Indeed \(u>2\log Y\) except on a set
+of probability \(o(1)\) by the boundary estimate in that model,
+and exclusions cost \(O(k\log(X/d)/(X/d))\) for budget
+\(\log(X/d)\), counting only primes in range. The fixed-field
+prime theorem gives
+\[
+ \sum_j |g_j(u')-g_j(u)|=o(1)
+ \quad\text{for } u>2\log Y,\quad |u-u'|\le 2/k^2.
+\]
+Use that a change in cutoff affects just an interval at the top,
+regardless of the colouring.
+
+It suffices to replace this last letter by one fixed letter in
+the histogram. We must account for its dependence on the preceding draws.
+Set \(U=\log X\), \(\eta=k^{-1/3}\). Among the first \(k-1\) primes
+call an outside draw low if its logarithm is at most \(U^{1-2\eta}\).
+With probability \(1-o(1)\) there are \(l\ge k/2\) low draws and
+at least one draw with logarithm in a complete dyadic interval
+\([V,2V]\subset[U^{1-\eta},U]\). Indeed the latter intervals have
+total harmonic probability \(\eta+O(1/L)\). Fix the categories
+and the first such position and bin. Freeze the remaining draws above
+the low range. Before imposing the budget, the low draws and this one
+reserved draw are independent. Distinguish the reserved letter
+by a sum over its possibilities, without conditioning on a rare
+letter. Each low letter still has probability at least \(1/(3B)\)
+as the removed harmonic fraction is \(O(\eta)\).
+
+Add independent uniform noise on \([0,k^{-3}]\) to these
+logarithms, leaving the letters unchanged. The preceding continuity
+and boundary estimates show this costs \(o(1)\) for any bounded
+histogram test including the budget indicator. The reserved log
+density is \(O(1/V)\), even for the submeasure of any one letter.
+The low log density is bounded above and below by constant multiples
+of \(1/(Lu)\) at log \(u\), except within \(k^{-3}\) of its ends
+where just the upper bound is needed. This follows by partial
+summation on log intervals of width \(k^{-3}\) from the fixed-field
+prime theorem with error \(O(e^{-c\sqrt{u}})\) relative to the main
+scale. Take \(D\) large so this error is \(o(k^{-3})\). The two
+end strips have negligible mass. Only the \emph{uncoloured} prime
+theorem enters these density estimates.
+
+For any real \(t\), let
+\(\mu_t(j)=\mathbb E[e^{itu}{\bf1}_{\text{low letter}=j}]\)
+for one smoothed low draw. Regard these as masses on the histogram
+unit vectors \(e_j\). With convolution on histograms, uniformly
+in \(t,i,j\),
+\[
+ \left\|(\delta_{e_i}-\delta_{e_j})*\mu_t^{*l}\right\|_1
+             \ll \sqrt{B/k}+\exp(-c k/B^3).                     \tag{FM3}
+\]
+Indeed, if \(|t|u\le k^{-2}\) except on mass \(1/(6B)\) or
+less, each of \(i,j\) has at least \(1/(6B)\) slow mass.
+Remove the phase on just equal portions \(1/(6B)\) of the two
+slow masses. The error in the convolution norm is \(O(1/k)\).
+The number of draws from these portions in the binomial expansion
+has mean \(l/(3B)\), and the rest has total variation bounded
+by its complementary mass per draw. Conditional on \(s\) such
+draws, shifting one count costs at most twice the largest mass
+of a fair binomial of size \(s\), hence \(O((1+s)^{-1/2})\).
+This gives the first term.
+
+Otherwise \(|t|u\ge 8\pi\) on mass \(\gg 1/B\), since the
+intervening log interval has mass \(O(\log k/L)=o(1/B)\).
+After dropping the partial periods at its ends we retain mass
+\(\gg 1/B\), as two partial periods cost \(O(1/L)\).
+On each whole period the density is comparable to uniform.
+Whatever the assignment of the letters, a fixed fraction is at
+angular distance \(\gg1/B\) from all \(B\) arguments of
+\(\mu_t(j)\), by the length of the union of short arcs. Taking
+real parts after rotating each letter by its argument gives
+\(\sum_j|\mu_t(j)|\le 1-c/B^3\). This proves (FM3).
+
+For each reserved letter and each completion letter \(i\), compare
+putting \(i\) or the fixed \(j\) in a bounded test on the final
+histogram. The budget weight is \(g_i\) times the indicator of
+positive budget, evaluated at a constant minus the reserved and
+low log sum. Truncate this function to the possible range of
+that sum, of length \(O(V)\) since \(kU^{1-2\eta}=o(V)\).
+Its \(L^2\) norm is \(O(\sqrt V)\), and that of the reserved
+subdensity is \(O(1/\sqrt V)\). Fourier inversion after convolving
+these two functions costs \(O(1)\) in Fourier \(L^1\) by Plancherel
+and Cauchy--Schwarz. At each frequency the signed difference
+against the low draws is bounded by (FM3). Summation over at most
+\(B^2\) letter pairs still costs \(o(1)\), since
+\(B=O(\lambda^{0.087})\). This proves the claimed replacement
+of the completion letter. The use of a reserved prime is what
+allows an arbitrary dependence on the remaining budget.
+
+Finally use the \hyperref[sec:origin]{product cutoff}
+at \(Z=X^{1/k^4}\), testing the budget on the draws above \(Z\)
+alone. There are \(O(\lambda)\) such draws with high probability.
+The other outside draws are now independent harmonic primes up to
+\(Z\). Changing their letter law to \(\nu\) costs \(o(1)\) in
+total variation, since the one-draw distance is \(O(\lambda/L)\)
+and the product chi-square bound is
+\(\exp(O(kB\lambda^2/L^2))-1=o(1)\).
+The \(O(\lambda)\) prescribed letters, including the completion,
+are hidden by permutation. At \(s\) overlapping prescribed
+positions two injections cost at most \((2B)^s\) in the second
+moment against \(\nu\), and the probability of at least \(s\)
+overlaps is \(O(\lambda^2/k)^s\). The order is uniform, so the histogram determines the law of the
+letters. This proves the completion estimate. \(\square\)
+
+
+\subsubsection{Proof of the criterion}
+
+The \hyperref[sec:origin]{small-prime column calculation}
+bounds all nonconstant column means omitting \(z\) by
+\(O((1+\lambda^2)/L)\). In sign notation the other means are
+exactly \(b_J\). The \hyperref[sec:hidden]{coupling for sums}
+allows \(O(\lambda)\) columns to be changed relative to independent
+draws with law \(\nu\). This is sufficient to see that if
+\(|\theta|\to\infty\), then \(T=\theta+O_{\Pr}(1)\) whereas
+the null statistic is tight. Otherwise pass to a subsequence
+with \(\theta\) bounded.
+
+Write \(w=\lambda^{1/3}\). Under the fair model the probability of
+rejecting by the scan is \(o(1)\). Indeed the
+\hyperref[sec:hidden]{null net estimate}
+applies to the column characters in \(R(I)\). They still have
+identity covariance and squared norm at most \(2^{|I|+1}\). The
+logarithmic cost beyond \(-|I|\lambda-w\) is
+\(O(h+2^{h+1}\log\lambda)=o(w)\).
+
+For a core \(C\) write \(p(C)\) for its conditional crossing
+probability in (FM1). When the Euclidean norm of
+\((\sqrt{k} b_J)_{\varnothing\ne J\subseteq C}\) exceeds
+\(4\sqrt{h\lambda}\), the whole core crosses with probability
+\(1-o(1)\) in the Gaussian experiment. The same holds for the
+actual score on these cores in integrated probability. Use the
+coupling for sums and the \(O(2^{h+1})\) second moment bound on
+the squared norm of the centred normalised column sums. We can
+therefore discard these cores in bounding the law on acceptance.
+
+On the remaining cores Walsh inversion gives all cell probabilities
+\((1+o(1))/B\). Apply the completion estimate, then use an
+independent model on outside letters in which
+\[
+ \Pr(z=\pm1)=(1\pm b_\varnothing)/2,\qquad
+ \Pr(m=\xi\mid z)=2^{-|C|}\left(1+z
+      \sum_{\varnothing\ne J\subseteq C} b_J\prod_{p\in J}\xi_p\right).
+                                                               \tag{FM4}
+\]
+Indeed the omitted means without \(z\), and the changes to them
+of size \(b_\varnothing b_J\), cost
+\(O(k2^h((1+\lambda^2)^2/L^2+h\lambda/k^2))=o(1)\)
+in the exponent of the product chi-square bound. Keep the actual
+internal signs on a uniform injection of the core.
+
+Compare with the law \(Q_\theta\) of independent, identically distributed vertex signs with that
+bias and fresh independent fair polar entries, including at the
+core. Trim the arithmetic model by requiring \emph{all} true-core
+subsets to have score at most \(|I|\lambda-w\).
+Conditional on any typical list of vertex signs consistent with a
+given core injection, the probability of keeping it is \(1-p(C)+o(1)\),
+uniformly. The same holds for the barrier with \(+w\).
+To verify this, the weighted characters
+\(z_v\prod_{i\in J}m_{iv}\) on outside vertices have means \(b_J\)
+by (FM4). Their centred normalised sums have covariance within
+\(O(2^h\sqrt{h\lambda/k})\) of identity in operator norm. The
+unweighted characters have means \(z_v b_J\), so take as typical those lists with
+\(\left|\sum_i z_i\right|\le\sqrt k\lambda\),
+of probability \(1-o(1)\) under either law. Their normalised
+drifts are then \(o(1)\) in norm. The centred squared norms of
+both lists are \(O_{\Pr}(2^h)=o_{\Pr}(w)\). Internal columns
+change each normalised sum by \(O(h/\sqrt k)\).
+Apply the \hyperref[sec:hidden]{Taylor replacement for the linear scores}
+to the independent weighted list. It uses only bounded third
+moments and the covariance of the sum, so identical distributions
+are unnecessary. The same error
+\(O((2^h\sqrt{h\lambda}/w)^3 2^{3h/2}/\sqrt{k})\)
+tends to zero. The normal boundary error is
+\(O(2^h w/\sqrt\lambda)+o(1)=o(1)\).
+This proves the assertion on the stated typical vertex labels.
+It also shows that the discarded mass is \(p_a+o(1)\) and lies
+on rejection up to \(o(1)\).
+
+\paragraph{The likelihood on acceptance.}
+Work conditional on a typical list of vertex signs. The weight
+of an injection of \(m=|C|\) labelled core vertices, relative to
+the uniform injection, is multiplied by the indicator that its
+prescribed signs match, divided by their probability under
+\(Q_\theta\). This multiplier is at most \(3^m\) and averages to
+\(1+o(1)\) over injections, uniformly by sampling without replacement
+from the typical list. Thus the trimmed mass conditional on the
+signs, relative to \(Q_\theta\), is \(1-p_a+o(1)\).
+
+For its second moment compare two injections. Project each
+likelihood onto the polar entries common to the injections, as
+in the \hyperref[sec:hidden]{overlap argument}.
+If they overlap on \(s\ge1\) vertices, project first to these
+rows outside the first core. The maximum conditional likelihood
+there is bounded by the exponential of the sum of the two empirical
+relative entropies against uniform, each multiplied by the number
+of columns with its vertex sign. Indeed within each sign the columns in (FM4) are independent with a common law. That sum is at most
+\[
+                         s\lambda-w+o(1).
+\]
+In fact write \(N_+,N_-\) for the two sample sizes and \(S_{J,\pm}\)
+for the unweighted character sums within the two groups. The
+quadratic entropy terms are
+\(\sum_{J\ne\varnothing,\pm}S_{J,\pm}^2/(2N_\pm)\).
+Replacing \(2N_\pm\) by \(k-s\) costs \(o(1)\) by typicality and
+trimming. Adding or removing the \(O(h)\) internal columns likewise
+costs \(o(1)\). The resulting sum is exactly \(R(I)\), by adding
+and subtracting the two sums. The relative cell errors are
+\(O(\sqrt{2^h h\lambda/k})\), so the cubic remainders cost \(o(1)\).
+The remaining shared entries cost \(2^{O(h^2)}\).
+Including the vertex weights, the total overlap contribution is
+at most
+\[
+  3^{2h}2^{O(h^2)}\sum_{s=1}^h (2h^2/k)^s
+                         \exp(s\lambda-w+o(1))=o(1).
+\]
+For disjoint injections just the rectangle between the cores is
+shared. Conditional on the two column histograms of one injection,
+one histogram per vertex sign, its projection on the rectangle
+is within a factor \(1+o(1)\) of uniform by the same cell bounds
+and sampling at most \(h\) columns without replacement. Trimming
+respects these permutations. Thus disjoint injections give at most
+\((1-p_a)^2+o(1)\) in total. This proves concentration of the
+trimmed likelihood in conditional \(L^2\). The atypical vertex
+lists cost \(o(1)\) also under the trimmed measure by the elementary
+binomial tail with at most \(h\) prescribed signs.
+
+Consequently, in total mass norm the trimmed measure differs by
+\(o(1)\) from \((1-p_a)Q_\theta\). Its complement is detected by
+the scan at negligible null cost. Under the null
+\[
+ \log(dQ_\theta/dQ)=\theta T-\theta^2/2+o(1)
+\]
+for bounded \(\theta\). The central limit theorem applied to
+the bounded overlap function \(\min(1,(1-p_a)dQ_\theta/dQ)\)
+gives (FM2), taking convergent subsequences of the two parameters.
+This proves the criterion. \(\square\)
+
+\subsubsection{How far to search}
+
+It suffices in (FM1) to keep only sets with
+\(\prod_{p\in J}p\le k\), independent of the size of the fixed
+mark. In particular no numerical search over primes up to
+\(Y\) is needed for the small auxiliary rows. The prime being
+averaged still ranges up to \(X\).
+
+Indeed first move the lower cutoff in the averages to
+\(W=\exp(\exp(\lambda^2))\). The vector of shifts changes by
+\(O(2^{h/2}\sqrt k(1+\lambda^2)/L)\) in norm, negligible even
+after multiplication by \(\sqrt{h\lambda}\). As in the
+\hyperref[sec:hidden]{product truncation},
+large shifts cross with high probability and for the others the
+normal boundary estimate applies. The column functions indexed
+by distinct sets have inner products given by the nonempty
+symmetric differences of their polar rows, since \(z^2=1\).
+Thus Bessel applies to \emph{all} sizes here. The expected deleted
+squared shift length is at most \((1+o(1))20^h\), using
+\(\rho\le20\) and the probability that a given set occurs.
+With high probability the cost in every score is then
+\(O_{\Pr}(\lambda^{0.39})\) by Cauchy--Schwarz as in the
+truncation in Section~\ref{sec:hidden}. The normal boundary error still vanishes
+since \(0.39+0.087<1/2\). A vertex in no retained set can
+only raise the barrier. Move the lower cutoff back to \(Y\)
+to conclude.
+
+\subsubsection{How many candidates can the singleton test leave?}
+
+\begin{corollary}[A constant in the exceptional-prime bound]\label{cor:fixed-mark-count}
+For fixed \(0<\epsilon<1\), put \(t_\epsilon=
+2\Phi^{-1}((1+\epsilon)/2)\). In the same range,
+\[
+ \limsup_{X\to\infty}\ \frac1k
+ \#\{a\in\mathcal P:a\le Y,\ d_a>\epsilon\}
+                 \le \frac{2}{\pi t_\epsilon^2}.                 \tag{FM5}
+\]
+For any fixed \(0<\eta<\epsilon\), all but
+\(O_\eta(k/\log k)\) marks have
+\(\left|d_a-(2\Phi(|\theta|/2)-1)\right|\le\eta\)
+for sufficiently large \(X\).
+\end{corollary}
+
+\paragraph{Proof.} By (FM2) the error from ignoring the row test is bounded
+by \(p_a+o(1)\). A conditional crossing with probability bounded
+below requires
+\(k\sum_{\varnothing\ne J\subseteq C} b_J^2\ge\lambda/2\),
+by a normal tail bound and union bound. Sum expectations of this
+energy over \(a\). Up to constant signs the means are
+\(\mathbb E[\tau(q)\chi_{J\cup\{a\}}(q)]\) in
+\hyperref[sec:origin]{the Bessel bound (OR5)--(OR6)}.
+Use its cutoff \(W=\exp(\exp(\lambda^2))\) here. Moving from \(Y\)
+to \(W\) costs \(O((1+\lambda^2)/L)\) per mean, negligible in the
+norm of \emph{each} shift vector before applying Bessel. The expected
+sum over marks after this move is \(O(k)\). This proves the
+\(O_\eta(k/\log k)\) assertion.
+
+For the remaining exceptional marks in (FM5) we need
+\(|\theta|\ge t_{\epsilon-\eta}\).
+Again move to \(W\), changing each normalised mean by \(o(1)\).
+On a list of \(N\) such primes use
+\(m(a,q)=(-1)^{t_a+D_a(q)}\), where \(D_a(q)=B_2(aq)+B_2(q)\).
+Choose signs \(\sigma_a\) to align the means of
+\(z(q)=\tau(q)m(a,q)\). Then
+\[
+ \frac{N}{\sqrt k}(t_{\epsilon-\eta}-o(1))
+ \le\mathbb E_{W<q\le X}\left|\sum_a\sigma_a m(a,q)\right|.
+\]
+For \(N\to\infty\) the right side is
+\((\sqrt{2/\pi}+o(1))\sqrt N\). Indeed Bessel first gives
+\(N=O_\epsilon(k)\) for \(\eta<\epsilon/2\). In any fixed moment
+of the normalised sum the surviving monomials are exactly those
+of independent fair signs up to a total error bounded by
+\(N^{j/2}O(\exp(-\tfrac12\exp(\lambda^2/4)))\) at moment \(j\),
+by the \hyperref[sec:origin]{uniform character estimate}.
+Normal moment determinacy and bounded second moments give
+convergence of the absolute first moment. Bounded \(N\) is
+harmless. Let \(\eta\) decrease to zero. \(\square\)
+
+The constant cannot be improved \emph{using polar equidistribution
+alone}. In a synthetic model preserve every \(m(p,q)\) and replace
+\(\tau(q)\) by the majority of \(m(a,q)\) over an odd list of
+\(N\sim\alpha k\) eligible primes \(a\le Y\). Set the new singleton
+values arbitrarily on the list and define the new pair values by
+quadratic interpolation. The sum of the aligned harmonic means
+above \(W\) now attains the absolute-moment bound. In fact for
+these means \(u_a\),
+\(\sum_a(\sqrt N u_a-\sqrt{2/\pi})^2/N=o(1)\).
+To see this, approximate the sign of the normalised sum in \(L^2\)
+of a standard normal by a fixed polynomial. The approximation
+error passes to the limit by the moment bounds and continuity
+off zero. Bessel bounds the squared error of the vector of
+coefficients by this mean square error up to \(o(1)\).
+For a polynomial the coefficients agree up to a negligible
+error by the same fixed-moment estimate and symmetry of the
+independent model. Their average for the sign function was
+computed above. This proves the assertion. Taking
+\(\alpha<2/(\pi t_\epsilon^2)\) makes all but \(o(k)\) of this list
+exceptional already by the singleton central limit test. The
+latter uses just the coupling for sums, valid for arbitrary
+individual signs. This construction changes the arithmetic
+singleton data and produces no actual exceptional prime.
+
+\begin{corollary}[No exceptions under the short-sum hypothesis]\label{cor:fixed-mark-spin}
+Under \hyperref[sec:spin]{hypothesis (C)},
+\(\max_{a\in\mathcal P,\ a\le Y}d_a=o(1)\) in the stated range.
+\end{corollary}
+
+\paragraph{Proof.} The means for \(J\), including the empty set, contain
+one spin times the ray characters of \(J\cup\{a\}\), up to a
+constant. The \hyperref[sec:hidden]{fixed-field spin argument}
+allows their product for any size up to \(h+1\). Its conductor
+still has logarithm \(O(\lambda^2\log\lambda)\). Parity of the
+size was used there only to leave one spin, already present here.
+Thus every mean is \(O((1+\lambda^2)/L)\). Both parameters of (FM2)
+go to zero uniformly. \(\square\)
+
+This application uses the extension in Section~\ref{sec:hidden}.
+\href{https://arxiv.org/pdf/1809.09597\#page=2}{Koymans--Milovic, Theorem 1}
+assumes a Galois field, excludes inverse pairs and still assumes a
+short character sum estimate. The uniformity in \(a\) here requires the additional conductor estimate.

@@ -22,10 +22,14 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
 - [9. Saving a twisting prime](saving.tex)
 - [10. Hidden arithmetic in randomly labelled graphs](hidden.tex)
 - [11. Changing the origin of a Selmer pairing](origin.tex)
+  - [Testing a fixed prime and prescribing a finite row](fixed-marks.tex)
+  - [The critical width for a sparse basis](sparse.tex)
 - [12. The largest surviving Selmer subspaces](extremes.tex)
 - [13. The exact 16-Selmer threshold](sixteen.tex)
 - [14. Poisson laws at the critical dimension](critical.tex)
 - [15. Counting exact primary groups in a cube](counting.tex)
+  - [Two marked primes on the same cube](two-marks.tex)
+  - [How long does a perfect row last?](mark-screen.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
 ## Proof sources
@@ -42,8 +46,9 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
 - [Changing the origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md)
 - [The threshold and the critical law](../../../research/arithmetic/HECKE_EXACT_SIXTEEN.md)
 - [Exact groups of type (8,8)](../../../research/arithmetic/HECKE_EIGHT_COUNT.md)
-
-The [two marked primes](../../../research/arithmetic/HECKE_TWO_MARKS.md) extend Chapter 15 beyond this manuscript snapshot.
+- [Simultaneous stopping and the four-way constraint](../../../research/arithmetic/HECKE_TWO_MARKS.md)
+- [Detecting exceptional fixed primes](../../../research/arithmetic/HECKE_FIXED_MARKS.md)
+- [The critical window for a sparse basis](../../../research/arithmetic/HECKE_SPARSE_BASIS.md)
 
 ## Computations
 
@@ -63,6 +68,12 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
   - Compare the [shared-plane relations](shared-planes.tex) and [cube identities](cubes.tex) with the hypotheses on survival before inferring higher zero-sum dependencies. Distinguish the [prime-pair law](prime-pairings.tex) from the conditional individual laws in [octic spins](spin.tex) and [the shorter construction](saving.tex). The unconditional individual prime-twist distribution remains open.
 
 ### Scope of the checks
+
+For [Chapter 11](fixed-marks.tex) check the replacement of the completion prime and the likelihood estimate conditional on the singleton signs. The prescription of a finite row allows the mark to change. Excluding a persistent discrepancy uniformly for all eligible marks up to the cutoff uses the short character sum hypothesis (C).
+
+For [the critical width](sparse.tex) the first transition concerns the weighted count of zeros. The second test searches over both a block and a nonzero vector in it. The bound attained by the row for 2393 uses synthetic singleton labels. It does not establish that the arithmetic labels have this bias.
+
+For [Chapter 15](two-marks.tex) distinguish the law for a common product with two fixed primes from the law of a whole table after choosing marks at random. The two fixed twists both give type \((8,8)\) with limiting frequency \(1/16\) once at least three primes move in the stated range. The four-way answer depends on the mixed bit. For \(19417,2393\) the value \(1/128\) uses the rank-zero leading term hypothesis (BSD0). The same hypothesis enters the interpretation of the [finite test](mark-screen.tex). A perfect run on a selected sample gives no conclusion about persistent bias.
 
 The 111 internal descents test the four-cycle table through the first pairing. Check separately the marked radicals, the isogeny on four-torsion, orthogonal reduction on 64 forms, inertia differences through five pairs and graph gluing through five vertices. The higher pairings on curves and their conductor distribution need a proof review beyond these finite checks.
 

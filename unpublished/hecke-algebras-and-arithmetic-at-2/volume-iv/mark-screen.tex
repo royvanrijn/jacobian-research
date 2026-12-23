@@ -1,0 +1,126 @@
+\subsection{How long does a perfect row last?}\label{sec:mark-screen}
+
+Theorem~\ref{th:fixed-mark-force} allows us to prescribe an
+arbitrarily long initial row by choosing the mark to suit the
+sample. What happens if we keep that mark and change the sample?
+We use the same second bits as in the two-mark comparison, now
+with the tests of Section~\ref{sec:fixed-marks}.
+
+\begin{corollary}[Conditional finite screen]\label{cor:fixed-mark-screen}
+Among the first ten primes of \(\mathcal P\), only 6217 and 22993 retain the sign of their
+weighted mean both on deleting the smallest observation
+and on taking the next ten primes. \emph{Neither} retains that sign
+on the ten primes after those. In the reverse direction, among
+the 45 pairs from primes 11--20 there is exactly one perfect mixed
+score on primes 1--10. This statement about second pairings
+uses \hyperref[sec:spin]{the rank-zero input (BSD0)}.
+The coefficient computations below are independent of (BSD0) and
+of the short-sum assumption.
+\end{corollary}
+
+For each mark take the weighted mean of \(z(q)\) on
+\(S\setminus\{a\}\), with weights proportional to \(1/q\). Positive means
+favour agreement with the mark's own bit. We select on the first ten
+primes, test the sign on primes 11--20 and take only the two
+surviving marks to primes 21--30. Deletion in the third column applies only
+to the screen. The follow-up columns use disjoint prime intervals.
+
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ccccc@{}}\toprule
+Mark  &  First nine others  &  Delete smallest  &  Next ten  &  Last ten\\\midrule
+11497  &  \(+0.872\)  &  \(+0.797\)  &  \(-0.245\)  & \\
+19417  &  \(+0.788\)  &  \(+0.669\)  &  \(-0.325\)  & \\
+2393  &  \(-0.525\)  &  \(-0.381\)  &  \(+0.569\)  & \\
+6217  &  \(-0.520\)  &  \(-0.204\)  &  \(-0.387\)  &  \(+0.436\)\\
+22993  &  \(+0.516\)  &  \(+0.248\)  &  \(+0.459\)  &  \(-0.045\)\\
+28097  &  \(+0.412\)  &  \(+0.090\)  &  \(-0.044\)  & \\
+27457  &  \(+0.333\)  &  \(-0.034\)  &  \(-0.370\)  & \\
+5393  &  \(+0.310\)  &  \(-0.163\)  &  \(+0.525\)  & \\
+15193  &  \(+0.278\)  &  \(-0.135\)  &  \(-0.148\)  & \\
+7673  &  \(+0.053\)  &  \(-0.541\)  &  \(+0.271\)  & \\
+\bottomrule\end{tabular}\end{center}
+
+The two retained rows make the same prediction in the original
+coordinates. Since \(C_{6217}=16\) and \(C_{22993}=56\), their
+own bits are zero and one respectively. Both rows favour
+\(B_2(aq)=1\), meaning an exact \((\mathbb Z/4)^2\) primary group.
+Each gives 6 of 9, then 7 of 10. The last ten give 3 and 5,
+respectively. The first mixed test uses \(z(q)m(p,q)\) on the
+other eight primes. Among the 45 unordered pairs the largest
+absolute score is \(+.856\) for \(15193,28097\). This falls to
+\(-.100\) on primes 11--20. We have not scanned larger sets here.
+
+There is a stronger example when we exchange the sets of marks and
+observations. Take as marks two primes from positions 11--20 and
+probe them on the first ten. The unique perfect pair is
+\(a=28537,\ p=51473\). It has \(C_a=64,\ C_p=40\), hence
+\(t_a=0,\ t_p=1\). Its ten mixed signs are \emph{all negative}. Equivalently
+\[
+                    B_2(28537q)+B_2(51473q)=B_2(q)
+                     \qquad(q\text{ among the first ten}).
+\]
+Test this same equality on the primes in positions 21--30, which
+were not used to select the pair. It fails at 56569, 60961 and
+62929, leaving seven matches with a signed mean of \(-.342\).
+Under independent fair signs the one-sided tail probability is \(164/1024\) on this
+last sample. The earlier ten were selected for agreement and
+must not be treated as ten further independent confirmations.
+
+\paragraph{Comparison with independent signs.} Orient each row by its sign on the first sample.
+For independent fair signs on the next ten primes, enumerate all
+1,024 possibilities with those actual weights. The one-sided tail
+counts for 6217 and 22993 are 126 and 77. The best of all ten rows,
+5393, has count 56. Equal sums from two different sign patterns
+are impossible by clearing denominators and reducing modulo each
+prime. Thus in a model of fresh independent fair cross edges,
+conditional on the first sample, the probability of a tail count
+at most 56 on at least one row is \(1-(1-56/1024)^{10}=0.4302\)
+to four decimals. This calculation calibrates the screen only.
+It imposes no independence on arithmetic prime pairs. These short
+intervals also differ from the range \((Y,X]\) in (FM1). The size of the bias matters as well as its sign.
+
+\paragraph{Proof of Corollary~\ref{cor:fixed-mark-screen}.}
+
+Put \(C_m=C(17447m)\) as in the
+\hyperref[sec:two-marks]{two-mark calculation}.
+The same comparison with 19417 works for each of the 30 singletons
+and 185 products. In every case the negative discriminant is
+fundamental, one modulo eight and inert at 431. Each added
+prime acts by a three-cycle with Tamagawa factor one. The
+two-Selmer plane survives the first pairing. As in
+Corollary~\ref{cor:two-marks-pair}, nonvanishing gives rank
+zero and finite \(\Sha\). Under (BSD0) the primary order is
+\(2^{2(v_2(C_m)-1)}\). For a vanishing coefficient the rank is two
+by the same argument as in Corollary~\ref{th:spinrank}, applied
+to this plane. Hence the second bit is zero. In either case
+\[
+ (-1)^{B_2(m)}=(-1)^{C_m/8}.
+\]
+In particular for the pair test the exponent is
+\((C_a+C_{aq}+C_p+C_{pq}+C_q)/8\), including the singleton at
+the moving prime.
+
+The largest argument \(17447m\) is 78,777,794,136,751. We therefore need an enumeration beyond the earlier bound of \(10^{12}\). Take the same \hyperref[sec:spin]{26 weighted lattices}.
+For each one count
+\[
+ a n=\ell^2+431(Ay^2+2Byz+Cz^2),\qquad \ell\equiv by+cz\bmod a,
+ \qquad AC-B^2=4a .
+\]
+Here \(a\) denotes a matrix entry. One of the two opposite
+nonzero roots for \(\ell\bmod431\) counts one representative
+up to overall sign. The residual binary target is strictly positive
+because \(0<a<239\) and \(v_{239}(n)=1\). Divide the form and
+target by the content, skipping nonintegral targets. Use
+\href{https://pari.math.u-bordeaux.fr/dochtml/html-stable/Arithmetic_functions.html\#qfbsolve}{PARI qfbsolve, flag 3}
+for all orbits including imprimitive solutions. Restore both signs
+before testing the congruence. The only larger proper unit group
+encountered is for \([1,1,1]\), where the powers of
+\((y,z)\mapsto(-z,y+z)\) give all six rotations. Each passing
+pair specifies exactly one integer first coordinate. Summation
+with the integral Brandt weights gives the coefficients. The program
+\texttt{check\_fixed\_marks.py} forms the weighted sums as
+rational numbers. Its \texttt{--controls} option regenerates
+the list of primes, the 30 singletons and the product
+\(19417\cdot2393\). Use \texttt{--replay} to regenerate
+all 185 products. \(\square\)

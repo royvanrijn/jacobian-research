@@ -124,3 +124,9 @@ python3 replay/check_shuffled_graph.py
 python3 replay/check_selmer_origin.py
 python3 replay/check_exact_sixteen.py
 python3 replay/check_eight_count.py
+python3 replay/check_two_marks.py
+sage -python replay/check_two_marks.py --theta
+python3 replay/check_fixed_marks.py
+sage -python replay/check_fixed_marks.py --controls
+sage -python replay/check_fixed_marks.py --replay --jobs 3
+python3 replay/check_sparse_basis.py

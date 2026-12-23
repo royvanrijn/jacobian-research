@@ -368,9 +368,20 @@ the number of successful \(d\)-spaces tends to a Poisson variable
 of mean \(\mu\). With limiting probability \(e^{-\mu}\) there
 is no such space, and the maximum drops by one.
 
-This sharp transition uses mixed estimates for arithmetic tests.
-Merely replacing the pairings by random independent polynomials
-would not prove it.
+The proof controls mixed averages of the arithmetic tests.
+Those estimates justify the probability calculation when the
+directions share primes.
+
+\paragraph{Choosing a prime after seeing the data.}
+A perfect run of signs can be misleading. On the population
+with first bit zero, fix any finite list of primes \(q_i\).
+By Theorem~\xref{th:fixed-mark-force} we can choose a prime
+\(a\) outside that list so that the bits \(B_2(aq_i)+B_2(a)\)
+spell any prescribed word. Each word of length \(s\) occurs
+with relative density \(2^{-s}\) among eligible \(a\).
+If we choose \(a\) first, Theorem~\xref{th:fixed-mark-test}
+gives two tests for a persistent discrepancy. One counts signs.
+The other detects correlations with small sets of rows.
 
 \leaf{IV and V}{Counting vertices and changing the field}
 A different statistic counts individual vertices rather than
@@ -392,7 +403,17 @@ tends to \(1/4\) for zero first colours and \(1/8\) for both
 colours. Removing the conditioning introduces a discrete shift
 of the same order as the Gaussian fluctuation.
 
-\paragraph{Fixing every rational group instead.}
+\paragraph{Two translates of one cube.}
+Fix distinct primes \(a,b\) with first bit zero and draw \(m\)
+as above from the same population, omitting \(a,b\). The tables
+for \(am\) and \(bm\) have identical quadratic parts. Yet the
+limiting frequency of two groups of type \((8,8)\) is \(1/16\)
+by Theorem~\xref{th:two-marks-fixed}. Include \(m\) and \(abm\)
+as well. The four second bits sum to \(B_2(ab)+B_2(a)+B_2(b)\).
+If this is one, four such groups are impossible. If it is zero,
+their limiting frequency is \(1/128\).
+
+\paragraph{Fixing every rational group.}
 Set \(T=A^{(19417)}\) and write \(X(B/K)=\Sha(B/K)[2^\infty]\).
 Take a totally real multiquadratic field \(F\) of degree \(n=2^r\),
 \(r\ge1\). Require that for every character, including the trivial

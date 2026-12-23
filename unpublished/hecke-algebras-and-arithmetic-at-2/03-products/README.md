@@ -34,6 +34,8 @@ The [download](../computations.zip) includes the data, a script index and replay
 
 ## Review
 
+The [filtered powers](filtered-powers.tex) at 3407 and 83591 use the multiplication tables in I.2, P1. The [dihedral proof](dihedral.tex) distinguishes the sign isomorphism of the two layers from the independence of their generators. The [Bianchi calculation](bianchi-points.tex) leaves existence of the global marked representation open.
+
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).

@@ -736,9 +736,7 @@ Cassels--Tate pairing on the elliptic curve. Kummer thus forces rank
 two and zero two-primary group. Rational points lift at every stage.
 For the nonzero coefficients rank zero and finiteness force a finite
 first failure. The seven values follow by taking the zero rows in
-the replay above. The previous
-\href{https://github.com/openai/math/tree/301488868beec11bfd897168433b0a64f5258559/preprints/The-Selmer-converse-for-elliptic-curves-at-every-prime-October-7-2026}{all-prime Selmer converse, Theorem 1.1}
-also gives survival by contraposition, without deciding its source.
+the computation above.
 
 Assume (BSD0) for these twists. When the full two-power Selmer
 corank is zero, the central value is nonzero and the \emph{two-part}
@@ -781,10 +779,8 @@ gives order 16 for the whole primary group. Taking valuations in
     v_2|\Sha(A_r)[2^\infty]|=4+2(v_2(C_r)-3)=2(v_2(C_r)-1).
 \]
 Thus the comparison needs no unknown Manin factor or period
-unit. Conversely any finite first failure forces corank zero by
-the Selmer filtration and hence nonvanishing by (BSD0). This
-proves the zero-coefficient assertion without presuming the
-rational rank in the infinite-survival case.
+unit. The zero-coefficient case already follows from
+Corollary~\ref{th:spinrank}.
 
 For any finite \(h\) the exact rank-zero pair of exponent \(2^h\)
 therefore corresponds to the single congruence

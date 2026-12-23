@@ -19,19 +19,19 @@ For \(m\ge1\) fixed let \(I_m\) count ordered tuples of \(m\)
 successful spaces in direct sum. Set \(I_0=1\). Work throughout
 under the sample conditional on \(\mathcal G\).
 
-First, the losses in (4) disappear on averaging over the orientations
+First, the losses in (ST4) disappear on averaging over the orientations
 of any fixed list under \({\rm GL}_n(\mathbb F_2)\). The span is
 uniform of dimension \(D_0\le(m+1)d\), with ranks unchanged.
 The chance of \(b\ge t\) is at most
 \[
           2^{-t(n-D_0-O_C(\log k))}\,O(1),\qquad 1\le t\le D_0.
-                                                               \tag{6}
+                                                               \tag{ST6}
 \]
 Indeed there are \(2^{O_C(\log k)}\) candidate short words
 including arbitrary small coordinates. Count independent lists of
 \(t\) of them and multiply by the probability of containing a
 fixed \(t\)-space, at most \(\mu 2^{-t(n-D_0)}\).
-For \(b\ge1\) the loss exponent in (4) is \(o(nb)\) uniformly.
+For \(b\ge1\) the loss exponent in (ST4) is \(o(nb)\) uniformly.
 Thus the total exceptional contribution is negligible relative
 to \(2^{-r_2-r_3}\). This averaging is purely over the subspaces,
 not a symmetry imposed on the arithmetic. For each size and
@@ -46,7 +46,7 @@ Independent uniform \(d\)-spaces are in direct sum with probability
 span. On such lists the ranks add, since a polynomial on one
 summand extends by projection, vanishing on all others. Consequently
 \[
-                     \mathbb E I_m=(1+o(1))\nu^m.              \tag{7}
+                     \mathbb E I_m=(1+o(1))\nu^m.              \tag{ST7}
 \]
 
 \subsubsection{The first dependent space}
@@ -59,7 +59,7 @@ Fix \(m\) spaces \(W_i\) in direct sum \(U_0\) and add a distinct
 \]
 The loss in \(r_2+r_3\) from \((m+1)g(d)\) is at most
 \[
-                          2t+\sum_i g(a_i).                   \tag{8}
+                          2t+\sum_i g(a_i).                   \tag{ST8}
 \]
 For degree one the loss is \(a\). On the graded piece of degree
 \(s\ge2\) the dual restriction maps are exterior inclusions.
@@ -73,14 +73,14 @@ Each component therefore vanishes separately. In a basis extending
 belongs to \(\bigwedge^s W\). Apply this to each component, then
 use a basis adapted to the two spaces. Summing the graded ranks
 gives a lower bound for the actual rank by lifting independent
-vectors degree by degree. This proves (8). Equality can fail,
+vectors degree by degree. This proves (ST8). Equality can fail,
 since higher monomials can impose linear conditions after restriction.
 
 For a uniform \(W\), the probability of this intersection pattern
 is at most a constant depending on \(m\) times
 \[
   2^{\sum_i a_i(d-a_i)-(\sum_i a_i)(n-d)
-                            -t(n-(m+1)d)}.                    \tag{9}
+                            -t(n-(m+1)d)}.                    \tag{ST9}
 \]
 Choose the indicated intersections in each summand. In the quotient
 by their sum choose \(t\) more dimensions in the image of \(U_0\),
@@ -88,18 +88,18 @@ in at most \(\mu 2^{tmd}\) ways. The resulting \(a\)-space must
 lie in \(W\), costing at most \(\mu 2^{-a(n-d)}\).
 
 Suppose now \(d\le\theta(n)\). Write
-\(\Delta=n-d-g(d)/d\ge0\). Multiplying (9) by two to the power
-(8), each \(a_i\) contributes exponent
+\(\Delta=n-d-g(d)/d\ge0\). Multiplying (ST9) by two to the power
+(ST8), each \(a_i\) contributes exponent
 \[
        -a_i\left(\Delta+\frac{(d-a_i)(d+a_i-3)}6\right).
 \]
 Since \(W\) is distinct, \(a_i\le d-1\), and every positive
 \(a_i\) thus saves \(\Omega(d^2)\). Positive \(t\) saves
 \(\Omega(n)\) as well. There are only polynomially many patterns.
-Average over orientations as in (6) within each pattern. Hence
+Average over orientations as in (ST6) within each pattern. Hence
 \[
        \mathbb E\big[(N_d-m) I_m-I_{m+1}\big]=o(\nu^{m+1}).
-                                                               \tag{10}
+                                                               \tag{ST10}
 \]
 The random variable on the left counts precisely the first
 dependent extensions and is nonnegative.
@@ -108,9 +108,9 @@ dependent extensions and is nonnegative.
 
 Above \(\theta\), \(\nu\to0\) since
 \(n-d-g(d)/d\) is an integral multiple of \(1/6\).
-Apply (7) for \(m=1\) at the first integer strictly above.
+Apply (ST7) for \(m=1\) at the first integer strictly above.
 Success is hereditary. At the last integer strictly below,
-\(\nu\to\infty\), and (7), (10) at \(m=1\) give
+\(\nu\to\infty\), and (ST7), (ST10) at \(m=1\) give
 \(\mathbb E[N_d(N_d-1)]\sim\nu^2\). Thus a space exists with
 high probability.
 
@@ -120,15 +120,15 @@ At equality \(\nu\to\mu\). For \(0\le s\le1\) put
 \[
              0\le G'_m(s)-G_{m+1}(s)\le o(1)
 \]
-uniformly for fixed \(m\), by (10), with equality of the two
+uniformly for fixed \(m\), by (ST10), with equality of the two
 functions for \(m=0\). Integrate back from one, iterating \(r\)
 times. The error after the terms of order \(0,\ldots,r-1\)
-has limit superior at most \(\mu^r(1-s)^r/r!\) by (7).
+has limit superior at most \(\mu^r(1-s)^r/r!\) by (ST7).
 Letting \(r\to\infty\) gives \(G_0(s)\to e^{\mu(s-1)}\).
-Tightness follows from (7), and uniqueness of power series gives
+Tightness follows from (ST7), and uniqueness of power series gives
 convergence of point masses, hence total variation. With \(N_d\)
 bounded, any failure of directness gives a first dependent
-extension of bounded size. Use (10) and then tightness.
+extension of bounded size. Use (ST10) and then tightness.
 Removing the common conditioning costs \(o(1)\) on these events.
 We do not infer convergence of unconditioned moments from that step.
 

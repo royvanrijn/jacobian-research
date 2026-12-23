@@ -44,6 +44,8 @@ done
 
 ## Review
 
+In the [Fricke calculation](fricke.tex) distinguish the projector killing the odd part, averaging over the diamond group of odd order and the separation of the two weight-one images. The [balanced sign argument](balanced-signs.tex) uses (BS) both for the primitive and for the lift of the cubic relation.
+
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).

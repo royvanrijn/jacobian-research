@@ -35,6 +35,8 @@ Build this volume from this directory with `python3 ../build.py --article II`.
 
 ## Review
 
+The dual in the [polarisation sequence](polarisation.tex) carries the Tate twist \((1)\). This is separate from the equation label (S1). The [component calculation](components.tex) distinguishes the integral comparison from the numerical check on the example.
+
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
 
 Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).

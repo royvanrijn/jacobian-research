@@ -114,12 +114,12 @@ Put \(W=\exp(V^2)\), \(Y=X^{1/V^6}\), and at good primes write
 We prove the following factorisation before comparing any \(L\)-values.
 
 \begin{lemma}[Independence of prime sums from finite histories]\label{lem:loghistory}
-For distinct forms as above, any fixed real vector \(t\), and bounded
-tests \(B\) of the indicated finite arithmetic data, of modulus at most
-one,
+Take distinct forms as above and fix a real vector \(t\).
+For any test \(B\) of the finite arithmetic data below with
+\(|B|\le1\), we have
 \[
  \mathbb E_X B(d)\big(\exp(i t\cdot G(d))-\exp(-|t|^2/2)\big)=o(1).
- \tag{L1}
+ \tag{LG1}
 \]
 A history to height \(h\) records the first residual Selmer space,
 the successive images \(F_j=2^{j-1}S[2^j]\) in it for the projected
@@ -228,7 +228,7 @@ For \(j\ge2\) take \(x,y\) surviving on both sides to \(F_j\).
 Let \(T=F_{*,j-1}\), \(C_*=B_{*,j-1}\) and \(K=\ker(\pi|_T)\).
 Choose \(X_0,Y_0\in T\) over \(x,y\) orthogonal to \(K\). Then
 \[
- B_{p,j}(x,y)+B_{p',j}(x,y)=C_*(X_0,Y_0).                    \tag{L2}
+ B_{p,j}(x,y)+B_{p',j}(x,y)=C_*(X_0,Y_0).                    \tag{LG2}
 \]
 Indeed lift the two copies of \(x\) to \(u\) at level \(2^j\).
 Then \(2^{j-1}\phi u=0\) and \(X_0=2^{j-2}\phi u\) works,
@@ -257,17 +257,17 @@ Morgan and Smith \cite[Theorem 1.3, Definition 4.3 and Proposition 4.4]{MSct}
 this computes precisely the sum of the two first pairings. Their
 kernel theorem also identifies the radical of each lifting form with
 the next image. Thus histories up to \(j-1\) specify the spaces on
-which (L2) is needed.
+which (LG2) is needed.
 
 \subsubsection{From differences to a box average}
 
-Let \(g\) be the parentheses in (L1). For independent pairs of draws
+Let \(g\) be the parentheses in (LG1). For independent pairs of draws
 from each slot write \(d_\epsilon\) for the \(2^k\) corners, and
 \(\mathcal C\) for complex conjugation. Uniformly on the retained boxes,
 \[
  |\mathbb E B g|^{2^k}
  \ \ll\ \mathbb E\prod_{\epsilon\in\{0,1\}^k}
-             \mathcal C^{|\epsilon|}g(d_\epsilon)+o(1).          \tag{L3}
+             \mathcal C^{|\epsilon|}g(d_\epsilon)+o(1).          \tag{LG3}
 \]
 For details, partition by all histories below the highest height
 and Fourier expand the remaining bounded function in the entries
@@ -276,13 +276,13 @@ boundedly many terms since all dimensions and the list are bounded.
 On each term square by Cauchy--Schwarz over the remaining slots,
 duplicating the first slot inside the square. The two lower-history
 indicators remain. On their support the top characters evaluate sums
-on the same vectors, so (L2) replaces them by a function of histories
+on the same vectors, so (LG2) replaces them by a function of histories
 one step shorter, on the two original lists and the induced list.
 At height one use the constant difference instead. The cost of
 identical duplicate choices is \(o(1)\). After taking absolute values
 outside the remaining-slot averages, repeat, using Jensen on earlier
 duplicates. After \(h\) steps there is only a constant bounded weight
-inside the last slot. One more squaring gives (L3). No estimate of
+inside the last slot. One more squaring gives (LG3). No estimate of
 the rate of convergence in any arithmetic distribution is required.
 
 \subsubsection{The vertices have independent Gaussian limits}
@@ -342,16 +342,16 @@ moments after division by \(V^{a/2}\). Repeated choices across
 different pairs in the factored main term cost \(O_a((1+V)^a/W)\).
 
 The moment argument is uniform, and the Gaussian law is
-moment-determinate. Thus the right side of (L3) tends to zero
+moment-determinate. Thus the right side of (LG3) tends to zero
 by bounded continuous testing. Sum the boxes, let the dimension
 bound grow and then let \(\delta\) decrease to zero. This proves
-(L1) for histories. For prescribed groups and rational lines use
+(LG1) for histories. For prescribed groups and rational lines use
 finiteness and the rank transfer. Beyond the exponent of the prescribed
 group the image must have dimension \(b_i\) and equals the rational
 reduction. The dimensions up to that step determine all elementary
 divisors on the density-one rank set. For unspecified groups one
 can truncate using tightness of each single primary law. This proves
-(L1) in the stated scope.
+(LG1) in the stated scope.
 \end{proof}
 
 \subsection{Going from primes to values}
@@ -459,7 +459,7 @@ even relative to \(P_*\). This proves the lemma.
 \begin{lemma}[One-sided comparison at the centre]\label{lem:logupper}
 For each \(\epsilon>0\),
 \[
- \Pr_X(Z_i>G_i+\epsilon)=o(1).                                \tag{L4}
+ \Pr_X(Z_i>G_i+\epsilon)=o(1).                                \tag{LG4}
 \]
 This holds for both signs without a zero hypothesis.
 \end{lemma}
@@ -485,7 +485,7 @@ twisted level. The derivative of the product is the derivative
 in question times the positive companion value, and is a positive
 constant times a nonnegative height.
 
-Here is the first moment needed for (L4). We include the details
+Here is the first moment needed for (LG4). We include the details
 for both signs of the discriminant and for \(d\) ramified at
 level primes. This is the short-multiplier range of the method of
 Radziwi\l\l{} and Soundararajan \cite[Proposition 1]{RSmoments}
@@ -506,14 +506,14 @@ equals, up to \(O(X^{-c_3})\) for a fixed \(c_3>0\),
 \[
  2c_H\,\operatorname{Res}_{z=0}
  \frac{\Gamma(1+z)(C_F X)^z}{z^{1+b}}
- \int\Phi(x)|x|^z\,dx\ \mathbb E_\xi[\xi(l)\mathcal L(z,\xi)] .   \tag{L5}
+ \int\Phi(x)|x|^z\,dx\ \mathbb E_\xi[\xi(l)\mathcal L(z,\xi)] .   \tag{LG5}
 \]
 Here the entire product is inside the residue,
 \(c_H=H^{-1}\prod_{p\nmid H}(1-p^{-2})\) and \(\mathcal L\)
 is the formal Euler product at \(1/2+z\) with symbols \(\xi\).
 Expectations are continued from absolute convergence.
 
-To see (L5), integrate the completed function, divided by its
+To see (LG5), integrate the completed function, divided by its
 conductor factor at the centre, against \(dz/(2\pi i z^{1+b})\).
 The functional equation gives twice the right integral and the
 derivative of the conductor and gamma factors makes no contribution
@@ -556,7 +556,7 @@ block \(n'\asymp N\) put \(U'=X/a^2\). Apart from the factor
 \[
  (\log X)^{O(1)} N^{-1/4}(a l |h|)^{C_1}
  \left(1+\frac{|h|U'}{H l N}\right)^{-J}
- \left(1+\frac{n_S N}{X}\right)^{-J}                           \tag{L6}
+ \left(1+\frac{n_S N}{X}\right)^{-J}                           \tag{LG6}
 \]
 for every fixed \(J\), with \(C_1\) independent of \(J\). Here is
 the one-variable version of the Poisson estimate in Lemmas 3.4--3.5
@@ -581,7 +581,7 @@ The twisted cusp function is entire with polynomial vertical
 and conductor bounds by its functional equation, since the twisting
 conductor divides \(4H|h|\). The line shift gains \(N^{-1/4}\).
 Fourier integration by parts in \(u/U'\) followed by Mellin
-integration by parts gives both cutoffs in (L6) with arbitrary
+integration by parts gives both cutoffs in (LG6) with arbitrary
 vertical decay. These bounds also cover bounded first blocks.
 
 For \(n_SN>X^{1+\alpha}\) use rapid weight decay directly before
@@ -600,7 +600,7 @@ in this strip with polynomial growth, by the symmetric-square
 continuation for a non-CM form (also recalled in
 Harcos and Thorner \cite[\S2.2]{HT}).
 The exceptional factors cost at most \(l^{O(1)}\). The shift gives
-(L5), including a power saving for \(l=X^{o(1)}\).
+(LG5), including a power saving for \(l=X^{o(1)}\).
 
 \subsubsection{Removing the expected exponential}
 
@@ -617,7 +617,7 @@ On \(|P|\le V\) it equals \((1+o(1))e^{-P}\) uniformly.
 The complement has negligible probability by the prime sum law.
 
 On \(|z|\le1/\log X\) the expectation with this multiplier in
-(L5) is \(O(e^{-D/2})\). Here is a justification that keeps
+(LG5) is \(O(e^{-D/2})\). Here is a justification that keeps
 the cancellation in the first moment. Write \(a_p=\lambda_F(p)/\sqrt p\),
 so \(P=\sum a_p \xi_p\) in the model. For bounded complex \(t\)
 the expected Euler product with multiplier \(e^{tP}\) equals the
@@ -639,23 +639,23 @@ Bounding the residue on the indicated \(z\)-circle now gives
  X^{-1}\sum_{d'}\Phi(d'/X)L^{(b)}(1/2,F\otimes\chi_{d'}) M(P)
        \ll (\log X)^b e^{-D/2}.
 \]
-On the event in (L4), outside the exceptional ranks and \(|P|>V\),
+On the event in (LG4), outside the exceptional ranks and \(|P|>V\),
 each summand on the interval is at least
 \(\tfrac12\exp((b-1/2)V+\epsilon\sqrt V)\).
 Nonnegativity and Markov's inequality give
 \(O(\exp(O(\log V)-\epsilon\sqrt V))\) for its probability there.
 The argument applies also on every fixed dyadic fraction of the
 original interval with the same cutoffs, and omitted fractions have
-arbitrarily small mass. This proves (L4).
+arbitrarily small mass. This proves (LG4).
 \end{proof}
 
 \subsubsection{Completing the transfer}
 
 \begin{proof}[Proof of Theorem~\ref{th:logtransfer}]
-Apply (L1) to the indicator of the prescribed data. Characteristic
+Apply (LG1) to the indicator of the prescribed data. Characteristic
 functions give the claimed independent normal limits for \(G\),
 also after division by any event mass bounded below. The shift lemma
-transfers these limits to \(Z^+\). Equation (L4) and continuity of
+transfers these limits to \(Z^+\). Equation (LG4) and continuity of
 the Gaussian tails give the upper bounds.
 
 Suppose now that \(Z_i\) has the proposed marginal law on the whole
@@ -681,10 +681,10 @@ is equivalent to
 \[
  \Pr\left(\exists\gamma:\ 0<|\gamma|<
         e^{-\epsilon\sqrt V}/\log X\right)\longrightarrow0
- \quad\text{for every fixed }\epsilon>0.                       \tag{L7}
+ \quad\text{for every fixed }\epsilon>0.                       \tag{LG7}
 \]
 Consequently the simultaneous law on that family is equivalent to
-the separate tests (L7). No independence of the smallest zeros is
+the separate tests (LG7). No independence of the smallest zeros is
 required.
 \end{proposition}
 
@@ -695,7 +695,7 @@ of the completed function at \(1/2+u\) is \(F(u)\) by the paired
 Hadamard product. We first verify
 \[
  F(v)=O_{\Pr}(\log X),\qquad
- \log L(1/2+v)=P_i-V/2+o_{\Pr}(\sqrt V).                      \tag{L8}
+ \log L(1/2+v)=P_i-V/2+o_{\Pr}(\sqrt V).                      \tag{LG8}
 \]
 Here \(L=L_i(\,\cdot\,,d)\) is positive to the right of the centre
 under GRH. Put \(A(u)=-L'/L(1/2+u)\), with Dirichlet coefficients
@@ -733,7 +733,7 @@ The integrated polynomial has the prime terms with the smooth
 weight \(p^{-v}\log(x/p)/\log x\). Replacing these by \(P_i\)
 costs \(O_{\Pr}(\sqrt{\log V})\) as in the shift lemma. The prime
 squares give \(-V/2+O_{\Pr}(1)\) by partial summation, and the
-higher powers are bounded. This proves (L8).
+higher powers are bounded. This proves (LG8).
 
 Remove the central zero of order \(b_i\) on the density-one set.
 For the completed function the remaining log change from zero
@@ -748,7 +748,7 @@ The nonnegative deduction must vanish in probability for a normal
 marginal, by the diagonal argument, and this suffices. For
 \(|\gamma|\ge v\) the unnormalised sum is \(O_{\Pr}(1)\) by
 \(2v F(v)\). The number with \(|\gamma|<v\) is tight by the same
-bound. Hence (L7) suffices by first bounding their number and then
+bound. Hence (LG7) suffices by first bounding their number and then
 taking \(\epsilon\) arbitrarily small. Conversely even one such
 noncentral zero costs at least \(\epsilon+o(1)\) after scaling.
 All probability estimates pass to a positive-lower-density selection.
@@ -771,7 +771,7 @@ The contribution here is the separation of marked finite descent
 from the prime sums, and the reduction of the entire conditioned
 question to individual lower tails. The central upper bound applies to increasing tails. It gives no
 corresponding estimate on bounded boxes. We have
-neither proved (L7) nor excluded dependence of exceptionally small
+neither proved (LG7) nor excluded dependence of exceptionally small
 values on the arithmetic data. We make no prediction here for
 twisting only by primes, varying the forms or the prescribed
 heights with \(X\), conditioning on zero-density strata, or for

@@ -8,15 +8,15 @@ Five volumes by Roy van Rijn. Working edition for mathematical review.
 
 ## Reading order
 
-The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on pp. 736–737.
+The [general introduction](introduction.pdf) gives the main results, their hypotheses and several shorter routes. The computational index follows it. The collection closes with [Returning to 431](volume-v/epilogue.tex) on pp. 762–763.
 
 | Volume | Pages | Main question |
 |---|---:|---|
 | [I. Reconstruction and Structure](volume-i.pdf) | 363 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
-| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 116 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 78 | How much arithmetic can remain hidden from every rational character? |
+| [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 141 | How large a subspace of twists can survive a higher Selmer test? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 79 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -56,7 +56,7 @@ The method in the first paper is **Sign–Equation Reconstruction**. Local Galoi
 
 [Volume III](volume-iii/) uses Volumes I and II. The [graph construction](volume-iii/graphs.tex) and [inverse Selmer argument](volume-iii/inverse-selmer.tex) are here. The rank transfer uses the December finiteness preprint and the split ordinary converse. At 5603 the limiting correlation is −6/7 in absolute discriminant order. Chapter 9 compares the rational Kummer lines.
 
-[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–15 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument.
+[Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–15 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. For the distinction between prescribing a finite row and detecting a bias, start with [one fixed prime](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](volume-iv/mark-screen.tex).
 
 [Volume V](volume-v/) uses the pairings of IV. For the sharp exponent, read IV §§1–5 and V §§4–6. On the specified curve with rank zero and rational two-primary group (ℤ/4)² at every character, the maximum over totally real multiquadratic fields of degree n = 2ʳ, r ≥ 1, is 4n. The [distribution](volume-v/distribution-start.tex) needs the integral action and the [auxiliary pairing](volume-v/auxiliary.tex). Chapters 9–11 ask what proper subfields detect, follow one genus-one curve up a tower, then attain exponent n on the second curve of conductor 431 with every rational character twist having trivial two-Selmer group.
 
@@ -83,7 +83,7 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript snapshot includes the results through `645bae1b8`. The next reading should use the three standalone PDFs without access to the sources.
+**Volume I is a candidate for an editorial freeze.** The numbered internal checks below have findings in all three papers. Further checks in [I.1](01-method/README.md#further-checks) and [I.3](03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The manuscript snapshot includes the results through `827e2a79d`. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
 
@@ -92,6 +92,10 @@ For the first review of I and II, 67 commands completed successfully from the [c
 The expanded archive adds commands 116–119 for the proper-subfield, Brauer, paired-prime and exponent distribution examples. These and command 98 for the visibility example were rerun from the extracted archive. The review findings in III–V distinguish finite checks from the general arguments.
 
 Commands 120–126 check the new Bianchi, multiplicity, overlapping support, graph, origin, threshold and exact count examples. Each was run on its research source and compared with the archived program. These finite checks leave the general proof reviews open.
+
+Commands 127–128 check the two marked tables and recover the coefficients \(120,0,168\) at \(19417,2393,19417\cdot2393\). Commands 129–131 cover the fixed-prime example. The first uses stored coefficients, the second regenerates the 30 singletons and a control product, and the last regenerates all 185 products. The full internal rerun from the archive reproduced the table. Interpreting the coefficients as second pairing bits uses (BSD0).
+
+Command 132 computes exact finite distances for the sparse basis model through width ten and enclosures for the Hellinger affinity through width 64. The polar matrix in this check is uniform. Transferring the result to primes is a separate limiting argument.
 
 The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. The original six checklists contain 34 checks for those entries. Items 20 and 21 stay with the general pairing arguments in IV. Volume V has its own additional review tasks. Three items have two parts. Item 01 separates the local calculation from geometric detection, 19 separates the reflection quotient from the random-word law, and 31 separates central restriction from its application at 17831.
 

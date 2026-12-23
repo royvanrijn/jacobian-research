@@ -335,13 +335,16 @@ surviving counts including zero are
 For \(212651\) the last four form a plane. The support sets
 have sizes \(12,12\) with intersection of size nine.
 
-Here are details certifying the parity input. At \(67\) PARI
+\emph{Why both class numbers are odd.}
+At \(67\) PARI
 certifies class number one directly. For \(212651\) let \(K\)
 be the quintic and \(D\) the sextic fixed by a dihedral group
 of order ten. The latter is obtained by squaring the difference
 of the sums of pair products along a pentagon and its complement.
-The six resulting values give the polynomial by interval arithmetic
-and integrality. The permutation characters on \(15,5,6\)
+The six values determine the polynomial by interval arithmetic
+and integrality.
+
+The permutation characters on \(15,5,6\)
 letters satisfy \(\chi_{15}+2=\chi_5+2\chi_6\), by counting
 fixed points on the four cycle types. Taking inertia invariants
 and Frobenius gives the zeta identity at all primes. The signatures
@@ -358,7 +361,9 @@ Their quadratic residue bits at the test primes, together with
 those of \(-1\), have binary rank nine. Thus their index \(i\)
 modulo torsion is odd. Interval determinants give
 \(0<R'<2^{60}\) and \(|h_KR_K(h_DR_D)^2/R'-1|<2^{-600}\).
-The quotient is \(h_E/i\). To bound its denominator, omit
+
+This quotient is \(h_E/i\). To prove \(h_E=i\) we need an
+upper bound on the denominator. Omit
 one coordinate of the weighted logarithm lattice. No nonzero
 vector has sup norm below \(2^{-55}\). Otherwise the omitted
 coordinate would have size at most \(8\cdot2^{-55}\), and at a real

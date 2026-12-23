@@ -84,7 +84,7 @@ reusing it wherever the subset occurs. Put
        +\sqrt{k}\sum_{\substack{J\subset I\\ |J|\ {\rm odd}}} b_J Z_J,
  \qquad
  p_X=\Pr\{\exists\,\varnothing\ne I\subset C:\ F_I>|I|\lambda\}.
- \tag{1}
+ \tag{HG1}
 \]
 Write \(p_X^{(1)}\) for the corresponding probability scanning only
 singletons. These are functions of \(k\) as well as \(X\).
@@ -94,12 +94,12 @@ Uniformly in the above range,
 \[
  Q(\mathrm{reject})=o(1),\qquad
  P(\mathrm{reject})=p_X+o(1),\qquad
- \boxed{d_{\rm TV}(P,Q)=p_X+o(1).}                         \tag{2}
+ \boxed{d_{\rm TV}(P,Q)=p_X+o(1).}                         \tag{HG2}
 \]
 For \(Z=dP/dQ\), the permutation-averaged likelihood ratio,
 \[
               \mathbb E_Q|Z\,{\bf1}_{\rm accept}-(1-p_X)|=o(1).
- \tag{3}
+ \tag{HG3}
 \]
 Both \(p_X\) and \(p_X^{(1)}\) are unchanged up to \(o(1)\) if we
 replace \(Y\) by \(k\) in the arithmetic parameter and set \(b_J=0\)
@@ -149,9 +149,9 @@ with the cut \(p_i>Y\) instead of \(i>h\). For indices \(i\le\lambda\)
 the cut implies the required lower bound on \(\log p_i\) after
 increasing \(D\). For \(i>\lambda\) impose
 \(\log p_i\ge D_0(i+\log(k+1)+\lambda)^2\) at cost \(o(1)\)
-by (4) there, for any fixed \(k\le C_0 L\). A term using a fresh
+by (GR4) there, for any fixed \(k\le C_0 L\). A term using a fresh
 edge has its largest smaller endpoint outside the core, so the two
-free primes in (5) there do not change any retained identities.
+free primes in (GR5) there do not change any retained identities.
 All earlier permitted weights and intervals are unchanged.
 This assertion concerns observable edges, and does not condition
 on the numerical values of the large primes.
@@ -166,7 +166,7 @@ procedure is exact. Draw \(k-1\) independent primes with masses
 The last prime can be required to exceed \(Y\) and avoid collisions.
 
 Indeed bias the original sample by \(\log n/\log X\), where \(n\)
-is its product. This costs \(o(1)\) by the counting estimate (2)
+is its product. This costs \(o(1)\) by the counting estimate (GR2)
 of \hyperref[sec:growing]{the growing graph theorem}
 applied at \(X^{1-\epsilon}\) and \(X\), then letting \(\epsilon\)
 decrease. Distinguish a prime with weights \(\log q\) and order
@@ -181,7 +181,7 @@ draws with \(v\le1-\epsilon\) by the fixed-field prime theorem.
 The zone \(|v-1|\le\epsilon\) has mass \(O_{C_0}(\epsilon+1/L)\):
 weight by \(v\), single out one summand and use
 \(\sum_{a<p\le b}(\log p)/p\ll1+\log(b/a)\). The normalisation
-stays bounded below by the lower construction of (2) there.
+stays bounded below by the lower construction of (GR2) there.
 These arguments also justify the restrictions on the last prime.
 
 Two consequences will be useful. For the first keep the \emph{exact}
@@ -194,7 +194,7 @@ dominated by a constant times
       \text{ independent harmonic draws above }Y
 \]
 followed by \emph{one arbitrary column} and a uniform permutation.
-Here \(\pi(C)\) is the independent inclusion law in (1). In fact
+Here \(\pi(C)\) is the independent inclusion law in (HG1). In fact
 the coefficient before the large draws is at most a constant times
 \[
  (k-1)_m \prod_{p\in C}(pH)^{-1}
@@ -243,7 +243,7 @@ For a fixed core let \(b_J\) initially be the true harmonic means
 for all \(J\), including \(b_\varnothing=1\). Uniformly over
 nonempty even \(J\),
 \[
-                     |b_J|\ll_{C_0,D} (1+\lambda^2)/L.         \tag{4}
+                     |b_J|\ll_{C_0,D} (1+\lambda^2)/L.         \tag{HG4}
 \]
 To see this discard \(q\) up to \(W=\exp(\exp(\lambda^2))\)
 only in this harmonic sum. Its contribution has the displayed
@@ -258,7 +258,7 @@ the same exceptional-zero contribution, as checked there.
 The relative-to-trivial interval errors at height \(R\ge W\)
 are \(O(\exp(-(\log R)^{1/4}))\) after summing classes, by the
 same proof since \(\log R\ge\exp(\lambda^2)\). Partial summation
-gives (4). This does not treat an odd set, even a singleton.
+gives (HG4). This does not treat an odd set, even a singleton.
 
 \subsubsection{The two sides of the scan threshold}
 
@@ -288,8 +288,8 @@ including columns at other core vertices and the change of
 normalisation. Also \(\mathbb E\|U\|^2\le d\), so
 \(\|U\|^2\le w/8\) with probability \(1-o(1)\). If
 \(\sqrt k\|b\|>4\sqrt{h\lambda}\), the full core already crosses
-the upper threshold with probability \(1-o(1)\), as does (1)
-by (4). The empty core is interpreted as no crossing.
+the upper threshold with probability \(1-o(1)\), as does (HG1)
+by (HG4). The empty core is interpreted as no crossing.
 
 In the other case put \(a=\sqrt k b\) and use subscripts \(I\)
 for restriction to nonempty subsets of \(I\). Simultaneously
@@ -297,7 +297,7 @@ for restriction to nonempty subsets of \(I\). Simultaneously
  R(I)=\tfrac12\|a_I\|^2+a_I\cdot U_I+\tfrac12\|U_I\|^2+o(1)
 \]
 on the indicated high-probability event. The even coordinates in
-the first two terms contribute \(o(1)\) by (4).
+the first two terms contribute \(o(1)\) by (HG4).
 We give the Gaussian comparison explicitly. To test that all
 linearised scores are below their barriers, sandwich the indicators
 using products of smooth one-variable cutoffs transitioning over
@@ -313,7 +313,7 @@ operator distance to the identity is
 \(O(d\sqrt{h\lambda/k})\). Coupling by its positive square root
 changes all scores by \(o_{\Pr}(1)\).
 
-In (1) the probability that \emph{any} linearised score lies within
+In (HG1) the probability that \emph{any} linearised score lies within
 \(4w\) of its barrier is \(o(1)\). For variance at least
 \(\lambda/4\) use the normal density bound \(O(w/\sqrt\lambda)\),
 otherwise the mean is at most \(\lambda/8\) and the upper tail
@@ -331,7 +331,7 @@ variation. Keep the subprobability \(P_-\) on which every true
 core score is at most \(s\lambda-w\). It has mass
 \(m_-=1-p_X+o(1)\). We show
 \[
-        \mathbb E_Q\left(\frac{dP_-}{dQ}-m_-\right)^2=o(1).     \tag{5}
+        \mathbb E_Q\left(\frac{dP_-}{dQ}-m_-\right)^2=o(1).     \tag{HG5}
 \]
 This truncation matters. Rare large likelihoods can prevent an
 untruncated second moment argument.
@@ -380,29 +380,29 @@ probability \(1+o(1)\) times its uniform probability, uniformly
 in its entries, also after mixing the histograms. Indeed multiply
 at most \(h\) successive ratios with additional relative errors
 \(O(h2^h/k)\). This yields the disjoint contribution
-\(m_-^2+o(1)\), proving (5).
+\(m_-^2+o(1)\), proving (HG5).
 
-The low measure assigns \(o(1)\) mass to rejection by (5).
+The low measure assigns \(o(1)\) mass to rejection by (HG5).
 All except \(o(1)\) of the complementary measure rejects by the
 true-core calculation. Undoing total variation approximations
-gives (2) and (3). Since the null rejection probability vanishes,
+gives (HG2) and (HG3). Since the null rejection probability vanishes,
 the likelihood on rejection escapes every fixed bound in
 alternative probability, in the sense that
 \(P(Z\le B,\mathrm{reject})\le B Q(\mathrm{reject})\).
-Together with (3) this gives the stated laws.
+Together with (HG3) this gives the stated laws.
 
 
 \subsubsection{Only products at most the graph size matter}
 
-There is a shorter, asymptotically equivalent version of (1). Use
+There is a shorter, asymptotically equivalent version of (HG1). Use
 only the primes \(p\le k\) in the random set. Use the same inclusion
 probabilities and set \(b_J=0\) whenever \(\prod_{p\in J}p>k\).
 In the remaining averages the lower cutoff on \(q\) can be \(k\)
 instead of \(Y\). The error is \(o(1)\) in both crossing
-probabilities. The reduction concerns the \emph{parameter} in (1).
+probabilities. The reduction concerns the \emph{parameter} in (HG1).
 The observed graph and the scan still use all vertices.
 
-First move the lower cutoff in all the means to \(W\) from (4).
+First move the lower cutoff in all the means to \(W\) from (HG4).
 This changes each mean by \(O((1+\lambda^2)/L)\). Such changes
 cost \(o(1)\) in crossing probability. Indeed, writing the scores
 as half a squared shift length plus its inner product with the
@@ -418,7 +418,7 @@ For \emph{all} odd sets \(J\) of at most \(h\) eligible primes
 the probability space of harmonic primes \(W<q\le X\). The
 functions have norm one. Two different ones have inner product
 the mean for their nonempty even symmetric difference of size
-at most \(2h\). The above-\(W\) estimate in (4), also valid for
+at most \(2h\). The above-\(W\) estimate in (HG4), also valid for
 this doubled size, bounds this by
 \(O(\exp(-\tfrac12\exp(\lambda^2/4)))\). There are at most
 \(\exp(O_D(\lambda^2\log\lambda))\) functions. The absolute
@@ -472,7 +472,7 @@ For each fixed real \(x\),
     &=(1-p_X^{(1)})G(x)+o(1),\\
  P\bigl(\max_{i<j} C_{ij}^2/(k-2)\le b(N,x)\bigr)
     &=G(x)+o(1).
- \end{split}                                                   \tag{6}
+ \end{split}                                                   \tag{HG6}
 \]
 Under \(Q\) both right sides are \(G(x)+o(1)\). Moreover the
 maximum-degree-deviation test at \(D_i^2/(k-1)>2\lambda+2w\)
@@ -507,13 +507,13 @@ inclusion-exclusion bounds, then letting their order grow.
 Apply this calculation to the fresh outside graph, omitting the
 \(m\le h\) possible core contributions per sum. It is independent
 of the retained data. The true-core calculation for singletons has
-the same crossing probability at the thresholds in (6) and at
+the same crossing probability at the thresholds in (HG6) and at
 \(2\lambda+2w\), since their half-thresholds are within \(2w\)
 of \(\lambda\). For this assertion apply the Gaussian comparison
 to the singleton coordinates alone. If some \(\sqrt{k}|b_{\{p\}}|\)
 exceeds \(4\sqrt{h\lambda}\) the crossing is certain up to \(o(1)\).
-Otherwise the off-diagonal covariances are small by (4), regardless
-of the higher odd shifts. For two core endpoints use (4) and the
+Otherwise the off-diagonal covariances are small by (HG4), regardless
+of the higher odd shifts. For two core endpoints use (HG4) and the
 harmonic coupling. An iid sign sum of mean \(O(\lambda^2/L)\)
 per term crosses the pair barrier with probability
 \(k^{-2+o(1)}\), with an overall coupling error \(o(1)\).
@@ -539,7 +539,7 @@ Here the number of cells may be a large power of \(\lambda\),
 so we give a separate proof. For switched observations condition
 on the core switches and randomise every outside switch. The fresh
 outside graph stays independent and uniform. A column is multiplied
-by a fair common sign, killing every odd coefficient, while (4)
+by a fair common sign, killing every odd coefficient, while (HG4)
 bounds the even coefficients. Thus in either case the iid harmonic
 column law has all probabilities \(2^{-m}(1+O(\lambda^{B'}/L))\)
 by Fourier inversion. Its first \(k-m-1\) independent columns
@@ -554,12 +554,12 @@ The bounded density ensures the same \(o(1)\) error. Average
 over outside positions. Truncate to relative histogram errors
 at most \(k^{-1/4}\) at negligible cost by the binomial variance
 bound and a union bound, also allowing the exceptional column.
-For disjoint injections the rectangle proof of (5) now applies.
+For disjoint injections the rectangle proof of (HG5) now applies.
 For any nonempty overlap even the whole incident array has
 density at most \(\mathrm{const}\cdot\pi(C)\,2^{m+\binom m2}\),
 paying for the exceptional column and internal edges. This is
 \(\pi(C)k^{o(1)}\), while the overlap probability is \(O(h^2/k)\).
-The proof of (5) therefore applies with mass \(1-o(1)\).
+The proof of (HG5) therefore applies with mass \(1-o(1)\).
 
 In particular, independent of any hypothesis on individual prime
 twists, no statistic invariant under permutation \emph{and} switching,
@@ -643,14 +643,14 @@ For odd \(I\) the product of the row signs at \(q\) is
 The product of the new characters on \(J\) has finite conductor
 norm at most \(O_M(\prod_{a\in I}a^{[J:\mathbb Q]})\). Its logarithm
 is \(O_{C_0,D,M}(\lambda^2\log\lambda)\). For \(R\ge W\) as in
-(4), this norm is \(R^{o(1)}\) uniformly. Crucially, the field
+(HG4), this norm is \(R^{o(1)}\) uniformly. Crucially, the field
 degree in the spin argument has not changed.
 
 Here are the changes to the estimates for the fixed sequence
 of ideals in that proof. Extend a ray character by zero off the
 ideals coprime to its finite conductor \(\mathfrak f\).
 
-\par\smallskip\noindent\(\bullet\)\enspace In \hyperref[sec:spin]{the linear estimate (7)},
+\par\smallskip\noindent\(\bullet\)\enspace In \hyperref[sec:spin]{the linear estimate (OS7)},
   put \(B_0=R^{1/[J:\mathbb Q]}\). Include \(N\mathfrak f\)
   in the line progression modulus. This determines the character
   of the ideal from its generator and signs, with the fixed
@@ -666,24 +666,24 @@ ideals coprime to its finite conductor \(\mathfrak f\).
   progression is coprime to its step. The short sum hypothesis
   is used at the same fixed exponent, and one retains a power
   saving with room for summing the Type I moduli.
-\par\smallskip\noindent\(\bullet\)\enspace In \hyperref[sec:spin]{the bilinear estimate (8)}
+\par\smallskip\noindent\(\bullet\)\enspace In \hyperref[sec:spin]{the bilinear estimate (OS8)}
   split the ray character multiplicatively into the two arbitrary
   coefficients. The bound is unchanged. Prime isolation and
   passage from degree-one primes to rational primes have the
   same fixed constants as before.
 
 This gives \(O(R^{1-\epsilon})\) on subintervals of \([R,2R]\)
-for some fixed \(\epsilon>0\). As in (4), the omitted harmonic
+for some fixed \(\epsilon>0\). As in (HG4), the omitted harmonic
 range below \(W\) costs \(O((1+\lambda^2)/L)\). Hence the
 small-bias proposition applies to all odd sets as well.
 For random size now use \hyperref[sec:extremes]{the typical conductor count}
 and average total variation at the same observed size. Without
-(C), (2) likewise gives the distance at random size by averaging
+(C), (HG2) likewise gives the distance at random size by averaging
 \(p_X\) over that size, with \(o(1)\) error.
 
 \subsection{What information is missing?}
 
-The independent-difference argument alone cannot decide (2).
+The independent-difference argument alone cannot decide (HG2).
 For example fix one eligible \(a\), put \(c(a)=0\) and set
 \(c(q)=B_2(aq)\) at every other eligible prime. Adding
 \(c(p)+c(q)\) to the edge bits makes \(a\) isolated whenever
@@ -694,13 +694,13 @@ this modified graph tends to precisely that value. Conditional
 on missing \(a\) all its nonempty column characters have the
 even-moment estimate by adjoining \(a\) for odd tests. The
 small-bias proof works with that fixed exclusion, and outside
-edges can still be replaced by (5) of the growing graph proof
+edges can still be replaced by (GR5) of the growing graph proof
 using the two separate sign weights. A uniform graph has no
 isolated vertex with probability tending to one.
 This is a synthetic switch, not a computed arithmetic bias.
 
 For the actual graph the outstanding question is whether the odd
-harmonic shifts in (1) cross the scan threshold with nonvanishing
+harmonic shifts in (HG1) cross the scan threshold with nonvanishing
 probability. The reduction requires neither a density for
 \(B_2(q)\) nor an independent prime limit in each row. It needs
 quantitative bounds at a moving scale. Determining only a fixed
@@ -730,7 +730,7 @@ on that part, with the switched sign weights in the tail bound.
 The independent inclusion model gives the parameter, which
 therefore also equals the limiting total variation distance.
 Even when all three occur, no singleton test has a nonzero main
-shift, so both extreme-value laws in (6) are the null laws.
+shift, so both extreme-value laws in (HG6) are the null laws.
 This gives a concrete obstruction to inferring the answer from
 pairwise orthogonality or the degree law. Like the singleton
 switch, it is a control for the reduction, not a result of

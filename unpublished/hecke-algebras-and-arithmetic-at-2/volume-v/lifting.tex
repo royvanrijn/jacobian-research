@@ -366,11 +366,14 @@ a uniform bound on the search.
 
 \paragraph{Constructing a relaxed lift}
 
-Here is a finite procedure for (LF3). Its bounds concern the number
-of equations and say nothing about the heights of their solutions.
+To construct the lift in (LF3), first remove the obstruction over
+the cubic field, then correct ramification and impose the remaining
+local conditions. The number of norm equations depends on the
+height \(j\). The final binary system has the same rank at every
+height. No height bound on the solutions is needed.
 
 \begin{enumerate}
-\item Choose a set-theoretic lift of a cocycle for \(c_j\). Its
+\item \emph{The obstruction.} Choose a set-theoretic lift of a cocycle for \(c_j\). Its
    differential is a two-cocycle in \(V\), locally exact everywhere
    by the local Kummer lifts. Include \(V\) in \(P\), apply Shapiro
    and project to the distinguished coordinate over \(K\). The class
@@ -379,7 +382,7 @@ of equations and say nothing about the heights of their solutions.
    projection \(P\to V\) splits the inclusion. We use
    \href{https://www.jmilne.org/math/CourseNotes/CFT.pdf}{Milne, Class Field Theory}, II \S{}\S{}1--2,
    VII Theorem 7.1 and VIII \S{}4.
-\item More explicitly take \(L/K\) cut out by the action on
+\item \emph{Norm equations.} Take \(L/K\) cut out by the action on
    \(A[2^{j+1}]\) and the cocycle \(c_j\), using the affine action.
    This is a two-group extension of degree at most \(2^{1+4j+2j}\).
    The residual stabiliser has order two, the matrix kernel has
@@ -388,7 +391,10 @@ of equations and say nothing about the heights of their solutions.
    for a lift chosen as a function of the cocycle value. As an
    \(L^\times\)-cocycle it is trivial in cohomology by the relative
    Brauer injection. Solve \(db=\alpha\) in \(L^\times\) by at most
-   \(6j+1\) quadratic norm equations with Hilbert 90. Indeed split the
+   \(6j+1\) quadratic norm equations with Hilbert 90, one per
+   index-two step.
+
+   To see this, split the
    extension defined by this factor set first on an index-two normal
    subgroup \(H\), recursively. Conjugation of the splitting by a
    lift of the other coset differs from the prescribed conjugation
@@ -399,7 +405,7 @@ of equations and say nothing about the heights of their solutions.
    Solvability follows from the existence of a splitting of the whole
    group, whose restriction can be conjugated to the chosen splitting
    by the same Hilbert 90 argument.
-\item Now \(b^2\) is a one-cocycle. Write it as \(da\) by Hilbert 90,
+\item \emph{Returning to binary coefficients.} Now \(b^2\) is a one-cocycle. Write it as \(da\) by Hilbert 90,
    inflate and divide \(b\) by \(d\sqrt a\). This gives a binary
    primitive. Transport it back by Shapiro, correcting the difference
    from the original differential. This last correction is a finite
@@ -407,7 +413,7 @@ of equations and say nothing about the heights of their solutions.
    on which the original data factor (use a normal closure containing
    the residual field). Project to \(V\) and subtract the primitive
    from the lifted cochain.
-\item Remove any extra ramification outside \(S=S_0\cup\{q\}\).
+\item \emph{Ramification.} Remove any extra ramification outside \(S=S_0\cup\{q\}\).
    At a good odd place the inertia restriction lies in \(V\), is
    tame and is Frobenius invariant. Its permutation coordinates give
    one parity per prime of \(K\) there. Prescribe these valuations
@@ -415,11 +421,12 @@ of equations and say nothing about the heights of their solutions.
    to \(zN z\). This projection preserves the requested even-sum
    tuple. Only finitely many places of the constructed extension are
    involved.
-\item The remaining corrections are the norm-square \(S\)-units modulo
+\item \emph{Local conditions.} The remaining corrections are the norm-square \(S\)-units modulo
    squares of \(K\). Their dimension is
    \(1+\sum_{v\in S}(\#\{w\mid v\}-1)\) by class number one,
    the unit theorem and surjectivity of norm on rational square
    classes. It is eight for the first row and seven for the second.
+
    Compare at each place other than \(p\) with any local Kummer lift.
    The difference is represented by a residual class modulo the local
    Kummer line or subspace. The ambiguity from the local connecting

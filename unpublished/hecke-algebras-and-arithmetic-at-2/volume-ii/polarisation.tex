@@ -65,7 +65,7 @@ is
 \[
  0\longrightarrow C_{\rm mult}=Tv
  \longrightarrow V\longrightarrow
- \operatorname{Hom}_W(T,W)(S1)\longrightarrow0
+ \operatorname{Hom}_W(T,W)(1)\longrightarrow0
  \tag{S8}
 \]
 as Hecke modules, with \(C_{\rm mult}\) free of rank one. Indeed
@@ -350,7 +350,7 @@ python3 replay/check_scalar_polarisation.py
 \end{verbatim}
 
 \begin{itemize}
-\item The bottom-row charts and free edges are those of the binary
+\item \emph{Paths.} Use the bottom-row charts and free edges of the binary
   symbol checks in Section~\xref{sec:scalar-primes}. The factor 431 excludes elliptic stabilisers.
   Reversing an edge negates the value and each oriented triangle
   sums to zero. The checker recovers the remaining values by
@@ -359,19 +359,21 @@ python3 replay/check_scalar_polarisation.py
   The two pushforwards act on endpoints by \(z\mapsto z,qz\).
   The boundary disappears since \(T_3\) acts by four on the
   squarefree rational cusps. The residual \(T_3\) is one.
-\item Lift the dual primary space for \(T_3-1\), then for \(T_5-1\)
+\item \emph{Integral lifts.} Lift the dual primary space for \(T_3-1\), then for \(T_5-1\)
   at the two raised levels. The ranks are those of the preceding
   binary computation. At 431 the first cut alone has rank eight,
-  exhausted by the base block. Given an approximate basis \(B\)
-  stable modulo \(2^i\) under \(D\), write \(DB-BH=2^i Z\).
-  Add \(2^i X\) to the basis. Modulo the binary primary space
-  solve \(DX-XH=Z\bmod2\) by columns, with \(H\) strictly
-  upper triangular modulo two and \(D\) invertible on the
-  complement. Stability and a unit basis minor are checked
+  exhausted by the base block.
+
+  If \(DB-BH=2^i Z\), replace \(B\) by \(B+2^iX\).
+  In the quotient by the binary primary space the correction must
+  satisfy \(DX-XH=Z\bmod2\). Solve one column at a time. Since
+  \(H\bmod2\) is strictly upper triangular, the current column of
+  \(XH\) uses only earlier columns of \(X\). On the quotient \(D\)
+  is invertible. Stability and a unit basis minor are checked
   at final precision. Such a summand is the primary one by
   nilpotence on it and invertibility on the quotient.
   Transpose the resulting maps for homology.
-\item In the single raises the shifts at \(2,3,5,7,13,17,23,q\)
+\item \emph{Generators.} In the single raises the shifts at \(2,3,5,7,13,17,23,q\)
   generate the full reduced algebra by the half-dimension
   saturation test. The common kernels and the quotients by the
   sums of the images have dimensions respectively \((4,4)\)

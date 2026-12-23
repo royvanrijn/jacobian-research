@@ -1,0 +1,673 @@
+\subsection{Two marked primes on the same cube}\label{sec:two-marks}
+
+Fix two distinct primes \(a,b\) and vary a common multiplier \(x\).
+The twists by \(ax\) and \(bx\) share every quadratic coefficient
+in their second pairing tables. Does knowing where one twist stops
+help predict where the other stops?
+
+There are two experiments. We can fix \(a,b\) in advance and sample
+one product \(x\), or choose the marks at random in a larger cube
+and keep the tables on all its subproducts. In the first experiment
+the stopping probabilities factor once three primes move. In the
+second, the shared quadratic part is visible even in the limiting
+law. In both experiments adding the twists by \(x\) and \(abx\)
+reveals a four-way constraint.
+
+Use \(A=[1,-1,1,-9,-8]^{(-17447)}\) and
+\hyperref[sec:origin]{the first-zero population}
+\(\mathcal P\). Its primes are one modulo eight, nonzero squares
+at \(431,73,79,239,743\), with \(X^3-X-8\) irreducible modulo the
+prime and first lifting bit zero. Write \(A_m=A^{(m)}\). On this
+plane use three outcomes for a product \(m\).
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}ccc@{}}\toprule
+Outcome  &  Pairing test  &  Arithmetic meaning\\\midrule
+4  &  \(B_2(m)=1\)  &  Rank zero and exact \((\mathbb Z/4)^2\)\\
+8  &  \(B_2(m)=0,\ B_3(m)=1\)  &  Rank zero and exact \((\mathbb Z/8)^2\)\\
+\(16+\)  &  Both zero  &  The whole plane lifts to 16-Selmer\\
+\bottomrule\end{tabular}\end{center}
+
+The entries in the last column follow from the
+\hyperref[sec:counting]{radical criterion}. The groups shown are
+the two-primary Tate--Shafarevich groups. Positive rank is possible
+in the last row. All samples below are uniform
+on squarefree products up to \(X\) with the specified number of
+prime factors, \(L=\log\log X\), and fixed \(C>0\).
+
+\subsubsection{Two fixed primes and one common twist}
+
+\begin{theorem}[Simultaneous stopping at two fixed marks]\label{th:two-marks-fixed}
+Fix distinct \(a,b\in\mathcal P\). Draw \(m\le X\) with \(k\)
+prime factors in \(\mathcal P\) outside \(\{a,b\}\). For
+\(3\le k\le CL\) the limiting frequencies for \(am,bm\) are
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cccc@{}}\toprule
+\(am\) down, \(bm\) across  &  4  &  8  &  \(16+\)\\\midrule
+4  &  \(1/4\)  &  \(1/8\)  &  \(1/8\)\\
+8  &  \(1/8\)  &  \(1/16\)  &  \(1/16\)\\
+\(16+\)  &  \(1/8\)  &  \(1/16\)  &  \(1/16\)\\
+\bottomrule\end{tabular}\end{center}
+
+With only two moving primes the second bits are independent fair
+bits in the limit. Together the two opposite outcomes
+\((8,16+)\) and \((16+,8)\) have frequency \(1/8\). The argument does not determine the two
+individual frequencies.
+
+When \(k\to\infty\), the displayed frequencies also hold in
+probability \emph{inside one sample}, replacing \(m\) by all
+\(2^k\) divisors \(x\mid m\) and always using the same \(x\)
+on both sides. Both limits also hold without prescribing \(k\) by
+\hyperref[sec:extremes]{concentration of the prime count}
+at \(L/384\). The fixed exclusions preserve concentration by
+the lower construction there. For a common upper bound on the two conductors
+\(T\), use \(X=\sqrt{T/N(A)}/\max(a,b)\).
+\end{theorem}
+
+\paragraph{Proof.}
+We reduce the table to three cancellation estimates. The indicator
+of outcome \(4\) is the second bit itself. On its zero set the
+third sign separates \(8\) from \(16+\).
+
+Use \(q_d(x)=B_2(dx)\), \(d=a,b\), and let \(s_d(x)\) be the
+third sign \((-1)^{B_3(dx)}\) on \(q_d=0\), extended by zero.
+By the \hyperref[sec:prime-pairings]{quadratic identity}
+\[
+ q_a(x)+q_b(x)=t_a+t_b+\sum_{p\mid x}\big(M_{ap}+M_{bp}\big),
+ \qquad t_d=B_2(d),\quad M_{dp}=B_2(dp)+t_d+t_p .             \tag{TM1}
+\]
+The increment is a fair fixed-field bit on \(\mathcal P\) by
+the difference law of Section~\ref{sec:secondpair}, proved in P14.
+This is an affine function with multiplicative sign up to a constant.
+
+On the full product the sign in (TM1) has mean \(o(1)\). For detail,
+distinguish a prime with log weights as in the
+\hyperref[sec:hidden]{product model}.
+The fixed-field prime theorem cancels its sign conditionally on
+the preceding draws whenever the completion range is at least
+\(X^\epsilon\). Exclusions have log weight \(O_{a,b}(\log X)\).
+The remaining boundary costs \(O_C(\epsilon+1/L)\). The model
+applies also for fixed \(k\) by the same logarithmic weighting, reciprocal
+draws and product lower bound, with two primes removed. On the
+divisors the mean is exactly zero unless every prime has zero
+increment, an event of probability \(o(1)\) as \(k\to\infty\).
+Indeed the first \(k-1\) independent harmonic draws have both
+colours with probabilities tending to \(1/2\), before conditioning
+of probability bounded away from zero.
+
+For every other required mean use the following tests.
+
+\par\smallskip\noindent\textit{1.}\enspace For a second sign \((-1)^{q_d(x)}\) use two active primes of \(x\).
+\par\smallskip\noindent\textit{2.}\enspace For a single third sign \(s_d(x)\) use three. To restrict also
+   to \(q_{d'}(x)=0\) or \(1\), insert the corresponding test on
+   (TM1), since \(q_d=0\) on the support. Its sign factors prime by
+   prime and so is an allowed weight.
+\par\smallskip\noindent\textit{3.}\enspace For \(s_a(x)s_b(x)\) use two active primes and the mixed
+   difference below.
+
+The first two estimates follow from the \hyperref[sec:growing]{one-block estimate (GR8)}
+with \(d\) fixed in the inactive multiplier. To specify this
+application, freeze the selected inactive primes and keep their
+product times \(d\) in the common twisting variable. All primes
+are admissible and none of the active or duplicated primes divide
+this multiplier. It changes only the constants of the final first
+forms, exactly as in the uniformity argument there. The additional
+exclusions are fixed individual tests. Normalise using the
+\(k\)-factor count outside \(a,b\), comparable to the unrestricted
+count by \hyperref[sec:growing]{the lower construction}.
+No probability of sampling either particular mark is divided out.
+
+\paragraph{Why the product of two third signs needs only two moving primes.}
+
+Take \(D=ab\) and \(z=ax\), using squareclasses so \(Dz=bx\).
+Use the \hyperref[sec:sixteen]{mixed difference calculation}
+with these data. Here is the specialization, including the shared
+prime in \(z,D\). On the restriction of scalars from
+\(\mathbb Q(\sqrt D)\) the first form is pulled back from
+\(q_a+q_b\) by coordinate sum. When the bits agree the whole
+space lifts and one can evaluate the second form on fixed preimages
+of the plane basis. Denote the bit by \(c(z)\). When both bits vanish
+it equals the sum of the two third bits. Thus
+\[
+ s_a(x)s_b(x)=\tfrac12\sum_{\epsilon=0,1}
+       {\bf1}_{q_a=q_b}(-1)^{c(z)+\epsilon q_a(x)} .             \tag{TM2}
+\]
+The terms on the right cancel when both second bits are one.
+\hyperref[sec:overlap]{Overlap reciprocity}
+applies at \(a,b\), where the local cohomology vanishes.
+In particular we retain the local first-form correction there.
+\href{https://arxiv.org/pdf/2309.02374\#page=10}{Morgan, Proposition 3.3}
+assumes local triviality at the excluded places. The extra local
+calculation is necessary for these products.
+
+Write \(p,q\) for the active primes with dyadic scales \(P\le R\).
+Apply Cauchy--Schwarz separately for each \(\epsilon\), duplicating
+\(p\) by \(p'\). The two indicators are first-form tests. On
+them the sum of the two \(c\)'s is a first form on the double
+restriction with directions \(ab,pp'\), by the same comparison
+at height two. The extra \(\epsilon\)-term uses the single
+restriction for \(pp'\). For \(p\ne p'\) the two directions have
+private inertias at \(a,p\), respectively. The commutator
+\([[g_p,[g_a,h]],h']\) with dual plane evaluations as in the
+mixed difference proof flips just the double sign. In particular
+it fixes the two indicators, the extra term and eligibility.
+The multiplier on the inactive primes again contributes only constants.
+The fields have bounded degree and log discriminant
+\(O_{a,b}(1+\log P)\). Killing inertia at \(p\) kills the reversing
+element. These are precisely the inputs of the faithful quotient
+estimate in that proof. It saves \(\exp(-c\sqrt{\log P})\)
+relatively after decreasing \(c>0\), including the diagonal.
+No relative size bound on the inactive factors is used.
+
+\paragraph{Passing from signs to simultaneous counts.}
+
+For the full product take the last two or three primes as needed.
+When \(k\to\infty\) the last half all have \(\log p\ge k^{12}\)
+with high probability by \hyperref[sec:sixteen]{the size cut}.
+For bounded \(k\) one may instead impose \(\log p\ge L^2\) on
+every prime at cost \(o(1)\) by the same size bound (GR4).
+The preceding estimates beat the polynomial box costs in both
+ranges. Thus \(q_a,q_b\) have three vanishing nonconstant sign
+means in the limit. On their joint zero set we have cancellation
+for the product of the third signs and also for each separately
+when three primes move. Fourier inversion gives the table and
+the two-prime assertion.
+
+For the empirical version take the second moment of each sign
+average over divisors. Two independent uniform subsets \(x,y\)
+of the \(k\) positions have at least three positions in
+\(x\setminus y\) in the last half except with probability
+\(\exp(-\Omega(k))\). Fix the subsets, use those private positions
+in the preceding estimates for \(x\), and freeze the whole test
+on \(y\). All size cuts are individual and the product constraint
+still ranges over the original \(k\) primes. This gives \(o(1)\)
+second moments for the three kinds of tests. Equation (TM1) was
+handled directly. This proves convergence in probability of the
+joint empirical frequencies. \(\square\)
+
+For \(a=19417,b=2393\) the two first triples on the cycle are
+\(000,001\) by the arithmetic checks in Section~\ref{par:cyclepair}.
+Both first bits on our plane vanish. With only one moving prime
+the \hyperref[sec:saving]{comparison of two fixed multipliers}
+has different hypotheses and leaves the common third sign undetermined.
+Here the averaging takes place over products of primes.
+
+\subsubsection{Keeping the original and doubly marked twists too}
+
+For \(3\le k\le CL\) and fixed \(a,b\) the law extends to \emph{all four} twists
+\(x,ax,bx,abx\). Write \(c=M_{ab}\), and use the same sampling,
+with \(x=m\) or all divisors of \(m\) in the growing case.
+The second bits are uniform in the limit subject to sum \(c\).
+At positions with second bit zero, the third bits are independent fair bits
+in the limit. All four groups therefore have type \((8,8)\)
+with frequency \(1/128\) if \(c=0\). This is impossible if \(c=1\).
+
+Here are details. Put \(L_d(x)=\sum_{p\mid x}M_{dp}\) for \(d=a,b\).
+The four second bits are determined by \(B_2(x),L_a(x),L_b(x)\)
+and the three fixed second bits of the nonidentity multipliers.
+The two increments at a moving prime are jointly uniform by the
+\hyperref[sec:prime-pairings]{fixed-multiplier calculation}.
+Use the logarithmic weighting argument on each nonempty sum of increments.
+With either or both increment tests inserted, the common second
+sign still cancels by the two-position estimate. This proves the
+second-bit assertion. To impose the pattern in a nonempty third
+character it suffices to impose the two increments and the zero at
+one selected face. In sign notation each increment test factors over the primes.
+
+One and two selected faces are covered by the proof above. For
+two, replace \(ab\) in the mixed difference by the symmetric
+difference of the two translating products. Either \(a\) or \(b\)
+still supplies private inertia.
+
+For \emph{three} faces, use the three-position estimate with the
+three fixed base twists together. To spell out the oddness
+argument, duplicate the first active prime \(p\) by \(p'\) as
+in (TM2), now on each selected face. Require equality of its two
+second bits and take the second reading on the restriction with
+direction \(pp'\). Impose the remaining zero tests by expanding
+in second signs on the elliptic factors. Then duplicate the next
+prime \(r\) by \(r'\) separately in each term. The retained
+indicators say the first forms on the single restrictions vanish
+on both copies. Hence the sum of the two second readings on each
+restriction is a first reading on the double restriction with
+directions \(pp',rr'\). The extra elliptic signs become first
+readings on single restrictions. Here and below a product such
+as \(pp'\) in a direction uses two distinct primes. Collisions
+are discarded as in (GR8).
+
+The same reversing commutator with inertia at \(p,r\) fixes all
+single readings and flips each of the \emph{three} double readings,
+since they all project onto the same plane basis. Their product
+changes sign. The estimates of (GR8) apply with a bounded list,
+adding at most the fixed primes \(a,b\) to the ramification.
+Every earlier lift used here is available on the indicators by
+\hyperref[sec:cubes]{full survival (CU2)}.
+If an indicator set is empty its contribution is zero. Otherwise
+fixed preimages can be chosen on the common residual spaces.
+
+For \emph{four} faces there is a simpler fixed-field test. Assume
+\(c=0\), since otherwise the character has empty support. Some
+\(x\) has all four second bits zero by the second-bit law. Put
+\[
+ R=\operatorname{Res}_{\mathbb Q(\sqrt a,\sqrt b)/\mathbb Q}
+                    A_{\mathbb Q(\sqrt a,\sqrt b)}.
+\]
+At that \(x\), apply full survival first down the two parallel
+\(a\)-edges at height three and then along \(b\) at height two.
+Thus the coordinate sum on the two-Selmer space of \(R\) is onto
+the plane. These residual spaces and maps are independent of
+\(x\), by local vanishing at every admissible prime and splitting
+at the original places. Choose fixed preimages \(v,w\) of the
+plane basis. Whenever all four second bits vanish,
+\[
+ \sum_{d=1,a,b,ab} B_3(dx)=J(x),\qquad
+ J(x)=B_1^{R^{(x)}}(v,w).
+\]
+The right side exists for \emph{every} \(x\) and its changes add
+prime by prime. At a moving prime its increment is a fair bit
+even given both lower increments. Indeed use the reversing
+commutator above with the two inertia operators at \(a,b\).
+It fixes the single restrictions, old first form and quadratic
+labels and translates the double first reading by the pairing
+of the projected evaluations, which is one. All fields are fixed
+here, so ordinary Chebotarev suffices.
+
+Consequently the sign of \(J(x)\) times any increment tests
+cancels by the logarithmic weighting argument. With a further common second
+sign it cancels by the two-position estimate, since all the
+fixed-field weights factor. This handles the last character.
+The same second moment argument using private positions give the
+divisor version. In particular the four-way sign alone reduces
+to a fixed field on its domain, without giving a fixed field
+for one third sign.
+
+\subsubsection{Two random marks and the entire tables}
+
+Sample \(k+2\) primes from \(\mathcal P\) with product at most \(X\),
+mark a uniform ordered pair \(a,b\) and randomly order the remaining
+\(k\) primes. Here \(k\to\infty\), \(k\le CL\). Use one common order
+on all four faces \(d=1,a,b,ab\). Regard \(x\) as both a binary
+vector and the corresponding subproduct. Write
+\[
+ q_d(x)=t_d+P(x)+\ell_d(x),\qquad
+ P(x)=\sum_{i<j} M_{p_ip_j}x_ix_j,\qquad t_d=B_2(d).
+\]
+Then \(\ell_1=\sum_i t_{p_i}x_i\) and
+\[
+ \ell_a=\ell_1+M_a,\quad \ell_b=\ell_1+M_b,\quad
+ \ell_{ab}=\ell_1+M_a+M_b,\qquad
+ M_d(x)=\sum_i M_{dp_i}x_i\quad(d=a,b).                         \tag{TM3}
+\]
+In particular the sum of the four face values at \emph{every} \(x\)
+is the one bit \(c=M_{ab}\).
+
+\begin{theorem}[Two marked tables]\label{th:two-marks-tables}
+Choose any two distinct faces among \(a,b,ab\). Jointly with the
+numerical values of the marks, the law of the two tables differs
+by \(o(1)\) in total variation from the following experiment.
+
+\par\smallskip\noindent\(\bullet\)\enspace Keep the actual marks and constants.
+\par\smallskip\noindent\(\bullet\)\enspace Draw one uniform alternating matrix for \(P\).
+\par\smallskip\noindent\(\bullet\)\enspace Given \(P\), draw two independent uniform linear terms.
+
+One may also reveal the unordered set of remaining primes up to
+\(Y=\exp(D_*(\log k)^2)\) for sufficiently large fixed \(D_*\),
+without their positions. The error is averaged over the revealed data.
+It gives no uniform estimate for two prescribed small primes.
+
+The total variation distance from two independent quadratic tables
+with the same constants is \(1-2^{-\binom{k}{2}}+o(1)\). Indeed the common-matrix
+law conditions the independent model on equality of the matrices.
+There are \(2k+\binom k2\) fresh bits in the joint model. A third
+translated face would reveal the original linear term by (TM3).
+No uniform law for that term in the original prime coordinates
+is presumed.
+\end{theorem}
+
+\paragraph{Proof.} We replace both rows at once. Applying the
+\hyperref[sec:origin]{one-mark law}
+twice would not justify conditioning on the other mark.
+
+Use the core of primes at most \(Y\), of size \(m=O_C(\log\log k)\)
+with high probability. Both marks are outside it with high
+probability. We may impose \(ab\le\sqrt X\) at cost \(O(1/k)\)
+by averaging \(\log(ab)\). Replace simultaneously
+
+\par\smallskip\noindent\(\bullet\)\enspace the unmarked outside-to-outside polar entries,
+\par\smallskip\noindent\(\bullet\)\enspace the two polar rows from \(a,b\) to the unmarked outside primes,
+
+by fresh independent fair bits, keeping all other polar entries,
+the marks, the core identities and \emph{all} singleton bits. For this
+step keep the positions too. Order by size and perform the
+\hyperref[sec:origin]{decreasing row expansion}
+on unmarked rows, putting both marked entries incident to \(q\)
+in row \(q\) even if the marks exceed \(q\).
+
+If a character uses a fresh unmarked edge, free its largest
+smaller endpoint and \(q\). Freeze both marks. The marked entries
+in the character depend only on \(q\), and the earlier rows omit
+\(q\). If it uses only fresh marked entries and retained entries,
+free \(q\) and \emph{one used mark}. Freeze the other mark. Even
+the character using both marks leaves the other edge as a weight
+in \(q\) alone. For arbitrary tests of the revealed data, split
+by the singleton bit at \(q\) before taking this estimate. Then
+the earlier rows, revealed mark values and remaining singleton
+list are a weight in the other free endpoint. In each case the
+edge sign has the \hyperref[sec:growing]{two-position bound (GR5)}.
+Relative to one mark, the Walsh count per row grows by at most
+a factor two and the position choices cost at most an extra
+polynomial in \(k\). The lower cut on outside positions and
+sufficiently large \(D_*\) absorb these costs as in the one-mark
+proof.
+
+Given the retained information, (TM3) turns the two fresh rows
+into either requested pair of linear terms on the outside
+coordinates by an invertible binary map and translation. We
+can now forget the unmarked outside singleton values. Conditional
+on the two marks, the unmarked sample has cutoff \(X'=X/(ab)\)
+and avoids the marks. The omissions can be dropped at \(o(1)\)
+cost uniformly by the \hyperref[sec:origin]{product cutoff argument},
+applied once per mark. The core-to-outside column argument there
+is unchanged. It uses only unmarked polar entries and independent
+linear coins. There remain prescribed internal core edges and
+two linear bits per core vertex hidden on a uniform injection.
+Two injections meeting in \(i\) vertices have likelihood second
+moment at most \(2^{2i+\binom i2}\) and probability at most
+\((2m^2/k)^i\) of at least \(i\) meetings. The sum over positive
+\(i\) tends to zero. This proves the assertion. \(\square\)
+
+\subsubsection{What happens if both marks must be present?}
+
+The \(ab\) face alone has the one-mark uniform law, with its own
+constant. Alternatively on the full \(a\)-face, keeping \(b\)
+as a visible coordinate, one sees the \(a\) and \(ab\) tables.
+Their difference is an affine function with uniform linear part
+in the comparison. Two such full faces for \(a\) and \(b\) agree
+identically on their overlap. At \(k\) free positions, the
+unmarked singleton list can be recovered from these two full faces
+since they include all three nonempty translations. The distinction
+between seeing the overlap and omitting it matters.
+
+\subsubsection{A bound on the number of marks}
+
+The same proof works with \(s\le(1-\epsilon)\log_2 k\) uniform
+ordered marks in a \(k+s\) sample, observing the \(s\) single-mark
+tables, each on the same \(k\) remaining primes. More generally
+one may take any invertible binary combinations of the marks as
+the translating products. In fact the marked rows receive exactly
+that invertible linear change with a common translation by
+\(\ell_1\). The probability of a core mark is \(O(sm/k)+o(1)\),
+and the product cutoff costs \(O(s/k)\). Average over the ordered
+mark positions instead of summing over them. For each fixed
+choice the row expansion costs an extra \(2^s\), still polynomial,
+and the two-position bound uses a single free mark. The completion
+and column estimates use only the \(m\) core rows since the
+additional linear coins are already fresh. Finally the overlap
+cost becomes \(2^{si+\binom i2}\), still summable against the
+same meeting probabilities. The assertion holds for fixed
+choices of the invertible combinations or choices depending only
+on the revealed marks and core.
+
+The leading constant one is sharp \emph{with the core identities
+revealed} if \(k/L\) stays bounded away from zero. For
+\(s=\lceil(1+\epsilon)\log_2 k\rceil\) the core is nonempty
+with high probability by the \hyperref[sec:hidden]{core model}.
+Use, for example, its smallest prime. All \(s\) linear values
+there are computable from the revealed primes and must occur
+as one column of the tables. The reference probability is at
+most \(k2^{-s}=o(1)\). This proves distance tending to one.
+
+\subsubsection{Four faces at the same subproduct}
+
+\begin{corollary}[A four-way dependence]\label{cor:two-marks-four}
+In the random two-mark sample, up to \(o_{\Pr}(1)\) in empirical
+frequencies over the same \(x\), use the following experiment.
+
+\par\smallskip\noindent\textit{1.}\enspace Choose four second bits uniformly with sum \(c=M_{ab}\).
+\par\smallskip\noindent\textit{2.}\enspace On their zero positions draw independent fair third bits.
+
+In particular any two or three distinct faces have the product
+outcome law with weights \(1/2,1/4,1/4\). The fraction giving
+\emph{four} exact eight groups is
+\[
+                        {\bf1}_{c=0}/128+o_{\Pr}(1).             \tag{TM4}
+\]
+For \(c=1\) simultaneous survival of all four second tests is
+impossible for every \(x\). The bit \(c\) itself is asymptotically
+fair before the marks are revealed, by the polar law. Thus the
+average in (TM4) is \(1/256+o(1)\), even though this value is
+atypical in a single cube.
+\end{corollary}
+
+\paragraph{Proof.} By the \hyperref[sec:origin]{original polar law}
+the unmarked polar rank is \(k-O_{\Pr}(1)\) and \(M_a,M_b\)
+are independent as linear forms with high probability. Fixing
+their two values cuts an affine slice of codimension two. The
+polar rank drops by at most four, so \(q_1\) is balanced on each
+slice up to \(o_{\Pr}(1)\) by the quadratic sign sum. This proves
+step 1 by (TM3), without knowing the law of \(\ell_1\).
+
+Use the \hyperref[sec:counting]{regular history and sign tests}
+on the entire \(k+2\) sample, fixing the ordered positions of the
+marks independently of the primes. Both positions lie in the
+tail with high probability. Given the history, fix a second-bit
+pattern and take any nonempty subset of its surviving positions.
+Average the sign of the sum of those third bits over \(x\),
+multiplying by the pattern indicator and normalising by \(2^k\).
+In its second moment discard pairs \(x,y\) with fewer than three
+unmarked tail coordinates in \(x\setminus y\). They cost
+\(\exp(-\Omega(k))\) by the binomial tail. On every other pair
+the character is detected by a distinct tail triple.
+
+Indeed for an odd number of chosen faces use three private
+coordinates. For two faces use a mark distinguishing them and
+two private coordinates. For four faces use \emph{both marks and
+one private coordinate}. In each case the triple monomial sums
+to one on the selected points above \(x\) and to zero above
+\(y\). Step 2 follows by the sign estimate and Fourier inversion.
+This argument uses actual subproducts on the common coordinates,
+without a change of basis. \(\square\)
+
+\subsubsection{How the four separate counts fluctuate}
+
+There is more independence in counts than in whole tables.
+For a face \(d\) put \(M_d^0=\#\{x:q_d(x)=0\}\), let \(Z_d\)
+count its exact eight groups, and define
+\[
+ D_d=\frac{2M_d^0-2^k}{2^{k/2}},\qquad
+ V_d=\frac{4Z_d-2^k}{2^{k/2}} .
+\]
+Here \(M_d^0\) is a number, while \(M_a,M_b\) in (TM3) are rows.
+
+\begin{theorem}[Joint fluctuations at two marks]\label{th:two-marks-counts}
+For the random marks, use the following limit along each parity
+of \(k\). Draw the common polar nullity \(r\) by the
+\hyperref[sec:origin]{alternating law (OR10)}
+in that parity. On \(\mathbb F_2^r\) draw three independent
+uniform vectors \(u_1,u_a,u_b\), and set \(u_{ab}=u_1+u_a+u_b\).
+With fresh independent uniform signs \(\sigma_d\) and independent
+standard normals \(G_d\) use
+\[
+                D_d^*=2^{r/2}\sigma_d{\bf1}_{u_d=0},\qquad
+                V_d^*=D_d^*+\sqrt2\,G_d.                        \tag{TM5}
+\]
+The joint limit of the four pairs \((D_d,V_d)\) is (TM5).
+In particular, exactly three nonzero quadratic imbalances are
+impossible, and conditional on \(r\) the chance all four are
+nonzero tends to \(2^{-3r}\). For two faces the shifts are
+independent given \(r\), but their magnitudes retain the same
+random scale. These assertions also hold in averaged conditional
+law given the two numerical marks, using total variation for the
+discrete variables and bounded continuous tests for the joint
+limit.
+\end{theorem}
+
+\paragraph{Proof.} First randomise only the unmarked basis.
+
+Here count invariance permits a change of basis on the \(k\)
+unmarked coordinates. After a common uniform invertible change,
+the four tables have, up to \(o(1)\) in total variation, the
+following joint model with the actual marks. Use uniform \(P\),
+three independent uniform linear terms \(\ell_1,\ell_a,\ell_b\)
+independent of \(P\), and recover \(\ell_{ab}\) by (TM3).
+Keep all four actual constants.
+
+To check the extra linear term, stop after the outside replacement
+in the two-mark proof. The two outside polar rows from the marks
+are fresh, even retaining the original singleton list, the whole
+core and the entries touching the core. On the \(d'=k-m\)
+unmarked outside coordinates use the
+\hyperref[sec:origin]{stabiliser estimate (OR8)--(OR9)}
+with external matrix the core rows. Its rank is at most
+\(m=O_C(\log\log k)\). The preliminary random basis fixing these
+rows erases the outside singleton list in total variation since
+the bound is \(O((d')^2 2^{m-d'}+(d')^5 2^{2(m-d')})\).
+The independent uniform marked polar rows stay independent
+uniform under this operation. Forget the old singleton list.
+The core column calculation now applies as before. Hiding the
+injection costs \(2^{3i+\binom i2}\) at \(i\) coincidences,
+still negligible after weighting. The final uniform basis change
+absorbs the preliminary one, and preserves the reference
+distribution of a uniform quadratic and two independent linear
+differences. This proves the model for counts. We never apply a
+separate basis change on each face.
+
+\paragraph{The discrete part.}
+
+Conditional on the common polar matrix, split off its radical
+of dimension \(r\). The linear restrictions of \(q_d+t_d\)
+there have the law of the four \(u_d\) in (TM5), since adding
+the same linear function on the radical to all four preserves
+the relation. A nonzero restriction gives zero imbalance.
+Otherwise the normalized imbalance is \(2^{r/2}\) times a sign.
+
+On the symplectic complement of dimension \(l=k-r\), choose a
+fixed quadratic refinement \(q\) and represent linear shifts by
+pairing against vectors \(v_d\). Given the radical data the vectors
+\(v_1,v_a,v_b\) are independent uniform with
+\(v_{ab}=v_1+v_a+v_b\). Completing the square gives the signs
+\((-1)^{q(v_d)}\) up to a common fixed sign and the constants.
+Any three of the vectors are independent, with individual sign
+mean of absolute value \(2^{-l/2}\). For the product of all four
+the exponent reduces to the symplectic pairing of
+\(v_1+v_a,v_1+v_b\), two independent uniform vectors, giving
+mean \(2^{-l}\). Fourier inversion and tightness of \(r\) give
+the asserted independent limiting signs. The impossibility of
+exactly three nonzero imbalances in fact follows directly by
+restriction to the radical for any sample.
+
+\paragraph{The continuous part.}
+
+On a regular history take the four disjoint subsets of the zeros
+of the full quadratic given by the four mark patterns. Their
+sizes are \(M_d^0\sim2^{k-1}\), since deleting two positions
+reduces the polar rank by at most four. The
+\hyperref[sec:counting]{selected-subset moments}
+therefore give independent standard normal limits for
+\((2Z_d-M_d^0)/\sqrt{M_d^0}\), conditionally on the history.
+The desired normalisation follows from
+\[
+              V_d=D_d+2\sqrt{M_d^0/2^k}\,
+                         (2Z_d-M_d^0)/\sqrt{M_d^0}.
+\]
+
+We give the extra argument for revealing the two prime values.
+Use the moment proof with no prescribed third readings. Against
+any bounded function of both marks the pure triple cancellation
+still holds, since at least one of the three active positions is
+omitted by the function. In the mixed cancellation use only late
+pairs \emph{neither of which is marked}. In the three disjoint bases
+argument choose the bases among unmarked late columns. This costs
+only two more exceptional positions in the count below equality.
+At equality all tail columns, including marked ones, still belong
+to the paired space by the pure triple test. The mixed test with
+two unmarked bases then forces pairing on every small column as
+before. Use histories where both marks are in the tail.
+
+For each fixed history and tuple of rows, take the bounded test
+of the marks to be the sign of the conditional character mean
+given the marks and that history. Thus the absolute error for a
+detected tuple, \emph{averaged} over the marks given the history,
+has the same exponential bound after dividing by the history
+mass. There is no division by the mass of a particular large prime.
+Sum by the triangle inequality over the moment expansion. The
+conditional mixed moments therefore converge in probability
+to the Gaussian ones on regular histories with the marks revealed.
+By the subsequence criterion and normal moment determinacy the
+conditional laws converge weakly in probability. Boundedness
+gives the averaged assertion. Combining with the discrete
+calculation is legitimate since the imbalances are measurable
+from the history and mark positions. \(\square\)
+
+\subsubsection{What the coefficients give at 19417 and 2393}
+
+Use \(a=19417,\ b=2393\). The \hyperref[sec:spin]{ternary coefficient}
+\(C_m=C(17447m)\) gives the following exact calculation.
+
+\begin{center}\small\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}cccc@{}}\toprule
+\(m\)  &  \(17447m\)  &  \(C_m\)  &  \(B_2(m)\) under (BSD0)\\\midrule
+19417  &  338768399  &  120  &  1\\
+2393  &  41750671  &  0  &  0\\
+46464881  &  810672778807  &  168  &  1\\
+\bottomrule\end{tabular}\end{center}
+
+\begin{corollary}[Conditional four-way frequency at 19417 and 2393]\label{cor:two-marks-pair}
+Assume \hyperref[sec:spin]{the rank-zero input (BSD0)}
+for these three twists whenever the two-primary Selmer corank
+is zero. Then \(c=0\). For these fixed marks the limiting
+four-exact-eight proportion is \(1/128\).
+\end{corollary}
+
+\paragraph{Proof.} The central ratio (OS10) in the coefficient calculation
+holds also for the product \(ab\). The negative discriminant
+\(-17447ab\) is still fundamental, one modulo eight and inert
+at 431. The embedding packets, maximal order and unit factor in
+that proof are unchanged, and the period still scales by
+\(1/\sqrt{17447ab}\). Each of the two new primes acts by a
+three-cycle and contributes Tamagawa number one, so the total
+Tamagawa number remains four. The computation uses the same primitive
+Brandt line, and all three arguments are below the enumerator's
+bound \(10^{12}\).
+
+At \(a\) the \hyperref[sec:prime-pairings]{geometric obstruction}
+gives the exact group \((\mathbb Z/4)^2\) directly. At \(ab\)
+the nonzero coefficient gives rank zero and finite \(\Sha\) by the
+same nonvanishing implication as in (OS10). The relative normalised
+central value is \((168/120)^2=49/25\), a dyadic unit. Thus
+(BSD0) gives the same primary order 16 at \(ab\), forcing the
+same group on the first-zero plane. At \(b\), the vanishing
+coefficient gives rank two by Corollary~\ref{th:spinrank},
+and every lifting bit vanishes. Hence \(B_2(ab)+B_2(a)+B_2(b)=1+1+0=0\). Apply the fixed-mark
+law. \(\square\)
+
+Only the numerical value of the four-way frequency for these marks uses
+(BSD0). The coefficient calculation itself and the two-mark law
+are independent of it. To repeat the arithmetic control run
+\texttt{sage -python check\_two\_marks.py --theta} in the replay directory
+with PARI/GP and a C++17 compiler available.
+
+\subsubsection{Finite checks for the two marks}
+
+Run \texttt{check\_two\_marks.py}
+with Python 3.10 or later and assertions enabled. It enumerates the
+32,768 zero-constant quadratic tables on five variables. For each
+of the three ways to retain two nonempty faces, all 4,096 signatures
+(constants, common polar matrix and two linear terms) have eight
+preimages. All three faces together recover the input. The counts
+with zero, one, two or four nonzero imbalances are respectively
+5,992, 1,344, 21,840 and 3,592.
+
+The checker tests the two inertia differences on the double and
+shorter permutation modules, the indicator expansion in (TM2) and
+106 private-coordinate rank increments.
+Removing triples containing both marks drops the four-face rank
+from four to three. It checks all four-way probabilities in the
+finite comparison and the symplectic sign products through
+dimension six. These are finite binary checks. They do not sample primes.
+The first triples and their changes on 28 pairs are tested by
+\texttt{check\_selmer\_line.py} with \texttt{--pairings}. For the
+obstruction at \(19417\) and the controls at \(15193,331217\) use
+\texttt{check\_prime\_pairing.py}. The argument leaves open the
+common third sign when only one prime moves.

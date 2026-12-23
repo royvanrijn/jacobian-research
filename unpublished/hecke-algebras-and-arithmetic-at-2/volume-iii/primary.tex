@@ -108,7 +108,10 @@ of the first pairings random on the intersection. At every later
 step we lower a difference of pairings by one level on an auxiliary
 lattice. This needs simultaneous tests on Smith's grids. Applying
 a one-module distribution theorem to a direct sum would predict
-spurious entries between the summands.
+spurious entries between the summands. We keep the source
+abbreviations of Section~\ref{sec:companionship}. In the grid
+argument I and II refer to Smith's two papers and MS to
+Morgan--Smith.
 
 \subsection{Lowering the higher differences}
 
@@ -237,7 +240,9 @@ one-place theorem to \(C\) would bypass an extra submodule.
    the argument of II, \S{}10.4 with the second step added.
 
 \end{enumerate}
-The position sets in steps 1 and 3 grow by II, Notation 8.4(5),(J7).
+Smith II, Notation 8.4(5) gives balanced classes, and part (7)
+supplies growing sets of early and late identity positions.
+These are the two growth assertions used in steps 1 and 3.
 In the use of Proposition 6.11 the number of large identity
 positions minus twice the number of small and medium positions
 grows linearly in the number of positions by 8.4(3--5). The errors
@@ -280,15 +285,18 @@ current forms is invariant up to \(o(1)\) under translation by
 Here are the changes in the proof. The full readiness condition
 I, Definition 4.19(5), would ask to separate arbitrary pairs in the
 direct sum. In particular it would ask for tests across components.
-Instead use the chosen positions for this one character.
+For a fixed character we need only one translation on which it
+takes the value \(-1\). The tuple of directions in (J6) supplies
+that translation. The issue is to preserve the earlier forms
+while varying this single tuple.
 
 \begin{itemize}
-\item The higher class of the sum is exactly the intersection of the
+\item \emph{The initial grid.} The higher class of the sum is exactly the intersection of the
   higher classes of the summands, since its forms are orthogonal
   sums. The covering by suitable prefixes in I, \S{}6.2 uses only the
   sizes, prime classes and symbols once the active indices have
   been chosen. Work on one such prefix, as in I, Theorem 6.4.
-\item Choose \(u_D\) generating \(\operatorname{im}a_D\), zero for
+\item \emph{One expansion.} Choose \(u_D\) generating \(\operatorname{im}a_D\), zero for
   image zero. Construct \emph{one} governing expansion of I,
   Definition 8.6 for the direct sum with initial vector
   \((u_D)_D\), by lifting this vector under \(\omega^k\) as on
@@ -298,7 +306,9 @@ Instead use the chosen positions for this one character.
   therefore gives \(g u_D\) in each projection. This construction
   requires a vector of the residual module fixed at the active
   prime, with no requirement that it be the inertia value of a
-  \emph{single tested argument}. In detail the bound on governing
+  \emph{single tested argument}.
+
+  The bound on governing
   classes in Proposition 8.16 uses the size of the module and its
   field. In Proposition 8.19 the nested commutator with the \(k\)
   prefix inertias sends the chosen lift to its \(\omega^k\)-multiple
@@ -309,7 +319,7 @@ Instead use the chosen positions for this one character.
   modulo the diagonal of Notation 8.8), and the density estimates
   of \S{}8.3 apply with the sum as coefficient module. There is no
   assertion of independent governing expansions.
-\item On the small product of I, Notation 8.3, impose strict signatures
+\item \emph{Distinguishing the classes.} On the small product of I, Notation 8.3, impose strict signatures
   componentwise as in Theorem 8.12. One can include the value at
   the fixed \(b\) inertia in the signature, as in Definition 8.4.
   The number of joint signatures is bounded at fixed \(k\) and
@@ -326,6 +336,7 @@ Instead use the chosen positions for this one character.
   When extending over a zero-sum relation with coefficient one at
   the new point, the correction is therefore zero at these generators
   and their values extend unchanged.
+
   Normalise cocycles by vanishing at the first prefix inertia.
   This is possible since the value there reduces to zero on
   residual projection, so belongs to \(2D[2^k]\), and a coboundary
@@ -333,7 +344,7 @@ Instead use the chosen positions for this one character.
   The remaining coboundaries are binary and fixed. An element
   with zero signature is zero by reduction to the binary kernel
   of Definition 8.2 and induction on its order.
-\item To see closure, start with a point of the required history and
+\item \emph{Preserving the history.} To see closure, start with a point of the required history and
   signature. The set carrying certificates for all its normalised
   cocycles is closed by Lemma 8.9 and intersections. Indeed (8.4)
   holds with either the projected expansion or zero, by the rank
@@ -343,6 +354,7 @@ Instead use the chosen positions for this one character.
   of order \(2^l\) its \(2^{l-1}\)-multiple has the same initial
   parameter everywhere on the piece. Indeed the constant inertia
   readings are preserved and distinguish these parameters.
+
   To check closure inside the prescribed history, adjoin a point
   in the closure of a common signature piece. By I, Definition 7.2
   there is a zero-sum-in-lines relation supported there with
@@ -357,7 +369,7 @@ Instead use the chosen positions for this one character.
   \(k\) agree, so containment of the strict signatures is equality
   by the order count at the end of Theorem 8.12. This proves
   closure of the pieces used in (J7).
-\item At step \(k\) expand the character into the same kind of pairs.
+\item \emph{The final sign.} At step \(k\) expand the character into the same kind of pairs.
   In a zero-sum-in-lines relation \(a'\), Lemma 8.10 gives zero
   if the first argument also has zero ramification at \(a\).
   Otherwise the coefficient of \(a'\cdot g\) is

@@ -21,7 +21,9 @@ bounded by \(X\), use the second pairing on each two-prime twist
 as an edge bit. In the limit each labelled graph has probability
 \(2^{-\binom{k}{2}}\) for fixed \(k\). The quadratic law in
 Section~\ref{sec:prime-pairings} recovers every subproduct bit
-from the edges and singletons. The unconditional individual prime law remains open. For several curves with a common twist the vertex test
+from the edges and singletons. The distribution for an individual
+prime remains conditional. For several curves with a common twist,
+the vertex test
 of Theorem~\ref{th:vertex} controls the later forms. Four shared
 planes can have eight or sixteen possible second tuples even
 with the same graph and initial forms.
@@ -67,5 +69,21 @@ prime estimate in Section~\ref{sec:spin} requires a short character
 sum hypothesis. The linear threshold uses averaging over several
 primes and requires no such estimate. Sections~\ref{sec:hidden}
 and~\ref{sec:origin} distinguish permuting the labels from changing
-the origin. Sections~\ref{sec:extremes}--\ref{sec:counting} count
+the origin. If we fix the translating prime in advance, the
+number of positive singleton signs need not give the whole
+answer. Theorem~\ref{th:fixed-mark-test} identifies the
+additional test using small sets of rows. The same distinction
+appears when we replace primes by products of a few primes. For
+a random change of basis within blocks, Theorem~\ref{th:sparse-critical}
+locates the transition at a block width of
+\(\log_2 k+\log_2\log_2 k+O(1)\) in the worst case.
+Sections~\ref{sec:extremes}--\ref{sec:counting} count
 the largest spaces and the exact groups on their ambient cube.
+
+The final comparison uses two primes \(a,b\) and a common product
+\(m\). The tables for \(am\) and \(bm\) have exactly the same
+quadratic part. Yet with at least three moving primes in the
+range of Theorem~\ref{th:two-marks-fixed}, the limiting frequency
+of two groups of type \((8,8)\) is \(1/16\), the product of the
+two individual frequencies. The dependence reappears when we
+include the twists by \(m\) and \(abm\).
