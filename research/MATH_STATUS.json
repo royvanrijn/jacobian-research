@@ -149857,6 +149857,135 @@
               "locator": "Theorem (Smallest indistinguishable twist packets)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+          "artifact_hash": "sha256:6124145a1bd3929f3ea6d7032f73ed20a9e7986ec8c22cb66157dda5f19608a0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-GRAPH-FULL-PAIRING",
+          "title": "A prescribed graph on a basis at rank zero",
+          "scope": "For E at 431 use n even isolated transvection vertices and their signed twist. Every labelled simple graph of binary nullity d is the first Cassels–Tate form in those fixed marks on infinitely many rank-zero twists with full primary group C2^(n-d) plus C4^d. The relative proportion is 2^(-binom(n,2)) times the nonsingular fraction in dimension d, even with exactly two additional individually admissible primes.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Deduction from Theorems G and H on one space. Only the initial four-prime twist is computed. Higher comparison and fixed-count proofs retain their draft review obligations. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+              "locator": "Corollary (A prescribed graph on a basis at rank zero)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+          "artifact_hash": "sha256:6124145a1bd3929f3ea6d7032f73ed20a9e7986ec8c22cb66157dda5f19608a0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-GRAPH-MARKED-ISOMETRY",
+          "title": "Lifting an isometry of the marked two-torsion",
+          "scope": "For finite abelian 2-groups with perfect alternating pairings, an isomorphism of their two-torsion matching the divisibility flags and all higher forms extends to an isometry of the full groups.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Split a shortest perfect plane and restrict to its orthogonal complement. Checks all 576 marked isometries in each of three mixed examples. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+              "locator": "Lemma (Lifting an isometry of the marked two-torsion)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-GRAPH-PAIRED-GROUP",
+          "title": "Prescribing a paired group with all order-two marks",
+          "scope": "For any perfect alternating finite abelian 2-group with an ordered basis of its two-torsion, realise it with the original vertex marks in rank-zero twists at 431 with relative frequency 2^(-sum_j binom(s_j,2)), where s_j counts the factors of order at least 2^j. Use admissible products or exactly b additional primes for fixed b at least the height.",
+          "proof_type": "written",
+          "verification_note": "Matches each conditional form under Theorem H, then uses the marked isometry lemma. Same arithmetic dependencies as the prescribed flags. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+              "locator": "Corollary (Prescribing a paired group with all order-two marks)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+          "artifact_hash": "sha256:6124145a1bd3929f3ea6d7032f73ed20a9e7986ec8c22cb66157dda5f19608a0",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py"
+          ],
+          "id": "ARITH-HECKE-GRAPH-AMBIENT-TYPES",
+          "title": "Which primary groups can carry a specified induced graph at 431",
+          "scope": "For n independent marks with adjacency nullity d, a paired group with s cyclic factors and k factors of order at least four occurs exactly if s-k is at least n-d and s+k is at least n+d. Formula (1) gives its exact relative frequency by bordering alternating matrices in the restricted twist populations.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Algebraic completion and one-space application of Theorems G and H. Counts checked for all labelled leading graphs through ambient dimension six. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+              "locator": "Theorem (Completion of a marked graph at 431)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-GRAPH-MINIMUM-ORDER",
+          "title": "The minimum order for a marked graph in the Tate–Shafarevich group",
+          "scope": "For any graph with n vertices and binary nullity d the minimum order is 2^(n+d). All minimisers C2^(n-d+2t) plus C4^(d-t), 0<=t<=d of the same parity as n, are realised at 431 with the relative proportions in (2). For odd graphs one extra vertex suffices at the minimum by a column nonzero on the radical.",
+          "proof_type": "written",
+          "verification_note": "The abstract order bound is classical. Equality and frequencies use the completion theorem. Auxiliary primes enter the conductor squared. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+              "locator": "Corollary (Sharp order and every minimiser)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -467834,6 +467963,29 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-GRAPH-REALISATION",
+        "title": "Controls for marked graphs in paired primary groups",
+        "scope": "At 431 isolate four prime marks and check the initial twist. Enumerate leading graph completions through size six and lift the order-two isometries on three mixed groups. No test of the second pairing on the four-dimensional curve.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+            "sha256": "6124145a1bd3929f3ea6d7032f73ed20a9e7986ec8c22cb66157dda5f19608a0",
+            "locator": "Entire Python checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, SEARCH, gp and realize"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -729386,6 +729538,92 @@
           "sha256": "c264f726fac182d942a5d1ef7446e4585be4b2c21a09c3df02d0689dab5df5eb",
           "locator": "Theorem (Smallest indistinguishable twist packets)."
         }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-FULL-PAIRING",
+        "premises": [
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-GRAPH-FOUR",
+          "SRC-HECKE-SELMER-CYCLE",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+          "SRC-HECKE-GRAPH-REALISATION"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-FULL-PAIRING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "locator": "Corollary (A prescribed graph on a basis at rank zero)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-MARKED-ISOMETRY",
+        "premises": [
+          "SRC-HECKE-GRAPH-REALISATION"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-MARKED-ISOMETRY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "locator": "Lemma (Lifting an isometry of the marked two-torsion)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-PAIRED-GROUP",
+        "premises": [
+          "ARITH-HECKE-GRAPH-MARKED-ISOMETRY",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "ARITH-HECKE-GRAPH-FOUR"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-PAIRED-GROUP",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "locator": "Corollary (Prescribing a paired group with all order-two marks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-AMBIENT-TYPES",
+        "premises": [
+          "ARITH-HECKE-GRAPH-PAIRED-GROUP",
+          "ARITH-HECKE-GRAPH-MARKED-ISOMETRY",
+          "ARITH-HECKE-JOINT-PAIRINGS",
+          "ARITH-HECKE-SECOND-PAIRINGS",
+          "SRC-HECKE-GRAPH-REALISATION"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-AMBIENT-TYPES",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "locator": "Theorem (Completion of a marked graph at 431)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-GRAPH-MINIMUM-ORDER",
+        "premises": [
+          "ARITH-HECKE-GRAPH-AMBIENT-TYPES"
+        ],
+        "conclusion": "ARITH-HECKE-GRAPH-MINIMUM-ORDER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "locator": "Corollary (Sharp order and every minimiser)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -822800,6 +823038,14 @@
                 "SRC-HECKE-SHA-PENTAGON-SEED",
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "locator": "Scope and finite checks, the four isolated starting primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
             }
           ]
         },
@@ -842659,6 +842905,15 @@
               "nodes": [
                 "EXT-HECKE-FOUR-SELMER-RADICAL"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "locator": "Scope and finite checks, Theorem 1.3 and Example 1.4 for the lifting kernels",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-FULL-PAIRING",
+                "ARITH-HECKE-GRAPH-PAIRED-GROUP"
+              ]
             }
           ],
           "verification": "source_read",
@@ -843035,6 +843290,14 @@
                 "ARITH-HECKE-MS-FINITE-PARITY",
                 "ARITH-HECKE-MS-PARITY-SIGNS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "locator": "Scope and finite checks, Section 1 on nondegeneracy modulo divisibles and the elliptic case",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-MINIMUM-ORDER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -843052,7 +843315,8 @@
             "https://arxiv.org/pdf/2309.02374",
             "https://api.repository.cam.ac.uk/server/api/core/bitstreams/cd15c83e-4515-41c7-b6bc-daf3c3b6f2c3/content",
             "https://arxiv.org/pdf/2309.02374#page=10",
-            "https://arxiv.org/pdf/2309.02374#page=11"
+            "https://arxiv.org/pdf/2309.02374#page=11",
+            "https://arxiv.org/pdf/2309.02374#page=17"
           ],
           "resource_type": "paper",
           "title_status": "source_title",
@@ -843309,6 +843573,14 @@
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-TWO-MARKS-FIXED"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "locator": "Scope and finite checks, Theorem 5.8 on admissible first pairings on one space",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-FULL-PAIRING"
               ]
             }
           ],
@@ -846973,6 +847245,33 @@
           ],
           "verification": "source_read",
           "verification_basis": "Proposition 10 gives the idempotent decomposition of big Witt vectors over a Z_(p)-algebra. Here the Frobenius components are supplied by powers in the marked test algebra."
+        },
+        {
+          "id": "REF-ARITH-HECKE-GUERIN-ALTERNATE",
+          "title": "Alternate modules are subsymplectic",
+          "title_status": "source_title",
+          "citation": "Clément Guérin, Alternate modules are subsymplectic, arXiv:1604.07227, main theorem.",
+          "identifiers": {
+            "arxiv": "1604.07227"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1604.07227",
+            "https://arxiv.org/pdf/1604.07227#page=4"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+              "locator": "Scope and finite checks, abstract symplectic embedding of minimum order",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-MINIMUM-ORDER"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The definition immediately preceding the theorem on page four gives ambient order equal to the order times the radical order. The note derives the binary bound directly and classifies and realises all the equality types."
         }
       ],
       "internal_citations": [
@@ -1177324,6 +1177623,96 @@
               "title": "Theorem (Smallest indistinguishable twist packets).",
               "nodes": [
                 "ARITH-HECKE-WITT-PACKETS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_graph_realisation.py",
+          "sha256": "6124145a1bd3929f3ea6d7032f73ed20a9e7986ec8c22cb66157dda5f19608a0",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-GRAPH-REALISATION",
+            "SRC-HECKE-SELMER-CYCLE",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "At 431 isolate four prime marks and check the initial twist. Enumerate leading graph completions through size six and lift the order-two isometries on three mixed groups. No test of the second pairing on the four-dimensional curve.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_GRAPH_REALISATION.md",
+          "sha256": "474800669692ec6be50c030f8bf5f9e6e8f28438b7402390791bc7e6fb248048",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-GRAPH-FULL-PAIRING",
+            "ARITH-HECKE-GRAPH-MARKED-ISOMETRY",
+            "ARITH-HECKE-GRAPH-PAIRED-GROUP",
+            "ARITH-HECKE-GRAPH-AMBIENT-TYPES",
+            "ARITH-HECKE-GRAPH-MINIMUM-ORDER"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SELMER-GRAPHS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "ARITH-HECKE-GRAPH-FOUR",
+            "SRC-HECKE-SELMER-CYCLE",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS",
+            "SRC-HECKE-GRAPH-REALISATION"
+          ],
+          "gaps": [],
+          "explanation": "Graph realisation on a marked basis of the two-torsion in rank-zero twists of 431, all possible paired ambient groups, their exact frequencies and the smallest order.",
+          "statements": [
+            {
+              "locator": "Corollary (A prescribed graph on a basis at rank zero).",
+              "kind": "corollary",
+              "line": 68,
+              "title": "Corollary (A prescribed graph on a basis at rank zero).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-FULL-PAIRING"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Lifting an isometry of the marked two-torsion).",
+              "kind": "lemma",
+              "line": 115,
+              "title": "Lemma (Lifting an isometry of the marked two-torsion).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-MARKED-ISOMETRY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Prescribing a paired group with all order-two marks).",
+              "kind": "corollary",
+              "line": 150,
+              "title": "Corollary (Prescribing a paired group with all order-two marks).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-PAIRED-GROUP"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Completion of a marked graph at 431).",
+              "kind": "theorem",
+              "line": 182,
+              "title": "Theorem (Completion of a marked graph at 431).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-AMBIENT-TYPES"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Sharp order and every minimiser).",
+              "kind": "corollary",
+              "line": 230,
+              "title": "Corollary (Sharp order and every minimiser).",
+              "nodes": [
+                "ARITH-HECKE-GRAPH-MINIMUM-ORDER"
               ],
               "mapping_kind": "exact-statement"
             }

@@ -103535,6 +103535,76 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Small-support Fourier argument with separate six-point classification. Finite controls test the constructions through precision seven. No independent review or formal verification.
 
+### ARITH-HECKE-GRAPH-FULL-PAIRING
+
+[A prescribed graph on a basis at rank zero](arithmetic/HECKE_GRAPH_REALISATION.md)
+
+**Exact scope:** For E at 431 use n even isolated transvection vertices and their signed twist. Every labelled simple graph of binary nullity d is the first Cassels–Tate form in those fixed marks on infinitely many rank-zero twists with full primary group C2^(n-d) plus C4^d. The relative proportion is 2^(-binom(n,2)) times the nonsingular fraction in dimension d, even with exactly two additional individually admissible primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Deduction from Theorems G and H on one space. Only the initial four-prime twist is computed. Higher comparison and fixed-count proofs retain their draft review obligations. No independent review or formal verification.
+
+### ARITH-HECKE-GRAPH-MARKED-ISOMETRY
+
+[Lifting an isometry of the marked two-torsion](arithmetic/HECKE_GRAPH_REALISATION.md)
+
+**Exact scope:** For finite abelian 2-groups with perfect alternating pairings, an isomorphism of their two-torsion matching the divisibility flags and all higher forms extends to an isometry of the full groups.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Split a shortest perfect plane and restrict to its orthogonal complement. Checks all 576 marked isometries in each of three mixed examples. No independent review or formal verification.
+
+### ARITH-HECKE-GRAPH-PAIRED-GROUP
+
+[Prescribing a paired group with all order-two marks](arithmetic/HECKE_GRAPH_REALISATION.md)
+
+**Exact scope:** For any perfect alternating finite abelian 2-group with an ordered basis of its two-torsion, realise it with the original vertex marks in rank-zero twists at 431 with relative frequency 2^(-sum_j binom(s_j,2)), where s_j counts the factors of order at least 2^j. Use admissible products or exactly b additional primes for fixed b at least the height.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Matches each conditional form under Theorem H, then uses the marked isometry lemma. Same arithmetic dependencies as the prescribed flags. No independent review or formal verification.
+
+### ARITH-HECKE-GRAPH-AMBIENT-TYPES
+
+[Which primary groups can carry a specified induced graph at 431](arithmetic/HECKE_GRAPH_REALISATION.md)
+
+**Exact scope:** For n independent marks with adjacency nullity d, a paired group with s cyclic factors and k factors of order at least four occurs exactly if s-k is at least n-d and s+k is at least n+d. Formula (1) gives its exact relative frequency by bordering alternating matrices in the restricted twist populations.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Algebraic completion and one-space application of Theorems G and H. Counts checked for all labelled leading graphs through ambient dimension six. No independent review or formal verification.
+
+### ARITH-HECKE-GRAPH-MINIMUM-ORDER
+
+[The minimum order for a marked graph in the Tate–Shafarevich group](arithmetic/HECKE_GRAPH_REALISATION.md)
+
+**Exact scope:** For any graph with n vertices and binary nullity d the minimum order is 2^(n+d). All minimisers C2^(n-d+2t) plus C4^(d-t), 0<=t<=d of the same parity as n, are realised at 431 with the relative proportions in (2). For odd graphs one extra vertex suffices at the minimum by a column nonzero on the radical.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The abstract order bound is classical. Equality and frequencies use the completion theorem. Auxiliary primes enter the conductor squared. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

@@ -2943,6 +2943,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Reading a cubic coefficient modulo sixteen above 67 | Internal result | proved | [Source](HECKE_WITT.md) |
 | Exact spectral congruence for twist projections | Internal result | proved | [Source](HECKE_WITT.md) |
 | The smallest indistinguishable twist packets | Internal result | proved | [Source](HECKE_WITT.md) |
+| A prescribed graph on a basis at rank zero | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
+| Lifting an isometry of the marked two-torsion | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
+| Prescribing a paired group with all order-two marks | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
+| Which primary groups can carry a specified induced graph at 431 | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
+| The minimum order for a marked graph in the Tate–Shafarevich group | Internal result | proved | [Source](HECKE_GRAPH_REALISATION.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 
