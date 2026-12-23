@@ -761992,6 +761992,14 @@
               "nodes": [
                 "SRC-SLICE-LENGTHS-COMPLETE-INTERSECTION-EXTENSIONS"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex",
+              "locator": "th:ci-length",
+              "role": "context",
+              "nodes": [
+                "ARITH-SLICE-LENGTHS-COMPLETE-INTERSECTION-EXTENSIONS"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -770314,6 +770322,22 @@
                 "EXT-HECKE-RAY-NORM-RECIPROCITY",
                 "ARITH-HECKE-KUMMER-OCTIC-REDUCTION",
                 "ARITH-HECKE-KUMMER-REFINEMENT-REDUCTION"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
+              "locator": "prop:half-sign",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-UNRAMIFIED-ARTIN-CLASS-GROUP-QUOTIENT"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
+              "locator": "prop:total-sign",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS"
               ]
             }
           ],
@@ -824575,6 +824599,14 @@
                 "EXT-HECKE-VISIBILITY-ADJOINT",
                 "ARITH-HECKE-VISIBILITY-LATTICE"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex",
+              "locator": "lem:ordinary-lattice",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-CESNAVICIUS-MANIN-LATTICES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -846496,6 +846528,14 @@
               "nodes": [
                 "ARITH-HECKE-ODD-SCALAR-DESCENT"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex",
+              "locator": "th:scalar-all",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-ODD-SCALAR-DESCENT"
+              ]
             }
           ],
           "verification": "source_read",
@@ -855783,6 +855823,14 @@
               "nodes": [
                 "ARITH-HECKE-WITT-PRECISION"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/witt.tex",
+              "locator": "th:witt-precision",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PRECISION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -855811,6 +855859,14 @@
                 "ARITH-HECKE-WITT-PRECISION",
                 "ARITH-HECKE-WITT-SPECTRA"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/witt.tex",
+              "locator": "th:witt-precision",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PRECISION"
+              ]
             }
           ],
           "verification": "source_read",
@@ -855832,6 +855888,14 @@
             {
               "path": "arithmetic/HECKE_WITT.md",
               "locator": "Proposition (Keeping just one idempotent on a marked system).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-WITT-PROJECTOR"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/witt.tex",
+              "locator": "prop:witt-projection",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-WITT-PROJECTOR"
@@ -857124,6 +857188,14 @@
               "nodes": [
                 "EXT-HECKE-DELIGNE-SERRE-WEIGHT-ONE"
               ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bibliography.tex",
+              "locator": "bibitem DSforms",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-DELIGNE-SERRE-WEIGHT-ONE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -857145,6 +857217,14 @@
             {
               "path": "arithmetic/HECKE_COTANGENT_DIRECTIONS.md",
               "locator": "Theorem (Sharp slice rank from one dyadic row).",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-DYADIC-ROW-SLICE"
+              ]
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bibliography.tex",
+              "locator": "bibitem DKT",
               "role": "context",
               "nodes": [
                 "ARITH-HECKE-DYADIC-ROW-SLICE"
@@ -858217,7 +858297,7 @@
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/bibliography.tex",
           "sha256": "96fdefc5696f2fc47013b35d2a8dfe4f63a3ea882e583a5d180f48f5ee39257f",
-          "bibitems": 30
+          "bibitems": 32
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/bibliography.tex",
@@ -1181868,7 +1181948,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "a2457f21a8370227d7d10413904d81469e2a47bd4c656718605e2884989c1c37",
+          "sha256": "371a03db2a092c6e656a69d3d59c3f2929f3c0fd850336b69554483793669133",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182009,7 +1182089,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "798ed0a194bb563d070843e97798a914a43a6d90298e8e755746deb83e354e15",
+          "sha256": "e0dbac7a82ea7dc45c5d0820c16c3ab2aa7c9a9cacefe6e7b6ce85cbcd48fbc4",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182029,7 +1182109,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "bb67f00b3a50b04c5eb1e426d9a88a78316e7997015ceff2281fb3c8c65df625",
+          "sha256": "d842504768c2c2efa57c99f00f6de55ea682c28fb326a724e7aecaf2f1d3ac4f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],

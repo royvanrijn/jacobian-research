@@ -12,7 +12,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 350 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 379 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 122 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 166 | How large a subspace of twists can survive a higher Selmer test? |
@@ -32,7 +32,7 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 
 ## Release scope
 
-Exploratory work for the first edition is closed. The text follows research revision `0c0eab6bf`. The computation archive uses `22e686b62`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
+Exploratory work for the first edition is closed. The text and computation archive use research revision `fde328286`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
 
 | Result | Location and scope |
 |---|---|
@@ -59,9 +59,9 @@ Three distinctions matter when reading the first paper.
 - The [integral order at norm 40289](volume-i/01-method/comparison.tex) gives defect four at the six original points. [Changing Hilbert level](volume-i/02-level-raising/ramification.tex) preserves it.
 - The [length-twelve proof](volume-i/01-method/balanced-signs.tex) tests both primitives directly, including row 557. The [half-ideal criterion](volume-i/02-level-raising/P1.tex) has different dyadic hypotheses.
 
-1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 102 pages
+1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 106 pages
 2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
-3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 136 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 165 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -96,15 +96,17 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-The review copy dated 23 December 2026 has 791 pages. Its SHA-256 is
+The review copy dated 23 December 2026 has 821 pages. Its SHA-256 is
 ~~~text
-abae63e51789c532db0668fd036857e13047552433a4cbb42da7d9c09e2555b8
+1b234cbbcf71a0720a8adfba4b548232fe84146968fee9ed7a42f58ff4314a39
 ~~~
-All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 639 cross-paper references and the destinations of 2,765 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
+All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 701 cross-paper references and the destinations of 2,872 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
 
 Volume I has internal findings for the numbered checks in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 
 The build checks labels and PDF destinations. The seven manuscript units, general introduction and index have been compiled separately and compared with the collection. The replay archive includes finite checks and supporting data. A successful replay of a computation establishes neither the general theorem nor an independent proof review.
+
+The Volume I replay included the generator count on 153 stored tables, the total sign on 416 classes in 23 fields and the row criterion on the 140 prime-level tables. PARI/GP certified the 18 cubic field examples in the cotangent tests. The linear count assumes a point modulo four. The Witt checks included 36 projected reconstructions and the mixed product above 67. These are internal checks on the specified inputs.
 
 For the first review of I and II, 67 commands completed successfully from the [computation archive](computations.zip) at the pinned source revision `881b7de93`. The [command list](replay-commands.txt) lines were 1–5, 7, 9–16, 23–28, 43–49, 51–55, 57–73, 81–86, 88–93, 104–108 and 115. The archive and member checksums matched. The second pass repeated lines 4, 23–24, 26–28 and 82, including the resolutions, the mixed cuts and the two Manin index examples. These are internal reruns of the supplied programs. The findings beside the proof checklists give the scope of the individual checks.
 

@@ -11,8 +11,8 @@
   "source": "build.py",
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
   "build": "python3 build.py",
-  "mathematical_snapshot": "0c0eab6bfa3e7f0a2f14ca202eebfccdde8b2477",
-  "computation_snapshot": "22e686b6232697be422739c848ba431e08563d59",
+  "mathematical_snapshot": "fde32828655549b954e5a1c893011e4b3affb1fe",
+  "computation_snapshot": "fde32828655549b954e5a1c893011e4b3affb1fe",
   "papers": [
     "volume-i/01-method",
     "volume-i/02-level-raising",
@@ -24,7 +24,7 @@
   ],
   "verification": {
     "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
-    "compilation": "All seven papers, the introduction and the computational index were rebuilt from the standalone archive. Page text matches the collection. All 639 cross-paper links reach the expected pages. The epilogue closes Volume V before the computational index."
+    "compilation": "All seven papers, the introduction and the computational index were rebuilt from the standalone archive. Page text matches the collection. All 701 cross-paper links reach the expected pages. The epilogue closes Volume V before the computational index."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
