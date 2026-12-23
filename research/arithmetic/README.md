@@ -2953,6 +2953,13 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One rank-zero twist for all edge subsets | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
 | An elliptic-curve equivalent of the Four Colour Theorem | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
 | A sharp ten-prime covering obstruction in elementary Sha | Internal result | proved | [Source](HECKE_SELMER_CUTS.md) |
+| Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| An affine count and odd-cut test for five covers | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| The Penrose terms as Selmer groups at 431 | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| A common prime making every term elementary and rank zero | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
+| A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](HECKE_CYCLE_COVERS.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

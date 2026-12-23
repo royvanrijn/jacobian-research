@@ -103675,6 +103675,104 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.
 
+### ARITH-HECKE-CDC-PENROSE
+
+[Five ordered covers from the binary matroid Penrose polynomial](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** For a finite loopless multigraph with m edges and cycle dimension b the number of ordered five-cycle double covers, allowing empty entries, is 2^(-m)(-4)^b P_G(-4). The calculation covers nonsingular binary quadratic forms of arbitrary even dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct polar character calculation with the binary matroid convention. No conjectural existence or claim of priority. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-AFFINE
+
+[An affine count and odd-cut test for five covers](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** Fixing two binary cycles gives an affine system for the other two. The count is a sum of nonnegative powers of two over consistent pairs. Inconsistency has a two-cut certificate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Invertible substitution and linear duality. No uniform strict positivity argument. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-LIFT
+
+[Prescribed three-bit flows that no five-cover span contains](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** Explicit full three-spaces on the cube and the flower graph J5 fail the extension test for every basis. The Petersen graph has 170 full three-spaces, all extendible, and 50 distinct four-spaces of covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cut masks and exhaustive binary cycle enumeration. Failure concerns the prescribed row span only. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-SELMER
+
+[The Penrose terms as Selmer groups at 431](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** One twist realises the cycle code. On a separate cube of twists with 2b base primes and two per edge the entire marked two-Selmer spaces are two copies of the corresponding Penrose spaces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The simultaneous prime selection and whole twist kernels use the existing 431 graph results. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-PRIMARY
+
+[A common prime making every term elementary and rank zero](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** For each finite graph an enlargement by paired vertices preserves all base kernels and separates their exterior squares. At a positive relative density of common admissible prime twists every curve in the enlarged cube has rank zero and elementary two-primary Sha with the prescribed dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit projections isolate a maximal subset. The distribution and the rank-zero conclusion inherit the review obligations of the simultaneous first pairing theorem. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-INVERSE
+
+[Recovering the binary code from indexed Selmer dimensions](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** At most 1 + m + b(m-b) adaptive queries recover a b-dimensional binary code of length m from the rank family. The cut code of K6 gives exact cancellation despite independent column matrices and even after simultaneous rank-zero specialisation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.
+
+### ARITH-HECKE-CDC-431
+
+[A Petersen twist and two complete arithmetic cover counts](arithmetic/HECKE_CYCLE_COVERS.md)
+
+**Exact scope:** Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with --deep uses exact cubic readings, PARI rank output and binary linear algebra. No reliance on a BSD rank prediction. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

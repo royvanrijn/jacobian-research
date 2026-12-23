@@ -150109,6 +150109,182 @@
               "locator": "Proposition (A sharp obstruction on one curve)."
             }
           ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CDC-PENROSE",
+          "title": "Five ordered covers from the binary matroid Penrose polynomial",
+          "scope": "For a finite loopless multigraph with m edges and cycle dimension b the number of ordered five-cycle double covers, allowing empty entries, is 2^(-m)(-4)^b P_G(-4). The calculation covers nonsingular binary quadratic forms of arbitrary even dimension.",
+          "proof_type": "written",
+          "verification_note": "Direct polar character calculation with the binary matroid convention. No conjectural existence or claim of priority. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Theorem (Five covers and the Penrose polynomial)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CDC-AFFINE",
+          "title": "An affine count and odd-cut test for five covers",
+          "scope": "Fixing two binary cycles gives an affine system for the other two. The count is a sum of nonnegative powers of two over consistent pairs. Inconsistency has a two-cut certificate.",
+          "proof_type": "written",
+          "verification_note": "Invertible substitution and linear duality. No uniform strict positivity argument. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Theorem (A sum of affine solution counts)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+          "artifact_hash": "sha256:66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-CDC-LIFT",
+          "title": "Prescribed three-bit flows that no five-cover span contains",
+          "scope": "Explicit full three-spaces on the cube and the flower graph J5 fail the extension test for every basis. The Petersen graph has 170 full three-spaces, all extendible, and 50 distinct four-spaces of covers.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Cut masks and exhaustive binary cycle enumeration. Failure concerns the prescribed row span only. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Proposition (A prescribed eight-flow can fail all seven tests)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CDC-SELMER",
+          "title": "The Penrose terms as Selmer groups at 431",
+          "scope": "One twist realises the cycle code. On a separate cube of twists with 2b base primes and two per edge the entire marked two-Selmer spaces are two copies of the corresponding Penrose spaces.",
+          "proof_type": "written",
+          "verification_note": "The simultaneous prime selection and whole twist kernels use the existing 431 graph results. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Theorem (One marked twist and a cube of twists)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CDC-PRIMARY",
+          "title": "A common prime making every term elementary and rank zero",
+          "scope": "For each finite graph an enlargement by paired vertices preserves all base kernels and separates their exterior squares. At a positive relative density of common admissible prime twists every curve in the enlarged cube has rank zero and elementary two-primary Sha with the prescribed dimension.",
+          "proof_type": "written",
+          "verification_note": "Explicit projections isolate a maximal subset. The distribution and the rank-zero conclusion inherit the review obligations of the simultaneous first pairing theorem. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Theorem (Independent pairings on the enlarged twist family)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-CDC-INVERSE",
+          "title": "Recovering the binary code from indexed Selmer dimensions",
+          "scope": "At most 1 + m + b(m-b) adaptive queries recover a b-dimensional binary code of length m from the rank family. The cut code of K6 gives exact cancellation despite independent column matrices and even after simultaneous rank-zero specialisation.",
+          "proof_type": "written",
+          "verification_note": "Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Proposition (Recovering the code and a sharp failure outside cycle spaces)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+          "artifact_hash": "sha256:66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py"
+          ],
+          "id": "ARITH-HECKE-CDC-431",
+          "title": "A Petersen twist and two complete arithmetic cover counts",
+          "scope": "Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal replay with --deep uses exact cubic readings, PARI rank output and binary linear algebra. No reliance on a BSD rank prediction. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+              "locator": "Proposition (Twists for the triangle, tetrahedron and Petersen graph)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -468150,6 +468326,57 @@
           }
         ],
         "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-FIVE-COVERS",
+        "title": "Five covers, cut certificates and 73 twists at 431",
+        "scope": "Direct enumeration, the signed and positive counts, two blocked flows, the Petersen census, cut-code reconstruction, joint exterior ranks and marked prime matrices. The deep option checks Selmer dimensions with PARI/GP 2.15.4 for all 73 twists.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+            "sha256": "66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+            "locator": "Entire Python checker with --deep"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_line.py",
+            "sha256": "59771f323237662fdcf915a48f129fd1f47e29a23754763470db1ee6eaec7a15",
+            "locator": "COMMON, SEARCH, gp and realize"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_selmer_cuts.py",
+            "sha256": "e30bf76ffbd5870b15226f6dc51f5ea2aa488f1caa3e10a3d69197ae71658373",
+            "locator": "kernel, span, cut and alternating"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-CYCLE-CHARACTERS",
+        "title": "Binary quadratic characters and the even five-bit space",
+        "scope": "Congruence reduction on a binary symmetric matrix gives the normalized character average. In even five-bit coordinates the weight-two condition is an affine equation after fixing two cycles.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+            "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+            "locator": "Theorem (Five covers and the Penrose polynomial)."
+          },
+          {
+            "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+            "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+            "locator": "Theorem (A sum of affine solution counts)."
+          }
+        ],
+        "evidence_type": "written_proof"
       }
     ],
     "implications": [
@@ -729870,6 +730097,121 @@
           "sha256": "407c6c6324caae3dea24debd46f5c8ecf8660922abef141e61d0256e689ceccd",
           "locator": "Proposition (A sharp obstruction on one curve)."
         }
+      },
+      {
+        "id": "RULE-HECKE-CDC-PENROSE",
+        "premises": [
+          "SRC-HECKE-CYCLE-CHARACTERS"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-PENROSE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Theorem (Five covers and the Penrose polynomial)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-AFFINE",
+        "premises": [
+          "SRC-HECKE-CYCLE-CHARACTERS"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-AFFINE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Theorem (A sum of affine solution counts)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-LIFT",
+        "premises": [
+          "ARITH-HECKE-CDC-AFFINE",
+          "SRC-HECKE-FIVE-COVERS"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-LIFT",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Proposition (A prescribed eight-flow can fail all seven tests)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-SELMER",
+        "premises": [
+          "ARITH-HECKE-CDC-PENROSE",
+          "ARITH-HECKE-CDC-AFFINE",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-SELMER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Theorem (One marked twist and a cube of twists)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-PRIMARY",
+        "premises": [
+          "ARITH-HECKE-CDC-SELMER",
+          "ARITH-HECKE-SELMER-GRAPHS",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-PRIMARY",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Theorem (Independent pairings on the enlarged twist family)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-INVERSE",
+        "premises": [
+          "ARITH-HECKE-CDC-PRIMARY",
+          "ARITH-HECKE-CDC-SELMER",
+          "ARITH-HECKE-CDC-AFFINE"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-INVERSE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Proposition (Recovering the code and a sharp failure outside cycle spaces)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-CDC-431",
+        "premises": [
+          "ARITH-HECKE-CDC-SELMER",
+          "ARITH-HECKE-CDC-PRIMARY",
+          "ARITH-HECKE-CDC-LIFT",
+          "ARITH-HECKE-CDC-INVERSE",
+          "SRC-HECKE-FIVE-COVERS",
+          "SRC-HECKE-SELMER-CYCLE",
+          "SRC-HECKE-SELMER-CUTS",
+          "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+        ],
+        "conclusion": "ARITH-HECKE-CDC-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "locator": "Proposition (Twists for the triangle, tetrahedron and Petersen graph)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -823300,6 +823642,14 @@
               "nodes": [
                 "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Explicit checks",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+              ]
             }
           ]
         },
@@ -847602,6 +847952,186 @@
           ],
           "verification": "source_read",
           "verification_basis": "Lemma 1 counts ordered codeword tuples by their support union. The graphic count in the note follows directly from vertex labels and independent translations."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-BINARY-PENROSE",
+          "title": "On the interplay between embedded graphs and delta-matroids",
+          "title_status": "source_title",
+          "citation": "Carolyn Chun, Iain Moffatt, Steven D. Noble and Ralf Rueckriemen, §5, (5.1).",
+          "identifiers": {
+            "arxiv": "1602.01306"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1602.01306#page=18"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "The signed evaluation",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-PENROSE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Equation (5.1) gives the binary matroid convention of Aigner and Mielke. The evaluation is proved by character sums here."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-GGN",
+          "title": "On the number of B-flows of a graph",
+          "title_status": "source_title",
+          "citation": "Delia Garijo, Andrew Goodall and Jaroslav Nešetřil, §§3.2 and 3.2.4.",
+          "identifiers": {},
+          "urls": [
+            "https://iti.mff.cuni.cz/series/2011/547.pdf#page=7"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-PENROSE",
+                "ARITH-HECKE-CDC-AFFINE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The flow model uses the weight-two vectors. Section 3.2.4 gives the five-colour spectrum and contractor recurrence."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-HOFFMANN",
+          "title": "A note on 5-cycle double covers",
+          "title_status": "source_title",
+          "citation": "Arthur Hoffmann-Ostenhof, arXiv:1209.0096, Theorem 0.4.",
+          "identifiers": {
+            "arxiv": "1209.0096"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1209.0096#page=3"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-AFFINE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "The prescribed cubic subgraph is contained in one covering cycle. The criterion uses a matching obtained as the intersection and a four-flow on its complement."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-HUSEK-SAMAL",
+          "title": "Exponentially Many Circuit Double Covers",
+          "title_status": "source_title",
+          "citation": "Radek Hušek and Robert Šámal, arXiv:2607.24724, Observation 3.15, Theorem 3.16 and Conjecture 3.19.",
+          "identifiers": {
+            "arxiv": "2607.24724"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2607.24724#page=12"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-LIFT",
+                "ARITH-HECKE-CDC-AFFINE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the fixed-flow criterion, the extension count and their cubic hypotheses. The test in the note derives component parity by restriction and then varies the basis."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-GEELEN",
+          "title": "OpenAI’s proof of the Cycle Double Cover Theorem",
+          "title_status": "source_title",
+          "citation": "Jim Geelen, arXiv:2607.15399, §§2–3.",
+          "identifiers": {
+            "arxiv": "2607.15399"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2607.15399"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the vertex-potential construction starting from a three-bit flow on a cubic graph. The test in the note concerns containment in the span of five rows."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-ZHOU-WANG",
+          "title": "Covering Bridgeless Claw-Free Cubic Graphs with Perfect Matchings",
+          "title_status": "source_title",
+          "citation": "Huaibin Zhou and Xiumei Wang, arXiv:2610.01137, Conjecture 1.4.",
+          "identifiers": {
+            "arxiv": "2610.01137"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2610.01137#page=2"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-AFFINE"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Checked the stated distinction between eight and five even subgraphs. The five-cover conjecture is not an input."
+        },
+        {
+          "id": "REF-ARITH-HECKE-CDC-LEAN",
+          "title": "Verification record",
+          "title_status": "source_title",
+          "citation": "OpenAI, cdc-lean, VERIFICATION.md, 2026-07-09.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/cdc-lean/blob/main/VERIFICATION.md"
+          ],
+          "local_sources": [],
+          "resource_type": "software",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+              "locator": "Relation to the literature and remaining question",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-CDC-LIFT"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the verification record for finite loopless bridgeless multigraphs. No Lean replay or formal verification of this note is claimed."
         }
       ],
       "internal_citations": [
@@ -1178133,6 +1178663,120 @@
               "title": "Proposition (A sharp obstruction on one curve).",
               "nodes": [
                 "ARITH-HECKE-CUTS-FIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py",
+          "sha256": "66ef9c42b05bddedc2157bb587798454ec88e4cf06ab13484d2253e74147acf4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-FIVE-COVERS",
+            "SRC-HECKE-SELMER-CYCLE",
+            "SRC-HECKE-SELMER-CUTS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Direct enumeration, the signed and positive counts, two blocked flows, the Petersen census, cut-code reconstruction, joint exterior ranks and marked prime matrices. The deep option checks Selmer dimensions with PARI/GP 2.15.4 for all 73 twists.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_CYCLE_COVERS.md",
+          "sha256": "9fcac839fad0fb02821a6e61f424e8ae1b5e971a7fa4a07853dfba58fadf5f75",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-CDC-PENROSE",
+            "ARITH-HECKE-CDC-AFFINE",
+            "ARITH-HECKE-CDC-LIFT",
+            "ARITH-HECKE-CDC-SELMER",
+            "ARITH-HECKE-CDC-PRIMARY",
+            "ARITH-HECKE-CDC-INVERSE",
+            "ARITH-HECKE-CDC-431"
+          ],
+          "dependencies": [
+            "SRC-HECKE-CYCLE-CHARACTERS",
+            "SRC-HECKE-FIVE-COVERS",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-SELMER-GRAPHS",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "SRC-HECKE-SELMER-CYCLE",
+            "SRC-HECKE-SELMER-CUTS",
+            "EXT-ARITH-PARI-ELLRANK-UNCONDITIONAL-RANK-BOUNDS"
+          ],
+          "gaps": [],
+          "explanation": "Five ordered even subgraphs covering each edge twice. Penrose evaluation, affine tests and obstructions, a joint family of rank-zero twists of 431 and exact small examples. Strict positivity for every bridgeless graph is left open.",
+          "statements": [
+            {
+              "locator": "Theorem (Five covers and the Penrose polynomial).",
+              "kind": "theorem",
+              "line": 35,
+              "title": "Theorem (Five covers and the Penrose polynomial).",
+              "nodes": [
+                "ARITH-HECKE-CDC-PENROSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (A sum of affine solution counts).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem (A sum of affine solution counts).",
+              "nodes": [
+                "ARITH-HECKE-CDC-AFFINE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (A prescribed eight-flow can fail all seven tests).",
+              "kind": "proposition",
+              "line": 143,
+              "title": "Proposition (A prescribed eight-flow can fail all seven tests).",
+              "nodes": [
+                "ARITH-HECKE-CDC-LIFT"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (One marked twist and a cube of twists).",
+              "kind": "theorem",
+              "line": 206,
+              "title": "Theorem (One marked twist and a cube of twists).",
+              "nodes": [
+                "ARITH-HECKE-CDC-SELMER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Independent pairings on the enlarged twist family).",
+              "kind": "theorem",
+              "line": 257,
+              "title": "Theorem (Independent pairings on the enlarged twist family).",
+              "nodes": [
+                "ARITH-HECKE-CDC-PRIMARY"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Recovering the code and a sharp failure outside cycle spaces).",
+              "kind": "proposition",
+              "line": 325,
+              "title": "Proposition (Recovering the code and a sharp failure outside cycle spaces).",
+              "nodes": [
+                "ARITH-HECKE-CDC-INVERSE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Twists for the triangle, tetrahedron and Petersen graph).",
+              "kind": "proposition",
+              "line": 393,
+              "title": "Proposition (Twists for the triangle, tetrahedron and Petersen graph).",
+              "nodes": [
+                "ARITH-HECKE-CDC-431"
               ],
               "mapping_kind": "exact-statement"
             }
