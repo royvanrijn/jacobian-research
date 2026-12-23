@@ -2990,6 +2990,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Girth five and simultaneous transfer failure on marked twists of 431 | Internal result | proved | [Source](HECKE_PAIR_TRANSFER.md) |
 | Linear oddness and all 31 lines without a single plane | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
 | Cyclic connectivity four on marked hyperplanes at 431 | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
+| Escaping a Kempe class with two consecutive short cuts | Internal result | proved | [Source](HECKE_KEMPE_WINDING.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

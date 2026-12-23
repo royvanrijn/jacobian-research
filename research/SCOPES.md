@@ -104193,6 +104193,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Applies the binary cycle-space construction with an extra coordinate and the existing rank-zero theorem. No new arithmetic search. No independent review or formal verification.
 
+### ARITH-HECKE-KEMPE-WINDING
+
+[Escaping a Kempe class with two consecutive short cuts](arithmetic/HECKE_KEMPE_WINDING.md)
+
+**Exact scope:** In a simple disk triangulation with pentagonal rim, interior minimum degree five, the specified cycle and word rules (equivalently the two cut conditions in this setting) and class size at most twenty, let d be the positive number of consecutive short pairs among five cuts of differences at distance five (short means at most eight edges). The trapped class has twenty members and supplies at least 2d distinct successful first cuts of minimum length three. Each specified cut has one successful lift giving exactly two full colouring planes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Binary boundary ranks, projection, connectivity and word reachability plus a written argument by disjoint arcs in an annulus. CPython 3.12.3 internal replay. The order and short pairs are hypotheses. No classification or general existence claim. Internal only.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

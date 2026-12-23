@@ -151055,6 +151055,32 @@
               "locator": "Corollary (Odd cycle dimension at cyclic connectivity four)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_kempe_winding.py",
+          "artifact_hash": "sha256:eb0a59d5df04fe14ce2369de4e14ee3eab8d1cb639862dc22e68beb829fab279",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_KEMPE_WINDING.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_kempe_winding.py"
+          ],
+          "id": "ARITH-HECKE-KEMPE-WINDING",
+          "title": "Escaping a Kempe class with two consecutive short cuts",
+          "scope": "In a simple disk triangulation with pentagonal rim, interior minimum degree five, the specified cycle and word rules (equivalently the two cut conditions in this setting) and class size at most twenty, let d be the positive number of consecutive short pairs among five cuts of differences at distance five (short means at most eight edges). The trapped class has twenty members and supplies at least 2d distinct successful first cuts of minimum length three. Each specified cut has one successful lift giving exactly two full colouring planes.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Binary boundary ranks, projection, connectivity and word reachability plus a written argument by disjoint arcs in an annulus. CPython 3.12.3 internal replay. The order and short pairs are hypotheses. No classification or general existence claim. Internal only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+              "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
+              "locator": "Theorem (Consecutive short cuts)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -469332,9 +469358,14 @@
             "path": "arithmetic/HECKE_KEMPE_CUTS.md",
             "sha256": "98ff4af8cec69c3d140a5b5fa56226f1c92c8409acae160a229db048cca491ef",
             "locator": "The unproved step"
+          },
+          {
+            "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+            "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
+            "locator": "Scope and replay"
           }
         ],
-        "next_action": "In a trapped class exclude triples with three different missed edges on any triangle. Control longer odd cycles and the two lifts at the deleted vertex, or exhibit a trapped class with no successful triple to test the stronger version."
+        "next_action": "Extend the two-vertex recolouring beyond consecutive short cuts. For a long difference set, control how flipping it changes the parity of boundary paths, or find a trapped class with no successful triple. A general disk need not have the specified twenty-state cycle."
       },
       {
         "id": "SRC-HECKE-FLOWER-TRANSFER",
@@ -469396,6 +469427,24 @@
             "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
             "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
             "locator": "Petersen ports and label enumeration"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-KEMPE-WINDING",
+        "title": "Word complex and path separation in a twenty-state cycle",
+        "scope": "Generate the words and triangle complex, binary ranks forcing the centre and each singleton neighbour, projected cuts, local incidences and reachability after connectivity pruning. Test the two lifts on the earlier 67, 81 and 87 vertex fixtures.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_winding.py",
+            "sha256": "eb0a59d5df04fe14ce2369de4e14ee3eab8d1cb639862dc22e68beb829fab279",
+            "locator": "Python 3 checker"
           }
         ],
         "evidence_type": "exact_certificate"
@@ -731730,6 +731779,21 @@
           "sha256": "b0508d7de0a085f934aecf951296ca197e42091318026c0b242d042fd378f769",
           "locator": "Corollary (Odd cycle dimension at cyclic connectivity four)."
         }
+      },
+      {
+        "id": "RULE-HECKE-KEMPE-WINDING",
+        "premises": [
+          "ARITH-HECKE-KEMPE-LOWER",
+          "SRC-HECKE-KEMPE-WINDING"
+        ],
+        "conclusion": "ARITH-HECKE-KEMPE-WINDING",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+          "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
+          "locator": "Theorem (Consecutive short cuts)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -850015,6 +850079,14 @@
                 "ARITH-HECKE-KEMPE-SIX",
                 "ARITH-HECKE-KEMPE-FAMILY"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+              "locator": "Scope and replay",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-WINDING"
+              ]
             }
           ],
           "verification": "source_read",
@@ -850039,6 +850111,14 @@
               "nodes": [
                 "SRC-HECKE-KEMPE-CUTS",
                 "ARITH-HECKE-KEMPE-SIX"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+              "locator": "Scope and replay",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-WINDING"
               ]
             }
           ],
@@ -850153,6 +850233,30 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the construction with two positions per letter and four distinct indices at their incident edges. No complexity theorem is assumed. The two parity subgraphs used here are explicitly verified."
+        },
+        {
+          "id": "REF-ARITH-HECKE-KEMPE-AUDIT",
+          "title": "Audit of the twenty-state Kempe word and winding argument",
+          "title_status": "descriptive",
+          "citation": "Michael Amor Righi, kempe-degree-five, tag v2, notes/oracle_dec14/AUDIT2.md, 15 December 2026. Working notes.",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/righi/kempe-degree-five/blob/v2/notes/oracle_dec14/AUDIT2.md"
+          ],
+          "local_sources": [],
+          "resource_type": "research_notes",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+              "locator": "Scope and replay",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-WINDING"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the requirements on the twenty-state cycle, the word construction, winding argument and consequences for short boundaries. Context only. The binary rank and reachability checks here are self-contained."
         }
       ],
       "internal_citations": [
@@ -1181392,6 +1181496,49 @@
               "title": "Corollary (Odd cycle dimension at cyclic connectivity four).",
               "nodes": [
                 "ARITH-HECKE-PAIR-SNARKS-431"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_kempe_winding.py",
+          "sha256": "eb0a59d5df04fe14ce2369de4e14ee3eab8d1cb639862dc22e68beb829fab279",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-KEMPE-WINDING",
+            "SRC-HECKE-KEMPE-CUTS"
+          ],
+          "gaps": [],
+          "explanation": "Generate the words and triangle complex, binary ranks forcing the centre and each singleton neighbour, projected cuts, local incidences and reachability after connectivity pruning. Test the two lifts on the earlier 67, 81 and 87 vertex fixtures.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_KEMPE_WINDING.md",
+          "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-KEMPE-WINDING"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-KEMPE-LOWER",
+            "SRC-HECKE-KEMPE-WINDING",
+            "SRC-HECKE-KEMPE-CUTS",
+            "ARITH-HECKE-KEMPE-SIX"
+          ],
+          "gaps": [
+            "GAP-ARITH-HECKE-KEMPE-TRIPLE"
+          ],
+          "explanation": "Two explicit triple sums per consecutive short pair. The general three-cut goal remains open.",
+          "statements": [
+            {
+              "locator": "Theorem (Consecutive short cuts).",
+              "kind": "theorem",
+              "line": 52,
+              "title": "Theorem (Consecutive short cuts).",
+              "nodes": [
+                "ARITH-HECKE-KEMPE-WINDING"
               ],
               "mapping_kind": "exact-statement"
             }
