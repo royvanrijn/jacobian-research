@@ -40,22 +40,11 @@ moving those planes. Below we give a biquadratic construction with
 
 \subsection{The last doubling is a sum of exterior squares}
 
-The character isogeny gives rank zero and finite \(X\) under (GA1).
-Indeed the map to the product has kernel killed by \(n\), finite
-by finite descent. No intermediate field has rational two-torsion
-on any twist, since \(F\) is disjoint from the residual field.
-Let \(i_\chi,t_\chi\) be signed restriction and trace between the
-rational primary group and \(X\), in that order. They are adjoint
-for perfect alternating pairings by
-\href{https://arxiv.org/pdf/2103.08530v3\#page=5}{Morgan--Smith, Theorem 1.3(ii), Example 1.4}
-and \href{https://arxiv.org/pdf/2206.13403\#page=13}{Shapiro compatibility}.
-Character orthogonality gives
-\[
- i_\chi t_\chi=\sum_{g\in G}\chi(g)g,\qquad
-                   \sum_\chi i_\chi t_\chi=n .
-\]
-This proves the upper bound. No descent of invariant local
-conditions has been assumed.
+The character decomposition gives rank zero under (GA1).
+Proposition~\ref{prop:degreeimage} gives finiteness of \(X\)
+and the bound \(4nX=0\). No intermediate field has rational
+two-torsion since \(F\) is disjoint from the residual field.
+Keep the notation \(i_\chi,t_\chi\) for signed restriction and trace.
 
 Put \(S_\chi=\operatorname{Sel}_2(T^\chi/\mathbb Q)\subset H^1(\mathbb Q,V)\).
 These are planes. Restriction embeds their span in \(X[2]\) by
@@ -79,12 +68,10 @@ with pairing \(1/4\). Pairing their doubles with a trace reads
 its two coefficients modulo two in reversed order, proving the
 identity. Decomposable functionals separate bivectors.
 
-If the planes form a direct sum, the sum of the \(i_\chi\) is
-injective on elements killed by two, hence injective. The joint
-trace is then onto by duality. Their composite gives (GA2). In this
-case the invariant rational subgroups need not exhaust all signed
-invariants. Applying the principal presentation for the admissible
-family here would lose classes.
+For independent planes Proposition~\ref{prop:degreeimage} gives
+(GA2). The individual signed images need not exhaust the signed
+invariants. The descent of the local conditions in (CU10) used
+the restrictions on ramification there.
 
 \subsection{Constructing independently moving planes}
 

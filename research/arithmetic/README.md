@@ -2957,6 +2957,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Kummer transfer and its exceptional event | Internal result | proved | [Source](HECKE_BSD.md) |
 | One strict place suffices for the distributional transfer under Martin v2 | Internal result | proved | [Source](HECKE_BSD.md) |
 | Prime spin isolation with a summable divisor tail | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
+| What signed restriction determines above the field degree | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| All prescribed character groups above the degree in one tower | Internal result | proved | [Source](HECKE_SELMER_SPECTRUM.md) |
+| Every two-power Brauer multiplier in the same tower | Internal result | proved | [Source](HECKE_BRAUER_TOWER.md) |
 
 **Computed obligations:** 234 unresolved; 89 resolved within their exact scope.
 

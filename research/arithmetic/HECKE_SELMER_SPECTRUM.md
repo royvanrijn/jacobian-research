@@ -11,8 +11,8 @@ plane it selects depends on Frobenius on the **four**-torsion. We
 first use many such primes to separate two curves. We then let the
 unit parts of old twists switch the planes at fresh primes. This
 gives the exact range of the dimensions on any finite list of twists
-of one curve. The last section combines this with a separate lifting
-result to prescribe entire two-primary groups on an infinite family.
+of one curve. We combine this with successive lifting to prescribe rational primary
+groups and all cyclic factors above the field degree in one tower.
 
 ## Bounded differences detect the fourth division module
 
@@ -470,7 +470,7 @@ totally real multiquadratic extension.
 This application uses the project's simultaneous lifting theorems
 [G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
 and [H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
-Only their successive prime-selection argument is needed. The dimension
+Only their [successive prime-selection argument](#which-part-of-the-simultaneous-pairing-argument-is-needed) is needed. The dimension
 results (1) and (3) are independent of these inputs. For comparison,
 [Kim and Yu, Theorem 2](https://arxiv.org/pdf/2612.30264#page=3)
 give growth of the first pairing rank for twists of a single elliptic
@@ -517,3 +517,93 @@ settled at one step. The rank assertion over subfields follows by
 decomposing rationalised points under the finite character group.
 No uniform density in \(j\) or assertion about the full primary group
 over those subfields follows from this induction.
+
+## What survives multiplication by the field degree
+
+For an elliptic curve over a number field \(K\), let
+\(X(B/K)=\Sha(B/K)[2^\infty]\). Take a multiquadratic \(F/K\) of
+degree \(n\), \(G=\operatorname{Gal}(F/K)\), and let
+\(Y=\bigoplus_{\chi\in G^\vee} X(B^\chi/K)(\chi)\) be finite.
+For the sum \(i\) of signed restrictions write \(D=\ker i\).
+
+**Proposition (Character relations at arbitrary degree).**
+The map \(i\) induces an isomorphism of \(\mathbb Z_2[G]\)-modules
+\[
+  D^\perp/(D\cap D^\perp)\ \simeq\ nX(B/F)
+\]
+compatible with the quotient pairing on the left and the pairing
+\((nx,ny)\mapsto n\langle x,y\rangle\) on the right. For any power
+\(a\) of two, let \(D_a=D\cap aY\), with alternating form
+\(\beta_a(d,e)=\langle d/a,e\rangle_Y\). Then
+\[
+                 |anX(B/F)|=\frac{|aY|}{|D_a|\,|\operatorname{rad}\beta_a|}.
+\]
+See the [proof in V, Chapter 4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex).
+The adjoints use [Morgan–Smith, Corollary 4.9](https://arxiv.org/pdf/2206.13403#page=14)
+with Kummer conditions, preserved by restriction and the local norm.
+Finite descent first gives finiteness upstairs, without global finiteness
+of the odd components. In degree two this gives the [quadratic recursion](HECKE_PAIRED_PATHS.md#elementary-divisors-at-a-quadratic-step).
+In general \(D\) need not be a binary space. Even when it is zero
+the formula does not recover the factors killed by \(n\).
+
+**Theorem (Simultaneous prescription above the degree).**
+Let \(E/\mathbb Q\) have full residual \(S_3\) image at two, rank
+zero and finite \(Y_0=X(E/\mathbb Q)\). Give each nonzero vector
+\(w\) in \(W=\bigoplus_{j\ge1}\mathbb F_2\) a group
+\(Y_w=B_w\oplus B_w\) for any finite abelian two-group \(B_w\).
+One can embed \(W\) into the positive squareclasses, with independent
+generators of disjoint support, so that \(X(E^{d_w}/\mathbb Q)\simeq
+Y_w\) and for **every** finite subspace \(U\le W\),
+\[
+ F=\mathbb Q(\sqrt{d_w}:w\in U),\quad n=|U|,\quad
+ \operatorname{rank} E(F)=0,\qquad
+ n X(E/F)\simeq\bigoplus_{w\in U}Y_w(\chi_w).
+\]
+Here \(\chi_w\) is the corresponding sign. Inclusions of subspaces give
+the natural inclusions on these groups by restriction. Trace kills
+the new summands and multiplies the old ones by the relative degree.
+No choice of coordinate basis for the subfield is needed.
+
+Indeed the hypotheses give even initial Selmer dimension. The private
+inertia coordinates in the preceding prescription give independence
+including the empty product. The negative of a twist isomorphism
+acts identically on the residual module. Thus \(D[2]\) is precisely
+the relation space on the common binary Selmer classes by Kummer
+and inflation–restriction. The sign field cannot lie in the tower
+by private ramification, so the latter restriction is injective.
+Hence \(D=0\). The trace assertion follows by summing the signs.
+The [full construction in V, Chapter 10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
+includes a shorter argument for the even, distinct-label case of (3).
+It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
+
+### Which part of the simultaneous pairing argument is needed?
+
+Use only successive prime limits for a finite batch. In particular
+one can impose pairwise quadratic residuosity on the moving primes.
+All are positive, \(1\bmod8\), individually square at the fixed
+finite places of the batch and of three-cycle Frobenius. Conditional
+on any earlier tuple the new residue tests are independent at its
+fresh primes by the Chinese remainder theorem and Chebotarev.
+The tuple event has limiting mass \(2^{-\binom{s}{2}}\) for \(s\)
+prime slots among independent individually admissible choices.
+
+For the comparison in [IV, Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+keep these restrictions as indicators. In each off-diagonal term for
+first primes \(p,q\), the remaining primes must be squares at both,
+with **no** square test between \(p\) and \(q\). This is the same
+problem one step down with two more fixed places. At the final
+prime the twisting character is consequently trivial at all previously
+differenced places. The principal polarisation on the Weil restriction
+comes from the sum of the origin divisors. Its residual module is
+filtered by copies of \(V\), so there are no fixed vectors at a fresh
+three-cycle. This gives exactly the local hypotheses of
+[Morgan, Proposition 3.3](https://arxiv.org/pdf/2309.02374#page=10).
+The commutator producing the translation in (**) fixes all these
+abelian labels. The comparison (*) uses
+[Morgan–Smith, Theorem 1.3(ii) and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5)
+on the sum and difference isogeny. Varying the lift by an element
+of the orthogonal kernel does not change the result. These are
+the algebraic inputs to the successive Cauchy–Schwarz argument.
+No conductor-ordered error estimate, nontrivial local correction
+at an excluded prime, BSD assertion or uniformity over unbounded
+height is required. This argument does not audit those stronger claims.

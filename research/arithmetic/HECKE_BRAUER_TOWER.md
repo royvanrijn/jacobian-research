@@ -434,3 +434,30 @@ and the certified cubic field setup from
 The local matrices, the extension columns and the ranks through
 degree 32 are recomputed. The infinite step and Brauer statements are written
 arguments.
+
+## All multipliers on one field tower
+
+**Corollary (A common tower for every Brauer multiplier).**
+In the [simultaneous prescription theorem](HECKE_SELMER_SPECTRUM.md#what-survives-multiplication-by-the-field-degree)
+one may keep every prescribed rational group and also realise, for
+each \(h\ge1\), a fixed locally soluble genus-one curve \(C_h/\mathbb Q\)
+of period and index two whose least detecting Brauer order over each
+finite subfield \(F\) is \(2^h[F:\mathbb Q]\), both in the full group
+and modulo constants. These are torsors of different rational twists
+of \(E\), all with its residual module.
+
+Reserve independent squareclasses \(a_h\) outside the character space
+of the field tower and prescribe \((\mathbb Z/2^h)^2\) on \(E^{a_h}\).
+Even the groups on all \(a_h d_w\) with \(w\ne0\) can be assigned
+independently. The simultaneous formula applies to the whole coset
+\(a_h U\) since all its residual Selmer spaces are independent.
+A primitive rational generator \(y\) on the distinguished summand
+gives \(C_h\) of class \(2^{h-1}y\). With \(n=[F:\mathbb Q]\) its
+restriction lies in \(2^{h-1}n X(E^{a_h}/F)\) but not in
+\(2^h n X(E^{a_h}/F)\) by projection inside \(nX\) to this summand.
+Using an exponent bound on the entire upstairs group instead would fail
+when another summand is larger. The [full torsion test](#which-part-of-the-brauer-group-is-tested)
+and compactness give the result as in the
+[proof in V, Chapter 10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex).
+This is an existence theorem and does not specify the radicands of
+the earlier explicit example.

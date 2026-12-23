@@ -102705,7 +102705,7 @@ Tracked obligations from the catalogue:
 
 [The final doubling layer is a sum of inverse matrices](arithmetic/HECKE_PAIRED_PATHS.md)
 
-**Exact scope:** For the paired primes at 431 with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).
+**Exact scope:** For a full S3 curve over Q with zero initial two-Selmer and paired good odd transposition primes as specified with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -102719,7 +102719,7 @@ Tracked obligations from the catalogue:
 
 [Maximal primary exponent with vanishing rational Selmer groups](arithmetic/HECKE_PAIRED_PATHS.md)
 
-**Exact scope:** For [1,-1,1,-9,-8] there is a totally real multiquadratic tower with trivial rational two-Selmer on every character including the original curve. Every finite subfield has rank zero and primary Sha exponent equal to its degree. Paired paths suffice on successive prefixes, with exactly two maximal factors at each positive step.
+**Exact scope:** For any elliptic curve over Q with full S3 image at two and zero initial two-Selmer, a totally real multiquadratic tower has zero rational two-Selmer on every character twist and rank zero over every finite subfield. The primary exponent is the subfield degree n, the log order is ns for s active pairs and the number of maximal factors on positive prefixes is two.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -102727,7 +102727,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Successive prime prescription and a shortest spanning interval in the triangular graph give the assertion for all finite subfields. Written proof and internal finite checks. No independent review or formal verification.
+**Verification limits:** Use one sign-negative residue class for both primes of each pair. The product splits at the old places even if the sign field ramifies at two. The numerical seeds and finite checks concern 431 only. Internal proof, no independent review.
 
 ### ARITH-HECKE-SHA-PATH-RECURSION
 
@@ -103857,7 +103857,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.
+**Verification limits:** Uses the algebraic comparisons of IV G and H in successive prime limits. Extra pairwise local squares preserve the trivial local character at all previously differenced places. No use of conductor-ordered uniformity. Internal argument only.
 
 ### ARITH-HECKE-ORIGIN-DISTANCE
 
@@ -103928,6 +103928,48 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Internal proof by squarefull-pair counting, an upper Selberg square on long generators, binary interval subdivision and (8) in the balanced range. The finite replay checks (8d) and the sieve weight only. No independent review or formal verification.
+
+### ARITH-HECKE-SHA-DEGREE-IMAGE
+
+[What signed restriction determines above the field degree](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For any multiquadratic extension of number fields of degree n and an elliptic curve with finite primary groups on the character twists, nX is the orthogonal quotient by the radical of the kernel of joint restriction. For every power a of two the order of anX follows from the kernel on aY and its divided alternating form. At rank zero without residual points upstairs, the character sum maps isomorphically to nX exactly for independent binary Selmer spaces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof using Kummer-compatible adjunction at finite levels and finite descent. The quotient pairing is scaled, not the pairing inherited by restriction. No independent review.
+
+### ARITH-HECKE-SHA-PRESCRIBED-TOWER
+
+[All prescribed character groups above the degree in one tower](arithmetic/HECKE_SELMER_SPECTRUM.md)
+
+**Exact scope:** For any full S3 elliptic curve over Q of rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. A totally real tower realises every assignment simultaneously. For every finite subfield of degree n the curve has rank zero and nX is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written construction with private split inertia coordinates, distinct squareclasses modulo sign and independent wedges. Uses successive limits only. The groups killed by the field degree are not reconstructed. Internal review only.
+
+### ARITH-HECKE-BRAUER-MULTIPLIERS
+
+[Every two-power Brauer multiplier in the same tower](arithmetic/HECKE_BRAUER_TOWER.md)
+
+**Exact scope:** In the prescribed tower one can simultaneously choose for each positive integer h a fixed torsor of a rational quadratic twist with period and index two and least detecting Brauer order 2^h times the field degree over every finite subfield. The order is exact also modulo constants. All prescribed character groups of the original curve are retained.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Projection inside nX to the reserved character excludes higher division even in the presence of larger summands. Full Brauer torsion uses the compactness argument. No explicit radicands, independent review or formal verification.
 
 ### Supporting statements and targets
 

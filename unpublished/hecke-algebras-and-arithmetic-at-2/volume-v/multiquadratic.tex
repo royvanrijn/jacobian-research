@@ -2,8 +2,80 @@
 
 The character decomposition is only a rational isogeny. Taking the
 direct sum of the groups over \(\mathbb Q\) would generally give
-the wrong elementary divisors. We determine them in a range where
-the exponents increase along the faces.
+the wrong elementary divisors. We first determine the part that
+survives multiplication by the degree. Then we give a family in
+which the remaining factors can also be found.
+
+\subsection{What the character maps recover}
+
+Write \(X(B/K)=\Sha(B/K)[2^\infty]\) for an elliptic curve over
+a number field. For a multiquadratic extension \(F/K\) of degree
+\(n\), with group \(G\), put
+\[
+ X=X(B/F),\qquad Y=\bigoplus_{\chi\in G^\vee}X(B^\chi/K)(\chi).
+\]
+The parentheses give the action on the summand. Choose the twist
+isomorphisms over \(F\). Write \(i:Y\to X\) for the sum of signed
+restrictions and \(t:X\to Y\) for the joint signed trace.
+
+\begin{proposition}[The image of multiplication by the degree]\label{prop:degreeimage}
+Suppose all the rational character groups in \(Y\) are finite.
+Then \(X\) is finite. For \(D=\ker i\), with orthogonality taken
+in the sum of the Cassels--Tate pairings,
+\[
+ tX=D^\perp,\qquad
+ \boxed{nX\simeq D^\perp/(D\cap D^\perp)}
+                  \quad\text{over }\Z_2[G].
+\]
+The isomorphism by \(i\) identifies the quotient pairing with
+\((nx,ny)\mapsto n\langle x,y\rangle_X\).
+
+For any power \(a\) of two, including one, put \(D_a=D\cap aY\)
+and \(\beta_a(d,e)=\langle\widetilde d,e\rangle_Y\) on \(D_a\),
+where \(a\widetilde d=d\). Then
+\[
+             |anX|=|aY|/(|D_a|\,|\operatorname{rad}\beta_a|).
+\]
+If the character twists have rank zero and \(B(F)[2]=0\),
+then \(i\) identifies \(Y\) with \(nX\) if and only if their
+two-Selmer spaces are in direct sum in \(H^1(K,B[2])\).
+\end{proposition}
+
+\begin{proof}
+On the \(\chi\)-twist, restriction and corestriction preserve
+Kummer conditions by functoriality and the norm of points. They
+are adjoint by Morgan and Smith \cite[Theorem 1.3 and Example 1.4]{MSct},
+\cite[Corollary 4.9]{MSfield}, applied at finite torsion levels.
+Transport across the twist isomorphism preserves the polarisation.
+Thus \(i_\chi t_\chi=\sum_{g\in G}\chi(g)g\), and \(it=n\).
+In particular \(nX\) is finite, as is \(X[n]\) by finite descent.
+The primary pairings are now perfect. Adjointness gives
+\(tX=D^\perp\), and application of \(i\) gives the quotient.
+The pairing follows from
+\(\langle tx,ty\rangle_Y=n\langle x,y\rangle_X\).
+
+The form \(\beta_a\) is alternating and independent of division
+since \(Y[a]\perp aY\). Multiplication by \(a\) identifies
+\(Y/(D^\perp+Y[a])\) with \(aY/aD^\perp\). The former has order
+\(|D_a|\) by duality. A division of \(d\in D_a\) can be adjusted
+into \(D^\perp\) exactly when it annihilates \(D_a\), since
+\(D_a^\perp=D^\perp+Y[a]\). Hence
+\(D\cap aD^\perp=\operatorname{rad}\beta_a\), giving the count.
+
+In the last case the character decomposition of rationalised
+points gives rank zero upstairs. All point groups have odd order.
+Kummer identifies the groups killed by two with two-Selmer.
+The signs disappear on \(B[2]\), and restriction on residual
+cohomology is injective by inflation--restriction. Thus \(D[2]\)
+is exactly the space of relations between these subspaces.
+It vanishes if and only if \(D=0\).
+\end{proof}
+
+In particular the number of cyclic factors of order \(n2^j\),
+\(j\ge1\), is the number of order \(2^j\) in \(nX\). The formula
+alone says nothing about the factors killed by \(n\).
+
+\subsection{A family with one integral relation}
 
 Recall the conventions of Section~\xref{sec:cubes}, including
 equations (CU1)--(CU8). Here \(A=E_1^{(-17447)}\), where
@@ -39,16 +111,13 @@ unchanged with \(A^{(u_0)}\) in place of \(T\).
 \end{theorem}
 
 \paragraph{Proof.}
-Let \(R=\operatorname{Res}_{F/\mathbb Q} B_F\).
-The character maps give a rational isogeny from the product
-of the \(2^r\) indicated twists to \(R\), with adjoint composite
-\([2^r]\). By (CU6), \(R(\mathbb Q)=B(F)\) has rank zero and
-\(X=\Sha(R/\mathbb Q)[2^\infty]\) is finite. Indeed the kernel of
-the map from \(X\) to the product is killed by \(2^r\) and is
-finite by finite-level descent. Kummer and Shapiro identify
-\(X\) with the group on the left of (CU9). We use
-\href{https://arxiv.org/pdf/2206.13403\#page=13}{Morgan--Smith, Theorem 4.5 and Example 4.6}
-for the Selmer identification and compatibility of the pairings.
+By (CU6) all the character twists have rank zero and finite
+primary groups. Thus \(B(F)\) has rank zero and
+\(X=X(B/F)\) is finite by Proposition~\ref{prop:degreeimage}.
+To get (CU9) we need the individual invariants as well. Write
+\(R=\operatorname{Res}_{F/\Q} B_F\). Kummer and Shapiro identify
+\(X\) with the primary group of \(R/\Q\), with its pairing by
+\cite[Theorem 4.5 and Example 4.6]{MSfield}.
 
 \paragraph{Integral character subgroups.}
 For a character \(\chi=\chi_I\) of \(G\), the map from the

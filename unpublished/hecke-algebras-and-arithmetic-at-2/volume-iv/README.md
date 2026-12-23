@@ -67,6 +67,10 @@ Working draft supported by the Hecke research notes and dependency graph. Indepe
   - In P14.a check inertia at nonshared primes despite the shared reference prime, the passage to a quotient of a subgroup of the proposed field group and the variable omitted from each weight after every Cauchy–Schwarz reduction.
   - Compare the [shared-plane relations](shared-planes.tex) and [cube identities](cubes.tex) with the hypotheses on survival before inferring higher zero-sum dependencies. Distinguish the [prime-pair law](prime-pairings.tex) from the conditional individual laws in [octic spins](spin.tex) and [the shorter construction](saving.tex). The unconditional individual prime-twist distribution remains open.
 
+### The part used in the prescribed tower
+
+[Volume V, Chapter 10](../volume-v/characters.tex) uses the commutator calculation in G, the adjoint calculation (*) in H and translations (**) in successive prime limits. An internal check of this route imposed pairwise square conditions on the moving primes. After a difference at distinct primes both become fixed square tests for the remaining primes. This keeps Morgan’s local triviality hypothesis at every differenced place. It does not check the conductor-order estimates, the unrestricted correction or the zero-wedge arguments. The independent reviews above remain open.
+
 ### Scope of the checks
 
 At the [original origin](../../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin), check the arbitrary singleton label in the completion step and the truncation for both parities of the row set. For [prime isolation](../../../research/arithmetic/HECKE_PRIME_SPIN.md#a-fixed-divisor-test-for-prime-spins) check complete means at unique prime factors, coprimality in the Selberg square, the product interval and the cutoff identity (8d). In (14)–(16) check the fixed fields, the degree-one multiplicities and the uniform error for all retained rows. The fixed-divisor little-oh improvement for individual primes and the quantitative bound (15) for the table remain open.

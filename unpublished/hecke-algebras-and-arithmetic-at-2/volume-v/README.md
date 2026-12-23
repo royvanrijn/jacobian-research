@@ -2,7 +2,7 @@
 
 [Read Volume V](volume-v.pdf) · [TeX](main.tex) · [Series](../README.md) · [Metadata](metadata.json)
 
-Two fields can agree over every proper subfield and have different primary exponents. A fixed genus-one curve has least obstructing Brauer order four times the field degree in one tower. In another tower every rational character twist has trivial two-Selmer group.
+One tower realises prescribed character groups and determines all cyclic factors above the field degree. A second tower has zero two-Selmer on every rational twist and primary exponent equal to the degree over every finite subfield.
 
 Volume III supplies the squarefree level results. Volume IV supplies the pairings, cube reciprocity and the general calculation with two relaxed primes. Follow the [twist by 19417](../volume-iv/prime-pairings.tex) through Chapters 4–6 and 9–10. Chapter 6 ends with the auxiliary pairing used in the distribution in Chapter 8 and the construction in Chapter 9. Chapter 11 and the epilogue return to the untwisted second curve in [I.1](../01-method/introduction.tex).
 
@@ -21,7 +21,8 @@ Volume III supplies the squarefree level results. Volume IV supplies the pairing
 - [8. The distribution of exponents with fixed rational groups](distribution-start.tex)
   - [The equal-four specialisation and distribution proofs](distribution.tex)
 - [9. What all proper subfields miss](subfields.tex)
-- [10. One genus-one curve in a tower of fields](brauer.tex)
+- [10. Prescribing character groups and Brauer obstructions](brauer.tex)
+  - [One tower for all character prescriptions and every Brauer multiplier](characters.tex)
 - [11. Maximal exponent with trivial rational Selmer groups](paths.tex)
 - [Series epilogue · Returning to 431](epilogue.tex)
 
@@ -34,6 +35,7 @@ Volume III supplies the squarefree level results. Volume IV supplies the pairing
 - [The largest exponent over a totally real multiquadratic field](../../../research/arithmetic/HECKE_SHA_EXPONENT.md)
 - [Two full fields above the same proper-subfield diagram](../../../research/arithmetic/HECKE_PROPER_SUBFIELDS.md)
 - [Conditional distributions and the sharp exponent](../../../research/arithmetic/HECKE_EQUAL_FOUR_LAW.md)
+- [Simultaneous Selmer dimensions and all finite products](../../../research/arithmetic/HECKE_SELMER_SPECTRUM.md)
 - [One genus-one curve and two towers](../../../research/arithmetic/HECKE_BRAUER_TOWER.md)
 - [Paired primes and elementary divisors in degree eight](../../../research/arithmetic/HECKE_PAIRED_PATHS.md)
 
@@ -46,6 +48,8 @@ Volume III supplies the squarefree level results. Volume IV supplies the pairing
 ## Review
 
 For [higher lifting](lifting.tex) distinguish vanishing of the Brauer class from the construction of a primitive by norm equations. The [change of field](multiquadratic.tex) uses (CU1)–(CU8) of IV, Chapter 5. Formula (CU6) specifies the rational groups at finite first failure. The integral character subgroups are needed to obtain (CU9).
+
+For the [prescribed tower](characters.tex), check the arbitrary matrix on distinct labels, independence on fresh inertia coordinates and the extra local tests on every remaining prime after differencing. Only the successive-prime portions of IV, G and H enter. Test the restriction of a specified Brauer class in its own summand when a different character has larger exponent. For the [zero-Selmer tower](paths.tex), check adjacency prescription with a general sign field, including ramification at two.
 
 The proper-subfield check evaluates formal modules in ranks two through five. The Brauer calculation verifies the quartic and all 31 nonempty products through degree 32. The paired-prime calculation verifies four sextic readings, both graph families through six pairs and the finite doubling calculation on 2825 subspaces. The distribution calculation tests Smith forms and tensor identities on finite inputs. The prime selections, the order of limits in the exponent law and the infinite tower arguments require mathematical review.
 

@@ -16,7 +16,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 47 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 116 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 141 | How large a subspace of twists can survive a higher Selmer test? |
-| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 79 | How much arithmetic can remain hidden from every rational character? |
+| [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 82 | How much arithmetic can remain hidden from every rational character? |
 
 ## Following the curve of conductor 431
 
@@ -58,7 +58,7 @@ The method in the first paper is **Sign–Equation Reconstruction**. Local Galoi
 
 [Volume IV](volume-iv/) starts with the four-cycle at 431. Chapters 1–6 develop the higher pairings, including the [calculation with two relaxed primes](volume-iv/relaxed.tex). Chapters 7–11 compare the information in different families. The individual prime law and the one-prime saving in Chapters 8–9 require a short character sum hypothesis. Chapters 12–15 pass from the largest surviving subspaces to their critical counts and the fluctuations of exact groups. P14 supplies the fixed-prime-count argument. The [original-origin calculation under review](../../research/arithmetic/HECKE_SELMER_ORIGIN.md#what-remains-at-the-original-origin) separates the remaining analytic estimates from the changes of coordinates. For the distinction between prescribing a finite row and detecting a bias, start with [one fixed prime](volume-iv/fixed-marks.tex), then read [the joint law](volume-iv/two-marks.tex) and [the disjoint samples](volume-iv/mark-screen.tex).
 
-[Volume V](volume-v/) uses the pairings of IV. For the sharp exponent, read IV §§1–5 and V §§4–6. On the specified curve with rank zero and rational two-primary group (ℤ/4)² at every character, the maximum over totally real multiquadratic fields of degree n = 2ʳ, r ≥ 1, is 4n. The [distribution](volume-v/distribution-start.tex) needs the integral action and the [auxiliary pairing](volume-v/auxiliary.tex). Chapters 9–11 ask what proper subfields detect, follow one genus-one curve up a tower, then attain exponent n on the second curve of conductor 431 with every rational character twist having trivial two-Selmer group.
+[Volume V](volume-v/) starts the change of field with the [signed restriction and trace formula](volume-v/multiquadratic.tex). For the two closing theorems read IV §§2–3, then V §§10–11. The [prescribed tower](volume-v/characters.tex) determines every cyclic factor above the degree and carries one fixed curve for each Brauer multiplier. The [second tower](volume-v/paths.tex) attains the degree with all rational two-Selmer groups zero. Both statements include non-coordinate subfields.
 
 The chapter guides link the supporting notes, including the slice tables in I.3 and the alternative dyadic converse in III. The [weighted comparison for squared Hecke eigenvalues](../../research/arithmetic/HECKE_WEIGHTED_BANK_COMPARISON.md) belongs to the separate fixed-shift problem.
 

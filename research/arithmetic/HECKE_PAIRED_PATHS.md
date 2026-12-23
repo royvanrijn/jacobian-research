@@ -1,13 +1,10 @@
 # Maximal exponent when every rational twist has zero 2-Selmer group
 
-Fix
-\[
-  E=[1,-1,1,-9,-8],\qquad V=E[2],\qquad
-  X(B/K)=\Sha(B/K)[2^\infty].
-\]
-The curve has conductor 431. Write \(X_F=X(E/F)\) and \(C_m=\mathbb Z/m\).
-We use the original curve throughout. In particular there is no
-distinguished rational character carrying a nontrivial initial group.
+Let \(E/\mathbb Q\) be any elliptic curve with
+\(\operatorname{Gal}(\mathbb Q(E[2])/\mathbb Q)=S_3\) and \(\operatorname{Sel}_2(E/\mathbb Q)=0\).
+Put \(V=E[2]\), \(X(B/K)=\Sha(B/K)[2^\infty]\), \(X_F=X(E/F)\) and \(C_m=\mathbb Z/m\).
+All explicit examples here use \(E=[1,-1,1,-9,-8]\)
+of conductor 431.
 
 **Theorem (A tower with all rational Selmer groups zero).**
 There is an infinite totally real multiquadratic extension
@@ -49,7 +46,7 @@ In each comparison the difference comes from a square class over
 
 ## The local coordinates
 
-We recall the needed part of the [cubic calculation](HECKE_BRAUER_TOWER.md#the-biquadratic-certificate).
+For the example at 431 we recall the needed part of the [cubic calculation](HECKE_BRAUER_TOWER.md#the-biquadratic-certificate).
 Let \(K=\mathbb Q[y]/(y^3-y-8)\), and let
 \(\alpha=(3y^2+7y)/8\) be a root of the completed-square division
 cubic \(g=x^3-3x^2/4-17x/2-31/4\). The permutation module on the
@@ -81,10 +78,14 @@ condition is unramified. Now \(K\) has class number one and
 norm-one unit generator \(u=13-6y\) with readings \((5,7,3)\).
 The unit fails the dyadic test, proving the initial zero.
 
-Use distinct good odd primes of transposition Frobenius, in pairs
-\((p_i,q_i)\), with \(d_i=p_iq_i\). Require each \(d_i\) to be
-square at \(2,431,\infty\) and at every vertex outside its pair.
-Here \(p_i,q_i\) have splitting type \((1,2)\) in \(K\).
+Return to the general curve. The sign field of \(V\) is quadratic
+and unramified outside two and the bad places. Take distinct good
+odd transposition primes in pairs \((p_i,q_i)\), with \(d_i=p_iq_i\).
+Require each \(d_i\) to be square at two, infinity, all the bad
+places and every vertex outside its pair. The sign field cannot
+occur in this tower since every nonempty product ramifies at a
+fresh good place. Thus \(V\) retains full image over every subfield.
+In particular residual restriction stays injective.
 Write the two local Kummer lines, unramified and ramified respectively,
 as \(L_v,M_v\). By [Klagsbrun–Mazur–Rubin, Lemmas 3.7, 5.2, 5.4 and
 Proposition 5.9](https://annals.math.princeton.edu/wp-content/uploads/annals-v178-n1-p05-p.pdf#page=17)
@@ -109,13 +110,17 @@ Use henceforth graphs in which **every** such matrix is invertible,
 including the empty matrix. This proves zero Selmer for every
 rational character, hence zero rank and zero primary group there.
 
-These graphs can be prescribed successively. Take new primes
-\(1\bmod8\), nonsquares modulo 431 and squares at all previously
-chosen vertices. Reciprocity preserves the splitting requirements.
-The residue class fixes the sign in \(S_3\) to be odd. It is
-compatible with transposition Frobenius since the sign field is the
-maximal abelian subextension. [Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9)
-prescribes the evaluations of the independent earlier classes in
+To prescribe the graph, set \(m=8\prod_{\ell\mid N_E,\ \ell\ne 2}\ell\)
+where \(N_E\) is the conductor. The quadratic sign character factors
+through this modulus. Fix a unit class \(u\bmod m\) on which it is
+negative. Require each new prime to lie in this class and to be
+a square modulo every earlier vertex. The Chinese remainder theorem
+permits these conditions and the sign forces a transposition.
+A pair product is a local square at the original places, even when
+\(u\ne1\bmod8\). It is \(1\bmod4\), so reciprocity makes every
+earlier pair product a square at the new vertices as well. At 431
+we may take \(u=1\bmod8\) and a nonsquare modulo 431.
+[Mazur–Rubin, Lemma 3.5](https://arxiv.org/pdf/0904.3709#page=9) permit us to prescribe the evaluations of the independent earlier classes in
 \(V/(\sigma-1)V\) at a transposition \(\sigma\), keeping the
 abelian and residual actions fixed. Chebotarev in the finite
 compositum with their cocycle fields supplies infinitely many
@@ -400,6 +405,8 @@ and (1) already handles the last step. This reduces the computation to finitely 
 fields. The examples below show why extra tests are necessary.
 
 ## What changes in degree eight
+
+For the remaining examples return to \(E=[1,-1,1,-9,-8]\) of conductor 431.
 
 **Proposition (The first extra bit).**
 Take the three-pair path, optionally with the extra edge \(b_1a_3\).

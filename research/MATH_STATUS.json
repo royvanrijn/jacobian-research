@@ -146267,7 +146267,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
-              "sha256": "f1c4ec3b36a7eaeb28839b58b0aca07303cb0f2c5f8b12acc22d32bf581675f6",
+              "sha256": "f17d1b654e94c1a308e6908801ab270bc8ceb3ac5e570b4d8be1cb8981510528",
               "locator": "th:fieldchange"
             }
           ]
@@ -146291,7 +146291,7 @@
           "sources": [
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
-              "sha256": "f1c4ec3b36a7eaeb28839b58b0aca07303cb0f2c5f8b12acc22d32bf581675f6",
+              "sha256": "f17d1b654e94c1a308e6908801ab270bc8ceb3ac5e570b4d8be1cb8981510528",
               "locator": "th:ordereight"
             }
           ]
@@ -147184,7 +147184,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-              "sha256": "1a5eb1b893adbc6070af23175d7f4939f678666437cf6498c97e481890ddaa4b",
+              "sha256": "ef8815aaa1f4853cc9ef4edd94f54aa58ffbd0f2834fd0ea022839dc53382093",
               "locator": "th:maxsha"
             }
           ]
@@ -147213,7 +147213,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-              "sha256": "1a5eb1b893adbc6070af23175d7f4939f678666437cf6498c97e481890ddaa4b",
+              "sha256": "ef8815aaa1f4853cc9ef4edd94f54aa58ffbd0f2834fd0ea022839dc53382093",
               "locator": "th:bifield"
             }
           ]
@@ -147242,7 +147242,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-              "sha256": "1a5eb1b893adbc6070af23175d7f4939f678666437cf6498c97e481890ddaa4b",
+              "sha256": "ef8815aaa1f4853cc9ef4edd94f54aa58ffbd0f2834fd0ea022839dc53382093",
               "locator": "th:signedfield"
             }
           ]
@@ -147613,12 +147613,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-              "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
               "locator": "Proposition (Full torsion and descent)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-              "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+              "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
               "locator": "prop:brdescent"
             }
           ]
@@ -147642,12 +147642,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-              "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
               "locator": "Lemma (A rational character isolated by trace)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-              "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+              "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
               "locator": "lem:brtrace"
             }
           ]
@@ -147675,12 +147675,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-              "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
               "locator": "Proposition (A seed and two extension columns)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-              "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+              "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
               "locator": "prop:brauerseed"
             }
           ]
@@ -147708,12 +147708,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-              "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
               "locator": "Theorem (One curve in one tower)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-              "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+              "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
               "locator": "th:brauertower"
             }
           ]
@@ -147741,12 +147741,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-              "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
               "locator": "Corollary (A tower with all character groups fixed)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-              "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+              "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
               "locator": "cor:brauerfour"
             }
           ]
@@ -148170,18 +148170,18 @@
           "evidence": [],
           "id": "ARITH-HECKE-SHA-PATH-INVERSE",
           "title": "The final doubling layer is a sum of inverse matrices",
-          "scope": "For the paired primes at 431 with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).",
+          "scope": "For a full S3 curve over Q with zero initial two-Selmer and paired good odd transposition primes as specified with every union of pairs nonsingular, an affine character family of dimension r at least one with s varying pairs has primary length 2^r s. The image of the sum of the padded inverse principal matrices gives precisely the layer multiplied by 2^(r-1).",
           "proof_type": "written",
           "verification_note": "Quadratic Cassels–Tate form from sum and intersection conditions, then signed adjunction on the common restricted classes. Written proof and internal finite checks. No independent review or formal verification.",
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
               "locator": "Theorem (Inverse matrices for the top layer)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "sha256": "27e0360b41cdcf49f216357fc7789a69faf839af80f403303cd988e83e5a4a59",
               "locator": "th:pathinverse"
             }
           ]
@@ -148199,18 +148199,18 @@
           "evidence": [],
           "id": "ARITH-HECKE-SHA-PATH-TOWER",
           "title": "Maximal primary exponent with vanishing rational Selmer groups",
-          "scope": "For [1,-1,1,-9,-8] there is a totally real multiquadratic tower with trivial rational two-Selmer on every character including the original curve. Every finite subfield has rank zero and primary Sha exponent equal to its degree. Paired paths suffice on successive prefixes, with exactly two maximal factors at each positive step.",
+          "scope": "For any elliptic curve over Q with full S3 image at two and zero initial two-Selmer, a totally real multiquadratic tower has zero rational two-Selmer on every character twist and rank zero over every finite subfield. The primary exponent is the subfield degree n, the log order is ns for s active pairs and the number of maximal factors on positive prefixes is two.",
           "proof_type": "written",
-          "verification_note": "Successive prime prescription and a shortest spanning interval in the triangular graph give the assertion for all finite subfields. Written proof and internal finite checks. No independent review or formal verification.",
+          "verification_note": "Use one sign-negative residue class for both primes of each pair. The product splits at the old places even if the sign field ramifies at two. The numerical seeds and finite checks concern 431 only. Internal proof, no independent review.",
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
               "locator": "Theorem (A tower with all rational Selmer groups zero)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "sha256": "27e0360b41cdcf49f216357fc7789a69faf839af80f403303cd988e83e5a4a59",
               "locator": "th:pathtower"
             }
           ]
@@ -148234,12 +148234,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
               "locator": "Proposition (Recursion with the common classes retained)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "sha256": "27e0360b41cdcf49f216357fc7789a69faf839af80f403303cd988e83e5a4a59",
               "locator": "prop:pathrecursion"
             }
           ]
@@ -148263,12 +148263,12 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-              "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+              "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
               "locator": "Proposition (The first extra bit)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-              "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+              "sha256": "27e0360b41cdcf49f216357fc7789a69faf839af80f403303cd988e83e5a4a59",
               "locator": "prop:pathoctic"
             }
           ]
@@ -150426,7 +150426,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
               "locator": "Theorem (Two-Selmer near-companionship)."
             }
           ]
@@ -150450,7 +150450,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
               "locator": "Theorem (Exact simultaneous dimensions)."
             }
           ]
@@ -150477,7 +150477,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
               "locator": "Proposition (A common twist at 431)."
             }
           ]
@@ -150497,12 +150497,17 @@
           "title": "Prescribing two-primary groups on every nonempty finite product",
           "scope": "For any full S3 elliptic curve over Q of even two-Selmer dimension and arbitrary finite abelian two-groups B_I, independent positive coprime squareclasses give rank zero and B_I plus B_I for primary Sha on every nonempty finite product indexed by I. Binary spaces form a direct sum together with the original. The 431 seed also gives rank zero over every finite subfield.",
           "proof_type": "written",
-          "verification_note": "Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.",
+          "verification_note": "Uses the algebraic comparisons of IV G and H in successive prime limits. Extra pairwise local squares preserve the trivial local character at all previously differenced places. No use of conductor-ordered uniformity. Internal argument only.",
           "sources": [
             {
               "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-              "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
               "locator": "Corollary (Independent prescription on all finite products)."
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "locator": "Which part of the simultaneous pairing argument is needed?"
             }
           ]
         },
@@ -150648,6 +150653,93 @@
               "path": "arithmetic/HECKE_PRIME_SPIN.md",
               "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
               "locator": "The relation on embeddings, (6), and the unconditional bilinear estimate (8)"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "title": "What signed restriction determines above the field degree",
+          "scope": "For any multiquadratic extension of number fields of degree n and an elliptic curve with finite primary groups on the character twists, nX is the orthogonal quotient by the radical of the kernel of joint restriction. For every power a of two the order of anX follows from the kernel on aY and its divided alternating form. At rank zero without residual points upstairs, the character sum maps isomorphically to nX exactly for independent binary Selmer spaces.",
+          "proof_type": "written",
+          "verification_note": "Written proof using Kummer-compatible adjunction at finite levels and finite descent. The quotient pairing is scaled, not the pairing inherited by restriction. No independent review.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "locator": "Proposition (Character relations at arbitrary degree)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+              "sha256": "f17d1b654e94c1a308e6908801ab270bc8ceb3ac5e570b4d8be1cb8981510528",
+              "locator": "prop:degreeimage"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+          "title": "All prescribed character groups above the degree in one tower",
+          "scope": "For any full S3 elliptic curve over Q of rank zero and finite two-primary Sha, choose one doubled finite abelian two-group per nonzero character of a countably generated multiquadratic tower. A totally real tower realises every assignment simultaneously. For every finite subfield of degree n the curve has rank zero and nX is the signed sum, including the original group. This determines all factors of order larger than n and the restrictions and traces on these images.",
+          "proof_type": "written",
+          "verification_note": "Written construction with private split inertia coordinates, distinct squareclasses modulo sign and independent wedges. Uses successive limits only. The groups killed by the field degree are not reconstructed. Internal review only.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+              "locator": "Theorem (Simultaneous prescription above the degree)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+              "sha256": "c364f067374e19fc1d48096595d810f19dcc3e489a241f91ab4b72165a8a83e7",
+              "locator": "th:prescribetower"
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_BRAUER_TOWER.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-BRAUER-MULTIPLIERS",
+          "title": "Every two-power Brauer multiplier in the same tower",
+          "scope": "In the prescribed tower one can simultaneously choose for each positive integer h a fixed torsor of a rational quadratic twist with period and index two and least detecting Brauer order 2^h times the field degree over every finite subfield. The order is exact also modulo constants. All prescribed character groups of the original curve are retained.",
+          "proof_type": "written",
+          "verification_note": "Projection inside nX to the reserved character excludes higher division even in the presence of larger summands. Full Brauer torsion uses the compactness argument. No explicit radicands, independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_BRAUER_TOWER.md",
+              "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
+              "locator": "Corollary (A common tower for every Brauer multiplier)."
+            },
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+              "sha256": "c364f067374e19fc1d48096595d810f19dcc3e489a241f91ab4b72165a8a83e7",
+              "locator": "cor:allmultipliers"
             }
           ]
         }
@@ -468826,7 +468918,7 @@
       {
         "id": "EXT-HECKE-SHAPIRO-PAIRING",
         "title": "Shapiro and Kummer conditions for Weil restriction",
-        "scope": "Morgan and Smith, Theorem 4.5 and Example 4.6. For a finite separable extension in characteristic zero the Shapiro isomorphism respects the multiplication-by-n Kummer conditions for the Weil restriction and identifies the Cassels–Tate pairing under the induced duality.",
+        "scope": "Morgan and Smith, Theorem 4.5 and Example 4.6. For a finite separable extension in characteristic zero the Shapiro isomorphism respects the multiplication-by-n Kummer conditions for the Weil restriction and identifies the Cassels–Tate pairing under the induced duality. Corollary 4.9 gives restriction and corestriction adjunction for compatible local conditions, in particular Kummer conditions by restriction and norm of points.",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -468837,6 +468929,11 @@
             "path": "arithmetic/HECKE_PAIRING_CUBES.md",
             "sha256": "80a0467853728e8b27fa94a9083f4ad9e67ed7644554fa928e6576fa19072daa",
             "locator": "Integral change of field, identification of X"
+          },
+          {
+            "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+            "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
+            "locator": "Character relations at arbitrary degree, Corollary 4.9 on signed restriction and trace"
           }
         ],
         "evidence_type": "external_theorem"
@@ -469511,7 +469608,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-            "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+            "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
             "locator": "Which part of the Brauer group is tested?"
           }
         ],
@@ -469529,7 +469626,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-            "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+            "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
             "locator": "Which part of the Brauer group is tested?"
           }
         ],
@@ -469843,7 +469940,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-            "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+            "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
             "locator": "The quadratic calculation"
           }
         ],
@@ -470413,7 +470510,7 @@
         "sources": [
           {
             "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-            "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+            "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
             "locator": "The two local choices, KMR"
           }
         ],
@@ -730020,7 +730117,8 @@
           "ARITH-HECKE-CUBE-PRIMARY",
           "EXT-HECKE-SHAPIRO-PAIRING",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "SRC-HECKE-CUBE-TABLES"
+          "SRC-HECKE-CUBE-TABLES",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
         ],
         "conclusion": "ARITH-HECKE-CUBE-FIELD-CHANGE",
         "status": "proved",
@@ -730754,7 +730852,8 @@
           "EXT-HECKE-SHAPIRO-PAIRING",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
           "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
-          "SRC-HECKE-EQUAL-FOUR"
+          "SRC-HECKE-EQUAL-FOUR",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
         ],
         "conclusion": "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
         "status": "proved",
@@ -731020,7 +731119,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "locator": "Proposition (Full torsion and descent)."
         }
       },
@@ -731030,14 +731129,15 @@
           "ARITH-HECKE-PRIME-PAIRING",
           "EXT-HECKE-ELLIPTIC-ALTERNATION",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "EXT-HECKE-SHAPIRO-PAIRING"
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
         ],
         "conclusion": "ARITH-HECKE-BRAUER-TRACE",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "locator": "Lemma (A rational character isolated by trace)."
         }
       },
@@ -731054,7 +731154,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "locator": "Proposition (A seed and two extension columns)."
         }
       },
@@ -731077,7 +731177,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "locator": "Theorem (One curve in one tower)."
         }
       },
@@ -731102,7 +731202,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "locator": "Corollary (A tower with all character groups fixed)."
         }
       },
@@ -731394,14 +731494,15 @@
           "EXT-HECKE-SHA-LOCAL-GLOBAL",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
           "EXT-HECKE-SHAPIRO-PAIRING",
-          "ARITH-HECKE-SHA-SIGNED-DESCENT"
+          "ARITH-HECKE-SHA-SIGNED-DESCENT",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
         ],
         "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
           "locator": "Theorem (Inverse matrices for the top layer)."
         }
       },
@@ -731418,7 +731519,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
           "locator": "Theorem (A tower with all rational Selmer groups zero)."
         }
       },
@@ -731428,14 +731529,15 @@
           "ARITH-HECKE-SHA-PATH-INVERSE",
           "CERT-HECKE-SHA-PAIRED-PATHS",
           "EXT-HECKE-FOUR-SELMER-RADICAL",
-          "EXT-HECKE-SHAPIRO-PAIRING"
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
         ],
         "conclusion": "ARITH-HECKE-SHA-PATH-RECURSION",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
           "locator": "Proposition (Recursion with the common classes retained)."
         }
       },
@@ -731452,7 +731554,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
           "locator": "Proposition (The first extra bit)."
         }
       },
@@ -733216,7 +733318,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
           "locator": "Theorem (Two-Selmer near-companionship)."
         }
       },
@@ -733237,7 +733339,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
           "locator": "Theorem (Exact simultaneous dimensions)."
         }
       },
@@ -733253,7 +733355,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
           "locator": "Proposition (A common twist at 431)."
         }
       },
@@ -733262,15 +733364,19 @@
         "premises": [
           "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
           "ARITH-HECKE-SPECTRUM-431",
-          "ARITH-HECKE-JOINT-PAIRINGS",
-          "ARITH-HECKE-SECOND-PAIRINGS"
+          "EXT-HECKE-MORGAN-PRIME-TWIST",
+          "EXT-HECKE-FOUR-SELMER-RADICAL",
+          "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+          "SRC-HECKE-SEL-WEIL-PAIR",
+          "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+          "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY"
         ],
         "conclusion": "ARITH-HECKE-SPECTRUM-TOWER",
         "status": "proved",
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
           "locator": "Corollary (Independent prescription on all finite products)."
         }
       },
@@ -734215,6 +734321,55 @@
           "path": "arithmetic/HECKE_PRIME_SPIN.md",
           "sha256": "221e4cda199c8af6798584116185889a5c3ee5ef888656c4e51497656207880f",
           "locator": "Theorem (Prime isolation with a summable divisor tail)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-DEGREE-IMAGE",
+        "premises": [
+          "EXT-HECKE-SHAPIRO-PAIRING",
+          "EXT-HECKE-ELLIPTIC-ALTERNATION",
+          "EXT-HECKE-FOUR-SELMER-RADICAL"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "sha256": "f17d1b654e94c1a308e6908801ab270bc8ceb3ac5e570b4d8be1cb8981510528",
+          "locator": "prop:degreeimage"
+        }
+      },
+      {
+        "id": "RULE-HECKE-SHA-PRESCRIBED-TOWER",
+        "premises": [
+          "ARITH-HECKE-SPECTRUM-TOWER",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE"
+        ],
+        "conclusion": "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "sha256": "c364f067374e19fc1d48096595d810f19dcc3e489a241f91ab4b72165a8a83e7",
+          "locator": "th:prescribetower"
+        }
+      },
+      {
+        "id": "RULE-HECKE-BRAUER-MULTIPLIERS",
+        "premises": [
+          "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+          "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "ARITH-HECKE-SPECTRUM-TOWER",
+          "ARITH-HECKE-BRAUER-TORSION",
+          "EXT-HECKE-BRAUER-SUM"
+        ],
+        "conclusion": "ARITH-HECKE-BRAUER-MULTIPLIERS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "sha256": "c364f067374e19fc1d48096595d810f19dcc3e489a241f91ab4b72165a8a83e7",
+          "locator": "cor:allmultipliers"
         }
       }
     ],
@@ -847651,6 +847806,15 @@
                 "ARITH-HECKE-GRAPH-FULL-PAIRING",
                 "ARITH-HECKE-GRAPH-PAIRED-GROUP"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Successive isogeny comparison with fixed local squares",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-FOUR-SELMER-RADICAL",
+                "ARITH-HECKE-SPECTRUM-TOWER"
+              ]
             }
           ],
           "verification": "source_read",
@@ -848326,6 +848490,15 @@
               "role": "mathematical_input",
               "nodes": [
                 "ARITH-HECKE-ORIGIN-SMALL-DIVISORS"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Successive pairwise squares at the differencing primes",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-MORGAN-PRIME-TWIST",
+                "ARITH-HECKE-SPECTRUM-TOWER"
               ]
             }
           ],
@@ -850260,13 +850433,14 @@
           "urls": [
             "https://arxiv.org/pdf/2206.13403",
             "https://doi.org/10.1007/s40993-024-00545-2",
-            "https://arxiv.org/pdf/2206.13403#page=13"
+            "https://arxiv.org/pdf/2206.13403#page=13",
+            "https://arxiv.org/pdf/2206.13403#page=14"
           ],
           "local_sources": [],
           "verification": "source_read",
           "resource_type": "paper",
           "title_status": "source_title",
-          "verification_basis": "Read the Shapiro pairing identity (4.7) and the multiplication-by-n local conditions (4.8). The signed descent and integral character-table argument are separate.",
+          "verification_basis": "Read the Shapiro pairing identity (4.7) and the multiplication-by-n local conditions (4.8). The signed descent and integral character-table argument are separate. Inspected Corollary 4.9(1)–(3) with restriction and corestriction preserving local Kummer images.",
           "uses": [
             {
               "path": "arithmetic/HECKE_PAIRING_CUBES.md",
@@ -850394,6 +850568,15 @@
                 "ARITH-HECKE-CUBE-PROPER-DIAGRAM",
                 "ARITH-HECKE-SHA-PATH-INVERSE",
                 "ARITH-HECKE-SHA-PATH-RECURSION"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
+              "locator": "Character relations at arbitrary degree, Corollary 4.9",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-SHAPIRO-PAIRING",
+                "ARITH-HECKE-SHA-DEGREE-IMAGE"
               ]
             }
           ]
@@ -1177416,7 +1177599,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "87d597fb6046283c4d39a3fdde79283d6706410d25cddef433cd8fbe2bd98f25",
+          "sha256": "89dbaaceebae9b176a0df20b7ed06b9b13d69a28a81ae8845f6402823118d908",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177560,7 +1177743,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "8edfb802f8ef238e6ecf8f6196673b1a0201c798d3aeb0bb12c2ee479e9daff0",
+          "sha256": "ffd3475a2c4b711bc7b83456d2e305eb4db89e7c874e5d0aa69c6586711a8355",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177580,7 +1177763,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/references.tex",
-          "sha256": "35aa194ca1ee7b21971f049e22665738db65c6e2f1448c94b49ef0428290bf52",
+          "sha256": "50e16cdf64e971ba5c722e78877ff3edc6e768f50c8374ffccd825eba04c92b9",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1177610,7 +1177793,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "1a13388ab0329822251665c4c7b87d2489e8ef65d1bd5f2e5e6854d6e0320eae",
+          "sha256": "4f8f3cda46a2cfc4b680916041ab9eb77d21b59b8a7a5953076c788afed63901",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1179498,7 +1179681,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md",
-          "sha256": "980395ae3cf9a0a6f63f90f4e27149ec13f23afe50db563ae2100e41c8f09b9c",
+          "sha256": "727b9c0074fc57f6e61a30088017c05bdbdd7d31745cc5ccc62d82d94d873b97",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180203,14 +1180386,15 @@
         },
         {
           "path": "arithmetic/HECKE_BRAUER_TOWER.md",
-          "sha256": "15fb566a3c627d39775e9d622712cdcf65c09a13decc3e8d8b265d8dd252be67",
+          "sha256": "d3019e694f1485f6466ccfcfd94e3ca00cfd4b8fb539c65e36a5789fa1e8f31d",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-BRAUER-TOWER",
             "ARITH-HECKE-BRAUER-TORSION",
             "ARITH-HECKE-BRAUER-TRACE",
             "ARITH-HECKE-BRAUER-SEED",
-            "ARITH-HECKE-BRAUER-ALL-FOUR"
+            "ARITH-HECKE-BRAUER-ALL-FOUR",
+            "ARITH-HECKE-BRAUER-MULTIPLIERS"
           ],
           "dependencies": [
             "EXT-HECKE-CREUTZ-DESCENT",
@@ -1180230,7 +1180414,10 @@
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
             "ARITH-HECKE-JOINT-PAIRINGS",
             "ARITH-HECKE-SECOND-PAIRINGS",
-            "SRC-HECKE-SEL-PRIME-BOXES"
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE",
+            "ARITH-HECKE-SPECTRUM-TOWER"
           ],
           "gaps": [],
           "explanation": "The double of the 19417 torsor, the full Brauer torsion test, trace divisibility and a certified biquadratic seed for a nested tower.",
@@ -1180282,6 +1180469,16 @@
               "title": "Corollary (A tower with all character groups fixed).",
               "nodes": [
                 "ARITH-HECKE-BRAUER-ALL-FOUR"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (A common tower for every Brauer multiplier).",
+              "kind": "corollary",
+              "line": 439,
+              "title": "Corollary (A common tower for every Brauer multiplier).",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-MULTIPLIERS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1180553,7 +1180750,7 @@
         },
         {
           "path": "arithmetic/HECKE_PAIRED_PATHS.md",
-          "sha256": "deed1444ed4f94ca8e2b9a3d6f7a338265b4dc8b2fc8e4d5c725562d898366a4",
+          "sha256": "fe08ef9d384b7ec7fc4519059cc5bdd5691e0f192551413030bd896738ef7f1c",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SHA-PATH-TOWER",
@@ -1180579,7 +1180776,7 @@
             {
               "locator": "Theorem (A tower with all rational Selmer groups zero).",
               "kind": "theorem",
-              "line": 11,
+              "line": 8,
               "title": "Theorem (A tower with all rational Selmer groups zero).",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-TOWER"
@@ -1180589,7 +1180786,7 @@
             {
               "locator": "Theorem (Inverse matrices for the top layer).",
               "kind": "theorem",
-              "line": 135,
+              "line": 140,
               "title": "Theorem (Inverse matrices for the top layer).",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
@@ -1180599,7 +1180796,7 @@
             {
               "locator": "Proposition (Recursion with the common classes retained).",
               "kind": "proposition",
-              "line": 362,
+              "line": 367,
               "title": "Proposition (Recursion with the common classes retained).",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-RECURSION"
@@ -1180609,7 +1180806,7 @@
             {
               "locator": "Proposition (The first extra bit).",
               "kind": "proposition",
-              "line": 403,
+              "line": 410,
               "title": "Proposition (The first extra bit).",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-OCTIC"
@@ -1181502,7 +1181699,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-          "sha256": "1a5eb1b893adbc6070af23175d7f4939f678666437cf6498c97e481890ddaa4b",
+          "sha256": "ef8815aaa1f4853cc9ef4edd94f54aa58ffbd0f2834fd0ea022839dc53382093",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1181522,7 +1181719,8 @@
             "EXT-HECKE-FOUR-SELMER-RADICAL",
             "EXT-CHEBOTAREV-NATURAL-FROBENIUS-DENSITY",
             "SRC-HECKE-EQUAL-FOUR",
-            "EXT-HECKE-SHA-LOCAL-GLOBAL"
+            "EXT-HECKE-SHA-LOCAL-GLOBAL",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. The source records the argument and hypotheses for the mapped results.",
@@ -1181540,7 +1181738,7 @@
             {
               "locator": "th:bifield",
               "kind": "proposition",
-              "line": 224,
+              "line": 211,
               "title": "Eight cyclic factors of order sixteen",
               "nodes": [
                 "ARITH-HECKE-SHA-PENTAGONS"
@@ -1181550,7 +1181748,7 @@
             {
               "locator": "th:signedfield",
               "kind": "proposition",
-              "line": 405,
+              "line": 392,
               "title": "Signed descent with transposition primes",
               "nodes": [
                 "ARITH-HECKE-SHA-SIGNED-DESCENT"
@@ -1181561,7 +1181759,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-          "sha256": "327da90c8015e58e2141e3323c5420dead20c2e8799ce2bf6af7682d746954b2",
+          "sha256": "ef6791b9e910251a5fbc554a2bb6d98f622ed31a10f0d3c71b005053d358bd19",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-BRAUER-TOWER",
@@ -1181588,7 +1181786,8 @@
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
             "ARITH-HECKE-JOINT-PAIRINGS",
             "ARITH-HECKE-SECOND-PAIRINGS",
-            "SRC-HECKE-SEL-PRIME-BOXES"
+            "SRC-HECKE-SEL-PRIME-BOXES",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. The source records the argument and hypotheses for the mapped results.",
@@ -1181626,7 +1181825,7 @@
             {
               "locator": "prop:brauerseed",
               "kind": "proposition",
-              "line": 173,
+              "line": 160,
               "title": "A seed and two extension columns",
               "nodes": [
                 "ARITH-HECKE-BRAUER-SEED"
@@ -1181636,7 +1181835,7 @@
             {
               "locator": "cor:brauerfour",
               "kind": "corollary",
-              "line": 381,
+              "line": 368,
               "title": "A tower with all character groups fixed",
               "nodes": [
                 "ARITH-HECKE-BRAUER-ALL-FOUR"
@@ -1181919,11 +1182118,12 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
-          "sha256": "f1c4ec3b36a7eaeb28839b58b0aca07303cb0f2c5f8b12acc22d32bf581675f6",
+          "sha256": "f17d1b654e94c1a308e6908801ab270bc8ceb3ac5e570b4d8be1cb8981510528",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-CUBE-FIELD-CHANGE",
-            "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
+            "ARITH-HECKE-CUBE-QUADRATIC-EIGHT",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE"
           ],
           "dependencies": [
             "ARITH-HECKE-CUBE-RECIPROCITY",
@@ -1181933,15 +1182133,26 @@
             "SRC-HECKE-CUBE-TABLES",
             "ARITH-HECKE-PRIME-PAIRING",
             "ARITH-HECKE-GRAPH-SHA",
-            "ARITH-HECKE-JOINT-PAIRINGS"
+            "ARITH-HECKE-JOINT-PAIRINGS",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. The source records the argument and hypotheses for the mapped results.",
           "statements": [
             {
+              "locator": "prop:degreeimage",
+              "kind": "proposition",
+              "line": 21,
+              "title": "The image of multiplication by the degree",
+              "nodes": [
+                "ARITH-HECKE-SHA-DEGREE-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
               "locator": "th:fieldchange",
               "kind": "theorem",
-              "line": 19,
+              "line": 91,
               "title": "Integral change of field",
               "nodes": [
                 "ARITH-HECKE-CUBE-FIELD-CHANGE"
@@ -1181951,7 +1182162,7 @@
             {
               "locator": "th:ordereight",
               "kind": "corollary",
-              "line": 129,
+              "line": 198,
               "title": "A pair of order-eight classes",
               "nodes": [
                 "ARITH-HECKE-CUBE-QUADRATIC-EIGHT"
@@ -1181962,7 +1182173,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "sha256": "e7b8badcfc6e782b9486c3b10a511b9680c90c4d7ca3396fc6809465039adc96",
+          "sha256": "27e0360b41cdcf49f216357fc7789a69faf839af80f403303cd988e83e5a4a59",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-PATH-TOWER",
@@ -1181981,7 +1182192,8 @@
             "EXT-HECKE-SHA-LOCAL-GLOBAL",
             "EXT-HECKE-FOUR-SELMER-RADICAL",
             "EXT-HECKE-SHAPIRO-PAIRING",
-            "ARITH-HECKE-SHA-SIGNED-DESCENT"
+            "ARITH-HECKE-SHA-SIGNED-DESCENT",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE"
           ],
           "gaps": [],
           "explanation": "Hecke Algebras and Arithmetic at 2. The source records the argument and hypotheses for the mapped results.",
@@ -1181989,7 +1182201,7 @@
             {
               "locator": "th:pathtower",
               "kind": "theorem",
-              "line": 12,
+              "line": 9,
               "title": "A tower with all rational Selmer groups zero",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-TOWER"
@@ -1181999,7 +1182211,7 @@
             {
               "locator": "th:pathinverse",
               "kind": "theorem",
-              "line": 139,
+              "line": 146,
               "title": "Inverse matrices for the top layer",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-INVERSE"
@@ -1182009,7 +1182221,7 @@
             {
               "locator": "prop:pathrecursion",
               "kind": "proposition",
-              "line": 371,
+              "line": 376,
               "title": "Recursion with the common classes retained",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-RECURSION"
@@ -1182019,7 +1182231,7 @@
             {
               "locator": "prop:pathoctic",
               "kind": "proposition",
-              "line": 415,
+              "line": 417,
               "title": "The first extra bit",
               "nodes": [
                 "ARITH-HECKE-SHA-PATH-OCTIC"
@@ -1182170,7 +1182382,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.pdf",
-          "sha256": "329aff079c687a002d6002008868987174a3c545f08e6b43a528ea381abc19a2",
+          "sha256": "587252f40209d41c877547365665b682899b512c9612d79e164136cf5102d667",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182180,7 +1182392,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/introduction.tex",
-          "sha256": "796367fb5d6cc718741819f035b827f34704987a85e936e641fe42f0f9788ae8",
+          "sha256": "e7a1380e12541c5e1b8a325cf53028227dc95dfd086700e3fc96609cda9ee799",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-MS-PRIME-NORMAL-FORM",
@@ -1182190,7 +1182402,9 @@
             "ARITH-HECKE-SHA-PATH-TOWER",
             "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
-            "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR"
+            "ARITH-HECKE-BIANCHI-MINIMUM-DETECTOR",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-BRAUER-MULTIPLIERS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1182678,7 +1182892,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/README.md",
-          "sha256": "191567a1564c4c5a6a8173c3a0d49bf48068cd2d98c87d815146878d2b3d939a",
+          "sha256": "73fa7a5ef0454793a7036a5bc0decb39c1ef7b7fd16f1f2601177f03d573c75b",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182806,12 +1183020,13 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/epilogue.tex",
-          "sha256": "31869c501ad61aebb86e549b4be5f72bcee295166f986992a06371e5953ae9c3",
+          "sha256": "7a40da6a32982ae67e889fab78d350ef47d65094d2fc07710ce3fb84da033849",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-PATH-TOWER",
             "ARITH-HECKE-MS-SELMER-LINE",
-            "ARITH-HECKE-OVERLAP-RECIPROCITY"
+            "ARITH-HECKE-OVERLAP-RECIPROCITY",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1182820,7 +1183035,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/introduction.tex",
-          "sha256": "31a427dc255d374a6746d391312b1aca5eb1c55a831ec9f05db9e33be34b8366",
+          "sha256": "e8532ff5847ce837b55dcedaf1597a7fd294a00d62dd9ae8089ec47eb9e07b95",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
@@ -1182834,7 +1183049,9 @@
             "ARITH-HECKE-PRIME-PAIRING",
             "ARITH-HECKE-CUBE-OCTIC-LAW",
             "ARITH-HECKE-CUBE-FLUCTUATIONS",
-            "ARITH-HECKE-SHA-MULTIPLICITY"
+            "ARITH-HECKE-SHA-MULTIPLICITY",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-BRAUER-MULTIPLIERS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1182843,14 +1183060,16 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "sha256": "e0ba1555450383f3da938679a0ab0750f8114e360175dfef374c75902adc9568",
+          "sha256": "6d3fbd7b37126946e993a051bc5108ea3fa58846734c97c5fdb0d2dfc6b4b0b0",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
             "ARITH-HECKE-CUBE-PROPER-SUBFIELDS",
             "ARITH-HECKE-BRAUER-TOWER",
             "ARITH-HECKE-SHA-PATH-TOWER",
-            "ARITH-HECKE-CUBE-OCTIC-LAW"
+            "ARITH-HECKE-CUBE-OCTIC-LAW",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-BRAUER-MULTIPLIERS"
           ],
           "dependencies": [],
           "gaps": [],
@@ -1182859,7 +1183078,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/metadata.json",
-          "sha256": "6efbaa79a78b11b8d43da6b3614ae199d07beb8c3e990471a701c1ca9b43303e",
+          "sha256": "4d9b3664d65aad8f076a8ecc1dba4f35666b2f35899bbe8555b85faf2e909be4",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1182959,7 +1183178,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/volume-v.pdf",
-          "sha256": "bd51952c4c734afca5bb3cfc108922eb2795539ba0f60ad33f432b880d1db06a",
+          "sha256": "4bb6d5e0a328c3e1a0729f6aefc11ba4406246f88c5a6abade5d1fdc4233c38f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1184117,13 +1184336,15 @@
         },
         {
           "path": "arithmetic/HECKE_SELMER_SPECTRUM.md",
-          "sha256": "dca9338683866d3f1776542c1049c28b122346eebf3a63e92252137c9616ca5a",
+          "sha256": "6785201231055bf416e3d3d513814834da584a6bbaa2b2b584b03c80208722cc",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-SPECTRUM-NEAR",
             "ARITH-HECKE-SPECTRUM-SIMULTANEOUS",
             "ARITH-HECKE-SPECTRUM-431",
-            "ARITH-HECKE-SPECTRUM-TOWER"
+            "ARITH-HECKE-SPECTRUM-TOWER",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE",
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
           ],
           "dependencies": [
             "EXT-HECKE-LOCALISATION-LAGRANGIAN",
@@ -1184135,7 +1184356,14 @@
             "EXT-ARITH-QUADRATIC-HILBERT-RECIPROCITY-NUMBER-FIELDS",
             "SRC-HECKE-SELMER-SPECTRUM",
             "ARITH-HECKE-JOINT-PAIRINGS",
-            "ARITH-HECKE-SECOND-PAIRINGS"
+            "ARITH-HECKE-SECOND-PAIRINGS",
+            "EXT-HECKE-MORGAN-PRIME-TWIST",
+            "EXT-HECKE-FOUR-SELMER-RADICAL",
+            "SRC-HECKE-SEL-WEDGE-COMMUTATORS",
+            "SRC-HECKE-SEL-WEIL-PAIR",
+            "SRC-HECKE-SEL-TRIPLE-COMMUTATOR",
+            "EXT-HECKE-SHAPIRO-PAIRING",
+            "EXT-HECKE-ELLIPTIC-ALTERNATION"
           ],
           "gaps": [],
           "explanation": "Four-torsion from bounded two-Selmer gaps and the exact joint dimension range for twists of one full S3 curve. The primary-group application uses the separate higher lifting theorem.",
@@ -1184177,6 +1184405,26 @@
               "title": "Corollary (Independent prescription on all finite products).",
               "nodes": [
                 "ARITH-HECKE-SPECTRUM-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Character relations at arbitrary degree).",
+              "kind": "proposition",
+              "line": 528,
+              "title": "Proposition (Character relations at arbitrary degree).",
+              "nodes": [
+                "ARITH-HECKE-SHA-DEGREE-IMAGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Simultaneous prescription above the degree).",
+              "kind": "theorem",
+              "line": 548,
+              "title": "Theorem (Simultaneous prescription above the degree).",
+              "nodes": [
+                "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1185439,6 +1185687,45 @@
               "title": "Corollary (four-colour minimizers, FC2).** For \\(d\\ge3\\), any global",
               "nodes": [
                 "PIS-FOUR-CUT-NONCONVEX-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "sha256": "c364f067374e19fc1d48096595d810f19dcc3e489a241f91ab4b72165a8a83e7",
+          "role": "manuscript",
+          "claims": [
+            "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+            "ARITH-HECKE-BRAUER-MULTIPLIERS"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-SPECTRUM-TOWER",
+            "ARITH-HECKE-SHA-DEGREE-IMAGE",
+            "ARITH-HECKE-BRAUER-TORSION",
+            "EXT-HECKE-BRAUER-SUM"
+          ],
+          "gaps": [],
+          "explanation": "The finite split-prime construction, restricted successive selection and simultaneous Brauer multipliers in the prescribed tower.",
+          "statements": [
+            {
+              "locator": "th:prescribetower",
+              "kind": "theorem",
+              "line": 9,
+              "title": "One tower for all character prescriptions",
+              "nodes": [
+                "ARITH-HECKE-SHA-PRESCRIBED-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "cor:allmultipliers",
+              "kind": "corollary",
+              "line": 210,
+              "title": "All Brauer multipliers in the same tower",
+              "nodes": [
+                "ARITH-HECKE-BRAUER-MULTIPLIERS"
               ],
               "mapping_kind": "exact-statement"
             }
@@ -1197580,20 +1197867,6 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-          "locator": "proof of cor:brauerfour; reference th:maxsha at line 432",
-          "conclusion": "ARITH-HECKE-BRAUER-ALL-FOUR",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
-          "dependency": "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-          "reference": "th:maxsha",
-          "proof_locator": "proof of cor:brauerfour beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex:389",
-          "routes": [
-            "RULE-HECKE-BRAUER-ALL-FOUR"
-          ]
-        },
-        {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/fricke.tex",
           "locator": "proof of cor:sign; reference th:criterion at line 662",
@@ -1200814,20 +1201087,6 @@
           ]
         },
         {
-          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "locator": "proof of th:pathinverse; reference th:signedfield at line 185",
-          "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
-          "dependency": "ARITH-HECKE-SHA-SIGNED-DESCENT",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
-          "reference": "th:signedfield",
-          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:156",
-          "routes": [
-            "RULE-HECKE-SHA-PATH-INVERSE"
-          ]
-        },
-        {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/main.tex",
           "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/01-method/local-equations.tex",
           "locator": "proof of th:elementary; reference th:free at line 393",
@@ -1201025,44 +1201284,128 @@
         },
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex",
-          "locator": "proof of lem:auxpair; reference th:cubediff at line 127",
-          "conclusion": "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex",
-          "dependency": "ARITH-HECKE-CUBE-RECIPROCITY",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/cubes.tex",
-          "reference": "th:cubediff",
-          "proof_locator": "proof of lem:auxpair beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex:126",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
+          "locator": "proof of cor:brauerfour; reference th:maxsha at line 419",
+          "conclusion": "ARITH-HECKE-BRAUER-ALL-FOUR",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
+          "dependency": "ARITH-HECKE-SHA-EXPONENT-MAXIMUM",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
+          "reference": "th:maxsha",
+          "proof_locator": "proof of cor:brauerfour beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex:376",
           "routes": [
-            "RULE-HECKE-CUBE-HIGH-AUXILIARY"
+            "RULE-HECKE-BRAUER-ALL-FOUR"
           ]
         },
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex",
-          "locator": "proof of lem:auxpair; reference th:primebits at line 135",
-          "conclusion": "ARITH-HECKE-CUBE-HIGH-AUXILIARY",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex",
-          "dependency": "ARITH-HECKE-PRIME-PAIRING",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prime-pairings.tex",
-          "reference": "th:primebits",
-          "proof_locator": "proof of lem:auxpair beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/auxiliary.tex:126",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "locator": "proof of cor:allmultipliers; reference prop:brdescent at line 239",
+          "conclusion": "ARITH-HECKE-BRAUER-MULTIPLIERS",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "dependency": "ARITH-HECKE-BRAUER-TORSION",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
+          "reference": "prop:brdescent",
+          "proof_locator": "proof of cor:allmultipliers beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex:220",
           "routes": [
-            "RULE-HECKE-CUBE-HIGH-AUXILIARY"
+            "RULE-HECKE-BRAUER-MULTIPLIERS"
           ]
         },
         {
           "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
-          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/distribution.tex",
-          "locator": "proof of th:octiclaw; reference th:cubediff at line 235",
-          "conclusion": "ARITH-HECKE-CUBE-OCTIC-LAW",
-          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/distribution-start.tex",
-          "dependency": "ARITH-HECKE-CUBE-RECIPROCITY",
-          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/cubes.tex",
-          "reference": "th:cubediff",
-          "proof_locator": "proof of th:octiclaw beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/distribution.tex:136",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "locator": "proof of cor:allmultipliers; reference prop:degreeimage at line 227",
+          "conclusion": "ARITH-HECKE-BRAUER-MULTIPLIERS",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of cor:allmultipliers beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex:220",
           "routes": [
-            "RULE-HECKE-CUBE-OCTIC-LAW"
+            "RULE-HECKE-BRAUER-MULTIPLIERS"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
+          "locator": "proof of lem:brtrace; reference prop:degreeimage at line 138",
+          "conclusion": "ARITH-HECKE-BRAUER-TRACE",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of lem:brtrace beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/brauer.tex:137",
+          "routes": [
+            "RULE-HECKE-BRAUER-TRACE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 165",
+          "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:163",
+          "routes": [
+            "RULE-HECKE-SHA-PATH-INVERSE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "locator": "proof of th:pathinverse; reference prop:degreeimage at line 175",
+          "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:163",
+          "routes": [
+            "RULE-HECKE-SHA-PATH-INVERSE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "locator": "proof of th:pathinverse; reference th:signedfield at line 190",
+          "conclusion": "ARITH-HECKE-SHA-PATH-INVERSE",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "dependency": "ARITH-HECKE-SHA-SIGNED-DESCENT",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/actions.tex",
+          "reference": "th:signedfield",
+          "proof_locator": "proof of th:pathinverse beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:163",
+          "routes": [
+            "RULE-HECKE-SHA-PATH-INVERSE"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "locator": "proof of prop:pathrecursion; reference prop:degreeimage at line 398",
+          "conclusion": "ARITH-HECKE-SHA-PATH-RECURSION",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of prop:pathrecursion beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/paths.tex:394",
+          "routes": [
+            "RULE-HECKE-SHA-PATH-RECURSION"
+          ]
+        },
+        {
+          "entrypoint": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/main.tex",
+          "source_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "locator": "proof of th:prescribetower; reference prop:degreeimage at line 201",
+          "conclusion": "ARITH-HECKE-SHA-PRESCRIBED-TOWER",
+          "conclusion_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex",
+          "dependency": "ARITH-HECKE-SHA-DEGREE-IMAGE",
+          "dependency_path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex",
+          "reference": "prop:degreeimage",
+          "proof_locator": "proof of th:prescribetower beginning at ../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex:39",
+          "routes": [
+            "RULE-HECKE-SHA-PRESCRIBED-TOWER"
           ]
         }
       ],
