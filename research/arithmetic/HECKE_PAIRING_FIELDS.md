@@ -11,9 +11,9 @@ test. The distribution of the individual second bit is still [open](HECKE_PRIME_
 Here a field is finite Galois over \(\mathbb Q\). Its observation is
 the conjugacy class of Frobenius at the moving prime. It governs
 a function if that observation determines the value on the specified
-population outside finitely many exceptions. All probabilities below
-are relative natural prime densities for **fixed** fields and fixed
-lists. The fields need not contain the residual, evaluation or local
+population outside finitely many exceptions. The first two formulas use relative natural prime densities for
+**fixed** fields and lists. The [higher comparison](#what-survives-at-every-height-on-a-fixed-cube)
+uses products of primes in size order. The fields need not contain the residual, evaluation or local
 square fields. We minimise degree, without asserting a unique smallest
 field by inclusion.
 
@@ -181,6 +181,171 @@ identity. Project the constant function onto their span. If one
 predictor is eventually correct, all the other correlations tend
 to zero. This argument leaves open both the possible exceptional
 base and the existence of a governing field for its individual bit.
+
+## What survives at every height on a fixed cube?
+
+At a single prime the distribution of the second bit is still open.
+On products it is possible to say exactly which part of a higher
+pairing table can be read from fixed Frobenius labels. At height
+three on a square, for example, all four entries are jointly fair
+on earlier survival. Their sum costs **3,145,728** in Galois degree.
+No fixed field gives additional information about the table in the
+limit. At height four on that same square even the sum becomes
+unpredictable.
+
+**Theorem (Fixed translated cubes).**
+Use the [first opposite plane](HECKE_PRIME_PAIRING.md) and its
+individual first-zero primes. Fix \(d\) independent products
+\(a_i\) of such primes, allowing overlaps. Suppose two binary
+Selmer classes of the restriction of scalars from
+\(\mathbb Q(\sqrt{a_1},\ldots,\sqrt{a_d})\) trace to a basis of
+the original plane. This condition is necessary and sufficient for
+*some* common multiplier to make all \(2^d\) vertices lift to
+\(2^{d+1}\)-Selmer. It holds in every dimension for suitable choices
+of directions and on the [square at 19417 and 2393](HECKE_TWO_MARKS.md#computing-the-mixed-bit-over-a-quadratic-field).
+
+Take a uniform squarefree multiplier \(m\le X\) with \(k\) prime
+factors in this population outside the fixed supports and any
+further fixed exclusions. Let \(E_t\) mean every plane on
+\(m\prod_{i\in I}a_i\) lifts to \(2^t\)-Selmer. Put
+\(n_j=\sum_{i=0}^{\min(j,d)}\binom di\).
+For fixed \(t\ge2,C>0\) and \(t\le k\le C\log\log X\),
+\[
+ \Pr(E_t)=2^{-\sum_{j=1}^{t-2}n_j}+o(1).
+\]
+On \(E_t\) the height \(t\) table is a Boolean polynomial of
+degree at most \(s=t-1\). Its \(n_s\) coefficients are jointly
+asymptotically uniform. Both statements also hold in probability
+for empirical frequencies over all divisors when \(k\to\infty\).
+
+Given \(E_t\), retain the top coefficients of degree \(s\) and
+the entire list of prime conjugacy classes in any fixed finite
+Galois field, excluding ramified primes before sampling. The
+remaining coefficients can be replaced by independent fair bits
+at total variation cost \(o(1)\). This is an averaged conditional
+law. For \(s\le d\) the exact minimum governing degrees, given
+survival, are
+\[
+ 6\cdot 2^{4n_s+d+\binom ds}\quad\text{for all top coefficients},
+ \qquad 6\cdot2^{4\cdot2^s+s+1}\quad\text{for one}.
+\]
+Each divides any corresponding governing degree. The survival law
+and these results without the constant term hold even at \(k=t-1\).
+
+See [Volume IV, Theorem 7.4 and (T3)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
+for the proof and the minimum for any statistic of the top
+coefficients. The difference identity (CU1) turns a coefficient
+at \(I\) into a pairing at height \(t-|I|\) on the restriction
+for \(I\). The trace hypothesis removes the potential degree \(t\)
+terms by adjunction. Row one of the resulting array is a single
+group-ring valued first form. The other rows cancel by duplicating
+moving primes. Choosing an inclusion-maximal fixed set in the
+tested character isolates its sign even when the fixed supports
+overlap. The proof uses the exceptional-field estimate of
+[Lemke Oliver and Smith, Definition 1.8 and Theorem 1.9](https://arxiv.org/pdf/2405.08383#page=3)
+only after passing to faithful quotients which must ramify at a
+duplicated prime. No spin estimate or BSD formula enters.
+
+At \(t=d+1\), simultaneous rank zero and exact two-primary
+groups \((\mathbb Z/2^{d+1})^2\) at all vertices have frequency
+\(2^{1-(d+2)2^{d-1}}\). This recovers \(1/128\) on the square.
+For \(d=3\) the frequency is \(1/524288\) and the one visible
+parity costs degree \(412316860416\). These frequencies refer to
+the original product population before conditioning on survival.
+
+### Checking the lower terms in (T3)
+
+A binary test on the degree \(s\) part can be lifted by adding
+any lower-degree terms. The following internal check works
+directly in the group basis. It measures the common multiplication
+rank and the translation stabiliser for every lift of a chosen
+basis of every nonzero test space through dimension three.
+It compares their minimum cost with the exterior contraction
+formula, and includes two sums of third differences in dimension
+four. Run with Python 3.10 or later, assertions enabled.
+The numbers of lifts by dimension are 2, 18 and 6178, with
+64 further tests in dimension four. The degree for two faces
+sharing a direction is 3145728 and that for disjoint direction
+sets is 3221225472. The test checks finite algebra only.
+
+~~~python
+from itertools import product
+from math import comb
+
+def rank(rows):
+    piv = {}
+    for x in rows:
+        while x:
+            t = x.bit_length()
+            if t not in piv:
+                piv[t] = x
+                break
+            x ^= piv[t]
+    return len(piv)
+
+def spaces(n):
+    v = {0}
+    seen = {frozenset(v)}
+    todo = [v]
+    while todo:
+        v = todo.pop()
+        for a in range(1, 1 << n):
+            if a in v:
+                continue
+            w = frozenset(v | {a ^ b for b in v})
+            if w not in seen:
+                seen.add(w)
+                todo.append(w)
+                basis = []
+                for b in sorted(w):
+                    if rank(basis + [b]) > len(basis):
+                        basis.append(b)
+                yield basis
+
+def check(d, s, given=None):
+    G = range(1 << d)
+    U = [[a for a in G if a.bit_count() == j] for j in range(s+1)]
+    low = sum(U[:-1], [])
+    # lambda(g) from g = product(1 + u_i) in the group basis
+    dual = [sum(1 << g for g in G if g & i == i) for i in G]
+    def lift(x, face):
+        y = 0
+        for i, t in enumerate(face):
+            if (x >> i) & 1:
+                y ^= dual[t]
+        return y
+    def totals(rows):
+        # rank of common multiplication pairing and dimension of
+        # translations modulo the stabilizer, in the group basis
+        trans = [[sum(((row >> (g ^ i)) & 1) << g for g in G)
+                  for i in G] for row in rows]
+        stab = sum(all(t[i] == t[0] for t in trans) for i in G)
+        return rank(sum(trans, [])), d + 1 - stab.bit_length()
+    count = 0
+    for basis in (spaces(len(U[s])) if given is None else given):
+        L = [{a for i, a in enumerate(U[s]) if (x >> i) & 1} for x in basis]
+        b = [rank(sum(1 << j for j, a in enumerate(U[i])
+                      if not (a & c) and (a | c) in f)
+                  for f in L for c in U[s-i]) for i in range(s+1)]
+        rows = [lift(x, U[s]) for x in basis]
+        # With unadapted variables the radical may cost extra translations.
+        lower = [lift(x, low) for x in range(1 << len(low))]
+        costs = set()
+        for extra in product(lower, repeat=len(rows)):
+            r, a = totals([x ^ y for x, y in zip(rows, extra)])
+            assert r >= sum(b) and a >= b[1]
+            costs.add(6 << (4*r+a+len(rows)))
+            count += 1
+        assert min(costs) == 6 << (4*sum(b)+b[1]+b[-1])
+        if given:
+            print(basis, b, min(costs))
+    return count
+
+for d in range(1, 4):
+    print(d, [check(d, s) for s in range(1, d+1)])
+# increasing subset masks for d=4, s=2 are 3, 5, 6, 9, 10, 12
+print(check(4, 2, [[1 ^ 2], [1 ^ 32]]))
+~~~
 
 ## Finite control on one plane
 

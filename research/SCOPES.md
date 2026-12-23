@@ -104025,6 +104025,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof by fixed lifts, the local coboundary correction, normal subgroups of the compositum, the commutator radical and its equivariant splitting. GAP 4.15.1 on the embedded one-plane control, omitting old auxiliary quadratic labels, gave 32 balanced quotients, two separating quotients of degree 6144 and one of degree 12288 for either old bit. This finite control is not a premise or an arithmetic replay.
 
+### ARITH-HECKE-TRANSLATED-CUBE
+
+[A trace criterion, conditional laws and exact governing degrees for translated Selmer cubes](arithmetic/HECKE_PAIRING_FIELDS.md)
+
+**Exact scope:** On the first opposite 431 plane, for d fixed independent products of first-zero primes, full binary trace from the multiquadratic restriction is equivalent to existence of a common translate lifting everywhere to 2^(d+1)-Selmer. Under full trace, among common squarefree multipliers with t to C log log X further such primes, for fixed t>=2 the probability of lifting everywhere to 2^t-Selmer tends to 2^(-sum_{j=1}^{t-2} n_j) with n_j the number of subsets of size <=j. On survival the height t polynomial through degree s=t-1 is uniform, and lower coefficients stay independent fair bits in joint total variation even with top coefficients and fixed Galois labels observed. Empirical law on divisors for growing k without observations. For s<=d all top coefficients cost minimum Galois degree 6 times 2^(4n_s+d+binom(d,s)), one costs 6 times 2^(4 times 2^s+s+1), with (T3) for arbitrary statistics. Survival and nonconstant coefficients also at k=t-1. No marginal individual higher prime law.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by signed traces, full survival in a triangular array of restrictions, repeated comparison on the moving primes and a group algebra filtration on the fixed directions. Embedded Python 3.12.3 check of lower-term lifts against multiplication ranks and translation stabilisers through d=3 plus two tests in d=4, 6262 lifts in total. This checks finite algebra only. The comparison and uniform analytic estimates require independent review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

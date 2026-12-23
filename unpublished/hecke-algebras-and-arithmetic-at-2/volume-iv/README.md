@@ -32,10 +32,12 @@ For the 16-Selmer threshold and its Poisson law, read Chapters 4–6 and 11–14
   - [How long does a perfect row last?](mark-screen.tex)
 - [P14 · Theorem H and the limits of prime labels](P14.tex)
 
+For fixed directions and a moving common twist, [Theorem 7.4](growing.tex) gives the full-trace test, the law on surviving cubes and the minimum Galois degree for the highest coefficients. For the two marks 19417 and 2393 in Chapter 15, on survival and with at least three moving primes, the sum is the only information a fixed field can recover about the four third bits. The field needs degree at least 3,145,728.
+
 ## Proof sources
 
 - [Prime-level depth from the cubic field](../../../research/arithmetic/HECKE_PRIME_DEPTH.md)
-- [Minimum Galois degrees for first forms and second differences](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md)
+- [Minimum Galois degrees for pairing differences and translated cubes](../../../research/arithmetic/HECKE_PAIRING_FIELDS.md)
 - [Second Cassels–Tate pairings on primes and their products](../../../research/arithmetic/HECKE_PRIME_PAIRING.md)
 - [Shared Selmer planes at higher lifting steps](../../../research/arithmetic/HECKE_SHARED_PLANES.md)
 - [Higher reciprocity on a cube of quadratic twists](../../../research/arithmetic/HECKE_PAIRING_CUBES.md)
