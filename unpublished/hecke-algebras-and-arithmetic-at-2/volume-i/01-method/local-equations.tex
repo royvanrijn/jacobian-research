@@ -87,9 +87,13 @@ simple prime. Hence
  \mathcal X=\operatorname{Sel}_2(K_3)\oplus
               \bigoplus_{p\mid N}\F_2[p].
 \]
-The row map removes one dimension for \(D\). Adjoining \(T_2\)
-can restore at most one. For \(e(A)=\dim_{\F_2}\m_A/\m_A^2\)
-this proves the upper bound in the following prediction.
+Since \(D\) has every simple valuation odd, quotienting by its
+class removes exactly one dimension. The row surjection and
+\(A=C[T_2]\) give
+\[
+ e(A)\le 1+e(C)\le 1+\dim\mathcal Y
+       =\omega(N)+\dim\operatorname{Sel}_2(K_3).
+\]
 
 \begin{conjecture}[The cubic cotangent space]\label{conj:cubic-cotangent}
 For the full ordinary block of Section~\ref{sec:cubicsigns}, with
@@ -100,8 +104,7 @@ odd squarefree discriminant \(D=\pm N\) and 2 completely split,
 \end{conjecture}
 Equality asks for three things. The row map must be an isomorphism,
 \(\mathfrak n/\mathfrak n^2\to\m_A/\m_A^2\) must be injective,
-and \(T_2-1\) must contribute a new direction. Indeed the images of
-the rows and this last class span since \(A=C[T_2]\).
+and \(T_2-1\) must contribute a new direction.
 Theorems~\ref{th:real}, \ref{th:elementary} and \ref{th:primenormal}
 give equality for the two real examples, the indicated elementary
 case and every negative prime discriminant of odd cubic class number,
@@ -304,25 +307,27 @@ in unrestricted global \(H^2\) is needed.
 
 For the two real cubics of Theorem~\ref{th:real}, degree two suffices.
 At negative discriminant the class quotient can already contain
-long strings of nonzero powers. We use its genus characters to
-separate the directions that come from the level. Return to the
-cubic case \(n=3,\ k=\F_2\) of Section~\ref{sec:negative}.
+long strings of nonzero powers. Genus characters separate the
+directions supplied by the level.
 
-We need two ways to measure the same direction. One acts on \(A\)
-and the other reads its value in a class group. We give both
-constructions to justify their use on level operators.
+\begin{theorem}[The twist grading]\label{lem:twist-grading}
+In the odd-order setting of Section~\ref{sec:negative}, let
+\(G=P/P^2\) and \(d=\omega(N)-1\). The even quadratic characters
+of conductor dividing \(N\) grade \(C,A\) by \(G\). A good
+\(T_\ell\), including \(T_2\) in \(A\), has degree read by
+\(\chi(\ell)\) for every such character. Both algebras are free of
+rank \(2^d\) over their even parts, with fibre
+\(E_d=k[y_1,\dots,y_d]/(y_i^2)\).
+For a projection onto \(j\) coordinates, \(j\) level shifts with independent
+projected derivatives split off \(E_j\) as a tensor factor in both
+algebras, leaving the degree-zero parts for that projection.
 
-\begin{lemma*}[The twist grading]\label{lem:twist-grading}
-For \(D=-N\) the even quadratic characters of conductor dividing \(N\)
-grade \(C\) and \(A\) by \(G=P/P^2\). Both are free of rank
-\(2^d=2^{\omega(N)-1}\) over their even parts, with fibre \(E_d\).
-For \(B=A_0\) and \(r_4=\dim_{\F_2}P^2/P^4\),
-\[
- e(A)=e(B)+d-r_4 .
-\]
-\end{lemma*}
+In the cubic case \(n=3,\ k=\F_2\), put \(B=A_0\) and
+\(r_4=\dim_{\F_2}P^2/P^4\). Then \(e(A)=e(B)+d-r_4\), and exactly
+\(d-r_4\) independent genus directions split off by level shifts.
+\end{theorem}
 
-\paragraph{Derivations from the adjoint.}
+\paragraph{Proof. Derivations from the adjoint.}
 Use the free upstairs algebra \(\mathbb T\) of Section~\ref{sec:local}
 over the 2-primary effective diamonds \(C_N\). For the augmentation
 ideal \(I\) we have \(\mathbb T/I\mathbb T=A\). The integral local algebra upstairs
@@ -345,25 +350,39 @@ reduced involution by \(\iota\). It fixes \(A\) and acts trivially on
 \]
 by freeness and inversion. Therefore
 \(y\mapsto\iota(\tilde y)-\tilde y\bmod I^2\mathbb T\) is a well-defined
-derivation on \(A\). Pairing with an additive even character
-\(\chi\) gives \(\partial_\chi(T_r)=\chi(r)T_r\).
-These derivations commute and satisfy \(\partial_\chi^2=\partial_\chi\) on
-generators and hence everywhere. Their eigenspaces give \(G\)-gradings
-of \(A,C\). Every degree contains a unit already in \(C\).
-Indeed the real multiquadratic field of these characters meets
-the normal closure only in \(\Q\), so Chebotarev gives trace one
-in each degree.
+derivation on \(A\). The residual field \(k\) is fixed, so the
+derivation kills \(k\) by separability. Pairing with an additive
+even character \(\chi\in(I/I^2)^\vee\) gives
+\(\partial_\chi(T_r)=\chi(r)T_r\).
+These derivations commute and satisfy \(\partial_\chi^2=\partial_\chi\)
+on generators and hence everywhere. Their eigenspaces give the
+\(G\)-gradings of \(A,C\). Every degree contains a unit in \(C\).
+Indeed the real genus field meets \(\Omega\) only in \(\Q\),
+since the dihedral group with odd rotation order has abelianisation
+of order two and \(k_0\) is imaginary. Chebotarev gives a generating rotation in each
+degree, of nonzero residual trace.
 
-There is a useful matrix form of this rule. On \(C\) the map
-\(a\mapsto a+\epsilon\partial_\chi(a)\), \(\epsilon^2=0\),
-carries \(\rho\) to a conjugate of
-\(g\mapsto(1+\epsilon\chi(g))\rho(g)\).
-Indeed the traces agree on good Frobenius elements, hence everywhere.
-The four-matrix argument of Section~\ref{sec:orders} identifies
-the two matrix bases by an algebra automorphism reducing to the
-identity modulo \(\epsilon\). Lifting matrix units, or choosing a
-generator in the first idempotent summand and applying the second
-matrix unit, gives a conjugator congruent to the identity.
+\paragraph{Matrix coordinates.}
+The trace of a group element is homogeneous of its genus degree
+by Chebotarev. If four degree-zero group matrices form a basis,
+the inverse trace matrix therefore expresses each group matrix
+in coordinates of its degree. This remains true in matrix units
+formed over the even part. For instance, lift a generating rotation
+to odd order by a power of two and use complex conjugation \(D_c\).
+Both have degree zero. Over the splitting field use the rotation's
+spectral projectors \(P_1,P_2\) and
+\[
+ P_2D_cP_1,\qquad P_1D_cP_2/\Tr(P_2D_cP_1D_c).
+\]
+These are matrix units on the two free eigenlines, since conjugation
+exchanges the residual lines and the denominator reduces to one.
+
+On \(C\) the substitution \(a\mapsto a+\epsilon\partial_\chi(a)\),
+\(\epsilon^2=0\), carries \(\rho\) to a conjugate of
+\(g\mapsto(1+\epsilon\chi(g))\rho(g)\). Their traces agree, so the
+four-matrix argument of Section~\ref{sec:orders} identifies their
+matrix algebras. Transporting matrix units gives a conjugator
+congruent to the identity modulo \(\epsilon\).
 This also gives a rule at a ramified level prime. In the tame
 basis of Section~\ref{sec:orders}, take inertia \(1+E_{12}\)
 and a Frobenius lift \(\Phi\) of trivial residual image.
@@ -390,10 +409,11 @@ in the proof of \hyperref[lem:fourmat]{trace descent}. In particular
 in the induced basis.
 
 \paragraph{Splitting off level shifts.}
-For a radical element \(y\) put
-\(\chi(\pi(y))=\partial_\chi(y)\bmod\m\).
-The graded quotient shows that \(\pi(U_p-1)\) is the class
-of the ramified prime modulo \(P^2\). This assertion only concerns
+For \(y\in\m_A\) define \(\pi(y)\in k\otimes_{\F_2}G\) by
+\(\chi(\pi(y))=\partial_\chi(y)\bmod\m_A\).
+In the graded class quotient \(U_p\) maps to the ramified class.
+Thus \(\pi(U_p-1)\) is that class modulo \(P^2\), and products of
+level operators give sums of the corresponding classes. This assertion only concerns
 the derivative at the residue field. We do not assume homogeneity of
 \(U_p\) for characters ramified at \(p\).
 
@@ -402,19 +422,16 @@ be its degree-zero subalgebra. Choose homogeneous units \(v_i\)
 in the basis degrees. Products with exponents zero and one are
 a \(B_0\)-basis since multiplication by a unit identifies each
 component with \(B_0\). Thus the equations are \(V_i^2=v_i^2\),
-and the fibre is
-\(E_j=\F_2[y_1,\ldots,y_j]/(y_1^2,\ldots,y_j^2)\).
+with fibre \(E_j\) in the coordinates \(V_i/\bar v_i-1\).
 The derivatives give its cotangent coordinates. If \(j\) level
 shifts have independent projected derivatives, their squares are
 zero and they generate this fibre. Nakayama and equal ranks give
 \(A=E_j\otimes B_0\) with these very shifts, and similarly for
 \(C\). Killing the shifts identifies the quotient with the
 subalgebra by restriction. Any remaining grading is taken on
-that subalgebra. For the full grading put \(B=A_0\).
-Then \(t(B)=t(A)\), since the socle of \(A\) lies over
-\(\soc B\) and the fibre has a one-dimensional socle.
-Explicitly \(\operatorname{Ann}_A(\m_B)\) is a direct sum of
-\(t(B)\) copies of the regular fibre module by the displayed basis.
+that subalgebra.
+
+Return to \(n=3\), \(k=\F_2\) and put \(B=A_0\) for the full grading.
 
 \Needspace{10\baselineskip}
 \paragraph{The cost of a square.}
@@ -491,14 +508,10 @@ on the variables. By freeness the annihilator of \(\mathfrak m_B\)
 in \(A\) is \(\operatorname{soc}(B)\otimes_k F\) as an \(F\)-module,
 by multiplication of lifts. Taking its socle proves the type assertion.
 
-Lift a functional nonzero on the socle of \(F\) to a \(B\)-linear
-map \(\tau:A\to B\). The pairing \(\tau(xy)\) is perfect over \(B\)
-since its reduction is perfect (every nonzero ideal of \(F\) meets
-the socle). For any tuple on \(B\) with common annihilator \(I\),
-the tuple \(\lambda_i\circ\tau\) has common annihilator \(IA\).
-Indeed testing also on all \(B\)-multiples of an argument says that
-\(\tau(xA)\subset I\), equivalent to \(x\in IA\) by perfectness.
-This proves the lower bound and uses only a Gorenstein fibre.
+Choose \(B/I\) of type at most \(s\) and length \(g_s(B;k)\).
+Then \(A/IA\) is free of rank \(q\) over \(B/I\) with the same
+special fibre \(F\). By the type assertion it too has type at
+most \(s\). This proves the lower bound over \(k\).
 
 For the upper bound we give the deformation in detail, including
 inseparable characteristic. Lift the variables to \(\mathfrak m_A\)

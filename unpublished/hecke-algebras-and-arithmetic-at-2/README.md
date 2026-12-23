@@ -12,7 +12,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 
 | Volume | Pages | Main question |
 |---|---:|---|
-| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 379 | How do sign actions and local Galois equations determine a Hecke algebra? |
+| [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 375 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
 | [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 122 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 166 | How large a subspace of twists can survive a higher Selmer test? |
@@ -32,7 +32,7 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 
 ## Release scope
 
-Exploratory work for the first edition is closed. The text and computation archive use research revision `fde328286`. All five volumes are open to corrections during review. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
+Exploratory work for the first edition is closed. The text and computation archive use research revision `fde328286`. The scope baseline is `0c0eab6bf`. The freeze on I and II was lifted for review, corrections and simplification. All five volumes are open on those terms. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
 
 | Result | Location and scope |
 |---|---|
@@ -61,7 +61,7 @@ Three distinctions matter when reading the first paper.
 
 1. [Reconstruction from Sign Actions and Local Galois Equations](volume-i/01-method/reconstruction.pdf) · [Sources](volume-i/01-method/) · 106 pages
 2. [Integral Level Raising and Multiplicity](volume-i/02-level-raising/level-raising.pdf) · [Sources](volume-i/02-level-raising/) · 107 pages
-3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 165 pages
+3. [What Determines a Hecke Product?](volume-i/03-products/products.pdf) · [Sources](volume-i/03-products/) · 161 pages
 
 The method in the first paper is **Sign–Equation Reconstruction**. Local Galois equations bound the products, and the sign action supplies the independent lower bound. Read I.1 §§1, 4–5 for the example at 431. I.3 Appendices D–H follow the comparison over two imaginary quadratic fields. The final kernel calculation assumes the existence of a marked representation.
 
@@ -96,11 +96,11 @@ See the [computation guide](computations.md) and [commands](replay-commands.txt)
 
 ## Review
 
-The review copy dated 23 December 2026 has 821 pages. Its SHA-256 is
+The review copy dated 23 December 2026 has 817 pages. Its SHA-256 is
 ~~~text
-1b234cbbcf71a0720a8adfba4b548232fe84146968fee9ed7a42f58ff4314a39
+3e842332c5c369732a0a9aded6aecdc051465a6525ddd48189866cad9eb0f23d
 ~~~
-All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 701 cross-paper references and the destinations of 2,872 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
+All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 703 cross-paper references and the destinations of 2,874 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
 
 Volume I has internal findings for the numbered checks in all three papers. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 

@@ -385,7 +385,7 @@ of \(C\to L\). Multiplication by \(b\) identifies the basis
 
 \emph{Differentiating a ramified level operator.}
 Let \(\chi\) be the additive quadratic character of conductor 41
-and let \(\partial=\partial_\chi\) be the derivation of Section~\xref{sec:grading}.
+and let \(\partial=\partial_\chi\) be the derivation of Theorem~\xref{lem:twist-grading}.
 Since 23 is a square modulo 41 and 3 is a nonsquare,
 \[
  \partial w=0,\qquad \partial z=1+z .
@@ -394,18 +394,15 @@ We will show
 \[
                   \partial(b+b')\equiv b\bmod\mathfrak nJ .
 \]
-Here the way inertia changes under twisting is essential.
 
-By the matrix form of the twist grading (Section~\xref{sec:grading}),
-compute the derivative on the free inertia coinvariant line of the
-twist by \(1+\epsilon\chi\).
-At 5 the local character is trivial, so \(\partial U_5=0\).
+The level derivative in the theorem gives \(\partial U_5=0\)
+since the local character at 5 is trivial.
 
 At 41 choose a Frobenius lift \(\Phi\) with residual image 1.
 Here \(-26855/41=-655\equiv1\bmod41\), so the residual local
 quadratic field is \(\Q_{41}(\sqrt{41})\). Thus
 \(\chi(\Phi)=0\), whereas \(\chi(\tau_{41})=1\).
-The derivative formula of Section~\xref{sec:grading} now gives
+The ramified term therefore gives
 \(\partial U_{41}=\beta\) for the upper right entry of
 \(\rho(\Phi)\) in the tame basis.
 
@@ -500,22 +497,12 @@ This construction uses the odd trace algebra. We will use the
 ordered ordinary equations in \(A\) to lift its consequences.
 
 \emph{Choice of matrix coordinates.}
-Work over \(\F_4\) when diagonalising \(R\). We can arrange that
-\(R\) is constant, that the basis modulo \(J\) agrees with the
-induced model up to a constant change, and that \(H\) has entries
-of genus degree zero. Here are details. Take \(R\) by raising
-a lift to a large power of two, and let \(D_c\) denote the image
-of complex conjugation. Both elements have trivial genus degree,
-as does \(\tau\). If \(P_1,P_2\) are the spectral projectors of
-\(R\), use them as diagonal matrix units and take
-\[
- P_2D_cP_1,\qquad P_1D_cP_2/\Tr(P_2D_cP_1D_c)
-\]
-as the other units. The denominator reduces to 1, since in the
-induced model \(R\) has trivial 2-class component and \(D_c\)
-exchanges its two lines. These are matrix units by multiplication
-on the two free eigenlines. Pairing \(H\) with them gives
-degree-zero entries by homogeneity of traces in Section~\xref{sec:grading}.
+Use the rotation \(R\) and conjugation matrix units of
+Theorem~\xref{lem:twist-grading} over \(\F_4\).
+Then \(R\) is constant and \(H\) has degree-zero entries since
+\(\tau\) is dyadic inertia. Modulo \(J\) this basis agrees with
+the induced model up to a constant change, as \(R\) has trivial
+2-class component and conjugation exchanges its lines.
 Make the constant change to the residual basis of Section~\xref{sec:rows},
 with the exceptional dyadic place numbered second. We keep the
 letters \(h,k,j,v,l,g,s,e\) in this basis. In particular
@@ -879,7 +866,7 @@ A residual-trivial Frobenius lift
 at \(v\) has \(\chi\)-value zero. Indeed on the local quadratic
 subgroup the genus character is unramified with value on the
 ramified class, which lies in \(P^2\). The ramified derivative formula
-of Section~\xref{sec:grading} gives the derivative of \(U_v\) as
+of Theorem~\xref{lem:twist-grading} gives the derivative of \(U_v\) as
 \(\chi(\tau_v)\) times the upper right Frobenius entry in the
 inertia basis. To first order that entry adds the simple and
 ramified evaluations. Rational classes give equal bits, using

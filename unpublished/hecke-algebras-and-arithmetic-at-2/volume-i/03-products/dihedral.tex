@@ -162,10 +162,9 @@ calculation on one pair of rotation characters.
 \emph{The block and its class quotient.}
 Section~\xref{sec:negative} gives the two class quotients of
 dimensions \(|P|,2|P|\), the ordinary projector, sign freeness
-by Theorem~\xref{th:criterion} and type at least three. The genus
-grading of Section~\xref{sec:grading} works by the same diamond
-derivations since every genus degree contains a prime with rotation
-\(r\). Sections~\xref{sec:orders} and~\xref{sec:deform} give the
+by Theorem~\xref{th:criterion} and type at least three. Apply
+Theorem~\xref{lem:twist-grading} over \(k\).
+Sections~\xref{sec:orders} and~\xref{sec:deform} give the
 representation, ordered identities and refined surjection over
 \(W(k)\). Unramified coefficient extension in the lattice argument
 amounts to taking several copies over \(\Z_2\).
@@ -436,13 +435,11 @@ with matrix \(D_c\) set
 In the eigenbasis of \(R\) the diagonal entries of \(D_c\) are
 both \(a_0\) since its trace is zero. Thus \(D_*^2=1\) and
 \(D_*R D_*=R^{-1}\). The denominator is a unit since
-\(a_0\) has zero residue. The matrices \(I,R,D_*,RD_*\)
-form a basis by reduction and have the constant multiplication
-table of their reductions. Transport the associated matrix units
-by choosing a basis on the first summand and carrying it to the second by the corresponding matrix unit. We may therefore take \(R,D_*\) to be their
-residual matrices. In this basis every group matrix has entries
-of its genus degree by the trace pairing, since \(R,D_c\) have
-degree zero. In particular \(h,j,k_{12}\) are invariant.
+\(a_0\) has zero residue. The basis \(I,R,D_*,RD_*\)
+has the constant multiplication table of its reduction, so we may
+transport matrix units to make \(R,D_*\) constant. Since \(R,D_c\)
+have degree zero, the trace rule of Theorem~\xref{lem:twist-grading}
+makes \(h,j,k_{12}\) invariant.
 
 Let \(\rho_0\) be the known induced model over \(L\) in these
 coordinates. It can be formed over the splitting field and brought down
@@ -580,13 +577,10 @@ In the cyclic case \(Y\) and \(X\) have the same
 linear term in the quotient parameter. Thus \(Y^2\) and
 \(X^2\) act identically on \(J\) by \(J^3=X^4J=0\).
 On both layers \(L\) becomes the algebra of dual numbers in \(Y\) over the splitting field.
-The genus grading has odd unit \(1+Y\) and
-\(h,j\) have degree zero by the normalisation above.
-The invariant part of \(L\) consists of constants. Since
-\(Y^2\) has degree zero, the two displayed congruences for
-its action on \(h,j\) are exact in the basis \(hj,j^2\).
-The resulting matrix is \(\lambda\) times an invertible
-one.
+Since \(1+Y\) is odd, only constants are invariant in \(L\).
+Thus the congruences for the action of the even element \(Y^2\)
+on the invariant \(h,j\) are exact in the basis \(hj,j^2\).
+The resulting matrix is \(\lambda\) times an invertible one.
 
 \stage{V. Why the cyclic case needs only two coefficients}{pr:cyclic}
 When \(P=\langle c\rangle\), the genus grading just used
@@ -745,14 +739,12 @@ It remains to identify the generators and check that the closed
 presentation attains this length.
 
 \emph{Removing the elementary directions.}
-Choose \(d-1\) ramified classes independent modulo \(P^2\). They
-generate a complement to \(\langle c\rangle\) in \(P\), since their
-images span \(L_0=\operatorname{im}(P[2]\to G)\) complementary to
-the class of \(c\). Project onto \(L_0\) along \(c\). Killing their
-level shifts identifies the resulting \(C',A'\) with the degree-zero
-subalgebras for this projection. In particular
-\(A=E_{d-1}\otimes A'\). On the target the same operation kills
-the complement and leaves the cyclic group algebra. The last two
+The ramified classes span \(L_0=\operatorname{im}(P[2]\to G)\),
+complementary to the line of \(c\). Choose \(d-1\) giving a basis
+of \(L_0\). By Theorem~\xref{lem:twist-grading} killing their shifts
+leaves the even parts \(C',A'\) for projection along \(c\), with
+\(A=E_{d-1}\otimes A'\). On the target this kills a complement
+to \(\langle c\rangle\) and leaves the cyclic group algebra. The last two
 ramified classes agree there by the product relation and generate
 the remaining 2-torsion. Both map to \(c^n\). Write \(u,v_0\) for
 their shifts. The remaining grading on \(A'\) is by the line of
@@ -781,9 +773,7 @@ subgroup and has trace 1 since \(R^2+R+I=0\). Put
 \[
  v=\Tr(FR),\qquad w=v+1,\qquad E=T_2+v .
 \]
-By the twist grading of Section~\xref{sec:grading},
-\(v,T_2\) both have degree \(c\bmod P^2\), since \(R\)
-has degree zero. Also
+Thus \(v,T_2\) both have degree \(c\bmod P^2\), and
 \(w\equiv z\bmod\mathfrak n^2\).
 
 In the cyclic target over \(\mathbb F_4\) put \(x=c-1\).

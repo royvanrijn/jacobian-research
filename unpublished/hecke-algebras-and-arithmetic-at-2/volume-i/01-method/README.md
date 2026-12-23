@@ -56,6 +56,14 @@ The two division polynomials and the dyadic roots in the introduction give conne
 
 The field replay at 10487 gives the cubic and quartic readings for both orderings. The length-twelve replay gives graded dimensions \(1,4,4,3\) and distinct graded and filtered square ranks. Neither calculation certifies the general lifting argument.
 
+### Internal review of the Section 3 proofs
+
+These checks concern the current [local equations](local-equations.tex) and are separate from the inherited checklist.
+
+- [x] **Cotangent bound before Conjecture I.1.1.** Checked the direction of the dual injection and its kernel ambiguity. Changing a lifting basis adds the discriminant coboundary. Tame inertia excludes odd valuation at the ramified prime and finite flatness gives unit classes at two. Each level prime supplies one free simple valuation. Quotienting by \(D\) removes one dimension and adjoining the mark adds at most one. Equality still requires realisation of all rows, injectivity on trace cotangents and an independent mark.
+- [x] **Twist grading, Theorem I.1.3.1.** Checked the adjoint modulo the square of the augmentation ideal, the existence of a unit in every genus degree and the fibre basis after projection. The splitting uses independent derivatives of square-zero shifts. The ramified operator itself need not be homogeneous. In the cubic calculation the class quotient detects squaring modulo fourth powers, and the ramified classes account for the whole kernel. The [genus replay](../../../../research/arithmetic/hecke-slice-profiles/replay/check_genus_splitting.py) checks examples, including 3471.
+- [x] **Quotient lengths, Theorem I.1.3.2.** Checked the socle calculation again after base change to a type-bounded quotient. For the other inequality, the monomial basis lifts along the radical filtration. The Jacobian determinant is monic in the added parameter, so the geometric generic fibre splits after lifting idempotents. Vanishing of larger minors then specialises. Over a finite field the lower bound is an equality with the geometric maximum when the base maximum is rationally attained. The binary example in I.3 shows why this qualification matters.
+
 ### Proof checklist
 
 - [x] **14. Check trace descent and the inertia test at odd primes.**
