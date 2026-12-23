@@ -147271,7 +147271,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-              "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+              "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
               "locator": "th:growing"
             }
           ]
@@ -147300,7 +147300,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-              "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+              "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
               "locator": "th:thresholds"
             }
           ]
@@ -147329,7 +147329,7 @@
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-              "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+              "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
               "locator": "th:survival"
             }
           ]
@@ -150852,7 +150852,7 @@
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-              "sha256": "c3867534b75c89e4b7e8a0135e864b7f0209323a5dc8da0cb3d580af8ef3a055",
+              "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
               "locator": "Proposition (Minimum degree and conditional law)."
             },
             {
@@ -150875,18 +150875,18 @@
           "evidence": [],
           "id": "ARITH-HECKE-TRANSLATED-CUBE",
           "title": "A trace criterion, conditional laws and exact governing degrees for translated Selmer cubes",
-          "scope": "On the first opposite 431 plane, for d fixed independent products of first-zero primes, full binary trace from the multiquadratic restriction is equivalent to existence of a common translate lifting everywhere to 2^(d+1)-Selmer. Under full trace, among common squarefree multipliers with t to C log log X further such primes, for fixed t>=2 the probability of lifting everywhere to 2^t-Selmer tends to 2^(-sum_{j=1}^{t-2} n_j) with n_j the number of subsets of size <=j. Including partial survival, (T1) gives the entire history up to t by independent integer coefficients divisible in positive degree i by 2^(i-1), with only their first available digits subject to the binary pairing after retaining field observations. After simultaneous survival to d+1, stopping heights have independent geometric limits as k grows, with (T4) giving prescribed rank-zero primary group frequencies. On survival the height t polynomial through degree s=t-1 is uniform, and lower coefficients stay independent fair bits in joint total variation even with top coefficients and fixed Galois labels observed. Empirical law on divisors for growing k without observations. For s<=d all top coefficients cost minimum Galois degree 6 times 2^(4n_s+d+binom(d,s)), one costs 6 times 2^(4 times 2^s+s+1), with (T3) for arbitrary statistics. Survival and nonconstant coefficients also at k=t-1. No marginal individual higher prime law.",
+          "scope": "On the first opposite 431 plane, for d fixed independent products of first-zero primes, full binary trace from the multiquadratic restriction is equivalent to existence of a common translate lifting everywhere to 2^(d+1)-Selmer. Under full trace, among common squarefree multipliers with t to C log log X further such primes, for fixed t>=2 the probability of lifting everywhere to 2^t-Selmer tends to 2^(-sum_{j=1}^{t-2} n_j) with n_j the number of subsets of size <=j. Including partial survival, (T1) gives the entire history up to t by independent integer coefficients divisible in positive degree i by 2^(i-1), with only their first available digits subject to the binary pairing after retaining field observations. After simultaneous survival to d+1, stopping heights have independent geometric limits as k grows, with (T4) giving prescribed rank-zero primary group frequencies. On survival the height t polynomial through degree s=t-1 is uniform, and lower coefficients stay independent fair bits in joint total variation even with top coefficients and fixed Galois labels observed. Empirical law on divisors for growing k without observations. For s<=d all top coefficients cost minimum Galois degree 6 times 2^(4n_s+d+binom(d,s)), one costs 6 times 2^(4 times 2^s+s+1), with (T3) for arbitrary statistics. Survival and nonconstant coefficients also at k=t-1. No marginal individual higher prime law. At each h from 2 through t, independence of the next bits on a subset U against all earlier histories retaining U and every fixed Galois observation is equivalent to full evaluation rank through degree h-2. At size 2^(h-1) the unique possible obstruction is an affine space parity, with sharp single-coordinate degree (T5).",
           "proof_type": "written",
-          "verification_note": "Internal written proof by signed traces, a common relaxed matrix and a colour partition before each moving-prime duplication. Embedded Python 3.12.3 checks through height four of 32768 group elements on a square and the censored geometric masses in dimensions two and three, plus 6262 lower-term lifts for the minimum degree. Finite algebra only. The elimination of the auxiliary primes, the comparison and uniform analytic estimates need independent review.",
+          "verification_note": "Internal written proof by signed traces, a common relaxed matrix and a colour partition before each moving-prime duplication. Embedded Python 3.12.3 checks through height four of 32768 group elements on a square and the censored geometric masses in dimensions two and three, plus 6262 lower-term lifts for the minimum degree. Finite algebra only. The elimination of the auxiliary primes, the comparison and uniform analytic estimates need independent review. The elementary minimum-weight argument is included. Exhaustive checks of the first possible evaluation dependencies through dimension four only test the finite algebra.",
           "sources": [
             {
               "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-              "sha256": "c3867534b75c89e4b7e8a0135e864b7f0209323a5dc8da0cb3d580af8ef3a055",
+              "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
               "locator": "Theorem (Fixed translated cubes)."
             },
             {
               "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-              "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+              "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
               "locator": "th:fieldcube"
             }
           ]
@@ -734676,7 +734676,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-          "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+          "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
           "locator": "th:fieldcube"
         }
       }
@@ -853855,6 +853855,41 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read Lemma 5 on page 247. The cited converse refers to a geometry problem. The note proves it directly by unfolding the faces."
+        },
+        {
+          "id": "REF-ARITH-HECKE-LEDUCQ-MINIMUM",
+          "title": "A new proof of Delsarte, Goethals and Mac Williams theorem on minimal weight codewords of generalized Reed–Muller code",
+          "citation": "Élodie Leducq, A new proof of Delsarte, Goethals and Mac Williams theorem on minimal weight codewords of generalized Reed–Muller code, arXiv:1001.2554, Theorem 1.",
+          "identifiers": {
+            "arxiv": "1001.2554"
+          },
+          "urls": [
+            "https://arxiv.org/abs/1001.2554",
+            "https://arxiv.org/pdf/1001.2554#page=2"
+          ],
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "verification": "source_read",
+          "verification_basis": "Read the polynomial convention, minimum weight and Theorem 1 for q=2, with dual order d-h+1 when h-1<=d. The binary estimate for (T5) is proved directly in the text.",
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
+              "locator": "https://arxiv.org/pdf/1001.2554#page=2",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TRANSLATED-CUBE"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
+              "locator": "Exactly when do the survivors escape the labels?",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-TRANSLATED-CUBE"
+              ]
+            }
+          ]
         }
       ],
       "internal_citations": [
@@ -1178078,7 +1178113,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "5e40dc5d94e271967d286ac0d144223f2d2b9c293543af2fdd13186221003c0b",
+          "sha256": "6d4e30f9d88264a6ab29ec8c39130e73b7c9903cda89fe580e59ecd5f0e9cf0f",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178214,7 +1178249,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/computations.zip",
-          "sha256": "ee38e6591ac54779921ffbb00ab1fd59019a7971479615c48ff09e72dd2ebe23",
+          "sha256": "4c4cd604dd7a347a12713fc15704af1553dafa1e0b507957ea5127ad7c44b1f4",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178224,7 +1178259,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/hecke-algebras-and-arithmetic-at-2.pdf",
-          "sha256": "029fdbfca0b640e93451c8c517e2f2b25a099548f4c22044ea4178e8006805ea",
+          "sha256": "816d23f97d6aad558c6fe76cd0c7fa81aa0c192b7d8393e35f1efaa18dbe7105",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1178274,7 +1178309,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/sources.zip",
-          "sha256": "05e7269e484f72b9277d437bbef898bc0f6db87da2539b6e7b18339adf523477",
+          "sha256": "9358c87fa17c0fc6d410e68a8c708af6586a593b2f7a38194bb90d59c5cc2e7a",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1180267,7 +1180302,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex",
-          "sha256": "d814fad23a244b7fb4c9b9db7cb37841a5362d512ff85418c71ca797019c1a89",
+          "sha256": "c4f228c953ed53da81120bc992bab604dce341e8f272d565b3c141ff606561fd",
           "role": "manuscript",
           "claims": [
             "ARITH-HECKE-GROWING-GRAPH",
@@ -1180897,7 +1180932,7 @@
         },
         {
           "path": "../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/volume-iv.pdf",
-          "sha256": "9e993512861eac0a52b90a558dc3056cdbe6c204463e3231ed86cd7b3145fac1",
+          "sha256": "38993b36fef2a6a189b81c0f7912a7a53f888f0f34d5c74795705d111f014ec5",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1186347,7 +1186382,7 @@
         },
         {
           "path": "arithmetic/HECKE_PAIRING_FIELDS.md",
-          "sha256": "c3867534b75c89e4b7e8a0135e864b7f0209323a5dc8da0cb3d580af8ef3a055",
+          "sha256": "f265974cf359dde6590daf56e4b917bf1572d2215d31cf8e97da7422cc6859a3",
           "role": "evidence",
           "claims": [
             "ARITH-HECKE-PAIRING-FIELDS",
@@ -1186383,7 +1186418,7 @@
             {
               "locator": "Proposition (Minimum degree and conditional law).",
               "kind": "proposition",
-              "line": 40,
+              "line": 95,
               "title": "Proposition (Minimum degree and conditional law).",
               "nodes": [
                 "ARITH-HECKE-PAIRING-FIELDS"
@@ -1186393,7 +1186428,7 @@
             {
               "locator": "Theorem (Fixed translated cubes).",
               "kind": "theorem",
-              "line": 195,
+              "line": 250,
               "title": "Theorem (Fixed translated cubes).",
               "nodes": [
                 "ARITH-HECKE-TRANSLATED-CUBE"

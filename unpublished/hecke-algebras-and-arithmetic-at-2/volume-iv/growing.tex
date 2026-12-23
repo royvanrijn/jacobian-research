@@ -1044,3 +1044,50 @@ the three dimensions in (T3) are \(1,2,1\), since the alternating
 form is decomposable. For \(b_{12}+b_{34}\) they are \(1,4,1\).
 Thus the second sum costs \(2^{10}\) times as much as the first,
 even given the earlier survival at all sixteen vertices.
+
+\paragraph{When a field loses the last bit.}
+Fix \(2\le h\le t\), \(k\ge t\). On a specified set \(U\) of
+vertices still alive at height \(h\), the next bits can be
+replaced by independent fair bits even retaining the entire
+earlier history and any fixed field observation, for every
+earlier history of positive limiting probability, exactly when
+\[
+  \text{polynomials of degree at most }h-2
+       \text{ on }\F_2^d\text{ restrict onto }\F_2^U .           \tag{T5}
+\]
+As before the error is in joint total variation. Indeed in (T1)
+keep \(z(m)\) and the coefficients of \(P\) modulo \(2^{h-2}\).
+These determine the earlier history and all carries. The fresh
+coefficient digits in position \(h-2\) now give exactly a uniform
+polynomial of degree at most \(h-2\), including its constant. The terms of degree \(h-1\) at that digit are fixed by \(z(m)\).
+Under (T5) the same argument works at every subsequent step on
+the remaining vertices. Conversely consider \(E_h\), of positive
+limiting probability. There are no earlier carries on that event
+since all lower coefficient digits vanish. A field reading the
+top coefficients then fixes every parity annihilating the
+evaluation in (T5).
+
+In particular (T5) holds for \(|U|<2^{h-1}\). At equality it
+fails only on an affine \((h-1)\)-space, with just the sum as
+relation. This is the binary minimum-weight calculation of
+\href{https://arxiv.org/pdf/1001.2554\#page=2}{Delsarte--Goethals--MacWilliams,
+as in Leducq, Theorem 1}. Directly, a nonempty relation against
+constants needs two points. A hyperplane cutting a relation
+against degree \(r\ge1\) leaves on each side a relation against
+degree \(r-1\), by multiplication by the side indicator. Induction
+gives \(2^{r+1}\) points. At equality every cut balances, so
+every nontrivial character on the affine span has sum zero.
+Fourier inversion fills that span. Conversely summation over
+such a space kills every monomial of degree at most \(r\).
+
+On an affine space at equality the parity can be read even
+if vertices outside it died early. Translate the origin to it
+and use adapted coordinates. This multiplies group coefficients
+by signs and changes the generators. Hence the binary element
+remains known. On the chosen face the earlier digits vanish
+coefficientwise, so its parity is the coefficient of the face
+monomial in \(z(m)\) in this basis. A field of the single-coordinate
+degree suffices by the quotient in (T3), projecting onto the face
+directions. It is necessary already on \(E_h\). Thus on the
+square at height three, losing even one vertex leaves no
+predictable bit among the survivors.

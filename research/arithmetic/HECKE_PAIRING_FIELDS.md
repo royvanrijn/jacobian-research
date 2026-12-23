@@ -1,3 +1,58 @@
+### Exactly when do the survivors escape the labels?
+
+Fix \(2\le h\le t\), \(k\ge t\) in the theorem. Let \(U\) be
+a set of vertices. For **every** earlier lifting history of
+positive limiting probability in which those vertices survive to
+\(h\), their next bits are asymptotically independent fair bits
+even retaining fixed Galois observations if and only if
+\[
+  \operatorname{rank}_{\mathbb F_2}
+    (x_I)_{x\in U,\ |I|\le h-2}=|U| .
+\]
+This includes the constant column. Under this condition their
+subsequent histories through \(t\) run as independent fair coins
+stopped at the first one. The error concerns the joint law with
+the observations, as in the theorem.
+
+In (T1), reveal the coefficient digits below position \(h-2\)
+and the binary first form. All carries are now fixed. The fresh
+digits in position \(h-2\) give just the displayed evaluation
+space. Surjectivity persists at later stages on every surviving
+subset. For necessity use the history \(E_h\) with all earlier
+digits zero at every vertex. In this case the earlier polynomial
+digits are zero coefficientwise. A fixed field governing the
+top coefficients therefore reads each parity in the left kernel.
+
+The first possible failure is at \(2^{h-1}\) vertices. At that
+size the only obstruction is the sum over an affine
+\((h-1)\)-space. Its minimum governing degree is
+\(6\cdot2^{4\cdot2^{h-1}+h}\) even if only these vertices need
+to survive. In adapted coordinates the top coefficient of the
+face is read directly from the projected first pairing, and
+necessity holds already on \(E_h\). See (T5) in the volume for
+the proof, including the binary minimum-weight argument of
+[Leducq, Theorem 1](https://arxiv.org/pdf/1001.2554#page=2).
+
+For a finite check on the four-dimensional cube, this Python 3
+enumeration tests every nonempty possible relation up to the
+threshold at heights two through five.
+
+~~~python
+V = range(16)
+for r, expected in enumerate([120, 140, 30, 1]):
+    cols = [sum(1 << x for x in V if x & i == i)
+            for i in V if i.bit_count() <= r]
+    n = 0
+    for u in range(1, 1 << 16):
+        if u.bit_count() > 2**(r+1) or any((u & c).bit_count() % 2 for c in cols):
+            continue
+        a = (u & -u).bit_length() - 1
+        D = {x ^ a for x in V if u >> x & 1}
+        assert len(D) == 2**(r+1) and all(x ^ y in D for x in D for y in D)
+        n += 1
+    assert n == expected
+~~~
+
 # How large a field does a Selmer pairing need?
 
 On the first opposite-pair curve of the 431 four-cycle, detecting
