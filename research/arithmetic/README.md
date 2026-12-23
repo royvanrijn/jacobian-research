@@ -2991,6 +2991,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Linear oddness and all 31 lines without a single plane | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
 | Cyclic connectivity four on marked hyperplanes at 431 | Internal result | proved | [Source](HECKE_PAIR_SNARKS.md) |
 | Escaping a Kempe class with two consecutive short cuts | Internal result | proved | [Source](HECKE_KEMPE_WINDING.md) |
+| Rigidity of the two Petersen counterexamples of order 52 | Internal result | proved | [Source](HECKE_PETERSEN_52.md) |
+| A common extra cycle characterises Petersen colourability | Internal result | proved | [Source](HECKE_PETERSEN_SPLITS.md) |
+| The sharp four-split test and ten incompatible successes at order 52 | Internal result | proved | [Source](HECKE_PETERSEN_SPLITS.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 

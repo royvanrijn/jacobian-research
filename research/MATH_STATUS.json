@@ -151081,6 +151081,82 @@
               "locator": "Theorem (Consecutive short cuts)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_petersen_52.cpp",
+          "artifact_hash": "sha256:9a6a62f25d100870470000863a34d678effac8d57970e0add087c4c2e49b4c5c",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PETERSEN_52.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_petersen_52.cpp"
+          ],
+          "id": "ARITH-HECKE-PETERSEN-52",
+          "title": "Rigidity of the two Petersen counterexamples of order 52",
+          "scope": "For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal C++20 run for all eight joins. The bound through order 34 is a cited external census, not independently replayed. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_52.md",
+              "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+              "locator": "Theorem (The two graphs of order 52)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-PETERSEN-SPLITS",
+          "title": "A common extra cycle characterises Petersen colourability",
+          "scope": "For a connected loopless cubic graph, using one coset modulo the matching complements in at least seven of the ten triple-split tests for a Berge–Fulkerson cover is equivalent to Petersen colourability. The four keeping one pair together suffice. Even two cosets covering all ten force a Petersen colouring. In the absence of such a colouring the successes of every coset separate some fixed pair.",
+          "proof_type": "written",
+          "verification_note": "Internal written proof by degree parity on six slots and classification of 32 cosets. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+              "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
+              "locator": "Theorem (A common cycle detects Petersen colourability)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+          "artifact_hash": "sha256:35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py"
+          ],
+          "id": "ARITH-HECKE-PETERSEN-SIX",
+          "title": "The sharp four-split test and ten incompatible successes at order 52",
+          "scope": "Both 52-vertex examples have maximum common-coset split count exactly six. A prescribed list is universally sufficient exactly when every pair is kept together somewhere, requiring at least four splits. A second cover on each graph has 407 possible cycles across ten successful splits, all in distinct cosets.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal Python 3 verification of both constructions, all six shifts and exhaustive forest enumeration of the second covers. The upper bound uses the source theorem excluding Petersen colourings and the common-cycle criterion. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+              "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
+              "locator": "Proposition (Six compatible splits and ten incompatible splits)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -469448,6 +469524,96 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "EXT-HECKE-PETERSEN-EXAMPLES",
+        "title": "Petersen counterexamples on 52 vertices",
+        "scope": "Neither of the two order-52 graphs assembled by cyclically joining three five-poles has a Petersen colouring.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PETERSEN_52.md",
+            "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+            "locator": "Reduction to odd fibres"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-PETERSEN-CENSUS",
+        "title": "Petersen colourings through order 34",
+        "scope": "Every bridgeless cubic graph of order at most 34 admits a Petersen colouring. External computational input.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PETERSEN_52.md",
+            "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+            "locator": "Reduction to odd fibres"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "EXT-HECKE-PETERSEN-MINIMAL",
+        "title": "Lifting unused vertices and minimal colouring targets",
+        "scope": "For connected 3-graphs the unused vertices can be split off after contraction leaving at most one extra vertex. For a class-two source with no smaller target every colouring is an isomorphism. These graphs belong to the unique minimal complete family.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "external",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/HECKE_PETERSEN_52.md",
+            "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+            "locator": "Reduction to odd fibres"
+          }
+        ],
+        "evidence_type": "external_theorem"
+      },
+      {
+        "id": "SRC-HECKE-PETERSEN-52",
+        "title": "Connected vertex regions on the two graphs of order 52",
+        "scope": "Generate all eight switch choices and enumerate connected regions and odd partitions subject to the stated order, boundary, degree and matching conditions. Only three named single-block partitions on each graph pass the isolate test.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_52.cpp",
+            "sha256": "9a6a62f25d100870470000863a34d678effac8d57970e0add087c4c2e49b4c5c",
+            "locator": "C++20 checker, all switch masks"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-PETERSEN-SPLITS",
+        "title": "Six shifts of one extra cycle on the order-52 graphs",
+        "scope": "Verify six shifts of a single cycle on both joins. For a second cover on each graph enumerate 407 cycles by a spanning forest and check every coset and all five-covers.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "Python 3 checker with labels and cycle"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -731794,6 +731960,53 @@
           "sha256": "5ab9a2f5c5f6006f069323a35bd7e95c005581be0319090ee2cdefed1c14e093",
           "locator": "Theorem (Consecutive short cuts)."
         }
+      },
+      {
+        "id": "RULE-HECKE-PETERSEN-52",
+        "premises": [
+          "SRC-HECKE-PETERSEN-52",
+          "EXT-HECKE-PETERSEN-EXAMPLES",
+          "EXT-HECKE-PETERSEN-CENSUS",
+          "EXT-HECKE-PETERSEN-MINIMAL"
+        ],
+        "conclusion": "ARITH-HECKE-PETERSEN-52",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PETERSEN_52.md",
+          "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+          "locator": "Theorem (The two graphs of order 52)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PETERSEN-SPLITS",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT"
+        ],
+        "conclusion": "ARITH-HECKE-PETERSEN-SPLITS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+          "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
+          "locator": "Theorem (A common cycle detects Petersen colourability)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-PETERSEN-SIX",
+        "premises": [
+          "ARITH-HECKE-PETERSEN-SPLITS",
+          "EXT-HECKE-PETERSEN-EXAMPLES",
+          "SRC-HECKE-PETERSEN-SPLITS"
+        ],
+        "conclusion": "ARITH-HECKE-PETERSEN-SIX",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+          "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
+          "locator": "Proposition (Six compatible splits and ten incompatible splits)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -849740,6 +849953,14 @@
                 "ARITH-HECKE-FLOWER-OVERLAP",
                 "ARITH-HECKE-FLOWER-THRESHOLD"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+              "locator": "Closing the equivalences",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PETERSEN-SPLITS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -850257,6 +850478,118 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the requirements on the twenty-state cycle, the word construction, winding argument and consequences for short boundaries. Context only. The binary rank and reachability checks here are self-contained."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PETERSEN-EXAMPLES",
+          "title": "Disproving the Petersen Coloring Conjecture: Theoretical Analysis and an Infinite Family of Counterexamples",
+          "title_status": "source_title",
+          "citation": "J. Goedgebeur, J. Jooken, E. Máčajová, D. Mattiolo, G. Mazzuoccolo and N. Ulyanov, arXiv:2608.10028v4, §§2–3 and 5.4.",
+          "identifiers": {
+            "arxiv": "2608.10028"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2608.10028v4#page=8",
+            "https://arxiv.org/pdf/2608.10028v4#page=10",
+            "https://arxiv.org/pdf/2608.10028v4#page=14"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_52.md",
+              "locator": "Reduction to odd fibres",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PETERSEN-EXAMPLES"
+              ]
+            },
+            {
+              "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+              "locator": "Sharpness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PETERSEN-EXAMPLES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the port conventions, construction, Theorem 6, the paragraph after its proof on the switched join and the question in §5.4."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PETERSEN-CENSUS",
+          "title": "Generation and properties of snarks",
+          "title_status": "source_title",
+          "citation": "G. Brinkmann, J. Goedgebeur, J. Hägglund and K. Markström, J. Combin. Theory Ser. B 103 (2013), 468–488, arXiv:1206.6690, Observation 8.3.",
+          "identifiers": {
+            "arxiv": "1206.6690"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1206.6690#page=25"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_52.md",
+              "locator": "Reduction to odd fibres",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PETERSEN-CENSUS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read Conjecture 8.1 and Observation 8.3. Only the unrestricted bound through 34 is used. No regeneration of that census."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PETERSEN-MINIMAL",
+          "title": "Sets of r-graphs that color all r-graphs",
+          "title_status": "source_title",
+          "citation": "Y. Ma, D. Mattiolo, E. Steffen and I. H. Wolf, arXiv:2305.08619, Theorems 3.3, 3.4 and 3.7 and Corollary 3.8.",
+          "identifiers": {
+            "arxiv": "2305.08619"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/2305.08619#page=12"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_52.md",
+              "locator": "Reduction to odd fibres",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PETERSEN-MINIMAL"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the splitting counts in Theorem 3.3, their use at unused stars in Claim 1 of Theorem 3.4, and the isomorphism and family conclusions. Apply with r = 3."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PENTAD-DEFECTS",
+          "title": "Berge–Fulkerson conjecture: Pentad defects",
+          "title_status": "source_title",
+          "citation": "Cinna Davis, Pentad defects, projection omitting a pentad.",
+          "identifiers": {},
+          "urls": [
+            "https://itsdavis.com/solved-conjectures/results/berge-fulkerson/pentad-defects/"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+              "locator": "Closing the equivalences",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-PETERSEN-SPLITS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the correspondence between a missing pentad of vertex types and a Petersen edge map. The note writes the two pentagons directly and derives the projection from the common coset equations."
         }
       ],
       "internal_citations": [
@@ -1181539,6 +1181872,96 @@
               "title": "Theorem (Consecutive short cuts).",
               "nodes": [
                 "ARITH-HECKE-KEMPE-WINDING"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_52.cpp",
+          "sha256": "9a6a62f25d100870470000863a34d678effac8d57970e0add087c4c2e49b4c5c",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PETERSEN-52"
+          ],
+          "gaps": [],
+          "explanation": "Generate all eight switch choices and enumerate connected regions and odd partitions subject to the stated order, boundary, degree and matching conditions. Only three named single-block partitions on each graph pass the isolate test.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PETERSEN_52.md",
+          "sha256": "746254d192b0db82bb910f101e0e9fc99564989bddc7a18786725d35b090bf23",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PETERSEN-52"
+          ],
+          "dependencies": [
+            "SRC-HECKE-PETERSEN-52",
+            "EXT-HECKE-PETERSEN-EXAMPLES",
+            "EXT-HECKE-PETERSEN-CENSUS",
+            "EXT-HECKE-PETERSEN-MINIMAL"
+          ],
+          "gaps": [],
+          "explanation": "The two Petersen counterexamples of order 52 admit only isomorphisms from their star colourings by connected bridgeless cubic graphs. A local census and a forced matching conflict exclude the smaller targets.",
+          "statements": [
+            {
+              "locator": "Theorem (The two graphs of order 52).",
+              "kind": "theorem",
+              "line": 7,
+              "title": "Theorem (The two graphs of order 52).",
+              "nodes": [
+                "ARITH-HECKE-PETERSEN-52"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+          "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-PETERSEN-SPLITS"
+          ],
+          "gaps": [],
+          "explanation": "Verify six shifts of a single cycle on both joins. For a second cover on each graph enumerate 407 cycles by a spanning forest and check every coset and all five-covers.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_PETERSEN_SPLITS.md",
+          "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-PETERSEN-SPLITS",
+            "ARITH-HECKE-PETERSEN-SIX"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BF-SPLIT",
+            "EXT-HECKE-PETERSEN-EXAMPLES",
+            "SRC-HECKE-PETERSEN-SPLITS"
+          ],
+          "gaps": [],
+          "explanation": "The exact threshold for reusing a single cycle modulo the matching complements. Four prescribed splits suffice, seven arbitrary ones suffice, and both counterexamples attain six. A second cover on each graph gives 407 distinct cosets.",
+          "statements": [
+            {
+              "locator": "Theorem (A common cycle detects Petersen colourability).",
+              "kind": "theorem",
+              "line": 33,
+              "title": "Theorem (A common cycle detects Petersen colourability).",
+              "nodes": [
+                "ARITH-HECKE-PETERSEN-SPLITS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition (Six compatible splits and ten incompatible splits).",
+              "kind": "proposition",
+              "line": 222,
+              "title": "Proposition (Six compatible splits and ten incompatible splits).",
+              "nodes": [
+                "ARITH-HECKE-PETERSEN-SIX"
               ],
               "mapping_kind": "exact-statement"
             }

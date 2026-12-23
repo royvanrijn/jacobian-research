@@ -104207,6 +104207,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Binary boundary ranks, projection, connectivity and word reachability plus a written argument by disjoint arcs in an annulus. CPython 3.12.3 internal replay. The order and short pairs are hypotheses. No classification or general existence claim. Internal only.
 
+### ARITH-HECKE-PETERSEN-52
+
+[Rigidity of the two Petersen counterexamples of order 52](arithmetic/HECKE_PETERSEN_52.md)
+
+**Exact scope:** For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal C++20 run for all eight joins. The bound through order 34 is a cited external census, not independently replayed. No independent review or formal verification.
+
+### ARITH-HECKE-PETERSEN-SPLITS
+
+[A common extra cycle characterises Petersen colourability](arithmetic/HECKE_PETERSEN_SPLITS.md)
+
+**Exact scope:** For a connected loopless cubic graph, using one coset modulo the matching complements in at least seven of the ten triple-split tests for a Berge–Fulkerson cover is equivalent to Petersen colourability. The four keeping one pair together suffice. Even two cosets covering all ten force a Petersen colouring. In the absence of such a colouring the successes of every coset separate some fixed pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by degree parity on six slots and classification of 32 cosets. No independent review or formal verification.
+
+### ARITH-HECKE-PETERSEN-SIX
+
+[The sharp four-split test and ten incompatible successes at order 52](arithmetic/HECKE_PETERSEN_SPLITS.md)
+
+**Exact scope:** Both 52-vertex examples have maximum common-coset split count exactly six. A prescribed list is universally sufficient exactly when every pair is kept together somewhere, requiring at least four splits. A second cover on each graph has 407 possible cycles across ten successful splits, all in distinct cosets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3 verification of both constructions, all six shifts and exhaustive forest enumeration of the second covers. The upper bound uses the source theorem excluding Petersen colourings and the common-cycle criterion. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
