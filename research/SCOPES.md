@@ -104249,6 +104249,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal Python 3 verification of both constructions, all six shifts and exhaustive forest enumeration of the second covers. The upper bound uses the source theorem excluding Petersen colourings and the common-cycle criterion. No independent review or formal verification.
 
+### ARITH-HECKE-SPLIT-RANK
+
+[The dimension of the ten split witnesses at order 52](arithmetic/HECKE_SPLIT_RANK.md)
+
+**Exact scope:** Modulo matching permutations, 192 covers on each fixed labelled order-52 Petersen counterexample pass all ten split tests with minimum dimension five and ten distinct cosets. One further cover on the straight join needs dimension four and seven cosets. Each minimising tuple is unique for fixed shores.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exhaustive Python enumeration, local boundary constraints and direct linear checks on every surviving cover. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SNARKS
+
+[Ten independent split witnesses with exact distance one in 27](arithmetic/HECKE_SPLIT_RANK.md)
+
+**Exact scope:** For every positive r a specified Berge–Fulkerson cover on a snark of order 162r, cyclic connectivity four, oddness at least 2r and Petersen defect at least r passes all ten splits. Modulo matching complements and all changes of witnesses their images have rank ten and minimum weight 9r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python verification of the period, six local bounds and the attaining four splits. The proof for all lengths uses equal boundary bits and sums the charges over pieces. No independent review or formal verification.
+
+### ARITH-HECKE-SPLIT-SNARKS-431
+
+[Ten independent marked classes at rank zero](arithmetic/HECKE_SPLIT_RANK.md)
+
+**Exact scope:** For each r the ten split classes and minimum distance 9r in marked edge coordinates occur on infinitely many rank-zero twists of the curve at 431 in elementary two-primary Sha, using a hyperplane when r is even.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

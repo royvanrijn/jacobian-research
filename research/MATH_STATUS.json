@@ -151157,6 +151157,82 @@
               "locator": "Proposition (Six compatible splits and ten incompatible splits)."
             }
           ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+          "artifact_hash": "sha256:5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_RANK.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_rank.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-RANK",
+          "title": "The dimension of the ten split witnesses at order 52",
+          "scope": "Modulo matching permutations, 192 covers on each fixed labelled order-52 Petersen counterexample pass all ten split tests with minimum dimension five and ten distinct cosets. One further cover on the straight join needs dimension four and seven cosets. Each minimising tuple is unique for fixed shores.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal exhaustive Python enumeration, local boundary constraints and direct linear checks on every surviving cover. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+              "locator": "Proposition (A census of simultaneous witnesses)."
+            }
+          ]
+        },
+        {
+          "checker": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+          "artifact_hash": "sha256:d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_RANK.md",
+          "state": "proved",
+          "evidence": [
+            "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py"
+          ],
+          "id": "ARITH-HECKE-SPLIT-SNARKS",
+          "title": "Ten independent split witnesses with exact distance one in 27",
+          "scope": "For every positive r a specified Berge–Fulkerson cover on a snark of order 162r, cyclic connectivity four, oddness at least 2r and Petersen defect at least r passes all ten splits. Modulo matching complements and all changes of witnesses their images have rank ten and minimum weight 9r.",
+          "proof_type": "written+exact_certificate",
+          "verification_note": "Internal Python verification of the period, six local bounds and the attaining four splits. The proof for all lengths uses equal boundary bits and sums the charges over pieces. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+              "locator": "Theorem (Sharp dimension and distance on snarks)."
+            }
+          ]
+        },
+        {
+          "checker": null,
+          "artifact_hash": null,
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "complete",
+          "canonical_source": "arithmetic/HECKE_SPLIT_RANK.md",
+          "state": "proved",
+          "evidence": [],
+          "id": "ARITH-HECKE-SPLIT-SNARKS-431",
+          "title": "Ten independent marked classes at rank zero",
+          "scope": "For each r the ten split classes and minimum distance 9r in marked edge coordinates occur on infinitely many rank-zero twists of the curve at 431 in elementary two-primary Sha, using a hyperplane when r is even.",
+          "proof_type": "written",
+          "verification_note": "Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.",
+          "sources": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+              "locator": "Corollary (Ten independent marked classes)."
+            }
+          ]
         }
       ],
       "open_questions": [
@@ -469614,6 +469690,67 @@
           }
         ],
         "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-RANK",
+        "title": "Simultaneous split census at order 52",
+        "scope": "Generate all four-port completions, join their split constraints, normalise slots and compute relations and the simultaneous lift on both graphs.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+            "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "graph and SEPARATE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "PAIRS, P and covers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
+      },
+      {
+        "id": "SRC-HECKE-SPLIT-SNARKS",
+        "title": "The six pieces of the independent split construction",
+        "scope": "Check the open pieces, Petersen port words and cuts, ten witnesses and ten independent residues. Bound all local costs with common row coefficients and certify equality by a nine-cycle.",
+        "topic": "arithmetic",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "sources": [
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+            "sha256": "d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+            "locator": "Python 3 checker"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+            "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+            "locator": "Witness equations and binary elimination"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py",
+            "sha256": "35374ae681dedc840aab23cd742f858fccfc161209e571f8004438f5aac017d4",
+            "locator": "graph and SEPARATE"
+          },
+          {
+            "path": "arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py",
+            "sha256": "09e7ad375149880d82173a8c41f6638c544ea19defbf1bd806a7d8b42702932a",
+            "locator": "PAIRS, P and covers"
+          }
+        ],
+        "evidence_type": "exact_certificate"
       }
     ],
     "implications": [
@@ -732007,6 +732144,54 @@
           "sha256": "f2503b62db243bdebc681347aed2a88ebe9f33820f823649a0c5a0d55c3763b3",
           "locator": "Proposition (Six compatible splits and ten incompatible splits)."
         }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-RANK",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT",
+          "SRC-HECKE-SPLIT-RANK"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-RANK",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_RANK.md",
+          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "locator": "Proposition (A census of simultaneous witnesses)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SNARKS",
+        "premises": [
+          "ARITH-HECKE-BF-SPLIT",
+          "EXT-HECKE-PETERSEN-EXAMPLES",
+          "SRC-HECKE-SPLIT-SNARKS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SNARKS",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_RANK.md",
+          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "locator": "Theorem (Sharp dimension and distance on snarks)."
+        }
+      },
+      {
+        "id": "RULE-HECKE-SPLIT-SNARKS-431",
+        "premises": [
+          "ARITH-HECKE-SPLIT-SNARKS",
+          "ARITH-HECKE-CUTS-CODES",
+          "ARITH-HECKE-GRAPH-SHA",
+          "ARITH-HECKE-JOINT-PAIRINGS"
+        ],
+        "conclusion": "ARITH-HECKE-SPLIT-SNARKS-431",
+        "status": "proved",
+        "dependency_coverage": "complete",
+        "proof": {
+          "path": "arithmetic/HECKE_SPLIT_RANK.md",
+          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "locator": "Corollary (Ten independent marked classes)."
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -850510,6 +850695,14 @@
               "nodes": [
                 "EXT-HECKE-PETERSEN-EXAMPLES"
               ]
+            },
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "locator": "Connectivity, defect and oddness",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-HECKE-PETERSEN-EXAMPLES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -850590,6 +850783,32 @@
           ],
           "verification": "source_read",
           "verification_basis": "Read the correspondence between a missing pentad of vertex types and a Petersen edge map. The note writes the two pentagons directly and derives the projection from the common coset equations."
+        },
+        {
+          "id": "REF-ARITH-HECKE-PETERSEN-DEFECT",
+          "title": "Cyclically 4-Edge-Connected Cubic Graphs of Unbounded Petersen Defect",
+          "title_status": "source_title",
+          "citation": "Felipe Santibáñez-Leal, preprint v0.02, 6 October 2026, Theorem 1.2 and Lemma 4.2.",
+          "identifiers": {
+            "doi": "10.5281/zenodo.23196817"
+          },
+          "urls": [
+            "https://zenodo.org/records/23196817"
+          ],
+          "local_sources": [],
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "arithmetic/HECKE_SPLIT_RANK.md",
+              "locator": "Connectivity, defect and oddness",
+              "role": "context",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SNARKS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Read the order 102t bound in Theorem 1.2, the connector conservation argument and the two restorations in Lemma 4.2. The restoration proof here uses an extra Petersen piece between the two openings."
         }
       ],
       "internal_citations": [
@@ -1181962,6 +1182181,83 @@
               "title": "Proposition (Six compatible splits and ten incompatible splits).",
               "nodes": [
                 "ARITH-HECKE-PETERSEN-SIX"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ]
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_rank.py",
+          "sha256": "5001d13249d53b06a579a9ec3407cf27c66f6f88a80e0bd72aafe8577a9a2974",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-RANK"
+          ],
+          "gaps": [],
+          "explanation": "Generate all four-port completions, join their split constraints, normalise slots and compute relations and the simultaneous lift on both graphs.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/hecke-slice-profiles/replay/check_split_snarks.py",
+          "sha256": "d2b5d152fd29ad36c4465ad811742e0de789c1a358f12d0bf6babe1a6af93e5d",
+          "role": "evidence",
+          "claims": [],
+          "dependencies": [
+            "SRC-HECKE-SPLIT-SNARKS"
+          ],
+          "gaps": [],
+          "explanation": "Check the open pieces, Petersen port words and cuts, ten witnesses and ten independent residues. Bound all local costs with common row coefficients and certify equality by a nine-cycle.",
+          "statements": []
+        },
+        {
+          "path": "arithmetic/HECKE_SPLIT_RANK.md",
+          "sha256": "c7e81443c24ba03ba8e0fff081abb1a531dc3f18fe680fb94e00b1bd21368ffc",
+          "role": "evidence",
+          "claims": [
+            "ARITH-HECKE-SPLIT-RANK",
+            "ARITH-HECKE-SPLIT-SNARKS",
+            "ARITH-HECKE-SPLIT-SNARKS-431"
+          ],
+          "dependencies": [
+            "ARITH-HECKE-BF-SPLIT",
+            "SRC-HECKE-SPLIT-RANK",
+            "EXT-HECKE-PETERSEN-EXAMPLES",
+            "SRC-HECKE-SPLIT-SNARKS",
+            "ARITH-HECKE-CUTS-CODES",
+            "ARITH-HECKE-GRAPH-SHA",
+            "ARITH-HECKE-JOINT-PAIRINGS"
+          ],
+          "gaps": [],
+          "explanation": "The dimension needed for ten successful triple splits. A complete census on two graphs and a ring of snarks attaining dimension ten with exact positive relative distance.",
+          "statements": [
+            {
+              "locator": "Proposition (A census of simultaneous witnesses).",
+              "kind": "proposition",
+              "line": 63,
+              "title": "Proposition (A census of simultaneous witnesses).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem (Sharp dimension and distance on snarks).",
+              "kind": "theorem",
+              "line": 134,
+              "title": "Theorem (Sharp dimension and distance on snarks).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SNARKS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary (Ten independent marked classes).",
+              "kind": "corollary",
+              "line": 293,
+              "title": "Corollary (Ten independent marked classes).",
+              "nodes": [
+                "ARITH-HECKE-SPLIT-SNARKS-431"
               ],
               "mapping_kind": "exact-statement"
             }

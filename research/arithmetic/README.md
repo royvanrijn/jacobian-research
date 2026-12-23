@@ -2994,6 +2994,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Rigidity of the two Petersen counterexamples of order 52 | Internal result | proved | [Source](HECKE_PETERSEN_52.md) |
 | A common extra cycle characterises Petersen colourability | Internal result | proved | [Source](HECKE_PETERSEN_SPLITS.md) |
 | The sharp four-split test and ten incompatible successes at order 52 | Internal result | proved | [Source](HECKE_PETERSEN_SPLITS.md) |
+| The dimension of the ten split witnesses at order 52 | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
+| Ten independent split witnesses with exact distance one in 27 | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
+| Ten independent marked classes at rank zero | Internal result | proved | [Source](HECKE_SPLIT_RANK.md) |
 
 **Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
 
