@@ -1,6 +1,6 @@
 # Two boundary intervals suffice on Steinberger's configurations
 
-The degree-five question in [Three binary cuts escape a Kempe class](HECKE_KEMPE_CUTS.md)
+The degree-five question in [Three binary cuts escape a Kempe class](KEMPE_CUTS.md)
 has two quantifiers. If we may **choose** the class, the construction
 below proves the requested existence for all orders. It uses Steinberger's
 unavoidability theorem and a separate calculation with binary cuts. It
@@ -137,7 +137,7 @@ names the first configuration attaining the maximum for that row.
 
 ## Proof by a cut calculation
 
-The [C++ checker](hecke-slice-profiles/replay/check_kempe_rings.cpp)
+The [C++ checker](replay/check_kempe_rings.cpp)
 uses the following finite enumeration. The data are the graphs of the
 free completions with their cyclic orders on the ring. They include
 earlier counts of extending states only as cross-checks. The computation
@@ -355,11 +355,11 @@ matched pairs. There are at most four transitions per bit on this
 ring, so budget two already includes all subsets. This rules out
 a proof by that boundary game alone. It does not rule out using
 relationships among *different* colourings of the deletion, as in
-[the consecutive short cuts theorem](HECKE_KEMPE_WINDING.md).
+[the consecutive short cuts theorem](KEMPE_WINDING.md).
 
 The remaining direct question is whether every trapped class \(K\)
 on \(G-v\) admits a sum of three of its cuts that extends as a first
-bit. The [two-cut lower bound](HECKE_KEMPE_CUTS.md) applies to that
+bit. The [two-cut lower bound](KEMPE_CUTS.md) applies to that
 question. The present proof neither establishes nor refutes it.
 A proof avoiding the configuration catalogue would also be a separate
 advance. There is no arithmetic hypothesis in the argument here.
@@ -375,7 +375,7 @@ The rank here counts rounds with a bound on the number of boundary
 intervals. A round can use many individual component switches.
 No claim of priority or improvement in running time is intended.
 
-The [edge records](hecke-slice-profiles/data/steinberger_rings.txt)
+The [edge records](data/steinberger_rings.txt)
 are a compact re-encoding of the adjacency data and rank-zero counts
 in [Steinberger's configuration file](https://github.com/danromik/4ct/blob/8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469/configurations/U_2822.conf)
 from Dan Romik's mirror. See the [original format description](https://github.com/danromik/4ct/blob/8f8e25329d5a2adf0c10ea9a06e5881ca1dd5469/steinberger-code/README).
@@ -387,14 +387,14 @@ No external program is linked or run by the checkers.
 
 From the root on Ubuntu 24.04 with g++ 13.3 and CPython 3.12.3 run
 
-    base=research/arithmetic/hecke-slice-profiles
+    base=research/combinatorics
     mkdir -p .scratch
     g++ -std=c++20 -Wall -Wextra -O3 -fopenmp "$base/replay/check_kempe_rings.cpp" -o .scratch/check_rings
     OMP_NUM_THREADS=12 .scratch/check_rings < "$base/data/steinberger_rings.txt"
     python3 -B "$base/replay/check_kempe_ring_controls.py"
 
 The C++ checker computes the table and tests the pentagon and the
-one-interval obstruction. The [Python control](hecke-slice-profiles/replay/check_kempe_ring_controls.py)
+one-interval obstruction. The [Python control](replay/check_kempe_ring_controls.py)
 uses vertex-colour words, direct interval switches and recursively
 nested matchings. On disk 97 it starts with 6,016 unfilled states
 and reaches 5,640 after twelve strict passes with budget one.

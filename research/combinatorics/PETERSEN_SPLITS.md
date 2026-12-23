@@ -23,7 +23,7 @@ For a split \(I\mid I^c\) into triples and a coset \(x+L_B\) in \(C\),
 say the coset **works** if it contains a cycle \(z\) taking value
 zero on pairs inside \(I\) and one on pairs inside \(I^c\). Crossing
 pairs are free. Reversing the shores adds \(D=\sum_{i\in I}m_i\).
-As in the [one-cycle test](HECKE_BERGE_FULKERSON.md#one-additional-class),
+As in the [one-cycle test](BERGE_FULKERSON.md#one-additional-class),
 the five cycles
 \[
              (m_i+z)_{i\in I},\quad D,\quad z
@@ -213,7 +213,7 @@ This proves the equivalences.
 The last palette construction is the familiar projection avoiding a
 pentad, as in [Davis, Pentad defects](https://itsdavis.com/solved-conjectures/results/berge-fulkerson/pentad-defects/).
 Here the split equations force the missing pentad when there is no
-proper 3-edge-colouring. The [single split](HECKE_BERGE_FULKERSON.md#one-additional-class)
+proper 3-edge-colouring. The [single split](BERGE_FULKERSON.md#one-additional-class)
 uses a separate cycle for each test, related to
 [Hušek and Šámal, Theorem 3.16](https://arxiv.org/pdf/2607.24724#page=12).
 The threshold is for one coset throughout.
@@ -221,7 +221,7 @@ The threshold is for one coset throughout.
 ## Sharpness
 
 **Proposition (Six compatible splits and ten incompatible splits).**
-On both [graphs of order 52](HECKE_PETERSEN_52.md), the maximum number
+On both [graphs of order 52](PETERSEN_52.md), the maximum number
 of splits working for a common coset, over all covers and cosets, is six.
 Each graph also admits a second cover on which all ten splits work
 individually and **every two** require distinct cosets.
@@ -229,7 +229,7 @@ individually and **every two** require distinct cosets.
 The upper bound uses just the absence of a Petersen colouring from
 [Goedgebeur et al., Theorem 6 and the switched example](https://arxiv.org/pdf/2608.10028v4#page=10).
 For the lower bound the same labels and cycle work on both graphs.
-The [certificate](hecke-slice-profiles/replay/check_petersen_splits.py)
+The [certificate](replay/check_petersen_splits.py)
 gives the 78 pairs as six-bit masks in edge order. The common cycle,
 with the first edge at the low bit, is `0xa0010a704900f12c1f3`.
 The two joins affected by the switch carry the same pair. In the
@@ -268,7 +268,7 @@ with the remaining parity checked at each root. This visits every
 choice once. The least binary mask among all 32 translations by
 \(L_B\) identifies each coset exactly.
 
-Run `python3 research/arithmetic/hecke-slice-profiles/replay/check_petersen_splits.py`
+Run `python3 research/combinatorics/replay/check_petersen_splits.py`
 from the repository root. It verifies the stars, cycle parities,
 coset shifts and actual five-covers, including edge multiplicities.
 No enumeration of all covers is needed for either assertion.

@@ -221,7 +221,7 @@ at each designated prime. In a separate family one can choose
 \]
 
 **Proof.**
-Apply [binary ramification realisation](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+Apply [binary ramification realisation](SELMER_CUTS.md#realising-the-required-support-spaces)
 to \(C\), using independent rows of the vertex incidence matrix
 as checks. Odd codimension adds one coordinate that vanishes on
 the kernel. The affine count then takes place entirely in copies
@@ -237,9 +237,9 @@ the two vertex parts are disjoint. Retaining both base sets and
 both vertices for each \(e\in J\) gives the block \(D_J\).
 The kernel vectors in either part have form
 \((z,V_J^{\mathsf T}z)\) with \(M_Jz=0\). The
-[graph theorem](HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks)
+[graph theorem](../arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks)
 chooses the primes once. The
-[elliptic twist calculation](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+[elliptic twist calculation](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 identifies the whole Selmer space of each twist with that kernel.
 Substitute in the signed evaluation. For bridgeless \(G\) this
 uses the fewest vertices possible for a fixed base and disjoint
@@ -310,7 +310,7 @@ these read the \(i,j\) base coefficient multiplied by
 are empty. Hence all base coefficients of \(w_J\) vanish,
 contradicting injectivity on exterior squares. The sum is direct.
 
-By [simultaneous Cassels–Tate pairings](HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings)
+By [simultaneous Cassels–Tate pairings](../arithmetic/HECKE_PRIME_DEPTH.md#simultaneous-casselstate-pairings)
 the first pairings are therefore independently uniform alternating
 forms, regardless of their initial values. In dimension \(2t\)
 the first row off the diagonal is nonzero with probability
@@ -440,10 +440,10 @@ For the incidence checks take the first nine vertex rows, with
 outer vertices first. Pair consecutive checks as in the
 binary ramification construction.
 
-Run [the replay](hecke-slice-profiles/replay/check_cycle_covers.py)
+Run [the replay](replay/check_cycle_covers.py)
 with Python 3 and PARI/GP. The command from the repository root is
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_cycle_covers.py --deep
+    python3 research/combinatorics/replay/check_cycle_covers.py --deep
 
 It reconstructs the prime matrices in the cubic field
 \(y^3-y-8=0\), checks the fixed-root derivative for the stated

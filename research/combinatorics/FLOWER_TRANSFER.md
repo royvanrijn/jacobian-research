@@ -12,7 +12,7 @@ On a large flower snark the typical answer is strikingly rigid.
 Every individual combination can be retained. Of the 155 planes,
 exactly 75 can be retained, and no three-space can. The choice of
 the five-cover is allowed to depend on the subspace. Even dropping
-the [full-support condition](HECKE_SNARK_TRANSFER.md#the-graphs-and-the-count)
+the [full-support condition](SNARK_TRANSFER.md#the-graphs-and-the-count)
 does not change the leading asymptotic for retaining three rows.
 
 ## The law and its first exception
@@ -105,7 +105,7 @@ two and fall back, costing four rail changes, besides at least
 one spoke at each extreme. Conversely the first rail and the
 union of two consecutive claws give cyclic cuts of sizes \(n\)
 and six. This takes the transfer question beyond the
-[four-edge joins](HECKE_SNARK_TRANSFER.md).
+[four-edge joins](SNARK_TRANSFER.md).
 
 Give each edge the pair of matching slots using it. Each join
 state \(x\) is an ordered partition of the six slots into pairs.
@@ -134,7 +134,7 @@ For \(I\mid I^c\) seek a cycle \(x\) whose bit is one on labels
 inside \(I^c\), zero inside \(I\), and free on crossing pairs.
 Write \(D\) for the sum of the three rows in \(I\).
 It is one exactly on the noncrossing pairs. The
-[split test](HECKE_BERGE_FULKERSON.md#one-additional-class)
+[split test](BERGE_FULKERSON.md#one-additional-class)
 then gives a five-cover retaining the three rows. For
 \(I=\{i,j,k\}\) use
 \[
@@ -477,11 +477,11 @@ of an elementary two-primary Tate–Shafarevich group of dimension
 
 **Proof.**
 The cycle dimension is \(6n-4n+1=2n+1\). Apply the
-[marked code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+[marked code construction](SELMER_CUTS.md#realising-the-required-support-spaces)
 to this cycle space with one mark per edge. For the second assertion
 apply it instead to the direct sum with a single binary coordinate.
 The dimension is now even, so the
-[rank-zero pairing theorem](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+[rank-zero pairing theorem](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 applies with one further varying prime. Impose zero ramification
 bit at the extra coordinate. All spans in this version are taken
 in that hyperplane. The odd cycle dimension is why we distinguish
@@ -489,10 +489,10 @@ these two statements.
 
 ## Replay
 
-Run the [checker](hecke-slice-profiles/replay/check_flower_transfer.py)
+Run the [checker](replay/check_flower_transfer.py)
 under Python 3.10 or later, without optimisation.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_flower_transfer.py
+    python3 research/combinatorics/replay/check_flower_transfer.py
 
 For the parity tests it enumerates all ninety joins, ten successors
 and ten successors of each successor. For projection it lists all
@@ -506,7 +506,7 @@ The arithmetic application uses the existing existence theorem,
 without a search for primes.
 
 The two-row conclusion has a
-[sharp limitation outside the flower family](HECKE_PAIR_TRANSFER.md).
+[sharp limitation outside the flower family](PAIR_TRANSFER.md).
 Even two matching slots of one cover can be incompatible. In a
 three-connected family all 31 lines can survive with no common plane.
 

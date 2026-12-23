@@ -37,7 +37,8 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 180 | 80 | 2 | 98 | 12 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 421 | 130 | 1 | 290 | 55 | 126 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 420 | 130 | 1 | 289 | 55 | 125 |
+| Combinatorics | 1 | 0 | 0 | 1 | 0 | 1 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
 | **Distinct endpoints** | 883 | 273 | 25 | 585 | 119 | 281 |
 
@@ -8481,7 +8482,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 235 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 234 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -11821,71 +11822,10 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-GRAPH-PAIRED-GROUP](arithmetic/HECKE_GRAPH_REALISATION.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-GRAPH-AMBIENT-TYPES](arithmetic/HECKE_GRAPH_REALISATION.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-GRAPH-MINIMUM-ORDER](arithmetic/HECKE_GRAPH_REALISATION.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUTS-CODES](arithmetic/HECKE_SELMER_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUTS-CHROMATIC](arithmetic/HECKE_SELMER_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUTS-UNIVERSAL](arithmetic/HECKE_SELMER_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUTS-FOUR-COLOUR](arithmetic/HECKE_SELMER_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUTS-FIVE](arithmetic/HECKE_SELMER_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-PENROSE](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-AFFINE](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-LIFT](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-SELMER](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-PRIMARY](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-INVERSE](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CDC-431](arithmetic/HECKE_CYCLE_COVERS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-BF-COUNTS](arithmetic/HECKE_BERGE_FULKERSON.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-BF-SPLIT](arithmetic/HECKE_BERGE_FULKERSON.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-BF-PETERSEN](arithmetic/HECKE_BERGE_FULKERSON.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-BF-TWENTY-TWO](arithmetic/HECKE_BERGE_FULKERSON.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-BF-TRANSFER](arithmetic/HECKE_BERGE_FULKERSON.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-HADWIGER-MINOR](arithmetic/HECKE_HADWIGER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-HADWIGER-POSITIVE](arithmetic/HECKE_HADWIGER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-HADWIGER-431](arithmetic/HECKE_HADWIGER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-HADWIGER-EXCHANGE](arithmetic/HECKE_HADWIGER.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPECTRUM-NEAR](arithmetic/HECKE_SELMER_SPECTRUM.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPECTRUM-SIMULTANEOUS](arithmetic/HECKE_SELMER_SPECTRUM.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPECTRUM-431](arithmetic/HECKE_SELMER_SPECTRUM.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SPECTRUM-TOWER](arithmetic/HECKE_SELMER_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SNARK-TRANSFER](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SNARK-DISTANCE](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SNARK-THRESHOLD](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SNARK-431](arithmetic/HECKE_SNARK_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-LOWER](arithmetic/HECKE_KEMPE_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-SIX](arithmetic/HECKE_KEMPE_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-FAMILY](arithmetic/HECKE_KEMPE_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-431](arithmetic/HECKE_KEMPE_CUTS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-FLOWER-TWO](arithmetic/HECKE_FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-FLOWER-THRESHOLD](arithmetic/HECKE_FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-FLOWER-OVERLAP](arithmetic/HECKE_FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-FLOWER-431](arithmetic/HECKE_FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE](arithmetic/HECKE_PAIR_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PAIR-TRANSFER-LINES](arithmetic/HECKE_PAIR_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PAIR-TRANSFER-431](arithmetic/HECKE_PAIR_TRANSFER.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PAIR-SNARKS](arithmetic/HECKE_PAIR_SNARKS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PAIR-SNARKS-431](arithmetic/HECKE_PAIR_SNARKS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-WINDING](arithmetic/HECKE_KEMPE_WINDING.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PETERSEN-52](arithmetic/HECKE_PETERSEN_52.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PETERSEN-SPLITS](arithmetic/HECKE_PETERSEN_SPLITS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-PETERSEN-SIX](arithmetic/HECKE_PETERSEN_SPLITS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-RANK](arithmetic/HECKE_SPLIT_RANK.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SNARKS](arithmetic/HECKE_SPLIT_RANK.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-THREE](arithmetic/HECKE_SPLIT_RANK.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SNARKS-431](arithmetic/HECKE_SPLIT_RANK.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-INTERVALS](arithmetic/HECKE_KEMPE_RINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-RINGS](arithmetic/HECKE_KEMPE_RINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-KEMPE-CHOICE](arithmetic/HECKE_KEMPE_RINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SPECTRUM-GLUING](arithmetic/HECKE_SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SPECTRUM](arithmetic/HECKE_SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SPECTRUM-COUNTS](arithmetic/HECKE_SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SPECTRUM-LOCAL](arithmetic/HECKE_SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-SPECTRUM-431](arithmetic/HECKE_SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-UNIVERSAL](arithmetic/HECKE_SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-UNIVERSAL-RESTRICTED](arithmetic/HECKE_SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-UNIVERSAL-431](arithmetic/HECKE_SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-READINGS](arithmetic/HECKE_SPLIT_READINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-READINGS-FOUR](arithmetic/HECKE_SPLIT_READINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-READINGS-ADAPTIVE](arithmetic/HECKE_SPLIT_READINGS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-SPLIT-READINGS-CENSUS](arithmetic/HECKE_SPLIT_READINGS.md) | proved | complete | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -11967,7 +11907,6 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-HECKE-BIANCHI-COMPARISON | mathematical | open | partial | At the restriction of 431 to Q(sqrt(-7)) and Q(sqrt(-31)), does a marked representation exist over the full effective derived Hecke image, with all prescribed Frobenius values and a compatible nonfree derived action? Integral equality fails at both levels. The common rational-trace quotient and the conditional kernel calculations do not give existence. | GAP-ARITH-HECKE-BIANCHI-COMPARISON (open) |
 | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS | mathematical | open | partial | Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis. | GAP-ARITH-HECKE-HIDDEN-ODD-ROWS (open) |
 | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS | mathematical | open | partial | Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights. | GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS (open) |
-| GAP-ARITH-HECKE-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-ARITH-HECKE-KEMPE-TRIPLE (open) |
 | GAP-ARITH-HECKE-MANIN-EIGHT | mathematical | open | partial | Does a single optimal simple newform quotient at a squarefree level have Manin index divisible by eight? Can its valuation at two be arbitrarily large? | GAP-ARITH-HECKE-MANIN-EIGHT (open) |
 | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING | mathematical | open | partial | Can the balanced variable-sign presentation at minimal squarefree level be made finite and its three socle classes detected uniformly without patching, beyond the length-twelve C2 rows and the earlier minimal families? | GAP-ARITH-HECKE-MINIMAL-WITHOUT-PATCHING (open) |
 | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH | mathematical | open | partial | Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q. | GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH (open) |
@@ -12750,7 +12689,590 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7101 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7012 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+
+Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
+
+## Combinatorics
+
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+
+**Computed obligation progress:** 1 open.
+
+The order-52 result does not establish that these are the smallest counterexamples.
+
+The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+
+| Principal claim | Graph state | Dependency coverage | Current blockers |
+|---|---|---|---|
+| [COMB-PETERSEN-52](combinatorics/PETERSEN_52.md) | proved | complete | none in declared routes |
+| [COMB-CUTS-CODES](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-CUTS-CHROMATIC](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-CUTS-UNIVERSAL](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-CUTS-FOUR-COLOUR](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-CUTS-FIVE](combinatorics/SELMER_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-PENROSE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-AFFINE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-LIFT](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-SELMER](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-PRIMARY](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-INVERSE](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-CDC-431](combinatorics/CYCLE_COVERS.md) | proved | complete | none in declared routes |
+| [COMB-BF-COUNTS](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
+| [COMB-BF-SPLIT](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
+| [COMB-BF-PETERSEN](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
+| [COMB-BF-TWENTY-TWO](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
+| [COMB-BF-TRANSFER](combinatorics/BERGE_FULKERSON.md) | proved | complete | none in declared routes |
+| [COMB-HADWIGER-MINOR](combinatorics/HADWIGER.md) | proved | complete | none in declared routes |
+| [COMB-HADWIGER-POSITIVE](combinatorics/HADWIGER.md) | proved | complete | none in declared routes |
+| [COMB-HADWIGER-431](combinatorics/HADWIGER.md) | proved | complete | none in declared routes |
+| [COMB-HADWIGER-EXCHANGE](combinatorics/HADWIGER.md) | proved | complete | none in declared routes |
+| [COMB-SNARK-TRANSFER](combinatorics/SNARK_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-SNARK-DISTANCE](combinatorics/SNARK_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-SNARK-THRESHOLD](combinatorics/SNARK_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-SNARK-431](combinatorics/SNARK_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-LOWER](combinatorics/KEMPE_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-SIX](combinatorics/KEMPE_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-FAMILY](combinatorics/KEMPE_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-431](combinatorics/KEMPE_CUTS.md) | proved | complete | none in declared routes |
+| [COMB-FLOWER-TWO](combinatorics/FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-FLOWER-THRESHOLD](combinatorics/FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-FLOWER-OVERLAP](combinatorics/FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-FLOWER-431](combinatorics/FLOWER_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-PAIR-TRANSFER-INCOMPATIBLE](combinatorics/PAIR_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-PAIR-TRANSFER-LINES](combinatorics/PAIR_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-PAIR-TRANSFER-431](combinatorics/PAIR_TRANSFER.md) | proved | complete | none in declared routes |
+| [COMB-PAIR-SNARKS](combinatorics/PAIR_SNARKS.md) | proved | complete | none in declared routes |
+| [COMB-PAIR-SNARKS-431](combinatorics/PAIR_SNARKS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-WINDING](combinatorics/KEMPE_WINDING.md) | proved | complete | none in declared routes |
+| [COMB-PETERSEN-SPLITS](combinatorics/PETERSEN_SPLITS.md) | proved | complete | none in declared routes |
+| [COMB-PETERSEN-SIX](combinatorics/PETERSEN_SPLITS.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-RANK](combinatorics/SPLIT_RANK.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SNARKS](combinatorics/SPLIT_RANK.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-THREE](combinatorics/SPLIT_RANK.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SNARKS-431](combinatorics/SPLIT_RANK.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-INTERVALS](combinatorics/KEMPE_RINGS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-RINGS](combinatorics/KEMPE_RINGS.md) | proved | complete | none in declared routes |
+| [COMB-KEMPE-CHOICE](combinatorics/KEMPE_RINGS.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SPECTRUM-GLUING](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SPECTRUM](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SPECTRUM-COUNTS](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SPECTRUM-LOCAL](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-SPECTRUM-431](combinatorics/SPLIT_SPECTRUM.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-UNIVERSAL](combinatorics/SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-UNIVERSAL-RESTRICTED](combinatorics/SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-UNIVERSAL-431](combinatorics/SPLIT_UNIVERSAL.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-READINGS](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-READINGS-FOUR](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-READINGS-ADAPTIVE](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
+| [COMB-SPLIT-READINGS-CENSUS](combinatorics/SPLIT_READINGS.md) | proved | complete | none in declared routes |
+
+| Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
+|---|---|---|---|---|---|
+| GAP-COMB-KEMPE-TRIPLE | mathematical | open | partial | Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class. | GAP-COMB-KEMPE-TRIPLE (open) |
+
+```mermaid
+flowchart LR
+  n0["GAP-COMB-KEMPE-TRIPLE<br/>open"]
+  class n0 open
+  n1["COMB-CDC-AFFINE<br/>proved"]
+  class n1 proved
+  n2["COMB-CDC-PENROSE<br/>proved"]
+  class n2 proved
+  n3["COMB-FLOWER-TWO<br/>proved"]
+  class n3 proved
+  n4["COMB-KEMPE-LOWER<br/>proved"]
+  class n4 proved
+  n5["COMB-KEMPE-INTERVALS<br/>proved"]
+  class n5 proved
+  n6["COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>proved"]
+  class n6 proved
+  n7["COMB-PETERSEN-52<br/>proved"]
+  class n7 proved
+  n8["ARITH-HECKE-MS-JOINT-PAIRINGS<br/>proved"]
+  class n8 proved
+  n9["COMB-CDC-LIFT<br/>proved"]
+  class n9 proved
+  n10["COMB-KEMPE-SIX<br/>proved"]
+  class n10 proved
+  n11["COMB-KEMPE-WINDING<br/>proved"]
+  class n11 proved
+  n12["COMB-KEMPE-RINGS<br/>proved"]
+  class n12 proved
+  n13["COMB-PAIR-TRANSFER-LINES<br/>proved"]
+  class n13 proved
+  n14["ARITH-HECKE-JOINT-PAIRINGS<br/>proved"]
+  class n14 proved
+  n15["COMB-KEMPE-FAMILY<br/>proved"]
+  class n15 proved
+  n16["COMB-KEMPE-CHOICE<br/>proved"]
+  class n16 proved
+  n17["ARITH-HECKE-MS-SELMER-BORDER<br/>proved"]
+  class n17 proved
+  n18["ARITH-HECKE-MS-SELMER-GRAPHS<br/>proved"]
+  class n18 proved
+  n19["ARITH-HECKE-SELMER-BORDER<br/>proved"]
+  class n19 proved
+  n20["ARITH-HECKE-MS-GRAPH-SHA<br/>proved"]
+  class n20 proved
+  n21["ARITH-HECKE-SELMER-GRAPHS<br/>proved"]
+  class n21 proved
+  n22["ARITH-HECKE-GRAPH-SHA<br/>proved"]
+  class n22 proved
+  n23["COMB-CUTS-CODES<br/>proved"]
+  class n23 proved
+  n24["COMB-CDC-SELMER<br/>proved"]
+  class n24 proved
+  n25["COMB-CUTS-CHROMATIC<br/>proved"]
+  class n25 proved
+  n26["COMB-PAIR-TRANSFER-431<br/>proved"]
+  class n26 proved
+  n27["COMB-CDC-PRIMARY<br/>proved"]
+  class n27 proved
+  n28["COMB-CUTS-FIVE<br/>proved"]
+  class n28 proved
+  n29["COMB-CUTS-UNIVERSAL<br/>proved"]
+  class n29 proved
+  n30["COMB-HADWIGER-MINOR<br/>proved"]
+  class n30 proved
+  n31["COMB-CDC-INVERSE<br/>proved"]
+  class n31 proved
+  n32["COMB-CUTS-FOUR-COLOUR<br/>proved"]
+  class n32 proved
+  n33["COMB-KEMPE-431<br/>proved"]
+  class n33 proved
+  n34["COMB-HADWIGER-431<br/>proved"]
+  class n34 proved
+  n35["COMB-HADWIGER-POSITIVE<br/>proved"]
+  class n35 proved
+  n36["COMB-BF-COUNTS<br/>proved"]
+  class n36 proved
+  n37["COMB-CDC-431<br/>proved"]
+  class n37 proved
+  n38["COMB-HADWIGER-EXCHANGE<br/>proved"]
+  class n38 proved
+  n39["COMB-BF-SPLIT<br/>proved"]
+  class n39 proved
+  n40["COMB-BF-PETERSEN<br/>proved"]
+  class n40 proved
+  n41["COMB-FLOWER-THRESHOLD<br/>proved"]
+  class n41 proved
+  n42["COMB-PETERSEN-SPLITS<br/>proved"]
+  class n42 proved
+  n43["COMB-SNARK-TRANSFER<br/>proved"]
+  class n43 proved
+  n44["COMB-SPLIT-RANK<br/>proved"]
+  class n44 proved
+  n45["COMB-SPLIT-SNARKS<br/>proved"]
+  class n45 proved
+  n46["COMB-SPLIT-SPECTRUM-GLUING<br/>proved"]
+  class n46 proved
+  n47["COMB-BF-TRANSFER<br/>proved"]
+  class n47 proved
+  n48["COMB-BF-TWENTY-TWO<br/>proved"]
+  class n48 proved
+  n49["COMB-FLOWER-OVERLAP<br/>proved"]
+  class n49 proved
+  n50["COMB-PETERSEN-SIX<br/>proved"]
+  class n50 proved
+  n51["COMB-PAIR-SNARKS<br/>proved"]
+  class n51 proved
+  n52["COMB-SNARK-DISTANCE<br/>proved"]
+  class n52 proved
+  n53["COMB-SPLIT-THREE<br/>proved"]
+  class n53 proved
+  n54["COMB-FLOWER-431<br/>proved"]
+  class n54 proved
+  n55["COMB-PAIR-SNARKS-431<br/>proved"]
+  class n55 proved
+  n56["COMB-SNARK-THRESHOLD<br/>proved"]
+  class n56 proved
+  n57["COMB-SPLIT-SNARKS-431<br/>proved"]
+  class n57 proved
+  n58["COMB-SPLIT-SPECTRUM<br/>proved"]
+  class n58 proved
+  n59["COMB-SNARK-431<br/>proved"]
+  class n59 proved
+  n60["COMB-SPLIT-SPECTRUM-431<br/>proved"]
+  class n60 proved
+  n61["COMB-SPLIT-SPECTRUM-COUNTS<br/>proved"]
+  class n61 proved
+  n62["COMB-SPLIT-UNIVERSAL<br/>proved"]
+  class n62 proved
+  n63["COMB-SPLIT-SPECTRUM-LOCAL<br/>proved"]
+  class n63 proved
+  n64["COMB-SPLIT-READINGS<br/>proved"]
+  class n64 proved
+  n65["COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>proved"]
+  class n65 proved
+  n66["COMB-SPLIT-READINGS-CENSUS<br/>proved"]
+  class n66 proved
+  n67["COMB-SPLIT-READINGS-FOUR<br/>proved"]
+  class n67 proved
+  n68["COMB-SPLIT-UNIVERSAL-431<br/>proved"]
+  class n68 proved
+  n69["COMB-SPLIT-READINGS-ADAPTIVE<br/>proved"]
+  class n69 proved
+  r0{"AND<br/>RULE-COMB-BF-COUNTS<br/>proved"}
+  class r0 proved
+  n23 --> r0
+  n24 --> r0
+  n31 --> r0
+  r0 --> n36
+  r1{"AND<br/>RULE-COMB-BF-PETERSEN<br/>+2 pinned sources<br/>proved"}
+  class r1 proved
+  n39 --> r1
+  n9 --> r1
+  n37 --> r1
+  r1 --> n40
+  r2{"AND<br/>RULE-COMB-BF-SPLIT<br/>proved"}
+  class r2 proved
+  n36 --> r2
+  n1 --> r2
+  r2 --> n39
+  r3{"AND<br/>RULE-COMB-BF-TRANSFER<br/>+1 pinned source<br/>proved"}
+  class r3 proved
+  n40 --> r3
+  n39 --> r3
+  n23 --> r3
+  n22 --> r3
+  n14 --> r3
+  r3 --> n47
+  r4{"AND<br/>RULE-COMB-BF-TWENTY-TWO<br/>+1 pinned source<br/>proved"}
+  class r4 proved
+  n40 --> r4
+  n39 --> r4
+  r4 --> n48
+  r5{"AND<br/>RULE-COMB-CDC-431<br/>+4 pinned sources<br/>proved"}
+  class r5 proved
+  n24 --> r5
+  n27 --> r5
+  n9 --> r5
+  n31 --> r5
+  r5 --> n37
+  r6{"AND<br/>RULE-COMB-CDC-AFFINE<br/>+1 pinned source<br/>proved"}
+  class r6 proved
+  r6 --> n1
+  r7{"AND<br/>RULE-COMB-CDC-INVERSE<br/>proved"}
+  class r7 proved
+  n27 --> r7
+  n24 --> r7
+  n1 --> r7
+  r7 --> n31
+  r8{"AND<br/>RULE-COMB-CDC-LIFT<br/>+1 pinned source<br/>proved"}
+  class r8 proved
+  n1 --> r8
+  r8 --> n9
+  r9{"AND<br/>RULE-COMB-CDC-PENROSE<br/>+1 pinned source<br/>proved"}
+  class r9 proved
+  r9 --> n2
+  r10{"AND<br/>RULE-COMB-CDC-PRIMARY<br/>proved"}
+  class r10 proved
+  n24 --> r10
+  n21 --> r10
+  n22 --> r10
+  n14 --> r10
+  r10 --> n27
+  r11{"AND<br/>RULE-COMB-CDC-SELMER<br/>proved"}
+  class r11 proved
+  n2 --> r11
+  n1 --> r11
+  n23 --> r11
+  n21 --> r11
+  n22 --> r11
+  r11 --> n24
+  r12{"AND<br/>RULE-COMB-CUTS-CHROMATIC<br/>proved"}
+  class r12 proved
+  n23 --> r12
+  r12 --> n25
+  r13{"AND<br/>RULE-COMB-CUTS-CODES<br/>proved"}
+  class r13 proved
+  n21 --> r13
+  n19 --> r13
+  n22 --> r13
+  r13 --> n23
+  r14{"AND<br/>RULE-COMB-CUTS-FIVE<br/>+3 pinned sources<br/>proved"}
+  class r14 proved
+  n23 --> r14
+  n25 --> r14
+  r14 --> n28
+  r15{"AND<br/>RULE-COMB-CUTS-FOUR-COLOUR<br/>+1 pinned source<br/>proved"}
+  class r15 proved
+  n23 --> r15
+  n25 --> r15
+  n29 --> r15
+  r15 --> n32
+  r16{"AND<br/>RULE-COMB-CUTS-UNIVERSAL<br/>proved"}
+  class r16 proved
+  n23 --> r16
+  n25 --> r16
+  n22 --> r16
+  n14 --> r16
+  r16 --> n29
+  r17{"AND<br/>RULE-COMB-FLOWER-431<br/>proved"}
+  class r17 proved
+  n3 --> r17
+  n41 --> r17
+  n49 --> r17
+  n23 --> r17
+  n22 --> r17
+  n14 --> r17
+  r17 --> n54
+  r18{"AND<br/>RULE-COMB-FLOWER-OVERLAP<br/>+1 pinned source<br/>proved"}
+  class r18 proved
+  n3 --> r18
+  n41 --> r18
+  n39 --> r18
+  r18 --> n49
+  r19{"AND<br/>RULE-COMB-FLOWER-THRESHOLD<br/>+1 pinned source<br/>proved"}
+  class r19 proved
+  n3 --> r19
+  n39 --> r19
+  r19 --> n41
+  r20{"AND<br/>RULE-COMB-FLOWER-TWO<br/>+1 pinned source<br/>proved"}
+  class r20 proved
+  r20 --> n3
+  r21{"AND<br/>RULE-COMB-HADWIGER-431<br/>+1 pinned source<br/>proved"}
+  class r21 proved
+  n30 --> r21
+  n22 --> r21
+  n21 --> r21
+  r21 --> n34
+  r22{"AND<br/>RULE-COMB-HADWIGER-EXCHANGE<br/>+1 pinned source<br/>proved"}
+  class r22 proved
+  n30 --> r22
+  n35 --> r22
+  n29 --> r22
+  r22 --> n38
+  r23{"AND<br/>RULE-COMB-HADWIGER-MINOR<br/>proved"}
+  class r23 proved
+  n25 --> r23
+  r23 --> n30
+  r24{"AND<br/>RULE-COMB-HADWIGER-POSITIVE<br/>proved"}
+  class r24 proved
+  n30 --> r24
+  n29 --> r24
+  r24 --> n35
+  r25{"AND<br/>RULE-COMB-KEMPE-431<br/>proved"}
+  class r25 proved
+  n15 --> r25
+  n23 --> r25
+  n29 --> r25
+  r25 --> n33
+  r26{"AND<br/>RULE-COMB-KEMPE-CHOICE<br/>+1 pinned source<br/>proved"}
+  class r26 proved
+  n12 --> r26
+  r26 --> n16
+  r27{"AND<br/>RULE-COMB-KEMPE-FAMILY<br/>+1 pinned source<br/>proved"}
+  class r27 proved
+  n10 --> r27
+  r27 --> n15
+  r28{"AND<br/>RULE-COMB-KEMPE-INTERVALS<br/>+1 pinned source<br/>proved"}
+  class r28 proved
+  r28 --> n5
+  r29{"AND<br/>RULE-COMB-KEMPE-LOWER<br/>+1 pinned source<br/>proved"}
+  class r29 proved
+  r29 --> n4
+  r30{"AND<br/>RULE-COMB-KEMPE-RINGS<br/>+1 pinned source<br/>proved"}
+  class r30 proved
+  n5 --> r30
+  r30 --> n12
+  r31{"AND<br/>RULE-COMB-KEMPE-SIX<br/>+1 pinned source<br/>proved"}
+  class r31 proved
+  n4 --> r31
+  r31 --> n10
+  r32{"AND<br/>RULE-COMB-KEMPE-WINDING<br/>+1 pinned source<br/>proved"}
+  class r32 proved
+  n4 --> r32
+  r32 --> n11
+  r33{"AND<br/>RULE-COMB-PAIR-SNARKS<br/>+3 pinned sources<br/>proved"}
+  class r33 proved
+  n6 --> r33
+  n13 --> r33
+  n43 --> r33
+  r33 --> n51
+  r34{"AND<br/>RULE-COMB-PAIR-SNARKS-431<br/>proved"}
+  class r34 proved
+  n51 --> r34
+  n26 --> r34
+  n23 --> r34
+  n22 --> r34
+  n14 --> r34
+  r34 --> n55
+  r35{"AND<br/>RULE-COMB-PAIR-TRANSFER-431<br/>proved"}
+  class r35 proved
+  n13 --> r35
+  n23 --> r35
+  n22 --> r35
+  n14 --> r35
+  r35 --> n26
+  r36{"AND<br/>RULE-COMB-PAIR-TRANSFER-<br/>INCOMPATIBLE<br/>+1 pinned source<br/>proved"}
+  class r36 proved
+  r36 --> n6
+  r37{"AND<br/>RULE-COMB-PAIR-TRANSFER-LINES<br/>+1 pinned source<br/>proved"}
+  class r37 proved
+  n6 --> r37
+  r37 --> n13
+  r38{"AND<br/>RULE-COMB-PETERSEN-52<br/>+4 pinned sources<br/>proved"}
+  class r38 proved
+  r38 --> n7
+  r39{"AND<br/>RULE-COMB-PETERSEN-SIX<br/>+2 pinned sources<br/>proved"}
+  class r39 proved
+  n42 --> r39
+  r39 --> n50
+  r40{"AND<br/>RULE-COMB-PETERSEN-SPLITS<br/>proved"}
+  class r40 proved
+  n39 --> r40
+  r40 --> n42
+  r41{"AND<br/>RULE-COMB-SNARK-431<br/>proved"}
+  class r41 proved
+  n43 --> r41
+  n52 --> r41
+  n56 --> r41
+  n23 --> r41
+  n22 --> r41
+  n14 --> r41
+  r41 --> n59
+  r42{"AND<br/>RULE-COMB-SNARK-DISTANCE<br/>+1 pinned source<br/>proved"}
+  class r42 proved
+  n43 --> r42
+  n9 --> r42
+  r42 --> n52
+  r43{"AND<br/>RULE-COMB-SNARK-THRESHOLD<br/>+1 pinned source<br/>proved"}
+  class r43 proved
+  n43 --> r43
+  n52 --> r43
+  r43 --> n56
+  r44{"AND<br/>RULE-COMB-SNARK-TRANSFER<br/>+1 pinned source<br/>proved"}
+  class r44 proved
+  n39 --> r44
+  n9 --> r44
+  r44 --> n43
+  r45{"AND<br/>RULE-COMB-SPLIT-RANK<br/>+1 pinned source<br/>proved"}
+  class r45 proved
+  n39 --> r45
+  r45 --> n44
+  r46{"AND<br/>RULE-COMB-SPLIT-READINGS<br/>proved"}
+  class r46 proved
+  n39 --> r46
+  n62 --> r46
+  r46 --> n64
+  r47{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>ADAPTIVE<br/>+1 pinned source<br/>proved"}
+  class r47 proved
+  n67 --> r47
+  n65 --> r47
+  r47 --> n69
+  r48{"AND<br/>RULE-COMB-SPLIT-READINGS-<br/>CENSUS<br/>+1 pinned source<br/>proved"}
+  class r48 proved
+  n64 --> r48
+  r48 --> n66
+  r49{"AND<br/>RULE-COMB-SPLIT-READINGS-FOUR<br/>proved"}
+  class r49 proved
+  n64 --> r49
+  r49 --> n67
+  r50{"AND<br/>RULE-COMB-SPLIT-SNARKS<br/>+2 pinned sources<br/>proved"}
+  class r50 proved
+  n39 --> r50
+  r50 --> n45
+  r51{"AND<br/>RULE-COMB-SPLIT-SNARKS-431<br/>proved"}
+  class r51 proved
+  n45 --> r51
+  n53 --> r51
+  n23 --> r51
+  n22 --> r51
+  n14 --> r51
+  r51 --> n57
+  r52{"AND<br/>RULE-COMB-SPLIT-SPECTRUM<br/>+1 pinned source<br/>proved"}
+  class r52 proved
+  n46 --> r52
+  n53 --> r52
+  r52 --> n58
+  r53{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-431<br/>proved"}
+  class r53 proved
+  n58 --> r53
+  n23 --> r53
+  n22 --> r53
+  n14 --> r53
+  r53 --> n60
+  r54{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>COUNTS<br/>+1 pinned source<br/>proved"}
+  class r54 proved
+  n58 --> r54
+  n46 --> r54
+  r54 --> n61
+  r55{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-<br/>GLUING<br/>proved"}
+  class r55 proved
+  n39 --> r55
+  r55 --> n46
+  r56{"AND<br/>RULE-COMB-SPLIT-SPECTRUM-LOCAL<br/>+1 pinned source<br/>proved"}
+  class r56 proved
+  n58 --> r56
+  n61 --> r56
+  r56 --> n63
+  r57{"AND<br/>RULE-COMB-SPLIT-THREE<br/>+2 pinned sources<br/>proved"}
+  class r57 proved
+  n45 --> r57
+  n42 --> r57
+  r57 --> n53
+  r58{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL<br/>+1 pinned source<br/>proved"}
+  class r58 proved
+  n39 --> r58
+  n9 --> r58
+  n43 --> r58
+  n58 --> r58
+  r58 --> n62
+  r59{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-431<br/>proved"}
+  class r59 proved
+  n62 --> r59
+  n65 --> r59
+  n23 --> r59
+  n22 --> r59
+  n14 --> r59
+  r59 --> n68
+  r60{"AND<br/>RULE-COMB-SPLIT-UNIVERSAL-<br/>RESTRICTED<br/>+1 pinned source<br/>proved"}
+  class r60 proved
+  n62 --> r60
+  r60 --> n65
+  r61{"AND<br/>RULE-HECKE-GRAPH-SHA<br/>proved"}
+  class r61 proved
+  n20 --> r61
+  r61 --> n22
+  r62{"AND<br/>RULE-HECKE-JOINT-PAIRINGS<br/>proved"}
+  class r62 proved
+  n8 --> r62
+  r62 --> n14
+  r63{"AND<br/>RULE-HECKE-SELMER-BORDER<br/>proved"}
+  class r63 proved
+  n17 --> r63
+  r63 --> n19
+  r64{"AND<br/>RULE-HECKE-SELMER-GRAPHS<br/>proved"}
+  class r64 proved
+  n18 --> r64
+  r64 --> n21
+  r65{"AND<br/>RULE-HECKE-MS-GRAPH-SHA<br/>+5 omitted proof premises<br/>proved"}
+  class r65 proved
+  n8 --> r65
+  n18 --> r65
+  n17 --> r65
+  r65 --> n20
+  r66{"AND<br/>RULE-HECKE-MS-JOINT-PAIRINGS<br/>+6 omitted proof premises<br/>proved"}
+  class r66 proved
+  r66 --> n8
+  r67{"AND<br/>RULE-HECKE-MS-SELMER-BORDER<br/>+5 omitted proof premises<br/>proved"}
+  class r67 proved
+  r67 --> n17
+  r68{"AND<br/>RULE-HECKE-MS-SELMER-GRAPHS<br/>+1 pinned source<br/>+7 omitted proof premises<br/>proved"}
+  class r68 proved
+  n17 --> r68
+  r68 --> n18
+  classDef proved fill:#e6f4ea,stroke:#2e7d32
+  classDef conditional fill:#fff8e1,stroke:#a66b00
+  classDef open fill:#fff4e5,stroke:#bf6a00
+  classDef stale fill:#fce8e6,stroke:#c62828
+  classDef falsified fill:#ffebee,stroke:#8e0000
+  classDef unmapped fill:#f1f3f4,stroke:#607d8b
+```
+
+Overview: 70 statements and 69 routes (89 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

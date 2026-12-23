@@ -32,7 +32,7 @@ Represent each split by the triple \(I\) avoiding 6. Let \(W_I\)
 be the cycles taking value zero on pairs inside \(I\) and one on
 pairs inside \(I^c\). On crossing pairs the only constraint is the
 cycle equation. For \(z\in W_I\) the
-[one-cycle construction](HECKE_BERGE_FULKERSON.md#one-additional-class)
+[one-cycle construction](BERGE_FULKERSON.md#one-additional-class)
 gives the five even subgraphs
 \[
            (m_i+z)_{i\in I},\qquad \sum_{i\in I}m_i,\qquad z.
@@ -41,7 +41,7 @@ Every edge occurs exactly twice. Reversing the shore adds the middle
 cycle to \(z\), leaving its coset unchanged.
 
 Assume all ten \(W_I\) are nonempty. The earlier
-[common-cycle test](HECKE_PETERSEN_SPLITS.md#the-common-cycle)
+[common-cycle test](PETERSEN_SPLITS.md#the-common-cycle)
 asks when the same coset of \(L\) can be used repeatedly. Here we
 minimise the **dimension** of the span of ten chosen cosets in
 \(C/L\). Ten different cosets can have many linear dependencies.
@@ -91,9 +91,9 @@ words with disjoint supports. These give three coincidences and four
 singletons. In every case the simultaneous system above has exactly
 one solution. This proves the claims given the following enumeration.
 
-The [census checker](hecke-slice-profiles/replay/check_split_rank.py)
+The [census checker](replay/check_split_rank.py)
 uses the edge order of
-[the two labelled graphs](hecke-slice-profiles/replay/check_petersen_splits.py).
+[the two labelled graphs](replay/check_petersen_splits.py).
 The piece \(X\) is Petersen with two adjacent vertices removed.
 Number its remaining vertices from zero in that edge list. In port
 order \((2,0,3,4)\), the two copies in a block have boundary labels
@@ -169,7 +169,7 @@ one pair label on **both** edges.
 | \(Y\) | Open two outer edges of Petersen | 0,1 | 2,3 | 6 |
 | \(J\) | Open two edges of a graph of order 34 | 0,3 | 31,30 | 3 |
 
-The [period checker](hecke-slice-profiles/replay/check_split_snarks.py)
+The [period checker](replay/check_split_snarks.py)
 specifies every edge and matching label in `J` and `pieces()`.
 It checks the partition of slots at every star and finds a witness
 for each split on one closed period. It verifies every fixed bit
@@ -311,7 +311,7 @@ case has weight at least \(5\lfloor r/5\rfloor\) modulo \(E\).
 
 **Proof of the lower bound.**
 Use two facts from the
-[four-split criterion](HECKE_PETERSEN_SPLITS.md#the-common-cycle).
+[four-split criterion](PETERSEN_SPLITS.md#the-common-cycle).
 One coset works for at most six splits. It cannot work for all
 four splits keeping any prescribed pair together.
 
@@ -347,7 +347,7 @@ edges \((34,2),(45,12)\) for \(R'\) and remove adjacent vertices
 then \((0,4)\) of \(X\) to \((3,8)\) of \(S'\), in order.
 From \(S'\) to the next \(R'\) join \(50\) to \(2\)
 and \(33\) to \(34\). All six joining edges have slot mask 5.
-The [three-cycle checker](hecke-slice-profiles/replay/check_split_three.py)
+The [three-cycle checker](replay/check_split_three.py)
 gives the labels and verifies the same internal and exterior cut
 tests as above. The proof of girth and connectivity applies unchanged.
 The restoration argument inside each stretch again forces at
@@ -425,9 +425,9 @@ exact minimum weight \(9r\). In each family use a hyperplane when
 **Proof.**
 The two graphs have respective cycle dimensions \(55r+1\) and
 \(81r+1\). Apply the
-[marked code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
-and the [rank-zero realisation](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
-as in [the two-row construction](HECKE_PAIR_TRANSFER.md#girth-and-arithmetic-realisation).
+[marked code construction](SELMER_CUTS.md#realising-the-required-support-spaces)
+and the [rank-zero realisation](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+as in [the two-row construction](PAIR_TRANSFER.md#girth-and-arithmetic-realisation).
 The codimension in edge coordinates is \(110r-1\) or \(162r-1\), so use the
 construction with one extra prime at which all classes are unramified.
 If the dimension is odd add a further isolated vertex giving a free
@@ -449,9 +449,9 @@ or to a different choice of matching labels.
 
 Run with Python 3.10 or later and assertions enabled.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_split_rank.py
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_split_snarks.py
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_split_three.py
+    python3 research/combinatorics/replay/check_split_rank.py
+    python3 research/combinatorics/replay/check_split_snarks.py
+    python3 research/combinatorics/replay/check_split_three.py
 
 The computations use just binary elimination, local enumeration
 and the indicated graph data. The arithmetic conclusion invokes

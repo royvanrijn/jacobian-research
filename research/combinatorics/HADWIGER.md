@@ -21,7 +21,7 @@ retaining the labels of the restrictions matters.
 
 Take a finite connected simple graph \(G=(V,E)\), with \(n=|V|\).
 On a suitable quadratic twist of \([1,-1,1,-9,-8]\) use the
-[marked cut construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces).
+[marked cut construction](SELMER_CUTS.md#realising-the-required-support-spaces).
 Thus \(S\) is the space of binary vertex functions modulo constants,
 identified with the two-Selmer group by its ramification readings
 \(\rho_{ij}(x)=x_i+x_j\) at the designated edge primes. If the
@@ -95,7 +95,7 @@ equal. Count the resulting classes.
 Suppose \(n\ge7\). Complete the marking to all pairs by summing
 edge readings along paths. This is path independent since all
 cycle sums vanish. Alternatively start with all pair primes on
-[one rank-zero twist](HECKE_SELMER_CUTS.md#one-twist-for-all-graphs-on-a-fixed-vertex-set).
+[one rank-zero twist](SELMER_CUTS.md#one-twist-for-all-graphs-on-a-fixed-vertex-set).
 With padding, project to the pairs on \(V\) and discard the common
 kernel. Products \(\mu_U\) are still evaluated on \(E\) alone.
 
@@ -186,9 +186,9 @@ The omitted mark \(2017\) joins 0 to 4. Without it, contraction
 gives \(K_7\) minus one edge. No contraction then gives \(K_7\)
 since at most 20 of the 21 edges can survive.
 
-The [replay](hecke-slice-profiles/replay/check_hadwiger.py)
+The [replay](replay/check_hadwiger.py)
 checks the signed product modulo four and applies the
-[elliptic vertex-kernel calculation](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
+[elliptic vertex-kernel calculation](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
 In \(y^3-y-8=0\) it certifies class number one and takes
 \(z_q=q w_q(13-6y)^{e_q}\) for a generator of norm \(q\) at
 the degree-one prime, choosing the exponent to kill the strict
@@ -302,7 +302,7 @@ different, explicitly supplied curve.
 Run the following command at the repository root with Python 3.12.3
 and PARI/GP 2.15.4. The arithmetic check allows a 4 GB PARI stack.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_hadwiger.py
+    python3 research/combinatorics/replay/check_hadwiger.py
 
 The replay checks the finite partition certificate, contraction
 multiplicities, local matrix, Selmer dimension and signed sums.

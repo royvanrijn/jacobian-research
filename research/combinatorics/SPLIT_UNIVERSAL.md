@@ -19,9 +19,9 @@ the same test. A three-space in \(L\) is **retained** if it is
 contained in the span of five even subgraphs covering every edge
 twice. The five subgraphs may depend on the three-space.
 
-The [22-vertex separation](HECKE_BERGE_FULKERSON.md#a-22-vertex-separation)
+The [22-vertex separation](BERGE_FULKERSON.md#a-22-vertex-separation)
 already gives zero and ten successes on one graph, but no nine in
-that census. The [four-split criterion](HECKE_PETERSEN_SPLITS.md#the-common-cycle)
+that census. The [four-split criterion](PETERSEN_SPLITS.md#the-common-cycle)
 limits which splits can use one common witness modulo \(L\).
 Here each split can use its own witness.
 
@@ -50,7 +50,7 @@ particular type of overlap.
 
 ## One choice forbids exactly one split
 
-Use the [open periods O, D and the spacer \(X\)](HECKE_SPLIT_SPECTRUM.md#gluing-the-pieces).
+Use the [open periods O, D and the spacer \(X\)](SPLIT_SPECTRUM.md#gluing-the-pieces).
 The period has two incoming and two outgoing ports. For a witness,
 its **parity** is the sum of its two incoming bits. This is also
 the sum of its outgoing bits, by adding the vertex equations.
@@ -69,7 +69,7 @@ the open periods. An asterisk allows either parity.
 
 For each other split, solutions exist with all four terminal
 bits equal, zero if the chosen shore contains 13 and one otherwise.
-The [checker](hecke-slice-profiles/replay/check_split_universal.py)
+The [checker](replay/check_split_universal.py)
 obtains these entries by elimination, with one independent variable
 per crossing edge. It tests parity on one solution and on every
 homogeneous direction. These data transport under slot permutations.
@@ -146,7 +146,7 @@ four closing gaps with \(k=6,2,2,2\), giving
 ### Why the graph remains a snark
 
 The rings before splicing have the
-[geometry of the spectrum construction](HECKE_SPLIT_SPECTRUM.md#the-full-interval-on-one-graph).
+[geometry of the spectrum construction](SPLIT_SPECTRUM.md#the-full-interval-on-one-graph).
 In each splice the deleted edges are disjoint and no end of one
 is adjacent to an end of the other. The reserved spacers ensure
 this remains true after the earlier splices. The four new edges
@@ -168,7 +168,7 @@ a set containing all but one vertex has at least three new joining
 edges and at least two internal cut edges. This proves the claim
 inductively. The four joining edges at a leaf give a cyclic four-cut.
 The obstruction to Petersen colouring in each untouched 110-vertex
-period persists by the [restoration argument](HECKE_SPLIT_RANK.md#why-three-is-the-sharp-lower-bound).
+period persists by the [restoration argument](SPLIT_RANK.md#why-three-is-the-sharp-lower-bound).
 
 ### What is locally visible
 
@@ -186,7 +186,7 @@ edges must be the identity.
 
 All fifteen pairs occur. Thus the complement columns run through
 all weight-four vectors in the even six-bit space. As in the
-[annihilator argument](HECKE_SNARK_TRANSFER.md#why-arbitrary-changes-of-basis-do-not-evade-the-count),
+[annihilator argument](SNARK_TRANSFER.md#why-arbitrary-changes-of-basis-do-not-evade-the-count),
 they span that five-space and a full-support three-space must
 annihilate a two-plane avoiding weight four. Its three nonzero
 vectors must have weight two and be the three pairs on a triple.
@@ -194,7 +194,7 @@ This gives the twenty asserted spaces.
 
 For a triple \(I\) let \(y(e)\) be the three complement bits on
 an edge. They attain all seven nonzero values. The
-[seven-direction test](HECKE_CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
+[seven-direction test](CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
 for retaining the triple asks whether for some nonzero linear
 form \(c\) there is an even subgraph with
 \[
@@ -309,7 +309,7 @@ of fixing any two of the six classes.
 **Proof.**
 The graph has cycle dimension \(851+72s\) and codimension
 \(1699+144s\) in its edge coordinates. As in the
-[marked spectrum construction](HECKE_SPLIT_SPECTRUM.md#the-same-marked-primes),
+[marked spectrum construction](SPLIT_SPECTRUM.md#the-same-marked-primes),
 use one extra zero coordinate for the odd codimension, add one
 free coordinate, and prescribe a nonsingular first pairing on
 the even-dimensional space. Restrict to the hyperplane with the
@@ -325,7 +325,7 @@ Run from the repository root with Python 3.10 or later and
 assertions enabled.
 
 ~~~sh
-python3 research/arithmetic/hecke-slice-profiles/replay/check_split_universal.py
+python3 research/combinatorics/replay/check_split_universal.py
 ~~~
 
 Besides the small linear systems used in the proof, the checker

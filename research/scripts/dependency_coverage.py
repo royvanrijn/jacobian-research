@@ -25,7 +25,7 @@ SUFFIXES = {
 GENERATED = {"README.md", "STATUS.md", "SCOPES.md", "DEPENDENCIES.md", "COVERAGE.md", "REFERENCES.md", "BOUNDS.md", "OPPORTUNITIES.md"}
 GUIDES = {"DEPENDENCY_GUIDE.md", "REPRODUCE.md", "MATH_STATUS.json"}
 TOPICS = {"moments", "factorial", "jacobian", "hessian", "dixmier",
-          "arithmetic", "foundations", "meridional-rank"}
+          "arithmetic", "combinatorics", "foundations", "meridional-rank"}
 
 
 class CoverageError(ValueError):

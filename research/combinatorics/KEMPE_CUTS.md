@@ -11,7 +11,7 @@ coordinate. **Three is best possible.** Fewer never suffice for a trapped
 class on a triangulated disk containing a triangle. Three work on each of the six specified
 examples below and on the whole family of order \(81+6k\). In this
 family even the full linear span of the class cannot supply both
-coordinates. The argument uses no Four Colour Theorem. The [ring argument](HECKE_KEMPE_RINGS.md)
+coordinates. The argument uses no Four Colour Theorem. The [ring argument](KEMPE_RINGS.md)
 settles existence with a free choice of class using unavoidability.
 The question for a prescribed trapped class remains open here.
 
@@ -129,7 +129,7 @@ counts the subset whose whole plane restricts into \(W\).
 | 142 | 20 | 35 | 14 | 20 | 0 | 20 | 40 | 0 |
 
 **Proof by exhaustive finite certificates.**
-The [checker](hecke-slice-profiles/replay/check_kempe_cuts.py) stores
+The [checker](replay/check_kempe_cuts.py) stores
 each edge set and first seed, with the original input paths and licence.
 It checks connectedness, triangular links and the edge count \(3n-6\).
 The triangle complex has a circle as each link and Euler characteristic
@@ -252,7 +252,7 @@ cut. The base row at 81 vertices now proves the theorem. \(\square\)
 
 **Corollary (A positive contribution at 431).**
 For \(G=H_k\), take a twist of the curve of conductor 431 realising
-its cuts by [ramification](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces).
+its cuts by [ramification](SELMER_CUTS.md#realising-the-required-support-spaces).
 Exactly 80 ordered covering pairs of Selmer classes have the first
 class restricting to \(W\) on the primes of \(D\). Of these, 40 have
 first cut of length three. In particular the full inclusion-exclusion
@@ -268,7 +268,7 @@ lower bound. Equivalently, if \(\rho_e\) is the edge reading, the
 positive contribution with first bit restricted is obtained by solving
 \(\rho_e(y)=1\) at the primes where \(\rho_e(x)=0\), exactly (1).
 
-For the [single rank-zero construction](HECKE_SELMER_CUTS.md#one-twist-for-all-graphs-on-a-fixed-vertex-set),
+For the [single rank-zero construction](SELMER_CUTS.md#one-twist-for-all-graphs-on-a-fixed-vertex-set),
 add \(s\) isolated vertices to reach the next order congruent to
 one modulo four, allowing \(s=0\). Each cut lifts \(2^s\) times on
 the complete marking, so the two restricted pair counts and the lower
@@ -283,7 +283,7 @@ For **every** simple sphere triangulation with a degree-five vertex
 whose deletion is four-colourable, find **some** Kempe class of the
 deletion and a sum of at most three of its cuts for which (1) is
 solvable on the full graph, with some choice of bit at the deleted
-vertex. The [two-interval argument](HECKE_KEMPE_RINGS.md) proves this
+vertex. The [two-interval argument](KEMPE_RINGS.md) proves this
 existence using Steinberger’s structural theorem. It selects a class
 by restricting a full colouring. A direct argument at the given
 deleted vertex and the stronger demand that every trapped class
@@ -309,7 +309,7 @@ An approach using the span must allow the second class to leave it.
 
 Run from the root with CPython 3.12.3, standard library only.
 
-    python3 -B research/arithmetic/hecke-slice-profiles/replay/check_kempe_cuts.py
+    python3 -B research/combinatorics/replay/check_kempe_cuts.py
 
 The printout gives the graph order, class size, span dimension, counts of
 successful first cuts by length, and distinct planes by sorted length

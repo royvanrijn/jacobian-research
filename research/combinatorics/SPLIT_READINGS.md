@@ -20,7 +20,7 @@ connected loopless cubic graph. Each edge carries the pair of its
 two matching slots. A split is an unordered partition \(I\mid I^c\)
 into triples. A witness is an even subgraph with value zero on pairs
 in \(I\), one on pairs in \(I^c\), and either value on crossing pairs.
-The [split construction](HECKE_BERGE_FULKERSON.md#one-additional-class)
+The [split construction](BERGE_FULKERSON.md#one-additional-class)
 then gives a five-cycle double cover. Count witnesses for one
 orientation of the split. Either orientation gives the same number.
 
@@ -103,7 +103,7 @@ crossing graph has an even number of vertices by the handshaking
 lemma. Thus the parity of its leaf count is the parity of its
 number of vertices in \(U\).
 
-By the [leaf criterion](HECKE_BERGE_FULKERSON.md#one-additional-class),
+By the [leaf criterion](BERGE_FULKERSON.md#one-additional-class),
 equivalently the fixed-flow test of
 [Hušek and Šámal, Theorem 3.16](https://arxiv.org/pdf/2607.24724#page=12),
 the answer is
@@ -132,7 +132,7 @@ The classes have equal sizes and the new permutation has the same
 effect on the shores.
 
 Use two identical copies of the
-[four-ring construction](HECKE_SPLIT_UNIVERSAL.md#four-rings-and-their-joins)
+[four-ring construction](SPLIT_UNIVERSAL.md#four-rings-and-their-joins)
 passing just the selected split. Add two more selected spacers to
 the closing gap of the central ring of each copy, with at least
 \(s=\lceil 2h/3\rceil\) untouched spacers on either side of each
@@ -159,7 +159,7 @@ inside uninterrupted chains, and positive tests glue using the
 independent cycle changes in the selected spacers. The intersection
 changes from a singleton to the empty set. This proves necessity
 even for the question whether any test passes. On this family the
-[exhaustion argument](HECKE_SPLIT_UNIVERSAL.md#why-the-split-tests-are-exhaustive-here)
+[exhaustion argument](SPLIT_UNIVERSAL.md#why-the-split-tests-are-exhaustive-here)
 also makes it a change in the existence of a retained full-support
 three-space. Neither question asks whether the underlying graph
 has a five-cycle double cover independent of the chosen six matchings.
@@ -223,7 +223,7 @@ queries suffice on every graph.
 ### Preparing the graph before the queries
 
 Use a central copy and fifteen satellite copies of the
-[restricted exchange construction](HECKE_SPLIT_UNIVERSAL.md#which-matchings-have-to-move).
+[restricted exchange construction](SPLIT_UNIVERSAL.md#which-matchings-have-to-move).
 In each copy the initial cover passes every split. There is one
 private switch for each pair \((I,p)\) with \(p\) crossing \(I\).
 It interchanges the slots of \(p\) on one period and adds exactly
@@ -345,7 +345,7 @@ The number of readings is counted modulo linear dependence there.
 | 5 | 0 | 0 | 0 | 0 | 1 |
 
 **Proof and replay.**
-The [checker](hecke-slice-profiles/replay/check_split_readings.py)
+The [checker](replay/check_split_readings.py)
 starts with the zero space and adjoins each possible nonmember of
 even weight, deduplicating the resulting spans until dimension five.
 Every subspace occurs by following any basis. For each of the 374
@@ -355,7 +355,7 @@ it separately tests stabiliser invariance and disjointness of the
 observations of the two kinds of stars. These agree throughout.
 
 ~~~sh
-python3 research/arithmetic/hecke-slice-profiles/replay/check_split_readings.py
+python3 research/combinatorics/replay/check_split_readings.py
 ~~~
 
 Run from the repository root with Python 3.10 or later and assertions

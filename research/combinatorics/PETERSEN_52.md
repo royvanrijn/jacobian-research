@@ -14,7 +14,9 @@ belong to the unique inclusion-minimal family of connected bridgeless
 cubic graphs colouring all connected bridgeless cubic graphs.
 
 This answers the question in [§5.4](https://arxiv.org/pdf/2608.10028v4#page=14)
-for bridgeless targets. The argument does not decide the least order
+for bridgeless targets. That section also considers targets with a
+bridge, where a universal target containing the specified four-vertex
+subgraph is possible. The argument does not decide the least order
 of a counterexample to Petersen colouring. A smaller one would have to
 fail to colour either of these graphs.
 
@@ -158,13 +160,13 @@ contradiction proves the theorem.
 
 ## Replaying the census
 
-[The C++20 checker](hecke-slice-profiles/replay/check_petersen_52.cpp)
+[The C++20 checker](replay/check_petersen_52.cpp)
 builds the graphs directly and checks simplicity, degrees and connectivity
 after deleting each edge. To reproduce all switch patterns run from the
 repository root
 
 ~~~sh
-g++ -std=c++20 -O3 research/arithmetic/hecke-slice-profiles/replay/check_petersen_52.cpp -o /tmp/p52
+g++ -std=c++20 -O3 research/combinatorics/replay/check_petersen_52.cpp -o /tmp/p52
 /tmp/p52 --all
 ~~~
 
@@ -186,5 +188,36 @@ part can gain between \(\mathbf1_{z>0}\) and \(\min(w,z)\) neighbours
 in the quotient. At completion these bounds coincide. The checker
 asserts both the counts and the exact list of surviving partitions.
 
-The replay here covers this local census. It does not regenerate the
-published small-graph census or certify the proof independently.
+### A second enumeration
+
+The [second checker](replay/check_petersen_words.cpp) uses neither
+the frontier search nor the candidate parts of the first program.
+It assembles each half from a path, three spokes and a pentagon.
+Run both programs with assertions enabled.
+
+~~~sh
+g++ -std=c++20 -O3 research/combinatorics/replay/check_petersen_words.cpp -o /tmp/p52words
+/tmp/p52words
+~~~
+
+Decide vertex membership in numerical order, including disconnected
+prefixes. Charge a cut edge when deciding its larger endpoint.
+This count cannot decrease. If a selected component has no undecided
+neighbour, no further vertex can join it. The only possible completion
+then consists of just this component, provided it already contains
+all the selected vertices.
+
+Within each region use a fixed vertex order and number the parts by
+first occurrence. This gives one word per partition. After each letter,
+reserve enough unassigned vertices for each part to reach its next
+admissible odd size, including three for each unopened part. Reject
+excess labels or two neighbours in a different part. A common neighbour
+of two members of a part must join that part if still undecided. At
+the end test edge parities, the three labels and the isolated vertices
+directly.
+
+Both programs reproduced every column of the table and exactly the
+three displayed partitions for all eight switch choices with GCC
+13.3.0. These are internal checks by two algorithms sharing the
+mathematical reduction. Neither regenerates the external census through
+34 or independently reviews the identification of the published graphs.

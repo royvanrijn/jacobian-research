@@ -11,7 +11,7 @@ but the answer is usually no. On the rings of \(18r\) vertices
 below the success probability is asymptotic to
 \(10(0.83608658\ldots)^r\). Typically every attempted transfer
 changes a positive fraction of the edge labels. This closes the
-[question left by the three-edge cut construction](HECKE_BERGE_FULKERSON.md#arithmetic-scope-and-replay).
+[question left by the three-edge cut construction](BERGE_FULKERSON.md#arithmetic-scope-and-replay).
 
 ## The graphs and the count
 
@@ -149,7 +149,7 @@ edges with their repeated labels. This gives a cover of Petersen,
 so **all fifteen labels occur**. Here and below a restored label
 occurs on the joining edges of the actual graph.
 
-The [annihilator argument over Petersen](HECKE_BERGE_FULKERSON.md#when-the-ten-tests-are-exhaustive)
+The [annihilator argument over Petersen](BERGE_FULKERSON.md#when-the-ten-tests-are-exhaustive)
 now applies without contracting any join. In the even six-bit space
 the complement columns are all weight-four vectors. They span it.
 A full-support three-space must annihilate a plane avoiding weight
@@ -160,7 +160,7 @@ nonzero three-bit values.
 
 Fix one triple \(I\) and denote its edge labels by \(h\), the three
 bits of the complement column. By the
-[seven-direction argument](HECKE_CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
+[seven-direction argument](CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
 a transfer exists for this triple exactly when for some nonzero
 linear form \(c\) on the three bits there is an even subgraph \(x\)
 with
@@ -172,7 +172,7 @@ Any one such \(v\) suffices. Changing it adds a linear combination
 of the rows on that affine plane. When \(c\) sums all three bits
 use \(v=111\). Then \(x\) is one on labels inside \(I^c\), zero
 on labels inside \(I\), and free on crossing labels. This is the
-[split test](HECKE_BERGE_FULKERSON.md#one-additional-class).
+[split test](BERGE_FULKERSON.md#one-additional-class).
 Exchanging the triples adds the even row \(c(h)\) to \(x\).
 
 ### Counting covers once, even when witnesses are not unique
@@ -390,21 +390,21 @@ two-primary Tate–Shafarevich group is binary of dimension \(4a+5b+1\).
 **Proof.**
 Take the incidence matrix of the graph with one vertex row removed.
 Its kernel is the cycle space of dimension \(|E|-|V|+1=4a+5b+1\).
-The [marked code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+The [marked code construction](SELMER_CUTS.md#realising-the-required-support-spaces)
 realises it as the whole two-Selmer group with designated edge
 primes, using one extra unmarked zero coordinate since \(|V|-1\)
 is odd. Thus distance counts edge primes where the ordered triples
 of ramification readings differ. For odd \(b\) the kernel has even
 dimension. Keeping the same marks, vary one further admissible
-prime by the [rank-zero pairing result](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
+prime by the [rank-zero pairing result](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
 This last argument does not apply to the odd-dimensional kernels.
 
 ## Finite certificate
 
-Run the [checker](hecke-slice-profiles/replay/check_snark_transfer.py)
+Run the [checker](replay/check_snark_transfer.py)
 from the root with Python 3.10 or later.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_snark_transfer.py
+    python3 research/combinatorics/replay/check_snark_transfer.py
 
 For the three row counts fix the first pair to \(01\) and use
 \(01,02,23\) for the other. Recursively give each unfilled edge
@@ -428,6 +428,6 @@ The finite checks concern graphs only. The arithmetic assertion
 uses the existing twist existence theorems. Neither the general
 six-matching conjecture nor the five-cycle double cover conjecture
 follows. In particular a rare successful transfer can still exist
-on every graph. The [flower snark calculation](HECKE_FLOWER_TRANSFER.md)
+on every graph. The [flower snark calculation](FLOWER_TRANSFER.md)
 gives exponential rarity even at cyclic connectivity six and
 classifies the lower-dimensional overlaps.

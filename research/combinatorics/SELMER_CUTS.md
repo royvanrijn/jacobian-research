@@ -88,10 +88,10 @@ Thus the kernel is the required space with at most a final zero
 coordinate. Without that coordinate an alternating matrix would
 have odd rank in the odd-codimension case.
 
-By [Graphs from Selmer ranks](HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks)
+By [Graphs from Selmer ranks](../arithmetic/HECKE_PRIME_DEPTH.md#graphs-from-selmer-ranks)
 we can prescribe \(\Gamma\) by taking successive vertex primes.
 Let \(D\) be their product with the sign giving \(D\equiv1\bmod4\).
-The [elliptic twist calculation](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+The [elliptic twist calculation](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 identifies its entire two-Selmer group with
 \[
             \left\{\sum_i x_i a_i:\Gamma x=0\right\}.
@@ -171,7 +171,7 @@ at most \(k\) vertices by allowing isolated vertices.
 **Proof.**
 The cut space of \(K_k\) has even dimension \(k-1\) and even
 codimension \((k-1)(k-2)/2\). Use it in the first theorem.
-Apply the [graph kernels at rank zero corollary](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+Apply the [graph kernels at rank zero corollary](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 to that very vertex kernel. One further positive prime twist
 on a three-cycle, locally square at two and all original bad
 primes, preserves the marked Selmer group. A relative proportion
@@ -268,11 +268,11 @@ edge as the low bit, the rows of \(\Gamma\) are the integers
 \[
                  176,608,336,896,37,19,134,73,524,266.
 \]
-The [checker](hecke-slice-profiles/replay/check_selmer_cuts.py)
-uses the [prime search](hecke-slice-profiles/replay/check_selmer_line.py)
+The [checker](replay/check_selmer_cuts.py)
+uses the [prime search](../arithmetic/hecke-slice-profiles/replay/check_selmer_line.py)
 to verify these entries in both directions. In \(y^3-y-8=0\)
 it recovers the singleton representatives \(z_q=q w_q(13-6y)^{e_q}\)
-of the [431 construction](HECKE_PRIME_DEPTH.md#the-cycle-at-431).
+of the [431 construction](../arithmetic/HECKE_PRIME_DEPTH.md#the-cycle-at-431).
 The class number is certified to be one. Each column has norm
 \(q^4\), valuations \(2,1\) at the degree-one and degree-two
 places of \(q\), and zero strict dyadic bits. The odd valuation
@@ -322,7 +322,7 @@ invoking the Four Colour Theorem.
 From the repository root with Python 3.12.3 and PARI/GP 2.15.4 run
 
 ~~~sh
-r=research/arithmetic/hecke-slice-profiles/replay
+r=research/combinatorics/replay
 python3 "$r/check_selmer_cuts.py"
 python3 "$r/check_selmer_cuts.py" --vertices 4 --edges 0-1,0-2,0-3,1-2,1-3,2-3
 ~~~

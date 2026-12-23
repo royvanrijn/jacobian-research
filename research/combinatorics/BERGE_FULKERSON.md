@@ -48,7 +48,7 @@ The same indexed Selmer dimensions that count ordered five-cycle
 double covers \(N_5(G)\) determine both sums.
 
 **Proof.**
-The [binary realisation theorem](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+The [binary realisation theorem](SELMER_CUTS.md#realising-the-required-support-spaces)
 applied to the vertex checks gives the marked twist. At a cubic
 vertex each class has degree at most two. The six degrees sum to
 \(3\cdot4=12\), so all six degrees equal two. Complementing each
@@ -82,7 +82,7 @@ This gives a counted version of the two-matching criterion of
 [Hao, Niu, Wang, Zhang and Zhang, Lemma 3.1](https://math.wvu.edu/~cqzhang/Publication-files/my-paper/DM-2009-Fulkerson.pdf#page=2).
 
 For the rank formula let \(s_I\) be the dimensions in the
-[paired-prime construction](HECKE_CYCLE_COVERS.md#arithmetic-at-431).
+[paired-prime construction](CYCLE_COVERS.md#arithmetic-at-431).
 For any cycle generator matrix \(V\) with \(b_0=\dim C\) rows,
 \(s_I=2(b_0-\operatorname{rank} V_I V_I^{\mathsf T})\).
 The largest such matrix rank over \(I\subseteq J\) is the
@@ -95,7 +95,7 @@ Consequently
 \]
 Indeed the power of two counts pairs of cycles both zero on \(J\),
 and inclusion-exclusion prescribes the exact common zero set.
-The [basis exchange argument](HECKE_CYCLE_COVERS.md#how-much-information-the-selmer-dimensions-retain)
+The [basis exchange argument](CYCLE_COVERS.md#how-much-information-the-selmer-dimensions-retain)
 recovers \(C\) as well. This uses indexed dimensions. A histogram
 alone discards the inclusions used in the minimum.
 
@@ -132,7 +132,7 @@ For \(a,b\) from the first triple the five rows are
 \[
           (a+D+x,\ a+b+D+x,\ b+D+x,\ D,\ x).
 \]
-By the [affine count](HECKE_CYCLE_COVERS.md#a-positive-count-and-a-cut-obstruction)
+By the [affine count](CYCLE_COVERS.md#a-positive-count-and-a-cut-obstruction)
 they work precisely when \(D\cap x=E\setminus(a\cup b)=S\).
 Their span contains \(a,b,D\), which span the first three
 original classes. This is the component condition of
@@ -164,7 +164,7 @@ are one. In particular there are \(6!=720\) ordered covers.
 No two of the perfect matchings are disjoint, so the graph is
 not three-edge-colourable.
 
-On the [Petersen twist at 431](HECKE_CYCLE_COVERS.md#explicit-checks)
+On the [Petersen twist at 431](CYCLE_COVERS.md#explicit-checks)
 the above masks are actual Selmer classes. For the first three
 slots \(D=2393\) and the unique additional mask is \(25462\).
 The five masks produced are \(4748,1187,31744,2393,25462\).
@@ -206,7 +206,7 @@ nonzero three-bit labels since every nonempty subset of
 a triple occurs as the intersection with some four-set.
 
 Fix such a three-space \(U\). The
-[seven-direction test](HECKE_CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
+[seven-direction test](CYCLE_COVERS.md#what-one-eight-flow-can-and-cannot-give)
 shows that a five-cover containing it must use some nonzero
 \(c\in U\) as distinguished row. For any basis \(y,z,c\) this
 requires that \(E\setminus(y\cup z)\) be the restriction of a cycle
@@ -387,7 +387,7 @@ covers, so existence holds throughout this family.
 For \(G_r\), the cycle dimension is \(6+6r\). Its incidence
 matrix has odd rank, so the standard construction adds one
 unmarked prime with zero bit. By
-[graph kernels at rank zero](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero),
+[graph kernels at rank zero](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero),
 varying one further admissible prime gives infinitely many rank-zero twists
 for each \(r\) on which all these classes identify with the
 entire elementary two-primary Tate–Shafarevich group. The transfer
@@ -395,10 +395,10 @@ law then counts ordered sextuples in one fixed such group at a
 time. This use of the first Cassels–Tate theorem is separate from
 the combinatorial proof. No semistability is asserted.
 
-Run the [checker](hecke-slice-profiles/replay/check_berge_fulkerson.py)
+Run the [checker](replay/check_berge_fulkerson.py)
 from the repository root with Python 3 and PARI/GP.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_berge_fulkerson.py
+    python3 research/combinatorics/replay/check_berge_fulkerson.py
 
 The checker compares direct counts in triples of cycles, enumeration
 by perfect matchings and the formula from dimensions. It checks
@@ -429,6 +429,6 @@ possibility of retaining specified classes when passing between
 covers. Neither the conjecture for all bridgeless cubic graphs
 nor a general implication between the two existence problems
 is established here. The constructed graphs have nontrivial
-three-edge cuts. On [cyclically four-edge-connected snarks](HECKE_SNARK_TRANSFER.md)
+three-edge cuts. On [cyclically four-edge-connected snarks](SNARK_TRANSFER.md)
 the fraction also decays exponentially. There a typical cover
 requires changing a positive fraction of the edge labels.

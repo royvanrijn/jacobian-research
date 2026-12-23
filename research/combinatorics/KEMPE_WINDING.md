@@ -18,7 +18,7 @@ Let \(D\) be a finite simple triangulation of a closed disk with boundary
 \(r_0r_1r_2r_3r_4\). Cone off its boundary with \(v\) to obtain the sphere
 triangulation \(G\). A bit on vertices denotes its edge cut modulo
 complementation. All sums are binary. See
-[Three binary cuts escape a Kempe class](HECKE_KEMPE_CUTS.md) for the
+[Three binary cuts escape a Kempe class](KEMPE_CUTS.md) for the
 common-cut argument and the lower bound on length.
 
 Take ten proper four-colourings \(X_j\) of \(D\), with \(j\) modulo ten.
@@ -143,7 +143,7 @@ word rule.
 ## A parity calculation on words
 
 Here and below the small finite calculations are part of the proof.
-The [checker](hecke-slice-profiles/replay/check_kempe_winding.py) gives
+The [checker](replay/check_kempe_winding.py) gives
 the enumeration, binary elimination and reachability tests in full.
 
 There are 268 possible words. Generate the first five letters freely,
@@ -372,7 +372,7 @@ argument forcing those conditions or a short pair in general.
 
 Run from the root with CPython 3.12.3, standard library only.
 
-    python3 -B research/arithmetic/hecke-slice-profiles/replay/check_kempe_winding.py
+    python3 -B research/combinatorics/replay/check_kempe_winding.py
 
 The checker also recovers the labelled cycles from the earlier edge and
 seed data, checks the hypotheses and solves the full equations on both

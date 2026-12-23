@@ -6,7 +6,7 @@ of their **complements**. A five-cover \(C\) consists of five even
 subgraphs using every edge twice, and \(L_C\) is their span. Allow
 empty even subgraphs and order both kinds of cover.
 
-On [flower snarks](HECKE_FLOWER_TRANSFER.md) any two perfect matching
+On [flower snarks](FLOWER_TRANSFER.md) any two perfect matching
 complements belong to a common \(L_C\). The conclusion can fail even
 for two slots of the same \(B\). In fact a fixed \(B\) can satisfy
 \[
@@ -203,7 +203,7 @@ A three-edge-colouring in this order is \(121213223333112132231\).
 | \(L\) | 000112 | 5, 7 |
 
 The first row is the hand proof above. For all six rows the
-[checker](hecke-slice-profiles/replay/check_pair_transfer.py)
+[checker](replay/check_pair_transfer.py)
 lists the ten pairs per edge and keeps those giving its prescribed
 value. It assigns an unfilled edge at a most constrained vertex,
 trying every remaining choice. Two pairs at a vertex must have
@@ -361,19 +361,19 @@ colourable chain and the unaltered Petersen cap. This proves the
 graph assertions.
 
 For each graph apply the
-[marked binary code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+[marked binary code construction](SELMER_CUTS.md#realising-the-required-support-spaces)
 to its binary cycle space. On infinitely many twists of
 \([1,-1,1,-9,-8]\) the marked ramification bits identify the
 two-Selmer group with this space. Rank-zero examples can instead
 use one extra marked bit if the cycle dimension is odd, by the
-[rank-zero theorem](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
+[rank-zero theorem](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero).
 In that case take the hyperplane with the extra bit zero. The
 probability law samples ordered covers on a fixed marked space,
 without averaging over twists.
 
 ## Replay and boundary
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_pair_transfer.py
+    python3 research/combinatorics/replay/check_pair_transfer.py
 
 Use Python 3.10 or later without optimisation. The test is finite and
 uses no external graph data. The argument for growing chains uses
@@ -385,6 +385,6 @@ of an *arbitrarily supplied* cover. The graphs have five-covers, and
 the argument says nothing against changing the six matchings first.
 It leaves open whether every graph admitting a Berge–Fulkerson cover
 has **some** such cover with a two-dimensional transfer. A
-[separate construction with free ends](HECKE_PAIR_SNARKS.md)
+[separate construction with free ends](PAIR_SNARKS.md)
 gives the one-row obstruction at cyclic edge-connectivity four
 and linear oddness.

@@ -1,6 +1,6 @@
 # All lines and no plane on cyclically four-edge-connected snarks
 
-The [one-row separation](HECKE_PAIR_TRANSFER.md) persists without
+The [one-row separation](PAIR_TRANSFER.md) persists without
 the three-edge cuts used to prove it. It persists even when every
 spanning two-factor has linearly many odd circuits. The key is to
 cut **two** edges in each of the small graphs and check the obstruction
@@ -31,8 +31,8 @@ in every \(L_C\), with an absolute \(\eta>0\).
 ## The ring and its cuts
 
 Use the graphs \(K,L\) and matching labels from
-[two incompatible slots](HECKE_PAIR_TRANSFER.md#two-specified-slots-at-thirty-vertices)
-and [the fourteen-vertex table](HECKE_PAIR_TRANSFER.md#what-the-pieces-have-to-exclude).
+[two incompatible slots](PAIR_TRANSFER.md#two-specified-slots-at-thirty-vertices)
+and [the fourteen-vertex table](PAIR_TRANSFER.md#what-the-pieces-have-to-exclude).
 Open each at two edges, retaining their ends in the displayed order.
 
 | Piece | Left | Right | Vertices |
@@ -44,7 +44,7 @@ Open each at two edges, retaining their ends in the displayed order.
 
 Here \(X\) is Petersen without vertices \(0,1\), and \(Y\) is
 Petersen opened at edges \(01,23\), with the
-[usual numbering and joins](HECKE_SNARK_TRANSFER.md#the-graphs-and-the-count).
+[usual numbering and joins](SNARK_TRANSFER.md#the-graphs-and-the-count).
 The two ends of each deleted edge give the two ports on that side.
 Join right to left in order. Take the following sequence of 45
 pieces, followed by one \(Y\). The digits, used below to specify
@@ -63,7 +63,7 @@ the period \(r\) times and close the ring. Its order per period is
 \(15\cdot30+30\cdot14+10+92\cdot8=1616\).
 
 For \(K,L\) the only edge cuts of size at most three are vertex
-stars. The [checker](hecke-slice-profiles/replay/check_pair_snarks.py)
+stars. The [checker](replay/check_pair_snarks.py)
 deletes every triple other than a star and tests connectivity.
 Smaller cuts are excluded already by three-connectivity. Since the
 two opened edges are disjoint, each open piece is connected and
@@ -72,7 +72,7 @@ least four outgoing edges counting ports. Indeed, opening edges can
 only increase the cut count. If the complement was a single vertex,
 at least one opened edge was internal to the subset. The whole
 piece has four ports. The same two bounds for \(X,Y\) are the
-[small cut checks](HECKE_SNARK_TRANSFER.md#cuts-and-colourings).
+[small cut checks](SNARK_TRANSFER.md#cuts-and-colourings).
 
 A cut of size at most three can split only one piece, since each
 split costs at least two internal edges. A change of sides between
@@ -126,7 +126,7 @@ following for all subsets of the six matchings of these sizes.
 * For \(s=3\) it is attained with \(00001\).
 
 On \(K,L\) use the
-[four-slot construction](HECKE_PAIR_TRANSFER.md#two-labellings-of-a-circuit).
+[four-slot construction](PAIR_TRANSFER.md#two-labellings-of-a-circuit).
 Use three zero slots for an edge-colouring and a distinguished one
 slot for the desired row. At colour \(t\), a marked edge uses
 the distinguished slot and \(t\). An unmarked edge uses the other
@@ -161,7 +161,7 @@ one input against all fifteen outputs. Hence the indicated cover
 exists. For a deterministic choice use the lexicographically
 first completion in every gap in the edge order of the checker.
 
-Use the [plane test](HECKE_PAIR_TRANSFER.md#what-the-pieces-have-to-exclude).
+Use the [plane test](PAIR_TRANSFER.md#what-the-pieces-have-to-exclude).
 Number the parts of each partition of the six slots into three
 or four parts by first occurrence, starting at zero. These are
 the 155 source planes. For each of the seven five-slot colour
@@ -201,7 +201,7 @@ at each weight. The counts are
 | \(L^\circ\) | 1086 | 561 | 351 |
 
 For the first two rows the checker replays the
-[direct enumeration](HECKE_SNARK_TRANSFER.md#what-a-join-remembers).
+[direct enumeration](SNARK_TRANSFER.md#what-a-join-remembers).
 For the other two, process vertices in the orders given in the
 checker. Record, for each slot, the subset of exposed edges on
 which it occurs. If two incoming edges repeat a slot, discard
@@ -259,7 +259,7 @@ infinitely many rank-zero twists of the curve at 431.
 
 **Proof.**
 Use the
-[same binary cycle-space construction](HECKE_PAIR_TRANSFER.md#girth-and-arithmetic-realisation).
+[same binary cycle-space construction](PAIR_TRANSFER.md#girth-and-arithmetic-realisation).
 Here the cycle dimension \(808r+1\) is odd. At rank zero take
 the prescribed hyperplane in the construction with one extra
 coordinate. The sampling law is over ordered covers on a fixed
@@ -267,7 +267,7 @@ marked space.
 
 Run under Python 3.10 or later without optimisation.
 
-    python3 research/arithmetic/hecke-slice-profiles/replay/check_pair_snarks.py
+    python3 research/combinatorics/replay/check_pair_snarks.py
 
 This rules out a guaranteed simultaneous two-row transfer from a
 supplied six-matching cover even at cyclic connectivity four and

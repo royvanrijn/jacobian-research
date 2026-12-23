@@ -62101,7 +62101,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 235 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 234 open; 88 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -103705,300 +103705,6 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** The abstract order bound is classical. Equality and frequencies use the completion theorem. Auxiliary primes enter the conductor squared. No independent review or formal verification.
 
-### ARITH-HECKE-CUTS-CODES
-
-[Every binary code as a marked Selmer ramification space](arithmetic/HECKE_SELMER_CUTS.md)
-
-**Exact scope:** Any binary subspace on m coordinates is the entire two-Selmer space of a twist of the conductor-431 curve in designated ramification coordinates. Odd codimension needs one additional zero coordinate within the alternating graph-kernel construction.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The proof factors a full check matrix through a symplectic form. The marked kernel uses the elliptic twist calculation at 431. No independent review or formal verification.
-
-### ARITH-HECKE-CUTS-CHROMATIC
-
-[The chromatic polynomial from Selmer supports](arithmetic/HECKE_SELMER_CUTS.md)
-
-**Exact scope:** For the cut space of a finite simple graph with c components, the number of ordered t-tuples of Selmer classes covering all designated edge primes equals P_G(2^t)/2^(tc).
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Direct count of labels by component translations. No planarity hypothesis or four-colour assertion is used. No independent review or formal verification.
-
-### ARITH-HECKE-CUTS-UNIVERSAL
-
-[One rank-zero twist for all edge subsets](arithmetic/HECKE_SELMER_CUTS.md)
-
-**Exact scope:** For k at least five congruent to one modulo four, infinitely many twists of 431 with elementary two-primary Sha of dimension k-1 realise the complete cut space. For every spanning subgraph G the count of covering t-tuples on its primes is P_G(2^t)/2^t.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The rank-zero step uses the existing first pairing result on one fixed kernel and inherits its review obligations. No higher lifting distribution is required. No independent review or formal verification.
-
-### ARITH-HECKE-CUTS-FOUR-COLOUR
-
-[An elliptic-curve equivalent of the Four Colour Theorem](arithmetic/HECKE_SELMER_CUTS.md)
-
-**Exact scope:** For twists of 431 test transvection primes with distinct nonzero ramification functionals. Suppose both the support image and its space of relations admit a basis using each prime at most twice. The assertion that two classes always cover the primes is equivalent to the Four Colour Theorem, even restricted to rank-zero twists with elementary two-primary Sha.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The two directions use Mac Lane’s criterion and cut-space realisation. This is a reformulation. There is no independent proof of the Four Colour Theorem. No independent review or formal verification.
-
-### ARITH-HECKE-CUTS-FIVE
-
-[A sharp ten-prime covering obstruction in elementary Sha](arithmetic/HECKE_SELMER_CUTS.md)
-
-**Exact scope:** The twist by -359879347169017745078927247342203 has rank zero and elementary two-primary Sha of dimension four. Its ten marked ramification bits are the cuts of K5. No pair covers ten, while every deletion of one prime leaves six ordered covers.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-PENROSE
-
-[Five ordered covers from the binary matroid Penrose polynomial](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** For a finite loopless multigraph with m edges and cycle dimension b the number of ordered five-cycle double covers, allowing empty entries, is 2^(-m)(-4)^b P_G(-4). The calculation covers nonsingular binary quadratic forms of arbitrary even dimension.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Direct polar character calculation with the binary matroid convention. No conjectural existence or claim of priority. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-AFFINE
-
-[An affine count and odd-cut test for five covers](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** Fixing two binary cycles gives an affine system for the other two. The count is a sum of nonnegative powers of two over consistent pairs. Inconsistency has a two-cut certificate.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Invertible substitution and linear duality. No uniform strict positivity argument. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-LIFT
-
-[Prescribed three-bit flows that no five-cover span contains](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** Explicit full three-spaces on the cube and the flower graph J5 fail the extension test for every basis. The Petersen graph has 170 full three-spaces, all extendible, and 50 distinct four-spaces of covers.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Cut masks and exhaustive binary cycle enumeration. Failure concerns the prescribed row span only. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-SELMER
-
-[The Penrose terms as Selmer groups at 431](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** One twist realises the cycle code. On a separate cube of twists with 2b base primes and two per edge the entire marked two-Selmer spaces are two copies of the corresponding Penrose spaces.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The simultaneous prime selection and whole twist kernels use the existing 431 graph results. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-PRIMARY
-
-[A common prime making every term elementary and rank zero](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** For each finite graph an enlargement by paired vertices preserves all base kernels and separates their exterior squares. At a positive relative density of common admissible prime twists every curve in the enlarged cube has rank zero and elementary two-primary Sha with the prescribed dimension.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Explicit projections isolate a maximal subset. The distribution and the rank-zero conclusion inherit the review obligations of the simultaneous first pairing theorem. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-INVERSE
-
-[Recovering the binary code from indexed Selmer dimensions](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** At most 1 + m + b(m-b) adaptive queries recover a b-dimensional binary code of length m from the rank family. The cut code of K6 gives exact cancellation despite independent column matrices and even after simultaneous rank-zero specialisation.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.
-
-### ARITH-HECKE-CDC-431
-
-[A Petersen twist and two complete arithmetic cover counts](arithmetic/HECKE_CYCLE_COVERS.md)
-
-**Exact scope:** Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal replay with --deep uses exact cubic readings, PARI rank output and binary linear algebra. No reliance on a BSD rank prediction. No independent review or formal verification.
-
-### ARITH-HECKE-BF-COUNTS
-
-[Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions](arithmetic/HECKE_BERGE_FULKERSON.md)
-
-**Exact scope:** Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Direct vertex saturation, a reversible triple decomposition and subset inversion. No general existence assertion. No independent review or formal verification.
-
-### ARITH-HECKE-BF-SPLIT
-
-[One extra class tests a marked split into triples](arithmetic/HECKE_BERGE_FULKERSON.md)
-
-**Exact scope:** A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Component parity and the affine five-cycle identity. No independent review or formal verification.
-
-### ARITH-HECKE-BF-PETERSEN
-
-[Exhausting full-support three-dimensional transfer above Petersen](arithmetic/HECKE_BERGE_FULKERSON.md)
-
-**Exact scope:** After vertex replacements of Petersen every full-support three-dimensional subspace of a Berge–Fulkerson cover is spanned by a triple of its six even rows. Transfer into some five-cover is equivalent to passing one of the ten splits.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The row-space argument uses contraction across three-edge cuts and the seven-direction test on each of twenty Petersen triples. The replay also checks the stated Selmer masks. No independent review or formal verification.
-
-### ARITH-HECKE-BF-TWENTY-TWO
-
-[Zero or ten successful splits on a single 22-vertex graph](arithmetic/HECKE_BERGE_FULKERSON.md)
-
-**Exact scope:** Replacing two nonadjacent Petersen vertices by cubes gives 2304 six-covers up to slot permutation. Four have no full-support three-dimensional transfer and 256 pass all ten splits.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Enumerated with prescribed boundary pairs and tested both extreme witnesses in all directions. No independent review or formal verification.
-
-### ARITH-HECKE-BF-TRANSFER
-
-[Exponential rarity of transfer from six matchings to five cycles](arithmetic/HECKE_BERGE_FULKERSON.md)
-
-**Exact scope:** In an explicit simple 3-vertex-connected cubic family on 10+12r vertices with both kinds of cover, the fraction of ordered Berge–Fulkerson covers sharing a full-support three-space with some five-cover is asymptotic to 4(23/24)^r, with an exact five-term formula. The same count applies within suitable rank-zero twists of 431.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The intersection rule is proved for every r. The local table and inclusion-exclusion coefficients use exhaustive finite checks. The optional arithmetic specialisation inherits the first pairing theorem assumptions. No independent review or formal verification.
-
-### ARITH-HECKE-HADWIGER-MINOR
-
-[Complete minors from products of local ramification readings](arithmetic/HECKE_HADWIGER.md)
-
-**Exact scope:** For a connected simple graph on at least t vertices the maximum Schur square dimension on (t−1)-dimensional unramified intersections is binomial(t,2) exactly for a K_t minor. The analogous threshold one lower detects K_t minus an edge for t at least three. Indexed unramified dimensions suffice.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Product indicators of adjacent pairs of blocks, contraction and extension of the branch sets. No independent review or formal verification.
-
-### ARITH-HECKE-HADWIGER-POSITIVE
-
-[A nonnegative count at dimension six for six-colourability](arithmetic/HECKE_HADWIGER.md)
-
-**Exact scope:** For connected simple graphs on at least seven vertices the sum of product kernel dimensions on full-support seven-block partition spaces counts stable six-block partitions with one unordered split. Its positivity is equivalent to six-colourability. The implication from the minor exclusion is open here.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Reversible merge and split. The two recent seven-vertex preprints are context for the open case only. No independent review or formal verification.
-
-### ARITH-HECKE-HADWIGER-431
-
-[One unramified prime detects a complete contraction at 431](arithmetic/HECKE_HADWIGER.md)
-
-**Exact scope:** On the specified 37-prime twist the 22 marks give a seven-dimensional cut space. The unramified subspace at 121067 has product rank 21. Omitting mark 2017 lowers the maximum to 20 without changing the curve.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Replayed with Python 3.12.3 and PARI/GP 2.15.4, checking the local matrix, seven basis covers, product ranks and exact colouring counts. No Mordell–Weil rank assertion. No independent review or formal verification.
-
-### ARITH-HECKE-HADWIGER-EXCHANGE
-
-[Exchanging one prime preserves all subset counts and changes the complete minor](arithmetic/HECKE_HADWIGER.md)
-
-**Exact scope:** For each t at least six two (t−2)-vertex-connected graphs of order t+6 and chromatic number t−1 have the same counts by subset size and unramified dimension but lie on opposite sides of the K_t minor test. At t=7 use two selections of 45 marks sharing 44 on a common rank-zero twist of 431.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Explicit contraction isomorphism, finite 12-vertex partition certificate and join proof. The rank-zero interpretation uses the earlier twist existence theorem, without computing 78 primes. No independent review or formal verification.
-
 ### ARITH-HECKE-SPECTRUM-NEAR
 
 [Bounded two-Selmer differences detect four-torsion for full S3 image](arithmetic/HECKE_SELMER_SPECTRUM.md)
@@ -104054,566 +103760,6 @@ Tracked obligations from the catalogue:
 **Current blockers:** none in declared routes.
 
 **Verification limits:** Uses the successive-choice part of the project’s internal G and H on one new finite list per step. No claim about the full primary groups upstairs or a uniform density. No independent review or formal verification.
-
-### ARITH-HECKE-SNARK-TRANSFER
-
-[Exponential rarity of transfer on cyclically four-edge-connected snarks](arithmetic/HECKE_SNARK_TRANSFER.md)
-
-**Exact scope:** On the specified Petersen rings with 1 ≤ b ≤ a, both kinds of cover exist. The fraction of ordered Berge–Fulkerson covers retaining a full-support three-space in some five-cover has a uniform four-state asymptotic. For the 18r-vertex XY ring it is asymptotic to ten times (ρ/5472)^r for the specified cubic root ρ.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written counting argument and internal Python 3.12.3 enumeration of the local tables and checks on two 18-vertex graphs. No independent review or formal verification.
-
-### ARITH-HECKE-SNARK-DISTANCE
-
-[Every transfer of a typical cover requires linearly many edge changes](arithmetic/HECKE_SNARK_TRANSFER.md)
-
-**Exact scope:** In the same rings, except for an exponentially small fraction of ordered covers, every basis of every full-support three-space in the complement span differs on a positive fraction of the edges from every triple in any five-cover span.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Local blocking counts checked in both join orders with Python 3.12.3. Uniform probability estimate by successive conditioning. No independent review or formal verification.
-
-### ARITH-HECKE-SNARK-THRESHOLD
-
-[A 36-vertex obstruction with four free ends](arithmetic/HECKE_SNARK_TRANSFER.md)
-
-**Exact scope:** For straight joins on the alternating XY rings all 15,840 covers transfer at r=1. For r≥2 a cover forces at least floor(r/2) changed edge labels against every attempted transfer. The 52 internal edges of one four-piece labelling force failure in every completion.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Replayed with Python 3.12.3, checking all 140 tests with unconstrained exterior bits. No minimality assertion beyond this family. No independent review or formal verification.
-
-### ARITH-HECKE-SNARK-431
-
-[Linear separation of marked triples on twists of 431](arithmetic/HECKE_SNARK_TRANSFER.md)
-
-**Exact scope:** The graph statements hold in the marked Selmer group on infinitely many twists for each word. With b odd, infinitely many may be taken of rank zero with elementary two-primary Tate–Shafarevich group of dimension 4a+5b+1.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Uses the existing arithmetic existence and first-pairing results. No search for new twists. No independent review or formal verification.
-
-### ARITH-HECKE-KEMPE-LOWER
-
-[Two binary cuts cannot leave a trapped Kempe class](arithmetic/HECKE_KEMPE_CUTS.md)
-
-**Exact scope:** On a connected deletion with at least one edge and every edge on a triangle, a first cut of a full four-colouring cannot restrict to a sum of at most two cuts from a trapped class.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written argument by common first bits and triangles. No existence of a successful triple in general is asserted. Internal only.
-
-### ARITH-HECKE-KEMPE-SIX
-
-[Three cuts suffice on six obstructions to Kempe changes](arithmetic/HECKE_KEMPE_CUTS.md)
-
-**Exact scope:** On the specified classes at 67, 81, 87, 99, 137 and 142 vertices the minimum successful length is three. The numbers of distinct full colourings up to permutation with at least one cut in the class span after restriction are 44, 40, 40, 160, 100 and 40. Only the first example retains any whole planes.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Exact CPython 3.12.3 replay on six specified graphs with embedded edge and seed data. Counts only planes meeting the indicated span. Internal only.
-
-### ARITH-HECKE-KEMPE-FAMILY
-
-[Forty colourings retaining a cut throughout a family of trapped classes](arithmetic/HECKE_KEMPE_CUTS.md)
-
-**Exact scope:** For every k ≥ 0 in the 81+6k vertex family, the lifted class is trapped. Exactly 40 colourings up to permutation have a cut restricting to its span. Each has exactly one such cut, of minimum length three in 20 cases and five in 20 cases.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The disk relation and uniqueness argument give the induction. The finite replay supports the base and the local contact calculation. No use of the Four Colour Theorem. Internal only.
-
-### ARITH-HECKE-KEMPE-431
-
-[Ordered Selmer pairs from a trapped class at 431](arithmetic/HECKE_KEMPE_CUTS.md)
-
-**Exact scope:** For the injective cut marking of this family, exactly 80 ordered covering pairs have first cut restricting to the class span, 40 of length three. All covering pairs number at least 240. The padded rank-zero marking multiplies those figures by four per isolated vertex.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Existence application of the cut-space and rank-zero constructions. No primes computed on these large graphs. The arithmetic steps inherit their source obligations. Internal only.
-
-### ARITH-HECKE-FLOWER-TWO
-
-[Two prescribed perfect matching complements on any flower snark](arithmetic/HECKE_FLOWER_TRANSFER.md)
-
-**Exact scope:** For odd n at least five, any two distinct perfect matchings of J_n have complements simultaneously contained in the span of some five-cycle double cover. The matchings need not come from a common six-matching cover.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Finite successor closure of two 828-state systems checked with Python 3.12.3. The conclusion concerns the span, without prescribing either row as a member. No independent review or formal verification.
-
-### ARITH-HECKE-FLOWER-THRESHOLD
-
-[First failure at 44 vertices and linear distance without full support](arithmetic/HECKE_FLOWER_TRANSFER.md)
-
-**Exact scope:** For J_n every ordered six-matching double cover admits full-support transfer at n=5,7,9. At every odd n≥11 some have maximum common dimension exactly two. Typically every independent triple differs on linearly many edges from every triple in any five-cover span.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Short split obstructions, 760 open projection tests after the label restriction and uniform occurrence of the eleven-step word. Internal Python 3.12.3 check. No minimality claim outside this family. No independent review or formal verification.
-
-### ARITH-HECKE-FLOWER-OVERLAP
-
-[Exactly 75 of 155 planes typically survive on a flower snark](arithmetic/HECKE_FLOWER_TRANSFER.md)
-
-**Exact scope:** For uniform ordered Berge–Fulkerson covers on J_n as odd n grows, the probability of retaining any three-space is asymptotic to 10(ρ/10)^n, ρ the largest root of t³−10t²+16t−64. Typically all lines and exactly the listed 75 planes are retained. Conditional on retaining a three-space there are typically exactly 77 planes and two three-spaces. Different subspaces can require different five-covers.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Projection classification, finite row bounds and the split matrix with a simple positive dominant eigenvalue. Local checks run under Python 3.12.3. No independent review or formal verification.
-
-### ARITH-HECKE-FLOWER-431
-
-[Flower snark transfer on marked twists of 431](arithmetic/HECKE_FLOWER_TRANSFER.md)
-
-**Exact scope:** The graph statements hold on infinitely many marked Selmer spaces of twists of the curve at 431. At rank zero they hold on a specified hyperplane of an elementary two-primary Tate–Shafarevich group of dimension 2n+2.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Applies the marked binary code construction and the existing rank-zero theorem with one extra binary coordinate. No arithmetic search. No independent review or formal verification.
-
-### ARITH-HECKE-PAIR-TRANSFER-INCOMPATIBLE
-
-[Two prescribed slots can be incompatible on thirty vertices](arithmetic/HECKE_PAIR_TRANSFER.md)
-
-**Exact scope:** A 3-connected 3-edge-colourable cubic graph has two perfect matching complements from the same Berge–Fulkerson cover, each a member of some five-cycle double cover, which cannot occur together even as linear combinations in any such cover.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Double Petersen obstruction by the three colour multiplicity cases, with an internal Python 3.12.3 check. No independent review or formal verification.
-
-### ARITH-HECKE-PAIR-TRANSFER-LINES
-
-[All 31 lines can survive with none of the 155 planes](arithmetic/HECKE_PAIR_TRANSFER.md)
-
-**Exact scope:** For each r at least one, on a simple 3-connected cubic non-3-edge-colourable graph of order 636r+10 admitting both kinds of cover, every single complementary combination survives separately. No plane survives for an explicit cover. Outside exponentially small probability on uniform ordered six-matching covers every independent pair has linear distance from every pair in every five-cover span. Also a 3-edge-colourable version.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** The 33-piece obstruction is checked for all 155 source planes using common target coordinates. The probabilistic result uses conditional counting across three-edge cuts. No independent review or formal verification.
-
-### ARITH-HECKE-PAIR-TRANSFER-431
-
-[Girth five and simultaneous transfer failure on marked twists of 431](arithmetic/HECKE_PAIR_TRANSFER.md)
-
-**Exact scope:** The one-row separation and exponential estimate persist after increasing the girth to at least five and hold on marked cycle spaces realised by infinitely many twists of the curve at 431. At rank zero restrict to a specified hyperplane if the graph cycle dimension is odd.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Constant extension counts under Fano incidence graph substitution, and application of the existing arithmetic existence results. No arithmetic search. No independent review or formal verification.
-
-### ARITH-HECKE-PAIR-SNARKS
-
-[Linear oddness and all 31 lines without a single plane](arithmetic/HECKE_PAIR_SNARKS.md)
-
-**Exact scope:** For each r at least one, a snark of order 1616r, cyclic connectivity four and oddness at least r admits both covers. For an explicit ordered Berge–Fulkerson cover and except with exponentially small probability for a uniform one, all 31 individual combinations survive and every independent pair has linear distance from every pair in every five-cover span.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal Python 3.12.3 enumeration on four open pieces, a count of the repeated-label sector and a proof of simultaneous obstruction with independent boundary choices. No independent review or formal verification.
-
-### ARITH-HECKE-PAIR-SNARKS-431
-
-[Cyclic connectivity four on marked hyperplanes at 431](arithmetic/HECKE_PAIR_SNARKS.md)
-
-**Exact scope:** The one-row separation and exponential estimate hold on a prescribed hyperplane of an elementary two-primary Tate–Shafarevich group for infinitely many rank-zero twists of the curve at 431 at every r. The law samples ordered covers.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Applies the binary cycle-space construction with an extra coordinate and the existing rank-zero theorem. No new arithmetic search. No independent review or formal verification.
-
-### ARITH-HECKE-KEMPE-WINDING
-
-[Escaping a Kempe class with two consecutive short cuts](arithmetic/HECKE_KEMPE_WINDING.md)
-
-**Exact scope:** In a simple disk triangulation with pentagonal rim, interior minimum degree five, the specified cycle and word rules (equivalently the two cut conditions in this setting) and class size at most twenty, let d be the positive number of consecutive short pairs among five cuts of differences at distance five (short means at most eight edges). The trapped class has twenty members and supplies at least 2d distinct successful first cuts of minimum length three. Each specified cut has one successful lift giving exactly two full colouring planes.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Binary boundary ranks, projection, connectivity and word reachability plus a written argument by disjoint arcs in an annulus. CPython 3.12.3 internal replay. The order and short pairs are hypotheses. No classification or general existence claim. Internal only.
-
-### ARITH-HECKE-PETERSEN-52
-
-[Rigidity of the two Petersen counterexamples of order 52](arithmetic/HECKE_PETERSEN_52.md)
-
-**Exact scope:** For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal C++20 run for all eight joins. The bound through order 34 is a cited external census, not independently replayed. No independent review or formal verification.
-
-### ARITH-HECKE-PETERSEN-SPLITS
-
-[A common extra cycle characterises Petersen colourability](arithmetic/HECKE_PETERSEN_SPLITS.md)
-
-**Exact scope:** For a connected loopless cubic graph, using one coset modulo the matching complements in at least seven of the ten triple-split tests for a Berge–Fulkerson cover is equivalent to Petersen colourability. The four keeping one pair together suffice. Even two cosets covering all ten force a Petersen colouring. In the absence of such a colouring the successes of every coset separate some fixed pair.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal written proof by degree parity on six slots and classification of 32 cosets. No independent review or formal verification.
-
-### ARITH-HECKE-PETERSEN-SIX
-
-[The sharp four-split test and ten incompatible successes at order 52](arithmetic/HECKE_PETERSEN_SPLITS.md)
-
-**Exact scope:** Both 52-vertex examples have maximum common-coset split count exactly six. A prescribed list is universally sufficient exactly when every pair is kept together somewhere, requiring at least four splits. A second cover on each graph has 407 possible cycles across ten successful splits, all in distinct cosets.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal Python 3 verification of both constructions, all six shifts and exhaustive forest enumeration of the second covers. The upper bound uses the source theorem excluding Petersen colourings and the common-cycle criterion. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-RANK
-
-[The dimension of the ten split witnesses at order 52](arithmetic/HECKE_SPLIT_RANK.md)
-
-**Exact scope:** Modulo matching permutations, 192 covers on each fixed labelled order-52 Petersen counterexample pass all ten split tests with minimum dimension five and ten distinct cosets. One further cover on the straight join needs dimension four and seven cosets. Each minimising tuple is unique for fixed shores.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal exhaustive Python enumeration, local boundary constraints and direct linear checks on every surviving cover. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SNARKS
-
-[Ten independent split witnesses with exact distance one in 27](arithmetic/HECKE_SPLIT_RANK.md)
-
-**Exact scope:** For every positive r a specified Berge–Fulkerson cover on a snark of order 162r, cyclic connectivity four, oddness at least 2r and Petersen defect at least r passes all ten splits. Modulo matching complements and all changes of witnesses their images have rank ten and minimum weight 9r.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal Python verification of the period, six local bounds and the attaining four splits. The proof for all lengths uses equal boundary bits and sums the charges over pieces. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-THREE
-
-[Three or ten independent cycles on the same graph](arithmetic/HECKE_SPLIT_RANK.md)
-
-**Exact scope:** If all ten splits of a Berge–Fulkerson cover work on a connected loopless cubic graph without a Petersen colouring then their witnesses span at least three dimensions modulo the matching complements. A family of snarks of order 110r with cyclic connectivity four and Petersen defect at least r attains three with three distinct cosets despite a common nonzero residue after pooling directions. For r at least five the same graph admits a second cover requiring the maximum ten with weight at least five times floor(r/5) modulo all directions.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written plane obstruction and an internal Python check on a 110-vertex period, including the open boundary test and the intersection of five relation spaces. The construction uses the preceding restoration argument. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SNARKS-431
-
-[Two extremal systems of matching complements on one marked Selmer space](arithmetic/HECKE_SPLIT_RANK.md)
-
-**Exact scope:** At order 110r for r at least five, both extremes occur on identical edge markings of the same rank-zero twist at 431. At order 162r ten independent images have exact minimum weight 9r. Both occur for infinitely many twists for each allowed r, using a hyperplane of elementary two-primary Sha when r is even.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.
-
-### ARITH-HECKE-KEMPE-INTERVALS
-
-[Boundary intervals available with a fixed first cut](arithmetic/HECKE_KEMPE_RINGS.md)
-
-**Exact scope:** For a proper four-colouring of a plane exterior and a first bit nonconstant on a facial walk, a noncrossing perfect matching of the transition edges permits simultaneous flips of any subset of the corresponding second-bit intervals in the same exterior Kempe class. Repeated vertices are allowed.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written proof by successive removal of singleton runs. Internal only.
-
-### ARITH-HECKE-KEMPE-RINGS
-
-[Two intervals suffice on every Steinberger ring](arithmetic/HECKE_KEMPE_RINGS.md)
-
-**Exact scope:** For each of 2822 free completions every ring state has rank at most 29 with at most two paired flips per round. The maximum is 29. Budget one leaves 5640 states unranked on disk 97. Optimality refers to the matching game, not to actual exterior graphs.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Full C++20 replay with g++ 13.3. Direct CPython 3.12.3 checks on two controls. Compared every input record with the pinned original blob. Internal only.
-
-### ARITH-HECKE-KEMPE-CHOICE
-
-[Existence of a successful cut when the Kempe class may be chosen](arithmetic/HECKE_KEMPE_RINGS.md)
-
-**Exact scope:** Every finite simple sphere triangulation with a degree-five vertex has some Kempe class on the deletion with one first cut lifting to a bipartite equal-bit graph. Uses Steinberger unavoidability and a separate two-interval reducibility computation. The class is obtained by restricting a full colouring. No assertion for each prescribed class.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.
-
-### ARITH-HECKE-SPLIT-SPECTRUM-GLUING
-
-[Two bounds for gluing split witnesses](arithmetic/HECKE_SPLIT_SPECTRUM.md)
-
-**Exact scope:** For pieces with common ordered join labels, restriction to open copies gives a lower bound for the minimum dimension modulo matching complements. Closed copies with synchronised join bits give an upper bound. Both use common coefficients on the six rows.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written restriction and replication argument. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SPECTRUM
-
-[Every dimension from three to ten on one snark](arithmetic/HECKE_SPLIT_SPECTRUM.md)
-
-**Exact scope:** At order 110r for every r at least two the same snark realises all eight dimensions for covers passing every split. Five labellings have an exact rule depending only on the letters present, even with arbitrary spacer lengths. For r at least three the full interval persists with spacers.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal binary elimination on 31 sets and a separate two-period certificate, with a written proof for all orders. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SPECTRUM-COUNTS
-
-[All alignments for a fixed list of local matching data](arithmetic/HECKE_SPLIT_SPECTRUM.md)
-
-**Exact scope:** With r periods separated by at least ceil(2h/3) spacers per gap, h positive, the eight flips give 8^(r-1) covers up to global slot permutation on the named graph, identical on locally named radius-h balls. The differences of flips determine the exact dimension and counts. For h at least 11 these covers exhaust the fibre. For r at least three every dimension from three to eight occurs.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal rank checks on 22 affine bases and 16 spans, terminal values and two ball radii. Written spacer correction, propagation and count. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SPECTRUM-LOCAL
-
-[Linear radius is insufficient with locally named matchings](arithmetic/HECKE_SPLIT_SPECTRUM.md)
-
-**Exact scope:** For every h, on one snark of order 330+24 ceil(2h/3) no nonconstant function of the minimum dimension for all ten successful splits is determined by the list of all vertex-indexed radius-h balls when matching names can be permuted independently in each ball.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** A further slot permutation giving nine and a written chain of overlapping dimension sets. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-SPECTRUM-431
-
-[Eight dimensions on the same marked Selmer space](arithmetic/HECKE_SPLIT_SPECTRUM.md)
-
-**Exact scope:** For each graph in the full interval construction, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support all eight dimensions on fixed edge markings. Use a hyperplane for even r. Only the matching covers change.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic descent calculation. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-UNIVERSAL
-
-[Prescribing all ten splits independently on one snark](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
-
-**Exact scope:** For every h at least one, a snark of order 1700+144 ceil(2h/3), girth five and cyclic edge connectivity four supports all 1024 prescribed success sets for the ten triple splits, with identical locally named radius-h matching data. The twenty full-support triple spans are retained by some five-cover exactly in the passing complementary pairs. The five-cover may vary with the triple.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Open parity and direction certificates, a written construction for all lengths and an internal full graph check of the 1024 covers at order 1844. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-UNIVERSAL-RESTRICTED
-
-[Any two of the six matchings can be held fixed](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
-
-**Exact scope:** For each positive observation radius one larger snark supports an initially all-passing cover with 90 switches. Under any specified graph of allowed transpositions the attainable failure sets are exactly subsets of the splits crossing at least one allowed pair. Products of local counts give the exact number of settings. Two arbitrary matchings may be fixed while realising every pattern, but three cannot.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written construction using the three shifts on each of ten balanced cuts and connectivity by equal red degrees. The internal checker exercises the full graph at order 16016 on the individual switches, both extreme settings and all choices of two fixed matchings. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-UNIVERSAL-431
-
-[All triple transfer patterns on one marked twist at 431](arithmetic/HECKE_SPLIT_UNIVERSAL.md)
-
-**Exact scope:** For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist. The larger construction allows the same conclusion with any two of the six classes fixed.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic computation. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-READINGS
-
-[Which split tests are determined by linear readings?](arithmetic/HECKE_SPLIT_READINGS.md)
-
-**Exact scope:** Uniformly over connected loopless cubic graphs with an ordered Berge–Fulkerson cover, a fixed list of binary sums determines a specified split test exactly when its slot stabiliser fixes that unordered split. Then one can count all witnesses. Otherwise even the disjunction is lost on two covers of the same snark with equal edge readings and identical locally named balls of any prescribed radius.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written star argument and splicing of two copies of the ten-switch construction. The latter uses the earlier finite period certificates. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-READINGS-FOUR
-
-[Four fixed binary sums are necessary and sufficient](arithmetic/HECKE_SPLIT_READINGS.md)
-
-**Exact scope:** Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written affine translation obstruction and four-dimensional example. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-READINGS-ADAPTIVE
-
-[Four binary queries remain optimal under adaptive choice](arithmetic/HECKE_SPLIT_READINGS.md)
-
-**Exact scope:** For every prescribed radius there is one cyclically four-edge-connected snark on which no deterministic algorithm using at most three adaptive binary sums of the six matching complements can distinguish no passing split from exactly one. All vertex names and balls with separately permuted slot names are available. Four fixed sums recover all ten witness counts.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Written adversary with a tree of copies of the restricted exchange construction. Internal replay of the permutation list and private split assignment for all two-query prefixes and the fifteen edge labels for every third query. No independent review or formal verification.
-
-### ARITH-HECKE-SPLIT-READINGS-CENSUS
-
-[Census of the 374 binary observation kernels](arithmetic/HECKE_SPLIT_READINGS.md)
-
-**Exact scope:** The maximum numbers of individually recoverable split tests in ranks zero through five are 0, 1, 2, 4, 10 and 10. The full census counts kernels, not matrices.
-
-**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
-
-**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
-
-**Current blockers:** none in declared routes.
-
-**Verification limits:** Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.
 
 ### Supporting statements and targets
 
@@ -107806,7 +106952,6 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS** (mathematical; open): Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE** (mathematical; open): Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS** (mathematical; open): Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.
-- **GAP-ARITH-HECKE-KEMPE-TRIPLE** (mathematical; open): Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.
 
 Tracked obligations from the catalogue:
 
@@ -107969,7 +107114,878 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-INDIVIDUAL-PRIME-LIFTS — mathematical; open.** [Prove infinitude and half-density of both second bits on the first-zero admissible primes of the first opposite 431 plane without a short-sum hypothesis. Decide finite governability unconditionally and determine the first failure distribution at all heights.](arithmetic/HECKE_PRIME_SPIN.md)
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS — mathematical; open.** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md)
-- **GAP-ARITH-HECKE-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](arithmetic/HECKE_KEMPE_RINGS.md)
+
+## Combinatorics
+
+**Topic scope:** Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+
+**Computed obligation progress:** 1 open.
+
+The order-52 result does not establish that these are the smallest counterexamples.
+
+The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+
+### COMB-PETERSEN-52
+
+[Rigidity of the two Petersen counterexamples of order 52](combinatorics/PETERSEN_52.md)
+
+**Exact scope:** For either of the two 52-vertex graphs of Goedgebeur et al., every colouring by a connected bridgeless cubic graph is induced by an isomorphism. This gives membership of both in the unique minimal complete family, without settling the minimum order of a Petersen counterexample.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two internal C++20 implementations agreed on the region and partition counts and exact survivors for all eight joins. Both use the same odd-fibre reduction. External census through 34, external review, independent replay and formal verification remain separate.
+
+### COMB-CUTS-CODES
+
+[Every binary code as a marked Selmer ramification space](combinatorics/SELMER_CUTS.md)
+
+**Exact scope:** Any binary subspace on m coordinates is the entire two-Selmer space of a twist of the conductor-431 curve in designated ramification coordinates. Odd codimension needs one additional zero coordinate within the alternating graph-kernel construction.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The proof factors a full check matrix through a symplectic form. The marked kernel uses the elliptic twist calculation at 431. No independent review or formal verification.
+
+### COMB-CUTS-CHROMATIC
+
+[The chromatic polynomial from Selmer supports](combinatorics/SELMER_CUTS.md)
+
+**Exact scope:** For the cut space of a finite simple graph with c components, the number of ordered t-tuples of Selmer classes covering all designated edge primes equals P_G(2^t)/2^(tc).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct count of labels by component translations. No planarity hypothesis or four-colour assertion is used. No independent review or formal verification.
+
+### COMB-CUTS-UNIVERSAL
+
+[One rank-zero twist for all edge subsets](combinatorics/SELMER_CUTS.md)
+
+**Exact scope:** For k at least five congruent to one modulo four, infinitely many twists of 431 with elementary two-primary Sha of dimension k-1 realise the complete cut space. For every spanning subgraph G the count of covering t-tuples on its primes is P_G(2^t)/2^t.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The rank-zero step uses the existing first pairing result on one fixed kernel and inherits its review obligations. No higher lifting distribution is required. No independent review or formal verification.
+
+### COMB-CUTS-FOUR-COLOUR
+
+[An elliptic-curve equivalent of the Four Colour Theorem](combinatorics/SELMER_CUTS.md)
+
+**Exact scope:** For twists of 431 test transvection primes with distinct nonzero ramification functionals. Suppose both the support image and its space of relations admit a basis using each prime at most twice. The assertion that two classes always cover the primes is equivalent to the Four Colour Theorem, even restricted to rank-zero twists with elementary two-primary Sha.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The two directions use Mac Lane’s criterion and cut-space realisation. This is a reformulation. There is no independent proof of the Four Colour Theorem. No independent review or formal verification.
+
+### COMB-CUTS-FIVE
+
+[A sharp ten-prime covering obstruction in elementary Sha](combinatorics/SELMER_CUTS.md)
+
+**Exact scope:** The twist by -359879347169017745078927247342203 has rank zero and elementary two-primary Sha of dimension four. Its ten marked ramification bits are the cuts of K5. No pair covers ten, while every deletion of one prime leaves six ordered covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local masks, derivative tests, PARI rank bounds, the two basis conditions after one omission and all subgraph counts are checked. The proof is independent of the four-colour implication. No independent review or formal verification.
+
+### COMB-CDC-PENROSE
+
+[Five ordered covers from the binary matroid Penrose polynomial](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** For a finite loopless multigraph with m edges and cycle dimension b the number of ordered five-cycle double covers, allowing empty entries, is 2^(-m)(-4)^b P_G(-4). The calculation covers nonsingular binary quadratic forms of arbitrary even dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct polar character calculation with the binary matroid convention. No conjectural existence or claim of priority. No independent review or formal verification.
+
+### COMB-CDC-AFFINE
+
+[An affine count and odd-cut test for five covers](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** Fixing two binary cycles gives an affine system for the other two. The count is a sum of nonnegative powers of two over consistent pairs. Inconsistency has a two-cut certificate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Invertible substitution and linear duality. No uniform strict positivity argument. No independent review or formal verification.
+
+### COMB-CDC-LIFT
+
+[Prescribed three-bit flows that no five-cover span contains](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** Explicit full three-spaces on the cube and the flower graph J5 fail the extension test for every basis. The Petersen graph has 170 full three-spaces, all extendible, and 50 distinct four-spaces of covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Cut masks and exhaustive binary cycle enumeration. Failure concerns the prescribed row span only. No independent review or formal verification.
+
+### COMB-CDC-SELMER
+
+[The Penrose terms as Selmer groups at 431](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** One twist realises the cycle code. On a separate cube of twists with 2b base primes and two per edge the entire marked two-Selmer spaces are two copies of the corresponding Penrose spaces.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The simultaneous prime selection and whole twist kernels use the existing 431 graph results. No independent review or formal verification.
+
+### COMB-CDC-PRIMARY
+
+[A common prime making every term elementary and rank zero](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** For each finite graph an enlargement by paired vertices preserves all base kernels and separates their exterior squares. At a positive relative density of common admissible prime twists every curve in the enlarged cube has rank zero and elementary two-primary Sha with the prescribed dimension.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit projections isolate a maximal subset. The distribution and the rank-zero conclusion inherit the review obligations of the simultaneous first pairing theorem. No independent review or formal verification.
+
+### COMB-CDC-INVERSE
+
+[Recovering the binary code from indexed Selmer dimensions](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** At most 1 + m + b(m-b) adaptive queries recover a b-dimensional binary code of length m from the rank family. The cut code of K6 gives exact cancellation despite independent column matrices and even after simultaneous rank-zero specialisation.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Column independence and basis exchange give reconstruction. A pairwise-intersection bound excludes five cuts. This is outside the graph cycle-space hypothesis. No independent review or formal verification.
+
+### COMB-CDC-431
+
+[A Petersen twist and two complete arithmetic cover counts](combinatorics/CYCLE_COVERS.md)
+
+**Exact scope:** Eight triangle twists, 64 tetrahedron twists and one marked Petersen twist realise the indicated counts 10, 180 and 6000. The independent pairing construction is checked on the first two graphs at the matrix level only.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal replay with --deep uses exact cubic readings, PARI rank output and binary linear algebra. No reliance on a BSD rank prediction. No independent review or formal verification.
+
+### COMB-BF-COUNTS
+
+[Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions](combinatorics/BERGE_FULKERSON.md)
+
+**Exact scope:** Six classes of weight four at every edge prime encode the ordered six perfect matchings of a finite loopless cubic graph. The exact counts for weights four and two are disjoint-pair sums in the two different cosets of the cycle space, using the existing indexed Selmer dimensions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct vertex saturation, a reversible triple decomposition and subset inversion. No general existence assertion. No independent review or formal verification.
+
+### COMB-BF-SPLIT
+
+[One extra class tests a marked split into triples](combinatorics/BERGE_FULKERSON.md)
+
+**Exact scope:** A split retains the three original rows in the displayed five-cover construction exactly when one cycle fits the two prescribed edge sets, equivalently when each crossing component has evenly many leaves.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Component parity and the affine five-cycle identity. No independent review or formal verification.
+
+### COMB-BF-PETERSEN
+
+[Exhausting full-support three-dimensional transfer above Petersen](combinatorics/BERGE_FULKERSON.md)
+
+**Exact scope:** After vertex replacements of Petersen every full-support three-dimensional subspace of a Berge–Fulkerson cover is spanned by a triple of its six even rows. Transfer into some five-cover is equivalent to passing one of the ten splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The row-space argument uses contraction across three-edge cuts and the seven-direction test on each of twenty Petersen triples. The replay also checks the stated Selmer masks. No independent review or formal verification.
+
+### COMB-BF-TWENTY-TWO
+
+[Zero or ten successful splits on a single 22-vertex graph](combinatorics/BERGE_FULKERSON.md)
+
+**Exact scope:** Replacing two nonadjacent Petersen vertices by cubes gives 2304 six-covers up to slot permutation. Four have no full-support three-dimensional transfer and 256 pass all ten splits.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Enumerated with prescribed boundary pairs and tested both extreme witnesses in all directions. No independent review or formal verification.
+
+### COMB-BF-TRANSFER
+
+[Exponential rarity of transfer from six matchings to five cycles](combinatorics/BERGE_FULKERSON.md)
+
+**Exact scope:** In an explicit simple 3-vertex-connected cubic family on 10+12r vertices with both kinds of cover, the fraction of ordered Berge–Fulkerson covers sharing a full-support three-space with some five-cover is asymptotic to 4(23/24)^r, with an exact five-term formula. The same count applies within suitable rank-zero twists of 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The intersection rule is proved for every r. The local table and inclusion-exclusion coefficients use exhaustive finite checks. The optional arithmetic specialisation inherits the first pairing theorem assumptions. No independent review or formal verification.
+
+### COMB-HADWIGER-MINOR
+
+[Complete minors from products of local ramification readings](combinatorics/HADWIGER.md)
+
+**Exact scope:** For a connected simple graph on at least t vertices the maximum Schur square dimension on (t−1)-dimensional unramified intersections is binomial(t,2) exactly for a K_t minor. The analogous threshold one lower detects K_t minus an edge for t at least three. Indexed unramified dimensions suffice.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Product indicators of adjacent pairs of blocks, contraction and extension of the branch sets. No independent review or formal verification.
+
+### COMB-HADWIGER-POSITIVE
+
+[A nonnegative count at dimension six for six-colourability](combinatorics/HADWIGER.md)
+
+**Exact scope:** For connected simple graphs on at least seven vertices the sum of product kernel dimensions on full-support seven-block partition spaces counts stable six-block partitions with one unordered split. Its positivity is equivalent to six-colourability. The implication from the minor exclusion is open here.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Reversible merge and split. The two recent seven-vertex preprints are context for the open case only. No independent review or formal verification.
+
+### COMB-HADWIGER-431
+
+[One unramified prime detects a complete contraction at 431](combinatorics/HADWIGER.md)
+
+**Exact scope:** On the specified 37-prime twist the 22 marks give a seven-dimensional cut space. The unramified subspace at 121067 has product rank 21. Omitting mark 2017 lowers the maximum to 20 without changing the curve.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed with Python 3.12.3 and PARI/GP 2.15.4, checking the local matrix, seven basis covers, product ranks and exact colouring counts. No Mordell–Weil rank assertion. No independent review or formal verification.
+
+### COMB-HADWIGER-EXCHANGE
+
+[Exchanging one prime preserves all subset counts and changes the complete minor](combinatorics/HADWIGER.md)
+
+**Exact scope:** For each t at least six two (t−2)-vertex-connected graphs of order t+6 and chromatic number t−1 have the same counts by subset size and unramified dimension but lie on opposite sides of the K_t minor test. At t=7 use two selections of 45 marks sharing 44 on a common rank-zero twist of 431.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Explicit contraction isomorphism, finite 12-vertex partition certificate and join proof. The rank-zero interpretation uses the earlier twist existence theorem, without computing 78 primes. No independent review or formal verification.
+
+### COMB-SNARK-TRANSFER
+
+[Exponential rarity of transfer on cyclically four-edge-connected snarks](combinatorics/SNARK_TRANSFER.md)
+
+**Exact scope:** On the specified Petersen rings with 1 ≤ b ≤ a, both kinds of cover exist. The fraction of ordered Berge–Fulkerson covers retaining a full-support three-space in some five-cover has a uniform four-state asymptotic. For the 18r-vertex XY ring it is asymptotic to ten times (ρ/5472)^r for the specified cubic root ρ.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written counting argument and internal Python 3.12.3 enumeration of the local tables and checks on two 18-vertex graphs. No independent review or formal verification.
+
+### COMB-SNARK-DISTANCE
+
+[Every transfer of a typical cover requires linearly many edge changes](combinatorics/SNARK_TRANSFER.md)
+
+**Exact scope:** In the same rings, except for an exponentially small fraction of ordered covers, every basis of every full-support three-space in the complement span differs on a positive fraction of the edges from every triple in any five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Local blocking counts checked in both join orders with Python 3.12.3. Uniform probability estimate by successive conditioning. No independent review or formal verification.
+
+### COMB-SNARK-THRESHOLD
+
+[A 36-vertex obstruction with four free ends](combinatorics/SNARK_TRANSFER.md)
+
+**Exact scope:** For straight joins on the alternating XY rings all 15,840 covers transfer at r=1. For r≥2 a cover forces at least floor(r/2) changed edge labels against every attempted transfer. The 52 internal edges of one four-piece labelling force failure in every completion.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Replayed with Python 3.12.3, checking all 140 tests with unconstrained exterior bits. No minimality assertion beyond this family. No independent review or formal verification.
+
+### COMB-SNARK-431
+
+[Linear separation of marked triples on twists of 431](combinatorics/SNARK_TRANSFER.md)
+
+**Exact scope:** The graph statements hold in the marked Selmer group on infinitely many twists for each word. With b odd, infinitely many may be taken of rank zero with elementary two-primary Tate–Shafarevich group of dimension 4a+5b+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Uses the existing arithmetic existence and first-pairing results. No search for new twists. No independent review or formal verification.
+
+### COMB-KEMPE-LOWER
+
+[Two binary cuts cannot leave a trapped Kempe class](combinatorics/KEMPE_CUTS.md)
+
+**Exact scope:** On a connected deletion with at least one edge and every edge on a triangle, a first cut of a full four-colouring cannot restrict to a sum of at most two cuts from a trapped class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written argument by common first bits and triangles. No existence of a successful triple in general is asserted. Internal only.
+
+### COMB-KEMPE-SIX
+
+[Three cuts suffice on six obstructions to Kempe changes](combinatorics/KEMPE_CUTS.md)
+
+**Exact scope:** On the specified classes at 67, 81, 87, 99, 137 and 142 vertices the minimum successful length is three. The numbers of distinct full colourings up to permutation with at least one cut in the class span after restriction are 44, 40, 40, 160, 100 and 40. Only the first example retains any whole planes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Exact CPython 3.12.3 replay on six specified graphs with embedded edge and seed data. Counts only planes meeting the indicated span. Internal only.
+
+### COMB-KEMPE-FAMILY
+
+[Forty colourings retaining a cut throughout a family of trapped classes](combinatorics/KEMPE_CUTS.md)
+
+**Exact scope:** For every k ≥ 0 in the 81+6k vertex family, the lifted class is trapped. Exactly 40 colourings up to permutation have a cut restricting to its span. Each has exactly one such cut, of minimum length three in 20 cases and five in 20 cases.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The disk relation and uniqueness argument give the induction. The finite replay supports the base and the local contact calculation. No use of the Four Colour Theorem. Internal only.
+
+### COMB-KEMPE-431
+
+[Ordered Selmer pairs from a trapped class at 431](combinatorics/KEMPE_CUTS.md)
+
+**Exact scope:** For the injective cut marking of this family, exactly 80 ordered covering pairs have first cut restricting to the class span, 40 of length three. All covering pairs number at least 240. The padded rank-zero marking multiplies those figures by four per isolated vertex.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Existence application of the cut-space and rank-zero constructions. No primes computed on these large graphs. The arithmetic steps inherit their source obligations. Internal only.
+
+### COMB-FLOWER-TWO
+
+[Two prescribed perfect matching complements on any flower snark](combinatorics/FLOWER_TRANSFER.md)
+
+**Exact scope:** For odd n at least five, any two distinct perfect matchings of J_n have complements simultaneously contained in the span of some five-cycle double cover. The matchings need not come from a common six-matching cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Finite successor closure of two 828-state systems checked with Python 3.12.3. The conclusion concerns the span, without prescribing either row as a member. No independent review or formal verification.
+
+### COMB-FLOWER-THRESHOLD
+
+[First failure at 44 vertices and linear distance without full support](combinatorics/FLOWER_TRANSFER.md)
+
+**Exact scope:** For J_n every ordered six-matching double cover admits full-support transfer at n=5,7,9. At every odd n≥11 some have maximum common dimension exactly two. Typically every independent triple differs on linearly many edges from every triple in any five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short split obstructions, 760 open projection tests after the label restriction and uniform occurrence of the eleven-step word. Internal Python 3.12.3 check. No minimality claim outside this family. No independent review or formal verification.
+
+### COMB-FLOWER-OVERLAP
+
+[Exactly 75 of 155 planes typically survive on a flower snark](combinatorics/FLOWER_TRANSFER.md)
+
+**Exact scope:** For uniform ordered Berge–Fulkerson covers on J_n as odd n grows, the probability of retaining any three-space is asymptotic to 10(ρ/10)^n, ρ the largest root of t³−10t²+16t−64. Typically all lines and exactly the listed 75 planes are retained. Conditional on retaining a three-space there are typically exactly 77 planes and two three-spaces. Different subspaces can require different five-covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Projection classification, finite row bounds and the split matrix with a simple positive dominant eigenvalue. Local checks run under Python 3.12.3. No independent review or formal verification.
+
+### COMB-FLOWER-431
+
+[Flower snark transfer on marked twists of 431](combinatorics/FLOWER_TRANSFER.md)
+
+**Exact scope:** The graph statements hold on infinitely many marked Selmer spaces of twists of the curve at 431. At rank zero they hold on a specified hyperplane of an elementary two-primary Tate–Shafarevich group of dimension 2n+2.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applies the marked binary code construction and the existing rank-zero theorem with one extra binary coordinate. No arithmetic search. No independent review or formal verification.
+
+### COMB-PAIR-TRANSFER-INCOMPATIBLE
+
+[Two prescribed slots can be incompatible on thirty vertices](combinatorics/PAIR_TRANSFER.md)
+
+**Exact scope:** A 3-connected 3-edge-colourable cubic graph has two perfect matching complements from the same Berge–Fulkerson cover, each a member of some five-cycle double cover, which cannot occur together even as linear combinations in any such cover.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Double Petersen obstruction by the three colour multiplicity cases, with an internal Python 3.12.3 check. No independent review or formal verification.
+
+### COMB-PAIR-TRANSFER-LINES
+
+[All 31 lines can survive with none of the 155 planes](combinatorics/PAIR_TRANSFER.md)
+
+**Exact scope:** For each r at least one, on a simple 3-connected cubic non-3-edge-colourable graph of order 636r+10 admitting both kinds of cover, every single complementary combination survives separately. No plane survives for an explicit cover. Outside exponentially small probability on uniform ordered six-matching covers every independent pair has linear distance from every pair in every five-cover span. Also a 3-edge-colourable version.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The 33-piece obstruction is checked for all 155 source planes using common target coordinates. The probabilistic result uses conditional counting across three-edge cuts. No independent review or formal verification.
+
+### COMB-PAIR-TRANSFER-431
+
+[Girth five and simultaneous transfer failure on marked twists of 431](combinatorics/PAIR_TRANSFER.md)
+
+**Exact scope:** The one-row separation and exponential estimate persist after increasing the girth to at least five and hold on marked cycle spaces realised by infinitely many twists of the curve at 431. At rank zero restrict to a specified hyperplane if the graph cycle dimension is odd.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Constant extension counts under Fano incidence graph substitution, and application of the existing arithmetic existence results. No arithmetic search. No independent review or formal verification.
+
+### COMB-PAIR-SNARKS
+
+[Linear oddness and all 31 lines without a single plane](combinatorics/PAIR_SNARKS.md)
+
+**Exact scope:** For each r at least one, a snark of order 1616r, cyclic connectivity four and oddness at least r admits both covers. For an explicit ordered Berge–Fulkerson cover and except with exponentially small probability for a uniform one, all 31 individual combinations survive and every independent pair has linear distance from every pair in every five-cover span.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3.12.3 enumeration on four open pieces, a count of the repeated-label sector and a proof of simultaneous obstruction with independent boundary choices. No independent review or formal verification.
+
+### COMB-PAIR-SNARKS-431
+
+[Cyclic connectivity four on marked hyperplanes at 431](combinatorics/PAIR_SNARKS.md)
+
+**Exact scope:** The one-row separation and exponential estimate hold on a prescribed hyperplane of an elementary two-primary Tate–Shafarevich group for infinitely many rank-zero twists of the curve at 431 at every r. The law samples ordered covers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Applies the binary cycle-space construction with an extra coordinate and the existing rank-zero theorem. No new arithmetic search. No independent review or formal verification.
+
+### COMB-KEMPE-WINDING
+
+[Escaping a Kempe class with two consecutive short cuts](combinatorics/KEMPE_WINDING.md)
+
+**Exact scope:** In a simple disk triangulation with pentagonal rim, interior minimum degree five, the specified cycle and word rules (equivalently the two cut conditions in this setting) and class size at most twenty, let d be the positive number of consecutive short pairs among five cuts of differences at distance five (short means at most eight edges). The trapped class has twenty members and supplies at least 2d distinct successful first cuts of minimum length three. Each specified cut has one successful lift giving exactly two full colouring planes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Binary boundary ranks, projection, connectivity and word reachability plus a written argument by disjoint arcs in an annulus. CPython 3.12.3 internal replay. The order and short pairs are hypotheses. No classification or general existence claim. Internal only.
+
+### COMB-PETERSEN-SPLITS
+
+[A common extra cycle characterises Petersen colourability](combinatorics/PETERSEN_SPLITS.md)
+
+**Exact scope:** For a connected loopless cubic graph, using one coset modulo the matching complements in at least seven of the ten triple-split tests for a Berge–Fulkerson cover is equivalent to Petersen colourability. The four keeping one pair together suffice. Even two cosets covering all ten force a Petersen colouring. In the absence of such a colouring the successes of every coset separate some fixed pair.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof by degree parity on six slots and classification of 32 cosets. No independent review or formal verification.
+
+### COMB-PETERSEN-SIX
+
+[The sharp four-split test and ten incompatible successes at order 52](combinatorics/PETERSEN_SPLITS.md)
+
+**Exact scope:** Both 52-vertex examples have maximum common-coset split count exactly six. A prescribed list is universally sufficient exactly when every pair is kept together somewhere, requiring at least four splits. A second cover on each graph has 407 possible cycles across ten successful splits, all in distinct cosets.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python 3 verification of both constructions, all six shifts and exhaustive forest enumeration of the second covers. The upper bound uses the source theorem excluding Petersen colourings and the common-cycle criterion. No independent review or formal verification.
+
+### COMB-SPLIT-RANK
+
+[The dimension of the ten split witnesses at order 52](combinatorics/SPLIT_RANK.md)
+
+**Exact scope:** Modulo matching permutations, 192 covers on each fixed labelled order-52 Petersen counterexample pass all ten split tests with minimum dimension five and ten distinct cosets. One further cover on the straight join needs dimension four and seven cosets. Each minimising tuple is unique for fixed shores.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exhaustive Python enumeration, local boundary constraints and direct linear checks on every surviving cover. No independent review or formal verification.
+
+### COMB-SPLIT-SNARKS
+
+[Ten independent split witnesses with exact distance one in 27](combinatorics/SPLIT_RANK.md)
+
+**Exact scope:** For every positive r a specified Berge–Fulkerson cover on a snark of order 162r, cyclic connectivity four, oddness at least 2r and Petersen defect at least r passes all ten splits. Modulo matching complements and all changes of witnesses their images have rank ten and minimum weight 9r.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal Python verification of the period, six local bounds and the attaining four splits. The proof for all lengths uses equal boundary bits and sums the charges over pieces. No independent review or formal verification.
+
+### COMB-SPLIT-THREE
+
+[Three or ten independent cycles on the same graph](combinatorics/SPLIT_RANK.md)
+
+**Exact scope:** If all ten splits of a Berge–Fulkerson cover work on a connected loopless cubic graph without a Petersen colouring then their witnesses span at least three dimensions modulo the matching complements. A family of snarks of order 110r with cyclic connectivity four and Petersen defect at least r attains three with three distinct cosets despite a common nonzero residue after pooling directions. For r at least five the same graph admits a second cover requiring the maximum ten with weight at least five times floor(r/5) modulo all directions.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written plane obstruction and an internal Python check on a 110-vertex period, including the open boundary test and the intersection of five relation spaces. The construction uses the preceding restoration argument. No independent review or formal verification.
+
+### COMB-SPLIT-SNARKS-431
+
+[Two extremal systems of matching complements on one marked Selmer space](combinatorics/SPLIT_RANK.md)
+
+**Exact scope:** At order 110r for r at least five, both extremes occur on identical edge markings of the same rank-zero twist at 431. At order 162r ten independent images have exact minimum weight 9r. Both occur for infinitely many twists for each allowed r, using a hyperplane of elementary two-primary Sha when r is even.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the marked binary code and nonsingular first pairing constructions. No new arithmetic descent. No independent review or formal verification.
+
+### COMB-KEMPE-INTERVALS
+
+[Boundary intervals available with a fixed first cut](combinatorics/KEMPE_RINGS.md)
+
+**Exact scope:** For a proper four-colouring of a plane exterior and a first bit nonconstant on a facial walk, a noncrossing perfect matching of the transition edges permits simultaneous flips of any subset of the corresponding second-bit intervals in the same exterior Kempe class. Repeated vertices are allowed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof by successive removal of singleton runs. Internal only.
+
+### COMB-KEMPE-RINGS
+
+[Two intervals suffice on every Steinberger ring](combinatorics/KEMPE_RINGS.md)
+
+**Exact scope:** For each of 2822 free completions every ring state has rank at most 29 with at most two paired flips per round. The maximum is 29. Budget one leaves 5640 states unranked on disk 97. Optimality refers to the matching game, not to actual exterior graphs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Full C++20 replay with g++ 13.3. Direct CPython 3.12.3 checks on two controls. Compared every input record with the pinned original blob. Internal only.
+
+### COMB-KEMPE-CHOICE
+
+[Existence of a successful cut when the Kempe class may be chosen](combinatorics/KEMPE_RINGS.md)
+
+**Exact scope:** Every finite simple sphere triangulation with a degree-five vertex has some Kempe class on the deletion with one first cut lifting to a bipartite equal-bit graph. Uses Steinberger unavoidability and a separate two-interval reducibility computation. The class is obtained by restricting a full colouring. No assertion for each prescribed class.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Variant of the discharging and reducibility proof. No invocation of the Four Colour Theorem as a premise. The structural discharging computation is imported, not rerun. Internal only.
+
+### COMB-SPLIT-SPECTRUM-GLUING
+
+[Two bounds for gluing split witnesses](combinatorics/SPLIT_SPECTRUM.md)
+
+**Exact scope:** For pieces with common ordered join labels, restriction to open copies gives a lower bound for the minimum dimension modulo matching complements. Closed copies with synchronised join bits give an upper bound. Both use common coefficients on the six rows.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written restriction and replication argument. No independent review or formal verification.
+
+### COMB-SPLIT-SPECTRUM
+
+[Every dimension from three to ten on one snark](combinatorics/SPLIT_SPECTRUM.md)
+
+**Exact scope:** At order 110r for every r at least two the same snark realises all eight dimensions for covers passing every split. Five labellings have an exact rule depending only on the letters present, even with arbitrary spacer lengths. For r at least three the full interval persists with spacers.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal binary elimination on 31 sets and a separate two-period certificate, with a written proof for all orders. No independent review or formal verification.
+
+### COMB-SPLIT-SPECTRUM-COUNTS
+
+[All alignments for a fixed list of local matching data](combinatorics/SPLIT_SPECTRUM.md)
+
+**Exact scope:** With r periods separated by at least ceil(2h/3) spacers per gap, h positive, the eight flips give 8^(r-1) covers up to global slot permutation on the named graph, identical on locally named radius-h balls. The differences of flips determine the exact dimension and counts. For h at least 11 these covers exhaust the fibre. For r at least three every dimension from three to eight occurs.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal rank checks on 22 affine bases and 16 spans, terminal values and two ball radii. Written spacer correction, propagation and count. No independent review or formal verification.
+
+### COMB-SPLIT-SPECTRUM-LOCAL
+
+[Linear radius is insufficient with locally named matchings](combinatorics/SPLIT_SPECTRUM.md)
+
+**Exact scope:** For every h, on one snark of order 330+24 ceil(2h/3) no nonconstant function of the minimum dimension for all ten successful splits is determined by the list of all vertex-indexed radius-h balls when matching names can be permuted independently in each ball.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** A further slot permutation giving nine and a written chain of overlapping dimension sets. No independent review or formal verification.
+
+### COMB-SPLIT-SPECTRUM-431
+
+[Eight dimensions on the same marked Selmer space](combinatorics/SPLIT_SPECTRUM.md)
+
+**Exact scope:** For each graph in the full interval construction, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support all eight dimensions on fixed edge markings. Use a hyperplane for even r. Only the matching covers change.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic descent calculation. No independent review or formal verification.
+
+### COMB-SPLIT-UNIVERSAL
+
+[Prescribing all ten splits independently on one snark](combinatorics/SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For every h at least one, a snark of order 1700+144 ceil(2h/3), girth five and cyclic edge connectivity four supports all 1024 prescribed success sets for the ten triple splits, with identical locally named radius-h matching data. The twenty full-support triple spans are retained by some five-cover exactly in the passing complementary pairs. The five-cover may vary with the triple.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Open parity and direction certificates, a written construction for all lengths and an internal full graph check of the 1024 covers at order 1844. No independent review or formal verification.
+
+### COMB-SPLIT-UNIVERSAL-RESTRICTED
+
+[Any two of the six matchings can be held fixed](combinatorics/SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For each positive observation radius one larger snark supports an initially all-passing cover with 90 switches. Under any specified graph of allowed transpositions the attainable failure sets are exactly subsets of the splits crossing at least one allowed pair. Products of local counts give the exact number of settings. Two arbitrary matchings may be fixed while realising every pattern, but three cannot.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written construction using the three shifts on each of ten balanced cuts and connectivity by equal red degrees. The internal checker exercises the full graph at order 16016 on the individual switches, both extreme settings and all choices of two fixed matchings. No independent review or formal verification.
+
+### COMB-SPLIT-UNIVERSAL-431
+
+[All triple transfer patterns on one marked twist at 431](combinatorics/SPLIT_UNIVERSAL.md)
+
+**Exact scope:** For each positive gap parameter, infinitely many rank-zero twists of the conductor-431 curve with elementary two-primary Sha support every prescribed triple transfer pattern in the same marked hyperplane. The designated edge primes stay fixed on each twist. The larger construction allows the same conclusion with any two of the six classes fixed.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written consequence of the marked code realisation and a nonsingular first pairing. No new arithmetic computation. No independent review or formal verification.
+
+### COMB-SPLIT-READINGS
+
+[Which split tests are determined by linear readings?](combinatorics/SPLIT_READINGS.md)
+
+**Exact scope:** Uniformly over connected loopless cubic graphs with an ordered Berge–Fulkerson cover, a fixed list of binary sums determines a specified split test exactly when its slot stabiliser fixes that unordered split. Then one can count all witnesses. Otherwise even the disjunction is lost on two covers of the same snark with equal edge readings and identical locally named balls of any prescribed radius.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written star argument and splicing of two copies of the ten-switch construction. The latter uses the earlier finite period certificates. No independent review or formal verification.
+
+### COMB-SPLIT-READINGS-FOUR
+
+[Four fixed binary sums are necessary and sufficient](combinatorics/SPLIT_READINGS.md)
+
+**Exact scope:** Four suitably chosen fixed binary sums of the six matching complements recover the ten counts, even when some edge labels collide. No three fixed sums decide whether any split passes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written affine translation obstruction and four-dimensional example. No independent review or formal verification.
+
+### COMB-SPLIT-READINGS-ADAPTIVE
+
+[Four binary queries remain optimal under adaptive choice](combinatorics/SPLIT_READINGS.md)
+
+**Exact scope:** For every prescribed radius there is one cyclically four-edge-connected snark on which no deterministic algorithm using at most three adaptive binary sums of the six matching complements can distinguish no passing split from exactly one. All vertex names and balls with separately permuted slot names are available. Four fixed sums recover all ten witness counts.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written adversary with a tree of copies of the restricted exchange construction. Internal replay of the permutation list and private split assignment for all two-query prefixes and the fifteen edge labels for every third query. No independent review or formal verification.
+
+### COMB-SPLIT-READINGS-CENSUS
+
+[Census of the 374 binary observation kernels](combinatorics/SPLIT_READINGS.md)
+
+**Exact scope:** The maximum numbers of individually recoverable split tests in ranks zero through five are 0, 1, 2, 4, 10 and 10. The full census counts kernels, not matrices.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal enumeration of subspaces and independent local criteria on each split. No independent review or formal verification.
+
+### Topic obligations
+
+- **GAP-COMB-KEMPE-TRIPLE** (mathematical; open): Without using the Four Colour Theorem, prove that at a degree-five vertex of a simple sphere triangulation with four-colourable deletion, some Kempe class supplies at most three cuts whose sum lifts to a first bit with bipartite equal-bit graph. The stronger version asks this of each trapped class.
+
+Tracked obligations from the catalogue:
+
+- **GAP-COMB-KEMPE-TRIPLE — mathematical; open.** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](combinatorics/KEMPE_RINGS.md)
 
 ## Formal verification
 

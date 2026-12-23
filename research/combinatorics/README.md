@@ -1,0 +1,85 @@
+# Combinatorics
+
+<!-- Generated from research/MATH_STATUS.json; run make render-navigation. -->
+
+Graph colourings, perfect matchings and cycle double covers. The arithmetic constructions of marked Selmer spaces are inputs to some applications. The graph arguments and their finite searches are separate from the Hecke series.
+
+**Authored assessment:** The two Petersen counterexamples of order 52 admit only isomorphisms as colourings by connected bridgeless cubic targets. This is the first candidate for a short standalone paper. Two internal searches agree. Before submission check the graph identification against the published figures, the external census through order 34 and the literature for priority. The Kempe and matching-transfer results are separate.
+
+| Current result | Evidence / publication | Graph status | Main source |
+|---|---|---|---|
+| Rigidity of the two Petersen counterexamples of order 52 | Internal result | proved | [Source](PETERSEN_52.md) |
+| Every binary code as a marked Selmer ramification space | Internal result | proved | [Source](SELMER_CUTS.md) |
+| The chromatic polynomial from Selmer supports | Internal result | proved | [Source](SELMER_CUTS.md) |
+| One rank-zero twist for all edge subsets | Internal result | proved | [Source](SELMER_CUTS.md) |
+| An elliptic-curve equivalent of the Four Colour Theorem | Internal result | proved | [Source](SELMER_CUTS.md) |
+| A sharp ten-prime covering obstruction in elementary Sha | Internal result | proved | [Source](SELMER_CUTS.md) |
+| Five ordered covers from the binary matroid Penrose polynomial | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| An affine count and odd-cut test for five covers | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| Prescribed three-bit flows that no five-cover span contains | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| The Penrose terms as Selmer groups at 431 | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| A common prime making every term elementary and rank zero | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| Recovering the binary code from indexed Selmer dimensions | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| A Petersen twist and two complete arithmetic cover counts | Internal result | proved | [Source](CYCLE_COVERS.md) |
+| Berge–Fulkerson and six-cycle double covers from the same Selmer dimensions | Internal result | proved | [Source](BERGE_FULKERSON.md) |
+| One extra class tests a marked split into triples | Internal result | proved | [Source](BERGE_FULKERSON.md) |
+| Exhausting full-support three-dimensional transfer above Petersen | Internal result | proved | [Source](BERGE_FULKERSON.md) |
+| Zero or ten successful splits on a single 22-vertex graph | Internal result | proved | [Source](BERGE_FULKERSON.md) |
+| Exponential rarity of transfer from six matchings to five cycles | Internal result | proved | [Source](BERGE_FULKERSON.md) |
+| Complete minors from products of local ramification readings | Internal result | proved | [Source](HADWIGER.md) |
+| A nonnegative count at dimension six for six-colourability | Internal result | proved | [Source](HADWIGER.md) |
+| One unramified prime detects a complete contraction at 431 | Internal result | proved | [Source](HADWIGER.md) |
+| Exchanging one prime preserves all subset counts and changes the complete minor | Internal result | proved | [Source](HADWIGER.md) |
+| Exponential rarity of transfer on cyclically four-edge-connected snarks | Internal result | proved | [Source](SNARK_TRANSFER.md) |
+| Every transfer of a typical cover requires linearly many edge changes | Internal result | proved | [Source](SNARK_TRANSFER.md) |
+| A 36-vertex obstruction with four free ends | Internal result | proved | [Source](SNARK_TRANSFER.md) |
+| Linear separation of marked triples on twists of 431 | Internal result | proved | [Source](SNARK_TRANSFER.md) |
+| Two binary cuts cannot leave a trapped Kempe class | Internal result | proved | [Source](KEMPE_CUTS.md) |
+| Three cuts suffice on six obstructions to Kempe changes | Internal result | proved | [Source](KEMPE_CUTS.md) |
+| Forty colourings retaining a cut throughout a family of trapped classes | Internal result | proved | [Source](KEMPE_CUTS.md) |
+| Ordered Selmer pairs from a trapped class at 431 | Internal result | proved | [Source](KEMPE_CUTS.md) |
+| Two prescribed perfect matching complements on any flower snark | Internal result | proved | [Source](FLOWER_TRANSFER.md) |
+| First failure at 44 vertices and linear distance without full support | Internal result | proved | [Source](FLOWER_TRANSFER.md) |
+| Exactly 75 of 155 planes typically survive on a flower snark | Internal result | proved | [Source](FLOWER_TRANSFER.md) |
+| Flower snark transfer on marked twists of 431 | Internal result | proved | [Source](FLOWER_TRANSFER.md) |
+| Two prescribed slots can be incompatible on thirty vertices | Internal result | proved | [Source](PAIR_TRANSFER.md) |
+| All 31 lines can survive with none of the 155 planes | Internal result | proved | [Source](PAIR_TRANSFER.md) |
+| Girth five and simultaneous transfer failure on marked twists of 431 | Internal result | proved | [Source](PAIR_TRANSFER.md) |
+| Linear oddness and all 31 lines without a single plane | Internal result | proved | [Source](PAIR_SNARKS.md) |
+| Cyclic connectivity four on marked hyperplanes at 431 | Internal result | proved | [Source](PAIR_SNARKS.md) |
+| Escaping a Kempe class with two consecutive short cuts | Internal result | proved | [Source](KEMPE_WINDING.md) |
+| A common extra cycle characterises Petersen colourability | Internal result | proved | [Source](PETERSEN_SPLITS.md) |
+| The sharp four-split test and ten incompatible successes at order 52 | Internal result | proved | [Source](PETERSEN_SPLITS.md) |
+| The dimension of the ten split witnesses at order 52 | Internal result | proved | [Source](SPLIT_RANK.md) |
+| Ten independent split witnesses with exact distance one in 27 | Internal result | proved | [Source](SPLIT_RANK.md) |
+| Three or ten independent cycles on the same graph | Internal result | proved | [Source](SPLIT_RANK.md) |
+| Two extremal systems of matching complements on one marked Selmer space | Internal result | proved | [Source](SPLIT_RANK.md) |
+| Boundary intervals available with a fixed first cut | Internal result | proved | [Source](KEMPE_RINGS.md) |
+| Two intervals suffice on every Steinberger ring | Internal result | proved | [Source](KEMPE_RINGS.md) |
+| Existence of a successful cut when the Kempe class may be chosen | Internal result | proved | [Source](KEMPE_RINGS.md) |
+| Two bounds for gluing split witnesses | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
+| Every dimension from three to ten on one snark | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
+| All alignments for a fixed list of local matching data | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
+| Linear radius is insufficient with locally named matchings | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
+| Eight dimensions on the same marked Selmer space | Internal result | proved | [Source](SPLIT_SPECTRUM.md) |
+| Prescribing all ten splits independently on one snark | Internal result | proved | [Source](SPLIT_UNIVERSAL.md) |
+| Any two of the six matchings can be held fixed | Internal result | proved | [Source](SPLIT_UNIVERSAL.md) |
+| All triple transfer patterns on one marked twist at 431 | Internal result | proved | [Source](SPLIT_UNIVERSAL.md) |
+| Which split tests are determined by linear readings? | Internal result | proved | [Source](SPLIT_READINGS.md) |
+| Four fixed binary sums are necessary and sufficient | Internal result | proved | [Source](SPLIT_READINGS.md) |
+| Four binary queries remain optimal under adaptive choice | Internal result | proved | [Source](SPLIT_READINGS.md) |
+| Census of the 374 binary observation kernels | Internal result | proved | [Source](SPLIT_READINGS.md) |
+
+**Computed obligations:** 1 unresolved; 0 resolved within their exact scope.
+
+
+Scope limits:
+
+- The order-52 result does not establish that these are the smallest counterexamples.
+- The split tests concern a chosen six-matching cover. They do not decide existence of a five-cycle double cover on an arbitrary graph.
+
+Tracked obligations (computed states):
+
+- **mathematical / open:** [Can the direct three-cut method work at the given degree-five deletion without an unavoidable set? In particular, can every prescribed trapped class supply a successful triple? Existence with a free choice of class follows via Steinberger unavoidability.](KEMPE_RINGS.md) — GAP-COMB-KEMPE-TRIPLE
+
+[Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

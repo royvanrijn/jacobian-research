@@ -9,6 +9,11 @@ from itertools import combinations
 from math import prod
 import json
 
+# Reuse the arithmetic implementation of the 431 prime search.
+from pathlib import Path
+import sys
+sys.path.insert(0, str(Path(__file__).resolve().parents[2] /
+                       "arithmetic/hecke-slice-profiles/replay"))
 from check_selmer_line import COMMON, gp
 from check_selmer_cuts import cut, kernel, span
 from check_cycle_covers import columns, rank

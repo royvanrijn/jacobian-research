@@ -19,7 +19,7 @@ bits are free subject to even degree. Then
 \[
   (m_i+z_I)_{i\in I},\qquad \sum_{i\in I}m_i,\qquad z_I
 \]
-form a [five-cycle double cover](HECKE_BERGE_FULKERSON.md#one-additional-class).
+form a [five-cycle double cover](BERGE_FULKERSON.md#one-additional-class).
 When all ten choices exist put
 \[
   d=\min_{(z_I)}\dim_{\mathbf F_2}\langle z_I+L:I\rangle
@@ -32,15 +32,15 @@ alignment of the slots between distant parts of the graph matters.
 [Hušek and Šámal, Theorem 3.16](https://arxiv.org/pdf/2607.24724#page=12)
 give a feasibility test and count for extensions of one fixed flow.
 Here the question concerns simultaneous linear relations between ten
-choices. [The sharp lower bound](HECKE_SPLIT_RANK.md#why-three-is-the-sharp-lower-bound)
+choices. [The sharp lower bound](SPLIT_RANK.md#why-three-is-the-sharp-lower-bound)
 is three on graphs without a Petersen colouring. The upper bound ten
 is immediate. Neither bound obstructs existence of a five-cycle cover.
 
 ## Gluing the pieces
 
-Use the [110-vertex period](HECKE_SPLIT_RANK.md#why-three-is-the-sharp-lower-bound)
+Use the [110-vertex period](SPLIT_RANK.md#why-three-is-the-sharp-lower-bound)
 \(R',X,S'\) in the edge order of
-[ring()](hecke-slice-profiles/replay/check_split_three.py). Open the
+[ring()](replay/check_split_three.py). Open the
 two edges \((110,2),(93,34)\) at zero-based positions 159 and 160.
 Join the two outgoing ends to the corresponding incoming ends of the
 next period around a ring. In any gap one may insert any number of
@@ -89,7 +89,7 @@ the graph has \(110r+8t\) vertices, girth five, cyclic edge connectivity
 four and Petersen defect at least \(r\).
 
 More precisely, take any nonempty cyclic word in the following five
-labellings, one per period. The [checker](hecke-slice-profiles/replay/check_split_spectrum.py)
+labellings, one per period. The [checker](replay/check_split_spectrum.py)
 specifies the edge data. Letters refer to matching labels, never to
 a change of the underlying graph.
 
@@ -119,7 +119,7 @@ A single alternating eight-cycle exchange in a ring of at least two
 O's changes three to five.
 
 **Proof.**
-For the geometry, the [cut and restoration arguments](HECKE_SPLIT_RANK.md#connectivity-defect-and-oddness)
+For the geometry, the [cut and restoration arguments](SPLIT_RANK.md#connectivity-defect-and-oddness)
 still apply. Each spacer passes the same four-port test as the
 original \(X\), and the \(r\) disjoint stretches \(R',X,S'\) are
 unchanged. Thus every cut of size at most three isolates a vertex,
@@ -151,7 +151,7 @@ elimination and obtains equal bounds. To explain the rank test, let
      \sum_i u_i d_i=\sum_i u_i x_i\bmod L,\qquad d_i\in D_i
    \]
    for all its masks \(u\), using the *same* \(d_i\) in every equation.
-   This is the [joint lift test](HECKE_SPLIT_RANK.md#the-space-of-choices).
+   This is the [joint lift test](SPLIT_RANK.md#the-space-of-choices).
    The list in step 2 alone would lose this condition.
 
 At the displayed value \(d\) the open test fails for \(k=d-1\)
@@ -160,7 +160,7 @@ proves the formula for arbitrary ring lengths. For \(r\ge3\) take
 the words O, OA, B, AB, C, AC, OD, ACD respectively, repeating a
 letter already present to fill the ring. At \(r=2\) only ten needs
 a different construction. Use the second and fifth alternative words
-in the [earlier checker](hecke-slice-profiles/replay/check_split_three.py)
+in the [earlier checker](replay/check_split_three.py)
 with common join label \(\{1,2\}\) and no spacers. Their open feasible
 relation lists intersect in zero and the closed equations are
 compatible. This proves the last assertion on attainable values.
@@ -323,11 +323,11 @@ for even \(r\). The two-primary Tate–Shafarevich group is elementary.
 **Proof.**
 The cycle dimension is \(55r+4t+1\), and its codimension in edge
 coordinates is \(110r+8t-1\). As in the
-[marked realisation](HECKE_SPLIT_RANK.md#marked-selmer-spaces-and-scope),
-use the [binary code construction](HECKE_SELMER_CUTS.md#realising-the-required-support-spaces)
+[marked realisation](SPLIT_RANK.md#marked-selmer-spaces-and-scope),
+use the [binary code construction](SELMER_CUTS.md#realising-the-required-support-spaces)
 with an extra zero coordinate for odd codimension. If the dimension
 is odd add a free coordinate and take its zero hyperplane. Prescribe
-a [nonsingular first pairing](HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
+a [nonsingular first pairing](../arithmetic/HECKE_PRIME_DEPTH.md#graph-kernels-at-rank-zero)
 on the even-dimensional ambient space. The marked cycle space is
 fixed before any matchings are chosen. Use the corresponding \(L\)
 for each cover. The eight values measure the extra classes needed
@@ -338,7 +338,7 @@ for these constructions, not eight different Selmer ranks.
 Run from the repository root with Python 3.10 or later and assertions enabled.
 
 ~~~sh
-python3 research/arithmetic/hecke-slice-profiles/replay/check_split_spectrum.py
+python3 research/combinatorics/replay/check_split_spectrum.py
 ~~~
 
 The calculation proves the finite bounds on labelled pieces. Repetition,

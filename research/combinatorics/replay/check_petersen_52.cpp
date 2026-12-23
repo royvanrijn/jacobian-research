@@ -1,4 +1,4 @@
-// The two Petersen counterexamples of order 52. See HECKE_PETERSEN_52.md.
+// The two Petersen counterexamples of order 52. See PETERSEN_52.md.
 // g++ -O3 -std=c++20 check_petersen_52.cpp -o /tmp/p52 && /tmp/p52
 // With --all check the six redundant switch patterns as well.
 #ifdef NDEBUG
