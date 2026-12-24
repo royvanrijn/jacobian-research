@@ -228,26 +228,23 @@ def labels(out):
     return "\n".join(lines) + "\n"
 
 
-def index(items, docs, folder, first):
-    """Typeset the collection in the articles' fonts, recording the row positions."""
-    from pypdf import PdfReader
+def collection_entries():
+    questions = [
+        "How can arithmetic information reconstruct a Hecke algebra?",
+        "How does integral structure manifest itself geometrically?",
+        "What can we recover about rational points and ranks?",
+        "What laws govern arithmetic configurations as they grow?",
+        "How much arithmetic can remain hidden from every rational component?",
+    ]
+    entries = [(ROOT, OPENING)]
+    for vol, question in zip(SERIES["volumes"], questions, strict=True):
+        entries.append((ROOT, {"number": vol["number"], "short_title": vol["title"],
+                               "question": question}))
+    entries.append((ROOT, INDEX))
+    return entries
 
-    targets, rows = [], []
-    page = 1  # Page zero is this contents page.
-    for (_, meta), doc in zip(items, docs, strict=True):
-        question = meta.get("question", "")
-        targets.append((page, 20 if question else 3))
-        rows.append(r"\entry{%s}{%s}{%d}{%s}" % (
-            meta["number"], meta["short_title"].replace("–", "--"), page+1, question))
-        if meta["number"] == "V":
-            # The epilogue is part of V. The index is separate back matter.
-            closing, = [item for item in doc.outline
-                        if not isinstance(item, list) and item.title.startswith("Epilogue.")]
-            target = page + doc.get_destination_page_number(closing)
-            targets.append((target, 3))
-            rows.append(r"\entry{}{%s}{%d}{}" % (closing.title, target+1))
-        page += len(doc.pages)
 
+def cover_template(first):
     source = r"""\documentclass[a4paper,11pt]{article}
 \usepackage[T1]{fontenc}
 \usepackage[margin=30mm]{geometry}
@@ -333,6 +330,30 @@ The opening calculation follows both curves. The epilogue returns
 to the second, over every finite subfield of a single tower.
 \end{quotation}"""
     source = source.replace("% COVER", heading).replace("% ROUTE", route)
+    return source
+
+
+def index(items, docs, folder, first):
+    """Typeset the collection in the articles' fonts, recording the row positions."""
+    from pypdf import PdfReader
+
+    targets, rows = [], []
+    page = 1  # Page zero is this contents page.
+    for (_, meta), doc in zip(items, docs, strict=True):
+        question = meta.get("question", "")
+        targets.append((page, 20 if question else 3))
+        rows.append(r"\entry{%s}{%s}{%d}{%s}" % (
+            meta["number"], meta["short_title"].replace("–", "--"), page+1, question))
+        if meta["number"] == "V":
+            # The epilogue is part of V. The index is separate back matter.
+            closing, = [item for item in doc.outline
+                        if not isinstance(item, list) and item.title.startswith("Epilogue.")]
+            target = page + doc.get_destination_page_number(closing)
+            targets.append((target, 3))
+            rows.append(r"\entry{}{%s}{%d}{}" % (closing.title, target+1))
+        page += len(doc.pages)
+
+    source = cover_template(first)
     (folder / "contents.tex").write_text(source.replace("% ENTRIES", "\n".join(rows)))
     run = subprocess.run(
         ["pdflatex", "-halt-on-error", "-interaction=nonstopmode", "contents.tex"],
@@ -454,6 +475,155 @@ def standalone(folder, meta):
     return source
 
 
+# Single-document pdfLaTeX export. All article labels share one namespace,
+# while each article retains its own contents, page numbers and bibliography.
+MONOGRAPH = r"""
+\usepackage{bookmark,zref-abspage}
+\hypersetup{pdftitle={Hecke Algebras and Arithmetic at 2},bookmarksdepth=1}
+\title{Hecke Algebras and Arithmetic at 2}
+\author{Roy van Rijn}
+\date{}
+
+% Each local contents list lives in the normal LaTeX .aux file.
+\makeatletter
+\newcommand{\booktocline}[2]{\csgappto{booktoc@#1}{#2}}
+\let\regularaddtocontents\addtocontents
+\renewcommand{\addtocontents}[2]{%
+  \ifstrequal{#1}{toc}{%
+    \protected@write\@auxout
+        {\let\label\@gobble\let\index\@gobble\let\glossary\@gobble
+         \let\protected@file@percent\@empty}%
+        {\string\booktocline{\bookid}{#2}}%
+  }{\regularaddtocontents{#1}{#2}}}
+\newcommand{\booktarget}[1]{%
+  \phantomsection\label{book:#1}\zref@labelbyprops{book:#1}{abspage}}
+\newcommand{\bookpage}[1]{\zref@extractdefault{book:#1}{abspage}{1}}
+\newcommand{\bookstart}[3]{%
+  \normalsize % geometry restores the class baselineskip at a change of margins.
+  \def\bookid{#1}\setcounter{page}{1}%
+  \setcounter{section}{0}\setcounter{equation}{0}\setcounter{theorem}{0}%
+  \setcounter{conjecture}{0}\setcounter{figure}{0}\setcounter{table}{0}\setcounter{footnote}{0}%
+  \renewcommand{\thesection}{\arabic{section}}%
+  \ifnum#2=1\relax
+    \def\toclevel@section{2}\def\toclevel@subsection{3}\bookmarksetup{depth=2}%
+  \fi
+  \booktarget{#1}\pdfbookmark[#2]{#3}{book.#1}}
+\makeatother
+% The number after the volume or paper prefix comes from the actual theorem.
+\newcommand{\xref}[2]{\mbox{\hyperref[#2]{\textup{#1.\ref*{#2}}}}}
+
+\newcommand{\coverline}[4]{%
+  {\raleway[#1]{#2}\caps[#3]{#4}\par}}
+\newcommand{\cmface}{\normalfont\fontfamily{cmr}\selectfont}
+\newcommand{\smallhead}[1]{{\centering\cmface\large\scshape #1\par}}
+\newcommand{\entry}[4]{%
+  \noindent\hyperref[book:#1]{\makebox[\linewidth][l]{%
+    \makebox[2.5em][l]{\cmface #2}\textsc{#3}\enspace\hfill\enspace
+    \ifvolumeone\number\numexpr\bookpage{#1}-\bookpage{I}+1\relax
+    \else\bookpage{#1}\fi}}\par
+  \ifvolumeone\else\smallskip\fi
+  \ifstrempty{#4}{}{%
+    \vspace{2pt}{\small\itshape\noindent\hspace*{2.72em}#4\par}%
+    \ifvolumeone\vspace{16pt}\else\vspace{11pt}\fi}}
+\newif\ifvolumeone
+\begin{document}
+"""
+
+FONTS = r"""% Use Helvetica when the Raleway Type 1 fonts are not installed.
+\newcommand{\fallbackhead}[2][m]{%
+  \normalfont\fontfamily{phv}\fontseries{m}\fontsize{#2}{11}\selectfont}
+\IfFileExists{T1Raleway-LF.fd}{\pdfmapfile{=Raleway.map}}{%
+  \AtBeginDocument{\let\raleway\fallbackhead}}"""
+
+
+def article_tex(folder, meta):
+    """Inline a manuscript unit, retaining only commands local to that unit."""
+    tex = standalone(folder, meta)
+    head, body = tex.split(r"\begin{document}")
+    setup = head.split(r"\hypersetup{pdftitle=")[1].split("\n", 1)[1]
+    body, rest = body.split(r"\end{document}")
+    if rest.strip():
+        raise ValueError(f"Unexpected material after {meta['pdf']}")
+    code = meta["number"] or Path(meta["pdf"]).stem
+    sources = re.findall(r"\\serieslabel\{([^}]+)\}\{(I\.[123]|II|III|IV|V)\.", head)
+    targets = dict(sources)
+    body = re.sub(r"\\xref\{([^}]+)\}", lambda m: r"\xref{" + targets[m[1]] + "}{" + m[1] + "}", body)
+
+    def bibliography(m):
+        return m[1] + ",".join(code + "-" + key.strip() for key in m[2].split(",")) + "}"
+    body = re.sub(r"(\\(?:cite|bibitem)(?:\[[^\]]*\])?\s*\{)([^{}]+)\}", bibliography, body)
+    if code == "V":
+        body = body.replace(r"\phantomsection" + "\n" + r"\addcontentsline{toc}{section}{Epilogue.",
+                            r"\booktarget{epilogue}" + "\n" + r"\addcontentsline{toc}{section}{Epilogue.")
+        if body.count(r"\booktarget{epilogue}") != 1:
+            raise ValueError("Missing or repeated epilogue in Volume V")
+    level = int(code.startswith("I."))
+    title = (code + ". " if meta["number"] else "") + meta["short_title"]
+    geometry = r"\newgeometry{hmargin=27.5mm,top=28mm,bottom=26mm,headsep=7mm}" if meta == INDEX else ""
+    return f"""
+% ===== {title} =====
+{geometry}
+\\begingroup
+{setup}\\bookstart{{{code}}}{{{level}}}{{{title}}}
+{body.strip()}
+\\clearpage
+\\endgroup
+"""
+
+
+def monograph_cover(items, first):
+    """Both linked contents pages use the same wording as the PDF binder."""
+    rows = []
+    for _, meta in items:
+        number = meta["number"]
+        key = number or Path(meta["pdf"]).stem
+        rows.append(r"\entry{%s}{%s}{%s}{%s}" % (
+            key, number, meta["short_title"].replace("–", "--"), meta.get("question", "")))
+        if number == "V":
+            rows.append(r"\entry{epilogue}{}{Epilogue. Returning to 431}{}")
+    opening = (r"\volumeonetrue\bookstart{I}{0}{I. Reconstruction and Structure}" if first else "")
+    return r"""
+\newgeometry{margin=30mm}
+\begingroup
+\setlength{\parindent}{0pt}
+\thispagestyle{empty}
+""" + opening + "\n" + cover_template(first).split(r"\begin{document}")[1].split(
+        r"\end{document}")[0].replace("% ENTRIES", "\n".join(rows)) + r"""
+\clearpage
+\endgroup
+\restoregeometry
+"""
+
+
+def monograph():
+    """Create one uploadable pdfLaTeX document with all five volumes."""
+    pre = (ROOT / "signs.tex").read_text().split(r"\newcommand{\serieslabel}")[0]
+    pre = pre.replace(r"\pdfmapfile{=Raleway.map}", FONTS)
+    pre = pre.replace(r"\usepackage[bookmarksnumbered", r"\usepackage[hypertexnames=false,bookmarksnumbered")
+    pre = pre.replace(r"\@starttoc{toc}", r"\csuse{booktoc@\bookid}")
+    source = [r"""% Hecke Algebras and Arithmetic at 2 -- Roy van Rijn
+% Generated by build.py --monograph from the five volumes. Edit their sources.
+% Compile this single UTF-8 document with pdfLaTeX until references settle.
+\RequirePackage{fix-cm}
+\documentclass[11pt,a4paper]{article}
+""", pre, MONOGRAPH, monograph_cover(collection_entries(), False), article_tex(ROOT, OPENING),
+              monograph_cover(ARTICLES[:3], True)]
+    source.extend(article_tex(*args) for args in ARTICLES)
+    source.extend([article_tex(ROOT, INDEX), "\\end{document}\n"])
+    tex = "".join(source)
+    if re.search(r"\\(?:input|include|includegraphics|bibliography|includepdf)\b", tex):
+        raise ValueError("The monograph still references an external source.")
+    return tex
+
+
+
+def write_monograph():
+    target = ROOT / "sources" / Path(SERIES["pdf"]).with_suffix(".tex")
+    target.parent.mkdir(exist_ok=True)
+    target.write_text(monograph(), encoding="utf-8")
+    print(target)
+
+
 def export_sources(out):
     """Make each article a single compilable file with only the labels it cites."""
     source_zip = out / SERIES["source_bundle"]
@@ -494,12 +664,16 @@ def main():
     options.add_argument("--article", choices=[m["number"] for _, m in ARTICLES])
     options.add_argument("--refresh-refs", action="store_true",
                          help="Recompute cross-paper numbers before building the collection.")
+    options.add_argument("--monograph", action="store_true", help=monograph.__doc__)
     args = parser.parse_args()
     if args.changes:
         changes()
         return
     check_order()
     if args.order:
+        return
+    if args.monograph:
+        write_monograph()
         return
     # Keep intermediate PDFs and TeX outside the manuscript inventory.
     scratch = REPO / ".scratch"
@@ -521,23 +695,13 @@ def main():
             volume_one = ROOT / SERIES["volumes"][0]["pdf"]
             first = out / volume_one.name
             bind(ARTICLES[:3], files[:3], first, first=True)
-            questions = [
-                "How can arithmetic information reconstruct a Hecke algebra?",
-                "How does integral structure manifest itself geometrically?",
-                "What can we recover about rational points and ranks?",
-                "What laws govern arithmetic configurations as they grow?",
-                "How much arithmetic can remain hidden from every rational component?",
-            ]
-            entries = [(ROOT, OPENING)]
-            for vol, question in zip(SERIES["volumes"], questions, strict=True):
-                entries.append((ROOT, {"number": vol["number"], "short_title": vol["title"],
-                                       "question": question}))
-            entries.append((ROOT, INDEX))
+            entries = collection_entries()
             bind(entries, [intro, first, *files[3:], idx], series)
             if not same_article(ROOT / OPENING["pdf"], intro):
                 intro.replace(ROOT / OPENING["pdf"])
             first.replace(volume_one)
             export_sources(out)
+            write_monograph()
             if not same_article(ROOT / INDEX["pdf"], idx):
                 idx.replace(ROOT / INDEX["pdf"])
             series.replace(ROOT / SERIES["pdf"])

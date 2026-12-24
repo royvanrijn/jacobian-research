@@ -3018,8 +3018,27 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Large shifted quadratic sums required by an individual prime bias | Internal result | proved | [Source](HECKE_PRIME_SPIN.md) |
 | A representation with the good traces on the full effective Bianchi image | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
 | Three exceptional local tests and the largest marked quotient | Internal result | proved | [Source](HECKE_BIANCHI_MARKS.md) |
+| Tight ideals of the mod 2 Hecke table at level 3431 over every extension | Internal result | proved | [Source](HECKE_TIGHT_IDEALS_3431.md) |
+| The quartic obstruction is empty when the cyclic 2-class group has order at least four | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
+| No prime database level lies in the open cotangent row | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
+| The deeper dyadic column in the open cotangent row has even weight | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
+| Exactly two cubic fields in the open cotangent row below 200000, under GRH | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
+| Which named Hecke operators act on the tight-ideal quotients at 1055, 3639 and 3431 | Internal result | proved | [Source](HECKE_TIGHT_HECKE_ACTIONS.md) |
+| Dyadic reading of the quartic lift in the open cotangent row | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
+| Mazur-Rubin near-companion conjecture at n=4 for full S3 image | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| Spanning criterion for visibility of every marked class | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
+| Raising primes where the conductor-431 curve agrees with both new lines modulo eight | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
+| Conditional visibility of all 4-torsion Sha classes of a twist of 431a | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
+| Modular degree, cotangent space and Wiles defect | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| Selmer form of Watkins's conjecture at odd prime conductor, conditional | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| Watkins's inequality with exact 2-adic modular degree for negative prime discriminant and odd class number | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| The two curves of conductor 431 as controls for the Watkins bound | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| No failure of the conditional Watkins bound in 249 isogeny classes | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
+| Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 
-**Computed obligations:** 235 unresolved; 89 resolved within their exact scope.
+**Computed obligations:** 238 unresolved; 90 resolved within their exact scope.
 
 
 Scope limits:
@@ -3373,7 +3392,6 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md) — GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT
 - **mathematical / open:** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](SQUAREFULL_TWO_FACTOR_TAIL.md) — GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL
 - **mathematical / open:** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](ERDOS_939_FIVE_FULL.md) — GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS
-- **mathematical / open:** [What structure describes the 87 tight ideals of the mod 2 Hecke table at level 3431 over every extension field, and what do the slice operators that are not induced by the Hecke action mean arithmetically?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES
 - **mathematical / open:** [Which even parts of mod 2 Hecke factors of S_3 cubic fields fall short of their type bound? Nine prime levels and the composite level 7223 are known; 13 further composite levels are listed as tests.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT
 - **mathematical / open:** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER
 - **mathematical / open:** [Does the mod 2 Hecke factor at squarefree level N carry, for every d | N, a derivation acting on T_p as multiplication by [chi_d(p) = -1]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](HECKE_SLICE_PROFILES.md) — GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL
@@ -3385,5 +3403,9 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](HECKE_TWIST_LOGARITHMS.md) — GAP-ARITH-HECKE-TWIST-LOG-CENTRE
 - **mathematical / open:** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](HECKE_SHUFFLED_GRAPH.md) — GAP-ARITH-HECKE-HIDDEN-ODD-ROWS
 - **mathematical / open:** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](HECKE_KUMMER_OCTICS.md) — GAP-ARITH-HECKE-KUMMER-ALL
+- **mathematical / open:** [Why do exactly the Frobenius classes of order 3 with odd genus character give the h-direction of the tight-ideal quotients at 1055, 3639 and 3431, and what do the slice operators outside the Hecke image mean?](HECKE_TIGHT_IDEALS_3431.md) — GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING
+- **mathematical / open:** [For h=1, 4 | n and b=000, is e(A)=4? The quartic lift of chi_a exists there, so the twice-odd argument stops, and no database level lies in the row.](HECKE_COTANGENT_OPEN_ROW.md) — GAP-ARITH-HECKE-COTANGENT-OPEN-ROW
+- **mathematical / open:** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](HECKE_VISIBILITY_ORDER_FOUR.md) — GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR
+- **mathematical / open:** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 | m_E for N=1 mod 8.](HECKE_WATKINS_SCALAR_AT_TWO.md) — GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO
 
 [Exact scopes and verification limits](../STATUS.md). Publication, formal verification and independent review are separate statuses. [Dependency routes](../DEPENDENCIES.md) and [scope audit](../SCOPES.md) expose remaining gaps.

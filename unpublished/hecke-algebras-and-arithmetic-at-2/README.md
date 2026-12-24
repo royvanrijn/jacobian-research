@@ -4,7 +4,7 @@
 
 Five volumes by Roy van Rijn. Working edition for mathematical review.
 
-[Read the collection](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Standalone TeX](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+[Read the collection](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Single-file TeX](sources/hecke-algebras-and-arithmetic-at-2.tex) · [Separate articles](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
 
 ## Reading order
 
@@ -14,7 +14,7 @@ The [general introduction](introduction.pdf) gives the main results, their hypot
 |---|---:|---|
 | [I. Reconstruction and Structure](volume-i/volume-i.pdf) | 372 | How do sign actions and local Galois equations determine a Hecke algebra? |
 | [II. Integral Geometry and Modular Quotients](volume-ii/volume-ii.pdf) | 50 | How does one rational packet give three different multiplicities? |
-| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 123 | Which congruences and rational lines can Selmer statistics recover? |
+| [III. Selmer Groups, Congruences and Rational Points](volume-iii/volume-iii.pdf) | 124 | Which congruences and rational lines can Selmer statistics recover? |
 | [IV. Randomness and Extremes in Arithmetic Families](volume-iv/volume-iv.pdf) | 166 | How large a subspace of twists can survive a higher Selmer test? |
 | [V. Tate–Shafarevich Groups and the Limits of Reconstruction](volume-v/volume-v.pdf) | 85 | How much arithmetic can remain hidden from every rational character? |
 
@@ -32,7 +32,7 @@ Start with the two curves in [I.1](volume-i/01-method/introduction.tex). Their p
 
 ## Release scope
 
-Exploratory work for the first edition is closed. The text and computation archive use research revision `fde328286`. The scope baseline is `0c0eab6bf`. The freeze on I and II was lifted for review, corrections and simplification. All five volumes are open on those terms. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
+Exploratory work for the first edition is closed. The computation archive and the baseline for comparing the text with the research use revision `fde328286`. The scope baseline is `0c0eab6bf`. The freeze on I and II was lifted for review, corrections and simplification. All five volumes are open on those terms. In [I.3, Appendix H](volume-i/03-products/bianchi-full.tex) the good traces give a global representation. The marked map still requires the three local checks at the ramified prime, above 431 and above two.
 
 | Result | Location and scope |
 |---|---|
@@ -90,17 +90,19 @@ python3 bundle.py --check
 sha256sum -c computations.zip.sha256
 ~~~
 
+For a single upload, use [the full monograph](sources/hecke-algebras-and-arithmetic-at-2.tex). Run `python3 build.py --monograph` to regenerate it from the chapters. Compile it alone with pdfLaTeX three times for settled references. The full build also refreshes this export. The archive `sources.zip` retains the separate articles.
+
 The first command reports changes to the notes and computation inputs, including untracked files. The order check requires registered manuscript claims for every chapter and reports an offending path if a proof draws on a later paper or volume. It checks the recorded dependencies. Unrecorded mathematical steps still require review. Review them before changing the snapshot. A normal build checks the stored cross-references. The refresh command updates them and builds the volumes, collection and source archive. The collection includes the twelve supplements and all five Bianchi appendices. The build checks internal destinations and rejects links to a separate PDF. To build one unit use the article option with I.1, I.2, I.3, II, III, IV or V. Each exported TeX file compiles independently with three pdfLaTeX passes.
 
 See the [computation guide](computations.md) and [commands](replay-commands.txt) for prerequisites and scope. The computation archive takes its programs and data from the pinned revision.
 
 ## Review
 
-The review copy dated 23 December 2026 has 816 pages. Its SHA-256 is
+The review copy dated 24 December 2026 has 817 pages. Its SHA-256 is
 ~~~text
-c09db5de75c264acafa944d53be8225f4ac217c6974c0404190cbd0d4e8c7733
+c3b28647fa3004590815868037570ef9b0a1b5fb48677398158576bae3c38f91
 ~~~
-All nine standalone sources compiled in isolation without warnings. Their page text matched the bound edition. The contents, all 706 cross-paper references and the destinations of 2,888 internal links were checked against this copy. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
+The single-file source compiled in isolation without shell escape. Its text matched the bound edition page by page after normalising whitespace and discretionary hyphens. All 126 bookmarks matched. The output contains 2,892 internal links with valid destinations, including 707 cross-paper references. The review so far is internal and used the notes and source files. A separate PDF-only blind reading has not been performed. Independent proof replay, formal verification and external review remain outstanding.
 
 Volume I has internal findings for the numbered checks in all three papers. The [free-extension review in I.1](volume-i/01-method/README.md#internal-review-of-the-section-3-proofs) and the [condensed cotangent proofs in I.3](volume-i/03-products/README.md#internal-review-of-the-cotangent-proofs) record the scope of the additional checks. Further checks in [I.1](volume-i/01-method/README.md#further-checks) and [I.3](volume-i/03-products/README.md#further-checks) remain separate. They include the scope of integral comparison, the distribution arguments, the provenance of the stored tables and the Bianchi appendices. The next reading should use the three standalone PDFs without access to the sources.
 

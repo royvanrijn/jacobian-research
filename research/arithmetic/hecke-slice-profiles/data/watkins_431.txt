@@ -1,0 +1,36 @@
+[2, 15, 4]
+E0 [1, 0, 0, 0, -1]  conductor 431  disc [-1, 1; 431, 1]
+  a2=-1 a431=-1 rootno=-1
+  modular degree 10  v2=1
+  ellrank [lower, upper(sel2-based), ...] [1, 1]  analytic rank 1
+  2-division polynomial over Q2: 3 factors, degrees [1, 1, 1]
+  torsion 1
+E1 [1, -1, 1, -9, -8]  conductor 431  disc [-1, 1; 431, 1]
+  a2=-1 a431=1 rootno=1
+  modular degree 40  v2=3
+  ellrank [lower, upper(sel2-based), ...] [0, 0]  analytic rank 0
+  2-division polynomial over Q2: 3 factors, degrees [1, 1, 1]
+  torsion 1
+elldata check: no elldata
+block: orbit 1 (deg 1) 2-adic factor 1 deg 1 a431=1
+block: orbit 2 (deg 1) 2-adic factor 1 deg 1 a431=-1
+block: orbit 6 (deg 24) 2-adic factor 1 deg 2 a431=1
+deg f (W=-1, a431=+1) = 3   deg q (W=+1, a431=-1) = 1
+b0 = 2  b1 = 4
+E0: v(q'(b0)) = 0  => predicted v2(m) = 1 + that
+E1: v(f'(b1)) = 4  => predicted v2(m) = that - 1
+actual v2(m): E0 1  E1 3
+E0: T = X^3 + X^2 - 64  disc [-1, 1; 431, 1]  class group []  N(eps0) = 1
+   prime above 431 with e=1 f=1: eps0 residue is a square? 1
+   prime above 431 with e=2 f=1: eps0 residue is a square? 0
+   dyadic root X=2^3 + 2^5 + O(2^6)  v2(x)=1  eps0 mod 8 = 7
+   dyadic root X=2^3 + 2^4 + O(2^6)  v2(x)=1  eps0 mod 8 = 3
+   dyadic root X=1 + 2 + 2^2 + 2^3 + 2^4 + 2^5 + O(2^6)  v2(x)=-2  [connected]  eps0 mod 8 = 5
+   generator [1, 0]: (x-e)*eps0 square in K? 1
+E1: T = X^3 - 3*X^2 - 136*X - 496  disc [-1, 1; 431, 1]  class group []  N(eps0) = 1
+   prime above 431 with e=2 f=1: eps0 residue is a square? 0
+   prime above 431 with e=1 f=1: eps0 residue is a square? 1
+   dyadic root X=2^2 + O(2^6)  v2(x)=0  eps0 mod 8 = 5
+   dyadic root X=2^2 + 2^4 + 2^5 + O(2^6)  v2(x)=0  eps0 mod 8 = 3
+   dyadic root X=1 + 2 + 2^3 + O(2^6)  v2(x)=-2  [connected]  eps0 mod 8 = 7
+fields isomorphic: 1

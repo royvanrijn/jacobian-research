@@ -152,6 +152,71 @@ is unique since \(S_3=\mathrm{GL}_2(\F_2)\) has trivial centre.
 It cannot lift to the four-torsion, which recovers the distinct
 connected lines by Section~\xref{sec:connected}.
 
+\begin{corollary}[Four-Selmer near-companions]\label{cor:fourselmer}
+Let \(K\), \(E\) and \(A\) be as in Theorem~\ref{th:splitnear}, and
+let \(4\mid n\). If \(E\) and \(A\) are \(n\)-Selmer near-companions
+over \(K\) in the sense of
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Definition 7.12} (\href{https://arxiv.org/pdf/1203.0620\#page=16}{arXiv 7.11}),
+then \(E[4]\simeq A[4]\) as \(G_K\)-modules. In particular
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Conjecture 7.15} (\href{https://arxiv.org/pdf/1203.0620\#page=17}{arXiv 7.14})
+holds at \(n=4\) whenever one of the two curves has
+\(\Gal(K(E[2])/K)=S_3\).
+\end{corollary}
+\begin{proof}
+For a finite abelian group \(G\) write
+\(r(G)=\dim_{\F_2}G[2]=\dim_{\F_2}G/2G\). For a subgroup \(S\),
+\(0\to S[2]\to G[2]\to(G/S)[2]\) and the surjection
+\(G/2G\to(G/S)/2(G/S)\) give
+\(r(S),\,r(G/S)\le r(G)\le r(S)+r(G/S)\).
+If \(f\colon G\to H\) has kernel and cokernel of order at most
+\(C\), apply this to \(\ker f\subseteq G\) and \(f(G)\subseteq H\):
+both \(r(G)\) and \(r(H)\) lie within \(\log_2C\) of \(r(f(G))\).
+Hence the \(2\)-ranks of \(\operatorname{Sel}_n\) of the two
+twisted curves differ by at most \(4\log_2C\) on every common
+twist. Write \(n=2^km\) with \(m\) odd and \(k\ge2\). The
+decomposition \(B[n]=B[2^k]\oplus B[m]\) splits the Kummer
+conditions, so the \(2\)-rank of \(\operatorname{Sel}_n(B/K)\)
+is that of \(\operatorname{Sel}_{2^k}(B/K)\).
+
+Let \(B=X^d\) with \(X=E\) or \(A\), and
+\(j\colon B[2]\to B[2^k]\) the inclusion. We claim that
+\(j_*\) maps \(\operatorname{Sel}_2(B/K)\) into
+\(\operatorname{Sel}_{2^k}(B/K)[2]\) with kernel of order at
+most \(4^{k-1}\) and cokernel of order at most \(4\), so
+\(|r(\operatorname{Sel}_{2^k}(B/K))-s_X(d)|\le2k\).
+For \(X=E\) both bounds are \(1\), since \(E^d(K)[2]=0\).
+Doubling on \(B[2^k]\) is \(i\circ\pi\) with
+\(\pi=2\colon B[2^k]\to B[2^{k-1}]\) and \(i\) the inclusion.
+The kernel of \(i_*\) on \(H^1(K,\cdot)\) is a connecting image
+of \(B(K)[2]\), of order at most \(4\). So the \(x\) with
+\(2x=0\) map by \(\pi_*\) into a group of order at most \(4\),
+with kernel \(\operatorname{im}j_*\). The kernel of \(j_*\) is
+the connecting image of \(B(K)[2^{k-1}]\), of order at most
+\(4^{k-1}\) for every twist. It remains to show that
+\(j_*y\in\operatorname{Sel}_{2^k}\) forces
+\(y\in\operatorname{Sel}_2\). Locally, if \(j_*y_v=\kappa_{2^k}(P)\) then
+\(\kappa_{2^{k-1}}(P)=\pi_*\kappa_{2^k}(P)=0\), so
+\(P=2^{k-1}P'\) and \(\kappa_{2^k}(P)=j_*\kappa_2(P')\).
+The local kernel of \(j_*\) is the connecting image of
+\(B(K_v)[2^{k-1}]\), which is \(\kappa_2(B(K_v)[2^{k-1}])\).
+Hence \(y_v\) lies in the local Kummer image and \(y\) is a
+Selmer class. Each element of \(\operatorname{Sel}_{2^k}[2]\) in
+\(\operatorname{im}j_*\) is thus \(j_*\) of a Selmer class.
+
+So \(\sup_d|s_E(d)-s_A(d)|<\infty\), and
+Theorem~\ref{th:splitnear} gives \(E[4]\simeq A[4]\).
+\end{proof}
+
+For \(n=4\) this is the full conjecture under the image
+hypothesis. For \(n=2^k\) with \(k\ge3\) it gives only the
+four-torsion, and \(E[8]\simeq A[8]\) suffices for \(4\)-Selmer
+near-companionship by
+\href{https://doi.org/10.1090/S0002-9947-2014-06114-X}{Mazur--Rubin,
+Theorem 7.13} (\href{https://arxiv.org/pdf/1203.0620\#page=16}{arXiv 7.12}),
+leaving a gap between the necessary and sufficient conditions at \(n=4\).
+
 \subsection{Keeping the classes themselves}\label{sec:keepmarks}
 
 For twists of a single curve we can choose which old global

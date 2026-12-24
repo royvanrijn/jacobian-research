@@ -62199,7 +62199,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 235 open; 88 proved / discharged.
+**Computed obligation progress:** 1 falsified; 238 open; 89 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -97777,7 +97777,7 @@ Tracked obligations from the catalogue:
 
 [Families of tight ideals of the 22 deficient mod 2 Hecke tables](arithmetic/HECKE_SLICE_PROFILES.md)
 
-**Exact scope:** For the 22 decoded tables below the type bound, let C be the intersection of the tight ideals over F_2, V={x in m: x^2=0, xC=0}/C and d=dim(tight ideal)-dim C. The forced-core rules reach C, dim V=2d, and over every extension K the tight ideals are the d-dimensional subspaces of V_K on which products vanish. Over F_2 there are 1 (levels 2071, 3471, 4087, 4415, 15641, 25409), 3 (1727, 2631, 2991, 3095, 4031, 4119, 32009), 7 (21737, 35401), 15 (1055), 31 (3639), 45 (37087), 55 (39023), 87 (3431), 115 (36191) and 183 (18097). Over F_q, q a power of 2: one when d=0; q+1 at the seven levels with dim V=2; (q^(k+1)-1)/(q-1) at 21737, 1055, 3639 with k=2,3,4, where V is free of rank 2 over F_2[h]/(h^k); q^2+q+1 at 35401; 2q^4+2q^3+q^2+q+1 at 39023, where V is the hyperbolic module over F_2[a,b]/(ab,b^2,a^3) for elements a,b of the algebra; (q+1)(q^3+q^2+q+1) at 37087, where the slice operators span 1,E,T,T^2 with E an idempotent of rank 6 that is not induced by the algebra; (2q^3+q^2+q+1)(q^2+1) for q an odd power of 2 and (2q^3+q^2+q+1)(q+1)^2 for q an even power at 36191, where the slice operators contain a field with four elements on a summand of dimension 4; q^6+2q^5+2q^4+2q^3+q^2+q+1 at 18097, where the tight ideals lie over the isotropic subspaces of a net of alternating forms in five variables. At level 3431 only the count over F_2 is known. The statement concerns the retained tables.
+**Exact scope:** For the 22 decoded tables below the type bound, let C be the intersection of the tight ideals over F_2, V={x in m: x^2=0, xC=0}/C and d=dim(tight ideal)-dim C. The forced-core rules reach C, dim V=2d, and over every extension K the tight ideals are the d-dimensional subspaces of V_K on which products vanish. Over F_2 there are 1 (levels 2071, 3471, 4087, 4415, 15641, 25409), 3 (1727, 2631, 2991, 3095, 4031, 4119, 32009), 7 (21737, 35401), 15 (1055), 31 (3639), 45 (37087), 55 (39023), 87 (3431), 115 (36191) and 183 (18097). Over F_q, q a power of 2: one when d=0; q+1 at the seven levels with dim V=2; (q^(k+1)-1)/(q-1) at 21737, 1055, 3639 with k=2,3,4, where V is free of rank 2 over F_2[h]/(h^k); q^2+q+1 at 35401; 2q^4+2q^3+q^2+q+1 at 39023, where V is the hyperbolic module over F_2[a,b]/(ab,b^2,a^3) for elements a,b of the algebra; (q+1)(q^3+q^2+q+1) at 37087, where the slice operators span 1,E,T,T^2 with E an idempotent of rank 6 that is not induced by the algebra; (2q^3+q^2+q+1)(q^2+1) for q an odd power of 2 and (2q^3+q^2+q+1)(q+1)^2 for q an even power at 36191, where the slice operators contain a field with four elements on a summand of dimension 4; q^6+2q^5+2q^4+2q^3+q^2+q+1 at 18097, where the tight ideals lie over the isotropic subspaces of a net of alternating forms in five variables. At level 3431 the description over every extension is ARITH-HECKE-SLICE-TIGHT-IDEALS-3431, with q^5+2q^4+2q^3+q^2+q+1 tight ideals over F_q. The statement concerns the retained tables.
 
 **Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
 
@@ -104781,6 +104781,272 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument and finite computation. No verification of the remaining exceptional local equations or higher derived action.
 
+### ARITH-HECKE-SLICE-TIGHT-IDEALS-3431
+
+[Tight ideals of the mod 2 Hecke table at level 3431 over every extension](arithmetic/HECKE_TIGHT_IDEALS_3431.md)
+
+**Exact scope:** At level 3431 the slice operators on V generate B=F_2[a,b,c]/(ab,ac,b^2,bc,c^2,a^4), a has Jordan type (4,4,1,1), and the socle of B induces every alternating form on V/JV. Over every extension K a tight ideal has image of dimension at most 1 in V/JV and is either the preimage of a length-2 submodule of JV/Sigma, free of rank 2 over K[a]/(a^2), or the cyclic submodule Bx of a vector over a line other than the kernel l_a of a^3, or Kx+(R cap x^perp) for x over l_a and R the preimage of a length-2 submodule Q containing the image of ax. Over F_q there are q^5+2q^4+2q^3+q^2+q+1, split as q^2+q+1, (q^2+q)q^3 and q^4+2q^3; 87 for q=2 and 1685 for q=4. The statement concerns the retained table.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The structure of B, the form, the Jordan type, the socle and the 7+32+48 split over F_2 are checked by check_tight_3431.py, which ran here on 23 December 2026 with Python 3.12.3 and printed ALL PASS. The count over F_q for q>2 is the written proof; no enumeration over F_4 was run. No independent replay, formal check or external review.
+
+### ARITH-HECKE-COTANGENT-OPEN-ROW-QUARTIC-LIFT
+
+[The quartic obstruction is empty when the cyclic 2-class group has order at least four](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+
+**Exact scope:** For a cubic field with cyclic 2-class group of order at least four, the unramified quadratic class character chi_a is the square of an unramified quartic class character trivial at the real place. So the exclusion used for class number twice an odd number gives no contradiction in the row h=1, 4 | n, b=000. Nothing is concluded about e(A) in that row.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short internal argument from class field theory. No independent review.
+
+### ARITH-HECKE-COTANGENT-OPEN-ROW-NO-DATABASE-EXAMPLE
+
+[No prime database level lies in the open cotangent row](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+
+**Exact scope:** Among the cubic fields of discriminant -p for the 109 prime levels p=7 mod 8 of characteristic-2 dihedral records in records.json, with certified class groups, the 30 with three dyadic primes and cyclic 2-class group include eight with 4 | n, all with b in {101,110,011}, and none with b=000. The stored tables therefore do not test the row h=1, 4 | n, b=000.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** check_open_cotangent_row.py ran here on 23 December 2026 with PARI/GP 2.15.4 in about one second. No independent replay.
+
+### ARITH-HECKE-COTANGENT-OPEN-ROW-DEEPER-COLUMN-PARITY
+
+[The deeper dyadic column in the open cotangent row has even weight](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+
+**Exact scope:** In the row h=1, 4 | n, b=000, write the dyadic classes as 2y_k on the cyclic 2-part Z/2^m. The column b'=(y_k mod 2), which records the residue degree of the dyadic primes in the unramified cyclic quartic extension, has even weight.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Two-line internal argument. No independent review.
+
+### ARITH-HECKE-COTANGENT-OPEN-ROW-CENSUS
+
+[Exactly two cubic fields in the open cotangent row below 200000, under GRH](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+
+**Exact scope:** Under GRH for the class groups of the other fields, among the cubic fields of discriminant -p, p=7 mod 8 prime below 200000, with 2 split completely, exactly two have cyclic 2-class group of order at least 4 and b=000: x^3+49x-114 at 51343 and x^3-47x-242 at 72871, both with certified class group Z/4 and deeper columns b'=011 and 110. 153 of the 528 fields have cyclic 2-class group. No Hecke computation at these levels has been made.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** The census ran here on 23 December 2026 with PARI/GP 2.15.4 at low priority. The two class groups were certified in a separate run with the same calls; the certification loop at the end of the retained script was added afterwards and has not been rerun. Completeness is GRH-conditional.
+
+### ARITH-HECKE-TIGHT-HECKE-ACTIONS
+
+[Which named Hecke operators act on the tight-ideal quotients at 1055, 3639 and 3431](arithmetic/HECKE_TIGHT_HECKE_ACTIONS.md)
+
+**Exact scope:** For the named primes only. At 1055 and 3639 the radical acts on V through F_2[h]/(h^k), k=3,4, and for the good odd primes up to 37 the coefficient of h in T_l - eps_l is 1 exactly when Frob_l has order 3 and the genus character (l/q1) is -1 (l=3,7,17,23 at 1055; 5,17,23 at 3639); U_q acts as zero. At 3431 the radical acts through a square-zero plane in the socle of the slice-operator algebra, avoiding a^3; T_l - eps_l is a vector pi_1 for Frob_l of order 3 with (l/47)=-1 (5,13,29), an independent pi_2 for transpositions (7,17,19,23), zero for 3,11,31,37; U_47, U_73 act as pi_1 and T_2-1 as pi_2. No statement for other primes.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** check_named_tight_actions.py ran here on 24 December 2026 with Python 3.12.3 and printed ALL PASS. The named tables come from an earlier session and were not recomputed. A finite statement about the listed primes.
+
+### ARITH-HECKE-COTANGENT-SECOND-ORDER-READING
+
+[Dyadic reading of the quartic lift in the open cotangent row](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+
+**Exact scope:** In the row h=1, 4 | n, b=000 the unramified quartic lift psi of chi_a reads (000,b') at the dyadic places on -1 and 2, independently of the choice of psi, and its class modulo the dyadic image Phi(Sel_2(K)) is an invariant of the field. At 51343 and 72871 this class is nonzero. That the dyadic matrices of the Hecke representation carry V at second order with this coefficient is a proposal, not part of this statement.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short internal class-field argument; the field data were computed here on 24 December 2026 with PARI/GP 2.15.4 and certified class groups. No independent review.
+
+### ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS
+
+[Mazur-Rubin near-companion conjecture at n=4 for full S3 image](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex)
+
+**Exact scope:** Over a number field K, if Gal(K(E[2])/K)=S3 and E, A are n-Selmer near-companions over K (Mazur-Rubin Definition 7.12) with 4 | n, then E[4] and A[4] are isomorphic G_K-modules. At n=4 this is Mazur-Rubin Conjecture 7.15 under the image hypothesis. For n=2^k, k>=3, only the four-torsion is recovered.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short corollary of ARITH-HECKE-SPECTRUM-NEAR via the Kummer comparison of Sel_2 and Sel_{2^k}[2]. Abhishek-Jha-Shekhar (2025) describe the conjecture for n>2 as apparently out of reach; no published proof at n=4 was found, which does not establish novelty. No independent review.
+
+### ARITH-HECKE-VISIBILITY-SPANNING
+
+[Spanning criterion for visibility of every marked class](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
+
+**Exact scope:** If A has rank-one partners B_1,...,B_k in J_0(N), each pair satisfying Proposition III.11.1 at precision r with the matching given by the actual common subgroup, then the classes transported from all K_{i,r} are visible in J_0(N). If the 2^r-Selmer group is free of rank dim S_1 and R_A,R_1,...,R_k span S_1, every element of X_A[2^r] is visible. One partner makes only a cyclic subgroup visible through its graph quotient.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short internal argument from ARITH-HECKE-VISIBILITY-TRANSPORT. That visible classes form a subgroup is elementary and not claimed as new. No independent review.
+
+### ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES
+
+[Raising primes where the conductor-431 curve agrees with both new lines modulo eight](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
+
+**Exact scope:** For q in Q, the Galois representations of E=[1,-1,1,-9,-8] and f_sigma at level 431q are isomorphic exactly modulo 2^{d_sigma}. The primes in Q with d_+=d_-=3 have density 2^-8 among all primes; for them E agrees with both lines modulo 8, and the lines agree with each other modulo 16. At q=31 the agreement with E is only modulo 4.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Direct consequence of Theorem I.2.6.1 and the trace argument of Theorem III.4.1. No independent review.
+
+### ARITH-HECKE-ORDER-FOUR-VISIBILITY-CONDITIONAL
+
+[Conditional visibility of all 4-torsion Sha classes of a twist of 431a](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
+
+**Exact scope:** Let q be in Q with d_+=d_-=3, and d an odd fundamental discriminant with q | d and 431 not dividing d. Assume (H1) the one-digit Kummer comparison for (E,f_pm) at precisions 1 and 2, (H2) coefficient rank one and finite 2-primary Sha for E^(d) and f_pm^(d), (H3) dim S_1=3 and no cyclic factor of order two in Sha(E^(d))[2^infty], and (H4) the three rational residual lines span S_1. Then every element of Sha(E^(d)/Q)[4] is visible in J_0(431d^2)/G for a finite subgroup G of odd order: the order-four case of Jetchev-Stein Conjecture 7.1.1 for E^(d). The hypotheses are not established for any d.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof combining the spanning criterion with Lemma III.11.3 at k=3 and the model comparison of Theorem III.11.5. Literature checked: Jetchev-Stein prove orders 2 and 3, Tamiozzo every class of prime order p>3 under his hypotheses; Bruin-Fisher reduce order four via abelian surfaces to rational points on K3 surfaces; Sadek's order-four claim was withdrawn. This does not establish novelty. No independent review.
+
+### ARITH-HECKE-WATKINS-DEFECT-CHAIN
+
+[Modular degree, cotangent space and Wiles defect](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** Let E/Q be optimal of conductor N with 4 not dividing N, T the full Hecke algebra of S_2(Gamma_0(N)) completed at the 2-adic residual maximal ideal of E, A=T/2T, J the kernel of the eigencharacter, Phi_E=J/J^2, Psi_E=Z2/lambda_E(Ann J) and delta_E=lPhi_E-lPsi_E. Then v2(m_E)=lPsi_E=lPhi_E-delta_E>=e(A)-delta_E. For a complete intersection delta_E=0 and this is the inequality of Allen's Corollary 4.5.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Short internal argument from Agashe-Ribet-Stein Theorem 2.1 and Remark 5.3 (statements read in the registered copy) and Wiles's numerical criterion; Allen uses the same identification in the proof of his Theorem 1.2. No independent review.
+
+### ARITH-HECKE-WATKINS-SCALAR-DESCENT
+
+[Cubic-field 2-descent at odd prime conductor with trivial dyadic restriction](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** Let E/Q have odd prime conductor N, E[2](Q)=0 and E[2] contained in E(Q2); K the cubic field of E[2], s=dim Sel_2(K3)=r1+r2+h2. Then E is ordinary at 2, v_N(Delta) is odd, disc K=D=+-N with D=1 mod 8, and Sel_2(E) lies in the square-norm hyperplane of Sel_2(K3), which misses -1; so sel2(E)<=s-1. A class of the hyperplane lies in Sel_2(E) iff it is a square at the simple prime above N, is 1 mod 4 up to squares at the dyadic place of the connected 2-torsion point, and, if D>0, lies in the Kummer image of E(R).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Elementary written proof: E[2]=mu_2 x Z/2 over Z2, flat local image, unramified image at N from odd Tamagawa number. Standard descent; not claimed as new. No independent review.
+
+### ARITH-HECKE-WATKINS-CONDITIONAL
+
+[Selmer form of Watkins's conjecture at odd prime conductor, conditional](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** In the setting of ARITH-HECKE-WATKINS-SCALAR-DESCENT assume (T) e(A)=1+s for the ordinary block (Conjecture I.1.1 there) and (D) delta_E<=2. Then v2(m_E)>=s-1>=sel2(E)>=rank E(Q); in particular 2^sel2(E) divides m_E, and 4 divides m_E when N=1 mod 8. The row bound gives e(A)<=1+s unconditionally; (T) is known for D=-N with odd or twice-odd cubic class number, in the transverse h2=1 case, and at 4481 and 11321. (D) is proved only for D=-N with odd cubic class number and computed at 4481 and 11321 (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written deduction from the defect chain and the descent. Allen's Theorem 1.2 needs N even; the prime-conductor results of Kazalicki-Kohen and Kazalicki-Slijepcevic (abstracts read) cover rank two and positive rank with root number +1. This does not establish novelty. No independent review.
+
+### ARITH-HECKE-WATKINS-NEGATIVE-PRIME-FAMILY
+
+[Watkins's inequality with exact 2-adic modular degree for negative prime discriminant and odd class number](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** In the setting of ARITH-HECKE-WATKINS-SCALAR-DESCENT with D=-N and odd class number of K: Sel_2(E) is contained in <eps0> for the norm-one fundamental unit, sel2(E)=(1+W_N(E))/2 with W_N=-a_N, 2^sel2(E) divides m_E, and v2(m_E)=1+v2(q'(b)) if W_N=+1 and v2(f'(b))-1 if W_N=-1, with b=lambda_E(x) and q, f the sign polynomials of Lemma I.1.5.6. Watkins's inequality alone also follows from the descent and Calegari-Emerton Theorem 1.7.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Written proof from Theorems I.1.B.1, I.1.B.2, Lemma I.1.5.6, the defect chain and the descent, with 2-parity from Dokchitser-Dokchitser Theorem 1.4 (Monsky for p=2) and the alternating Cassels-Tate pairing. No independent review.
+
+### ARITH-HECKE-WATKINS-431-CONTROLS
+
+[The two curves of conductor 431 as controls for the Watkins bound](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** At level 431 the ordinary 2-adic block is E1=[1,-1,1,-9,-8], E0=[1,0,0,0,-1] and a quadratic 2-adic factor of the 24-dimensional orbit, with sign ranks 3 (W_N=-1) and 1 (W_N=+1). Lemma I.1.5.6 gives lPsi=1 for E0 and 3 for E1, the 2-adic valuations of PARI's ellmoddegree 10 and 40. The norm-one unit of X^3+X^2-64 lies in Sel_2(E0) and not in Sel_2(E1), decided by the dyadic place of the connected point; sel2=rank=1 and 0. At E0, sel2+2<=e(A)<=lPhi=lPsi+delta reads 3=3=1+2. Equality with v2(m_E) assumes an odd Manin constant.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4. The 431 scripts use bnfinit without bnfcertify; the same cubic field is certified with trivial class group in the survey output. No independent review.
+
+### ARITH-HECKE-WATKINS-SCALAR-SURVEY
+
+[No failure of the conditional Watkins bound in 249 isogeny classes](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** For the 249 isogeny classes of odd prime conductor N<=300000 with E[2](Q)=0 and E[2] in E(Q2) found among reduced minimal models with a1,a3 in {0,1}, a2 in {-1,0,1}, |a4|,|a6|<=40, with certified cubic class groups: sel2<=s-1, sel2=(1-w)/2 mod 2 and v2(ellmoddegree)>=s-1 in every class, the ellrank bounds agree, and 4 divides m_E in all 68 classes with N=1 mod 8. Equality v2=s-1 holds in 125 classes if the Manin constants are odd. At 4481 both curves lie in the block of Theorem I.1.3.9 and have delta_E>=2 (exactly 2 by ARITH-HECKE-WATKINS-4481-DEFECT). A finite computation; no unrestricted claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice; the wall-clock budget was not reached. Since the Manin constant is an integer, v2 of PARI's ellmoddegree bounds v2(m_E) below. No independent review.
+
+### ARITH-HECKE-WATKINS-4481-DEFECT
+
+[Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** At level 4481 the ordinary 2-adic Hecke block T at the residual system with 2-division field X^3-17X-8 is free of rank 8 over Z_2, with special fibre of Hilbert function (1,4,3), so e(A)=4=1+s; W_N lies in T; T tensor Q_2 is Q_2^5 times a cubic extension. At each of the five Z_2-points delta=2 and Phi/2Phi=(Z/2)^4. For E_a=[1,-1,1,-13,20] and E_b=[1,1,1,-6,2], Phi=(Z/2)^4 and lPsi=2; for E_c=[1,0,1,-197,-1077], Phi=Z/8+(Z/2)^3 and lPsi=4. These equal v2 of PARI's ellmoddegree, so hypotheses (T) and (D) of ARITH-HECKE-WATKINS-CONDITIONAL hold at all three curves, with sel2+2=e(A)=lPhi=lPsi+delta=4 at E_a. A finite computation at one level; no unrestricted claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice, modulo 2^120 with working precision 2^94 for the algebra; generation of T by the T_p with p<=747 is the Sturm generation theorem of Agashe-Stein. The prediction delta=2, Phi=(Z/2)^4 for E_a and E_b was fixed before the first run; E_c was located in the LMFDB list for conductor 4481 after the first run found a third Z_2-point with small integral a_p, and its v2(m)=4 was predicted from lPsi before the modular degree was computed. No independent replay.
+
+### ARITH-HECKE-WATKINS-11321-DEFECT
+
+[Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
+
+**Exact scope:** At level 11321 the ordinary 2-adic Hecke block T at the residual system with 2-division field X^3-29X-44 is free of rank 8 over Z_2, with special fibre of Hilbert function (1,4,3), so e(A)=4=1+s; W_N lies in T; T tensor Q_2 is Q_2^4 times two quadratic extensions. At each of the four Z_2-points delta=2 and Phi/2Phi=(Z/2)^4. For E_a=[1,0,0,-26,-53] (rank 2), Phi=(Z/2)^4 and lPsi=2; for E_c=[1,1,0,-13,-24], Phi=Z/8+(Z/2)^3 and lPsi=4. These equal v2 of PARI's ellmoddegree, so hypotheses (T) and (D) of ARITH-HECKE-WATKINS-CONDITIONAL hold at both curves, with sel2+2=e(A)=lPhi=lPsi+delta=4 at E_a. A finite computation at one level; no unrestricted claim.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Computed on 24 December 2026 with PARI/GP 2.15.4 under nice (28 minutes), modulo 2^120 with working precision 2^105 for the algebra; generation of T by the T_p with p<=1887 is the Sturm generation theorem of Agashe-Stein. The curves were taken from the LMFDB list for conductor 11321; their block membership, eigenvalues and modular degrees are recomputed by the script. The predictions e(A)=4, delta=2 at both curves, Phi=(Z/2)^4 at E_a and Phi/2Phi=(Z/2)^4 with lPhi=6 at E_c were fixed before the run, after the LMFDB modular degrees had been seen. No independent replay.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -107959,9 +108225,9 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
 - **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? Under Family 385 Theorems 1.1 at step one and 15.3 there is no such N, by the even-center exclusion, the square-center exclusion and the odd search.
 - **GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY** (verification; open): Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction or a Magma run, (b) the eight stored profiles in dimensions 24 and 26, and (c) the enumerations over F_4 of the originating session. The tables of T/2T at levels 431, 503, 2089, 4481 and 11321 were recomputed here from modular symbols; for the other 148 tables the database is the only source. An independent replay of the modular-symbols computation by another party is also outstanding.
-- **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES** (mathematical; open): Describe over every extension of F_2 the tight ideals of the decoded table at level 3431, which number 87 over F_2. They are the isotropic subspaces of dimension 5 of V, of dimension 10, stable under the algebra generated by the slice operators, which is local of dimension 6 with radical powers of dimension 5, 2, 1. The Hecke algebra acts on V through a quotient of dimension 3. The families at levels 37087, 39023, 36191 and 18097 are described in the note.
+- **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES** (mathematical; proved / discharged): Describe over every extension of F_2 the tight ideals of the decoded table at level 3431, which number 87 over F_2. They are the isotropic subspaces of dimension 5 of V, of dimension 10, stable under the algebra generated by the slice operators, which is local of dimension 6 with radical powers of dimension 5, 2, 1. The Hecke algebra acts on V through a quotient of dimension 3. The families at levels 37087, 39023, 36191 and 18097 are described in the note. Completed by ARITH-HECKE-SLICE-TIGHT-IDEALS-3431: q^5+2q^4+2q^3+q^2+q+1 over F_q. The arithmetic meaning of the slice operators is carried by GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING.
 - **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT** (mathematical; open): For the factors of ARITH-HECKE-SLICE-TWIST-GRADINGS-RECOMPUTED-FACTORS the deficit is (2^r - 1) 2 + 2^r delta_0 with r = omega(N) - 1 and delta_0 the deficit of the part A_0 of degree 0 for the twist gradings; at a prime level A_0 is the factor. Which A_0 fall short of their type bound? Known: 9 of the 140 database tables at prime levels (15641, 18097, 21737, 25409, 32009, 35401, 36191, 37087, 39023) and, among 17 composite levels computed, level 7223, the only one of them at which T_2 and all U_l have even degree; and levels 13823 and 14351, computed afterwards as tests of the prediction that the even part is deficient at the 13 further composite levels with that property (delta_0 = 2 at both; the even part has embedding dimension 5 at 13823, which the prediction file reads as weak support, and 4 at 14351, which it reads as support). That every non-Gorenstein factor at a composite level is deficient would follow from GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL and is not part of this question; for D < 0 the note proves it from quoted standard facts, in a proof that was not reviewed. The Selmer condition that singles out 25409, 32009 and 37087 among prime levels holds at no composite level of the list. Old forms do not enter, because the representation has conductor N. For negative discriminant the geometric maximum rank is now exactly 2^(omega(N)-1) times that of the even-character invariants B. Their embedding dimension equals e(A)-omega(N)+1+r4. The rational maximum needs its own attainment argument over F_2. The 4-rank alone does not force the extra deficit. The family in ARITH-HECKE-ONE-CYCLIC-FACTOR has no extra deficit in the invariant algebra even over F_2. The largest of the three presentations is forced by Atkin–Lehner freeness. At 38519 the maximum is 68 in dimension 72. At 14351 the index-two calculation now proves the length, second socle and maximum ranks arithmetically. The common second-socle certificate in the three stored tables coexists with distinct kernel products. The general prediction remains open. In the cyclic index-two family with m>=8 and the ramified unit condition, the integral trace forces the rank of Y^3 on the second kernel layer to be at least one. Rank two is equivalent to nonvanishing of Y^3hj. At 345991 the two products are independent, proving length 32. This does not compute the maximum slice rank.
-- **GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER** (mathematical; open): Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent. For h=1 the formula also holds when the class Frobenius column is nonzero and aligned with the inertia column modulo 111 and the Frobenius bit of the ramified class at the exceptional place is one, by ARITH-HECKE-ALIGNED-CLASS-COTANGENT. In the remaining nonzero aligned case ARITH-HECKE-ALIGNED-MOD-FOUR makes loss of the sign equivalent to exactly eight maps to Z/4, without ruling this count out.
+- **GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER** (mathematical; open): Conjecture: for odd squarefree N, D = N or -N with D = 1 mod 8 and a cubic field K3 of discriminant D in which 2 splits completely, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has embedding dimension omega(N) + dim Sel_2(K3), where Sel_2(K3) is the group of classes in K3^*/K3^*2 with all valuations even. It holds for the 153 database tables and for the four factors computed outside the database. The row bound gives the upper inequality. For D<0 the dihedral quotient gives e>=omega(N). For D=-N of prime absolute value, h the cubic class group 2-rank, all unramified characters and T2-1 are realised, and max(3,h+1)<=e<=h+3. Here e=1+h+delta where delta is the rank of the realised dyadic inertia bits. The conjecture holds in this subfamily for h=0. General realisation of the remaining ramified directions is open. The field-specific results and the composite-level reconstructions have their own proof routes. All proof and calculation review is internal. At negative prime discriminant with h>0 the class quotient forces T2 J not contained in the odd trace algebra for the dihedral kernel. The full reciprocity row count leaves automorphic realisation open. At negative prime discriminant the trace image modulo its conductor in the full block has embedding dimension h. The missing rank delta is the dimension of the image of the conductor in the full cotangent space. At negative prime discriminants the formula also holds for h=1 under the dyadic transversality hypothesis of ARITH-HECKE-TRANSVERSE-COTANGENT. At negative prime discriminants with cubic class number twice an odd number, ARITH-HECKE-SINGLE-CLASS-COTANGENT proves the formula without any Frobenius-column condition. At any such prime and any h the scalar direction occurs in C by ARITH-HECKE-ODD-SCALAR-DESCENT. The map kappa from the conductor measures what adjoining the ordinary mark loses. At negative prime discriminants with h=1, e(C)=3, and e(A)=4 if and only if the total sign survives in the full cotangent space. A possible failure leaves a nonscalar ramified tangent. For h=1 the formula also holds when the class Frobenius column is nonzero and aligned with the inertia column modulo 111 and the Frobenius bit of the ramified class at the exceptional place is one, by ARITH-HECKE-ALIGNED-CLASS-COTANGENT. In the remaining nonzero aligned case ARITH-HECKE-ALIGNED-MOD-FOUR makes loss of the sign equivalent to exactly eight maps to Z/4, without ruling this count out. The remaining h=1 row with 4 | n and b=000 is GAP-ARITH-HECKE-COTANGENT-OPEN-ROW.
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL** (mathematical; open): Conjecture: with (N, K3) as in GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER and d > 1 a divisor of N, the local factor at the associated representation of the weight 2 Hecke algebra of level N modulo 2 has a derivation D_d with D_d(T_p) = T_p if chi_d(p) = -1 and D_d(T_p) = 0 if chi_d(p) = 1 for every prime p not dividing d, with U_p for p | N and p = 2 included. Verified for the named operators at 21 levels. At level N d the grading is a theorem (ARITH-HECKE-DEPLETED-TWIST-GRADING); at level N it is equivalent, for the algebra generated by the T_p with p not dividing d, to stability of the q-expansions modulo 2 under the projection to chi_d(n) = -1 (ARITH-HECKE-TWIST-GRADING-Q-EXPANSION-CRITERION), and to the existence modulo 4 of the twist T_p -> chi_d(p) T_p as a ring automorphism. Proved in the note on the Galois side: quadratic twists grade a universal fixed-determinant deformation ring modulo 2 and the twist itself acts on any quotient modulo 4 whose ideal is homogeneous modulo 2; the condition of unipotent inertia at a prime of N is of this kind, also for the character ramified at that prime, while a condition of trivial inertia is not; on the factors the twist cannot exist modulo 8. On the 51 stored blocks at the 21 levels a derivation for chi_d exists exactly when d divides the odd part of the discriminant of the cubic field of the block (32 blocks with such a field), and none exists for the 240 characters ramified at 2 (checker). For D < 0 the gradings exist, by genus theory, on the quotient of the factor given by theta series of weight one. For d = 1 mod 4, when N has a prime = 3 mod 4 or d = 1 mod 8, the conjecture is proved in the note from quoted standard facts (smooth models and the q-expansion principle; Atkin-Lehner-Li theory of twists; Carayol's representation and local-global compatibility at the primes of N): the cusp forms of level N with character chi_d coincide modulo 2 with those without character at the factor, and the twist by chi_d is an automorphism of their Hecke algebra. For D < 0 this makes the factor at a composite level free of rank 2^(omega(N)-1) over an even part and deficient when it is not Gorenstein. These proofs were not reviewed and the quoted facts were not compared with their sources; a PARI comparison of characteristic polynomials at 24 pairs (N, d) with N <= 415 agrees with the hypothesis. At 5447 a separate conditional argument bounds the algebra generated by twisted traces and the twisted ordinary operator by 16. Equality with the measured block dimension gives all three gradings at every prime away from each conductor, including the two odd characters. This uses the representation, flatness, ordinary and theta-series inputs of the note. The finite checker tests the retained primes only. The same conditional argument gives the gradings at 8759 for discriminants 461, -19 and -8759 by a transfer criterion and the verified dimension 16. At both levels norm counts now prove the necessary lower bound independently of modular symbols. The upper bound and descent retain their stated hypotheses. In the two-prime family of the completeness theorem, the even character of conductor l gives a derivation sending U_r - 1 to a unit. The socle bound then forces equality with the eight-dimensional presentation and deficit 2. At 6167 the frozen presentation and slice profile agree with fresh modular symbols. In this family the free effective diamond action and the Petersson adjoint give the required derivation directly from the field hypotheses. This does not prove a general grading at the bad primes. Open in general are the characters chi_d with d* < 0, for which there are no forms of weight 2 with that character, among them chi_D for D < 0; and the pairs with all primes of N = 1 mod 4 and chi_d(2) = -1, where the cover of modular curves is ramified at elliptic points. For the open cases no identification of the factor with a deformation ring is available, and the local problem at 2 was not set up. At negative discriminant the effective diamond argument now constructs the good-prime even grading for all these fields. The simultaneous derivative detects exactly d-r4 independent square-zero directions. The general claims about bad operators and odd characters are separate.
 - **GAP-ARITH-HECKE-SINGLE-ORBIT-DEPTH** (mathematical; open): Can j grow without bound for eligible primes q above 431 with normalised residues 113 or 117? This would force unbounded binary dimension of a single primary Tate–Shafarevich group at semistable rank-zero levels 431q.
 - **GAP-ARITH-HECKE-GLOBALLY-FIXED-DERIVED** (mathematical; proved / discharged): Which automorphic complex can detect the nonzero first homotopy of the determinant fibre formed before gluing in P3.3, and what is its exact structure?
@@ -107974,6 +108240,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE** (mathematical; open): Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS** (mathematical; open): Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.
 - **GAP-ARITH-HECKE-KUMMER-ALL** (mathematical; open): For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.
+- **GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING** (mathematical; open): Explain the Hecke action on the tight-ideal quotients and the slice operators that the Hecke action does not induce. For the named primes at 1055, 3639 and 3431, ARITH-HECKE-TIGHT-HECKE-ACTIONS identifies the operators: the h-direction, and the first Hecke vector at 3431, read Frobenius of order 3 with odd genus character, and the second vector at 3431 reads transpositions. Open: prove this rule for all good primes, explaining the order-3 condition, which the twist grading does not; identify the operators at 21737 and 39023, where no named tables are retained; and give a meaning to E at 37087, E and Z at 36191, and the operator a with a^3 nonzero at 3431, none of which is in the Hecke image.
+- **GAP-ARITH-HECKE-COTANGENT-OPEN-ROW** (mathematical; open): At negative prime cubic discriminant with 2 split completely, cyclic 2-class group (h=1), 4 dividing the cubic class number and dyadic column b=gamma(a)=000, decide whether e(A)=4, as Conjecture I.1.1 predicts, or e(A)=3. By the sign test this is whether tV^dim W lies in n^2. The twice-odd exclusion fails because an unramified quartic lift of chi_a exists (ARITH-HECKE-COTANGENT-OPEN-ROW-QUARTIC-LIFT), and no database level lies in the row (ARITH-HECKE-COTANGENT-OPEN-ROW-NO-DATABASE-EXAMPLE). Below 200000 the row contains exactly two fields under GRH, at levels 51343 and 72871, with deeper columns b'=011 and 110 (ARITH-HECKE-COTANGENT-OPEN-ROW-CENSUS); b' always has even weight (ARITH-HECKE-COTANGENT-OPEN-ROW-DEEPER-COLUMN-PARITY). A proposed second-order setup reads V at second order in the dyadic matrices through the quartic lift, with coefficient the invariant class of ARITH-HECKE-COTANGENT-SECOND-ORDER-READING, nonzero at both known fields.
+- **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR** (mathematical; open): At a raising prime q in Q with d_+=d_-=3 and an odd fundamental discriminant d with q | d and 431 not dividing d, establish (H1) the one-digit comparison of Theorem III.4.2 for the pairs (E,f_pm), of levels 431 and 431q, at precisions j=1,2, and (H2)-(H4) for some d: coefficient rank one and finite 2-primary Sha on all three twists, dim S_1=3 with no cyclic factor of order two in Sha(E^(d)), and the three rational residual lines spanning S_1. ARITH-HECKE-ORDER-FOUR-VISIBILITY-CONDITIONAL then makes every element of Sha(E^(d))[4] visible in a quotient of J_0(431d^2) by a finite odd subgroup. (H4) forces the common step-one form and the lines' step-two form to vanish and needs a joint law across two separation steps, beyond Theorem III.4.3. The order-four case of Jetchev-Stein Conjecture 7.1.1 for general elliptic curves is open and is not addressed.
+- **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO** (mathematical; open): (D): for an elliptic curve E of odd prime conductor N with E2 (source reference: `Q`)=0 and E[2] contained in E(Q2), prove that the Wiles defect of E in the ordinary 2-adic Hecke block is at most two. With Conjecture I.1.1 at the block (GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER) this makes ARITH-HECKE-WATKINS-CONDITIONAL unconditional: v2(m_E)>=dim Sel_2(K3)-1>=sel2(E)>=rank, and 4 | m_E for N=1 mod 8. (D) is proved only for D=-N with odd cubic class number. At 4481 and 11321, outside that family, the integral blocks give delta=2 at all nine Z_2-points (ARITH-HECKE-WATKINS-4481-DEFECT, ARITH-HECKE-WATKINS-11321-DEFECT).
 
 Tracked obligations from the catalogue:
 
@@ -108125,7 +108395,6 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-DEGREE-TEN-REAL-CLASS-RANK-FOUR-FIFTH-EXPONENT — mathematical; open.** [Prove ≫ X^(1/5)/(log X)^2 distinct LY2 fields of discriminant <=X with real class three-rank at least four and mirror rank at least four. The fifth-function virtuality condition alone is insufficient even at unrestricted height by (8).](arithmetic/LEVIN_YAN_WILJANEN_FIXED_DENOMINATOR_FIFTH_CLASS.md)
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL — mathematical; open.** [Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0?](arithmetic/SQUAREFULL_TWO_FACTOR_TAIL.md)
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS — mathematical; open.** [Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.](arithmetic/ERDOS_939_FIVE_FULL.md)
-- **GAP-ARITH-HECKE-SLICE-TIGHT-FAMILIES — mathematical; open.** [What structure describes the 87 tight ideals of the mod 2 Hecke table at level 3431 over every extension field, and what do the slice operators that are not induced by the Hecke action mean arithmetically?](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SLICE-COMPOSITE-LEVEL-DEFICIT — mathematical; open.** [Which even parts of mod 2 Hecke factors of S_3 cubic fields fall short of their type bound? Nine prime levels and the composite level 7223 are known; 13 further composite levels are listed as tests.](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-SLICE-EMBEDDING-DIMENSION-SELMER — mathematical; open.** [Does e=omega(N)+dim Sel_2(K3) for the split cubic blocks? For D=-N with N prime the unramified classes occur. Is the realised dyadic inertia rank always two, and can the cubic class group 2-rank grow without bound in this prime-level family?](arithmetic/HECKE_SLICE_PROFILES.md)
 - **GAP-ARITH-HECKE-TWIST-GRADING-SQUAREFREE-LEVEL — mathematical; open.** [Does the mod 2 Hecke factor at squarefree level N carry, for every d \| N, a derivation acting on T_p as multiplication by \[chi_d(p) = -1\]? This holds for the named primes at 21 levels and, with generation by the T_p prime to N, would make every non-Gorenstein factor of this kind at a composite level deficient.](arithmetic/HECKE_SLICE_PROFILES.md)
@@ -108137,6 +108406,10 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-HECKE-TWIST-LOG-CENTRE — mathematical; open.** [Establish or refute the marginal central Gaussian laws for sign-centred first nonzero Taylor coefficients of the 5603 twists, first on the positive sign, then on the negative sign. Deduce the conditioned joint laws or determine the residual dependence.](arithmetic/HECKE_TWIST_LOGARITHMS.md)
 - **GAP-ARITH-HECKE-HIDDEN-ODD-ROWS — mathematical; open.** [Determine whether the odd harmonic prime shifts in the optimal permutation test cross the scan threshold with nonvanishing probability for the actual 431 graph in the typical conductor range, without the short character sum hypothesis.](arithmetic/HECKE_SHUFFLED_GRAPH.md)
 - **GAP-ARITH-HECKE-KUMMER-ALL — mathematical; open.** [For every nonzero rational parameter of the two 431 quartics, establish sufficiency of the full Brauer test without prime-value conjectures, or give a counterexample.](arithmetic/HECKE_KUMMER_OCTICS.md)
+- **GAP-ARITH-HECKE-SLICE-OPERATOR-MEANING — mathematical; open.** [Why do exactly the Frobenius classes of order 3 with odd genus character give the h-direction of the tight-ideal quotients at 1055, 3639 and 3431, and what do the slice operators outside the Hecke image mean?](arithmetic/HECKE_TIGHT_IDEALS_3431.md)
+- **GAP-ARITH-HECKE-COTANGENT-OPEN-ROW — mathematical; open.** [For h=1, 4 \| n and b=000, is e(A)=4? The quartic lift of chi_a exists there, so the twice-odd argument stops, and no database level lies in the row.](arithmetic/HECKE_COTANGENT_OPEN_ROW.md)
+- **GAP-ARITH-HECKE-VISIBILITY-ORDER-FOUR — mathematical; open.** [At raising primes with d_+=d_-=3, does some twist of 431a satisfy (H1)-(H4), so that every element of its 4-torsion Sha is visible at its own level? The one-digit comparison across levels 431 and 431q and a two-step separation law are missing.](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md)
+- **GAP-ARITH-HECKE-WATKINS-SCALAR-AT-TWO — mathematical; open.** [At odd prime conductor with trivial dyadic restriction, is the Wiles defect of every elliptic curve in its ordinary 2-adic block at most two? With the cubic cotangent conjecture this gives v2(m_E)>=dim Sel_2(K3)-1>=sel2(E), Watkins's conjecture in Selmer form for these curves, and 4 \| m_E for N=1 mod 8.](arithmetic/HECKE_WATKINS_SCALAR_AT_TWO.md)
 
 ## Combinatorics
 
