@@ -32,7 +32,7 @@ def check_proof_order(status):
     for topic in status["topics"]:
         nodes.update((node["id"], node) for node in topic["results"])
 
-    prefix = "../unpublished/" + ROOT.name + "/"
+    prefix = "../" + ROOT.relative_to(REPO).as_posix() + "/"
     folders = {prefix + folder + "/": i for i, folder in enumerate(SERIES["papers"])}
     roots = [dict() for _ in ARTICLES]
     locations = defaultdict(set)

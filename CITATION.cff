@@ -2,7 +2,7 @@ cff-version: 1.2.0
 message: >-
   For a Lean formalization, cite this repository and include the project path
   and commit SHA you used. For a paper, cite the edition you consulted.
-  The references below identify the deposited preprints.
+  The references below identify the deposited editions.
 type: software
 title: "jacobian-research: Lean formalizations and mathematical research software"
 authors:
@@ -14,6 +14,16 @@ url: "https://github.com/royvanrijn/jacobian-research"
 
 # Deposited editions from results/<paper>/published/metadata.json, in README order.
 references:
+  - type: book
+    title: "Hecke Algebras and Arithmetic at 2"
+    authors:
+      - family-names: van Rijn
+        given-names: Roy
+        orcid: "https://orcid.org/0009-0000-2808-0645"
+    year: 2026
+    doi: "10.5281/zenodo.25601687"
+    url: "https://zenodo.org/records/25601687"
+
   - type: article
     status: preprint
     title: "Asymptotically Optimal Partitions for Agreement of Many Gaussian Samples"

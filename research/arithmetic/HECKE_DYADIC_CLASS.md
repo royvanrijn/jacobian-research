@@ -1,6 +1,6 @@
 # The position of the dyadic class in the quadratic class group
 
-[Series guide](../../unpublished/hecke-algebras-and-arithmetic-at-2/README.md) · [Volume I, paper 3, §§2–5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
+[Series guide](../../results/hecke-algebras-and-arithmetic-at-2/README.md) · [Volume I, paper 3, §§2–5](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/products.pdf) · [Field and theta certificate](hecke-slice-profiles/replay/check_index_two_14351.py) · [Stored table comparison](hecke-slice-profiles/replay/check_index_two_tables.py)
 
 Write \(P\) for the 2-primary part of the imaginary quadratic class
 group and \(c\) for the projection of the class of a prime above 2.
@@ -37,7 +37,7 @@ choice of cyclic trace parameters. The lengths are
 The type is three and the refined integral comparison is an
 isomorphism. The block is determined by a finite linear calculation.
 
-**Proof.** [Corollary I.3.2.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
+**Proof.** [Corollary I.3.2.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
 uses independent generators \(d_i\) of orders \(n_i\) for the
 trace shifts \(Y_i\), and separately the parameter
 \(X=1+1/\operatorname{tr}(F'R)\) of the cyclic subalgebra for \(c\).
@@ -68,7 +68,7 @@ layer. In \(C\) itself use
 \(X^2=\tilde x^2+\mu(X-\tilde x,X-\tilde x)\) with layer
 multiplication \(\mu\). This restores the missing quadratic term.
 The determinant, ordered equations and dimension count are in
-the [full proof in Volume I, paper 3, §2.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
+the [full proof in Volume I, paper 3, §2.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
 
 ## Transfer from marked finite quotients
 
@@ -77,7 +77,7 @@ Within Corollary I.3.2.2 the following two finite comparisons hold.
 
 * Adjoin all square roots with even valuations outside \(2N\) to
   the field cut out by the truncated dihedral model. The marked
-  group of [Theorem I.3.2.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
+  group of [Theorem I.3.2.4](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
   determines the presentations with \(Y_i,h,j,Z\) named. Keep the
   full dihedral trace orientations, the truncated representation,
   the normalising elements, level inertia and Frobenius, chosen
@@ -156,7 +156,7 @@ Write \(r=\dim Y^3J^2\). Then
 \]
 For \(r=2\) the refined integral comparison is an isomorphism.
 
-The stronger conclusion and the local bound are in [Corollary I.3.2.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
+The stronger conclusion and the local bound are in [Corollary I.3.2.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
 Use \(F\) or \(F(I+H)\) to make the first-order Frobenius scalar.
 The dyadic trace has order four in \(Y\). The ordered equations
 bound \(Y^8J\) by \(\mathfrak m_C^2J^3\). The sign square is
@@ -241,7 +241,7 @@ relations, the descended map gives
   (\lambda(L),\lambda(W))=(0,1).
 \]
 
-**Proof.** Compare [Volume I, paper 1, §2.8](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) and [Volume I, paper 3, §4.2.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex).
+**Proof.** Compare [Volume I, paper 1, §2.8](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) and [Volume I, paper 3, §4.2.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex).
 Modulo \(\delta\) the trace is dihedral. Modulo \(z^2\) the
 cotangent class of \(-1\) and the genus grading give the map
 on \(C\). For \(r=1\) a relation expressing \(Y^2h\) in
@@ -406,8 +406,8 @@ cubic splitting test at good odd primes, coefficient one at
 \(2,p,r\), and the weight-two recursions. The polynomial has
 index four, so reduction suffices at the good odd primes.
 The weight-two Sturm bound proves both identities. Localisation
-preserves the residual eigenform. See [Rouse in Volume I, paper 2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/level-raising.pdf) and
-[Stein in Volume I, paper 1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/reconstruction.pdf). At 345991 use the same argument with
+preserves the residual eigenform. See [Rouse in Volume I, paper 2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/level-raising.pdf) and
+[Stein in Volume I, paper 1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/reconstruction.pdf). At 345991 use the same argument with
 \(p=31,\ r=11161,\ i=4045\). The cusp factors are 11 and
 eleven copies of \(1/11\). The index of the cubic polynomial is two.
 After transporting the masks a vector with left row \((a,b)\)
@@ -530,7 +530,7 @@ index-two theorem, independently of the quaternary theta column,
 the length and the multiplication table at 14351. The original
 weight-one dihedral class series still enter the argument.
 
-**Proof.** See [the geometric part of Theorem I.1.2.12](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
+**Proof.** See [the geometric part of Theorem I.1.2.12](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 for the reduction to residues. A weight-four cusp form with zero odd
 coefficients is a square. Divide by the fourth power of the
 Hasse invariant and take the square root in the function field.
@@ -672,7 +672,7 @@ and zero otherwise. Then
 \[
  H_A=(1+z)[m]+z([a]+[4])+z^2[a]+z^m[4]+\epsilon(z-1)z^a[2].
 \]
-The proof in [Volume I, paper 3, §2.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex) and [Volume I, paper 3, §4.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex)
+The proof in [Volume I, paper 3, §2.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex) and [Volume I, paper 3, §4.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/higher-products.tex)
 counts the words entering \(J^2\) with their original degrees.
 In the first case these are the two quadratic generators and
 the level powers, so \(V_i=\mathfrak m_A^i\cap J^2\). In the
@@ -823,7 +823,7 @@ has independent classes \(Y^3hj,Y^3j^2\). The lengths are
 The refined integral comparison is an isomorphism. The proof uses
 no modular-form computation at the target level.
 
-The [proof of scalar descent in Theorem I.1.2.12](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
+The [proof of scalar descent in Theorem I.1.2.12](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 uses the following reduction of the weight-four obstruction.
 We describe its cubic specialisation. For a character of any odd
 order \(n>1\) as in §2.5, the proof takes binary readings on the
@@ -939,7 +939,7 @@ The evaluation basis is integral and saturated at 2. Intersect
 generalised eigenspaces until the indicated dimensions. There are
 two equal Jordan blocks. Any proper local summand would have one
 block and hence a monogenic algebra by multiplicity one in
-characteristic zero, contradicting Theorem 5.1. See [Volume I, paper 1, Appendix B](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/modular-symbols.tex).
+characteristic zero, contradicting Theorem 5.1. See [Volume I, paper 1, Appendix B](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/modular-symbols.tex).
 
 The additional Fricke check uses \(x=T_3-\bar T_3,\ u=1+U_N\).
 In order 2351, 5791 the ranks of \(ux^i\) are \(2,1,0\)
@@ -998,7 +998,7 @@ No analogue of the cubic unit or sign hypotheses is assumed.
 **Proposition (Order-five character at 6527).**
 The [predicted](https://github.com/royvanrijn/jacobian-research/blob/2b769a643d795abd7d65f0b792048082bafdd8c0/research/arithmetic/HECKE_DYADIC_CLASS.md#an-order-five-class-character-at-6527)
 length is 40 over \(\mathbb F_4\). The symbol proof is given here as a separate check on the
-field proof in [Volume I, paper 3, §2.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
+field proof in [Volume I, paper 3, §2.6](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex).
 The two copies
 of the dual class algebra over a splitting field, constructed in
 §2.5 using all coefficient conjugates, give at least
@@ -1044,7 +1044,7 @@ The unit gives nonproportional dyadic matrices. Its upper right
 Frobenius coefficient differs from the sign coefficient at 1621.
 This prediction uses no Hecke data at this level.
 
-[Corollary I.3.2.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
+[Corollary I.3.2.6](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
 proves the prediction. The field argument uses no modular symbols.
 The [separate symbol test](#the-symbol-pencil-at-17831) checks
 the prediction and a further coefficient.
@@ -1058,7 +1058,7 @@ trivial above 2. Take its residual induction in characteristic
 two. Suppose the degree-\(n\) reflection field has odd class
 number. Use the matrices \(D,G\) obtained from the two dyadic
 bits of a unit by summing against the reflection matrices in
-[Volume I, paper 3, §2.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex). Assume
+[Volume I, paper 3, §2.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex). Assume
 \(a^2=\det D\ne0\) and put \(\lambda=\operatorname{tr}(DG)/a^2\).
 Use a set of level primes representing \(c^{m/2}\), where
 \(m=|c|\). Its coefficient \(b\) is the sum of the weighted
@@ -1097,7 +1097,7 @@ gives no bound on \(j^2J\) modulo the radical times \(J^3\).
 ## Multiplication for three dihedral images
 
 **Corollary (Four dihedral blocks).**
-For the four fields in [Volume I, paper 3, §2.6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
+For the four fields in [Volume I, paper 3, §2.6](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex)
 put \(Y=T_v/\bar T_v+1\).
 
 | Level | Image order | \(v\) | \(m\) | Full length | \(Y^2J\) |
@@ -1161,7 +1161,7 @@ or unit readings. The binary ranks are as follows.
 | \(Y^5+t^i Y^3B\) for \(1\le i\le7\) | 6, 6, 6, 3, 6, 6, 6 |
 | Algebra on \(Y,B,B'\), then also \(T_2\) | 36, 48 |
 
-As explained in [Volume I, paper 3, Appendix B](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/pencil.tex),
+As explained in [Volume I, paper 3, Appendix B](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/pencil.tex),
 a splitting of the primary part would force two exceptional
 ratios counted with multiplicity. Coincidence would give rank
 zero. Thus the desired system exhausts this part. The degree
@@ -1223,7 +1223,7 @@ multiply the ordinary operator by \(\alpha|_\Delta=a z^i\).
 For \(\Gamma/\Delta\) the localised cohomology is concentrated
 in degree one.
 
-[Volume I, paper 2, Theorem P3.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
+[Volume I, paper 2, Theorem P3.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P3.tex)
 uses the following construction.
 
 1. Restrict a smooth injective resolution \(I\) of \(P\) to
@@ -1278,7 +1278,7 @@ The row ranks on \(C,J,J^2,Y^2J\) are \(36,24,12,12\).
 Thus the map to \(J^\vee\) is onto by binary duality and the
 field trace. The checker also verifies \(J+T_2J=J\),
 \(T_3^{28}=1\) and \(T_3 T_3^{27}(1+t^{-2}T_{17}^2)=Y^2\).
-[Corollary I.3.B.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/pencil.tex)
+[Corollary I.3.B.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/pencil.tex)
 identifies the resulting coefficient with the transpose of the
 relation boundary. The checker verifies the module and ordinary
 coefficient. The degree shift is proved by central restriction.
@@ -1321,7 +1321,7 @@ On the polynomial ring truncated after degree three send
 all other monomials to zero. This functional kills the defining
 ideal by the cyclic presentation, so detects \(hj\bmod\mathfrak m^4\).
 
-[Volume I, paper 3, §2.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex) and [Appendix A](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/field-certificate.tex) give the
+[Volume I, paper 3, §2.5](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/dihedral.tex) and [Appendix A](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/field-certificate.tex) give the
 polynomial, odd class number proof and projected coefficients.
 The [field checker](hecke-slice-profiles/replay/check_order17_orbits.py)
 checks the 17-gon by symmetric divisibility. It certifies the
@@ -1367,7 +1367,7 @@ is \(4/17\). Conditional on each occurring nonzero residual trace
 it is \(1/2\). The least governing Galois field is
 \(\Omega(\sqrt{-11})\) of degree 68 over \(\mathbf Q\).
 
-The [cyclic proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
+The [cyclic proof](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 works under Theorem I.3.2.1 with \(P=\langle c\rangle\). If the class
 at a split prime has projection \(c^e\), its shifted trace is
 \((e\bmod2)\bar a_\ell X\) modulo \((X^2,J)\). Thus \(D_\ell\)
@@ -1416,7 +1416,7 @@ to the natural density among all primes is
              \frac{n-1+\#\{u\in B:u^2=z\}}{2n|B|}.
 \]
 
-The [proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
+The [proof](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 uses the section into \(C/J^2\), where all lifts of the same
 class have equal squares. On \(J\) the square acts by
 \(a^2(u-1)+a^{-2}(u^{-1}-1)\), a unit times \(v-1\).
@@ -1429,7 +1429,7 @@ when \(r_*=0\), has trivial translation stabiliser. For trivial
 \(B\) the entire square action is zero.
 
 **Corollary (A norm bit from a density).**
-For the [matched pair in Volume I, paper 3, §3.4](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+For the [matched pair in Volume I, paper 3, §3.4](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 the rank-eight density equals \(\alpha/12\). The [norm calculation](hecke-slice-profiles/replay/check_two_factors.py)
 gives \(r_*=8,0\) at 165783 and 67802599 respectively. Thus
 \(B=C_2^2,C_2\) in that order. With inducing order three, the
@@ -1456,7 +1456,7 @@ at 165783 and 67802599 have \(P=C_4^2,\ c\) the first
 generator, \(\lambda=0,\ b=1\). The minimum rank of
 multiplication by \(a^2\) over radical elements with \(a^4\ne0\)
 is 28 and 24 respectively over every coefficient extension.
-[Corollary I.3.3.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex) bounds
+[Corollary I.3.3.5](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex) bounds
 the rank using the class quotient and two kernel layers.
 The minimum is attained by \(X\) since
 \(X^2 A\cap J=j^2L+X^2J\). This distinguishes the unmarked

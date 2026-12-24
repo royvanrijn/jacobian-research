@@ -59,7 +59,7 @@ The [local comparison](connected-lines.tex) states the hypotheses of the connect
 
 The modular-symbol replay at 13361 gives the two coefficients 163 and 227 modulo 256 at 19. This checks an upper bound on the depth. The visibility theorem also needs the integral comparison of the two models and the local conditions after twisting. The central joint Gaussian limit remains conditional on individual marginal laws.
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
 - [x] **24. Check finite parity over ramified coefficient rings.**
   In [the split-raise theorem](parity.tex), verify the integral trace comparison on the chosen lattices and the annihilator test, including the refinement for nonunits. At 15947 check why the correction changes finite Selmer parity while preserving corank parity.

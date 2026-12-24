@@ -4,7 +4,7 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "draft",
+  "status": "revision",
   "published": false,
   "catalogued_on": "2026-12-22",
   "number": "II",
@@ -18,7 +18,7 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
     "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
@@ -26,5 +26,6 @@
     "Audit the integral transfer, the component corrections and the six directed minima separately.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
-  "dependencies": "Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem."
+  "dependencies": "Papers 1 and 2 of Volume I supply the local equations, the sign lattices and the scalar raising theorem.",
+  "collection": "../"
 }

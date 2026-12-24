@@ -365,8 +365,8 @@ The subset incidence matrix has diagonal one and is triangular
 in inclusion order. Hence the planes are in direct sum, and their
 exterior squares are independent.
 
-Apply [the simultaneous lifting theorem at exactly two primes](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
-with [the fixed-count argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+Apply [the simultaneous lifting theorem at exactly two primes](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+with [the fixed-count argument](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
 to the finite list with \(i\in I\). The common module is \(V\)
 with its Weil pairing. Use individually admissible primes, with
 the old bad, graph and adjustment places in the fixed set. The
@@ -433,6 +433,6 @@ restriction lies in \(2^{h-1}n X(E^{a_h}/F)\) but not in
 Using an exponent bound on the entire upstairs group instead would fail
 when another summand is larger. The [full torsion test](#which-part-of-the-brauer-group-is-tested)
 and compactness give the result as in the
-[proof in V on character prescriptions](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex).
+[proof in V on character prescriptions](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex).
 This is an existence theorem and does not specify the radicands of
 the earlier explicit example.

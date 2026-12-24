@@ -6,7 +6,7 @@ import re
 import unittest
 
 
-SERIES = Path(__file__).resolve().parents[2] / "unpublished" / "hecke-algebras-and-arithmetic-at-2"
+SERIES = Path(__file__).resolve().parents[2] / "results" / "hecke-algebras-and-arithmetic-at-2"
 
 
 class HeckeReviewTests(unittest.TestCase):

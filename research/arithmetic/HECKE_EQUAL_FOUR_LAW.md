@@ -394,7 +394,7 @@ first changes are sums of single-prime labels even off the
 survival event.
 
 For clarity, the following verifies the independence assertion
-using the [nested commutator calculation in Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+using the [nested commutator calculation in Theorem H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 Take the joint finite field of the first changes, including
 the original plane and the one-direction restrictions for the
 mixed labels. Inertia at the distinct fixed primes spans the
@@ -427,7 +427,7 @@ trivially on the module. It can be made one. Thus this
 permutation of the Frobenius elements flips exactly the selected
 entry, keeping all the lower labels. The coboundary corrections
 at the old places are quadratic labels too. This is the
-[prime translation argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+[prime translation argument](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
 at two restriction indices. Chebotarev and the fixed-label product
 count give joint uniformity. This works for each cell of the
 finite partition by the lower labels defining \(C_0\), which

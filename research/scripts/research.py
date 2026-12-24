@@ -239,6 +239,11 @@ def render_topic(topic: dict, evaluation: dict | None = None) -> str:
             paper = Path(source).parent
             metadata = ROOT / paper / "metadata.json"
             paper_meta = json.loads(metadata.read_text()) if metadata.is_file() else {}
+            # A chapter belongs to the collection's submission. Its current
+            # proof may be newer than the separately archived public edition.
+            if paper_meta.get("collection"):
+                collection = reference(paper_meta["collection"], metadata.parent, directory=True)
+                paper_meta = json.loads((collection / "metadata.json").read_text())
             if paper_meta.get("status") == "submission-pending":
                 submission = paper_meta["submission"]
                 state = "Under review" if submission.get("status") == "under-review" else "Submission pending"
@@ -355,14 +360,38 @@ def check_extracted_sources(meta: dict, directory: Path, sealed_names: set[str])
                 f"extracted publication source changed: {directory.name}/{local}")
 
 
+def check_zenodo_book(meta: dict, directory: Path, seal: dict) -> None:
+    """Bind the complete book deposit to the retained Zenodo API response."""
+    data = reference("zenodo-metadata.json", directory).read_bytes()
+    assert hashlib.sha256(data).hexdigest() == seal["metadata_sha256"], "Zenodo metadata changed"
+    record = json.loads(data)
+    assert record["state"] == "done" and record["submitted"] is True
+    assert meta["zenodo"] == f"https://zenodo.org/records/{record['id']}"
+    assert record["metadata"]["resource_type"]["subtype"] == "book"
+    for key in ("doi", "publication_date", "title"):
+        assert record["metadata"][key] == meta[key], f"Zenodo book {key} mismatch"
+    remote = {f["key"]: f["checksum"] for f in record["files"]}
+    local = {item["file"]: "md5:" + item["md5"] for item in seal["files"]}
+    assert local == remote and len(local) == len(seal["files"]) == len(record["files"]), (
+        "Zenodo book inventory mismatch")
+    if meta["source"] is None:
+        # A book released with only its PDF and computation package has
+        # no deposited TeX. Do not silently substitute the working source.
+        package = meta["computations"]
+        assert package.endswith(".zip") and set(remote) == {meta["pdf"], package, package + ".sha256"}
+        digest, name = reference(package + ".sha256", directory).read_text().split()
+        assert name == package and digest == hashlib.sha256(reference(package, directory).read_bytes()).hexdigest()
+
+
 def check_deposited_edition(path: Path) -> None:
     """Validate the immutable public edition separately from a local revision."""
     meta = json.loads(path.read_text())
     assert all(isinstance(meta[key], str) and meta[key].strip()
-               for key in ("title", "summary", "status", "source", "pdf")), str(path)
+               for key in ("title", "summary", "status", "pdf")), str(path)
     assert meta["author"]["name"]
     assert re.fullmatch(r"\d{4}-\d{4}-\d{4}-[\dX]{4}", meta["author"]["orcid"])
-    assert meta["status"] == "published-preprint", f"archive is not a deposited edition: {path}"
+    book = meta["status"] == "published-book" and "zenodo" in meta
+    assert book or meta["status"] == "published-preprint", f"archive is not a deposited edition: {path}"
     if "zenodo" in meta:
         assert re.fullmatch(r"10\.5281/zenodo\.\d+", meta["doi"])
         assert meta["zenodo"].startswith("https://zenodo.org/records/")
@@ -374,7 +403,10 @@ def check_deposited_edition(path: Path) -> None:
                 f"invalid versioned Hexagon publication record: {path}")
     assert re.fullmatch(r"\d{4}-\d{2}-\d{2}", meta["publication_date"])
     reference("README.md", path.parent)
-    reference(meta["source"], path.parent)
+    has_source = not book or meta["source"] is not None
+    if has_source:
+        assert isinstance(meta["source"], str) and meta["source"].strip(), str(path)
+        reference(meta["source"], path.parent)
     assert meta["verification"]["scope"] and meta["verification"]["limits"]
     for evidence in meta["verification"]["evidence"]:
         reference(evidence, path.parent)
@@ -390,7 +422,10 @@ def check_deposited_edition(path: Path) -> None:
         assert hashlib.md5(contents).hexdigest() == item["md5"], f"deposit MD5 mismatch: {item['file']}"
         sealed_names.add(item["file"])
     assert meta["pdf"] in sealed_names, f"published PDF is not the sealed deposited file: {path.parent}"
-    check_extracted_sources(meta, path.parent, sealed_names)
+    if book:
+        check_zenodo_book(meta, path.parent, seal)
+    if has_source:
+        check_extracted_sources(meta, path.parent, sealed_names)
 
 
 def check_portfolio() -> tuple[int, int]:

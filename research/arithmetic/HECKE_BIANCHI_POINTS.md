@@ -156,7 +156,7 @@ character. Indeed the two framed marked points coincide modulo
 four, so their difference divided by four is a tangent (expand
 the equations at the residue point). At trivial residual image
 the matrix tangents are exactly the trace-zero unit characters,
-by [P10.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex)
+by [P10.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/P10.tex)
 and the [dyadic tangent calculation](HECKE_BIANCHI_COMPARISON.md#the-marked-special-fibre-at-431).
 Conversely adding four times any such tangent with mark shift
 zero to a marked point modulo eight preserves the equations,

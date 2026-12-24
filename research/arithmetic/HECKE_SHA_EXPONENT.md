@@ -205,8 +205,8 @@ The adjustment is locally square at the indicated places. At the
 two new primes \(H^1(\mathbb Q_p,V)=0\), and everywhere else good
 unramified conditions are unchanged. The planes are in direct sum,
 so their exterior squares are independent. Apply
-[Theorems G and H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
-with [P14 at exactly two primes](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
+[Theorems G and H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+with [P14 at exactly two primes](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 One may include the whole current cube in the list so that all
 graph and earlier adjustment primes are in the bad set, and impose
 conditions only on the indicated sublist. The first forms are

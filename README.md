@@ -1,6 +1,6 @@
 # AI Math Research
 
-Mathematical research by Roy van Rijn, developed with AI research assistants, especially OpenAI Codex. This repository brings together written proofs, exact computations and Lean formalizations around the Jacobian Conjecture, polynomial maps, moment-vanishing problems and additive number theory.
+Mathematical research by Roy van Rijn, developed with AI research assistants, especially OpenAI Codex. This repository brings together written proofs, exact computations and Lean formalizations around the Jacobian Conjecture, polynomial maps, moment-vanishing problems, additive number theory and the arithmetic of modular forms.
 
 Current PDFs and sources are linked below. The [paper catalogue](results/) records submissions and public deposits.
 
@@ -8,6 +8,7 @@ Current PDFs and sources are linked below. The [paper catalogue](results/) recor
 
 | Paper | Main result | Read |
 |---|---|---|
+| **Hecke Algebras and Arithmetic at 2** | Reconstructs Hecke algebras from sign actions and local Galois equations. Over a tower of multiquadratic fields, the two-primary Tate–Shafarevich exponent grows with the field degree even though every rational character twist has trivial two-Selmer group. | [Book and sources](results/hecke-algebras-and-arithmetic-at-2/) · [Zenodo · 24 December 2026](https://zenodo.org/records/25601687) · Hexagon pending (`hexagon:2612.07214`) |
 | **Erdős Problem 943 and the Asymptotics of Square-Full Triples** | Proves the subpower bound for sums and bounded differences of square-full numbers in Lean and derives asymptotics for square-full triples. | [Paper and verification](results/square-full-sums-and-triples/) · [Draft and submission times](results/square-full-sums-and-triples/#draft-and-submission-history) · [Hexagon v1](https://hexagonmath.org/2612.02061v1) · [Palomar proof](https://palomar-registry.org/entry.html?id=PALOMAR-2026-12-18-000012&version=1) |
 | **Asymptotically Optimal Partitions for Agreement of Many Gaussian Samples** | Gives the sharp many-sample Gaussian agreement asymptotic, the simplex exponent gap and exactly balanced low-influence counterexamples. | [Paper and verification](results/gaussian-many-sample-agreement/) · [Hexagon v1](https://hexagonmath.org/2611.01282v1) |
 | **Quantitative Gaussian Simplex Stability at Small Positive Correlations** | Proves a dimension-uniform quadratic label-distance deficit for balanced Gaussian partitions at small positive correlations, for every fixed cell count. | [Paper and verification](results/plurality-small-positive-correlations/) · [Hexagon v1](https://hexagonmath.org/2611.01281v1) |
@@ -30,7 +31,7 @@ Current PDFs and sources are linked below. The [paper catalogue](results/) recor
 
 ## How to cite
 
-**Papers.** Use the Zenodo DOI or versioned Hexagon link for the edition you read. [CITATION.cff](CITATION.cff) lists the deposited preprints. If you rely on a later repository revision, cite its title and link to the exact commit.
+**Papers.** Use the Zenodo DOI or versioned Hexagon link for the edition you read. [CITATION.cff](CITATION.cff) lists the deposited editions. If you rely on a later repository revision, cite its title and link to the exact commit.
 
 **Lean formalizations.** Use GitHub’s **Cite this repository** for the software citation. Include the [foundations](research/foundations/formal/) or [arithmetic](research/arithmetic/formal/) project path and commit SHA. If you use the accompanying paper, cite it separately.
 

@@ -4,7 +4,7 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "draft",
+  "status": "revision",
   "published": false,
   "catalogued_on": "2026-12-23",
   "number": "I.1",
@@ -18,7 +18,7 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build.",
     "internal_review": "Targeted proof and source checks recorded under Review in README.md. The reader had access to the manuscript sources and research record. PDF-only blind reading has not taken place."
   },
@@ -26,5 +26,6 @@
     "Check the integral comparison without a free Fricke sign, the paired forms at even class number and the hypotheses of the Hilbert variant.",
     "Obtain a blind reading of the standalone PDF and check its references to the rest of the series."
   ],
-  "dependencies": "Independent of the other papers."
+  "dependencies": "Independent of the other papers.",
+  "collection": "../../"
 }

@@ -224,8 +224,8 @@ This induction never extends a higher bit across a failed lift.
 
 **Proof of the theorem.** We spell out the analytic input from
 [the weighted estimate for odd lists](HECKE_EQUAL_FOUR.md#the-weighted-input),
-which uses [Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
-and [the omitted-coordinate estimate](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
+which uses [Theorem H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+and [the omitted-coordinate estimate](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 Use any fixed number of increasing distinct admissible primes
 ordered by their product, excluding a fixed finite set. For the
 product \(v\) of selected prime positions, at height \(k\ge2\)

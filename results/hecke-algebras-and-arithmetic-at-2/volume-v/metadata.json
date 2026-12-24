@@ -4,7 +4,7 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "draft",
+  "status": "revision",
   "published": false,
   "catalogued_on": "2026-12-23",
   "number": "V",
@@ -18,7 +18,7 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
@@ -30,5 +30,6 @@
     "Audit the contraction formula and the ramification minima, including the distinction between transposition and split primes.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
-  "dependencies": "Volume III supplies the squarefree level results and the retention of Selmer classes. Volume IV supplies the marked pairings, cube reciprocity and the two relaxed primes."
+  "dependencies": "Volume III supplies the squarefree level results and the retention of Selmer classes. Volume IV supplies the marked pairings, cube reciprocity and the two relaxed primes.",
+  "collection": "../"
 }

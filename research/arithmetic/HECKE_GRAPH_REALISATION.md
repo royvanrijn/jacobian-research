@@ -56,10 +56,10 @@ additional prime factors for each fixed \(b\ge h\), including when
 each prime is individually admissible. For \(h=1\) this includes a
 single prime. The fixed-count assertion uses the conductor-order
 part of [Theorem H](HECKE_PRIME_DEPTH.md#marked-higher-pairings-in-conductor-order)
-and [P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
+and [P14](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 Existence with \(h\) individually admissible primes also follows
 from the successive limits in the
-[proof of Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+[proof of Theorem H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 The auxiliary primes enter the conductor squared. These are restricted
 twist families. The results make no assertion about all discriminants,
 semistable level raising or the second pairing on individual primes.
@@ -95,7 +95,7 @@ that \(B_2\) is perfect is \(P_d\) by the
 [alternating form count](HECKE_PRIME_DEPTH.md#prescribed-flags-in-the-primary-group).
 If \(d=0\) the first form alone suffices.
 
-In the notation of the [lifting rule](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
+In the notation of the [lifting rule](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
 \(F_j=2^{j-1}\operatorname{Sel}_{2^j}\subseteq S\).
 We now have \(F_3=0\). Rational classes modulo two lift through
 every stage, so the rank is zero. The Kummer sequence identifies
@@ -287,7 +287,7 @@ under his cohomological hypothesis. The kernel statement is the
 one used in [Morgan–Smith, Theorem 1.3 and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5).
 Here the exact primary group for \(d>0\) uses the subsequent
 conditional form in the draft's Theorem H. These deductions inherit
-the [review obligations of Volume IV](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md#review)
+the [review obligations of Volume IV](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md#review)
 on the first pairing, higher comparison and fixed-count estimates.
 
 For an example choose the four **isolated** arithmetic vertices

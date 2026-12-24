@@ -1,7 +1,7 @@
 # Length at squarefree levels and cotangent directions at prime level
 
-See [Volume I, paper 1, §2.5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex), [§5](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex), [Volume I, paper 3, §3](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
-and [Volume I, paper 3, §6](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex).
+See [Volume I, paper 1, §2.5](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex), [§5](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex), [Volume I, paper 3, §3](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+and [Volume I, paper 3, §6](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex).
 The results have different level hypotheses. Throughout, \(A\)
 is one ordinary full weight-two mod 2 Hecke factor with trivial
 character for a cubic field \(K\) of odd squarefree discriminant
@@ -72,7 +72,7 @@ converge jointly to the same standard Gaussian. Both measures
 satisfy \(\mathbb E 2^{h_1-r}\ll1\). In particular
 \(\sum_K 2^{e(A_K)}\asymp X\log X\).
 
-The [proof of Theorem I.3.6.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
+The [proof of Theorem I.3.6.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/distributions.tex)
 has three steps.
 
 1. [Bhargava–Taniguchi–Thorne, (3), Theorems 1.3–1.4 and Table 1](https://arxiv.org/pdf/2107.12819v2)
@@ -221,7 +221,7 @@ unit parts \(1\bmod4\). Take the binary matrix of these characters
 on degree-two primes over good primes of type \((1,2)\). The
 maximum rank over finite lists of values and primes is exactly \(h\).
 
-The trace argument in [Volume I, paper 3, §3.1.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+The trace argument in [Volume I, paper 3, §3.1.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 first shows that the different is square in the class group by
 comparing the isotropy of \(\operatorname{Tr}(\alpha y^2)\) and
 \(\operatorname{Tr}(y^2)\) away from \(N\) and then at \(N\).
@@ -246,7 +246,7 @@ we have \(h\ge13\), \(e(A)\ge14\) and \(\dim A\ge28\).
 The independent operators are \(T_2-1\) and \(T_\ell\) for
 \(\ell=5,29,53,59,61,67,71,73,79,89,101,103,113\).
 
-The [certificate in Volume I, paper 3, §3.1.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+The [certificate in Volume I, paper 3, §3.1.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 uses seventeen square norms from the abscissae in
 [Rubinstein's Mestre tables](https://math.uwaterloo.ca/~mrubinst/elliptic_curves/index.html#mestre).
 The [integer checker](hecke-slice-profiles/replay/check_prime_fourteen.py)
@@ -360,7 +360,7 @@ On basis points \(T_2\) is the squaring permutation and the
 Atkin–Lehner operators permute the markings. No action by all
 bad-prime Hecke operators on the old space is asserted.
 
-[Theorem I.1.2.10](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) uses
+[Theorem I.1.2.10](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) uses
 Lemma 2.9 independently of scalar descent in Theorem 2.12.
 At each fixed point the displacement has order two, so the lower
 jump is one. By [Köck, Corollary 2.3](sources/koeck-weak-ramification.pdf)
@@ -416,7 +416,7 @@ both forms and modular symbols, and saturates the sign spaces
 separately in coefficients through 19. The combined Smith factors
 are seven units and three twos. This accounts for the three
 conjugate systems over \(\mathbb F_2\). See the example after
-[Corollary I.1.2.11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) for the
+[Corollary I.1.2.11](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex) for the
 argument from the integral lattice to the order.
 
 ## A prime-level normal form
@@ -463,7 +463,7 @@ descent applies. This is the prime specialisation of the
 Both \(uC\) and \(C/uC\) are cyclic over \(\mathbb F_2[x]\).
 Their socle bound and the lower type bound force a socle lift of
 \(T_2-1\) modulo \(C\). Hence \(uA=uC\) and the Fricke quotient
-gives \(\dim uC=r-1\). See [Volume I, paper 1, §5.2](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex).
+gives \(\dim uC=r-1\). See [Volume I, paper 1, §5.2](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/prime-level.tex).
 The auxiliary sign of Theorem I.2.3.8 specialises back to the
 original sign and supplies no further power relation.
 
@@ -531,7 +531,7 @@ be the span of the ramified prime ideals of the cubic in
 \(V=\operatorname{Cl}(K)/2\). Then \(V_{\rm ram}^\perp\subset U_K\)
 and the free quadratic class quotient of Theorem 5.1 holds with
 \(V/V_{\rm ram}\) in place of \(V\). For the proof see
-[Proposition I.3.5.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex).
+[Proposition I.3.5.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex).
 In the octahedral extension for a nonzero character \(\lambda\),
 the local decomposition group at \(p\mid N\) is cyclic or Klein four
 according as \(\lambda([\mathfrak r_p])=0\) or \(1\), where
@@ -550,7 +550,7 @@ At \(13823\) the minimum complex conductor is \(13823^2\).
 
 At \(13823=23\cdot601\) the stored block gives \(e(D_1)=2\),
 attaining the bound with \(d=h=1\).
-[Proposition I.3.5.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex) gives
+[Proposition I.3.5.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/limits.tex) gives
 \[
     D_1=\mathbb F_2[y,b]/(y^2b,b^2+y^4),
     \qquad y=T_7+1,\quad b=T_5 .
@@ -635,7 +635,7 @@ is one. Now
 \[
  (\sqrt{-pa})=\mathfrak S\,(\mathfrak r\mathfrak b_a)\mathcal O_L .
 \]
-The [different calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+The [different calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 gives \(\chi_a(\mathfrak r)=0\), proving the sign formula.
 The dihedral partner has value one since the quadratic ramified
 ideal is principal. On the weight-two pair \(U_p\) extracts
@@ -656,7 +656,7 @@ In the stated sufficient case all order-two classes are doubles.
 **Proposition (A trace-form formula for the total sign).**
 Allow either sign of the odd squarefree cubic discriminant
 \(D=\pm N\equiv1\bmod8\), still with 2 split completely.
-For a [row class](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+For a [row class](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 \(z\), valuations may be odd only at the simple primes over
 \(p\mid N\). Write \(\varepsilon(z)\) for its three dyadic
 unit bits against \(-1\), \(r(z)\) for its negative real signs
@@ -683,7 +683,7 @@ at reciprocity of \(-1\) is
 This holds before assuming that every row is realised.
 
 **Proof.** First take all finite valuations even. Apply the
-[trace-form argument of Volume I](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+[trace-form argument of Volume I](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 to \(\operatorname{Tr}_{K/\mathbb Q}(z y^2)\) and compare with
 \(z=1\). For a diagonal ternary form \(\langle a,b,c\rangle\)
 the test is \((-ab,-ac)_v\), equal to \(+1\) for isotropy.
@@ -813,7 +813,7 @@ all vanished to first order the [unramified row bound](#the-cubic-class-group-in
 would give at most one trace direction.
 
 For an inertia difference \(H_s\) and Frobenius \(F\) at
-reciprocity of 2 the [ordered equations](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+reciprocity of 2 the [ordered equations](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 give \(tH_s=H_s(F-1)\) and \(t^2=(1+t)\operatorname{Tr}F\),
 with \(\operatorname{Tr}F\in\mathfrak n^2\) by the determinant.
 Thus \(tX,t^2\) in degree two come from products in the trace
@@ -908,7 +908,7 @@ kills the total sign in the cotangent space, and the
 rules out both \(-1\) and \(-\eta\) by their repeated bit.
 This argument uses the tangent of the full block. It requires
 no equality between the cotangent of the trace algebra and its
-image. Use the [ordered equations](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+image. Use the [ordered equations](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 with \(\tau,F\) the matrices at reciprocity of \(-1,2\). Put
 \[
  P=\tau+I,\quad H=P\bmod 2,\quad F_*=F\tau^\sigma,\quad
@@ -925,7 +925,7 @@ a tame generator at the simple prime of \(K\) above \(p\)
 has matrix \(I+E\). Indeed its difference from the identity
 squares to zero and sends a lift of the second vector to
 a lift of the first. This is the basis in the
-[tame mark lemma](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex).
+[tame mark lemma](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex).
 In degree one, with \(x\) dual to the last tangent,
 \[
  H=xE,\qquad
@@ -1274,7 +1274,7 @@ additional tests modulo two and construct a Hecke-balanced form on
 their whole space. Fricke forces this form to have a radical. The
 residual eigenform then belongs to that radical.
 
-**The test space.** Use the [Fricke proof in Volume I](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex),
+**The test space.** Use the [Fricke proof in Volume I](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex),
 from “Corrections on the doubled supersingular divisor” onwards,
 for the curve \(X'\), its odd diamond group \(\Delta\), the bundle
 \(\mathcal L\) twisted by \(\chi_{-p}\), cusp divisor \(Z\), and
@@ -1554,7 +1554,7 @@ Thus the full four-generator formula is equivalent to extension
 of the scalar tangent from \(C\) to \(A\). If it fails, one still
 has a nonscalar ramified tangent in \(A\).
 
-**Proof.** By the [row calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+**Proof.** By the [row calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 \(e(C)\le3\). The [scalar tangent](#the-scalar-direction-at-arbitrary-cubic-class-rank)
 takes value one on \(u\). If \(e(A)=4\), the formula for
 \(\kappa\) gives equality in the row bound and no loss.
@@ -1598,7 +1598,7 @@ We prove the stronger identity \(\mathfrak f=I\).
 
 **The unramified quotient.** Write \(k=\mathbb F_2\),
 \(t=T_2-1\), \(u=1+U_p\), and \(\mathfrak n,\mathfrak m\) for
-the radicals of \(C,A\). Use the [ordered equations](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+the radicals of \(C,A\). Use the [ordered equations](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 with \(F\) a Frobenius at reciprocity of 2. If \(I\subset C\)
 is generated by all the entries of \(H_s=\rho(s)-1\) for dyadic
 inertia \(s\), then
@@ -1731,7 +1731,7 @@ The two trace tangents are represented by
 As before \(\tau,F\) denote inertia at \(-1\) and a Frobenius
 at reciprocity of 2, using \(F\) also for its matrix.
 Use \(x,V,d\) in the special fibre. The
-[row matrix](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+[row matrix](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 gives \(H=x e_{12}\) to first order. The upper right entry
 of \(F-I\) takes value one on \(a\), and the lower left entry
 is \(x\) to first order, since \(\gamma_2+\gamma_3=\gamma_1\).
@@ -1752,7 +1752,7 @@ only \(Vx,Vd\) can be needed beyond degree one.
 **A short chain in the Tate module.** Write the local Tate
 lattice as \(\mathcal L\oplus\mathcal L\) by matrix units and
 put \(L=\mathcal L/2\mathcal L\). We use the
-[ordinary lattice lemma in Paper I.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
+[ordinary lattice lemma in Paper I.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/fricke.tex)
 only for the following facts. The connected submodule is free
 of rank one over the integral order, by the Lie lattice at good
 reduction. The modified Weil pairing identifies the quotient
@@ -1900,12 +1900,12 @@ completion have the same \(U_p\) sign, even if \(e(A)=4\).
 The statement concerns their local completions at the specified
 places. It does not assert their existence.
 
-**The field bit.** The [different calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
+**The field bit.** The [different calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/units.tex)
 gives \([\mathfrak r]\in2\operatorname{Cl}(K)\). Any two choices
 of \(\Delta\) differ by an even-valuation class, so the first
 \(\gamma\) row in the table proves independence.
 
-Fix the residual basis of the [trace rows](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex).
+Fix the residual basis of the [trace rows](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex).
 Thus \(G_K\) fixes the first vector and the first dyadic place
 corresponds to \(e_{12}\). Write \(\rho_4\) for the representation
 on any of the maps counted by \(N_4\). The function
@@ -1927,7 +1927,7 @@ parity exactly \(\mathfrak r\). Here are the local checks.
   odd-prime contributions by minimality.
 * At two write \(\rho_4=I+2M\), with additive binary entries.
   In any lifted basis every entry of \(M\) is a unit character.
-  Indeed the [finite flat lattice argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+  Indeed the [finite flat lattice argument](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
   applies to this finite quotient of the integral trace
   representation. For an entry in column \(i\) take the preimage
   of the line of \(e_i\) under reduction, then quotient the
@@ -2197,7 +2197,7 @@ The [slice correspondence](HECKE_SLICE_PROFILES.md#slices-and-gorenstein-quotien
 now gives the quotient assertion.
 
 **Finding the row.** By the
-[trace rows of Volume I](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
+[trace rows of Volume I](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/01-method/local-equations.tex)
 a tangent of \(A\) restricts on the good traces to a class
 \(z\in\operatorname{Sel}_2(K)\). Indeed the only extra allowed
 valuation, at the simple prime above \(p\), is removed by

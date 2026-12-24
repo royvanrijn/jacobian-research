@@ -132,7 +132,7 @@ summand of order \(2^{D-1}\) supplied by the other. Every integer
 \(D\ge2\) occurs for a positive density of raising primes.
 
 **Proof.** Conditional on ramification at \(q\) and the negative
-sign, the [initial law and sign count](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
+sign, the [initial law and sign count](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
 give mass \(8C/21\) to initial dimension three. The conditioning
 itself has mass \(1/(2(q+1))\). In the notation of the
 [first separation theorem](HECKE_JOINT_PRIMARY.md#the-first-difference-at-exact-depth)
@@ -378,7 +378,7 @@ diamonds by injectivity of \(F\). With \(H\) the Hasse invariant,
 If \(b\ne1\), first \(g\) and then \(f\) are Hasse multiples.
 Hence \(h\) is one too, contrary to the vanishing of every
 odd coefficient of \(h\) and the weight-one injectivity on those
-coefficients. Now the [one-dimensional sign space](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
+coefficients. Now the [one-dimensional sign space](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/02-level-raising/newforms.tex)
 at the original level leaves only the marked embedding. Hence the
 corresponding local summand of the good order on \(B_i\) is
 \(\mathbb Z_2\). Its projector and all its reductions preserve

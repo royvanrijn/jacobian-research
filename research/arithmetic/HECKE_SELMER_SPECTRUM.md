@@ -472,8 +472,8 @@ the curve has rank zero over every finite subfield of the resulting
 totally real multiquadratic extension.
 
 This application uses the project's simultaneous lifting theorems
-[G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
-and [H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+[G](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
+and [H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 Only their [successive prime-selection argument](#which-part-of-the-simultaneous-pairing-argument-is-needed) is needed. The dimension
 results (1) and (3) are independent of these inputs. For comparison,
 [Kim and Yu, Theorem 2](https://arxiv.org/pdf/2612.30264#page=3)
@@ -512,7 +512,7 @@ primes the local cohomology vanishes, and at the remaining good odd
 primes the conditions are unramified. Hence the marked spaces are
 unchanged.
 
-By the [lifting rule](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
+By the [lifting rule](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex),
 termination excludes positive rank and counts two factors of order
 \(2^h\) for each plane removed at \(h\). Multiply only the provisional
 generator by the adjustment to form \(d_j\). This finishes a finite
@@ -542,7 +542,7 @@ compatible with the quotient pairing on the left and the pairing
 \[
                  |anX(B/F)|=\frac{|aY|}{|D_a|\,|\operatorname{rad}\beta_a|}.
 \]
-See the [proof in V on integral change of field](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex).
+See the [proof in V on integral change of field](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/multiquadratic.tex).
 The adjoints use [Morgan–Smith, Corollary 4.9](https://arxiv.org/pdf/2206.13403#page=14)
 with Kummer conditions, preserved by restriction and the local norm.
 Finite descent first gives finiteness upstairs, without global finiteness
@@ -576,9 +576,9 @@ the relation space on the common binary Selmer classes by Kummer
 and inflation–restriction. The sign field cannot lie in the tower
 by private ramification, so the latter restriction is injective.
 Hence \(D=0\). The trace assertion follows by summing the signs.
-The [full tower construction in V](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
-uses [simultaneous retention in III](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) with zero retained space
-and [successive primes in V](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-v/kummer.tex). It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
+The [full tower construction in V](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/characters.tex)
+uses [simultaneous retention in III](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) with zero retained space
+and [successive primes in V](../../results/hecke-algebras-and-arithmetic-at-2/volume-v/kummer.tex). It specialises to \(E=[1,-1,1,-9,-8]\) with \(Y_0=0\).
 
 ### Which part of the simultaneous pairing argument is needed?
 
@@ -591,7 +591,7 @@ fresh primes by the Chinese remainder theorem and Chebotarev.
 The tuple event has limiting mass \(2^{-\binom{s}{2}}\) for \(s\)
 prime slots among independent individually admissible choices.
 
-For the comparison in [IV, Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
+For the comparison in [IV, Theorem H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex)
 keep these restrictions as indicators. In each off-diagonal term for
 first primes \(p,q\), the remaining primes must be squares at both,
 with **no** square test between \(p\) and \(q\). This is the same
@@ -734,9 +734,9 @@ dot product. Use no edges within this new set. On the old vertices
 and this set the adjacency kernel is exactly \(\langle(x_i,0)\rangle\),
 since the columns are independent. Include a separate isolated edge
 per set to ensure distinct supports. Choose all primes by
-[the graph theorem](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex)
+[the graph theorem](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/graphs.tex)
 and take the signed products congruent to one modulo four. By
-[the whole-space calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+[the whole-space calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
 these are precisely the binary Selmer spaces on the same vertex
 classes. Their labels are distinct even modulo \(-431\), so the
 corollary applies with any \(B_i\). One may also attach the requisite
@@ -839,7 +839,7 @@ unique ramified line. At \(431\) the condition remains unramified
 and at two an unramified twist preserves the finite flat group
 scheme on two-torsion. The real cohomology is zero since complex
 conjugation acts as a transposition. Thus \(\xi\) survives by
-the same [local argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+the same [local argument](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
 as for the graph kernels. The change in Selmer parity is zero by
 the transposition condition and KMR. After deleting repetitions
 the labels are distinct modulo \(-431\) by valuation at \(431\).
@@ -1006,7 +1006,7 @@ on the intersection of the two Selmer groups and compute the sum
 of their pairings as in Morgan (3.5)–(3.6). Choose cocycles linearly
 on \(D\). For \(a,b\in M_i\) take a primitive \(\gamma_{ab}\) of
 their Weil cup product unramified outside \(S\), as in
-[Theorem G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
+[Theorem G](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex).
 At each new ramified \(p\), choose \(P_a\in V\) linearly in \(a\in D\)
 with \(a(g)=(g-1)P_a\) on the decomposition group. Such a section
 exists by local vanishing. In the induced-module sequence (8.4)

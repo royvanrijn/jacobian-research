@@ -2,7 +2,7 @@
 
 The case table at the top of Volume I, Section "Which cotangent directions
 survive?"
-([cotangent.tex](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex))
+([cotangent.tex](../../results/hecke-algebras-and-arithmetic-at-2/volume-i/03-products/cotangent.tex))
 leaves one row open for a prime discriminant \(-p\). There the 2-class group of
 the cubic field \(K\) is cyclic (\(h=1\)), the class number \(n\) is divisible
 by 4, and the unramified class character \(\chi_a\) has dyadic column

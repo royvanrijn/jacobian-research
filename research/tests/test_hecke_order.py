@@ -11,7 +11,7 @@ import unittest
 
 
 RESEARCH = Path(__file__).resolve().parents[1]
-SERIES = RESEARCH.parent / "unpublished" / "hecke-algebras-and-arithmetic-at-2"
+SERIES = RESEARCH.parent / "results" / "hecke-algebras-and-arithmetic-at-2"
 spec = spec_from_file_location("hecke_build", SERIES / "build.py")
 build = module_from_spec(spec)
 spec.loader.exec_module(build)
@@ -70,7 +70,7 @@ class HeckeOrderTests(unittest.TestCase):
 
     def test_unregistered_chapter_cannot_bypass_the_order_check(self):
         chapter = SERIES / "volume-iii/logarithms.tex"
-        key = "../unpublished/" + SERIES.name + "/volume-iii/logarithms.tex"
+        key = "../results/" + SERIES.name + "/volume-iii/logarithms.tex"
         docs = []
         status = {"graph": {"coverage": {"documents": docs}}}
         with self.assertRaisesRegex(ValueError, "logarithms.tex"):
@@ -117,8 +117,8 @@ class HeckeOrderTests(unittest.TestCase):
         # only in I.2, so the first paper cannot use it, even indirectly.
         node = {"id": "early"}
         evidence = {"id": "late", "kind": "source", "sources": [
-            {"path": "../unpublished/" + SERIES.name + "/volume-i/02-level-raising/P1.tex"}]}
-        doc = {"path": "../unpublished/" + SERIES.name + "/volume-i/01-method/prime-level.tex",
+            {"path": "../results/" + SERIES.name + "/volume-i/02-level-raising/P1.tex"}]}
+        doc = {"path": "../results/" + SERIES.name + "/volume-i/01-method/prime-level.tex",
                "role": "manuscript", "statements": [{"nodes": ["early"]}],
                "claims": ["early"], "dependencies": []}
         graph = {"nodes": [node, evidence, {"id": "note"}],

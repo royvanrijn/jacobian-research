@@ -333,7 +333,7 @@ pivot. Its log size is \(O_{C,J}(e^\eta\log k)\). Use the two curves
 \(x\). The possible shared pivot causes no change to the comparison
 isogeny. It can be absorbed as a fixed twist on the three objects.
 The sum-and-difference isogeny has adjoint composite \([2]\).
-By [the orthogonal comparison (*)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex),
+By [the orthogonal comparison (*)](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex),
 using [Morgan–Smith, Theorem 1.3(ii) and Example 1.4](https://arxiv.org/pdf/2103.08530v3#page=5),
 the sum of the two bits on their common domain is a height
 \(t-1\) form on the restriction, evaluated on lifts orthogonal
@@ -372,7 +372,7 @@ initial direction \(D\).
   primes does not enlarge global degree-one cohomology of the
   graded piece, by local vanishing and inflation. Exactness then
   bounds the dimensions on the list uniformly as in
-  [P14, the moving lists](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
+  [P14, the moving lists](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex).
 * In the final first-pairing calculation keep the common inactive
   tail multiplier in the moving twist. It affects only constants.
   At defining primes the extra term pairs the varying unit with

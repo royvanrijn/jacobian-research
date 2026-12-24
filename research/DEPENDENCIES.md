@@ -11710,11 +11710,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SQUAREFREE-DECISION](arithmetic/HECKE_BSD.md) | proved | partial | none in declared routes |
 | [ARITH-ELLIPTIC-EVENTUAL-TWO-COPY-BOUND](arithmetic/ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) | proved | partial | none in declared routes |
 | [ARITH-HECKE-SPLIT-RANK-ONE](arithmetic/HECKE_PRIME_DEPTH.md) | proved | partial | none in declared routes |
-| [ARITH-HECKE-RANK-SIGN-TRANSFORM](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-TWIST-ANALYTIC-TAIL](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-JOINT-TWIST-MOMENTS](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
-| [ARITH-HECKE-ELLIPTIC-TWIST-ORDER-MOMENTS](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-RANK-SIGN-TRANSFORM](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWIST-ANALYTIC-TAIL](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-JOINT-TWIST-MOMENTS](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-TWIST-MOMENTS-BY-CONDUCTOR](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
+| [ARITH-HECKE-ELLIPTIC-TWIST-ORDER-MOMENTS](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex) | proved | partial | none in declared routes |
 | [ARITH-HECKE-CUBE-INTEGRAL-ACTION](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-CUBE-AUXILIARY-FACES](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-CUBE-EQUAL-FOUR](arithmetic/HECKE_EQUAL_FOUR.md) | proved | complete | none in declared routes |
@@ -11755,7 +11755,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-SHA-PATH-TOWER](arithmetic/HECKE_PAIRED_PATHS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SHA-PATH-RECURSION](arithmetic/HECKE_PAIRED_PATHS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-SHA-PATH-OCTIC](arithmetic/HECKE_PAIRED_PATHS.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-CUBE-RELAXED-READING](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/relaxed.tex) | proved | complete | none in declared routes |
+| [ARITH-HECKE-CUBE-RELAXED-READING](../results/hecke-algebras-and-arithmetic-at-2/volume-iv/relaxed.tex) | proved | complete | none in declared routes |
 | [ARITH-HECKE-CUBE-RELAXED-MATRIX](arithmetic/HECKE_EQUAL_FOUR_LAW.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-CUBE-CONDITIONAL-LAW](arithmetic/HECKE_EQUAL_FOUR_LAW.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-CUBE-OCTIC-LAW](arithmetic/HECKE_EQUAL_FOUR_LAW.md) | proved | complete | none in declared routes |
@@ -11906,7 +11906,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-HECKE-COTANGENT-OPEN-ROW-CENSUS](arithmetic/HECKE_COTANGENT_OPEN_ROW.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-TIGHT-HECKE-ACTIONS](arithmetic/HECKE_TIGHT_HECKE_ACTIONS.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-COTANGENT-SECOND-ORDER-READING](arithmetic/HECKE_COTANGENT_OPEN_ROW.md) | proved | complete | none in declared routes |
-| [ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS](../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) | proved | complete | none in declared routes |
+| [ARITH-HECKE-FOUR-SELMER-NEAR-COMPANIONS](../results/hecke-algebras-and-arithmetic-at-2/volume-iii/retention.tex) | proved | complete | none in declared routes |
 | [ARITH-HECKE-VISIBILITY-SPANNING](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-ORDER-FOUR-RAISING-PRIMES](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md) | proved | complete | none in declared routes |
 | [ARITH-HECKE-ORDER-FOUR-VISIBILITY-CONDITIONAL](arithmetic/HECKE_VISIBILITY_ORDER_FOUR.md) | proved | complete | none in declared routes |

@@ -1,0 +1,22 @@
+{
+  "record": "https://zenodo.org/records/25601687",
+  "retrieved": "2026-12-24",
+  "metadata_sha256": "3809e0567fbd55bd45f9b0156f3538e50026eb7b2c9b1087c95dd43412452a18",
+  "files": [
+    {
+      "file": "hecke-algebras-and-arithmetic-at-2.pdf",
+      "md5": "966acfa076afc8d213bfe18510ffbedd",
+      "sha256": "c09db5de75c264acafa944d53be8225f4ac217c6974c0404190cbd0d4e8c7733"
+    },
+    {
+      "file": "computations.zip",
+      "md5": "97004e278e5f2e74a414b57b4b158209",
+      "sha256": "9c8d2af44b95a2787f0f15710dc7abd5021c18ec679e5bc18c57450716adf825"
+    },
+    {
+      "file": "computations.zip.sha256",
+      "md5": "57d801dbf71e828fa85cfc0878473086",
+      "sha256": "31e73e48a462dd51f78d4d5578c8905ca014623f1a916386b159be6fe90a87cb"
+    }
+  ]
+}

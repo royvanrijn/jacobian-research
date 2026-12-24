@@ -255,7 +255,7 @@ Here are the uniformity details for this reduction.
   each on at most four copies of the residual module. Their
   cocycles, actions and cup primitives have bounded targets.
   Primitives can be cleared of extraneous odd ramification as in
-  [the first-form calculation](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+  [the first-form calculation](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
   For each evaluation the product of the local signs at the
   defining primes is **one** quadratic character of \(q\).
   Indeed each term there is a fixed local character paired with

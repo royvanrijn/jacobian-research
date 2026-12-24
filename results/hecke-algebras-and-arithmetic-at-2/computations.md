@@ -1,8 +1,9 @@
 # Hecke Algebras and Arithmetic at 2
 
-Computations for the five volumes by Roy van Rijn. This is a draft package.
+Computations for the five volumes by Roy van Rijn.
 The exact research revision and source directory are in SOURCE.txt.
-The README and command index accompany that snapshot. No DOI has been assigned.
+The [Zenodo edition](https://zenodo.org/records/25601687) preserves the original archive.
+This package accompanies the current revision of the book.
 
 ## Quick start
 

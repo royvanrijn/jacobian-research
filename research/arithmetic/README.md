@@ -2829,11 +2829,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | A terminating two-branch test on the squarefree Selmer plane | Internal result | proved | [Source](HECKE_BSD.md) |
 | Eventually at most two quotient copies in the fixed elliptic division fields | Internal result | proved | [Source](ELLIPTIC_EXCEPTION_CLASS_GROUP_MULTIPLICITIES.md) |
 | The negative row of the split raise has coefficient rank one | Internal result | proved | [Source](HECKE_PRIME_DEPTH.md) |
-| Joint density of small analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
-| A uniform tail for central orders in quadratic twist families | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
-| All fixed joint moments of analytic orders and coefficient ranks | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
-| Weighting the joint twist law by the largest newform conductor | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
-| Every fixed positive analytic moment of elliptic twists | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| Joint density of small analytic orders and coefficient ranks | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| A uniform tail for central orders in quadratic twist families | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| All fixed joint moments of analytic orders and coefficient ranks | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| Weighting the joint twist law by the largest newform conductor | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| Every fixed positive analytic moment of elliptic twists | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
 | A single relation for the integral action on the primary group | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
 | Three auxiliary faces prescribe all pair and triple bits | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
 | Sharp unbounded exponent with a common two-Selmer plane | Internal result | proved | [Source](HECKE_EQUAL_FOUR.md) |
@@ -2874,7 +2874,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Maximal primary exponent with vanishing rational Selmer groups | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
 | Elementary divisors from the two signed restrictions | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
 | Octic fields with the same graph and different elementary divisors | Internal result | proved | [Source](HECKE_PAIRED_PATHS.md) |
-| Two split primes read the lifting bits on the common plane | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md) |
+| Two split primes read the lifting bits on the common plane | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/README.md) |
 | Two test primes read auxiliary pairings without a finiteness assumption | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | Conditional law of the pair and triple coefficients | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
 | The octic lifting bit and the elementary-divisor distribution | Internal result | proved | [Source](HECKE_EQUAL_FOUR_LAW.md) |
@@ -3025,7 +3025,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Exactly two cubic fields in the open cotangent row below 200000, under GRH | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
 | Which named Hecke operators act on the tight-ideal quotients at 1055, 3639 and 3431 | Internal result | proved | [Source](HECKE_TIGHT_HECKE_ACTIONS.md) |
 | Dyadic reading of the quartic lift in the open cotangent row | Internal result | proved | [Source](HECKE_COTANGENT_OPEN_ROW.md) |
-| Mazur-Rubin near-companion conjecture at n=4 for full S3 image | Unpublished; independent review pending | proved | [Source](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
+| Mazur-Rubin near-companion conjecture at n=4 for full S3 image | Submission pending at Hexagon | proved | [Source](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/README.md) |
 | Spanning criterion for visibility of every marked class | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Raising primes where the conductor-431 curve agrees with both new lines modulo eight | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |
 | Conditional visibility of all 4-torsion Sha classes of a twist of 431a | Internal result | proved | [Source](HECKE_VISIBILITY_ORDER_FOUR.md) |

@@ -39,7 +39,7 @@ The dual in the [polarisation sequence](polarisation.tex) carries the Tate twist
 
 [Release scope](../README.md#release-scope) · Internal mathematical review in progress.
 
-Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
+Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding. See the [series review index](../README.md#review).
 
 ### Findings on this edition
 

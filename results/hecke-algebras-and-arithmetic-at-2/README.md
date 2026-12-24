@@ -2,9 +2,16 @@
 
 *An investigation into integral structure, arithmetic reconstruction and its limits*
 
-Five volumes by Roy van Rijn. Working edition for mathematical review.
+Five volumes by Roy van Rijn · [Zenodo, 24 December 2026](https://zenodo.org/records/25601687) · Hexagon submission pending (`hexagon:2612.07214`)
 
-[Read the collection](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Single-file TeX](sources/hecke-algebras-and-arithmetic-at-2.tex) · [Separate articles](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
+| Edition | Contents |
+|---|---|
+| [Zenodo book](published/) · [DOI 10.5281/zenodo.25601687](https://doi.org/10.5281/zenodo.25601687) | [816 pages](published/hecke-algebras-and-arithmetic-at-2.pdf) with the [deposited computation archive](published/computations.zip). |
+| [Current revision](hecke-algebras-and-arithmetic-at-2.pdf) | 817 pages. Adds the [GRH-conditional census for the open cotangent case](volume-i/03-products/cotangent.tex) and the [four-Selmer near-companion corollary](volume-iii/retention.tex) under the full two-torsion image hypothesis. |
+
+Cite the DOI for the deposited edition. For additions in the revision, cite the [revision in Git](https://github.com/royvanrijn/jacobian-research/commit/393112f3119cbdc0c252de8d23bb8397552e7510).
+
+[Read the current revision](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Single-file TeX](sources/hecke-algebras-and-arithmetic-at-2.tex) · [Separate articles](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
 
 ## Reading order
 
@@ -136,6 +143,6 @@ The numbers preserve the order of the 31 `next_steps` entries at `6b2f1ee3d`. Th
 
 All 34 inherited checks have an internal finding beside the relevant step. The additional review tasks in the volume guides are tracked separately. Each linked checklist gives the proof location, the specific argument to check and the limits of any finite tests. An unchecked box means that proof review is outstanding. Some mathematical questions have since been answered under stated hypotheses, including geometric detection (01b) and the rank-one result at 5603 (06). The [research graph](../../research/MATH_STATUS.json) records mathematical status separately.
 
-Blind reading, external review, independent replay and formal verification remain outstanding. These volumes are drafts. No public deposit has been made.
+Blind reading, external review, independent replay and formal verification remain outstanding. The Zenodo deposit records the book as it stood before the two additions listed above.
 
 Commands 135–140 were run internally from the extracted archive and their output compared with the research copies. They cover the local label and matrix calculations, graph completions and marked isometries, the carries and small lifting fibres, the spin sieve identities, the quartic invariants and the local and residue calculations. See the chapter reviews for the limits of these checks.

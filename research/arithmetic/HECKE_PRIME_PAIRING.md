@@ -497,7 +497,7 @@ modulo eight. We need the mixed character on a thinner set and
 weights on both primes. For the unweighted graph \(e\) alone,
 the qualitative version of (P) with error
 \(o(Y\log\log Y/\log Y)\) already follows from the
-[omitted-coordinate argument in P14](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+[omitted-coordinate argument in P14](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
 at \(s=j=2\), with the first bits as vertex labels. The following
 proof keeps the product cutoff in the Cauchy–Schwarz step and
 makes the saving explicit.

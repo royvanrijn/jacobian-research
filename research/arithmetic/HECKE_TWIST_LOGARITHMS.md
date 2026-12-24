@@ -87,7 +87,7 @@ condition on heights of generators.
 ### Scope for longer lists
 
 Use any fixed list satisfying the hypotheses of
-[P11.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
+[P11.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
 with an identified common residual representation \(U\).
 Thus the forms have weight two, odd squarefree level, trivial character,
 ordinary degree-one dyadic place with completion \(\mathbb Q_2\), and
@@ -243,7 +243,7 @@ of \(y\), naturality gives
 \(2^{j-2}\langle\phi u,\phi v\rangle=2^{j-1}\langle u,v\rangle\)
 in the Cassels–Tate pairing. Any ambiguity is in \(K\cap K^\perp\).
 This is the adjoint calculation of
-[(J4) in the joint primary law](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/primary.tex)
+[(J4) in the joint primary law](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/primary.tex)
 with the induced module in place of the diagonal quotient. The argument
 uses duality and the local conditions, with no law on the induced space.
 
@@ -372,7 +372,7 @@ with unitary coefficients \(\lambda_F(n)\chi_{d'}(n)\) and
 completion \((C_F |d'|)^s\Gamma(s+1/2)\),
 \(C_F=\sqrt{N_F}/(2\pi)\). There are finitely many \(F\).
 We use the extension to such forms verified in
-[the analytic tail proof](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex),
+[the analytic tail proof](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex),
 paragraph on analytic inputs. In particular this
 uses the finite family closed under twisting at the bad primes,
 Ramanujan, the same gamma factor and quadratic twist rule at all

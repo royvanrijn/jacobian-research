@@ -229,8 +229,8 @@ the supports were first specified. For each successive direction,
 multiply its square class by a product of two fresh three-cycle
 primes, individually locally square at all original, graph and
 earlier auxiliary primes. The planes do not change. By
-[the two-prime form of Theorem H](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
-and [the simultaneous prescription](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex),
+[the two-prime form of Theorem H](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+and [the simultaneous prescription](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex),
 the first forms can all be zero and the second forms all nonzero
 on this batch. The proportion at this step is
 \(4^{-2^{i-1}}\) for the fixed preceding choices. Indeed wedge
@@ -321,7 +321,7 @@ This absorbs the constant term and proves (1).
 
 Every \(f_j\) extends to an alternating functional on wedges by
 prescribing its values on \(l\wedge v\) for \(v\) in the complement.
-Apply [Theorem G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
+Apply [Theorem G](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
 once per direction to the entire affected list \(x_j=1\).
 The corrections add, with all earlier auxiliary primes included
 in the fixed local labels. Thus **every first form becomes zero**
@@ -335,7 +335,7 @@ proportion. We need the second bits only on its current batch.
 A nonzero character of those bits with nonzero total wedge is
 balanced by H. For a cancelling character, let \(J\) be its
 support. Then \(\sum_{x\in J}v_x=0\) in the chosen complement.
-The [vertex-test proof, (V1)–(V3)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/shared-planes.tex)
+The [vertex-test proof, (V1)–(V3)](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/shared-planes.tex)
 applies with the following two changes.
 
 1. The matrix \(\sum_{x\in J}l v_x^t\) is already zero. No

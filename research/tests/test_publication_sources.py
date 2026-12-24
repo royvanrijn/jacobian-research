@@ -157,6 +157,53 @@ class CurrentAndDepositedEditionTests(unittest.TestCase):
                     research.check_portfolio()
                 (self.deposited / name).write_bytes(contents)
 
+    def make_book_deposit(self):
+        self.current_meta.update(status="submission-pending", submission={
+            "venue": "Hexagon", "reserved_identifier": "hexagon:2612.00001",
+        })
+        self.write_json(self.current / "metadata.json", self.current_meta)
+        meta = self.deposited_meta
+        meta.update(status="published-book", source=None, computations="data.zip")
+        meta["verification"]["evidence"] = ["zenodo-metadata.json"]
+        self.write_json(self.deposited / "metadata.json", meta)
+        (self.deposited / "main.tex").unlink()
+        package = b"computation archive"
+        checksum = hashlib.sha256(package).hexdigest() + "  data.zip\n"
+        self.seal["files"] = [row for row in self.seal["files"] if row["file"] == "paper.pdf"]
+        for name, contents in (("data.zip", package), ("data.zip.sha256", checksum.encode())):
+            (self.deposited / name).write_bytes(contents)
+            self.seal["files"].append({"file": name, "sha256": hashlib.sha256(contents).hexdigest(),
+                                       "md5": hashlib.md5(contents).hexdigest()})
+        snapshot = self.deposited / "zenodo-metadata.json"
+        self.write_json(snapshot, {
+            "state": "done", "submitted": True, "id": 12345,
+            "metadata": {"title": meta["title"], "doi": meta["doi"],
+                         "publication_date": meta["publication_date"], "resource_type": {"subtype": "book"}},
+            "files": [{"key": row["file"], "checksum": "md5:" + row["md5"]} for row in self.seal["files"]],
+        })
+        self.seal["metadata_sha256"] = hashlib.sha256(snapshot.read_bytes()).hexdigest()
+        self.write_json(self.deposited / "deposited-files.json", self.seal)
+
+    def test_book_without_deposited_tex_and_pending_submission(self):
+        self.make_book_deposit()
+        self.assertEqual(research.check_portfolio(), (1, 1))
+        self.seal["files"].pop()
+        self.write_json(self.deposited / "deposited-files.json", self.seal)
+        with self.assertRaisesRegex(AssertionError, "Zenodo book inventory mismatch"):
+            research.check_portfolio()
+
+    def test_book_binds_the_original_zenodo_metadata(self):
+        self.make_book_deposit()
+        (self.deposited / "zenodo-metadata.json").write_text("{}")
+        with self.assertRaisesRegex(AssertionError, "Zenodo metadata changed"):
+            research.check_portfolio()
+
+    def test_preprint_still_requires_a_source(self):
+        self.deposited_meta["source"] = None
+        self.write_json(self.deposited / "metadata.json", self.deposited_meta)
+        with self.assertRaises(AssertionError):
+            research.check_portfolio()
+
     def test_pending_submission_can_live_in_results_without_a_public_archive(self):
         submitted = self.current.parent / "pending"
         submitted.mkdir()

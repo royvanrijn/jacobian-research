@@ -1,0 +1,47 @@
+{
+  "title": "Hecke Algebras and Arithmetic at 2",
+  "author": {
+    "name": "Roy van Rijn",
+    "orcid": "0009-0000-2808-0645"
+  },
+  "summary": "An investigation into integral structure, arithmetic reconstruction and its limits.",
+  "status": "published-book",
+  "publication_date": "2026-12-24",
+  "doi": "10.5281/zenodo.25601687",
+  "concept_doi": "10.5281/zenodo.25601686",
+  "zenodo": "https://zenodo.org/records/25601687",
+  "license": "CC-BY-4.0",
+  "resource_type": {
+    "title": "Book",
+    "type": "publication",
+    "subtype": "book"
+  },
+  "keywords": [
+    "Hecke algebras",
+    "modular forms",
+    "elliptic curves",
+    "Galois representations",
+    "congruences",
+    "arithmetic geometry",
+    "Selmer groups",
+    "Tate–Shafarevich groups"
+  ],
+  "abstract": "<p>This five-volume research monograph investigates which arithmetic information is encoded in the integral structure and multiplication of Hecke algebras at two, and which information is lost under reduction, isogeny, twisting and extension of the ground field. Starting from two elliptic curves of conductor 431, it develops a sign-equation reconstruction method and connects it to integral modular geometry, Selmer groups, higher pairings and Tate&ndash;Shafarevich groups. The collected edition includes seven individually citable manuscripts, a general introduction, an epilogue and a computational index. A companion archive supplies scripts, data and reproducibility instructions.</p>",
+  "abstract_format": "html",
+  "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
+  "pages": 816,
+  "source": null,
+  "source_revision": "b70694305d6e81d2f94397a394409fb3abd47f1d",
+  "computations": "computations.zip",
+  "current_edition": "../",
+  "publication_record_checked": "2026-12-24",
+  "verification": {
+    "scope": "The three files match the sizes and MD5 digests in the Zenodo record and the bytes in the specified Git revision. Local SHA-256 digests are in deposited-files.json.",
+    "limits": "Zenodo did not deposit a TeX source. File integrity does not establish independent proof replay, formal verification or external review.",
+    "evidence": [
+      "zenodo-metadata.json",
+      "deposited-files.json",
+      "computations.zip.sha256"
+    ]
+  }
+}

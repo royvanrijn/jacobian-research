@@ -4,9 +4,9 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "draft",
+  "status": "submission-pending",
   "published": false,
-  "catalogued_on": "2026-12-23",
+  "catalogued_on": "2026-12-24",
   "summary": "An investigation into integral structure, arithmetic reconstruction and its limits.",
   "source": "build.py",
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
@@ -23,12 +23,13 @@
     "volume-v"
   ],
   "verification": {
-    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "The single-file monograph and the bound edition agree on 817 pages of normalised text and 126 bookmarks. All 2,892 internal links in the single-file build have valid destinations, including 707 cross-paper references. The epilogue closes Volume V before the computational index."
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
-    "Recheck proof dependencies and complete a separate blind reading of each paper before release."
+    "Recheck proof dependencies and complete a separate blind reading of each paper before a new edition.",
+    "When Hexagon publishes a version, verify its files against the public record and archive them separately from the Zenodo edition."
   ],
   "source_bundle": "sources.zip",
   "computations": "computations.zip",
@@ -81,5 +82,16 @@
     "frozen": [],
     "policy": "Exploration for the first edition is closed. Review, corrections, essential proofs and simplification may touch any of the five volumes.",
     "open_conditions": "I.3, Appendix H gives the good traces. The marked comparison requires the three local tests in each field. IV, Chapter 8 gives a partial unconditional range. The individual prime half-density remains conditional. V, Chapter 4 uses the low-corank converse preprint for rational realisation."
-  }
+  },
+  "published_edition": "published/",
+  "submission": {
+    "venue": "Hexagon",
+    "status": "pending",
+    "reserved_identifier": "hexagon:2612.07214",
+    "reported_on": "2026-12-24"
+  },
+  "pages": 817,
+  "zenodo": "https://zenodo.org/records/25601687",
+  "doi": "10.5281/zenodo.25601687",
+  "single_file_source": "sources/hecke-algebras-and-arithmetic-at-2.tex"
 }

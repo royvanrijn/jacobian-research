@@ -104,8 +104,8 @@ most three leave the whole vector uniform.
 
 ## Why conditioning does not lower the price
 
-The [complete proof in Volume IV, P14.a](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
-uses [the comparison at step two](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
+The [complete proof in Volume IV, P14.a](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/P14.tex)
+uses [the comparison at step two](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/prescription.tex).
 Each \(D_i\) is a first form on fixed lifts in a restriction of scalars.
 The trace kernel is the diagonal Selmer group, hence isotropic.
 The orthogonal lifts supplied by the adjoint calculation can therefore
@@ -247,7 +247,7 @@ survival, are
 Each divides any corresponding governing degree. The survival law
 and these results without the constant term hold even at \(k=t-1\).
 
-See [Volume IV, Theorem 7.4 and (T3)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
+See [Volume IV, Theorem 7.4 and (T3)](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
 for the proof and the minimum for any statistic of the top
 coefficients. Use two split test primes common to every twist
 in the finite average. With full binary trace the relaxed matrix
@@ -626,7 +626,7 @@ translations act trivially. Subtracting the evaluations by conjugation
 above a three-cycle still works there by the augmentation filtration.
 Summing the resulting central increments and adding the known
 initial value recovers the tests on the prescribed coset. This is
-the quotient argument of [Volume IV, (T3)](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
+the quotient argument of [Volume IV, (T3)](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/growing.tex)
 without a homogeneity assumption.
 
 ### When forgetting other vertices makes a parity disappear

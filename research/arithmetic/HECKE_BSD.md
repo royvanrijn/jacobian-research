@@ -61,12 +61,12 @@ odd squarefree level \(M\), \(L_\lambda=\mathbb Q_2\), ordinarity and
 full binary residual image. Use the full integer model for primary
 groups. The projected Kummer sequence and finiteness give equality
 of coefficient rank and corank on every twist. The parity theorem in
-[P11.1](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
+[P11.1](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex)
 applies to the original ordinary form and the twisting character,
 including at even \(d\). This already settles the rational rank question.
 
 For clarity, the additional analytic argument in
-[Volume III, Chapter 8](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex)
+[Volume III, Chapter 8](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/dyadic-converse.tex)
 works as follows. Fix \(d\) first. Take a large \(p>5\) outside \(2Md\)
 and the discriminant of \(L\), with binary Frobenius of order three.
 The coefficient at \(p\) is nonzero and has some ordinary place above
@@ -176,7 +176,7 @@ least R is at most
                   C_f Y\exp(-c_f\sqrt R)\qquad(Y\ge2,\ R\ge1).
 \]
 The same estimate holds in signed squarefree parameters.
-The [proof in Volume III, Chapter 9](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex)
+The [proof in Volume III, Chapter 9](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/rank-tails.tex)
 is analytic and does not use finiteness of Sha or a zero hypothesis.
 
 The analytic input is the proof of §§2–5 of OpenAI's
@@ -214,7 +214,7 @@ Neither count supplies a limit for twists by single primes.
 ## Negative signs in conductor order
 
 **Corollary (A rank-one lower bound).**
-In the [431 conductor law](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex)
+In the [431 conductor law](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P6.tex)
 give each nonempty level equal weight and choose any qualifying
 negative-sign point with the prescribed added signs. On all levels with
 strict dimension \(b_Q\le1\) every such point has coefficient rank one
@@ -325,7 +325,7 @@ There are three different questions here. Which signs can be handled
 by Kummer alone? What suffices for the limiting joint laws? What
 suffices at a specified twist? The answers use progressively more
 information. Throughout, take the hypotheses, order by \(|d|\) and
-full integer model of [P11](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex).
+full integer model of [P11](../../results/hecke-algebras-and-arithmetic-at-2/volume-iii/P11.tex).
 Write \(b_d=(1-w_d)/2\) and \(S_d\) for the projected divisible-coefficient
 Selmer group. Write \(S_d^{\rm div}\) for its maximal divisible subgroup.
 

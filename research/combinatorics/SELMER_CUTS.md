@@ -290,7 +290,7 @@ model has a zero at the fixed letter and ones at the other two.
 Thus the ramified generator has square classes \((1,q)\), and a
 rational unit becomes a square in the unramified quadratic field.
 The identification of this line with the ramified Kummer line
-uses the [local argument](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
+uses the [local argument](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/kernels.tex)
 of the graph kernel theorem. All \(2^{10}\) products give precisely
 the sixteen allowable supports, the cuts of \(K_5\).
 

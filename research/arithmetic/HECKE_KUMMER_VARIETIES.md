@@ -317,7 +317,7 @@ the limiting proportion giving Zariski dense rational points is
 The answer is unchanged if the first label is fixed to \(1\).
 Every other tuple is obstructed by a class of order two.
 
-Indeed [Theorem G](../../unpublished/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
+Indeed [Theorem G](../../results/hecke-algebras-and-arithmetic-at-2/volume-iv/pairings.tex)
 makes the alternating form on \(U\) uniform at a single admissible
 prime. Independent samples have collisions of probability tending
 to zero. Restrict the \(i\)-th form to \(a_i\wedge D\) in

@@ -4,7 +4,7 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "draft",
+  "status": "revision",
   "published": false,
   "catalogued_on": "2026-12-22",
   "number": "III",
@@ -18,7 +18,7 @@
   "abstract_format": "latex",
   "abstract_source": "main.tex",
   "verification": {
-    "scope": "Working draft supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
+    "scope": "Current revision supported by the Hecke research notes and dependency graph. Independent proof replay, blind reading, formal verification and external review remain outstanding.",
     "compilation": "A standalone TeX export compiled in isolation and matched the typeset article page by page. No warnings, undefined references or overfull boxes in the final build."
   },
   "next_steps": [
@@ -28,5 +28,6 @@
     "Check the history comparison, the mean-square extension and the distinction between shifted and central logarithms.",
     "Obtain a blind reading of the standalone volume, including the references to earlier volumes."
   ],
-  "dependencies": "Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma."
+  "dependencies": "Volume I supplies the Hecke calculations. Volume II supplies the local Kummer calculation and the squarefree quotient lemma.",
+  "collection": "../"
 }
