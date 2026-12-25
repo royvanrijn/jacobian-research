@@ -239,15 +239,19 @@ def render_topic(topic: dict, evaluation: dict | None = None) -> str:
             paper = Path(source).parent
             metadata = ROOT / paper / "metadata.json"
             paper_meta = json.loads(metadata.read_text()) if metadata.is_file() else {}
-            # A chapter belongs to the collection's submission. Its current
+            # A chapter inherits the collection's publication record. Its current
             # proof may be newer than the separately archived public edition.
-            if paper_meta.get("collection"):
+            in_collection = paper_meta.get("collection")
+            if in_collection:
                 collection = reference(paper_meta["collection"], metadata.parent, directory=True)
                 paper_meta = json.loads((collection / "metadata.json").read_text())
             if paper_meta.get("status") == "submission-pending":
                 submission = paper_meta["submission"]
                 state = "Under review" if submission.get("status") == "under-review" else "Submission pending"
                 state += " at " + submission["venue"]
+                source = str(paper / "README.md")
+            elif in_collection and paper_meta.get("hexagon"):
+                state = f"[Published monograph]({paper_meta['hexagon']})"
                 source = str(paper / "README.md")
             else:
                 state = "Published preprints"
@@ -383,6 +387,38 @@ def check_zenodo_book(meta: dict, directory: Path, seal: dict) -> None:
         assert name == package and digest == hashlib.sha256(reference(package, directory).read_bytes()).hexdigest()
 
 
+def check_deposit_seal(path: Path, record: str) -> tuple[dict, set[str]]:
+    seal = json.loads(path.read_text())
+    assert seal["record"] == record, f"deposit record mismatch: {path.parent}"
+    sealed_names = set()
+    for item in seal["files"]:
+        contents = reference(item["file"], path.parent).read_bytes()
+        assert hashlib.sha256(contents).hexdigest() == item["sha256"], f"deposit SHA mismatch: {item['file']}"
+        assert hashlib.md5(contents).hexdigest() == item["md5"], f"deposit MD5 mismatch: {item['file']}"
+        sealed_names.add(item["file"])
+    return seal, sealed_names
+
+
+def check_additional_hexagon_edition(meta: dict, directory: Path) -> None:
+    """Check the versioned Hexagon files separately from the original Zenodo deposit."""
+    manifest = reference(meta["hexagon_archive"], directory)
+    _, sealed = check_deposit_seal(manifest, meta["hexagon"])
+    assert {"paper.pdf", "source.zip", "hexagon-metadata.json"} <= sealed
+    work = json.loads((manifest.parent / "hexagon-metadata.json").read_bytes())["work"]
+    assert work["status"] == "published" and meta["hexagon"] == "https://hexagonmath.org/" + work["versionId"]
+    assert meta["hexagon_publication_date"] == work["publishedAt"][:10]
+    # The downloadable ZIP can differ from the upload. Verify its individual files.
+    with ZipFile(manifest.parent / "source.zip") as sources:
+        for item in work["files"]:
+            if item["kind"] == "paper":
+                data = (manifest.parent / "paper.pdf").read_bytes()
+            elif item["kind"] in {"source", "source-asset"}:
+                data = sources.read(item["filename"])
+            else:
+                continue
+            assert hashlib.sha256(data).hexdigest() == item["sha256"], item["filename"]
+
+
 def check_deposited_edition(path: Path) -> None:
     """Validate the immutable public edition separately from a local revision."""
     meta = json.loads(path.read_text())
@@ -413,15 +449,10 @@ def check_deposited_edition(path: Path) -> None:
     for field in ("unpublished_revision", "current_edition"):
         if meta.get(field):
             reference(meta[field], path.parent, directory=True)
-    seal = json.loads(reference("deposited-files.json", path.parent).read_text())
-    assert seal["record"] == record, f"deposit record mismatch: {path.parent}"
-    sealed_names = set()
-    for item in seal["files"]:
-        contents = reference(item["file"], path.parent).read_bytes()
-        assert hashlib.sha256(contents).hexdigest() == item["sha256"], f"deposit SHA mismatch: {item['file']}"
-        assert hashlib.md5(contents).hexdigest() == item["md5"], f"deposit MD5 mismatch: {item['file']}"
-        sealed_names.add(item["file"])
+    seal, sealed_names = check_deposit_seal(reference("deposited-files.json", path.parent), record)
     assert meta["pdf"] in sealed_names, f"published PDF is not the sealed deposited file: {path.parent}"
+    if meta.get("hexagon_archive"):
+        check_additional_hexagon_edition(meta, path.parent)
     if book:
         check_zenodo_book(meta, path.parent, seal)
     if has_source:

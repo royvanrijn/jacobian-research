@@ -43,5 +43,8 @@
       "deposited-files.json",
       "computations.zip.sha256"
     ]
-  }
+  },
+  "hexagon": "https://hexagonmath.org/2612.07214v1",
+  "hexagon_publication_date": "2026-12-25",
+  "hexagon_archive": "hexagon-v1/deposited-files.json"
 }

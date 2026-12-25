@@ -2,14 +2,14 @@
 
 *An investigation into integral structure, arithmetic reconstruction and its limits*
 
-Five volumes by Roy van Rijn · [Zenodo, 24 December 2026](https://zenodo.org/records/25601687) · Hexagon submission pending (`hexagon:2612.07214`)
+Five volumes by Roy van Rijn · [Zenodo, 24 December 2026](https://zenodo.org/records/25601687) · [Hexagon v1, 25 December 2026](https://hexagonmath.org/2612.07214v1)
 
 | Edition | Contents |
 |---|---|
 | [Zenodo book](published/) · [DOI 10.5281/zenodo.25601687](https://doi.org/10.5281/zenodo.25601687) | [816 pages](published/hecke-algebras-and-arithmetic-at-2.pdf) with the [deposited computation archive](published/computations.zip). |
-| [Current revision](hecke-algebras-and-arithmetic-at-2.pdf) | 817 pages. Adds the [GRH-conditional census for the open cotangent case](volume-i/03-products/cotangent.tex) and the [four-Selmer near-companion corollary](volume-iii/retention.tex) under the full two-torsion image hypothesis. |
+| [Hexagon v1](published/hexagon-v1/) · [Published PDF](published/hexagon-v1/paper.pdf) | 817 pages. Adds the [GRH-conditional census for the open cotangent case](volume-i/03-products/cotangent.tex) and the [four-Selmer near-companion corollary](volume-iii/retention.tex) under the full two-torsion image hypothesis. |
 
-Cite the DOI for the deposited edition. For additions in the revision, cite the [revision in Git](https://github.com/royvanrijn/jacobian-research/commit/393112f3119cbdc0c252de8d23bb8397552e7510).
+Cite the Zenodo DOI for the 816-page book and [Hexagon v1](https://hexagonmath.org/2612.07214v1) for the 817-page edition. The single-file TeX below matches the Hexagon entry point. For page citations, use the PDF of the edition you read.
 
 [Read the current revision](hecke-algebras-and-arithmetic-at-2.pdf) · [General introduction](introduction.pdf) · [Epilogue](volume-v/epilogue.tex) · [Single-file TeX](sources/hecke-algebras-and-arithmetic-at-2.tex) · [Separate articles](sources.zip) · [Computational index](computations-index.pdf) · [Scripts and data](computations.zip) · [Checksum](computations.zip.sha256)
 

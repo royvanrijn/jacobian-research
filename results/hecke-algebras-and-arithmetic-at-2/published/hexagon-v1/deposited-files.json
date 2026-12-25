@@ -1,0 +1,21 @@
+{
+  "record": "https://hexagonmath.org/2612.07214v1",
+  "retrieved": "2026-12-25",
+  "files": [
+    {
+      "file": "paper.pdf",
+      "md5": "ae9267c4ebc14597706861e31dd4b2fa",
+      "sha256": "7e110509174835be3a32b7a77bc9c64df8138abc1f2fc2eb4a0df60970f40fd3"
+    },
+    {
+      "file": "source.zip",
+      "md5": "c226d5afec6580c4130cef4de57e1861",
+      "sha256": "f0f5d486116a4f17d315ffde4f1e1ecb929f38feba68b63d28558a3fd68aa3c4"
+    },
+    {
+      "file": "hexagon-metadata.json",
+      "md5": "8f0f40f0537db778df331b419d4aec6e",
+      "sha256": "3821685c48f1ada54db9ad1057c2780555c79e83068d94854d74a77de82ca083"
+    }
+  ]
+}

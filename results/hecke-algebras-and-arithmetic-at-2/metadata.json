@@ -4,9 +4,9 @@
     "name": "Roy van Rijn",
     "orcid": "0009-0000-2808-0645"
   },
-  "status": "submission-pending",
+  "status": "revision",
   "published": false,
-  "catalogued_on": "2026-12-24",
+  "catalogued_on": "2026-12-25",
   "summary": "An investigation into integral structure, arithmetic reconstruction and its limits.",
   "source": "build.py",
   "pdf": "hecke-algebras-and-arithmetic-at-2.pdf",
@@ -28,8 +28,7 @@
   },
   "next_steps": [
     "Check changes to the notes and computations against the recorded snapshot before updating the relevant paper.",
-    "Recheck proof dependencies and complete a separate blind reading of each paper before a new edition.",
-    "When Hexagon publishes a version, verify its files against the public record and archive them separately from the Zenodo edition."
+    "Recheck proof dependencies and complete a separate blind reading of each paper before a new edition."
   ],
   "source_bundle": "sources.zip",
   "computations": "computations.zip",
@@ -84,14 +83,10 @@
     "open_conditions": "I.3, Appendix H gives the good traces. The marked comparison requires the three local tests in each field. IV, Chapter 8 gives a partial unconditional range. The individual prime half-density remains conditional. V, Chapter 4 uses the low-corank converse preprint for rational realisation."
   },
   "published_edition": "published/",
-  "submission": {
-    "venue": "Hexagon",
-    "status": "pending",
-    "reserved_identifier": "hexagon:2612.07214",
-    "reported_on": "2026-12-24"
-  },
   "pages": 817,
   "zenodo": "https://zenodo.org/records/25601687",
   "doi": "10.5281/zenodo.25601687",
-  "single_file_source": "sources/hecke-algebras-and-arithmetic-at-2.tex"
+  "single_file_source": "sources/hecke-algebras-and-arithmetic-at-2.tex",
+  "hexagon": "https://hexagonmath.org/2612.07214v1",
+  "hexagon_publication_date": "2026-12-25"
 }

@@ -335,6 +335,34 @@ class CurrentAndDepositedEditionTests(unittest.TestCase):
         with self.assertRaisesRegex(AssertionError, "deposit SHA mismatch"):
             research.check_portfolio()
 
+    def test_second_edition_is_checked_against_its_own_hexagon_record(self):
+        version = "2612.07214v1"
+        url = "https://hexagonmath.org/" + version
+        folder = self.deposited / "hexagon-v1"
+        folder.mkdir()
+        self.deposited_meta.update(hexagon=url, hexagon_publication_date="2026-12-25",
+                                   hexagon_archive="hexagon-v1/deposited-files.json")
+        self.write_json(self.deposited / "metadata.json", self.deposited_meta)
+        pdf, tex = b"%PDF-second-edition", b"second edition source"
+        (folder / "paper.pdf").write_bytes(pdf)
+        with ZipFile(folder / "source.zip", "w") as archive:
+            archive.writestr("sources/main.tex", tex)
+        self.write_json(folder / "hexagon-metadata.json", {"work": {
+            "versionId": version, "publishedAt": "2026-12-25T10:00:00Z", "status": "published",
+            "files": [{"kind": "paper", "sha256": hashlib.sha256(pdf).hexdigest()},
+                      {"kind": "source", "filename": "sources/main.tex",
+                       "sha256": hashlib.sha256(tex).hexdigest()}],
+        }})
+        seal = {"record": url, "files": [
+            {"file": f.name, "sha256": hashlib.sha256(f.read_bytes()).hexdigest(),
+             "md5": hashlib.md5(f.read_bytes()).hexdigest()} for f in folder.iterdir()
+        ]}
+        self.write_json(folder / "deposited-files.json", seal)
+        self.assertEqual(research.check_portfolio(), (1, 1))
+        (folder / "paper.pdf").write_bytes(self.deposited_contents["paper.pdf"])
+        with self.assertRaisesRegex(AssertionError, "deposit SHA mismatch"):
+            research.check_portfolio()
+
     def test_hexagon_link_does_not_bypass_zenodo_doi_validation(self):
         self.deposited_meta.update(
             doi="invalid-doi", hexagon="https://hexagonmath.org/2611.00596v1")

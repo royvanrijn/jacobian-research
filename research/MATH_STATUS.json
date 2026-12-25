@@ -870854,7 +870854,7 @@
           "statements": [],
           "role": "documentation",
           "explanation": "Retained collection/tooling information; it asserts no independent mathematical result.",
-          "sha256": "078ee52ba626f0ec33cd297d891633325311b311d9aa9154440bc3403a0473db"
+          "sha256": "65a9b435241cc42752238b411646bbc4aea0be63880b0471d7e2c4effaf11465"
         },
         {
           "path": "../results/eisenstein-pointwise-counts/README.md",
@@ -1185406,7 +1185406,7 @@
         },
         {
           "path": "../results/hecke-algebras-and-arithmetic-at-2/README.md",
-          "sha256": "c73f2e582a8fc60710171ca89e22e7dee36ff8538b2a8116a2d360eafb5be19b",
+          "sha256": "cf8a292b7a88f44301bde48c6f9b10fbb324232f2435a2cac5b3ef83b3591ac6",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
@@ -1185567,7 +1185567,7 @@
         },
         {
           "path": "../results/hecke-algebras-and-arithmetic-at-2/metadata.json",
-          "sha256": "cfcc1a17d03a6621775000ecd7df7808800dd05d81065ec2ed410561c97b35f2",
+          "sha256": "f4ce6f31cb5d6a96a7d2d512670c9137998c6c36b7c89e723b81a3d18ce4aeb9",
           "role": "documentation",
           "claims": [],
           "dependencies": [],
