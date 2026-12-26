@@ -39459,6 +39459,62 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof audit of conjugate interpolation, the nonpower test and the field of a projection.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS
+
+[The prime axial ramification index forces root clusters and a valuation congruence](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md)
+
+**Exact scope:** For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with r=2s roots of A and p=7s-1 prime at least 41, there are two clusters of weights plus and minus p and any others have weight zero. With counts a_i,u_i of A,U roots, h_i=a_i+u_i-1 and L their lcm, the normalized roots lie in an unramified extension of Q_p(p^(1/L)) and L(a_i-1)/h_i is independent of i modulo five. Unless p is 1 modulo five a weight-zero cluster (2k,5k) with k=3 modulo five is required.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument with the indicated axial and scalar results.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS
+
+[Local coordinates recover higher residue conditions inside the negative cluster](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md)
+
+**Exact scope:** Under the prime axial cluster hypotheses, the negative cluster contains a>s roots of A. After the other clusters are removed by polynomial test functions, a change to unramified internal coordinates forces one of the a coefficient rows in (4) to vanish in the residue field. This requires no assumption that the scalar moments reduce to units in their original normalization.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument with the indicated axial and scalar results.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION
+
+[Prime conductor reduction excludes twelve, twenty-four and twenty-eight axial roots](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md)
+
+**Exact scope:** In the noninvertible characteristic-zero planar (16,24) profile with h=A^28, the squarefree A cannot have 12, 24 or 28 roots. At 41, 83 and 97 respectively the valuation test removes 2 of 3, 13 of 14 and 13 of 14 types. The remaining 49 moment rows all have nonzero constant gcd. Together with the lower exclusions this forces even r>=14 and geometric degree 21r>=294.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact check of the cluster types and coefficient rows using Python 3.12.3 and python-flint 0.9.0.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176
+
+[Common partial degree 24 with leading-coefficient degree below 1176](jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md)
+
+**Exact scope:** Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1176 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written argument with the indicated axial and scalar results.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

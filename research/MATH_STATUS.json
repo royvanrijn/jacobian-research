@@ -59137,6 +59137,76 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal written proof audit of conjugate interpolation, the nonpower test and the field of a projection."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "title": "The prime axial ramification index forces root clusters and a valuation congruence",
+          "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with r=2s roots of A and p=7s-1 prime at least 41, there are two clusters of weights plus and minus p and any others have weight zero. With counts a_i,u_i of A,U roots, h_i=a_i+u_i-1 and L their lcm, the normalized roots lie in an unramified extension of Q_p(p^(1/L)) and L(a_i-1)/h_i is independent of i modulo five. Unless p is 1 modulo five a weight-zero cluster (2k,5k) with k=3 modulo five is required.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument with the indicated axial and scalar results."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+          "title": "Local coordinates recover higher residue conditions inside the negative cluster",
+          "scope": "Under the prime axial cluster hypotheses, the negative cluster contains a>s roots of A. After the other clusters are removed by polynomial test functions, a change to unramified internal coordinates forces one of the a coefficient rows in (4) to vanish in the residue field. This requires no assumption that the scalar moments reduce to units in their original normalization.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument with the indicated axial and scalar results."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+          "title": "Prime conductor reduction excludes twelve, twenty-four and twenty-eight axial roots",
+          "scope": "In the noninvertible characteristic-zero planar (16,24) profile with h=A^28, the squarefree A cannot have 12, 24 or 28 roots. At 41, 83 and 97 respectively the valuation test removes 2 of 3, 13 of 14 and 13 of 14 types. The remaining 49 moment rows all have nonzero constant gcd. Together with the lower exclusions this forces even r>=14 and geometric degree 21r>=294.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_axial_clusters.py",
+          "artifact_hash": "sha256:3853fa5ebef1849575ee2a0a66d9bf5911d4a13dae607ae1f8370bd4323c62ae",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_axial_clusters.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact check of the cluster types and coefficient rows using Python 3.12.3 and python-flint 0.9.0."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+          "title": "Common partial degree 24 with leading-coefficient degree below 1176",
+          "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1176 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written argument with the indicated axial and scalar results."
         }
       ],
       "open_questions": [
@@ -486377,6 +486447,91 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+        "title": "Evidence for the prime axial ramification index forces root clusters and a valuation congruence",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair with r=2s roots of A and p=7s-1 prime at least 41, there are two clusters of weights plus and minus p and any others have weight zero. With counts a_i,u_i of A,U roots, h_i=a_i+u_i-1 and L their lcm, the normalized roots lie in an unramified extension of Q_p(p^(1/L)) and L(a_i-1)/h_i is independent of i modulo five. Unless p is 1 modulo five a weight-zero cluster (2k,5k) with k=3 modulo five is required.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+            "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+            "locator": "Proposition PlanarAxialClusterValuations."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+        "title": "Evidence for local coordinates recover higher residue conditions inside the negative cluster",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Under the prime axial cluster hypotheses, the negative cluster contains a>s roots of A. After the other clusters are removed by polynomial test functions, a change to unramified internal coordinates forces one of the a coefficient rows in (4) to vanish in the residue field. This requires no assumption that the scalar moments reduce to units in their original normalization.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+            "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+            "locator": "Proposition PlanarAxialClusterMoments."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+        "title": "Evidence for prime conductor reduction excludes twelve, twenty-four and twenty-eight axial roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In the noninvertible characteristic-zero planar (16,24) profile with h=A^28, the squarefree A cannot have 12, 24 or 28 roots. At 41, 83 and 97 respectively the valuation test removes 2 of 3, 13 of 14 and 13 of 14 types. The remaining 49 moment rows all have nonzero constant gcd. Together with the lower exclusions this forces even r>=14 and geometric degree 21r>=294.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+            "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+            "locator": "Theorem PlanarAxialClusterExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_axial_clusters.py",
+            "sha256": "3853fa5ebef1849575ee2a0a66d9bf5911d4a13dae607ae1f8370bd4323c62ae",
+            "locator": "types, possible, moment_rows and check"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 1176",
+        "kind": "source",
+        "status": "proved",
+        "scope": "Over a characteristic-zero field a planar Keller pair with both partial degrees at most 24 in one variable is invertible when each degree-24 member has leading coefficient of degree strictly below 1176 in the other variable. The analogous condition using differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+            "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffElevenSeventySix."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -757438,6 +757593,78 @@
           "sha256": "bbeeb854d607fd5910a21bca02482e67c347330f99ba262b502964da06e91956",
           "locator": "Corollary (A robust walk at the prescribed boundary)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+          "locator": "Proposition PlanarAxialClusterValuations."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+          "locator": "Proposition PlanarAxialClusterMoments."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+          "locator": "Theorem PlanarAxialClusterExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+          "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1008",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffElevenSeventySix."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -881570,6 +881797,31 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Lemma 1.3 and its alternant proof checked for prime order and distinct frequencies and points. The proof here also gives the needed minor calculation directly."
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-0801-1418",
+          "title": "Deformation data, Belyi maps, and the local lifting problem",
+          "citation": "Irene I. Bouw, Stefan Wewers and Leonardo Zapponi, arXiv:0801.1418v1 (2008).",
+          "identifiers": {
+            "arxiv": "0801.1418v1"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/0801.1418v1"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+              "locator": "A logarithmic differential at its conductor prime, comparison with Section 4",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Section 4 and Proposition 4.1 checked for the logarithmic differential and the condition on its conductor. The collision and lifting arguments at a prime equal to the conductor are given directly."
         }
       ],
       "internal_citations": [
@@ -1221809,6 +1222061,79 @@
           ],
           "gaps": [],
           "explanation": "Residue interpolation of conjugate phases, a three-minor identity and a projection argument for the fifth-root representation."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_CLUSTERS.md",
+          "sha256": "386042210be82e769401160cf7e47b3256521d5dfa7909e448cd4edbca313d39",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-SIX-EIGHT-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1008",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Proposition PlanarAxialClusterValuations.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarAxialClusterMoments.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarAxialClusterExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffElevenSeventySix.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-1176"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Prime conductor reduction, cluster ramification, changes to unramified moment coordinates and three root-count exclusions."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_axial_clusters.py",
+          "sha256": "3853fa5ebef1849575ee2a0a66d9bf5911d4a13dae607ae1f8370bd4323c62ae",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-PRIME-CLUSTER-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-MOMENTS"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "All cluster types at 41, 83 and 97, modular derivative congruences and the polynomial gcd test on 49 internal moment rows."
         }
       ]
     },

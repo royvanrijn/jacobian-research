@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2653 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2654 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7497 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7501 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -895,6 +895,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Deep congruences + the Brauer-Nesbitt theorem](https://arxiv.org/pdf/2207.07108) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-HECKE-WITT-PRECISION, ARITH-HECKE-WITT-SPECTRA |
 | [Definitions and Interrelations](https://dlmf.nist.gov/6.2) | reference | source_read | not retained; citation/application boundary recorded | 2 uses; FACT-EIT-PRODUCT-PHASE-CUBE-PERIODS, GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST |
 | [Definitions of classical orthogonal polynomials](https://dlmf.nist.gov/18.3) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-ROW-MERGING-EXACT-OPERATOR-AND-POSITIVE-MEASURE-OBSTRUCTIONS |
+| [Deformation data, Belyi maps, and the local lifting problem](https://arxiv.org/pdf/0801.1418v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-CLUSTER-VALUATIONS |
 | [Deformation rings and images of Galois representations](https://arxiv.org/abs/2107.03114) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-GL2-TRACE-ORDER-FULL-IMAGE |
 | [Deformations of hyperbolic 3-cone-manifolds](https://arxiv.org/abs/math/9809034v1) | paper | source_read | [meridional-rank/representations/sources/kojima-cone-math9809034v1.pdf](meridional-rank/representations/sources/kojima-cone-math9809034v1.pdf) :: Exact retained primary edition and adopted reader scope | 3 uses; EXT-KOJIMA-CONE-COMPLEMENT |
 | [Dehn filling, volume, and the Jones polynomial](https://users.monash.edu/~jpurcell/papers/futer-kalfagianni-purcell.pdf) | paper | source_read | [meridional-rank/representations/sources/futer-kalfagianni-purcell-dehn-volume-2006-author.pdf](meridional-rank/representations/sources/futer-kalfagianni-purcell-dehn-volume-2006-author.pdf) :: Theorem1.1 printedp2, 18December2006author edition | 5 uses; EXT-HYPERBOLIC-FILLING-VOLUME-SQUEEZE, EXT-HYPERBOLIC-LONG-DEHN-FILLING, EXT-MRC-FKP-SUBSET-HYPERBOLICITY, MRC-PROTECTED-ALL-PARAMETER-HYPERBOLICITY, MRC-PROTECTED-UNIFORM-VOLUME-LIMIT, MRC-UNBOUNDED-PRIME-AUGMENTATION-GAP-FAMILIES |
