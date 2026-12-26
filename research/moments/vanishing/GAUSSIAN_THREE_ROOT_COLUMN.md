@@ -1,4 +1,4 @@
-# A three-root column in ternary Gaussian moments
+# Three-root columns in ternary Gaussian moments
 
 Use the circular pair \(W,Z\) and independent standard Gaussian
 \(Y\) of [AC](GAUSSIAN_ANGULAR_CRITICAL_VALUES.md), with
@@ -8,21 +8,32 @@ Use the circular pair \(W,Z\) and independent standard Gaussian
 **Theorem AT.** Suppose a complex polynomial has entire highest
 weight part
 \[
-             \gamma Z^2Y(W-c)^6(W-b_1)(W-b_2),
+      \gamma Z^jY^k W^{j-p}(W-c)^m(W-b_1)^l(W-b_2)
 \]
-with \(\gamma\ne0\) and \(c,b_1,b_2\) distinct and nonzero.
+where \(\gamma\ne0\), \(c,b_1,b_2\) are distinct and nonzero,
+\(j\ge p\) and the parameters belong to the following table.
+
+| \(m\) | \(l\) | \(p\) | \(k\) |
+|---:|---:|---:|---|
+| 6 | 1 | 2 | 0 or 1 |
+| 7 | 1 | 3 | 0 |
+| 6 | 1 | 1 | 0 or 1 |
+| 7 | 1 | 2 | 0 or 1 |
+| 6 | 2 | 2 | 0 or 1 |
+
 Infinitely many positive moments are nonzero. There is no ordinary
-degree restriction on the lower weights.
+degree restriction on the lower weights. The first row with
+\(j=2,k=1\) covers the degree-eleven column. The other four
+rows cover every three-root column left by
+[HN](GAUSSIAN_CONSTANT_FIBRE_OUTER_FACES.md#three-remaining-forms).
 
 The angular function has just three critical points counted with
 multiplicity away from its zeros and poles. First we exclude a
-multiple point. For three simple points we use two tests at once.
-A set of points contributing to cancellation must have the same
-squared critical value, and the oriented square roots of their
-reciprocal curvatures must sum to zero. The simultaneous equations
-are small enough to eliminate over the rationals. A real conjugate
-of each surviving pair then gives a circle with a unique angular
-maximum.
+multiple contact. For simple contacts we use two tests at once.
+Points contributing to cancellation must have the same critical
+value up to a sign allowed by \(k\), and the oriented square roots
+of their reciprocal curvatures must sum to zero. A real conjugate
+of each surviving pair gives a circle with a unique angular maximum.
 
 ## Contacts of higher local degree
 
@@ -203,155 +214,247 @@ square the equation for \(2A_1 A_2\). This yields (3).
 The conditions are necessary even though they ignore the signs of
 the square roots.
 
-## Exact elimination for the sixth power and two simple roots
+## Exact elimination for three roots
 
-Normalize \(c=1\) and the top scalar to one by an angular scaling
-and a nonzero scalar multiplication. Write
+Use \(W\mapsto cW,\ Z\mapsto Z/c\) and multiply the polynomial
+by a nonzero constant. The change of circular variables preserves
+the moments and the scalar preserves vanishing. After this
+normalization the angular function is \(F=(x-1)^m B(x)/x^p\).
+Write \(U=g/H\). For \(l=1\) put \(d=m+2-p\). Then
 \[
- F(x)=\frac{(x-1)^6(x^2-a x+b)}{x^2},\quad
- H(x)=(x-1)(x^2-a x+b),\quad
- g(x)=6x^3-5a x^2+(4b-a)x+2b .
+\begin{aligned}
+ B&=x^2-a x+b,\qquad H=(x-1)B,\\
+ g&=d x^3+(p-2-(d-1)a)x^2+((d-2)b-(p-1)a)x+p b .
+\end{aligned}
 \]
-Then \(U=g/H\). The hypotheses give \(b(1-a+b)(a^2-4b)\ne0\).
-The cubic has no roots at zero or at the roots of \(H\).
-Its three roots counted with multiplicity exhaust the critical
-points of interest. Hence the contact weight bound in AQ holds.
+Here \(b(1-a+b)(a^2-4b)\ne0\). For \(l=2\) use
+\[
+\begin{aligned}
+ B&=(x-a)^2(x-b),\qquad H=(x-1)(x-a)(x-b),\\
+ g&=7x^3-(5a+6b+1)x^2+(4ab-a)x+2ab ,
+\end{aligned}
+\]
+with \(ab(a-1)(b-1)(a-b)\ne0\). In either case the three
+finite zeros of \(U\), counted with multiplicity, are away from
+zero and the roots of \(H\). Indeed the poles at the nonzero
+roots of \(F\) have nonzero residues. Thus AQ and AK apply.
 
-**Lemma AE.** For this \(F\) three distinct simple critical points
-cannot have equal squared values and satisfy (3). If two distinct
-simple critical points have equal squared values and equal
-curvatures, \(a,b\) are algebraic with a common embedding under
+**Lemma AE.** In each row of AT compare \(F^e\) for \(e=2\)
+except that \(e=1\) for \(p=3\). Three distinct simple critical
+points away from zeros and poles cannot have equal \(F^e\) and
+satisfy (3). For two such points, equal \(F^e\) and equal
+curvatures force algebraic \(a,b\) with a common embedding under
 which both are positive real numbers.
 
-The finite polynomial identities below are verified by the
-[exact checker](verify_gaussian_angular_collisions.py).
-The calculations allow arbitrary complex roots. They do not
-assume that every critical point occurs on the contour.
+The [exact computation](verify_gaussian_angular_collisions.py)
+establishes the polynomial reductions and interval bounds below.
+The critical points need not all lie on the separating contour.
 
 ### Two points
 
-For critical points \(s,t\) put \(S=s+t,\ P=st\) and denote the
-third root of \(g\) by \(u\). Comparison of coefficients gives
+For two simple critical points \(s,t\) write \(S=s+t,\ P=st\)
+and let \(u\) be the third root of \(g\). Reduce the numerator and
+denominator of a fraction modulo \(x^2-Sx+P\) to \(v x+w,\ z x+r\).
+The cross difference divided by \(s-t\) and the cross sum are
 \[
- g=6(x^2-Sx+P)(x-u),\qquad
- a=6(S+u)/5,\quad b=-3Pu,\quad D u=-(5P+S),\quad
- D=10P+5S+1 .                                                   \tag{4}
+             vr-wz,\qquad 2Pvz+S(vr+wz)+2wr .
 \]
-For a scale \(d\ne0\) put \(A=da,\ B=db,\ V=du\). To compare
-values set \(M=d x^2-Ax+B\). To compare curvatures use
+Use the difference for the curvature equation \(K\). For equal
+values of \(F\) use the difference, and for opposite values use
+the sum. The latter is needed only for \(e=2\). All denominators
+are nonzero at the two points.
+
+First take \(l=1\). Comparing \(g=d(x^2-Sx+P)(x-u)\) gives
 \[
-   \frac{(x-1)^6 M}{x^2}=dF(x),\qquad
-   \frac{6x(2x-S)(d x-V)}{(x-1)M}=\kappa_x\quad(x=s,t).
+\begin{aligned}
+ a&=(d(S+u)+p-2)/(d-1),\qquad b=-dPu/p,\qquad Du=V,\\
+ D&=(d-2)(d-1)P+p(d-1)S+p(p-1),\\
+ V&=-p\big((d-1)P+(p-1)(S+(p-2)/d)\big).
+\end{aligned}                                                    \tag{4}
 \]
-For each fraction reduce numerator and denominator modulo
-\(x^2-Sx+P\) to \(v x+w,\ z x+r\). The cross difference divided
-by \(s-t\) is \(vr-wz\), and the cross sum is
-\(2Pvz+S(vr+wz)+2wr\). Use the difference for the curvature
-equation \(K\), and either the difference or the sum for the
-value equation. No denominator vanishes at the two points.
-
-If \(D=0\), (4) forces \(S=-1/3,\ P=1/15\). With \(d=1\)
-the curvature equation is proportional to \(45u^2-2u-1\).
-The value equations are proportional to \(3249u+782\) and
-\(495u-208\), respectively. Neither has a common root with
-the curvature equation.
-
-Otherwise take \(d=D,\ V=-(5P+S)\). Divide \(K\) by \(P\),
-the value difference by \(P(4P-S^2)\), and the value sum by
-\(P\). These are exact polynomial divisions by nonzero quantities
-on this locus. For each of the two systems eliminate \(P\) by a
-resultant. Factor the resulting nonzero polynomial in \(S\).
-For each factor reduce by a lexicographic Gröbner basis of the
-**simultaneous** equations for the factor, curvature and value,
-with \(P\) first. Discard a factor only when
+For a scale \(h\ne0\), set \(M=h x^2-ha x+hb\). Use
 \[
-                D P(P-S+1)(S^2-4P)
+ hF(x)=\frac{(x-1)^m M}{x^p},\qquad
+ \kappa_x=\frac{d x(2x-S)(h x-hu)}{(x-1)M}\quad(x=s,t).
 \]
-reduces to zero. This product is nonzero at any admissible solution,
-since \(P-S+1=(1-s)(1-t)\).
+If \(D=0\), solve \(D=V=0\). In table order the solutions
+\((S,P)\) are
+\[
+  (-1/3,1/15),\quad(-2/3,1/5),\quad(0,0),\quad(-2/7,1/21).
+\]
+The third violates \(P\ne0\). At each other solution set \(h=1\).
+The gcd in \(u\) of \(K\) and each required value equation is
+constant.
 
-Exactly one factor survives each test. The table gives its degree,
-a prime preserving degree and giving irreducible reduction,
-an interval with opposite endpoint signs, and certified lower
-bounds on the three reduced polynomials throughout the interval.
+Otherwise set \(h=D,\ hu=V\). Divide \(K\) exactly by \(P\)
+and eliminate \(P\) between this quotient and each value equation.
+Factor the nonzero resultant in \(S\). For each factor take a
+lexicographic Gröbner basis of the simultaneous equations for
+that factor, the quotient and the value equation, with \(P\) first.
+Discard a factor if the square of
+\[
+                  DP(P-S+1)(S^2-4P)
+\]
+reduces to zero. This product is nonzero at every admissible
+solution since \(P-S+1=(1-s)(1-t)\).
 
-| Value condition | Degree | Prime | Interval for \(S\) | \(D\) | \(Da\) | \(Db\) |
-|---|---:|---:|---|---:|---:|---:|
-| Equal | 5 | 5 | \([997/1000,998/1000]\) | 12 | 9 | 6 |
-| Opposite | 12 | 13 | \([17236/10000,17237/10000]\) | 18 | 31 | 16 |
+One factor survives in each case. The sign relates the two values
+of \(F\). The prime preserves degree and makes the factor
+irreducible on reduction. The next column gives an interval with
+opposite endpoint signs. The last three columns are lower bounds
+for the respective reduced polynomials throughout that interval.
 
-In each case \(P\) reduces to a polynomial in \(S\). The last
-three columns use rational interval arithmetic in Horner order
-on the reductions of \(D,\ 6(2PS-P+S^2),\ 3P(5P+S)\).
-Thus \(a,b\in\mathbb Q(S)\). Irreducibility gives an embedding
-sending \(S\) to a real root in the indicated interval. The
-simultaneous reductions and strict positivity of \(D\) imply
-the required signs in this one embedding.
+| \(m,p\) | Sign | Degree | Prime | Interval for \(S\) | \(D\) | \(Da\) | \(Db\) |
+|---|---|---:|---:|---|---:|---:|---:|
+| 6, 2 | \(+\) | 5 | 5 | \([997,998]/10^3\) | 24 | 19 | 13 |
+| 6, 2 | \(-\) | 12 | 13 | \([17236,17237]/10^4\) | 37 | 62 | 33 |
+| 7, 3 | \(+\) | 6 | 17 | \([1579416,1579417]/10^6\) | 47 | 70 | 42 |
+| 6, 1 | \(+\) | 8 | 29 | \([1452373,1452374]/10^6\) | 31 | 42 | 23 |
+| 6, 1 | \(-\) | 12 | 11 | \([903403,903404]/10^6\) | 20 | 14 | 10 |
+| 7, 2 | \(+\) | 8 | 67 | \([647536,647537]/10^6\) | 24 | 10 | 11 |
+| 7, 2 | \(-\) | 13 | 29 | \([1325711,1325712]/10^6\) | 40 | 48 | 29 |
+
+In every surviving case \(P\) reduces to a polynomial in \(S\).
+The bounds use rational interval arithmetic in Horner order.
+Thus \(a,b\in\mathbb Q(S)\) by (4), and irreducibility gives an
+embedding sending \(S\) to a real root in the indicated interval.
+Both \(a,b\) are positive in this one embedding.
+
+### A double root and a simple root
+
+For the pair computation with \(l=2\) only, denote the double
+root by \(b\) and the simple root by \(c\), so the remaining
+root of \(F\) is 1. This keeps \(b\) as the elimination variable.
+From \(g(u)=0\) obtain
+\[
+ D=4bu+2b-6u^2,\qquad N=-7u^3+(1+5b)u^2+bu,\qquad Dc=N.
+\]
+If \(D=0\) then \(2u+1\ne0\) and \(b=3u^2/(2u+1)\), yielding
+\(N=u^2(u-1)^2/(2u+1)\ne0\). Hence \(D\ne0\). Put
+\[
+ A=(5bD+6N+D)/7-uD,\qquad B=-2bN/(7u),\qquad
+ Q=D x^2-Ax+B .
+\]
+Here \(B\) is a polynomial because \(u\mid N\). We have
+\(Dg=7Q(x-u)\), so \(S=A/D,\ P=B/D\).
+Take the same cross equations, now using
+\[
+ DF(x)=\frac{(x-1)^6(x-b)^2(Dx-N)}{x^2},\qquad
+ \frac{\kappa_x}{7}=\frac{x(2Dx-A)(x-u)}{(x-1)(x-b)(Dx-N)}
+ \quad(x=s,t).
+\]
+Pseudo-remainders modulo \(Q\) only multiply each numerator or
+denominator remainder by a power of \(D\). Multiply the cross sum
+also by \(D\). Repeatedly divide out gcds with
+\[
+       Dbu(b-1)N(D-N)(bD-N)(A^2-4DB)Q(u).
+\]
+This product cannot vanish by distinctness, including \(u\ne s,t\)
+since the selected points are simple.
+
+Eliminate \(b\) by a resultant in each case. For each factor of
+degree at most four in \(u\), the square of the displayed product
+reduces to zero modulo the factor and the two equations. One
+factor remains per sign. Modulo that factor, successive
+pseudo-remainders in \(b\) give a linear relation in \(b\) with
+invertible leading coefficient. Each remainder still vanishes at
+any common zero. This determines \(b\), then \(c=N/D\), in
+\(\mathbb Q(u)\). The same irreducibility and interval argument
+applies, with 160 rational bisections preserving opposite endpoint
+signs before interval evaluation of the two reduced polynomials.
+
+| Sign | Degree | Prime | Initial interval for \(u\) | Lower bound for \(1000b\) | Lower bound for \(1000c\) |
+|---|---:|---:|---|---:|---:|
+| \(+\) | 14 | 17 | \([-295972156391,-295972156390]/10^{12}\) | 1769 | 566 |
+| \(-\) | 26 | 293 | \([-74997175852,-74997175851]/10^{12}\) | 43 | 165 |
+
+This proves the pair assertion also for \(l=2\).
 
 ### Three points
 
-Suppose \(g\) is squarefree. Write
+Return to the original \(a,b\) for each row and suppose \(g\)
+is squarefree. Write
 \[
- L T^3+M T^2+N T+Q
-       =\operatorname{Res}_x(g,xg'T-H).
+ LT^3+MT^2+NT+Q=\operatorname{Res}_x(g,xg'T-H).
 \]
 Its roots are the three \(R_s\) with multiplicity, since at a
 root of \(g\) the reciprocal curvature is \(H/(x g')\).
-Here \(L\ne0\) by simplicity and \(b\ne0\). Thus (3) implies
-vanishing of the polynomial \(E=(M^2-4LN)/(bL)\).
-Reduce \((x-1)^{12}(x^2-a x+b)^2\) and \(x^4\) modulo \(g\),
-with coefficient vectors in ascending order
-\((A,B,C)\) and \((U,V,W)\). For equality of the three squared
-values the vectors must be proportional, by interpolation.
-Hence
-\[
-         I=(AV-BU)/b^2,\qquad J=(AW-CU)/b
-\]
-must vanish. The divisions defining \(E,I,J\) are exact.
+Here \(L\ne0\) by simplicity and absence of zero roots. Thus
+(3) implies \(E=(M^2-4LN)/(wL)=0\), with \(w=b\) for \(l=1\)
+and \(w=ab\) for \(l=2\). The division is exact.
 
-Take the gcd of the resultants of \(E,I\) and \(E,J\) in
-each coordinate. The two necessary equations, up to scalar, are
+Reduce the numerator and denominator of \(F^e\) modulo \(g\),
+with coefficient vectors in ascending order \((A,B,C)\) and
+\((U,V,W)\). For equality of all three values of \(F^e\) the
+vectors must be proportional, by interpolation. Take
+\(AV-BU\) and \(AW-CU\), replacing the first by \(BW-CV\)
+when \(p=1\) since the denominator is then \(x^2\).
+Divide out all powers of \(b\) from each minor to obtain \(I,J\).
+
+For each coordinate compute the gcd of the resultants of \(E,I\)
+and \(E,J\) eliminating the other coordinate. Both projections
+must vanish. Drop all factors \(b\) from the projection onto \(b\).
+For instance, in the double-root case the two equations remaining
+up to scalar are
 \[
-        a^2(125a^2+675a+486)=0,\qquad
-        b^2(1000b^2-6075b+243)=0 .
+\begin{aligned}
+ a^{12}(1000a^4+7800a^3+20847a^2+16442a+567)&=0,\\
+ (6b+1)^6(384b^4+1792b^3+2796b^2+132b-1)&=0 .
+\end{aligned}
 \]
-Drop only \(b^2\), then impose both equations together with
-\(E,I,J\). The discriminant of \(g\) reduces to zero by the
-lexicographic basis with \(b\) first, contradicting simplicity.
-This proves AE.
+Impose both projections together with \(E,I,J\). The following
+polynomial reduces to zero by the lexicographic basis with \(b\)
+first in every row,
+\[
+     \begin{cases}
+       \operatorname{disc}_x g & l=1,\\
+       a\operatorname{disc}_x g & l=2 .
+     \end{cases}
+\]
+The extra factor in the second case is the nonzero double root.
+Thus simplicity is impossible. This proves AE.
 
 ## Conclusion and replay
 
 If eventual vanishing held in AT, it would hold for algebraic
-coefficients in the normalized family. Impose all sufficiently
-late moment equations on the finite list of coefficients, with
-\(b(1-a+b)(a^2-4b)\) inverted. The given solution makes the ideal
-proper over \(\overline{\mathbb Q}\). The weak Nullstellensatz
-gives the claimed specialization. This step precedes the choice
-of any contour or collision pattern.
+coefficients in the normalized row. Impose all sufficiently
+late moment equations on the finite list of coefficients, including
+the parameters \(a,b\), and invert the stated nondegeneracy
+product for the row. The given solution makes the ideal proper
+over \(\overline{\mathbb Q}\). The weak Nullstellensatz gives
+the claimed specialization. This step precedes the choice of
+any contour or collision pattern.
 
 Now AK and AE imply a pair and an embedding with \(a,b>0\).
-Extend the embedding to all the algebraic coefficients. The
-moment equations have rational coefficients in the circular frame
-and are preserved. For this conjugate,
+For \(p=3\) the restriction \(k=0\) guarantees equality of the
+values themselves. Extend the embedding to all the algebraic
+coefficients. The moment equations have rational coefficients in
+the circular frame and are preserved. For this conjugate, \(F(-x)\)
+is up to sign
 \[
-                 F(-x)=(1+x)^6(x^2+a x+b)/x^2
+ \frac{(1+x)^m}{x^p}
+ \begin{cases}
+   x^2+a x+b & l=1,\\
+   (x+a)^2(x+b) & l=2 .
+ \end{cases}
 \]
-has strictly positive Laurent coefficients on every exponent
-from \(-2\) to \(6\). On a circle \(x=r e^{i\theta}\) its
-modulus has a unique angular maximum at zero. Choose \(r\)
+There are strictly positive coefficients on every exponent
+from \(-p\) to \(m+l+1-p>0\). On a circle \(x=r e^{i\theta}\)
+the modulus has a unique angular maximum at zero. Choose \(r\)
 where the weighted mean exponent is zero, using probabilities
 proportional to coefficient times \(r\) to the exponent.
-The mean increases from \(-2\) to \(6\) with derivative in
-\(\log r\) equal to the strictly positive variance. The angular
-logarithm has first derivative zero and second derivative minus
-that variance. Thus the same localization as in AC applies
-directly on this circle. The local coordinate for the angular
-logarithm maps the arc to a curve tangent to the real line. Bend
-it to the real segment, joining the endpoints in the strict decay
-sectors as in AC. There are just two quadratic boxes
-with distinct frequencies from \(t_0=\pm1\), and AS and AL
-exclude eventual vanishing. This finishes AT.
+The mean increases from the lowest to the highest exponent
+with derivative in \(\log r\) equal to the strictly positive
+variance. The angular logarithm has first derivative zero and
+second derivative minus that variance.
+
+Thus the localization in AC applies directly on this circle.
+The local coordinate for the angular logarithm maps the arc to
+a curve tangent to the real line. Bend it to the real segment,
+joining the endpoints in the strict decay sectors as in AC.
+For \(k=0\) there is one quadratic box at \(t_0=0\). For \(k=1\)
+there are two at \(t_0=\pm1\), with distinct frequencies.
+AS and AL exclude eventual vanishing. This finishes AT.
 
 The checker uses CPython 3.12.3 and SymPy 1.14.0. From the
 repository root run
@@ -361,7 +464,8 @@ repository root run
 ~~~
 
 The inputs are generated from the displayed polynomials.
-The internal run gave the two rows above and zero discriminant
-remainder in the triple case. The computation checks only AE's
-eliminations and sign certificates. The analytic estimates,
-specialization and proof dependencies require mathematical review.
+The internal run gave the nine pair rows above and the five
+zero remainders for the indicated discriminant multiples.
+The computation covers AE's eliminations and sign certificates.
+The analytic estimates, specialization and proof dependencies
+require mathematical review.

@@ -11,8 +11,8 @@ positive \(m\). It is safe if all fixed polynomial markers \(Q\)
 satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
 
 The main bound is [safety through degree eleven](#safety-through-degree-eleven).
-In degree twelve only [three possible leading forms](#three-remaining-forms)
-remain. We first give the outer face reduction used to reach
+In degree twelve only [the four-root column](#the-four-root-column)
+remains. We first give the outer face reduction used to reach
 both conclusions.
 
 **Theorem HF.** Every pure phase in this family of total degree
@@ -598,23 +598,46 @@ equivalent to safety under purity throughout degree at most twelve.
 Any failure in that range must be a degree-twelve failure in the
 table, and all its rows are special cases of the full family.
 
+## The four-root column
+
+**Corollary HR.** A pure unsafe phase of degree twelve in
+\(H(2,1)\) must have, up to exchange of the bases over
+\(\mathbb C\), entire highest part in weights \((0,2,1)\)
+\[
+ \gamma Z^2 Y(W-c)^6(W-b_1)(W-b_2)(W-b_3),\qquad \gamma\ne0,     \tag{10}
+\]
+with all four roots distinct and nonzero. Safety under purity
+through degree twelve is equivalent to safety under purity for
+(10) within the same family and degree bound.
+
+Indeed HN leaves the first three rows of HD. Apply
+[AT](GAUSSIAN_THREE_ROOT_COLUMN.md) with its parameters
+\((m,l,p,k)\). The first row uses \((7,1,3,0)\), and the third
+uses \((6,1,1,1)\) since one factor \(W\) lowers the pole order.
+In the second row, if \(R_3(c)=0\), the three-root requirement
+forces the two other roots to be simple and different from \(c\).
+Use \((7,1,2,1)\). If \(R_3(c)\ne0\) and a root repeats, exactly
+one is double and the other is simple. Use \((6,2,2,1)\).
+In every such case AT contradicts purity, irrespective of the lower
+weights. This leaves exactly the possibility (10). Conversely (10)
+is a subfamily of the second row. The degree-eleven bound HI and
+the equivalences in HN give the assertion, with scalar extension
+as at the start. No existence of a pure phase of form (10) is asserted.
+
 ## Remaining question
 
-For a fixed phase a candidate outer slope must support at least
-two distinct charges. Enumerate the finitely many slopes of their
-connecting lines and apply (2) to the actual coefficients.
-In degree twelve use the first three rows of HD with terms of
-strictly lower weight. In all three rows the two-pole tests
-apply. With exactly three distinct nonzero roots the logarithmic
-derivative \(xF'/F\) of \(F(x)=C(x)/x^j\) has numerator of degree
-three after reduction, so
+Can a phase of form (10) in \(H(2,1)\) of degree twelve satisfy
+all pure moment equations with a nonpolynomial base marker?
+The reduced logarithmic derivative \(xF'/F\) now has numerator
+of degree four. When the separating contacts have total
+ramification at most three,
 [AQ and AK](GAUSSIAN_THREE_ROOT_COLUMN.md#the-cancellation-equations)
-apply. For the arithmetic test AK specialize first within the
-chosen multiplicity pattern as in AT. With four distinct nonzero
-roots in the second row, total contact ramification may exceed
-three. Can any of these phases satisfy all pure moment equations
-with a nonpolynomial base marker? The unrestricted problem remains
-open.
+still apply, with algebraic coefficients for AK. Specialize in
+the full four-root family before choosing the contacts, since
+specialization may change the contour. Total ramification four
+needs a separate argument. The unrestricted problem remains open.
+For higher degrees enumerate slopes from pairs of different charges
+and apply (2) to the actual coefficients.
 
 These deductions use the indicated internal proofs, in particular
 VD, IC and WF. Independent review of the extension to boundary
