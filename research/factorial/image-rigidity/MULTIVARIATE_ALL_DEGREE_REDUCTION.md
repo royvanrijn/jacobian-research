@@ -242,6 +242,10 @@ For \(Y>1\) also exclude
            N-1\ge10^{72},\qquad (N-1)^{1/3}|1-Y|\le10^{-5}
 \]
 by the [critical comparison](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md).
+The [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
+further excludes **all** \(N-1\ge10^{480}\) in these seven rows.
+For \(N-1\ge10^{72}\) only
+\(10^{-5}<(N-1)^{1/3}(Y-1)<80000\) need be retained.
 For \(Y<1\) exclude
 \[
                  (N-1)(1-Y)^4\ge5\cdot10^{25}\log(N-1)
@@ -442,8 +446,16 @@ An interval estimate on a bounded set and continuity of the
 model winding exclude the region below the first possible zero.
 A centered integration by parts relates the two derivatives
 needed for the phase comparison. This covers the entire side
-\(Y\le1\) at the same starting order. For larger \(Y\) there is
-still an interval between the critical and fourth-power bounds.
+\(Y\le1\) at the same starting order.
+
+The [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
+compares the two saddle phases for \(Y>1\) by first scaling the
+field at fixed unscaled log coordinate. The full saddle phase is
+then exactly proportional to order. In the bounded region a
+quantitative Wronskian estimate and a Dirichlet comparison
+control the change between approximate zeros of the cubic model.
+Together these yield a numerical cutoff independent of \(Y\),
+leaving the smaller orders in the residual implication above.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,

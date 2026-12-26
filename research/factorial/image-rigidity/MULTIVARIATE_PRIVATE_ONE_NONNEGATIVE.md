@@ -20,8 +20,9 @@ positive integer \(k\). The [fourth-power bound](MULTIVARIATE_PRIVATE_ONE_SUBCRI
 can give much smaller starting orders away from one.
 The theorem closes the intervening range up to the
 [critical window](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md) on the
-side \(Y\le1\). It leaves smaller orders and the transition on
-the side \(Y>1\) open in general.
+side \(Y\le1\). The [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
+covers the transition on the side \(Y>1\) from \(10^{480}\).
+Smaller orders remain open in general.
 
 ## Comparing saddles at their own scale
 
