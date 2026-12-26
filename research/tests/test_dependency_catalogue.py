@@ -868,6 +868,32 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(future[next_floor]["state"], "conditional")
         self.assertIn(gap, future[next_floor]["assumptions"])
 
+    def test_gaussian_loop_scalar_and_full_image_routes_are_distinct(self):
+        affine = "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
+        rank = "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK"
+        finite = "GAUSSIAN-W-AFFINE-UNRESTRICTED-FINITE-CLASSIFICATION"
+        square = "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION"
+        origin = "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN"
+        gap = "GAP-H21-SHARED-HIGH-MULTIPLICITY"
+        state = self.graph.evaluate()
+        for key in (rank, affine, finite, square, origin, gap,
+                    "GAUSSIAN-W-AFFINE-ALL-C-SCALAR-CRITERION"):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state["GAP-H21-SPATIALLY-VARYING-DETERMINANT"]["state"], "open")
+        self.assertEqual(state["VERIFY-GAUSSIAN-H21-CURRENT-PROOF"]["state"], "open")
+        missing = self.graph.evaluate({"EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING": "open"})
+        for key in (rank, affine, gap):
+            self.assertEqual(missing[key]["state"], "open", key)
+        for key in (finite, square, origin):
+            self.assertEqual(missing[key]["state"], "proved", key)
+        missing = self.graph.evaluate({"SRC-GAUSSIAN-WICK-LOOP-ESTIMATE": "open"})
+        for key in (rank, affine, gap, square, origin):
+            self.assertEqual(missing[key]["state"], "open", key)
+        self.assertEqual(missing[finite]["state"], "proved")
+        missing = self.graph.evaluate({"GAUSSIAN-RADIAL-CONSTANT-FIBRE-SCALAR-RIGIDITY": "open"})
+        self.assertEqual(missing[origin]["state"], "open")
+        self.assertEqual(missing[square]["state"], "proved")
+
     def test_every_principal_scope_has_a_route_and_local_proof_closure(self):
         for topic in self.data["topics"]:
             self.assertTrue(topic["scope_notes"], topic["id"])

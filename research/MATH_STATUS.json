@@ -7,7 +7,7 @@
       "id": "moments",
       "title": "Moments and vanishing",
       "summary": "Generalized vanishing, Gaussian moments and Image/Mathieu spaces. Two pairs have native integer, radial-primitive absolute scalar-nonpower witnesses in balanced degree4 and EVERY degree>=6, with the SAME fixed original markerZ surviving EVERY positive order. Every pure radially primitive balanced quintic is safe. Allowing radial factors gives degree-five counterexamples by padding an unsafe quartic. Three or more pairs have witnesses in EVERY balanced degree>=2 with one fixed marker at every order. All polynomial automorphisms preserve the normalized rank-one trace for every n>=2. Further reductions classify noncentral constant affine cubic shapes, exclude unsafe degree5/7 in the entire invariant-zero mixed cubic branch, and prove actual prime-balanced Image counterexamples automatically absolute scalar-nonpower. A constant-invariant/fixed-shape bridge isolates the smooth elliptic j frontier without treating constant j as a constant K(x)-curve. Every hypothetical unsafe exact-height3 degree5/7 member has nonzero discriminant and nonconstant j. The full automorphism orbits of the three specified Hopf seeds now have exact degree spectra: f4 all even degrees>=4, f6 all multiples of3>=6, and f8 the stated odd-multiplier spectrum with first prime11. Every affine reductive homogeneous space now has a normalized trace preserved by all algebraic automorphisms over every characteristic-zero extension. The trace is independent of presentation, preserved by isomorphisms, and compatible with marked normalized algebra trace along arbitrary finite-etale maps within the class; geometric K-action forms need no K-point. Explicit standard rational-form product and quaternion pairs now fail Mathieu over every characteristic-zero field, and EVERY nondegenerate even-dimensional quadratic complement of dimension>=4 has the same fixed-marked all-order failure. Over every formally real field, the standard compact-form factors and scalar torus separately have Mathieu kernels while their product fails, proved by rational Gram/SOS and exact Laurent cancellation. Every isotropic nondegenerate quadratic complement of dimension>=3 over any characteristic-zero field now has explicit all-order fixed-marker Mathieu counterexamples, including an absolutely non-proper-power phase. The seed has exact mixed moments and sharp pure-power and monomial-marker thresholds. A direct uniform normalizer now supplies a regular absolutely unit-nonpower pure phase and ONE fixed marker surviving every positive order on EVERY nondegenerate quadratic complement of dimension>=3 over EVERY characteristic-zero field, with sharp pure-power and monomial-marker thresholds. The normalized Reynolds kernel on a nondegenerate positive-dimensional quadratic complement is now classified over EVERY characteristic-zero field: Mathieu iff dimension<=2 iff no absolute unit-nonpower pure phase with ONE all-orders surviving marker. Within this exact family the global property and strong-witness existence are invariant under every scalar extension. Polyhedral joint-density normalizers give one fixed unit at every order on compact rational torus-normalizer quotients. Radial-wall invariant tests construct rational all-order unit counterexamples from actual nonabelian zero-submersion data. An exact ternary unitary/orthogonal radius law yields rational sharp pure-power and scalar-marker profiles on all specified data and full normalizer quotients. Positive polyhedral strata and actual invariant tests give fixed all-order Laurent units; a principal Weyl-face construction realizes this over every characteristic-zero extension for actual compact rational quotients with nonideal stabilizer Lie algebra. Algebraic reconstruction of actual principal-face densities and conditional finite amplifier certification are recorded with exact-data and full-component symmetry gates. A fixeddegree4 SO3-radius circuit gives explicit unitary-block product counterexamples in every n>=3 and sharp scalar-monomial marker profiles for every sufficient pure family a>=2n-3. The unitary SO3-block family now has a complete eventual scalar Laurent marker classification: the safe space is exactly tK[t^-1]. A terminating exact presentation-to-witness algorithm is proved for promised compact rational nonideal homogeneous inputs. A self-contained Gaussian method obstruction proves eventual positivity for every nonzero real polynomial radial amplifier in the displayed Laurent normalizer. For every characteristic-zero field and positive Laurent rank, the Gaussian_n times Laurent constant-term kernel is Mathieu exactly when n<=2; n>=3 has a native rational quadratic all-order unit counterpair. Exact circular homogenization gives the stated fixed-degree structured Gaussian/nullcone classifications. Native affine Gaussian phases in every Gaussian dimension and Laurent rank have exact pure/eventual/all-marker-safe classification by omission of zero from conv(supp a union supp sum b_i^2), with fixed-power large-prime detections in the opposite case. At positive Laurent rank the universal bounded-Gaussian-degree pure-to-safe implication holds exactly when n<=2 or d<=1. Full-sphere leading binary-form packets and exact-half roots have elementary infinite-nonvanishing obstructions; specified quintic four-root and five-double-root configurations are also excluded using scoped ordinary-prime theorems and locally verified full-End cases. The all-degree sphere phase class P(y)+xS(t) has exact pure/eventual/fullambient-marker classification by P(0)=0 and(P=0 or S=0),with uniform safe cutoff m>deg(marker). Every degree<=6 sphere phase of angular support[-1,1] has exact pure/eventual/full-sphere-marker classification: one-sided with zero height core or isotropic linear; safe members obey m>deg(marker). Newtonfaces reduce genuineQnonzero strippedquintics to exact18/15-dimensional residuals;evenmixedpurequintics requirext4andatleasttwo specifiednegativeleaders. Prime-face residue identities give individualeventualparameterdependence and properPURE/fixedtail parameterimages; explicitresidual andEVENquinticapplications leave finiteorproperalgebraictargets. Local End-case analysis reduces the specified cyclotomic E7/E9 sixfold signature to the absolutely simple full-EndE frontier; any field defining that action containsE. Known ordinary cases and the optional prime-face reverse refinement are tracked separately. Existing computable sphere prefixes and prime-face rigidity combine into algorithms for necessary parameter polynomials and exact finite geometric PURE parameter sets in the specified one-parameter charts. Balanced Prym ordinarity excludes the entire even D=0,BCnonzero quintic chart over every characteristic-zero field; with the old Newton boundary, a genuine mixed even eventual quintic must have nonzero y^5 coefficient. An exact rational chart certificate excludes finite native moment vanishing through14 in the normalized odd-angular D0 quintic slice. Repeated-cubic full-BD even quintic faces are non-eventually-pure; the distinct-root E5-sixfold residual reduces to absolutely simple full EndE5. The eight-coefficient odd-angular quintic family with BC nonzero has an exact sharp native moment14 obstruction, with a separate smooth Q101/number-field prefix13 witness. The seven-term C0 odd-angular quintic family with BD nonzero has an exact sharp native moment12 obstruction, with separate smooth Q103 and number-field prefix11 witnesses. In the exact eight-dimensional even-t/odd-angular stripped quintic subspace, PURE phases are exactly angular one-sided; all such phases are safe against every full quadric-algebra marker.",
-      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-2*10^(-42)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity,two-base transfers and the stated remaining Gaussian structural problems remain open;publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer.",
+      "status": "Balanced Gaussian three-cell optimality and uniqueness hold internally for 0<rho<=1867/2000 and 1-2*10^(-42)<=rho<1. Unrestricted intermediate rates remain open. Scoped GVC/GMC dimension results,the Gaussian dimension-degree boundary and complete bihomogeneous two-pair cubic Image coverage are established in retained internal written proofs. Safety-to-purity,two-base transfers and the stated remaining Gaussian structural problems remain open;publication and independent verification are separate. Two-pair cubic positivity and the sharp bihomogeneous balanced degree-four Image boundary are established internally. The retained proofs establish the complete two-pair balanced failure spectra. With radial factors allowed, failures occur exactly in degrees at least four. Radially primitive failures occur exactly in degree four and every degree at least six, with an absolute nonpower integer witness and the same fixed marker Z at every positive order. All pure radially primitive balanced quintics are safe against every fixed polynomial marker. Pure primitive quintics have bounded ground-field normal forms, exact triangular orbit equivalence and sharp cutoff m>5 deg_z Q for original markers. The universal geometric ternary-cubic purity prefix is at least16 by invariant orbit separation and local height; the exceptional moment scheme is nonreduced. Higher Gaussian-preserving shears give arbitrary first M_d moments with explicit quadratic M_d, separately for Gaussian and sphere functionals. All polynomial Hopf-quadric automorphisms preserve the moment functional; exact special-shear orbit degrees and original primitive power descent concern the stated shear families. The rank-one trace result now holds for every pair dimensionn>=2. For EVERY n>=3 and balancedD>=2 an explicit primitive absolutely nonproper-power original Image family has the SAME marker at EVERY positive order, proved by a direct replica route independent of all-Aut. In two pairs the explicit mixed-cubic family supplies every multiple-of-three degreeD>=6 with fixedZ at EVERY order. These statements make no n1 or degree1 assertion. Constant-affine-shape classification now allows every constant lambda except the selected-endpoint midpoint1/2 and gives exact safety/degree spectra without all scalar moments nonzero. Every invariant-zero mixed cubic of least degree5 or7 is safe, with a complete central-unit classification through7 and an independent exact-height3 absolute nonpower reduction. Actual prime-balanced Image counterexamples, if given, are automatically absolute scalar-nonproper-powers. Constant projective cubic invariants have a normalized fixed affine shape on the unit-center chart; constant j has its precise projective invariant converse on the smooth locus, and pure constant-invariant cubics of least degree five or seven are safe. Exact all-Aut orbit degrees of the specified f4,f6,f8 seeds are proved over every characteristic-zero field and extension using the actual quadratic BBP generation theorem plus separate height and explicit-realization arguments. This excludes degrees5 and7 only in those three orbits. The complete volume argument and intrinsic determinant-cover proof establish unrestricted all-automorphism trace invariance for affine quotients of connected reductive groups, including disconnected stabilizers and nonconstant units. Exact marked finite-etale trace and presentation independence transport purity/safety in both directions with one fixed marker. These trace statements create no unsafe phase or Image witness. A complete written proof supplies actual all-order fixed-marker counterexamples on standard Q-form products over all characteristic-zero fields and on every nondegenerate even quadratic complement. Formal-real Gram positivity proves genuine product instability without ordering/whole-field embeddings. Actual double covers preserve/refelect purity,safety,unsafety for GIVEN phases with one fixed normalized-trace marker; separate direct and quadratic-pullback routes are acyclic. A direct hyperbolic SO Lie recurrence and endpoint jet prove every mixed moment for every isotropic nondegenerate q in dimension>=3. The least pure seed power is N-2, and p^(N-2)(1+p) is absolutely non-proper-power with one marker surviving every order. The direct isotropic seed proof uses same-field raw complete reducibility. The uniform normalizer also handles anisotropic odd forms. The uniform all-dimensional construction is proved directly on the complement by Lie trace recurrence and scalar weights, with no parity or finite-cover main premise. Independent low-dimensional torus/DvK descent and the uniform higher-dimensional witness yield both directions of the sharp dimension classification and its family-specific scalar-extension converse. Actual full-torus DH, finite algebraic walls and direct zero-fiber divisors discharge the conditional polyhedral criterion, including full centralizer normalizers of any center dimension. Exact CDKW regular-support law, full-H rational Chevalley lifting and actual identity evaluation discharge the conditional leading-density criterion; input has a finite rational iff test. Normalized classical HCIZ plus local two-interval Euler proof gives fixed t² marked everyorder, independent of CDKW/Chevalley/general radial criterion; full HZ normalizer descent and direct identity divisors are explicit. The nonideal compact-Q product theorem and its conditional stratified circuit are proved by complete written arguments; finite/ideal-H cases are not classified. The constructivity refinement is a complete written conditional theorem with no new checker. CompleteconfluentHCIZ/Schur/nativeQmoments pluspositiveinnerdensity/hypergeometriclocalendpoint proof givesSAMEunit t^2everyorder; actualspecifiedq/E/fullnormalizerquotients explicit. DirectGaussianendpoint anduniformbinomialasymptotics separatehighestscalarLaurentexponents; allothersnonzeroatEVERYsufficientlylargeorder forseed/modifiedfamilies, overeverychar0extension. The effective refinement computes its finite algebraic cells and native moment oracle; it is a written algorithm-existence theorem, not implemented software. FiniteHermiteJacobi/chord andMehlerbounds giveastrictuniformexponentialgap; seedandmodifiedpowerfamiliescannotbepure. Rationalnativeeventualnonzero persistsunderallchar0scalar extensions. Sharp Gaussian--Laurent dimension boundary and structured fixed-circle-degree corollaries are complete written classical-image proofs. Complete written affine mean--variance and sharp Gaussian dimension/degree corollaries with explicit marker transfer. For W(h+cY)+aY²+uY+k with constant a and nonconstant c, purity is equivalent to safety in every degree. It requires a=u(0)=k(0)=0 and divisibility of h,c by Z². Adding ell(Z)W² with deg ell at least three excludes purity when its order at zero is at most one, or at least three with c(0) nonzero. The common origin h(0)=c(0)=0 is classified in these degrees.",
       "readme": "moments/README.md",
       "results": [
         {
@@ -50385,6 +50385,81 @@
               "units": "ratio"
             }
           ]
+        },
+        {
+          "id": "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+          "title": "Divergence and two independent original periods for a mixed Gaussian phase",
+          "scope": "For P=W(h(Z)+c(Z)Y)+aY^2+u(Z)Y+k(Z), constant a, deg c>=2 and (c(0),h(0)) nonzero, the Wick unit f and its derivative are independent over K(t) in characteristic zero. The radius is zero for algebraic coefficients, and also for arbitrary complex coefficients if c(0)=0 or c is not even.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For P=W(h(Z)+c(Z)Y)+aY^2+u(Z)Y+k(Z), constant a, deg c>=2 and (c(0),h(0)) nonzero, the Wick unit f and its derivative are independent over K(t) in characteristic zero. The radius is zero for algebraic coefficients, and also for arbitrary complex coefficients if c(0)=0 or c is not even.",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+              "locator": "Theorem WD, Access to the critical points, The selected branch at a zero of c, and Descent"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION",
+          "title": "Scalar classification for every nonconstant mixed coefficient in a W-affine phase",
+          "scope": "Over every characteristic-zero field, with constant a and nonconstant c in P=W(h+cY)+aY^2+uY+k, f=p exp(psi) with p polynomial and psi in tK[t] iff the full original image is finite iff a=0 and h,c are divisible by Z^2. Then p=1 and psi=k(0)t+u(0)^2 t^2/2. Polynomiality, purity and safety are equivalent and require additionally u(0)=k(0)=0. The safe cutoff is deg Q.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "Over every characteristic-zero field, with constant a and nonconstant c in P=W(h+cY)+aY^2+uY+k, f=p exp(psi) with p polynomial and psi in tK[t] iff the full original image is finite iff a=0 and h,c are divisible by Z^2. Then p=1 and psi=k(0)t+u(0)^2 t^2/2. Polynomiality, purity and safety are equivalent and require additionally u(0)=k(0)=0. The safe cutoff is deg Q.",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+              "locator": "Theorem WA and Descent and the classification"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
+        },
+        {
+          "id": "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+          "title": "Variable W-square coefficients excluded by the two original residues",
+          "scope": "For P=ell W^2+W(h+cY)+aY^2+uY+k with constant a and deg ell>=3, if ord_0 ell<=1 or if ord_0 ell>=3 and c(0) is nonzero, f and its derivative are independent over K(t) in characteristic zero. For algebraic coefficients the unit has radius zero. Includes the unclean simple origin. No moving-source condition.",
+          "proof_type": "written proof",
+          "evidence": [],
+          "verification_note": "Internal written argument with the indicated inputs. No formal verification or independent review.",
+          "state": "proved",
+          "canonical_source": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "pending",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "For P=ell W^2+W(h+cY)+aY^2+uY+k with constant a and deg ell>=3, if ord_0 ell<=1 or if ord_0 ell>=3 and c(0) is nonzero, f and its derivative are independent over K(t) in characteristic zero. For algebraic coefficients the unit has radius zero. Includes the unclean simple origin. No moving-source condition.",
+          "sources": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+              "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+              "locator": "Theorem WQ, A residue kernel retaining both roots through High multiplicity at zero"
+            }
+          ],
+          "checker": null,
+          "artifact_hash": null
         }
       ],
       "open_questions": [
@@ -50604,7 +50679,8 @@
         "In the fixed-dimension joint limit (1-rho) log m -> r^2/2>0, many-sample Gaussian agreement has the attained optimum of the radius-r erosion problem. The simplex is strictly suboptimal at every r>0, while near-optimal partitions approach its orbit as r decreases to zero. At large r the two extreme Gaussian halfspaces give the leading value uniformly in dimension. The exact positive-radius optimizer remains open.",
         "For finite m>=2 and 0<rho<1, balanced parallel quantile slabs with k>=3 in dimension at least two are locally improvable. The exact even-label central split follows by truncation. For three labels the limiting problem at c=9m^2 rho/2 has a tripod transition before the slab crossing, and the normalized optimum has an additive second term as c grows with c=o(log m).",
         "In the balanced three-label Gaussian limit the optimizer jumps from the tripod to a reflection-symmetric displaced fan at 29.660739599<c_*<29.660739600. Both maximize at equality. For c=c_*+lambda/m+o(1/m) the first correction selects the tripod below lambda_* and the displaced fan above it, with 305.1838<lambda_*<305.1841. For every fixed C>c_* and all sufficiently large m, exactly one switch occurs on 0<c<=C. The exact tripod and a unique curved branch coexist at c_m=c_*+lambda_*/m+mu_*/m^2+o(m^-2), with 3232.67<mu_*<3232.71. For every finite m>=2 at positive equicorrelation below one, every exact k-label maximizer lives in the first-moment span. On the displaced side, large finite three-label maximizers must have a nonconvex cell despite their convex limit.",
-        "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open."
+        "For real powers 1.9998<=q<=2.07 the tripod is a strict local maximum in the plane at each 0<rho<1. The tripod is uniquely optimal through .90365 at q=2 and for all sufficiently close exponents. The simultaneous price bound covers all interpolation weights on [.9005,.9025]. Every planar maximizer has one regular adjusted triple tie in B_5 for e=sqrt(2(1-rho))<=2 times 10^-48. Localizing all central three-label mixing within 10e of this tie gives unrestricted uniqueness for 1-rho<=2 times 10^(-96). A minimum-ratio witness to classical failure must lie above .90365 and below sqrt(1-.0001^2), with first Hermite weight below 9/(8 pi)-10^-45. At sufficiently small fixed rho the tripod loses exactly once on the entire q>1 axis. Near one, q>=(1-rho)^(-9/2-epsilon) suffices even for local instability, for each fixed epsilon>0. At h<=.008, a central triple tie within .00002 at such a witness forces a cycle of length at most 44. TVP1–TVP3 handle all passages. Under the same central tie hypotheses a nonsimplex witness needs a closed boundary of an incident label through that tie of perimeter >14h, even after separating four-valent contacts. SE1–SE3 exclude a trapped sector at linear regret <=1.5 times 10^-9, and give three proper arms under the two-step bound at theta<=10^-13. MR1–MR3 extend sector escape through theta=10^-9. NI1 retains interactions across arbitrary networks through h=.008. CPV1 bounds planar first Hermite deficit by 100/3 times perimeter excess plus 400 times squared mass error. SJ1–SJ4 bound triple ties per noise-scale disk, reduce sufficiently short steps to bounded ordered chains and force intermediate edges in the disk of radius .09/h at h<=.008. The lower scale is existential. At h<=.008, CF1–CF4 bound the diameter of .10b-step chains below 23.24b in the same disk and exclude winding around an omitted .90b disk and separated branches under the stated spacing tests. EM1–EM4 cover arbitrary mergers at .12b steps by a chain of disks with at most one interior branch site three steps from both ends. ST1–ST6 exclude thin chains of passages with two exits extending 25b each way from a mark or forming a whole compact component, and require area above 2.23b^2 for any compact component in D. A .002b core with disjoint 25b continuations through passages of diameter at most .00025b is one trivalent vertex. PF1–PF3 under both comparisons reduce the clipped graph to three paths by erasing less than .000262 Gaussian length for .0000174<=h<=.0001. For 0<h<=.0001 an adjusted triple tie within .00002 of zero suffices for rigidity regardless of cycles. GP1 bounds Z below 21.8 for h<=.008 under maximality and the two-step comparison. GP2 gives Z<=1 through theta=10^-6 under the same hypotheses. With SPK1–SPK3, GP3 uses angular moments and the directional short-path estimate to exclude nonsimplex minimum-ratio witnesses through theta=1.75 times 10^-5. WD1–WD2 locate the junction by nested winner disks and extend the same exclusion through theta=2.35 times 10^-5. CN1–CN2 improve the planar centroid penalty coefficient to 200/11 via the three conditional means and extend rigidity under the two comparisons through theta=.00004. PPR1–PPR3 use the three principal paths, endpoint flux and cubic perimeter control to remove the central tie assumption under the two comparisons through h=sin(theta)=.0001. The general correlation gap remains open.",
+        "With a constant ordinary quadratic coefficient, the W-affine mixed family has a complete scalar criterion, including the high-multiplicity common roots. The loop argument also handles the quadratic W term of degree at least three in the two regimes of WQ. See WJ for the common origin. The remaining variable-square cases are separate."
       ],
       "gap_ids": [
         "MOMENTS-SAFETY-PURITY",
@@ -170247,7 +170323,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "All scoped classifications and obstructions, including sharp common-root range through multiplicity eight and barriers throughout its complement, clean variable quadratic-W localization, actual simple-origin kernel, full residual e=kappa Z exclusion with c(0)=0, exact mixed quartic certificate, relative endpoint criterion (15) and radial/angular support"
           },
           {
@@ -182380,7 +182456,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Statement; Exact circular elimination through Unsafe branch"
           }
         ],
@@ -182398,7 +182474,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Complete retained internal proof; exact statement locators on outgoing implications"
           }
         ],
@@ -182417,7 +182493,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Unsafe branch and admissible fibre directions"
           }
         ],
@@ -182435,7 +182511,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Several simple or double roots equation13"
           }
         ],
@@ -182453,7 +182529,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Arbitrary multiplicities: nonzero quadratic fibre and unshared roots"
           }
         ],
@@ -182471,7 +182547,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A constant quadratic W term equation14"
           }
         ],
@@ -182489,7 +182565,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "All-degree radial obstruction;Application to radial phases"
           }
         ],
@@ -182507,7 +182583,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Weakly one-sided angular support in every degree"
           }
         ],
@@ -182525,7 +182601,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Long quartic under polynomial quadratic-form automorphisms"
           }
         ],
@@ -182538,38 +182614,230 @@
         "id": "GAP-H21-SHARED-HIGH-MULTIPLICITY",
         "kind": "gap",
         "title": "Remaining mixed roots",
-        "scope": "Classify the a=0 W-affine family when a nonzero common root has m=ord c>=9 and ceil(2m/3)<=ord h<=m-3, outside the safe zero-root case. Every other local root-order pair has positive volume; the mixed classification is complete when no common root lies in this strip. Explicit polynomial cubic barriers realize zero or negative volume order at every pair in the strip, while failing purity. Additional purity constraints or actual Gaussian period selection are required.",
+        "scope": "Classify purity and safety in the W-affine mixed family at a=0 with a nonzero common root of orders m=ord c>=9 and ceil(2m/3)<=ord h<=m-3, outside the direct common-origin case.",
         "status": "open",
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Verification scope and remaining question"
-          }
-        ],
-        "topic": "moments",
-        "origin": "internal",
-        "gap_kind": "mathematical",
-        "dependency_coverage": "partial"
-      },
-      {
-        "id": "GAP-H21-SPATIALLY-VARYING-DETERMINANT",
-        "kind": "gap",
-        "title": "Variable determinant elimination",
-        "scope": "For polynomial ell(Z)W^2, classify degree-one ell, roots of multiplicity>=3 in gcd(ell,c^2), and unclean fixed or moving sources. Moving source failure requires ell/gcd(ell,c^2) constant or proportional to Z and the explicit R=0 identity. Higher W degree in g or B remains open beyond the exact six-parameter mixed quartic classification. The entire R=0,e=kappa Z branch with c(0)=0 is excluded for arbitrary u,k by an actual Wick/Lagrange inverse-kernel contour proof, without multiplicity bounds. Residual constant e and c(0)!=0 for e=kappa Z remain. Under the stated volume hypotheses a simple unclean origin forces a=u(0)=k(0)=0 for purity, leaving its trivial-kernel extension unresolved. Retain the actual Gaussian seed and spatial algebraic volume.",
-        "status": "open",
-        "sources": [
+          },
           {
-            "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
-            "locator": "Verification scope and remaining question"
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Theorem WA and Descent and the classification"
           }
         ],
         "topic": "moments",
         "origin": "internal",
         "gap_kind": "mathematical",
         "dependency_coverage": "partial",
-        "scope_note": "The constant-a quadratic-W FULL finite-actual-image problem is now closed by GAUSSIAN-QUADRATIC-W-FINITE-IMAGES. This old open node retains the stronger scalar-vacuum/purity-to-finiteness obligations outside the proved unit-only branches, and higher-W architectures; it must not be read as an unresolved full-finite-image classification."
+        "scope_note": "Theorem WA excludes the remaining strip by continuing the original Gaussian kernel. The previously established barrier to uniform positive volume still holds."
+      },
+      {
+        "id": "SRC-GAUSSIAN-WICK-LOOP-ESTIMATE",
+        "title": "Fractional Gaussian coefficient transform",
+        "scope": "Termwise continuation along a fixed path and summable integration by parts on a small loop for every positive integer scale nu.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WL, From the actual kernel to loops, (2) and (3)"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-WICK-LOOP-ESTIMATE",
+        "title": "A necessary loop estimate for a convergent Wick unit",
+        "scope": "For an analytic kernel K(t,x), convergence of the formal E K(t,t^nu S) implies (2) around any specified nonzero center with the joint continuation hypotheses, using the two sign branches and every residue class modulo 2nu.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WL, From the actual kernel to loops, (2) and (3)"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-TWO-BETA-INTEGRALS",
+        "title": "Cauchy transforms of beta distributions",
+        "scope": "Independence of the scaled and exponentially twisted beta integral blocks and their first derivatives after removing identical blocks. Includes the point masses.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WE, An arithmetic noncancellation lemma"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-TWO-BETA-INTEGRALS",
+        "title": "Two algebraic beta integrals cannot cancel",
+        "scope": "For rational 0<alpha<1/2 and algebraic A_i,B_i, the two values exp(A_i) M(alpha,1/2;B_i) have nonzero sum, allowing zero arguments and coincident functions.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WE, An arithmetic noncancellation lemma"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+        "title": "Perturbed saddles and the primitive on a shrinking disk",
+        "scope": "For the one-integrand argument use Cauchy estimates at a moving critical point. For two integrands the first separating terms, moving maxima and halfway integrals reduce the remaining cancellation test to WE and exponential independence.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WR, A local estimate on several rays through The halfway case and higher orders"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+        "title": "Nonvanishing of adjacent differences under analytic perturbations",
+        "scope": "For the r radial segments and analytic phases w^r+t B(w)+t^2 C(t,w), a single nonvanishing leading amplitude forbids exponential smallness of all differences. For a pair with algebraic phase jets and equal nonzero leading amplitudes, some ray forbids it.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemma WR, A local estimate on several rays through The halfway case and higher orders"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+        "title": "Two inverse sheets and the behavior at the origin",
+        "scope": "Internal continuation of the selected pair, trace over the opposite sheets or reflection, the two origin rescalings and algebraic specialization of a rational relation.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Theorem WD, Access to the critical points, The selected branch at a zero of c, and Descent"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_SINGLE_ROOT_DIVERGENCE.md",
+            "sha256": "ecfa976c2c5fc41f564f12a06d04e09c4f7d215dcca04b41fabda065a076939d",
+            "locator": "Section 1, exact original source formula (D1)"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-W-AFFINE-ALL-C-SCALAR-CRITERION",
+        "title": "Scalar and full finite images agree throughout the W-affine family",
+        "scope": "For any c and constant a in P=W(h+cY)+aY^2+uY+k over a characteristic-zero field, the actual scalar p exp(psi) criterion with psi in tK[t] is equivalent to finite generation of the original image, with p=1 in every such case.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Theorem WA and Descent and the classification"
+          }
+        ]
+      },
+      {
+        "id": "SRC-GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+        "title": "Residues and the monodromy action on pairs",
+        "scope": "Internal circle calculation at the original or scaled Gaussian kernel. Covers the fixed simple origin, paired residues, multiple spatial critical points in the unscaled regime and simple moving critical points in the scaled regime.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+            "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+            "locator": "Theorem WQ, A residue kernel retaining both roots through High multiplicity at zero"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
+            "locator": "An exact Wick-residue identity, (FR2)"
+          }
+        ]
+      },
+      {
+        "id": "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN",
+        "title": "A common origin in the variable W-square family",
+        "scope": "For deg ell>=3, constant a and h(0)=c(0)=0, purity and safety are equivalent. They require exactly a=u(0)=k(0)=0, ell divisible by Z^3 and h,c divisible by Z^2. Safe cutoff deg Q.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "moments",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+            "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+            "locator": "Corollary WJ, Angular reduction and remaining scope"
+          }
+        ]
+      },
+      {
+        "id": "GAP-H21-SPATIALLY-VARYING-DETERMINANT",
+        "kind": "gap",
+        "title": "Variable determinant elimination",
+        "scope": "Determine the remaining scalar and purity implications for ell(Z)W^2+W(h+cY)+aY^2+uY+k at constant a. In deg ell>=3 the remaining regimes after WQ and WJ have ord_0 ell=2 with (h(0),c(0)) nonzero, or ord_0 ell>=3 with c(0)=0 and h(0) nonzero. Also retain uncovered degree-one and degree-two cases and the wider higher-W architectures. Apply the earlier clean and moving-source exclusions within these cases.",
+        "status": "open",
+        "sources": [
+          {
+            "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
+            "locator": "Verification scope and remaining question"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+            "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+            "locator": "Corollary WJ, Angular reduction and remaining scope"
+          }
+        ],
+        "topic": "moments",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "scope_note": "The constant-a quadratic-W FULL finite-actual-image problem is now closed by GAUSSIAN-QUADRATIC-W-FINITE-IMAGES. This old open node retains the stronger scalar-vacuum/purity-to-finiteness obligations outside the proved unit-only branches, and higher-W architectures; it must not be read as an unresolved full-finite-image classification.",
+        "next_action": "At an origin of order at least three with c(0)=0 and h(0) nonzero, rescale z near the original displaced root t h(0). Compare the orders of t ell and t^2 c^2 before choosing the inverse cover. At order two treat the singularity at spatial infinity separately."
       },
       {
         "id": "FACT-ALL-EXPONENTS-AND-LARGE-EXPONENT-CUTOFF-LEM-FACTORIAL",
@@ -190648,7 +190916,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "An arbitrary WY coefficient with constant nonzero W^2 coefficient"
           }
         ],
@@ -190668,7 +190936,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A constant quadratic W term and An arbitrary WY coefficient with constant nonzero W^2 coefficient"
           }
         ],
@@ -190688,7 +190956,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Exact source criterion and localization of the original seed, fixed and moving determinant components"
           }
         ],
@@ -190708,7 +190976,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A varying quadratic W coefficient: clean localization; second simpler consequence c=0"
           }
         ],
@@ -190728,7 +190996,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A varying quadratic W coefficient: clean localization; first simpler consequence gcd(ell,c)=1"
           }
         ],
@@ -190748,7 +191016,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "An exact classification of a mixed quartic family"
           }
         ],
@@ -190788,7 +191056,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Sharp cubic barriers throughout the remaining common-root strip; original multiplicity-nine example and Every displayed phase fails purity"
           }
         ],
@@ -190808,7 +191076,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A varying quadratic W coefficient: clean localization; exact hypotheses1-3 and complete proper marked-curve proof"
           }
         ],
@@ -190828,7 +191096,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "The moving-source exception"
           }
         ],
@@ -190984,7 +191252,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Common roots at which h vanishes at least as strongly as c, hypotheses(H5), conclusion(H6) and complete-source/scale argument"
           }
         ],
@@ -191004,7 +191272,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A uniform obstruction on the moving-null-source-zero locus, Exact marked base periods, equations(K1)-(K2)"
           }
         ],
@@ -191024,7 +191292,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A uniform obstruction on the moving-null-source-zero locus, Polynomial perturbations cannot cancel the leading factorial term, equations(K3)-(K7)"
           }
         ],
@@ -191044,7 +191312,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "An explicit estimate when nu=1, equation(K8)"
           }
         ],
@@ -191078,7 +191346,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "The moving-source exception, degree-threshold positive control"
           }
         ],
@@ -191093,7 +191361,7 @@
         "id": "VERIFY-GAUSSIAN-H21-CURRENT-PROOF",
         "kind": "gap",
         "title": "Reconcile the enlarged current H21 proof",
-        "scope": "Independent mathematical review of the enlarged H21 proof, including the full marked-curve comparison, sharp common-root strip, actual simple-origin kernel and full residual inverse-kernel contour proof. Internal source audits have checked the displayed universal arguments and reconciled the finite controls with their limited scopes; these are not independent or external mathematical review.",
+        "scope": "Independent mathematical review of the enlarged H21 proof, including the full marked-curve comparison, sharp common-root strip, actual simple-origin kernel and full residual inverse-kernel contour proof. Internal source audits have checked the displayed universal arguments and reconciled the finite controls with their limited scopes; these are not independent or external mathematical review. Review the Wick loop transform, the paired contour estimates including the Beukers application, and the two-root variable-square extension independently.",
         "status": "open",
         "gap_kind": "verification",
         "topics": [
@@ -191104,8 +191372,18 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "New common-root and moving-null-source sections; verification boundary"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+            "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+            "locator": "Lemmas WL, WR, WE and Theorems WA and WD"
+          },
+          {
+            "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+            "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+            "locator": "Theorem WQ and Corollary WJ"
           }
         ]
       },
@@ -191979,7 +192257,7 @@
         "id": "GAUSSIAN-MIXED-SHARP-COMMON-ROOT-RANGE",
         "kind": "claim",
         "title": "Sharp W-affine common-root range through multiplicity eight",
-        "scope": "For nonconstant c in P=W(h+cY)+aY^2+uY+k, suppose each nonzero common root with m=ord c and 1<=ell=ord h<m satisfies m-ell<=2 or 3ell<2m. Then purity iff a=0,h,c in Z^2 C[Z],u,k in Z C[Z], and pure members have mixed cutoff n>deg Q. In particular all deg c<=8 cases are safe. Unshared roots and ell>=m have no multiplicity bound. The only uncontrolled local strip is m>=9,ceil(2m/3)<=ell<=m-3.",
+        "scope": "For nonconstant c in P=W(h+cY)+aY^2+uY+k, suppose each nonzero common root with m=ord c and 1<=ell=ord h<m satisfies m-ell<=2 or 3ell<2m. Then purity iff a=0,h,c in Z^2 C[Z],u,k in Z C[Z], and pure members have mixed cutoff n>deg Q. In particular all deg c<=8 cases are safe. Unshared roots and ell>=m have no multiplicity bound. For the volume method alone the remaining strip is m>=9,ceil(2m/3)<=ell<=m-3.",
         "status": "open",
         "topics": [
           "moments"
@@ -191988,7 +192266,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A sharp common-root range, including multiplicity eight; SR1-SR6 and full source/neck/tail closure"
           }
         ],
@@ -192008,7 +192286,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Sharp cubic barriers throughout the remaining common-root strip; CB1-CB2, general stationary chart and nonzero second moment"
           }
         ],
@@ -192028,7 +192306,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "The actual kernel at an unclean simple origin; SK1-SK4 and logarithmic Gysin differential"
           }
         ],
@@ -192048,7 +192326,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "The actual kernel at an unclean simple origin; localized positive-volume exclusion and cyclic intersection, SK0"
           },
           {
@@ -192073,7 +192351,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Analytic amplitudes, Gaussian tilts and polynomial translations; AK1-AK8 and analytic factorial-convolution estimate"
           }
         ],
@@ -192093,7 +192371,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A full exclusion for the moving-nullsource-zero branch at the origin; FR2-FR7 and finite-derivative source justification"
           }
         ],
@@ -192113,7 +192391,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "A full exclusion for the moving-nullsource-zero branch at the origin; FR8-FR16, selected-sheet contour, coefficient growth and general residual coordinate corollary"
           }
         ],
@@ -203614,7 +203892,7 @@
         "sources": [
           {
             "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-            "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+            "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
             "locator": "Fixed-puncture logarithmic seed bound, complete marked model, uniform estimates and seed quotient"
           }
         ],
@@ -203645,7 +203923,7 @@
       {
         "id": "GAUSSIAN-W-AFFINE-UNRESTRICTED-FINITE-CLASSIFICATION",
         "title": "Complete finite-image and primitive-vacuum criterion for every nonconstant mixed source",
-        "scope": "For P=W(h+cY)+aY^2+uY+k over every characteristic-zero field, with constant a and NONCONSTANT c, the full actual image is finite iff a=0 and h,c belong to Z^2 K[Z], with arbitrary u,k and no root-order restrictions. Then f=exp(k(0)t+u(0)^2t^2/2) is primitive and V=M=fK[t]. Safety is equivalent to this criterion plus u(0)=k(0)=0, and hence implies purity in the entire family. This resolves the nonzero shared-root pair (ord c,ord h)=(4,2), retaining polynomial scalar normalization. It does not upgrade the previously restricted scalar-vacuum-only exponential-polynomial or purity-to-safety criteria.",
+        "scope": "For P=W(h+cY)+aY^2+uY+k over every characteristic-zero field, with constant a and NONCONSTANT c, the full actual image is finite iff a=0 and h,c belong to Z^2 K[Z], with arbitrary u,k and no root-order restrictions. Then f=exp(k(0)t+u(0)^2t^2/2) is primitive and V=M=fK[t]. Safety is equivalent to this criterion plus u(0)=k(0)=0, and hence implies purity in the entire family. This resolves the nonzero shared-root pair (ord c,ord h)=(4,2), retaining polynomial scalar normalization. The separate scalar implication in this family is proved in Theorem WA.",
         "kind": "claim",
         "status": "open",
         "sources": [
@@ -476683,7 +476961,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "All-degree affine, sharp common-root range, constant and variable W^2, actual simple-origin kernel, analytic amplitudes and full actual residual-source inverse kernel, exact quartic classification, sharp cubic barriers, relative endpoint, radial/angular and polynomial-orbit sections"
         },
         "dependency_coverage": "partial"
@@ -483751,7 +484029,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Statement; Exact circular elimination through Unsafe branch"
         },
         "dependency_coverage": "partial"
@@ -483766,7 +484044,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Unsafe branch and admissible fibre directions"
         },
         "dependency_coverage": "partial"
@@ -483782,7 +484060,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Several simple or double roots equation13"
         },
         "dependency_coverage": "partial"
@@ -483798,7 +484076,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Arbitrary multiplicities: nonzero quadratic fibre and unshared roots"
         },
         "dependency_coverage": "partial"
@@ -483814,7 +484092,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A constant quadratic W term equation14"
         },
         "dependency_coverage": "partial"
@@ -483828,7 +484106,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "All-degree radial obstruction;Application to radial phases"
         },
         "dependency_coverage": "partial"
@@ -483843,7 +484121,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Weakly one-sided angular support in every degree"
         },
         "dependency_coverage": "partial"
@@ -483857,7 +484135,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Long quartic under polynomial quadratic-form automorphisms"
         },
         "dependency_coverage": "partial"
@@ -488900,7 +489178,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "An arbitrary WY coefficient with constant nonzero W^2 coefficient"
         },
         "dependency_coverage": "partial"
@@ -488915,7 +489193,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A constant quadratic W term and An arbitrary WY coefficient with constant nonzero W^2 coefficient"
         },
         "dependency_coverage": "partial"
@@ -488929,7 +489207,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Localization preserves the original seed and Acyclicity on the determinant divisor preserves the source"
         },
         "dependency_coverage": "partial"
@@ -488943,7 +489221,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A varying quadratic W coefficient: clean localization, two simpler consequences"
         },
         "dependency_coverage": "partial"
@@ -488957,7 +489235,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A varying quadratic W coefficient: clean localization, two simpler consequences"
         },
         "dependency_coverage": "partial"
@@ -488972,7 +489250,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "An exact classification of a mixed quartic family"
         },
         "dependency_coverage": "partial"
@@ -488986,7 +489264,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A zero-order cubic chart at a high common root; The original phase fails purity"
         },
         "dependency_coverage": "partial"
@@ -489002,7 +489280,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A varying quadratic W coefficient: clean localization; exact hypotheses1-3 and complete proper marked-curve proof"
         },
         "dependency_coverage": "partial"
@@ -489016,7 +489294,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "The moving-source exception"
         },
         "dependency_coverage": "partial"
@@ -489126,7 +489404,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Common roots at which h vanishes at least as strongly as c, hypotheses(H5), conclusion(H6) and complete-source/scale argument"
         },
         "dependency_coverage": "partial",
@@ -489141,7 +489419,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A uniform obstruction on the moving-null-source-zero locus, Exact marked base periods, equations(K1)-(K2)"
         },
         "dependency_coverage": "partial",
@@ -489157,7 +489435,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A uniform obstruction on the moving-null-source-zero locus, Polynomial perturbations cannot cancel the leading factorial term, equations(K3)-(K7)"
         },
         "dependency_coverage": "partial",
@@ -489173,7 +489451,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "An explicit estimate when nu=1, equation(K8)"
         },
         "dependency_coverage": "partial",
@@ -489188,7 +489466,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "The moving-source exception, degree-threshold positive control"
         },
         "dependency_coverage": "partial",
@@ -489789,7 +490067,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A sharp common-root range, including multiplicity eight; SR1-SR6 and full source/neck/tail closure"
         },
         "dependency_coverage": "partial"
@@ -489803,7 +490081,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Sharp cubic barriers throughout the remaining common-root strip; CB1-CB2, general stationary chart and nonzero second moment"
         },
         "dependency_coverage": "partial"
@@ -489817,7 +490095,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "The actual kernel at an unclean simple origin; SK1-SK4 and logarithmic Gysin differential"
         },
         "dependency_coverage": "partial"
@@ -489833,7 +490111,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "The actual kernel at an unclean simple origin; localized positive-volume exclusion and cyclic intersection, SK0"
         },
         "dependency_coverage": "partial"
@@ -489848,7 +490126,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Analytic amplitudes, Gaussian tilts and polynomial translations; AK1-AK8 and analytic factorial-convolution estimate"
         },
         "dependency_coverage": "partial"
@@ -489862,7 +490140,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A full exclusion for the moving-nullsource-zero branch at the origin; FR2-FR7 and finite-derivative source justification"
         },
         "dependency_coverage": "partial"
@@ -489877,7 +490155,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "A full exclusion for the moving-nullsource-zero branch at the origin; FR8-FR16, selected-sheet contour, coefficient growth and general residual coordinate corollary"
         },
         "dependency_coverage": "partial"
@@ -492743,6 +493021,145 @@
           "path": "moments/vanishing/GAUSSIAN_W_AFFINE_FINITE_IMAGE_OBSTRUCTIONS.md",
           "sha256": "9d317392fd92f0df994402ab4e150a13abb6d0019236e2fc462e198be0d486ab",
           "locator": "Sections 12-13, scalar-only source argument, strict lower-half extension and field descent"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-WICK-LOOP-ESTIMATE",
+        "premises": [
+          "SRC-GAUSSIAN-WICK-LOOP-ESTIMATE"
+        ],
+        "conclusion": "GAUSSIAN-WICK-LOOP-ESTIMATE",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Lemma WL, From the actual kernel to loops, (2) and (3)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-TWO-BETA-INTEGRALS",
+        "premises": [
+          "SRC-GAUSSIAN-TWO-BETA-INTEGRALS",
+          "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING"
+        ],
+        "conclusion": "GAUSSIAN-TWO-BETA-INTEGRALS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Lemma WE, An arithmetic noncancellation lemma"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+        "premises": [
+          "SRC-GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+          "GAUSSIAN-TWO-BETA-INTEGRALS",
+          "EXT-EIT-LINDEMANN-WEIERSTRASS"
+        ],
+        "conclusion": "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Lemma WR, A local estimate on several rays through The halfway case and higher orders"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK-PROOF",
+        "premises": [
+          "SRC-GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+          "GAUSSIAN-WICK-LOOP-ESTIMATE",
+          "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS"
+        ],
+        "conclusion": "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Theorem WD, Access to the critical points, The selected branch at a zero of c, and Descent"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION-PROOF",
+        "premises": [
+          "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+          "GAUSSIAN-W-AFFINE-ACTUAL-SCALAR-FINITE-CRITERION",
+          "GAUSSIAN-W-AFFINE-UNRESTRICTED-FINITE-CLASSIFICATION",
+          "GAUSSIAN-ZERO-ROOT-MIXED-FINITE-VACUUM"
+        ],
+        "conclusion": "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Theorem WA and Descent and the classification"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-W-AFFINE-ALL-C-SCALAR-CRITERION",
+        "premises": [
+          "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION",
+          "GAUSSIAN-W-AFFINE-ACTUAL-SCALAR-FINITE-CRITERION",
+          "GAUSSIAN-W-AFFINE-C-ZERO-ACTUAL-SCALAR-CRITERION"
+        ],
+        "conclusion": "GAUSSIAN-W-AFFINE-ALL-C-SCALAR-CRITERION",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Theorem WA and Descent and the classification"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "CLOSE-H21-SHARED-HIGH-MULTIPLICITY",
+        "premises": [
+          "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
+        ],
+        "conclusion": "GAP-H21-SHARED-HIGH-MULTIPLICITY",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3",
+          "locator": "Theorem WA and Descent and the classification"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION-PROOF",
+        "premises": [
+          "GAUSSIAN-WICK-LOOP-ESTIMATE",
+          "SRC-GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+          "EXT-EIT-LINDEMANN-WEIERSTRASS"
+        ],
+        "conclusion": "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+          "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+          "locator": "Theorem WQ, A residue kernel retaining both roots through High multiplicity at zero"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN",
+        "premises": [
+          "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+          "GAUSSIAN-RADIAL-CONSTANT-FIBRE-SCALAR-RIGIDITY"
+        ],
+        "conclusion": "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN",
+        "status": "proved",
+        "proof": {
+          "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+          "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d",
+          "locator": "Corollary WJ, Angular reduction and remaining scope"
         },
         "dependency_coverage": "partial"
       },
@@ -496546,7 +496963,7 @@
         "status": "proved",
         "proof": {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_ISOTROPIC_CHART.md",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123",
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78",
           "locator": "Fixed-puncture logarithmic seed bound, complete marked model, uniform estimates and seed quotient"
         },
         "dependency_coverage": "partial"
@@ -755566,6 +755983,14 @@
               "nodes": [
                 "GMC3-FIVE-TERM-QUARTIC-CLASSIFICATION"
               ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "locator": "Opening comparison with Theorem 5.1, varying ordinary quadratic coefficient",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
+              ]
             }
           ],
           "verification": "citation_only",
@@ -755577,6 +756002,27 @@
           "id": "EXT-PAPER-ARXIV-2607-18186",
           "title_status": "source_title",
           "verification_basis": "Citation metadata/application record; no source-proof verification asserted"
+        },
+        {
+          "id": "REF-BENNETT-HOWLS-NEMES-OLDE-DAALHUIS-1710-10073",
+          "title": "Globally exact asymptotics for integrals with arbitrary order saddles",
+          "citation": "T. Bennett, C. J. Howls, G. Nemes and A. B. Olde Daalhuis, arXiv:1710.10073, §2.",
+          "urls": [
+            "https://arxiv.org/abs/1710.10073"
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "uses": [
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "locator": "Opening comparison with fixed phases and adjacent saddles",
+              "role": "context",
+              "nodes": [
+                "GAUSSIAN-WICK-LOOP-ESTIMATE",
+                "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS"
+              ]
+            }
+          ]
         },
         {
           "title": "Counterexamples to the xz-Conjecture and the Mathieu Conjecture for SU(2)",
@@ -760620,6 +761066,15 @@
                 "FACT-EIT-PRODUCT-PHASE-CUBE-PERIODS"
               ],
               "application_locator": "Theorem 1.1 on the line and joint systems at z=1"
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "locator": "WE, Theorem 3.2 and Corollary 1.4 at 1",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
+                "GAUSSIAN-TWO-BETA-INTEGRALS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -803934,6 +804389,24 @@
               "role": "mathematical_input",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-DEGREE-FINITENESS"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+              "locator": "WR, constant exponents in (4) and (6)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-EIT-LINDEMANN-WEIERSTRASS",
+                "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS"
+              ]
+            },
+            {
+              "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+              "locator": "WQ, leading coefficient condition (4) and scaled critical values",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-EIT-LINDEMANN-WEIERSTRASS",
+                "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION"
               ]
             }
           ],
@@ -1059561,7 +1060034,10 @@
           ],
           "dependencies": [
             "GAUSSIAN-AFFINE-CHART-BRANCHES",
-            "GAUSSIAN-ALL-DEGREE-RADIAL"
+            "GAUSSIAN-ALL-DEGREE-RADIAL",
+            "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION",
+            "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+            "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN"
           ],
           "gaps": [
             "GAP-H21-SHARED-HIGH-MULTIPLICITY",
@@ -1059570,7 +1060046,131 @@
           "statements": [],
           "role": "proof",
           "explanation": "Current mathematical source mapped to explicit scoped statements, proof components and known gaps. Imported proof dependencies retain their separate status.",
-          "sha256": "3319a9ac15f949f05df3245f4fdb268c4c77c791cad13a1d8a43ca38d6f89123"
+          "sha256": "445f578a3124ef3f45cdcdfd6dbf08fdf52079e9fb7b20b8f605c46f396edf78"
+        },
+        {
+          "path": "moments/vanishing/GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md",
+          "claims": [
+            "SRC-GAUSSIAN-WICK-LOOP-ESTIMATE",
+            "GAUSSIAN-WICK-LOOP-ESTIMATE",
+            "SRC-GAUSSIAN-TWO-BETA-INTEGRALS",
+            "GAUSSIAN-TWO-BETA-INTEGRALS",
+            "SRC-GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+            "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS",
+            "SRC-GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+            "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK",
+            "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION",
+            "GAUSSIAN-W-AFFINE-ALL-C-SCALAR-CRITERION"
+          ],
+          "dependencies": [
+            "EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING",
+            "EXT-EIT-LINDEMANN-WEIERSTRASS",
+            "GAUSSIAN-W-AFFINE-ACTUAL-SCALAR-FINITE-CRITERION",
+            "GAUSSIAN-W-AFFINE-UNRESTRICTED-FINITE-CLASSIFICATION",
+            "GAUSSIAN-ZERO-ROOT-MIXED-FINITE-VACUUM",
+            "GAUSSIAN-W-AFFINE-C-ZERO-ACTUAL-SCALAR-CRITERION"
+          ],
+          "gaps": [
+            "GAP-H21-SHARED-HIGH-MULTIPLICITY",
+            "VERIFY-GAUSSIAN-H21-CURRENT-PROOF"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem WA (scalar classification).** Over any characteristic-zero",
+              "kind": "theorem",
+              "line": 15,
+              "title": "Theorem WA (scalar classification).** Over any characteristic-zero",
+              "nodes": [
+                "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem WD (divergence and rank).** Suppose \\(\\deg c\\ge2\\) and",
+              "kind": "theorem",
+              "line": 28,
+              "title": "Theorem WD (divergence and rank).** Suppose \\(\\deg c\\ge2\\) and",
+              "nodes": [
+                "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma WL (local loops).** More generally let \\(K\\) be analytic at",
+              "kind": "lemma",
+              "line": 77,
+              "title": "Lemma WL (local loops).** More generally let \\(K\\) be analytic at",
+              "nodes": [
+                "GAUSSIAN-WICK-LOOP-ESTIMATE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma WR (one or two integrands).** For one integrand, the",
+              "kind": "lemma",
+              "line": 138,
+              "title": "Lemma WR (one or two integrands).** For one integrand, the",
+              "nodes": [
+                "GAUSSIAN-PERTURBED-RADIAL-INTEGRALS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma WE (two beta integrals).** Fix rational \\(0<\\alpha<1/2\\).",
+              "kind": "lemma",
+              "line": 304,
+              "title": "Lemma WE (two beta integrals).** Fix rational \\(0<\\alpha<1/2\\).",
+              "nodes": [
+                "GAUSSIAN-TWO-BETA-INTEGRALS"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Wick kernel continuation, local contour comparisons and arithmetic noncancellation of two beta integrals for the scalar classification.",
+          "sha256": "4969b4102b4c95a3e8c5cf2237d583a8cddd7617ef9893738e5fafc98c909ba3"
+        },
+        {
+          "path": "moments/vanishing/GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md",
+          "claims": [
+            "SRC-GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+            "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION",
+            "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN"
+          ],
+          "dependencies": [
+            "GAUSSIAN-WICK-LOOP-ESTIMATE",
+            "EXT-EIT-LINDEMANN-WEIERSTRASS",
+            "GAUSSIAN-RADIAL-CONSTANT-FIBRE-SCALAR-RIGIDITY"
+          ],
+          "gaps": [
+            "GAP-H21-SPATIALLY-VARYING-DETERMINANT",
+            "VERIFY-GAUSSIAN-H21-CURRENT-PROOF"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem WQ (two regimes for the quadratic coefficient).** Suppose",
+              "kind": "theorem",
+              "line": 11,
+              "title": "Theorem WQ (two regimes for the quadratic coefficient).** Suppose",
+              "nodes": [
+                "GAUSSIAN-VARIABLE-W-SQUARE-LOOP-OBSTRUCTION"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary WJ (common origin).** If \\(h(0)=c(0)=0\\) and",
+              "kind": "corollary",
+              "line": 217,
+              "title": "Corollary WJ (common origin).** If \\(h(0)=c(0)=0\\) and",
+              "nodes": [
+                "GAUSSIAN-VARIABLE-W-SQUARE-COMMON-ORIGIN"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "role": "proof",
+          "explanation": "Two-root Wick residue, critical coefficients, monodromy and the angular reduction for variable quadratic coefficients.",
+          "sha256": "9b99dd988003b7ebc00a4929edc08210421c12e7ed6e0d6293dd0ce72f07c11d"
         },
         {
           "path": "moments/vanishing/GAUSSIAN_AFFINE_RADIAL_INVARIANT_CORE_FINITE_IMAGES.md",

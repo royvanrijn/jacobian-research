@@ -1,6 +1,6 @@
 # Gaussian H(2,1): affine charts, radial phases and obstructions
 
-Internal written proof, 17 November 2026. This extends the algebraic cubic
+Internal written proof. This extends the algebraic cubic
 subcase in [the boundary manuscript](../../../results/gaussian-boundary/manuscript.tex),
 subsection "A complete algebraic subcase", to arbitrary polynomial degrees.
 The mixed-source extension below also uses the one-base manuscript's formal
@@ -106,8 +106,12 @@ e=kappa z and c(0)=0, without divisibility or multiplicity restrictions.
 A six-parameter mixed quartic family is completely classified by an exact
 algebraic certificate followed by an all-order weight proof. Polynomial
 cubic-phase examples realize nonpositive normalized-volume order for
-every integer pair in the remaining common-root strip. They show why
+every integer pair in the exceptional common-root strip. They show why
 strict decay cannot be deduced from the W-affine shape alone.
+The [loop argument](GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md) completes
+the mixed W-affine classification for all root orders.
+The [quadratic extension](GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md)
+also excludes all simple origins in degree at least three.
 
 ## Exact circular elimination
 
@@ -1979,8 +1983,9 @@ quotient. The argument does not force the original unit class into that
 kernel, does not eliminate arbitrary positive angular counterterms, and
 does not control all marked periods. It therefore does not classify this
 simple-zero branch or construct an unsafe pure member. In particular it
-does not show that L is constant. Those are the unresolved extension and
-actual-seed questions.
+does not show that L is constant. These are limitations of the kernel argument.
+For degree at least three [Theorem WQ](GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md)
+excludes purity directly by retaining both inverse roots.
 
 ## A uniform obstruction on the moving-null-source-zero locus
 
@@ -3080,10 +3085,8 @@ The first moment vanishes for the same reason. At m=9 the second moment
 is 306, independently of H.
 
 These are exact obstructions to universal strict positivity, not pure
-phases. Additional consequences of purity or a way to select the actual
-Gaussian period could still exclude the local strip; the polynomial
-shape and the Gaussian-square coefficient relations alone cannot do so
-through a strict-positive-volume argument.
+phases. The [separate proof by continuation](GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md)
+uses the actual Gaussian unit and excludes purity throughout the strip.
 
 ## Verification scope and remaining question
 
@@ -3129,31 +3132,18 @@ those checks do not certify the imported stationary-ball or marked-model
 arguments. The radial quartic and polynomial-orbit obstructions also
 have the elementary all-order proofs displayed above.
 
-General H(2,1) remains open. In the W-affine mixed family, the remaining
-common-root orders are precisely the strip
+General H(2,1) remains open. For nonconstant c the mixed W-affine
+family is classified by [WA](GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md).
+The strip with m=ord c at least nine and ceil(2m/3)<=ord h<=m-3
+is still the precise barrier to uniform strict volume positivity.
 
-    m=ord_alpha c>=9,    ceil(2m/3)<=ord_alpha h<=m-3,
-
-at a nonzero common root, with a=0 and outside the direct zero-root case.
-At every other root-order pair the normalized volume is strictly positive.
-Thus the classification is complete when no common root lies in this strip,
-without a degree bound.
-The strip is sharp for a uniform strictly-positive-volume proof: the
-polynomial cubic barriers realize order zero or negative order at every
-pair there, while failing purity. Additional consequences of purity or
-control of the actual Gaussian period are still needed in this strip.
-
-For polynomial ell(Z)W^2, the exclusion above leaves degree-one ell,
-roots of multiplicity at least three in gcd(ell,c^2), and the fixed or
-moving source exceptions. In the moving case the explicit failure
-condition is R=0 and requires ell/gcd(ell,c^2) to be constant or a
-scalar multiple of z. The latter branch is now excluded whenever c(0)=0,
-with arbitrary u,k and unrestricted shared multiplicities, by the
-actual inverse-kernel argument. Residual constant e and c(0)!=0 in
-the e=kappa z branch remain outside that exclusion.
-For a simple unclean origin under the stated volume hypotheses, purity
-now forces a=u(0)=k(0)=0, by the actual rank-one Gysin kernel. Its
-remaining trivial-extension problem is still unresolved.
+For polynomial ell(Z)W^2, combine the clean and moving-source
+exclusions above with [WQ and the angular reduction](GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md).
+In degree at least three the only cases still requiring investigation
+after those two new tests have either a double zero at the origin with
+(h(0),c(0)) nonzero, or a zero of order at least three with c(0)=0
+and h(0) nonzero. Earlier exclusions still apply within these sets.
+Keep the residual cases in degrees one and two separate.
 General W degree at least three in g, or
 at least two in B, also remains open beyond the exact six-parameter
 quartic classification. All statements continue to require the ordinary
