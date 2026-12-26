@@ -212,14 +212,23 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None, \(15\le N\le20\) | \(1/2000<S_{\rm sh}<9\) |
-| None, \(21\le N\le50\) | \(1/2000<S_{\rm sh}<17/2\) |
-| None, \(51\le N\le200\) | \(1/2000<S_{\rm sh}<8\) |
-| None, \(N\ge201\) | \(1/2000<S_{\rm sh}<31/4\) |
+| None, \(15\le N\le20\) | \(1/25<S_{\rm sh}<9\) |
+| None, \(21\le N\le50\) | \(1/25<S_{\rm sh}<17/2\) |
+| None, \(51\le N\le200\) | \(1/25<S_{\rm sh}<8\) |
+| None, \(N\ge201\) | \(1/25<S_{\rm sh}<31/4\) |
 | One side with \(P=1,\ 15\le N\le100\) | \(3/8<S_{\rm sh}<6\) |
 | One side with \(P=1,\ 101\le N\le500\) | \(3/8<S_{\rm sh}<5\) |
 | One side with \(P=1,\ 501\le N\le5000\) | \(3/8<S_{\rm sh}<4\) |
 | One side with \(P=1,\ N\ge5001\) | \(3/8<S_{\rm sh}<3\) |
+
+In the four fully shared rows, exclude also the following
+directed ranges. Take either orientation for which
+\(\sum_i d_i^3/a_i^2\ge0\), with \(d_i=b_i-a_i\). Put
+\(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
+where the maximum is taken over the displayed ratios.
+The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-path-and-its-orientation)
+excludes \(X_0\le1/24\), improved to \(1/19,1/15,1/14,1/13\)
+when \(p\le7/10,7/20,1/4,3/20\), respectively.
 
 In the four \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
@@ -239,11 +248,13 @@ profiles are still unbounded.
 
 ### The fully shared branch
 
-At \(S_{\rm sh}\le1/2000\) the [motion from Hermite roots](MULTIVARIATE_SHARED_HERMITE_MOTION.md)
-gives disjoint arguments in every degree. Rescaling the root
-functional before moving the slopes gives a quadratic recurrence.
-The gap between scaled Hermite roots controls the change of
-reciprocal order throughout the motion.
+At \(S_{\rm sh}\le1/25\) the [reciprocal series comparison](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md)
+gives disjoint arguments in every degree, with angular gaps
+greater than \(\sqrt{S_{\rm sh}}/(7n(n+1))\) for \(n\ge14\).
+It uses [motion from Hermite roots](MULTIVARIATE_SHARED_HERMITE_MOTION.md)
+with a stronger starting gap. Dividing the functional recurrence
+by a series from the exact factorial ratios leaves only a quadratic
+remainder to control in the higher shifts.
 
 The [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) give the
 four fully shared thresholds. The signed falling numerator can
