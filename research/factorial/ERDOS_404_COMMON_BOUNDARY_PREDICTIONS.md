@@ -407,6 +407,68 @@ A proof for all sufficiently large depths would still need a
 finite bridge from eighteen. No conclusion of infinite
 divisibility follows.
 
+## Why testing only the deep jumps cannot work
+
+The following example uses the genuine factorial weights at two
+boundaries. It extends the small-height observation behind the
+[two-frequency test](ERDOS_404_FRACTAL_UNCERTAINTY_TRIAL.md#the-two-frequency-test-at-the-resultant-scale)
+to a sequence of tests with the same frequencies throughout.
+
+**Proposition (Simultaneous agreement at all deep interior jumps).**
+Take the schedule and cut \(X\) above, with either \(N=p^r\) or
+\(N>0\) divisible by \(p^F\). Fix \(s<t\le r\). Prescribe any
+\(k\) unit numerators at \(X\). For all large \(a\), they have
+full frequency extensions giving the correct, common boundary
+predictions at every interior layer end \(Y\) with
+\[
+ N-W<Y<X,\qquad v_p(Y)\ge b,\qquad
+             b=\lceil\log_p(4p^3 r^2)\rceil .                   \tag{9}
+\]
+The extensions also work for every signed combination with unit
+numerator. No assumption on earlier covers is needed. The price
+is that this construction gives no small-error guarantee in the
+gaps between the tested intervals.
+
+Indeed put \(B=p^b\) and \(H=p\lfloor B/(2p^2r)\rfloor\). For
+large \(a\), both \(N-W\) and \(X\) are multiples of \(B\), and
+\[
+        2\max_{g\le a}L_g\le H\le B/(2pr).
+\]
+Process \(Y=X-B,X-2B,\ldots,N-W+B\) in order, extending each path
+to the cut \(Z=Y-H\). Denote the previous cut by \(Z'\), initially
+\(X\). The distance \(Z'-Z\) is at least \(B\), so the additional
+precision \(d=J(Z')-J(Z)\) is at least \(B/p\). If the old
+precision is \(u\), the next numerator in \(Z!\) units is prescribed
+only modulo \(p^u\) by multiplying back through the unit part of
+\(Z'!/Z!\), as in (3). Choose its least nonnegative representative
+\(\alpha<p^u\), now at precision \(u+d\).
+
+For each \(0\le i<H\), the weight \((Z+i)!/Z!\) has an integer
+representative of magnitude at most \(p^{ri}\) modulo \(p^{u+d}\).
+At the first boundary use the actual factors, each at most \(p^r\).
+At the other use the factors with \(N\) replaced by zero,
+since \(u+d\le F\) and the distances are at most \(W<p^r\).
+Hence on the whole strip \([Z,Y)\) every individual phase has
+distance at most
+\[
+                      p^{rH-d}\le p^{-B/(2p)} .
+\]
+This estimate persists on extending to any earlier cut, by the
+restriction rule for frequencies. A signed combination costs at
+most a factor \(k\) in distance. Even \(H k^2 p^{-B/p}\) is
+smaller than \(\lambda_a\) for large \(a\), since \(B\gg_p r^2\)
+and \(\log k=O_p(r)\). Thus every tested interval in the last
+half of the strip, including the one ending at \(Y\), passes
+the unique prediction test. Finish the paths arbitrarily to
+\(N-W\). This proves (9).
+
+These are extensions of arbitrary incoming numerators, with no
+claim about their matched Fourier amplitudes. The conclusion
+prevents an exclusion using only the selected steps and the
+incoming numerators. It leaves the global error bound on each
+path and the signed matching at the prescribed target available
+for a stronger argument.
+
 ## Exact checks
 
 Run the [integer checks](verify_erdos404_common_boundary_predictions.py)
