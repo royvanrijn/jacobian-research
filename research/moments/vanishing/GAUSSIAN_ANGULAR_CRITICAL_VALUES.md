@@ -397,117 +397,204 @@ frequency separation and proves AC.
 The analytic argument concerns infinitely many nonzero moments.
 It gives no universal cutoff for the first nonzero one.
 
+## A neutral leading term
+
+Here is a version of the contour argument where the leading
+angular dependence appears only after taking a radial critical
+value. Use \(q=m^{-1/2}\) as before. Substitute \(x=q^\alpha X\)
+in the moment integral with rational \(\alpha\), removing the
+common power of \(q\) so all exponents of \(q\) are nonnegative.
+Write \(G\) for the resulting factor, including \(e^{-u-t^2/2}\).
+Suppose the unique term at exponent zero gives
+\[
+ G(0,u,t,X)=c e^{-u-t^2/2}u^j t^k,\qquad
+                  c\ne0,\quad j\ge1,\quad k=0,1 .
+\]
+Use algebraic coefficients. At \(u=j,\ t=t_0\) as in (1), let
+\(\Phi\) be the log of \(G\) divided inside the logarithm by
+its unperturbed value there. At fixed \(X\ne0\) the radial
+critical point near \((j,t_0)\) depends analytically on a fixed
+fractional power of \(q\), by the invertible radial Hessian.
+Let \(\Psi(q,X)\) be the value of \(\Phi\) at this critical
+point. Each series coefficient is a Laurent polynomial over
+\(\overline{\mathbb Q}\), by recursive solution with the constant
+invertible Hessian. The construction is uniform on each fixed
+compact annulus for small \(q\).
+
+**Lemma AN.** Suppose at one radial maximum the first
+\(X\)-dependent coefficient of \(\Psi\) occurs at a power
+\(0<\delta<2\), and after removing its constant term it is
+\[
+                    L(X)=A X^l+B X^{-d},
+             \qquad A B\ne0,\quad l,d\ge1 .                    \tag{6}
+\]
+Then infinitely many positive moments are nonzero.
+
+**Lemma AN2.** The same conclusion holds if there are no
+\(X\)-dependent terms of order strictly below two at one maximum.
+
+Indeed, the two radial maxima when \(k=1\) have distinct
+frequencies, and when \(k=0\) there is just one. Use the whole
+\(X\)-circle in each radial box. The fixed gap and the integrable
+tail estimate preceding (1) apply on any such circle. Lemma AS
+applies because on its disks the log modulus after normalization
+is bounded above by \(O(m^{1-\epsilon})\) for some \(\epsilon>0\),
+from the positive powers of \(q\). Thus eventual vanishing gives
+exponential smallness in \(m\) of each box separately, including
+on the smaller relative disks. By the rotation proof in AL this
+persists for \(q=\tau e^{i\theta}\), \(\tau=m^{-1/2}\), on rotating
+the two radial intervals centered at the maximum by \(e^{i\theta}\)
+and keeping the \(X\)-circle fixed. Use the continued fractional
+powers and the coordinates with unperturbed log \(-a^2-b^2\).
+The sector upper bound needed in that proof is
+\(\exp(o(\tau^{-2}))\). The radial endpoint arcs retain a fixed gap.
+
+For fixed such \(q\), uniformly on the circle and a surrounding
+annulus the radial integral is
+\[
+ q^2 e^{\Psi(q,X)/q^2}\big(K+o(1)\big)+O(e^{-c_0/\tau^2}),        \tag{7}
+\]
+with \(K>0\) independent of \(X\). The factor in parentheses
+is holomorphic in \(X\). To see this, translate the rotated
+intervals by the radial critical point in the \(a,b\) coordinates.
+On the joining sides the original endpoint gap persists uniformly.
+On the translated box the Hessian tends uniformly to \(-2I\)
+and the linear terms vanish. Scaling the displacements by \(q\)
+therefore gives uniform Gaussian domination and the nonzero limit
+from the constant radial Jacobian. The translated integrals after
+division by the critical exponential are holomorphic by integration
+on fixed parameter intervals.
+
+For AN2 take positive \(q\), extract the exponential from all
+orders strictly below two and divide out \(q^2\). The limit of
+the angular integral with measure \(dX/(2\pi i X)\) is
+\[
+              K [X^0]\exp([q^2]\Psi(q,X)).
+\]
+It is nonzero by [the Laurent exponential theorem LE](LAURENT_EXPONENTIAL_AVERAGES.md).
+The extracted exponential and its inverse have size at most
+\(\exp(o(q^{-2}))\), a contradiction.
+
+For AN write \(\Psi=T(q)+q^\delta(L(X)+O(q^\epsilon))\) for
+some \(\epsilon>0\), with \(T\) the \(X\)-independent terms
+through order \(\delta\). Choose \(X_0\ne0\) with
+\(l A X_0^l=d B X_0^{-d}\) and take the radius \(|X_0|\) from
+the start. Choose \(\theta\) so
+\(e^{i(\delta-2)\theta}A X_0^l=J>0\). This is possible since
+\(\delta<2\), and the rotations for all rational powers are
+algebraic. Put \(X=X_0 e^{i\phi}\). After removing \(T/q^2\),
+the exponent in (7) divided by \(\tau^{\delta-2}\) tends to
+\[
+                 J(e^{il\phi}+(l/d)e^{-id\phi}).
+\]
+Its real part has \(\gcd(l,d)\) maxima where both exponentials
+are one. The derivative vanishes and the second derivative is
+\(-J l(l+d)\) at each. Near each maximum the scaled exponent
+is analytic in \(\phi\) and a fractional power of \(\tau\).
+Translate a small interval to its nearby complex critical point.
+The joining segments and the remaining compact arcs have a
+strict gap in the scaled real part. On each translated interval
+the real part falls quadratically, uniformly for small \(\tau\).
+The change of scale by \(\tau^{1-\delta/2}\) gives the same
+positive Gaussian factor at every center, by (7).
+
+More explicitly, after removing common factors the contributions
+are \(e^{L_i(\tau)}(K_1+o(1))\), \(K_1>0\), with \(L_i\)
+the shifted critical exponents after subtraction of \(T/q^2\).
+They have convergent Laurent series in a fractional power of
+\(\tau\), with algebraic coefficients since the critical equations
+are solved at algebraic circle points with nonzero second derivative.
+All have leading term \(J(1+l/d)\tau^{\delta-2}\).
+Retain the lexicographically largest real parts of the negative
+powers, in descending order of growth. After division by their
+common real exponential, group identical imaginary negative
+parts. The coefficient of each retained group is nonzero by
+[Lindemann–Weierstrass](https://isa-afp.org/entries/Hermite_Lindemann.html)
+applied to the constant exponents, with positive multiplicities
+for repetitions. For distinct groups the phase difference at
+\(\tau=m^{-1/2}\) is a real sum of powers of \(m\) with leading
+power \(m^a\), \(0<a<1\). On \([N,2N]\) the absolute derivative
+is comparable to \(N^{a-1}\), and the second derivative is
+\(O(N^{a-2})\). Replacing its exponential sum by the integral
+costs \(O(N^a)\) and integration by parts gives \(O(N^{1-a})\)
+for the integral. The limiting mean square is therefore positive,
+as in [BS2](../../foundations/extended-geometry/GAUSSIAN_BALANCED_SUPPORT_RESTRICTIONS.md#why-some-large-powers-survive).
+This contradicts exponential smallness in \(\tau^{-2}\) and
+proves AN.
+
 ## When the lowest top charge is zero
 
-**Proposition AZ.** Suppose instead that \(j=2,k=1\) and
-\(C(x)=x^2 F(x)\) with \(F(0)F'(0)\ne0\). Infinitely many
-positive moments are nonzero, still allowing every lower weight.
+**Proposition AZ.** Suppose \(j=2,k=1\) and \(C(x)=x^2 F(x)\)
+with \(F(0)\ne0\). If the first nonconstant term of \(F\) is
+linear or quadratic, infinitely many positive moments are nonzero.
+Every lower weight is allowed.
 
-The negative angular powers in \(G\), omitting the common real
-exponential, can only be
+As in AC, eventual vanishing would give an algebraic example by
+the weak Nullstellensatz, keeping the order \(l=1\) or \(2\) of
+the first nonconstant term by coefficient equations and a nonzero
+condition. Work with this specialization. In the initial scaling
+\(W=x,\ Z=m u/x,\ Y=\sqrt m\,t\), the leading polynomial factor
+is \(u^2 t F(x)\). The full negative part before multiplication
+by the exponential is
 \[
-  q u^2 (c_2 x^{-2}+c_1 x^{-1})+
-              q^2 u t c_3 x^{-1}+q^3 u c_4 x^{-1}.            \tag{6}
+ q c_2 u^2 x^{-2}
+ +q(c_1 u^2+c_5 u t^2)x^{-1}
+ +q^2 c_3 u t x^{-1}+q^3 c_4 u x^{-1}.                           \tag{8}
 \]
-If all four coefficients vanish we simply take the constant
-part of \(G\) before raising to the power. The two radial boxes
-at \(u=2,\ t=\pm1\) have different frequencies, so AS isolates
-each one. The two-variable version of (4), obtained by omitting
-\(z\), contradicts the smallness.
+In particular the \(ZY^2\) coefficient \(c_5\) must be included
+when arbitrary lower weights are allowed. Nonconstant positive
+angular powers from lower weights have a factor \(q x\).
 
-Otherwise select the first nonzero coefficient in the displayed
-order \(c_2,c_1,c_3,c_4\), writing its power factor as
-\(q^h x^{-d}\). Take \(\alpha=h/(d+1)\), respectively
-\(1/3,1/2,1,3/2\), and set \(x=q^\alpha X\) on a fixed circle
-about \(X=0\). Continue the fractional power from positive \(q\).
-The selected term and the linear term in \(F\) have order
-\(q^\alpha\). Every other nonconstant angular term has strictly
-higher order, directly by (6). The \(X\)-independent terms
-apart from the initial term are \(O(q)\).
+Use \(u=2,\ t=1\) as the unperturbed center and write
+\(A=[x^l]F(x)/F(0)\). For \(x=q^\alpha X\) the first positive
+term is \(q^{l\alpha} A X^l\) in the logarithm if
+\(l\alpha<1+\alpha\). For the first applicable row of the table
+choose \(\alpha=h/(l+d)\). The table assumes either that the
+linear combination \(2c_1+c_5\) is nonzero, or that both
+coefficients are zero, unless the first row already applies.
 
-Use the same radial localization and coordinates as in (1)
-with \(F(0)\) in place of \(F(s)\). There are two boxes, each
-with the whole circle and one of the opposite frequencies.
-The preceding uniform gap and tail arguments apply since every
-power of \(q\) after rescaling is nonnegative. In either box
-the normalized logarithm has the form
+| Condition | \(h\) | \(d\) |
+|---|---:|---:|
+| \(c_2\ne0\) | 1 | 2 |
+| \(2c_1+c_5\ne0\) | 1 | 1 |
+| \(c_3\ne0\) | 2 | 1 |
+| \(c_4\ne0\) | 3 | 1 |
+
+Except for \(l=2,h=3\), the first angular order is
+\(\delta=l\alpha=h-d\alpha<\min(2,1+\alpha)\).
+At this order the negative coefficient of \(X^{-d}\) is the
+selected term of (8) divided by \(u^2tF(0)\) at the center and
+is nonzero. These first angular coefficients also hold for
+\(\Psi\). Indeed the critical point for the angularly constant
+part tends to the given center, and displacing it for a perturbation
+of order \(q^\delta\) contributes only \(O(q^{2\delta})\) beyond
+evaluation there. Thus AN applies. For \(l=2,h=3\) take
+\(\alpha=1\). Every angular term has order at least two,
+including \(q x\), so AN2 applies. If (8) is absent simply
+take the constant angular part before raising to a power. Its
+two radial boxes are nonzero at Gaussian order by (4) with
+the angular coordinate omitted, contradicting AS.
+
+Finally suppose \(c_2=0,\ 2c_1+c_5=0,\ c_5\ne0\).
+Choose \(\alpha=2/(l+2)\) so \(l\alpha=2(1-\alpha)\).
+The earlier negative term in the log is \(q^{1-\alpha} X^{-1}B\)
+where
 \[
- -a^2-b^2+T(q,a,b)+q^\alpha
- \left(L(a,b)X+J(a,b)X^{-d}+O(q^\delta)\right),                \tag{7}
+ B=(c_5/F(0))(t/u-1/(2t)).
 \]
-where \(T=O(q)\) is the logarithmic correction from the constant
-angular terms alone, \(\delta>0\), \(L(0)=F'(0)/F(0)\ne0\),
-and \(J(0)\ne0\) by (6) at the radial maximum. The remainder
-is analytic in a common fractional power of \(q\), uniformly
-on a fixed annulus containing the circle and in a complex radial
-neighborhood, with the same bound on derivatives on smaller sets.
-
-In (3) the corresponding integrals have exponent (7) divided by
-\(q^2\), with nonzero radial Jacobian and angular measure
-\(dX/(2\pi i X)\). We may choose the circle radius below from
-the outset for a selected box. AS applies since on the disks
-in its proof the logarithmic upper bound is now
-\(O(n^{1-\min(1,\alpha)/2})=o(n)\).
-Thus eventual vanishing would again imply exponential smallness
-in \(\tau^{-2}\) for \(\tau=n^{-1/2}\) on a disk in \(v=q/\tau\)
-about one. The rotation proof of AL applies to (7), rotating
-only the radial intervals and keeping the \(X\)-circle fixed.
-The upper bound in each sector is \(\exp(o(\tau^{-2}))\),
-and on the endpoint arcs a fixed negative radial gap dominates.
-Hence the smallness persists at every chosen angle, using the
-continued fractional powers.
-
-Choose \(X_0\ne0\) with \(L(0)X_0=dJ(0)X_0^{-d}\), and take
-the radius \(|X_0|\). Choose a real \(\theta\) such that
-\(e^{i(\alpha-2)\theta}L(0)X_0=K>0\), possible since
-\(\alpha<2\). Write \(q=\tau e^{i\theta}\),
-\(a=e^{i\theta}A,\ b=e^{i\theta}B,\ X=X_0 e^{i\phi}\).
-Subtract \(T(q,0,0)/q^2\) from the exponent, which preserves
-exponential smallness. Write the new exponent as
-\(\Psi/\tau^2\). Then
+It vanishes at the center. In coordinates \(u,t\) the unperturbed
+Hessian there is \(H=\operatorname{diag}(-1/2,-2)\), and
+\(\nabla B=(c_5/F(0))(-1/4,1)^t\).
+At order \(2(1-\alpha)\) the direct square in the log vanishes
+at the center as well. The displacement of the radial critical
+point contributes the coefficient
 \[
- \Psi=-A^2-B^2+O(\tau)(|A|+|B|)
- +\tau^\alpha\left[K(e^{i\phi}+e^{-id\phi}/d)
-                +O(|A|+|B|+\tau^\delta)\right] .              \tag{8}
+       -\tfrac12 (\nabla B)^t H^{-1}\nabla B
+                        =\tfrac5{16}(c_5/F(0))^2
 \]
-The term estimated by \(O(\tau)(|A|+|B|)\) is analytic and
-independent of \(\phi\). The leading angular part has a unique
-maximum of real part at zero modulo \(2\pi\), vanishing first
-derivative and second derivative \(-K(1+d)\).
-
-For clarity, solve the critical equations
-\(\Psi_A=\Psi_B=\tau^{-\alpha}\Psi_\phi=0\).
-At \(\tau=0\) their Jacobian is block lower triangular with
-diagonal \(-2,-2,-K(1+d)\). The implicit function theorem in
-the fractional parameter gives a complex center tending to
-zero. Its radial coordinates are \(O(\tau+\tau^\alpha)\) by
-the first two equations. The real part of its critical value is
-\(\tau^\alpha(K(1+1/d)+o(1))\), since
-\((\tau+\tau^\alpha)^2=o(\tau^\alpha)\).
-
-Translate the three paths by the components of this center.
-The angular path is periodic, so its vertical sides cancel.
-On radial endpoint arcs the fixed gap still bounds the error
-exponentially. On the translated contour outside a fixed small
-angular interval about the center, (8) gives a gap of order
-\(\tau^\alpha\) below the critical value. Indeed completing the
-radial squares costs \(O((\tau+\tau^\alpha)^2)\), and translating
-the angle changes the angular coefficient by \(o(1)\). Inside
-the small box the real part drops by at least
-\[
-                c(\Delta A^2+\Delta B^2+\tau^\alpha\Delta\phi^2)
-\]
-for real displacements. The radial block tends to \(-2I\),
-the angular block divided by \(\tau^\alpha\) is uniformly close
-to \(-K(1+d)\) for small boxes, and the mixed entries are
-\(O(\tau^\alpha)\). These estimates follow by differentiating
-(7) and integrating the Hessian along the displacement.
-The radial box may be taken this small at localization.
-
-Scale radial displacements by \(\tau\) and angular displacements
-by \(\tau^{1-\alpha/2}\). After dividing by \(\tau^{3-\alpha/2}\)
-and the critical exponential, dominated convergence gives the
-nonzero limiting amplitude times the Gaussian integral with
-quadratic form
-\(A^2+B^2+K(1+d)\phi^2/2\). This contradicts the rotated smallness
-and proves AZ.
+of \(X^{-2}\), by solving the linearized critical equation
+and substituting into the quadratic Taylor polynomial. All
+other terms from lower weights are later or angularly constant
+through this order, since \(2-\alpha>2(1-\alpha)\) and
+\(2(1-\alpha)\le1\). Thus (6) holds with \(d=2\), proving AZ
+also in the cancellation case.

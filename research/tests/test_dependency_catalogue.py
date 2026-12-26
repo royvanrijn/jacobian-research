@@ -967,19 +967,37 @@ class RetainedDependencyTests(unittest.TestCase):
         forms = "GAUSSIAN-H21-DEGREE-TWELVE-NECESSARY-FACES"
         remaining = "GAP-H21-DEGREE-TWELVE-FIVE-FORMS"
         twelve = "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE"
+        reduced = "GAP-H21-DEGREE-TWELVE-THREE-FORMS"
+        two_poles = "GAUSSIAN-H21-DEGREE-TWELVE-TWO-POLE-REDUCTION"
+        stationary = "GAUSSIAN-ANGULAR-STATIONARY-ZERO-CHARGE"
+        positive = "GAUSSIAN-WEIGHT-FIVE-POSITIVE-LOWEST-CHARGE"
         state = self.graph.evaluate()
-        for key in (gate, safety, circular, remaining, twelve,
+        for key in (gate, safety, circular, remaining, reduced, twelve,
                     "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES"):
             self.assertEqual(state[key]["state"], "open", key)
         for key in (nine, face, column, ten, boundary, angular, neutral,
-                    three, three_column, eleven, forms):
+                    three, three_column, eleven, forms,
+                    two_poles, stationary, positive):
             self.assertEqual(state[key]["state"], "proved", key)
         for source in (circular, gate):
             state = self.graph.evaluate({source: "proved"})
-            for key in (gate, safety, circular, remaining, twelve):
+            for key in (gate, safety, circular, remaining, reduced, twelve):
                 self.assertEqual(state[key]["state"], "conditional", key)
                 self.assertEqual(state[key]["assumptions"], [source])
             for key in (column, ten, three_column, eleven):
+                self.assertEqual(state[key]["state"], "proved", key)
+        for source in (reduced, twelve):
+            state = self.graph.evaluate({source: "proved"})
+            for key in (remaining, reduced, twelve):
+                self.assertEqual(state[key]["assumptions"], [source])
+            self.assertEqual(state[circular]["state"], "open")
+        for dep, affected in (
+                ("GAUSSIAN-NEUTRAL-LAURENT-LIMIT", stationary),
+                ("GAUSSIAN-WEIGHT-FOUR-THREE-TERM-TIE", positive)):
+            state = self.graph.evaluate({reduced: "proved", dep: "open"})
+            for key in (affected, two_poles, remaining, twelve):
+                self.assertEqual(state[key]["state"], "open", key)
+            for key in (neutral, eleven, forms):
                 self.assertEqual(state[key]["state"], "proved", key)
         generation = "MOM-GAUSSIAN-CONSTANT-FIBRE-BASE-MARKER-CERTIFICATES-THM-ACTUAL"
         state = self.graph.evaluate({gate: "proved", generation: "open"})

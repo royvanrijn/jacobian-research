@@ -11,7 +11,7 @@ positive \(m\). It is safe if all fixed polynomial markers \(Q\)
 satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
 
 The main bound is [safety through degree eleven](#safety-through-degree-eleven).
-In degree twelve only [five possible leading forms](#the-degree-twelve-boundary)
+In degree twelve only [three possible leading forms](#three-remaining-forms)
 remain. We first give the outer face reduction used to reach
 both conclusions.
 
@@ -574,22 +574,47 @@ then gives rows two and three. Order two requires
 \(W-s\) this gives \(6s+c=0\), and a sixth power alone fails
 the derivative condition. Order three gives the last row.
 
+## Three remaining forms
+
+**Corollary HN.** In HD only the first three rows can occur in a
+failure. In particular a degree-twelve failure requires a
+constant-coordinate face with both charge signs.
+
+In the fourth row write \(C(W)=W^2 F(W)\). Up to the common
+nonzero scalar, \(F(0)=c^7/6,\ F'(0)=0\), and the quadratic
+coefficient is \(-7c^5/2\). The quadratic case of
+[AZ](GAUSSIAN_ANGULAR_CRITICAL_VALUES.md#when-the-lowest-top-charge-is-zero)
+excludes even purity. In the last row the entire highest part is
+\(Z^2 Y W^3 F(W)\) with \(F(0)\ne0\). The coefficient of \(Y^2\)
+is constant, so \(ZY^2\) is absent and
+[AP](GAUSSIAN_POSITIVE_LOWEST_CHARGE.md) excludes a pure unsafe
+phase. Returning from \(G\) to \(g\) only changes weight two.
+The scalar extension argument at the start applies throughout.
+
+Thus safety under purity for the first three rows in degree
+twelve implies it for all five. Conversely a result for all five
+includes the first three. By HI and HD these statements are also
+equivalent to safety under purity throughout degree at most twelve.
+Any failure in that range must be a degree-twelve failure in the
+table, and all its rows are special cases of the full family.
+
 ## Remaining question
 
 For a fixed phase a candidate outer slope must support at least
 two distinct charges. Enumerate the finitely many slopes of their
 connecting lines and apply (2) to the actual coefficients.
-In degree twelve only HD and terms of strictly lower weight need
-to be considered. In the first three rows the two-pole tests
+In degree twelve use the first three rows of HD with terms of
+strictly lower weight. In all three rows the two-pole tests
 apply. With exactly three distinct nonzero roots the logarithmic
-derivative \(xF'/F\) has numerator of degree three after reduction,
-so [AQ and AK](GAUSSIAN_THREE_ROOT_COLUMN.md#the-cancellation-equations)
+derivative \(xF'/F\) of \(F(x)=C(x)/x^j\) has numerator of degree
+three after reduction, so
+[AQ and AK](GAUSSIAN_THREE_ROOT_COLUMN.md#the-cancellation-equations)
 apply. For the arithmetic test AK specialize first within the
-chosen multiplicity pattern as in AT. In the last two rows the
-lowest angular charge is respectively zero and one, outside the
-two-pole tests. Can any of these phases satisfy all pure moment
-equations with a nonpolynomial base marker? The unrestricted
-problem remains open.
+chosen multiplicity pattern as in AT. With four distinct nonzero
+roots in the second row, total contact ramification may exceed
+three. Can any of these phases satisfy all pure moment equations
+with a nonpolynomial base marker? The unrestricted problem remains
+open.
 
 These deductions use the indicated internal proofs, in particular
 VD, IC and WF. Independent review of the extension to boundary
