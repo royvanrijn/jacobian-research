@@ -961,23 +961,34 @@ class RetainedDependencyTests(unittest.TestCase):
         boundary = "GAUSSIAN-H21-DEGREE-ELEVEN-NECESSARY-FACE"
         angular = "GAUSSIAN-ANGULAR-TWO-ROOT-COLUMNS"
         neutral = "GAUSSIAN-ANGULAR-ZERO-LOWEST-CHARGE"
-        next_column = "GAP-H21-DEGREE-ELEVEN-THREE-ROOT-COLUMN"
+        three_column = "GAP-H21-DEGREE-ELEVEN-THREE-ROOT-COLUMN"
+        eleven = "GAUSSIAN-H21-SAFETY-THROUGH-ELEVEN"
+        three = "GAUSSIAN-ANGULAR-THREE-ROOT-COLUMN"
+        forms = "GAUSSIAN-H21-DEGREE-TWELVE-NECESSARY-FACES"
+        remaining = "GAP-H21-DEGREE-TWELVE-FIVE-FORMS"
+        twelve = "GAUSSIAN-H21-SAFETY-THROUGH-TWELVE"
         state = self.graph.evaluate()
-        for key in (gate, safety, circular, next_column,
+        for key in (gate, safety, circular, remaining, twelve,
                     "VERIFY-GAUSSIAN-VERTICAL-DIVISOR-AND-OUTER-FACES"):
             self.assertEqual(state[key]["state"], "open", key)
-        for key in (nine, face, column, ten, boundary, angular, neutral):
+        for key in (nine, face, column, ten, boundary, angular, neutral,
+                    three, three_column, eleven, forms):
             self.assertEqual(state[key]["state"], "proved", key)
         for source in (circular, gate):
             state = self.graph.evaluate({source: "proved"})
-            for key in (gate, safety, circular, next_column):
+            for key in (gate, safety, circular, remaining, twelve):
                 self.assertEqual(state[key]["state"], "conditional", key)
                 self.assertEqual(state[key]["assumptions"], [source])
-            for key in (column, ten):
+            for key in (column, ten, three_column, eleven):
                 self.assertEqual(state[key]["state"], "proved", key)
         generation = "MOM-GAUSSIAN-CONSTANT-FIBRE-BASE-MARKER-CERTIFICATES-THM-ACTUAL"
         state = self.graph.evaluate({gate: "proved", generation: "open"})
         self.assertEqual(state[safety]["state"], "open")
+        state = self.graph.evaluate({"EVIDENCE-GAUSSIAN-ANGULAR-COLLISIONS": "open"})
+        for key in (three, three_column, eleven, forms):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (ten, boundary, "GAUSSIAN-ANGULAR-MULTIPLE-CONTACT"):
+            self.assertEqual(state[key]["state"], "proved", key)
         state = self.graph.evaluate({angular: "open"})
         for key in (column, ten, boundary):
             self.assertEqual(state[key]["state"], "open", key)
@@ -987,9 +998,10 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[ten]["state"], "proved")
         self.assertEqual(state[boundary]["state"], "open")
         state = self.graph.evaluate({"GMC3-VERTICAL-DIVISOR-OBSTRUCTION": "open"})
-        for key in (nine, face, ten, boundary):
+        for key in (nine, face, ten, boundary, eleven, forms):
             self.assertEqual(state[key]["state"], "open", key)
-        for key in (column, angular, neutral, "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"):
+        for key in (column, three_column, three, angular, neutral,
+                    "GMC3-FOUR-TERM-SAFETY-ALL-DEGREES"):
             self.assertEqual(state[key]["state"], "proved", key)
 
     def test_gaussian_loop_scalar_and_full_image_routes_are_distinct(self):

@@ -10,10 +10,10 @@ Here \(a\) is constant. A pure phase has \(E[P^m]=0\) for all
 positive \(m\). It is safe if all fixed polynomial markers \(Q\)
 satisfy \(E[QP^m]=0\) eventually. This is the family \(H(2,1)\).
 
-The main bound is [safety through degree ten](#safety-through-degree-ten).
-In degree eleven only [one three-root form](#the-degree-eleven-boundary)
-remains, with restrictions on its critical values. We first give
-the outer face reduction used to reach both conclusions.
+The main bound is [safety through degree eleven](#safety-through-degree-eleven).
+In degree twelve only [five possible leading forms](#the-degree-twelve-boundary)
+remain. We first give the outer face reduction used to reach
+both conclusions.
 
 **Theorem HF.** Every pure phase in this family of total degree
 at most nine is safe. Homogeneous phases are covered in every
@@ -523,18 +523,75 @@ all other contacts, each of its two radial frequencies occurs
 only once. The single-frequency conclusion in the proof of AC
 rules this out. This proves HE.
 
+## Safety through degree eleven
+
+**Theorem HI.** Every pure \(H(2,1)\) phase of total degree at most
+eleven over a characteristic-zero field is safe. Thus a failure
+requires total degree at least twelve. The ordinary base-marker
+assertion holds through degree eleven as well.
+
+Indeed [the three-root theorem AT](GAUSSIAN_THREE_ROOT_COLUMN.md)
+excludes even eventual pure vanishing in (9) with arbitrary lower
+weights, independently of the critical restrictions. Combine HE
+and HU with the field and marker transfers above.
+
+## The degree-twelve boundary
+
+**Corollary HD.** In a degree-twelve failure the outer face must
+have \(\lambda=1\) and be \(Z^jY^k C(W)\) with one of the following
+coefficient polynomials, up to scalar and exchange of the bases.
+The displayed roots \(c,s,t\) are nonzero and pairwise distinct
+when present. Here \(R_3\) is cubic with nonzero constant term.
+
+| \(j,k\) | \(C(W)\) |
+|---|---|
+| \(3,0\) | \((W-c)^7(W-s)(W-t)\) |
+| \(2,1\) | \((W-c)^6 R_3(W)\), with at least three distinct roots of \(C\) |
+| \(2,1\) | \(W(W-c)^6(W-s)(W-t)\) |
+| \(2,1\) | \(W^2(W-c)^6(W+c/6)\) |
+| \(2,1\) | \(W^3(W-c)^6\) |
+
+For a shrinking coordinate, \(b+p\ge4\) still gives degree
+at least thirteen. With \(b+p=3\) we again need \(m=3\),
+\(\lambda=3/2,\ n=5/2\), since \(m\ge4\) gives degree greater
+than twelve. The charges are odd by integrality of \(e\), so
+\(-1\le q\le6\) still requires extremes \(-1,5\). HT applies.
+For \(\lambda=2\), \(n\ge5\) is impossible by the degree bound
+above. At \(n=4\), (2) forces multiplicities at least five at
+\(z_0\) and two at \(-z_0\) by the parity decomposition, but
+\(-1\le q\le4\). At \(n=3\) we still have \(-1\le q\le4\)
+and the argument of HE applies without change.
+
+For a constant coordinate the same two choices of \(j,k\) as in HE
+now give \(\deg C\le9\). At \(j=3\) the required multiplicity seven
+or more implies \(\operatorname{ord}_0 C\le2\). AC forces at least
+three distinct nonzero roots and hence the first row. At \(j=2\)
+the required multiplicity is at least six. For order at zero less
+than two, AC again forces at least three distinct nonzero roots.
+Degree at most eight would force (9), excluded by AT. Degree nine
+then gives rows two and three. Order two requires
+\((C/W^2)'(0)=0\) by AZ. For a sixth power with one extra factor
+\(W-s\) this gives \(6s+c=0\), and a sixth power alone fails
+the derivative condition. Order three gives the last row.
+
 ## Remaining question
 
 For a fixed phase a candidate outer slope must support at least
 two distinct charges. Enumerate the finitely many slopes of their
-connecting lines and apply (2) to the actual coefficients. For
-a constant-coordinate face with both charge signs one may further
-apply AC. In degree eleven only (9) with the critical restrictions
-of HE and lower weights \(2j+k<5\) needs to be considered.
-Can such a phase satisfy all the pure moment equations with a
-nonpolynomial base marker? The unrestricted problem is also open.
+connecting lines and apply (2) to the actual coefficients.
+In degree twelve only HD and terms of strictly lower weight need
+to be considered. In the first three rows the two-pole tests
+apply. With exactly three distinct nonzero roots the logarithmic
+derivative \(xF'/F\) has numerator of degree three after reduction,
+so [AQ and AK](GAUSSIAN_THREE_ROOT_COLUMN.md#the-cancellation-equations)
+apply. For the arithmetic test AK specialize first within the
+chosen multiplicity pattern as in AT. In the last two rows the
+lowest angular charge is respectively zero and one, outside the
+two-pole tests. Can any of these phases satisfy all pure moment
+equations with a nonpolynomial base marker? The unrestricted
+problem remains open.
 
 These deductions use the indicated internal proofs, in particular
 VD, IC and WF. Independent review of the extension to boundary
-poles, the moving-center estimates and the angular arguments is
-pending.
+poles, the moving-center estimates, the angular arguments and the
+collision calculations is pending.
