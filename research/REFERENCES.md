@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2631 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2632 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -817,6 +817,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Controlling Selmer groups in the higher core rank case](https://jtnb.centre-mersenne.org/item/10.5802/jtnb.933.pdf) | paper | source_read | [arithmetic/sources/mazur-rubin-higher-core-rank-2016.pdf](arithmetic/sources/mazur-rubin-higher-core-rank-2016.pdf) :: Local Tate duality in §§1–2 and the coefficient comparison in Proposition 3.3 | 2 uses; ARITH-ABC-FREY-ADJOINT-EXACT-RESIDUAL-CONTROL, ARITH-ABC-FREY-SATURATED-ADJOINT-PRIMAL-DUALITY |
 | [Convergence of a Newton algorithm for semi-discrete optimal transport](https://arxiv.org/pdf/1603.05579) | paper | source_read | not retained; citation/application boundary recorded | 3 uses; PIS-BALANCED-AFFINE-SECOND-VARIATION, PIS-TETRAHEDRAL-LOCAL-CENTROID-MAXIMUM |
 | [Convergence of the thresholding scheme for multi-phase mean-curvature flow](https://arxiv.org/abs/1602.05857) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-REGULAR-ANALYTIC-OUTWARD-NETWORK-NO-NONCENTRAL-TRIPLES |
+| [Convergence of thresholding schemes incorporating bulk effects](https://ems.press/content/serial-article-files/36582#page=18) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; PIS-THREE-CELL-FRACTIONAL-ANGULAR-SORTING |
 | [Convex Bodies: The Brunn–Minkowski Theory](https://doi.org/10.1017/CBO9781139003858.008) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-ABC-BROAD-EXACT-ERROR-COLUMN-MEAN-LARGE-SUPPORT-BARRIER, ARITH-ABC-BROAD-SPARSE-EXACT-ERROR-MIXED-AREA-BARRIER, ARITH-ABC-ONE-SIDED-CENTROID-MIXED-AREA-BOUND |
 | [Convolution and rearrangement on circle](https://doi.org/10.1080/17476938908814351) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Core groups](https://arxiv.org/abs/2311.02048v2) | paper | source_read | [meridional-rank/representations/sources/core-groups-2311.02048v2.html](meridional-rank/representations/sources/core-groups-2311.02048v2.html) :: Exact retained primary edition and adopted reader scope | 9 uses;  |
