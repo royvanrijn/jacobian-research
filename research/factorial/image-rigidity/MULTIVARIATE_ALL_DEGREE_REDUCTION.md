@@ -212,18 +212,32 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None | \(S_{\rm sh}<10\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(S_{\rm sh}<3\) |
+| None, \(15\le N\le20\) | \(S_{\rm sh}<9\) |
+| None, \(21\le N\le50\) | \(S_{\rm sh}<17/2\) |
+| None, \(51\le N\le200\) | \(S_{\rm sh}<8\) |
+| None, \(N\ge201\) | \(S_{\rm sh}<31/4\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(1/50<S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(1/50<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(1/50<S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(1/50<S_{\rm sh}<3\) |
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
-\(N\ge J\), and the both-private, weighted curvature and private-degree
-three, two and one theorems cover all other profiles between them.
+\(N\ge J\), and the both-private, weighted curvature, fully shared
+and private-degree theorems below cover all other profiles between them.
 Conversely the original claim includes
 this residual. The remaining orders are bounded, while the exponent
 profiles are still unbounded.
+
+### The fully shared branch
+
+The [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) give the
+four fully shared thresholds. The signed falling numerator can
+be bounded by one linear factor in each logarithm recurrence.
+The discarded terms still have the original binomial weight.
+At the larger orders, evaluating a positive model at a mesh
+inversely proportional to the coefficient index bounds the
+logarithms and their order differences through a fixed fraction
+of the degree.
 
 ### The private-degree-five branch
 
@@ -281,8 +295,16 @@ For \(n\ge500\) a common linear factor in \(1/z\) removes the
 leading geometric contribution of the opposite endpoint.
 Both this comparison and the degree-two interlacing bounds
 allow countably many shared rows with a common Gaussian strength
-included in the shared curvature. The fully shared and
-one-private-unit parts of the table remain open in general.
+included in the shared curvature.
+
+For ordinary columns the [root motion theorem](MULTIVARIATE_PRIVATE_ONE_ROOT_FLOW.md)
+gives disjoint arguments for \(S_{\rm sh}\le1/50\) at every order.
+The starting gap for consecutive exponential sections controls both
+the distance between the scaled roots and the reciprocal-order
+increment. The same two quantities bound the difference of the
+logarithmic root velocities as the shared factorials turn on.
+The fully shared and one-private-unit parts of the table remain
+open in general.
 
 ### Compactification and limitations of the tests
 
