@@ -472,6 +472,49 @@ class RetainedDependencyTests(unittest.TestCase):
             for key in surviving:
                 self.assertEqual(state[key]["state"], "proved", key)
 
+    def test_large_simple_primes_do_not_follow_from_ordinary_blocks(self):
+        triple = "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES"
+        weighted = "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE"
+        rational = "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON"
+        paper = "EXT-ARITH-ERDOS137-AN-PAPER"
+        lean = "EXT-ARITH-ERDOS137-AN-LEAN"
+        finite = "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19"
+        high = "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER"
+        short = "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN"
+        middle = "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE"
+        long = "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN"
+        strict = "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
+        ordinary = "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION"
+        width = "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
+        state = self.graph.evaluate({paper: "open", lean: "open"})
+        for key in (strict, ordinary):
+            self.assertEqual(state[key]["state"], "conditional")
+            self.assertEqual({s.split()[0] for s in state[key]["assumptions"]},
+                             {"(T)", "(W)", "(R)"})
+        for key in (finite, high):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in ("GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+                    "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+                    "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE"):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({weighted: "open", paper: "open"})
+        for key in (middle, strict):
+            self.assertEqual(state[key]["state"], "open", key)
+        for key in (ordinary, short, long):
+            self.assertEqual(state[key]["state"], "conditional", key)
+        self.assertIn("JSP-000141", " ".join(state[ordinary]["assumptions"]))
+        state = self.graph.evaluate({rational: "open", paper: "open", lean: "open"})
+        for key in (short, middle, width):
+            self.assertEqual(state[key]["state"], "conditional", key)
+        for key in (long, strict, ordinary):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({triple: "open", lean: "open"})
+        self.assertEqual(state[ordinary]["state"], "conditional")
+        for key in (short, middle, strict):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual(state[high]["state"], "proved")
+        self.assertEqual(state[finite]["state"], "proved")
+
     def test_powerful_fixed_gaps_and_step_one_are_separate(self):
         pairs = "EXT-ARITH-MCDANIEL-POWERFUL-DIFFERENCES"
         radical = "EXT-ARITH-LEAN-JOINT-RADICAL"
@@ -484,7 +527,10 @@ class RetainedDependencyTests(unittest.TestCase):
         even = "ARITH-ERDOS364-FAMILY385-EXCLUSION"
         sweeps = "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS"
         square = "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
-        state = self.graph.evaluate({paper: "open"})
+        block_sources = {key: "open" for key in (
+            "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+            "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN")}
+        state = self.graph.evaluate({**block_sources, paper: "open"})
         for key in (cubic, upper):
             self.assertEqual(state[key]["state"], "proved", key)
         for key in (span, even, sweeps, square):
@@ -494,7 +540,7 @@ class RetainedDependencyTests(unittest.TestCase):
                     "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
                     "GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT"):
             self.assertEqual(state[key]["state"], "open", key)
-        state = self.graph.evaluate({paper: "open", submission: "open", alternative: "open"})
+        state = self.graph.evaluate({**block_sources, paper: "open", submission: "open", alternative: "open"})
         for key in (span, even, sweeps, square):
             self.assertEqual(state[key]["state"], "open", key)
         state = self.graph.evaluate({radical: "open", submission: "open"})

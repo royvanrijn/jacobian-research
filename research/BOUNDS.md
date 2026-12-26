@@ -1116,6 +1116,9 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ERDOS-137-SMALL-COEFFICIENT-TRIPLES | proved | repaired consecutive centers | Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. | upper: O_epsilon(Y^((6/25-10^-7)+epsilon)) (also O(Y^epsilon) when Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. via ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE) |  |
 | ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS | proved | starts of a powerful consecutive product | Positive n<=X admitting a width k>=3. | upper: O_epsilon(X^((6/25-10^-7)+epsilon)) (also O(1) when Positive n<=X admitting a width k>=3. via ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS) |  |
 | ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE | proved | repaired consecutive centers | Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. | upper: O(Y^epsilon) |  |
+| ARITH-ERDOS137-BINOMIAL-THROUGH-10E19 | proved | end of a possible new binomial exception | 3<=k<=M/2, (M,k) different from (50,3), no simple prime above k. | lower: M>10^19 |  |
+| ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER | proved | end of a possible new binomial exception | 3<=k<=M/2, (M,k) different from (50,3), no simple prime above k. | upper: M<T_3(150)^10 |  |
+| ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER | proved | number of simple primes above k in C(M,k) | k>=3, M>=T_3(150)^10, M>k^2. | lower: >k/2000 |  |
 | ARITH-ERDOS939-SUMMAND-74-EXCLUSION | proved | larger summand | Positive primitive 4-full sums a+b=c | lower: 2^74 |  |
 | ARITH-ERDOS137-POLYNOMIAL-HEIGHT | conditional | block endpoint | Powerful block of k>=3 consecutive positive integers | upper: k-2+(1173*2^45*k^3)^(1/chi), chi=5/3-sqrt(5/2) | Family 385 progressions, Theorem 1.2(ii) |
 | ARITH-ERDOS137-POLYNOMIAL-HEIGHT | conditional | width-three center | N>=2 with N^3-N powerful | upper: 254*10^37 | Family 385 progressions, Theorem 1.2(ii) |

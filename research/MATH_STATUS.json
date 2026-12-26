@@ -124994,10 +124994,134 @@
           "graph_scope_note": "For every 3<=k<=M<=10^19 the product of M-k+1 through M has a prime of exponent one. No abc input. In particular a center t for #364 must have t+1>10^19."
         },
         {
+          "id": "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19",
+          "title": "Strict Erdős–Selfridge conclusion through 10^19",
+          "state": "proved",
+          "scope": "For 3<=k<=M/2 and M<=10^19 a prime p>k divides C(M,k) exactly once unless (M,k)=(50,3), where C(M,k)=140^2.",
+          "canonical_source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "checker": "arithmetic/verify_erdos137_large_primes.cpp",
+          "artifact_hash": "sha256:a897898d5dfbdd7cc2cbada8ebd1e971457514f330cee13d385219f23c8945a5",
+          "evidence": [
+            "arithmetic/verify_erdos137_large_primes.cpp",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/verify_erdos137_all_widths.cpp"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Fresh supplementary low-start sieve with GCC 13.3.0. The scaled interval count and width budgets use the earlier recorded enumeration. Internal evidence only. No independent replay or formal verification.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "end of a possible new binomial exception",
+              "domain": "3<=k<=M/2, (M,k) different from (50,3), no simple prime above k.",
+              "sense": "lower",
+              "expression": "M>10^19",
+              "units": "integer"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER",
+          "title": "An effective upper cutoff for counterexamples to the strict binomial test",
+          "state": "proved",
+          "scope": "Put K=T_3(150). For M>=K^10 and 3<=k<=M/2 there is a simple prime above k in C(M,k). More than k/2000 such primes occur when M>k^2.",
+          "canonical_source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial",
+          "bounds": [
+            {
+              "quantity": "end of a possible new binomial exception",
+              "domain": "3<=k<=M/2, (M,k) different from (50,3), no simple prime above k.",
+              "sense": "upper",
+              "expression": "M<T_3(150)^10",
+              "units": "integer"
+            },
+            {
+              "quantity": "number of simple primes above k in C(M,k)",
+              "domain": "k>=3, M>=T_3(150)^10, M>k^2.",
+              "sense": "lower",
+              "expression": ">k/2000",
+              "units": "count"
+            }
+          ]
+        },
+        {
+          "id": "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN",
+          "title": "One rational mark with position-dependent weights",
+          "state": "proved",
+          "scope": "Assume (R) only. If k>=13, M>=2k and M>10^19, a prime p>k divides C(M,k) exactly once.",
+          "canonical_source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "checker": "arithmetic/verify_erdos137_spectral_costs.py",
+          "artifact_hash": "sha256:73bf1af121f7d3474e1aa2bb183773dd9c5512d4f5864dbda293c1d2129132cc",
+          "evidence": [
+            "arithmetic/verify_erdos137_spectral_costs.py",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+          ],
+          "proof_type": "computational",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written argument with exact rational enclosures for its margins. The checker does not verify (R). Internal evidence only. No independent replay or formal verification.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+          "title": "Conditional classification of powerful binomial coefficients",
+          "state": "proved",
+          "scope": "Under (T), (W) and (R), for 3<=k<=M/2 a prime p>k divides C(M,k) exactly once except at (50,3). For 2<k<M-2 the only powerful binomial coefficients occur at (50,3) and (50,47).",
+          "canonical_source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [
+            "arithmetic/verify_erdos137_large_primes.cpp",
+            "arithmetic/verify_erdos137_spectral_costs.py"
+          ],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Conditional written deduction from the three stated external inputs and the finite calculations. No independent review or formal verification.",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+          "title": "Conditional exclusion of powerful products in every width at least three",
+          "state": "proved",
+          "scope": "No product of k>=3 consecutive positive integers is powerful, assuming either the An manuscript, the An Lean development, or the strict binomial conclusion with its stated inputs.",
+          "canonical_source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal written proof. No formal check or independent review of this deduction.",
+          "dependency_coverage": "partial"
+        },
+        {
           "id": "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
           "title": "An explicit polynomial range for simple primes",
           "state": "proved",
-          "scope": "For M=n+k with log M>=10^14 and M^(2/9+10^-7)<=k<sqrt(M), more than k/4 primes occur exactly once in the block. The two determinant estimates need no abc input.",
+          "scope": "For M=n+k with log M>=10^14 and M^(2/9+10^-7)<=k<sqrt(M), more than k/4 primes above 2^16 k occur exactly once in the block. The two determinant estimates need no abc input.",
           "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "checker": null,
           "artifact_hash": null,
@@ -125233,7 +125357,7 @@
           "id": "ARITH-ERDOS364-FAMILY385-EXCLUSION",
           "title": "Conditional exclusion of #364 and even centers at width three in #137",
           "state": "proved",
-          "scope": "Assume either Theorem 1.1 of the progression manuscript or the pinned JSP-000300-Lean step-one theorem. No three consecutive positive integers are individually powerful, so no even N>=2 has N^3-N powerful.",
+          "scope": "No three consecutive positive integers are individually powerful, so no even N>=2 has N^3-N powerful. Conditional routes use Family 385 Theorem 1.1, the JSP-000300-Lean theorem, or the width-three product exclusion.",
           "canonical_source": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -125245,14 +125369,21 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "The step-one argument uses pairwise coprimality at even N. The source computation or the external Lean proof remains an assumption. They share mathematical inputs.",
-          "dependency_coverage": "partial"
+          "verification_note": "The step-one argument uses pairwise coprimality at even N. The source computation or the external Lean proof remains an assumption. They share mathematical inputs. A separate written route follows from the width-three product exclusion, under its own assumptions.",
+          "dependency_coverage": "partial",
+          "sources": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+              "locator": "Consequences and the separate block claims"
+            }
+          ]
         },
         {
           "id": "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS",
           "title": "Conditional divergence of the base-two and Pell index sweeps",
           "state": "proved",
-          "scope": "Under either step-one exclusion, the increasing base-two order products are unbounded, as are the increasing index products for every squarefree D=7 mod 8 with even fundamental trace in the Pell criterion.",
+          "scope": "Under any recorded step-one exclusion, the increasing base-two order products are unbounded, as are the increasing index products for every squarefree D=7 mod 8 with even fundamental trace in the Pell criterion.",
           "canonical_source": "arithmetic/ERDOS_137_ODD_CENTERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -141588,7 +141719,7 @@
           "id": "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION",
           "title": "Conditional square-successor exclusion in Erdős #366 and width three in #137",
           "state": "proved",
-          "scope": "Assuming the even-center exclusion (Family 385 step one or the pinned JSP-000300-Lean theorem) and Family 385 Theorem 15.3 at D=1 on both intervals, no integer N>=2 has (N-1)N(N+1) powerful. Equivalently no positive powerful n has n+1 a cube-full square.",
+          "scope": "Assume the width-three product exclusion, or the even-center exclusion together with Family 385 Theorem 15.3 at D=1 on both intervals and the stated searches. No N>=2 has (N-1)N(N+1) powerful. Equivalently no positive powerful n has n+1 a cube-full square.",
           "canonical_source": "arithmetic/ERDOS_366_EVEN_POWERS.md",
           "checker": null,
           "artifact_hash": null,
@@ -141600,8 +141731,15 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Even centers by Theorem 1.1, odd square centers by Theorem 15.3 at b* and the fourth-power search, odd nonsquare centers by the odd search. Theorem 1.2(ii) is not used. The Lean bridge checks this deduction from three cases of Theorem 15.3 at D=1 and three finite search outcomes (Proposition 16.1 at step one, fourth powers, odd nonsquare centers), deriving Theorem 1.1 at step one on the way, with the Formal Conjectures Nat.Full definition at dafc97c4. It concludes erdos_364, the square-successor case of erdos_366, erdos_137 at width three and the square-successor case of erdos_366.variants.weaker in their exact form; it does not verify Theorem 15.3, the searches or the manuscript. Only the written deduction admits the alternative JSP-000300-Lean step-one premise.",
-          "dependency_coverage": "complete"
+          "verification_note": "Even centers by Theorem 1.1, odd square centers by Theorem 15.3 at b* and the fourth-power search, odd nonsquare centers by the odd search. Theorem 1.2(ii) is not used. The Lean bridge checks this deduction from three cases of Theorem 15.3 at D=1 and three finite search outcomes (Proposition 16.1 at step one, fourth powers, odd nonsquare centers), deriving Theorem 1.1 at step one on the way, with the Formal Conjectures Nat.Full definition at dafc97c4. It concludes erdos_364, the square-successor case of erdos_366, erdos_137 at width three and the square-successor case of erdos_366.variants.weaker in their exact form; it does not verify Theorem 15.3, the searches or the manuscript. Only the written deduction admits the alternative JSP-000300-Lean step-one premise. A separate written route follows from the width-three product exclusion, under its own assumptions.",
+          "dependency_coverage": "complete",
+          "sources": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+              "locator": "Consequences and the separate block claims"
+            }
+          ]
         },
         {
           "checker": "arithmetic/erdos366/check_adjacent_lean.py",
@@ -155302,8 +155440,14 @@
         {
           "node": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
           "kind": "mathematical",
-          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000.",
+          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000. Separate conditional exclusions use the An manuscript, the An Lean development or the strict binomial test.",
           "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+        },
+        {
+          "question": "Can 3<=k<=M/2 and 10^19<M<T_3(150)^10 satisfy s(M,k)=0, meaning that no prime p>k divides C(M,k) exactly once? The conditional exclusion uses (T), (W) and (R).",
+          "kind": "mathematical",
+          "source": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "node": "GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
         },
         {
           "node": "GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION",
@@ -155981,6 +156125,7 @@
         "GAP-ARITH-GENUS-THREE-THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT",
         "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
         "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+        "GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
         "GAP-ARITH-ERDOS137-SQUARE-TARGET-RADICAL",
         "GAP-ARITH-ERDOS137-CUBIC-EXCEPTION-SEPARATION",
         "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
@@ -360988,11 +361133,16 @@
             "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",
             "sha256": "c95d54499700276300d02bccd0735aa20b8c4ef37d3e1c2c84e8ec2e748e81ff",
             "locator": "What the progression estimates give, Theorem 1.1"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
           }
         ],
         "gap_kind": "mathematical",
         "assessment": "An exact prime-order criterion reduces each eligible Pell field to stability of its forced-prime sweep. Three checked fields have large necessary prime sets, including 498 required exponent primes in Reinhart's prime-radicand field. No stable field or proof of non-stabilization for all fields is known here.",
-        "next_action": "Verify the progression theorem through the analytic cutoff and the step-one enumeration in Proposition 16.1. The guide for Beal does not certify it."
+        "next_action": "Check the pinned JSP-000300-Lean proof, or verify a width-three product exclusion via the restricted centers or all-width routes. The separate progression manuscript also suffices."
       },
       {
         "id": "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
@@ -430807,7 +430957,7 @@
         "origin": "internal",
         "evidence_type": "mathematical_obligation",
         "dependency_coverage": "partial",
-        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000.",
+        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000. Separate conditional exclusions use the An manuscript, the An Lean development or the strict binomial test.",
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
@@ -430831,7 +430981,7 @@
           },
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "A sharper explicit cutoff in every width"
           },
           {
@@ -430853,9 +431003,14 @@
             "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
             "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
             "locator": "An all-width cutoff for Erdős #137"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
           }
         ],
-        "next_action": "Check the progression estimate and resolve the remaining finite region. At width three use the square-successor equivalence and search the remaining odd mixed-valuation centers under the progression hypotheses. Larger widths need a uniform exclusion or a witness."
+        "next_action": "Check the full import closure of the pinned all-width Lean theorem or validate the analytic and finite inputs in the written argument. A separate binomial route gives a stronger prime condition."
       },
       {
         "id": "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
@@ -431252,7 +431407,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "Short windows inside a long block"
           }
         ]
@@ -431270,7 +431425,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "An elementary count for two repaired entries"
           }
         ]
@@ -431290,7 +431445,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "One spacing suffices"
           }
         ],
@@ -431311,7 +431466,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "One spacing suffices"
           }
         ],
@@ -431332,7 +431487,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "A subpower condition from Erdős 935"
           }
         ],
@@ -431353,7 +431508,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -431374,7 +431529,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -431660,7 +431815,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "A short exponential sum sufficient for all widths"
           }
         ],
@@ -431681,7 +431836,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+            "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
             "locator": "A short exponential sum sufficient for all widths"
           }
         ],
@@ -432132,6 +432287,335 @@
             "locator": "widths, low_starts and clusters"
           }
         ]
+      },
+      {
+        "id": "SRC-ARITH-ERDOS137-STRICT-LOW-STARTS",
+        "title": "Large simple primes at small starts",
+        "scope": "For 4<=a<2^26 and 3<=k<=511 with k<a, every block from a has a simple prime above k except a=48,k=3.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_large_primes.cpp",
+            "sha256": "a897898d5dfbdd7cc2cbada8ebd1e971457514f330cee13d385219f23c8945a5",
+            "locator": "low_starts"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Exact calculations"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "SRC-ARITH-ERDOS137-COVER-THROUGH-TEN",
+        "title": "Covering the short widths by two restricted triple types",
+        "scope": "Condition (1) holds at each start modulo 385 for every width 3 through 10.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_large_primes.cpp",
+            "sha256": "a897898d5dfbdd7cc2cbada8ebd1e971457514f330cee13d385219f23c8945a5",
+            "locator": "covered and first loop of main"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Exact calculations"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "SRC-ARITH-ERDOS137-ELEVEN-RESIDUE-SEARCH",
+        "title": "Exact elimination in the width-eleven residue classes",
+        "scope": "At width 11 the 1080 uncovered residues modulo 41580 have selected ceiling at most 83. For the 494 above 63 every one of the 9464739068 candidate records specified in Proposition 4 has a simple prime above 11.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_large_primes.cpp",
+            "sha256": "a897898d5dfbdd7cc2cbada8ebd1e971457514f330cee13d385219f23c8945a5",
+            "locator": "ceiling_bits, covered, solutions, witness, check, large_centres and main"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Exact calculations"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "SRC-ARITH-ERDOS137-SPECTRAL-COSTS",
+        "title": "Rational enclosures for the block inequality",
+        "scope": "The strict slope, loss, contact and final comparison margins of Theorem 5 hold for the specified weights.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_spectral_costs.py",
+            "sha256": "73bf1af121f7d3474e1aa2bb183773dd9c5512d4f5864dbda293c1d2129132cc",
+            "locator": "width_thirteen and other_constants"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Exact calculations"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "SRC-ARITH-ERDOS137-TRIPLE-BIT-CEILINGS",
+        "title": "Rational bit ceilings for the weighted triple inequality",
+        "scope": "The displayed assumptions on the constants in (W) imply the rounded upper coefficients of Proposition 4, including stability at N>2^63.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/verify_erdos137_spectral_costs.py",
+            "sha256": "73bf1af121f7d3474e1aa2bb183773dd9c5512d4f5864dbda293c1d2129132cc",
+            "locator": "triple_constants"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Exact calculations"
+          }
+        ],
+        "evidence_type": "finite_exact_computation",
+        "independent_replay": false,
+        "external_review": false,
+        "formal_verification": false
+      },
+      {
+        "id": "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+        "title": "Two restricted lists of almost powerful triples",
+        "scope": "For N>=2 with no simple prime >=5 in either neighbor, the centers with none in N are 2,3,49. With 5 exactly simple and no simple prime above 5 in N, the only center is 5.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Short blocks above the finite range, (T)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Minh Khoa Pham, Erdős’s conjecture on powerful consecutive products, powerful binomial coefficients, and sharp spectral exponents for powerful progressions, Hexagon 2612.04745v1, Theorem 1.2(a).",
+        "audit_boundary": "Compared the definitions of T and T5, restrictions and conclusion. Neither the analytic proof nor the finite searches have been independently confirmed here.",
+        "assumptions": [
+          "(T) Pham Theorem 1.2(a), both restricted lists"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+        "title": "Weighted comparison on a single triple",
+        "scope": "At N>=2^44 and log w(N)<=0.3 log N, inequality (W) with the stated K0,A,Y,Z,D bounds and local costs at 2 and 3 holds.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Short blocks above the finite range, (W)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Xiru An, Powerful products of consecutive integers, 15 December 2026, Erdos-137.tex at 440bfff66c97b0fa8dfd8b6299a359ba4e201a54. Lemma 3.",
+        "audit_boundary": "Read the weighted estimate, the stability range, the prime costs and the preceding constants. The analytic implication and numerical margins of the source remain assumed.",
+        "assumptions": [
+          "(W) An Lemma 3 with the stated numerical constants"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON",
+        "title": "Absolute spectral comparison with one rational mark",
+        "scope": "OpenAI Theorem 2.1, the contact term and Lemma 2.4 at E=Q with a determinant-one real metric, one rational mark, stable integral flags with real weights, and order two on one frequency interval.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "The spectral input, (R)"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "OpenAI, Absolute spectral height inequalities on the projective line, 14 December 2026, d8a83e95f2784780115951f4e26343f0de305676, §2.",
+        "audit_boundary": "Inspected the primary definitions, stability, isolated pivot bound, scalar contact term, archimedean forms and inequality. Its proof remains an external premise.",
+        "assumptions": [
+          "(R) OpenAI rational order-two spectral comparison"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS137-AN-PAPER",
+        "title": "An’s written exclusion of powerful blocks",
+        "scope": "Every block of k>=3 consecutive positive integers has a prime of exponent one. In addition the only centers N>=2 with w(N^3-N) dividing 6 are 2,3,49.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Xiru An, Powerful products of consecutive integers, 15 December 2026, Erdos-137.tex at 440bfff66c97b0fa8dfd8b6299a359ba4e201a54. Theorems 1 and 2.",
+        "audit_boundary": "Inspected the statements and short and long arguments and read the scope of the outside review. The underlying spectral proofs were not confirmed here.",
+        "assumptions": [
+          "An Theorems 1 and 2, including the spectral and finite inputs"
+        ]
+      },
+      {
+        "id": "EXT-ARITH-ERDOS137-AN-LEAN",
+        "title": "An’s Lean submission on arbitrary widths",
+        "scope": "Erdos137.erdos_137_prime supplies a prime dividing the product from a through a+k-1 once for a>=1, k>=3. The equivalent interval statement includes natural start n=0.",
+        "kind": "source",
+        "status": "proved",
+        "topic": "arithmetic",
+        "origin": "external",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
+          }
+        ],
+        "evidence_type": "external_hypothesis",
+        "citation": "Xiru An, JSP-000141, Lean/src/UpFinalSolution.lean at 440bfff66c97b0fa8dfd8b6299a359ba4e201a54.",
+        "audit_boundary": "Read definitions, statements, explicit audit and author report. Incremental build and 113 final modules against imports as reported by the author. No local or independent rebuild claimed.",
+        "assumptions": [
+          "An JSP-000141 Lean proof at 440bfff6, validity of full import closure"
+        ]
+      },
+      {
+        "id": "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+        "title": "Strict large-prime test at widths three through ten",
+        "scope": "Under (T), s(M,k)>0 when 3<=k<=10 and M>10^19.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Proposition 3"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+        "title": "Strict large-prime test for widths eleven and twelve",
+        "scope": "Under (T) and (W), s(M,k)>0 when k=11,12 and M>10^19.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Proposition 4"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+        "title": "Conditional width-three exclusion from the restricted centers",
+        "scope": "Under (T) or an all-width exclusion, (N-1)N(N+1) is never powerful for N>=2.",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
+          }
+        ],
+        "evidence_type": "written_proof",
+        "formal_verification": false,
+        "independent_replay": false,
+        "external_review": false
+      },
+      {
+        "id": "GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+        "title": "The strict Erdős–Selfridge test in the remaining finite interval",
+        "scope": "Can 3<=k<=M/2 and 10^19<M<T_3(150)^10 satisfy s(M,k)=0, meaning that no prime p>k divides C(M,k) exactly once? The conditional exclusion uses (T), (W) and (R).",
+        "kind": "gap",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Opening table and Corollary 6"
+          }
+        ],
+        "endpoint_role": "active_goal",
+        "next_action": "Validate or replace the restricted triple lists, weighted bound and rational spectral comparison separately. The all-width product theorem alone does not force the prime to exceed k.",
+        "gap_kind": "mathematical",
+        "evidence_type": "mathematical_obligation"
       },
       {
         "id": "PIS-THREE-CELL-D900-INNER-0920",
@@ -461716,9 +462200,14 @@
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
             "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
             "locator": "The square-successor equivalence"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
           }
         ],
-        "next_action": "Verify Family 385 Theorems 1.1 and 15.3. Under them ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION excludes every square successor; the endpoint stays open until those inputs are accepted."
+        "next_action": "Use the exact equivalence with width three of #137. An external proof of that exclusion would suffice without importing the two odd-center spectral searches."
       },
       {
         "id": "GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN",
@@ -461753,7 +462242,7 @@
       {
         "id": "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
         "title": "Existence of a powerful product of width three in Erdős #137",
-        "scope": "Is (N-1)N(N+1) powerful for some integer N>=2? Under Family 385 Theorems 1.1 at step one and 15.3 there is no such N, by the even-center exclusion, the square-center exclusion and the odd search.",
+        "scope": "Is (N-1)N(N+1) powerful for some integer N>=2? The restricted triple lists, either all-width claim of An, or the progression estimates with the recorded searches would exclude this.",
         "topic": "arithmetic",
         "kind": "gap",
         "status": "open",
@@ -461766,9 +462255,14 @@
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
             "sha256": "3c2732f76a94b06229c96cbe2cc152f946771e4f3bbd6ea845ad51fbb350b32b",
             "locator": "The square-successor equivalence"
+          },
+          {
+            "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+            "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+            "locator": "Consequences and the separate block claims"
           }
         ],
-        "next_action": "Verify the two imported progression theorems, including the step-one search behind Theorem 1.1, or replace them. The finite odd search and its witnesses are recorded in SRC-ERDOS366-ODD-CENTER-SCAN."
+        "next_action": "For width three it suffices to validate the first restricted list in (T), also stated by An as Theorem 2. The odd-center branch still needs a premise beyond the step-one theorem for individual terms."
       },
       {
         "id": "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
@@ -714605,7 +715099,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "The height of a distant block"
         }
       },
@@ -714621,7 +715115,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "One spacing suffices"
         }
       },
@@ -714635,7 +715129,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "One spacing suffices"
         }
       },
@@ -714651,7 +715145,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "One spacing suffices"
         }
       },
@@ -714665,7 +715159,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "One spacing suffices"
         }
       },
@@ -714679,7 +715173,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714693,7 +715187,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -714708,7 +715202,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714722,7 +715216,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714737,7 +715231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714753,7 +715247,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -714768,7 +715262,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -714784,7 +715278,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "One spacing suffices"
         }
       },
@@ -714799,7 +715293,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -714815,7 +715309,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714829,7 +715323,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714845,7 +715339,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -714861,7 +715355,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -714876,7 +715370,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -714890,7 +715384,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Two fixed-width estimates for Erdős 935"
         }
       },
@@ -714905,7 +715399,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -715066,7 +715560,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715080,7 +715574,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715094,7 +715588,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715109,7 +715603,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Sharp exponent and the two products",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715124,7 +715618,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715141,7 +715635,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715158,7 +715652,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715172,7 +715666,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715187,7 +715681,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715201,7 +715695,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715215,7 +715709,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715229,7 +715723,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715244,7 +715738,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715258,7 +715752,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715272,7 +715766,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715286,7 +715780,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
         }
       },
       {
@@ -715299,7 +715793,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Two fixed-width estimates for Erdős 935"
         }
       },
@@ -715314,7 +715808,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A short exponential sum sufficient for all widths"
         }
       },
@@ -715329,7 +715823,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A short exponential sum sufficient for all widths"
         }
       },
@@ -715344,7 +715838,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -715360,7 +715854,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -715375,7 +715869,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -715389,7 +715883,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -715403,7 +715897,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -715417,7 +715911,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -715724,6 +716218,217 @@
         "dependency_coverage": "complete"
       },
       {
+        "id": "DERIVE-ARITH-ERDOS137-BINOMIAL-THROUGH-10E19",
+        "premises": [
+          "SRC-ARITH-ERDOS137-STRICT-LOW-STARTS",
+          "SRC-ARITH-ERDOS137-SCALED-ENUMERATION",
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Theorem 1"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER",
+        "premises": [
+          "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
+          "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Theorem 2"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS137-THREE-LEVEL-CUTOFF-VIA-LARGE-PRIMES",
+        "premises": [
+          "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION"
+        ],
+        "conclusion": "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "After Theorem 2, the minimum and cutoff in (F)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+        "premises": [
+          "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+          "SRC-ARITH-ERDOS137-COVER-THROUGH-TEN"
+        ],
+        "conclusion": "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Proposition 3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+        "premises": [
+          "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+          "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+          "SRC-ARITH-ERDOS137-ELEVEN-RESIDUE-SEARCH",
+          "SRC-ARITH-ERDOS137-TRIPLE-BIT-CEILINGS"
+        ],
+        "conclusion": "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Proposition 4"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN",
+        "premises": [
+          "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON",
+          "SRC-ARITH-ERDOS137-SPECTRAL-COSTS",
+          "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Theorem 5"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+        "premises": [
+          "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19",
+          "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+          "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+          "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN"
+        ],
+        "conclusion": "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Corollary 6"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
+        ],
+        "conclusion": "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS137-ALL-WIDTHS-VIA-AN-WRITTEN",
+        "premises": [
+          "EXT-ARITH-ERDOS137-AN-PAPER"
+        ],
+        "conclusion": "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS137-ALL-WIDTHS-VIA-AN-LEAN",
+        "premises": [
+          "EXT-ARITH-ERDOS137-AN-LEAN"
+        ],
+        "conclusion": "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+        "premises": [
+          "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES"
+        ],
+        "conclusion": "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS137-WIDTH-THREE-VIA-ALL-WIDTHS",
+        "premises": [
+          "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS364-VIA-POWERFUL-PRODUCT-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
+        ],
+        "conclusion": "ARITH-ERDOS364-FAMILY385-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "ERDOS366-VIA-POWERFUL-PRODUCT-EXCLUSION",
+        "premises": [
+          "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+          "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+        ],
+        "conclusion": "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803",
+          "locator": "Consequences and the separate block claims"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
         "premises": [
           "EXT-ARITH-DUSART-PRIME-COUNT-LARGE"
@@ -715732,7 +716437,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "Two determinants for large square divisors"
         },
         "dependency_coverage": "complete"
@@ -715750,7 +716455,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A sharper explicit cutoff in every width"
         },
         "dependency_coverage": "complete"
@@ -715764,7 +716469,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "locator": "A sharper explicit cutoff in every width"
         },
         "dependency_coverage": "complete"
@@ -854430,6 +855135,15 @@
               "nodes": [
                 "ARITH-ERDOS137-UNIFORM-SIMPLE-PRIME-LOWER"
               ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Opening comparison with Conjecture 1 and the Erdős–Selfridge conjecture on p. 2",
+              "role": "context",
+              "nodes": [
+                "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+                "GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
+              ]
             }
           ],
           "verification": "source_read",
@@ -860115,6 +860829,168 @@
             }
           ],
           "verification": "source_read"
+        },
+        {
+          "id": "REF-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+          "title": "Erdős’s conjecture on powerful consecutive products, powerful binomial coefficients, and sharp spectral exponents for powerful progressions",
+          "citation": "Minh Khoa Pham, Erdős’s conjecture on powerful consecutive products, powerful binomial coefficients, and sharp spectral exponents for powerful progressions, Hexagon 2612.04745v1, Theorem 1.2(a).",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://hexagonmath.org/pdf/2612.04745v1#page=3"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Compared the definitions of T and T5, restrictions and conclusion. Neither the analytic proof nor the finite searches have been independently confirmed here.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Short blocks above the finite range",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+                "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+                "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+                "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+          "title": "Powerful products of consecutive integers",
+          "citation": "Xiru An, Powerful products of consecutive integers, 15 December 2026, Erdos-137.tex at 440bfff66c97b0fa8dfd8b6299a359ba4e201a54. Lemma 3.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/dawncx0825/jsp-000141-erdos-137/blob/440bfff66c97b0fa8dfd8b6299a359ba4e201a54/Erdos-137.tex"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read the weighted estimate, the stability range, the prime costs and the preceding constants. The analytic implication and numerical margins of the source remain assumed. Inspected the statements and short and long arguments and read the scope of the outside review. The underlying spectral proofs were not confirmed here.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Short blocks above the finite range, (W), and the one-mark method in Theorem 5",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+                "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+                "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN"
+              ]
+            },
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Consequences and the separate block claims",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-AN-PAPER",
+                "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON",
+          "title": "Absolute spectral height inequalities on the projective line",
+          "citation": "OpenAI, Absolute spectral height inequalities on the projective line, 14 December 2026, d8a83e95f2784780115951f4e26343f0de305676, §2.",
+          "resource_type": "preprint",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/openai/math/blob/d8a83e95f2784780115951f4e26343f0de305676/preprints/Absolute-spectral-height-inequalities-on-the-projective-line-December-14-2026/build/main.tex"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Inspected the primary definitions, stability, isolated pivot bound, scalar contact term, archimedean forms and inequality. Its proof remains an external premise.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "The spectral input, (R)",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON",
+                "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-ERDOS137-AN-LEAN",
+          "title": "JSP-000141 Erdős 137",
+          "citation": "Xiru An, JSP-000141, Lean/src/UpFinalSolution.lean at 440bfff66c97b0fa8dfd8b6299a359ba4e201a54.",
+          "resource_type": "Lean source",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://github.com/dawncx0825/jsp-000141-erdos-137/blob/440bfff66c97b0fa8dfd8b6299a359ba4e201a54/Lean/src/UpFinalSolution.lean",
+            "https://github.com/dawncx0825/jsp-000141-erdos-137/blob/440bfff66c97b0fa8dfd8b6299a359ba4e201a54/Lean/Audit.lean",
+            "https://github.com/dawncx0825/jsp-000141-erdos-137/blob/440bfff66c97b0fa8dfd8b6299a359ba4e201a54/Lean/AUDIT.md"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read definitions, statements, explicit audit and author report. Incremental build and 113 final modules against imports as reported by the author. No local or independent rebuild claimed.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Consequences and the separate block claims",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-AN-LEAN",
+                "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-AN-ERDOS137-WHOLE-CLAIM",
+          "title": "Whole claim",
+          "citation": "Erdős Problems, review of An on problem 137, Whole claim.",
+          "resource_type": "web_reference",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://erdosproblems.ai/wiki/problems/diophantine_problems/E0137/claims/evidence/verify/whole_claim"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read scope and remaining premises of the external review. No new proof input.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Consequences and the separate block claims",
+              "role": "context",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-AN-PAPER"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "REF-ARITH-AN-ERDOS137-SPECTRAL-ESTIMATES",
+          "title": "Spectral estimates",
+          "citation": "Erdős Problems, review of An on problem 137, Spectral estimates.",
+          "resource_type": "web_reference",
+          "title_status": "source_title",
+          "identifiers": {},
+          "urls": [
+            "https://erdosproblems.ai/wiki/problems/diophantine_problems/E0137/claims/evidence/verify/spectral_estimates"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "Read scope and remaining premises of the external review. No new proof input.",
+          "uses": [
+            {
+              "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+              "locator": "Consequences and the separate block claims",
+              "role": "context",
+              "nodes": [
+                "EXT-ARITH-ERDOS137-AN-PAPER"
+              ]
+            }
+          ]
         },
         {
           "id": "REF-ARITH-MCDANIEL-POWERFUL-DIFFERENCES",
@@ -883663,22 +884539,22 @@
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
               "locator": "The height of a distant block"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
               "locator": "One spacing suffices"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
               "locator": "Total length of exceptional blocks"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
               "locator": "Two fixed-width estimates for Erdős 935"
             }
           ]
@@ -883735,17 +884611,17 @@
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Width three and the coefficient bound",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "An effective estimate at every width",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Uniformity in the long block",
-              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
+              "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e"
             }
           ]
         },
@@ -1170246,7 +1171122,7 @@
         },
         {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
+          "sha256": "f58938a63c58f124fb84a7b4fd2ca13c9815e1de5e84f26959d58565c2e27a2e",
           "role": "proof",
           "explanation": "The Reuss bounds, five-square reduction and Plymesser transfers are separate from the pointwise log inequality. The three-prime cancellation estimate remains open.",
           "claims": [
@@ -1187273,6 +1188149,149 @@
           "gaps": [],
           "statements": [],
           "explanation": "Statement template only. The geometric specialization for the blowup remains unverified. No implication to the two-factor signed estimate is used."
+        },
+        {
+          "path": "arithmetic/ERDOS_137_LARGE_SIMPLE_PRIMES.md",
+          "role": "proof",
+          "explanation": "Primes above the block width. Unconditional finite and effective ranges, conditional binomial classification, and alternative routes for Erdős #137.",
+          "claims": [
+            "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+            "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
+            "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON",
+            "EXT-ARITH-ERDOS137-AN-PAPER",
+            "EXT-ARITH-ERDOS137-AN-LEAN",
+            "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19",
+            "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER",
+            "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN",
+            "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE",
+            "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN",
+            "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+            "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+            "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+            "ARITH-ERDOS364-FAMILY385-EXCLUSION",
+            "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION",
+            "ARITH-ERDOS137-THREE-LEVEL-CUTOFF"
+          ],
+          "dependencies": [
+            "SRC-ARITH-ERDOS137-STRICT-LOW-STARTS",
+            "SRC-ARITH-ERDOS137-COVER-THROUGH-TEN",
+            "SRC-ARITH-ERDOS137-ELEVEN-RESIDUE-SEARCH",
+            "SRC-ARITH-ERDOS137-SPECTRAL-COSTS",
+            "SRC-ARITH-ERDOS137-TRIPLE-BIT-CEILINGS",
+            "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
+            "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE",
+            "SRC-ARITH-ERDOS137-SCALED-ENUMERATION",
+            "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+            "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
+            "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+            "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+            "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+            "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem 1 (Large simple primes through \\(10^{19}\\)).",
+              "kind": "theorem",
+              "line": 30,
+              "title": "Theorem 1 (Large simple primes through \\(10^{19}\\)).",
+              "nodes": [
+                "ARITH-ERDOS137-BINOMIAL-THROUGH-10E19"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 2 (Many simple primes beyond the width).",
+              "kind": "theorem",
+              "line": 77,
+              "title": "Theorem 2 (Many simple primes beyond the width).",
+              "nodes": [
+                "ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 3 (Widths through ten).",
+              "kind": "proposition",
+              "line": 162,
+              "title": "Proposition 3 (Widths through ten).",
+              "nodes": [
+                "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Proposition 4 (Widths eleven and twelve).",
+              "kind": "proposition",
+              "line": 175,
+              "title": "Proposition 4 (Widths eleven and twelve).",
+              "nodes": [
+                "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Theorem 5 (Widths from thirteen).",
+              "kind": "theorem",
+              "line": 232,
+              "title": "Theorem 5 (Widths from thirteen).",
+              "nodes": [
+                "ARITH-ERDOS137-LARGE-PRIMES-FROM-THIRTEEN"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Corollary 6 (Conditional binomial classification).",
+              "kind": "corollary",
+              "line": 378,
+              "title": "Corollary 6 (Conditional binomial classification).",
+              "nodes": [
+                "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Consequences and the separate block claims",
+              "nodes": [
+                "ARITH-ERDOS137-ALL-WIDTH-EXCLUSION",
+                "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+                "ARITH-ERDOS364-FAMILY385-EXCLUSION",
+                "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION",
+                "ARITH-ERDOS366-SQUARE-SUCCESSOR-EQUIVALENCE"
+              ]
+            }
+          ],
+          "sha256": "d6a765fd325c36fcb349009a49dcc02cbd19532d40bfffc3c80c51f53843c803"
+        },
+        {
+          "path": "arithmetic/verify_erdos137_large_primes.cpp",
+          "role": "evidence",
+          "explanation": "Strict large-prime sieve for low starts, covering classes and conditional width-eleven search domain.",
+          "claims": [
+            "SRC-ARITH-ERDOS137-STRICT-LOW-STARTS",
+            "SRC-ARITH-ERDOS137-COVER-THROUGH-TEN",
+            "SRC-ARITH-ERDOS137-ELEVEN-RESIDUE-SEARCH"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "a897898d5dfbdd7cc2cbada8ebd1e971457514f330cee13d385219f23c8945a5"
+        },
+        {
+          "path": "arithmetic/verify_erdos137_spectral_costs.py",
+          "role": "evidence",
+          "explanation": "Rational logarithm enclosures for the weighted triple and rational spectral comparisons.",
+          "claims": [
+            "SRC-ARITH-ERDOS137-SPECTRAL-COSTS",
+            "SRC-ARITH-ERDOS137-TRIPLE-BIT-CEILINGS"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "73bf1af121f7d3474e1aa2bb183773dd9c5512d4f5864dbda293c1d2129132cc"
         },
         {
           "path": "arithmetic/ERDOS_137_ODD_CENTERS.md",

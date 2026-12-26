@@ -1814,6 +1814,11 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Uniform lower bound for the simple-prime product and count | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Only finitely many deficient blocks under the two tests | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | A simple prime in every block through 10^19 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
+| Strict Erdős–Selfridge conclusion through 10^19 | Internal result | proved | [Source](ERDOS_137_LARGE_SIMPLE_PRIMES.md) |
+| An effective upper cutoff for counterexamples to the strict binomial test | Internal result | proved | [Source](ERDOS_137_LARGE_SIMPLE_PRIMES.md) |
+| One rational mark with position-dependent weights | Internal result | conditional | [Source](ERDOS_137_LARGE_SIMPLE_PRIMES.md) |
+| Conditional classification of powerful binomial coefficients | Internal result | conditional | [Source](ERDOS_137_LARGE_SIMPLE_PRIMES.md) |
+| Conditional exclusion of powerful products in every width at least three | Internal result | conditional | [Source](ERDOS_137_LARGE_SIMPLE_PRIMES.md) |
 | An explicit polynomial range for simple primes | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Four-level sixth-root cutoff and Ramanujan minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Necessary radical multipliers for a primitive example in #364 or #939 | Internal result | proved | [Source](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) |
@@ -3048,7 +3053,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 
-**Computed obligations:** 240 unresolved; 90 resolved within their exact scope.
+**Computed obligations:** 241 unresolved; 90 resolved within their exact scope.
 
 
 Scope limits:
@@ -3387,7 +3392,8 @@ Tracked obligations (computed states):
 - **verification / open:** [Independently audit/replay the arbitrary two-cycle-pair and k2,s1 pure/full classification.](POLYNOMIAL_TWO_CYCLE_PAIR_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-CYCLE-PAIR-PURE-NORMALIZATION
 - **verification / open:** [Independently audit/replay the all-k2 positive first-deficit classification.](POLYNOMIAL_TWO_HEAVY_FIRST_DEFICIT_COMPONENTS.md) — VERIFY-ARITH-POLYNOMIAL-TWO-HEAVY-FIRST-DEFICIT
 - **verification / open:** [Check the separate written Vojta Appendix A derivation of the maximum bound. The numerical theorem already follows from the replayed log inequality.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND
-- **mathematical / open:** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
+- **mathematical / open:** [Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000. Separate conditional exclusions use the An manuscript, the An Lean development or the strict binomial test.](EFFECTIVE_ABC_POWERFUL_NUMBERS.md) — GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE
+- **mathematical / open:** [Can 3<=k<=M/2 and 10^19<M<T_3(150)^10 satisfy s(M,k)=0, meaning that no prime p>k divides C(M,k) exactly once? The conditional exclusion uses (T), (W) and (R).](ERDOS_137_LARGE_SIMPLE_PRIMES.md) — GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE
 - **mathematical / open:** [Establish (T) for every fixed triple of distinct nonnegative shifts and epsilon>0, uniformly for the indicated dyadic sizes and 2X^(7/12)<=R<=X^(3/5+epsilon).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-THREE-PRIME-CANCELLATION
 - **mathematical / open:** [For each fixed r>=5 and epsilon>0 bound the number of X<=m<=2X with Q_2(P_r(m))>=m^(5/3) by O_{r,epsilon}(X^(7/12+epsilon)).](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) — GAP-ARITH-ERDOS935-SEVEN-TWELFTHS-ALL-WIDTHS
 - **mathematical / open:** [For each fixed positive window length, prove cancellation in (4) between the two reciprocal prime averages of the actual neighbour-pair count. Equation (14) permits matching congruent multipliers on the same cofactor.](HEIMRATH_GAUSSIAN_PRIME_MULTIPLIERS.md) — GAP-HEIMRATH-GAUSSIAN-PRIME-PRODUCT-COMPARISON

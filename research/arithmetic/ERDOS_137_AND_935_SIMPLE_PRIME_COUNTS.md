@@ -308,8 +308,8 @@ effective cutoff. We bound points close to \(M/x^2\), as in the
 The proof below supplies the constants directly.
 
 **Claim.** Put \(\alpha=2/9+10^{-7}\). If \(\log M\ge10^{14}\) and
-\(M^\alpha\le k<\sqrt M\), then \(S_k(n)>k/4\). This estimate uses no
-\(abc\) hypothesis.
+\(M^\alpha\le k<\sqrt M\), then more than \(k/4\) simple primes exceed \(2^{16}k\).
+In particular \(S_k(n)>k/4\), without an \(abc\) hypothesis.
 
 The floor differences for \(\binom Mk\) give at least
 \(k\log(M/k)/\log M>k/2\) distinct prime factors. Discard primes through
