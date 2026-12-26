@@ -452,7 +452,10 @@ This gives the last bound.
 
 The operator comparison acts on a common input. The actual
 \(P^*\)'s in (9) depend on two different solutions, including
-their terminal values. A bound for those linked solutions
-relative to \(X_0\), strong enough to control the difference
-of their logarithmic velocities, is still needed for
-[angular separation](MULTIVARIATE_ALL_DEGREE_REDUCTION.md#the-residual-implication).
+their terminal values. The [linked solution estimate](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md)
+controls them at sufficiently large orders when the translated
+means move linearly to a profile with \(\gamma\le1\).
+The resulting [angular gap](MULTIVARIATE_PRIVATE_ONE_TRANSPORT.md)
+is quantitative in the order and distance from criticality.
+The unrestricted [fixed-terminal comparison](MULTIVARIATE_ALL_DEGREE_REDUCTION.md#the-residual-implication)
+is still open.

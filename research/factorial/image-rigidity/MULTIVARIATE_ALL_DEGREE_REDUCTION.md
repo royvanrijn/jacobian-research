@@ -212,16 +212,14 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None, \(15\le N\le20\) | \(1/20<S_{\rm sh}<9\) |
-| None, \(21\le N\le50\) | \(1/20<S_{\rm sh}<17/2\) |
-| None, \(51\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
+| None, \(15\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/20<S_{\rm sh}<31/4\) |
 | One side with \(P=1,\ 15\le N\le100\) | \(3/8<S_{\rm sh}<6\) |
 | One side with \(P=1,\ 101\le N\le500\) | \(3/8<S_{\rm sh}<5\) |
 | One side with \(P=1,\ 501\le N\le5000\) | \(3/8<S_{\rm sh}<4\) |
 | One side with \(P=1,\ N\ge5001\) | \(3/8<S_{\rm sh}<3\) |
 
-In the four fully shared rows, exclude also the following
+In the two fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
 \(\sum_i d_i^3/a_i^2\ge0\), with \(d_i=b_i-a_i\). Put
 \(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
@@ -264,8 +262,11 @@ steps before taking absolute values sharpens the estimates on
 the first sixteen terms of the velocity sum.
 
 The [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) give the
-four fully shared thresholds. The signed falling numerator can
-be bounded by one linear factor in each logarithm recurrence.
+two upper thresholds for fully shared supports. In particular
+\(S_{\rm sh}\ge8\) suffices at every order. At short orders
+nonnegative forward differences give the signs of the first
+logarithm coefficients. This allows cancellation of exponential
+tails against the coefficients in each polynomial half.
 The discarded terms still have the original binomial weight.
 At the larger orders, evaluating a positive model at a mesh
 inversely proportional to the coefficient index bounds the
@@ -343,9 +344,15 @@ of later probabilities.
 The [moving reciprocal](MULTIVARIATE_PRIVATE_ONE_MOVING_RECIPROCAL.md)
 factors the finite recurrence at its inverse branch and gives
 a uniform bound after one difference through endpoint mean one.
-The two-order estimate (11) controls the change of operator on
-a common input. The change of the solution and its terminal
-value still requires a bound. Independently, the
+For \(\gamma=\sum_i D_i^2/b_i\le1\), orienting the private
+row as \((1,0)\), the [linked solution estimate](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md)
+controls the normalized terminal value and the paired velocity
+error for sufficiently large orders, along a linear interpolation
+of the translated means. The [phase comparison](MULTIVARIATE_PRIVATE_ONE_TRANSPORT.md)
+then gives an angular gap at least
+\(c n^{-3/2}\sqrt{1-\gamma+n^{-1/3}}\) at the factorial endpoint.
+The starting order and \(c>0\) are absolute and unevaluated.
+Independently, the
 [shared unit-gap result](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md)
 excludes all integer twists and hence arbitrary sufficiently
 weak tails around both orientations of the shared row, including

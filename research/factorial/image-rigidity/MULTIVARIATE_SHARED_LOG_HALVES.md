@@ -12,12 +12,10 @@ Delete equal rows and suppose every remaining entry is positive. Write
 
 | Starting order \(n\) | Sufficient \(S\) |
 | --- | --- |
-| \(14\le n<20\) | \(9\) or more |
-| \(20\le n<50\) | \(17/2\) or more |
-| \(50\le n<200\) | \(8\) or more |
+| \(14\le n<200\) | \(8\) or more |
 | \(n\ge200\) | \(31/4\) or more |
 
-Thus \(S\ge9\) suffices for all orders. Independent positive
+Thus \(S\ge8\) suffices for all orders. Independent positive
 rescaling is allowed. A rational Bézout identity gives SFC(2) on
 these supports over any characteristic-zero field.
 
@@ -175,11 +173,123 @@ degree. The log radii at fixed angle differ by at most
 \]
 This gives strict angular interlacing by conjugation.
 
+## Cancellation for the shorter orders
+
+For \(14\le n<50\) use \(s=8,\ a_0=n\) and \(R=1.044\)
+if \(n<18\), \(R=1.04\) otherwise. Three changes to the
+bounded-order proof below allow the common threshold eight.
+
+First, for the values \(t_j\) only, replace (2)'s model by
+\[
+             \widetilde G_h(w)=(1-w/(1-h))^{-y}-w .
+\]
+Indeed write \(G_h=(1-w)B\). The coefficients of \(B\) are
+nonnegative and bounded by those of \((1-w/(1-h))^{-y}\)
+by the same product estimate. The latter majorants increase
+with index, so from degree two onwards they also dominate
+the absolute difference of successive coefficients of \(B\).
+At degree one use \(|B_1-1|\le y/(1-h)-1\), since \(y\ge8\).
+The positive iteration and monotonicity in the mesh apply
+with this new model. Keep the **original** \(d_j\) of (3)
+for variation, including the original \(t_j\) inside \(d_j\).
+
+Second, for \(n<30\) take \(K\le4\) if \(n<20\) and \(K\le5\)
+otherwise. We establish the signs needed for cancellation in
+\(H_m-e^{mT_m}\). Temporarily use the full unhalved coefficients
+\(c_j=c_{m,j}\) through \(\lfloor m/2\rfloor\) and put
+\[
+ q_j=j[z^j]\log\sum c_i z^i,\qquad
+                  j c_j=\sum_{i=1}^j q_i c_{j-i}.
+\]
+Then \(q_j\ge0\) through degree four for \(m\ge14\), and
+through five for \(m\ge20\).
+
+To prove this, on \(0\le w\le (K-1)/m\) one has
+\(B^{(i)}(w)\ge(8-i+1)B^{(i-1)}(w)\) for \(1\le i<K\).
+In a Leibniz term of the latter derivative, each undifferentiated
+factor contributes at least \(|d_i|/\max(a_i,b_i)\) to its
+logarithmic derivative by its explicit denominator and
+\(w\le1-1/m\). The index here denotes the row of the factor.
+All factors together have these lower bounds summing to
+\(S\ge8\), and at most \(i-1\) differentiated factors are
+discarded, each losing at most one. Nonzero differentiated
+factors have nonnegative log derivative. Thus
+\((1-w)B^{(i)}-i B^{(i-1)}\ge0\) in the indicated ranges
+(use \(K=4,5\) for the respective assertions). The forward
+differences of \(G_h\) at zero of orders \(0,\ldots,K-1\)
+are nonnegative by integration on the mesh cubes.
+
+Indeed interpolate \(G_h(jh)\) in \(\binom ji\) with these
+differences as coefficients. For \(C(z)=\sum c_j z^j\), the
+ratio recurrence through degree \(K-1\) gives
+\[
+ (\log C)'=m U_m\sum_{i<K}\Delta_h^i G_h(0)
+                         \frac{z^i C^{(i)}}{i!\, C}\pmod{z^K}.
+\]
+The right coefficient at degree \(j-1\) uses only \(q_i\)
+with \(i<j\) and is nonnegative by induction. In fact
+\(C^{(i)}/C\) is a polynomial with nonnegative coefficients
+in derivatives of \(\log C\), by differentiating the quotient
+and adding its product with \((\log C)'\) to get the next one.
+
+For \(14\le m\le21\) the sign extends to the entire unhalved
+half. Put \(g_i=G_h(ih)\). Substituting the recurrence one
+step earlier gives for \(j\ge2\)
+\[
+ q_j=m U_m\sum_{i=1}^{j-1} q_i c_{j-1-i}
+       \left(\frac{g_{j-1}}{j-1}-\frac{g_{j-i-1}}{j-i}\right).
+\]
+The checker verifies for every remaining \(j\) through
+\(\lfloor m/2\rfloor\) and \(1\le i<j\) that
+\[
+ \frac{g_{j-1}}{g_{j-i-1}}\ge
+       \frac{m-j+1}{m-j+i+1}e^{8i/m}\ge\frac{j-1}{j-i}.
+\]
+The first inequality follows by taking the \(i\) successive
+ratios. Each shared row contributes at least
+\(d_i^2/(m\max(a_i,b_i))\) to each log ratio by its second
+log-factorial difference, using \(\log(v/u)\ge(v-u)/v\)
+on each of the \(|d_i|\) factors with \(v>u\).
+This proves the extension.
+
+Consequently, when \(n\le20\) the coefficients of \(e^{mT_m}\)
+are between zero and \(c_j\) through the unhalved half by
+truncating a nonnegative logarithm. The absolute residual
+there is at most the actual half coefficient, even at the
+halved center since \(|c_j/2-b|\le c_j/2\) for \(0\le b\le c_j\).
+Thus remove the entire exponential tail bound at
+\(K<j\le\lfloor n/2\rfloor\) from the sum of the two tail
+bounds below. For \(21\le n<30\) the truncated logarithm
+still has nonnegative coefficients. At each such index one
+may therefore subtract the minimum of the exponential bound
+and the two raw upper bounds, by \(|a-b|\le\max(a,b)\)
+for nonnegative entries. This deduction is common to both
+orders and can be made after the componentwise maximum.
+For \(30\le n<50\) keep both tails in full.
+
+Third, bound the Euler norm of \(N J_N-n J_n\) directly,
+before the radial change. In each orientation replace the
+contribution to \(F_*+D_*\) in (4) by
+\[
+             F+D+2f-UR\min(11y/(10n),2).
+\]
+The uncorrected cost \(F+D\) bounds the low polynomial part
+by \(N(T_N-T_n)+T_n\). For its first coefficient,
+\(N U_N-n U_n=U_n+N(U_N-U_n)\) lies between
+\((1-11y/(10n))U_n\) and \(U_n\) by (1) and integration.
+This gives the subtraction. The two logarithmic corrections
+cost at most \(2f\) since their order denominators cancel.
+Double the maximum of this new bound. The radial comparison
+still costs \(G_* A_* /(1-F_*)\) by varying the radius in
+the order \(N\) phase. The other tests of (4) are unchanged.
+
 ## The bounded orders
 
-For \(14\le n<700\) put \(a_0=n,\ R=1.04\). The checker selects
+For \(50\le n<700\) put \(a_0=n,\ R=1.04\). The checker selects
 an integer \(K\) separately for each interval, checking \(2K<n\).
-Compute \(H,F,G,A,D\) using (3). For the derivative in (2)
+For all bounded orders use the following procedure with the
+modifications above when \(n<50\). Compute \(H,F,G,A,D\)
+using (3). For the derivative in (2)
 differentiate the factors of \(M_\ell\) and divide the differentiated
 series by the original series. The factors \(h^{1-\ell}\) in the
 scaled log contribute \(-(j-1)t_j\) to \(h t'_j\).
@@ -281,9 +391,12 @@ the repository root with python-flint 0.9.0, without optimization.
 
 The checker uses \(300+2n\) bits for the bounded orders and
 1024 bits for the uniform estimates. It accepts `--extra-bits 128`.
-It checks 41,576 bounded-order intervals and 76 intervals from
-order 700. The only floating-point choices select integers for
-cutoffs and the numerator of \(\beta\) with denominator 1000.
+It checks 44,252 bounded-order intervals and 76 intervals from
+order 700. For \(n<50\) there are 4,752 intervals. The checker uses steps
+of \(1/32\) through ten, then \(1/8\) through fourteen and
+then a factor \(17/16\) through 120. Floating-point comparisons
+select only legal integer cutoffs and the numerator of
+\(\beta\) with denominator 1000.
 Every required hypothesis on them is tested with integers or balls.
 The checker imports the Euler triple and geometric sum routines from
 the [weighted-curvature checker](verify_multivariate_weighted_curvature_ten.py).

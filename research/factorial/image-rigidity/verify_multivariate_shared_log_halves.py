@@ -117,11 +117,106 @@ def uniform_box(a, s, x, y, R):
     return [H-t[1]*R+h*e, F+h*f, G+h*g, A+(2+h)*e, D+(2+h)*f]
 
 
+def short_box(n, k, x, y, radius):
+    """Signed coefficient bounds and the direct change of the phase, n < 50."""
+    assert 14 <= n < 50 and 1 <= k < n / 2
+    s = arb(8)
+    N = n + 1
+    h = arb(1) / n
+    _, dt = low(n, k, x, y, s)
+    loss = (1 - h) / 2 * (s + (x - s) * (2 - 4 * h) / (3 + (1 + h) * x.sqrt()))
+    u = (-loss).exp()
+    model = [arb(1)]
+    for j in range(k):
+        factor = ((1 - h) / (1 - (j + 1) * h)) ** y - j * h
+        model.append(model[-1] * n * u * factor / (j + 1))
+    log = arb_series(model).log()
+    assert log.prec == k + 1
+    tr = [h * log[j] * radius**j for j in range(k + 1)]
+    mass, slope, second = moments(tr)
+    change, drift, _ = moments([v * radius**j for j, v in enumerate(dt)])
+    full = [(N * mass).exp() * v for v in (1, N * slope, N * second + (N * slope)**2)]
+    ctx.cap = N // 2 + 1
+    part = arb_series([N * v for v in tr]).exp()
+    assert part.prec == N // 2 + 1
+    spill = [v - w for v, w in zip(full, moments([part[j] for j in range(k + 1)]))]
+    L = directed(n, x, s)
+
+    def raw(m, j):
+        cap = comb(m, j) * (radius * (-L * (1 - arb(j) / m) / 2).exp()) ** j
+        return cap / (2 if 2 * j == m else 1)
+
+    lower = [arb(0)] * (k + 1) + [raw(n, j) for j in range(k + 1, n // 2 + 1)]
+    upper = [arb(0)] * (k + 1) + [raw(N, j) for j in range(k + 1, N // 2 + 1)]
+    gain = [arb(0)] * (k + 1)
+    if n < 30:
+        assert k <= (4 if n < 20 else 5)
+        for j in range(k + 1, n // 2 + 1):
+            gain.append(part[j] if n <= 20 else part[j].min(lower[j]).min(upper[j]))
+    p, q, r = [
+        a + b.max(c) - d
+        for a, b, c, d in zip(spill, moments(lower), moments(upper), moments(gain))
+    ]
+    error = [
+        (N * mass).exp() * v
+        for v in (p, q + N * slope * p,
+                  r + 2 * N * slope * q + (N * second + (N * slope)**2) * p)
+    ]
+    if not error[0] < 1:
+        return None
+    e, f, g = correction(error)
+    direct = slope + drift + 2 * f - tr[1] * (11 * y * h / 10).min(arb(2))
+    return [mass - tr[1] + e / n, slope + f / n, second + g / n,
+            change + (2 + h) * e, direct]
+
+
+def verify_short(n):
+    # For 14 <= m <= 21, propagate positivity through the unhalved center.
+    for m in (n, n + 1):
+        if m <= 21:
+            for j in range(5 if m < 20 else 6, m // 2 + 1):
+                for i in range(1, j):
+                    ratio = arb(m - j + 1) / (m - j + i + 1) * (arb(8 * i) / m).exp()
+                    assert (j - i) * ratio >= j - 1
+    radius = arb("1.044" if n < 18 else "1.04")
+    x = s = arb(8)
+    count = 0
+    bound = [arb(0)] * 5
+    while x < 120:
+        y = x + arb(1) / 32 if x < 10 else x + arb(1) / 8 if x < 14 else x * arb(17) / 16
+        if n < 30:
+            choices = range(1, 5 if n < 20 else 6)
+        else:
+            choices = [max(1, int(float(arb(".24") * n * (s / x)**arb(".55"))))]
+        # Select one legal cutoff. All five returned bounds remain balls.
+        candidates = []
+        for k in choices:
+            values = short_box(n, k, x, y, radius)
+            if values is None:
+                continue
+            _, f, g, a, d = values
+            if 2 * f < 1:
+                candidates.append((float(2 * d + 4 * a * g / (1 - 2 * f)), values))
+        assert candidates, (n, x)
+        best = min(candidates, key=lambda pair: pair[0])[1]
+        bound = [v.max(w) for v, w in zip(bound, best)]
+        x = y
+        count += 1
+    assert x >= 120
+    mass, slope, second, change, direct = [2 * v for v in bound]
+    first = radius * (-s * (1 - arb(1) / n) / 2).exp()
+    assert first + mass < radius.log() and slope < 1
+    assert direct + second * change / (1 - slope) < 1, (n, direct)
+    return count
+
+
 def verify(pair):
     a, extra = pair
     uniform = a == 700
     ctx.prec = extra+(1024 if uniform else 300+2*a)
-    s = arb('9' if a < 20 else '8.5' if a < 50 else '8' if a < 200 else '7.75')
+    if a < 50:
+        return verify_short(a)
+    s = arb('8' if a < 200 else '7.75')
     R = arb('1.033' if uniform else '1.04')
     check = uniform_box if uniform else finite_box
     bound = [arb(0)]*5
