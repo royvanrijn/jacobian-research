@@ -26,8 +26,7 @@ implication below. Although this is a finite set of orders, the
 remaining integer exponents, row counts and multiplicities are
 unbounded. No finite global list of exponent profiles is supplied.
 This differs from the computable absolute degree reduction for the
-[initial homogeneous bivariate trinomial window](SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md),
-which is the immediate completion priority.
+[initial homogeneous bivariate trinomial window](SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md).
 
 The missing bridge is uniform exclusion near exceptional Gaussian
 limits for the original integer exponent profiles, retaining the
@@ -190,8 +189,10 @@ now gives all degrees whenever
 \[
                        S_{\rm sh}+\frac52 P\ge10,
 \]
-including \(P=0\) for fully shared profiles. In particular every
-one-sided private total \(P\ge4\) is covered. The
+including \(P=0\) for fully shared profiles. The
+[private-degree-three theorem](MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md)
+completes \(P=3\) below this threshold. Thus every one-sided
+private total \(P\ge3\) is covered. The
 [integer-twist theorem for one private unit](MULTIVARIATE_ONE_PRIVATE_UNIT_ALL_INTEGER_TWISTS.md)
 also closes \(P=1\) at a computable positive weak shared curvature cap,
 with arbitrary signed shared degree difference. The
@@ -211,11 +212,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None | \(S_{\rm sh}<10\) |
 | One side with \(P=1\) | \(S_{\rm sh}<15/2\) |
 | One side with \(P=2\) | \(S_{\rm sh}<5\) |
-| One side with \(P=3\) | \(S_{\rm sh}<5/2\) |
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
-\(N\ge J\), and the both-private and weighted curvature theorems cover
-all other profiles between them. Conversely the original claim includes
+\(N\ge J\), and the both-private, weighted curvature and private-degree-three
+theorems cover all other profiles between them. Conversely the original claim includes
 this residual. The remaining orders are bounded, while the exponent
 profiles are still unbounded.
 
@@ -241,12 +241,20 @@ leave the earlier strict caps \(12,11,73/9,37/6,38/9\) for
 \(P=0,1,2,3,4\), respectively. The
 [weighted curvature comparison](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md)
 gives disjoint arguments on the whole \(P=4\) branch. For the other
-four cases it covers the part at or above the corresponding new cap
-in the table, including equality. Thus the table and the weighted
-curvature theorem together discharge that earlier residual if the
-table is settled. This reduction uses a linked estimate for the
+four cases it covers the part at or above \(10-5P/2\),
+including equality. This reduction uses a linked estimate for the
 two consecutive orders on each half, including the negative
 binomial Gamma term for fully shared profiles.
+
+### The private-degree-three branch
+
+Below weighted curvature ten, \(P=3\) requires \(S_{\rm sh}<5/2\).
+The [private-degree-three proof](MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md)
+gives strict angular interlacing in this band at every \(N\ge15\).
+It also allows countably many shared rows and a common Gaussian
+strength up to the same combined cap, including equality. Removing
+this branch leaves precisely the three rows of the residual table
+as sufficient obligations below weighted curvature ten.
 
 The [fixed-terminal compactification](MULTIVARIATE_FIXED_TERMINAL_COMPACTIFICATION.md)
 describes the full closure of the normalized coefficient pairs and

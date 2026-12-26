@@ -59992,8 +59992,8 @@
     {
       "id": "factorial",
       "title": "Factorial moments and rigidity",
-      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides or with S_sh + 5P/2 >= 10 for at most one private side. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports are covered in every degree, and one-private supports are covered when the private total exponent is at least five. For 2<=P<=4 the registered sufficient lower bounds on shared curvature are 73/9, 37/6, 38/9 respectively. Unrestricted coprimality for the remaining multivariate supports and the larger-support conjecture remain open.",
+      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least three, or under S_sh + 5P/2 >= 10. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=3 are covered in every degree. For P=0,1,2 the sufficient shared curvatures are 10, 15/2, 5 respectively. Quantitative window bounds allow support induction under an order-dependent growth gap. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -71399,6 +71399,23 @@
           "graph_scope_note": "This result has the stated support scope."
         },
         {
+          "id": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+          "title": "All-order binomial separation at private degree three",
+          "state": "proved",
+          "scope": "For distinct ordinary nonnegative integer exponent columns in any finite dimension with exactly one private side of total degree three, consecutive factorial moments have disjoint root arguments at every positive order. Shared rows are unrestricted. This gives coprimality over every characteristic-zero field.",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_private_three.py",
+          "artifact_hash": "sha256:533f633dfed6b9d23f14d31a6f2a97fbea40848a96c7fd76d063d190863bc6ea",
+          "evidence": [],
+          "proof_type": "written proof with rigorous interval bounds",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "verification_note": "Internal replay passed with CPython 3.12.3 and python-flint 0.9.0. It covers 7,947 boxes for n=14 through 79, 5,040 boxes for n=80 through 3499 and uniform scalar inequalities for every n>=3500.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The theorem removes the last P=3 branch, allowing every shared curvature. The explicit moment margin has the smaller scope of (1)."
+        },
+        {
           "id": "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
           "title": "All-degree binomial separation at weighted curvature ten, including private degree four",
           "state": "proved",
@@ -74339,6 +74356,22 @@
           "independent_replay": false,
           "dependency_coverage": "partial",
           "graph_scope_note": "This result has the stated support scope."
+        },
+        {
+          "id": "FACTORIAL-SFC-JOINING-SUPPORTS",
+          "title": "Joining supports on adjacent windows under a factorial growth gap",
+          "state": "proved",
+          "scope": "Two supports with positive relative moment margins mu and nu on adjacent windows of their respective sizes have margin min(mu,nu)/2 on the combined window ending at N if every cross pair has factorial norm growth ratio at least 16 N^2/(mu nu) across the windows. The explicit degree gap (3) suffices. This permits iterative adjunction with shared variables at any prescribed start and implies a nonzero last multiplication determinant for singleton adjunction. The gap depends on the window.",
+          "canonical_source": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "dependency_coverage": "partial",
+          "graph_scope_note": "A fixed-window support induction criterion with no restriction on dimension. Arbitrary supports at all starts remain open."
         },
         {
           "id": "FACTORIAL-SUPPORT-DELETION-FINITE-FREE-MOMENTS",
@@ -80412,10 +80445,10 @@
           "source": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md"
         },
         {
-          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2,3 with S_sh<15/2, 5, 5/2 respectively. The integer profiles remain unbounded. Control their linked factorial arrays uniformly near exceptional Gaussian limits.",
+          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2 with S_sh<15/2, 5 respectively. The integer profiles remain unbounded. Control their linked factorial arrays uniformly near exceptional Gaussian limits.",
           "source": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
           "kind": "mathematical",
-          "node": "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN"
+          "node": "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL"
         },
         {
           "question": "For every nonzero f in C[x,y,z] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-three conjecture.",
@@ -80799,7 +80832,7 @@
         "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY",
         "GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD",
         "EXT-DLMF-TRIGAMMA-SERIES",
-        "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN",
+        "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL",
         "GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT",
         "GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE",
         "GAP-FACT-ERDOS404-INFINITE-SEQUENCE",
@@ -321910,7 +321943,7 @@
           },
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
             "locator": "Fixed terminal scopes and the absolute eventual cutoff"
           },
           {
@@ -334922,7 +334955,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
             "locator": "Corollary following the positive-curvature theorem"
           }
         ]
@@ -360081,7 +360114,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Coprimality on the residual ordinary two-monomial profiles",
-        "scope": "Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=4 and P=5 parts are proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2,3 with S_sh<15/2, 5, 5/2 respectively.",
+        "scope": "Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=4 and P=5 parts are proved. The P=3 part is also proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2 with S_sh<15/2, 5 respectively.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360090,7 +360123,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ],
@@ -360121,7 +360154,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ]
@@ -360309,11 +360342,11 @@
         "sources": []
       },
       {
-        "id": "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN",
+        "id": "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL",
         "topic": "factorial",
         "kind": "goal",
-        "title": "Ordinary binomial coprimality below weighted curvature ten",
-        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length with at most one private side, prove coprimality over every characteristic-zero field at 15<=N<N_ang under S_sh + 5P/2 < 10. The shared curvature sums squared gaps divided by the larger row exponent on shared rows. P is the private total or zero for fully shared profiles. The terminal range is bounded and the exponent profiles remain unbounded.",
+        "title": "Remaining ordinary binomial profiles with private degree at most two",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, prove coprimality over every characteristic-zero field at 15<=N<N_ang for fully shared profiles with S_sh<10, one private side of total P=1 with S_sh<15/2, or one private side of total P=2 with S_sh<5. S_sh sums squared shared gaps divided by the larger row exponent. The terminal range is bounded and the exponent profiles remain unbounded.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360322,8 +360355,39 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
-            "locator": "The residual implication and the private-degree-four branch and the smaller caps"
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "locator": "The residual implication and the private-degree-three branch"
+          }
+        ],
+        "next_action": "Separate infinite-profile project: obtain uniform exclusion near exceptional Gaussian limits for the original integer exponent profiles, retaining the linked factorial arrays, integrality, and arbitrary tail exponents and multiplicities. The terminal range is finite, but no global finite profile enumeration follows. General positive-measure relaxations and a fixed finite set of congruence screens do not discharge this obligation."
+      },
+      {
+        "id": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
+        "topic": "factorial",
+        "kind": "claim",
+        "title": "Angular spacing and a uniform two-moment lower bound at private degree three",
+        "scope": "For n>=14, N=n+1 and one private side of degree three, with countably many shared rows and common Gaussian strength tau, if S_sh+tau<=5/2 the normalized roots are simple and strictly interlace in argument with cross-order distances at least pi/(10000 N^2). Ordinary pairs have a relative moment lower bound 1/(20000 N^2 8^N) in the two-order window for the weighted coefficient norm (1).",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": []
+      },
+      {
+        "id": "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN",
+        "topic": "factorial",
+        "kind": "goal",
+        "title": "Ordinary binomial coprimality below weighted curvature ten",
+        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length with at most one private side, prove coprimality over every characteristic-zero field at 15<=N<N_ang under S_sh + 5P/2 < 10. The shared curvature sums squared gaps divided by the larger row exponent on shared rows. P is the private total or zero for fully shared profiles. The terminal range is bounded and the exponent profiles remain unbounded. The P=3 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2 with S_sh<15/2, 5 respectively.",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "locator": "The residual implication and the private-degree-three branch"
           }
         ],
         "next_action": "Separate infinite-profile project: obtain uniform exclusion near exceptional Gaussian limits for the original integer exponent profiles, retaining the linked factorial arrays, integrality, and arbitrary tail exponents and multiplicities. The terminal range is finite, but no global finite profile enumeration follows. General positive-measure relaxations and a fixed finite set of congruence screens do not discharge this obligation."
@@ -360361,7 +360425,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Coprimality in the shared and private-degree-at-most-four residual",
-        "scope": "At 15<=N<N_ang prove physical coprimality over every characteristic-zero field for ordinary fully shared profiles and those with exactly one private side of total degree at most four, under the respective earlier strict S_sh caps 12, 11, 73/9, 37/6, 38/9. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2,3 with S_sh<15/2, 5, 5/2 respectively.",
+        "scope": "At 15<=N<N_ang prove physical coprimality over every characteristic-zero field for ordinary fully shared profiles and those with exactly one private side of total degree at most four, under the respective earlier strict S_sh caps 12, 11, 73/9, 37/6, 38/9. The P=3 part is also proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided private totals P=1,2 with S_sh<15/2, 5 respectively.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360370,7 +360434,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
             "locator": "The residual implication and the private-degree-four branch and the smaller caps"
           }
         ],
@@ -591489,7 +591553,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "Theorem and proof by varying-profile subsequences"
         },
         "dependency_coverage": "partial"
@@ -591505,7 +591569,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -591595,7 +591659,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -592726,7 +592790,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -593965,7 +594029,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The fixed-terminal obligation"
         },
         "dependency_coverage": "partial"
@@ -594473,7 +594537,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -613261,6 +613325,71 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-CANCELLED-GAMMA-BUDGET",
+          "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION",
+          "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-ENTROPY-THIRTEEN",
+          "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-COMPACTIFIED-INTERLACING"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+          "sha256": "e3d6fa2cdf2b7010209f58b92103eb92958892328f4649648d93b059d6b30e6b",
+          "locator": "Phase test (2), finite differences (5) and (6), estimates (7) and (8), convolution tail, limits and replay, and (1)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+          "sha256": "e3d6fa2cdf2b7010209f58b92103eb92958892328f4649648d93b059d6b30e6b",
+          "locator": "Opening theorem and reduction to the quantitative statement"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ORDINARY-TWO-MONOMIAL-PRIVATE-THREE-SPLIT",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+          "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL"
+        ],
+        "conclusion": "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "locator": "The residual implication and the private-degree-three branch"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-SFC-JOINING-SUPPORTS",
+        "premises": [
+          "FACTORIAL-SUPPORT-DELETION-FINITE-FREE-MOMENTS",
+          "SRC-FACTORIAL-SFC-DEAMPLIFICATION-BRIDGES",
+          "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION"
+        ],
+        "conclusion": "FACTORIAL-SFC-JOINING-SUPPORTS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
+          "sha256": "8d321770cdd3e961788633c4066ba28bf00fb955c0c3224f0033c4891855bb34",
+          "locator": "Joining two groups, a sufficient degree gap and computing and propagating margins"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
         "premises": [
           "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-CANCELLED-GAMMA-BUDGET",
@@ -613292,7 +613421,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The residual implication and the private-degree-four branch and the smaller caps"
         },
         "dependency_coverage": "partial"
@@ -638682,7 +638811,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The residual implication: partition by terminal order and private support type"
         },
         "dependency_coverage": "partial"
@@ -638944,7 +639073,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The private-degree-five branch: decomposition of the earlier residual with 1<=P<=5"
         },
         "dependency_coverage": "partial"
@@ -759549,6 +759678,14 @@
               ],
               "role": "mathematical_input",
               "locator": "Theorem 2.1, Newton polygon product rule for the common degree bounds"
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+              "locator": "Opening comparison with the irreducibility density in Theorem 1.1",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES"
+              ]
             }
           ],
           "verification": "source_read",
@@ -777226,6 +777363,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+              "locator": "Opening comparison with Theorem 3.2 and Proposition 3.5",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES"
               ]
             }
           ],
@@ -814550,6 +814695,14 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
+              "locator": "Comparison with independent linear adjunction in Theorem 3.12",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-SFC-JOINING-SUPPORTS"
               ]
             }
           ],
@@ -932733,7 +932886,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "286a9ce094fba77c143dc25ebbea8895181bf6f996c8d417738e893c6b2ad169",
+          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "claims": [
             "FACTORIAL-MULTIVARIATE-UNIFORM-POSITIVE-CURVATURE-FULLY-SHARED",
             "FACTORIAL-MULTIVARIATE-UNIFORM-EVENTUAL-FULLY-SHARED",
@@ -933397,14 +933550,17 @@
             "FACTORIAL-MULTIVARIATE-ALGEBRAIC-PROFILE-TRAJECTORIES",
             "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
             "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-COMPACTIFIED-INTERLACING",
-            "FACTORIAL-MULTIVARIATE-HALF-LOG-MASS-OBSTRUCTION"
+            "FACTORIAL-MULTIVARIATE-HALF-LOG-MASS-OBSTRUCTION",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
           ],
           "role": "proof",
           "gaps": [
             "GAP-FACTORIAL-MULTIVARIATE-TWO-MONOMIAL-RESIDUAL",
             "GAP-FACTORIAL-MULTIVARIATE-PRIVATE-FIVE-RESIDUAL",
             "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL",
-            "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN"
+            "GAP-FACTORIAL-MULTIVARIATE-BELOW-WEIGHTED-CURVATURE-TEN",
+            "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL"
           ],
           "statements": [
             {
@@ -933428,7 +933584,7 @@
               ]
             }
           ],
-          "explanation": "Uniform eventual theorem, complete terminal-eight coverage and effective global reduction to fully shared near-critical profiles."
+          "explanation": "Uniform eventual theorem and effective reduction to the fully shared and one-sided private-degree-one and private-degree-two residual profiles."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_SIGNED_IMBALANCE.md",
@@ -940963,6 +941119,34 @@
           "gaps": [],
           "statements": [],
           "explanation": "Exact stationary winding and inverse image, actual stable boundary expansions, coexistence exclusion and bounded endpoint transitions."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md",
+          "sha256": "e3d6fa2cdf2b7010209f58b92103eb92958892328f4649648d93b059d6b30e6b",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-CANCELLED-GAMMA-BUDGET",
+            "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION",
+            "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-ENTROPY-THIRTEEN",
+            "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-COMPACTIFIED-INTERLACING",
+            "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** For \\(P=3\\), the roots of \\(Q_n,Q_{n+1}\\) have",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES"
+              ]
+            }
+          ],
+          "explanation": "For distinct ordinary nonnegative integer exponent columns in any finite dimension with exactly one private side of total degree three, consecutive factorial moments have disjoint root arguments at every positive order. Shared rows are unrestricted. This gives coprimality over every characteristic-zero field. For n>=14, N=n+1 and one private side of degree three, with countably many shared rows and common Gaussian strength tau, if S_sh+tau<=5/2 the normalized roots are simple and strictly interlace in argument with cross-order distances at least pi/(10000 N^2). Ordinary pairs have a relative moment lower bound 1/(20000 N^2 8^N) in the two-order window for the weighted coefficient norm (1)."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_UNIT_ABSOLUTE_SIGNED_IMBALANCE.md",
@@ -950579,6 +950763,30 @@
           "explanation": "Sections 1–2 give the critical and deeper reference windows. Sections 3–4 transfer to high-degree factors. Section 5 reduces the window to two at two prime-power anchors."
         },
         {
+          "path": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
+          "sha256": "8d321770cdd3e961788633c4066ba28bf00fb955c0c3224f0033c4891855bb34",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-SFC-JOINING-SUPPORTS"
+          ],
+          "dependencies": [
+            "FACTORIAL-SUPPORT-DELETION-FINITE-FREE-MOMENTS",
+            "SRC-FACTORIAL-SFC-DEAMPLIFICATION-BRIDGES",
+            "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Suppose \\(A,B\\) have sizes \\(r,s\\) and margins",
+              "nodes": [
+                "FACTORIAL-SFC-JOINING-SUPPORTS"
+              ]
+            }
+          ],
+          "explanation": "Two supports with positive relative moment margins mu and nu on adjacent windows of their respective sizes have margin min(mu,nu)/2 on the combined window ending at N if every cross pair has factorial norm growth ratio at least 16 N^2/(mu nu) across the windows. The explicit degree gap (3) suffices. This permits iterative adjunction with shared variables at any prescribed start and implies a nonzero last multiplication determinant for singleton adjunction. The gap depends on the window."
+        },
+        {
           "path": "factorial/image-rigidity/SFC_SPARSE_ORDERS_FRACTIONAL_AXIS_INDUCTION.md",
           "sha256": "a5f410f26f9d7bd1ac5137f467d42634de059d7bbafd8513c325748b5fb5a5e7",
           "role": "proof",
@@ -951381,6 +951589,21 @@
             }
           ],
           "explanation": "Section 1 isolates a full even-index monomial. Section 2 gives the independent-height determinant and exact bivariate fiber decision."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_private_three.py",
+          "sha256": "533f633dfed6b9d23f14d31a6f2a97fbea40848a96c7fd76d063d190863bc6ea",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Rigorous interval enclosures for the quantitative phase test, using shared scalar and formal series routines from the weighted curvature checker."
         },
         {
           "path": "factorial/image-rigidity/verify_multivariate_weighted_curvature_ten.py",
