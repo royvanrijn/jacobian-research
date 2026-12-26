@@ -490,7 +490,7 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (strict, ordinary):
             self.assertEqual(state[key]["state"], "conditional")
             self.assertEqual({s.split()[0] for s in state[key]["assumptions"]},
-                             {"(T)", "(W)", "(R)"})
+                             {"(W)", "(R)"})
         for key in (finite, high):
             self.assertEqual(state[key]["state"], "proved", key)
         for key in ("GAP-ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE",
@@ -508,12 +508,66 @@ class RetainedDependencyTests(unittest.TestCase):
             self.assertEqual(state[key]["state"], "conditional", key)
         for key in (long, strict, ordinary):
             self.assertEqual(state[key]["state"], "open", key)
-        state = self.graph.evaluate({triple: "open", lean: "open"})
+        state = self.graph.evaluate({triple: "open", weighted: "open", lean: "open"})
         self.assertEqual(state[ordinary]["state"], "conditional")
         for key in (short, middle, strict):
             self.assertEqual(state[key]["state"], "open", key)
         self.assertEqual(state[high]["state"], "proved")
         self.assertEqual(state[finite]["state"], "proved")
+
+    def test_weighted_triples_replace_both_lists_without_closing_open_gaps(self):
+        triple = "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES"
+        weighted = "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE"
+        rational = "EXT-ARITH-ERDOS137-RATIONAL-SPECTRAL-COMPARISON"
+        search = "SRC-ARITH-ERDOS137-WEIGHTED-TRIPLE-SEARCH"
+        window = "ARITH-ERDOS137-RESTRICTED-TRIPLE-WINDOW"
+        lists = "ARITH-ERDOS137-WEIGHTED-TRIPLE-LISTS"
+        short = "ARITH-ERDOS137-LARGE-PRIMES-THROUGH-TEN"
+        middle = "ARITH-ERDOS137-LARGE-PRIMES-ELEVEN-TWELVE"
+        strict = "ARITH-ERDOS137-STRICT-ERDOS-SELFRIDGE"
+        other = {key: "open" for key in (
+            "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN",
+            "EXT-ERDOS364-PROGRESSION-STEPS", "EXT-ARITH-ERDOS364-JSP300-STEP-ONE")}
+        state = self.graph.evaluate({**other, triple: "open", rational: "open"})
+        self.assertEqual(state[window]["state"], "proved")
+        for key in (lists, short, middle, "ARITH-ERDOS137-WIDTH-THREE-EXCLUSION",
+                    "ARITH-ERDOS364-FAMILY385-EXCLUSION",
+                    "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS",
+                    "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"):
+            self.assertEqual(state[key]["state"], "conditional", key)
+            self.assertEqual([s.split()[0] for s in state[key]["assumptions"]], ["(W)"], key)
+        for key in (strict, "GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE",
+                    "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+                    "GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR",
+                    "GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL"):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({**other, triple: "open"})
+        self.assertEqual({s.split()[0] for s in state[strict]["assumptions"]},
+                         {"(W)", "(R)"})
+        state = self.graph.evaluate({**other, search: "stale"})
+        self.assertEqual({s.split()[0] for s in state[strict]["assumptions"]},
+                         {"(T)", "(W)", "(R)"})
+        state = self.graph.evaluate({**other, search: "stale", triple: "open"})
+        for key in (window, lists, short, middle, strict):
+            self.assertNotIn(state[key]["state"], ("proved", "conditional"), key)
+        # For even centers the earlier finite bound suffices with (W).
+        for key in ("ARITH-ERDOS364-FAMILY385-EXCLUSION",
+                    "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS"):
+            self.assertEqual(state[key]["state"], "conditional", key)
+            self.assertEqual([s.split()[0] for s in state[key]["assumptions"]], ["(W)"], key)
+        # The old odd-center estimates can still supply the other parity.
+        square = "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        self.assertEqual(state[square]["state"], "conditional")
+        self.assertGreater(len(state[square]["assumptions"]), 1)
+        state = self.graph.evaluate({**other, search: "stale", triple: "open",
+                                     "EXT-ERDOS137-PROGRESSION-WEIGHT": "open"})
+        self.assertNotIn(state[square]["state"], ("proved", "conditional"))
+        self.assertEqual(state["ARITH-ERDOS364-FAMILY385-EXCLUSION"]["state"], "conditional")
+        state = self.graph.evaluate({**other, weighted: "open"})
+        self.assertEqual(state[window]["state"], "proved")
+        self.assertEqual(state[lists]["state"], "open")
+        self.assertEqual(state[short]["state"], "conditional")
+        self.assertEqual(state[middle]["state"], "open")
 
     def test_powerful_fixed_gaps_and_step_one_are_separate(self):
         pairs = "EXT-ARITH-MCDANIEL-POWERFUL-DIFFERENCES"
@@ -529,6 +583,7 @@ class RetainedDependencyTests(unittest.TestCase):
         square = "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
         block_sources = {key: "open" for key in (
             "EXT-ARITH-ERDOS137-PHAM-RESTRICTED-TRIPLES",
+            "EXT-ARITH-ERDOS137-AN-WEIGHTED-TRIPLE",
             "EXT-ARITH-ERDOS137-AN-PAPER", "EXT-ARITH-ERDOS137-AN-LEAN")}
         state = self.graph.evaluate({**block_sources, paper: "open"})
         for key in (cubic, upper):

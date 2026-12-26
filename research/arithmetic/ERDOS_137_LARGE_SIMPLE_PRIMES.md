@@ -19,8 +19,8 @@ is \(B=48\cdot49\cdot50\), with \(\binom{50}{3}=140^2\).
 |---|---|---|
 | \(2k\le M\le10^{19}\) | Only \((50,3)\) fails the test | Finite enumeration and prime counts |
 | \(M\ge\max(2k,T_3(150)^{10})\) | No failure, and \(s>k/2000\) if \(M>k^2\) | Effective rational \(abc\) and the existing determinant estimate |
-| \(M>10^{19},\ M\ge2k,\ 3\le k\le10\) | No failure | Restricted triples (T) |
-| Same heights, \(k=11,12\) | No failure | (T), weighted inequality (W) and the residue calculation |
+| \(M>10^{19},\ M\ge2k,\ 3\le k\le10\) | No failure | Restricted triples (T) or weighted inequality (W) |
+| Same heights, \(k=11,12\) | No failure | (W) and the residue calculation |
 | Same heights, \(k\ge13\) | No failure | Rational spectral comparison (R) |
 
 The last three rows are conditional. The separate all-width claims for
@@ -132,14 +132,14 @@ Bertrand's postulate for \(M<2k\).
 
 Assume \(M>10^{19},\ 2k\le M,\ s(M,k)=0\).
 An interval of length \(k\) then has no entry with a simple prime
-above \(k\). We use two inputs at short lengths.
+above \(k\). The two short-length inputs are related as follows.
 
 * **(T)** In [Pham, Theorem 1.2(a)](https://hexagonmath.org/pdf/2612.04745v1#page=3),
   the triples \(N-1,N,N+1\) for \(N\ge2\) whose entries have no simple
   prime at least 5 have centers \(2,3,49\). Allowing \(5\parallel N\)
   with no simple prime above 5 in \(N\) and no simple prime at least 5
-  in either neighbor adds only \(N=5\). We take the two lists as an
-  assumption. The preprint uses the single-embedding spectral inequality,
+  in either neighbor adds only \(N=5\). One may assume the two lists
+  directly. The preprint uses the single-embedding spectral inequality,
   local estimates and finite computations. Its binomial conclusion
   covers lower indices 3, 4 and 5.
 * **(W)** Use the weighted part of [An, Lemma 3 and the preceding constants](https://github.com/dawncx0825/jsp-000141-erdos-137/blob/440bfff66c97b0fa8dfd8b6299a359ba4e201a54/Erdos-137.tex).
@@ -148,7 +148,7 @@ above \(k\). We use two inputs at short lengths.
   once in a block can disappear upon division by \(k!\), so that
   problem alone does not give the present result.
 
-For precision, put \(P_5(u)=\prod_{p\parallel u,\ p\ge5}p\). For
+Write \(w(u)=\prod_{p\parallel u}p\) and \(P_5(u)=\prod_{p\parallel u,\ p\ge5}p\). For
 \(N\ge2^{44},\ \log w(N)\le0.3\log N\), (W) is
 \[
  A\log N+(Z-Y)\sum_{p>3,\ v_p(N)\ge3}v_p(N)\log p
@@ -160,8 +160,13 @@ For \(p=2,3\) put \(L_p=Y\) if \(p^2\mid N\) and \(L_p=Y+D/2\)
 if \(p\parallel N\). For \(N\) odd use \(L_2=D\). For \(3\nmid N\)
 use \(L_3=D\max(0,(3-v_3(N^2-1))/2)\).
 
+The [finite exclusion and Corollary 2](ERDOS_137_WEIGHTED_TRIPLES.md#a-finite-bound-and-its-consequence)
+derive both lists in (T) from (W). This deduction uses the bit ceilings
+below and a separate search of 467 families. It does not need the
+binomial result or the width-eleven residue calculation.
+
 **Proposition 3 (Widths through ten).**
-Under (T), no such block exists for \(3\le k\le10\).
+Under either (T) or (W), no such block exists for \(3\le k\le10\).
 
 *Proof.* Let \(m\) be the product of the primes from 5 through \(k\).
 Seek \(N=a+j,\ 1\le j\le k-2\), with
@@ -174,11 +179,12 @@ This forces one of the two cases of (T), including the first when
 Every residue is covered for each of the eight widths. \(\square\)
 
 **Proposition 4 (Widths eleven and twelve).**
-Under (T) and (W) no such block exists for \(k=11,12\).
+Under (W) no such block exists for \(k=11,12\).
 
 *Proof.* It suffices to handle width 11. The last eleven entries of a
 width-twelve block have the same forbidden primes because 12 is composite.
-For \(k=11\), (1) leaves ten residues modulo 385. Refine modulo
+For \(k=11\), use (T) from (W) or take the lists directly. Applying (1)
+leaves ten residues modulo 385. Refine modulo
 \(Q=4\cdot27\cdot385=41580\) to retain the local information at 2 and 3.
 All nine interior centers satisfy the hypotheses of (W), since
 \(N\ge10^{19}-11>2^{63}\) and \(w(N)\mid2310\).
@@ -377,18 +383,19 @@ For \(k\ge512\), \(kq>5.6\), and dividing by \(Hkq\) contradicts
 ## Consequences and the separate block claims
 
 **Corollary 6 (Conditional binomial classification).**
-Under (T), (W) and (R), for \(3\le k\le M/2\) there is a simple prime
+Under (W) and (R), for \(3\le k\le M/2\) there is a simple prime
 \(p>k\) in \(\binom Mk\) except at \((50,3)\). In particular the only
 powerful values with \(2<k<M-2\) are \(\binom{50}{3}=\binom{50}{47}=140^2\).
 
-*Proof.* Combine Theorem 1, Propositions 3 and 4 and Theorem 5.
+*Proof.* Combine Theorem 1 with the (W) route in Propositions 3 and 4
+and the (R) route in Theorem 5. In particular (T) need not be imported.
 For the second assertion use symmetry. \(\square\)
 
 The strict simple-prime conclusion implies the exclusion of every powerful block
 of length at least three. In the exception, 3 is simple in the product.
 If \(k>M/2\), a prime in \((M/2,M]\) occurs just once by Bertrand's
-postulate (check \(M=3\) directly). For width three alone (T) suffices
-without the other estimates. Any powerful block has a center in
+postulate (check \(M=3\) directly). For width three alone either (T)
+or (W) suffices. Any powerful block has a center in
 \(\{2,3,49\}\), and 3 is simple in all three products. This excludes
 individually powerful triples in #364 and, by the
 [square-successor equivalence](ERDOS_366_EVEN_POWERS.md#the-square-successor-equivalence),

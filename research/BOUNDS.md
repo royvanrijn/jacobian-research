@@ -1117,6 +1117,8 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ERDOS-137-ALL-WIDTH-POWERFUL-PRODUCT-STARTS | proved | starts of a powerful consecutive product | Positive n<=X admitting a width k>=3. | upper: O_epsilon(X^((6/25-10^-7)+epsilon)) (also O(1) when Positive n<=X admitting a width k>=3. via ARITH-ERDOS137-ABC-ALL-WIDTH-FINITENESS) |  |
 | ARITH-ERDOS137-EFFECTIVE-REPAIRED-TRIPLE | proved | repaired consecutive centers | Fixed 1<=f_i<=Y^eta with eta chosen in terms of epsilon. | upper: O(Y^epsilon) |  |
 | ARITH-ERDOS137-BINOMIAL-THROUGH-10E19 | proved | end of a possible new binomial exception | 3<=k<=M/2, (M,k) different from (50,3), no simple prime above k. | lower: M>10^19 |  |
+| ARITH-ERDOS137-RESTRICTED-TRIPLE-WINDOW | proved | additional restricted triple center | N>=2 outside 2,3,5,49 with w(N) dividing 30 and w(N-1),w(N+1) dividing 6. | lower: N>=10^19 |  |
+| ARITH-ERDOS137-RESTRICTED-TRIPLE-WINDOW | proved | weighted restricted triple center | Same centers, d and B defined by the canonical factorization and table of Theorem 1. | lower: N floor(sqrt(d^3))>2^B |  |
 | ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER | proved | end of a possible new binomial exception | 3<=k<=M/2, (M,k) different from (50,3), no simple prime above k. | upper: M<T_3(150)^10 |  |
 | ARITH-ERDOS137-LARGE-PRIMES-ABOVE-TOWER | proved | number of simple primes above k in C(M,k) | k>=3, M>=T_3(150)^10, M>k^2. | lower: >k/2000 |  |
 | ARITH-ERDOS939-SUMMAND-74-EXCLUSION | proved | larger summand | Positive primitive 4-full sums a+b=c | lower: 2^74 |  |
