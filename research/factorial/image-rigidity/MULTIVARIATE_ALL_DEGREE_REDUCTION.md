@@ -233,7 +233,16 @@ The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-pat
 excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
-In the seven \(P=1\) rows, put
+In the seven \(P=1\) rows, orient the private row as \((1,0)\).
+Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). For \(Y>1\) exclude
+\[
+                  (N-1)\min(1,Y-1)^7\ge10^{16}.
+\]
+At \(S_{\rm sh}\le15/8,\ Y>1\), also exclude \((N-1)h^7\ge10^9\)
+with \(h\) given by (4) of the
+[directed curvature theorem](MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md#the-real-balance-and-its-margins).
+
+In these rows put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
 Exclude also the two regions
 \[
@@ -358,6 +367,18 @@ the positive real balance point leaves a geometric factor at
 the opposite endpoint. The estimate for this factor uses
 both summation by parts and the exact exponential remainder
 so it also covers shared curvatures below two.
+
+The [directed curvature theorem](MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md)
+continues the averaged section down to every fixed \(Y>1\)
+with an explicit order bound. The positive real balance equation
+places the cutoff below the tilted mean by at least
+\(\min(1,Y-1)^2/96\) when \(S_{\rm sh}\le15/8\).
+The log radius of the complex balance curve then has slope
+bounded by \(1/\sqrt3\), and convexity controls the density
+on the vertical contour even after optimizing the tilt.
+In this range \(nh^7\ge10^9\) gives simple roots with strict
+angular interlacing and gaps greater than \(h/(2n(n+1))\).
+The bound deteriorates as \(Y\) approaches one.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
