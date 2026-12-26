@@ -383,6 +383,10 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Reduction of residue classes at primes splitting the five scalar covers | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
 | All seven six-root and thirty eight-root axial covers fail the residue test | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
 | Common partial degree 24 with leading-coefficient degree below 840 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_TREE_CLASSES.md) |
+| A noninvertible planar (16,24) pair requires nonconstant scalar moments | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SCALAR_RAMIFICATION.md) |
+| Frobenius iterates test the planar residue equations over the coefficient field | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SCALAR_RAMIFICATION.md) |
+| All 235 ten-root axial classes fail the planar residue equations | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SCALAR_RAMIFICATION.md) |
+| Common partial degree 24 with leading-coefficient degree below 1008 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SCALAR_RAMIFICATION.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
