@@ -216,10 +216,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None, \(21\le N\le50\) | \(1/2000<S_{\rm sh}<17/2\) |
 | None, \(51\le N\le200\) | \(1/2000<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/2000<S_{\rm sh}<31/4\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(17/50<S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(17/50<S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(17/50<S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(17/50<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(3/8<S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(3/8<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(3/8<S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(3/8<S_{\rm sh}<3\) |
 
 In the four \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
@@ -312,14 +312,15 @@ Both this comparison and the degree-two interlacing bounds
 allow countably many shared rows with a common Gaussian strength
 included in the shared curvature.
 
-For ordinary columns the [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
-gives disjoint arguments for \(S_{\rm sh}\le17/50\) at every order.
-It also gives the three additional exclusions in the table discussion.
+For ordinary columns the [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md)
+gives disjoint arguments for \(S_{\rm sh}\le3/8\) at every order.
+Lagrange inversion retains the cancellations from simultaneous
+increasing and decreasing factors in the limiting velocity.
+The [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
+gives the three additional exclusions in the table discussion.
 It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
 by keeping the first tail probability separate from the decay
-of later probabilities. For a shared row \((2,3)\) with private
-row \((1,0)\), a Möbius comparison cancels a denominator in
-the logarithmic velocity.
+of later probabilities.
 The fully shared and one-private-unit parts of the table remain
 open in general.
 
