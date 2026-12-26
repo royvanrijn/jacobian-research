@@ -216,10 +216,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None, \(21\le N\le50\) | \(1/2000<S_{\rm sh}<17/2\) |
 | None, \(51\le N\le200\) | \(1/2000<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/2000<S_{\rm sh}<31/4\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(3/20<S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(3/20<S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(3/20<S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(3/20<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(3/10<S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(3/10<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(3/10<S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(3/10<S_{\rm sh}<3\) |
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
 \(N\ge J\), and the both-private, weighted curvature, fully shared
@@ -303,12 +303,13 @@ Both this comparison and the degree-two interlacing bounds
 allow countably many shared rows with a common Gaussian strength
 included in the shared curvature.
 
-For ordinary columns the [normalized motion theorem](MULTIVARIATE_PRIVATE_ONE_NORMALIZED_MOTION.md)
-gives disjoint arguments for \(S_{\rm sh}\le3/20\) at every order.
-It strengthens the [starting gap for consecutive exponential sections](MULTIVARIATE_PRIVATE_ONE_ROOT_FLOW.md)
-and uses a positive interpolation of the shared slopes. Dividing
-the functional by its first moment permits direct bounds on the
-difference of logarithmic root velocities.
+For ordinary columns the [shifted functional moment theorem](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
+gives disjoint arguments for \(S_{\rm sh}\le3/10\) at every order.
+It uses the [exponential section comparison](MULTIVARIATE_PRIVATE_ONE_ROOT_FLOW.md)
+and [normalized motion](MULTIVARIATE_PRIVATE_ONE_NORMALIZED_MOTION.md).
+Multiplication of the test products by \(w-1\) removes the
+endpoint term. For roots of larger modulus a direct factorial
+estimate bounds the high moments after a fraction of the order.
 The fully shared and one-private-unit parts of the table remain
 open in general.
 
