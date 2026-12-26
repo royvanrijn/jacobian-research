@@ -403816,7 +403816,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO1–RSO4 use radial sorting and local strip perimeter to prove unrestricted three-cell optimality on the interval of width 2 times 10^(-26) adjacent to one."
           }
         ],
@@ -410331,7 +410331,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO1–RSO4 use radial sorting and local strip perimeter to prove unrestricted three-cell optimality on the interval of width 2 times 10^(-26) adjacent to one."
           }
         ],
@@ -448958,7 +448958,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO1–RSO4 use radial sorting and local strip perimeter to prove unrestricted three-cell optimality on the interval of width 2 times 10^(-26) adjacent to one."
           }
         ],
@@ -481876,12 +481876,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO1, (1)–(3)"
           },
           {
             "path": "plurality-stability/check_three_cell_radial_sorting.py",
-            "sha256": "79bcc8ac4df059da7167d30b977b2e7984efd6e3655d5718b5e0a4a4afd900f1",
+            "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
             "locator": "Directed scalar checks for RSO1, (1)–(3)"
           }
         ]
@@ -481898,12 +481898,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO2"
           },
           {
             "path": "plurality-stability/check_three_cell_radial_sorting.py",
-            "sha256": "79bcc8ac4df059da7167d30b977b2e7984efd6e3655d5718b5e0a4a4afd900f1",
+            "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
             "locator": "Directed scalar checks for RSO2"
           },
           {
@@ -481945,12 +481945,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO3"
           },
           {
             "path": "plurality-stability/check_three_cell_radial_sorting.py",
-            "sha256": "79bcc8ac4df059da7167d30b977b2e7984efd6e3655d5718b5e0a4a4afd900f1",
+            "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
             "locator": "Directed scalar checks for RSO3"
           },
           {
@@ -481997,12 +481997,12 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO4, (8)"
           },
           {
             "path": "plurality-stability/check_three_cell_radial_sorting.py",
-            "sha256": "79bcc8ac4df059da7167d30b977b2e7984efd6e3655d5718b5e0a4a4afd900f1",
+            "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
             "locator": "Directed scalar checks for RSO4, (8)"
           },
           {
@@ -482066,7 +482066,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-            "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
             "locator": "RSO4"
           },
           {
@@ -482183,6 +482183,38 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+        "title": "Clipped width increments pay for sorting at every lag",
+        "kind": "claim",
+        "scope": "RSO3 (7a). In each ray frame of any ordinary compact modification of the Euclidean tripod with ordered relative cut J, the sum of the two outer half-variance inversion energies integrates to at most 2 sqrt(14) J. The corresponding summed squared mismatch lengths capped at one integrate to at most 20 J.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
+            "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
+            "locator": "RSO3 (7a), sorting all fibers"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_radial_sorting.py",
+            "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
+            "locator": "Scalar constants in (7a)"
+          },
+          {
+            "path": "plurality-stability/EUCLIDEAN_THREE_CELL_JUNCTION.md",
+            "sha256": "013132c2dbb66fad15ff1700e2be92a0253f319791319a8c2f41cd6d5f4e8941",
+            "locator": "J10–J13, scalar calibration and binary cuts"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md",
+            "sha256": "f19c8b018f2e78ed31d2b96c9a721578ac246fd73283979b2279c66feab26eac",
+            "locator": "QJ8–QJ10, common score interval and slack convention"
+          }
+        ]
       }
     ],
     "implications": [
@@ -750867,7 +750899,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-          "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
           "locator": "RSO2, (4)–(7)"
         },
         "dependency_coverage": "partial"
@@ -750875,6 +750907,7 @@
       {
         "id": "DERIVE-PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-RSO",
         "premises": [
+          "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
           "PIS-THREE-CELL-BINARY-RECUT",
           "PIS-THREE-CELL-FINITE-ARM-ISOLATION",
           "PIS-THREE-CELL-INTEGRATED-SLICE-COERCIVITY",
@@ -750908,7 +750941,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-          "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
           "locator": "RSO3"
         },
         "dependency_coverage": "partial"
@@ -750940,7 +750973,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-          "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
           "locator": "RSO4"
         },
         "dependency_coverage": "partial"
@@ -750955,7 +750988,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-          "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
           "locator": "RSO4"
         },
         "dependency_coverage": "partial"
@@ -751007,6 +751040,22 @@
           "sha256": "064a62e48514096ede7951991482f69ea621ce49ecb2ea2bcf99c882e124488d",
           "locator": "Corollary (Fewer unpaid digits and a logarithmic loss for common predictions)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+        "premises": [
+          "PIS-THREE-CELL-EUCLIDEAN-STRICT-FINITE-AREA-COMPARISON",
+          "PIS-THREE-CELL-FRACTIONAL-ANGULAR-SORTING",
+          "PIS-THREE-CELL-NEAR-ONE-POLYNOMIAL-PINNED-COERCIVITY"
+        ],
+        "conclusion": "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
+          "locator": "RSO3 (7a)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1212463,11 +1212512,12 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_RADIAL_SORTING.md",
-          "sha256": "8fdabbcbea0c5f70be126f773823c92879cf51ecf9f61ca295c1de4279ec80c1",
+          "sha256": "dec5ccd2e5594471f25bd294682e0abddddf2a4342811ceb7228d1213f495361",
           "role": "proof",
           "claims": [
             "PIS-THREE-CELL-FRACTIONAL-ANGULAR-SORTING",
             "PIS-THREE-CELL-RADIAL-SORTING-AT-TIE",
+            "PIS-THREE-CELL-ALL-LAG-FIBER-SORTING",
             "PIS-THREE-CELL-LOCAL-TRIPLE-SEPARATION-RSO",
             "PIS-THREE-CELL-NEAR-ONE-COMPOSED-WIDTH-26",
             "PIS-REAL-POWER-TRIPOD-COMPACT-NEAR-ONE-26"
@@ -1212479,6 +1212529,7 @@
             "PIS-THREE-CELL-ANGULAR-CENTROID-EXCESS",
             "PIS-THREE-CELL-BINARY-RECUT",
             "PIS-THREE-CELL-CONDITIONAL-NORMAL-MEANS",
+            "PIS-THREE-CELL-EUCLIDEAN-STRICT-FINITE-AREA-COMPARISON",
             "PIS-THREE-CELL-FINITE-ARM-ISOLATION",
             "PIS-THREE-CELL-INTEGRATED-SLICE-COERCIVITY",
             "PIS-THREE-CELL-INTERNAL-CUT",
@@ -1212503,6 +1212554,7 @@
             "PIS-THREE-CELL-NEAR-ONE-LOCAL-MESOSCOPIC-DEFECT",
             "PIS-THREE-CELL-NEAR-ONE-ORIENTED-LOCAL-TRIPOD-CHART",
             "PIS-THREE-CELL-NEAR-ONE-PINNED-QUANTITATIVE-COMPARISON",
+            "PIS-THREE-CELL-NEAR-ONE-POLYNOMIAL-PINNED-COERCIVITY",
             "PIS-THREE-CELL-NEAR-ONE-POSE-RELATIVE-LOCAL-COERCIVITY",
             "PIS-THREE-CELL-NEAR-ONE-QUANTITATIVE-RANK-TWO-CHART",
             "PIS-THREE-CELL-NEAR-ONE-SHARP-WEIGHTED-BLEND-PACKING",
@@ -1212526,7 +1212578,7 @@
         },
         {
           "path": "plurality-stability/check_three_cell_radial_sorting.py",
-          "sha256": "79bcc8ac4df059da7167d30b977b2e7984efd6e3655d5718b5e0a4a4afd900f1",
+          "sha256": "157e95e47a1ff1feccf45960335559cc38915e548c52c490cdf4a06917242682",
           "role": "evidence",
           "claims": [
             "PIS-THREE-CELL-FRACTIONAL-ANGULAR-SORTING",

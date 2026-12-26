@@ -421,6 +421,85 @@ circular crossing is farther than \(.29H\) from the rays by
 forward coordinate in both frames, and \(.635-23/6200>.63\)
 keeps the enlarged windows binary after the first cut.
 
+### Sorting all fibers with one width correction
+
+The following estimate is useful on its own. In any ray frame
+of any ordinary compact modification of the Euclidean tripod,
+let \(J\) be its ordered relative cut. For each of the two outer
+labels \(i\) let \(\delta_i(s)\) be the mismatch length of the
+fiber at \(s\) from its mass-matching halfline. Write \(E_i(s)\)
+for four times the inversion integral in (1) with density \(\eta\)
+and the appropriate orientation. Then
+\[
+ \int\sum_i E_i(s)\,ds\le 2\sqrt{14}\,J,\qquad
+ \int\sum_i\min(\delta_i(s),1)^2\,ds\le20J .                   \tag{7a}
+\]
+In particular the coefficient 1600 in [IL1 (5)](THREE_CELL_INTEGRATED_LAGS.md#two-sorting-thresholds)
+can be replaced by 20. There is no lag restriction or exceptional
+set for large center or width increments.
+
+Take \(s>t,\ l=s-t,\ \lambda=\sqrt3l\). Use the two indicators
+\(A,1-B\), both descending at infinity, with matching thresholds
+\(a_s=c_s-q_s,\ b_s=c_s+q_s\) as in
+[J11–J13](EUCLIDEAN_THREE_CELL_JUNCTION.md#strict-comparison-by-fiber-rearrangement).
+Let \(D_i(h)\) denote the binary disagreement length between
+the fiber at \(s\) and that at \(t\) evaluated at \(x+h\).
+The signed integral equals \(h+\Delta_i\), with
+\(\Delta_i=a_s-a_t\) or \(b_s-b_t\). Put \(v=|q_s-q_t|\),
+\(r=\min(v,\lambda)\) and \(F(z)=\int\phi(h)|h+z|\,dh\).
+
+By [QJ8–QJ10](THREE_CELL_NEAR_ONE_QUANTITATIVE_JUNCTION.md#the-third-label-pays-for-large-width-increments)
+the available pair cost is at least
+\[
+ \phi(l)\left[\sum_i\int\phi(h)D_i(h)\,dh-2F(v)\right]+W(s,t).
+\]
+Here the binary terms already account for both orders and their
+half factor. For the scalar width slack \(W\) use just one order.
+It pays the full error of replacing \(F(v)\) by its tangent at \(r\), as follows.
+\[
+ W\ge4\phi(l)\int_0^{v-r}(v-r-z)\phi(r+z)\,dz
+    =2\phi(l)[F(v)-F(r)-F'(r)(v-r)] .
+\]
+Indeed if \(v>\lambda\), the common score interval of QJ9 has
+length \(\sqrt3 d=|q_s-(q_t-\lambda)_+|\ge v-\lambda\)
+in coordinates scaled by \(\sqrt3\). Take a subinterval of
+length \(v-\lambda\). At scaled separation \(z\) the inversion
+triangle has slice length \(v-\lambda-z\), normal displacement
+at most \(\lambda+z\) and unit Jacobian. The calibration slack
+is two and the kernel contains twice the direct Gaussian. For
+\(v\le\lambda\) the right side is zero.
+
+Set \(b=\operatorname{sgn}(q_s-q_t)r\) locally, and use shifts
+\(b_i=-b,b\) for the two indicators in order. Subtract
+\(\operatorname{sgn}(h+b_i)(h+\Delta_i)\) from \(D_i(h)\).
+The residues are nonnegative by J12. The subtracted terms
+integrate against \(\phi\) and sum to exactly
+\(2[F(r)+F'(r)(v-r)]\), since the common center increment
+cancels. Thus the residues times the pair density are covered
+by the preceding pair cost.
+
+In each residue use \(\phi(h)\ge e^{-b_i^2}\eta(h+b_i)/\sqrt2\)
+by completing the square. In the new displacement \(h+b_i\)
+we are comparing the first fiber to a translate of the second.
+The signed term integrates to \(\int |x|\eta(x)\,dx\).
+The cross disagreement of two indicators \(U,V\) at density
+\(\eta\) is at least the average of their self disagreements.
+The difference is \(\langle U-V,\eta*(U-V)\rangle\ge0\)
+by the Gaussian convolution square, with \(U-V\) compactly
+supported. By the line identity after (1), the residue integral
+at this density is therefore at least \((E_i(s)+E_i(t))/2\).
+Consequently the pair cost dominates
+\[
+ \frac{\phi(l)e^{-3l^2}}{2\sqrt2}
+             \sum_i(E_i(s)+E_i(t)).
+\]
+Integration over \(s>t\) gives the first inequality of (7a),
+since \(\int_{\mathbb R}\phi(l)e^{-3l^2}dl=1/\sqrt7\).
+For the second, apply (1) with \(\eta\) on a square of side
+\(\min(\delta_i,1)/2\). Its mean density is at least
+\((1-7/24)/\sqrt\pi>.39\) by \(e^{-x^2}\ge1-x^2\).
+Thus the coefficient is at most \(2\sqrt{14}/.39<20\).
+
 ### Symmetric weighting at the last disk
 
 In the WT2 orientation test, keep the index \(i=1,\ldots,20\)
@@ -430,14 +509,15 @@ cell the mean threshold cost on cell \(i\) is at most
 For either Gaussian density used there, the upper cell weights
 are symmetric about the observation point. Thus the mean index
 is 10.5, and Jensen replaces \(\sqrt{20}\) by \(\sqrt{10.5}\)
-after weighting. Use the .04 cap in IL1 (5). On fibers with both
-sorting errors below ten, the excess over the cap costs at most
-\(17600X^2\) as in WT2. Charge diameter ten on exceptional fibers,
-of measure at most \(240X^2\) by STR2. The weighted mismatch
-length is therefore below
+after weighting. For each outer label the sorting error inside the
+observation disk costs at most \(\min(\delta_i,10)\).
+Cap it at one and use (7a) with Cauchy–Schwarz, since the
+squared tangential density integrates to at most \(f\).
+The excess over one costs at most nine on a set of summed
+length at most \(20J\). The weighted mismatch length is below
 \[
  B_*=(1+f)(2\sqrt{4(10.5)(33)}X+5920X^2)
-      +\sqrt{208f}\,X+f(17600+2400)X^2 .
+      +\sqrt{40f}\,X+180fX^2 .
 \]
 The score and gradient row errors
 \(fB_*+.00001,\ 4\exp(-1/2)fB_*+.0001\) remain below .024 and

@@ -137,7 +137,9 @@ def induction():
     X=n*g*base**A("1.5")
     print('Terminal X',X)
     assert X < A(".00038")
-    B=(2*(A("10.5")*4*33).sqrt()*X+5920*X**2)*(1+f)+(208*f).sqrt()*X+f*(17600+2400)*X**2
+    assert (1-A(7)/24)/pi.sqrt() > A(".39")
+    assert 2*A(14).sqrt()/A(".39") < 20
+    B=(2*(A("10.5")*4*33).sqrt()*X+5920*X**2)*(1+f)+(40*f).sqrt()*X+180*f*X**2
     print('Mismatch',B)
     assert f*B+A(".00001") < A(".024")
     assert 4*A("-.5").exp()*f*B+A(".0001") < A(".057")
