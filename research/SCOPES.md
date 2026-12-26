@@ -39182,6 +39182,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written argument with the indicated inputs. No formal verification or independent review.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS
+
+[Partial degrees (16,24) force an even number of roots, each of multiplicity 28](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md)
+
+**Exact scope:** In characteristic zero the common monic leading factor h for a noninvertible planar Keller pair of partial degrees (16,24) equals A^28 for a squarefree A of positive even degree r. Every high root gives the five-class scalar system. The axial passport has degree 5r and the Keller map has geometric degree 21r. This rules out the single-root degree-28 case by direct admission to the two exact Laurent polygons and excludes degree-56 single roots by two residue moments. The global degree census is separate.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion.
+
+### JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF
+
+[Common partial degree 24 with leading-coefficient degree below 168](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md)
+
+**Exact scope:** A characteristic-zero planar Keller pair with both partial degrees at most 24 in one variable is invertible when every member of partial degree 24 has leading-coefficient degree less than 168. The same criterion using differential orders implies generation for a first-Weyl-algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS
+
+[Residue interpolation links the scalar covers at different roots](jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md)
+
+**Exact scope:** For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

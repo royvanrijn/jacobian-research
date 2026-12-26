@@ -58794,6 +58794,61 @@
           ],
           "checker": null,
           "artifact_hash": null
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "title": "Partial degrees (16,24) force an even number of roots, each of multiplicity 28",
+          "scope": "In characteristic zero the common monic leading factor h for a noninvertible planar Keller pair of partial degrees (16,24) equals A^28 for a squarefree A of positive even degree r. Every high root gives the five-class scalar system. The axial passport has degree 5r and the Keller map has geometric degree 21r. This rules out the single-root degree-28 case by direct admission to the two exact Laurent polygons and excludes degree-56 single roots by two residue moments. The global degree census is separate.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
+          "artifact_hash": "sha256:cf2f9e81422cf59883b1cf537016dbf26f368e0b0359932f885d8f1ba1f0bad2",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion."
+        },
+        {
+          "id": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+          "title": "Common partial degree 24 with leading-coefficient degree below 168",
+          "scope": "A characteristic-zero planar Keller pair with both partial degrees at most 24 in one variable is invertible when every member of partial degree 24 has leading-coefficient degree less than 168. The same criterion using differential orders implies generation for a first-Weyl-algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "title": "Residue interpolation links the scalar covers at different roots",
+          "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
+          "artifact_hash": "sha256:cf2f9e81422cf59883b1cf537016dbf26f368e0b0359932f885d8f1ba1f0bad2",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion."
         }
       ],
       "open_questions": [
@@ -483148,6 +483203,75 @@
             "expression": "1.8*10^(-25)"
           }
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+        "title": "Evidence for partial degrees (16,24) force an even number of roots, each of multiplicity 28",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero the common monic leading factor h for a noninvertible planar Keller pair of partial degrees (16,24) equals A^28 for a squarefree A of positive even degree r. Every high root gives the five-class scalar system. The axial passport has degree 5r and the Keller map has geometric degree 21r. This rules out the single-root degree-28 case by direct admission to the two exact Laurent polygons and excludes degree-56 single roots by two residue moments. The global degree census is separate.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "locator": "Theorem PlanarSixteenTwentyFourRoots."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
+            "sha256": "cf2f9e81422cf59883b1cf537016dbf26f368e0b0359932f885d8f1ba1f0bad2",
+            "locator": "corners and double_roots"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 168",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A characteristic-zero planar Keller pair with both partial degrees at most 24 in one variable is invertible when every member of partial degree 24 has leading-coefficient degree less than 168. The same criterion using differential orders implies generation for a first-Weyl-algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "locator": "Corollary PlanarPartialTwentyFourLeadingCutoff."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+        "title": "Evidence for residue interpolation links the scalar covers at different roots",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the noninvertible planar (16,24) profile with h=A^28 and r=deg A, the local constants C_a at the roots a of A satisfy A'(a) C_a^5 constant and a common normalized scalar bracket. The nonzero scalar moments M_a force the values C_a M_a to interpolate in degree at most r/2. This gives r/2-1 linear conditions on those values and leaves realization open.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "locator": "Proposition PlanarSixteenTwentyFourMoments."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
+            "sha256": "cf2f9e81422cf59883b1cf537016dbf26f368e0b0359932f885d8f1ba1f0bad2",
+            "locator": "scalar_moment"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
       }
     ],
     "implications": [
@@ -752400,6 +752524,62 @@
           "locator": "MO4"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+          "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+          "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE",
+          "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+          "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "locator": "Theorem PlanarSixteenTwentyFourRoots."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "locator": "Corollary PlanarPartialTwentyFourLeadingCutoff."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "locator": "Proposition PlanarSixteenTwentyFourMoments."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -789891,6 +790071,14 @@
                 "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
                 "JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+              "locator": "Admission at the single root of multiplicity 28, comparison with Proposition 4.3",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -827274,6 +827462,15 @@
               "nodes": [
                 "EXT-JC2-GIRAUDIN-F2-EXCLUSION"
               ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+              "locator": "Two residue moments exclude the corner (8,56), method of Sections 4–6",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -827333,7 +827530,8 @@
             "arxiv": "1708.09367v2"
           },
           "urls": [
-            "https://arxiv.org/abs/1708.09367v2"
+            "https://arxiv.org/abs/1708.09367v2",
+            "https://arxiv.org/pdf/1708.09367v2"
           ],
           "local_sources": [],
           "uses": [
@@ -827344,6 +827542,14 @@
               "nodes": [
                 "EXT-JC2-GIRAUDIN-F2-EXCLUSION",
                 "EXT-JC2-GIRAUDIN-DZ147-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+              "locator": "The opposite chart for one root, split test at (7,2)",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
               ]
             }
           ],
@@ -833315,6 +833521,14 @@
               "nodes": [
                 "JAC-OREVKOV-TWENTY-ONE-NEWTON-OBSTRUCTION",
                 "JAC-OREVKOV-GGV-J3-NORMAL-FORM-EXCLUSION"
+              ]
+            },
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+              "locator": "Standard corners and the opposite chart for one root",
+              "role": "mathematical_input",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
               ]
             }
           ],
@@ -875945,6 +876159,31 @@
               "role": "context"
             }
           ]
+        },
+        {
+          "id": "EXT-PAPER-ARXIV-1605-09430",
+          "title": "The two-dimensional Jacobian Conjecture and the lower side of the Newton polygon",
+          "citation": "Jorge A. Guccione, Juan J. Guccione and Christian Valqui, arXiv:1605.09430v2 (2017).",
+          "identifiers": {
+            "arxiv": "1605.09430v2"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1605.09430v2"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+              "locator": "A test on the other side, slope one and the corner (8,4)",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Corollary 1.6 and Proposition 3.29 inspected. The needed slope-one and (8,4) arguments are supplied directly in the local proof."
         }
       ],
       "internal_citations": [
@@ -1214650,6 +1214889,70 @@
           "gaps": [],
           "statements": [],
           "explanation": "Directed scalar bounds for local moment orientation, area, refitting and contact in MO1–MO4."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
+          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "DIX-JAC-AXIS-CORNER-TOTAL-DEGREE-NORMALIZATION",
+            "DIX-JAC-AXIS-LEADING-FACTOR-ROOT-TRANSLATION",
+            "JAC-PLANE-SMALL-PARTIAL-GCD-STANDARD-CORNERS",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-THREE",
+            "EXT-GGV-PLANAR-PRIMITIVE-CORNER-AND-RIGHT-EDGE",
+            "EXT-GGV-PLANAR-OPPOSITE-EDGE-POWER-PROPAGATION",
+            "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+            "JAC-PLANE-EIGHT-TWENTY-EIGHT-LAURENT-BANDS-EXCLUDED",
+            "EVIDENCE-JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarSixteenTwentyFourRoots.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourLeadingCutoff.",
+              "nodes": [
+                "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF"
+              ]
+            },
+            {
+              "locator": "Proposition PlanarSixteenTwentyFourMoments.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Local polynomial Jacobian identity, direct single-root admission, residue exclusions and compatibility across all the surviving high roots."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_sixteen_twenty_four_roots.py",
+          "sha256": "cf2f9e81422cf59883b1cf537016dbf26f368e0b0359932f885d8f1ba1f0bad2",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Finite corner arithmetic, two-moment elimination and nonzero mod-37 scalar trace."
         }
       ]
     },

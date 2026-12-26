@@ -372,6 +372,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Composite projection widths for half-support transpositions | Internal result | proved | [Source](monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) |
 | Primitive affine plane actions force composite width at least max(6,a+1) | Internal result | proved | [Source](monodromy-theory/DISJOINT_MERIDIANS_AND_PRIMITIVE_QUOTIENTS.md) |
 | Exclusion of the marked profile with transverse index six at 22 | Internal result | proved | [Source](monodromy-theory/OREVKOV_SIMPLE_POLE_AND_DIFFERENTIAL.md) |
+| Partial degrees (16,24) force an even number of roots, each of multiplicity 28 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
+| Common partial degree 24 with leading-coefficient degree below 168 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
+| Residue interpolation links the scalar covers at different roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
