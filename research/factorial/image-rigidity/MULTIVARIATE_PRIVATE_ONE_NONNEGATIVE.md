@@ -21,7 +21,7 @@ can give much smaller starting orders away from one.
 The theorem closes the intervening range up to the
 [critical window](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md) on the
 side \(Y\le1\). The [absolute one-private bound](MULTIVARIATE_PRIVATE_ONE_ABSOLUTE.md)
-covers the transition on the side \(Y>1\) from \(10^{480}\).
+covers the side \(Y>1\) from the same starting order.
 Smaller orders remain open in general.
 
 ## Comparing saddles at their own scale
