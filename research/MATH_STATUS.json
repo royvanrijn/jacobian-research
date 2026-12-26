@@ -862550,7 +862550,8 @@
           "title_status": "source_title",
           "identifiers": {},
           "urls": [
-            "https://hexagonmath.org/pdf/2612.04745v1#page=3"
+            "https://hexagonmath.org/pdf/2612.04745v1#page=3",
+            "https://hexagonmath.org/pdf/2612.04745v1#page=10"
           ],
           "local_sources": [],
           "verification": "source_read",
