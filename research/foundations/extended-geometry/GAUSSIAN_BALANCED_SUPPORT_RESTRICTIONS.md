@@ -240,23 +240,19 @@ This rules out purity for a unique highest term.
 ### Consequences for four terms in arbitrary degree
 
 By [SQ3](THREE_REAL_GMC_MINIMAL_FAILURES.md) a failure with at most
-four terms must have degree at least five. BS1–BS3 leave the following
-two tests. Deciding both, keeping the term counts separate, decides
-the unrestricted four-term problem. A three-term neutral failure would
-also give an exactly four-term failure by adding \(W\) in BS3.
+four terms must have degree at least five. BS3 reduces the case
+of at most one nonzero sign to a neutral phase in \(U,T\).
+[The invariant-core theorem IC](../../moments/vanishing/GAUSSIAN_INVARIANT_CORE_SCALAR_CLASSIFICATION.md)
+now forces that neutral phase to be zero under purity. The remaining
+strict terms are safe by angular weight. This also settles the
+three- and four-term neutral cases with ties and disjoint minima.
 
-* In the neutral law of BS3, test three or four terms, with a tie
-  for highest degree \(2i+k\), a lower term and no common minimum of
-  \(i,k\). A failure there is already a ternary failure. Conversely
-  any failure with only one nonzero sign gives such a neutral failure
-  after dropping the charged terms. The neutral part itself would
-  have degree at least five by the bounded sparse theorem.
-* With both signs present, the minima of \(u,v\) must be disjoint.
-  At the top of the balanced slice either a neutral atom is maximizing
-  or at least two distinct opposite pairs are maximizing. These
-  alternatives include ties. Test the positive pure equations and
-  mixed markers on these remaining supports, of size at most four
-  and degree at least five.
+Thus only mixed signs remain. The minima of \(u,v\) must be disjoint.
+At the top of the balanced slice either a neutral atom is maximizing
+or at least two distinct opposite pairs are maximizing. These
+alternatives include ties. Test the positive pure equations and
+mixed markers on these remaining supports, of size at most four
+and degree at least five.
 
 For example, a necessary tie when all charges are nonzero forces at
 least three terms on a common supporting line of the points

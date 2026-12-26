@@ -772,6 +772,36 @@ class RetainedDependencyTests(unittest.TestCase):
             self.assertEqual(route[key]["state"], "conditional")
         self.assertEqual(route[gap + "THIRD-NORM-FOUR-EQUATION-RATIONAL-POINT"]["state"], "open")
 
+    def test_invariant_core_propagates_through_neutral_support_only(self):
+        flat = "GAUSSIAN-INVARIANT-CONSTANT-TOP"
+        nonflat = "GAUSSIAN-INVARIANT-NONCONSTANT-TOP"
+        core = "GAUSSIAN-INVARIANT-CORE-SCALAR-CLASSIFICATION"
+        mixed = "GAP-GMC3-MIXED-SIGN-REMAINING-MAXIMA"
+        four = "GAP-GMC3-FOUR-TERM-ALL-DEGREES"
+        consequences = (
+            "MOMENTS-INVARIANT-MIXED-PARITY-CORE",
+            "MOMENTS-INVARIANT-SEXTIC-FINITE-FRONTIER",
+            "MOMENTS-QUADRATIC-RADIAL-HIGH-MULTIPLICITY-COEFFICIENT",
+            "GAP-GMC3-NEUTRAL-SPARSE-DEGREE-TIES",
+        )
+        state = self.graph.evaluate()
+        for key in (flat, nonflat, core, *consequences):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in (mixed, four, "GAP-GAUSSIAN-CUBIC-RADIAL-RELATIVE-FRAME",
+                    "VERIFY-GAUSSIAN-INVARIANT-CORE-CONTOURS"):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({mixed: "proved"})
+        self.assertEqual(state[four]["state"], "conditional")
+        self.assertEqual(state[four]["assumptions"], [mixed])
+        state = self.graph.evaluate({"GAUSSIAN-WEIGHTED-RADIAL-CONTOURS": "open"})
+        for key in (nonflat, core, *consequences):
+            self.assertEqual(state[key]["state"], "open", key)
+        self.assertEqual(state[flat]["state"], "proved")
+        state = self.graph.evaluate({"EXT-LONG-EIT-I-SINGLE": "open"})
+        self.assertEqual(state[nonflat]["state"], "proved")
+        self.assertEqual(state[flat]["state"], "open")
+        self.assertEqual(state[core]["state"], "open")
+
     def test_gaussian_quartic_orbits_and_unbounded_supports(self):
         orbits = "GAP-GMC3-QUARTIC-ORBITS"
         four = "GAP-GMC3-FOUR-TERM-ALL-DEGREES"
