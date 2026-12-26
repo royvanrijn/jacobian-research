@@ -221,7 +221,8 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
 | One side with \(P=1,\ 1001\le N\le1500\) | \(17/40<S_{\rm sh}<3\) |
 | One side with \(P=1,\ 1501\le N\le3000\) | \(17/40<S_{\rm sh}<29/10\) |
-| One side with \(P=1,\ N\ge3001\) | \(17/40<S_{\rm sh}<57/20\) |
+| One side with \(P=1,\ 3001\le N\le10^9\) | \(17/40<S_{\rm sh}<57/20\) |
+| One side with \(P=1,\ N\ge10^9+1\) | \(17/40<S_{\rm sh}<15/8\) |
 
 In the four fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
@@ -232,7 +233,7 @@ The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-pat
 excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
-In the six \(P=1\) rows, put
+In the seven \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
 Exclude also the two regions
 \[
@@ -240,7 +241,7 @@ Exclude also the two regions
  (X\le1/40,\ S_{\rm sh}\le1/2).
 \]
 
-In the same six rows exclude any profile with a shared unit
+In the same seven rows exclude any profile with a shared unit
 gap whose other shared rows have combined curvature below
 \(\tau_*\) in the [integer-twist theorem](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md).
 This absolute positive tolerance is computable but unevaluated.
@@ -336,7 +337,7 @@ ten and the short orders this closes the degree-two branch.
 ### The private-degree-one branch
 
 The [connected graph comparison](MULTIVARIATE_PRIVATE_ONE_CONNECTED_GRAPHS.md)
-gives the six upper thresholds in the table for \(n=N-1\).
+gives the first six upper thresholds in the table for \(n=N-1\).
 Paired root disks handle \(14\le n\le30\). At \(31\le n<500\)
 the formal logarithm weights connected graphs. Marking edges
 beyond a tree bounds the change of order, and a signed phase
@@ -346,6 +347,17 @@ extends to lower thresholds by separating increasing and decreasing
 slots and refining the shifted grid estimate. These interlacing
 comparisons allow countably many shared rows with a common Gaussian
 strength included in the shared curvature.
+
+The [averaged exponential section](MULTIVARIATE_PRIVATE_ONE_GAMMA_SECTION.md)
+gives the seventh upper threshold. For \(n\ge10^9\) and
+\(15/8\le S_{\rm sh}\le57/20\) the roots are simple and strictly
+interlace in argument with every cross-order angular gap greater
+than \(1/(2n(n+1))\). Cancelling the private factorial gives an
+exponential section under the shared Gamma law. Splitting at
+the positive real balance point leaves a geometric factor at
+the opposite endpoint. The estimate for this factor uses
+both summation by parts and the exact exponential remainder
+so it also covers shared curvatures below two.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
