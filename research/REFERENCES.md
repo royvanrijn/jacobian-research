@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2649 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2650 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7481 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7483 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -958,6 +958,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [DLMF, Gamma Function, Infinite Products](https://dlmf.nist.gov/5.8.E2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE, FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS |
 | [Does the Jones polynomial detect the unknot?](https://arxiv.org/pdf/math/0012086) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS |
 | [Dold-Kan](https://stacks.math.columbia.edu/tag/019D) | web_reference | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-REAL-BAR, EXT-HECKE-REAL-DOLD-KAN |
+| [Doubly transitive lines I: Higman pairs and roux](https://arxiv.org/pdf/1806.09037v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS |
 | [Drei Sätze über die n-dimensionale euklidische Sphäre](https://doi.org/10.4064/fm-20-1-177-190) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-BORSUK-ULAM-ODD-MAP, PIS-MAXIMIZER-BISECTING-REFLECTION-COPIES |
 | [Dwork’s congruences for the constant terms of powers of a Laurent polynomial](https://arxiv.org/pdf/1306.5811v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-DELANNOY-BLOCKS, CM-RM-DELANNOY-EVEN-RUNS |
 | [Dynamic Computations Inside the Algebraic Closure of a Valued Field](https://arxiv.org/pdf/2202.05512) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY |

@@ -59065,6 +59065,44 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+          "title": "The axial root action cannot contain the alternating group",
+          "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair, the Galois group of an algebraic monic representative A of the squarefree factor in h=A^28 over its coefficient field cannot contain the alternating group on its roots. After adjoining the specified scalar field the root action cannot be doubly transitive. This concerns the axial roots, with no assertion about the monodromy of the associated rational map.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_scalar_separation.py",
+          "artifact_hash": "sha256:73128ae7fd5b36a43c2aabe226f928bd59b0e7c71a3c84809b54011c5519d32f",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_scalar_separation.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit, direct verification of five simple points and the power test at 5441."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+          "title": "An axial field must intersect a cyclotomic extension or admit a scalar radical",
+          "scope": "For an algebraic monic representative of the axial factor of a noninvertible characteristic-zero planar (16,24) pair, let K be generated over Q by its roots and the fifth roots of unity. Either the seventeenth cyclotomic extension of K has degree below sixteen, or some ratio of distinct normalized scalar leading coefficients is a seventeenth power over K with the scalar coefficient field and seventeenth roots of unity adjoined. In the latter alternative 17 divides [K:Q] and every residue degree in K above 5441.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+          "checker": "jacobian/planar-degree-frontier/verify_scalar_separation.py",
+          "artifact_hash": "sha256:73128ae7fd5b36a43c2aabe226f928bd59b0e7c71a3c84809b54011c5519d32f",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_scalar_separation.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit, direct verification of five simple points and the power test at 5441."
         }
       ],
       "open_questions": [
@@ -485164,6 +485202,56 @@
           "jacobian",
           "dixmier"
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+        "title": "Evidence for the axial root action cannot contain the alternating group",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair, the Galois group of an algebraic monic representative A of the squarefree factor in h=A^28 over its coefficient field cannot contain the alternating group on its roots. After adjoining the specified scalar field the root action cannot be doubly transitive. This concerns the axial roots, with no assertion about the monodromy of the associated rational map.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+            "sha256": "074a9d1bd3ffe7092fb0e2165ab69df48d19f9c615e44022f48d14c6e6c94517",
+            "locator": "Theorem PlanarAxialGaloisRestriction."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_scalar_separation.py",
+            "sha256": "73128ae7fd5b36a43c2aabe226f928bd59b0e7c71a3c84809b54011c5519d32f",
+            "locator": "check and DATA"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+        "title": "Evidence for an axial field must intersect a cyclotomic extension or admit a scalar radical",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For an algebraic monic representative of the axial factor of a noninvertible characteristic-zero planar (16,24) pair, let K be generated over Q by its roots and the fifth roots of unity. Either the seventeenth cyclotomic extension of K has degree below sixteen, or some ratio of distinct normalized scalar leading coefficients is a seventeenth power over K with the scalar coefficient field and seventeenth roots of unity adjoined. In the latter alternative 17 divides [K:Q] and every residue degree in K above 5441.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+            "sha256": "074a9d1bd3ffe7092fb0e2165ab69df48d19f9c615e44022f48d14c6e6c94517",
+            "locator": "Theorem PlanarAxialFieldRestriction."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_scalar_separation.py",
+            "sha256": "73128ae7fd5b36a43c2aabe226f928bd59b0e7c71a3c84809b54011c5519d32f",
+            "locator": "check and DATA"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
       }
     ],
     "implications": [
@@ -755574,6 +755662,44 @@
           "locator": "Corollary PlanarPartialTwentyFourCutoffOneThousandEight."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+          "sha256": "074a9d1bd3ffe7092fb0e2165ab69df48d19f9c615e44022f48d14c6e6c94517",
+          "locator": "Theorem PlanarAxialGaloisRestriction."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+          "sha256": "074a9d1bd3ffe7092fb0e2165ab69df48d19f9c615e44022f48d14c6e6c94517",
+          "locator": "Theorem PlanarAxialFieldRestriction."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -879477,6 +879603,31 @@
           "verification": "source_read",
           "title_status": "source_title",
           "verification_basis": "Read the title page and Theorem 3 on polynomial collocation and Neville elimination for a triangular change of basis. The coefficient minor argument at zero is proved directly here."
+        },
+        {
+          "id": "EXT-PAPER-IVERSON-MIXON-DOUBLY-TRANSITIVE-LINES",
+          "title": "Doubly transitive lines I: Higman pairs and roux",
+          "citation": "Joseph W. Iverson and Dustin G. Mixon, arXiv:1806.09037v3 (2021).",
+          "identifiers": {
+            "arxiv": "1806.09037v3"
+          },
+          "urls": [
+            "https://arxiv.org/pdf/1806.09037v3"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+              "locator": "Restriction on the permutation group, comparison with Lemma 1.1",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Lemma 1.1 compares angles and tightness for doubly transitive lines. The field calculation for the monomial projection is provided directly and uses no line classification."
         }
       ],
       "internal_citations": [
@@ -1219149,6 +1219300,56 @@
           "statements": [],
           "gaps": [],
           "explanation": "Reduced scalar moments, oriented trees, ten-root axial lifts and ranks on the residue algebra."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md",
+          "sha256": "074a9d1bd3ffe7092fb0e2165ab69df48d19f9c615e44022f48d14c6e6c94517",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-NONCONSTANT-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TEN-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarAxialGaloisRestriction.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarAxialFieldRestriction.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Separation of scalar moments, double-cover ramification for two equal groups, and the field of definition of a monomial representation."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_scalar_separation.py",
+          "sha256": "73128ae7fd5b36a43c2aabe226f928bd59b0e7c71a3c84809b54011c5519d32f",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Simple scalar lifts and distinct seventeenth-power residues at 5441."
         }
       ]
     },

@@ -39397,6 +39397,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS
+
+[The axial root action cannot contain the alternating group](jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md)
+
+**Exact scope:** For a hypothetical noninvertible characteristic-zero planar (16,24) Keller pair, the Galois group of an algebraic monic representative A of the squarefree factor in h=A^28 over its coefficient field cannot contain the alternating group on its roots. After adjoining the specified scalar field the root action cannot be doubly transitive. This concerns the axial roots, with no assertion about the monodromy of the associated rational map.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit, direct verification of five simple points and the power test at 5441.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-FIELD
+
+[An axial field must intersect a cyclotomic extension or admit a scalar radical](jacobian/planar-degree-frontier/PLANAR_AXIAL_GALOIS.md)
+
+**Exact scope:** For an algebraic monic representative of the axial factor of a noninvertible characteristic-zero planar (16,24) pair, let K be generated over Q by its roots and the fifth roots of unity. Either the seventeenth cyclotomic extension of K has degree below sixteen, or some ratio of distinct normalized scalar leading coefficients is a seventeenth power over K with the scalar coefficient field and seventeenth roots of unity adjoined. In the latter alternative 17 divides [K:Q] and every residue degree in K above 5441.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit, direct verification of five simple points and the power test at 5441.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
