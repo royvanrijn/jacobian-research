@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2643 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2644 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2100,6 +2100,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Polynomial maps with constant Jacobian](https://doi.org/10.1007/BF02764906) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses;  |
 | [Polynomial scales for failures of a directed Collatz test](https://rstation.ai/problems/collatz/papers/348) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; ARITH-COLLATZ-PAIRED-RETURN-COUNT, ARITH-COLLATZ-PAIRED-TARGET-CLASSES, ARITH-COLLATZ-SEPARATED-WINDOWS |
 | [Polynomial solutions of the Monge–Ampère equation in four variables: affine directions and the Legendre transform](https://arxiv.org/pdf/2611.37416) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-HC4-ADAMUS-HAJTO-DOUBLING-ALTERNATIVE |
+| [Polynomial Total Positivity and High Relative Accuracy Through Schur Polynomials](https://doi.org/10.1007/s10915-023-02323-1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-ARBITRARY-TAYLOR-ESCAPE |
 | [Polynomials f(X,Y,Z) of low LND-degree](https://aix1.uottawa.ca/~ddaigle/articles/lndeg.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; HOPF-LND-EXACT-EVENTUAL-ORBIT-DEGREE, HOPF-LND-KERNEL-AND-LAST-DERIVATIVE |
 | [Polynomials meeting Ax’s bound](https://doi.org/10.4064/aa8405-7-2016) | paper | citation_only | not retained; citation/application boundary recorded | 3 uses; ARITH-HECKE-CUBE-FLUCTUATIONS |
 | [Polynomials represented by norm forms via the beta sieve](https://www.cambridge.org/core/journals/journal-of-the-institute-of-mathematics-of-jussieu/article/polynomials-represented-by-norm-forms-via-the-beta-sieve/967CC74D681A1832C0AA219B4DF1A6CB) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-M12-NORM-FORM-APPLICABILITY-LIMITS |
