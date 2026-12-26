@@ -212,10 +212,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None, \(15\le N\le90\) | \(1/20<S_{\rm sh}<7\) |
-| None, \(91\le N\le240\) | \(1/20<S_{\rm sh}<27/4\) |
-| None, \(241\le N\le10^6\) | \(1/20<S_{\rm sh}<13/2\) |
-| None, \(N\ge10^6+1\) | \(1/20<S_{\rm sh}<11/2\) |
+| None, \(15\le N\le90\) | \(1/12<S_{\rm sh}<7\) |
+| None, \(91\le N\le240\) | \(1/12<S_{\rm sh}<27/4\) |
+| None, \(241\le N\le10^6\) | \(1/12<S_{\rm sh}<13/2\) |
+| None, \(N\ge10^6+1\) | \(1/12<S_{\rm sh}<11/2\) |
 | One side with \(P=1,\ 15\le N\le80\) | \(17/40<S_{\rm sh}<4\) |
 | One side with \(P=1,\ 81\le N\le150\) | \(17/40<S_{\rm sh}<7/2\) |
 | One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
@@ -224,14 +224,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | One side with \(P=1,\ 3001\le N\le10^9\) | \(17/40<S_{\rm sh}<57/20\) |
 | One side with \(P=1,\ N\ge10^9+1\) | \(17/40<S_{\rm sh}<15/8\) |
 
-In the four fully shared rows, exclude also the following
-directed ranges. Take either orientation for which
-\(\sum_i d_i^3/a_i^2\ge0\), with \(d_i=b_i-a_i\). Put
-\(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
-where the maximum is taken over the displayed ratios.
+In the four fully shared rows take either orientation with
+\(\sum_i d_i^3/a_i^2\ge0\), where \(d_i=b_i-a_i\).
 The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-path-and-its-orientation)
-excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
-when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
+also excludes \(X_0=\sum_i d_i^2/a_i\le1/11\).
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\).
@@ -287,15 +283,15 @@ profiles are still unbounded.
 
 ### The fully shared branch
 
-At \(S_{\rm sh}\le1/20\) the [reciprocal series comparison](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md)
+At \(S_{\rm sh}\le1/12\) the [reciprocal series comparison](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md)
 gives disjoint arguments in every degree, with angular gaps
 greater than \(\sqrt{S_{\rm sh}}/(4n(n+1))\) for \(n\ge14\).
 It uses [motion from Hermite roots](MULTIVARIATE_SHARED_HERMITE_MOTION.md)
 with a stronger starting gap. Dividing the functional recurrence
 by a series from the exact factorial ratios leaves only a quadratic
-remainder to control in the higher shifts. Combining two successive
-steps before taking absolute values sharpens the estimates on
-the first sixteen terms of the velocity sum.
+remainder to control in the higher shifts. Following the real initial velocity
+and eliminating up to 22 terms backwards in the logarithmic
+velocity preserves cancellations in the comparison between orders.
 
 The [Poisson comparison](MULTIVARIATE_SHARED_POISSON_BOUND.md)
 gives the first three upper thresholds for fully shared supports. Thus

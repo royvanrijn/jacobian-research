@@ -1,24 +1,28 @@
 """Interval bounds for the fully shared reciprocal series. CPython 3.12, python-flint 0.9.0."""
 
 from argparse import ArgumentParser
+from concurrent.futures import ProcessPoolExecutor
 from fractions import Fraction
+from itertools import pairwise
 from math import prod
 
-from flint import arb, ctx
+from flint import arb, arb_poly, ctx
 from verify_multivariate_shared_hermite_motion import require
 
 
 def gap():
     # Upper bounds on the initial heights from the Hermite matrix.
     # A positive pivot sequence tests the exact tridiagonal matrix.
-    for m in range(14, 101):
-        x = Fraction(181, 100) if m <= 35 else Fraction(19, 10)
+    for m in range(14, 301):
+        x = Fraction(
+            173 if m <= 22 else 180 if m <= 35 else 190 if m <= 100 else 195, 100
+        )
         v = x
         for i in range(1, m):
             v = x - Fraction(i, m) / v
             require(v > 0)
     # Affine majorant of the reversed critical-point matrix.
-    for N, b, k in [(15, 6, 11), (36, 8, 32), (101, 11, 32)]:
+    for N, b, k in [(15, 6, 11), (36, 8, 32), (101, 11, 32), (301, 15, 50)]:
         x = 2 - Fraction(b, N)
         v = x
         for i in range(2, k + 1):
@@ -119,53 +123,68 @@ def remainder(t, v, low, high):
     m = t * arb("0.25") + hi * v
     return (
         hi * v
-        + t * t * (1 - dd**2) / 12
+        + t * t * (1 - 4 * lo**3 / (1 + 3 * lo)) / 12
         + (t * t * var * m + 2 * t * v * var.sqrt() * sd + v * v * sd * sd) / (1 - m)
     )
 
 
-def bounds(l, eta, R, low, high, n0, height):
-    # g is the upper bound on 1-gamma, gg that on gamma.
+def bounds(l, eta, R, low, high, n0, height, n1, lo, J):
     H = arb(1) / n0
+    hmin = arb(1) / n1 if n1 else arb(0)
     a, ap = arb(low) / 100, arb(high) / 100
-    z = height + eta
+    dd = ap if high <= 50 else ap * ap + (1 - ap) ** 2
+    # Follow the real initial velocity. ss bounds deviations from its line.
+    ss = eta
+    drift = l * (arb(".5") + dd * (height**2 - 1 + H) / 6)
+    eta = drift + ss
+    z = (height**2 + drift**2).sqrt() + ss
     require(l * z < 1)
     y = l * z / 2
     em = (l * eta / 2).exp()
     d0 = (2 * a - 1).max(0)
     f = em / (1 - (1 - d0**2) * y.sin() ** 2).sqrt()
-    b = z * f * (l * eta / 2).cosh()
+    tail2 = z * z - eta * eta
+    require(tail2 > 0)
+    sc = 1 - lo**2 * tail2 / 24 + lo**4 * tail2**2 / 1920
+    b = f * ((eta * (l * eta / 2).cosh()) ** 2 + tail2 * sc * sc).sqrt()
     bz = f * f
-    dd = ap if high <= 50 else ap * ap + (1 - ap) ** 2
     gg = (1 - a).min(arb(1) / 2)
     g = (1 + dd) / 2
     A = f * (1 + g * l * l)
-    d = (
-        b * b + l * l + 2 * l * (eta + l * (dd * b * z / 2 + l * b * b * z / 12))
-    ).sqrt()
+    real = (ss + dd * z * z * l / 2).max(eta) * bz
+    cw = (height**2 + drift**2).sqrt()
+    fc = (l * drift / 2).exp() / (1 - (1 - d0**2) * (l * cw / 2).sin() ** 2).sqrt()
+    cmax = arb(".5").max(dd * height**2 / 3 - (arb(".5") - dd / 6) * (1 - H))
+    bdiff = (
+        ss * bz
+        + fc
+        * (
+            l * ((cmax**2 + (dd * height * drift / 2) ** 2).sqrt())
+            + 2
+            / l
+            * ((l * cw / 2).tan() - l * cw / 2)
+            * (1 + (dd * l * height / 2) ** 2).sqrt()
+        )
+        * (l * drift / 2).cosh()
+    )
+    d = (b * b + l * l + 2 * l * real).sqrt()
     C = f + b * R
     t = l * (R + l)
     require(t < 2)
     k = remainder(t, l * l * H, low, high)
-    margin = R * R - A - d * R - k.x * C
-    if not margin > 0:
+    require(l * real * g < 1 and b >= arb("1.72"))
+    T = R * R
+    if not T > f + d * R + k.x * C:
         return None
-    require(R * R > C * k.d)
-    cz = R * bz * (l * gg * (1 + l * l) + R + k.x * (l * gg + R)) / (R * R - C * k.d)
-    ch = (
-        R
-        * (A + l * (1 + f) * R + C * l * l * k.d / t + f * k.x)
-        / (2 * (R * R - C * k.d))
-    )
+    require(T > C * k.d)
+    cz = R * bz * (l * gg * (1 + l * l) + R + k.x * (l * gg + R)) / (T - C * k.d)
+    ch = R * (A + l * (1 + f) * R + C * l * l * k.d / t + f * k.x) / (2 * (T - C * k.d))
     cc = arb(0).max(
-        (
-            R * (l * f * R + C * l * l * (k.b + k.q / t) + f * k.d)
-            - ch * (R * R - C * k.q)
-        )
-        / (R * R - C * k.d)
+        (R * (l * f * R + C * l * l * (k.b + k.q / t) + f * k.d) - ch * (T - C * k.q))
+        / (T - C * k.d)
     )
 
-    def P(j):
+    def P(j, k=k):
         p = C * k.x * R ** (j - 1)
         pz = R ** (j - 1) * (cz / R * C * (j * k.x + k.d) + k.x * bz * (l * gg + R))
         ph = R ** (j - 1) * (
@@ -176,165 +195,350 @@ def bounds(l, eta, R, low, high, n0, height):
         )
         return p, pz, ph
 
-    p, pz, ph = P(0)
-    r, rz, rh = P(1)
-    c = l * f * g + p
-    cx = l * l * gg * g * bz + pz
-    cy = l * f * g + ph
-    T = l * l * f * g * H + b * l * (H + f * g) + d * c + r
-    Tx = (
-        l**3 * gg * bz * g * H
-        + bz * l * (H + f * g)
-        + b * l * l * gg * g * bz
-        + bz * c
-        + d * cx
-        + rz
-    )
-    Ty = l * l * f * g + b * l * (1 + 2 * f * g) + l * (1 + 2 * f * g) * c + d * cy + rh
-    require(l * b * g < 1)
-
-    # T, t2 and u bound the exact remainders for Y3, its linear
-    # correction, and Y4. The extra h cost is from the factor 2-3h.
-    # The same product rule propagates the z and h costs of each expression.
     def Y(x, d=0, h=0):
         return Jet(x, d, 0, h)
 
-    B = Y(b, bz)
-    f1 = Y(f, l * gg * bz)
-    t2 = (
-        l * l * g * f1 * Y(H, 0, 1)
-        + Y(d, bz, l * (1 + 2 * f * g)) * Y(p, pz, ph)
-        + l * l * g * f1 * Y(1, 0, 1) * Y(H + g * f, g * l * gg * bz, 1 + 2 * g * f)
-        + Y(r, rz, rh)
-    )
-    w, wx, wy = P(2)
-    ac = Y(A, l * gg * bz * (1 + l * l), 2 * A)
-    u = (
-        B * 2 * l * l * g * f1 * Y(H, 0, 1)
-        + ac * Y(c, cx, cy)
-        + l
-        * Y(2 * H + g * f, g * l * gg * bz, 2 + 3 * f * g)
-        * (B * B + f1 * Y(1, 0, 1))
-        + Y(d, bz, l * (2 + 3 * f * g)) * Y(T, Tx, Ty)
-        + Y(w, wx, wy)
-    )
-    extra = (
-        dd * 2 / 3 * t2
-        + l * (1 + 3 * dd**2) / 8 * u
-        + l * B * ((B * B + 2 * f1) / 6 + 2 * dd / 3 * Y(H, 0, 1))
-    )
-    extra.b += l * b * f * 0.5
-    v = dd * b * b / 6 + f / 2 + l * l * b**4 / (4 * (1 - l * b * g)) + extra.x + p / l
-    L = (
-        dd * b * bz / 3
-        + l * bz / 4
-        + l * l * b**3 * bz / (1 - l * b * g)
-        + extra.d
-        + pz / l
-    )
-    F = f / 2 + extra.b + ph / l
-    xmax = ap.max(ap.min(arb(1) / 2) / (1 - l * l * (1 + H) / 2) ** 3)
-    # Refine the first sixteen triples by forward propagation.
-    # Substituting twice retains cancellation in A_i+D_i D_(i-1).
-    # At index 32 the geometric comparison covers the full tail.
-    history = [Y(arb(0)), Y(arb(1))]
-    real = eta + l * (dd * b * z / 2 + l * b**2 * z / 12)
-    for j in range(1, 33):
-        dc = l**j * (j + 2) * xmax**j
-        co = dc * H if j <= 3 else 2 * l ** (j - 2) * xmax ** (j - 1) / (j + 1)
-        if j == 32:
-            ratio = l * xmax * R * (arb(33) / 32) ** 2
-            require(ratio < 1)
-            dc /= 1 - ratio
-            co /= 1 - ratio
-        power = R ** (j - 1)
-        u0 = Y(power * R, cz * j * power, (ch * j * j + cc * j) * power)
-        if j < 17:
-            i = j - 1
-            prev = history[-1]
-            prev2 = history[-2]
+    # A finite prefix has sharper bounds. P also applies to the geometric resolvent.
+    D = 24
+
+    def top(j):
+        if j == 0:
+            return Y(arb(0))
+        w = R ** (j - 2)
+        return Y(w * R, cz * (j - 1) * w, (ch * (j - 1) ** 2 + cc * (j - 1)) * w)
+
+    def minimum(o, n):
+        return Y(o.x.min(n.x), o.d.min(n.d), o.b.min(n.b))
+
+    history = [top(j) for j in range(D + 4)]
+    err = [Y(*P(i)) for i in range(D)]
+
+    def forward():
+        # Propagate (4), intersecting with the unrolled two-row size bound.
+        for i in range(D):
             dj = Y(d, bz, l * (i + (i + 1) * f * g))
             aj = Y(f, l * gg * bz, i * A)
-            err = Y(*P(i))
-            alt = aj * prev2 + dj * prev + err
-            if j >= 2:
+            v = aj * history[i] + dj * history[i + 1] + err[i]
+            if i >= 1:
                 base = arb(0).max(1 - i * H) - l * l
                 pair = ((b * b - base) ** 2 + 4 * (1 + l * l) * real**2).sqrt() + l * (
                     2 + gg
                 ) * b
-                alt.x = alt.x.min(
-                    pair * prev2.x + d * f * history[-3].x + err.x + d * P(i - 1)[0]
+                v.x = v.x.min(
+                    pair * history[i].x
+                    + d * f * history[i - 1].x
+                    + err[i].x
+                    + d * err[i - 1].x
                 )
-            u0 = Y(u0.x.min(alt.x), u0.d.min(alt.d), u0.b.min(alt.b))
-            history.append(u0)
+            history[i + 2] = minimum(history[i + 2], v)
+
+    forward()
+    var = (1 - d0 * d0) / 8
+    sd = ap.min((2 * var).sqrt())
+    mesh = Y(l * l * H, 0, l * l)
+    qq = Jet(1) / (1 - Jet(t, t, t) * arb(".25") - ap * Y(l * l * H, 0, 1))
+
+    def applyT(V):
+        return [
+            l * V[i + 1] + Y(l * l * (i * H).min(1), 0, l * l * i) * V[i]
+            for i in range(len(V) - 1)
+        ]
+
+    for _ in range(2):
+        G = [
+            Y(f, l * gg * bz) * Y(1, 0, i) * history[i] + Y(b, bz) * history[i + 1]
+            for i in range(D + 3)
+        ]
+        Z = [None] * (D + 3) + [Y(*P(D + 3, qq))]
+        for i in reversed(range(D + 3)):
+            # reciprocal denominator majorant
+            z0 = G[i] + l / 4 * Z[i + 1]
+            den = 1 - l * l * ((i * H).min(1) / 4 + H * ap)
+            require(den > 0)
+            Z[i] = Y(
+                z0.x / den,
+                z0.d / den,
+                (z0.b + l * l * (i / arb(4) + ap) * z0.x / den) / den,
+            )
+        tZ = applyT(Z)
+        w = [v / arb(4) + ap * mesh * e for v, e in zip(tZ, Z)]
+        ttw = applyT(applyT(w))
+        ttG = applyT(applyT(G))
+        for i in range(D):
+            dot = (
+                ap * mesh * G[i]
+                + (1 - 4 * a**3 / (1 + 3 * a)) / 12 * ttG[i]
+                + var * ttw[i]
+                + 2 * var.sqrt() * sd * mesh * tZ[i]
+                + sd * sd * mesh * mesh * Z[i]
+            )
+            err[i] = minimum(err[i], dot)
+        forward()
+
+    def refined(i):
+        u = err[i]
+        return u.x, u.d, u.b
+
+    v, L, F = adj(
+        l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, refined, J
+    )
+    xmax = ap.max(ap.min(arb(1) / 2) / (1 - l * l * (1 + H) / 2) ** 3)
+    for j in range(J + 1, 97):
+        dc = l**j * (j + 2) * xmax**j
+        co = 2 * l ** (j - 2) * xmax ** (j - 1) / (j + 1)
+        if n1 and j >= n1:
+            break
+        if j == 96:
+            ratio = l * xmax * R * (arb(97) / 96) ** 2
+            require(ratio < 1)
+            dc /= 1 - ratio
+            co /= 1 - ratio
+        u0 = history[j + 1] if j <= D else top(j + 1)
         v += co * u0.x
         L += co * u0.d
         F += co * u0.b + dc * u0.x
     return v, L, F
 
 
-def trace(low, high, end, n0, height, initial_gap):
-    steps = 256
+def box(a, b):
+    return arb((a + b) / 2, abs(b - a) / 2)
+
+
+def pn(poly, b):
+    t = arb(0)
+    for x in reversed(list(poly)):
+        t = t * b + x.abs_upper()
+    return t
+
+
+def adj(l, lo, H, hmin, a, ap, d0, dd, gg, g, b, bz, real, bdiff, height, P, J):
+    # Polynomials in the field coordinate b. Z and Zh store the weights
+    # of each normalized moment and their mesh derivatives at fixed b.
+    var = arb_poly([0, 1])
+    u = box(lo, l)
+    h = box(hmin, H)
+    ds = box(d0, dd)
+    beta = (1 + ds) / 2
+    gamma = (1 - ds) / 2
+    FF = 1 + u * gamma * var
+    zero = arb_poly([])
+    x = box(a, ap)
+
+    def coeff(j):
+        if a >= arb(".5"):
+            # Single out a largest increasing factor with nu=c.
+            # For j=2 the slope is also used to integrate from zero.
+            s = arb(1)
+            t = arb(0)
+            for k in range(1, j + 2):
+                den = 1 + k * x * u * u * (h if j != 2 else box(0, H))
+                s = s / den
+                t = t + k * x / den
+            sg = (-1) ** j
+            if j == 1:
+                main = u * h * x * x * s * (3 + 2 * x * u * u * h)
+            else:
+                main = sg * 2 * x**j * u ** (j - 2) * s / (j + 1)
+            der = -sg * 2 * x**j * u**j * s * t / (j + 1)
+            minor = 1 - a
+        else:
+            main = arb(0)
+            der = arb(0)
+            minor = arb(1)
+        pc = ap.min(arb(1) / 2) if a < arb(".5") else 1 - a
+        cc = pc / (1 - (1 + H) * l * l * pc) ** 3
+        dh = minor * (j + 2) * l**j * cc**j
+        if j == 1:
+            return main + arb(0, H * dh), der + arb(0, dh)
+        if j == 2:
+            slope = der + arb(0, dh)
+            return h * slope, slope
+        if j == 3 and a < arb(".5"):
+            return -u / 2 * box(a**3, ap**2) + arb(0, H * dh), der + arb(0, dh)
+        dc = minor * 2 * l ** (j - 2) * cc ** (j - 1) / (j + 1)
+        return main + (box(-dc, 0) if j % 2 else arb(0, dc)), der + arb(0, dh)
+
+    Z = [zero for j in range(J + 2)]
+    Zh = Z[:]
+    for j in range(1, J + 1):
+        vv, vh = coeff(j)
+        Z[j + 1] = arb_poly([vv])
+        Zh[j + 1] = arb_poly([vh])
+    # Keep 2d/3 times Y3 separate until its leading polynomial cancels.
+    ev = ez = eh = arb(0)
+    for j in reversed(range(J)):
+        # Uses Y_(j+2) A_j, D_j
+        aa = (1 - j * h) * (1 + u * u * beta * j * h) * FF
+        ah = j * (u * u * beta * (1 - 2 * j * h) - 1) * FF
+        db = var + u * (j * h - FF * beta * (1 - (j + 1) * h))
+        dh = u * (j + (j + 1) * beta * FF)
+        v0 = Z[j + 2]
+        vh = Zh[j + 2]
+        if j == 1:
+            g1 = u * (h - FF * beta * (1 - 2 * h))
+            g0 = -u * FF * beta * (1 - h)
+            pre = (
+                (1 - h) * (u * gamma * var + u * u * beta * h * FF)
+                + var * (g1 + g0)
+                + g1 * g0
+            )
+            Z[1] += 2 * ds / 3 * pre
+            Zh[1] += 2 * ds / 3 * (ah + dh * (var + g0) + db * (u * beta * FF))
+        if j > 0:
+            Z[j] += v0 * aa
+            Zh[j] += vh * aa + v0 * ah
+        Z[j + 1] -= v0 * db
+        Zh[j + 1] -= vh * db + v0 * dh
+        pp, pz, ph = P(j)
+        if j == 1:
+            v0 += 2 * ds / 3
+        if j == 0:
+            dp = var + u * (h - FF * beta * (1 - 2 * h))
+            v0 -= 2 * ds / 3 * dp
+            vh -= 2 * ds / 3 * u * (1 + 2 * beta * FF)
+        val = pn(v0, b)
+        ev += pp * val
+        ez += pz * val + pp * bz * pn(v0.derivative(), b)
+        eh += ph * val + pp * pn(vh, b)
+    pp, pz, ph = P(0)
+    # Add -(z-b)/lambda - beta F(1-h)
+    v = Z[1] - u * gamma * var * beta * (1 - h)
+    vh = Zh[1] + FF * beta
+    for j in range(3, J + 1):
+        v[j] -= (beta**j - prod([-gamma] * j)) * u ** (j - 2) / j
+    rem = (g ** (J + 1) + gg ** (J + 1)) / (1 - l * real * g) * l ** (J - 1) * b**J
+    # The velocity difference needs the full derivatives. Only the
+    # trajectory displacement can use the subtracted leading drift.
+    costz = bz * (pn((v + ds / 6 * var**2).derivative(), b) + rem) + ez + pz / l
+    costh = pn(vh, b) + eh + ph / l
+    cost = pn(v, b) + b * rem / (J + 1) + ev + pp / l + dd * (b + height) * bdiff / 6
+    return cost, costz, costh
+
+
+def trace(low, high, n0, n1, height, initial_gap, steps, degree):
+    end = arb(".30152")
+    require(11 * end**2 > 1 and 2 <= degree <= min(24, n0))
     width = end / steps
+    radius = 235
     eta = L = M = arb(0)
-    radius = 240
     for i in range(1, steps + 1):
         l = width * i
-        for extra in (25, 50, 100, 200, 400, 800):
-            slack = arb(extra) / 10000
-            while radius <= 550:
-                costs = bounds(l, eta + slack, arb(radius) / 100, low, high, n0, height)
+        for extra in (1, 2, 4, 8, 16):
+            slack = width * extra
+            costs = None
+            while radius <= 480:
+                costs = bounds(
+                    l,
+                    eta + slack,
+                    arb(radius) / 100,
+                    low,
+                    high,
+                    n0,
+                    height,
+                    n1,
+                    width * (i - 1),
+                    degree,
+                )
                 if costs is not None:
                     break
                 radius += 1
-            require(radius <= 550)
+            require(costs is not None)
             v, lp, fp = costs
-            if width * v < slack:
+            if v < extra:
                 break
-        require(width * v < slack and l * (height + eta + slack) < 1)
+        require(v < extra and lp >= 0 and fp >= 0)
         eta += width * v
         L += width * lp
         M += width * fp * L.exp()
-    require(L < 1 and initial_gap * L.cos() - M > L.exp() / 4)
-    print(
-        n0,
-        low,
-        high,
-        "radius",
-        radius,
-        "displacement, rotation, mesh",
-        *(x.str(6) for x in (eta, L, M)),
-    )
+    margin = initial_gap * L.cos() - M - L.exp() / 4
+    require(L < 1 and margin > 0)
+    return radius, eta, L, M, margin
 
 
-def verify(extra):
-    ctx.prec = 192 + extra
+def band(inputs):
+    n0, n1, height, initial_gap, bits = inputs
+    ctx.prec = bits
+    # In units of one half percent.
+    cuts = [
+        0,
+        50,
+        80,
+        90,
+        100,
+        110,
+        120,
+        130,
+        140,
+        150,
+        156,
+        160,
+        164,
+        168,
+        172,
+        176,
+        178,
+        180,
+        184,
+    ]
+    if n0 >= 35:
+        cuts.extend([186, 188, 190, 192, 194, 196, 197, 198, 199, 200])
+    else:
+        cuts.extend([188, 192, 194, 196, 198, 200])
+    total = 0
+    worst = arb(10)
+    rotation = arb(0)
+    for a, b in pairwise(cuts):
+        if n0 >= 35 and a >= 184:
+            steps, degree = 192, 22
+        else:
+            steps = 160
+            degree = 8 if b <= 100 else (10 if a < 160 else min(n0, 16))
+        radius, eta, L, M, margin = trace(
+            arb(a) / 2, arb(b) / 2, n0, n1, arb(height), arb(initial_gap), steps, degree
+        )
+        total += steps
+        worst = worst.min(margin)
+        rotation = rotation.max(L)
+        print(
+            n0,
+            a,
+            b,
+            steps,
+            degree,
+            radius,
+            *(x.str(6) for x in (eta, L, M, margin)),
+            flush=True,
+        )
+    return total, rotation.str(6), worst.str(6)
+
+
+def verify(extra, jobs):
+    bits = 192 + extra
+    ctx.prec = bits
     gap()
     smoke()
-    families = [
-        (13, ".2774", [0, 15, 25]),
-        (14, ".2673", [25, 35]),
-        (16, ".2501", [35, 50, 60]),
-        (17, ".2426", [60, 70, 75]),
-        (18, ".2358", [75, 80]),
-        (19, ".22942", [80, 85, 90, 93, 95, 97, 98, 99, 100]),
+    ranges = [
+        (14, 22, "1.73", "2.9", bits),
+        (22, 35, "1.80", "2.9", bits),
+        (35, 100, "1.90", "4", bits),
+        (100, 300, "1.95", "6", bits),
+        (300, 0, "2", "8", bits),
     ]
-    total = 0
-    for denom, end, cuts in families:
-        require(denom * arb(end) ** 2 > 1)
-        for low, high in zip(cuts, cuts[1:]):
-            for n0, height, initial_gap in [
-                (14, "1.81", "2.9"),
-                (35, "1.90", "4"),
-                (100, "2", "6"),
-            ]:
-                trace(low, high, arb(end), n0, arb(height), arb(initial_gap))
-                total += 256
-    require(total == 12288)
+    if jobs == 1:
+        results = list(map(band, ranges))
+    else:
+        with ProcessPoolExecutor(max_workers=jobs) as pool:
+            results = list(pool.map(band, ranges))
+    total = sum(x[0] for x in results)
+    require(total == 2 * 24 * 160 + 3 * (18 * 160 + 10 * 192))
+    for (n0, *_), (_, rotation, margin) in zip(ranges, results, strict=True):
+        print("from", n0, "max rotation", rotation, "minimum slack", margin)
     print("All", total, "steps passed at", ctx.prec, "bits")
 
 
 if __name__ == "__main__":
     parser = ArgumentParser()
     parser.add_argument("--extra-bits", type=int, default=0)
-    verify(parser.parse_args().extra_bits)
+    parser.add_argument("--jobs", type=int, choices=range(1, 6), default=1)
+    args = parser.parse_args()
+    verify(args.extra_bits, args.jobs)
