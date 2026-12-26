@@ -2522,12 +2522,20 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Conditional exclusion of powerful neighbors of fourth-full integers | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Candidate successors under the relative estimate alone | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Primes of order three in consecutive 3-full integers | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
-| Effective abc cutoffs for Erdős #366 and consecutive 3-full integers | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Four-exponential alternative for Erdős #366 and consecutive 3-full integers | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| Three exponentials for the two full-neighbor cutoffs | Internal result | proved | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
 | Conditional perfect-power center exclusion in Erdős #364 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional restriction on Pell traces in Erdős #365 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | A simple prime in each Pell trace under square-successor exclusion | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Conditional exclusion of even Mersenne exponents in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Both exponential families in Erdős #936 | Internal result | conditional | [Source](ERDOS_366_FULL_NEIGHBORS.md) |
+| An effective cutoff for the four families of Erdős #936 | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Large simple primes in moving factorial shifts | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Simultaneous simple primes at orders n/r and 2n/r | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Large simple prime divisors of sums and differences of powers | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Both limits in Erdős #977 for primes of multiplicity one | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Finiteness for all four sequences in Erdős #936 | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
+| Prescribed large prime orders at every integer base | Internal result | proved | [Source](ERDOS_936_977_SIMPLE_DIVISORS.md) |
 | Conditional non-Wieferich primes of prescribed prime order | Internal result | conditional | [Source](ERDOS_366_EVEN_POWERS.md) |
 | Three-level maximum and strict radical bounds for rational abc | Internal result | proved | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
 | Three-level abc cutoff for primitive 4-full triples in Erdős #939 | Internal result | proved | [Source](ALPOGE_ABC_RATIONAL_STATEMENT.md) |
@@ -3063,7 +3071,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 
-**Computed obligations:** 241 unresolved; 90 resolved within their exact scope.
+**Computed obligations:** 242 unresolved; 90 resolved within their exact scope.
 
 
 Scope limits:
@@ -3343,6 +3351,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER
 - **mathematical / open:** [Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE
 - **mathematical / open:** [Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.](ERDOS_364_FIXED_GAP_SPANS.md) — GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT
+- **mathematical / open:** [Does the project 11 rational inequality imply that for every sufficiently large n some p exactly dividing 2^n-1 has ord_p(2)=n and p >> phi(n)^2? The common cofactor result permits r>1 when phi(n)/n is small.](ERDOS_936_977_SIMPLE_DIVISORS.md) — GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC
 - **mathematical / open:** [Can the coupled count of distinct surviving fundamental centers in common cells reach 142/525 at width exponent 11/105?](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ERDOS-364-COUPLED-COLLISIONS
 - **mathematical / open:** [Test the fixed-quadratic square-product method on the #364 packed collision equations, tracking varying-polynomial constants and the coupled shift sum.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER
 - **mathematical / open:** [From every original near-saturation sequence of primitive three-cap rows, extract an actual MP1, MP4, MP12 or MP13 packing family with certified count exponent at most 1/3-Delta and total retention/chart loss strictly less than Delta. Retain all three original radical caps and the least-repaired quotient labels, with actual exact valuation residues, divisor depths, coefficient and catalogue costs included. MP12 supplies the price-free two-orientation k<=2 minimum through a smallest parity role, weighted Hölder regimes and the 13/40 profile. MP13 permits stronger signed marginal prices and k=3 only in the stated high three-edge torsion sector. Weak degree measures and separate moments alone give no such extraction from arbitrary balanced profiles. Under the open AFM5 sharp-count hypothesis the full k<=3 moment would be available, but the exact extraction obligation would remain.](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md) — GAP-ARITH-ABC-MIXED-EUCLIDEAN-EXACT-VALUATION-EXTRACTION

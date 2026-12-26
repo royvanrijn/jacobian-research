@@ -63427,7 +63427,7 @@ Tracked obligations from the catalogue:
 
 **Topic scope:** Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 241 open; 89 proved / discharged.
+**Computed obligation progress:** 1 falsified; 242 open; 89 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -99049,7 +99049,7 @@ Tracked obligations from the catalogue:
 
 ### ARITH-ERDOS366-ABC-HEIGHT
 
-[Effective abc cutoffs for Erdős #366 and consecutive 3-full integers](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+[Four-exponential alternative for Erdős #366 and consecutive 3-full integers](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
 
 **Exact scope:** Every n>=1 with n 2-full and n+1 3-full has n+1<=T_4(6*10^7), and consecutive 3-full n,n+1 have n+1<=T_4(3*10^7), where T_0(x)=x and T_{i+1}(x)=2^T_i(x). Both problems have finitely many solutions.
 
@@ -99059,7 +99059,21 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Written deduction from the maximum form of the replayed external log inequality at delta=1/5 and delta=1/2. No formal check of the application.
+**Verification limits:** Written deduction from the maximum form of the replayed external log inequality at delta=1/5 and delta=1/2. No formal check of the application. Also follows from the stronger cutoffs derived from project 11.
+
+### ARITH-ERDOS366-ABC-HEIGHT-ALPOGE
+
+[Three exponentials for the two full-neighbor cutoffs](arithmetic/ERDOS_366_FULL_NEIGHBORS.md)
+
+**Exact scope:** Every powerful n>=1 with n+1 cube-full has n+1<T_3(151). For n,n+1 both cube-full, n+1<T_3(115). Here T_0(x)=x and T_{j+1}(x)=2^T_j(x).
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
 ### ARITH-ERDOS364-PERFECT-POWER-CENTER-EXCLUSION
 
@@ -99138,6 +99152,104 @@ Tracked obligations from the catalogue:
 **Current blockers:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input (open).
 
 **Conditional assumptions:** (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS936-FOUR-CUTOFFS
+
+[An effective cutoff for the four families of Erdős #936](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** For n>=1, if a positive term 2^n-1, 2^n+1, n!-1 or n!+1 is powerful then n<=9+4T_2(102), where T_2(t)=2^(2^t). No exact classification follows from this cutoff.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS977-FACTORIAL-SHIFTS
+
+[Large simple primes in moving factorial shifts](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** For fixed 0<=theta<1/2, uniformly over integers 0<|h|<=(n!)^theta, the largest prime dividing n!+h exactly once is at least (1-2 theta-O(1/log log log n)) n log n. If h has no prime divisor above n, the coefficient is 1-theta-O(1/log log log n) for fixed 0<=theta<1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS977-COMMON-COFACTOR
+
+[Simultaneous simple primes at orders n/r and 2n/r](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** Let L=log log n, J=log L. For an absolute C>1 and all large n, any 1<=s<=J/C coprime pairs a>b>=1 admit a common odd divisor r of n at most exp(CsL/J). In a^n-b^n and a^n+b^n respectively the odd simple primes with order d=n/r and 2n/r of a/b above phi(d)^2 log(a)/64 contribute at least phi(d) log(a)/4 in log mass. If phi(n)/n>=C/J, r=1 works for all pairs. This holds on a density-one set.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS977-POWERS-BOTH-SIGNS
+
+[Large simple prime divisors of sums and differences of powers](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** Uniformly over coprime a>b>=1 the largest simple prime of a^n plus or minus b^n is >>_epsilon n^2 log(a)/(log n)^epsilon for every fixed epsilon>0 and sufficiently large n.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS977-SIMPLE-PRIME-LIMITS
+
+[Both limits in Erdős #977 for primes of multiplicity one](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** The largest simple prime divided by n tends to infinity for each of 2^n-1, 2^n+1, n!-1 and n!+1. In particular both greatest-prime limits in #977 hold.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS936-FOUR-FINITE
+
+[Finiteness for all four sequences in Erdős #936](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** Only finitely many indices give powerful terms in any of 2^n-1, 2^n+1, n!-1 and n!+1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal written proof. No formal check or independent review of this deduction.
+
+### ARITH-ERDOS366-LARGE-PRIME-ORDERS
+
+[Prescribed large prime orders at every integer base](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
+
+**Exact scope:** For all sufficiently large primes q and all integers a>=2 some odd p >> q^2 log a has ord_p(a^2)=q, p exactly dividing Phi_q(a^2,1) and p^2 not dividing a^(p-1)-1.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
 
 **Verification limits:** Internal written proof. No formal check or independent review of this deduction.
 
@@ -107438,6 +107550,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-REAL-SHORT-STRIP-FREE-LOW-COFACTOR | claim | proved / partial | For fixed positive p,q and any eta>0, the number of positive integer triples U,x,y<=H with \|Ux^p y^q/C−1\|<=H^(−K) is O(H^eta) uniformly in C>0 once K exceeds a threshold depending only on eta. The loss constant may depend on p,q. Two approximate determinants and quantitative perturbations count the nonconstant slices. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): A real short-strip estimate with a free low cofactor |
 | ARITH-ABC-PAIRED-SHIFT-COLLISION-BOUND | claim | proved / partial | On each fixed primitive signed monomial fibre, collisions with equal free C share a common nonzero shift k after division by coprime frozen coefficients on A and B. Bound the possible shifts by the three height caps, and use both grouped power-difference caps or one such cap and a residue cap from the third letter. The resulting off-diagonal fibre count gives equation (3). | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Counting collisions by their common shift |
 | ARITH-ABC-SPARSE-ROOT-COLLISION-BOUND | claim | proved / partial | In a primitive signed monomial box take disjoint released A groups of common fixed degrees g1,g2, and a residue group in B of common degree g. The collision estimate replaces dense root cardinalities by the corresponding group masses, keeps the weighted root heights in its modulus penalties, and permits the B residue-group bound and grouped power differences. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): Collision bounds for square and cube roots drawn from sparse sets |
+| ARITH-ABC-RADICAL-LOG-LOSS | claim | proved / partial | For all sufficiently large n, primitive positive sums of height H and radical R satisfy log R >= log H - O((log H+n)/log log log n) with an absolute constant. | [arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md): Lemma 2 (Loss in the logarithm). |
 | ARITH-BOUNDED-DEGREE-SUBPOWER-CLASS-TORSION | claim | proved / partial | For fixed D,l>=1 and eta>0, \|Cl(K)[l]\| is O_(D,l,eta)(\|Disc K\|^eta) for all number fields of degree at most D. | [arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md](arithmetic/ABC_ROOT_RATIO_MIXED_COVERS.md): The pointwise torsion input |
 | ARITH-ABC-SPLIT-QUARTIC-FIXED-ORDER-COVER-DESCENT | claim | proved / partial | For coprime opposite-parity u>v with L_i=A_i x_i^k_i and A_i,k_i fixed, assume at least three orders above one, or two equal such orders. A finite degree-d cover C of the parameter line with the prescribed local orders has 2−2g=d(sum 1/k_i−2), and all admissible v/u lift over one fixed number field. Root divisors outside a fixed prime set and Hermite–Minkowski supply the common field of lifts. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): The fixed cover and the real proximity estimate |
 | ARITH-ABC-SPLIT-QUARTIC-POLYNOMIAL-REPEATED-PART-BOUND | claim | proved / partial | Fix four nonzero M_i in Z[T]. For every n>=2 with all M_i(n) nonzero and every coprime opposite-parity pair u>v>0 with \|M_i(n)\| dividing L_i/rad(L_i), the product of the four \|M_i(n)\| is O_(M_i)(u min(v,u−v)), with a computable constant. Fixed polynomial prescriptions for the four exact repeated parts therefore imply rad(uv(u−v)(u+v))>>_(M_i)u^2. | [arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md](arithmetic/ABC_SQUAREFREE_KERNEL_PROJECTIVE_LOCKS.md): Fixed polynomial prescriptions for the repeated parts |
@@ -107573,6 +107686,7 @@ Tracked obligations from the catalogue:
 | ARITH-ERDOS675-AVERAGED-SQUAREFREE-WITNESS-COLLISIONS | claim | proved / partial | For Y=sqrt(N) and eta=(loglog Y)^(1/4)/log Y, primes q>=eta Y that can hit sites p^2 and 2p'^2 in different prime rows with p,p'>=eta Y number O(Y(loglog Y)^(1/4)/log^2 Y). Sum the uniform three-prime Selberg bound on p^2-2p'^2=k q^2 using factorization in Z[sqrt(2)] and fixed negative quadratic L-value moments. | [arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md](arithmetic/ERDOS_675_SQUAREFREE_RETURNS.md): ### Averaging squarefree witness collisions |
 | ARITH-ABC-THREE-BRANCH-CYCLIC-TWIST-SUBPOWER | claim | proved / partial | For each fixed prime p>=5 and rational h of polynomial height, the smooth projective model of s(1-s)=h z^p has X^epsilon rational points. The rational divisor difference gives full (1-zeta_p)-torsion over the fixed cyclotomic field, and isogeny Kummer rank and uniform Mordell–Lang yield the count. | [arithmetic/ABC_THREE_TARGET_PRIME_ORDER_STARS.md](arithmetic/ABC_THREE_TARGET_PRIME_ORDER_STARS.md): Uniform subpower bound for the cyclic twists |
 | ARITH-ERDOS675-FIXED-CURVE-NORM-OFFSETS | claim | proved / partial | For a fixed geometrically integral smooth projective Q-curve C and nonconstant t in Q(C), at most O(sqrt(A) log(2A)) integers 1<=a<=A have t+a a Gaussian norm in Q(C). For fixed b with t+b nonsquare after adjoining i, at most O(sqrt(J) log(2J)) indices 0<=j<=J have t+b+j^2 a norm. Certifying r distinct complete families forces 2^r \| deg(t) and, for r>=1, genus(C)>=1+2^(r-2)(r-3). | [arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md](arithmetic/ERDOS_675_TRANSLATION_PATTERNS.md): Section 15, Proposition Erdos675FixedCurveNormOffsets. |
+| ARITH-ERDOS977-TOTIENT-SUM | claim | proved / partial | For 1<=u<=2n and 2<=Y<=log n the sum of phi(u/r)/u over r\|u with r<=Y is at least an absolute positive constant times log Y/log log n. Also phi(u)/u >> 1/log log n. | [arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md): Lemma 4 (Totient sum). |
 | ARITH-RANDOM-PRIME-ENDPOINT-UNIFORM-SMOOTH-MOMENT | claim | proved / partial | At gamma=1-1/k and lambda=1+1/k for fixed k>=2, let N_Q(X) count semigroup elements up to X using the selected primes at most Q and the deterministic prime 2. Uniformly for X,Q>=2, E[N_Q(X)^k] is O_k(X log(2X) exp(-c_k log X/log Q)) with c_k>0. | [../results/random-prime-semigroups/main.tex](../results/random-prime-semigroups/main.tex): lem:smooth; [arithmetic/RANDOM_PRIME_SEMIGROUP_LOGARITHMIC_TRANSITIONS.md](arithmetic/RANDOM_PRIME_SEMIGROUP_LOGARITHMIC_TRANSITIONS.md): Equation (19), uniform moment bound for restricted prime factors |
 | ARITH-ABC-BOUNDED-HIGH-ROOT-RELEASE | claim | proved / partial | For fixed m>=2 and fixed exponents all >=E, a signed sum of three disjoint monomials with at most m positive pairwise coprime roots each <=H has O(H^(C_m E^(-1/(m^2-1))+epsilon)) tuples, uniformly in the nonzero coefficients. Low-degree subvarieties satisfy multiplicative identities, and higher-degree ones admit determinant covers. | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Releasing a bounded number of high-degree coordinates |
 | ARITH-ABC-FOUR-ROOT-DIVISOR-RELATIONS | claim | proved / partial | For fixed degrees and coprime z,w, Ax^p y^q+Bz^r+Cw^s=0 has a coefficient-uniform count H^(O(min(r,s)^(-1/6))+epsilon). This costs O(lambda^(7/6)) in boxes with two singly released degrees Omega(1/lambda). | [arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md](arithmetic/ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md): Releasing four roots on three letters |
@@ -107913,6 +108027,7 @@ Tracked obligations from the catalogue:
 | ARITH-ABC-SPARSE-ROOT-SYMMETRIC-CUT | claim | proved / partial | At the symmetric FullOC exponent witness D=7/12, choosing A root groups {2,4} and {3}, releasing B degree 3, and taking the grouped cubic difference cap gives D<=37/66, a cut of size 1/44. | [arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md](arithmetic/ABC_OMITTED_COORDINATE_GRAPH.md): The symmetric 7/12 profile |
 | ARITH-ABC-TWO-TALL-TERMS-TAIL-AFFINE-INEQUALITIES | claim | proved / partial | On the dyadic band for the actual largest term, both it and the larger addend have exponent one in complete height. Label the shorter addend A and sort the two tall labels. This gives rigorous lower modulus bounds when freezing the entire tail of either tall letter, and height upper bounds for tail releases in any letter. Subset geometry and both residue/collision estimates remain valid for these aggregate tail selections. | [arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md](arithmetic/ABC_PAIR_DEVIATION_CERTIFICATE_AUDIT.md): Exponent inequalities with both tall terms retained |
 | ARITH-ABC-NUMERICAL-LOG-RADICAL | claim | proved / partial | For 0<eta<1/2 and positive naturals a,b with gcd(a,b)=1 and a+b=c, log c >= H(eta) implies rad(abc)>c^(1-eta), where q=ceil(64000/eta), w=2^q, d=2^(w^50), H=2^(d^3). | [arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md](arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md): The numerical radical inequality; [arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md](arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md): From the checked log inequality to the maximum, formula (L) |
+| ARITH-ERDOS977-FACTORIAL-SIMPLE-MASS | claim | proved / partial | For F=n!, 0<\|h\|<=F and F+h>0, write g=gcd(F,h) and D for the product of primes above n dividing h. The log product of simple primes above n in F+h is at least log(F/g)-2 log D-O(log F/log log log n), uniformly. | [arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md): Theorem 3 (Simple primes above the index)., (3) |
 | ARITH-PLANE-CUBIC-SMALL-POINTS-RANK-BOUND | claim | proved / partial | If a smooth plane cubic over Q has at least ten distinct rational points of projective height ≤T, T≥3, then 2^rank Jac(C)(Q) ≪_η T^η for every η>0, uniformly. The ten-point hypothesis bounds the model by minors. The binary quartic has splitting field of degree at most 24. | [arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md](arithmetic/ERDOS_364_AVERAGED_PAIR_COMPONENT_COUNT.md): Uniform rational points on a smooth plane cubic, a small model and the rank bound by explicit halving |
 | ARITH-QUADRATIC-FIFTH-TORSION-NEAR-LINEAR-FOURTH-MOMENT | claim | proved / partial | For each sign iota and every epsilon>0, sum of \|Cl(Q(sqrt(iota d)))[5]\|^4 over positive squarefree d<=X, iota d!=1, is O_epsilon(X^(1+epsilon)). This estimate does not give the prime occupancy statement PO7. | [arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md](arithmetic/ABC_COHERENT_PRIME_PATH_HIGHER_ODD_TORSION.md): After conditional corollary PO3, subpower torsion with exponent epsilon/4 |
 | GAP-ARITH-ABC-MOVING-KERNEL-SIGNED-ODD-MOMENT | gap | proved / partial | JD6 for the JD5 high-torsion dictionary with fixed theta>0 and \|kappa\|=AB<=n^f, f<=F fixed above, n=X^L tending to infinity. Its second residue moment is eventually zero uniformly in the modulus, hence saves a fixed power. No assertion for a vanishing threshold exponent or unrestricted dictionaries. | [arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md](arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md): The unrestricted kernel group in this mixed signature; [arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md](arithmetic/ABC_JOINT_FREE_LETTER_DICTIONARIES.md): Vanishing for a fixed high-torsion threshold |
@@ -109691,6 +109806,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS943-CRITICAL-CONTINUATION-RESIDUAL** (mathematical; proved / discharged): In exactly the shaped graph and coefficient family of (H), show #E'_kappa(n)=O_epsilon(n^(26/51+epsilon)). Keep the previous high-lcm, low opposite-root-gcd and singular height lower bounds. Require D_*>n^(107/510). For a singular cycle also require g_*<16n^(6059/9180) and failure of two adjacent continuation multipliers at least n^(13/153) in both orientations.
 - **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE** (mathematical; open): Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT** (mathematical; open): Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.
+- **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC** (mathematical; open): Does the project 11 rational inequality imply that for every sufficiently large n some p exactly dividing 2^n-1 has ord_p(2)=n and p >> phi(n)^2? The common cofactor result permits r>1 when phi(n)/n is small.
 - **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER** (mathematical; open): Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.
 - **GAP-ARITH-ERDOS943-JOINT-CONTINUATION-RESIDUAL** (mathematical; proved / discharged): In exactly the critical coefficient-shaped graph and coefficient gate of (H), bound the previous residual E'_kappa(n) by O_epsilon(n^(26/51+epsilon)) after retaining only cycles that fail both oriented joint continuation product tests, with singular g_*<16n^(2539/4080).
 - **GAP-ARITH-ERDOS943-MATCHING-RATIO-RESIDUAL** (mathematical; proved / discharged): In the critical coefficient-shaped graph and coefficient gate of (H), bound the joint-continuation residual after removing the budget-sized matching-ratio sectors pointwise by O_epsilon(n^(26/51+epsilon)). The canonical removal uses either matching of height at most n^(11/136) and the cube-ratio tests at the stated general and prime target cutoffs; any further budget-sized subpower family of squareclass tests can also be removed. If Sigma(n)>=n^(40/51), the proper-power full ratios and one specified squareclass of full ratios can also be removed.
@@ -109831,7 +109947,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-LYW-VARIABLE-CUBE-DENOMINATORS** (mathematical; proved / discharged): Obtain ≫ X^(2/15)/(log X)^2 distinct pairs with the four LY11 splitting conditions in the variable cube-denominator box (4) for H of order X^(1/10). LY14 and LY15 give the stronger log-free bound via joint radicals.
 - **GAP-ARITH-SQUAREFULL-TWO-FACTOR-TAIL** (mathematical; open): Using at most V_2 among product height estimates, can one prove T(v,sigma) for some 0<v<1/6 and sigma>0? The diagonal like-power bound does not supply sharp four-term abc. The alternative truncated Vojta formulation needs a separate specialization on the blowup. Neither comparison supplies the signed estimate (33) or test (38).
 - **GAP-ARITH-ERDOS939-FIVE-FULL-FINITENESS** (mathematical; open): Are there infinitely many positive 5-full triples of joint gcd one with 5-full sum? The O(X^(1/8)) count does not decide this.
-- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<=T_4(6*10^7), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.
+- **GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL** (mathematical; open): Does a positive powerful integer n have n+1 cube-full? Any witness has n+1<T_3(151) (and n+1<T_3(115) for n cube-full), with a prime of order two through five in n. A cube successor must be at least 2^88 and a 4-full successor at least 2^68. Jain reports exclusion through 10^31. Conditional routes via unit gaps cover nonsquares as well.
 - **GAP-ARITH-ERDOS366-SQUARE-SUCCESSOR** (mathematical; open): Is there an integer N>=2 with N^2 cube-full and N^2-1 powerful? This is exactly the width-three case of #137.
 - **GAP-ARITH-ERDOS137-WIDTH-THREE-EXISTENCE** (mathematical; open): Is (N-1)N(N+1) powerful for some integer N>=2? The weighted inequality (W) alone, the restricted lists, the 4-full neighbor exclusion, either all-width claim of An, or the progression estimates with their searches would exclude this.
 - **GAP-ARITH-HECKE-SLICE-SOURCE-REPLAY** (verification; open): Reproduce in this checkout (a) the parsing and decoding of the Kilford–Wiese records into decoded_gf2_lexdesc.json, with a comparison against the package's own reconstruction or a Magma run, (b) the eight stored profiles in dimensions 24 and 26, and (c) the enumerations over F_4 of the originating session. The tables of T/2T at levels 431, 503, 2089, 4481 and 11321 were recomputed here from modular symbols; for the other 148 tables the database is the only source. An independent replay of the modular-symbols computation by another party is also outstanding.
@@ -109932,6 +110048,7 @@ Tracked obligations from the catalogue:
 - **GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER — mathematical; open.** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE — mathematical; open.** [Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT — mathematical; open.** [Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md)
+- **GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC — mathematical; open.** [Does the project 11 rational inequality imply that for every sufficiently large n some p exactly dividing 2^n-1 has ord_p(2)=n and p >> phi(n)^2? The common cofactor result permits r>1 when phi(n)/n is small.](arithmetic/ERDOS_936_977_SIMPLE_DIVISORS.md)
 - **GAP-ERDOS-364-COUPLED-COLLISIONS — mathematical; open.** [Can the coupled count of distinct surviving fundamental centers in common cells reach 142/525 at width exponent 11/105?](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER — mathematical; open.** [Test the fixed-quadratic square-product method on the #364 packed collision equations, tracking varying-polynomial constants and the coupled shift sum.](arithmetic/ERDOS_364_PELL_AND_JOINT_DETERMINANT.md)
 - **GAP-ARITH-ABC-MIXED-EUCLIDEAN-EXACT-VALUATION-EXTRACTION — mathematical; open.** [From every original near-saturation sequence of primitive three-cap rows, extract an actual MP1, MP4, MP12 or MP13 packing family with certified count exponent at most 1/3-Delta and total retention/chart loss strictly less than Delta. Retain all three original radical caps and the least-repaired quotient labels, with actual exact valuation residues, divisor depths, coefficient and catalogue costs included. MP12 supplies the price-free two-orientation k<=2 minimum through a smallest parity role, weighted Hölder regimes and the 13/40 profile. MP13 permits stronger signed marginal prices and k=3 only in the stated high three-edge torsion sector. Weak degree measures and separate moments alone give no such extraction from arbitrary balanced profiles. Under the open AFM5 sharp-count hypothesis the full k<=3 moment would be available, but the exact extraction obligation would remain.](arithmetic/ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md)

@@ -515,6 +515,32 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(state[high]["state"], "proved")
         self.assertEqual(state[finite]["state"], "proved")
 
+    def test_factorial_shifts_and_power_orders_have_separate_inputs(self):
+        four = "ARITH-ERDOS936-FOUR-FINITE"
+        cutoff = "ARITH-ERDOS936-FOUR-CUTOFFS"
+        powers = "ARITH-ERDOS977-POWERS-BOTH-SIGNS"
+        shifts = "ARITH-ERDOS977-FACTORIAL-SHIFTS"
+        both = "ARITH-ERDOS977-SIMPLE-PRIME-LIMITS"
+        height = "ARITH-ERDOS366-ABC-HEIGHT-ALPOGE"
+        state = self.graph.evaluate()
+        for key in (height, cutoff, four, powers, shifts, both,
+                    "ARITH-ERDOS366-LARGE-PRIME-ORDERS"):
+            self.assertEqual(state[key]["state"], "proved", key)
+            self.assertFalse(state[key]["assumptions"], key)
+        self.assertEqual(state["GAP-ARITH-ERDOS977-PRIMITIVE-SIMPLE-QUADRATIC"]["state"], "open")
+        self.assertEqual(state["GAP-ARITH-ERDOS366-POWERFUL-BEFORE-CUBEFULL"]["state"], "open")
+        dependencies = {
+            "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT": {height, cutoff, four, powers, shifts, both},
+            "EXT-ABC-MONTGOMERY-VAUGHAN-SHORT-PROGRESSION-BRUN-TITCHMARSH": {powers, both},
+            "EXT-ARITH-DUSART-PRIME-COUNT-LARGE": {shifts, both},
+        }
+        for source, lost in dependencies.items():
+            state = self.graph.evaluate({source: "open"})
+            for key in (height, cutoff, four, powers, shifts, both):
+                self.assertEqual(state[key]["state"], "open" if key in lost else "proved",
+                                 (source, key))
+            self.assertEqual(state["ARITH-ERDOS366-ABC-HEIGHT"]["state"], "proved")
+
     def test_unit_gap_cutoffs_and_noncube_bands_are_separate(self):
         fourth = "ARITH-ERDOS366-FOURTH-FULL-THROUGH-68"
         cubes = "ARITH-ERDOS366-CUBES-THROUGH-88"

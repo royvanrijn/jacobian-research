@@ -502,7 +502,8 @@ simple prime for every \(r\ge2\) under the two inequalities.
 The [4-full exclusion](ERDOS_366_FULL_NEIGHBORS.md#consequences-for-blocks-and-powers)
 also treats the odd exponents and the plus sign under other hypotheses.
 The factorial sequences in [#936](https://www.erdosproblems.com/936)
-are outside these conclusions.
+are treated separately by the
+[bound for moving factorial shifts](ERDOS_936_977_SIMPLE_DIVISORS.md#moving-factorial-shifts).
 
 **Prescribed orders.** Suppose \(a\ge2\) and \(a^2-1\) is powerful. For
 each prime \(q\), apply the even-power exclusion at \(r=q\).
@@ -520,7 +521,9 @@ base-three non-Wieferich prime with \(\operatorname{ord}_p(9)=q\) for
 every prime \(q\), using \(3^2-1=8\). The progression manuscript,
 Corollary 15.16, treats the count of non-Wieferich primes; the
 conclusion here prescribes an exact order at each prime index for the
-specified bases.
+specified bases. For sufficiently large prime indices,
+[Corollary 7](ERDOS_936_977_SIMPLE_DIVISORS.md#consequences-and-the-remaining-order-question)
+applies to every base and gives a quadratic lower bound for the prime.
 
 ## Prior bounded computation
 

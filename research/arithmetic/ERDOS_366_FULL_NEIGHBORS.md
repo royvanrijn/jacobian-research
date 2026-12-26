@@ -24,13 +24,19 @@ positive 4-full integer. In a solution of #366, either \(n\) has a prime of
 order two, or both \(n\) and \(n+1\) have a prime \(p\ge5\) of order three.
 
 **Proposition (Effective cutoffs).**
-With \(T_0(u)=u\) and \(T_{i+1}(u)=2^{T_i(u)}\), every solution of #366 has
+With \(T_0(u)=u\) and \(T_{i+1}(u)=2^{T_i(u)}\), the
+[imported rational inequality (A)](ALPOGE_ABC_RATIONAL_STATEMENT.md#the-imported-inequality)
+gives \(n+1<T_3(151)\) for every solution of #366. Two consecutive
+3-full integers \(n,n+1\) satisfy \(n+1<T_3(115)\).
+
+**Proposition (Four-exponential alternative).**
+From the separate maximum inequality every solution of #366 has
 \(n+1\le T_4(6\cdot10^7)\), and two consecutive 3-full integers
 \(n,n+1\) have \(n+1\le T_4(3\cdot10^7)\).
 
 The theorem is a Lean theorem without hypotheses over OpenAI's
 formalization. The first proposition is conditional on the written
-manuscript. The cutoffs follow from the
+manuscript. The four-exponential alternative follows from the
 [maximum form](EFFECTIVE_ABC_POWERFUL_NUMBERS.md#from-the-checked-log-inequality-to-the-maximum)
 of the effective \(abc\) inequality. None of these statements excludes a
 solution of #366 with \(n\) only 2-full.
@@ -258,8 +264,9 @@ are \(1,9\), and \(N^2-1\) is never powerful for a powerful \(N>1\).
 \((1,3),(3,5),(7,9)\). For the second assertion \(A=N^2\) is 4-full.
 Thus (P48) alone gives both assertions by the direct 4-full test.
 The complete two-pair classification also suffices since \(8,12167\)
-are not 4-full. These are the exponential families of #936. The
-factorial families require separate arguments. See also
+are not 4-full. These are the exponential families of #936.
+[Both signs and both factorial families](ERDOS_936_977_SIMPLE_DIVISORS.md#a-finite-bound-for-all-four-sequences)
+have a separate finiteness proof from (A). See also
 [Pineda Montoya, Corollary 7.2 and Proposition 7.3](https://hexagonmath.org/pdf/2612.06748v1#page=39).
 \(\square\)
 
@@ -297,6 +304,16 @@ Let \(a+b=c\) be \(1+n=n+1\). If \(n\) is 2-full and \(n+1\) is 3-full, then
 \[
  \operatorname{rad}(abc)\le n^{1/2}(n+1)^{1/3}<(n+1)^{5/6}.
 \]
+Put \(K_m=T_3(12m+90)\). Using (A) at \(m=5\) gives
+\(c<K_5 c^{35/36}\), so
+\[
+ c<K_5^{36}=T_3(150)^{36}<T_3(151).
+\]
+For consecutive 3-full integers use \(\operatorname{rad}(abc)<c^{2/3}\).
+At \(m=2\), \(c<K_2 c^{8/9}\), so \(c<T_3(114)^9<T_3(115)\).
+Both comparisons use \(T_2(t+1)=T_2(t)^2\).
+This also implies the following weaker bounds.
+
 The maximum bound \(c\le\max\{T_4(10^7j),\operatorname{rad}(abc)^{1+\delta}\}\),
 \(j=1+\lceil1/\delta\rceil\), at \(\delta=1/5\) gives
 \(n+1\le T_4(6\cdot10^7)\). If \(n\) and \(n+1\) are 3-full, then

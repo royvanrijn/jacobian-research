@@ -1257,6 +1257,11 @@ Bounds retain their exact domains and assumptions. Numeric comparisons use ident
 | ARITH-ERDOS366-FOURTH-FULL-THROUGH-68 | proved | 4-full integer with a powerful neighbor | A>1 is 4-full and at least one of A-1,A+1 is powerful. | lower: A>=2^68 |  |
 | ARITH-ERDOS366-CUBES-THROUGH-88 | proved | cube with a powerful predecessor | A>1 a cube with A-1 powerful. | lower: A>=2^88 |  |
 | ARITH-ERDOS366-REMAINING-NONCUBES | conditional | cube-full successor under the relative unit-gap estimate | Assume (P48), n positive powerful, A=n+1 cube-full. | upper: A<2^80 | (P48) Pineda Montoya, relative cutoffs of Theorems A and B including the spectral input |
+| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | cube-full successor | n>=1 powerful and n+1 cube-full. | upper: n+1<T_3(151) |  |
+| ARITH-ERDOS366-ABC-HEIGHT-ALPOGE | proved | consecutive cube-full integers | n>=1 and both n and n+1 cube-full. | upper: n+1<T_3(115) |  |
+| ARITH-ERDOS936-FOUR-CUTOFFS | proved | index of a powerful term | n>=1 with a positive powerful term among 2^n plus or minus one and n! plus or minus one. | upper: n<=9+4T_2(102) |  |
+| ARITH-ERDOS977-FACTORIAL-SHIFTS | proved | largest simple prime in n! plus or minus one | Either sign, as n tends to infinity. | lower: (1-O(1/log log log n)) n log n |  |
+| ARITH-ERDOS977-COMMON-COFACTOR | proved | common cofactor of the two orders | For all large n and 1<=s<=J/C coprime pairs, L=log log n and J=log L, for some absolute C>1. | upper: r<=exp(CsL/J) |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | length of ordinary initial moment prefix sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 650 |  |
 | HOPF-THREE-HEIGHT-QUINTIC-SAFETY | proved | number of selected moments sufficient for purity | Regular three-height phases t*(C+t^2*D+t^4*E)/x with coefficient degree bounds 5,3,1, uniformly over characteristic-zero fields | upper: 12 |  |
 | CM-RM-DICKSON-DELANNOY-DENSITY | proved | Relative lower natural density of p∤D_{⌊p^s/14⌋} | Primes p≡±1 mod 14, s≥1, central Delannoy numbers | lower: (13−3C)/14 > 0.01525 |  |
