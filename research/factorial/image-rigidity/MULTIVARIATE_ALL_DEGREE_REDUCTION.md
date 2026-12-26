@@ -214,10 +214,12 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | --- | --- |
 | None, \(15\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/20<S_{\rm sh}<31/4\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(17/40<S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(17/40<S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(17/40<S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(17/40<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 15\le N\le80\) | \(17/40<S_{\rm sh}<4\) |
+| One side with \(P=1,\ 81\le N\le150\) | \(17/40<S_{\rm sh}<7/2\) |
+| One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
+| One side with \(P=1,\ 1001\le N\le1500\) | \(17/40<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 1501\le N\le3000\) | \(17/40<S_{\rm sh}<29/10\) |
+| One side with \(P=1,\ N\ge3001\) | \(17/40<S_{\rm sh}<57/20\) |
 
 In the two fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
@@ -228,7 +230,7 @@ The [reciprocal series theorem](MULTIVARIATE_SHARED_RECIPROCAL_MOTION.md#the-pat
 excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
-In the four \(P=1\) rows, put
+In the six \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
 Exclude also the two regions
 \[
@@ -236,7 +238,7 @@ Exclude also the two regions
  (X\le1/40,\ S_{\rm sh}\le1/2).
 \]
 
-In the same four rows exclude any profile with a shared unit
+In the same six rows exclude any profile with a shared unit
 gap whose other shared rows have combined curvature below
 \(\tau_*\) in the [integer-twist theorem](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md).
 This absolute positive tolerance is computable but unevaluated.
@@ -321,14 +323,17 @@ ten and the short orders this closes the degree-two branch.
 
 ### The private-degree-one branch
 
-The [one-unit comparison](MULTIVARIATE_PRIVATE_TWO_AND_ONE_INTERLACING.md#the-new-interlacing-ranges)
-gives the four thresholds in the table, with starting order
-\(n=N-1\). The private unit cancels the binomial numerator.
-For \(n\ge500\) a common linear factor in \(1/z\) removes the
-leading geometric contribution of the opposite endpoint.
-Both this comparison and the degree-two interlacing bounds
-allow countably many shared rows with a common Gaussian strength
-included in the shared curvature.
+The [connected graph comparison](MULTIVARIATE_PRIVATE_ONE_CONNECTED_GRAPHS.md)
+gives the six upper thresholds in the table for \(n=N-1\).
+Paired root disks handle \(14\le n\le30\). At \(31\le n<500\)
+the formal logarithm weights connected graphs. Marking edges
+beyond a tree bounds the change of order, and a signed phase
+estimate compares the roots. From \(n=500\) the
+[one-unit logarithm comparison](MULTIVARIATE_PRIVATE_TWO_AND_ONE_INTERLACING.md#the-new-interlacing-ranges)
+extends to lower thresholds by separating increasing and decreasing
+slots and refining the shifted grid estimate. These interlacing
+comparisons allow countably many shared rows with a common Gaussian
+strength included in the shared curvature.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
