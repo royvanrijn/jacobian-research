@@ -400733,7 +400733,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -405648,7 +405648,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
-            "sha256": "782be4b3169bb6c50f9cfaf7d6460143738d04b7ec64ac0f0e28bca3d031b29f",
+            "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
             "locator": "Optimized normal signs, weak-edge cancellation, and directed twisted-sector derivative sign, AS1–AS4"
           },
           {
@@ -407213,7 +407213,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -423860,7 +423860,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
-            "sha256": "782be4b3169bb6c50f9cfaf7d6460143738d04b7ec64ac0f0e28bca3d031b29f",
+            "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
             "locator": "Optimized normal signs, weak-edge cancellation, and directed twisted-sector derivative sign, AS1–AS4"
           },
           {
@@ -446750,7 +446750,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -477807,6 +477807,23 @@
             "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
             "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
             "locator": "Dimension reduction"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES",
+        "title": "Asymmetric balanced twists lower optimized normal stress across compact intervals",
+        "kind": "claim",
+        "scope": "AS5–AS6 give a sequence of balanced ordinary planar partitions with all pairs overlapping in every direction, full pair normal spans and no orthogonal symmetry, with stress and stability both strictly below the tripod uniformly on any prescribed compact subinterval of (0,1). The ratio of stress loss to stability loss tends uniformly to 1/[r(1-r^2)]. These are geometric comparisons, not maximizers. Analytic proof.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
+            "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
+            "locator": "AS4, AS5–AS6 and the three perturbed arms"
           }
         ]
       }
@@ -696113,7 +696130,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
-          "sha256": "782be4b3169bb6c50f9cfaf7d6460143738d04b7ec64ac0f0e28bca3d031b29f",
+          "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
           "locator": "Optimized normal signs, weak-edge cancellation, and directed twisted-sector derivative sign, AS1–AS4"
         }
       },
@@ -718122,7 +718139,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -718137,7 +718154,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -744341,6 +744358,20 @@
           "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
           "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
           "locator": "EF3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES",
+        "premises": [
+          "PIS-THREE-CELL-OPTIMIZED-NORMAL-STRESS-GEOMETRIC-OBSTRUCTION"
+        ],
+        "conclusion": "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
+          "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
+          "locator": "AS5–AS6"
         },
         "dependency_coverage": "partial"
       }
@@ -1135668,10 +1135699,11 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md",
-          "sha256": "782be4b3169bb6c50f9cfaf7d6460143738d04b7ec64ac0f0e28bca3d031b29f",
+          "sha256": "d01b01f032c9ae7f9a04362658e27f8b818054c2fcff0457e0a055367ed0bcbd",
           "role": "proof",
           "claims": [
-            "PIS-THREE-CELL-OPTIMIZED-NORMAL-STRESS-GEOMETRIC-OBSTRUCTION"
+            "PIS-THREE-CELL-OPTIMIZED-NORMAL-STRESS-GEOMETRIC-OBSTRUCTION",
+            "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES"
           ],
           "dependencies": [
             "PIS-THREE-CELL-LOCALIZED-LABEL-PLANE-ANGLE-RIGIDITY"
@@ -1135689,7 +1135721,7 @@
               ]
             }
           ],
-          "explanation": "At actual maximizers the optimized absolute interface stress is bounded by the correlation derivative and is saturated by the simplex. At 393/500 arbitrary small smooth balanced common radial twists strictly lower this stress. The exact geometric minimum predicted without the actual-maximizer constraints is false for this signed functional."
+          "explanation": "At actual maximizers the optimized absolute interface stress is bounded by the correlation derivative and is saturated by the simplex. At 393/500 arbitrary small smooth balanced common radial twists strictly lower this stress. The exact geometric minimum predicted without the actual-maximizer constraints is false for this signed functional. AS5–AS6 give the all-rate geometric obstruction and its limiting deficit ratio."
         },
         {
           "path": "plurality-stability/check_three_cell_absolute_interface_twist.py",
@@ -1155166,7 +1155198,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "3f9055f2f2aa15f254321031b4444bc15ea5428741ccc8656bd3b4f13b18967a",
+          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1155526,7 +1155558,8 @@
             "PIS-THREE-CELL-AFFINE-PAIR-RIGIDITY",
             "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
             "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
-            "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY"
+            "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY",
+            "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",

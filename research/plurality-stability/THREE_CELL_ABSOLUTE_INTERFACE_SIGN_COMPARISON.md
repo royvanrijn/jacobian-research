@@ -195,3 +195,107 @@ and the example concerns the geometric comparison
 rather than the maximality condition (AS1).
 
 [Extra-coordinate interface form and translation kernel (AR1)](GAUSSIAN_MAXIMIZER_ADJACENCY_NORMAL_RANK.md)
+
+## AS5. Concentrating the twist at the junction
+
+The obstruction works simultaneously on **any compact interval**
+\(J\subset(0,1)\), in particular the closure of the remaining PIS
+gap. The examples can also have trivial orthogonal symmetry up to
+relabeling, every pair of labels sharing fibers in every direction
+in the sense of [EF3](THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md), and
+normals spanning the plane on each pair interface.
+
+More precisely, there are balanced ordinary partitions arbitrarily
+close in Gaussian label distance to \(T\) with all these properties and
+\[
+  \mathcal R_\rho(A)<\mathcal R_\rho(T),\qquad S_\rho(A)<S_\rho(T)
+       \quad(\rho\in J).
+\]
+Along a sequence of such partitions, uniformly on \(J\),
+\[
+ \frac{\mathcal R_\rho(T)-\mathcal R_\rho(A)}
+      {S_\rho(T)-S_\rho(A)}
+       \longrightarrow \frac{1}{\rho(1-\rho^2)}.                 \tag{AS5}
+\]
+Thus even adding a multiple of the stability deficit to the optimized
+stress cannot give a geometric lower comparison at a fixed \(\rho\)
+if the multiplier is below this value.
+
+First use the common twist \(f_M(t)=e^{-Mt^2}\), \(M\ge1\).
+For each fixed \(M\) the proof of (AS4) and the deficit expansion
+above apply uniformly on \(J\). The normal perturbation is bounded
+by a constant times \(|\epsilon|\) since \(tf'_M\) is bounded.
+All kernel majorants can use the extreme rates of \(J\), and the
+integral of the baseline cross kernel is bounded away from zero.
+We claim convergence with one derivative in \(\rho\),
+\[
+   M^{3/2}\mathcal D_{f_M}(\rho)
+     \longrightarrow \frac{9}{64\pi}\frac{\rho}{\sqrt{1-\rho^2}} .
+                                                               \tag{AS6}
+\]
+Indeed in the formula for \(\mathcal D_f\), combine the radial
+densities with the kernel and replace the squared difference by
+\(2f_M(t)(f_M(t)-f_M(s))\) by symmetry. Substitute \(t=u/\sqrt M\).
+Writing \(d=1-\rho^2,\ c=\rho us/(\sqrt M d)\), the remaining
+scaled exponential difference satisfies
+\[
+ \sqrt M(e^c-e^{-c/2})
+   =\frac{\rho us}{d}\int_{-1/2}^1 e^{vc}\,dv
+   \longrightarrow \frac{3\rho us}{2d}.
+\]
+The integrand after this substitution and its rate derivative
+are bounded by a fixed polynomial in \(u,s\) times
+\(e^{-u^2-s^2/4}\), up to a constant depending on \(J\).
+This follows from
+\((t^2+s^2-2v\rho ts)/(2d)\ge(t^2+s^2)/4\).
+The pointwise limits and their derivatives are uniform in \(\rho\)
+for \(u,s>0\). The limiting integral is
+\[
+ \frac{9\rho}{4\pi^2d^2}
+ \int_0^\infty u^2 e^{-2u^2}\,du
+ \int_0^\infty s^2 e^{-s^2/(2d)}\,ds ,
+\]
+which gives (AS6). Both the limit and its derivative are strictly
+positive on \(J\).
+
+Now replace the three successive boundary angles by
+\[
+  2\pi j/3+\epsilon f_M(t)+j\epsilon^3 g(t),\qquad
+  j=0,1,2,\qquad
+  g(t)=t^2(e^{-t^2}-(25/9)e^{-2t^2}).
+\]
+The cyclic gaps stay positive for small \(\epsilon>0\) and their
+integrals against \(d\mu\) remain \(2\pi/3\), since
+\(\int_0^\infty t^3e^{-(a+1/2)t^2}dt=1/[2(a+1/2)^2]\).
+The modification from the common twist changes stability by
+\(O(\epsilon^3)\) by the two-marginal union bound. It changes
+\(\mathcal R_\rho\) by \(O_J(\epsilon^3)\) too. Indeed \(g,tg'\)
+are bounded, so the length-weighted normals change by this order
+uniformly. The endpoint density change is bounded by the same
+order times \(C_J(1+ts)e^{-(t^2+s^2)/4}\), by differentiation
+in angle. Taking absolute values and the minimum over three
+terms preserves this error bound after integration.
+
+The cells are connected open sectors with varying angular endpoints,
+up to null boundaries. Their limiting rays at infinity restrict any
+orthogonal symmetry to a symmetry of the regular triple of rays.
+The tangent rays at zero rotate this triple by \(\epsilon\), so no
+common reflection survives for small positive \(\epsilon\). Unequal
+gaps at a radius with \(g\ne0\) exclude both nontrivial rotations.
+These tests apply also to symmetries modulo null sets by continuity
+of the angular endpoints. Each arm has different limiting directions
+at zero and infinity, so it lies in no line and its normals span
+the plane. If two cells shared almost no fibers in some direction,
+their open projections on the perpendicular axis would be disjoint
+intervals by connectedness. A separating line would then contain
+the entire common arm, a contradiction.
+
+For fixed large \(M\), let \(\epsilon\downarrow0\). By (AS4) the
+ratio in (AS5) tends uniformly to
+\(\mathcal D'_{f_M}/\mathcal D_{f_M}\), with both differences
+positive for sufficiently small \(\epsilon\). Taking \(M\to\infty\)
+and choosing \(\epsilon\) sufficiently small at each step gives
+(AS5) by (AS6). This argument concerns ordinary comparison shapes.
+Indeed their three centered arms satisfy the stronger
+[label-plane comparison LO6](THREE_CELL_LOCALIZED_INTERFACE_ORDER_TEST.md#comparison-for-three-centered-interface-arms),
+which together with (LO5) excludes them at a right contact.

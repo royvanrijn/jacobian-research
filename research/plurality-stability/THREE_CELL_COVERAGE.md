@@ -800,6 +800,13 @@ The comparison away from this neighborhood remains open.
   Thus every pair of a nonsimplex maximizer must share a positive
   measure of fibers in every active direction. Its normals on each
   pair interface must span the plane.
+- **Overlap alone does not give the optimized sign comparison.**
+  [AS5–AS6](THREE_CELL_ABSOLUTE_INTERFACE_SIGN_COMPARISON.md#as5-concentrating-the-twist-at-the-junction)
+  give smooth arms with all these overlap and normal properties,
+  no orthogonal symmetry and lower optimized normal stress
+  simultaneously throughout the gap. These balanced examples
+  lose stability. The stronger label-plane comparison still
+  excludes them at a right contact.
 - **One affinely separated pair suffices.** At every positive
   correlation below one, any global maximizer with such a pair
   is the regular tripod. [CL1–CL3](THREE_CELL_SEPARATED_COMMON_LEVEL.md)
