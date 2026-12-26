@@ -59993,7 +59993,7 @@
       "id": "factorial",
       "title": "Factorial moments and rigidity",
       "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least three, or under S_sh + 5P/2 >= 10. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=3 are covered in every degree. For P=0,1,2 the sufficient shared curvatures are 10, 15/2, 5 respectively. Quantitative window bounds allow support induction under an order-dependent growth gap. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=3 are covered in every degree. For P=0,1,2 the sufficient shared curvatures are 10, 15/2, 5 respectively. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -74356,6 +74356,22 @@
           "independent_replay": false,
           "dependency_coverage": "partial",
           "graph_scope_note": "This result has the stated support scope."
+        },
+        {
+          "id": "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+          "title": "Homogeneous Strong Factorial under common dilation with distinct variable sets",
+          "state": "proved",
+          "scope": "For s>=2 exponent columns of a common total degree, with equal numbers of positive entries and pairwise distinct sets of positive coordinates, every sufficiently large common integral dilation satisfies Strong Factorial at every positive start. On the original support a least positive exponent of s+1 or larger suffices for all sufficiently late starts. Both thresholds are effective, uniformly in coefficients, with actual term-count windows over every characteristic-zero field.",
+          "canonical_source": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "written",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The all-order dilation and the eventual undilated statements have different thresholds. No equal exponent multiset is required."
         },
         {
           "id": "FACTORIAL-SFC-JOINING-SUPPORTS",
@@ -474920,6 +474936,23 @@
             "locator": "unit_part and separates"
           }
         ]
+      },
+      {
+        "id": "FACTORIAL-POWER-SUM-VARYING-WEIGHTS",
+        "topic": "factorial",
+        "kind": "claim",
+        "title": "Power sums with order-dependent weights under scaled difference bounds",
+        "scope": "For 2<=r<=s complex bases of maximum modulus one and constant positive weights C_j times factors 1+e_j(m) obeying the scaled forward difference bounds (1), the largest absolute weighted power sum in n through n+r-1 is at least 2^(-s) A min(C_j) n^(1-r) with the explicit constant A in (2).",
+        "origin": "internal",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+            "sha256": "f64777432cfb3857326aedeb7c695e9452e843f7ace9470df020b6e1ce0c447d",
+            "locator": "An estimate for varying weights, (1) through (3)"
+          }
+        ]
       }
     ],
     "implications": [
@@ -613370,6 +613403,21 @@
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
           "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
           "locator": "The residual implication and the private-degree-three branch"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+        "premises": [
+          "FACTORIAL-POWER-SUM-VARYING-WEIGHTS",
+          "SRC-FACTORIAL-SFC-SEPARATING-ROW-AMPLIFICATION"
+        ],
+        "conclusion": "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+          "sha256": "f64777432cfb3857326aedeb7c695e9452e843f7ace9470df020b6e1ce0c447d",
+          "locator": "Pure factorial moments, suppression relative to distinct pure moments, uniformity in the starting order after dilation and eventual windows with smaller exponents"
         },
         "dependency_coverage": "partial"
       },
@@ -762280,6 +762328,14 @@
               "locator": "The full angular row and One probe from a weighted Gram matrix",
               "role": "context",
               "application_locator": "Equations 13.2.1 and 18.18.27"
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+              "locator": "Pure factorial moments, comparison with Binet’s formula 5.9.10",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS"
+              ]
             }
           ],
           "verification": "source_read",
@@ -790143,6 +790199,14 @@
               "nodes": [
                 "FACTORIAL-BALANCED-PRIVATE-AMPLIFICATION-ARBITRARY-SUPPORT-SIZE",
                 "FACTORIAL-POSITIVE-POLYNOMIAL-TEMPLATE-PRIVATE-AMPLIFICATION"
+              ]
+            },
+            {
+              "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+              "locator": "Introduction, comparison with Appendix K, Theorem K.3 on fixed weights",
+              "role": "context",
+              "nodes": [
+                "FACTORIAL-POWER-SUM-VARYING-WEIGHTS"
               ]
             }
           ],
@@ -950761,6 +950825,28 @@
           ],
           "statements": [],
           "explanation": "Sections 1–2 give the critical and deeper reference windows. Sections 3–4 transfer to high-degree factors. Section 5 reduces the window to two at two prime-power anchors."
+        },
+        {
+          "path": "factorial/image-rigidity/SFC_HOMOGENEOUS_DISTINCT_VARIABLE_SETS.md",
+          "sha256": "f64777432cfb3857326aedeb7c695e9452e843f7ace9470df020b6e1ce0c447d",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS",
+            "FACTORIAL-POWER-SUM-VARYING-WEIGHTS"
+          ],
+          "dependencies": [
+            "SRC-FACTORIAL-SFC-SEPARATING-ROW-AMPLIFICATION"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** Over every characteristic-zero field the following",
+              "nodes": [
+                "FACTORIAL-HOMOGENEOUS-DISTINCT-VARIABLE-SETS"
+              ]
+            }
+          ],
+          "explanation": "For s>=2 exponent columns of a common total degree, with equal numbers of positive entries and pairwise distinct sets of positive coordinates, every sufficiently large common integral dilation satisfies Strong Factorial at every positive start. On the original support a least positive exponent of s+1 or larger suffices for all sufficiently late starts. Both thresholds are effective, uniformly in coefficients, with actual term-count windows over every characteristic-zero field. For 2<=r<=s complex bases of maximum modulus one and constant positive weights C_j times factors 1+e_j(m) obeying the scaled forward difference bounds (1), the largest absolute weighted power sum in n through n+r-1 is at least 2^(-s) A min(C_j) n^(1-r) with the explicit constant A in (2)."
         },
         {
           "path": "factorial/image-rigidity/SFC_LARGE_MONOMIAL_ADJUNCTION.md",
