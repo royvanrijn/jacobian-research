@@ -28,6 +28,8 @@ give SFC(2) on these windows over any characteristic-zero field.
 For example a decreasing shared row \((2,1)\) with any nonempty
 unequal shared tail already has \(Y>1\). For the two shared rows
 \((2,1),(3,2)\) one has \(S=5/6\) and \(Y=3/2\).
+For this pair the checker gives \(.68150275109<Q<.68150275110\)
+in (2) and \(h>.18918\), so \(n\ge10^{12}\) suffices.
 For \(\tau=1/10\), (1) suffices from \(5\cdot10^{17}\).
 The remaining width above the critical value in (1)
 is of order \((\log n/n)^{1/4}\).
@@ -436,22 +438,29 @@ we have
 \[
  \begin{split}
  \Re U_1,\ \Re U_2 &\le-.4 h\lambda^2-.2(k-\kappa\lambda)^2,\\
- |U_1-U_2|&\le18|\lambda|^3+.18 R^3,\qquad |U_1|\le13R^2,         \tag{14}
+ |U_1-U_2|&\le18|\lambda|^3+.35 R^3,\qquad |U_1|\le13R^2,         \tag{14}
  \end{split}
 \]
 where \(\kappa=\sum A_i(x)\nu_i/a\) has modulus at most one.
 In fact \(|s|\le.002,\ R\le.003\).
 The real quadratic coefficient in (11) on the straight tilt
 is at most \(-.99 h/2\). The cubic error is bounded by
-\((18+.18)|\lambda|^3\), using
+\((18+.35)|\lambda|^3\), using
 \(22\sqrt{22} e^{.002}/6<18\) and
-\(|L'''(q+\beta f/\sqrt a)|\le a^{3/2}/(1-.003)^2\)
+\(|L'''(q+\beta f/\sqrt a)|\le 2a^{3/2}/(1-.006)^2\)
 for \(0\le\beta\le1\), also from \(x\) on the real segment.
 The last inequality follows by bounding each normalized row
-slope by \(\sqrt a\). These same constants give the absolute
+slope by \(2\sqrt a\). Indeed the denominator
+\(a_i+d_i x\) can be below one, but it is at least .27, so
+\[
+  \frac{|d_i|}{a_i+d_i x}
+       =\frac{\sqrt{A_i(x)}}{\sqrt{a_i+d_i x}}\le2\sqrt a .
+\]
+Thus the relative displacement of any denominator is at most
+\(2R\le.006\). These same constants give the absolute
 Taylor bound. The maximizing frequencies correspond to
 \(k=\nu_i\lambda\). The ratio \(|r_i w/(1+r_i t)|\)
-is at most \(1.003/.999\) throughout the local rectangle.
+is at most \(1.005/.999\) throughout the local rectangle.
 The negative real second derivative per row in frequency is
 \(A_i(t)/(1+(r_iw/(1+r_it))^2)\).
 Using \(A_i(t)\ge A_i(x)/1.001\) gives the second loss in
@@ -508,7 +517,7 @@ at most \(24/m^2\) by (1) of G and
 \(\sum_i |d_i|/(a_i+d_i x)\le a\).
 Thus the first error in (10) is bounded by
 \[
-       \frac{110}{\sqrt m\,h^2}+\frac{50}{m\sqrt h}<.02 ,
+       \frac{125}{\sqrt m\,h^2}+\frac{50}{m\sqrt h}<.02 ,
 \]
 using (14) on the segment between \(U_1,U_2\) and adding the
 multiplier error and both tails.
@@ -520,18 +529,18 @@ coordinates. This removes \(m\) from the measure. With
 the exponent in \(\log m\) at fixed scaled coordinates is
 \(m(U_1-D_0U_1/2)\). The quadratic cancels, leaving
 \[
-           |U_1-D_0U_1/2|\le50|\lambda|^3+.5R^3 .
+           |U_1-D_0U_1/2|\le50|\lambda|^3+.9R^3 .
 \]
 Indeed use the two absolute cubic bounds from (14) and for
 \(D_0(U_1-U_2)\) use three times those bounds by Taylor
 expansion of the first derivatives along the straight radius.
 The log-order derivative of the multiplier is at most
 \(3R+24/m\) in absolute value, using
-\(|\partial_q\log B|\le a/(2\cdot.997)\) on that radius and
+\(|\partial_q\log B|\le a/(2\cdot.994)\) on that radius and
 Cauchy with radius .01 on \(R_m\), in addition to the direct
 derivative. Thus the integrated cost is at most
 \[
- \frac{1.2(50\cdot4+.5\cdot79)+3\cdot5}{\sqrt m\,h^2}
+ \frac{1.2(50\cdot4+.9\cdot79)+3\cdot5}{\sqrt m\,h^2}
                    +\frac{48}{m\sqrt h}<.011.
 \]
 The expanding boundary costs less than \(1/m\).

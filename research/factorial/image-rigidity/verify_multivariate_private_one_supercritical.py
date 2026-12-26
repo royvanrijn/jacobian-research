@@ -35,6 +35,37 @@ def geometry():
     print("verified four exceptional rows, balance and angular margins")
 
 
+def example():
+    def p(t):
+        return t / (2 - t) + t / (3 - t)
+
+    def value(t):
+        return sum(
+            (a - t) * (1 - t / a).log() - (a - 1) * t * (1 - A(1) / a).log()
+            for a in (2, 3)
+        )
+
+    def derivative(t):
+        return sum(
+            -(1 - t / a).log() - 1 - (a - 1) * (1 - A(1) / a).log() for a in (2, 3)
+        )
+
+    def balance(t):
+        return 1 + t.log() - t - value(t) - (1 - t) * derivative(t)
+
+    require(balance(A(".68150275109")) < 0 and balance(A(".68150275110")) > 0)
+    q = A(".681502751095", ".000000000006")
+    h = A(".18918")
+    require(
+        1 - q > h
+        and 1 - p(q) > h
+        and derivative(A(1)) + q.log() - derivative(q) > h * h
+    )
+    n = 10**9 * (1 + (1 / (4 * h)).log()) / h**4
+    require(n < 10**12)
+    print("verified two-row example from order 10^12")
+
+
 def integrals():
     h = A(1) / 4
     a, b = A(".4"), A(".2")
@@ -51,8 +82,11 @@ def integrals():
             (2 * moment(a) ** (1 / A(j)) + A(".5") * moment(b) ** (1 / A(j))) ** j < cap
         )
     require(22 * A(22).sqrt() * A(".002").exp() / 6 < 18)
-    require(A("2.5") * 18 < 50 and A("2.5") * A(".18") < A(".5"))
-    budget = A("1.2") * (50 * 4 + A(".5") * 79) + 3 * 5
+    require(1 / A(".27").sqrt() < 2)
+    require(2 / (6 * A(".994") ** 2) < A(".35"))
+    require(1 / (2 * A("1.001") * (1 + (A("1.005") / A(".999")) ** 2)) > A(".2"))
+    require(A("2.5") * 18 < 50 and A("2.5") * A(".35") < A(".9"))
+    budget = A("1.2") * (50 * 4 + A(".9") * 79) + 3 * 5
     require(budget / A(10**9).sqrt() + 48 / 10**9 < A(".011"))
     # Vertical comparison after optimizing the quadratic in the angle.
     height = A(".0001")
@@ -60,8 +94,8 @@ def integrals():
     require(loss + (6 * height) ** 2 / A(".008") < A(".01"))
     require(height**2 * h**2 + height * h / 10 < A(".00001"))
     require(1 / A(23).sqrt() - A(".02") > A(".18"))
-    require(18 * 4 + A(".18") * 79 + 4 * 5 < 110)
-    require(110 / A(10**9).sqrt() + 50 / 10**9 < A(".02"))
+    require(18 * 4 + A(".35") * 79 + 4 * 5 < 125)
+    require(125 / A(10**9).sqrt() + 50 / 10**9 < A(".02"))
     require(1 - A("-.35").exp() > A(".24"))
     require(A(".25").sin() > A(".24"))
     require(A(".85") ** 2 * A(".002") - A(".00034") > A(".001"))
@@ -92,5 +126,6 @@ def phases():
 if __name__ == "__main__":
     ctx.prec = 160 + int(sys.argv[1] if len(sys.argv) > 1 else 0)
     geometry()
+    example()
     integrals()
     phases()

@@ -48929,7 +48929,7 @@ Tracked obligations from the catalogue:
 
 **Current blockers:** none in declared routes.
 
-**Verification limits:** Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at 160 and 288 bits. They cover the four exceptional rows, balance and angular margins, Gaussian moments, and the endpoint, coupling and phase budgets.
+**Verification limits:** Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at 160 and 288 bits. They cover the four exceptional rows, the example with shared rows (2,1) and (3,2), the shifted denominator, balance and angular margins, Gaussian moments, and the endpoint, coupling and phase budgets.
 
 ### FACTORIAL-MULTIVARIATE-PRIVATE-ONE-GAMMA-SECTION
 

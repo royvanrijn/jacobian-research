@@ -71901,13 +71901,13 @@
           "scope": "For distinct ordinary exponent columns in any finite dimension with one private unit oriented as (1,0), put Y=sum (b_i-a_i)^2/b_i over the shared rows. If Y>1 and n tau^4>=10^13(1+log(5/(2 tau))) with tau=min(1,Y-1), the factorial moment polynomials of orders n and n+1 have disjoint root arguments. For S_sh<=15/8 and Y>1 the sharper condition n h^4>=10^9(1+log(1/(4h))) with h from (4) gives simple roots with strictly alternating arguments and cross-order angular gaps greater than h/(2n(n+1)) radians. This implies SFC(2) on these windows over any characteristic-zero field.",
           "canonical_source": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md",
           "checker": "factorial/image-rigidity/verify_multivariate_private_one_supercritical.py",
-          "artifact_hash": "sha256:f5f34df03c1cb55d9c91189f2831e53dd5b12577ff6496d1664b3711116ef242",
+          "artifact_hash": "sha256:80706c6bb3eae96f55946c07e6888810e76d8ca2367cbd89b1f3d4e49e105c93",
           "evidence": [],
           "proof_type": "written proof with rigorous interval bounds",
           "external_review": false,
           "formal_verification": false,
           "independent_replay": false,
-          "verification_note": "Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at 160 and 288 bits. They cover the four exceptional rows, balance and angular margins, Gaussian moments, and the endpoint, coupling and phase budgets.",
+          "verification_note": "Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at 160 and 288 bits. They cover the four exceptional rows, the example with shared rows (2,1) and (3,2), the shifted denominator, balance and angular margins, Gaussian moments, and the endpoint, coupling and phase budgets.",
           "dependency_coverage": "partial",
           "graph_scope_note": "The saddle dilation and Beta coupling control the one-step change in the two terms. Only scalar estimates use the checker. The critical transition, subcritical range and smaller orders remain open in general."
         },
@@ -618640,7 +618640,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md",
-          "sha256": "cd3cfe836d68de9dcd41304f7efa2269e5fc363a54cc25761ee10ea84790fd3d",
+          "sha256": "bfa8e8f62fa132370b48812508844972ac3ebcabb4b93eb0b43edfa9fada5b97",
           "locator": "Opening theorem, real margins (3), sector bound (6), integral comparison (10), convexity in (13), endpoint average (15), Beta coupling (15a) and phase comparison (18)"
         },
         "dependency_coverage": "partial"
@@ -948240,7 +948240,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md",
-          "sha256": "cd3cfe836d68de9dcd41304f7efa2269e5fc363a54cc25761ee10ea84790fd3d",
+          "sha256": "bfa8e8f62fa132370b48812508844972ac3ebcabb4b93eb0b43edfa9fada5b97",
           "role": "proof",
           "claims": [
             "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SUPERCRITICAL"
@@ -959283,7 +959283,7 @@
         },
         {
           "path": "factorial/image-rigidity/verify_multivariate_private_one_supercritical.py",
-          "sha256": "f5f34df03c1cb55d9c91189f2831e53dd5b12577ff6496d1664b3711116ef242",
+          "sha256": "80706c6bb3eae96f55946c07e6888810e76d8ca2367cbd89b1f3d4e49e105c93",
           "role": "evidence",
           "claims": [
             "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SUPERCRITICAL"
