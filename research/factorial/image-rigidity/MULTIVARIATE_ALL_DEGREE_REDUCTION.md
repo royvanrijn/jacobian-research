@@ -234,7 +234,12 @@ excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
-Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). For \(Y<1\) exclude
+Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). At and near one exclude
+\[
+           N-1\ge10^{72},\qquad (N-1)^{1/3}|1-Y|\le10^{-5}
+\]
+by the [critical comparison](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md).
+For \(Y<1\) exclude
 \[
                  (N-1)(1-Y)^4\ge5\cdot10^{25}\log(N-1)
 \]
@@ -420,6 +425,15 @@ of this reciprocal controls radial displacement. The phase then
 forces a common label, which is incompatible with the change in
 scaled angle at consecutive orders. This excludes common rays
 without a total-degree restriction.
+
+The [critical comparison](MULTIVARIATE_PRIVATE_ONE_CRITICAL.md)
+uses cubic scaling. An exact translation of the cubic and two
+certified rectangles control the bounded
+fields. A rotated endpoint and two rays through the perturbed
+saddle give a positive real logarithmic derivative at large
+imaginary heights. This covers \(Y=1\) from \(n=10^{72}\).
+At explicit orders there are still intervals between the small
+cubic window and the fourth-power exclusions on either side.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
