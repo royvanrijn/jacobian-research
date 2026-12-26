@@ -3137,13 +3137,13 @@ family is classified by [WA](GAUSSIAN_W_AFFINE_LOOP_OBSTRUCTION.md).
 The strip with m=ord c at least nine and ceil(2m/3)<=ord h<=m-3
 is still the precise barrier to uniform strict volume positivity.
 
-For polynomial ell(Z)W^2, combine the clean and moving-source
-exclusions above with [WQ and the angular reduction](GAUSSIAN_VARIABLE_W_SQUARE_LOOP_OBSTRUCTION.md).
-In degree at least three the only cases still requiring investigation
-after those two new tests have either a double zero at the origin with
-(h(0),c(0)) nonzero, or a zero of order at least three with c(0)=0
-and h(0) nonzero. Earlier exclusions still apply within these sets.
-Keep the residual cases in degrees one and two separate.
+For every polynomial ell(Z)W^2 in the architecture
+ell(Z)W^2+W(h(Z)+c(Z)Y)+aY^2+u(Z)Y+k(Z) with constant a,
+[WT and WF](GAUSSIAN_W_SQUARE_SCALAR_REDUCTION.md#the-full-quadratic-family)
+give the complete scalar and purity classification. Purity is
+equivalent to safety. A pure unsafe phase aY^2+B(Z,W)Y+g(Z,W)
+must have deg_W g>=3 or deg_W B>=2 and must also have deg_Z g>=3
+or deg_Z B>=2. Apply this test in both orientations.
 General W degree at least three in g, or
 at least two in B, also remains open beyond the exact six-parameter
 quartic classification. All statements continue to require the ordinary

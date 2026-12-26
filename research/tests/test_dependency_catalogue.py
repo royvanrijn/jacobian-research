@@ -868,6 +868,42 @@ class RetainedDependencyTests(unittest.TestCase):
         self.assertEqual(future[next_floor]["state"], "conditional")
         self.assertIn(gap, future[next_floor]["assumptions"])
 
+    def test_laurent_averages_and_displaced_square_have_distinct_inputs(self):
+        average = "MOM-LAURENT-EXPONENTIAL-LINEAR-SPECIALIZATION"
+        mono = "GAUSSIAN-W-SQUARE-QUADRATIC-MONOMIAL"
+        double = "GAUSSIAN-W-SQUARE-DOUBLE-ORIGIN"
+        displaced = "GAUSSIAN-W-SQUARE-DISPLACED-ORIGIN"
+        scalar = "GAUSSIAN-W-SQUARE-HIGH-DEGREE-SCALAR-CLASSIFICATION"
+        finite = "GAUSSIAN-VARIABLE-W-SQUARE-UNRESTRICTED-FINITE-CLASSIFICATION"
+        complete = "GAUSSIAN-QUADRATIC-W-COMPLETE-SCALAR-CLASSIFICATION"
+        support = "GAUSSIAN-QUADRATIC-W-PURE-CUTOFF-AND-SUPPORT"
+        low = "GAUSSIAN-QUADRATIC-W-LOW-GCD-SCALAR-EXCLUSION"
+        high = "GAUSSIAN-W-SQUARE-DEGREE-AT-LEAST-THREE"
+        state = self.graph.evaluate()
+        for key in (average, mono, double, displaced, scalar, finite, complete, support, low, high):
+            self.assertEqual(state[key]["state"], "proved", key)
+        self.assertEqual(state["GAP-H21-SPATIALLY-VARYING-DETERMINANT"]["state"], "open")
+        self.assertEqual(state["VERIFY-GAUSSIAN-H21-CURRENT-PROOF"]["state"], "open")
+        missing = self.graph.evaluate({"EXT-EIT-BEUKERS-POLYNOMIAL-LIFTING": "open"})
+        for key in (average, mono, complete, support):
+            self.assertEqual(missing[key]["state"], "open", key)
+        for key in (displaced, double, finite, low, high, scalar):
+            self.assertEqual(missing[key]["state"], "proved", key)
+        missing = self.graph.evaluate({"GAUSSIAN-SIMPLE-POLE-ANNULUS": "open"})
+        for key in (displaced, scalar, high, complete, support):
+            self.assertEqual(missing[key]["state"], "open", key)
+        for key in (average, mono, double, finite, low):
+            self.assertEqual(missing[key]["state"], "proved", key)
+        missing = self.graph.evaluate({"SRC-MOM-LAURENT-EXPONENTIAL-LINEAR-SPECIALIZATION": "open"})
+        self.assertEqual(missing[mono]["state"], "open")
+        for key in (low, high, scalar, complete, support):
+            self.assertEqual(missing[key]["state"], "proved", key)
+        missing = self.graph.evaluate({low: "open"})
+        for key in (complete, support):
+            self.assertEqual(missing[key]["state"], "open", key)
+        for key in (high, finite, scalar):
+            self.assertEqual(missing[key]["state"], "proved", key)
+
     def test_gaussian_loop_scalar_and_full_image_routes_are_distinct(self):
         affine = "GAUSSIAN-W-AFFINE-SCALAR-CLASSIFICATION"
         rank = "GAUSSIAN-W-AFFINE-UNIT-DIVERGENCE-AND-RANK"

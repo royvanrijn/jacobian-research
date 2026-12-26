@@ -234,8 +234,9 @@ applies because all other terms have strictly positive angular
 weight. It forces the displayed conditions. Conversely positive
 weight gives the cutoff \(\deg_t\Phi[Q]\le\deg Q\).
 
-For degree at least three the remaining cases after WQ and WJ have
-order two with \((h(0),c(0))\ne(0,0)\), or order at least three with
-\(c(0)=0,\ h(0)\ne0\). Existing exclusions by other methods continue
-to apply. Degrees one and two remain outside these two results.
-This is an internal written argument.
+The [scalar reduction WS](GAUSSIAN_W_SQUARE_SCALAR_REDUCTION.md)
+completes the cases beyond WQ and WJ in degree at least three,
+including an origin of order two and a higher order displaced
+root with \(c(0)=0,\ h(0)\ne0\). It also treats
+\(\ell=A Z^2,\ A\ne0\). WQ and WJ here use only their own
+hypotheses. This is an internal written argument.
