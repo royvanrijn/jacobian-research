@@ -13,10 +13,10 @@ Write \(d_i=b_i-a_i,\ D_i=|d_i|\) and put
 **Theorem.** Suppose \(Y>1\) and put \(\tau=\min(1,Y-1)\).
 The roots of \(Q_n,Q_{n+1}\) have disjoint arguments whenever
 \[
-                              n\tau^7\ge10^{16}.                 \tag{1}
+                              n\tau^4\ge10^{13}(1+\log(5/(2\tau))).                 \tag{1}
 \]
 If \(S\le15/8\), define \(h\) by (4) below. Then \(h\ge\tau/10\)
-and the sharper condition \(nh^7\ge10^9\) suffices.
+and the sharper condition \(nh^4\ge10^9(1+\log(1/(4h)))\) suffices.
 Under this condition with \(S\le15/8\), all the roots are simple
 and their arguments in \((0,2\pi)\) strictly alternate, starting
 and ending at order \(n+1\). Every cross-order angular gap exceeds
@@ -28,13 +28,14 @@ give SFC(2) on these windows over any characteristic-zero field.
 For example a decreasing shared row \((2,1)\) with any nonempty
 unequal shared tail already has \(Y>1\). For the two shared rows
 \((2,1),(3,2)\) one has \(S=5/6\) and \(Y=3/2\).
-A shrinking band of width \((10^{16}/n)^{1/7}\) above the
-critical value remains outside (1) at \(n\ge10^{16}\).
+For \(\tau=1/10\), (1) suffices from \(5\cdot10^{17}\).
+The remaining width above the critical value in (1)
+is of order \((\log n/n)^{1/4}\).
 
 The [regular one-private comparison](MULTIVARIATE_EFFECTIVE_ONE_PRIVATE_REGULAR_ANGLES.md)
 gives an unevaluated computable cutoff on each fixed band above
-one, in the reverse orientation. Here the cutoff is an explicit
-polynomial in the inverse distance. For \(S\ge15/8\) use the
+one, in the reverse orientation. Here the cutoff is explicit,
+with fourth-power and logarithmic dependence on the inverse distance. For \(S\ge15/8\) use the
 [averaged exponential section](MULTIVARIATE_PRIVATE_ONE_GAMMA_SECTION.md),
 called G, since (1) implies \(n\ge10^9\). The remainder of this
 proof assumes \(S\le15/8\). For context,
@@ -54,6 +55,10 @@ Finally the vertical comparison is convex in \(1-\cos\gamma\),
 where \(\gamma\) is the height. This last assertion holds
 **after** optimizing the density tilt. It avoids an angular
 loss estimate with constants degenerating near \(Y=1\).
+Two cancellations give the order dependence in (1). Dilating
+the local integral removes its quadratic term from the order
+derivative. At the endpoint we couple the two tilted Gamma laws
+and use an exact differential identity between consecutive sections.
 
 ## The real balance and its margins
 
@@ -148,8 +153,18 @@ This gives \((Y-P(Q))(1-Q)/36\) and proves (3).
 In the rest of the proof put
 \[
  h=\min\{1/4,\ 1-Q,\ 1-P(Q),\ \sqrt{\mu-c}\},\qquad
- d=10^{-4}h^4,\qquad m\ge10^9 h^{-7}.                            \tag{4}
+ d=10^{-4}h^3,\quad mh^4\ge10^9(1+\log(1/(4h))).                            \tag{4}
 \]
+
+Then \(1-Q\le60h\). Indeed \(P'\ge S/3\ge1/6\) gives
+\(Y-P(Q)\ge(1-Q)/6\), so use the lower bounds just proved for
+\(1-P(Q)\) and \(\mu-c\), including \(1-P(Q)\ge.1\)
+when \(Q\le.16\). Also
+\[
+                     \frac{\log m}{mh^4}\le\frac{27}{10^9}.
+\]
+It suffices to substitute the least real order allowed in (4)
+and use \(\log(1+t)\le t\) at \(t=\log(1/(4h))\ge0\).
 
 ## Sector and radius bounds
 
@@ -281,7 +296,7 @@ On \(|\ell-\ell_*|\le d\) define
 We prove
 \[
  |I_m-I_*|<.02,\qquad
- |I_{m+1}-I_m|\le\frac{280}{m h^{3/2}} .                        \tag{10}
+ |I_{m+1}-I_m|\le\frac{.02}{m} .                        \tag{10}
 \]
 
 ### Horizontal comparison up to the unit exponential argument
@@ -336,15 +351,16 @@ For positive \(x\) we have \(s_e\le s_0+d\). At \(s_0\)
 the choice \(t=1\) in (11) gives **exactly \(Z(x)\)**.
 For \(0<x\le Q-h^2/1000\) this is at most \(-h^4/1000\)
 by integration of \(Z'\) up to \(Q\).
-For \(Q-h^2/1000\le x\le Q_+\) it is at most \(d\) at the
-actual \(x\), since \(x\le q(|z|)\) and
+For \(Q-h^2/1000\le x\le Q_+\) it is at most \((1-Q)d\le.006 h^4\)
+at the actual \(x\), since \(x\le q(|z|)\) and
 \(Z'=(1-t)(1+\log t-L'(t))'\) on this segment.
 Moreover the \(t\)-derivative of (11) at \(t=1,\ s=s_0\) is
 \(\mu-L'(x)+\log x\ge.9h^2\) by (4) and \(Q>.02\).
 Using \(t=1-h^2/10\) instead gains at least
 \(.09 h^4-3h^4/100>.05h^4\).
-The optimized exponent can increase by at most \(2d\) from
-\(s_0\) to \(s_0+d\) since \(t\ge0\) there.
+From \(s_0\) to \(s_0+d\) keep the respective test tilt
+\(1\) or \(1-h^2/10\). The tested bound increases by
+at most \(d^2+dh^2/10<.00001 h^4\).
 These estimates control the entire right end once a loss has
 been proved just outside the saddle.
 
@@ -352,10 +368,15 @@ been proved just outside the saddle.
 
 At the real point \(y=c\), use \(t=1-h^2/10\) to give
 \(L(t)-tc\le-c-.07 h^4\) by (4).
-Since \(|\ell-\Re F|\le2d\), (8) bounds the relative log rate
-there by
+On the band of width \(d\) we have
+\(1-x\le60h+3(2\theta+d)/h\). In fact
+\(|\partial_{\log z}q|=|q/(1-q C)|\le3/h\) on the disk of (5)
+by the same bounds on \(C\), so compare to \(Q\) using (6).
+Thus \(|\ell-\Re F|\le d(60h+3(2\theta+d)/h)\)
+by radial integration. With (8) the relative log rate there is
+bounded above by
 \[
-              -.07h^4+2d+335d^2<-.06h^4.                         \tag{12}
+ -.07h^4+d(60h+3(2\theta+d)/h)-.002\theta^2+335d^2<-.06h^4.                         \tag{12}
 \]
 The bound at the top \(y=c+i\eta\) comes from (11).
 We show that the larger of the two bounds suffices at every
@@ -466,8 +487,9 @@ in \(I_m\) is less than \(1/m\), by
  \frac{70m}{2\pi}\left(10e^{27-3\cdot10^{-7}mh^4}
                  +\frac{2e^{27-.0002m}}{.0002m-3}\right).
 \]
-Here and below \(mh^4\ge10^9 h^{-3}\) and all the exponential
-comparisons follow at \(m=10^9h^{-7},\ h=1/4\) by monotonicity.
+Here \(3\cdot10^{-7}mh^4\ge11\log m\) by (4),
+and \(e^{27}\le3m\). All later exponential comparisons follow
+from the same lower bound on \(mh^4/\log m\).
 
 The full integral of \(e^{m U_2}\) with measure
 \(m\,d\lambda\,dk/(2\pi)\) equals \(I_*\) by integration first
@@ -489,14 +511,36 @@ Thus the first error in (10) is bounded by
        \frac{110}{\sqrt m\,h^2}+\frac{50}{m\sqrt h}<.02 ,
 \]
 using (14) on the segment between \(U_1,U_2\) and adding the
-multiplier error and both tails. For the order difference
-differentiate the local integral at real orders as in G.
-The rectangle and \(U_1\) are independent of order.
-After multiplying by \(m\), the prefactor and exponential
-cost at most \(1.2(2+13\cdot17)h^{-3/2}\) and the multiplier
-costs at most \(48/(m\sqrt h)\). Add the two actual tails
-to get (10).
+multiplier error and both tails.
 
+For the order difference use real orders on the local rectangle.
+Scale both \(\lambda,k\) by \(1/\sqrt m\) from fixed integration
+coordinates. This removes \(m\) from the measure. With
+\(D_0=\lambda\partial_\lambda+k\partial_k\), the derivative of
+the exponent in \(\log m\) at fixed scaled coordinates is
+\(m(U_1-D_0U_1/2)\). The quadratic cancels, leaving
+\[
+           |U_1-D_0U_1/2|\le50|\lambda|^3+.5R^3 .
+\]
+Indeed use the two absolute cubic bounds from (14) and for
+\(D_0(U_1-U_2)\) use three times those bounds by Taylor
+expansion of the first derivatives along the straight radius.
+The log-order derivative of the multiplier is at most
+\(3R+24/m\) in absolute value, using
+\(|\partial_q\log B|\le a/(2\cdot.997)\) on that radius and
+Cauchy with radius .01 on \(R_m\), in addition to the direct
+derivative. Thus the integrated cost is at most
+\[
+ \frac{1.2(50\cdot4+.5\cdot79)+3\cdot5}{\sqrt m\,h^2}
+                   +\frac{48}{m\sqrt h}<.011.
+\]
+The expanding boundary costs less than \(1/m\).
+Indeed the scaled area is at most \(m\), with log-order
+derivative equal to that area, and the loss on every edge
+is at least \(3\cdot10^{-7}mh^4\) by (14).
+Integrate from \(m\) to \(m+1\) in log order. The two
+omitted tails of the actual integral each cost less than
+\(1/m^2\) by their displayed bound, giving (10).
 
 ## The endpoint average
 
@@ -578,9 +622,79 @@ estimate and the pointwise error together give (15) since
              4\cdot5+1.06\cdot55\cdot3+1.06\cdot17/.24^2+1<1000 .
 \]
 
+### Coupling consecutive orders
+
+Put \(N=n+1\). On the narrower band of width \(d\) we claim
+\[
+           |H_N-H_n|\le \frac{3\cdot10^8}{n^2 h^4}|g(\mu)| .
+                                                                    \tag{15a}
+\]
+Two separate estimates from (15) would lose a factor of the order.
+
+Write \(U_m\) for the variable under its order-\(m\) tilted law.
+Its Gamma shapes are \(mb_i+1\). Use independent Beta variables
+\(V_i\) with parameters \(nb_i+1,b_i\), independent also of all
+order-\(N\) Gamma variables. Multiply each of the latter by
+\(V_i\) to obtain the order-\(n\) Gamma variables.
+Indeed in the densities of two independent unit-rate Gammas
+of shapes \(nb_i+1,b_i\), changing to sum and first proportion
+gives the product of the sum density and the Beta density, with
+Jacobian equal to the sum. This is the elementary identity used in
+[Seppäläinen's proof of Lemma 3.2](https://arxiv.org/pdf/0911.2446).
+Here the dependence on the order gives, with \(l=\log(N/n)\),
+\[
+             U_n=U_N+Z,\qquad Z=\sum_i d_i(\log V_i+l).
+\]
+In particular \(Z\) is independent of \(U_N\).
+For \(b=b_i\) the moment of \(V_i\) at power \(t\) near zero is
+\(\prod_{j=1}^b(nb+j)/(nb+j+t)\) by the Beta integral.
+Thus the mean of \(-\log V_i\) differs from
+\(\int_0^b (nb+s)^{-1}ds=l\) by at most \(1/(n^2 b)\)
+by right sums. Its variance is at most \(1/(n^2 b)\)
+by summing the inverse squares. With \(T=Z-l\) we get
+\[
+ |\mathbb E(T+1/N)|\le7/n^2,\quad
+          \mathbb E T^2\le8/n^2,\quad \mathbb E|T|\le3/n .
+\]
+Use \(0\le l-1/N\le1/n^2,\ \sum_i |d_i|/b_i\le Y\le45/8\).
+
+Define \(J(y)=G_N(ze^{y-1})\), with \(G_N\) the reversed
+section above. We have the exact identity
+\[
+                G_n(ze^{U_n-1})=J(U_N+T)+J'(U_N+T)/N .
+\]
+Indeed the multiplier on the term of reversed index \(j\) is
+\((N/n)^j(1-j/N)\), converting \(N^{\underline j}/N^j\)
+to \(n^{\underline j}/n^j\) and killing the last term.
+
+On the joint event \(|U_m-\mu|\le.01h^2\) for \(m=n,N\),
+the segment between \(U_N\) and \(U_N+T\) stays within
+\(.0101h^2\) of \(\mu\). For any point of that segment,
+a complex disk of radius \(.00025h^2\) there gives
+\(|J|\le1.1 |g(\mu)|\). Indeed absorb the disk displacement
+into \(\log z\), remaining in the band of width \(b_0\) by (6).
+Use the pointwise section estimate above and integrate
+\(|g'/g|\le5/h^2\) along the real and complex displacements.
+Cauchy gives
+\[
+      |J'|\le 4400 |g(\mu)|/h^2,\qquad
+      |J''|\le 3.52\cdot10^7 |g(\mu)|/h^4 .
+\]
+Taylor expansion about \(U_N\) now leaves the linear term
+\((T+1/N)J'(U_N)\) and an error bounded by the second derivative
+bound times \(T^2/2+|T|/N\). For the linear term keep just the
+order-\(N\) event so that independence applies. The cost of this
+extension is below \(|g(\mu)|/n^2\) by Cauchy–Schwarz and the
+probability bound for the other event. Similarly the omitted
+parts of the two averages together cost less than
+\(10|g(\mu)|/n^2\), using the tail estimates in (15) and the
+bounded integrand on either individual good event.
+Since \(7\cdot4400+7\cdot3.52\cdot10^7+11<3\cdot10^8\),
+this proves (15a).
+
 ## Comparing consecutive phases
 
-Put \(N=n+1\). On the band of width \(d\) take
+On the band of width \(d\) take
 \[
  K_m=\log B(q)+\log I_m-\log B_m(1)-\log d_m-\log H_m,\qquad
  F_m=F+K_m/m.
@@ -599,7 +713,7 @@ On this band
  \begin{split}
  |K_m|&\le50+\tfrac12\log m+3|\log h|\le3\log m,\qquad
  |\Im K_m|\le20,\\
- |K_N-K_n|&\le4100/(n h^4).
+ |K_N-K_n|&\le4/n.
  \end{split}
 \]
 Indeed \(|\log B(q)|\le11\) by integrating on the straight
@@ -607,9 +721,9 @@ radius using \(\sum |r_i|\le45/8,\ \Re(1+r_iq)\ge.27\),
 and similarly for \(B(1)\). Use \(.49h\le|1-q C|\le23\)
 and \(1/4<|g(\mu)|<1/(.24h^2)\).
 The consecutive log changes for \(I,H\) are bounded by
-\(2000/(n h^{3/2})\) and \(2100/(n h^4)\), respectively,
-the second on the wider band. This follows from (10) and (15)
-by taking logs relative to the same leading terms.
+\(.2/n\) and \(.4/n\), respectively.
+This follows from (10), (15) and (15a) by taking logs relative
+to the same leading terms and using \(nh^4\ge10^9\).
 Use (1) of G on \(R_m\), Stirling's bound for \(d_m\) and
 \(|\log(d_N/d_n)|=1-n\log(1+1/n)\le1/(2n)\).
 
@@ -625,14 +739,13 @@ on a circle is the corresponding Taylor coefficient times the
 radius power divided by \(2i\). By \(\dot F=q,\ \ddot F=q/(1-q C)\),
 \[
  \begin{split}
- |\dot F_m-q|&<.001 h,\qquad |\ddot F_m|\le40/h,\\
- |\dot K_N-\dot K_n|&\le\frac{4000}{n d h^{3/2}}
-                    +\frac{4200}{n b_0 h^4}<.025 h .
+ |\dot F_m-q|&<.001 h,\qquad |\ddot F_m|\le33/h^2,\\
+ |\dot K_N-\dot K_n|&\le\frac{8}{n d}<.001 h .
  \end{split}                                                     \tag{17}
 \]
-For the last line use Cauchy separately for the two consecutive
-log changes. The bounds after substitution from (4) are worst
-at \(h=1/4\) and the smallest allowed order.
+For the last line use Cauchy for the consecutive log change.
+Here \(320/(m d^2)\le32/h^2\) and \(80/(m d)\le.0008 h\)
+by (4).
 
 At fixed angle the function \(\ell-\Re F_m\) increases
 with derivative at least \(.99 h\) by (5) and (17).
@@ -656,7 +769,7 @@ simple roots and exhaust the degree.
 
 By the radial derivative bound and the change in \(K_m/m\),
 \[
- |\ell_N-\ell_n|\le \frac{2(4100/h^4+3\log n)}{h nN}.
+ |\ell_N-\ell_n|\le \frac{2(4+3\log n)}{h nN}.
 \]
 Compare the phases at \(0\le\theta\le\pi\), first at radius
 \(e^{\ell_n}\) and then moving the order-\(N\) radius.
@@ -664,12 +777,12 @@ There \(|\Im F|\le(1-.999h)\theta\) by (5) at constant radius.
 For \(\Im(K_N-K_n)\) integrate (17) along the order-\(n\) curve.
 This curve and every fixed convex combination of the two curves
 in log coordinates have speed below 1.2. Along each such curve
-\(|\Im\dot F_N|\le48\theta/h\) by (17) and reality on the
+\(|\Im\dot F_N|\le40\theta/h^2\) by (17) and reality on the
 positive ray. Therefore
 \[
  |b_N-b_n-\theta|\le\theta\left(
- 1-.999h+1.2\cdot.025h+
- \frac{120(4100/h^4+3\log n)}{n h^2}\right)
+ 1-.999h+1.2\cdot.001h+
+ \frac{80(4+3\log n)}{n h^3}\right)
                          \le(1-.9h)\theta .                      \tag{18}
 \]
 The last summand is below \(.001h\) by (4).
@@ -686,8 +799,8 @@ has distance at least \(.9h\theta\) from all odd multiples of
 Run the [scalar checker](verify_multivariate_private_one_supercritical.py)
 with CPython 3.12.3 and python-flint 0.9.0, first without
 arguments (160 bits), then with argument 128 (288 bits).
-It checks the exceptional rows, scalar margins, Gaussian moments
-and endpoint and phase budgets. The sector argument, contour
+It checks the exceptional rows, scalar margins, Gaussian moments,
+coupling and phase budgets. The sector argument, contour
 deformation, estimates uniform in the rows and deduction of
 interlacing are analytic. The [remaining ranges](MULTIVARIATE_ALL_DEGREE_REDUCTION.md#the-residual-implication)
 include smaller orders, profiles approaching \(Y=1\) too rapidly,

@@ -236,9 +236,9 @@ when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
 Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). For \(Y>1\) exclude
 \[
-                  (N-1)\min(1,Y-1)^7\ge10^{16}.
+                  \tau=\min(1,Y-1),\qquad (N-1)\tau^4\ge10^{13}(1+\log(5/(2\tau))).
 \]
-At \(S_{\rm sh}\le15/8,\ Y>1\), also exclude \((N-1)h^7\ge10^9\)
+At \(S_{\rm sh}\le15/8,\ Y>1\), also exclude \((N-1)h^4\ge10^9(1+\log(1/(4h)))\)
 with \(h\) given by (4) of the
 [directed curvature theorem](MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md#the-real-balance-and-its-margins).
 
@@ -376,7 +376,9 @@ places the cutoff below the tilted mean by at least
 The log radius of the complex balance curve then has slope
 bounded by \(1/\sqrt3\), and convexity controls the density
 on the vertical contour even after optimizing the tilt.
-In this range \(nh^7\ge10^9\) gives simple roots with strict
+Coupling consecutive tilted Gamma laws by independent Beta
+factors controls the order difference at the opposite endpoint.
+In this range \(nh^4\ge10^9(1+\log(1/(4h)))\) gives simple roots with strict
 angular interlacing and gaps greater than \(h/(2n(n+1))\).
 The bound deteriorates as \(Y\) approaches one.
 

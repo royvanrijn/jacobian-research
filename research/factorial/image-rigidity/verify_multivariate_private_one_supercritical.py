@@ -51,32 +51,40 @@ def integrals():
             (2 * moment(a) ** (1 / A(j)) + A(".5") * moment(b) ** (1 / A(j))) ** j < cap
         )
     require(22 * A(22).sqrt() * A(".002").exp() / 6 < 18)
-    require(A("1.2") * (2 + 13 * 17) + 3 < 280)
+    require(A("2.5") * 18 < 50 and A("2.5") * A(".18") < A(".5"))
+    budget = A("1.2") * (50 * 4 + A(".5") * 79) + 3 * 5
+    require(budget / A(10**9).sqrt() + 48 / 10**9 < A(".011"))
+    # Vertical comparison after optimizing the quadratic in the angle.
+    height = A(".0001")
+    loss = height * (60 + 3 * height * h) + 335 * height**2 * h**2
+    require(loss + (6 * height) ** 2 / A(".008") < A(".01"))
+    require(height**2 * h**2 + height * h / 10 < A(".00001"))
     require(1 / A(23).sqrt() - A(".02") > A(".18"))
     require(18 * 4 + A(".18") * 79 + 4 * 5 < 110)
-    require(
-        110 * h ** A("1.5") / A(10**9).sqrt() + 50 * h ** A("6.5") / 10**9 < A(".02")
-    )
+    require(110 / A(10**9).sqrt() + 50 / 10**9 < A(".02"))
     require(1 - A("-.35").exp() > A(".24"))
     require(A(".25").sin() > A(".24"))
     require(A(".85") ** 2 * A(".002") - A(".00034") > A(".001"))
     require(A(".01") * A(".0015") - 3 * A(".0015") ** 2 > A(".000007"))
     require(A(".08") / 2 - 3 * A(".08") ** 2 > A(".02"))
     require(A("1.06") * 17 / A(".24") ** 2 + 4 * 5 + A("1.06") * 55 * 3 + 1 < 1000)
-    print("verified scaled Gaussian and endpoint budgets")
+    require((5 * A(".01035")).exp() * (1 + 17 / (A(".24") ** 2 * 10**9)) < A("1.1"))
+    require(7 * 4400 + 7 * 35200000 + 11 < 3 * 10**8)
+    require(A(".3") / (1 - A(".000001")) < A(".4"))
+    print("verified scaled Gaussian, endpoint and coupling budgets")
 
 
 def phases():
     h = A(1) / 4
-    m = 10**9 / h**7
-    d = h**4 / 10**4
-    require(3 * m.log() / m < d * h / 10)
-    require(80 / (d * m) < A(".001") * h)
-    require(320 / (d**2 * m) <= 33 / h)
-    require(
-        4000 / (d * m * h ** A("1.5")) + 4200 / (A(".001") * m * h**6) < A(".025") * h
-    )
-    require(120 * (4100 / h**4 + 3 * m.log()) / (h * h * m) < A(".001") * h)
+    m = 10**9 / h**4
+    require(m.log() < 27 and A(27).exp() < 3 * m)
+    require(3 * A(27) / 10**9 < A(".99e-5"))
+    require(A(80) * 10**4 / 10**9 < A(".001"))
+    require(A(320) * 10**8 / 10**9 + 3 * h < 33)
+    require(A(8) * 10**4 / 10**9 < A(".001"))
+    require(A(80) * (4 + 3 * 27) / 10**9 < A(".001"))
+    require(A(".02") / A(".18") < A(".2"))
+    require(A(25).log() + 1 < 5)
     require(A(".9") * A.pi() / 4 > A(".5"))
     print("verified phase budgets at maximum h")
 

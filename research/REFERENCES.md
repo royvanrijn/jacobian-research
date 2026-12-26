@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2627 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2628 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -2282,6 +2282,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [S-unit points on analytic hypersurfaces](https://numdam.org/item/10.1016/j.ansens.2004.09.003.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-DIFFUSE-SUBRESULTANT-HEIGHT |
 | [Sabbah, Proximite evanescente II](https://www.numdam.org/item/CM_1987__64_2_213_0/) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Sampling Signals With Finite Rate of Innovation](https://www.ee.cuhk.edu.hk/~tblu/monsite/pdfs/vetterli0201.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-SIGNED-MATCHED-TAIL |
+| [Scaling for a one-dimensional directed polymer with boundary conditions](https://arxiv.org/abs/0911.2446) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SUPERCRITICAL |
 | [Schanuel's conjecture](https://github.com/openai/math/blob/0a7d702ba75db81ba09de7600adeefcd637588c1/preprints/Schanuels-conjecture-December-11-2026/paper.pdf) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; EXT-FACT-COMPLEX-SCHANUEL-0A7D702B, FACT-EIT-EULER-SCALE-EXCEPTION-BOUND, FACT-EIT-EULER-SCHANUEL-IMPLIES-SCALE-EXCEPTION-BOUND |
 | [Schanuel’s conjecture, verification status](https://math.mit.edu/~drew/schanuel/#Schanuel) | webpage | source_read | [factorial/image-rigidity/sources/sutherland-schanuel-2026-12-12.html](factorial/image-rigidity/sources/sutherland-schanuel-2026-12-12.html) :: Schanuel, target type, con-leche and comparison checks at 0a7d702b | 1 uses; EXT-FACT-COMPLEX-SCHANUEL-0A7D702B |
 | [Schémas en groupes de type (p,…,p)](https://www.numdam.org/item/10.24033/bsmf.1779.pdf) | paper | source_read | [arithmetic/sources/raynaud-group-schemes-1974.pdf](arithmetic/sources/raynaud-group-schemes-1974.pdf) :: Corollary 3.3.6, full faithfulness at e<ell-1 | 1 uses; ARITH-ABC-FREY-CARTAN-KUMMER-GOOD-COEFFICIENT-VALUATIONS |
