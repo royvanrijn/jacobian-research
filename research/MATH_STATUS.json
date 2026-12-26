@@ -401443,7 +401443,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+            "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -402470,11 +402470,16 @@
             "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
             "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
             "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP1–BP5 exclude ordered paths retaining one incident label on each side of three arms at a nonsimplex right contact, including finite annuli and small repairs."
           }
         ],
         "gap_kind": "mathematical",
         "endpoint_role": "alternative_method",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
@@ -407923,7 +407928,7 @@
           },
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+            "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
             "locator": "Unrestricted intervals and .920 checkpoint case split"
           },
           {
@@ -408950,9 +408955,14 @@
             "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
             "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
             "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP1–BP5 exclude ordered paths retaining one incident label on each side of three arms at a nonsimplex right contact, including finite annuli and small repairs."
           }
         ],
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "SRC-PIS-ALL-CELL-ACTIVE-GAP-DIMENSION-LIFT",
@@ -447460,7 +447470,7 @@
         "sources": [
           {
             "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-            "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+            "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
             "locator": "Unrestricted intervals, displayed open interval"
           },
           {
@@ -447537,10 +447547,15 @@
             "path": "plurality-stability/THREE_CELL_EXCLUSIVE_FIBER_CLOSURE.md",
             "sha256": "cac3b49e56b8028bed8d4c239da3005c898642a935154459d6186998dc510761",
             "locator": "EF1–EF3 force the regular tripod from one pair with exclusive fibers, including every maximizer with parallel normals on one pair interface."
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP1–BP5 exclude ordered paths retaining one incident label on each side of three arms at a nonsimplex right contact, including finite annuli and small repairs."
           }
         ],
         "gap_kind": "mathematical",
-        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights."
+        "next_action": "Beyond e=sqrt(2(1-r)) of 2 times 10^(-21), improve the initial trace and terminal energy bounds in TRF (3) and (11) and extend the STT2 winner disk range for capped packing. On [.9335,.935] only sqrt(E)>.00028 remains. RF2 and RF4 continue the comparison through .9335 on a refined width grid. Search pair prices at the next rate. Extend WT2 to disappearing labels or use the winner equation to force the WT3 relative error test. RC1 reduces the amplitude test through .98 to scaled radii up to five. Exclude greater exceptional length there. RE4 excludes every nontrivial orthogonal symmetry on the active plane. EF3 forces every pair to overlap on a positive measure of fibers in every active direction. Exclude such simultaneous overlap or rule out the central area or exterior sector violations required by CSB4–CSB5. GD6 now permits a first-weight cutoff of 5.5e-8 (1-r^2)^2 for actual nonsimplex maximizers. Exclude the remaining lower weights. BP5 offers a different target at a right contact. Produce two ordered boundary paths per arm across the required annulus or bound their repair cost by (8)."
       },
       {
         "id": "EXT-FACT-COMPLEX-SCHANUEL-0A7D702B",
@@ -478677,6 +478692,112 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON",
+        "title": "A Gaussian surface comparison with two boundaries per arm",
+        "kind": "claim",
+        "scope": "BP2–BP3 at .9335 <= r < 1 bound the tensor energy (2) below by the tripod derivative plus angular and length costs. Six nonnegative measures must dominate simple proper paths from zero to infinity in the specified 60-degree wedges, ordered at last radial hits. Internal proof with an exact scalar check.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_PAIR_SURFACE_WETTING_OBSTRUCTION.md",
+            "sha256": "4796cf35144724a56f426163c57692526d3e0fee27702269462f15f4fcb32d70",
+            "locator": "PW1, stress example only"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP2–BP3, (2)–(5)"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_six_boundary_paths.py",
+            "sha256": "f10b6fa138c4115e895f3b012c792c727a3add9cb2e70fae905159077c8f3892",
+            "locator": "Exact fraction check of the BP3 scalar table"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_ORIGIN_ARM_SURFACE_COMPARISON.md",
+            "sha256": "e4bda9a6fa005d6f297addd1ae676641f93565224596a3cd748bd686bc84cfb0",
+            "locator": "OA2–OA3, simplex normalization"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+        "title": "Ordered paths retaining one incident label force a tripod at contact",
+        "kind": "claim",
+        "scope": "For .9335 <= r < 1, any ordinary balanced planar three-cell global maximizer with derivative at most the tripod derivative and the six paths of BP1–BP3 is a tripod. Prescribed labels on narrow open angular strips along the wedge edges suffice. No connectedness, fixed pair types or bound on the number of junctions is assumed.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP1 and application of (5)"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_WEIGHTED_PERIMETER_CONTACT.md",
+            "sha256": "ed5c4be20f46abdc9e71fa5d7e19e04d07fa0301ed30d49059729447916fb4ab",
+            "locator": "WC1"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_CONNECTED_NETWORK_TOPOLOGY.md",
+            "sha256": "9952294d3b9ce2f54c1b7a6b5f31bf764e321951b741de7528527087a3cc12d5",
+            "locator": "Local graph structure only"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GLOBAL_OBSTRUCTIONS.md",
+            "sha256": "275e05e2ba083cd9302a6920bbae4d6aa3143ecbd193d8b7d4550c8c569eb462",
+            "locator": "G1–G3 and G20, junction structure"
+          }
+        ]
+      },
+      {
+        "id": "PIS-THREE-CELL-SIX-PATH-ANNULAR-REPAIR",
+        "title": "Finite annular paths and a positive repair cost at nonsimplex contacts",
+        "kind": "claim",
+        "scope": "On compact subbands of [.9335,1), nonsimplex planar maximizers subject to the same derivative sign require uniformly positive repair cost (6) to obtain the six paths. Paths across a sufficiently large finite annulus suffice for rigidity without conditions at the apex or at infinity. BP5 gives a sufficient repair budget 10^-40 h^14 and annulus (9), with h = sqrt(1-r^2). No unrestricted endpoint extension.",
+        "topic": "moments",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+            "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+            "locator": "BP4–BP5"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_GAUSSIAN_DISTANCE.md",
+            "sha256": "9bbd0f41e748cb2a1ac4e7cc8acb0b547d6a7ea5605292cefd7f1b4fced5d0ef",
+            "locator": "GD1–GD5"
+          },
+          {
+            "path": "plurality-stability/check_three_cell_gaussian_distance.py",
+            "sha256": "dad3a476208285fab89e6a205b9868eb3c1f9da0565fc97f600655bc5f027919",
+            "locator": "Distance constants"
+          },
+          {
+            "path": "plurality-stability/THREE_CELL_NEAR_ONE_EXACT.md",
+            "sha256": "72fda15edd198d401aa070dfab521fff7335877413b1208ca2bc6b2ce43ef0f7",
+            "locator": "Two endpoints of any strict failure interval, compactness"
+          },
+          {
+            "path": "plurality-stability/GAUSSIAN_SIMPLEX_DIMENSION_FREE_LOCAL_GROWTH.md",
+            "sha256": "3d9f54ba56c8c8efbf6e5f5b4e6eb0517e7c6a47f46c7c47e7ab05b438a9ad5f",
+            "locator": "DL1"
+          },
+          {
+            "path": "plurality-stability/POSITIVE_CORRELATION_CONTINUATION.md",
+            "sha256": "e5168b6ac46c7dda497e7285a731b16573e7ae362add67f41769deaa6557e427",
+            "locator": "Strong planar maximizer compactness"
+          }
+        ]
       }
     ],
     "implications": [
@@ -719309,7 +719430,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+          "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
           "locator": "Unrestricted intervals. Union of the two closed inner endpoints and the intervening open interval, followed by fixed-rate balanced voting transfer."
         },
         "dependency_coverage": "partial"
@@ -719324,7 +719445,7 @@
         "status": "proved",
         "proof": {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+          "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
           "locator": "Opening target. Specialize k=3 and d>=2, then apply the balanced voting implication."
         },
         "dependency_coverage": "partial"
@@ -745617,6 +745738,55 @@
           "sha256": "eda5910fb53c39f1127c101c147a83a529ad7f0606f0889fbc6d29ddc69a7343",
           "locator": "Corollary (A polynomial moment bound including all aliases)."
         }
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON",
+        "premises": [
+          "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+          "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+          "locator": "BP2–BP3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+        "premises": [
+          "EXT-PIS-BIERSTONE-MILMAN-SEMIANALYTIC-STRATIFICATION",
+          "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
+          "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+          "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT",
+          "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+          "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+          "locator": "BP1–BP3"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "DERIVE-PIS-THREE-CELL-SIX-PATH-ANNULAR-REPAIR",
+        "premises": [
+          "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+          "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+          "PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+          "PIS-THREE-CELL-STRICT-FAILURE-INTERVAL-TIED-ENDPOINTS"
+        ],
+        "conclusion": "PIS-THREE-CELL-SIX-PATH-ANNULAR-REPAIR",
+        "status": "proved",
+        "proof": {
+          "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+          "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+          "locator": "BP4–BP5, (6)–(9)"
+        },
+        "dependency_coverage": "partial"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1156654,7 +1156824,7 @@
         },
         {
           "path": "plurality-stability/THREE_CELL_COVERAGE.md",
-          "sha256": "cc2177f615b4a9e8393551207e750f0f6d7d46f91adae6dc7cdbeb970e245064",
+          "sha256": "ff54fafaecc27d23b5fc9f17391e3d061d2860aee6174d893783135a32aa8dc1",
           "role": "scope",
           "claims": [],
           "dependencies": [
@@ -1157015,7 +1157185,10 @@
             "PIS-THREE-CELL-SCALAR-SWITCH-CONFINEMENT-276",
             "PIS-THREE-CELL-EXCLUSIVE-FIBER-FINITE-HEIGHT",
             "PIS-THREE-CELL-EXCLUSIVE-FIBER-RIGIDITY",
-            "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES"
+            "PIS-THREE-CELL-OPTIMIZED-SIGN-OBSTRUCTION-ALL-RATES",
+            "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON",
+            "PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+            "PIS-THREE-CELL-SIX-PATH-ANNULAR-REPAIR"
           ],
           "gaps": [
             "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
@@ -1205054,6 +1205227,45 @@
             }
           ],
           "explanation": "A frequency tree locates all terms of significant total weight at a prescribed target. Bounded corrections give a separate joint terminal moment estimate."
+        },
+        {
+          "path": "plurality-stability/THREE_CELL_SIX_BOUNDARY_PATHS.md",
+          "sha256": "dfde989db05425956032864bbbda64939dbe0fdf6aa5a22ea93dcf827ab91870",
+          "role": "proof",
+          "claims": [
+            "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON",
+            "PIS-THREE-CELL-SIX-PATH-CONTACT-RIGIDITY",
+            "PIS-THREE-CELL-SIX-PATH-ANNULAR-REPAIR"
+          ],
+          "dependencies": [
+            "EXT-PIS-BIERSTONE-MILMAN-SEMIANALYTIC-STRATIFICATION",
+            "EXT-PIS-HT-MAXIMIZER-INTERFACE-VARIATIONS",
+            "PIS-THREE-CELL-DIMENSION-FREE-MEASURABLE-LOCAL-GROWTH",
+            "PIS-THREE-CELL-GAUSSIAN-DISTANCE",
+            "PIS-THREE-CELL-MAXIMIZER-REGULAR-TRIPLE-STRUCTURE",
+            "PIS-THREE-CELL-ORIGIN-ARM-DERIVATIVE-LOWER-BOUND",
+            "PIS-THREE-CELL-SIMPLEX-WEIGHTED-PERIMETER-RIGHT-CONTACT",
+            "PIS-THREE-CELL-STRICT-FAILURE-INTERVAL-TIED-ENDPOINTS"
+          ],
+          "gaps": [
+            "GAP-PIS-THREE-CELL-ALL-POSITIVE-CORRELATION-GLOBAL",
+            "GAP-PIS-THREE-CELL-DIRECT-GLOBAL-INEQUALITY",
+            "GAP-PIS-THREE-CELL-INTERMEDIATE-UNRESTRICTED"
+          ],
+          "statements": [],
+          "explanation": "BP1–BP5 exclude ordered paths retaining one incident label on each side of three arms at a nonsimplex right contact, including finite annuli and small repairs."
+        },
+        {
+          "path": "plurality-stability/check_three_cell_six_boundary_paths.py",
+          "sha256": "f10b6fa138c4115e895f3b012c792c727a3add9cb2e70fae905159077c8f3892",
+          "role": "evidence",
+          "claims": [
+            "PIS-THREE-CELL-SIX-PATH-SURFACE-COMPARISON"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact rational exponential bounds in BP3 for the excess arclength cost."
         }
       ]
     },

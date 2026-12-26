@@ -791,6 +791,14 @@ The comparison away from this neighborhood remains open.
 
 ## Routes tested against the whole remaining interval
 
+- **Two boundary paths per arm suffice at a right contact.**
+  [BP1–BP5](THREE_CELL_SIX_BOUNDARY_PATHS.md) exclude nonsimplex
+  maximizers with \(S'_r(A)\le S'_r(T)\) and six ordered paths in
+  wedges of half-angle \(30^\circ\) across a sufficiently large
+  finite annulus. Each path keeps just one incident label. Pair
+  changes, shared edges, extra junctions and backtracking are allowed.
+  BP5 gives an explicit annulus and repair budget.
+  Producing these paths at a hypothetical contact remains open.
 - **One pair with exclusive fibers suffices.** At every positive
   correlation below one, any balanced global maximizer with two labels
   absent from one another's fibers in a single active direction is the
