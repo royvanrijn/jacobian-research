@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2652 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2653 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7495 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7497 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -556,6 +556,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [An on-average Maeda-type conjecture in the level aspect](https://doi.org/10.1090/proc/15328) | paper | source_read | not retained; citation/application boundary recorded | 4 uses; ARITH-HECKE-MS-PAIR-DEGREES |
 | [An optimal Poincare-Wirtinger inequality in Gauss space](https://arxiv.org/pdf/1209.6469v2) | paper | source_read | [plurality-stability/sources/brandolini-chiacchio-henrot-trombetti-poincare-12096469v2.pdf](plurality-stability/sources/brandolini-chiacchio-henrot-trombetti-poincare-12096469v2.pdf) :: Theorem1.1 and mean-zero Rayleigh characterization, pp1-2 | 2 uses; EXT-PIS-CONVEX-GAUSSIAN-POINCARE-ONE, PIS-ALL-CELL-CONVEX-COVARIANCE-FIRST-MOMENT-GAP, PIS-ALL-CELL-STANDARD-INITIAL-SPECTRAL-MINIMUM |
 | [An unavoidable set of D-reducible configurations](https://arxiv.org/pdf/0905.0043v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-COMB-STEINBERGER-UNAVOIDABILITY |
+| [An uncertainty principle for cyclic groups of prime order](https://arxiv.org/pdf/math/0308286v6) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-QUARTIC-FIELD |
 | [An unexpected encounter with Cauchy and Lévy](https://arxiv.org/abs/1505.01957) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; MATHIEU-GROUND-FIELDS-COMPACT-ARRANGEMENT-RATIONAL-HEIGHT |
 | [Analytic Combinatorics](https://algo.inria.fr/flajolet/Publications/book061023.pdf) | book | source_read | not retained; citation/application boundary recorded | 1 uses; GAUSSIAN-W-AFFINE-POSITIVE-MULTIROOT-DIVERGENCE |
 | [Analytic Continuation of Chern-Simons Theory](https://arxiv.org/abs/1001.2933) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-EVENTUAL-SQUARE-BASIS, FACT-EVENTUAL-SQUARE-HANDLES, FACT-EVENTUAL-SQUARE-STOKES |
@@ -958,7 +959,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [DLMF, Gamma Function, Infinite Products](https://dlmf.nist.gov/5.8.E2) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-PF-SIGNED-GAMMA-STRUCTURE, FACTORIAL-MULTIVARIATE-PF-TWO-DECONVOLUTION-COLLISIONS |
 | [Does the Jones polynomial detect the unknot?](https://arxiv.org/pdf/math/0012086) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; GAP-JONES-UNIT-POLYNOMIAL-NONTRIVIAL-KNOT, JONES-BIGELOW-SPECIALIZED-WITNESS-POWERS |
 | [Dold-Kan](https://stacks.math.columbia.edu/tag/019D) | web_reference | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-HECKE-REAL-BAR, EXT-HECKE-REAL-DOLD-KAN |
-| [Doubly transitive lines I: Higman pairs and roux](https://arxiv.org/pdf/1806.09037v3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS |
+| [Doubly transitive lines I: Higman pairs and roux](https://arxiv.org/pdf/1806.09037v3) | paper | source_read | not retained; citation/application boundary recorded | 2 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-AXIAL-GALOIS, JAC-PLANE-SIXTEEN-TWENTY-FOUR-PERMUTATION-RANK |
 | [Drei Sätze über die n-dimensionale euklidische Sphäre](https://doi.org/10.4064/fm-20-1-177-190) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; EXT-PIS-BORSUK-ULAM-ODD-MAP, PIS-MAXIMIZER-BISECTING-REFLECTION-COPIES |
 | [Dwork’s congruences for the constant terms of powers of a Laurent polynomial](https://arxiv.org/pdf/1306.5811v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-RM-DELANNOY-BLOCKS, CM-RM-DELANNOY-EVEN-RUNS |
 | [Dynamic Computations Inside the Algebraic Closure of a Valued Field](https://arxiv.org/pdf/2202.05512) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-UNIT-RESIDUE-TWO-ROOT-FEASIBILITY |

@@ -389,6 +389,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Common partial degree 24 with leading-coefficient degree below 1008 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SCALAR_RAMIFICATION.md) |
 | The axial root action cannot contain the alternating group | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_GALOIS.md) |
 | An axial field must intersect a cyclotomic extension or admit a scalar radical | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_GALOIS.md) |
+| The axial field must contain a cyclic quartic field or admit a scalar radical | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_PHASES.md) |
+| Restrictions on the permutation rank and full cycles of the axial root action | Internal result | proved | [Source](planar-degree-frontier/PLANAR_AXIAL_PHASES.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 
