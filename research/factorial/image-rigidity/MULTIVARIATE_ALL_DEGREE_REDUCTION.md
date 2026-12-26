@@ -214,7 +214,8 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | --- | --- |
 | None, \(15\le N\le90\) | \(1/20<S_{\rm sh}<7\) |
 | None, \(91\le N\le240\) | \(1/20<S_{\rm sh}<27/4\) |
-| None, \(N\ge241\) | \(1/20<S_{\rm sh}<13/2\) |
+| None, \(241\le N\le10^6\) | \(1/20<S_{\rm sh}<13/2\) |
+| None, \(N\ge10^6+1\) | \(1/20<S_{\rm sh}<11/2\) |
 | One side with \(P=1,\ 15\le N\le80\) | \(17/40<S_{\rm sh}<4\) |
 | One side with \(P=1,\ 81\le N\le150\) | \(17/40<S_{\rm sh}<7/2\) |
 | One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
@@ -222,7 +223,7 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | One side with \(P=1,\ 1501\le N\le3000\) | \(17/40<S_{\rm sh}<29/10\) |
 | One side with \(P=1,\ N\ge3001\) | \(17/40<S_{\rm sh}<57/20\) |
 
-In the three fully shared rows, exclude also the following
+In the four fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
 \(\sum_i d_i^3/a_i^2\ge0\), with \(d_i=b_i-a_i\). Put
 \(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
@@ -264,7 +265,7 @@ steps before taking absolute values sharpens the estimates on
 the first sixteen terms of the velocity sum.
 
 The [Poisson comparison](MULTIVARIATE_SHARED_POISSON_BOUND.md)
-gives the three upper thresholds for fully shared supports. Thus
+gives the first three upper thresholds for fully shared supports. Thus
 \(S_{\rm sh}\ge7\) suffices at every order. Paired root disks handle
 the first 36 starting orders from 14. For larger orders the
 [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) use the signed
@@ -274,6 +275,16 @@ tail and row costs covered by the directed curvature gain.
 This estimates the exponential of a truncated logarithm through
 the midpoint. The baseline central bound has exponential rate
 \(\log2-S_{\rm sh}/8\), limiting this particular approach.
+
+The [Gamma integral split](MULTIVARIATE_SHARED_GAMMA_SPLIT.md)
+goes below this barrier. For \(n\ge10^6\) it gives strict angular
+interlacing with simple roots on \(11/2\le S_{\rm sh}\le13/2\).
+Here every cross-order angular gap exceeds \(1/(2n(n+1))\) radians.
+The two halves split a log Gamma density at zero, keeping the
+entire binomial power at the dividing point. A separate optimal
+Fourier frequency for each row gives a real bound on the shifted
+density. The saddle value supplies the gain near the positive ray
+and the angular factor supplies it away from that ray.
 
 ### The private-degree-five branch
 
