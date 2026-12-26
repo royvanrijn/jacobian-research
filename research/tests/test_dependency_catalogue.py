@@ -950,6 +950,34 @@ class RetainedDependencyTests(unittest.TestCase):
         for key in (high, finite, scalar):
             self.assertEqual(missing[key]["state"], "proved", key)
 
+    def test_rational_abc_import_and_numerical_height_routes(self):
+        alpoge = "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT"
+        logarithmic = "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+        common = (
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+            "ARITH-ABC-LOG-TO-MAXIMUM",
+            "ARITH-ERDOS935-EFFECTIVE-WIDTH",
+            "ARITH-ERDOS137-SIXTH-ROOT-CUTOFF",
+        )
+        sharper = (
+            "ARITH-ABC-ALPOGE-MAX-FORM",
+            "ARITH-ERDOS939-ABC-HEIGHT-ALPOGE",
+            "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE",
+            "ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+            "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+        )
+        for missing in ((), (alpoge,), (logarithmic,), (alpoge, logarithmic)):
+            state = self.graph.evaluate({key: "open" for key in missing})
+            for key in common:
+                self.assertEqual(state[key]["state"], "open" if len(missing) == 2 else "proved", key)
+            for key in sharper:
+                self.assertEqual(state[key]["state"], "open" if alpoge in missing else "proved", key)
+                self.assertFalse(self.graph.nodes[key]["formal_verification"], key)
+            for key in ("EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
+                        "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
+                        "GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE"):
+                self.assertEqual(state[key]["state"], "open", key)
+
     def test_constant_fibre_outer_faces_and_gate_equivalence(self):
         gate = "MOMENTS-TWO-BASE-GATE"
         safety = "MOMENTS-TWO-BASE-SAFETY"

@@ -266,7 +266,7 @@ For example, set \(L_4=\log_2\log_2\log_2\log_2 m\), where each log is to base t
 \[
  Q_2(P_r(m))\le C'_r m^{2+12800000D_r/L_4}.
 \]
-This proves #935(i) for every fixed width and retains the bound \(m^{2+o(1)}\) along any changing widths with \(M_r\le m,\ D_r=o(L_4),\ \log C'_r=o(\log m)\). Such unbounded widths exist by taking successive finite maxima of the constants and letting \(m\) cross the corresponding thresholds. The thresholds are far beyond practical computation.
+This proves #935(i) for every fixed width and retains the bound \(m^{2+o(1)}\) along any changing widths with \(M_r\le m,\ D_r=o(L_4),\ \log C'_r=o(\log m)\). Such unbounded widths exist by taking successive finite maxima of the constants and letting \(m\) cross the corresponding thresholds. The [three-level variant (E)](ALPOGE_ABC_RATIONAL_STATEMENT.md#a-shorter-threshold-at-variable-width) replaces the exponent loss by \(48D_r/L_3\) for \(L_3=\log_2\log_2\log_2 m\ge182\) and \(m\ge M_r\). The thresholds are far beyond practical computation.
 
 ## Sharp exponent and the two products
 
@@ -369,7 +369,7 @@ endpoint and monotonicity of the difference. This proves the claim.
 
 ## A sharper explicit cutoff in every width
 
-Put \(\eta=64000/406589\), \(J=T_4(20329453)\) and \(U=4J^{1/6}\).
+The [direct multiplier argument (F)](ALPOGE_ABC_RATIONAL_STATEMENT.md#an-all-width-cutoff-for-erdős-137) gives \(M<T_3(150)^{10}\) for powerful products. Here we retain the route from the logarithmic inequality alone. Put \(\eta=64000/406589\), \(J=T_4(20329453)\) and \(U=4J^{1/6}\).
 Then **every powerful block of width at least three has \(M\le U\)**.
 Moreover for **every integer \(k>\sqrt U\)** the minimum of \(S_k(n)\)
 over \(n\ge0\) equals \(\pi_R(k)\).

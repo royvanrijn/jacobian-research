@@ -32,7 +32,7 @@ Then \(1/\eta\le\max(3,j)\), \(50q+3\le10^7j\) and \((1-\eta)(1+\delta)\ge1\). C
 \[
  c\le\max\{T_4(10^7j),\operatorname{rad}(abc)^{1+\delta}\}.
 \]
-This implies (1) with room to spare. The same proof allows replacement of every \(B_j\) in the deductions below by \(T_4(10^7j)\). No estimate of a multiplier in front of the radical is needed.
+This implies (1) with room to spare. The same proof allows replacement of every \(B_j\) in the deductions below by \(T_4(10^7j)\). The [project 11 multiplier inequality](ALPOGE_ABC_RATIONAL_STATEMENT.md#the-numerical-radical-inequality) independently implies the numerical (L). Its bound (C) permits the smaller \(T_3(12j+79)\) for every use of \(B_j\) below.
 
 ## Uniform counts and a moving radical budget
 
@@ -122,9 +122,9 @@ python3 research/arithmetic/verify_erdos935_abc_export.py .scratch/width3 .scrat
 
 Suppose \(a+b=c\) is a positive primitive \((p,q,r)\)-full triple with integers \(p,q,r\ge2\) and \(1/p+1/q+1/r<1\). The greatest reciprocal sum strictly below one is \(41/42\). To see this, sort the orders as \(u\le v\le w\). For \(u\ge4\) the sum is at most \(3/4\). For \(u=3\), the choice \(v=3\) requires \(w\ge4\), and \(v\ge4\) gives at most \(1/3+2/4\). For \(u=2\), the choice \(v=2\) is impossible. The choices \(v=3,4,\ge5\) give upper bounds \(1/2+1/3+1/7\), \(1/2+1/4+1/5\), and \(1/2+2/5\), respectively. The first is attained at \((2,3,7)\).
 
-The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, by (1). A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
+The [radical inclusion](ABC_EXCEPTIONAL_SET_AND_POWERFUL_TRIPLES.md#radical-and-powerfulness-scopes) gives \(R=\operatorname{rad}(abc)<c^{41/42}\), since \(a,b<c\) and \(\operatorname{rad}(m)\le m^{1/s}\) for \(s\)-full \(m\). At \(\delta=1/41\), \(R^{1+\delta}<c\), so (1) gives **\(c\le B_{42}\)** uniformly in the orders. The [three-level bound](ALPOGE_ABC_RATIONAL_STATEMENT.md#consequences-for-full-triples-and-short-blocks) sharpens this to \(c<T_3(583)\). In particular the count is bounded as \(X\) grows throughout the range of the [high-powerful primitive counting result](POWERFUL_TRIPLES_ABC_ENDPOINT_TRANSFER.md) with reciprocal sum below one, by (1). A fixed-target count without a full target, or a count with common factors, needs its own reduction. For example, scaling an admissible triple by powers of a new prime can preserve fullness and produces unbounded height.
 
-For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The [extended search](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#direct-coverage-of-the-public-height-bound) rules out \(\max(a,b)<2^{74}\). The effective \(abc\) bound alone leaves a residual range. The [Family 385 height proof](Erdos939.lean) gives \(c<2^{74}\), so the search excludes every primitive 4-full sum.
+For [Erdős #939](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md), \(R^4\le abc\le c^3/4\). Use \(\delta=1/3\) in (1) to obtain the sharper **\(c\le B_4\)** for any primitive 4-full solution. The same application of (C) gives \(c<T_3(127)\). The [extended search](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md#direct-coverage-of-the-public-height-bound) rules out \(\max(a,b)<2^{74}\). The effective \(abc\) bound alone leaves a residual range. The [Family 385 height proof](Erdos939.lean) gives \(c<2^{74}\), so the search excludes every primitive 4-full sum.
 
 ## Erdős #364 and width three in #137
 
@@ -136,7 +136,7 @@ For an integer \(t\ge2\),
 \]
 This is already a positive primitive sum. If \(t-1,t,t+1\) are powerful, \(R\le((t-1)t(t+1))^{1/2}<t^{3/2}\). Thus (1) at \(\delta=1/3\) gives **\(t^2\le B_4\)**. This is the effective version of [Granville’s reduction on p. 996](https://dms.umontreal.ca/~andrew/PDF/polysq3.pdf#page=6). It makes the [existence question](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) a finite test with an astronomical upper limit. Equation (2) uses spacing one.
 
-For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md), the hypothesis is that the product in (2) is powerful. Any odd prime divides at most one term. When \(t\) is even the terms are pairwise coprime, so all three are powerful. When \(t\) is odd, one even neighbor has 2-adic valuation one and the other has valuation at least two. The middle term and the other even neighbor are powerful, and dividing the valuation-one neighbor by two makes it powerful. These conditions also suffice for the product to be powerful. In both parity cases the product itself gives \(R<t^{3/2}\), so **\(t^2\le B_4\)** here as well. A witness for #364 is a width-three witness for #137 with start \(n=t-2\). The converse for width three requires the odd-center alternative to be excluded, or the particular witness to satisfy individual powerfulness.
+For width three in [Erdős #137](ERDOS_137_UNIFORM_SMALL_COEFFICIENT_COUNTS.md), the hypothesis is that the product in (2) is powerful. Any odd prime divides at most one term. When \(t\) is even the terms are pairwise coprime, so all three are powerful. When \(t\) is odd, one even neighbor has 2-adic valuation one and the other has valuation at least two. The middle term and the other even neighbor are powerful, and dividing the valuation-one neighbor by two makes it powerful. These conditions also suffice for the product to be powerful. In both parity cases the product itself gives \(R<t^{3/2}\), so **\(t^2\le B_4\)** here as well. In both problems [the stronger bound (C)](ALPOGE_ABC_RATIONAL_STATEMENT.md#consequences-for-full-triples-and-short-blocks) gives \(t^2<T_3(127)\). A witness for #364 is a width-three witness for #137 with start \(n=t-2\). The converse for width three requires the odd-center alternative to be excluded, or the particular witness to satisfy individual powerfulness.
 
 The [progression estimates and odd-center reduction](ERDOS_137_ODD_CENTERS.md) separate the conditional exclusion of #364 from the remaining upper and lower neighbor tests in #137.
 
@@ -280,8 +280,8 @@ PASS
 ~~~
 
 This is an internal finite computation. Together with the
-[two-determinant cutoff](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md#a-sharper-explicit-cutoff-in-every-width)
-it confines any witness to \(10^{19}<M\le4T_4(20329453)^{1/6}\).
+[three-level cutoff (F)](ALPOGE_ABC_RATIONAL_STATEMENT.md#an-all-width-cutoff-for-erdős-137)
+it confines any witness to \(10^{19}<M<T_3(150)^{10}\).
 
 ### How the density test depends on Erdős 942
 
@@ -401,7 +401,7 @@ Divide the block into \(j=\lfloor k/3\rfloor\) disjoint consecutive triples, dis
 \[
  R<2^{45/2} k^{3/2} t^{3/2}.
 \]
-If \(k\le n^{1/4}\), use \(k\le t^{1/4}\) and \(\delta=1/32\) in (1). When \(t^2>B_{33}\), the inequality forces \(t^{17/256}<2^{1485/64}\), hence \(t<2^{350}\). In this width range every powerful block therefore satisfies
+If \(k\le n^{1/4}\), use \(k\le t^{1/4}\) and \(\delta=1/32\) in (1). When \(t^2>B_{33}\), the inequality forces \(t^{17/256}<2^{1485/64}\), hence \(t<2^{350}\). In (3) one may replace \(B_{33}\) by \(T_3(475)\) using (C). In this width range every powerful block therefore satisfies
 \[
  n\le \max\{2^{350},\lfloor\sqrt{B_{33}}\rfloor\}.                         \tag{3}
 \]

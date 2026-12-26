@@ -1,0 +1,27 @@
+Alpöge, Anonymous and Claude, rational abc inequality
+Andrew V. Sutherland's readable edition
+https://github.com/AndrewVSutherland/alpoge-anon-claude
+Commit d4095ece07abc1a29b3b774a14932f72dc158b13
+Project 11 tree c59dd96eff422c720546b70d35812fba382bbbe2
+Lean v4.34.1, Mathlib d13f23b
+
+Files inspected in the pinned edition, identified by Git blob
+96c94e700db5d0f1a9d09d5844323d6f15fdc96b  projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationals.lean
+2c89ebaffac0f59b33291afd6d6219f4cef53f25  projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationalsProved.lean
+8660759994ddf59dac5be9476ea7d6e25637e4c6  projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean
+20d2a00dfd46078c1c2c5af7388c06d5882b6e69  VERIFICATION.md
+
+The AbcInequalityRationalsProved row of VERIFICATION.md records
+a build with zero errors, challenge comparisons by con-leche and
+con-ron, checks by both kernels, nanoda, Lean default and paranoid,
+the comparator and closure replays. The comparison targets omit the
+placeholder proof in the December 7 challenge. The release identifies
+the standard Lean axioms as the allowed axiom set.
+
+The proof entry is AbcInequalityRationalsProof.theoremProved.
+The solution identifies the four definitions and its theorem type by
+reflexivity. Arithmetic.abcInequalityRationals is the first projection
+of Arithmetic.AbcPolynomialMethod.abc_and_logarithmicRadicalBound.
+
+These are external verification records. This index identifies inputs
+and the declaration checked. It is not a replay or a Lean development.

@@ -124857,7 +124857,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal replay of the solution export using con-leche and con-ron, with target type and four definitions matched to the challenge. The tower comparison is a written proof.",
+          "verification_note": "Internal replay of the solution export using con-leche and con-ron, with target type and four definitions matched to the challenge. The tower comparison is a written proof. The numerical logarithmic inequality also follows from the imported project 11 theorem.",
           "dependency_coverage": "partial"
         },
         {
@@ -125013,7 +125013,7 @@
         },
         {
           "id": "ARITH-ERDOS137-SIXTH-ROOT-CUTOFF",
-          "title": "Sharper all-width cutoff and Ramanujan minimum",
+          "title": "Four-level sixth-root cutoff and Ramanujan minimum",
           "state": "proved",
           "scope": "Set U=4 T_4(20329453)^(1/6), with T_0(x)=x and T_(i+1)=2^T_i. All powerful blocks of width at least three end by U. For every integer k>sqrt(U), the minimum number of simple primes over starts n>=0 is pi_R(k).",
           "canonical_source": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
@@ -125025,7 +125025,7 @@
           "formal_verification": false,
           "external_review": false,
           "review_status": "internal_only",
-          "verification_note": "Internal application of the external log inequality. Only the imported inequality has kernel replay. The sixth-root bound uses the factorization in the five-entry test, with a different radical exponent.",
+          "verification_note": "Internal application of the external log inequality. Only the imported inequality has kernel replay. The sixth-root bound uses the factorization in the five-entry test, with a different radical exponent. The three-level cutoff also implies this numerical conclusion.",
           "dependency_coverage": "partial",
           "graph_scope_note": "Set U=4 T_4(20329453)^(1/6), with T_0(x)=x and T_(i+1)=2^T_i. All powerful blocks of width at least three end by U. For every integer k>sqrt(U), the minimum number of simple primes over starts n>=0 is pi_R(k)."
         },
@@ -141574,13 +141574,14 @@
         },
         {
           "id": "ARITH-ABC-ALPOGE-MAX-FORM",
-          "title": "Maximum form of Alpöge's rational abc statement",
+          "title": "Three-level maximum and strict radical bounds for rational abc",
           "state": "proved",
-          "scope": "Assuming Alpöge's rational statement (c<=T_3(12n+90)rad(abc)^(1+1/(n+1)), no proof released), for every integer n>=0 and positive primitive a+b=c, c<=max(T_3(12n+91),rad(abc)^(1+2/(n+1))). Hence for delta>0 and j=1+ceil(1/delta), c<=max(T_3(24j+55),rad(abc)^(1+delta)).",
+          "scope": "For positive primitive a+b=c and R=rad(abc), c<=max(T_3(12n+91),R^(1+2/(n+1))) for n>=0 integral. For delta>0 and j=1+ceil(1/delta), R^(1+delta)<=c implies c<=T_3(12j+78)^(j^2)<T_3(12j+79). Thus c>=T_3(12 ceil(1/eta)+79) implies R>c^(1-eta) for 0<eta<1.",
           "evidence": [
-            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean"
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt"
           ],
-          "verification_note": "Written deduction from an unproved Lean statement. The hypothesis is Alpöge's AbcInequalityRationals.lean, whose theorem is sorry. No formal check of the application.",
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
           "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
           "checker": null,
           "artifact_hash": null,
@@ -141593,13 +141594,14 @@
         },
         {
           "id": "ARITH-ERDOS939-ABC-HEIGHT-ALPOGE",
-          "title": "Conditional abc cutoff for primitive 4-full triples in Erdős #939 from Alpöge's statement",
+          "title": "Three-level abc cutoff for primitive 4-full triples in Erdős #939",
           "state": "proved",
-          "scope": "Assuming Alpöge's rational abc statement (no proof released), every primitive 4-full solution a+b=c has c<=T_3(151). The unconditional cutoffs are tow_6(4*10^15) and T_4(4*10^7).",
+          "scope": "Every primitive 4-full sum a+b=c has c<=T_3(126)^16<T_3(127). The separate Family 385 exclusion is stronger.",
           "evidence": [
-            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean"
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt"
           ],
-          "verification_note": "Written deduction from an unproved Lean statement. The hypothesis is Alpöge's AbcInequalityRationals.lean, whose theorem is sorry. No formal check of the application.",
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
           "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
           "checker": null,
           "artifact_hash": null,
@@ -141612,13 +141614,90 @@
         },
         {
           "id": "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE",
-          "title": "Conditional abc center cutoff for Erdős #364 from Alpöge's statement",
+          "title": "Width-three center cutoff for Erdős #364 and #137",
           "state": "proved",
-          "scope": "Assuming Alpöge's rational abc statement (no proof released), an integer center t>=2 with t-1,t,t+1 powerful satisfies t^2<=T_3(151).",
+          "scope": "Every integer t>=2 with powerful product (t-1)t(t+1) satisfies t^2<=T_3(126)^16<T_3(127). This includes individually powerful entries.",
           "evidence": [
-            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean"
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
           ],
-          "verification_note": "Written deduction from an unproved Lean statement. The hypothesis is Alpöge's AbcInequalityRationals.lean, whose theorem is sorry. No formal check of the application.",
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
+          "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT",
+          "title": "Uniform three-level height for hyperbolic full triples",
+          "state": "proved",
+          "scope": "For positive primitive (p,q,r)-full sums a+b=c with integers p,q,r>=2 and 1/p+1/q+1/r<1, c<=T_3(582)^1764<T_3(583).",
+          "evidence": [
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+          ],
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
+          "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+          "title": "A three-level threshold for varying widths in Erdős #935",
+          "state": "proved",
+          "scope": "For r>=2 and the constants in (12), 0<eta<1/2, m>=max(M_r,T_3(12 ceil(1/eta)+79)) gives Q_2(P_r(m))<=C'_r m^(2+2D_r eta). For L_3=log_2 log_2 log_2 m>=182 and m>=M_r the exponent is at most 2+48D_r/L_3, also for variable r.",
+          "evidence": [
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+          ],
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
+          "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "checker": null,
+          "artifact_hash": null,
+          "proof_type": "written",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial"
+        },
+        {
+          "id": "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+          "title": "Three-level all-width cutoff and Ramanujan minimum for Erdős #137",
+          "state": "proved",
+          "scope": "Put K=T_3(150). Every powerful product of k>=3 consecutive positive integers ends at M<K^10. For every integer k>=K^5, min over n>=0 of S_k(n) equals pi_R(k).",
+          "evidence": [
+            "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+            "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
+            "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
+          ],
+          "verification_note": "Written deduction from the project 11 rational abc theorem. The upstream verification report concerns the input. No local formalization, independent replay or external review of this deduction.",
           "canonical_source": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
           "checker": null,
           "artifact_hash": null,
@@ -155059,7 +155138,7 @@
         {
           "node": "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE",
           "kind": "mathematical",
-          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.",
+          "question": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000.",
           "source": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md"
         },
         {
@@ -155430,7 +155509,7 @@
         "The standalone paper Erdős Problem 943 and the Asymptotics of Square-Full Triples uses OpenAI’s joint radical theorem to prove the upper bound in Erdős 943 and uniform bounded differences. Lean checks the pointwise theorem, both Formal Conjectures signatures, and the large-cube estimate for real cutoffs. The written conic analysis and this tail estimate give error exponents 3/7 for primitive entries and primitive roots and 7/16 for the unrestricted two-term count, up to epsilon. The joint law of log gcd/log X and the cube factors has sharp uniform error O(1/log X). The conic computation also recovers the Browning–Van Valckenborgh lower bound despite the omitted gcd sum in the published inversion. With only four factors the savings are 1/22 and 1/24. The separate research proof now gives power savings with three factors via a quadratic 3-torsion mean and spacing after taking cube roots. The published preprint (Hexagon 2612.02061v1) contains the reduction only. Palomar registration PALOMAR-2026-12-18-000012 covers the Erdős 943 upper bound. The density normalization, uniform conic estimate, second term and joint limiting law remain written proofs.",
         "Under the large-cube tail for square-full triples, supplied for instance by V_4, the least representative of each ratio gives B sqrt(X) distinct ratios to leading order. Under the same input, ratios occurring at least r times have count asymptotic to C sqrt(X)/r for r tending to infinity with r=o(sqrt(X)). Sampling a triple gives a uniform limit for twice the log multiplicity divided by log X.",
         "Ordered pairs of square-full triples sharing a ratio have unconditional terms of orders X, X^(5/6) and X^(2/3) with signs +,-,+, also after removing the diagonal. Their collision probability is unconditionally O(1/(log X)^2). The square-full ratio profile has corrections -C_1 r^(-1/3) and +C_2 r^(-2/3) with both constants positive. Under the respective triple-count inputs, independent uniform triples have matching ratios with probability asymptotic to a positive constant over (log X)^2 at orders (2,2,2), and with a positive limiting probability when all three orders are at least three. Shannon entropy diverges in the first case and converges in the second.",
-        "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two-determinant estimate and the external log inequality confine #137 to M<=4 T_4(20329453)^(1/6). The multiplier thresholds for #364 and #939 are necessary conditions only.",
+        "Every consecutive product of width at least three ending by 10^19 has a simple prime. The two determinants and the project 11 multiplier give M<T_3(150)^10 in #137 and the exact Ramanujan minimum for k>=T_3(150)^5. The numerical log inequality also follows from project 11. The multiplier tests alone are necessary conditions for #364 and #939. The Family 385 exclusion of #939 is separate.",
         "For every fixed length k>=4 the unrestricted count of increasing powerful progressions has a positive square-root term and a negative cube-root term with error exponent 3/11 up to epsilon by whole-factor selection. The gcd-one count is subpower and needs only ordinary abc and the elliptic bound. Under the uniformity assumptions (U) and (E) of the companion note, matching squarefree parts improves the exponent to 1/4. Alternatively AP-Lift uses bounded-degree point uniformity and (F) on fields of restricted ramification in Lemma 3.1. Both quarter-power routes retain the joint radical input. The alternative does not establish (E) for arbitrary sets.",
         "Actual balanced and critical rectangular kernel graphs have O(1) edges and simple six-cycles by the common radical divisor bound in dimensions six and seven, respectively. This controls each selected-edge residual. Compatible kernel pairs without actual representations, modular collisions and auxiliary covers still need their own arguments. At the full subpower input, actual three-full carrier capacity satisfies (15) even at eta=1/28.",
         "The effective integer abc route gives x <<_epsilon |y^2-x^3|^(2+epsilon) for all positive integers x,y with nonzero difference. Audits of the independent cubic-field and Padé method remain separate.",
@@ -288106,12 +288185,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "A uniform cutoff for primitive full triples"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Multiplier targets for the two primitive questions"
           },
           {
@@ -308943,7 +309022,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Imported height bound"
           }
         ]
@@ -360717,12 +360796,12 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Multiplier targets for the two primitive questions"
           },
           {
@@ -365810,7 +365889,7 @@
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #365 and the Pell periods"
           },
           {
@@ -430480,7 +430559,7 @@
             "locator": "Appendix A, Theorem A.1"
           }
         ],
-        "audit_boundary": "The printed proof remains a separate verification obligation. The externally checked log inequality independently gives the numerical bound. Alpöge's statement-only AbcInequalityRationals.lean (theorem := sorry) is not a second source for this audit.",
+        "audit_boundary": "The printed proof remains a separate verification obligation. Both the OpenAI logarithmic inequality and the project 11 multiplier imply the numerical maximum without certifying the printed derivation.",
         "next_action": "Audit the written proof of Appendix A and its inputs. This is no longer needed for the integer maximum inequality."
       },
       {
@@ -430493,31 +430572,31 @@
         "origin": "internal",
         "evidence_type": "mathematical_obligation",
         "dependency_coverage": "partial",
-        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<=4 T_4(20329453)^(1/6). Under (15.21) it has log k<10^6 and log M<28400000.",
+        "scope": "Can a block of width k>=3 have powerful product? A witness must end at 10^19<M<T_3(150)^10. Under (15.21) it has log k<10^6 and log M<28400000.",
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #364 and width three in #137"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #137 with growing width"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Explicit consequences for all widths"
           },
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "The all-width exclusion through ten to the nineteenth"
           },
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "A sharper explicit cutoff in every width"
           },
           {
@@ -430534,6 +430613,11 @@
             "path": "arithmetic/ERDOS_366_EVEN_POWERS.md",
             "sha256": "6e95b7d96350b4e66d3750190ef0377071c6ff22ac730d2afc0d6a9e1e5f035e",
             "locator": "The square-successor equivalence"
+          },
+          {
+            "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+            "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+            "locator": "An all-width cutoff for Erdős #137"
           }
         ],
         "next_action": "Check the progression estimate and resolve the remaining finite region. At width three use the square-successor equivalence and search the remaining odd mixed-valuation centers under the progression hypotheses. Larger widths need a uniform exclusion or a witness."
@@ -430571,7 +430655,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Five entries and one square target"
           }
         ]
@@ -430591,7 +430675,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Explicit consequences for all widths"
           }
         ],
@@ -430612,7 +430696,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Five entries and one square target"
           }
         ],
@@ -430933,7 +431017,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "Short windows inside a long block"
           }
         ]
@@ -430951,7 +431035,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "An elementary count for two repaired entries"
           }
         ]
@@ -430971,7 +431055,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "One spacing suffices"
           }
         ],
@@ -430992,7 +431076,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "One spacing suffices"
           }
         ],
@@ -431013,7 +431097,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "A subpower condition from Erdős 935"
           }
         ],
@@ -431034,7 +431118,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -431055,7 +431139,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "Fixed widths and finiteness"
           }
         ],
@@ -431321,7 +431405,7 @@
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
             "locator": "Scope and replay of the external input",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f"
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17"
           }
         ],
         "audit_boundary": "The challenge contains placeholders. Both local verified-mode kernel checks accepted the pinned solution export, with three foundational axiom declarations. The narrow interface comparison and Sutherland’s full comparator report support this import. No local source rebuild, Appendix A audit or formal proof of our applications."
@@ -431341,7 +431425,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "A short exponential sum sufficient for all widths"
           }
         ],
@@ -431362,7 +431446,7 @@
         "sources": [
           {
             "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-            "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+            "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
             "locator": "A short exponential sum sufficient for all widths"
           }
         ],
@@ -431804,7 +431888,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Enumeration and replay"
           },
           {
@@ -449959,7 +450043,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Uniform counts and a moving radical budget"
           }
         ],
@@ -449984,7 +450068,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Uniform counts and a moving radical budget"
           }
         ],
@@ -450009,7 +450093,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Uniform counts and a moving radical budget"
           }
         ],
@@ -450034,7 +450118,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Original rows on small-budget charts"
           }
         ],
@@ -450059,7 +450143,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "A uniform cutoff for primitive full triples"
           }
         ],
@@ -457788,7 +457872,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Uniform counts and a moving radical budget, application of the two-factor count at Y"
           }
         ],
@@ -460647,7 +460731,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #137 with growing width, elementary budget and disjoint triples up to the radical estimate"
           }
         ],
@@ -460874,7 +460958,7 @@
         "sources": [
           {
             "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-            "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
             "locator": "Erdős #137 with growing width, first displayed prime budget"
           }
         ],
@@ -461191,8 +461275,8 @@
       },
       {
         "id": "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
-        "title": "Alpöge's rational abc statement: Lean statement without a proof",
-        "scope": "For every integer n>=0 and positive coprime naturals a+b=c, c<=T_3(12n+90)*rad(abc)^(1+1/(n+1)), with T_0(x)=x and T_{i+1}(x)=2^T_i(x). The released Lean file ends in theorem statement := sorry.",
+        "title": "Rational abc with an explicit three-level multiplier",
+        "scope": "For every integer n>=0 and positive coprime naturals a+b=c, c<=T_3(12n+90)*rad(abc)^(1+1/(n+1)), with T_0(x)=x and T_{i+1}(x)=2^T_i(x).",
         "topic": "arithmetic",
         "kind": "source",
         "status": "proved",
@@ -461202,14 +461286,22 @@
           {
             "path": "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
             "sha256": "3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af",
-            "locator": "AbcStatement.tower, NaturalInequalityAt, AbcInequality and Statement; the final declaration is sorry"
+            "locator": "Original challenge, definitions of naturalRadical, NaturalInequalityAt, tower and AbcInequality. Only the challenge ends with a placeholder."
+          },
+          {
+            "path": "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+            "sha256": "7843adf5d335d60fc5b7ac779ed9601a64907f6db81389caad8c18b7c65211f3",
+            "locator": "Project 11 tree and blobs for the solution, theorem type, construction and verification report"
+          },
+          {
+            "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+            "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+            "locator": "The imported inequality, formula (A) and source comparison"
           }
         ],
-        "evidence_type": "external_hypothesis",
-        "assumptions": [
-          "Alpöge, AbcInequalityRationals.lean (statements_only.tar.gz): UNPROVEN, theorem statement := sorry, no proof released"
-        ],
-        "audit_boundary": "Statement text only. Each of the 41 files in the archive has one sorry in its final theorem, so this is no theorem, formal verification or independent replay. It does not audit the printed derivation of the OpenAI maximum bound, which concerns a different argument. Retrieved 2026-12-15, archive SHA-256 8320c39d8c43ba74d4ba5d3b2e3bb87a6340764d1c2e5d923d3f99f848636796."
+        "evidence_type": "external_theorem",
+        "audit_boundary": "The proof target matches the challenge definitions. Sutherland reports successful kernel checks, comparisons and closure replay. Imported result only. No local transitive proof audit, Lean build or export replay. This does not resolve the separate manuscript audit.",
+        "citation": "Alpöge, Anonymous and Claude, project 11, AbcInequalityRationalsProof.theoremProved. Sutherland readable edition d4095ece07abc1a29b3b774a14932f72dc158b13."
       },
       {
         "id": "SRC-ERDOS939-FIVE-DEGREE-RANGE-CHECKS",
@@ -481314,6 +481406,28 @@
             "path": "plurality-stability/THREE_CELL_WINNER_TRACE.md",
             "sha256": "83a7aacbf4092fff17959065e1338b1033306773c137ea26494382b522fb9b45",
             "locator": "WT1, rival bounds and shell comparison"
+          }
+        ]
+      },
+      {
+        "id": "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+        "title": "Numerical logarithmic radical bound for primitive sums",
+        "scope": "For 0<eta<1/2 and positive naturals a,b with gcd(a,b)=1 and a+b=c, log c >= H(eta) implies rad(abc)>c^(1-eta), where q=ceil(64000/eta), w=2^q, d=2^(w^50), H=2^(d^3).",
+        "kind": "claim",
+        "status": "open",
+        "topic": "arithmetic",
+        "origin": "internal",
+        "dependency_coverage": "partial",
+        "sources": [
+          {
+            "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+            "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+            "locator": "The numerical radical inequality"
+          },
+          {
+            "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+            "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
+            "locator": "From the checked log inequality to the maximum, formula (L)"
           }
         ]
       }
@@ -633448,7 +633562,7 @@
       {
         "id": "DERIVE-ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY"
         ],
         "conclusion": "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
@@ -713103,7 +713217,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -713117,7 +713231,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "A uniform cutoff for primitive full triples"
         }
       },
@@ -713131,7 +713245,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -713145,7 +713259,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -713159,7 +713273,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -713174,7 +713288,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #137 with growing width"
         }
       },
@@ -713189,7 +713303,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #365 and the Pell periods"
         }
       },
@@ -713203,7 +713317,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Imported height bound"
         }
       },
@@ -713217,7 +713331,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Erdős #364 and width three in #137"
         }
       },
@@ -713231,7 +713345,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713245,7 +713359,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Five entries and one square target"
         }
       },
@@ -713259,7 +713373,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -713274,7 +713388,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -713289,7 +713403,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "The complementary range and the exact minimum"
         }
       },
@@ -713305,7 +713419,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713320,7 +713434,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713334,7 +713448,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713350,7 +713464,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713364,7 +713478,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Explicit consequences for all widths"
         }
       },
@@ -713515,7 +713629,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "The height of a distant block"
         }
       },
@@ -713531,7 +713645,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "One spacing suffices"
         }
       },
@@ -713545,7 +713659,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "One spacing suffices"
         }
       },
@@ -713561,7 +713675,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "One spacing suffices"
         }
       },
@@ -713575,7 +713689,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "One spacing suffices"
         }
       },
@@ -713589,7 +713703,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713603,7 +713717,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -713618,7 +713732,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713632,7 +713746,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713647,7 +713761,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713663,7 +713777,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -713678,7 +713792,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -713694,7 +713808,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "One spacing suffices"
         }
       },
@@ -713709,7 +713823,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A subpower condition from Erdős 935"
         }
       },
@@ -713725,7 +713839,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713739,7 +713853,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713755,7 +713869,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -713771,7 +713885,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -713786,7 +713900,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Fixed widths and finiteness"
         }
       },
@@ -713800,7 +713914,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Two fixed-width estimates for Erdős 935"
         }
       },
@@ -713815,7 +713929,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -713954,7 +714068,7 @@
       {
         "id": "VIA-LOG-ABC-ARITH-ABC-LOG-TO-MAXIMUM",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL"
         ],
         "conclusion": "ARITH-ABC-LOG-TO-MAXIMUM",
         "status": "proved",
@@ -713962,13 +714076,13 @@
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
           "locator": "From the checked log inequality to the maximum",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f"
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17"
         }
       },
       {
         "id": "VIA-LOG-ABC-ARITH-ERDOS935-WIDTH-THREE-LOWER",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL"
         ],
         "conclusion": "ARITH-ERDOS935-WIDTH-THREE-LOWER",
         "status": "proved",
@@ -713976,7 +714090,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -713990,13 +714104,13 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
         "id": "VIA-LOG-ABC-ARITH-ERDOS935-EFFECTIVE-WIDTH",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL"
         ],
         "conclusion": "ARITH-ERDOS935-EFFECTIVE-WIDTH",
         "status": "proved",
@@ -714004,7 +714118,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714019,7 +714133,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Sharp exponent and the two products",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714034,7 +714148,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714051,13 +714165,13 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
         "id": "VIA-LOG-ABC-ARITH-ERDOS137-FOUR-LEVEL-CUTOFF",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
           "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
           "ARITH-ERDOS137-RAMANUJAN-MINIMUM-TRANSFER"
@@ -714068,7 +714182,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714082,7 +714196,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "An effective estimate at every width",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714097,7 +714211,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714111,7 +714225,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714125,7 +714239,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Width three and the coefficient bound",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714139,7 +714253,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714154,7 +714268,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714168,7 +714282,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714182,7 +714296,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714196,7 +714310,7 @@
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
           "locator": "Uniformity in the long block",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
         }
       },
       {
@@ -714209,7 +714323,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Two fixed-width estimates for Erdős 935"
         }
       },
@@ -714224,7 +714338,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A short exponential sum sufficient for all widths"
         }
       },
@@ -714239,7 +714353,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A short exponential sum sufficient for all widths"
         }
       },
@@ -714254,7 +714368,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -714270,7 +714384,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -714285,7 +714399,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -714299,7 +714413,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -714313,7 +714427,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A positive fraction of the full product"
         }
       },
@@ -714327,7 +714441,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Total length of exceptional blocks"
         }
       },
@@ -714381,7 +714495,7 @@
       {
         "id": "DERIVE-ARITH-POWERFUL-TRIPLES-CUMULATIVE-REPAIR",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "EXT-ABC-BBLT-LAMBDA-COUNT",
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
           "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
@@ -714427,7 +714541,7 @@
       {
         "id": "DERIVE-ARITH-POWERFUL-MS-ORDER-FOUR",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
           "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
           "ARITH-POWERFUL-MS-ORDER-SIX-EXPANSION",
@@ -714628,7 +714742,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "The all-width exclusion through ten to the nineteenth"
         },
         "dependency_coverage": "complete"
@@ -714642,7 +714756,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "Two determinants for large square divisors"
         },
         "dependency_coverage": "complete"
@@ -714650,7 +714764,7 @@
       {
         "id": "DERIVE-ARITH-ERDOS137-SIXTH-ROOT-CUTOFF",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
           "ARITH-ERDOS137-WINDOW-PRODUCT",
           "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
@@ -714660,7 +714774,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A sharper explicit cutoff in every width"
         },
         "dependency_coverage": "complete"
@@ -714674,7 +714788,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "locator": "A sharper explicit cutoff in every width"
         },
         "dependency_coverage": "complete"
@@ -714682,7 +714796,7 @@
       {
         "id": "DERIVE-ARITH-ERDOS364-939-MULTIPLIER-THRESHOLDS",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19",
           "ERDOS-364-PELL-MINIMAL-REPAIR",
           "ARITH-ERDOS939-PRIMITIVE-FOUR-FULL-BOUNDS"
@@ -714691,7 +714805,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Multiplier targets for the two primitive questions"
         },
         "dependency_coverage": "complete"
@@ -714743,7 +714857,7 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "How the density test depends on Erdős 942"
         }
       },
@@ -715316,7 +715430,7 @@
           "ARITH-POWERFUL-MS-ORDER-FOUR",
           "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION"
         ],
         "conclusion": "ARITH-POWERFUL-MS-PRODUCT-EXPANSION",
@@ -715336,7 +715450,7 @@
           "EXT-WALSH-COEFFICIENT-SENSITIVE-PLANE-CURVES",
           "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
           "ARITH-POWERFUL-MS-EXACT-REPAIR-SUM",
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL",
           "ARITH-ABC-M-FULL-COPRIME-POWER-EXPANSION",
           "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
         ],
@@ -723528,7 +723642,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Uniform counts and a moving radical budget, all such triples belong to the same finite set at u"
         },
         "dependency_coverage": "partial"
@@ -723536,13 +723650,13 @@
       {
         "id": "DERIVE-ARITH-ABC-MOVING-BUDGET-CUTOFF",
         "premises": [
-          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+          "ARITH-ABC-NUMERICAL-LOG-RADICAL"
         ],
         "conclusion": "ARITH-ABC-MOVING-BUDGET-CUTOFF",
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Uniform counts and a moving radical budget, use eta=64000/q in (L)"
         },
         "dependency_coverage": "partial"
@@ -723556,7 +723670,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Uniform counts and a moving radical budget, count all ordered positive pairs under the cutoff for u"
         },
         "dependency_coverage": "partial"
@@ -723571,7 +723685,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Uniform counts and a moving radical budget, use the unit-budget exponent at the truncated height, with a constant independent of lambda"
         },
         "dependency_coverage": "partial"
@@ -723585,7 +723699,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Original rows on small-budget charts, strict intermediate u and a fixed finite set of bounded heights"
         },
         "dependency_coverage": "partial"
@@ -723613,7 +723727,7 @@
         "status": "proved",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "A uniform cutoff for primitive full triples, count pairs with sum bounded by B_42"
         },
         "dependency_coverage": "partial"
@@ -729448,7 +729562,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "locator": "Uniform counts and a moving radical budget, application of the two-factor count at Y"
         }
       },
@@ -732748,8 +732862,8 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
-          "sha256": "53d9a08275a9bb27722ac48e592f5e10b4ad4f426d11ed3d786efa96773c1a84",
-          "locator": "From (A) to the maximum form"
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "From (A) to the maximum form and The numerical radical inequality"
         }
       },
       {
@@ -732762,8 +732876,8 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
-          "sha256": "53d9a08275a9bb27722ac48e592f5e10b4ad4f426d11ed3d786efa96773c1a84",
-          "locator": "Two instances"
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "Consequences for full triples and short blocks"
         }
       },
       {
@@ -732776,8 +732890,8 @@
         "dependency_coverage": "complete",
         "proof": {
           "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
-          "sha256": "53d9a08275a9bb27722ac48e592f5e10b4ad4f426d11ed3d786efa96773c1a84",
-          "locator": "Two instances"
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "Consequences for full triples and short blocks"
         }
       },
       {
@@ -749591,6 +749705,95 @@
           "locator": "ACE1, (1)–(3)"
         },
         "dependency_coverage": "partial"
+      },
+      {
+        "id": "NUMERICAL-LOG-RADICAL-FROM-OPENAI",
+        "premises": [
+          "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B"
+        ],
+        "conclusion": "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
+          "locator": "From the checked log inequality to the maximum, (L)"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "NUMERICAL-LOG-RADICAL-FROM-ALPOGE",
+        "premises": [
+          "ARITH-ABC-ALPOGE-MAX-FORM"
+        ],
+        "conclusion": "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "The numerical radical inequality"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT",
+        "premises": [
+          "ARITH-ABC-ALPOGE-MAX-FORM",
+          "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION"
+        ],
+        "conclusion": "ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "Consequences for full triples and short blocks"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+        "premises": [
+          "ARITH-ABC-ALPOGE-MAX-FORM"
+        ],
+        "conclusion": "ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "A shorter threshold at variable width"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+        "premises": [
+          "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
+          "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
+          "ARITH-ERDOS137-WINDOW-PRODUCT",
+          "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+          "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST"
+        ],
+        "conclusion": "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "An all-width cutoff for Erdős #137"
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "WEAKEN-ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+        "premises": [
+          "ARITH-ERDOS137-THREE-LEVEL-CUTOFF"
+        ],
+        "conclusion": "ARITH-ERDOS137-SIXTH-ROOT-CUTOFF",
+        "status": "proved",
+        "proof": {
+          "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
+          "locator": "An all-width cutoff for Erdős #137"
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -857978,6 +858181,44 @@
           "verification_basis": "Compared the 7 December challenge with the solution statement (only the placeholder is omitted), its definitional equalities and P/M23269, M81583 and M24334. The solution uses w193900.w765667. Sutherland reports kernel replays, comparison passes and checker limits with successful follow-up runs. No local replay. Source root Arithmetic/project-11/src in Arithmetic_part10of14.tar.gz (SHA-256 2806b4b5ab3f7917e134ec6f0e3a9e38f3cd87bc96474a455afed7efe46a40bc) and Arithmetic_part11of14.tar.gz (d2cef27a4339fd50c92153af5da89cd0a80a2a4b7ee61324eca3b7dd3fbc1d62)."
         },
         {
+          "id": "REF-ARITH-ALPOGE-PROJECT-11-RATIONAL-ABC",
+          "title": "AbcInequalityRationals and its project 11 solution",
+          "citation": "Alpöge, Anonymous and Claude, project 11. A. V. Sutherland, readable edition and verification report of 16 December 2026.",
+          "resource_type": "formal_statement",
+          "urls": [
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationals.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/11-abc-roth-subspace-class-groups/src/Statements/AbcInequalityRationalsProved.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/projects/11-abc-roth-subspace-class-groups/src/P/AbcPolynomialMethod/AbcOverRationals/RationalAbcTheorem.lean",
+            "https://github.com/AndrewVSutherland/alpoge-anon-claude/blob/d4095ece07abc1a29b3b774a14932f72dc158b13/VERIFICATION.md"
+          ],
+          "local_sources": [
+            {
+              "path": "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
+              "sha256": "3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af",
+              "locator": "Original challenge, definitions of naturalRadical, NaturalInequalityAt, tower and AbcInequality. Only the challenge ends with a placeholder."
+            },
+            {
+              "path": "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+              "sha256": "7843adf5d335d60fc5b7ac779ed9601a64907f6db81389caad8c18b7c65211f3",
+              "locator": "Project 11 tree and blobs for the solution, theorem type, construction and verification report"
+            }
+          ],
+          "uses": [
+            {
+              "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
+              "locator": "The imported inequality, (A) and the project 11 comparison",
+              "role": "mathematical_input",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
+                "ARITH-ABC-ALPOGE-MAX-FORM",
+                "ARITH-ERDOS137-THREE-LEVEL-CUTOFF"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "verification_basis": "Compared the original statement with the pinned solution definitions, definitions_agree, statement_eq_proof_type and theoremProved. Inspected the first projection in RationalAbcTheorem and the verification report for this target. No local Lean replay."
+        },
+        {
           "id": "REF-ARITH-POONEN-SQUAREFREE-VALUES",
           "title": "Squarefree values of multivariable polynomials",
           "citation": "B. Poonen, Duke Math. J. 118 (2003), 353–373, author revision of 28 September 2003.",
@@ -881634,12 +881875,12 @@
           "proof_sources": [
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
               "locator": "Erdős #364 and width three in #137"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
               "locator": "Erdős #137 with growing width"
             },
             {
@@ -881679,17 +881920,17 @@
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
               "locator": "Five entries and one square target"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
               "locator": "The complementary range and the exact minimum"
             },
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
               "locator": "Explicit consequences for all widths"
             }
           ]
@@ -881740,22 +881981,22 @@
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
               "locator": "The height of a distant block"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
               "locator": "One spacing suffices"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
               "locator": "Total length of exceptional blocks"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
               "locator": "Two fixed-width estimates for Erdős 935"
             }
           ]
@@ -881807,22 +882048,22 @@
             {
               "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
               "locator": "From the checked log inequality to the maximum",
-              "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f"
+              "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Width three and the coefficient bound",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "An effective estimate at every width",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
             },
             {
               "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
               "locator": "Uniformity in the long block",
-              "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df"
+              "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3"
             }
           ]
         },
@@ -891550,7 +891791,8 @@
             "ARITH-ABC-POWERFUL-QUOTIENT-EXACT-COMMON-DIVISOR-PENALTY",
             "EXT-ARITH-TRUNCATED-VOJTA-MARKED-LINES",
             "EXT-WALSH-COEFFICIENT-SENSITIVE-PLANE-CURVES",
-            "EXT-ERDOS-364-CCDN-CURVE-COUNTS"
+            "EXT-ERDOS-364-CCDN-CURVE-COUNTS",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL"
           ],
           "gaps": [],
           "statements": [
@@ -914710,7 +914952,8 @@
             "EXT-ERDOS-364-CCDN-CURVE-COUNTS",
             "ARITH-POWERFUL-PRIMITIVE-UNIFORM-ABC-HEIGHT",
             "ARITH-POWERFUL-TRIPLES-FROM-THREE",
-            "ARITH-POWERFUL-TRIPLES-PRODUCT-EXPANSION"
+            "ARITH-POWERFUL-TRIPLES-PRODUCT-EXPANSION",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL"
           ],
           "gaps": [
             "GAP-ARITH-ABC-ONE-TARGET-MINIMAL-REPAIR-STRICT-SAVING",
@@ -1167899,7 +1168142,7 @@
         },
         {
           "path": "arithmetic/EFFECTIVE_ABC_POWERFUL_NUMBERS.md",
-          "sha256": "b861c8055bbcdc0863c95f8990fe423a6f8fecd312d9d479c0d4e266f929ef4f",
+          "sha256": "97deb1cdc2976e92ea0a9f26824d521cd51b804ed971e2d75a21ece47f66ce17",
           "role": "proof",
           "explanation": "Applies the checked integer log radical bound and distinguishes the separate paper audit and remaining existence problems.",
           "claims": [
@@ -1167926,7 +1168169,8 @@
             "ARITH-ABC-ORIGINAL-CHART-HEIGHT-EXCLUSION",
             "ARITH-POWERFUL-PRIMITIVE-HYPERBOLIC-COUNT",
             "ARITH-ABC-MOVING-BUDGET-ONE-THIRD",
-            "SRC-ERDOS137-SIMPLE-PRIME-BUDGET"
+            "SRC-ERDOS137-SIMPLE-PRIME-BUDGET",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL"
           ],
           "dependencies": [
             "EXT-ARITH-OPENAI-EFFECTIVE-ABC-MAXIMUM-BOUND",
@@ -1167943,7 +1168187,13 @@
             "ARITH-ABC-ORDERED-TALL-EXCEPTIONAL-COUNTS",
             "ARITH-ABC-UNIT-BUDGET-ONE-THIRD",
             "SRC-ERDOS137-DISJOINT-TRIPLES",
-            "ARITH-ERDOS939-FAMILY385-EXCLUSION"
+            "ARITH-ERDOS939-FAMILY385-EXCLUSION",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+            "ARITH-ABC-ALPOGE-MAX-FORM",
+            "ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT",
+            "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE",
+            "ARITH-ERDOS939-ABC-HEIGHT-ALPOGE",
+            "ARITH-ERDOS137-THREE-LEVEL-CUTOFF"
           ],
           "gaps": [
             "GAP-ARITH-ABC-CONJECTURE",
@@ -1168024,7 +1168274,8 @@
               "locator": "From the checked log inequality to the maximum",
               "nodes": [
                 "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
-                "ARITH-ABC-LOG-TO-MAXIMUM"
+                "ARITH-ABC-LOG-TO-MAXIMUM",
+                "ARITH-ABC-NUMERICAL-LOG-RADICAL"
               ]
             },
             {
@@ -1168231,7 +1168482,7 @@
         },
         {
           "path": "arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md",
-          "sha256": "43305ba67ca687e549bdecfcd349ddeca291205076cf3eff717779015dbab9df",
+          "sha256": "02cc8c268fd5f01ce6933f40a3c9aeb148e9d9218dc6bff5404d33849b7673b3",
           "role": "proof",
           "explanation": "The Reuss bounds, five-square reduction and Plymesser transfers are separate from the pointwise log inequality. The three-prime cancellation estimate remains open.",
           "claims": [
@@ -1168278,7 +1168529,10 @@
             "ERDOS-137-SMALL-COEFFICIENT-TRIPLES",
             "EXT-ARITH-OPENAI-LOG-RADICAL-0A7D702B",
             "ARITH-ABC-LOG-TO-MAXIMUM",
-            "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT"
+            "EXT-ERDOS-364-PLYMESSER-REPAIRED-TRIPLE-COUNT",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+            "ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+            "ARITH-ERDOS137-THREE-LEVEL-CUTOFF"
           ],
           "gaps": [
             "GAP-ARITH-ERDOS137-ONE-CUBIC-SPACING",
@@ -1185789,30 +1186043,98 @@
         },
         {
           "path": "arithmetic/ALPOGE_ABC_RATIONAL_STATEMENT.md",
-          "sha256": "53d9a08275a9bb27722ac48e592f5e10b4ad4f426d11ed3d786efa96773c1a84",
+          "sha256": "325f5513ee71395a9ee7493444e68bf4d65657ba55da1f431a8dbae605b5a922",
           "role": "proof",
-          "explanation": "Statement-only rational abc hypothesis, its deduction to a maximum form and two conditional cutoffs. No proof of the hypothesis is released.",
+          "explanation": "Rational abc theorem and external verification scope, maximum and strict radical forms, full triples, powerful parts and all-width cutoff.",
           "claims": [
             "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT",
             "ARITH-ABC-ALPOGE-MAX-FORM",
             "ARITH-ERDOS939-ABC-HEIGHT-ALPOGE",
-            "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE"
+            "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE",
+            "ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT",
+            "ARITH-ERDOS935-THREE-LEVEL-WIDTH",
+            "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+            "ARITH-ABC-NUMERICAL-LOG-RADICAL",
+            "ARITH-ERDOS137-SIXTH-ROOT-CUTOFF"
           ],
-          "dependencies": [],
-          "gaps": [],
-          "statements": []
+          "dependencies": [
+            "ARITH-ERDOS137-TWO-DETERMINANT-SIMPLE-PRIMES",
+            "ARITH-ERDOS137-WINDOW-PRODUCT",
+            "ARITH-ERDOS137-COMPLEMENTARY-WIDTH-LOCALIZATION",
+            "ARITH-ERDOS137-FIVE-ENTRY-EXCEPTION-TEST",
+            "ARITH-ABC-POWERFUL-TRIPLE-INCLUSION",
+            "ARITH-ERDOS137-ALL-WIDTHS-THROUGH-10E19"
+          ],
+          "gaps": [
+            "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+          ],
+          "statements": [
+            {
+              "locator": "The imported inequality",
+              "nodes": [
+                "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT"
+              ]
+            },
+            {
+              "locator": "From (A) to the maximum form",
+              "nodes": [
+                "ARITH-ABC-ALPOGE-MAX-FORM"
+              ]
+            },
+            {
+              "locator": "The numerical radical inequality",
+              "nodes": [
+                "ARITH-ABC-ALPOGE-MAX-FORM",
+                "ARITH-ABC-NUMERICAL-LOG-RADICAL"
+              ]
+            },
+            {
+              "locator": "Consequences for full triples and short blocks",
+              "nodes": [
+                "ARITH-ERDOS939-ABC-HEIGHT-ALPOGE",
+                "ARITH-ERDOS364-ABC-CENTER-HEIGHT-ALPOGE",
+                "ARITH-ABC-HYPERBOLIC-THREE-LEVEL-HEIGHT"
+              ]
+            },
+            {
+              "locator": "A shorter threshold at variable width",
+              "nodes": [
+                "ARITH-ERDOS935-THREE-LEVEL-WIDTH"
+              ]
+            },
+            {
+              "locator": "An all-width cutoff for Erdős #137",
+              "nodes": [
+                "ARITH-ERDOS137-THREE-LEVEL-CUTOFF",
+                "ARITH-ERDOS137-SIXTH-ROOT-CUTOFF",
+                "GAP-ARITH-ERDOS137-POWERFUL-PRODUCT-EXISTENCE"
+              ]
+            }
+          ]
         },
         {
           "path": "arithmetic/sources/alpoge-statements/AbcInequalityRationals.lean",
           "sha256": "3272d992967acfe7799c9d401e6b77ae1fe6ff5dc43827cfd61ddfb9d7e8f1af",
           "role": "reference",
-          "explanation": "Statement template only: the theorem is sorry. It supplies the exact hypothesis and no proof.",
+          "explanation": "Original statement challenge with a final proof placeholder. The project 11 proof is identified separately.",
           "claims": [
             "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": []
+        },
+        {
+          "path": "arithmetic/sources/alpoge-project-11/RationalAbcRelease.txt",
+          "role": "reference",
+          "explanation": "Project 11 source commit, module identities and external verification record for rational abc.",
+          "claims": [
+            "EXT-ARITH-ALPOGE-ABC-RATIONALS-STATEMENT"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "sha256": "7843adf5d335d60fc5b7ac779ed9601a64907f6db81389caad8c18b7c65211f3"
         },
         {
           "path": "../results/square-full-sums-and-triples/conjectures/chat-log-package.zip",
