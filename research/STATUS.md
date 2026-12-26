@@ -2707,7 +2707,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 [Topic guide](factorial/README.md)
 
-**Computed obligations:** 86 unresolved; 52 resolved within their exact scope.
+**Computed obligations:** 87 unresolved; 52 resolved within their exact scope.
 
 | Principal result | Authored state | Graph status | Scope |
 |---|---|---|---|
@@ -3818,6 +3818,10 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [Explicit support box at every fixed order for ordinary repeated roots](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | proved | For each integer m>=2 a repeated root of A_(m;a,d), a>=0,d>=1, requires a>=1, at least two distinct prime divisors of d, d<max(512,3^m), (am+1)^2<=((dm−1)!)^(m−1) and d²<4(a+d)log(8m). This supplies an explicit support box given m. A numerical global order cutoff is still required. |
 | [Every ordinary individual moment polynomial is squarefree through order eight](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | proved | For integers a>=0, d>=1 and 2<=m<=8, the actual reciprocal factorial moment polynomial A_(m;a,d) has no repeated roots over any characteristic-zero field. This is a within-order assertion at shape am+1. |
 | [Two Gamma shape progressions through terminal eight](factorial/image-rigidity/EXPLICIT_REPEATED_ROOT_BOX.md) | proved | proved | For integers 2<=m<=8, d>=1 and u>=0 over characteristic-zero fields, every nonzero A+BX^d at shape 1+um and X(A+BX^d) at shape 2+um has at least one nonzero moment at orders m−1,m. Each row keeps the same shape at both orders. |
+| [A computable finite box of possible order and dimension pairs at each fixed flat-top degree](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | proved | For S=sum x_i, f=S^D+c x_1 S^(D-2) over a field of characteristic zero, n>=2 variables, integer D>=2 and orders m,m+1 with m>=1, for each fixed D there are at most finitely many (m,n) admitting any c with two vanishing moments. The containing box is computable from D, with an order cutoff uniform in n. Its size has not been evaluated. No uniformity in D is asserted. |
+| [No consecutive zero factorial moments of S^D+c x_1 S^(D-2) in any dimension for D=2,3,4,5](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | proved | For S=sum x_i, f=S^D+c x_1 S^(D-2) over a field of characteristic zero, n>=2 variables, integer D>=2 and orders m,m+1 with m>=1, if D is 2, 3, 4 or 5 the moments cannot vanish together for any c. All dimensions and positive orders are covered, including unequal total degrees in the support. |
+| [A simultaneous bound on dimension and top degree at each order for S^D+c x_1 S^(D-2)](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | proved | For integer n>=2, m>=1 and real D>=2 with (D-1)m+n>=10^9 m^2, the consecutive moment polynomials P_m and P_(m+1) are coprime. For integer D this excludes simultaneous factorial moment vanishing over any characteristic-zero field. The constant has not been optimized. |
+| [A computable finite reduction for the flat-top two-moment problem across all degrees, orders and dimensions](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | proved | For S=sum x_i, f=S^D+c x_1 S^(D-2) over a field of characteristic zero, n>=2 variables, integer D>=2 and orders m,m+1 with m>=1, the pair is coprime whenever (D-1)m+n>=10^15 m. Together with fixed-degree finiteness this puts all possible failures in one computably bounded finite set of triples (D,m,n). This set has not been evaluated or exhausted. |
 
 Tracked obligations (computed states):
 
@@ -3871,6 +3875,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?](factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md) — GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT
 - **mathematical / open:** [In the same disjoint allocation at every sufficiently large actual boundary, obtain coarse coverage modulo 41^(D+r-h) or its good-class variant, and cover the high group of order 41^h, h=ceil(log_41(16W)). Supply compatible covers at smaller depths.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md) — GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION
 - **mathematical / open:** [At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md) — GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS
+- **mathematical / open:** [Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension.](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) — GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY
 
 ## Dixmier and Weyl algebras
 
