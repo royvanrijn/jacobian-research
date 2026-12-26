@@ -214,10 +214,10 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | --- | --- |
 | None, \(15\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
 | None, \(N\ge201\) | \(1/20<S_{\rm sh}<31/4\) |
-| One side with \(P=1,\ 15\le N\le100\) | \(3/8<S_{\rm sh}<6\) |
-| One side with \(P=1,\ 101\le N\le500\) | \(3/8<S_{\rm sh}<5\) |
-| One side with \(P=1,\ 501\le N\le5000\) | \(3/8<S_{\rm sh}<4\) |
-| One side with \(P=1,\ N\ge5001\) | \(3/8<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 15\le N\le100\) | \(17/40<S_{\rm sh}<6\) |
+| One side with \(P=1,\ 101\le N\le500\) | \(17/40<S_{\rm sh}<5\) |
+| One side with \(P=1,\ 501\le N\le5000\) | \(17/40<S_{\rm sh}<4\) |
+| One side with \(P=1,\ N\ge5001\) | \(17/40<S_{\rm sh}<3\) |
 
 In the two fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
@@ -230,9 +230,8 @@ when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
 In the four \(P=1\) rows, put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
-Exclude also the three regions
+Exclude also the two regions
 \[
- (X\le1/6,\ S_{\rm sh}\le2/5),\quad
  (X\le1/12,\ S_{\rm sh}\le9/20),\quad
  (X\le1/40,\ S_{\rm sh}\le1/2).
 \]
@@ -331,12 +330,15 @@ Both this comparison and the degree-two interlacing bounds
 allow countably many shared rows with a common Gaussian strength
 included in the shared curvature.
 
-For ordinary columns the [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md)
-gives disjoint arguments for \(S_{\rm sh}\le3/8\) at every order.
-Lagrange inversion retains the cancellations from simultaneous
+For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
+gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
+with gap greater than \(1/(300n(n+1))\) for \(n\ge14\). It combines
+a disk bound for finite orders with the
+[mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md),
+where Lagrange inversion retains the cancellations from simultaneous
 increasing and decreasing factors in the limiting velocity.
 The [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
-gives the three additional exclusions in the table discussion.
+gives the two additional exclusions in the table discussion.
 It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
 by keeping the first tail probability separate from the decay
 of later probabilities.
@@ -352,6 +354,10 @@ of the translated means. The [phase comparison](MULTIVARIATE_PRIVATE_ONE_TRANSPO
 then gives an angular gap at least
 \(c n^{-3/2}\sqrt{1-\gamma+n^{-1/3}}\) at the factorial endpoint.
 The starting order and \(c>0\) are absolute and unevaluated.
+For \(S_{\rm sh}\le17/40\) the
+[finite paired bound](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md#the-linear-interpolation-of-the-means)
+makes the velocity error on this linear interpolation explicit
+from order 14. The angular gap above uses a separate path.
 Independently, the
 [shared unit-gap result](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md)
 excludes all integer twists and hence arbitrary sufficiently

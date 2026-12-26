@@ -59992,8 +59992,8 @@
     {
       "id": "factorial",
       "title": "Factorial moments and rigidity",
-      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 3/8 or at least six, or for fully shared profiles with curvature at most 1/20 or at least eight. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/20 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The upper ranges at starting order n begin at 8, 31/4 for 14<=n<200, n>=200 respectively. For P=1 the mixed velocity comparison gives separation through S_sh<=3/8, improved to 2/5, 9/20, 1/2 at maximum relative shared gap at most 1/6, 1/12, 1/40 respectively, at every order. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. The upper ranges are S_sh>=6 for 14<=n<100, S_sh>=5 for 100<=n<500, S_sh>=4 for 500<=n<5000 and S_sh>=3 for n>=5000. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
+      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality holds at every order with private rows on both sides, with one private side of degree at least two, with one private unit and shared curvature at most 17/40 or at least six, or for fully shared profiles with curvature at most 1/20 or at least eight. Separated supports can be joined on adjacent windows under an explicit factorial growth condition. The first open terminal is fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports and one-sided private totals P>=2 are covered in every degree. For P=0 the reciprocal series comparison covers S_sh<=1/20 at every order with strict interlacing and an angular gap greater than sqrt(S_sh)/(4n(n+1)) at n>=14. The upper ranges at starting order n begin at 8, 31/4 for 14<=n<200, n>=200 respectively. For P=1 the finite velocity comparison gives separation through S_sh<=17/40 at every order, with angular gap greater than 1/(300n(n+1)) for n>=14. The curvature range extends to 9/20 and 1/2 at maximum relative shared gap at most 1/12 and 1/40 respectively. A shared unit gap and any sufficiently weak shared tail give all orders, by exclusion of every integer twist. For a private row (1,0) with sum of squared shared gaps divided by the second entries at most one, the linked recurrence and phase comparison give an angular gap at least c n^(-5/3) at sufficiently large orders, throughout the interpolation. The upper ranges are S_sh>=6 for 14<=n<100, S_sh>=5 for 100<=n<500, S_sh>=4 for 500<=n<5000 and S_sh>=3 for n>=5000. Quantitative window bounds allow support induction under an order-dependent growth gap. Homogeneous supports with distinct variable sets of the same size satisfy Strong Factorial after sufficiently large common dilation. Unrestricted multivariate binomial coprimality and general Strong Factorial remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -71531,6 +71531,28 @@
           "graph_scope_note": "The Hermite scaling gives an explicit lower interval in every degree."
         },
         {
+          "id": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY",
+          "title": "Finite velocities and angular gaps for one private unit through shared curvature 17/40",
+          "state": "proved",
+          "scope": "For ordinary nonnegative integer exponent columns in any finite dimension with one private side of total degree one and shared curvature S_sh<=17/40, consecutive moment polynomials have disjoint root arguments for every positive starting order. For n>=14 the angular gap exceeds 1/(300n(n+1)) and all roots are simple. This implies SFC(2) on these supports over any characteristic-zero field. For the factorial specialization of the linear interpolation of translated means on these same profiles, the linked logarithmic velocity error at m>=14 is at most 10^6/m, with paired error at most (4 times 10^8/n)(abs(Delta u)+1/n) at n,n+1, in the coordinates of (6).",
+          "canonical_source": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md",
+          "checker": "factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py",
+          "artifact_hash": "sha256:ea0a01e6d19528ea1687c700211d0bffc86afa484f068225fc8cf077a1b9b06d",
+          "evidence": [
+            "factorial/image-rigidity/verify_multivariate_private_one_core_gaps.py",
+            "factorial/image-rigidity/verify_multivariate_private_one_factor_laws.py",
+            "factorial/image-rigidity/verify_multivariate_private_one_mixed_velocity.py",
+            "factorial/image-rigidity/verify_multivariate_private_one_root_flow.py"
+          ],
+          "proof_type": "written proof with rigorous interval bounds",
+          "external_review": false,
+          "formal_verification": false,
+          "independent_replay": false,
+          "verification_note": "Internal replays with CPython 3.12.3 and python-flint 0.9.0 passed at the specified precisions and with 128 extra bits. They cover both unbounded starting gaps, 339,460 anchor pairs, 5,135 disk rectangles and 9,680 time boxes, including the three uniform comparisons and endpoint tests for the linear interpolation.",
+          "dependency_coverage": "partial",
+          "graph_scope_note": "The angular comparison uses anchors at short orders and a mixed limiting velocity at unbounded orders. The explicit paired error on the linear interpolation uses a change of weight and only covers the same curvature range."
+        },
+        {
           "id": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
           "title": "One private unit through shared curvature 3/8 by mixed limiting velocities",
           "state": "proved",
@@ -80733,10 +80755,10 @@
           "source": "factorial/image-rigidity/LINKED_BETA_LATER_PIVOTS.md"
         },
         {
-          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles remain unbounded. Retain the links between consecutive arrays.",
+          "question": "The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles remain unbounded. Retain the links between consecutive arrays.",
           "source": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
           "kind": "mathematical",
-          "node": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT"
+          "node": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-SEVENTEEN-FORTIETHS"
         },
         {
           "question": "For every nonzero f in C[x,y,z] with s nonzero monomials and every n>=1, at least one L(f^n),...,L(f^(n+s-1)) is nonzero. Arbitrary degrees and supports; this is the standard dimension-three conjecture.",
@@ -81120,7 +81142,7 @@
         "GAP-FACTORIAL-EIT-VI-ELLIPTIC-RECURRENCE-COPRIMALITY",
         "GAP-FACTORIAL-EIT-VI-ELLIPTIC-ALL-SCALE-PERIOD",
         "EXT-DLMF-TRIGAMMA-SERIES",
-        "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT",
+        "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-SEVENTEEN-FORTIETHS",
         "GAP-FACT-ERDOS404-UNIFORM-FIVE-ADIC-CARRY-INVARIANT",
         "GAP-FACT-ERDOS404-F-ONE-FIVE-INFINITE",
         "GAP-FACT-ERDOS404-INFINITE-SEQUENCE",
@@ -322231,7 +322253,7 @@
           },
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "Fixed terminal scopes and the absolute eventual cutoff"
           },
           {
@@ -335243,7 +335265,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "Corollary following the positive-curvature theorem"
           }
         ]
@@ -360402,7 +360424,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Coprimality on the residual ordinary two-monomial profiles",
-        "scope": "Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=4 and P=5 parts are proved. The P=3 part is also proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=4 and P=5 parts are proved. The P=3 part is also proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360411,7 +360433,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ],
@@ -360442,7 +360464,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ]
@@ -360641,11 +360663,11 @@
         "sources": []
       },
       {
-        "id": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT",
+        "id": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-SEVENTEEN-FORTIETHS",
         "topic": "factorial",
         "kind": "goal",
-        "title": "Remaining fully shared ranges below eight and one-private-unit ranges above 3/8",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field.",
+        "title": "Remaining fully shared ranges below eight and one-private-unit ranges above 17/40",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360654,18 +360676,38 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+      },
+      {
+        "id": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT",
+        "topic": "factorial",
+        "kind": "goal",
+        "title": "Remaining fully shared ranges below eight and one-private-unit ranges above 3/8",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field.",
+        "status": "open",
+        "origin": "internal",
+        "gap_kind": "mathematical",
+        "dependency_coverage": "partial",
+        "endpoint_role": "active_goal",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
+            "locator": "The residual implication and the private-degree-one branch"
+          }
+        ],
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-MOVING-RECIPROCAL",
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining fully shared and one-private-unit ranges above 1/20 and 3/8 respectively",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem. The integer profiles are unbounded. Work over any characteristic-zero field.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360674,18 +360716,18 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-RECIPROCAL-MOTION",
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining fully shared and one-private-unit ranges above 1/25 and 3/8 respectively",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/25<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/24 for all p, and 1/19, 1/15, 1/14, 1/13 for p<=7/10, 7/20, 1/4, 3/20 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/25<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/24 for all p, and 1/19, 1/15, 1/14, 1/13 for p<=7/10, 7/20, 1/4, 3/20 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360694,11 +360736,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-SCALED-HERMITE-RECIPROCAL-GAP",
@@ -360744,7 +360786,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Fully shared profiles and the one-private-unit range above shared curvature 3/8",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360753,11 +360795,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ANCHORED-GAPS",
@@ -360792,7 +360834,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Fully shared and one-private-unit ranges beyond the factor law comparison",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 17/50<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 17/50<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360801,11 +360843,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-STARTING-GAPS",
@@ -360823,7 +360865,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Intermediate fully shared curvature and one private unit above 3/10",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/10<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/10<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360832,11 +360874,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-LOGARITHMIC-GAP",
@@ -360854,7 +360896,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Intermediate shared curvature for fully shared binomials and one private unit",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/20<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/2000<S_sh below 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with 3/20<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360863,11 +360905,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-one branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-QUARTER-GAP",
@@ -360885,7 +360927,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining binomials below the fully shared thresholds and in the one-unit middle interval",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles below S_sh thresholds 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with S_sh>1/50 below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, let S_sh sum the squared shared gaps divided by the larger row exponent, and let P denote the total exponent on the only private side when present. The original obligation is physical coprimality at 15<=N<N_ang for fully shared profiles below S_sh thresholds 9, 17/2, 8, 31/4 for N<=20, 21<=N<=50, 51<=N<=200, N>=201 respectively, and for P=1 with S_sh>1/50 below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. The integer profiles are unbounded. Work over any characteristic-zero field. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360894,11 +360936,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the fully shared and private-degree-one branches"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-ANGULAR-GAP",
@@ -360927,7 +360969,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining binomials with fully shared support or one private unit",
-        "scope": "For distinct ordinary nonnegative integer exponent columns in any finite dimension, prove coprimality over every characteristic-zero field at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided P=1 with S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. Here S_sh sums squared shared gaps divided by the larger row exponent. Exponent profiles are unbounded. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer exponent columns in any finite dimension, prove coprimality over every characteristic-zero field at 15<=N<N_ang for fully shared profiles with S_sh<10 and one-sided P=1 with S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. Here S_sh sums squared shared gaps divided by the larger row exponent. Exponent profiles are unbounded. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360936,11 +360978,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the fully shared and private-degree-one branches"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-TWO-AND-ONE-INTERLACING",
@@ -360958,7 +361000,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining binomials at private degree two in the middle curvature band and at smaller totals",
-        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length, prove coprimality over every characteristic-zero field at 15<=N<N_ang on the following profiles. Allow fully shared profiles with S_sh<10, one private side of total P=1 with S_sh<15/2, and one private side of total P=2 only for N<=100 with 1/12<S_sh<5. S_sh sums squared shared gaps divided by the larger row exponent. The orders are bounded and the exponent profiles remain unbounded. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length, prove coprimality over every characteristic-zero field at 15<=N<N_ang on the following profiles. Allow fully shared profiles with S_sh<10, one private side of total P=1 with S_sh<15/2, and one private side of total P=2 only for N<=100 with 1/12<S_sh<5. S_sh sums squared shared gaps divided by the larger row exponent. The orders are bounded and the exponent profiles remain unbounded. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360967,11 +361009,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-two and private-degree-one branches"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-TWO-COMPACTIFIED-INTERLACING",
@@ -360989,7 +361031,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Remaining ordinary binomial profiles with private degree at most two",
-        "scope": "For distinct ordinary nonnegative integer columns of any finite length, prove coprimality over every characteristic-zero field at 15<=N<N_ang for fully shared profiles with S_sh<10, one private side of total P=1 with S_sh<15/2, or one private side of total P=2 with S_sh<5. S_sh sums squared shared gaps divided by the larger row exponent. The terminal range is bounded and the exponent profiles remain unbounded. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer columns of any finite length, prove coprimality over every characteristic-zero field at 15<=N<N_ang for fully shared profiles with S_sh<10, one private side of total P=1 with S_sh<15/2, or one private side of total P=2 with S_sh<5. S_sh sums squared shared gaps divided by the larger row exponent. The terminal range is bounded and the exponent profiles remain unbounded. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -360998,11 +361040,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-two branch"
           }
         ],
-        "next_action": "For one private unit, make the two weighted comparisons effective at finite orders and bridge the bounded cubic regime, or find a direct two-order exclusion. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
+        "next_action": "For one private unit, replace the fixed geometric weights in the finite velocity error by bounds that remain effective at critical mean one, and extend separation beyond the subcritical paths. For fully shared supports, control more terms in the signed logarithms or the normalized Hermite recurrence."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
@@ -361020,7 +361062,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Ordinary binomial coprimality below weighted curvature ten",
-        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length with at most one private side, prove coprimality over every characteristic-zero field at 15<=N<N_ang under S_sh + 5P/2 < 10. The shared curvature sums squared gaps divided by the larger row exponent on shared rows. P is the private total or zero for fully shared profiles. The terminal range is bounded and the exponent profiles remain unbounded. The P=3 part is proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "For distinct ordinary nonnegative integer exponent columns of any finite length with at most one private side, prove coprimality over every characteristic-zero field at 15<=N<N_ang under S_sh + 5P/2 < 10. The shared curvature sums squared gaps divided by the larger row exponent on shared rows. P is the private total or zero for fully shared profiles. The terminal range is bounded and the exponent profiles remain unbounded. The P=3 part is proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -361029,7 +361071,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-three branch"
           }
         ],
@@ -361068,7 +361110,7 @@
         "topic": "factorial",
         "kind": "goal",
         "title": "Coprimality in the shared and private-degree-at-most-four residual",
-        "scope": "At 15<=N<N_ang prove physical coprimality over every characteristic-zero field for ordinary fully shared profiles and those with exactly one private side of total degree at most four, under the respective earlier strict S_sh caps 12, 11, 73/9, 37/6, 38/9. The P=3 part is also proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 3/8<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/6, S_sh<=2/5), (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
+        "scope": "At 15<=N<N_ang prove physical coprimality over every characteristic-zero field for ordinary fully shared profiles and those with exactly one private side of total degree at most four, under the respective earlier strict S_sh caps 12, 11, 73/9, 37/6, 38/9. The P=3 part is also proved. The P=2 part is proved. The remaining sufficient obligation is physical coprimality at 15<=N<N_ang for fully shared profiles with 1/20<S_sh below 8, 31/4 for N<=200, N>=201 respectively, and for P=1 with 17/40<S_sh below 6, 5, 4, 3 for N<=100, 101<=N<=500, 501<=N<=5000, N>=5001 respectively. For P=1 exclude also the regions (X<=1/12, S_sh<=9/20), (X<=1/40, S_sh<=1/2), with X the maximum absolute shared gap divided rowwise by the larger exponent. For fully shared profiles exclude also all covered directed ranges. In an orientation with sum d_i^3/a_i^2>=0, d_i=b_i-a_i, set X0=sum d_i^2/a_i and p=max_i (abs(d_i)/(a_i X0)). The directed upper bounds on X0 are 1/19 for all p, and 1/18, 1/17, 1/16, 1/14, 1/13 for p<=4/5, 3/4, 3/5, 7/20, 1/4 respectively. For P=1 also exclude supports with a shared unit gap and combined curvature of the other shared rows below tau_* of the integer-twist theorem.",
         "status": "open",
         "origin": "internal",
         "gap_kind": "mathematical",
@@ -361077,7 +361119,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+            "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
             "locator": "The residual implication and the private-degree-four branch and the smaller caps"
           }
         ],
@@ -592213,7 +592255,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "Theorem and proof by varying-profile subsequences"
         },
         "dependency_coverage": "partial"
@@ -592229,7 +592271,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -592319,7 +592361,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -593450,7 +593492,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -594689,7 +594731,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The fixed-terminal obligation"
         },
         "dependency_coverage": "partial"
@@ -595197,7 +595239,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -614152,6 +614194,45 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-STARTING-GAPS",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FACTOR-LAWS",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SHIFTED-MOMENTS",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ROOT-FLOW",
+          "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-ANGULAR-GAP",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-LIMITING-PHASE",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ANCHORED-GAPS",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-INVERSE-COEFFICIENTS"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md",
+          "sha256": "f89d148a43be654f66ba86c0d279e182c6e609010cfbade6bb65c432780ee7c0",
+          "locator": "Angular gap (1), disk exclusion, starting gaps (3), finite velocity comparison and linear interpolation (6) through (9)"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
+        "id": "RULE-ORDINARY-TWO-MONOMIAL-FINITE-VELOCITY",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY",
+          "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-SEVENTEEN-FORTIETHS"
+        ],
+        "conclusion": "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
+          "locator": "The residual implication and the private-degree-one branch"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
         "premises": [
           "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
@@ -614183,7 +614264,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614219,7 +614300,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614254,7 +614335,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614356,7 +614437,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614392,7 +614473,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614426,7 +614507,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the fully shared and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -614492,7 +614573,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-one branch"
         },
         "dependency_coverage": "partial"
@@ -614526,7 +614607,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the fully shared and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -614559,7 +614640,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-two and private-degree-one branches"
         },
         "dependency_coverage": "partial"
@@ -614590,7 +614671,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-two branch"
         },
         "dependency_coverage": "partial"
@@ -614622,7 +614703,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-three branch"
         },
         "dependency_coverage": "partial"
@@ -614690,7 +614771,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication and the private-degree-four branch and the smaller caps"
         },
         "dependency_coverage": "partial"
@@ -640080,7 +640161,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The residual implication: partition by terminal order and private support type"
         },
         "dependency_coverage": "partial"
@@ -640342,7 +640423,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "locator": "The private-degree-five branch: decomposition of the earlier residual with 1<=P<=5"
         },
         "dependency_coverage": "partial"
@@ -934338,7 +934419,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "0571a447d7319d97798a95310a1f9f87471edb0931cdd999b8b2314a2b041ec4",
+          "sha256": "f2f0aae66c92113b9a03fd7717e2eaa14d8ca3a7482e3baadcea7587a8772567",
           "claims": [
             "FACTORIAL-MULTIVARIATE-UNIFORM-POSITIVE-CURVATURE-FULLY-SHARED",
             "FACTORIAL-MULTIVARIATE-UNIFORM-EVENTUAL-FULLY-SHARED",
@@ -935028,7 +935109,8 @@
             "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MOVING-RECIPROCAL",
             "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SHARED-UNIT-TWISTS",
             "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-LINKED-SOLUTIONS",
-            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-TRANSPORT"
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-TRANSPORT",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
           ],
           "role": "proof",
           "gaps": [
@@ -935046,7 +935128,8 @@
             "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-THREE-EIGHTHS",
             "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-RECIPROCAL-MOTION",
             "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-AFTER-MOVING-RECIPROCAL",
-            "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT"
+            "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-BELOW-EIGHT",
+            "GAP-FACTORIAL-MULTIVARIATE-INTERMEDIATE-SHARED-AND-ONE-UNIT-ABOVE-SEVENTEEN-FORTIETHS"
           ],
           "statements": [
             {
@@ -935070,7 +935153,7 @@
               ]
             }
           ],
-          "explanation": "Uniform eventual theorem and effective reduction to the fully shared and one-sided private-degree-one and private-degree-two residual profiles."
+          "explanation": "Uniform eventual theorem and effective reduction to the fully shared and one-sided private-degree-one residual profiles."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_SIGNED_IMBALANCE.md",
@@ -942573,6 +942656,49 @@
             }
           ],
           "explanation": "For ordinary nonnegative integer exponent columns in any finite dimension with one private side of total degree one and shared curvature S_sh<=17/50, consecutive moment polynomials have disjoint root arguments for every positive starting order. This implies SFC(2) on these supports over every characteristic-zero field. All roots at orders m>=14 are simple. These conclusions hold also through shared curvature 2/5, 9/20, 1/2 if the maximum over shared rows of the absolute gap divided by the larger exponent is at most 1/6, 1/12, 1/40 respectively. For n>=14 and roots u,v of the sections E_n(nu) and E_(n+1)((n+1)v), let d be their smaller angular distance in radians and l=abs(log(|u|/|v|)). Then d exceeds k sqrt(d^2+l^2) + b/(n(n+1)), with (k,b)=(.56,2.75) through n=23, (.5,3.1) for 24<=n<256 and (.37,3.5) from n=256. For 14<=n<256 the two starting families in (1) with a shared 2,3 row satisfy the same inequality with (.1,5)."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md",
+          "sha256": "f89d148a43be654f66ba86c0d279e182c6e609010cfbade6bb65c432780ee7c0",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-STARTING-GAPS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FACTOR-LAWS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SHIFTED-MOMENTS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ROOT-FLOW",
+            "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-ANGULAR-GAP",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-LIMITING-PHASE",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ANCHORED-GAPS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-INVERSE-COEFFICIENTS"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Theorem.** In any finite dimension, if \\(S\\le17/40\\), the",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
+              ]
+            },
+            {
+              "locator": "Lemma.** For arbitrary independent times \\(0\\le t_i\\le1\\) all",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
+              ]
+            },
+            {
+              "locator": "Proposition.** Throughout \\(0\\le t\\le1\\) these roots are simple",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
+              ]
+            }
+          ],
+          "explanation": "For ordinary nonnegative integer exponent columns in any finite dimension with one private side of total degree one and shared curvature S_sh<=17/40, consecutive moment polynomials have disjoint root arguments for every positive starting order. For n>=14 the angular gap exceeds 1/(300n(n+1)) and all roots are simple. This implies SFC(2) on these supports over any characteristic-zero field. For the factorial specialization of the linear interpolation of translated means on these same profiles, the linked logarithmic velocity error at m>=14 is at most 10^6/m, with paired error at most (4 times 10^8/n)(abs(Delta u)+1/n) at n,n+1, in the coordinates of (6)."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md",
@@ -953618,6 +953744,30 @@
           "gaps": [],
           "statements": [],
           "explanation": "Arb checks of the large-order gap, the six cases for the probability operators, velocities and uniform continuation."
+        },
+        {
+          "path": "factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py",
+          "sha256": "ea0a01e6d19528ea1687c700211d0bffc86afa484f068225fc8cf077a1b9b06d",
+          "role": "evidence",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FINITE-VELOCITY"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-TERMINAL-THIRTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-TERMINAL-FOURTEEN-COMPLETE",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-STARTING-GAPS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-FACTOR-LAWS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-SHIFTED-MOMENTS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ROOT-FLOW",
+            "FACTORIAL-MULTIVARIATE-EXPONENTIAL-SECTIONS-ANGULAR-GAP",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-LIMITING-PHASE",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-ANCHORED-GAPS",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-MIXED-VELOCITY",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-ONE-INVERSE-COEFFICIENTS"
+          ],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Arb and Acb checks of starting gaps, circle exclusion and winding, resolvent comparisons and velocity bounds at finite and unbounded orders."
         },
         {
           "path": "factorial/image-rigidity/verify_multivariate_private_one_log.py",
