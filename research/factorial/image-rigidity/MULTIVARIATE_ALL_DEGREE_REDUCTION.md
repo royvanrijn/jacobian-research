@@ -184,32 +184,39 @@ closes \(2P+S_{\rm sh}\ge13\). The
 [private-degree-six theorem](MULTIVARIATE_ONE_PRIVATE_DEGREE_SIX_ALL_ANGLES.md)
 handles the remaining \(P=6\) profiles. The
 [private-degree-five theorem](MULTIVARIATE_ONE_PRIVATE_DEGREE_FIVE_ALL_ANGLES.md)
-also covers arbitrary shared rows, so every \(P\ge5\) is
-covered. For \(2\le P\le4\), the
-[sharper one-private reserve](MULTIVARIATE_ONE_PRIVATE_ENTROPY_SHARPER_RESERVE.md)
-covers \(S_{\rm sh}+(35/18)P\ge12\) at every terminal, leaving the strict
-shared curvature caps \(73/9,37/6,38/9\) for \(P=2,3,4\),
-respectively. The [integer-twist theorem for one private unit](MULTIVARIATE_ONE_PRIVATE_UNIT_ALL_INTEGER_TWISTS.md)
-closes \(P=1\) at a computable positive weak shared curvature cap,
+covers arbitrary shared rows. The
+[weighted curvature theorem](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md)
+now gives all degrees whenever
+\[
+                       S_{\rm sh}+\frac52 P\ge10,
+\]
+including \(P=0\) for fully shared profiles. In particular every
+one-sided private total \(P\ge4\) is covered. The
+[integer-twist theorem for one private unit](MULTIVARIATE_ONE_PRIVATE_UNIT_ALL_INTEGER_TWISTS.md)
+also closes \(P=1\) at a computable positive weak shared curvature cap,
 with arbitrary signed shared degree difference. The
 [Gamma resolvent comparison](MULTIVARIATE_ONE_PRIVATE_SHARED_UNIT_ALL_SHAPES.md)
 gives every degree for the exact template \((a,a+1),(0,1)\) at every
-positive integer \(a\). For \(P=1\) the entropy theorem leaves
-\(S_{\rm sh}<11\), and the [absolute-curvature theorem](MULTIVARIATE_ABSOLUTE_CURVATURE_12.md)
-leaves \(S_{\rm sh}<12\) in the fully shared case.
+positive integer \(a\).
 
 ### The residual implication
 
 Let \(J=N_{\rm ang}\) be the
 [absolute angular cutoff](MULTIVARIATE_EFFECTIVE_ABSOLUTE_EVENTUAL_ANGLES.md).
 To prove all-degree coprimality it suffices to exclude physical common
-roots for \(15\le N<J\) on fully shared profiles with \(S_{\rm sh}<12\)
-and on profiles with exactly one private side and \(1\le P\le4\) below
-the respective caps above. Closing that residual proves the original
-claim: the terminal theorems give \(2\le N\le14\), the cutoff gives
-\(N\ge J\), and the curvature and private-side theorems cover all other
-profiles between them. Conversely the original claim includes the
-residual. The remaining orders are bounded, while the exponent
+roots for \(15\le N<J\) on the following ordinary profiles.
+
+| Private rows | Strict bound on shared curvature |
+| --- | --- |
+| None | \(S_{\rm sh}<10\) |
+| One side with \(P=1\) | \(S_{\rm sh}<15/2\) |
+| One side with \(P=2\) | \(S_{\rm sh}<5\) |
+| One side with \(P=3\) | \(S_{\rm sh}<5/2\) |
+
+Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
+\(N\ge J\), and the both-private and weighted curvature theorems cover
+all other profiles between them. Conversely the original claim includes
+this residual. The remaining orders are bounded, while the exponent
 profiles are still unbounded.
 
 ### The private-degree-five branch
@@ -223,14 +230,36 @@ coefficient and coefficient tail, and leaves a phase reserve
 greater than \(\theta/2\) at a putative common angle
 \(0<\theta<\pi\). Together with the small terminals this
 closes the \(P=5\) branch. The earlier residual formulation
-with \(1\le P\le5\) decomposes into this branch and the current
-residual with \(1\le P\le4\) and the fully shared profiles.
+with \(1\le P\le5\) decomposes into this branch and the earlier
+shared and private-degree-at-most-four residual below.
+
+### The private-degree-four branch and the smaller caps
+
+The [absolute-curvature theorem](MULTIVARIATE_ABSOLUTE_CURVATURE_12.md)
+and [sharper entropy reserve](MULTIVARIATE_ONE_PRIVATE_ENTROPY_SHARPER_RESERVE.md)
+leave the earlier strict caps \(12,11,73/9,37/6,38/9\) for
+\(P=0,1,2,3,4\), respectively. The
+[weighted curvature comparison](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md)
+gives disjoint arguments on the whole \(P=4\) branch. For the other
+four cases it covers the part at or above the corresponding new cap
+in the table, including equality. Thus the table and the weighted
+curvature theorem together discharge that earlier residual if the
+table is settled. This reduction uses a linked estimate for the
+two consecutive orders on each half, including the negative
+binomial Gamma term for fully shared profiles.
 
 The [fixed-terminal compactification](MULTIVARIATE_FIXED_TERMINAL_COMPACTIFICATION.md)
 describes the full closure of the normalized coefficient pairs and
 the relative center. A certified separation of that family gives
 a finite algebraic certificate for the terminal. The closure includes
-a signed center parameter as well as a diffuse variance. A separation
+a signed center parameter as well as a diffuse variance. The
+[compactified interlacing theorem](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md#strict-interlacing-on-the-compactified-family)
+proves strict interlacing for every such center shift and terminal
+\(N\ge15\) when \(0\le P\le4\) and the shared curvature including
+diffuse variance lies in \([10-5P/2,12]\). For fully shared ordinary
+profiles with \(S_{\rm sh}\le2\), the
+[absolute norm test](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md#a-limitation-of-the-absolute-norm-test)
+fails at every radius, already on its linear terms. A separation
 test that varies the two moment arrays independently admits spurious
 collisions already at six, as shown by the
 [coefficient-link calculation](MULTIVARIATE_TERMINAL_SIX_COEFFICIENT_LINKS.md).
