@@ -6,7 +6,10 @@ At a prescribed missed target, a short selection of the large
 matched classes must have a dispersed random sum. In a nested
 window of width \(W\asymp_p r^3\), at most \(W^{0.335}\) classes
 suffice for a lazy sign sum with maximum atom below \(W^{-0.76}\).
-This forces a **single** family of \(\gg W^{0.76}\) distinct unit
+Reweighting matched paths and allowing repetition strengthens
+the atom bound to \(W^{-0.77}\), even after discarding all but
+\(\lceil W^{0.334}\rceil\) of the sampled inputs.
+This forces a **single** family of \(\gg W^{0.77}\) distinct unit
 states predicting the actual new boundary digits outside a common
 set of jumps of total length at most \(W^{0.995+o(1)}\).
 Only the input classes need have matched mass.
@@ -404,6 +407,185 @@ numerator modulo \(p^{t+J(N-1-Y)}\) at the layer end \(Y\).
 At charged steps one uses the actual continuations. The state
 digits of the terminal strip cost \(O_p(P)\) in total.
 
+## A distribution on matched paths with simultaneous bounds
+
+We now keep track of the actual magnitudes at **every** cut. We
+can spread probability over paths even if an adversary tests
+many overlapping progressions and can stop different paths at
+different cuts. This strengthens the
+[capacity argument for individual classes](ERDOS_404_MATCHED_FREQUENCY_PATHS.md#a-tree-at-one-target).
+
+Let \(u=\lfloor P/(32p)\rfloor\) and
+\(\bar G=\mathbb Z/p^{b-u}\mathbb Z\). A root is the class
+at \(B\) of a fine frequency modulo \(Q\). Subsequent nodes
+are its classes at successive layer cuts going left to \(A\).
+Their matched coefficients add from children to parent. Denote
+a node's coefficient by \(\Phi_C(v)\) at cut \(C\).
+At any cut,
+\(\sum_v|\Phi_C(v)|^{1/2}\le p^H\), by subadditivity
+and the bound for the full coefficients. Call a path retained
+if its root is in \(V\) and all its subsequent nodes have
+magnitude above \(p^{-12H}\). Every retained path satisfies (2).
+
+The following three types of test sets in \(\bar G\) are
+translates of a subgroup of order at most \(W\) plus the
+specified progression. Lengths count terms. We allow repeated
+values, including zero steps.
+
+| Type | Progression | Exponent \(\tau\) |
+|---|---|---|
+| 0 | A point | \(0.328\) |
+| 1 | One interval times a step, length \(\le W^{0.604}\) | \(0.026\) |
+| 2 | Two intervals times two steps, product of lengths \(\le W^{0.4362}\) | \(0.002\) |
+
+**Theorem (Simultaneous path and progression bounds).**
+At a missed target there is one probability \(\rho\) on
+retained paths such that, writing \(T=W^{0.659}\),
+\[
+ \begin{split}
+ \rho(\text{path through }(C,v))&\le p^T|\Phi_C(v)|,\\
+ \rho(\text{root reduces into }E\subseteq\bar G)&\le W^{-\tau}
+                \quad\text{for every test set }E
+                       \text{ of the indicated type}.               \tag{7}
+ \end{split}
+\]
+In particular a collection of nodes meeting paths of probability
+at least \(\eta\) has sum of absolute matched coefficients
+at least \(\eta p^{-T}\). These nodes need not be at one cut.
+The distribution \(\rho\) is a reweighting, with the displayed
+domination cost. No such concentration bound is claimed for
+the unmodified absolute coefficients normalized to sum one.
+
+**Proof.** First, remove the roots reducing into any union of
+\(O(W^\tau\log W)\) test sets of each type. The variation of
+the mass-one filter needed has base-\(p\) logarithm at most
+\(W^{0.6583+o(1)}=o(T)\). Indeed the inverse image of the
+subgroup has order at most \(p^u W\). On both interpolation
+intervals
+\[
+           b-b_n\ge P/(8(p-1))-O_p(\log W)>u+\log_p W .
+\]
+Thus this larger subgroup is still invisible on every probe
+and consists only of coarse classes. The translated progression
+proof applies unchanged with arbitrary lifts of the translations
+and steps. For type 2 split each box into parallel lines along
+its longer side. With separate cyclic allocations for the three
+types as above, the exponents are as follows, ignoring \(o(1)\).
+
+| Type | Number of lines and gap | Sum of lengths | Log variation |
+|---|---|---|---|
+| 0 | \(0.328\) | \(0.328\) | \(0.656\) |
+| 1 | \(0.026\) | \(0.630\) | \(0.656\) |
+| 2 | \(0.2201\) | \(0.4382\) | \(0.6583\) |
+
+All gap exponents are strictly below \(0.329\). This removes
+the indicated sets even when they overlap. Averaging (1) against
+the filter of variation \(L\) gives
+\[
+       \sum_{v\in V\ \text{outside the union}}|\Phi_B(v)|
+                       \ge 1/L-p^{-H}\ge p^{-o(T)}.                 \tag{8}
+\]
+Here and below the last lower bound means a quantity at least
+\(p^{-W^{0.6583+o(1)}}\).
+
+If (7) were impossible, there would be nonnegative prices on
+the nodes and test sets such that every retained path costs
+at least one but the sum of prices times their respective
+bounds in (7) is less than one. A path pays for its nodes
+and every test set containing its projected root. For clarity,
+take the convex hull of path incidence vectors and the box
+from zero up to the bounds. They are compact and disjoint.
+At a closest pair, the box point is the coordinatewise
+minimum of the hull point and the bounds. Their difference
+is nonnegative and strictly separates the two sets by the
+first derivative of squared distance on line segments. Scale
+the difference to give minimum path cost one.
+
+Call a projected root expensive if the prices of its test
+sets sum to at least \(1/2\). The sum of type-\(i\) prices
+is at most \(W^{\tau_i}\). The number of expensive points
+is polynomial in \(W\), by summing test prices over points
+and using the polynomial cardinalities in the table. Each
+expensive point receives at least \(1/6\) in some type.
+For each type with positive total price, sample
+\(O(W^{\tau_i}\log W)\) sets independently in proportion
+to price. For a point receiving
+at least \(1/6\) there, the miss probability is at most
+\(\exp(-c\log W)\) for an arbitrarily large fixed \(c\)
+by choosing the implied constant. A union bound gives a
+choice covering all expensive points. Remove these sets
+by (8).
+
+On every retained path from a remaining root, the node
+prices alone now sum to at least \(1/2\). Pick a uniform
+real threshold in \((0,1/2)\). From each remaining root
+stop on first reaching this threshold in cumulative node
+price, or earlier at the first node with magnitude at most
+\(p^{-12H}\). Every branch stops. Each price stop at a
+fixed node has probability at most twice its price. All
+small stops together cost in absolute matched mass at most
+\((W+1)p^{-5H}\), by the square-root bound at each cut.
+By additivity the absolute root mass is bounded by the
+sum of absolute stopped masses. Taking expectations bounds
+the left side of (8) by
+\[
+        2\sum_{C,v}\text{price}(C,v)|\Phi_C(v)|
+                  +(W+1)p^{-5H}\le 2p^{-T}+(W+1)p^{-5H}.
+\]
+This contradicts (8) and proves (7).
+
+## Dispersion after deletions and changes of units
+
+**Corollary (A robust walk at the prescribed boundary).**
+Draw \(n_0=\lfloor W^{0.335}\rfloor\) independent paths from (7),
+allowing repetition. For each position prescribe in advance
+a menu of at most \(W^{0.0005}\) affine permutations of \(\bar G\)
+with unit linear part, including the identity. With probability
+\(1-o(1)\), the following holds simultaneously for every choice
+after the draw. Keep any \(n\ge W^{0.334}\) positions and
+apply any one allowed permutation per retained position to
+its projected root. The lazy sign sum on these \(n\) inputs
+in \(\bar G\) has maximum atom below \(W^{-0.77}\).
+
+**Proof.** If the atom bound fails then (5) applies with
+\(n'=\lfloor n/4\rfloor\). Indeed \(|\bar G|=p^{\Theta_p(P)}\),
+so the discrepancy is at least \(W^{-0.77}/2\ge n^{-3}\).
+At least \(3n/4\) inputs including multiplicities then lie in
+one proper symmetric coset progression. In ranks 1 and 2 its
+cardinality is at most \(O(W^{0.603})\) and \(O(W^{0.436})\)
+respectively. Both are covered by the table for large \(W\).
+Rank zero is a subgroup of order less than \(W\). In higher
+ranks the size is \(O(W^{0.269})\), so even the point bound
+of (7) gives probability \(O(W^{-0.059})\). The rank is
+bounded, and all these estimates hold for the inverse image
+under any one affine permutation since the test sets admit
+translations and changes of unit.
+
+For a fixed candidate progression the probability that a given
+position can be sent into it is thus at most \(W^{-0.0015}\)
+for large \(W\), by a union bound over the menu. The events for
+different positions are independent. Put
+\(m=\lceil 3W^{0.334}/4\rceil\). The probability of at least
+\(m\) such positions is at most
+\[
+           \binom{n_0}{m} W^{-0.0015m}
+                      \le (O(W^{-0.0005}))^m .
+\]
+The number of possible progressions has logarithm
+\(O_p(W^{1/3})=o(m)\) since their rank is bounded, lengths
+are at most \(W\) and \(\bar G\) is cyclic. A union bound
+proves the assertion.
+
+Take the identity menus and all positions in a successful draw.
+Projection can only increase the maximum atom. Thus the
+[common prediction argument](#a-single-family-through-the-interior)
+gives \(\gg W^{0.77}\) distinct unit states, with the same
+\(W^{0.995+o(1)}\) common error budget. Repeated inputs are
+harmless since the signs are independent and every occurrence
+is charged in the energy sum. The affine permutations in the
+walk assertion are tests of dispersion. They need not preserve
+the phase energy of the original paths.
+
 ## Scope and checks
 
 The proof rules out a specific concentration mechanism for a
@@ -422,5 +604,6 @@ with Python 3 from the repository root.
 
 These test the recurrence rank argument, separated subset phases,
 interpolation with a nonzero translation, the subgroup and
-low-order step cases, and the exponent arithmetic. They are
+low-order step cases, price stopping on a signed tree with
+cancellation, and the exponent arithmetic. They are
 finite checks of the proof ingredients.

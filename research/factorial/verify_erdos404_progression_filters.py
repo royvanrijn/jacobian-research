@@ -133,7 +133,46 @@ def exponents():
     assert 3*max(rank2//2, exc) < 1000
 
 
+def path_budget():
+    # Fractional exponents in ten-thousandths. A type is a point, line or box.
+    # A point has length 1, hence exponent 0.
+    tau = (3280, 260, 20)
+    length = (0, 6040, 4362)
+    lines = (tau[0], tau[1], tau[2]+length[2]//2)
+    total = [a+b for a, b in zip(tau, length)]
+    costs = [g+s for g, s in zip(lines, total)]
+    assert lines == (3280, 260, 2201) and max(lines) < 3290
+    assert costs == [6560, 6560, 6583] and max(costs) < 6590 < 6600
+    n0, n, menu, beta = 3350, 3340, 5, 7700
+    assert 3*n > 10000 and n0-n+menu < min(tau)
+    assert beta-n//2 < length[1] and beta-n < length[2]
+    assert tau[0]-(beta-3*n//2) > min(tau)
+    # Exact common-threshold stopping. Each signed parent is the sum
+    # of its children. The right branch has an early small stop.
+    price = {(): 1, (0,): 1, (1,): 2, (0, 0): 2, (0, 1): 3}
+    mass = {(): 9, (0,): 8, (1,): 1, (0, 0): 15, (0, 1): -7}
+    small = {(1,)}
+    counts = Counter()
+
+    def cut(node, t):
+        if node in small:
+            return [node]
+        if t <= price[node]:
+            counts[node] += 1
+            return [node]
+        return [v for bit in (0, 1) for v in cut(node+(bit,), t-price[node])]
+
+    for t in range(1, 5):
+        stopped = cut((), t)
+        assert sum(mass[v] for v in stopped) == mass[()]
+        assert sum(abs(mass[v]) for v in stopped) >= abs(mass[()])
+    assert all(counts[v] <= price[v] for v in price)
+    assert counts == Counter({(): 1, (0,): 1, (0, 0): 2, (0, 1): 2})
+    print("Matched path checks, log cost exponents / 10000", costs)
+
+
 if __name__ == "__main__":
+    path_budget()
     exponents()
     recurrence_rank()
     for extra in (0, 1, 36):
