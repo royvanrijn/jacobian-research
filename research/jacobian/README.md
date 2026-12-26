@@ -375,6 +375,8 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Partial degrees (16,24) force an even number of roots, each of multiplicity 28 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
 | Common partial degree 24 with leading-coefficient degree below 168 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
 | Residue interpolation links the scalar covers at different roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
+| Matching the two scalar edges excludes the two-root case in (16,24) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md) |
+| Common partial degree 24 with leading-coefficient degree below 336 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

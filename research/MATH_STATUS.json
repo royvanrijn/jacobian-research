@@ -58849,6 +58849,42 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "title": "Matching the two scalar edges excludes the two-root case in (16,24)",
+          "scope": "A noninvertible characteristic-zero planar Keller pair of partial degrees (16,24) cannot have a common leading factor with exactly two geometric roots. In h=A^28 the squarefree factor therefore has even degree r>=4, and the geometric degree 21r is at least 84. On the rational double cover, agreement of the middle Laurent coefficient forces a symmetry with a fixed critical point.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+          "checker": "jacobian/planar-degree-frontier/verify_two_root_laurent_matching.py",
+          "artifact_hash": "sha256:2da23a1b90eeef8fa87e5da7d9df85eea4afb12ec415ef9575a1e26948e6c465",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_two_root_laurent_matching.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact check of five simple lifts and diagonal ranks and 125 polynomial tests over the field of order 4021."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+          "title": "Common partial degree 24 with leading-coefficient degree below 336",
+          "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 336 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
         }
       ],
       "open_questions": [
@@ -483238,7 +483274,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
             "locator": "Theorem PlanarSixteenTwentyFourRoots."
           },
           {
@@ -483262,7 +483298,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
             "locator": "Corollary PlanarPartialTwentyFourLeadingCutoff."
           }
         ],
@@ -483282,7 +483318,7 @@
         "sources": [
           {
             "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-            "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+            "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
             "locator": "Proposition PlanarSixteenTwentyFourMoments."
           },
           {
@@ -483422,6 +483458,51 @@
         "independent_replay": false,
         "formal_verification": false,
         "external_review": false
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+        "title": "Evidence for matching the two scalar edges excludes the two-root case in (16,24)",
+        "kind": "source",
+        "status": "proved",
+        "scope": "A noninvertible characteristic-zero planar Keller pair of partial degrees (16,24) cannot have a common leading factor with exactly two geometric roots. In h=A^28 the squarefree factor therefore has even degree r>=4, and the geometric degree 21r is at least 84. On the rational double cover, agreement of the middle Laurent coefficient forces a symmetry with a fixed critical point.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+            "sha256": "6e027e56ffdb9be873a2c90c8a4d631bc3bbd82c28f3febeee723e3455107bd8",
+            "locator": "Theorem PlanarTwoRootLaurentExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_two_root_laurent_matching.py",
+            "sha256": "2da23a1b90eeef8fa87e5da7d9df85eea4afb12ec415ef9575a1e26948e6c465",
+            "locator": "check_lift, middle_columns, determinant and main"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 336",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 336 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+            "sha256": "6e027e56ffdb9be873a2c90c8a4d631bc3bbd82c28f3febeee723e3455107bd8",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffThreeThirtySix."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -752692,7 +752773,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
           "locator": "Theorem PlanarSixteenTwentyFourRoots."
         },
         "dependency_coverage": "complete"
@@ -752709,7 +752790,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
           "locator": "Corollary PlanarPartialTwentyFourLeadingCutoff."
         },
         "dependency_coverage": "complete"
@@ -752726,7 +752807,7 @@
         "status": "proved",
         "proof": {
           "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
           "locator": "Proposition PlanarSixteenTwentyFourMoments."
         },
         "dependency_coverage": "complete"
@@ -752812,6 +752893,41 @@
           "sha256": "5b72f75466b24d4ee38b7d19110f8a31b30da3566a78be46ce9ee107299e5b91",
           "locator": "Theorem (More than square-root many predictions with one change of family)."
         }
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+          "sha256": "6e027e56ffdb9be873a2c90c8a4d631bc3bbd82c28f3febeee723e3455107bd8",
+          "locator": "Theorem PlanarTwoRootLaurentExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+          "sha256": "6e027e56ffdb9be873a2c90c8a4d631bc3bbd82c28f3febeee723e3455107bd8",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffThreeThirtySix."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -1215132,7 +1215248,7 @@
         },
         {
           "path": "jacobian/planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md",
-          "sha256": "0877607631a6a40f0edf507d409c6da295d939cf41e508d91ce1e4b2c98059f2",
+          "sha256": "7497d8146f3835fe14ab330458edb74a16652d1117e675c7b76cd7db0c053216",
           "role": "proof",
           "claims": [
             "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
@@ -1215275,6 +1215391,56 @@
             }
           ],
           "explanation": "A coarse-uniform allocation with two pairs of sites per layer gives positive spectral removal at a moving cut and a two-interval obstruction at each prescribed target."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md",
+          "sha256": "6e027e56ffdb9be873a2c90c8a4d631bc3bbd82c28f3febeee723e3455107bd8",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-LEADING-CUTOFF",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarTwoRootLaurentExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffThreeThirtySix.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Rational double cover, classification of the first corrections and matching of the common Laurent coefficient."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_two_root_laurent_matching.py",
+          "sha256": "2da23a1b90eeef8fa87e5da7d9df85eea4afb12ec415ef9575a1e26948e6c465",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Simple modular lifts of the five scalar classes and determinant tests on all ordered pairs and relative scales."
         }
       ]
     },

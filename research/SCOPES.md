@@ -39224,6 +39224,34 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal proof audit with exact arithmetic checks and replay of the retained Laurent exclusion.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION
+
+[Matching the two scalar edges excludes the two-root case in (16,24)](jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md)
+
+**Exact scope:** A noninvertible characteristic-zero planar Keller pair of partial degrees (16,24) cannot have a common leading factor with exactly two geometric roots. In h=A^28 the squarefree factor therefore has even degree r>=4, and the geometric degree 21r is at least 84. On the rational double cover, agreement of the middle Laurent coefficient forces a symmetry with a fixed critical point.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact check of five simple lifts and diagonal ranks and 125 polynomial tests over the field of order 4021.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336
+
+[Common partial degree 24 with leading-coefficient degree below 336](jacobian/planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md)
+
+**Exact scope:** In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 336 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |

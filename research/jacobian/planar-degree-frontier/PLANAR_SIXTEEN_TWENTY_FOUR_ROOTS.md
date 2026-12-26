@@ -28,9 +28,9 @@ version of [Niedbala Giraudin's residue argument](sources/niedbala-giraudin-f2-2
 and both sides of the Newton polygon. The single-root case of
 multiplicity \(28\) enters the two excluded polynomial systems
 directly. We do not assume that the total-degree census is complete.
-The first remaining leading factor is \(y^{28}(y-1)^{28}\) after
-affine normalization. Its two local scalar systems still have to
-be imposed on the same polynomial pair.
+The [two-root comparison](PLANAR_TWO_ROOT_LAURENT_MATCHING.md)
+also excludes \(y^{28}(y-1)^{28}\) up to affine normalization,
+raising the leading-coefficient cutoff to \(336\).
 
 ## Standard corners
 
