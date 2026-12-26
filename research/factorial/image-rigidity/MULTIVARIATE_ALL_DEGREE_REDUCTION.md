@@ -234,7 +234,12 @@ excludes \(X_0\le1/19\), improved to \(1/18,1/17,1/16,1/14,1/13\)
 when \(p\le4/5,3/4,3/5,7/20,1/4\), respectively.
 
 In the seven \(P=1\) rows, orient the private row as \((1,0)\).
-Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). For \(Y>1\) exclude
+Put \(Y=\sum_{\rm shared}(b_i-a_i)^2/b_i\). For \(Y<1\) exclude
+\[
+                 (N-1)(1-Y)^4\ge5\cdot10^{25}\log(N-1)
+\]
+by the [subcritical comparison](MULTIVARIATE_PRIVATE_ONE_SUBCRITICAL.md).
+For \(Y>1\) exclude
 \[
                   \tau=\min(1,Y-1),\qquad (N-1)\tau^4\ge10^{13}(1+\log(5/(2\tau))).
 \]
@@ -405,6 +410,16 @@ at \(Y=1\). Comparing phases at two putative roots confines
 common rays to the shrinking positive sector above. The
 restriction on the total-degree difference uses the exact
 change of normalized radius at a common physical root.
+
+The [subcritical comparison](MULTIVARIATE_PRIVATE_ONE_SUBCRITICAL.md)
+uses this localization when \(Y<1\). After reversal the two fields
+are in the quadratic range under the displayed fourth-power bound.
+A full saddle minus a real endpoint gives a logarithmic derivative
+close to the reciprocal of a Gaussian half integral. The real part
+of this reciprocal controls radial displacement. The phase then
+forces a common label, which is incompatible with the change in
+scaled angle at consecutive orders. This excludes common rays
+without a total-degree restriction.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
 gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
