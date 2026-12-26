@@ -759,6 +759,15 @@ horizontal coordinate \(\max(2,10\sqrt{1-r^2})\), equal to
 The common height law forces reflection and a signed slope
 comparison gives exact rigidity.
 
+[RE1–RE4](THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md) remove the
+slope hypothesis whenever a reflection through the origin exchanges
+two labels and fixes the third. The graph equation charges the
+integrated slope discrepancy between the junction and the observation.
+For \(.93\le r<1\) this confines every outward slope to
+\([.42,.735)\), sufficient for SB1. At all positive correlations
+a nonsimplex maximizer must have trivial orthogonal symmetry up to
+relabeling on its active plane.
+
 The [cyclic slope comparison CSB1–CSB5](THREE_CELL_CYCLIC_SLOPE_BARRIER.md)
 removes affine separation and the junction assumption. At \(.93\le r<1\)
 it suffices that every oriented interface normal lie in its reference
@@ -790,7 +799,9 @@ The comparison away from this neighborhood remains open.
   [SB2](THREE_CELL_REFLECTED_SLOPE_BARRIER.md) also excludes
   asymmetry when the common conditional base probability exceeds
   .36 except on half-normal mass below \(10^{-20}\).
-  General separation and entry into the slope range remain open.
+  By [RE4](THREE_CELL_REFLECTED_SLOPE_ENCLOSURE.md) every
+  nonsimplex separated maximizer must realize the exceptional
+  even-order geometry. General separation remains open.
   [Analytic ends and the junction test](THREE_CELL_SEPARATED_ANALYTIC_ENDS.md)
 - **Coefficientwise certificates for all correlations fail.** No fixed
   power series \(g\ne0\) with nonnegative coefficients makes every
