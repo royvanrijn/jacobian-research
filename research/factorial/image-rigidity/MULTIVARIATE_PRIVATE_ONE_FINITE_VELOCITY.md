@@ -12,7 +12,7 @@ An empty list has \(S=X=0\). Equal rows contribute a positive
 constant at each order. The private factorial cancels the other
 factorial in the binomial coefficient.
 
-**Theorem.** In any finite dimension, if \(S\le17/40\), the
+**Theorem.** In any finite dimension, if \(S\le9/20\), the
 complex roots of \(Q_n,Q_{n+1}\) have disjoint arguments at
 every positive starting order. All roots at orders \(m\ge14\)
 are simple. For \(n\ge14\) every cross-order pair has smaller
@@ -23,10 +23,15 @@ angular distance in radians greater than
 In particular SFC(2) holds on these supports over any
 characteristic-zero field by rational Bézout identities.
 
-The rows \((3,2),(10,11)\) give \(S=14/33\) and \(X=1/3\).
-They illustrate the increase from \(3/8\) in the
-[mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md),
-called M below. We also obtain an [effective paired error](#the-linear-interpolation-of-the-means)
+For example the two shared rows \((3,2),(9,10)\) have
+\(S=13/30\) and \(X=1/3\). A new ingredient for the decreasing
+\((3,2)\) row is to extract eight common terms from the two
+finite recurrences. Their contribution to rotation can be
+bounded by one trigonometric polynomial. This separates the
+rotation estimate from the larger bound on total velocity.
+
+Write M for the [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md).
+We also obtain an [effective paired error](#the-linear-interpolation-of-the-means)
 for the interpolation in the
 [linked solution theorem](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md)
 on this range. Its constants are coarse. For (1) we integrate
@@ -59,7 +64,7 @@ of \(Q_m\) by successive ratios. Set \(t_i=t\) from zero to one,
 except that a chosen anchor row stays at 1. Without an anchor
 we start at the roots of \(E_m(mu)=\sum_{j=0}^m(mu)^j/j!\).
 
-Put \(s=17/40\). For \(n<256\) use the following table. Choose
+Put \(s=9/20\). For \(n<256\) use the following table. Choose
 a row attaining \(X\) for the anchor whenever specified by its
 larger entry and gap. The displayed lists complete the total to
 \(s\), allowing zero padding. Anchors use the first \(D\) entries.
@@ -68,10 +73,10 @@ larger entry and gap. The displayed lists complete the total to
 | --- | --- | --- |
 | \(X=1/3\) | \((3,1)\) | \(1/3,s-1/3\) |
 | \(X=1/4\) | \((4,1)\) | \(1/4,s-1/4\) |
-| \(n<80,\ X=1/5,\ D=1\) | \((5,1)\) | \(1/5,1/5,s-2/5\) |
-| \(n<80,\ X>1/6,\ D=2\) | \((d,2),\ d=10,11\) | \(2/d,2/d,s-4/d\) |
-| \(n<80,\ X\le1/6\) | none | \(1/6,1/6,s-1/3\) |
-| \(80\le n<256,\ X\le1/5\) | none | \(1/5,1/5,s-2/5\) |
+| \(n<64,\ X=1/5,\ D=1\) | \((5,1)\) | \(1/5,1/5,s-2/5\) |
+| \(n<64,\ X>1/6,\ D=2\) | \((d,2),\ d=9,10,11\) | \(2/d,2/d,s-4/d\) |
+| \(n<64,\ X\le1/6\) | none | \(1/6,1/6,s-1/3\) |
+| \(64\le n<256,\ X\le2/9\) | none | \(2/9,2/9,s-4/9\) |
 
 Indeed \(Dx\le s\). Above \(1/6\) this permits only \(D=1,2\),
 and for \(D=2\) one needs \(4/d\le s,\ 2/d>1/6\).
@@ -85,12 +90,14 @@ For \(H\ge h,\ H\le1/14\) put \(B_x=x/(1-x)\). Use
 \(B=\sum_{\mathcal X} x/(1-(1+H)x)\), except with a mass
 \(1/3\) where \(B=\sum_{\mathcal X}B_x\). Then
 \[
- \sum\frac{\beta}{1+\sigma t_i\beta w}\le B<.605\quad(0\le w\le1).
+ \sum\frac{\beta}{1+\sigma t_i\beta w}\le B<.633\quad(0\le w\le1).
 \]
 For \(1/3\) the distinguished gap is one and every residual
 decreasing row of gap at least two has each mass at most
 \((s-1/3)/2\), so its denominator \(1-(1+H)x\) is at least
-\(1-(s-1/3)\). Otherwise use convexity as in F. The derivative
+\(1-(s-1/3)\). Otherwise use convexity as in F. Even with the larger denominator
+loss, the list \((1/4,1/5)\) gives less than .60 and majorizes
+every list without a \(1/3\). The derivative
 test \(HB_x\le1/(3D)\) of F still holds since \(Dx\le s,\ x\le1/3\).
 
 ## A uniform disk at finite orders
@@ -98,16 +105,28 @@ test \(HB_x\le1/(3D)\) of F still holds since \(Dx\le s,\ x\le1/3\).
 **Lemma.** For arbitrary independent times \(0\le t_i\le1\) all
 roots have modulus less than
 \[
- U_m=\exp(-c_m/\sqrt m),\qquad
- c_m=.55\quad(14\le m\le255),\qquad c_m=.74\quad(256\le m\le512).
+ U_m=\exp(-c_m/\sqrt m),\qquad c_m=
+ \begin{cases}
+ .60&14\le m<40\ \text{or}\ 257\le m\le768,\\
+ .70&40\le m<64,\\
+ .78&64\le m\le256 .
+ \end{cases}
 \]
 
 Write \(G_h(1-z)=\prod(1-\sigma c_i z)^\sigma\) where
 \(c_i=t_i\beta/(1+\sigma t_i\beta)\). These are at most \(1/3\)
 for increasing and \(1/2\) for decreasing factors. Indeed the
 only possible mass above \(1/4\) is a single gap-one row.
-Put \(P=\sum c_i,\ Q=\sum\sigma c_i^2\). Thus \(0\le P\le.605\)
-and \(-P/2\le Q\le P/3\). On \(0\le z\le1\),
+Put \(P=\sum c_i,\ Q=\sum\sigma c_i^2\). Thus \(0\le P\le.633\)
+and
+\[
+ -P/2\le Q\le P/3-\frac53 (P-s)_+/(1+h).
+\]
+Indeed an increasing factor costs at most its mass in \(P\).
+For a decreasing factor \(c\le x/(1-(1+h)x)\), so
+\(c-x\le(1+h)c^2\). Thus the decreasing square sum is at
+least \((P-s)_+/(1+h)\), and each such factor contributes
+\(c/3+c^2\ge5c^2/3\) to \(P/3-Q\). On \(0\le z\le1\),
 \[
  Pz+Qz^2/2\le-\log G_h(1-z)
  \le Pz+Qz^2/2+\frac{Pz^3}{12(1-z/3)} .                         \tag{2}
@@ -128,7 +147,7 @@ For \(b=1-.45/\sqrt m\) the nonconstant coefficients of
 and constant 1 to form \(D(z)=\sum d_j z^j\), and let \(E\)
 sum the radii. The checker uses a discrete Fourier transform
 on \(L\) equally spaced points, taking the first power of two
-strictly above \(\max(m+1,32(\lfloor\sqrt m\rfloor+1))\).
+strictly above \(\max(m+1,64(\lfloor\sqrt m\rfloor+1))\).
 For \(\omega=\pi/L\) set
 \[
  A=\omega\sum j|d_j|,\qquad B_2=\tfrac12\omega^2\sum j^2|d_j|.
@@ -149,12 +168,13 @@ throughout by varying all times from zero to their chosen values.
 Since \(1-bz\) has no zero on the closed disk, the argument
 principle proves the lemma.
 
-For coverage start with \([0,.605]\times[-1,1]\), intersecting
-the second interval with \([-P_{\max}/2,P_{\max}/3]\) at each
-step. Discard empty intersections. If the grid test is inconclusive,
+For coverage start with \([0,.633]\times[-1,1]\), intersecting
+the second interval at each step with the displayed bounds
+using \(P_{\max}\) in the linear terms and \(P_{\min}\) in the
+positive part. Discard empty intersections. If the grid test is inconclusive,
 bisect the first interval when three times its width exceeds
 the second width, and otherwise bisect the second. The checker
-requires success by depth 16.
+requires success by depth 19.
 
 ## Starting gaps
 
@@ -167,17 +187,25 @@ distance. We use
 
 | Initial data | \(k\) | \(b\) |
 | --- | --- | --- |
-| Anchors in the table | .32 | 4.2 |
+| Anchor \((9,2)\) | .1 | 1 |
+| Gap-one anchors through \(n=20\) | .38 | 3.55 |
+| Gap-one anchors, \(21\le n\le29\), except below | .36 | 4 |
+| Anchor \((3,1)\) at \(n=29,30\) | .25 | 4.6 |
+| All other anchored starts | .32 | 4.2 |
 | Exponential sections, \(14\le n<256\) | .5 | 3.1 |
 | Sections, \(n\ge256\), increasing \(1/3\) | .37 | 5 |
 | Sections, \(n\ge256\), otherwise | .465 | 2.7 |
 
-For the first two lines use [M(4)](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#starting-gaps-for-the-finite-order-argument)
-and the [shifted moment lemma](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md#initial-separation-in-logarithmic-coordinates).
-The additional \((10,2)\) anchor is checked here in both
-orientations through \(n=79\) by isolating all roots and testing
-each pair with the unit-circle chord in place of \(\delta\).
-The left side minus the right side increases in that variable.
+For gap-one anchors from \(n=32\) and the anchor \((11,2)\) use
+[M(4)](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#starting-gaps-for-the-finite-order-argument).
+For the finite section line use the
+[shifted moment lemma](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md#initial-separation-in-logarithmic-coordinates).
+The checker here isolates all roots for gap-one anchors through
+\(n=31\) and \((9,2),(10,2)\) through \(n=63\), in both
+orientations. Use the same recurrence scaled to constant term
+one. Test each pair with the unit-circle chord in place of
+\(\delta\). The left side minus the right side increases in that
+variable.
 
 ### Two scales for the radial comparison
 
@@ -316,15 +344,17 @@ and [M(5) through M(10)](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#finite-mesh-
 The comparisons control the solution of a recurrence before
 dividing by the derivative, so they also prove simplicity.
 
-* For \(14\le n<256\) take the block \(a=n,\ b=n+1\).
-  For the decreasing mass \(1/3\) and \(256\le n<512\) use
-  \(a=256,264,\ldots,504,\ b=a+8,\ a\le n<b\).
-  In these finite blocks use \(H=1/a,\ U=\exp(-c_a/\sqrt b)\).
-  The disk lemma applies throughout, including \(m=256\) in
-  the last short block.
-* Use a uniform comparison starting at \(a=512\) for the
-  decreasing mass \(1/3\) and \(a=256\) in the two other
-  unbounded cases. Take \(H=1/a,\ U=e^{BH}\) by F.
+* In finite blocks \(a\le n<b\) take \(H=1/a\) and
+  \(U=\exp(-c_a/\sqrt b)\). For \(14\le a<64\) take \(b=a+1\).
+  Then use \(a=64,68,\ldots,252,\ b=a+4\). For the moving
+  decreasing \(1/3\) also use \(a=256,288,\ldots,736,\ b=a+32\).
+  In this last line use .60 in place of \(c_a\), including at 256.
+* For \(256\le n<768\) without the decreasing \(1/3\), use
+  a uniform comparison with \(a=256,\ H=1/a\) and
+  \(U=\exp(-.60/\sqrt{768})\). Thus the disk lemma applies
+  through the upper order. For \(n\ge768\) use uniform
+  comparisons in all cases with \(a=768,\ H=1/a,\ U=e^{BH}\)
+  by F.
 
 In a time box ending at \(\tau\) use \(\tau_*=1\) if anchored,
 \(\tau_*=\tau\) otherwise. Bound the factor counts by geometric
@@ -385,7 +415,11 @@ percentage \(p_0\) take
 
 In the finite formula for \(T\) in F use \(m=b\) in the products
 and summation limit and \(1/a\) in the prefactor. This dominates
-both orders since \((m-K-i+1)/(m-qi)\) increases with \(m\).
+both orders. More precisely replace \(1/(1-qi/m)\) by
+\(e^{qi/m}\), using
+\(-\log G_h(1-i/m)\le qi/m\) from the log derivative bound.
+Then \((1-(K+i-1)/m)e^{qi/m}\) increases in \(m\) because
+\(K+i-1>qi\). The other factors increase as well.
 Use \(b(b-1)\) for the boundary multiplier \(nN\) in F(5).
 Use \(\gamma_j=1\) in F(4), diagonal \(\min(jH,(K-1)H)\),
 and constant continuation. Even if \(K>m\) the recurrence
@@ -400,7 +434,7 @@ For the uniform cases use \(K=n+1,\ T=0\) first, then
 ~~~text
 (.275,100) (.4,70) (.55,56) (.68,44) (.77,32) (.85,22) (.91,15)
 a=256    (.95,12) (U,10)
-a=512    (.95,10) (.98,8) (U,6)
+a=768    (.95,10) (.98,7) (U,4.5)
 ~~~
 
 Take \(J=24,\ r=1.30,\ R=1.36\). Use F's uniform boundary
@@ -416,24 +450,27 @@ For \(V=\dot u/u\) write
 \]
 Use the [cancellation in F(8) and F(9)](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md#velocity-cancellations)
 on the moving list only, with the distinguished signs for a
-moving mass \(1/3\). In finite blocks this gives both costs.
-Apply the formula first through the actual \(n\), then increase
+moving mass \(1/3\). In finite blocks and for every moving
+decreasing \(1/3\) this gives both costs. In finite blocks
+apply the formula first through the actual \(n\), then increase
 the order in the nonnegative majorants to \(b-1\), using \(b\)
 in the products \(T_j\) and the upper mesh \(H\) in \(B_j\).
 This only increases the sums. The cap in \(B_j\) is valid since
 \((\ell+t i)h/D\le1\) for decreasing factors through the actual
 \(i\le n\). No coefficients past the actual order are needed.
 
-In uniform cases take \(v_h\) from the same formulas with the
+In uniform cases sum the formulas from F with the
 geometric tail after 96, using \(r(98/97)^2\) in the quadratic
-tail. For \(v_u\) use [M(6) through M(10)](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#error-in-the-limiting-divided-difference)
-with the parameters just specified. In particular with the
+tail. For \(v_u\) in uniform cases
+without the decreasing \(1/3\) use [M(6) through M(10)](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#error-in-the-limiting-divided-difference)
+using \(U_0=\max(1,U)\) in M's discrepancy and limiting model
+and keeping \(U\) for the actual modulus bound. With the
 zero-mesh \(G\), \(\phi(w)=wG(\phi(w))\) on the branch at zero,
 \(f(z)=\sum\beta(0)z/(1+\sigma t\beta(0)z)\) and
 \(F_t(w)=\int_0^1 f(1-s+s\phi(w))ds\), that argument gives
 \[
- |\Delta(V+F_t(u/U))|\le E|u-v|+v_h\epsilon,\qquad
- Uv_u=\frac{\dot\mu}{2(1-\mu)}+UE .
+ |\Delta(V+F_t(u/U_0))|\le E|u-v|+v_h\epsilon,\qquad
+ Uv_u=\frac{U}{U_0}\frac{\dot\mu}{2(1-\mu)}+UE .
 \]
 Here \(E\) is M(9), \(\mu=G'(1)\), and \(\beta(0)\) denotes
 mesh zero. All undistinguished terms admit mass transfer
@@ -442,28 +479,137 @@ by nonnegative power series as in M. We have
 term for an increasing \(1/3\) by \(t/(2+t)\). This verifies
 the inverse derivative bound 3 used in M(8).
 
-Put \(L(t)=\int_0^t Uv_u,\ M_*=\int_0^1e^{L(t)}v_h(t)dt\).
-Take 12 equal time boxes for \(n<80\), eight for the remaining
-\(n<256\), 16 in the eight-order blocks and 64 in uniform cases.
-Use right endpoint upper sums through the current box, integrating
-the first term of \(Uv_u\) in the uniform cases as
-\(-\log(1-\mu(t))/2\) before replacing \(\mu\) by \(\bar\mu\).
-The checker gives \(L(1)<1,\ \sin L(1)<k,\ M_*+.01<b\) with
-the constants of (3).
+### A common polynomial inside the finite velocities
+
+Let \(\Delta\) now denote a lifted logarithmic difference of
+the two roots \(u,v\), with \(|u|\le|v|\). Use
+\[
+             \dot\Delta=A\Delta+q_1,\qquad
+             |A|\le Uv_u,\quad |q_1|\le v_h\epsilon .
+\]
+This follows by projection onto a disk using
+\(|u-v|\le U|\Delta|\) on the straight logarithmic segment.
+We need only \(|\Im A|\) for the rotation. We show how to
+improve its bound for the moving decreasing row \((3,2)\),
+uniformly in the other factors and at the actual meshes.
+In this case use the specific split (5) in F(8). Write
+\[
+                \dot\Delta=-(u-v)B_*+q_1.
+\]
+Thus \(B_*\) sums the coefficients of the \(U_i\) times \(U_i\)
+in the series subtracted in F(8). The F(9) mesh bound is
+unchanged. For the chosen modulus interval of upper radius
+\(r_*\), let \(w\) be the F(9) bound on \(|B_*|\) before
+maximizing over intervals. All cutoffs and continuation
+indices exceed eight here.
+
+In a time interval \([t_0,\tau]\), put
+\[
+ a_0=t_0/3,\quad g=(1-\tau/3)(1-7\tau/53),\quad
+ G_*(z)=\frac{g}{1-a_0 z},\qquad \psi(z)=zG_*(\psi(z)).
+\]
+The series \(G_*\) is coefficientwise below both \(G_h\).
+Indeed the distinguished factor is geometric with parameter
+\(t/3\). The sum of the probabilities of a positive count in
+the other factors is at most \(\tau B_{7/60}=7\tau/53\) by the
+residual bound on \(B\). For \(1\le i,k\le8\) put
+\[
+ d_i=\frac13\sum_{j=i}^8\frac{a_0^{j-1}}{j+1}
+                   \prod_{l=i+1}^j(1-lH),\qquad
+ c_k=g^k\sum_{i=1}^k i d_i {2k-i-1\choose k-i}a_0^{k-i}.
+\]
+The coefficient of \(U_i\) for this row is at least \(d_i\)
+since its \(C_j\) in F(8) are nonnegative and at least
+\((t/3)^{j-1}/3\). Lagrange inversion as in M gives
+\(c_k=k[z^k]\sum_i d_i\psi(z)^i\).
+
+We claim the following more precise version of the bound on
+\(B_*\), using polynomial divided differences at equality.
+\[
+ P(z)=\sum_{k=1}^8 c_k z^k/k,\qquad
+ \left|B_*-\frac{P(u)-P(v)}{u-v}\right|
+                    \le w-\sum_{k=1}^8 c_k r_*^{k-1}.            \tag{5a}
+\]
+To prove it, expand the recurrence F(7) for \(U_{j+1}\) and
+the single-root recurrence for \(Z_{j+1}(v)\). Retain only
+the pure shifts in the powers of \(W_h\), use \(G_*\) for
+both series, and leave the terms involving \(hY\) or
+\(h\sum D_{ji}U_i\) in the remainder. The retained formal
+recurrences give
+\[
+ Z_i^*=\psi(v)^i,\qquad
+ U_i^*=\frac{\psi(u)^i-\psi(v)^i}{u-v}.
+\]
+Indeed \(Z_0^*=1,\ U_0^*=0\), and subtraction gives the source
+\(G_*(S_+)Z^*\) and the term \(uG_*(S_+)U^*\) with forward
+shift \(S_+\). Only finitely many substitutions are needed
+through total degree seven in \(U^*\). In \(Z^*\) each shift
+substitution costs one degree and decreases the index by at
+most one. In \(U^*\) the same holds except for the single
+transition to \(Z^*\), which costs no degree. Thus a retained
+path ending in \(Z_0^*\) has at most eight substitutions and
+never visits an index above eight.
+
+For the absolute remainder, start at the outermost terms with
+their original absolute majorants. On expanding any term, charge
+all children at the upper radii of their respective intervals.
+The total charge is at most the parent bound. For \(Z(v)\) use
+its own interval solution of F(4), whose upper radius is at
+least \(r_*\). For the source in F(7) this solution is bounded
+by the maximum used there, and for the homogeneous term use
+the \(z^u\) comparison. Within powers of the shift plus diagonal
+both parts are positive in the majorant. In particular the pure
+shifts along retained paths are covered individually before
+the probability comparison. Every other child can be left
+unexpanded at its original bound, including any direct boundary
+estimate. This argument uses only finite substitutions and
+does not require convergence of an infinite expansion at a root.
+Removing the retained terms therefore saves at least their sum
+at \(u=v=r_*\). For the distinguished decreasing factor F(9)
+uses the positive sum with \(B_j T_j\), without an alternating
+estimate. Hence removing the contributions with weights \(d_i\)
+through degree seven saves at least \(P'(r_*)\), proving (5a).
+
+On the logarithmic segment the divided difference of \(P\)
+in the logarithms is an average of \(zP'(z)\). By the maximum
+principle and conjugation, \(|\Im(zP'(z))|\) on \(|z|\le U\)
+is bounded by the maximum of
+\(\sum c_k U^k\sin(k\theta)\) on the circle. Bound this maximum
+by \(D\) using 256 equal angular intervals, adding \(k\pi/256\)
+to each sine at the midpoint. Taking
+\(A=-(u-v)B_*/\Delta\), with the continuous quotient for the
+exponential when \(\Delta=0\), gives
+\[
+ |\Im A|\le\min\left(\frac{U+r_*}2 w,\
+                     U(w-P'(r_*))+D\right).                    \tag{5b}
+\]
+The first term uses convexity of the modulus on the logarithmic
+segment. Take the maximum of (5b) over modulus intervals for
+the rotation bound \(v_R\). In the other cases use \(v_R=Uv_u\).
+
+### Integrating the rotation
+
+Put \(L(t)=\int_0^t Uv_u,\ R(t)=\int_0^t v_R\) and
+\(M_*=\int_0^1e^{L(t)}v_h(t)dt\). Use 16 equal time boxes for
+\(n<64\). In the four-order blocks use 12 boxes with an anchor
+and 40 without. Use 16 in the 32-order blocks and 64 in uniform
+cases. Use right endpoint upper bounds through the current box
+with both endpoints for (5a), integrating the limiting term
+when present as \(-(U/U_0)\log(1-\mu(t))/2\) before replacing
+\(\mu\) by \(\bar\mu\). The checker gives \(L(1),R(1)<1\),
+\(\sin R(1)<k,\ M_*+.01<b\) with the constants of (3).
 
 By simplicity, continue any pair of roots and lift their
 logarithms with final imaginary difference of absolute value
-\(\delta_f\le\pi\). For their difference \(\Delta\) we have
-\(|u-v|\le U|\Delta|\) on the straight logarithmic segment.
-As in the [logarithmic integration proof](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md#integrating-logarithmic-differences),
-write \(\dot\Delta=A\Delta+q\) with \(|A|\le Uv_u\) and
-\(|q|\le v_h\epsilon\) by projection onto a disk.
-The integrating factor puts \(\Delta(0)\) within
+\(\delta_f\le\pi\). Swapping the pair changes the sign of
+\(\Delta,q_1\) together and leaves the estimates valid. As in
+the [logarithmic integration proof](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md#integrating-logarithmic-differences),
+the integrating factor puts \(\Delta(0)\) within
 \(M_*\epsilon+e^{L(1)}\delta_f\) of a line rotated by at most
-\(L(1)\) from the real axis. Orthogonal projection and then
+\(R(1)\) from the real axis. Orthogonal projection and then
 reduction to the smaller initial angle give
 \[
- \delta\le\sin L(1)\sqrt{l^2+\delta^2}+M_*\epsilon+e^{L(1)}\delta_f .
+ \delta\le\sin R(1)\sqrt{l^2+\delta^2}+M_*\epsilon+e^{L(1)}\delta_f .
 \]
 Indeed the difference of the first two angular terms increases
 with the absolute angle. By (3), \(\delta_f>.01\epsilon/e\).
@@ -473,10 +619,10 @@ This proves (1).
 
 Here we give explicit finite-order constants for the velocity
 part of the [linked solution estimate](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md#laws-and-conclusions).
-Use its factorial specialization on the same supports, \(S\le17/40\).
+Use its factorial specialization on the same supports, \(S\le9/20\).
 For each factor put \(C=D/b,\ \alpha=\sigma(\ell-D)/D\) with
 \(b\) the second row entry. Thus \(C=x\) for increasing factors,
-\(C=B_x\) for decreasing ones and \(\sum C\le.601\) by majorization
+\(C=B_x\) for decreasing ones and \(\sum C\le.633\) by majorization
 by \((1/3,s-1/3)\). Write
 \[
  g_h(w)=\prod\left(1+\frac{\sigma t C(w-1)}{1+\alpha h C}\right)^\sigma,
@@ -512,8 +658,9 @@ Set \(s_h=g_h(1+h)\). In the normalization of (5) take
  u_{\rm old}=s_h v,\qquad G_h(w)=g_h(w+h)/s_h .
 \]
 The normalized functional has the same \(Z_j,Y_j\) by the
-coefficient ratios. Here \(1\le s_h\le2,\ |\partial_h s_h|\le10\)
-by differentiating the product with \(C\le1/2,\ \sum C\le.601\).
+coefficient ratios. Here \(1\le s_h\le1.1,\ |\partial_h s_h|\le5\)
+since the derivative of \(\log s_h\) has magnitude at most
+\(\sum C/(1-1/14)^2<.74\) and \(s_0=1\).
 Each slope replacing \(t_i\beta\) is
 \[
  \rho=\frac{t C}{1+\alpha h C-\sigma t C(1-h)}.
@@ -546,7 +693,7 @@ Write \(\|b\|_r=\sup_{j\ge0}|b_j|r^{-j}\).
 At the last time box the checker repeats the changes calculation
 with these full marks and verifies
 \[
- \|y\|_{1.4}<16,\qquad \|z^u\|_{1.4}<16,\qquad \|z^h\|_{1.4}<700.
+ \|y\|_{1.4}<16,\qquad \|z^u\|_{1.4}<26,\qquad \|z^h\|_{1.4}<700.
 \]
 The continuations have ratios at most 1.36. Thus by (5)
 \[
@@ -578,12 +725,13 @@ for the inverse. Its norm is at most
 \]
 by convexity of the negative logarithm on \(0\le C\le1/2\).
 Consequently partial products, even at mixed meshes, cost
-at most \(e^{3.1\cdot.601}<8\). In the telescoping difference
+at most \(e^{3.1\cdot.633}<8\). In the telescoping difference
 of products the inverse difference formula needs at most one
 extra factor of 5. Thus the product change costs at most
-\(8\cdot5\cdot9\cdot.601\). Also
-\(\|g(T)\|_{b\to b}\le g(1.5)\le(.75)^{-2\cdot.601}<1.425\),
-by positivity and the same convexity bound on each factor.
+\(8\cdot5\cdot9\cdot.633\). Also
+\(\|g(T)\|_{b\to b}\le g(1.5)\le(1-.5/2)^{-1}(1-7/106)^{-1}<1.43\),
+by positivity, majorization by \((1/2,7/53)\) and convexity
+of \(-\log(1-C/2)\) in \(C\).
 The scalar exponential costs less than 2 per unit mesh before
 multiplication by \(g(T)\). This proves (8).
 
@@ -595,16 +743,16 @@ The last source has \(b\)-norm at most \(56h\) since
 \(\sum_{i\le j}a^i\le3.5a^j\). Its difference has norm at most
 \(3.5H\|\Delta Z\|_a+56\epsilon\) by the bound on \(hD_{ji}\).
 For a sequence starting at zero the norm of its shift is \(b\)
-times its norm. Hence division by \(1.5-1.425=.075\) gives
+times its norm. Hence division by \(1.5-1.43=.07\) gives
 \[
- \|e\|_b\le55000 h,\qquad
- \|\Delta e\|_b\le7\cdot10^6 H(|\Delta v|+H).                    \tag{9}
+ \|e\|_b\le58000 h,\qquad
+ \|\Delta e\|_b\le8\cdot10^6 H(|\Delta v|+H).                    \tag{9}
 \]
 Indeed the first numerator is at most \((250\cdot16+56)h\).
 For the second use \(|\Delta u|\le|\Delta v|+2\epsilon\),
 \(\|\Delta Z\|_a\le1000(|\Delta v|+H)\). After taking out
 \(H(|\Delta v|+H)\) the numerator is at most
-\(3\cdot1.425\cdot55000+250(16+16+1000)+3500+56\).
+\(3\cdot1.43\cdot58000+250(16+16+1000)+3500+56\).
 
 ### The velocity as a functional of the shifted moments
 
@@ -623,7 +771,7 @@ when \(j\ge m\). At mesh zero these are Taylor coefficients.
 The denominators are at least \(1-1/42-1/3>.64\) for increasing
 factors and at least 1 otherwise. Thus \(tC/B_i\le.52\)
 for increasing factors (use \(1-1/42-1/3\) in the quotient)
-and at most .5 otherwise. Summing with \(\sum C\le.601\) gives
+and at most .5 otherwise. Summing with \(\sum C\le.633\) gives
 \[
  |d_j(h)|\le3(.52)^j,\qquad
  |d_j(h)-d_j(h')|\le10(j+1)^2(.52)^j |h-h'|.
@@ -661,17 +809,18 @@ functional bounds.
 Run with CPython 3.12.3 and python-flint 0.9.0 from the root.
 
 ~~~sh
-.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py --workers 10
-.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py --workers 10 --extra-bits 128
+.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py --workers 9
+.venv/bin/python research/factorial/image-rigidity/verify_multivariate_private_one_finite_velocity.py --workers 9 --extra-bits 128
 ~~~
 
 The [checker](verify_multivariate_private_one_finite_velocity.py)
 uses Arb and Acb with 100 bits for the disk tests, \(3m+128\)
-for the anchors and 640 for the scalar and motion tests, before
+for the anchors, 640 for the scalar tests and 256 for the motion
+tests, before
 the optional increase. Both internal replays checked the two
-unbounded section gaps, 339,460 anchor pairs, 5,135 successful
-disk rectangles across orders 14 through 512 and 9,680 time
-boxes, including the three uniform comparisons. The endpoint
+unbounded section gaps, 405,812 anchor pairs, 7,256 successful
+disk rectangles across orders 14 through 768 and 9,248 time
+boxes, including five uniform comparisons. The endpoint
 tests for (7) run in every motion case. See [M's replay](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#integration-and-replay)
 for inherited checks.
 

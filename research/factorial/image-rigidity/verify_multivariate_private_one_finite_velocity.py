@@ -2,7 +2,8 @@
 
 from argparse import ArgumentParser
 from concurrent.futures import ProcessPoolExecutor
-from math import isqrt
+from functools import lru_cache
+from math import comb, isqrt
 
 from flint import acb, acb_poly, arb, ctx
 from verify_multivariate_private_one_core_gaps import pairs
@@ -97,7 +98,7 @@ def circle(m, scale, p, q, b, d):
         error += value.rad()
         lower *= lo
         upper *= hi
-    length = 1 << max((32 * (isqrt(m) + 1)).bit_length(), (m + 1).bit_length())
+    length = 1 << max((64 * (isqrt(m) + 1)).bit_length(), (m + 1).bit_length())
     step = arb.pi() / length
     slope = sum(j * abs(z) for j, z in enumerate(coeff)) * step
     bend = sum(j * j * abs(z) for j, z in enumerate(coeff)) * step**2 / 2
@@ -111,19 +112,23 @@ def circle(m, scale, p, q, b, d):
     return True
 
 
+def disk_scale(m):
+    return arb(".78" if 64 <= m <= 256 else ".70" if 40 <= m < 64 else ".60")
+
+
 def radius(job):
     m, extra = job
     ctx.prec = 100 + extra
-    scale = arb(".55" if m <= 255 else ".74")
+    scale = disk_scale(m)
 
     def check(p, q, b, d, depth):
         b = b.max(-q / 2)
-        d = d.min(q / 3)
+        d = d.min(q / 3 - arb(5) / 3 * (p - arb(".45")).max(0) / (1 + arb(1) / m))
         if b > d:
             return 0
         if circle(m, scale, p, q, b, d):
             return 1
-        require(depth < 16)
+        require(depth < 19)
         if (q - p) * 3 > d - b:
             a = (p + q) / 2
             return check(p, a, b, d, depth + 1) + check(a, q, b, d, depth + 1)
@@ -131,22 +136,24 @@ def radius(job):
         return check(p, q, b, a, depth + 1) + check(p, q, a, d, depth + 1)
 
     require(circle(m, scale, *[arb(0)] * 4))
-    return check(arb(0), arb(".605"), arb(-1), arb(1), 0)
+    return check(arb(0), arb(".633"), arb(-1), arb(1), 0)
 
 
 def anchor(job):
-    sign, extra = job
+    d, sign, extra = job
+    gap = 1 if d < 9 else 2
+    stop = 32 if gap == 1 else 64
 
     def roots(m):
         ctx.prec = 3 * m + 128 + extra
         coeff = [arb(1)]
         for j in range(m):
             v = arb(m) / (j + 1)
-            for i in range(2):
+            for i in range(gap):
                 v *= (
-                    (8 * m + i + 1 + 2 * j) / arb(10 * m + i + 1)
+                    ((d - gap) * m + i + 1 + gap * j) / arb(d * m + i + 1)
                     if sign > 0
-                    else (8 * m - i) / arb(10 * m - i - 2 * j)
+                    else ((d - gap) * m - i) / arb(d * m - i - gap * j)
                 )
             coeff.append(coeff[-1] * v)
         rs = acb_poly(coeff).roots(1e-10)
@@ -155,11 +162,28 @@ def anchor(job):
 
     lower = roots(14)
     count = 0
-    for n in range(14, 80):
+    for n in range(14, stop):
         upper = roots(n + 1)
-        count += pairs(lower, upper, n, arb(".32"), arb("4.2"))
+        k, b = initial(n, str(d))
+        count += pairs(lower, upper, n, k, b)
         lower = upper
     return count
+
+
+def initial(n, case):
+    if n >= 256:
+        k, b = (".37", "5") if case == "3+" else (".465", "2.7")
+    elif case in ("6", "5free"):
+        k, b = ".5", "3.1"
+    elif case in ("9", "5nine"):
+        k, b = ".1", "1"
+    elif n in (29, 30) and case == "3":
+        k, b = ".25", "4.6"
+    elif case in ("3", "4", "5") and n < 30:
+        k, b = (".38", "3.55") if n <= 20 else (".36", "4")
+    else:
+        k, b = ".32", "4.2"
+    return arb(k), arb(b)
 
 
 def tail(n, last, k, low, q):
@@ -171,7 +195,7 @@ def tail(n, last, k, low, q):
         term *= (last - i) / arb(last)
     total = arb(0)
     for i in range(1, last - k + 1):
-        term *= (last - k - i + 1) / (low * (last - q * i))
+        term *= (last - k - i + 1) / (low * last) * (q * i / last).exp()
         total += i * term
     return total / (n * low)
 
@@ -197,7 +221,7 @@ def uniform_tail(n, c, low, q):
 
 def intervals(n, uniform, upper):
     if uniform:
-        if n == 512:
+        if n == 768:
             return [
                 (".275", 100),
                 (".4", 70),
@@ -207,8 +231,8 @@ def intervals(n, uniform, upper):
                 (".85", 22),
                 (".91", 15),
                 (".95", 10),
-                (".98", 8),
-                (None, 6),
+                (".98", 7),
+                (None, "4.5"),
             ]
         return [
             (".275", 100),
@@ -244,27 +268,64 @@ def intervals(n, uniform, upper):
     raise ArithmeticError("missing final interval")
 
 
-def box(n, last, case, t):
+@lru_cache(None)
+def sine_grid(prec):
+    size = 128
+    return [
+        [
+            (arb.pi() * j * (2 * i + 1) / (2 * size)).sin() + arb.pi() * j / (2 * size)
+            for j in range(1, 9)
+        ]
+        for i in range(2 * size)
+    ]
+
+
+def rotation(H, U, left, right):
+    """Eight terms common to both meshes of the decreasing (3,2) factor."""
+    a = left / 3
+    g = (1 - right / 3) * (1 - right * 7 / 53)
+    coef = []
+    for k in range(1, 9):
+        v = arb(0)
+        for i in range(1, k + 1):
+            d = arb(0)
+            p = a ** (i - 1) / 3
+            for j in range(i, 9):
+                d += p / (j + 1)
+                p *= a * (1 - (j + 1) * H)
+            v += i * d * comb(2 * k - i - 1, k - i) * a ** (k - i)
+        coef.append(v * g**k)
+    peak = arb(0)
+    weights = [c * U**k for k, c in enumerate(coef, 1)]
+    for row in sine_grid(ctx.prec):
+        peak = peak.max(sum(c * r for c, r in zip(weights, row)))
+    return coef, peak
+
+
+def box(n, last, case, left, t):
     uniform = last is None
     d = int(case[0])
     inc, dec = case == "3+", case == "3-"
     anchored = not uniform and n < 256 and d < 6 and case != "5free"
     H = arb(1) / n
-    x = arb(2) / 11 if case == "5eleven" else arb(1) / d
-    total = arb(17) / 40
+    x = arb(1) / d
+    if case in ("5nine", "5free"):
+        x = arb(2) / 9
+    if case == "5eleven":
+        x = arb(2) / 11
+    total = arb(9) / 20
     xs = [x, x, total - 2 * x] if d >= 5 else [x, total - x]
     bs = [a / (1 - a) for a in xs]
     B = sum(bs) if d == 3 else sum(a / (1 - (1 + H) * a) for a in xs)
-    U = (
-        (B * H).exp()
-        if uniform
-        else (-arb(".55" if n < 256 else ".74") / arb(last).sqrt()).exp()
-    )
+    if uniform:
+        U = (B * H).exp() if n == 768 else (-arb(".60") / arb(768).sqrt()).exp()
+    else:
+        U = (-disk_scale(n) / arb(last).sqrt()).exp()
     top = arb(1) if anchored else t
     probs = [t * a / (1 - (1 - t + H) * a) for a in xs]
     if anchored:
         probs[0] = x / (1 - H * x) if d == 5 else x
-    pair = case in ("5ten", "5eleven")
+    pair = case in ("5nine", "5ten", "5eleven")
     if pair:
         probs[1] = probs[0]
     if dec:
@@ -300,7 +361,10 @@ def box(n, last, case, t):
         y, cap = A.majorant(T)
         data.append((A, y, T, cap))
         low = r
-    vel = mesh = arb(0)
+    vel = mesh = turn = arb(0)
+    if dec:
+        require(all(A.J > 8 for A, *_ in data))
+        coef, peak = rotation(H, U, left, t)
     for i, (A, y, T, _) in enumerate(data):
         yy = y[:]
         cap = arb(0)
@@ -314,66 +378,75 @@ def box(n, last, case, t):
             # translated-mean interpolation, including its mesh changes.
             full = sum(v * v for v in bs)
             _, linked = A.changes(yy, full, 2 * T * cap * pairs_bound, bs[0])
-            for seq, limit in [(yy, 16), (zu, 16), (linked, 700)]:
+            for seq, limit in [(yy, 16), (zu, 26), (linked, 700)]:
                 require(all(z < limit * arb("1.4") ** j for j, z in enumerate(seq)))
         mode = "inc" if inc else "dec" if dec else None
         if uniform:
-            _, h = A.velocity(yy, zu, zh, xs, t, n, mode)
-            w = A.error(yy, zu, mark, bs[dec], U, xs, t, mode)
+            w, h = A.velocity(yy, zu, zh, xs, t, n, mode)
+            if not dec:
+                w = A.error(yy, zu, mark, bs[0], U.max(1), xs, t, mode)
         else:
             yy, zu, zh = [z + [z[-1]] * (last - len(z)) for z in (yy, zu, zh)]
             w, h = A.velocity(
                 yy, zu, zh, xs[1 + pair :] if anchored else xs, t, last - 1, mode
             )
         vel, mesh = vel.max(w), mesh.max(h)
+        if dec:
+            gain = sum(c * A.u**j for j, c in enumerate(coef))
+            bound = ((U + A.u) * w / 2).min(U * (w - gain) + peak)
+            turn = turn.max(bound)
     mu = t / (2 + t) + t * bs[1] if inc else t * sum(bs)
     require(mu < arb(2) / 3)
-    return U * vel, mesh, -(1 - mu).log() / 2 if uniform else arb(0)
+    main = -U.min(1) * (1 - mu).log() / 2 if uniform and not dec else arb(0)
+    return U * vel, mesh, main, turn if dec else U * vel
 
 
 def motion(job):
     n, last, case, steps, extra = job
-    ctx.prec = 640 + extra
-    L = M = arb(0)
+    ctx.prec = 256 + extra
+    L = M = R = arb(0)
+    left = arb(0)
     for i in range(1, steps + 1):
         right = arb(1) if i == steps else arb(i) / steps
-        v, h, main = box(n, last, case, right)
+        v, h, main, turn = box(n, last, case, left, right)
         L += v / steps
+        R += turn / steps
         M += (main + L).exp() * h / steps
+        left = right
     L += main
-    if n >= 256:
-        k, b = (".37", "5") if case == "3+" else (".465", "2.7")
-    elif case in ("6", "5free"):
-        k, b = (".5", "3.1")
-    else:
-        k, b = (".32", "4.2")
-    if not (L < 1 and L.sin() < arb(k) and M + arb(".01") < arb(b)):
-        raise ArithmeticError(job, L.sin().str(7), M.str(7))
+    R += main
+    k, b = initial(n, case)
+    if not (L < 1 and R < 1 and R.sin() < k and M + arb(".01") < b):
+        raise ArithmeticError(job, R.sin().str(7), M.str(7))
     return steps
 
 
 def jobs(extra):
-    yield 512, None, "3-", 64, extra
+    for case in ("3-", "3+", "4"):
+        yield 768, None, case, 64, extra
     for case in ("3+", "4"):
         yield 256, None, case, 64, extra
-    for n in range(256, 512, 8):
-        yield n, n + 8, "3-", 16, extra
-    for n in range(255, 13, -1):
-        for case in (
-            ["3", "4", "5", "5ten", "5eleven", "6"] if n < 80 else ["3", "4", "5free"]
-        ):
-            yield n, n + 1, case, 12 if n < 80 else 8, extra
+    for n in range(256, 768, 32):
+        yield n, n + 32, "3-", 16, extra
+    for n in range(64, 256, 4):
+        for case in ("3", "4", "5free"):
+            yield n, n + 4, case, 40 if case == "5free" else 12, extra
+    for n in range(14, 64):
+        for case in ("3", "4", "5", "5nine", "5ten", "5eleven", "6"):
+            yield n, n + 1, case, 16, extra
 
 
 def verify(workers, extra):
     ctx.prec = 640 + extra
     section_gap()
     with ProcessPoolExecutor(max_workers=workers) as pool:
-        count = sum(pool.map(anchor, [(sign, extra) for sign in (-1, 1)]))
-        require(count == 2 * sum(i * (i + 1) for i in range(14, 80)))
-        print("Gap-two anchor pairs", count, flush=True)
-        disks = sum(pool.map(radius, [(i, extra) for i in range(14, 513)]))
-        print("Radius boxes for orders 14 through 512", disks, flush=True)
+        anchors = [(d, sign, extra) for d in (3, 4, 5, 9, 10) for sign in (-1, 1)]
+        count = sum(pool.map(anchor, anchors))
+        require(count == sum(2 * sum(i * (i + 1) for i in range(14, stop))
+                             for stop in (32, 32, 32, 64, 64)))
+        print("Anchor pairs", count, flush=True)
+        disks = sum(pool.map(radius, [(i, extra) for i in range(14, 769)]))
+        print("Radius boxes for orders 14 through 768", disks, flush=True)
         count = sum(pool.map(motion, jobs(extra)))
         print("Velocity boxes", count, flush=True)
 

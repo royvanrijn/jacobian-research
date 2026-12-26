@@ -216,13 +216,13 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | None, \(91\le N\le240\) | \(1/10<S_{\rm sh}<27/4\) |
 | None, \(241\le N\le10^6\) | \(1/10<S_{\rm sh}<13/2\) |
 | None, \(N\ge10^6+1\) | \(1/10<S_{\rm sh}<11/2\) |
-| One side with \(P=1,\ 15\le N\le80\) | \(17/40<S_{\rm sh}<4\) |
-| One side with \(P=1,\ 81\le N\le150\) | \(17/40<S_{\rm sh}<7/2\) |
-| One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
-| One side with \(P=1,\ 1001\le N\le1500\) | \(17/40<S_{\rm sh}<3\) |
-| One side with \(P=1,\ 1501\le N\le3000\) | \(17/40<S_{\rm sh}<29/10\) |
-| One side with \(P=1,\ 3001\le N\le10^9\) | \(17/40<S_{\rm sh}<57/20\) |
-| One side with \(P=1,\ N\ge10^9+1\) | \(17/40<S_{\rm sh}<15/8\) |
+| One side with \(P=1,\ 15\le N\le80\) | \(9/20<S_{\rm sh}<4\) |
+| One side with \(P=1,\ 81\le N\le150\) | \(9/20<S_{\rm sh}<7/2\) |
+| One side with \(P=1,\ 151\le N\le1000\) | \(9/20<S_{\rm sh}<13/4\) |
+| One side with \(P=1,\ 1001\le N\le1500\) | \(9/20<S_{\rm sh}<3\) |
+| One side with \(P=1,\ 1501\le N\le3000\) | \(9/20<S_{\rm sh}<29/10\) |
+| One side with \(P=1,\ 3001\le N\le10^9\) | \(9/20<S_{\rm sh}<57/20\) |
+| One side with \(P=1,\ N\ge10^9+1\) | \(9/20<S_{\rm sh}<15/8\) |
 
 In the four fully shared rows take either orientation with
 \(\sum_i d_i^3/a_i^2\ge0\), where \(d_i=b_i-a_i\).
@@ -246,7 +246,7 @@ At \(S_{\rm sh}\le15/8,\ Y>1\), also exclude \((N-1)h^4\ge10^9(1+\log(1/(4h)))\)
 with \(h\) given by (4) of the
 [directed curvature theorem](MULTIVARIATE_PRIVATE_ONE_SUPERCRITICAL.md#the-real-balance-and-its-margins).
 
-For \(P=1,\ 17/40\le S_{\rm sh}\le15/8\), set \(n=N-1\)
+For \(P=1,\ 9/20\le S_{\rm sh}\le15/8\), set \(n=N-1\)
 and \(w_n=10^8\sqrt{(\log n)/n}\). By the
 [moving cutoff theorem](MULTIVARIATE_PRIVATE_ONE_MOVING_CUTOFF.md)
 retain only physical common roots with
@@ -263,9 +263,8 @@ and cover the entire remaining private range for \(N\ge10^9+1\).
 
 In the seven private rows put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
-Exclude also the two regions
+Exclude also the region
 \[
- (X\le1/12,\ S_{\rm sh}\le9/20),\quad
  (X\le1/40,\ S_{\rm sh}\le1/2).
 \]
 
@@ -447,14 +446,17 @@ as well, leaving the smaller orders in the residual implication
 above.
 
 For ordinary columns the [finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md)
-gives disjoint arguments for \(S_{\rm sh}\le17/40\) at every order,
+gives disjoint arguments for \(S_{\rm sh}\le9/20\) at every order,
 with gap greater than \(1/(300n(n+1))\) for \(n\ge14\). It combines
 a disk bound for finite orders with the
 [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md),
 where Lagrange inversion retains the cancellations from simultaneous
 increasing and decreasing factors in the limiting velocity.
+For a decreasing shared row \((3,2)\) the finite argument
+retains a common polynomial of degree eight at both meshes and
+bounds its angular effect as a single sine sum.
 The [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
-gives the two additional exclusions in the table discussion.
+gives the additional exclusion for \(X\le1/40\) in the table discussion.
 It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)
 by keeping the first tail probability separate from the decay
 of later probabilities.
@@ -470,7 +472,7 @@ of the translated means. The [phase comparison](MULTIVARIATE_PRIVATE_ONE_TRANSPO
 then gives an angular gap at least
 \(c n^{-3/2}\sqrt{1-\gamma+n^{-1/3}}\) at the factorial endpoint.
 The starting order and \(c>0\) are absolute and unevaluated.
-For \(S_{\rm sh}\le17/40\) the
+For \(S_{\rm sh}\le9/20\) the
 [finite paired bound](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md#the-linear-interpolation-of-the-means)
 makes the velocity error on this linear interpolation explicit
 from order 14. The angular gap above uses a separate path.
