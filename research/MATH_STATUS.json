@@ -321959,7 +321959,7 @@
           },
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "Fixed terminal scopes and the absolute eventual cutoff"
           },
           {
@@ -334971,7 +334971,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "Corollary following the positive-curvature theorem"
           }
         ]
@@ -360139,7 +360139,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ],
@@ -360170,7 +360170,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "The fixed-terminal obligation; The residual implication"
           }
         ]
@@ -360358,6 +360358,17 @@
         "sources": []
       },
       {
+        "id": "FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION",
+        "topic": "factorial",
+        "kind": "claim",
+        "title": "Midpoint radius obstruction at small curvature for private degrees one and two",
+        "scope": "For ordinary one-sided private profiles at every even m>=14, the absolute half-log mass inequality with the midpoint coefficient split equally fails at every R>1 if P=1 and S_sh<=2/3 or P=2 and S_sh<=1/12. For P=2 and m>=128 the obstruction extends to S_sh<=1/4. This excludes a sufficient method only.",
+        "origin": "internal",
+        "status": "open",
+        "dependency_coverage": "partial",
+        "sources": []
+      },
+      {
         "id": "GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-TWO-RESIDUAL",
         "topic": "factorial",
         "kind": "goal",
@@ -360371,11 +360382,11 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "The residual implication and the private-degree-three branch"
           }
         ],
-        "next_action": "Separate infinite-profile project: obtain uniform exclusion near exceptional Gaussian limits for the original integer exponent profiles, retaining the linked factorial arrays, integrality, and arbitrary tail exponents and multiplicities. The terminal range is finite, but no global finite profile enumeration follows. General positive-measure relaxations and a fixed finite set of congruence screens do not discharge this obligation."
+        "next_action": "At low curvature for P=1,2 change the midpoint split or use estimates that avoid its absolute log mass test. The midpoint radius obstruction gives precise excluded ranges. Retain the links between consecutive arrays at exceptional Gaussian limits. The terminal range is finite and the integer exponent profiles remain unbounded."
       },
       {
         "id": "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
@@ -360402,7 +360413,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "The residual implication and the private-degree-three branch"
           }
         ],
@@ -360450,7 +360461,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-            "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+            "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
             "locator": "The residual implication and the private-degree-four branch and the smaller caps"
           }
         ],
@@ -591586,7 +591597,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "Theorem and proof by varying-profile subsequences"
         },
         "dependency_coverage": "partial"
@@ -591602,7 +591613,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -591692,7 +591703,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "Corollary"
         },
         "dependency_coverage": "partial"
@@ -592823,7 +592834,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -594062,7 +594073,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The fixed-terminal obligation"
         },
         "dependency_coverage": "partial"
@@ -594570,7 +594581,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The remaining large-order regime"
         },
         "dependency_coverage": "partial"
@@ -613375,6 +613386,22 @@
         "dependency_coverage": "partial"
       },
       {
+        "id": "DERIVE-FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION",
+        "premises": [
+          "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-ENTROPY-THIRTEEN",
+          "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION",
+          "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+        ],
+        "conclusion": "FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION",
+        "status": "proved",
+        "proof": {
+          "path": "factorial/image-rigidity/MULTIVARIATE_MIDPOINT_RADIUS_OBSTRUCTION.md",
+          "sha256": "bc8bf38a0d2362e7d13b92ad3b7caf55093011b8ce248432bbafc4eb382844cf",
+          "locator": "Two necessary bounds on the same radius and the private degree one and two estimates"
+        },
+        "dependency_coverage": "partial"
+      },
+      {
         "id": "DERIVE-FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
         "premises": [
           "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-TEN",
@@ -613401,7 +613428,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The residual implication and the private-degree-three branch"
         },
         "dependency_coverage": "partial"
@@ -613469,7 +613496,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The residual implication and the private-degree-four branch and the smaller caps"
         },
         "dependency_coverage": "partial"
@@ -638859,7 +638886,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The residual implication: partition by terminal order and private support type"
         },
         "dependency_coverage": "partial"
@@ -639121,7 +639148,7 @@
         "status": "proved",
         "proof": {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "locator": "The private-degree-five branch: decomposition of the earlier residual with 1<=P<=5"
         },
         "dependency_coverage": "partial"
@@ -932950,7 +932977,7 @@
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_ALL_DEGREE_REDUCTION.md",
-          "sha256": "ff3f1e7c73ea8e3cef58eb5f740baa9cc3d90add66bdf600b680ed804e6c20a3",
+          "sha256": "327fcd73e68623be79a22e87a4e3040ec9caafac0844c53f0cdb2686e4a855b1",
           "claims": [
             "FACTORIAL-MULTIVARIATE-UNIFORM-POSITIVE-CURVATURE-FULLY-SHARED",
             "FACTORIAL-MULTIVARIATE-UNIFORM-EVENTUAL-FULLY-SHARED",
@@ -933616,7 +933643,8 @@
             "FACTORIAL-MULTIVARIATE-WEIGHTED-CURVATURE-COMPACTIFIED-INTERLACING",
             "FACTORIAL-MULTIVARIATE-HALF-LOG-MASS-OBSTRUCTION",
             "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-ALL-ANGLES",
-            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING",
+            "FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION"
           ],
           "role": "proof",
           "gaps": [
@@ -938781,6 +938809,29 @@
           "gaps": [],
           "statements": [],
           "explanation": "Compensated midpoint inflation gives explicit polynomial degree dependence in the signed-skew and unsigned shape bound for ordinary factorial root arguments at all physical clock pairs. The matched tanh specialization gives an all-degree sufficient criterion from one exact tanh list and the effective absolute cutoff."
+        },
+        {
+          "path": "factorial/image-rigidity/MULTIVARIATE_MIDPOINT_RADIUS_OBSTRUCTION.md",
+          "sha256": "bc8bf38a0d2362e7d13b92ad3b7caf55093011b8ce248432bbafc4eb382844cf",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION"
+          ],
+          "dependencies": [
+            "FACTORIAL-MULTIVARIATE-ONE-PRIVATE-ENTROPY-THIRTEEN",
+            "FACTORIAL-MULTIVARIATE-ORIENTED-ENDPOINT-PRODUCT-CRITERION",
+            "FACTORIAL-MULTIVARIATE-PRIVATE-THREE-QUANTITATIVE-INTERLACING"
+          ],
+          "gaps": [],
+          "statements": [
+            {
+              "locator": "Proposition.** For every even \\(m\\ge14\\), no radius \\(R>1\\) gives",
+              "nodes": [
+                "FACTORIAL-MULTIVARIATE-MIDPOINT-RADIUS-OBSTRUCTION"
+              ]
+            }
+          ],
+          "explanation": "For ordinary one-sided private profiles at every even m>=14, the absolute half-log mass inequality with the midpoint coefficient split equally fails at every R>1 if P=1 and S_sh<=2/3 or P=2 and S_sh<=1/12. For P=2 and m>=128 the obstruction extends to S_sh<=1/4. This excludes a sufficient method only."
         },
         {
           "path": "factorial/image-rigidity/MULTIVARIATE_MINIMAL_SINGLE_PRIME_SCREEN_OBSTRUCTION.md",

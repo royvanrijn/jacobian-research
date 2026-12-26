@@ -267,7 +267,14 @@ proves strict interlacing for every such center shift and terminal
 diffuse variance lies in \([10-5P/2,12]\). For fully shared ordinary
 profiles with \(S_{\rm sh}\le2\), the
 [absolute norm test](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md#a-limitation-of-the-absolute-norm-test)
-fails at every radius, already on its linear terms. A separation
+fails at every radius, already on its linear terms. The
+[midpoint radius obstruction](MULTIVARIATE_MIDPOINT_RADIUS_OBSTRUCTION.md)
+also rules out the first absolute log test at every remaining
+terminal for \(P=1,\ S_{\rm sh}\le2/3\) and for
+\(P=2,\ S_{\rm sh}\le1/12\). The latter extends to
+\(S_{\rm sh}\le1/4\) when the even order is at least 128.
+These cases need a different split or a different comparison.
+A separation
 test that varies the two moment arrays independently admits spurious
 collisions already at six, as shown by the
 [coefficient-link calculation](MULTIVARIATE_TERMINAL_SIX_COEFFICIENT_LINKS.md).
