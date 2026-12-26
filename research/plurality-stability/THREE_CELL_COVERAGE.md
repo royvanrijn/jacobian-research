@@ -11,19 +11,18 @@ followed by the balanced low-influence voting consequence.
 | Correlations | Scope | Proof |
 | --- | --- | --- |
 | \(0<r\le1867/2000=.9335\) | Every admissible dimension and partition. Equality is the simplex orbit up to null sets. The discrete transfer holds at each fixed rate. | [Lower interval WC2](THREE_CELL_D900_WEIGHTED.md) · [Shared Gram prices GPW1–GPW3](THREE_CELL_GRAM_PRICES.md) · [Reciprocal widths RW1–RW3](THREE_CELL_RECIPROCAL_WIDTHS.md) · [Local rounding LR1–LR3](THREE_CELL_LOCAL_ROUNDING.md) · [Adaptive rounding AR1–AR4](THREE_CELL_ADAPTIVE_ROUNDING.md) · [Refined widths RF1–RF4](THREE_CELL_REFINED_WIDTHS.md) |
-| \(1-2\cdot10^{-26}\le r<1\) | Same unrestricted scope and equality statement. | [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
+| \(1-1.8\cdot10^{-25}\le r<1\) | Same unrestricted scope and equality statement. | [Moment orientation MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) · [Radial sorting RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) · [Winner traces WT1–WT3](THREE_CELL_WINNER_TRACE.md) · [Radial traces RTR1–RTR4](THREE_CELL_RADIAL_TRACE.md) · [Strip transport STR1–STR4](THREE_CELL_STRIP_TRANSPORT.md) · [Integrated slice bounds IL1–IL3](THREE_CELL_INTEGRATED_LAGS.md) · [Transverse refitting TRF1–TRF2](THREE_CELL_TRANSVERSE_REFITTING.md) · [Separated ties STT1–STT3](THREE_CELL_SEPARATED_TRIPLE_TIES.md) · [Multiscale tilt MT1–MT3](THREE_CELL_NEAR_ONE_MULTISCALE_TILT.md) · [One regular junction and the whole-arm comparison RJ1–RJ2](THREE_CELL_ONE_REGULAR_JUNCTION.md) · [Uniform three-arm inequality and full junction range UA1–UA3](THREE_CELL_UNIFORM_ARM_COMPARISON.md) · [Junction localization JL1–JL3](THREE_CELL_JUNCTION_LOCALIZATION.md) · [Boundary shifts and normal energy BNE1–BNE3](THREE_CELL_BINARY_NORMAL_ENERGY.md) · [Matched tangential weights (7)](THREE_CELL_MATCHED_TANGENTIAL_WEIGHTS.md) · [Perimeter before tilt PT1–PT2](THREE_CELL_PERIMETER_BEFORE_TILT.md) |
 
 The open unrestricted interval is
-\((.9335,1-2\cdot10^{-26})\).
-[RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) separate adjusted triple
-ties by more than \(2950000e\) in \(B_{15.5}\) for
-\(0<e=\sqrt{2(1-r)}\le2\cdot10^{-13}\), with no network
-hypothesis. Radial Gaussian averaging on both sides of a
-circle gives a fractional profile. Its angular inversion cost
-controls the squared mismatch from a three-arc trace, and the
-same trace can be used at twice the radial variance. The
-first mixed integral is below \(1/2\). The final localization
-uses the perimeter inside the swept strip.
+\((.9335,1-1.8\cdot10^{-25})\).
+[MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) separate adjusted triple
+ties by more than \(1820000e\) in \(B_{15.5}\) for
+\(0<e=\sqrt{2(1-r)}\le6\cdot10^{-13}\), without a junction
+or network hypothesis. Two conditional variances for each label
+determine orientation from six local inversion tests. The contact
+argument transports a winning label first along a pair normal and
+then along the tangent. The initial comparison uses the two-sided
+radial averaging and angular sorting of [RSO1–RSO3](THREE_CELL_RADIAL_SORTING.md).
 The [global two-probe bounds](THREE_CELL_D900_GLOBAL_PRICES.md)
 cross .9 using a chord from .899 to .9005. [CT1–CT2](THREE_CELL_D900_CONTACT_9025.md)
 give the inner and outer comparisons through .9025.
@@ -924,6 +923,8 @@ partition. The integrated correction remains open.
    [RSO1–RSO4](THREE_CELL_RADIAL_SORTING.md) reach \(e=2\cdot10^{-13}\)
    using two-sided radial averaging and angular sorting, followed
    by the local perimeter comparison on a strip.
+   [MO1–MO4](THREE_CELL_MOMENT_ORIENTATION.md) reach \(e=6\cdot10^{-13}\)
+   by testing directional moments and transporting a segment.
    At larger noise both the local fit and the global tilt comparison
    require new bounds.
    The single-cell comparison drops
