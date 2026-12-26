@@ -472,6 +472,40 @@ class RetainedDependencyTests(unittest.TestCase):
             for key in surviving:
                 self.assertEqual(state[key]["state"], "proved", key)
 
+    def test_powerful_fixed_gaps_and_step_one_are_separate(self):
+        pairs = "EXT-ARITH-MCDANIEL-POWERFUL-DIFFERENCES"
+        radical = "EXT-ARITH-LEAN-JOINT-RADICAL"
+        alternative = "EXT-ARITH-ERDOS364-SMALL-GAP-ALTERNATIVE"
+        cubic = "ARITH-ERDOS364-CUBIC-GAPS"
+        upper = "ARITH-ERDOS364-PAIRWISE-COPRIME-SPAN-UPPER"
+        span = "ARITH-ERDOS364-FIXED-GAP-SPANS"
+        paper = "EXT-ERDOS364-PROGRESSION-STEPS"
+        submission = "EXT-ARITH-ERDOS364-JSP300-STEP-ONE"
+        even = "ARITH-ERDOS364-FAMILY385-EXCLUSION"
+        sweeps = "ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS"
+        square = "ARITH-ERDOS366-SQUARE-SUCCESSOR-EXCLUSION"
+        state = self.graph.evaluate({paper: "open"})
+        for key in (cubic, upper):
+            self.assertEqual(state[key]["state"], "proved", key)
+        for key in (span, even, sweeps, square):
+            self.assertEqual(state[key]["state"], "conditional", key)
+        self.assertIn("JSP-000300-Lean", " ".join(state[square]["assumptions"]))
+        for key in ("GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE",
+                    "GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER",
+                    "GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT"):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({paper: "open", submission: "open", alternative: "open"})
+        for key in (span, even, sweeps, square):
+            self.assertEqual(state[key]["state"], "open", key)
+        state = self.graph.evaluate({radical: "open", submission: "open"})
+        self.assertEqual(state[span]["state"], "open")
+        self.assertEqual(state[sweeps]["state"], "conditional")
+        for key in (cubic, upper):
+            self.assertEqual(state[key]["state"], "proved", key)
+        state = self.graph.evaluate({pairs: "open"})
+        for key in (cubic, upper, span):
+            self.assertEqual(state[key]["state"], "open", key)
+
     def test_powerful_progressions_alternative_requires_both_lift_inputs(self):
         lemma = "ARITH-ERDOS937-INTEGRAL-VALUES"
         main = "ARITH-ERDOS937-TWO-TERM"

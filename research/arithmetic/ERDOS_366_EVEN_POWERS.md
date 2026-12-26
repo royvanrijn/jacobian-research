@@ -204,6 +204,12 @@ reproduced byte for byte; see the [replay record](erdos366/openai-replay.txt).
 This is a replay of their code, not an independent implementation of the
 Section 16 reduction, and Theorem 15.4 remains an imported hypothesis.
 
+The [separate Lean submission for step one](ERDOS_137_ODD_CENTERS.md#a-separate-lean-submission-for-step-one)
+would also give the even-center exclusion directly if its full proof
+is valid. This replaces only the even case in the written argument.
+The odd-center inputs and the assumptions of the local Lean bridge
+remain unchanged.
+
 ## Odd nonsquare centers
 
 **Proposition (Odd nonsquare centers).**

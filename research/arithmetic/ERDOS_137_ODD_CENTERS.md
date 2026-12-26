@@ -53,6 +53,35 @@ Indeed each odd prime occurs in at most one entry of the original block,
 and the block has 2-adic valuation at least three. In either row the first
 product of simple primes in Theorem 1.2(ii) equals 2 and the second equals 1.
 
+### A separate Lean submission for step one
+
+At revision d1344db5b7ea267daa381975388b9969ba17aa5e of dawncx0825's
+JSP-000300-Lean, [the final declaration](https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/relative/Solution.lean)
+excludes every natural start \(n\) for which \(n,n+1,n+2\) are
+powerful. The [definitions](https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/JSP300/Basic.lean)
+and [restatement](https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/tests/Statement.lean)
+use divisibility by \(p^2\) at each prime of an entry. Zero causes no
+extra case since the triple starting at zero contains 2. The author's
+[axiom log](https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/logs/statement-live.log)
+lists only propext, Classical.choice and Quot.sound for both declarations.
+These files were read here. The full import graph was not rebuilt here.
+The [submission](https://github.com/TheJustinSunPrize/awards/pull/5839)
+credits OpenAI's mathematical argument. The two routes share that argument.
+
+Assume the validity of this Lean submission. Set \(n=N-1\) for \(N\ge2\).
+This gives exactly the individual step-one exclusion. For even \(N\)
+the entries are pairwise coprime, so a powerful product would make each
+entry powerful. Thus this hypothesis can replace the use of Theorem 1.1
+at step one in the [square-successor argument](ERDOS_366_EVEN_POWERS.md#square-successors).
+It supplies neither step two nor the separate estimates on odd centers.
+
+Under either step-one exclusion, the [base-two order sweep and each
+admissible Pell field's index sweep](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md#prime-orders-for-the-pell-traces)
+are unbounded. Stabilization of either product would yield an individually
+powerful triple by its order criterion. A bounded nondecreasing product
+of positive integers would stabilize. This implication gives no rate of
+growth. The unconditional existence questions remain open in this catalogue.
+
 ### The weighted restriction
 
 Write \(N=r^2s^3\) with \(s\) squarefree, taking in \(s\) exactly the primes

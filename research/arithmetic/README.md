@@ -1825,6 +1825,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Nonexistence of primitive 4-full sums in Erdős #939 | Internal result | proved | [Source](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) |
 | Existence by exponent in Erdős #939 with joint coprimality | Internal result | proved | [Source](ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) |
 | Conditional exclusion of #364 and even centers at width three in #137 | Internal result | conditional | [Source](ERDOS_137_ODD_CENTERS.md) |
+| Conditional divergence of the base-two and Pell index sweeps | Internal result | conditional | [Source](ERDOS_137_ODD_CENTERS.md) |
 | Conditional polynomial height at every width in Erdős #137 | Internal result | conditional | [Source](ERDOS_137_ODD_CENTERS.md) |
 | Conditional squarefree parameter bound at odd centers in Erdős #137 | Internal result | conditional | [Source](ERDOS_137_ODD_CENTERS.md) |
 | Two lattices for the odd-center search in Erdős #137 | Internal result | proved | [Source](ERDOS_137_ODD_CENTERS.md) |
@@ -1839,6 +1840,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | One subpower growth estimate implies the Ramanujan minimum | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Linear abundance of simple primes in distant blocks | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Finiteness of consecutive powerful triples in Erdős #364 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
+| Exact gaps in the cubic family of powerful triples | Internal result | proved | [Source](ERDOS_364_FIXED_GAP_SPANS.md) |
+| A square gives a third entry near every fixed powerful gap | Internal result | proved | [Source](ERDOS_364_FIXED_GAP_SPANS.md) |
+| Conditional sharp span at each fixed smaller gap | Internal result | conditional | [Source](ERDOS_364_FIXED_GAP_SPANS.md) |
 | Total length of distant blocks with few simple primes | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Sharper total length from the uniform triple count | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
 | Large powerful parts in Erdős #935 | Internal result | proved | [Source](ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) |
@@ -3044,7 +3048,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 4481 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 | Wiles defect two at every Z_2-point of the ordinary 2-adic Hecke block at level 11321 | Internal result | proved | [Source](HECKE_WATKINS_SCALAR_AT_TWO.md) |
 
-**Computed obligations:** 239 unresolved; 90 resolved within their exact scope.
+**Computed obligations:** 240 unresolved; 90 resolved within their exact scope.
 
 
 Scope limits:
@@ -3323,6 +3327,7 @@ Tracked obligations (computed states):
 - **mathematical / open:** [Can the remaining fundamental candidates after the component bounds meet the averaged cell budget?](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ERDOS-364-JOINT-SURFACE-POINT-COUNT
 - **mathematical / open:** [Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER
 - **mathematical / open:** [Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE
+- **mathematical / open:** [Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta.](ERDOS_364_FIXED_GAP_SPANS.md) — GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT
 - **mathematical / open:** [Can the coupled count of distinct surviving fundamental centers in common cells reach 142/525 at width exponent 11/105?](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ERDOS-364-COUPLED-COLLISIONS
 - **mathematical / open:** [Test the fixed-quadratic square-product method on the #364 packed collision equations, tracking varying-polynomial constants and the coupled shift sum.](ERDOS_364_PELL_AND_JOINT_DETERMINANT.md) — GAP-ERDOS-364-FIXED-QUADRATIC-COLLISION-TRANSFER
 - **mathematical / open:** [From every original near-saturation sequence of primitive three-cap rows, extract an actual MP1, MP4, MP12 or MP13 packing family with certified count exponent at most 1/3-Delta and total retention/chart loss strictly less than Delta. Retain all three original radical caps and the least-repaired quotient labels, with actual exact valuation residues, divisor depths, coefficient and catalogue costs included. MP12 supplies the price-free two-orientation k<=2 minimum through a smallest parity role, weighted Hölder regimes and the 13/40 profile. MP13 permits stronger signed marginal prices and k=3 only in the stated high three-edge torsion sector. Weak degree measures and separate moments alone give no such extraction from arbitrary balanced profiles. Under the open AFM5 sharp-count hypothesis the full k<=3 moment would be available, but the exact extraction obligation would remain.](ABC_MIXED_EUCLIDEAN_PURCHASED_PACKING.md) — GAP-ARITH-ABC-MIXED-EUCLIDEAN-EXACT-VALUATION-EXTRACTION

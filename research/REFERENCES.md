@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2632 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2635 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7439 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7443 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1424,6 +1424,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Joint distribution of spins](https://arxiv.org/pdf/1809.09597) | paper | source_read | not retained; citation/application boundary recorded | 9 uses; ARITH-HECKE-FIXED-MARK-SPIN, ARITH-HECKE-ORIGIN-SMALL-DIVISORS, ARITH-HECKE-PRIME-SPIN-LAW, ARITH-HECKE-SHORTER-LIFTS, ARITH-HECKE-SHUFFLED-SPIN, ARITH-HECKE-THIRD-REVERSAL, HYP-ARITH-HECKE-SHORT-REAL-SUMS |
 | [Joint equidistribution of CM points](https://annals.math.princeton.edu/wp-content/uploads/annals-v189-n1-p04-s.pdf) | paper | source_read | [arithmetic/sources/khayutin-joint-cm-2019.pdf](arithmetic/sources/khayutin-joint-cm-2019.pdf) :: Definition2.8p167;AppendixAPropositionA.1pp256-257;unusedA.6dyadiclinediscrepancyexcluded | 5 uses; ARITH-MS-FLAGSHIP-LEM-FORM-IDEAL-SHADOW, ARITH-MS-FLAGSHIP-LEM-NORM-GENUS, ARITH-PRIMITIVE-FORM-IDEAL-SHADOW, EXT-ORDER-PROPER-IDEALS-GENUS |
 | [Joint Mixability](https://doi.org/10.1287/moor.2015.0755) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
+| [JSP-000300-Lean](https://github.com/dawncx0825/JSP-000300-Lean/blob/d1344db5b7ea267daa381975388b9969ba17aa5e/relative/Solution.lean) | Lean source | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS364-FAMILY385-EXCLUSION, EXT-ARITH-ERDOS364-JSP300-STEP-ONE |
 | [K-full integers between successive k-th powers](https://doi.org/10.1016/j.indag.2011.08.003) | paper | citation_only | not retained; citation/application boundary recorded | 2 uses; ARITH-ERDOS942-COPRIME-OCCUPANCY-DENSITY, ARITH-ERDOS942-MOVING-MOMENTS |
 | [K3 A New Problem List in Low Dimensional Topology](https://bpb-us-e2.wpmucdn.com/websites.umass.edu/dist/b/22144/files/2026/04/K3-problem-list-watermarked.pdf) | paper | application_pending | not retained; citation/application boundary recorded | 4 uses;  |
 | [Karpenko, Three theorems on common splitting fields of central simple algebras, formula in Lemma III.2](https://sites.ualberta.ca/~karpenko/publ/lnk.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
@@ -1533,6 +1534,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Logarithmically delayed first meetings with smaller Collatz orbits](https://rstation.ai/problems/collatz/papers/180) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-COLLATZ-FINITE-DELAYS |
 | [Louboutin and the class number formula](https://www.numdam.org/article/JTNB_2005__17_2_559_0.pdf) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Low-rank mixed sumset expansion](https://arxiv.org/html/2610.36930v1) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ABC-EXACT-POWER-TARGET-GAUSSIAN-SIGNED-DENOMINATOR-LOWER-BOUND |
+| [Lower bounds for the span of three powerful numbers (Erdős Problem #364)](https://hexagonmath.org/pdf/2612.02694v2#page=1) | preprint | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS364-FIXED-GAP-SPANS, EXT-ARITH-ERDOS364-SMALL-GAP-ALTERNATIVE |
 | [Lüroth’s theorem](https://leanprover-community.github.io/mathlib4_docs/Mathlib/FieldTheory/RatFunc/Luroth.html) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-POINTED-CAUSTIC-COMPOSITION-DETECTOR |
 | [L’invariant de Witt de la forme Tr(x²)](https://www.college-de-france.fr/media/jean-pierre-serre/UPL4088637057849025347_Serre_CMH_Trx2.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-RESIDUAL-DETERMINANT-SPIN |
 | [Macdonald–Mehta integral, Etingof, Theorem 3.1](https://arxiv.org/pdf/0903.5084) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
@@ -2251,6 +2253,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Representation by Quadratic Forms](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/A5A41E7F9EC727D7369FE3A15E9046E3/S0008414X00037147a.pdf/representation_by_quadratic_forms.pdf) | paper | source_read | [arithmetic/sources/pall-representation-1949.pdf](arithmetic/sources/pall-representation-1949.pdf) :: Definition p346: gcd of maximal minors. Theorem2 p349 and Section6 p353 concern primitive sublattice embeddings/complements, not two prescribed binary block gcds. | 2 uses; SRC-PAIR-PRIMITIVE-NOVELTY-COMPARISON |
 | [Representation by Quadratic Forms (1949)](https://doi.org/10.2307/1969585) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Representations and traces](https://www.kurims.kyoto-u.ac.jp/~kyodo/kokyuroku/contents/pdf/0884-03.pdf) | paper | source_read | [arithmetic/sources/carayol-representations-traces-1994.pdf](arithmetic/sources/carayol-representations-traces-1994.pdf) :: Theorems 1 and 2, trace realization and uniqueness over henselian rings | 1 uses; ARITH-ABC-FREY-JOINT-DIVISION-FIELD-EXACT |
+| [Representations of every integer as the difference of powerful numbers](https://www.fq.math.ca/Scanned/20-1/mcdaniel.pdf#page=3) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-ERDOS364-CUBIC-GAPS, ARITH-ERDOS364-PAIRWISE-COPRIME-SPAN-UPPER, EXT-ARITH-MCDANIEL-POWERFUL-DIFFERENCES |
 | [Representations of integers as the sum of k terms](https://doi.org/10.1002/rsa.3240010302) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-RANDOM-PRIME-CRITICAL-MULTIPLIER-LAW |
 | [Representations of integers by systems of three quadratic forms](https://arxiv.org/pdf/1509.04757v2) | paper | citation_only | not retained; citation/application boundary recorded | 1 uses; ARITHMETIC-SIMULTANEOUS-NORM-SUMS, GAP-ARITH-M12-GLOBAL-COUNTING |
 | [Representations of SL₂(F_q)](https://link.springer.com/book/10.1007/978-0-85729-157-8) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-NEWTON-UNIFORM-RESIDUAL-ARTIN-CONDUCTORS, EXT-CM-BONNAFE-SL2-CHARACTER-TABLE |

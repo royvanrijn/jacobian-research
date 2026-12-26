@@ -10,9 +10,9 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20980 claim/source nodes, 17056 implication rules and 152 documented equivalence components. conditional: 168; falsified: 46; open: 741; proved: 20025.
+The graph contains 20988 claim/source nodes, 17061 implication rules and 152 documented equivalence components. conditional: 172; falsified: 46; open: 742; proved: 20028.
 
-The complete endpoint inventory contains 922 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
+The complete endpoint inventory contains 923 records. Curated topic obligation lists omit 138 unresolved endpoints. Inspect the full graph from the repository root.
 
 ```sh
 python3 research/scripts/research.py gaps --all
@@ -37,10 +37,10 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Factorial moments and rigidity | 204 | 81 | 2 | 121 | 35 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
-| Arithmetic fibres, discriminants and restricted-prime sums | 426 | 131 | 1 | 294 | 55 | 130 |
+| Arithmetic fibres, discriminants and restricted-prime sums | 427 | 131 | 1 | 295 | 55 | 131 |
 | Combinatorics | 1 | 0 | 0 | 1 | 0 | 1 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 922 | 287 | 25 | 610 | 138 | 285 |
+| **Distinct endpoints** | 923 | 287 | 25 | 611 | 138 | 286 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -8630,7 +8630,7 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 Constructive finite etale fibres, arithmetic failures and discriminant geometry. Two companion preprints are published on Hexagon: general pointwise quadratic-value and splitting-semigroup correlations, and independent exact primitive-norm sumset classifications at discriminants -3,-7,-8,-11. The specified diagonal Pade three-halves witness sequence, over all degrees selected per pair, has only O(T^(1+epsilon)) compatible unit kernel pairs at N comparable to T^5 and height<=4T^2. Actual bounded-degree rational witness families admit coefficient-uniform and fixed-family kernel counts, including prime and separated-coarse-modulus/cube-free refinements. Actual auxiliary Q-curves have an exact remainder-content/effective-modulus bridge; an economical full long-complement cover is still open. Every seventh-power prescribed targetN=M^7 has r(N)<<N^(2/7+epsilon), including noncoprime positive squarefull summands, via a coefficient-uniform cube-divisor estimate. Every actual cube divisor q^3|N controls all original square-full pairs by N^epsilon*(q+sqrt(N)/q^(3/4)). A common-kernel-gcd refined square-quotient weight gives another coefficient-uniform actual C6 tail, with an explicit reverse route to the previous quotient tail. Elementary real-quadratic norm recovery removes the kernel-gcd coefficient loop and yields stronger selected-cycle weighted tails, with an explicit chi coefficient gain. Fixed mixed powers2<=k<j,3|j,k∤j admit kernel-gcd recovery and chi-sensitive actual path/cycle weights, using casewise norm/Thue lifting; the square-cube case has a separate direct route. A conditional coarse-global-triple to actual-path transfer and exact majorant comparison identify a limited exponent-only barrier; they supply no prescribed-sum improvement. Dual graphs give uniform positive-coefficient counts for unrestricted products of two fixed powers; the squarefull3/10result has a separatefullscope alternate proof. Exact-five carriers give stronger restricted sectors for3-full sums. Coherent six-cycles give the unconditional all-target bound r3(N)<<N^(33/134+epsilon), resolving the positive-saving target; the subpower square-full estimate also bounds actual carrier capacity by N^(3/14+epsilon). On the original marked-octic parameter line, MO2a with fixed twist multiplicity gives ≫ X^(1/4) imaginary quadratic fields of class 3-rank at least three, improving the explicit Kulkarni–Levin Theorem 1.5 bound; proof review and current-record comparison remain open. The marked octic also gives simultaneous real and imaginary-mirror class 3-rank bounds three and four, at least forty complex cubic fields of a common fundamental discriminant, three positive-rank elliptic twists and ≫ X^(1/12)/(log X)^2 distinct fields. Every nonzero rational scaling of its genus-eleven cubic cover has exactly four rational three-torsion directions; real class rank four remains open.
 
-**Computed obligation progress:** 1 falsified; 239 open; 89 proved / discharged.
+**Computed obligation progress:** 1 falsified; 240 open; 89 proved / discharged.
 
 **Authored scope assessment:** For every fixed imaginary quadratic field K, with arbitrary finite ideal class group G, ordered primitive principal norm numerical-value sums and the individual local/genus-shadow sums have sharp scale N J_K(N)/logN on every sufficiently large pair-primitive locally admissible target, and vanish outside that local set. For B=2G nonzero, every0<delta<delta_star(B) gives R_Lambda-R_P<<K,delta N J_K/log^(1+delta)N uniformly allN>=3 and all target valuations, where delta_star(B)=min_(prime ell divides |B|)(ell-1)/(2ell)>=1/4. In particular the exponent1/5 works in every fixed field; constants remain field dependent. If2G=0, the individual sets coincide and the error is zero. The relative comparison holds on sufficiently large admissible targets. No endpoint, varying-field uniformity, mixed-field theorem, leading constant, numerical cutoff or exact exception list is asserted here.
 
@@ -10847,6 +10847,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS939-FAMILY385-EXCLUSION](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS939-EXISTENCE-CLASSIFICATION](arithmetic/ERDOS_939_PRIMITIVE_FOUR_FULL_TRIPLES.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-FAMILY385-EXCLUSION](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 1.1 including the finite searches (open) |
+| [ARITH-ERDOS364-UNBOUNDED-ORDER-SWEEPS](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 1.1 including the finite searches (open) |
 | [ARITH-ERDOS137-POLYNOMIAL-HEIGHT](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 1.2(ii) (open) |
 | [ARITH-ERDOS137-ODD-KERNEL-BOUND](arithmetic/ERDOS_137_ODD_CENTERS.md) | conditional | partial | Family 385 progressions, Theorem 15.3 at D=1 and b=sqrt(3) (open) |
 | [ARITH-ERDOS137-ODD-CENTER-LATTICES](arithmetic/ERDOS_137_ODD_CENTERS.md) | proved | partial | none in declared routes |
@@ -10861,6 +10862,9 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | [ARITH-ERDOS137-ONE-WIDTH-TRANSFER](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-LINEAR-DISTANT-PRIMES](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS364-CONSECUTIVE-POWERFUL-FINITENESS](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-CUBIC-GAPS](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-PAIRWISE-COPRIME-SPAN-UPPER](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md) | proved | partial | none in declared routes |
+| [ARITH-ERDOS364-FIXED-GAP-SPANS](arithmetic/ERDOS_364_FIXED_GAP_SPANS.md) | conditional | partial | Hexagon 2612.02694v2 Theorem 2, implication from (J2) to the small-gap alternative (open) |
 | [ARITH-ERDOS137-DISTANT-TOTAL-LENGTH](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS137-DISTANT-TOTAL-LENGTH-RETUNED](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
 | [ARITH-ERDOS935-LARGE-POWERFUL-PART](arithmetic/ERDOS_137_AND_935_SIMPLE_PRIME_COUNTS.md) | proved | partial | none in declared routes |
@@ -12122,6 +12126,7 @@ Constructive finite etale fibres, arithmetic failures and discriminant geometry.
 | GAP-ARITH-ELLIPTIC-UNIFORM-LOCAL-TAIL | mathematical | open | partial | Prove lim_Y limsup_B (N_(S_Y,K0)(B)-A_K0(B))/(C_E logB)=0 in the certified quadratic field. ForY>=5 this requires uniform control of bad p>Y withp2mod3 andvp(128x-25865) not in3Z. A pointwise finite-height tail or fixed-S asymptotic does not prove this estimate. Together with positive limiting measure it is sufficient for a positive Hasse asymptotic; infinitude might hold with sublogarithmic growth. | GAP-ARITH-ELLIPTIC-UNIFORM-LOCAL-TAIL (open) |
 | GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER | mathematical | open | partial | Determine whether the base-two order sweep stabilizes. A finite stable sweep would produce a counterexample to the nonexistence conjecture. Any candidate exponent is divisible by the product of 795 certified odd primes exceeding 10^6283. A candidate also requires at least 2^796-1591 primes p with odd v_p(2^(p-1)-1) at least three. | GAP-ARITH-ERDOS364-POWER-OF-TWO-CENTER (open) |
 | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE | mathematical | open | partial | Do there exist positive powerful integers n-1,n,n+1? The count estimates and the power-of-two restriction do not decide general existence. | GAP-ARITH-ERDOS364-POWERFUL-TRIPLE-EXISTENCE (open) |
+| GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT | mathematical | open | partial | Is the liminf of log(z-x)/log x over powerful x<y<z with min(y-x,z-y)=1 equal to 1/2? The upper bound is unconditional. The small-gap preprint gives the conditional lower bound 2/5+delta. | GAP-ARITH-ERDOS364-UNIT-GAP-SPAN-EXPONENT (open) |
 | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE | mathematical | open | partial | Determine whether sum_D 1/(L_D log epsilon_D) is finite. Convergence gives N(X) asymptotic to its positive rate times log X. This is Sayim Part II, Question II.5.3. | GAP-ARITH-ERDOS365-PELL-RATE-CONVERGENCE (open) |
 | GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT | verification | open | partial | Complete the standalone audit of Plymesser Theorem 1.1 at its k=2 hypotheses, including the Reuss Theorem 1 and Heath-Brown Theorem 15 estimates or Proposition 7.1(ii) optimization. Those parts are not used in the new subquarter argument. Independent review of the imported original-width window proof has not been recorded. | GAP-ARITH-ERDOS365-PLYMESSER-K2-SOURCE-AUDIT (open) |
 | GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN | verification | open | partial | Run arithmetic/erdos366/adjacent_full_scan.py: no 6-full N<2^65 has a positive 3-full neighbor. This is the premise sixScan of Erdos366AdjacentFull.lean. The script is written and has not been run. | GAP-ARITH-ERDOS366-SIX-FULL-NEIGHBOR-SCAN (open) |
@@ -12934,7 +12939,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 80 statements and 80 routes (7159 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 80 statements and 80 routes (7167 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 
