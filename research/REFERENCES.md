@@ -4,7 +4,7 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2626 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2627 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
@@ -1126,6 +1126,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [Factorial Moments in Two Variables: Exact Leaf Transport and Trace Orthogonality](https://hexagonmath.org/2611.00813v1) | paper | source_read | [factorial/image-rigidity/sources/long-fc2-hexagon-v1.tex](factorial/image-rigidity/sources/long-fc2-hexagon-v1.tex) :: Exact deposited TeX; Theorem 1.1, Corollaries 1.3–1.4 and Section 6; [factorial/image-rigidity/sources/long-fc2-readme.md](factorial/image-rigidity/sources/long-fc2-readme.md) :: Retained primary source; exact use and review scope in source_ledger.json; [factorial/image-rigidity/sources/long-fc2.tex](factorial/image-rigidity/sources/long-fc2.tex) :: Retained primary source; exact use and review scope in source_ledger.json | 8 uses; FACTORIAL-BINARY-PRIME-POWER-AXIS-ACTUAL-SUPPORT-WINDOWS, FACTORIAL-FC2, FACTORIAL-FC2-EVENTUAL-RADICAL, FACTORIAL-FC2-FLAT, FACTORIAL-FC2-FLAT-AFFINE, FACTORIAL-FC2-NONFLAT, FACTORIAL-FC2-PRODUCT-EXPONENTIAL-INTEGRAL, FACTORIAL-MULTIVARIATE-INHOMOGENEOUS-UNIFORM-ZERO-WINDOW-PROPAGATION, FACTORIAL-MULTIVARIATE-UNIQUE-TOP-MONOMIAL-TAIL, GAUSSIAN-INVARIANT-POLYNOMIAL-PATHS |
 | [Factoring Integers with Elliptic Curves](https://pages.cs.wisc.edu/~cs812-1/Lenstra1987.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; CM-FIXED-LEGENDRE-OBSTRUCTION, CM-FIXED-SMALL-ENDOMORPHISMS, EXT-CM-FIXED-CLASS-ESTIMATES |
 | [Factoring into coprimes in essentially linear time](https://doi.org/10.1016/j.jalgor.2004.04.009) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-MULTIVARIATE-GCD-FREE-NEWTON-RESIDUAL-SIEVE |
+| [Factorization Norms and Hereditary Discrepancy](https://arxiv.org/pdf/1408.1376) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACT-ERDOS404-BOUNDED-CORRECTION-ORTHOGONALITY |
 | Faisceaux pervers | paper | citation_only | not retained; citation/application boundary recorded | 1 uses;  |
 | [Faithful Artin induction and the Chebotarev density theorem](https://arxiv.org/abs/2405.08383) | paper | source_read | not retained; citation/application boundary recorded | 7 uses; ARITH-HECKE-GROWING-GRAPH, ARITH-HECKE-GROWING-HYPERGRAPH, ARITH-HECKE-SIXTEEN-JOINT, ARITH-HECKE-TRANSLATED-CUBE, EXT-HECKE-FAITHFUL-ARTIN |
 | [Families of genus two curves with many elliptic subcovers](https://arxiv.org/pdf/1209.0434) | paper | source_read | [arithmetic/sources/shaska-genus-two-elliptic-subcovers.pdf](arithmetic/sources/shaska-genus-two-elliptic-subcovers.pdf) :: Theorem 1, PDF p. 2 | 1 uses; ARITH-ABC-CUBIC-PARAMETER-LOW-GENUS-AND-MIXED-DEGREE-OBSTRUCTIONS |
