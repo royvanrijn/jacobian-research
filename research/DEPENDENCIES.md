@@ -10,7 +10,7 @@ Graph state follows the declared dependencies. Dependency coverage separately re
 
 [Exact scopes and recorded assurances](SCOPES.md) · [Result catalogue](STATUS.md) · [Research topics](README.md)
 
-The graph contains 20672 claim/source nodes, 16795 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 722; proved: 19723.
+The graph contains 20675 claim/source nodes, 16797 implication rules and 150 documented equivalence components. conditional: 181; falsified: 46; open: 721; proved: 19727.
 
 The complete endpoint inventory contains 889 records. Curated topic obligation lists omit 119 unresolved endpoints. Inspect the full graph from the repository root.
 
@@ -34,13 +34,13 @@ Each row includes all goals and gaps attached to that topic. Shared endpoints ap
 | Moments and vanishing | 132 | 28 | 17 | 87 | 26 | 69 |
 | Jacobian and Keller maps | 60 | 18 | 0 | 42 | 12 | 19 |
 | Hessian and Schur reductions | 25 | 4 | 0 | 21 | 10 | 12 |
-| Factorial moments and rigidity | 181 | 80 | 2 | 99 | 12 | 33 |
+| Factorial moments and rigidity | 181 | 81 | 2 | 98 | 12 | 32 |
 | Dixmier and Weyl algebras | 33 | 8 | 2 | 23 | 1 | 11 |
 | Meridional rank | 20 | 3 | 3 | 14 | 2 | 3 |
 | Arithmetic fibres, discriminants and restricted-prime sums | 425 | 131 | 1 | 293 | 55 | 129 |
 | Combinatorics | 1 | 0 | 0 | 1 | 0 | 1 |
 | Formal verification | 25 | 8 | 1 | 16 | 1 | 13 |
-| **Distinct endpoints** | 889 | 274 | 25 | 590 | 119 | 286 |
+| **Distinct endpoints** | 889 | 275 | 25 | 589 | 119 | 285 |
 
 Use `opportunities --json` for the identifiers and `gaps --unresolved --topic TOPIC` for their scopes. The [working guide](DEPENDENCY_GUIDE.md) describes the two independent closure checks.
 
@@ -4917,9 +4917,9 @@ Current unconditional proof-source leaves are omitted from this diagram; each di
 
 ## Factorial moments and rigidity
 
-Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
+Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 87 open; 50 proved / discharged.
+**Computed obligation progress:** 2 falsified; 86 open; 51 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -5197,7 +5197,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 
 **Authored scope assessment:** The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.
 
-**Authored scope assessment:** For S=sum x_i, consecutive factorial moments of S^D+c x_1 S^(D-2) cannot both vanish in any dimension for D=2,3,4,5. All possible failures lie in one computably bounded finite set of triples (D,m,n), with (D-1)m+n<min(10^9 m^2,10^15 m). The set has not been evaluated or exhausted.
+**Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
 | Principal claim | Graph state | Dependency coverage | Current blockers |
 |---|---|---|---|
@@ -6312,6 +6312,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-DEGREES-TWO-THROUGH-FIVE](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-ORDER-BOUND](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
 | [FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-GLOBAL-FINITE-REDUCTION](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md) | proved | partial | none in declared routes |
+| [FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS](factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md) | proved | partial | none in declared routes |
 
 | Goal or obligation | Kind | Graph state | Coverage | Exact scope | Current blockers |
 |---|---|---|---|---|---|
@@ -6350,7 +6351,6 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GAP-FACTORIAL-CUSP-ACTIVE-CYCLE-AND-GLOBAL-ERRORS | mathematical | open | partial | Determine original-cycle saddle coefficients on cut cells, bound complete packets near active ties and branch values, and prove actual-zero exhaustion. The distinguished radial graph alone does not prove activation or finite-order SFC. | GAP-FACTORIAL-CUSP-ACTIVE-CYCLE-AND-GLOBAL-ERRORS (open) |
 | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER | mathematical | open | partial | Exhibit one actual chain in the cusp active-cycle/global-error problem as a bounded-complexity semialgebraic torus-chain family, with the required form, dimension, bounded Laurent phase and stable Newton-polytope interiority, so that the DvK sublevel, logarithmic-integrability and endpoint-primitive estimates can be applied. Smooth ODE transport alone does not give such representatives. The source gives neither numerical constants nor a first-nonzero-moment bound and cannot supply an explicit SFC cutoff as is. | GAP-FACTORIAL-CUSP-DVK-SEMIALGEBRAIC-CHAIN-TRANSFER (open) |
 | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION | mathematical | open | partial | For every rational prime p>=5 and every residue-field specialization with integral t=1/(3xi), multiplication by ell^p is an invertible linear operation on the two-dimensional elliptic twisted quotient in characteristic p. Consequently reduction of the remainder at k=ap+j vanishes exactly when reduction at j does, for 0<=j<p. | GAP-FACTORIAL-EIT-VI-ELLIPTIC-PRIME-POWER-ACTION (open) |
-| GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY | mathematical | open | partial | Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension. | GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY (open) |
 | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN | mathematical | open | partial | For every common integer profile r,u ≥ 0 and every n ≥ 1, the monic Euclidean chain of the actual J_(n+1), J_n has consecutive degrees down to zero and every required multiplier is nonzero. This is a sufficient condition for coprimality. The first four remainders are proved in all eligible orders, and the full chains are proved through starting order 9. | GAP-FACTORIAL-LINKED-BETA-REGULAR-CHAIN (open) |
 | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING | mathematical | open | partial | For every finite number r>=1 of physical mirrored blocks, integers b_i>=1 and real h_i>=0 not all zero, prove strict real-root interlacing of p_n and p_(n+1) from formula (1) for every n>=6, or exhibit an admissible failure. Starts n=1,...,5 are proved, as are the first four positive Euclidean pivots at every start. The integer slot shifts must be retained. This limit comparison alone would not prove unrestricted ordinary linked-array coprimality, full dimension-two SFC, or support-three SFC. | GAP-FACTORIAL-MULTIBLOCK-MERGER-ALL-ORDER-INTERLACING (open) |
 | GAP-FACTORIAL-MULTIVARIATE-MOMENT-AMPLIFICATION-TRANSFER | mathematical | open | partial | For arbitrary ordinary multivariate monomial pairs in the remaining residual, derive from an actual characteristic-zero common factor a multiplication-compatible family whose reduction has a finite evaluation factorization and useful rank defect at justified eligible primes, while its rational determinant has an independent nonzero proof. Plain coefficient multiplication, factorial product transport, and two local modular zeros alone do not supply this bridge. The p=127 terminal-15 control must be excluded by the hypotheses or compatible with the proposed rank bound. Eligible-prime supply and denominator estimates remain separate; ordinary univariate binomials are closed. | GAP-FACTORIAL-MULTIVARIATE-MOMENT-AMPLIFICATION-TRANSFER (open) |
@@ -6482,6 +6482,7 @@ Factorial moment functionals, composition rigidity and Strong Factorial families
 | GOAL-FACTORIAL-GAP-TWO-EVENTUAL-LOWER-EXPONENT | goal | proved | partial | There EXISTS an integerA>=4*10^16 suchthat for EVERYintegera>=A andEVERYN>=2 theACTUALordinarygap2consecutivepairiscoprime, equivalently noncollisionoverC/everycharacteristic-zero field. AisUNCOMPUTED; nofixedthreshold40000or4e16, finiteNboxbelowa0orall-gapSFCconclusion. | none in declared routes |
 | FACTORIAL-ORDINARY-DEGREE-FIVE-SFC | goal | proved | partial | Every nonzero ordinary complex binomial A X^a+B X^b with 0<=a<b<=5 has a nonzero factorial moment in every consecutive positive pair. The support {2,5} ray remains an alternative through the retained reduction. | none in declared routes |
 | FACTORIAL-ORDINARY-DEGREE-SIX-SFC | goal | proved | partial | Every nonzero ordinary complex binomial of degree at most six has a nonzero factorial moment in every consecutive positive pair. | none in declared routes |
+| GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY | mathematical | proved / discharged | partial | Exclude simultaneous vanishing of the ordinary factorial moments of S^D+c x_1 S^(D-2) at m and m+1 for all integer D>=6, n>=3 and m>=1 in characteristic zero. | none in declared routes |
 | GAP-FACTORIAL-MULTIVARIATE-PRIVATE-FIVE-RESIDUAL | goal | proved | partial | For actual ordinary profiles with exactly one private side, P=5 and S_sh<41/18, the consecutive factorial moments are coprime over every characteristic-zero field at 15 <= N < N_ang. | none in declared routes |
 | GAP-FACTORIAL-MULTIVARIATE-TWO-MONOMIAL-RESIDUAL | goal | open | partial | Physical coprimality over every characteristic-zero field for ordinary distinct two-monomial exponent columns in arbitrary finite dimension at terminal 15 <= N < N_ang, the computable absolute angular cutoff. The original residual comprises fully shared profiles with S_sh < 12 and one-private-side profiles with P in {1,2,3,4,5} and S_sh below 11, 73/9, 37/6, 38/9, 41/18 respectively. S_sh is the sum of squared shared gaps divided by the row's larger exponent. The P=5 part is proved. The remaining obligation covers fully shared profiles and P<=4, subject to the existing special-family exclusions. Finitely many terminal orders still permit infinitely many exponent profiles; no finite global profile reduction is claimed. | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open) |
 | GOAL-MULTIVARIATE-TWO-MONOMIAL-SFC | goal | open | partial | Every nonzero ordinary two-monomial polynomial in any finite dimension and over every characteristic-zero field has a nonzero factorial moment in every consecutive pair of positive orders. The exact remaining sufficient domain is the fixed-terminal residual starting at N=15, below the computable absolute angular cutoff, with the support and curvature caps in the residual implication. | GAP-FACTORIAL-MULTIVARIATE-SHARED-AND-PRIVATE-FOUR-RESIDUAL (open); FACTORIAL-GENERAL-SFC (open) |
@@ -6951,7 +6952,7 @@ flowchart LR
   classDef unmapped fill:#f1f3f4,stroke:#607d8b
 ```
 
-Overview: 82 statements and 85 routes (3900 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
+Overview: 82 statements and 85 routes (3903 statements mapped to this topic). Detailed lemma trees and some routes may be omitted; the full graph and focused exports retain them. All premises, including hidden sources and omitted proof premises, are required. Use `explain` for their complete source pins, locators and blockers.
 
 Current unconditional proof-source leaves are omitted from this diagram; each diamond states how many source premises are hidden.
 

@@ -1037,13 +1037,7 @@ two dyadic tests and 21413 for the long prime-only test. The additional block mi
 were 23 marked entries and 3404 primes respectively. There has
 been no independent replay, formalization or external review.
 
-For \(n=1\) the polynomial is \(x^{D-1}(x+c)\), already included
-in the univariate result. For \(n\ge3,\ D\ge6\) the all-order
-assertion remains open beyond the established ranges. Theorems A and D
-bound all possible failures together. What remains is to exclude
-the finite exceptional set or find a genuine failure. One possible
-shortcut is to eliminate \(c\)
-between \(b\) and the analogue of \(R/c^{n-1}\), keeping the
-multiple-root condition on the resultant in \(n\) forced by the
-conjugate pair. The two-variable theorem and the earlier explicit
-large-degree estimates remain useful in their own ranges.
+The [all-dimension theorem](FLAT_TOP_ALL_DIMENSIONS.md) now
+excludes every possible failure at integer degree. It uses Theorem B,
+the one-prime test and a stronger estimate for the Wronskian in (21).
+It does not require enumeration of the box in Theorem D.

@@ -59992,8 +59992,8 @@
     {
       "id": "factorial",
       "title": "Factorial moments and rigidity",
-      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
-      "status": "Priority: finish the initial homogeneous bivariate trinomial window at orders 1, 2, 3. A computable absolute degree bound reduces every possible failure to a finite exact residual; the bound and full residual are unevaluated, so practical feasibility is unknown. A uniform resultant/remainder sign proof is an alternative finish. Treat the arbitrary-dimensional two-monomial obstruction at exceptional Gaussian limits as a separate research project. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports are covered in every degree, and one-private supports are covered when the private total exponent is at least five. For 2<=P<=4 the registered sufficient lower bounds on shared curvature are 73/9, 37/6, 38/9 respectively. Unrestricted coprimality for the remaining multivariate supports and the larger-support conjecture remain open.",
+      "summary": "Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.",
+      "status": "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The next priority is exclusion of ordinary multivariate binomial collisions near the exceptional Gaussian limits. The initial homogeneous bivariate trinomial window has a separate finite degree reduction with an unevaluated bound. Ordinary univariate binomial Strong Factorial is proved at every terminal over every characteristic-zero field. The proof combines the terminal-through-24 theorem, the exact prime, Newton and modular certificate through terminal 3149, and the uniform Padé cutoff at terminal 3150. For arbitrary ordinary multivariate binomials, terminals 2 through 14 and every terminal at or above a computable absolute cutoff are proved. Both-private supports are covered in every degree, and one-private supports are covered when the private total exponent is at least five. For 2<=P<=4 the registered sufficient lower bounds on shared curvature are 73/9, 37/6, 38/9 respectively. Unrestricted coprimality for the remaining multivariate supports and the larger-support conjecture remain open.",
       "readme": "factorial/README.md",
       "results": [
         {
@@ -80131,7 +80131,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-              "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+              "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
               "locator": "Theorem A, including (14) and Computing a finite containing box"
             }
           ]
@@ -80157,7 +80157,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-              "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+              "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
               "locator": "Theorem B, The exact small-degree argument and Finite evidence and limits"
             }
           ],
@@ -80184,7 +80184,7 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-              "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+              "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
               "locator": "Theorem C and A simultaneous bound at every order, through (19) and The centered error"
             }
           ]
@@ -80208,15 +80208,47 @@
           "sources": [
             {
               "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-              "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+              "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
               "locator": "Theorem D and A uniform cutoff in the top degree, equations (20) to (24) and the separating integral"
             }
+          ]
+        },
+        {
+          "id": "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
+          "title": "A sharp two-moment theorem for a flat top in every dimension",
+          "scope": "For every field of characteristic zero, n>=1, integer D>=2, S=sum x_i, f=S^D+c x_1 S^(D-2) and every c in the field, at least one of the ordinary factorial moments at m and m+1 is nonzero for every integer m>=1. Length two is sharp since c=-n(D-1+n) annihilates the first moment.",
+          "state": "proved",
+          "canonical_source": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+          "proof_type": "computational",
+          "checker": "factorial/image-rigidity/flat_top_all_dimensions.py",
+          "artifact_hash": "sha256:2d5afb1065693ebf127f4dc1e1ac39da02f38e34fb6db87dbb3594c28d0bd692",
+          "evidence": [
+            "factorial/image-rigidity/flat_top_all_dimensions.py",
+            "factorial/image-rigidity/flat_top_angular_certificate.cpp",
+            "factorial/image-rigidity/flat_top_uniform_dimension.py"
+          ],
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "dependency_coverage": "partial",
+          "verification_note": "Internal exact computation under CPython 3.12.3, python-flint 0.9.0, NumPy 1.26.4 and g++ 13.3.0. All 21884 boxes, 669 modular cases and the first ten shifted resultants passed. The low-degree checker was rerun. The n=1 case uses the ordinary univariate theorem. No independent replay or outside review.",
+          "sources": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+              "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+              "locator": "Theorem (All integer degrees and dimensions), equations (1) through (12) and The remaining orders and degrees"
+            }
+          ],
+          "replay_commands": [
+            ".venv/bin/python research/factorial/image-rigidity/flat_top_uniform_dimension.py",
+            ".venv/bin/python research/factorial/image-rigidity/flat_top_all_dimensions.py"
           ]
         }
       ],
       "open_questions": [
         {
-          "question": "Priority: finish the initial homogeneous bivariate trinomial window at orders 1, 2, 3 by evaluating or sharpening the absolute degree cutoff and checking its finite residual exactly, or by proving the uniform resultant/remainder inequality. The finite reduction is proved; the full nonvanishing theorem and practical feasibility remain open.",
+          "question": "Finish the initial homogeneous bivariate trinomial window at orders 1, 2, 3 by evaluating or sharpening the absolute degree cutoff and checking its finite residual exactly, or by proving the uniform resultant/remainder inequality. The finite reduction is proved; the full nonvanishing theorem and practical feasibility remain open.",
           "source": "factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md",
           "kind": "mathematical",
           "node": "GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS"
@@ -80517,12 +80549,6 @@
           "kind": "mathematical",
           "source": "factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md",
           "question": "At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly."
-        },
-        {
-          "node": "GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY",
-          "kind": "mathematical",
-          "source": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "question": "Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension."
         }
       ],
       "scope_notes": [
@@ -80664,7 +80690,7 @@
         "For X-X^d/d+AY^r with d>=3, even 2<=r<=d and real algebraic A>1, each nonzero algebraic scale gives (d-1)r/2 independent triangle periods over all compact polynomial line periods. Distinct v2(r) suffice for finite lists at common d,A,xi. All powers separate through d=9, generically in each higher degree, and whenever -1<v(A)<=1 at a place above two. At A=2 and fixed scale this holds across all degrees jointly. Marked factorial and Gamma results at all complex scales require d-r+v(rA)>1, always satisfied for A=2.",
         "The product-phase cube values in all dimensions n>=2 and at all nonzero algebraic scales are jointly independent over the compact polynomial line and triangle field. The unit square at scale -1 gives gamma+E1(1). Separating gamma and pi over the field generated by e and that sum remains open. Mixed multiplicative differences of noncompact exponential tails reduce to compact boxes. Unmodified values through depth N on a rank rho group require at most N+rho deletions for independence, with no identified exceptional list.",
         "The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.",
-        "For S=sum x_i, consecutive factorial moments of S^D+c x_1 S^(D-2) cannot both vanish in any dimension for D=2,3,4,5. All possible failures lie in one computably bounded finite set of triples (D,m,n), with (D-1)m+n<min(10^9 m^2,10^15 m). The set has not been evaluated or exhausted."
+        "The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate."
       ],
       "gap_ids": [
         "FACTORIAL-GENERAL-FC",
@@ -474661,7 +474687,7 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-            "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+            "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
             "locator": "Moment polynomials and the shift, Prime powers in the upper factorial interval, and (5)"
           }
         ]
@@ -474684,18 +474710,18 @@
           },
           {
             "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-            "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+            "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
             "locator": "Finite evidence and limits"
           }
         ]
       },
       {
         "id": "GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY",
-        "title": "Coprimality of consecutive moment polynomials for a flat top plus one lower term",
-        "scope": "Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension.",
+        "title": "Integer-degree two-moment window for the flat top with linear angular term",
+        "scope": "Exclude simultaneous vanishing of the ordinary factorial moments of S^D+c x_1 S^(D-2) at m and m+1 for all integer D>=6, n>=3 and m>=1 in characteristic zero.",
         "topic": "factorial",
         "kind": "gap",
-        "status": "open",
+        "status": "proved",
         "origin": "internal",
         "dependency_coverage": "partial",
         "evidence_type": "mathematical_obligation",
@@ -474704,11 +474730,67 @@
         "sources": [
           {
             "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-            "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+            "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
             "locator": "Finite evidence and limits"
+          },
+          {
+            "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+            "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+            "locator": "Theorem and The remaining orders and degrees"
           }
         ],
-        "next_action": "Sharpen the normalized Wronskian bound (21) to (24) at moderate D and m. For the remaining D>=6 eliminate c between b and the polynomial of discarded terms from (2) after removing c^(n-1). A nonreal common root forces the resultant to vanish with both conjugate factors. Combine this condition with a numerical prime product bound and certify the remaining orders uniformly in n."
+        "assessment": "The angular sign certificate and finite complements settle the entire integer-degree residual. Nonintegral degrees and other lower terms are outside this statement."
+      },
+      {
+        "id": "SRC-FACTORIAL-FLAT-TOP-RADIAL-DERIVATIVE",
+        "title": "Radial logarithmic derivative at a boundary maximum of a rational function",
+        "scope": "If P,A have degrees at most M, A has no zero on the closed disc, and P/A has positive maximum modulus at a boundary point W, its radial logarithmic derivative W(P/A)'/(P/A) lies in [0,M-2 Re(WA'/A)].",
+        "topic": "factorial",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "written_proof",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+            "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+            "locator": "Lemma (Radial derivative), equation (3) and reflected polynomial proof"
+          }
+        ]
+      },
+      {
+        "id": "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE",
+        "title": "Angular, resultant and prime certificates for flat-top moment pairs",
+        "scope": "The eight disc and Taylor bounds and the strict semicircle test hold on 3047 boxes at r=5, 18759 at 6<=r<192 and 78 covering r>=192, for m at or above the tabulated thresholds, n>=2. For m=1..10 all shifted resultant coefficients are nonnegative with positive constant. The remaining 669 pairs at 5<=r<16 pass the one-prime test.",
+        "topic": "factorial",
+        "kind": "source",
+        "status": "proved",
+        "origin": "internal",
+        "dependency_coverage": "complete",
+        "evidence_type": "exact_computation",
+        "sources": [
+          {
+            "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+            "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+            "locator": "Enlarging the disc through Computational evidence and scope"
+          },
+          {
+            "path": "factorial/image-rigidity/flat_top_angular_certificate.cpp",
+            "sha256": "f77e609bab5de7956dc737863be6263f9637bf10a35fb68c618ed3f0ed51b981",
+            "locator": "discs, series, finite_sum, infinite_sum, positive and run"
+          },
+          {
+            "path": "factorial/image-rigidity/flat_top_all_dimensions.py",
+            "sha256": "2d5afb1065693ebf127f4dc1e1ac39da02f38e34fb6db87dbb3594c28d0bd692",
+            "locator": "short_orders, check_primes, check_coefficients and angular"
+          },
+          {
+            "path": "factorial/image-rigidity/flat_top_uniform_dimension.py",
+            "sha256": "8f23e3855a8f00d24e8c48fbbb371733b68f1cc9cb1f0be37dde3d7f727a7f5b",
+            "locator": "unit_part and separates"
+          }
+        ]
       }
     ],
     "implications": [
@@ -739262,7 +739344,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+          "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
           "locator": "Theorem A, including (14) and Computing a finite containing box"
         },
         "audit_boundary": "The explicit prime estimates are imported. Classical background is not decomposed further."
@@ -739279,7 +739361,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+          "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
           "locator": "Theorem B, The exact small-degree argument and Finite evidence and limits"
         },
         "audit_boundary": "The explicit prime estimates are imported. Classical background is not decomposed further."
@@ -739294,7 +739376,7 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+          "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
           "locator": "Theorem C and A simultaneous bound at every order, through (19) and The centered error"
         },
         "audit_boundary": "The explicit prime estimates are imported. Classical background is not decomposed further."
@@ -739310,10 +739392,41 @@
         "dependency_coverage": "partial",
         "proof": {
           "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+          "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
           "locator": "Theorem D and A uniform cutoff in the top degree, equations (20) to (24) and the separating integral"
         },
         "audit_boundary": "The explicit prime estimates are imported. Classical background is not decomposed further."
+      },
+      {
+        "id": "RULE-FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
+        "premises": [
+          "SRC-FACTORIAL-FLAT-TOP-RADIAL-DERIVATIVE",
+          "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE",
+          "FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-DEGREES-TWO-THROUGH-FIVE",
+          "FACTORIAL-ORDINARY-BINOMIAL-SFC"
+        ],
+        "conclusion": "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+          "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+          "locator": "Theorem (All integer degrees and dimensions) and the coverage proof through The remaining orders and degrees"
+        }
+      },
+      {
+        "id": "CLOSE-GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY",
+        "premises": [
+          "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS"
+        ],
+        "conclusion": "GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY",
+        "status": "proved",
+        "dependency_coverage": "partial",
+        "proof": {
+          "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+          "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+          "locator": "The theorem covers the integer-degree residual at n>=3, D>=6"
+        }
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -861459,6 +861572,30 @@
               "role": "context",
               "nodes": [
                 "FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-ORDER-BOUND"
+              ]
+            }
+          ]
+        },
+        {
+          "id": "EXT-FACTORIAL-AZIZ-RATHER-MAXIMUM-MODULUS",
+          "title": "Growth of maximum modulus of rational functions with prescribed poles",
+          "citation": "Abdul Aziz and Nisar Ahemad Rather, Mathematical Inequalities & Applications 2 (1999), 165–173, equation (7).",
+          "identifiers": {},
+          "resource_type": "paper",
+          "title_status": "source_title",
+          "urls": [
+            "https://files.ele-math.com/articles/mia-02-14.pdf"
+          ],
+          "local_sources": [],
+          "verification": "source_read",
+          "verification_basis": "The definition of the rational class and the exterior estimate (7) for prescribed exterior poles were inspected. The radial bound used here is proved directly, including degree loss.",
+          "uses": [
+            {
+              "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+              "locator": "Control at a maximum of a rational function, comparison before (3)",
+              "role": "context",
+              "nodes": [
+                "SRC-FACTORIAL-FLAT-TOP-RADIAL-DERIVATIVE"
               ]
             }
           ]
@@ -1195604,7 +1195741,7 @@
         },
         {
           "path": "factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md",
-          "sha256": "994122a51b96478a04a61173a7620b13a4dec1bb6af216ebb02ceef72ccbe985",
+          "sha256": "916681e051ee4faa40c6edef12caf949fd55b34930a3e2456ac992d3394491ba",
           "role": "proof",
           "claims": [
             "FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-FIXED-DEGREE-FINITENESS",
@@ -1195690,12 +1195827,77 @@
           "sha256": "8f23e3855a8f00d24e8c48fbbb371733b68f1cc9cb1f0be37dde3d7f727a7f5b",
           "role": "evidence",
           "claims": [
-            "SRC-FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-CERTIFICATE"
+            "SRC-FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-CERTIFICATE",
+            "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE"
           ],
           "dependencies": [],
           "gaps": [],
           "statements": [],
           "explanation": "Exact dimension residue, endpoint ratio, deletion and prime sum checks for Theorem B."
+        },
+        {
+          "path": "factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md",
+          "sha256": "a1e95484df3d1deb2fd2cadf88aa9fe2825bffa8a69ccb9c3fdbba875c583c7f",
+          "role": "proof",
+          "claims": [
+            "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS",
+            "SRC-FACTORIAL-FLAT-TOP-RADIAL-DERIVATIVE"
+          ],
+          "dependencies": [
+            "FACTORIAL-ORDINARY-BINOMIAL-SFC",
+            "FACTORIAL-FLAT-TOP-UNIFORM-DIMENSION-DEGREES-TWO-THROUGH-FIVE",
+            "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE"
+          ],
+          "gaps": [
+            "GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem (All integer degrees and dimensions).** For \\(n\\ge1\\),",
+              "kind": "theorem",
+              "line": 6,
+              "title": "Theorem (All integer degrees and dimensions).** For \\(n\\ge1\\),",
+              "nodes": [
+                "FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS"
+              ],
+              "mapping_kind": "exact-statement"
+            },
+            {
+              "locator": "Lemma (Radial derivative).** Suppose \\(A\\) has no zero on the",
+              "kind": "lemma",
+              "line": 144,
+              "title": "Lemma (Radial derivative).** Suppose \\(A\\) has no zero on the",
+              "nodes": [
+                "SRC-FACTORIAL-FLAT-TOP-RADIAL-DERIVATIVE"
+              ],
+              "mapping_kind": "exact-statement"
+            }
+          ],
+          "explanation": "The radial estimate and a signed semicircle certificate control all large orders. Exact shifted resultants and dimension-uniform prime tests cover the complement."
+        },
+        {
+          "path": "factorial/image-rigidity/flat_top_all_dimensions.py",
+          "sha256": "2d5afb1065693ebf127f4dc1e1ac39da02f38e34fb6db87dbb3594c28d0bd692",
+          "role": "evidence",
+          "claims": [
+            "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Exact interpolation, prime tests, direct coefficient controls and covering driver."
+        },
+        {
+          "path": "factorial/image-rigidity/flat_top_angular_certificate.cpp",
+          "sha256": "f77e609bab5de7956dc737863be6263f9637bf10a35fb68c618ed3f0ed51b981",
+          "role": "evidence",
+          "claims": [
+            "SRC-FACTORIAL-FLAT-TOP-ANGULAR-CERTIFICATE"
+          ],
+          "dependencies": [],
+          "gaps": [],
+          "statements": [],
+          "explanation": "Fixed-point outward interval proof of the disc bounds and the positive imaginary part on every parameter box."
         }
       ]
     },

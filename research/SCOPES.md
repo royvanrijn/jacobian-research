@@ -40628,9 +40628,9 @@ Tracked obligations from the catalogue:
 
 ## Factorial moments and rigidity
 
-**Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction and is the immediate completion priority. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
+**Topic scope:** Factorial moment functionals, composition rigidity and Strong Factorial families. Coefficient-uniform windows are proved for all quadratic phases in every dimension. The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. Ordinary two-monomial coprimality in arbitrary dimension first remains at terminal fifteen. The initial homogeneous bivariate trinomial window has a finite global degree reduction. The arbitrary-dimensional two-monomial residual still contains infinitely many exponent profiles.
 
-**Computed obligation progress:** 2 falsified; 87 open; 50 proved / discharged.
+**Computed obligation progress:** 2 falsified; 86 open; 51 proved / discharged.
 
 **Authored scope assessment:** The initial homogeneous bivariate trinomial window at orders 1, 2, 3 has a proved finite global reduction: every possible failure has degree below a computable absolute bound. The bound has not been numerically evaluated and the complete residual has not been checked. Prioritize finishing this theorem by exact residual exclusion or a uniform resultant/remainder inequality; practical cost is unknown. This does not settle arbitrary starting windows.
 
@@ -40908,7 +40908,7 @@ Tracked obligations from the catalogue:
 
 **Authored scope assessment:** The imported complex Schanuel inequality and the independent cube-period theorem give at most rank plus two exceptional individual Euler scales in each finitely generated positive algebraic group. The relation group of all exceptional scales has rank at most two. The scale one prediction is still open.
 
-**Authored scope assessment:** For S=sum x_i, consecutive factorial moments of S^D+c x_1 S^(D-2) cannot both vanish in any dimension for D=2,3,4,5. All possible failures lie in one computably bounded finite set of triples (D,m,n), with (D-1)m+n<min(10^9 m^2,10^15 m). The set has not been evaluated or exhausted.
+**Authored scope assessment:** The sharp two-moment theorem for S^D+c x_1 S^(D-2) holds at every integer D>=2 in every dimension and at every positive order. The proof is computer-assisted and has not been independently reviewed. General multivariate binomial SFC is separate.
 
 ### BINOMIAL-IRREDUCIBILITY-REDUCTIONS
 
@@ -54608,6 +54608,20 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal written proof by a normalized Wronskian for each unit shift of the Gamma shape, analytic coefficient bounds and a uniform integral approximation. The computational small-degree theorem is not needed.
 
+### FACTORIAL-FLAT-TOP-SHARP-TWO-MOMENT-ALL-DIMENSIONS
+
+[A sharp two-moment theorem for a flat top in every dimension](factorial/image-rigidity/FLAT_TOP_ALL_DIMENSIONS.md)
+
+**Exact scope:** For every field of characteristic zero, n>=1, integer D>=2, S=sum x_i, f=S^D+c x_1 S^(D-2) and every c in the field, at least one of the ordinary factorial moments at m and m+1 is nonzero for every integer m>=1. Length two is sharp since c=-n(D-1+n) annihilates the first moment.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** partial.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal exact computation under CPython 3.12.3, python-flint 0.9.0, NumPy 1.26.4 and g++ 13.3.0. All 21884 boxes, 669 modular cases and the first ten shifted resultants passed. The low-degree checker was rerun. The n=1 case uses the ordinary univariate theorem. No independent replay or outside review.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
@@ -57091,11 +57105,11 @@ Tracked obligations from the catalogue:
 - **GAP-EIT-POWER-TRIANGLE-SHARED-VERTICAL-EXPONENTS** (mathematical; open): Determine the joint polynomial relations over the line algebra at the remaining possible exceptional coefficients for one d>=10, real algebraic A>1 and nonzero algebraic xi outside the dyadic criteria. A=2 is covered in all degrees. For distinct same-degree triples the joint theorem leaves possible interference at matching endpoint rates.
 - **GAP-EIT-EULER-EXPONENTIAL-INTEGRAL-TEST** (mathematical; open): Prove joint algebraic independence of Euler's constant and pi over Qbar(e,B_2(-1)), where the unit-square product integral B_2(-1)=gamma+E1(1). Since the base has transcendence degree two, this is equivalent to the four-number prediction in Fresan–Jossen Corollary 12.8.9, a necessary test for the exponential period conjecture.
 - **GAP-EIT-EULER-FIXED-FIBER-SHEAR-TRANSFER** (mathematical; open): In the displayed rank-three period matrix, every polynomial over Qbar vanishing at P(1) must also vanish at S P(1), with S the counterclockwise scale shear. This is equivalent to transcendence of gamma over Qbar(e, Ein(1), 2 pi i) and would prove individual transcendence of both gamma and E1(1). The four-number test additionally requires Tate-period transcendence over Qbar(e, Ein(1)).
-- **GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY** (mathematical; open): Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension.
+- **GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY** (mathematical; proved / discharged): Exclude simultaneous vanishing of the ordinary factorial moments of S^D+c x_1 S^(D-2) at m and m+1 for all integer D>=6, n>=3 and m>=1 in characteristic zero.
 
 Tracked obligations from the catalogue:
 
-- **GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS — mathematical; open.** [Priority: finish the initial homogeneous bivariate trinomial window at orders 1, 2, 3 by evaluating or sharpening the absolute degree cutoff and checking its finite residual exactly, or by proving the uniform resultant/remainder inequality. The finite reduction is proved; the full nonvanishing theorem and practical feasibility remain open.](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md)
+- **GAP-SFC-HOMOGENEOUS-TRINOMIAL-INITIAL-AXIS — mathematical; open.** [Finish the initial homogeneous bivariate trinomial window at orders 1, 2, 3 by evaluating or sharpening the absolute degree cutoff and checking its finite residual exactly, or by proving the uniform resultant/remainder inequality. The finite reduction is proved; the full nonvanishing theorem and practical feasibility remain open.](factorial/image-rigidity/SFC_HOMOGENEOUS_TRINOMIAL_AXIS_DEGREE_SIEVE.md)
 - **FACTORIAL-GENERAL-FC — mathematical; open.** [Prove higher-dimensional FC beyond the coefficient-uniform quadratic and other established families, and prove unrestricted support-size SFC.](factorial/README.md)
 - **FACTORIAL-LOWER-ONE-HIGHER-GAP — mathematical; open.** [All lower-one higher-gap Gamma pairs at every terminal order; lower exponents greater than one require a separate argument.](factorial/README.md)
 - **GAP-FACTORIAL-3 — verification; open.** [Independent mathematical and priority review.](factorial/README.md)
@@ -57145,7 +57159,6 @@ Tracked obligations from the catalogue:
 - **GAP-SFC-PRIMITIVE-MARKED-COMPOSITION-CONTACT — mathematical; open.** [Can the marked normalization of the pointed caustic yield the sharp support-size contact bound for primitive aligned polynomial pairs?](factorial/image-rigidity/SFC_POINTED_PENCIL_AND_CAUSTIC_DESCENT.md)
 - **GAP-FACT-ERDOS404-RESTRICTED-COARSE-HIGH-COMPLETION — mathematical; open.** [In the same disjoint allocation at every sufficiently large actual boundary, obtain coarse coverage modulo 41^(D+r-h) or its good-class variant, and cover the high group of order 41^h, h=ceil(log_41(16W)). Supply compatible covers at smaller depths.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
 - **GAP-FACT-ERDOS404-LARGER-PRIME-MANY-RESERVOIRS — mathematical; open.** [At some fixed p in {101,257}, prove compatible coarse and fine complementary Fourier or support bounds at every sufficiently large actual boundary and supply the finite bridge. At 257 depths through fourteen hold uniformly.](factorial/ERDOS_404_DENSE_PRIMARY_FIBRES.md)
-- **GAP-FACTORIAL-FLAT-TOP-ONE-TERM-ADJACENT-COPRIMALITY — mathematical; open.** [Can two consecutive moments of S^D+c x_1 S^(D-2) vanish together for integer D>=6 in n>=3 variables? Only finitely many triples can fail and every failure has (D-1)m+n<min(10^9 m^2,10^15 m). The computable finite set has not been evaluated or exhausted. Degrees 2, 3, 4 and 5 are settled in every dimension.](factorial/image-rigidity/FLAT_TOP_UNIFORM_DIMENSION.md)
 
 ## Dixmier and Weyl algebras
 
