@@ -212,8 +212,9 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 
 | Private rows | Strict bound on shared curvature |
 | --- | --- |
-| None, \(15\le N\le200\) | \(1/20<S_{\rm sh}<8\) |
-| None, \(N\ge201\) | \(1/20<S_{\rm sh}<31/4\) |
+| None, \(15\le N\le90\) | \(1/20<S_{\rm sh}<7\) |
+| None, \(91\le N\le240\) | \(1/20<S_{\rm sh}<27/4\) |
+| None, \(N\ge241\) | \(1/20<S_{\rm sh}<13/2\) |
 | One side with \(P=1,\ 15\le N\le80\) | \(17/40<S_{\rm sh}<4\) |
 | One side with \(P=1,\ 81\le N\le150\) | \(17/40<S_{\rm sh}<7/2\) |
 | One side with \(P=1,\ 151\le N\le1000\) | \(17/40<S_{\rm sh}<13/4\) |
@@ -221,7 +222,7 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | One side with \(P=1,\ 1501\le N\le3000\) | \(17/40<S_{\rm sh}<29/10\) |
 | One side with \(P=1,\ N\ge3001\) | \(17/40<S_{\rm sh}<57/20\) |
 
-In the two fully shared rows, exclude also the following
+In the three fully shared rows, exclude also the following
 directed ranges. Take either orientation for which
 \(\sum_i d_i^3/a_i^2\ge0\), with \(d_i=b_i-a_i\). Put
 \(X_0=\sum_i d_i^2/a_i,\ p=\max_i |d_i|/(a_i X_0)\),
@@ -262,17 +263,17 @@ remainder to control in the higher shifts. Combining two successive
 steps before taking absolute values sharpens the estimates on
 the first sixteen terms of the velocity sum.
 
-The [two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) give the
-two upper thresholds for fully shared supports. In particular
-\(S_{\rm sh}\ge8\) suffices at every order. At short orders
-nonnegative forward differences give the signs of the first
-logarithm coefficients. This allows cancellation of exponential
-tails against the coefficients in each polynomial half.
-The discarded terms still have the original binomial weight.
-At the larger orders, evaluating a positive model at a mesh
-inversely proportional to the coefficient index bounds the
-logarithms and their order differences through a fixed fraction
-of the degree.
+The [Poisson comparison](MULTIVARIATE_SHARED_POISSON_BOUND.md)
+gives the three upper thresholds for fully shared supports. Thus
+\(S_{\rm sh}\ge7\) suffices at every order. Paired root disks handle
+the first 36 starting orders from 14. For larger orders the
+[two logarithms](MULTIVARIATE_SHARED_LOG_HALVES.md) use the signed
+binomial factor in the ratio recurrence. Combining the subtraction
+with the shared factors bounds the absolute series by a Poisson
+tail and row costs covered by the directed curvature gain.
+This estimates the exponential of a truncated logarithm through
+the midpoint. The baseline central bound has exponential rate
+\(\log2-S_{\rm sh}/8\), limiting this particular approach.
 
 ### The private-degree-five branch
 
