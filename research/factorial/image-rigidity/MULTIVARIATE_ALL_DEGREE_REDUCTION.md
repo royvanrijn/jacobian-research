@@ -263,12 +263,21 @@ and cover the entire remaining private range for \(N\ge10^9+1\).
 
 In the seven private rows put
 \(X=\max_{\rm shared}|a_i-b_i|/\max(a_i,b_i)\).
-Exclude also the region
+Exclude also
 \[
- (X\le1/40,\ S_{\rm sh}\le1/2).
+                  S_{\rm sh}\le1/2,\qquad
+                  (X\le1/40\ \text{or}\ N\ge513).
 \]
+For \(N\ge513\) the
+[finite velocity comparison](MULTIVARIATE_PRIVATE_ONE_FINITE_VELOCITY.md#reaching-shared-curvature-one-half)
+gives separation for \(X\le1/3\). If \(X>1/3\) the row
+attaining it has gap one since it contributes at least
+its gap times \(X\). Its larger entry is necessarily two.
+This uses all the allowed curvature, leaving a single
+unequal shared row. Apply the following exclusion with
+zero additional curvature.
 
-In the same seven rows exclude any profile with a shared unit
+In all seven rows exclude any profile with a shared unit
 gap whose other shared rows have combined curvature below
 \(\tau_*\) in the [integer-twist theorem](MULTIVARIATE_PRIVATE_ONE_SHARED_UNIT_TWISTS.md).
 This absolute positive tolerance is computable but unevaluated.
@@ -455,6 +464,9 @@ increasing and decreasing factors in the limiting velocity.
 For a decreasing shared row \((3,2)\) the finite argument
 retains a common polynomial of degree eight at both meshes and
 bounds its angular effect as a single sine sum.
+A recurrence through the twelfth moment of the exponential
+remainder strengthens the starting angle estimate. This gives
+the same final gap for \(S_{\rm sh}\le1/2,\ X\le1/3,\ n\ge512\).
 The [factor law theorem](MULTIVARIATE_PRIVATE_ONE_FACTOR_LAWS.md)
 gives the additional exclusion for \(X\le1/40\) in the table discussion.
 It refines the [shifted functional moment comparison](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md)

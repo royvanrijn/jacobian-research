@@ -20,8 +20,13 @@ angular distance in radians greater than
 \[
                          \frac{1}{300n(n+1)}.                    \tag{1}
 \]
-In particular SFC(2) holds on these supports over any
-characteristic-zero field by rational Bézout identities.
+The same bound (1) and simplicity hold in the second range
+\[
+           n\ge512,\qquad S\le1/2,\qquad X\le1/3 .
+\]
+In particular SFC(2) holds on the indicated supports and
+orders over any characteristic-zero field by rational Bézout
+identities.
 
 For example the two shared rows \((3,2),(9,10)\) have
 \(S=13/30\) and \(X=1/3\). A new ingredient for the decreasing
@@ -30,11 +35,18 @@ finite recurrences. Their contribution to rotation can be
 bounded by one trigonometric polynomial. This separates the
 rotation estimate from the larger bound on total velocity.
 
+The shared rows \((3,2),(6,5)\) attain \(S=1/2\).
+A separate estimate on the starting exponential sections
+is useful here. A recurrence through the twelfth moment
+of the integral remainder gives a sector bound for its
+logarithmic derivative along paths between orders. This
+strengthens the starting gap to (10) below.
+
 Write M for the [mixed velocity theorem](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md).
 We also obtain an [effective paired error](#the-linear-interpolation-of-the-means)
 for the interpolation in the
 [linked solution theorem](MULTIVARIATE_PRIVATE_ONE_LINKED_SOLUTIONS.md)
-on this range. Its constants are coarse. For (1) we integrate
+on the first range. Its constants are coarse. For (1) we integrate
 tighter bounds on a different path with the same final arguments.
 
 [Edo and van den Essen, Proposition 3.5](https://arxiv.org/pdf/1304.3956)
@@ -615,6 +627,342 @@ Indeed the difference of the first two angular terms increases
 with the absolute angle. By (3), \(\delta_f>.01\epsilon/e\).
 This proves (1).
 
+## A sharper separation for the starting sections
+
+For the second range of the theorem we need (3) for the sections
+at every \(n\ge512\) with
+\[
+                        k=.58,\qquad b=5.                       \tag{10}
+\]
+The usual disk estimate on \(A_m\) alone loses too much near
+the real direction. We keep the complex direction of the radial
+derivative by evaluating a short recurrence with a bounded
+remainder. All bounds below concern the actual integrals,
+including at the first allowed order.
+
+### A scaled integral and a sector for section roots
+
+For \(m\ge512,\ |z|\le1\) set
+\[
+ s=m^{-1/2},\qquad a=(1-\Re z)/s,\quad B=|\Im z|/s,\quad
+ q=B/a,\quad w=a-iB .
+\]
+Use conjugation so that \(z=1-sw\). When \(a>0\), put
+\[
+ I_j=\int_0^{1/s} u^j(1-su)^m e^{zu/s}\,du.
+\]
+Thus \(T_m(z)=I_0/s,\ A_m(z)=wI_0\) in the
+[section identities](MULTIVARIATE_PRIVATE_ONE_ROOT_FLOW.md#the-remainder-and-its-radial-derivative).
+Integrating the derivative of \(u^j(1-su)^{m+1}e^{zu/s}\)
+gives
+\[
+ [w+(j+1)s]I_j+zI_{j+1}=j I_{j-1}+{\bf1}_{j=0}
+\]
+with the first term on the right omitted at zero. Put \(v_{12}=0\)
+and compute backwards
+\[
+ v_j=(w+(j+1)(s+zv_{j+1}))^{-1},\qquad
+ |I_0-v_0|\le e_*=\frac{12!\exp(9/2)}{(a+3)^{13}}\prod_{j=0}^{11}|v_j| .
+                                                                    \tag{11}
+\]
+Indeed the residual after substituting for \(I_{j+1}\) is
+multiplied by \(-zv_j\) at each step. The integrand at degree
+twelve has modulus at most \(u^{12}e^{-au-u^2/2}\), and
+\(-u^2/2\le9/2-3u\). We only use (11) on boxes where
+the inversions are certified.
+
+At a section root put \(r=|z|,\ x=(1-r)/s,\ Z=|w|\). F gives
+\(x>1.55,\ Z<2.06x,\ r>.27\), and the disk and sign bounds
+give \(|A_m-1|<.29,\ 0\le\arg T_m\le\arctan q\). We claim
+\[
+                     B\le 1.1a+.80-4s.                          \tag{12}
+\]
+We only need \(1.1\le q\le1.81\). Write
+\[
+ F=m(\log r+1-\Re z),\quad A=B^2-a^2,\quad C=B^2+a^2 .
+\]
+Since \(J_m(z)=1\) and \(m^m e^{-m}\sqrt m/m!>1/2.6\),
+\[
+ F<\log\frac{2.6}{r|I_0|}\le \log\frac{2.6 Z}{.71r}.
+\]
+On the other hand
+\[
+ F=\frac1{s^2}\int_0^s
+       \frac{A v+a C v^2}{1-2av+C v^2}\,dv
+ \ \ge\ \frac A2+\frac{Cas}3+
+    (2-(1+q^2)as)_+\left(\frac{Aas}3+\frac{Ca^2s^2}4\right).
+\]
+Here \(2av-Cv^2\ge0\) for \(0\le v\le s\) by \(r\le1\).
+For \(a\ge8\) already \(.105a^2>\log(2.6\cdot2.06a/(.71\cdot.27))\).
+For \(a\le8\), set \(u=B/(1-sa)\). The positive phase at
+the root must be at least \(2\pi\), so
+\[
+ 2\pi\le(m+1)\arctan(su)-B/s+\arg T_m
+ \le u(a+s)-\frac{(1+s^2)s u^3}{3(1+s^2u^2)}+\arctan q .
+\]
+The last step follows by integrating the derivative of
+\(t-\arctan t\).
+
+The check for (12) covers
+\([1.54,8]\times[1.1,1.81]\times[0,.045]\) in \(a,q,s\).
+It accepts a box if (12) holds directly, if the phase is too
+small, or if the lower bound on \(F\) exceeds its upper bound.
+For the latter use \(|I_0|\ge.71/Z\) or
+\(|I_0|\ge |v_0|-e_*>0\) from (11). The endpoint \(s=0\) is
+included by the displayed bounds without dividing by \(s\).
+
+### Radial motion along a logarithmic segment
+
+Suppose (3) fails with (10). Use the notation \(u,v,l,\delta,s_0,D_*\)
+of the first starting-gap proof. Set \(\lambda=.74\) and
+\(f=\sqrt{1+\lambda^2}\). Since \(kf+5/290<\lambda\),
+either \(ns_0\le290 f/n<.73\), or \(\delta\le\lambda l\).
+In the latter case join the outer root to the inner one by
+\(z=z_0 e^{(-1+i\mu)t}\) as before, with \(|\mu|\le\lambda\).
+Use \(m\) for the inner order in all scaled coordinates along
+this path. Put \(d=1-|z|\). Throughout, \(d/s>1.54\) and
+\(|1-z|\le2.06d\) since the path length is at most \(f\)
+times the radius lost. Thus \(q\le1.81\).
+
+In these coordinates the relaxed bound
+\(B\le1.1a+.81-4s\) holds along the path. At the outer endpoint
+this follows by rescaling (12) between consecutive orders.
+Indeed the intercept becomes
+\(.80\sqrt{m/j}-4s\,m/j\) for outer order \(j\), and
+\(512/513\le m/j\le513/512\). Wherever \(B>1.1a\) one has
+\(\Re z>0\), and the derivative of \(s(B-1.1a)\) is at most
+\[
+ -(1-1.1\lambda)|\Im z|-(1.1-\lambda)\Re z<0 .
+\]
+This proves propagation without assuming the path stays in one
+half-plane.
+
+The required differential inequality is
+\[
+ -m^{-1}\partial_t\log|J_m(z)|
+ =\Re\frac{1-i\mu}{T_m(z)}
+                 \ \ge\ 2.45s\,d .                              \tag{13}
+\]
+In the upper half-plane \(\Im T_m\ge0\) by the sine integral
+test and \(\Im A_m\le0\) by the
+[sign estimate](MULTIVARIATE_PRIVATE_ONE_NORMALIZED_MOTION.md#the-sign-of-the-remainder).
+Thus when \(1-\lambda q\ge0\) the left side is at least
+\(sa(1-\lambda q)/1.29\). In fact
+\(\Re(1/A_m)\ge1/1.29\) and the imaginary part of \(1/A_m\)
+has favorable sign in
+\(\Re(1/T_m)+\lambda\Im(1/T_m)\). Use conjugation in the
+other half-plane.
+
+This suffices for \(q\le1.1\). Otherwise
+\[
+                   d\le sa(1-sa q^2/2)
+\]
+by subtracting \(\Re z\) from \(|z|\). For \(a\ge10\) we have
+\(q\le1.181\), and
+\((1-.74\cdot1.181)/1.29>2.45s(1-5s\cdot1.1^2)\)
+for \(0\le s\le.045\). For \(1.54\le a\le10\) use the
+same box calculation as for (12), now discarding boxes
+outside the relaxed bound. With \(T=2.45s(1-sa q^2/2)\),
+either \((1-\lambda q)/1.29>T\) or the checker verifies
+\[
+ \Re(1/v_0)+\lambda\Im(1/v_0)
+       -\frac{1.25 e_*}{|v_0|(|v_0|-e_*)}>aT,\qquad |v_0|>e_* .
+\]
+This proves (13) by (11) and \(f<1.25\). Both calculations
+bisect an inconclusive box at its midpoint in the coordinate
+with largest radius weighted by \(1,4,10\), respectively.
+The choice affects only efficiency. Each subdivision covers
+its parent and success is required by depth 42.
+
+### Closing the stronger gap estimate
+
+Integrate (13) with \(d\) at least its initial value, using
+F's bound \(2.7\sqrt j\,d(0)/n\) on the change of log modulus
+between orders at the outer root. Including the very short case,
+\[
+ ns_0\le \max(290 f/n,\ 2.7 f\sqrt{N/n}/2.45)<1.38.
+\]
+Thus \(s_0<.003,\ |D_*-1|<1.41\). As in (4),
+\[
+ |\Im D_*|\le p|D_*-1|+Q/n<.84,\qquad p=.585,\quad Q=5.05,      \tag{14}
+\]
+using \(k e^{2s_0}<p,\ 5e^{s_0}<Q\).
+
+If \(\theta=|\arg v|\ge.5\), the outer root has absolute
+argument at least .49 and modulus less than .70. Otherwise at
+that root of order \(j\) we would have
+\[
+ j(\log(.70)+1-.70\cos(.49))\le F
+ \le \log(5.2\sqrt j/(.71\cdot.70)),
+\]
+false for \(j\ge512\) by evaluation at 512 and monotonicity
+after division by \(j\). Hence along the path
+\(q\le .70/\sqrt{1-.70^2}<.981\), by maximizing on this disk.
+Use the sign bound \(.21d\) in place of \(2.45s\,d\) in (13).
+It gives \(ns_0\le\max(290f/n,2.7f\sqrt{N/n}/(.21\sqrt n))<.73\).
+Thus \(|D_*-1|<.75,\ |\Im D_*|<.45\). In the horizontal
+then vertical integral argument above use .45 and .46 instead
+of .38 and .39. It gives \(\Re v>0\).
+
+Here are the changes in the
+[short integral comparison](#recovering-the-argument-from-the-short-integral).
+In the table the first three columns bound \(|D_*|,|\Im D_*|\)
+and \(-\Re((1-v)t)\) on the straight segment. The last three
+bound the bracket in the logarithmic expansion, the replacement
+cost times \(n\), and \(nr|D_*-D_0|\).
+
+| Range | Size | Imaginary part | Exponent | Bracket | Cost | \(C\) |
+| --- | --- | --- | --- | --- | --- | --- |
+| \(\theta<.5\), preliminary | 2.41 | .84 | .637 | 1.54 | 7.1 | 8 |
+| All | 1.75 | .45 | .45 | .62 | 1.72 | 1.9 |
+| \(\theta<.30\) | 1.31 | .20 | .20 | .53 | .86 | .9 |
+
+In the first row use \(|1-t|\le1.41\) in the bracket and
+\(.41\cdot.56+.84\cdot.48<.637\) for the exponent.
+The error bound with \(r>.60\) gives \(|D_*-1|<.75\) and
+then (14) gives \(|\Im D_*|<.45\). Thus the second row applies
+everywhere with \(r>.36\). The log branch in that row is
+unambiguous since \(|\Im((1-v)D_*)|\le1.75+.45\)
+and \(\theta<\pi/2\). For the last row, \(r>.74\) and
+\(|1-v|<.367\), giving \(|D_*-1|<.31\) from the second row
+and the integral representation of \(D_0\). Use (14) again.
+
+Write \(l_v=-\log r\). Since \(\cos\theta<(1-l_v)e^{l_v}\)
+we have \(l_v<1\) and \(l_v\le\sin\theta\). Indeed
+\((1-l_v)e^{2l_v}\le1+l_v\) by the power series of
+\(\log((1+l_v)/(1-l_v))\). In particular \(r>e^{-\theta}\),
+justifying the radius bounds used above. By the
+[section ratio argument](MULTIVARIATE_PRIVATE_ONE_SHIFTED_MOMENTS.md#the-short-integral),
+\[
+ |\Re(D_0-1)|\le R|\Im D_0|,\quad
+ R=\max\{\sinh(l_v)/\sin\theta,\ \tan(\theta/2)\}.
+\]
+Indeed at the two extreme weights \(1/2,1\) of that argument,
+the positive numerator is largest at \(1/2\), and a negative
+one costs at most \((1-\cos\theta)/\sin\theta\) at 1.
+As \(|\Im D_0|\ge\theta/2\), (14) forces
+\[
+           (1-p\sqrt{1+R^2})n\theta/2\le(1+p)C/r+Q              \tag{15}
+\]
+whenever the left coefficient is positive.
+
+For \(.30\le\theta<.5\) use \(R\le1.09,\ r>.60\) by
+\(\sinh(.5)/\sin(.5)<1.09\). For \(\theta\ge.5\) use
+\(R\le\sinh(1)<1.176\) and \(r>.45\) up to .80, then \(r>.36\).
+All three ranges contradict (15) at \(n\ge512\).
+
+Finally take \(\theta<.30,\ y=\sqrt N\theta>2.15\).
+We have
+\[
+ \frac N2(\theta^2-l_v^2)
+ \ \ge\ N(\log r+1-r\cos\theta)>1.5.
+\]
+For the upper bound use \((1-l_v)e^{l_v}\le1-l_v^2/2\)
+and \(\cos\theta\ge1-\theta^2/2\). For the lower bound,
+\(Z^2\ge1.55^2+.99r y^2>2.39^2\), \(|A_N|\le1.29\)
+and \(N^N e^{-N}\sqrt N/N!<.40\). For the last inequality
+start at four and use the log increment
+\((j+1/2)\log(1+1/j)-1\le1/(12j(j+1))\).
+Expand in \(1/(2j+1)\) and bound each denominator beyond
+the constant by 3. Thus the log modulus at the root gives
+the stated strict lower bound.
+
+Now \(R\le\max(.16,1.032\sqrt{1-3/y^2})\) by
+\(\sinh(.30)/\sin(.30)<1.032\). The first choice contradicts
+(15) with \(r>.74,\ C=.9\) directly. For the other, put
+\(c=1+1.032^2\). The left side of (15) is at least
+\[
+ \frac n{2\sqrt N}\left(y-p\sqrt{cy^2-3}\right)
+ \ \ge\ \frac n{2\sqrt N}\sqrt{3(1/c-p^2)}
+ \ >\ (1+p)\frac{.9}{.74}+Q .
+\]
+The middle inequality is the minimum over \(y\ge\sqrt{3/c}\).
+This proves (10).
+
+## Reaching shared curvature one half
+
+Assume \(n\ge512,\ S\le1/2,\ X\le1/3\).
+Move every factor, starting at sections. Use the same comparison
+(5) and the sharper starting gap (10). The list for \(X=1/3\)
+is now \((1/3,1/6)\). This largest mass has gap one, so
+\(B=1/2+1/5=.70\) by the same residual argument. The only
+possibility strictly between \(1/4\) and \(1/3\) would require
+\(D=1\), which is impossible by integrality. Thus for the
+remaining cases we may use the list \((1/4,1/4)\) with
+\(B=\sum x/(1-(1+H)x)<.70\). Again \(HB_x\le1/(3D)\),
+the geometric transfer has pair sums less than one, and
+the disk lemma applies with the following changes. For
+\(512\le m\le1536\) take \(s=1/2,\ 0\le P\le.70,\ c_m=.65\)
+in (2) and the circle test. The square-sum estimate uses
+the new \(s\) and is otherwise unchanged. The bounds on each
+\(c_i\) hold since a mass above \(1/4\) still has gap one.
+
+Use the same finite velocity formulas, with (5a) and (5b)
+for the decreasing \(1/3\) in every block. In (5a) replace
+\(7/53\) by \(1/5\) for the residual list. In every other case
+use the uniform comparison with M. The limiting derivative
+bound there is now \(|\phi'|\le3\), since the comparison
+mean may reach \(2/3\) for \((1/4,1/4)\). This non-strict
+bound suffices for the error at and beyond \(J\) in M(8).
+The decreasing \(1/3\) never uses this limiting estimate.
+
+For \(512\le n<768\) refine the choice without a mass \(1/3\).
+If \(X<1/4\), then \(X\le2/9\) since any larger mass would
+have \(D\le2\). Use \((2/9,2/9,1/18)\). For \(X=1/4\)
+mark one of the two comparison entries as follows.
+
+* Choose a row attaining \(X\). If it is decreasing, distinguish
+  its single factor with \(\ell=0\). Use the decreasing
+  refinements in F(5), F(9) and M(9) for that factor since
+  \(\beta=1/4\) at both meshes. If the gap is two, its other
+  factor is included in the residual list.
+* If the row is increasing, distinguish one factor and use
+  the increasing choice in F(9) for its mesh cost and
+  \(\bar\mu=t/(3+t)+t/3\) for the limiting term. Its
+  mesh-zero \(\beta\) is \(1/3\) even if the gap is two.
+
+In both marked cases use the geometric parameters \(v_\tau(x)\)
+for both entries, with the second-tail ratio as in F. The
+Bernoulli refinement of the probability law is used only
+for an increasing \(1/3\).
+
+### Blocks for the larger curvature
+
+For the decreasing \(1/3\) at \(512\le n<768\) use the
+finite blocks \(a=512,576,640,704,\ b=a+64,\ H=1/a\) and
+\(U=\exp(-.65/\sqrt b)\). In the finite table change the
+first upper radius to .26, still with \(K=b\). At every
+other entry replace the indicated integer cutoff \(K\)
+by \(\lfloor(3K+2)/4\rfloor\). Use 20 time boxes.
+
+Use 64 time boxes in every uniform case. In the first two
+lines of the next table use \(U=\exp(-.65/\sqrt b)\)
+and in the third use \(U=\exp(BH)\). Always \(H=1/a\).
+
+| Starting orders | Cases | \(a\) | \(b\) | \(J\) | \(r,R\) |
+| --- | --- | --- | --- | --- | --- |
+| \(512\le n<768\) | except decreasing \(1/3\) | 512 | 768 | 32 | 1.27, 1.33 |
+| \(768\le n<1536\) | all | 768 | 1536 | 32 | 1.21, 1.27 |
+| \(n\ge1536\) | all | 1536 | unbounded | 38 | 1.21, 1.27 |
+
+Use the same uniform boundary and continuation tests with
+these \(a,J,r,R\). All three rows satisfy the two ratio
+tests for marked terms, and \(J<96\) for the tail estimate.
+The first line below is common to all three cases. Append
+the indicated line for the lower order \(a\).
+
+~~~text
+(.245,100) (.39,72) (.55,53) (.68,40) (.77,29) (.85,20)
+a=512    (.91,14) (.95,10) (.967,7.4) (U,6.7)
+a=768    (.91,12) (.95,8)  (.966,6.4) (.977,5.4) (U,4.6)
+a=1536   (.91,12) (.95,8)  (.974,5.3) (.989,3.6) (U,2.7)
+~~~
+
+The checker verifies \(L(1),R(1)<1,\ \sin R(1)<.58\) and
+\(M_*+.01<5\). Integration with (10) proves (1) in this
+second range, and the same comparisons prove simplicity.
+The next section concerns only the first range.
+
 ## The linear interpolation of the means
 
 Here we give explicit finite-order constants for the velocity
@@ -815,13 +1163,15 @@ Run with CPython 3.12.3 and python-flint 0.9.0 from the root.
 
 The [checker](verify_multivariate_private_one_finite_velocity.py)
 uses Arb and Acb with 100 bits for the disk tests, \(3m+128\)
-for the anchors, 640 for the scalar tests and 256 for the motion
-tests, before
-the optional increase. Both internal replays checked the two
-unbounded section gaps, 405,812 anchor pairs, 7,256 successful
-disk rectangles across orders 14 through 768 and 9,248 time
-boxes, including five uniform comparisons. The endpoint
-tests for (7) run in every motion case. See [M's replay](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#integration-and-replay)
+for the anchors, 640 for the original scalar tests, 128 for the
+sharper section estimate and 256 for the motion tests, before
+the optional increase. Both internal replays checked 405,812
+anchor pairs and the unbounded starting gaps, including 786
+root-sector boxes and 30,798 radial derivative boxes. The two
+circle tests covered 7,256 rectangles across orders 14 through
+768 and 12,300 rectangles across orders 512 through 1536.
+The velocity checks cover 9,968 time boxes in total. The endpoint
+tests for (7) apply only in the first curvature range. See [M's replay](MULTIVARIATE_PRIVATE_ONE_MIXED_VELOCITY.md#integration-and-replay)
 for inherited checks.
 
 The [residual implication](MULTIVARIATE_ALL_DEGREE_REDUCTION.md#the-residual-implication)
