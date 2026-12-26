@@ -58885,6 +58885,59 @@
           "external_review": false,
           "review_status": "internal_only",
           "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "title": "Residue interpolation bounds the fifth-power classes of the leading derivatives",
+          "scope": "For the squarefree factor A of degree r in a noninvertible characteristic-zero planar (16,24) Keller pair, the ratios of the A'(a) span dimension at most two modulo fifth powers over any field containing all roots a and the fifth roots of unity. Over a finite extension of degree indivisible by 25, there are at most two classes and each contains at least r/2 roots.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal argument by separation of fifth-root characters and a Vandermonde system."
+        },
+        {
+          "id": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+          "title": "The four-root axial quartic violates the derivative class bound",
+          "scope": "For a noninvertible characteristic-zero planar Keller pair of partial degrees (16,24), the squarefree leading factor in h=A^28 cannot have four roots. The axial equation leaves a unique quartic up to affine change, whose derivatives have three independent ratios modulo fifth powers at primes over 13. Together with the two-root exclusion this forces even r>=6 and geometric degree 21r>=126.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "checker": "jacobian/planar-degree-frontier/verify_derivative_classes.py",
+          "artifact_hash": "sha256:61b4dc56032ac7e319e44b9aa3e3771422985fb3d37dc304e832211bd9dfcb63",
+          "evidence": [
+            "jacobian/planar-degree-frontier/verify_derivative_classes.py"
+          ],
+          "proof_type": "Written proof and exact arithmetic",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal proof audit and exact check of the quartic reduction and local arithmetic."
+        },
+        {
+          "id": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+          "title": "Common partial degree 24 with leading-coefficient degree below 504",
+          "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 504 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+          "state": "proved",
+          "canonical_source": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "checker": null,
+          "artifact_hash": null,
+          "evidence": [],
+          "proof_type": "Written proof",
+          "dependency_coverage": "complete",
+          "independent_replay": false,
+          "formal_verification": false,
+          "external_review": false,
+          "review_status": "internal_only",
+          "verification_note": "Internal deduction via the reduced profile and numerical Weyl transfer."
         }
       ],
       "open_questions": [
@@ -483503,6 +483556,71 @@
           "jacobian",
           "dixmier"
         ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+        "title": "Evidence for residue interpolation bounds the fifth-power classes of the leading derivatives",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For the squarefree factor A of degree r in a noninvertible characteristic-zero planar (16,24) Keller pair, the ratios of the A'(a) span dimension at most two modulo fifth powers over any field containing all roots a and the fifth roots of unity. Over a finite extension of degree indivisible by 25, there are at most two classes and each contains at least r/2 roots.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+            "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+            "locator": "Theorem PlanarDerivativeClassBound."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+        "title": "Evidence for the four-root axial quartic violates the derivative class bound",
+        "kind": "source",
+        "status": "proved",
+        "scope": "For a noninvertible characteristic-zero planar Keller pair of partial degrees (16,24), the squarefree leading factor in h=A^28 cannot have four roots. The axial equation leaves a unique quartic up to affine change, whose derivatives have three independent ratios modulo fifth powers at primes over 13. Together with the two-root exclusion this forces even r>=6 and geometric degree 21r>=126.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+            "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+            "locator": "Theorem PlanarQuarticRootExclusion."
+          },
+          {
+            "path": "jacobian/planar-degree-frontier/verify_derivative_classes.py",
+            "sha256": "61b4dc56032ac7e319e44b9aa3e3771422985fb3d37dc304e832211bd9dfcb63",
+            "locator": "axial and local"
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "foundations"
+        ]
+      },
+      {
+        "id": "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+        "title": "Evidence for common partial degree 24 with leading-coefficient degree below 504",
+        "kind": "source",
+        "status": "proved",
+        "scope": "In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 504 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.",
+        "sources": [
+          {
+            "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+            "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+            "locator": "Corollary PlanarPartialTwentyFourCutoffFiveOhFour."
+          }
+        ],
+        "dependency_coverage": "complete",
+        "origin": "internal",
+        "topics": [
+          "jacobian",
+          "dixmier"
+        ]
       }
     ],
     "implications": [
@@ -752928,6 +753046,59 @@
           "locator": "Corollary PlanarPartialTwentyFourCutoffThreeThirtySix."
         },
         "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+          "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+          "locator": "Theorem PlanarDerivativeClassBound."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS"
+        ],
+        "conclusion": "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+          "locator": "Theorem PlanarQuarticRootExclusion."
+        },
+        "dependency_coverage": "complete"
+      },
+      {
+        "id": "DERIVE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+        "premises": [
+          "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+          "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+          "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+          "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+          "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+        ],
+        "conclusion": "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+        "status": "proved",
+        "proof": {
+          "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+          "locator": "Corollary PlanarPartialTwentyFourCutoffFiveOhFour."
+        },
+        "dependency_coverage": "complete"
       }
     ],
     "audit_note": "Every current principal result has an explicit dependency-bearing proof route. Retained sources and named declarations are inventoried with completeness checks; imported theorem proofs and some supporting developments remain scoped leaves or partially expanded arguments. Unverified external inputs remain visible and do not become proved from a bibliography entry. Graph support is separate from independent mathematical review, formal verification and publication.",
@@ -876540,6 +876711,29 @@
           "verification": "source_read",
           "resource_type": "paper",
           "verification_basis": "Corollary 1.6 and Proposition 3.29 inspected. The needed slope-one and (8,4) arguments are supplied directly in the local proof."
+        },
+        {
+          "id": "EXT-PAPER-CARR-OSULLIVAN-ROOT-INDEPENDENCE",
+          "title": "On the Linear Independence of Roots",
+          "citation": "Richard Carr and Cormac O’Sullivan, manuscript dated 12 September 2007.",
+          "identifiers": {},
+          "urls": [
+            "https://fsw01.bcc.cuny.edu/cormac.osullivan/Research/LinearIndependence5.pdf"
+          ],
+          "local_sources": [],
+          "uses": [
+            {
+              "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+              "locator": "Separating the residue sums, comparison with Theorem 1.3",
+              "role": "context",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES"
+              ]
+            }
+          ],
+          "verification": "source_read",
+          "resource_type": "paper",
+          "verification_basis": "Theorem 1.3 and the roots-of-unity setting inspected. The argument for distinct fifth-root characters is included in the proof."
         }
       ],
       "internal_citations": [
@@ -1215441,6 +1215635,66 @@
           "statements": [],
           "gaps": [],
           "explanation": "Simple modular lifts of the five scalar classes and determinant tests on all ordered pairs and relative scales."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md",
+          "sha256": "09696ab6f73609db344f1d5f9e74e7d12e1c34ddfdd292547e87fa97eed80ead",
+          "role": "proof",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-ROOTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-MOMENTS",
+            "JAC-PLANE-EIGHT-TWENTY-EIGHT-LEADING-PASSPORTS",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-TWO-ROOT-EXCLUSION",
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES",
+            "EVIDENCE-JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504",
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION",
+            "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-336",
+            "JAC-PLANE-COMMON-PARTIAL-DEGREE-TWENTY-FOUR-RESIDUAL",
+            "DIX-WEYL-AXIS-PROFILE-CENTRAL-TRANSFER"
+          ],
+          "statements": [
+            {
+              "locator": "Theorem PlanarDerivativeClassBound.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES"
+              ]
+            },
+            {
+              "locator": "Theorem PlanarQuarticRootExclusion.",
+              "nodes": [
+                "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION"
+              ]
+            },
+            {
+              "locator": "Corollary PlanarPartialTwentyFourCutoffFiveOhFour.",
+              "nodes": [
+                "JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504"
+              ]
+            }
+          ],
+          "gaps": [],
+          "explanation": "Field of scalar moment ratios, character separation of residue equations and exclusion of the unique axial quartic."
+        },
+        {
+          "path": "jacobian/planar-degree-frontier/verify_derivative_classes.py",
+          "sha256": "61b4dc56032ac7e319e44b9aa3e3771422985fb3d37dc304e832211bd9dfcb63",
+          "role": "evidence",
+          "claims": [
+            "JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION"
+          ],
+          "dependencies": [
+            "EVIDENCE-JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION"
+          ],
+          "statements": [],
+          "gaps": [],
+          "explanation": "Quartic normalization, irreducibility, 13-adic coefficient data and the valuation minor."
         }
       ]
     },

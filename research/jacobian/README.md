@@ -377,6 +377,9 @@ Polynomial Keller maps, their fibres, monodromy and boundary geometry.
 | Residue interpolation links the scalar covers at different roots | Internal result | proved | [Source](planar-degree-frontier/PLANAR_SIXTEEN_TWENTY_FOUR_ROOTS.md) |
 | Matching the two scalar edges excludes the two-root case in (16,24) | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md) |
 | Common partial degree 24 with leading-coefficient degree below 336 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_TWO_ROOT_LAURENT_MATCHING.md) |
+| Residue interpolation bounds the fifth-power classes of the leading derivatives | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
+| The four-root axial quartic violates the derivative class bound | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
+| Common partial degree 24 with leading-coefficient degree below 504 | Internal result | proved | [Source](planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md) |
 
 **Computed obligations:** 30 unresolved; 17 resolved within their exact scope.
 

@@ -4,13 +4,13 @@
 
 Citation identity, reading a source, verifying a particular application, and proving a dependent theorem are separate. Context citations supply no mathematical premise. A source_read entry retains the stated ledger scope; it does not certify every use.
 
-**Catalogue:** 2642 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
+**Catalogue:** 2643 cited resources; 1105 current TeX bibliography entries accounted for, including own-paper citations tracked separately.
 
 [Graph](DEPENDENCIES.md) · [Source coverage](COVERAGE.md) · [Scope](SCOPES.md)
 
 ## Classical background and novelty limits
 
-273 scoped comparisons name 691 DAG nodes, including 249 of 7453 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
+273 scoped comparisons name 691 DAG nodes, including 249 of 7456 principal results directly. This is a partial audit of identified proof components, not a count of fully reviewed theorems. A classical method does not establish the entire result or its priority. Comparisons add no proof routes and change no assurance flags. Inspected proof sources are hash-pinned; remaining obligations stay explicit.
 
 | Claim / inspected proof | Classical antecedent and application | Novelty limit / remaining comparison |
 |---|---|---|
@@ -1916,6 +1916,7 @@ Citation identity, reading a source, verifying a particular application, and pro
 | [On the large sieve](https://doi.org/10.1112/S0025579300005313) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-REFLECTED-PRIME-GAUSSIAN-NORM-ALMOST-ALL |
 | [On the largest prime factor of x^2−1](https://web.math.pmf.unizg.hr/~fnajman/FLFNMC.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; FACTORIAL-CONSTANT-TERM-DENOMINATOR-SMOOTH-WINDOWS |
 | [On the leading constant in the Manin-type conjecture for Campana points](https://arxiv.org/abs/2104.14946v2) | paper | source_read | [arithmetic/sources/shute-campana-leading-constant-2104.14946v2.pdf](arithmetic/sources/shute-campana-leading-constant-2104.14946v2.pdf) :: Equations (4.4)–(4.7), positive convention and local restrictions | 2 uses; ARITH-SQUAREFULL-TRIPLES-PRIMITIVE-ASYMPTOTIC, EXT-ARITH-BVV-FIXED-CONIC-COEFFICIENT |
+| [On the Linear Independence of Roots](https://fsw01.bcc.cuny.edu/cormac.osullivan/Research/LinearIndependence5.pdf) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES |
 | [On the local divisibility of Heegner points](https://people.math.harvard.edu/~gross/preprints/divis5.pdf) | paper | source_read | not retained; citation/application boundary recorded | 6 uses; ARITH-HECKE-MS-LOCAL-KUMMER, EXT-HECKE-LHL-SELMER-LINES |
 | [On the Malle conjecture and the self-twisted cover](https://arxiv.org/pdf/1404.4074) | paper | source_read | not retained; citation/application boundary recorded | 1 uses; ARITH-DICKSON-LOCALLY-CYCLIC-AFFINE-GALOIS-EXACT-COUNT, ARITH-DICKSON-TAME-DIHEDRAL-FIXED-BASE-AND-ROOT-DISCRIMINANT-LIMIT, GAP-ARITH-DICKSON-PRESCRIBED-NONSPLIT-LOCAL-GLOBAL-REALIZATION |
 | [On the mean number of 2-torsion elements in the class groups, narrow class groups, and ideal groups of cubic orders and fields](https://arxiv.org/pdf/1402.5738#page=2) | paper | source_read | [arithmetic/sources/bhargava-varma-1402.5738v1.pdf](arithmetic/sources/bhargava-varma-1402.5738v1.pdf) :: Theorem 1(b) | 4 uses;  |

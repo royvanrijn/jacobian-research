@@ -39252,6 +39252,48 @@ Tracked obligations from the catalogue:
 
 **Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
 
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-DERIVATIVE-CLASSES
+
+[Residue interpolation bounds the fifth-power classes of the leading derivatives](jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md)
+
+**Exact scope:** For the squarefree factor A of degree r in a noninvertible characteristic-zero planar (16,24) Keller pair, the ratios of the A'(a) span dimension at most two modulo fifth powers over any field containing all roots a and the fifth roots of unity. Over a finite extension of degree indivisible by 25, there are at most two classes and each contains at least r/2 roots.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal argument by separation of fifth-root characters and a Vandermonde system.
+
+### JAC-PLANE-SIXTEEN-TWENTY-FOUR-FOUR-ROOT-EXCLUSION
+
+[The four-root axial quartic violates the derivative class bound](jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md)
+
+**Exact scope:** For a noninvertible characteristic-zero planar Keller pair of partial degrees (16,24), the squarefree leading factor in h=A^28 cannot have four roots. The axial equation leaves a unique quartic up to affine change, whose derivatives have three independent ratios modulo fifth powers at primes over 13. Together with the two-root exclusion this forces even r>=6 and geometric degree 21r>=126.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal proof audit and exact check of the quartic reduction and local arithmetic.
+
+### JAC-PLANE-PARTIAL-TWENTY-FOUR-LEADING-CUTOFF-504
+
+[Common partial degree 24 with leading-coefficient degree below 504](jacobian/planar-degree-frontier/PLANAR_DERIVATIVE_CLASSES.md)
+
+**Exact scope:** In characteristic zero, a planar Keller pair of common partial degree at most 24 is invertible when each degree-24 member has leading coefficient of degree less than 504 in the other variable. The analogous criterion for differential orders implies generation for a first Weyl algebra pair with nonzero scalar commutator.
+
+**Authored state:** proved. **Graph state:** proved. **Dependency coverage:** complete.
+
+**Recorded assurances:** Independent replay: not recorded; Formal verification: not recorded; External review: not recorded.
+
+**Current blockers:** none in declared routes.
+
+**Verification limits:** Internal deduction via the reduced profile and numerical Weyl transfer.
+
 ### Supporting statements and targets
 
 | Identifier | Kind | Graph state / coverage | Exact scope | Pinned source |
