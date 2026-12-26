@@ -192,7 +192,10 @@ now gives all degrees whenever
 including \(P=0\) for fully shared profiles. The
 [private-degree-three theorem](MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md)
 completes \(P=3\) below this threshold. Thus every one-sided
-private total \(P\ge3\) is covered. The
+private total \(P\ge3\) is covered. For \(P=2\), the
+[logarithm split and Gaussian disk comparison](MULTIVARIATE_PRIVATE_TWO_LOG_SPLIT.md)
+give all terminal orders \(N\ge101\) and every terminal at
+\(S_{\rm sh}\le1/12\). The
 [integer-twist theorem for one private unit](MULTIVARIATE_ONE_PRIVATE_UNIT_ALL_INTEGER_TWISTS.md)
 also closes \(P=1\) at a computable positive weak shared curvature cap,
 with arbitrary signed shared degree difference. The
@@ -211,11 +214,12 @@ roots for \(15\le N<J\) on the following ordinary profiles.
 | --- | --- |
 | None | \(S_{\rm sh}<10\) |
 | One side with \(P=1\) | \(S_{\rm sh}<15/2\) |
-| One side with \(P=2\) | \(S_{\rm sh}<5\) |
+| One side with \(P=2\), only \(N\le100\) | \(1/12<S_{\rm sh}<5\) |
 
 Indeed the terminal theorems give \(2\le N\le14\), the cutoff gives
-\(N\ge J\), and the both-private, weighted curvature and private-degree-three
-theorems cover all other profiles between them. Conversely the original claim includes
+\(N\ge J\), and the both-private, weighted curvature and private-degree
+three and two theorems cover all other profiles between them.
+Conversely the original claim includes
 this residual. The remaining orders are bounded, while the exponent
 profiles are still unbounded.
 
@@ -252,9 +256,21 @@ Below weighted curvature ten, \(P=3\) requires \(S_{\rm sh}<5/2\).
 The [private-degree-three proof](MULTIVARIATE_PRIVATE_THREE_ALL_ANGLES.md)
 gives strict angular interlacing in this band at every \(N\ge15\).
 It also allows countably many shared rows and a common Gaussian
-strength up to the same combined cap, including equality. Removing
-this branch leaves precisely the three rows of the residual table
-as sufficient obligations below weighted curvature ten.
+strength up to the same combined cap, including equality.
+
+### The private-degree-two branch
+
+The [private-degree-two proof](MULTIVARIATE_PRIVATE_TWO_LOG_SPLIT.md)
+exponentiates a truncated logarithm and bounds the remaining
+Laurent series. This covers \(S_{\rm sh}\le5\) from terminal
+101 onwards. At terminals 15 through 100 the comparison with a
+Gaussian family covers \(S_{\rm sh}\le1/12\). Both results give
+strict angular interlacing and allow countably many shared rows
+with a common Gaussian strength included in the curvature cap.
+Together with the preceding branches these bounds leave the
+three sufficient obligations in the table.
+
+### Compactification and limitations of the tests
 
 The [fixed-terminal compactification](MULTIVARIATE_FIXED_TERMINAL_COMPACTIFICATION.md)
 describes the full closure of the normalized coefficient pairs and
@@ -269,13 +285,12 @@ profiles with \(S_{\rm sh}\le2\), the
 [absolute norm test](MULTIVARIATE_WEIGHTED_CURVATURE_TEN.md#a-limitation-of-the-absolute-norm-test)
 fails at every radius, already on its linear terms. The
 [midpoint radius obstruction](MULTIVARIATE_MIDPOINT_RADIUS_OBSTRUCTION.md)
-also rules out the first absolute log test at every remaining
-terminal for \(P=1,\ S_{\rm sh}\le2/3\) and for
+also rules out the midpoint log test at terminals from 15
+onwards for \(P=1,\ S_{\rm sh}\le2/3\) and for
 \(P=2,\ S_{\rm sh}\le1/12\). The latter extends to
 \(S_{\rm sh}\le1/4\) when the even order is at least 128.
-These cases need a different split or a different comparison.
-A separation
-test that varies the two moment arrays independently admits spurious
+The private-degree-two comparison above bypasses this obstruction.
+A separation test that varies the two moment arrays independently admits spurious
 collisions already at six, as shown by the
 [coefficient-link calculation](MULTIVARIATE_TERMINAL_SIX_COEFFICIENT_LINKS.md).
 A proof at each remaining terminal must retain the links between the
